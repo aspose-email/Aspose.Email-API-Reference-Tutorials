@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectando vários formatos de arquivo usando código C#
-
 
 Como desenvolvedor, identificar o formato de um arquivo é crucial para processamento e manipulação. Com o Aspose.Email para .NET, você pode detectar formatos de arquivo com precisão. Este guia fornece um tutorial passo a passo, completo com código-fonte, sobre como detectar vários formatos de arquivo usando C# e Aspose.Email para .NET.
 
@@ -127,11 +120,3 @@ Com certeza, o Aspose.Email pode ser perfeitamente integrado a aplicativos web p
 ### Onde posso encontrar documentação detalhada do Aspose.Email para .NET?
 
 Para documentação abrangente, exemplos de código e recursos, visite o [Referência da API Aspose.Email para .NET](https://reference.aspose.com/email/net) página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول عمليات ملفات Outlook PST وOST لـ Aspose.Email Java
 
 تعلم كيفية التعامل مع ملفات تخزين Microsoft Outlook باستخدام دروسنا التعليمية الشاملة لـ Aspose.Email Java. توضح هذه الأدلة التفصيلية كيفية إنشاء ملفات PST وOST وتحميلها ومعالجتها، واستخراج الرسائل وحفظها، وإدارة المجلدات والمجلدات الفرعية، وإجراء عمليات متقدمة على مخازن بيانات Outlook برمجيًا. يتضمن كل درس أمثلة عملية على أكواد Java لحالات PST/OST الشائعة، مما يساعدك على بناء تطبيقات قادرة على معالجة ملفات التخزين الشخصية في Outlook وإدارتها بفعالية.
@@ -165,11 +160,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

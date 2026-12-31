@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MIME Mesaj Kimliklerini Listelemek İçin Aspose.Email ile .NET IMAP İstemcisini Nasıl Uygularsınız
 
 ## giriiş
@@ -161,20 +156,20 @@ E-posta yönetim süreçlerinizi kolaylaştırmak için bu çözümü bugün uyg
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Yukarıda belirtildiği gibi .NET CLI, Paket Yöneticisi veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanın.
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Yukarıda belirtildiği gibi .NET CLI, Paket Yöneticisi veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanın.
 
-2. **MIME Mesaj Kimlikleri ne için kullanılır?**
-   - IMAP sunucusundaki her mesajı benzersiz bir şekilde tanımlarlar ve e-posta işleme görevleri için kullanışlıdırlar.
+**MIME Mesaj Kimlikleri ne için kullanılır?**  
+IMAP sunucusundaki her mesajı benzersiz bir şekilde tanımlarlar ve e-posta işleme görevleri için kullanışlıdırlar.
 
-3. **Lisans satın almadan Aspose.Email'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici bir lisans alabilirsiniz.
+**Lisans satın almadan Aspose.Email'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici bir lisans alabilirsiniz.
 
-4. **MIME kimliklerini listelerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış kimlik bilgileri veya ağ hataları yer alır; sunucu bilgilerinizin doğru olduğundan emin olun.
+**MIME kimliklerini listelerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış kimlik bilgileri veya ağ hataları yer alır; sunucu bilgilerinizin doğru olduğundan emin olun.
 
-5. **Aspose.Email, .NET uygulamalarında e-posta yönetimini nasıl iyileştirir?**
-   - Çeşitli protokoller genelinde e-postaları yönetmek, entegrasyonu ve işleme görevlerini kolaylaştırmak için sağlam ve etkili araçlar sağlar.
+**Aspose.Email, .NET uygulamalarında e-posta yönetimini nasıl iyileştirir?**  
+Çeşitli protokoller genelinde e-postaları yönetmek, entegrasyonu ve işleme görevlerini kolaylaştırmak için sağlam ve etkili araçlar sağlar.
 
 ## Kaynaklar
 
@@ -184,11 +179,3 @@ E-posta yönetim süreçlerinizi kolaylaştırmak için bu çözümü bugün uyg
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

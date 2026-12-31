@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية دمج ملفات PST متعددة في ملف واحد باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -195,11 +190,3 @@ Aspose.Email for .NET هي مكتبة مصممة للتعامل مع تنسيق�
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين تطبيقك لـ Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

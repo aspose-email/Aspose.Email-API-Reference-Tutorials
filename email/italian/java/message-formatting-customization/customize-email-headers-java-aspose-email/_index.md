@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come impostare e personalizzare le intestazioni delle email utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, le procedure di codifica e le applicazioni pratiche."
-"title": "Padroneggia la personalizzazione delle intestazioni email in Java con Aspose.Email&#58; una guida completa"
+"title": "Padroneggia la personalizzazione delle intestazioni email in Java con Aspose.Email: una guida completa"
 "url": "/it/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la personalizzazione delle intestazioni di posta elettronica in Java utilizzando Aspose.Email
 
 ## Introduzione
@@ -143,20 +138,20 @@ A questo punto, dovresti avere una solida conoscenza di come impostare e persona
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per Java?**
-   - Una libreria completa per creare, inviare e gestire e-mail nelle applicazioni Java.
+**Che cos'è Aspose.Email per Java?**  
+Una libreria completa per creare, inviare e gestire e-mail nelle applicazioni Java.
 
-2. **Come posso impostare intestazioni personalizzate in un'e-mail?**
-   - Utilizzare il `addHeader` metodo del `MailMessage` classe per includere eventuali metadati aggiuntivi.
+**Come posso impostare intestazioni personalizzate in un'e-mail?**  
+Utilizzare il `addHeader` metodo del `MailMessage` classe per includere eventuali metadati aggiuntivi.
 
-3. **Posso usare Aspose.Email per operazioni di invio di e-mail in blocco?**
-   - Sì, ma assicurati di ottimizzare le prestazioni e di gestire le risorse in modo efficace.
+**Posso usare Aspose.Email per operazioni di invio di e-mail in blocco?**  
+Sì, ma assicurati di ottimizzare le prestazioni e di gestire le risorse in modo efficace.
 
-4. **Dove posso trovare maggiori informazioni sull'utilizzo di Aspose.Email?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/email/java/) per guide dettagliate e riferimenti API.
+**Dove posso trovare maggiori informazioni sull'utilizzo di Aspose.Email?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/email/java/) per guide dettagliate e riferimenti API.
 
-5. **Cosa succede se le mie email non vengono inviate correttamente?**
-   - Verificare che tutti i campi obbligatori siano impostati e seguano formati validi, in particolare gli indirizzi email e le intestazioni.
+**Cosa succede se le mie email non vengono inviate correttamente?**  
+Verificare che tutti i campi obbligatori siano impostati e seguano formati validi, in particolare gli indirizzi email e le intestazioni.
 
 ## Risorse
 
@@ -166,11 +161,3 @@ A questo punto, dovresti avere una solida conoscenza di come impostare e persona
 - **Prova gratuita:** [Prova Aspose Email gratuitamente](https://releases.aspose.com/email/java/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

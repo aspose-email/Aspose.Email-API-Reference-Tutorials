@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": ".NET에서 Aspose.Email과 Exchange Web Services(EWS)를 사용하여 이메일을 관리하는 방법을 알아보세요. 이 가이드에서는 Exchange 연결, 이메일 메시지 생성, 추가 및 복사 방법을 다룹니다."
-"title": "Aspose.Email EWS를 사용하여 .NET에서 이메일 관리하기&#58; Exchange Server 통합을 위한 포괄적인 가이드"
+"title": "Aspose.Email EWS를 사용하여 .NET에서 이메일 관리하기: Exchange Server 통합을 위한 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email EWS를 사용하여 .NET에서 이메일 관리: Exchange Server 통합을 위한 포괄적인 가이드
 
 ## 소개
@@ -165,20 +160,20 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 
 ## FAQ 섹션
 
-1. **Exchange Web Services(EWS)란 무엇인가요?**
-   - EWS는 Exchange Server 기능에 대한 프로그래밍 방식의 액세스를 제공하여 이메일, 일정, 연락처 등과의 상호 작용을 가능하게 합니다.
+**Exchange Web Services(EWS)란 무엇인가요?**  
+EWS는 Exchange Server 기능에 대한 프로그래밍 방식의 액세스를 제공하여 이메일, 일정, 연락처 등과의 상호 작용을 가능하게 합니다.
 
-2. **Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
+**Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
 
-3. **멀티스레드 환경에서 Aspose.Email을 사용할 수 있나요?**
-   - 네, 하지만 스레드 간 충돌을 피하기 위해 인스턴스를 적절하게 관리해야 합니다.
+**멀티스레드 환경에서 Aspose.Email을 사용할 수 있나요?**  
+네, 하지만 스레드 간 충돌을 피하기 위해 인스턴스를 적절하게 관리해야 합니다.
 
-4. **Exchange Server에 연결할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 네트워크 연결 문제, 잘못된 자격 증명 또는 서버 가동 중단으로 인해 연결에 실패할 수 있습니다.
+**Exchange Server에 연결할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+네트워크 연결 문제, 잘못된 자격 증명 또는 서버 가동 중단으로 인해 연결에 실패할 수 있습니다.
 
-5. **Aspose.Email을 사용하여 이메일 처리 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 효율성을 높이려면 비동기 작업과 적절한 리소스 관리 기술을 활용하세요.
+**Aspose.Email을 사용하여 이메일 처리 성능을 최적화하려면 어떻게 해야 하나요?**  
+효율성을 높이려면 비동기 작업과 적절한 리소스 관리 기술을 활용하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -187,11 +182,3 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

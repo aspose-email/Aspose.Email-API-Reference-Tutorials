@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 연락처를 효율적으로 로드하고 저장하세요
 
 ## 소개
@@ -139,16 +134,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Email을 사용하여 대용량 VCF 파일을 처리하는 가장 좋은 방법은 무엇입니까?**
-   - 더 작은 배치로 처리하고 자원을 신속하게 폐기합니다.
-2. **중간 단계 없이 VCF 연락처를 MSG로 바로 변환할 수 있나요?**
-   - 네, VCF를 로드한 후 즉시 MSG로 저장하면 됩니다.
-3. **사용 중에 라이센스가 만료되면 어떻게 되나요?**
-   - 작업을 시작하기 전에 신청서의 라이센스 유효성을 확인하세요.
-4. **연락처 변환과 관련된 문제는 어떻게 해결하나요?**
-   - 일반적인 문제와 해결책은 Aspose 문서나 포럼에서 확인하세요.
-5. **Aspose.Email은 여러 VCF 형식을 처리할 수 있나요?**
-   - 네, 다양한 버전의 vCard 사양을 지원합니다.
+**Aspose.Email을 사용하여 대용량 VCF 파일을 처리하는 가장 좋은 방법은 무엇입니까?**  
+더 작은 배치로 처리하고 자원을 신속하게 폐기합니다.
+
+**중간 단계 없이 VCF 연락처를 MSG로 바로 변환할 수 있나요?**  
+네, VCF를 로드한 후 즉시 MSG로 저장하면 됩니다.
+
+**사용 중에 라이센스가 만료되면 어떻게 되나요?**  
+작업을 시작하기 전에 신청서의 라이센스 유효성을 확인하세요.
+
+**연락처 변환과 관련된 문제는 어떻게 해결하나요?**  
+일반적인 문제와 해결책은 Aspose 문서나 포럼에서 확인하세요.
+
+**Aspose.Email은 여러 VCF 형식을 처리할 수 있나요?**  
+네, 다양한 버전의 vCard 사양을 지원합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -159,11 +158,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET의 강력한 기능을 살펴보고 이 기능이 연락처 관리 프로세스를 어떻게 변화시킬 수 있는지 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

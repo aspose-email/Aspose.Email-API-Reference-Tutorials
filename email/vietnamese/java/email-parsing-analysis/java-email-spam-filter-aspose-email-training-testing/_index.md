@@ -74,11 +74,6 @@ url: /vi/java/email-parsing-analysis/java-email-spam-filter-aspose-email-trainin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xây dựng bộ lọc spam Java bằng Aspose.Email: Hướng dẫn Đào tạo & Kiểm thử toàn diện
 
 ## Giới thiệu
@@ -326,12 +321,3 @@ Aspose.Email hỗ trợ **hơn 30 định dạng email** (bao gồm EML, MSG, MB
 - [Các tutorial Phân tích và Phân tích Email cho Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP Setup: Hướng dẫn Cấu hình Bảo mật và Sử dụng cho Nhà phát triển](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
 - [Aspose.Email Java: Hướng dẫn toàn diện về Cấu hình SMTP Client và Truy xuất Khả năng Máy chủ](/email/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد مجلدات PST التي أنشأها المستخدم باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -142,16 +137,21 @@ foreach (FolderInfo folder in subfolders)
 لمزيد من الاستكشاف، فكر في الغوص في الميزات الأكثر تقدمًا في Aspose.Email أو دمجه مع أنظمة أخرى مثل قواعد البيانات للحصول على حلول شاملة لإدارة البيانات.
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Email؟**
-   - استخدم NuGet Package Manager في Visual Studio لإضافة المكتبة.
-2. **هل يمكنني استخدام Aspose.Email على Windows وLinux؟**
-   - نعم، فهو يدعم منصات متعددة متوافقة مع .NET Core.
-3. **ما هي أفضل طريقة لإدارة الذاكرة عند استخدام Aspose.Email؟**
-   - تخلص دائمًا من الكائنات بشكل صحيح بعد استخدامها لتحرير الموارد.
-4. **هل هناك حاجة إلى ترخيص للاستخدام الإنتاجي؟**
-   - من الضروري الحصول على ترخيص تم شراؤه أو ترخيص مؤقت بعد فترة التجربة.
-5. **كيف يمكنني تصفية المجلدات حسب معايير أخرى؟**
-   - يُعدِّل `PersonalStorageQueryBuilder` الشروط بناء على احتياجاتك.
+
+**كيف أقوم بتثبيت Aspose.Email؟**  
+استخدم NuGet Package Manager في Visual Studio لإضافة المكتبة.
+
+**هل يمكنني استخدام Aspose.Email على Windows وLinux؟**  
+نعم، فهو يدعم منصات متعددة متوافقة مع .NET Core.
+
+**ما هي أفضل طريقة لإدارة الذاكرة عند استخدام Aspose.Email؟**  
+تخلص دائمًا من الكائنات بشكل صحيح بعد استخدامها لتحرير الموارد.
+
+**هل هناك حاجة إلى ترخيص للاستخدام الإنتاجي؟**  
+من الضروري الحصول على ترخيص تم شراؤه أو ترخيص مؤقت بعد فترة التجربة.
+
+**كيف يمكنني تصفية المجلدات حسب معايير أخرى؟**  
+يُعدِّل `PersonalStorageQueryBuilder` الشروط بناء على احتياجاتك.
 
 ## موارد
 - **التوثيق**: [توثيق Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ foreach (FolderInfo folder in subfolders)
 - **نسخة تجريبية مجانية**: [جرب Aspose.Email مجانًا](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

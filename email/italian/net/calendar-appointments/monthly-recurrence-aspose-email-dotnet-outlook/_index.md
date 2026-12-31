@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare modelli di ricorrenza mensile nelle attività di Outlook utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -173,16 +168,21 @@ Abbiamo spiegato come impostare modelli di ricorrenza mensile per le attività d
 Esplora le funzionalità aggiuntive di Aspose.Email o sperimenta diverse regole di ricorrenza per personalizzare ulteriormente la soluzione in base alle tue esigenze.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria completa utilizzata per l'elaborazione della posta elettronica nelle applicazioni .NET.
-2. **Come posso configurare una versione di prova di Aspose.Email?**
-   - Visita [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/net/) per iniziare a testare tutte le funzionalità senza limitazioni.
-3. **Posso personalizzare i modelli di ricorrenza oltre gli intervalli mensili?**
-   - Sì, Aspose.Email supporta varie regole di ricorrenza, tra cui modelli giornalieri, settimanali e annuali.
-4. **Cosa succede se i miei compiti necessitano di modifiche dopo aver impostato una ricorrenza?**
-   - È possibile modificare i dettagli delle attività direttamente in Outlook o adattare la logica del codice in modo che rifletta le modifiche apportate alla pianificazione.
-5. **In che modo Aspose.Email gestisce i diversi fusi orari?**
-   - Consente di specificare gli scostamenti del fuso orario locale, assicurando che le attività siano in linea con le impostazioni regionali.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria completa utilizzata per l'elaborazione della posta elettronica nelle applicazioni .NET.
+
+**Come posso configurare una versione di prova di Aspose.Email?**  
+Visita [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/net/) per iniziare a testare tutte le funzionalità senza limitazioni.
+
+**Posso personalizzare i modelli di ricorrenza oltre gli intervalli mensili?**  
+Sì, Aspose.Email supporta varie regole di ricorrenza, tra cui modelli giornalieri, settimanali e annuali.
+
+**Cosa succede se i miei compiti necessitano di modifiche dopo aver impostato una ricorrenza?**  
+È possibile modificare i dettagli delle attività direttamente in Outlook o adattare la logica del codice in modo che rifletta le modifiche apportate alla pianificazione.
+
+**In che modo Aspose.Email gestisce i diversi fusi orari?**  
+Consente di specificare gli scostamenti del fuso orario locale, assicurando che le attività siano in linea con le impostazioni regionali.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ Esplora le funzionalità aggiuntive di Aspose.Email o sperimenta diverse regole 
 - **Forum di supporto:** [Unisciti alla community per ricevere aiuto e suggerimenti](https://forum.aspose.com/c/email/10)
 
 Questo tutorial fornisce una solida base per l'implementazione di modelli di ricorrenza mensile nelle attività di Outlook utilizzando Aspose.Email .NET. Approfondisci la documentazione per scoprire altre funzionalità e migliorare le capacità di pianificazione della tua applicazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

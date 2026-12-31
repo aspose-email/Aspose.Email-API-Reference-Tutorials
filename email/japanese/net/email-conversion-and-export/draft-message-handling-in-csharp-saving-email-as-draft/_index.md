@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# での下書きメッセージの処理 - メールを下書きとして保存する
-
 
 ## 導入
 
@@ -111,11 +104,3 @@ Aspose.Email for .NETライブラリは以下からダウンロードできま�
 ### Aspose.Email ライブラリは他の電子メール関連機能もサポートしていますか?
 
 はい、Aspose.Email ライブラリは、メールや添付ファイルの送信、受信、操作など、メールメッセージを扱うための幅広い機能を提供しています。詳細については、以下のドキュメントをご覧ください。 [ここ](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

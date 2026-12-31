@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulera PST-filer med Aspose.Email för Java
 
 ## Introduktion
@@ -157,16 +152,21 @@ Genom att följa den här guiden har du lärt dig hur du manipulerar PST-filstru
 Redo att dyka djupare? Försök att implementera den här lösningen i dina projekt!
 
 ## FAQ-sektion
-**F1: Vad är Aspose.Email för Java?**
-A: Det är ett bibliotek som tillhandahåller verktyg för e-posthantering, inklusive hantering av PST-filer.
-**F2: Hur får jag en licens för Aspose.Email?**
-A: Du kan få en gratis provperiod eller köpa en fullständig licens från [Asposes webbplats](https://purchase.aspose.com/buy).
-**F3: Kan jag använda Aspose.Email med andra Java IDE:er förutom IntelliJ IDEA?**
-A: Ja, den är kompatibel med alla Java IDE som stöder Maven-beroenden.
-**F4: Vad är syftet med att ändra en mapps containerklass?**
-A: Det hjälper till att organisera och hantera e-postdata mer effektivt i PST-filer.
-**F5: Hur hanterar jag stora PST-filer effektivt?**
-A: Bearbeta dem i mindre omgångar och säkerställ korrekt resurshantering för att optimera prestandan.
+
+**F1: Vad är Aspose.Email för Java?**  
+A1: Det är ett bibliotek som tillhandahåller verktyg för e-posthantering, inklusive hantering av PST-filer.
+
+**F2: Hur får jag en licens för Aspose.Email?**  
+A2: Du kan få en gratis provperiod eller köpa en fullständig licens från [Asposes webbplats](https://purchase.aspose.com/buy).
+
+**F3: Kan jag använda Aspose.Email med andra Java IDE:er förutom IntelliJ IDEA?**  
+A3: Ja, den är kompatibel med alla Java IDE som stöder Maven-beroenden.
+
+**F4: Vad är syftet med att ändra en mapps containerklass?**  
+A4: Det hjälper till att organisera och hantera e-postdata mer effektivt i PST-filer.
+
+**F5: Hur hanterar jag stora PST-filer effektivt?**  
+A5: Bearbeta dem i mindre omgångar och säkerställ korrekt resurshantering för att optimera prestandan.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email för Java](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ A: Bearbeta dem i mindre omgångar och säkerställ korrekt resurshantering för
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Genom att utnyttja Aspose.Email-biblioteket kan du effektivt hantera dina PST-filer i Java. Börja experimentera och integrera dessa kraftfulla funktioner i dina applikationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

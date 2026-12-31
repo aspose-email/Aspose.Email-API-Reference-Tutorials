@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Daftar Distribusi Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -134,20 +129,20 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur tambahan Aspose.Email
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka komprehensif yang dirancang untuk bekerja dengan email di aplikasi .NET.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka komprehensif yang dirancang untuk bekerja dengan email di aplikasi .NET.
 
-2. **Bisakah saya membuat daftar distribusi secara terprogram?**
-   - Ya, menggunakan langkah-langkah yang diuraikan di atas.
+**Bisakah saya membuat daftar distribusi secara terprogram?**  
+Ya, menggunakan langkah-langkah yang diuraikan di atas.
 
-3. **Bagaimana cara menangani daftar email yang besar?**
-   - Terapkan pemrosesan batch dan teknik manajemen memori yang efisien.
+**Bagaimana cara menangani daftar email yang besar?**  
+Terapkan pemrosesan batch dan teknik manajemen memori yang efisien.
 
-4. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email untuk .NET?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/email/net/).
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email untuk .NET?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/email/net/).
 
-5. **Apa yang harus saya lakukan jika lisensi saya kedaluwarsa?**
-   - Pertimbangkan untuk membeli lisensi baru atau memperbarui lisensi yang sudah ada melalui [Situs Aspose](https://purchase.aspose.com/buy).
+**Apa yang harus saya lakukan jika lisensi saya kedaluwarsa?**  
+Pertimbangkan untuk membeli lisensi baru atau memperbarui lisensi yang sudah ada melalui [Situs Aspose](https://purchase.aspose.com/buy).
 
 ## Sumber daya
 - **Dokumentasi**: [Pelajari lebih lanjut tentang Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur tambahan Aspose.Email
 - **Uji Coba Gratis**: [Mulailah dengan uji coba gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Ajukan permohonan lisensi sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Diskusikan masalah dan solusinya di sini](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

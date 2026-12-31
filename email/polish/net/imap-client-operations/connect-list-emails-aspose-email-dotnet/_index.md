@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się z Exchange Web Services za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, wyświetlanie wiadomości e-mail w skrzynce odbiorczej i radzenie sobie z typowymi problemami."
-"title": "Łączenie i wyświetlanie wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik po operacjach klienta IMAP"
+"title": "Łączenie i wyświetlanie wiadomości e-mail za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik po operacjach klienta IMAP"
 "url": "/pl/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Łączenie i wyświetlanie wiadomości e-mail za pomocą Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -133,16 +128,21 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Email:
 W tym przewodniku omówiono łączenie się z serwerem Microsoft Exchange Server i wyświetlanie wiadomości w skrzynce odbiorczej za pomocą Aspose.Email dla .NET. Przeszliśmy przez konfigurację biblioteki, łączenie się z serwerem i programowe pobieranie szczegółów wiadomości e-mail. Poznaj dodatkowe funkcje, takie jak wysyłanie wiadomości e-mail lub zarządzanie wydarzeniami w kalendarzu za pomocą Aspose.Email, aby pogłębić swoje zrozumienie.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami uwierzytelniania?**
-   - Sprawdź, czy dane uwierzytelniające są prawidłowe i czy użytkownik ma niezbędne uprawnienia.
-2. **Co zrobić, jeśli nie mogę nawiązać połączenia z serwerem Exchange?**
-   - Sprawdź połączenie sieciowe i upewnij się, że adres URL serwera jest dostępny.
-3. **Czy Aspose.Email można używać do innych usług poczty e-mail poza Exchange?**
-   - Tak, obsługuje protokoły POP3, IMAP, SMTP i inne.
-4. **Czy liczba wiadomości e-mail, które mogę pobrać jednocześnie, jest ograniczona?**
-   - Biblioteka pobiera wiadomości w zarządzalnych partiach, aby uniknąć problemów z wydajnością.
-5. **Jak debugować problemy z połączeniem w Aspose.Email?**
-   - Włącz szczegółowe rejestrowanie w swojej aplikacji, aby przechwytywać szczegóły błędów w celu rozwiązywania problemów.
+
+**Jak radzić sobie z błędami uwierzytelniania?**  
+Sprawdź, czy dane uwierzytelniające są prawidłowe i czy użytkownik ma niezbędne uprawnienia.
+
+**Co zrobić, jeśli nie mogę nawiązać połączenia z serwerem Exchange?**  
+Sprawdź połączenie sieciowe i upewnij się, że adres URL serwera jest dostępny.
+
+**Czy Aspose.Email można używać do innych usług poczty e-mail poza Exchange?**  
+Tak, obsługuje protokoły POP3, IMAP, SMTP i inne.
+
+**Czy liczba wiadomości e-mail, które mogę pobrać jednocześnie, jest ograniczona?**  
+Biblioteka pobiera wiadomości w zarządzalnych partiach, aby uniknąć problemów z wydajnością.
+
+**Jak debugować problemy z połączeniem w Aspose.Email?**  
+Włącz szczegółowe rejestrowanie w swojej aplikacji, aby przechwytywać szczegóły błędów w celu rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ W tym przewodniku omówiono łączenie się z serwerem Microsoft Exchange Server
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij już dziś automatyzację zarządzania pocztą e-mail w aplikacjach .NET, wykorzystując zaawansowaną bibliotekę Aspose.Email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

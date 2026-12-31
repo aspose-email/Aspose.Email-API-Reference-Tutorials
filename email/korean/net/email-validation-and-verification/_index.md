@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이메일 검증 및 확인
-
 
 ## 소개
 
@@ -31,11 +24,3 @@ Aspose.Email for .NET 튜토리얼의 "이메일 검증 및 확인"은 개발자
 ## 이메일 유효성 검사 및 확인 튜토리얼
 ### [C# 코드로 이메일 검증 기법](./email-validation-techniques-in-csharp-code/)
 Aspose.Email for .NET을 사용하여 C#에서 이메일 주소의 유효성을 효과적으로 검사하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드를 통해 데이터 정확성과 사용자 경험을 향상시켜 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

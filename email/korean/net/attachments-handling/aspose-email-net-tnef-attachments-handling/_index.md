@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 .NET 애플리케이션에서 TNEF 첨부 파일을 효율적으로 처리하는 방법을 알아보세요. 이 가이드에서는 복잡한 첨부 파일을 보존하면서 이메일 메시지를 로드, 업데이트 및 저장하는 방법을 다룹니다."
-"title": ".NET에서 TNEF 첨부 파일 처리하기&#58; Aspose.Email을 사용한 포괄적인 가이드"
+"title": ".NET에서 TNEF 첨부 파일 처리하기: Aspose.Email을 사용한 포괄적인 가이드"
 "url": "/ko/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 TNEF 첨부 파일 처리: Aspose.Email을 사용한 포괄적인 가이드
 
 ## 소개
@@ -188,11 +183,3 @@ A5: 현재 구현은 이미지 업데이트에 중점을 두고 있습니다. MI
 - **선적 서류 비치**: [.NET용 Aspose 이메일](https://reference.aspose.com/email/net/)
 - **라이브러리 다운로드**: [Aspose 릴리스](https://releases.aspose.com/email/net/)
 - **라이센스 구매**: [Aspose 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

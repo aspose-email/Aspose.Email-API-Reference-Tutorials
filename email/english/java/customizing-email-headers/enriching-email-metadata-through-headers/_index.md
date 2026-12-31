@@ -13,12 +13,6 @@ keywords:
 - track email with headers
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enriching Email Metadata through Headers with Aspose.Email
 
 ## Introduction to Enriching Email Metadata through Headers with Aspose.Email
@@ -122,11 +116,3 @@ By learning **how to add header** with Aspose.Email for Java, you unlock powerfu
 **Last Updated:** 2026-04-02  
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

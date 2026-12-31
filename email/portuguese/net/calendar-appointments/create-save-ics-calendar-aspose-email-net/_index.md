@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar itens de calendário como arquivos ICS usando Aspose.Email para .NET
 
 ## Introdução
@@ -137,20 +132,20 @@ Neste tutorial, você aprendeu a criar e salvar compromissos de calendário usan
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo ICS?**
-   - Um arquivo ICS é um formato de calendário universal usado para armazenar detalhes de eventos, como horários de início/término e locais, compatível com a maioria dos aplicativos de calendário.
+**O que é um arquivo ICS?**  
+Um arquivo ICS é um formato de calendário universal usado para armazenar detalhes de eventos, como horários de início/término e locais, compatível com a maioria dos aplicativos de calendário.
 
-2. **Como soluciono problemas de instalação com o Aspose.Email para .NET?**
-   - Certifique-se de ter a versão correta instalada via NuGet ou Package Manager Console e verifique as dependências do seu projeto.
+**Como soluciono problemas de instalação com o Aspose.Email para .NET?**  
+Certifique-se de ter a versão correta instalada via NuGet ou Package Manager Console e verifique as dependências do seu projeto.
 
-3. **Posso usar o Aspose.Email para .NET em projetos comerciais?**
-   - Sim, mas certifique-se de adquirir uma licença válida se for usá-lo além do período de teste.
+**Posso usar o Aspose.Email para .NET em projetos comerciais?**  
+Sim, mas certifique-se de adquirir uma licença válida se for usá-lo além do período de teste.
 
-4. **Quais são alguns erros comuns ao salvar um arquivo ICS?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou permissões insuficientes para gravar arquivos.
+**Quais são alguns erros comuns ao salvar um arquivo ICS?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou permissões insuficientes para gravar arquivos.
 
-5. **Como posso estender a funcionalidade para eventos recorrentes?**
-   - Explore a documentação do Aspose.Email para lidar com compromissos recorrentes, aproveitando métodos e propriedades adicionais fornecidos pela biblioteca.
+**Como posso estender a funcionalidade para eventos recorrentes?**  
+Explore a documentação do Aspose.Email para lidar com compromissos recorrentes, aproveitando métodos e propriedades adicionais fornecidos pela biblioteca.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ Neste tutorial, você aprendeu a criar e salvar compromissos de calendário usan
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Esperamos que este guia ajude você a aprimorar seu gerenciamento de calendário com o Aspose.Email para .NET. Experimente implementar estas etapas e explore todo o potencial da biblioteca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

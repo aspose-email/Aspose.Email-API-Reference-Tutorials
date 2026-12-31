@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování OFT souborů ze zpráv - C# tutoriál
-
 
 ## Úvod do generování souborů OFT
 
@@ -122,11 +115,3 @@ Rozhodně! V šabloně si můžete definovat vlastní zástupné symboly a nahra
 ### Jak zajistím, aby vygenerované e-maily neskončily ve složce s nevyžádanou poštou příjemce?
 
 Abyste se vyhnuli označení e-mailů jako spamu, dodržujte osvědčené postupy pro doručitelnost e-mailů. Používejte legitimní postupy odesílání, vyhýbejte se nadměrnému množství odkazů a uvádějte správné informace o odesílateli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

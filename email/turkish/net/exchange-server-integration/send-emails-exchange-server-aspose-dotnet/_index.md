@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server Üzerinden Aspose.Email for .NET Kullanarak E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -149,17 +144,12 @@ Bu eğitimde, .NET için Aspose.Email kullanarak bir Exchange sunucusu üzerinde
 - Aspose.Email'i kullanarak takvim yönetimi gibi ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - Çeşitli protokoller üzerinden e-posta gönderme ve alma işlemlerini gerçekleştirmek için tasarlanmış sağlam bir kütüphanedir.
-2. **Exchange sunucusuyla bağlantı sorunlarını nasıl giderebilirim?**
-   - Ağ ayarlarınızın sunucu URL'sine bağlantılara izin verdiğinden emin olun. Kimlik doğrulama bilgilerinin doğru olduğunu doğrulayın.
-3. **Aspose.Email for .NET'i ticari bir uygulamada kullanabilir miyim?**
-   - Evet, ancak Aspose'dan uygun bir lisansa sahip olduğunuzdan emin olun.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email for .NET nedir?**  
+Çeşitli protokoller üzerinden e-posta gönderme ve alma işlemlerini gerçekleştirmek için tasarlanmış sağlam bir kütüphanedir.
 
-{{< /blocks/products/pf/main-container >}}
+**Exchange sunucusuyla bağlantı sorunlarını nasıl giderebilirim?**  
+Ağ ayarlarınızın sunucu URL'sine bağlantılara izin verdiğinden emin olun. Kimlik doğrulama bilgilerinin doğru olduğunu doğrulayın.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email for .NET'i ticari bir uygulamada kullanabilir miyim?**  
+Evet, ancak Aspose'dan uygun bir lisansa sahip olduğunuzdan emin olun.

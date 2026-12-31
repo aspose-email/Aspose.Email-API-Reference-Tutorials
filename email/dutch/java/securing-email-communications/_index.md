@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailcommunicatie beveiligen met Aspose.Email voor Java
-
 
 In een tijdperk waarin e-mailcommunicatie een cruciale rol speelt, zowel in de persoonlijke als professionele sfeer, is het essentieel om de beveiliging van gevoelige informatie die via e-mail wordt gedeeld, te waarborgen. Aspose.Email voor Java stelt ontwikkelaars in staat om e-mailcommunicatie te versterken met robuuste encryptie, digitale handtekeningen en andere beveiligingsfuncties. In deze uitgebreide tutorial verdiepen we ons in de verschillende aspecten van het beveiligen van e-mailcommunicatie met Aspose.Email voor Java.
 
@@ -32,11 +25,3 @@ Kortom, Aspose.Email voor Java biedt ontwikkelaars de tools die ze nodig hebben 
 ## E-mailcommunicatie beveiligen met Aspose.Email voor Java-zelfstudies
 ### [TLS-codering met Aspose.Email](./tls-encryption/)
 Leer hoe u TLS-encryptie implementeert met Aspose.Email voor Java. Volg onze stapsgewijze handleiding met broncode en veelgestelde vragen voor veilige e-mailcommunicatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

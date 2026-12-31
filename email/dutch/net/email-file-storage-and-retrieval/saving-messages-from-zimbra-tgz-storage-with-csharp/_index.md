@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berichten opslaan vanuit Zimbra TGZ-opslag met C#
-
 
 In de wereld van moderne technologie zijn databehoud en -beheer van het grootste belang. Bedrijven zijn voor verschillende doeleinden sterk afhankelijk van e-mailcommunicatie en als ontwikkelaar kunt u de behoefte hebben om berichten uit de Zimbra TGZ-opslag te halen. Dit artikel biedt een stapsgewijze handleiding voor het ophalen van berichten uit de Aspose.Email voor .NET API. We laten u zien hoe u berichten eenvoudig kunt opslaan uit de Zimbra TGZ-opslag.
 
@@ -86,11 +79,3 @@ Ja, Aspose.Email voor .NET is geschikt voor projecten van elke omvang. Het biedt
 ### 5. Waar kan ik aanvullende bronnen en ondersteuning vinden voor Aspose.Email voor .NET?
 
 U kunt uitgebreide documentatie bekijken en toegang krijgen tot ondersteuning op de [Aspose.Email voor .NET API-referentie](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

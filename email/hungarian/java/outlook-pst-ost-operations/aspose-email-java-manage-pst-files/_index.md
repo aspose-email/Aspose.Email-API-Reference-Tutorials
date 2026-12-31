@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST fájlok létrehozása és kezelése az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -153,20 +148,20 @@ Az útmutató követésével most már képesnek kell lennie PST-fájlok létreh
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**
-   - Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a nagy mennyiségű adat hatékony kezeléséhez.
+**Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**  
+Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot a nagy mennyiségű adat hatékony kezeléséhez.
 
-2. **Módosíthatom a meglévő e-maileket egy PST fájlban?**
-   - Igen, az Aspose.Email funkcióival frissítheti vagy módosíthatja az üzeneteket egy PST-ben.
+**Módosíthatom a meglévő e-maileket egy PST fájlban?**  
+Igen, az Aspose.Email funkcióival frissítheti vagy módosíthatja az üzeneteket egy PST-ben.
 
-3. **Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**
-   - A lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek és a teljes vásárlások a következőtől: [Aspose](https://purchase.aspose.com/buy).
+**Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**  
+A lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek és a teljes vásárlások a következőtől: [Aspose](https://purchase.aspose.com/buy).
 
-4. **Hogyan integrálhatom a PST-kezelést más Java alkalmazásokkal?**
-   - Használja ki az Aspose.Email API-ját az e-mail-kezelési funkciók zökkenőmentes integrálásához.
+**Hogyan integrálhatom a PST-kezelést más Java alkalmazásokkal?**  
+Használja ki az Aspose.Email API-ját az e-mail-kezelési funkciók zökkenőmentes integrálásához.
 
-5. **Hol találok további forrásokat az Aspose.Email for Java-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) és [letöltési oldal](https://releases.aspose.com/email/java/).
+**Hol találok további forrásokat az Aspose.Email for Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) és [letöltési oldal](https://releases.aspose.com/email/java/).
 
 Ezen technikák elsajátításával fejlesztheted Java alkalmazásaid e-mail-kezelési képességeit az Aspose.Email for Java segítségével. Jó kódolást!
 
@@ -177,11 +172,3 @@ Ezen technikák elsajátításával fejlesztheted Java alkalmazásaid e-mail-kez
 - **Ingyenes próbaverzió**: [Aspose ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -83,10 +83,6 @@ url: /pl/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie wiadomości e‑mail w e‑mail – konwersja MSG do EML przy użyciu Aspose.Email dla Javy
 
 ## Wprowadzenie
@@ -265,16 +261,21 @@ Aby zoptymalizować wydajność przy użyciu Aspose.Email:
   **Solution:** Użyj najnowszej wersji Aspose.Email i unikaj modyfikacji obiektu wiadomości przed wywołaniem `save`.
 
 ## Sekcja FAQ
-1. **Co to jest Aspose.Email dla Javy?**  
-   - Biblioteka umożliwiająca pracę z formatami e‑mail, takimi jak MSG i EML, w aplikacjach Java.  
-2. **Jak zainstalować Aspose.Email przy użyciu Maven?**  
-   - Dodaj określoną zależność do swojego `pom.xml`.  
-3. **Czy mogę parsować załączniki z e‑maili bez ich zapisywania lokalnie?**  
-   - Tak, możesz przetwarzać załączniki bezpośrednio w pamięci.  
-4. **Czy można osadzić wiele wiadomości w jednym e‑mailu?**  
-   - Oczywiście! Możesz dodać dowolną liczbę osadzonych wiadomości.  
-5. **Co zrobić, jeśli moja osadzona wiadomość nie wyświetla się poprawnie?**  
-   - Upewnij się, że załącznik został dodany prawidłowo i sprawdź ewentualne problemy z formatowaniem.
+
+**Co to jest Aspose.Email dla Javy?**  
+Biblioteka umożliwiająca pracę z formatami e‑mail, takimi jak MSG i EML, w aplikacjach Java.  
+
+**Jak zainstalować Aspose.Email przy użyciu Maven?**  
+Dodaj określoną zależność do swojego `pom.xml`.  
+
+**Czy mogę parsować załączniki z e‑maili bez ich zapisywania lokalnie?**  
+Tak, możesz przetwarzać załączniki bezpośrednio w pamięci.  
+
+**Czy można osadzić wiele wiadomości w jednym e‑mailu?**  
+Oczywiście! Możesz dodać dowolną liczbę osadzonych wiadomości.  
+
+**Co zrobić, jeśli moja osadzona wiadomość nie wyświetla się poprawnie?**  
+Upewnij się, że załącznik został dodany prawidłowo i sprawdź ewentualne problemy z formatowaniem.
 
 ## Często zadawane pytania
 
@@ -307,20 +308,11 @@ A: Upewnij się, że odwołujesz się do prawidłowego indeksu załącznika i zw
 **Testowano z:** Aspose.Email 25.4 dla Javy (JDK 16)  
 **Autor:** Aspose
 
-
-
 ## Powiązane samouczki
 
 - [Jak załadować i parsować pliki Outlook MSG przy użyciu Aspose.Email dla Javy: Kompletny przewodnik](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Jak wyodrębnić załączniki e‑mail z wiadomości e‑mail przy użyciu Aspose.Email dla Javy](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Jak wstawić załącznik do plików MSG przy użyciu Aspose.Email dla Javy](/email/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/)
-
-
-
-
-
-
-
 
 ```java
 // Direct answer: Convert MSG to EML in two lines
@@ -332,10 +324,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony e-mail-összefoglaló lekérése az Aspose.Email használatával .NET és POP3 protokollokhoz
 
 ## Bevezetés
@@ -137,16 +132,21 @@ Megtanultad, hogyan kérhetsz le e-mail összefoglalókat az Aspose.Email POP3 k
 - Implementálja a megoldást a projektjében az e-mail-kezelési képességek átalakításához!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?** 
-   Egy nagy teljesítményű könyvtár, amely leegyszerűsíti az e-mailek kezelését a .NET alkalmazásokon belül, támogatva a POP3, IMAP és SMTP protokollokat.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   Jelentkezzen a következőn keresztül: [Aspose weboldal](https://purchase.aspose.com/temporary-license/) a tesztelés során a nagyobb hozzáférés érdekében.
-3. **Letölthetem az e-mail mellékleteket ezzel a módszerrel?**
-   Nem, csak összefoglaló információkat kér le, például a tárgyat és a dátumot.
-4. **Mit tegyek, ha a POP3-kapcsolatom megszakad?**
-   Ellenőrizze a szerver hitelesítő adatait, és biztosítsa a szerver elérhetőségét a hálózatáról.
-5. **Lehetséges az Aspose.Email integrálása más e-mail protokollokkal?**
-   Igen, az Aspose.Email támogatja az IMAP és az SMTP protokollt a sokoldalú e-mail-kezelési megoldások érdekében.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy nagy teljesítményű könyvtár, amely leegyszerűsíti az e-mailek kezelését a .NET alkalmazásokon belül, támogatva a POP3, IMAP és SMTP protokollokat.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Jelentkezzen a következőn keresztül: [Aspose weboldal](https://purchase.aspose.com/temporary-license/) a tesztelés során a nagyobb hozzáférés érdekében.
+
+**Letölthetem az e-mail mellékleteket ezzel a módszerrel?**  
+Nem, csak összefoglaló információkat kér le, például a tárgyat és a dátumot.
+
+**Mit tegyek, ha a POP3-kapcsolatom megszakad?**  
+Ellenőrizze a szerver hitelesítő adatait, és biztosítsa a szerver elérhetőségét a hálózatáról.
+
+**Lehetséges az Aspose.Email integrálása más e-mail protokollokkal?**  
+Igen, az Aspose.Email támogatja az IMAP és az SMTP protokollt a sokoldalú e-mail-kezelési megoldások érdekében.
 
 ## Erőforrás
 - [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -155,11 +155,3 @@ Megtanultad, hogyan kérhetsz le e-mail összefoglalókat az Aspose.Email POP3 k
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

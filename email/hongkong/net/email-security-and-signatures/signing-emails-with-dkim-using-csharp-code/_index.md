@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 程式碼透過 DKIM 簽署電子郵件
-
 
 在當今的數位世界中，確保電子郵件通訊的真實性和完整性至關重要。實現此目標的方法之一是使用網域金鑰識別郵件 (DKIM) 簽署。在本逐步指南中，我們將探索如何使用 C# 和強大的 Aspose.Email for .NET 程式庫使用 DKIM 簽署電子郵件。
 
@@ -131,11 +124,3 @@ DKIM 簽名中包含的常見標頭有「寄件者」、「主題」以及任何
 ### 問題5：DKIM 是電子郵件驗證的唯一方法嗎？
 
 不，還有其他方法，如 SPF 和 DMARC，可與 DKIM 結合使用以增強電子郵件安全性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

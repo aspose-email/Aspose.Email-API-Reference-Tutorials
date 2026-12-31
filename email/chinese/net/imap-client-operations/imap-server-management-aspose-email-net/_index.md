@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 管理 IMAP 服务器的完整指南
 
 ## 介绍
@@ -70,11 +65,4 @@ using Aspose.Email.Clients.Imap;
 
 // 使用您的服务器详细信息创建 ImapClient。
 ImapClient client = new ImapClient("your.imapserver.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

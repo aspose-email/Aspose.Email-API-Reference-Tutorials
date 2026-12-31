@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и просмотреть сообщения с сервера Exchange с помощью Aspose.Email для .NET
 
 ## Введение
@@ -157,11 +152,3 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 - **Временная лицензия:** Получите временную лицензию от [Приобретение лицензии](https://purchase.aspose.com/temporary-license/)
 
 Это руководство поможет вам интегрировать Aspose.Email в ваши приложения Java, используя его мощные функции для управления и обработки писем на серверах Exchange. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

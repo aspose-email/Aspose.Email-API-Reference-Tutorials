@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Java'da Aspose.Email kullanarak MAPI mesajları üzerinde verimli bir şekilde yineleme yapmayı öğrenin. Bu kılavuz, e-posta otomasyonu için kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Email ile Java MAPI Mesaj Yinelemesi&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email ile Java MAPI Mesaj Yinelemesi: Tam Bir Kılavuz"
 "url": "/tr/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Java MAPI Mesaj Yinelemesi: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### Çözüm
 
 Bu kılavuz, Java için Aspose.Email'i kurma ve yinelemeli bir MAPI mesajları koleksiyonunu uygulama konusunda kapsamlı bir yol gösterici bilgi sağladı. Bu adımları izleyerek, e-posta otomasyon süreçlerinizi etkili bir şekilde geliştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

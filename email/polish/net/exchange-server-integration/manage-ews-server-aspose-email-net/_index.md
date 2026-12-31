@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Poznaj zarządzanie EWS z Aspose.Email dla .NET: łączenie i zarządzanie listami dystrybucyjnymi
 
 **Wstęp**
@@ -178,16 +173,20 @@ Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Emai
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny cel łączenia się z serwerem EWS za pomocą Aspose.Email?**
-   - Do programowego zarządzania wiadomościami e-mail i listami dystrybucyjnymi.
-2. **Czy mogę wyświetlić listę wszystkich folderów e-mail, a nie tylko list dystrybucyjnych?**
-   - Tak, podobne metody są dostępne w przypadku listowania różnych typów danych e-mail.
-3. **Czy można usuwać poszczególnych członków listy dystrybucyjnej?**
-   - Chociaż w tym samouczku omówiono usuwanie całych list, Aspose.Email obsługuje również operacje zarządzania członkami.
-4. **Co zrobić, jeśli połączenie z serwerem EWS zostanie zerwane?**
-   - Sprawdź swoje dane uwierzytelniające, łączność sieciową i wszelkie reguły zapory sieciowej, które mogą utrudniać dostęp.
-5. **Czy zarządzanie dużymi listami dystrybucyjnymi ma wpływ na wydajność?**
-   - Wydajność można zoptymalizować stosując przetwarzanie wsadowe i metody asynchroniczne.
+**Jaki jest główny cel łączenia się z serwerem EWS za pomocą Aspose.Email?**  
+Do programowego zarządzania wiadomościami e-mail i listami dystrybucyjnymi.
+
+**Czy mogę wyświetlić listę wszystkich folderów e-mail, a nie tylko list dystrybucyjnych?**  
+Tak, podobne metody są dostępne w przypadku listowania różnych typów danych e-mail.
+
+**Czy można usuwać poszczególnych członków listy dystrybucyjnej?**  
+Chociaż w tym samouczku omówiono usuwanie całych list, Aspose.Email obsługuje również operacje zarządzania członkami.
+
+**Co zrobić, jeśli połączenie z serwerem EWS zostanie zerwane?**  
+Sprawdź swoje dane uwierzytelniające, łączność sieciową i wszelkie reguły zapory sieciowej, które mogą utrudniać dostęp.
+
+**Czy zarządzanie dużymi listami dystrybucyjnymi ma wpływ na wydajność?**  
+Wydajność można zoptymalizować stosując przetwarzanie wsadowe i metody asynchroniczne.
 
 ## Zasoby
 
@@ -197,11 +196,3 @@ Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Emai
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

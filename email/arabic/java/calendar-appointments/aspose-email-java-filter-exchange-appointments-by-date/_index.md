@@ -65,11 +65,6 @@ url: /ar/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء استعلام Exchange Java – تصفية المواعيد حسب التاريخ
 
 إدارة المواعيد الفعّالة أمر حاسم في بيئة الأعمال اليوم، حيث يُعزز الجدولة الفعّالة إنتاجية المؤسسة. من خلال **إضافة تبعية Aspose.Email Maven** و**إنشاء استعلام exchange java** الذي يُصنّف المواعيد من خادم Exchange بناءً على نطاقات تاريخية محددة، يمكنك تبسيط العمليات وتحسين إدارة الوقت. يشرح هذا الدليل العملية بالكامل، من إعداد البيئة إلى تنفيذ الاستعلام، ويظهر لك كيفية **استرجاع أحداث تقويم Exchange** بشكل موثوق.
@@ -264,11 +259,3 @@ Appointment[] appointments = client.listAppointments(query);
 - [دليل ربط تقويم Exchange باستخدام Aspose.Email لـ Java | تكامل خادم Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [أفضل ممارسات تقسيم الصفحات في Java – تنفيذ مواعيد مجزأة باستخدام Aspose.Email لخوادم Exchange](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [إدارة مواعيد Exchange باستخدام Aspose.Email لـ Java: دليل شامل](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

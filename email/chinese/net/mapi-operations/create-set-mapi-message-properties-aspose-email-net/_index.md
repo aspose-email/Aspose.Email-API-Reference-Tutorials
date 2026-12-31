@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 中的 MAPI 消息属性：分步指南
 
 ## 介绍
@@ -173,16 +168,21 @@ mapiMsg.Save("output_message.msg");
 **行动呼吁：** 今天就尝试在您的项目中实施这些技术吧！
 
 ## 常见问题解答部分
-1. **如何处理多个收件人？**
-   - 使用以下方式添加每个收件人 `mapiMsg.Recipients.Add()` 不同的 `MapiRecipientType` 值。
-2. **自定义属性以后可以修改吗？**
-   - 是的，使用 `mapiMsg.SetProperty()` 更新或添加新属性。
-3. **如果我遇到内存问题怎么办？**
-   - 确保正确处置对象并考虑使用异步方法实现更好的资源管理。
-4. **Aspose.Email 适合大容量电子邮件处理吗？**
-   - 当然！它的设计注重效率，但在生产环境中也需要始终监控性能。
-5. **如何解决与其他系统的集成问题？**
-   - 如果您在集成过程中遇到问题，请参阅详细日志并利用可用的支持资源。
+
+**如何处理多个收件人？**  
+使用以下方式添加每个收件人 `mapiMsg.Recipients.Add()` 不同的 `MapiRecipientType` 值。
+
+**自定义属性以后可以修改吗？**  
+是的，使用 `mapiMsg.SetProperty()` 更新或添加新属性。
+
+**如果我遇到内存问题怎么办？**  
+确保正确处置对象并考虑使用异步方法实现更好的资源管理。
+
+**Aspose.Email 适合大容量电子邮件处理吗？**  
+当然！它的设计注重效率，但在生产环境中也需要始终监控性能。
+
+**如何解决与其他系统的集成问题？**  
+如果您在集成过程中遇到问题，请参阅详细日志并利用可用的支持资源。
 
 ## 资源
 - **文档：** [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)
@@ -191,11 +191,3 @@ mapiMsg.Save("output_message.msg");
 - **免费试用：** [开始免费试用](https://releases.aspose.com/email/net/)
 - **临时执照：** [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí formátování e-mailů v Javě s Aspose.Email: Možnosti vlastního textu a HTML
 
 ## Zavedení
@@ -170,11 +165,3 @@ Jste připraveni jít ještě dál? Ponořte se do níže uvedených zdrojů, kd
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 S tímto komplexním průvodcem jste připraveni využít sílu Aspose.Email pro Javu k formátování e-mailových schůzek jako profesionál!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

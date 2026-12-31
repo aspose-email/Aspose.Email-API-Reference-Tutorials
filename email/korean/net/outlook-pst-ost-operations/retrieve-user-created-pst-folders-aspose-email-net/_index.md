@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 사용자가 생성한 PST 폴더를 검색하는 방법
 
 ## 소개
@@ -142,16 +137,21 @@ foreach (FolderInfo folder in subfolders)
 더 자세히 알아보려면 Aspose.Email의 고급 기능을 살펴보거나 포괄적인 데이터 관리 솔루션을 위해 데이터베이스와 같은 다른 시스템과 통합하는 것을 고려하세요.
 
 ## FAQ 섹션
-1. **Aspose.Email을 어떻게 설치하나요?**
-   - Visual Studio에서 NuGet 패키지 관리자를 사용하여 라이브러리를 추가합니다.
-2. **Windows와 Linux에서 Aspose.Email을 사용할 수 있나요?**
-   - 네, .NET Core와 호환되는 여러 플랫폼을 지원합니다.
-3. **Aspose.Email을 사용할 때 메모리를 관리하는 가장 좋은 방법은 무엇입니까?**
-   - 항상 사용 후 물건을 적절히 폐기하여 자원을 확보하세요.
-4. **생산 목적으로 사용하려면 라이센스가 필요합니까?**
-   - 평가판 기간이 끝나면 구매한 라이센스나 임시 라이센스가 필요합니다.
-5. **다른 기준으로 폴더를 필터링하려면 어떻게 해야 하나요?**
-   - 수정하다 `PersonalStorageQueryBuilder` 귀하의 요구 사항에 따른 조건.
+
+**Aspose.Email을 어떻게 설치하나요?**  
+Visual Studio에서 NuGet 패키지 관리자를 사용하여 라이브러리를 추가합니다.
+
+**Windows와 Linux에서 Aspose.Email을 사용할 수 있나요?**  
+네, .NET Core와 호환되는 여러 플랫폼을 지원합니다.
+
+**Aspose.Email을 사용할 때 메모리를 관리하는 가장 좋은 방법은 무엇입니까?**  
+항상 사용 후 물건을 적절히 폐기하여 자원을 확보하세요.
+
+**생산 목적으로 사용하려면 라이센스가 필요합니까?**  
+평가판 기간이 끝나면 구매한 라이센스나 임시 라이센스가 필요합니다.
+
+**다른 기준으로 폴더를 필터링하려면 어떻게 해야 하나요?**  
+수정하다 `PersonalStorageQueryBuilder` 귀하의 요구 사항에 따른 조건.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email .NET 문서](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ foreach (FolderInfo folder in subfolders)
 - **무료 체험**: [Aspose.Email을 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

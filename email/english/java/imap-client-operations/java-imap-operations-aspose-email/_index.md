@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master IMAP Operations in Java Using Aspose.Email
 
 ## Introduction
@@ -208,13 +203,6 @@ By mastering these IMAP functionalities with Aspose.Email for Java, you can effi
 Try implementing these solutions today to enhance your application's email management capabilities!
 
 ## FAQ Section
-1. **What is Aspose.Email?**
-   - A library that provides comprehensive email manipulation and management features, including IMAP operations.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**What is Aspose.Email?**  
+A library that provides comprehensive email manipulation and management features, including IMAP operations.

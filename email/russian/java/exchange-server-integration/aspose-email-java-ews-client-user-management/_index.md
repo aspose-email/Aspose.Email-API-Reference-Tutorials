@@ -69,11 +69,6 @@ url: /ru/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой: Aspose.Email Java для клиента EWS, пользователь и имперсонация
 
 ## Введение
@@ -254,11 +249,3 @@ To keep your application responsive when handling large mailboxes:
 - [Как создать экземпляр EWSClient с помощью Aspose.Email для Java: руководство по интеграции с Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Как подключиться к Microsoft Exchange Server с помощью Aspose.Email для Java и EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Автоматизация управления электронной почтой с Aspose.Email и Java EWS Client: полное руководство](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

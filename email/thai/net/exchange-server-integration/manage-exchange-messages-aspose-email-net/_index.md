@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการอีเมล Exchange ด้วย Aspose.Email .NET
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ A5: เยี่ยมชม [หน้าการซื้อของ Aspose]
 
 ## ทรัพยากร
 - **เอกสารประกอบ:** สำหรับคำแนะนำโดยละเอียดเกี่ยวกับการใช้ Aspose.Email กับ Exchange โปรดดูที่เว็บไซต์อย่างเป็นทางการ [เอกสารประกอบ Aspose](https://docs-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailbeheer kunt automatiseren met Aspose.Email voor .NET. Maak verbinding met IMAP-servers, voer zoekopdrachten uit en stroomlijn uw inbox programmatisch."
-"title": "Automatiseer e-mailbeheer met Aspose.Email .NET&#58; maak efficiënt verbinding met en zoek naar IMAP-servers"
+"title": "Automatiseer e-mailbeheer met Aspose.Email .NET: maak efficiënt verbinding met en zoek naar IMAP-servers"
 "url": "/nl/net/smtp-client-operations/automate-email-management-aspose-dotnet-imap/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer e-mailbeheer met Aspose.Email .NET: maak efficiënt verbinding met en zoek naar IMAP-servers
 
 ## Invoering
@@ -134,15 +129,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u verbinding kunt maken met een
 Klaar om verder te gaan? Ontdek hoe u deze functies kunt integreren in grotere applicaties of complexere taken kunt automatiseren met extra Aspose.Email-functionaliteiten.
 
 ## FAQ-sectie
-1. **Wat is het standaardpoortnummer voor IMAP?**
+
+**Wat is het standaardpoortnummer voor IMAP?**  
 De standaardpoort is 143, maar beveiligde verbindingen gebruiken doorgaans poort 993.
-2. **Hoe ga ik om met SSL/TLS met Aspose.Email?**
+
+**Hoe ga ik om met SSL/TLS met Aspose.Email?**  
 Configureer uw `ImapClient` om SSL indien nodig in te schakelen: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Kan ik zoeken naar e-mails die ouder zijn dan vandaag?**
+
+**Kan ik zoeken naar e-mails die ouder zijn dan vandaag?**  
 Ja, pas de `InternalDate.On` methode of gebruik datumbereiken in `ImapQueryBuilder`.
-4. **Wat als mijn IMAP-server authenticatie via OAuth2 vereist?**
+
+**Wat als mijn IMAP-server authenticatie via OAuth2 vereist?**  
 Aspose.Email ondersteunt OAuth2. Implementeer de benodigde stappen voor authenticatie met OAuth-tokens.
-5. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
+
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
 Gebruik batching en optimaliseer uw query's om e-mails in beheersbare delen te verwerken.
 
 ## Bronnen
@@ -154,11 +154,3 @@ Gebruik batching en optimaliseer uw query's om e-mails in beheersbare delen te v
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het automatiseren van uw e-mailbeheertaken met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

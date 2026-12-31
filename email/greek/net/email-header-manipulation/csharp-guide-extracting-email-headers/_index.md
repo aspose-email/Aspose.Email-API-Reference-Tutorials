@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός C# - Εξαγωγή κεφαλίδων email
-
 
 Έχετε αναρωτηθεί ποτέ πώς να εξαγάγετε κεφαλίδες email χρησιμοποιώντας C#; Οι κεφαλίδες email περιέχουν πολύτιμες πληροφορίες σχετικά με τον αποστολέα, τον παραλήπτη, το θέμα και διάφορες άλλες λεπτομέρειες. Σε αυτόν τον οδηγό, θα σας καθοδηγήσουμε βήμα προς βήμα στη διαδικασία εξαγωγής κεφαλίδων email χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Email για .NET. Αυτή η βιβλιοθήκη παρέχει ένα ολοκληρωμένο σύνολο λειτουργιών για την εργασία με email στις εφαρμογές .NET σας.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Πού μπορώ να έχω πρόσβαση στην τεκμηρίωση του Aspose.Email και να κατεβάσω τη βιβλιοθήκη;
 
 Μπορείτε να βρείτε την τεκμηρίωση στη διεύθυνση [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Για να κατεβάσετε τη βιβλιοθήκη, επισκεφθείτε τη διεύθυνση [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

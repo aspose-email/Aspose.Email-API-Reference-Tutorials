@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wysłać wiadomość e-mail w zwykłym tekście za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -149,20 +144,20 @@ Zachęcamy do wypróbowania tych kroków w swoich projektach i przekonania się,
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami uwierzytelniania SMTP?**
-   - Upewnij się, że nazwa użytkownika, hasło i host są poprawne. Sprawdź, czy istnieją jakieś specjalne wymagania od dostawcy SMTP.
+**Jak radzić sobie z błędami uwierzytelniania SMTP?**  
+Upewnij się, że nazwa użytkownika, hasło i host są poprawne. Sprawdź, czy istnieją jakieś specjalne wymagania od dostawcy SMTP.
 
-2. **Czy mogę wysyłać wiadomości e-mail asynchronicznie za pomocą Aspose.Email dla .NET?**
-   - Tak, zapoznaj się z asynchronicznymi metodami udostępnianymi przez bibliotekę, aby zwiększyć wydajność skalowalnych aplikacji.
+**Czy mogę wysyłać wiadomości e-mail asynchronicznie za pomocą Aspose.Email dla .NET?**  
+Tak, zapoznaj się z asynchronicznymi metodami udostępnianymi przez bibliotekę, aby zwiększyć wydajność skalowalnych aplikacji.
 
-3. **Czy można zintegrować się z innymi dostawcami poczty e-mail, np. Gmail lub Outlook?**
-   - Zdecydowanie. Skonfiguruj `SmtpClient` wystąpienie ze specyficznymi ustawieniami wymaganymi przez wybranego dostawcę.
+**Czy można zintegrować się z innymi dostawcami poczty e-mail, np. Gmail lub Outlook?**  
+Zdecydowanie. Skonfiguruj `SmtpClient` wystąpienie ze specyficznymi ustawieniami wymaganymi przez wybranego dostawcę.
 
-4. **Co zrobić, jeśli muszę dodać załączniki do wiadomości e-mail?**
-   - Użyj `Attachments` kolekcja w `MailMessage` aby dołączyć pliki do wiadomości e-mail.
+**Co zrobić, jeśli muszę dodać załączniki do wiadomości e-mail?**  
+Użyj `Attachments` kolekcja w `MailMessage` aby dołączyć pliki do wiadomości e-mail.
 
-5. **Jak debugować problemy, gdy wiadomości e-mail nie są wysyłane?**
-   - Sprawdź dzienniki pod kątem wyjątków wykrytych podczas operacji wysyłania i zweryfikuj łączność sieciową oraz ustawienia SMTP.
+**Jak debugować problemy, gdy wiadomości e-mail nie są wysyłane?**  
+Sprawdź dzienniki pod kątem wyjątków wykrytych podczas operacji wysyłania i zweryfikuj łączność sieciową oraz ustawienia SMTP.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Zachęcamy do wypróbowania tych kroków w swoich projektach i przekonania się,
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

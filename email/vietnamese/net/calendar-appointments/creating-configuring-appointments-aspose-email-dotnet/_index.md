@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và cấu hình cuộc hẹn theo chương trình bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, tùy chọn cấu hình, ứng dụng thực tế và mẹo khắc phục sự cố."
-"title": "Tạo và cấu hình cuộc hẹn với Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và cấu hình cuộc hẹn với Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và cấu hình cuộc hẹn với Aspose.Email .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -134,16 +129,20 @@ Hướng dẫn này cung cấp cho bạn kiến thức để tạo và cấu hì
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email để lên lịch các cuộc hẹn định kỳ không?**
-   - Có, bằng cách thiết lập các mẫu lặp lại trong `Appointment` sự vật.
-2. **Có thể tích hợp tính năng này với lịch của bên thứ ba không?**
-   - Chắc chắn rồi! Sử dụng định dạng tệp ICS đã lưu để đảm bảo tính tương thích.
-3. **Một số sai lầm thường gặp khi tạo cuộc hẹn theo chương trình là gì?**
-   - Đảm bảo múi giờ và định dạng ngày tháng thống nhất trên mọi hệ thống.
-4. **Tôi phải xử lý cập nhật cuộc hẹn như thế nào trong môi trường nhiều người dùng?**
-   - Triển khai logic để kiểm tra các cuộc hẹn hiện có trước khi cập nhật hoặc tạo cuộc hẹn mới.
-5. **Aspose.Email có thể xử lý tệp đính kèm trong sự kiện lịch không?**
-   - Các tệp đính kèm có thể được quản lý, nhưng chúng cần được xử lý bổ sung trong `Appointment` sự vật.
+**Tôi có thể sử dụng Aspose.Email để lên lịch các cuộc hẹn định kỳ không?**  
+Có, bằng cách thiết lập các mẫu lặp lại trong `Appointment` sự vật.
+
+**Có thể tích hợp tính năng này với lịch của bên thứ ba không?**  
+Chắc chắn rồi! Sử dụng định dạng tệp ICS đã lưu để đảm bảo tính tương thích.
+
+**Một số sai lầm thường gặp khi tạo cuộc hẹn theo chương trình là gì?**  
+Đảm bảo múi giờ và định dạng ngày tháng thống nhất trên mọi hệ thống.
+
+**Tôi phải xử lý cập nhật cuộc hẹn như thế nào trong môi trường nhiều người dùng?**  
+Triển khai logic để kiểm tra các cuộc hẹn hiện có trước khi cập nhật hoặc tạo cuộc hẹn mới.
+
+**Aspose.Email có thể xử lý tệp đính kèm trong sự kiện lịch không?**  
+Các tệp đính kèm có thể được quản lý, nhưng chúng cần được xử lý bổ sung trong `Appointment` sự vật.
 
 ## Tài nguyên
 
@@ -154,11 +153,3 @@ Hướng dẫn này cung cấp cho bạn kiến thức để tạo và cấu hì
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã sẵn sàng khai thác sức mạnh của Aspose.Email cho .NET trong các ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

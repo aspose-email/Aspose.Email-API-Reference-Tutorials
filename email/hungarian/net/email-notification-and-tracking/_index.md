@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javítsa a kommunikációt e-mail értesítésekkel és nyomon követéssel
-
 
 ## Bevezetés
 
@@ -35,11 +28,3 @@ Tanuld meg, hogyan fogadhatsz e-mail értesítéseket C#-ban az Aspose.Email for
 Tanuld meg, hogyan használhatsz C# kódot e-mailes olvasási visszaigazolások kérésére az Aspose.Email for .NET használatával, amivel javíthatod a kommunikáció nyomon követését.
 ### [E-mail dokumentumok konvertálásának folyamatának nyomon követése C# kóddal](./tracking-email-document-conversion-progress-with-csharp-code/)
 Tanuld meg, hogyan valósíthatsz meg e-mail értesítéseket és nyomon követést az Aspose.Email for .NET használatával. Lépésről lépésre útmutató kódpéldákkal. Javítsd e-mail kommunikációdat még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

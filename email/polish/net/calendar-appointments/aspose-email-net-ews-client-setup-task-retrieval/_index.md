@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skonfigurować wydajnego klienta EWS przy użyciu Aspose.Email dla platformy .NET w celu pobierania zadań z serwera Microsoft Exchange na podstawie określonych kryteriów."
-"title": "Opanuj zarządzanie zadaniami dzięki Aspose.Email dla .NET&#58; Efektywna konfiguracja klienta EWS i pobieranie zadań"
+"title": "Opanuj zarządzanie zadaniami dzięki Aspose.Email dla .NET: Efektywna konfiguracja klienta EWS i pobieranie zadań"
 "url": "/pl/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj zarządzanie zadaniami dzięki Aspose.Email dla .NET
 ## Wstęp
 Efektywne zarządzanie zadaniami jest kluczowe w dzisiejszych szybkich środowiskach pracy, szczególnie podczas łączenia się z Microsoft Exchange Server. Ten samouczek pokazuje, jak zautomatyzować pobieranie zadań za pomocą Aspose.Email dla .NET, konfigurując klienta EWS i pobierając zadania na podstawie określonych kryteriów.
@@ -179,27 +174,24 @@ Teraz wiesz, jak skonfigurować klienta EWS z Aspose.Email dla .NET i pobierać 
 Wypróbuj te rozwiązania już dziś w swoich projektach i zobacz, jak usprawnią one procesy zarządzania zadaniami!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**
-   - Sprawdź, czy podane dane uwierzytelniające są poprawne i czy mają wymagane uprawnienia dostępu do EWS.
-2. **Czy korzystając z tej konfiguracji mogę pobierać zadania z wielu skrzynek pocztowych?**
-   - Tak, poprzez modyfikację `mailboxUri` aby wskazać różne skrzynki pocztowe.
-3. **Co zrobić, jeśli mój serwer wymaga połączeń SSL/TLS?**
-   - Skonfiguruj swojego klienta sieciowego tak, aby w razie potrzeby wymuszał bezpieczne połączenia.
-4. **Czy Aspose.Email dla .NET jest kompatybilny ze wszystkimi wersjami Exchange?**
-   - Obsługiwane są różne wersje, ale zawsze należy sprawdzić zgodność konkretnej wersji w dokumentacji.
-5. **Jak rozwiązywać problemy z połączeniem za pomocą EWS?**
-   - Sprawdź dostępność serwera i konfigurację sieci; przejrzyj dzienniki w poszukiwaniu szczegółowych komunikatów o błędach.
+
+**Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**  
+Sprawdź, czy podane dane uwierzytelniające są poprawne i czy mają wymagane uprawnienia dostępu do EWS.
+
+**Czy korzystając z tej konfiguracji mogę pobierać zadania z wielu skrzynek pocztowych?**  
+Tak, poprzez modyfikację `mailboxUri` aby wskazać różne skrzynki pocztowe.
+
+**Co zrobić, jeśli mój serwer wymaga połączeń SSL/TLS?**  
+Skonfiguruj swojego klienta sieciowego tak, aby w razie potrzeby wymuszał bezpieczne połączenia.
+
+**Czy Aspose.Email dla .NET jest kompatybilny ze wszystkimi wersjami Exchange?**  
+Obsługiwane są różne wersje, ale zawsze należy sprawdzić zgodność konkretnej wersji w dokumentacji.
+
+**Jak rozwiązywać problemy z połączeniem za pomocą EWS?**  
+Sprawdź dostępność serwera i konfigurację sieci; przejrzyj dzienniki w poszukiwaniu szczegółowych komunikatów o błędach.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
 - [Pobierać](https://releases.aspose.com/email/net/)
 - [Zakup](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

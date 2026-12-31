@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET: caricare ed estrarre email da file PST
 
 ## Introduzione
@@ -152,11 +147,3 @@ R: Aspose.Email supporta vari formati, tra cui MSG, EML e altri.
 - **Supporto:** [Supporto del forum Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la gestione della posta elettronica con Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

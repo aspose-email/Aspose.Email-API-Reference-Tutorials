@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verbinden und löschen Sie IMAP-Ordner mit Aspose.Email für .NET
 
 ## Einführung
@@ -142,20 +137,21 @@ Für weitere Erkundungen tauchen Sie ein in die [Aspose-Dokumentation](https://r
 - Integrieren Sie diese Lösung in größere Anwendungen, um Ihren Arbeitsablauf zu automatisieren.
 
 ## FAQ-Bereich
-**F1: Kann ich eine Verbindung zu anderen IMAP-Servern als Gmail herstellen?**
-- Ja, das ist möglich. Ändern Sie einfach die `Host` Parameter im `ImapClient` Konfiguration.
 
-**F2: Was passiert, wenn meine Verbindung aufgrund von Netzwerkproblemen fehlschlägt?**
-- Stellen Sie sicher, dass Ihre Internetverbindung stabil ist. Sollten die Probleme weiterhin bestehen, überprüfen Sie die Serververfügbarkeit.
+**F1: Kann ich eine Verbindung zu anderen IMAP-Servern als Gmail herstellen?**  
+Ja, das ist möglich. Ändern Sie einfach die `Host` Parameter im `ImapClient` Konfiguration.
 
-**F3: Wie gehe ich manuell mit SSL/TLS-Verbindungen um?**
-- Verwenden `SecurityOptions.SSLImplicit` oder `SecurityOptions.SSLOnConnect` zur manuellen Kontrolle der Sicherheitseinstellungen.
+**F2: Was passiert, wenn meine Verbindung aufgrund von Netzwerkproblemen fehlschlägt?**  
+Stellen Sie sicher, dass Ihre Internetverbindung stabil ist. Sollten die Probleme weiterhin bestehen, überprüfen Sie die Serververfügbarkeit.
 
-**F4: Gibt es eine Begrenzung für die Anzahl der Ordner, die ich gleichzeitig löschen kann?**
-- Keine bestimmte Begrenzung, aber berücksichtigen Sie die Serverauslastung und Antwortzeiten bei der Durchführung von Massenvorgängen.
+**F3: Wie gehe ich manuell mit SSL/TLS-Verbindungen um?**  
+Verwenden `SecurityOptions.SSLImplicit` oder `SecurityOptions.SSLOnConnect` zur manuellen Kontrolle der Sicherheitseinstellungen.
 
-**F5: Kann ich Aspose.Email in kommerziellen Projekten verwenden?**
-- Ja. Erwerben Sie eine entsprechende Lizenz von [Asposes Kaufseite](https://purchase.aspose.com/buy).
+**F4: Gibt es eine Begrenzung für die Anzahl der Ordner, die ich gleichzeitig löschen kann?**  
+Keine bestimmte Begrenzung, aber berücksichtigen Sie die Serverauslastung und Antwortzeiten bei der Durchführung von Massenvorgängen.
+
+**F5: Kann ich Aspose.Email in kommerziellen Projekten verwenden?**  
+Ja. Erwerben Sie eine entsprechende Lizenz von [Asposes Kaufseite](https://purchase.aspose.com/buy).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -164,11 +160,3 @@ Für weitere Erkundungen tauchen Sie ein in die [Aspose-Dokumentation](https://r
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

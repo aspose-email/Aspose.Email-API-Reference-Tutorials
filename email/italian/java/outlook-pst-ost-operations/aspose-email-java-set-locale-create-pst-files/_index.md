@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare le impostazioni locali e creare un file PST utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -135,16 +130,21 @@ In questo tutorial, hai imparato come impostare le impostazioni locali per il th
 Pronti a implementare queste soluzioni? Provate i passaggi descritti sopra e integrateli nei vostri progetti!
 
 ## Sezione FAQ
-1. **Come posso impostare impostazioni locali specifiche per la mia applicazione Java utilizzando Aspose.Email?**
-   - Utilizzo `CurrentThreadSettings.setLocale()` con la stringa locale desiderata, ad esempio "en-US".
-2. **Posso usare Aspose.Email per l'elaborazione in batch delle email?**
-   - Sì, è progettato per gestire in modo efficiente operazioni di massa.
-3. **Cosa succede se la creazione del file PST non riesce a causa di autorizzazioni insufficienti?**
-   - Assicurati che la tua applicazione abbia accesso in scrittura al percorso della directory specificato.
-4. **Come posso ottenere una licenza temporanea per Aspose.Email Java?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
-5. **Dove posso trovare una documentazione più dettagliata sulle funzionalità di Aspose.Email?**
-   - Scopri la versione completa [Documentazione e-mail di Aspose](https://reference.aspose.com/email/java/).
+
+**Come posso impostare impostazioni locali specifiche per la mia applicazione Java utilizzando Aspose.Email?**  
+Utilizzo `CurrentThreadSettings.setLocale()` con la stringa locale desiderata, ad esempio "en-US".
+
+**Posso usare Aspose.Email per l'elaborazione in batch delle email?**  
+Sì, è progettato per gestire in modo efficiente operazioni di massa.
+
+**Cosa succede se la creazione del file PST non riesce a causa di autorizzazioni insufficienti?**  
+Assicurati che la tua applicazione abbia accesso in scrittura al percorso della directory specificato.
+
+**Come posso ottenere una licenza temporanea per Aspose.Email Java?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
+
+**Dove posso trovare una documentazione più dettagliata sulle funzionalità di Aspose.Email?**  
+Scopri la versione completa [Documentazione e-mail di Aspose](https://reference.aspose.com/email/java/).
 
 ## Risorse
 - **Documentazione**: Esplora tutte le funzionalità [Qui](https://reference.aspose.com/email/java/).
@@ -153,11 +153,3 @@ Pronti a implementare queste soluzioni? Provate i passaggi descritti sopra e int
 - **Prova gratuita**: Inizia con una prova gratuita da [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/java/).
 - **Licenza temporanea**: Ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alla community o fai domande su [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

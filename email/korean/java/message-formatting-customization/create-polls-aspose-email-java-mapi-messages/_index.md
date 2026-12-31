@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 및 MAPI 메시지를 사용하여 이메일에서 대화형 투표를 만드는 방법
 
 ## 소개
@@ -160,20 +155,20 @@ Aspose.Email을 사용할 때 최적의 성능을 위해 다음 팁을 고려하
 
 ## FAQ 섹션
 
-1. **여론조사를 위한 Java에서 Aspose.Email을 주로 사용하는 이유는 무엇입니까?**  
-   Aspose.Email을 사용하면 MAPI 메시지에 대화형 여론조사를 삽입하여 참여와 의사 결정 프로세스를 개선할 수 있습니다.
+**여론조사를 위한 Java에서 Aspose.Email을 주로 사용하는 이유는 무엇입니까?**  
+Aspose.Email을 사용하면 MAPI 메시지에 대화형 여론조사를 삽입하여 참여와 의사 결정 프로세스를 개선할 수 있습니다.
 
-2. **기본 선택 외에 설문조사 옵션을 사용자 정의할 수 있나요?**  
-   예, 사용자 정의 투표 버튼의 수를 조정하여 지정할 수 있습니다. `setVotingButtons` 매개변수.
+**기본 선택 외에 설문조사 옵션을 사용자 정의할 수 있나요?**  
+예, 사용자 정의 투표 버튼의 수를 조정하여 지정할 수 있습니다. `setVotingButtons` 매개변수.
 
-3. **Aspose.Email을 사용하려면 라이센스가 필요합니까?**  
-   무료 평가판을 사용해 평가할 수 있지만, 라이선스를 구매하면 제한이 사라지고 모든 기능을 사용할 수 있습니다.
+**Aspose.Email을 사용하려면 라이센스가 필요합니까?**  
+무료 평가판을 사용해 평가할 수 있지만, 라이선스를 구매하면 제한이 사라지고 모든 기능을 사용할 수 있습니다.
 
-4. **MAPI 메시지 저장과 관련된 문제는 어떻게 해결하나요?**  
-   출력 디렉토리 경로가 올바른지 확인하고 지정된 위치에 대한 쓰기 권한이 있는지 확인하세요.
+**MAPI 메시지 저장과 관련된 문제는 어떻게 해결하나요?**  
+출력 디렉토리 경로가 올바른지 확인하고 지정된 위치에 대한 쓰기 권한이 있는지 확인하세요.
 
-5. **Aspose.Email을 사용하여 다른 시스템과 여론조사를 통합할 수 있나요?**  
-   물론입니다! 설문조사 결과를 추출하여 CRM이나 분석 플랫폼에 통합하면 더욱 심층적인 인사이트를 얻을 수 있습니다.
+**Aspose.Email을 사용하여 다른 시스템과 여론조사를 통합할 수 있나요?**  
+물론입니다! 설문조사 결과를 추출하여 CRM이나 분석 플랫폼에 통합하면 더욱 심층적인 인사이트를 얻을 수 있습니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose 이메일 Java 문서](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Aspose.Email을 사용할 때 최적의 성능을 위해 다음 팁을 고려하
 - **지원 및 커뮤니티 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java를 활용하면 효과적인 인터랙티브 이메일 커뮤니케이션을 제작하고 참여도를 높일 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

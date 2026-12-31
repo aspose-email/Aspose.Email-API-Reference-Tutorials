@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Felhasználó által létrehozott mappák lekérdezése és megjelenítése az Outlook PST-ben az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -159,17 +154,20 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes áttanulmány
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Átfogó könyvtár e-mail formátumok, beleértve a PST fájlokat is, kezeléséhez.
-   
-2. **Hogyan tudom beállítani az Aspose.Emailt Maven használatával?**
-   - Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
-3. **Használható ez a megoldás más e-mail kliensekkel?**
-   - Igen, de módosítania kell a fájlelérési utakat, és esetleg más módszereket kell használnia a nem Outlook formátumokhoz.
-4. **Mi van, ha hibát tapasztalok a PST fájl betöltése közben?**
-   - Ellenőrizd az elérési utat, és győződj meg arról, hogy az Aspose.Email könyvtár megfelelően van konfigurálva.
-5. **Hogyan kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) segítségért.
+**Mi az Aspose.Email Java-hoz?**  
+Átfogó könyvtár e-mail formátumok, beleértve a PST fájlokat is, kezeléséhez.
+
+**Hogyan tudom beállítani az Aspose.Emailt Maven használatával?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
+
+**Használható ez a megoldás más e-mail kliensekkel?**  
+Igen, de módosítania kell a fájlelérési utakat, és esetleg más módszereket kell használnia a nem Outlook formátumokhoz.
+
+**Mi van, ha hibát tapasztalok a PST fájl betöltése közben?**  
+Ellenőrizd az elérési utat, és győződj meg arról, hogy az Aspose.Email könyvtár megfelelően van konfigurálva.
+
+**Hogyan kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) segítségért.
 
 ## Erőforrás
 
@@ -179,11 +177,3 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes áttanulmány
 - Ingyenes próbaverzió: [Próbaverzió letöltése](https://releases.aspose.com/email/java/)
 
 Ezt az útmutatót követve kihasználhatod az Aspose.Email for Java erejét, hogy hatékonyabban kezelhesd az Outlook PST fájljaidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

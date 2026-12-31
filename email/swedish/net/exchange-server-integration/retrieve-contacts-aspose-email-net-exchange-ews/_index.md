@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta kontakter med Aspose.Email och EWS i .NET: En omfattande guide
 
 ## Introduktion
@@ -133,16 +128,20 @@ Agera idag genom att testa den här implementeringen i dina projekt!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Det är ett bibliotek som underlättar interaktion med e-postservrar som Exchange via olika protokoll, inklusive EWS.
-2. **Hur hanterar jag autentiseringsfel när jag ansluter till en Exchange-server?**
-   - Dubbelkolla dina inloggningsuppgifter och se till att serverns URL är korrekt.
-3. **Kan Aspose.Email fungera offline?**
-   - Även om den främst interagerar med onlinetjänster, kan du manipulera lokala filer som PST- eller MSG-format offline.
-4. **Finns det en gräns för hur många kontakter jag kan hämta samtidigt?**
-   - Kontaktgränserna beror på din Exchange-serverkonfiguration; kontakta din systemadministratör om det behövs.
-5. **Hur uppdaterar jag en kontakts information med Aspose.Email?**
-   - Använd `UpdateContact` metod efter att ha modifierat egenskaperna hos en `MapiContact`.
+**Vad är Aspose.Email för .NET?**  
+Det är ett bibliotek som underlättar interaktion med e-postservrar som Exchange via olika protokoll, inklusive EWS.
+
+**Hur hanterar jag autentiseringsfel när jag ansluter till en Exchange-server?**  
+Dubbelkolla dina inloggningsuppgifter och se till att serverns URL är korrekt.
+
+**Kan Aspose.Email fungera offline?**  
+Även om den främst interagerar med onlinetjänster, kan du manipulera lokala filer som PST- eller MSG-format offline.
+
+**Finns det en gräns för hur många kontakter jag kan hämta samtidigt?**  
+Kontaktgränserna beror på din Exchange-serverkonfiguration; kontakta din systemadministratör om det behövs.
+
+**Hur uppdaterar jag en kontakts information med Aspose.Email?**  
+Använd `UpdateContact` metod efter att ha modifierat egenskaperna hos en `MapiContact`.
 
 ## Resurser
 
@@ -152,11 +151,3 @@ Agera idag genom att testa den här implementeringen i dina projekt!
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

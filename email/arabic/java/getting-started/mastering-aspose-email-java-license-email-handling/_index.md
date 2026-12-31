@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email في Java: دليل شامل للتراخيص المقننة ومعالجة البريد الإلكتروني
 
 أهلاً بكم في الدليل الشامل لاستخدام Aspose.Email في جافا. في ظلّ العصر الرقمي الحالي، تُعدّ إدارة البريد الإلكتروني الفعّالة أمرًا أساسيًا للشركات التي تسعى إلى تحسين عمليات التواصل لديها. سيوضح هذا البرنامج التعليمي كيفية تطبيق ترخيص مُقيّد وإدارة عمليات البريد الإلكتروني المختلفة باستخدام Aspose.Email في جافا.
@@ -158,11 +153,3 @@ Aspose.Email متعدد الاستخدامات. إليك بعض حالات ال�
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 انغمس في عالم إدارة البريد الإلكتروني مع Aspose.Email لـ Java واكتشف إمكانيات جديدة في تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

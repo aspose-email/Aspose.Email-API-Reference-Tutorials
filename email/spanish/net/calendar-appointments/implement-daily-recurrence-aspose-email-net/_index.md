@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar patrones de recurrencia diaria con Aspose.Email para .NET. Esta guía explica la creación de eventos recurrentes, la gestión de excepciones y el almacenamiento de eventos en archivos PST."
-"title": "Implementar patrones de recurrencia diaria con Aspose.Email para .NET&#58; una guía paso a paso"
+"title": "Implementar patrones de recurrencia diaria con Aspose.Email para .NET: una guía paso a paso"
 "url": "/es/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar patrones de recurrencia diaria con Aspose.Email para .NET
 
 ## Introducción
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Interfaz de usuario del administrador de paquetes NuGet:**
 - Abra el Administrador de paquetes NuGet en Visual Studio, busque "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

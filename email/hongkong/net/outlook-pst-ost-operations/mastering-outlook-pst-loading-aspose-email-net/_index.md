@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 有效地載入 Outlook PST 文件
 
 ## 介紹
@@ -179,20 +174,20 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(path))
 
 ## 常見問題部分
 
-1. **如果遇到「FileNotFoundException」怎麼辦？**
-   - 確保您的 PST 檔案的路徑正確且可存取。
+**如果遇到「FileNotFoundException」怎麼辦？**  
+確保您的 PST 檔案的路徑正確且可存取。
 
-2. **我可以同時載入多個 PST 檔案嗎？**
-   - 是的，透過創建單獨的 `PersonalStorage` 每個文件的實例。
+**我可以同時載入多個 PST 檔案嗎？**  
+是的，透過創建單獨的 `PersonalStorage` 每個文件的實例。
 
-3. **Aspose.Email 是否與所有 .NET 版本相容？**
-   - 查看官方文件以了解與特定 .NET 版本的兼容性詳細資訊。
+**Aspose.Email 是否與所有 .NET 版本相容？**  
+查看官方文件以了解與特定 .NET 版本的兼容性詳細資訊。
 
-4. **如何處理大型 PST 檔案而不耗盡記憶體？**
-   - 考慮以較小的批次處理電子郵件並使用非同步方法。
+**如何處理大型 PST 檔案而不耗盡記憶體？**  
+考慮以較小的批次處理電子郵件並使用非同步方法。
 
-5. **載入 PST 檔案時常見錯誤有哪些？如何解決？**
-   - 常見問題包括不正確的檔案路徑或權限；確保路徑正確且可存取。
+**載入 PST 檔案時常見錯誤有哪些？如何解決？**  
+常見問題包括不正確的檔案路徑或權限；確保路徑正確且可存取。
 
 ## 資源
 
@@ -202,11 +197,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(path))
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

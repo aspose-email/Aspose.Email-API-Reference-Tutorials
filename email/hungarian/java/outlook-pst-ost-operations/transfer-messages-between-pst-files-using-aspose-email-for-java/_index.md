@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Üzenetek átvitele PST fájlok között az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -169,16 +164,21 @@ Ebben az oktatóanyagban megtanultad, hogyan vihetsz át üzeneteket PST fájlok
 Javasoljuk, hogy valósítsa meg ezt a megoldást a projektjeiben, és fedezze fel a további lehetőségeket az Aspose.Email for Java segítségével!
 
 ## GYIK szekció
-1. **Átvihetek üzeneteket PST fájlok között különböző gépeken?**
-   - Igen, amennyiben a PST fájlok elérhetők az alkalmazás környezetéből.
-2. **Mit tegyek, ha egy üzenet átvitele sikertelen?**
-   - Ellenőrizd a kódod hibáit, és győződj meg róla, hogy a forrásüzenet nem sérült.
-3. **Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**
-   - Használjon kötegelt feldolgozást, és figyelje szorosan a memóriahasználatot az erőforrás-kimerülés megelőzése érdekében.
-4. **Lehetséges az üzenetek szűrése az átvitel előtt?**
-   - Igen, egyéni logika megvalósítása az üzenetek szűrésére olyan kritériumok alapján, mint a dátum vagy a feladó.
-5. **Használhatom az Aspose.Email for Java-t kereskedelmi alkalmazásban?**
-   - Abszolút, de mindenképpen szerezd be a megfelelő licencet az Aspose-tól.
+
+**Átvihetek üzeneteket PST fájlok között különböző gépeken?**  
+Igen, amennyiben a PST fájlok elérhetők az alkalmazás környezetéből.
+
+**Mit tegyek, ha egy üzenet átvitele sikertelen?**  
+Ellenőrizd a kódod hibáit, és győződj meg róla, hogy a forrásüzenet nem sérült.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**  
+Használjon kötegelt feldolgozást, és figyelje szorosan a memóriahasználatot az erőforrás-kimerülés megelőzése érdekében.
+
+**Lehetséges az üzenetek szűrése az átvitel előtt?**  
+Igen, egyéni logika megvalósítása az üzenetek szűrésére olyan kritériumok alapján, mint a dátum vagy a feladó.
+
+**Használhatom az Aspose.Email for Java-t kereskedelmi alkalmazásban?**  
+Abszolút, de mindenképpen szerezd be a megfelelő licencet az Aspose-tól.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)
@@ -187,11 +187,3 @@ Javasoljuk, hogy valósítsa meg ezt a megoldást a projektjeiben, és fedezze f
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

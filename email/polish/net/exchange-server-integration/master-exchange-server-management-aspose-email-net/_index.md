@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak opanować zarządzanie serwerami Exchange za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie się za pośrednictwem EWS, wyświetlanie podfolderów i optymalizację przepływów pracy poczty e-mail."
-"title": "Zarządzanie serwerem Exchange Server za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik po integracji EWS i obsłudze folderów"
+"title": "Zarządzanie serwerem Exchange Server za pomocą Aspose.Email .NET: Kompleksowy przewodnik po integracji EWS i obsłudze folderów"
 "url": "/pl/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie połączeń z serwerem Exchange i zarządzania folderami za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -190,20 +185,20 @@ Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w swoim środowisku i
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Biblioteka ułatwiająca zarządzanie pocztą e-mail za pomocą różnych protokołów, np. EWS.
-   
-2. **Jak uzyskać licencję na Aspose.Email?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, złożyć wniosek o licencję tymczasową lub zakupić pełną licencję.
+**Czym jest Aspose.Email dla .NET?**  
+Biblioteka ułatwiająca zarządzanie pocztą e-mail za pomocą różnych protokołów, np. EWS.
 
-3. **Czy mogę używać Aspose.Email bez serwera Exchange?**
-   - Tak, obsługuje wiele protokołów i usług poczty e-mail poza serwerami Exchange.
+**Jak uzyskać licencję na Aspose.Email?**  
+Możesz zacząć od bezpłatnego okresu próbnego, złożyć wniosek o licencję tymczasową lub zakupić pełną licencję.
 
-4. **Jakie są korzyści ze stosowania EWS z Aspose.Email?**
-   - Zapewnia szczegółowy dostęp do danych skrzynek pocztowych Exchange, umożliwiając zaawansowane możliwości zarządzania.
+**Czy mogę używać Aspose.Email bez serwera Exchange?**  
+Tak, obsługuje wiele protokołów i usług poczty e-mail poza serwerami Exchange.
 
-5. **Jak rozwiązywać problemy z łącznością z serwerem Exchange?**
-   - Sprawdź swoje dane uwierzytelniające sieci, sprawdź dostępność serwera i upewnij się, że używasz prawidłowego adresu URI dla swojej konfiguracji.
+**Jakie są korzyści ze stosowania EWS z Aspose.Email?**  
+Zapewnia szczegółowy dostęp do danych skrzynek pocztowych Exchange, umożliwiając zaawansowane możliwości zarządzania.
+
+**Jak rozwiązywać problemy z łącznością z serwerem Exchange?**  
+Sprawdź swoje dane uwierzytelniające sieci, sprawdź dostępność serwera i upewnij się, że używasz prawidłowego adresu URI dla swojej konfiguracji.
 
 ## Zasoby
 
@@ -211,11 +206,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w swoim środowisku i
 - **Pobierać**: [Wydania Aspose.Email](https://releases.aspose.com/email/net/)
 - **Zakup**: [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Aspose.Email Bezpłatna wersja próbna](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,11 +52,6 @@ url: /hu/java/calendar-appointments/master-outlook-template-management-aspose-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OFT konvertálása MSG‑re – Outlook sablonkezelés elsajátítása Aspose.Email for Java használatával
 
 Ebben az átfogó útmutatóban megismerheti, hogyan **konvertálja az OFT-t MSG‑re**, frissítheti az Outlook sablon tulajdonságait, és mentheti az Outlook sablon MSG fájlokat – mindezt a hatékony Aspose.Email Java könyvtárral. Akár automatizált e‑mail kampányokat épít, akár értekezlet‑meghívókat generál, a **convert oft to msg** munkafolyamat elsajátítása időt takarít meg és csökkenti a kézi hibákat.
@@ -244,17 +239,8 @@ A5: Teljes mértékben – ha kötegelt feldolgozást alkalmaz és időben felsz
 **Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Outlook MSG létrehozásának automatizálása Java‑ban az Aspose.Email‑el: Teljes útmutató](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Outlook MSG fájlok betöltése és elemzése Aspose.Email for Java használatával: Átfogó útmutató](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [E‑mail kezelése Java‑ban: EML konvertálása MSG‑re az Aspose.Email könyvtárral](/email/java/exchange-server-integration/master-email-management-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

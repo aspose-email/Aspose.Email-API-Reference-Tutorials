@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para verificar a proteção de senha PST com Aspose.Email Java
 
 ## Introdução
@@ -171,16 +166,20 @@ Pronto para implementar esta solução? Experimente e veja como o Aspose.Email p
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a finalidade de verificar se um arquivo PST é protegido por senha?**
-   - Para garantir a segurança dos dados e verificar as medidas de controle de acesso nos arquivos de e-mail.
-2. **Como lidar com vários arquivos PST em um diretório?**
-   - Use os recursos de manipulação de arquivos do Java para iterar pelos arquivos e aplicar a mesma lógica para cada um.
-3. **O Aspose.Email pode funcionar com e-mails criptografados em arquivos PST?**
-   - Sim, ele pode gerenciar vários aspectos de armazenamento e criptografia de e-mail.
-4. **O que devo fazer se `isPasswordValid()` retorna falso?**
-   - Verifique a senha inserida ou verifique se o arquivo PST está protegido por um mecanismo diferente.
-5. **Onde posso encontrar mais documentação sobre o Aspose.Email para Java?**
-   - Visita [Documentação oficial da Aspose](https://reference.aspose.com/email/java/) para guias detalhados e referências de API.
+**Qual é a finalidade de verificar se um arquivo PST é protegido por senha?**  
+Para garantir a segurança dos dados e verificar as medidas de controle de acesso nos arquivos de e-mail.
+
+**Como lidar com vários arquivos PST em um diretório?**  
+Use os recursos de manipulação de arquivos do Java para iterar pelos arquivos e aplicar a mesma lógica para cada um.
+
+**O Aspose.Email pode funcionar com e-mails criptografados em arquivos PST?**  
+Sim, ele pode gerenciar vários aspectos de armazenamento e criptografia de e-mail.
+
+**O que devo fazer se `isPasswordValid()` retorna falso?**  
+Verifique a senha inserida ou verifique se o arquivo PST está protegido por um mecanismo diferente.
+
+**Onde posso encontrar mais documentação sobre o Aspose.Email para Java?**  
+Visita [Documentação oficial da Aspose](https://reference.aspose.com/email/java/) para guias detalhados e referências de API.
 
 ## Recursos
 
@@ -190,11 +189,3 @@ Pronto para implementar esta solução? Experimente e veja como o Aspose.Email p
 - **Teste grátis**: Comece com um teste gratuito para explorar recursos sem limitações [aqui](https://releases.aspose.com/email/java/).
 - **Licença Temporária**: Solicite um período de avaliação estendido por meio deste [link](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**:Para obter assistência, junte-se ao [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

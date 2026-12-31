@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε έναν πελάτη SMTP με το Aspose.Email για Java: Οδηγός βήμα προς βήμα
 
 Στο σημερινό ψηφιακό τοπίο, η δυνατότητα αποστολής email μέσω προγραμματισμού είναι απαραίτητη για διάφορες εφαρμογές, όπως ειδοποιήσεις πελατών και αυτοματοποιημένα συστήματα αναφοράς. Αυτός ο οδηγός απλοποιεί τη ρύθμιση ενός αξιόπιστου και ασφαλούς προγράμματος-πελάτη email χρησιμοποιώντας το Aspose.Email για Java.
@@ -196,11 +191,3 @@ client.noop();
 - **Δωρεάν δοκιμή**Ξεκινήστε τη δωρεάν δοκιμή σας εδώ: [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας από [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: Συμμετέχετε σε συζητήσεις στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

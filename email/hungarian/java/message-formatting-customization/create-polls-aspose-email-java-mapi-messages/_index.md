@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interaktív szavazások létrehozása e-mailekben Aspose.Email Java és MAPI üzenetek használatával
 
 ## Bevezetés
@@ -160,20 +155,20 @@ Készen állsz arra, hogy javítsd az e-mailjeidet? Kezdd el bevezetni ezeket a 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email elsődleges felhasználása Java-ban szavazásokhoz?**  
-   Az Aspose.Email lehetővé teszi interaktív szavazások beágyazását a MAPI üzenetekbe, ezáltal javítva az elköteleződést és a döntéshozatali folyamatokat.
+**Mi az Aspose.Email elsődleges felhasználása Java-ban szavazásokhoz?**  
+Az Aspose.Email lehetővé teszi interaktív szavazások beágyazását a MAPI üzenetekbe, ezáltal javítva az elköteleződést és a döntéshozatali folyamatokat.
 
-2. **Testreszabhatom a szavazási beállításokat az alapvető lehetőségeken túl?**  
-   Igen, tetszőleges számú egyéni szavazógombot adhat meg a `setVotingButtons` paraméter.
+**Testreszabhatom a szavazási beállításokat az alapvető lehetőségeken túl?**  
+Igen, tetszőleges számú egyéni szavazógombot adhat meg a `setVotingButtons` paraméter.
 
-3. **Szükséges licenc az Aspose.Emailhez?**  
-   Bár az ingyenes próbaverzió használható kiértékelésre, a licenc megszerzése megszünteti a korlátozásokat és feloldja a teljes funkciókat.
+**Szükséges licenc az Aspose.Emailhez?**  
+Bár az ingyenes próbaverzió használható kiértékelésre, a licenc megszerzése megszünteti a korlátozásokat és feloldja a teljes funkciókat.
 
-4. **Hogyan oldhatom meg a MAPI üzenetek mentésével kapcsolatos problémákat?**  
-   Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és hogy rendelkezik írási jogosultságokkal a megadott helyre.
+**Hogyan oldhatom meg a MAPI üzenetek mentésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és hogy rendelkezik írási jogosultságokkal a megadott helyre.
 
-5. **Integrálhatom a szavazást más rendszerekkel az Aspose.Email használatával?**  
-   Természetesen! A közvélemény-kutatások eredményei kinyerhetők és integrálhatók CRM vagy analitikai platformokba a mélyebb betekintés érdekében.
+**Integrálhatom a szavazást más rendszerekkel az Aspose.Email használatával?**  
+Természetesen! A közvélemény-kutatások eredményei kinyerhetők és integrálhatók CRM vagy analitikai platformokba a mélyebb betekintés érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email Java dokumentáció](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Készen állsz arra, hogy javítsd az e-mailjeidet? Kezdd el bevezetni ezeket a 
 - **Támogatási és közösségi fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email Java-alapú változatának használatával interaktív és lebilincselő e-mail kommunikációt hozhatsz létre, amely eredményeket hoz. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

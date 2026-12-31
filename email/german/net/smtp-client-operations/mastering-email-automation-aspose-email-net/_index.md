@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Automatisierung meistern: Implementierung von Aspose.Email .NET
 
 ## Einführung
@@ -145,16 +140,21 @@ Sie beherrschen nun die Grundlagen der Implementierung von Aspose.Email für .NE
 Bereit, Ihre Anwendung auf die nächste Stufe zu heben? Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Welche Plattformen unterstützt Aspose.Email .NET?**
-   - Es unterstützt alle wichtigen .NET-Frameworks, einschließlich .NET Core und .NET 5+.
-2. **Kann ich Aspose.Email für groß angelegte E-Mail-Vorgänge verwenden?**
-   - Ja, es ist für die effiziente Verarbeitung großer E-Mail-Volumina konzipiert.
-3. **Fallen für die Nutzung von Aspose.Email Kosten an?**
-   - Es stehen kostenlose Testversionen zur Verfügung. Für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
-4. **Wie behebe ich SMTP-Verbindungsprobleme?**
-   - Stellen Sie sicher, dass Ihre Serverdaten und Anmeldeinformationen korrekt sind. Überprüfen Sie die Netzwerk-Firewall-Einstellungen.
-5. **Kann ich E-Mails von mehreren Konten gleichzeitig analysieren?**
-   - Ja, durch Initialisierung separater `ImapClient` oder `Pop3Client` Instanzen für jedes Konto.
+
+**Welche Plattformen unterstützt Aspose.Email .NET?**  
+Es unterstützt alle wichtigen .NET-Frameworks, einschließlich .NET Core und .NET 5+.
+
+**Kann ich Aspose.Email für groß angelegte E-Mail-Vorgänge verwenden?**  
+Ja, es ist für die effiziente Verarbeitung großer E-Mail-Volumina konzipiert.
+
+**Fallen für die Nutzung von Aspose.Email Kosten an?**  
+Es stehen kostenlose Testversionen zur Verfügung. Für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
+
+**Wie behebe ich SMTP-Verbindungsprobleme?**  
+Stellen Sie sicher, dass Ihre Serverdaten und Anmeldeinformationen korrekt sind. Überprüfen Sie die Netzwerk-Firewall-Einstellungen.
+
+**Kann ich E-Mails von mehreren Konten gleichzeitig analysieren?**  
+Ja, durch Initialisierung separater `ImapClient` oder `Pop3Client` Instanzen für jedes Konto.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Bereit, Ihre Anwendung auf die nächste Stufe zu heben? Versuchen Sie noch heute
 - [Kostenloser Testdownload](https://releases.aspose.com/email/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

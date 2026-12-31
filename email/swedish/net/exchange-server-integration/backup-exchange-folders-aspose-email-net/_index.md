@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här säkerhetskopierar du Exchange-mappar med Aspose.Email för .NET
 
 ## Introduktion
@@ -170,11 +165,3 @@ A5: Testversionen låter dig testa alla funktioner, men det kan hända att utdat
 - **Köplicens**: [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Starta en gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchaselicense.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

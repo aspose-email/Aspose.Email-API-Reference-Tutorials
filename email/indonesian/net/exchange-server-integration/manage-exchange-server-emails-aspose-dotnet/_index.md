@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mengelola Email di Exchange Server Menggunakan Aspose.Email .NET
 
 Dalam lingkungan bisnis yang serba cepat saat ini, mengelola email secara efektif melalui server Exchange sangat penting untuk komunikasi dan produktivitas yang lancar. Tutorial ini akan memandu Anda langkah demi langkah tentang cara terhubung ke server Exchange menggunakan pustaka Aspose.Email .NET. Kami akan fokus secara khusus pada pemindahan email di kotak masuk Anda berdasarkan kriteria tertentu.
@@ -194,11 +189,3 @@ Anda telah mempelajari cara menghubungkan, membuat daftar, dan memindahkan email
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Ambil konsep-konsep ini dan sesuaikan dengan lingkungan unik Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

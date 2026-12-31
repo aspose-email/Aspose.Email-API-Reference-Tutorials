@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση της ενσωματωμένης μορφής MSG κατά τη φόρτωση με C#
-
 
 Στον σημερινό ψηφιακό κόσμο, η επικοινωνία μέσω email παίζει καθοριστικό ρόλο τόσο στην προσωπική όσο και στην επαγγελματική σφαίρα. Πολλές φορές, χρειάζεται να εργαζόμαστε με αρχεία email μέσω προγραμματισμού και η διατήρηση των αρχικών ορίων ενός αρχείου EML (Email) μπορεί να είναι κρίσιμη. Σε αυτόν τον αναλυτικό οδηγό, θα εξερευνήσουμε πώς να το πετύχουμε αυτό χρησιμοποιώντας κώδικα C# με το Aspose.Email για .NET.
 
@@ -82,11 +75,3 @@ mailMessage.Save(dataDir + "PreserveOriginalBoundaries_out.eml", emlSaveOptions)
 Για να αποκτήσετε πρόσβαση στις πιο πρόσφατες ενημερώσεις και εκδόσεις του Aspose.Email για .NET, επισκεφθείτε τη σελίδα έκδοσης: [Aspose.Email για εκδόσεις .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

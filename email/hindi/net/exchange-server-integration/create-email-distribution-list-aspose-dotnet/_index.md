@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ईमेल वितरण सूची कैसे बनाएं और सहेजें
 
 ## परिचय
@@ -134,20 +129,20 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
-1. **.NET के लिए Aspose.Email क्या है?**
-   - यह एक व्यापक लाइब्रेरी है जिसे .NET अनुप्रयोगों में ईमेल के साथ काम करने के लिए डिज़ाइन किया गया है।
+**.NET के लिए Aspose.Email क्या है?**  
+यह एक व्यापक लाइब्रेरी है जिसे .NET अनुप्रयोगों में ईमेल के साथ काम करने के लिए डिज़ाइन किया गया है।
 
-2. **क्या मैं प्रोग्रामेटिक रूप से वितरण सूचियाँ बना सकता हूँ?**
-   - हाँ, ऊपर बताये गए चरणों का उपयोग करके।
+**क्या मैं प्रोग्रामेटिक रूप से वितरण सूचियाँ बना सकता हूँ?**  
+हाँ, ऊपर बताये गए चरणों का उपयोग करके।
 
-3. **मैं बड़ी ईमेल सूचियों को कैसे संभालूँ?**
-   - बैच प्रोसेसिंग और कुशल मेमोरी प्रबंधन तकनीकों को लागू करना।
+**मैं बड़ी ईमेल सूचियों को कैसे संभालूँ?**  
+बैच प्रोसेसिंग और कुशल मेमोरी प्रबंधन तकनीकों को लागू करना।
 
-4. **मैं .NET के लिए Aspose.Email पर अधिक संसाधन कहां पा सकता हूं?**
-   - दौरा करना [आधिकारिक दस्तावेज](https://reference.aspose.com/email/net/).
+**मैं .NET के लिए Aspose.Email पर अधिक संसाधन कहां पा सकता हूं?**  
+दौरा करना [आधिकारिक दस्तावेज](https://reference.aspose.com/email/net/).
 
-5. **यदि मेरा लाइसेंस समाप्त हो जाए तो मुझे क्या करना चाहिए?**
-   - एक नया लाइसेंस खरीदने या अपने मौजूदा लाइसेंस को नवीनीकृत करने पर विचार करें [Aspose साइट](https://purchase.aspose.com/buy).
+**यदि मेरा लाइसेंस समाप्त हो जाए तो मुझे क्या करना चाहिए?**  
+एक नया लाइसेंस खरीदने या अपने मौजूदा लाइसेंस को नवीनीकृत करने पर विचार करें [Aspose साइट](https://purchase.aspose.com/buy).
 
 ## संसाधन
 - **प्रलेखन**: [.NET के लिए Aspose.Email के बारे में अधिक जानें](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ शुरुआत करें](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [यहां मुद्दों और समाधानों पर चर्चा करें](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

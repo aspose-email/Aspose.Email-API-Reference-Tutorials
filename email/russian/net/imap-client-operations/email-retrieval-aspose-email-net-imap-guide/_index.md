@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Освойте извлечение электронной почты с помощью Aspose.Email для .NET. Научитесь подключаться и запрашивать сервер IMAP, фильтровать электронные письма по дате, отправителю или домену и оптимизировать производительность."
-"title": "Полное руководство&#58; извлечение электронной почты с помощью Aspose.Email для .NET с клиентскими операциями IMAP"
+"title": "Полное руководство: извлечение электронной почты с помощью Aspose.Email для .NET с клиентскими операциями IMAP"
 "url": "/ru/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение извлечения электронной почты с помощью Aspose.Email для .NET: ваше лучшее руководство по клиенту IMAP и запросам
 
 ## Введение
@@ -218,11 +213,3 @@ Console.WriteLine($"Number of messages found: {messages.Count}");
    - Используйте пакетную обработку и эффективные структуры запросов для эффективного управления ресурсами.
 4. **Какие существуют альтернативы Aspose.Email для извлечения электронной почты в .NET?**
    - Рассмотрите такие библиотеки, как MailKit или System.Net.Mail, но Aspose.Email предлагает более широкую функциональность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

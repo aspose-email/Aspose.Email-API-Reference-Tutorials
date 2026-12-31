@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung secara efisien ke server Exchange Web Services (EWS) menggunakan Aspose.Email untuk .NET. Tutorial ini mencakup pengaturan koneksi, pencantuman, dan penghapusan daftar distribusi."
-"title": "Kuasai Manajemen EWS dengan Aspose.Email untuk .NET&#58; Hubungkan dan Kelola Daftar Distribusi"
+"title": "Kuasai Manajemen EWS dengan Aspose.Email untuk .NET: Hubungkan dan Kelola Daftar Distribusi"
 "url": "/id/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Manajemen EWS dengan Aspose.Email untuk .NET: Hubungkan dan Kelola Daftar Distribusi
 
 **Perkenalan**
@@ -178,16 +173,20 @@ Langkah selanjutnya termasuk menjelajahi fitur Aspose.Email yang lebih canggih a
 
 ## Bagian FAQ
 
-1. **Apa tujuan utama menghubungkan ke server EWS menggunakan Aspose.Email?**
-   - Untuk mengelola email dan daftar distribusi secara terprogram.
-2. **Bisakah saya mencantumkan semua folder email, bukan hanya daftar distribusi?**
-   - Ya, metode serupa tersedia untuk mencantumkan berbagai jenis data email.
-3. **Apakah mungkin untuk menghapus anggota individual dari daftar distribusi?**
-   - Meskipun tutorial ini mencakup penghapusan seluruh daftar, Aspose.Email juga mendukung operasi manajemen anggota.
-4. **Apa yang harus saya lakukan jika koneksi ke server EWS gagal?**
-   - Periksa kredensial Anda, konektivitas jaringan, dan aturan firewall apa pun yang mungkin mengganggu akses.
-5. **Apakah ada dampak kinerja saat mengelola daftar distribusi yang besar?**
-   - Kinerja dapat dioptimalkan dengan menggunakan pemrosesan batch dan metode asinkron.
+**Apa tujuan utama menghubungkan ke server EWS menggunakan Aspose.Email?**  
+Untuk mengelola email dan daftar distribusi secara terprogram.
+
+**Bisakah saya mencantumkan semua folder email, bukan hanya daftar distribusi?**  
+Ya, metode serupa tersedia untuk mencantumkan berbagai jenis data email.
+
+**Apakah mungkin untuk menghapus anggota individual dari daftar distribusi?**  
+Meskipun tutorial ini mencakup penghapusan seluruh daftar, Aspose.Email juga mendukung operasi manajemen anggota.
+
+**Apa yang harus saya lakukan jika koneksi ke server EWS gagal?**  
+Periksa kredensial Anda, konektivitas jaringan, dan aturan firewall apa pun yang mungkin mengganggu akses.
+
+**Apakah ada dampak kinerja saat mengelola daftar distribusi yang besar?**  
+Kinerja dapat dioptimalkan dengan menggunakan pemrosesan batch dan metode asinkron.
 
 ## Sumber daya
 
@@ -197,11 +196,3 @@ Langkah selanjutnya termasuk menjelajahi fitur Aspose.Email yang lebih canggih a
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

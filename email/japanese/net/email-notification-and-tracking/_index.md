@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メール通知と追跡でコミュニケーションを強化
-
 
 ## 導入
 
@@ -35,11 +28,3 @@ Aspose.Email for .NET を使用して、C# でメール通知を受信する方�
 Aspose.Email for .NET を使用して C# コードで電子メールの開封確認を要求し、コミュニケーションの追跡を強化する方法を学習します。
 ### [C# コードでメール ドキュメントの変換の進行状況を追跡する](./tracking-email-document-conversion-progress-with-csharp-code/)
 Aspose.Email for .NET を使ってメール通知と追跡を実装する方法を学びましょう。コード例を使ったステップバイステップガイドで、今すぐメールコミュニケーションを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

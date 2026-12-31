@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تأمين ملفات PST باستخدام Aspose.Email لـ Java: دليل المطور
 
 ## مقدمة
@@ -214,11 +209,3 @@ public class SetPSTPassword {
 3. **خصوصية المستخدم**:إن السماح للمستخدمين بتعيين كلمات مرور على ملفات PST الشخصية الخاصة بهم يعزز الخصوصية والأمان ضد الوصول غير المصرح به.
 
 يزودك هذا الدليل بالأدوات اللازمة لإدارة أمان ملف PST باستخدام Aspose.Email لـ Java بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

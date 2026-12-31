@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und speichern Sie E-Mail-Nachrichten als MHTML mit Aspose.Email für .NET
 
 ## Einführung
@@ -156,20 +151,20 @@ Um Ihr Wissen weiter zu erweitern, erkunden Sie zusätzliche Funktionen von Aspo
 
 ## FAQ-Bereich
 
-1. **Was ist MHTML?**
-   - MHTML (MIME HTML) ist ein Archivformat für Webseiten, das dazu dient, von der Seite verlinkte Ressourcen in einer einzigen Datei zusammenzufassen.
+**Was ist MHTML?**  
+MHTML (MIME HTML) ist ein Archivformat für Webseiten, das dazu dient, von der Seite verlinkte Ressourcen in einer einzigen Datei zusammenzufassen.
 
-2. **Kann ich mit Aspose.Email für .NET E-Mails direkt von einem Server laden?**
-   - Ja, Aspose.Email unterstützt das Laden von E-Mails aus verschiedenen Quellen, einschließlich IMAP- und POP3-Servern.
+**Kann ich mit Aspose.Email für .NET E-Mails direkt von einem Server laden?**  
+Ja, Aspose.Email unterstützt das Laden von E-Mails aus verschiedenen Quellen, einschließlich IMAP- und POP3-Servern.
 
-3. **Wie gehe ich mit großen E-Mail-Anhängen um, wenn ich sie als MHTML speichere?**
-   - Um die Ressourcennutzung effizient zu verwalten, sollten Sie Anhänge separat verarbeiten.
+**Wie gehe ich mit großen E-Mail-Anhängen um, wenn ich sie als MHTML speichere?**  
+Um die Ressourcennutzung effizient zu verwalten, sollten Sie Anhänge separat verarbeiten.
 
-4. **Ist es möglich, das Erscheinungsbild von MHT-Dateien weiter anzupassen?**
-   - Ja, Sie können Ihren E-Mails mithilfe von CSS in der MHT-Datei ein individuelles Aussehen verleihen.
+**Ist es möglich, das Erscheinungsbild von MHT-Dateien weiter anzupassen?**  
+Ja, Sie können Ihren E-Mails mithilfe von CSS in der MHT-Datei ein individuelles Aussehen verleihen.
 
-5. **Welche häufigen Probleme treten beim Speichern von E-Mails als MHTML auf?**
-   - Häufige Probleme sind falsche Pfade und unzureichende Berechtigungen. Stellen Sie sicher, dass diese Aspekte richtig konfiguriert sind.
+**Welche häufigen Probleme treten beim Speichern von E-Mails als MHTML auf?**  
+Häufige Probleme sind falsche Pfade und unzureichende Berechtigungen. Stellen Sie sicher, dass diese Aspekte richtig konfiguriert sind.
 
 ## Ressourcen
 
@@ -181,11 +176,3 @@ Um Ihr Wissen weiter zu erweitern, erkunden Sie zusätzliche Funktionen von Aspo
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Implementierung von Aspose.Email für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

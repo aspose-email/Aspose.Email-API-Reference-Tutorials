@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST fájlok hatékony betöltése az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -179,20 +174,20 @@ Készen állsz integrálni a PST fájlok betöltését a projektedbe? Próbáld 
 
 ## GYIK szekció
 
-1. **Mi van, ha „FileNotFoundException” hibát tapasztalok?**
-   - Győződjön meg arról, hogy a PST fájl elérési útja helyes és elérhető.
+**Mi van, ha „FileNotFoundException” hibát tapasztalok?**  
+Győződjön meg arról, hogy a PST fájl elérési útja helyes és elérhető.
 
-2. **Letölthetek egyszerre több PST fájlt?**
-   - Igen, különálló `PersonalStorage` példányok minden fájlhoz.
+**Letölthetek egyszerre több PST fájlt?**  
+Igen, különálló `PersonalStorage` példányok minden fájlhoz.
 
-3. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - konkrét .NET verziókkal való kompatibilitási részletekért tekintse meg a hivatalos dokumentációt.
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+konkrét .NET verziókkal való kompatibilitási részletekért tekintse meg a hivatalos dokumentációt.
 
-4. **Hogyan kezelhetek nagy PST fájlokat anélkül, hogy elfogyna a memória?**
-   - Fontolja meg az e-mailek kisebb kötegekben történő feldolgozását és aszinkron módszerek használatát.
+**Hogyan kezelhetek nagy PST fájlokat anélkül, hogy elfogyna a memória?**  
+Fontolja meg az e-mailek kisebb kötegekben történő feldolgozását és aszinkron módszerek használatát.
 
-5. **Milyen gyakori hibák fordulnak elő PST fájlok betöltésekor, és hogyan lehet ezeket kijavítani?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy engedélyek; győződjön meg arról, hogy az elérési utak helyesek és hozzáférhetők.
+**Milyen gyakori hibák fordulnak elő PST fájlok betöltésekor, és hogyan lehet ezeket kijavítani?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy engedélyek; győződjön meg arról, hogy az elérési utak helyesek és hozzáférhetők.
 
 ## Erőforrás
 
@@ -202,11 +197,3 @@ Készen állsz integrálni a PST fájlok betöltését a projektedbe? Próbáld 
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

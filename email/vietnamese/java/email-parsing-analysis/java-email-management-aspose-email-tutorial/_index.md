@@ -52,11 +52,6 @@ url: /vi/java/email-parsing-analysis/java-email-management-aspose-email-tutorial
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Maven: Tải và Phân tích Email trong Java
 
 **Thể loại**: Email Parsing & Analysis  
@@ -216,9 +211,9 @@ Bạn đã có một quy trình sẵn sàng cho môi trường sản xuất đ�
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-23  
+**Kiểm tra với:** Aspose.Email 24.10 for Java  
+**Tác giả:** Aspose
 
 ```xml
 <dependency>
@@ -234,11 +229,3 @@ Bạn đã có một quy trình sẵn sàng cho môi trường sản xuất đ�
 - [How to Load EML with Aspose.Email for Java: Best Practices](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Extract attachments from email using Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [Email Parsing and Analysis Tutorials for Aspose.Email Java](/email/java/email-parsing-analysis/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

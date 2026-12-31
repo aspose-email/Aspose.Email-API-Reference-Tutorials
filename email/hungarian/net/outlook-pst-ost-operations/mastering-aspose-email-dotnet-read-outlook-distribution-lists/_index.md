@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook terjesztési listák olvasása az Aspose.Email for .NET használatával: Teljes körű útmutató
 
 Az e-mail-kezelés és -automatizálás dinamikus világában a terjesztési listák hatékony kezelése a Microsoft Outlookban, különösen a PST-fájlokból, kihívást jelenthet. Akár vállalati fejlesztő, akár kezdő a .NET-fejlesztésben, ennek a feladatnak az elsajátítása elengedhetetlen a zökkenőmentes kommunikációs munkafolyamatokhoz. Ez az átfogó útmutató végigvezeti Önt a terjesztési listák PST-fájlokból történő hatékony olvasásán az Aspose.Email for .NET segítségével.
@@ -58,11 +53,3 @@ Miután telepítetted az Aspose.Emailt, az inicializálása a projektedben egysz
    - Definiálja a bemeneti és kimeneti könyvtárakat, és gondoskodjon azok létezéséről:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

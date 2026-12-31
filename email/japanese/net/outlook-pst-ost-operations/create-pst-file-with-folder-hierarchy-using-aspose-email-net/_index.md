@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してフォルダー階層を持つ PST ファイルを作成する方法
 
 ## 導入
@@ -132,20 +127,20 @@ Aspose.Email for .NET を使用して、フォルダー階層が定義された 
 
 ## FAQセクション
 
-1. **PST ファイルとは何ですか?**
-   - PST (Personal Storage Table) ファイルは、Microsoft Outlook によって、電子メール メッセージ、カレンダー イベント、およびその他のアイテムをユーザーのコンピューターにローカルに保存するために使用されます。
+**PST ファイルとは何ですか?**  
+PST (Personal Storage Table) ファイルは、Microsoft Outlook によって、電子メール メッセージ、カレンダー イベント、およびその他のアイテムをユーザーのコンピューターにローカルに保存するために使用されます。
 
-2. **PST ファイル内にネストされたフォルダーを作成できますか?**
-   - はい、このチュートリアルに示すように、文字列表記を使用して複数レベルのフォルダー階層を定義できます。
+**PST ファイル内にネストされたフォルダーを作成できますか?**  
+はい、このチュートリアルに示すように、文字列表記を使用して複数レベルのフォルダー階層を定義できます。
 
-3. **Aspose.Email for .NET は無料ですか?**
-   - Aspose.Email は機能が制限された無料トライアル版を提供しています。フル機能にアクセスするには、ライセンスを購入するか、一時ライセンスをリクエストする必要があります。
+**Aspose.Email for .NET は無料ですか?**  
+Aspose.Email は機能が制限された無料トライアル版を提供しています。フル機能にアクセスするには、ライセンスを購入するか、一時ライセンスをリクエストする必要があります。
 
-4. **PST ファイルを作成するときにデータの整合性を確保するにはどうすればよいですか?**
-   - 常に例外を適切に処理し、操作前にパスを検証してください。 `Dispose()` 方法。
+**PST ファイルを作成するときにデータの整合性を確保するにはどうすればよいですか?**  
+常に例外を適切に処理し、操作前にパスを検証してください。 `Dispose()` 方法。
 
-5. **Aspose.Email は Web アプリケーションで使用できますか?**
-   - はい、Web アプリケーションを含むさまざまな .NET 環境でシームレスに動作するように設計されています。
+**Aspose.Email は Web アプリケーションで使用できますか?**  
+はい、Web アプリケーションを含むさまざまな .NET 環境でシームレスに動作するように設計されています。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -154,11 +149,3 @@ Aspose.Email for .NET を使用して、フォルダー階層が定義された 
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

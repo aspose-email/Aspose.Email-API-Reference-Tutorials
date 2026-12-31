@@ -65,10 +65,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-exchange-server-conn
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách kết nối tới Exchange Server bằng aspose email java
 
 ## Giới thiệu
@@ -215,11 +211,3 @@ A: Không. Aspose.Email hoạt động độc lập với Outlook; nó giao ti�
 - [Cách tạo một thể hiện EWSClient bằng Aspose.Email for Java: Hướng dẫn tích hợp Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Kết nối và liệt kê tin nhắn Exchange một cách hiệu quả bằng Aspose.Email for Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Cách kết nối và gửi email qua Exchange Server bằng Java với Aspose.Email](/email/java/exchange-server-integration/connecting-sending-emails-exchange-server-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

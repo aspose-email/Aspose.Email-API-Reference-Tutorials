@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الكائنات المضمنة - برنامج تعليمي C#
-
 
 ## مقدمة لاستخراج الكائنات المضمنة - برنامج تعليمي C#
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Email؟
 
 يمكنك العثور على وثائق مفصلة وأمثلة التعليمات البرمجية لـ Aspose.Email على [مرجع Aspose.Email لـ .NET API](https://reference.aspose.com/email/net/) صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

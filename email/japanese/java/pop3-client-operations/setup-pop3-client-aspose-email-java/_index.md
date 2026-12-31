@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ライブラリを使用して Java で POP3 クライアントを設定する方法
 
 ## 導入
@@ -141,16 +136,21 @@ Aspose.Email が提供する他の機能を試して、アプリケーション�
 今すぐプロジェクトにソリューションを実装して、Aspose.Email for Java の可能性を最大限に引き出してください。
 
 ## FAQセクション
-1. **接続の問題をトラブルシューティングするにはどうすればよいですか?**
-   - サーバー アドレス、ユーザー名、およびパスワードの正確性を確認します。
-2. **ライセンスなしで Aspose.Email を使用できますか?**
-   - 評価目的で無料トライアルをご利用いただけます。
-3. **サーバー機能を取得する利点は何ですか?**
-   - 利用可能な機能を効率的に理解し、活用できるようになります。
-4. **Aspose.Email はすべての Java バージョンと互換性がありますか?**
-   - はい、さまざまな JDK バージョンをサポートしています。環境に応じて互換性を確保してください。
-5. **問題が発生した場合、どこでサポートを受けることができますか?**
-   - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティと公式サポートのため。
+
+**接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+サーバー アドレス、ユーザー名、およびパスワードの正確性を確認します。
+
+**ライセンスなしで Aspose.Email を使用できますか?**  
+評価目的で無料トライアルをご利用いただけます。
+
+**サーバー機能を取得する利点は何ですか?**  
+利用可能な機能を効率的に理解し、活用できるようになります。
+
+**Aspose.Email はすべての Java バージョンと互換性がありますか?**  
+はい、さまざまな JDK バージョンをサポートしています。環境に応じて互換性を確保してください。
+
+**問題が発生した場合、どこでサポートを受けることができますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティと公式サポートのため。
 
 ## リソース
 - **ドキュメント**： [Aspose Email ドキュメント](https://reference.aspose.com/email/java/)
@@ -160,11 +160,3 @@ Aspose.Email が提供する他の機能を試して、アプリケーション�
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 
 これらのリソースを活用することで、Aspose.Email を使用した Java アプリケーションへのメール処理の統合と最適化を始める準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

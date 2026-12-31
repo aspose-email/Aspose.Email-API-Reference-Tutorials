@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件自动化：使用 Aspose.Email .NET 连接和管理消息
 
 ## 介绍
@@ -143,16 +138,21 @@ Aspose.Email for .NET 的电子邮件管理功能可应用于各种实际场景�
 下一步可能包括探索 Aspose.Email 提供的其他功能，例如处理附件或通过 SMTP 发送电子邮件。
 
 ## 常见问题解答部分（H2）
-1. **使用 Aspose.Email for .NET 的主要目的是什么？**
-   - 它用于在 .NET 应用程序中以编程方式管理电子邮件操作。
-2. **如何使用 Aspose.Email 处理多个 IMAP 服务器？**
-   - 您可以实例化单独的 `ImapClient` 每个服务器连接的对象。
-3. **我也可以使用 Aspose.Email 发送电子邮件吗？**
-   - 是的，Aspose.Email 也支持 SMTP 发送电子邮件。
-4. **如果我的 IMAP 连接失败，我该怎么办？**
-   - 验证您的凭据和网络设置；查阅 [Aspose 论坛](https://forum.aspose.com/c/email/10) 以获得支持。
-5. **我如何扩展本教程来处理电子邮件附件？**
-   - 在其文档中探索 Aspose.Email 的附件处理功能。
+
+**使用 Aspose.Email for .NET 的主要目的是什么？**  
+它用于在 .NET 应用程序中以编程方式管理电子邮件操作。
+
+**如何使用 Aspose.Email 处理多个 IMAP 服务器？**  
+您可以实例化单独的 `ImapClient` 每个服务器连接的对象。
+
+**我也可以使用 Aspose.Email 发送电子邮件吗？**  
+是的，Aspose.Email 也支持 SMTP 发送电子邮件。
+
+**如果我的 IMAP 连接失败，我该怎么办？**  
+验证您的凭据和网络设置；查阅 [Aspose 论坛](https://forum.aspose.com/c/email/10) 以获得支持。
+
+**我如何扩展本教程来处理电子邮件附件？**  
+在其文档中探索 Aspose.Email 的附件处理功能。
 
 ## 资源
 - **文档**： [Aspose Email .NET 文档](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Aspose.Email for .NET 的电子邮件管理功能可应用于各种实际场景�
 - **支持论坛**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 利用这些资源来加深您对 Aspose.Email for .NET 的理解和技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

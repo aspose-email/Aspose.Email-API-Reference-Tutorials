@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일을 EML 형식으로 내보내기: 단계별 가이드
 
 ## 소개
@@ -86,11 +81,4 @@ using Aspose.Email.Mime;
 using System.IO;
 
 string inputFilePath = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

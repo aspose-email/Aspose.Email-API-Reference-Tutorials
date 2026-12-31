@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة إجمالي الرسائل من ملف MBOX باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -123,11 +118,21 @@ Console.WriteLine("Total number of messages in Mbox file: " + totalItemsCount);
 - دمج هذا الحل في أنظمة إدارة البريد الإلكتروني الأكبر حجمًا.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو ملف MBOX؟** ملف MBOX هو تنسيق قياسي لتخزين رسائل البريد الإلكتروني في ملف واحد، ويستخدمه العديد من عملاء البريد الإلكتروني.
-2. **هل يمكنني استخدام Aspose.Email لـ .NET لتحليل رسائل البريد الإلكتروني الفردية؟** نعم، يمكنك توسيع الوظيفة لقراءة ومعالجة كل رسالة على حدة داخل الأرشيف.
-3. **كيف أتعامل مع ملفات MBOX كبيرة الحجم بكفاءة؟** فكر في معالجة الرسائل على دفعات أو استخدام طرق غير متزامنة لإدارة استخدام الذاكرة بشكل فعال.
-4. **هل Aspose.Email لـ .NET متوافق مع كافة إصدارات .NET؟** نعم، فهو يدعم بيئات مختلفة، بما في ذلك .NET Core و.NET Framework.
-5. **أين يمكنني العثور على المزيد من الموارد حول ميزات Aspose.Email؟** قم بزيارة [توثيق Aspose.Email](https://reference.aspose.com/email/net/) للحصول على أدلة وأمثلة شاملة.
+
+**ما هو ملف MBOX؟**  
+ملف MBOX هو تنسيق قياسي لتخزين رسائل البريد الإلكتروني في ملف واحد، ويستخدمه العديد من عملاء البريد الإلكتروني.
+
+**هل يمكنني استخدام Aspose.Email لـ .NET لتحليل رسائل البريد الإلكتروني الفردية؟**  
+نعم، يمكنك توسيع الوظيفة لقراءة ومعالجة كل رسالة على حدة داخل الأرشيف.
+
+**كيف أتعامل مع ملفات MBOX كبيرة الحجم بكفاءة؟**  
+فكر في معالجة الرسائل على دفعات أو استخدام طرق غير متزامنة لإدارة استخدام الذاكرة بشكل فعال.
+
+**هل Aspose.Email لـ .NET متوافق مع كافة إصدارات .NET؟**  
+نعم، فهو يدعم بيئات مختلفة، بما في ذلك .NET Core و.NET Framework.
+
+**أين يمكنني العثور على المزيد من الموارد حول ميزات Aspose.Email؟**  
+قم بزيارة [توثيق Aspose.Email](https://reference.aspose.com/email/net/) للحصول على أدلة وأمثلة شاملة.
 
 ## موارد
 - [التوثيق](https://reference.aspose.com/email/net/)
@@ -136,11 +141,3 @@ Console.WriteLine("Total number of messages in Mbox file: " + totalItemsCount);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

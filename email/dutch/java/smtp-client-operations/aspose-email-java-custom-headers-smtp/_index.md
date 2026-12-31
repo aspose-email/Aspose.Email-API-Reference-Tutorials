@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u aangepaste e-mailheaders instelt en e-mails verzendt via SMTP met Aspose.Email voor Java. Verbeter de functionaliteit en afleverbaarheid van uw e-mail."
-"title": "Aspose.Email Java onder de knie krijgen&#58; aangepaste e-mailheaders instellen en e-mails verzenden met SMTP"
+"title": "Aspose.Email Java onder de knie krijgen: aangepaste e-mailheaders instellen en e-mails verzenden met SMTP"
 "url": "/nl/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java onder de knie krijgen: aangepaste e-mailheaders instellen en e-mails verzenden via SMTP
 
 ## Invoering
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // Een aangepaste koptekst toevoegen
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

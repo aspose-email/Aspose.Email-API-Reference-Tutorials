@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak efektywnie wysyłać wiadomości e-mail z opcjami głosowania w języku Java przy użyciu Aspose.Email, usprawniając podejmowanie decyzji i strategie komunikacji."
-"title": "Wysyłaj e-maile z opcjami głosowania za pomocą Aspose.Email for Java&#58; Kompleksowy przewodnik"
+"title": "Wysyłaj e-maile z opcjami głosowania za pomocą Aspose.Email for Java: Kompleksowy przewodnik"
 "url": "/pl/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć Aspose.Email dla Java: Wysyłanie wiadomości e-mail z opcjami głosowania
 
 W dzisiejszym szybko zmieniającym się cyfrowym świecie, skuteczna komunikacja jest kluczowa — zwłaszcza gdy angażuje wielu interesariuszy w proces podejmowania decyzji. Głosowanie e-mailowe może usprawnić zarządzanie projektami poprzez szybkie zbieranie opinii. Ten samouczek przeprowadzi Cię przez używanie Aspose.Email for Java do wysyłania wiadomości e-mail z opcjami głosowania, znacznie ulepszając Twoją strategię komunikacji.
@@ -195,11 +190,3 @@ A5: Tak, można go zintegrować z różnymi frameworkami i aplikacjami Java w ce
 - **Bezpłatna wersja próbna**: [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

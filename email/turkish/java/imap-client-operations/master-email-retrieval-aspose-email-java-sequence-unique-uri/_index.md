@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-postaları sıra numaraları veya benzersiz URI'ler ile nasıl etkili bir şekilde alacağınızı öğrenin. E-posta alımını ayarlama, uygulama ve optimize etme konusunda bu ayrıntılı kılavuzu izleyin."
-"title": "Sıra Numaraları ve Benzersiz URI'leri Kullanarak Aspose.Email Java&#58; ile E-posta Alımını Ustalaştırın"
+"title": "Sıra Numaraları ve Benzersiz URI'leri Kullanarak Aspose.Email Java: ile E-posta Alımını Ustalaştırın"
 "url": "/tr/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ile E-posta Alımında Ustalaşın: Sıra Numaraları ve Benzersiz URI'leri Kullanma
 
 ## giriiş
@@ -172,11 +167,3 @@ Aspose.Email Java'yı kullanarak e-posta alma işlemini gerçekleştirmenin birk
 2. **Veri Göçü**E-postaları yapılarını ve meta verilerini koruyarak sunucular veya platformlar arasında aktarın.
 3. **Spam Filtreleme Sistemleri**: İstenmeyen mesajları kullanıcılara ulaşmadan önce belirlemek ve filtrelemek için e-postaları önceden işleyin.
 4. **Müşteri Destek Otomasyonu**: Müşteri destek süreçlerinin daha etkin yürütülmesi için e-postalardan gerekli verileri çıkarın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

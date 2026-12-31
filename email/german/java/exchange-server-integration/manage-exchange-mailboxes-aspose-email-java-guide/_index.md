@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-Postfächer effizient verwalten mit Aspose.Email für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -201,11 +196,3 @@ A5: Importieren Sie Aspose.Email als Abhängigkeit, konfigurieren Sie es mit Ihr
 - **Kaufen:** [Aspose.Email kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Kostenlose Testversionen von Aspose Email](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

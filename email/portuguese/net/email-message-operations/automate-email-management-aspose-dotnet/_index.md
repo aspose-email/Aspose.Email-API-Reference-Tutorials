@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize o gerenciamento de e-mail em .NET com Aspose.Email: um guia completo para integração com o Exchange Server
 
 ## Introdução
@@ -173,20 +168,20 @@ Para uma exploração mais aprofundada, considere integrar essas funcionalidades
 
 ## Seção de perguntas frequentes
 
-**P1: Como faço para autenticar se minhas credenciais estiverem incorretas?**
-- Certifique-se de ter o nome de usuário e a senha corretos. Use um método seguro para armazenar e recuperar credenciais.
+**Como faço para autenticar se minhas credenciais estiverem incorretas?**  
+Certifique-se de ter o nome de usuário e a senha corretos. Use um método seguro para armazenar e recuperar credenciais.
 
-**Q2: O que devo fazer se `MoveMessageToFolder` falha?**
-- Verifique se os URIs de origem e destino são válidos e verifique se há permissões suficientes.
+**O que devo fazer se `MoveMessageToFolder` falha?**  
+Verifique se os URIs de origem e destino são válidos e verifique se há permissões suficientes.
 
-**T3: Posso filtrar e-mails por data usando o Aspose.Email?**
-- Sim, use propriedades como `ReceivedTime` para filtrar mensagens com base na data de recebimento.
+**Posso filtrar e-mails por data usando o Aspose.Email?**  
+Sim, use propriedades como `ReceivedTime` para filtrar mensagens com base na data de recebimento.
 
-**T4: Existe um limite para a quantidade de e-mails que posso processar de uma vez?**
-- Embora não haja um limite rígido, otimizar o tamanho dos lotes ajuda a gerenciar o desempenho de forma eficaz.
+**Existe um limite para a quantidade de e-mails que posso processar de uma vez?**  
+Embora não haja um limite rígido, otimizar o tamanho dos lotes ajuda a gerenciar o desempenho de forma eficaz.
 
-**P5: Onde posso encontrar mais exemplos de recursos do Aspose.Email?**
-- Visita [Documentação Aspose](https://reference.aspose.com/email/net/) para guias abrangentes e exemplos de código.
+**Onde posso encontrar mais exemplos de recursos do Aspose.Email?**  
+Visita [Documentação Aspose](https://reference.aspose.com/email/net/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 Para se aprofundar nas funcionalidades do Aspose.Email, explore os seguintes recursos:
@@ -194,11 +189,3 @@ Para se aprofundar nas funcionalidades do Aspose.Email, explore os seguintes rec
 - **Download**: Obtenha a versão mais recente em [Downloads do Aspose](https://releases.aspose.com/email/net/)
 - **Comprar**: Considere adquirir uma licença em [Página de compra da Aspose](https://purchase.aspose.com/buy)
 - **Teste grátis**: Comece com um teste gratuito via [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

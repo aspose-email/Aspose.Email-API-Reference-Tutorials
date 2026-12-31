@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất các đối tượng nhúng - Hướng dẫn C#
-
 
 ## Giới thiệu về Trích xuất Đối tượng Nhúng - Hướng dẫn C#
 
@@ -113,11 +106,3 @@ Hoàn toàn đúng! Aspose.Email cho .NET tương thích với các ứng dụng
 ### Tôi có thể tìm thêm tài liệu về Aspose.Email ở đâu?
 
 Bạn có thể tìm thấy tài liệu chi tiết và ví dụ mã cho Aspose.Email trên [Tài liệu tham khảo API Aspose.Email cho .NET](https://reference.aspose.com/email/net/) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

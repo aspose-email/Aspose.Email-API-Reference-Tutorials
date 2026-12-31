@@ -13,11 +13,6 @@ url: /tr/java/email-parsing-analysis/aspose-email-java-advanced-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konuya göre e-postaları filtreleme Aspose.Email for Java
 
 ## Giriş
@@ -221,36 +216,28 @@ Büyük miktarda e-posta verisi işlenirken performansı optimize etmek kritikti
 ## SSS Bölümü
 
 **S1: Tarih filtrelerinde ParseException hatasını en iyi nasıl yönetebilirim?**  
-- **C:** `sdf.parse()` çağrılarını her zaman `try‑catch` blokları içinde sararak istisna durumlarını sorunsuz bir şekilde ele alın.
+`sdf.parse()` çağrılarını her zaman `try‑catch` blokları içinde sararak istisna durumlarını sorunsuz bir şekilde ele alın.
 
 **S2: Aspose.Email for Java'yı Exchange dışındaki diğer e-posta protokolleriyle kullanabilir miyim?**  
-- **C:** Evet, Aspose.Email IMAP ve POP3 dahil çeşitli protokolleri destekler. Ayrıntılar için belgelere bakın.
+Evet, Aspose.Email IMAP ve POP3 dahil çeşitli protokolleri destekler. Ayrıntılar için belgelere bakın.
 
 **S3: Büyük posta kutularında sorgu performansını nasıl optimize edebilirim?**  
-- **C:** Filtre koşullarını mümkün olduğunca daraltın ve sayfalama mekanizmalarını kullanmayı düşünün.
+Filtre koşullarını mümkün olduğunca daraltın ve sayfalama mekanizmalarını kullanmayı düşünün.
 
 **S4: Ücretsiz deneme sonrası hemen lisans satın almam gerekiyor mu?**  
-- **C:** Ücretsiz deneme değerlendirme için mükemmeldir, ancak lisans satın alındığında tüm özellikler sınırsız olarak açılır.
+Ücretsiz deneme değerlendirme için mükemmeldir, ancak lisans satın alındığında tüm özellikler sınırsız olarak açılır.
 
 **S5: Aspose.Email'i diğer Java uygulamalarıyla nasıl entegre ederim?**  
-- **C:** Aspose.Email'i Java projenize bir kütüphane olarak ekleyin. Entegrasyon oldukça basittir.
+Aspose.Email'i Java projenize bir kütüphane olarak ekleyin. Entegrasyon oldukça basittir.
 
 **S6: AND/OR mantığıyla iki’den fazla koşulu birleştirebilir miyim?**  
-- **C:** Evet—aynı `MailQueryBuilder` üzerinde ek koşulları zincirleyebilir veya gerektiğinde OR çağrılarını iç içe kullanabilirsiniz.
+Evet—aynı `MailQueryBuilder` üzerinde ek koşulları zincirleyebilir veya gerektiğinde OR çağrılarını iç içe kullanabilirsiniz.
 
 **S7: Büyük/küçük harf duyarlı filtreleme konu satırı için de çalışıyor mu?**  
-- **C:** Kesinlikle. Konu satırı dahil herhangi bir alanı büyük/küçük harf duyarlı eşleştirmek için `contains` metoduna `true` geçin.
+Kesinlikle. Konu satırı dahil herhangi bir alanı büyük/küçük harf duyarlı eşleştirmek için `contains` metoduna `true` geçin.
 
 ---
 
 **Son Güncelleme:** 2026-04-11  
 **Test Edilen:** Aspose.Email for Java 25.4 (JDK 16)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

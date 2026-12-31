@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u benoemde MAPI-eigenschappen uit e-mailbijlagen kunt openen en ophalen met Aspose.Email voor .NET. Deze handleiding vereenvoudigt het proces en maakt het toegankelijk voor ontwikkelaars op alle niveaus."
-"title": "Toegang tot MAPI-eigenschappen in .NET met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Toegang tot MAPI-eigenschappen in .NET met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot MAPI-eigenschappen in .NET met Aspose.Email: een uitgebreide handleiding
 
 ## Invoering
@@ -195,11 +190,3 @@ Ja, beheer bestandsbewerkingen efficiënt en gebruik de juiste geheugenbeheertec
 ## Bronnen
 - **Documentatie**: [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net/)
 - **Download**: [Aspose.E-mailberichten](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

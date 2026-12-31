@@ -1,23 +1,16 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a agregar varios archivos adjuntos a correos electrónicos de forma eficiente con Aspose.Email para .NET. Esta guía ofrece instrucciones paso a paso y recomendaciones."
-"title": "Cómo agregar varios archivos adjuntos de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo agregar varios archivos adjuntos de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar varios archivos adjuntos a correos electrónicos usando Aspose.Email para .NET
 
 ## Introducción
 
 En el mundo digital actual, enviar correos electrónicos con archivos adjuntos es una tarea común, ya sea para compartir documentos, imágenes u hojas de cálculo. Sin embargo, adjuntar manualmente cada archivo puede ser engorroso y propenso a errores. Esta guía completa le mostrará cómo agilizar este proceso con Aspose.Email para .NET, una potente biblioteca que simplifica la gestión del correo electrónico.
-
-**Palabras clave:** Aspose.Email .NET, agregando múltiples archivos adjuntos
 
 ### Lo que aprenderás
 - Cómo configurar su entorno con Aspose.Email para .NET.
@@ -149,16 +142,21 @@ Explore otras características de Aspose.Email para mejorar aún más sus capaci
 **Llamada a la acción:** ¡Pruebe implementar esta solución en su próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos adjuntos grandes con Aspose.Email?**
-   - Considere utilizar API de transmisión y comprimir archivos antes de adjuntarlos.
-2. **¿Puede Aspose.Email manejar diferentes formatos de archivos?**
-   - Sí, admite una amplia gama de tipos MIME para varios formatos de archivo.
-3. **¿Cuáles son los errores SMTP comunes con Aspose.Email?**
-   - Los problemas comunes incluyen fallas de autenticación y configuraciones incorrectas del servidor.
-4. **¿Existe un límite en la cantidad de archivos adjuntos que puedo agregar?**
-   - El límite depende de tu proveedor de correo electrónico, pero generalmente es recomendable mantenerlo por debajo de 20.
-5. **¿Cómo puedo solucionar errores de archivos adjuntos?**
-   - Asegúrese de que las rutas de los archivos sean correctas, verifique que haya permisos suficientes y verifique la configuración SMTP.
+
+**¿Cómo manejo archivos adjuntos grandes con Aspose.Email?**  
+Considere utilizar API de transmisión y comprimir archivos antes de adjuntarlos.
+
+**¿Puede Aspose.Email manejar diferentes formatos de archivos?**  
+Sí, admite una amplia gama de tipos MIME para varios formatos de archivo.
+
+**¿Cuáles son los errores SMTP comunes con Aspose.Email?**  
+Los problemas comunes incluyen fallas de autenticación y configuraciones incorrectas del servidor.
+
+**¿Existe un límite en la cantidad de archivos adjuntos que puedo agregar?**  
+El límite depende de tu proveedor de correo electrónico, pero generalmente es recomendable mantenerlo por debajo de 20.
+
+**¿Cómo puedo solucionar errores de archivos adjuntos?**  
+Asegúrese de que las rutas de los archivos sean correctas, verifique que haya permisos suficientes y verifique la configuración SMTP.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -167,11 +165,3 @@ Explore otras características de Aspose.Email para mejorar aún más sus capaci
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

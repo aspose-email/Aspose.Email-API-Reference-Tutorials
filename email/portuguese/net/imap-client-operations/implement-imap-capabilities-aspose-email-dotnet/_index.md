@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperar recursos IMAP usando Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -121,16 +116,21 @@ Seguindo este guia, você aprendeu a configurar o Aspose.Email para .NET, conect
 Pronto para começar? Experimente implementar estes passos no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é um recurso de servidor IMAP?**
-   - Refere-se a recursos e comandos específicos suportados por um servidor de e-mail, que podem ser aproveitados para gerenciamento otimizado de e-mail.
-2. **Como lidar com erros de conexão com o Aspose.Email?**
-   - Verifique as configurações de rede, verifique as credenciais e certifique-se de que o endereço do servidor esteja correto.
-3. **Posso usar o Aspose.Email para projetos comerciais?**
-   - Sim, mas você precisará comprar uma licença para uso de longo prazo.
-4. **Quais são alguns problemas comuns ao recuperar recursos IMAP?**
-   - Credenciais incorretas ou problemas de rede podem impedir a recuperação bem-sucedida de recursos.
-5. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - Ele foi projetado para funcionar com o .NET Core e o .NET Framework, mas sempre verifique a documentação mais recente para atualizações de compatibilidade.
+
+**O que é um recurso de servidor IMAP?**  
+Refere-se a recursos e comandos específicos suportados por um servidor de e-mail, que podem ser aproveitados para gerenciamento otimizado de e-mail.
+
+**Como lidar com erros de conexão com o Aspose.Email?**  
+Verifique as configurações de rede, verifique as credenciais e certifique-se de que o endereço do servidor esteja correto.
+
+**Posso usar o Aspose.Email para projetos comerciais?**  
+Sim, mas você precisará comprar uma licença para uso de longo prazo.
+
+**Quais são alguns problemas comuns ao recuperar recursos IMAP?**  
+Credenciais incorretas ou problemas de rede podem impedir a recuperação bem-sucedida de recursos.
+
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Ele foi projetado para funcionar com o .NET Core e o .NET Framework, mas sempre verifique a documentação mais recente para atualizações de compatibilidade.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -139,11 +139,3 @@ Pronto para começar? Experimente implementar estes passos no seu próximo proje
 - [Teste gratuito e licença temporária](https://releases.aspose.com/email/net/)
 
 Para obter mais assistência, entre em contato com o fórum de suporte do Aspose em [Fórum Aspose](https://forum.aspose.com/c/email/10). Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

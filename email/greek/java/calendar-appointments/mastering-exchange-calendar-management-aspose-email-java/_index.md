@@ -49,10 +49,6 @@ url: /el/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ημερολογίου Exchange java με Aspose.Email
 
 ## Εισαγωγή
@@ -284,20 +280,12 @@ A: Τα όρια επιβάλλονται από τη ρύθμιση του δι
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-10-07  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 
 - [Οδηγός σύνδεσης ημερολογίου Exchange με Aspose.Email για Java | Ενσωμάτωση διακομιστή Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Διαχείριση ραντεβού Exchange Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Διαχείριση δικαιωμάτων φακέλου Exchange με Aspose.Email για Java: Οδηγός βήμα‑βήμα](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

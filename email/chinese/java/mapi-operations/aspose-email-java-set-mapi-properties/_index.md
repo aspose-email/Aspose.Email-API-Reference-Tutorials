@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中设置多个 MAPI 属性：综合指南
 
 ## 介绍
@@ -294,11 +289,3 @@ APPTIME 属性可以有效地存储时间持续时间：
 ## 结论
 
 本指南提供了使用 Aspose.Email for Java 管理 MAPI 消息中多种属性的全面方法。按照以下步骤，您可以高效地在应用程序中存储和管理各种数据类型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

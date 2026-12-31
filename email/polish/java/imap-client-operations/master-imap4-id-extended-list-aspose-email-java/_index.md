@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie funkcji identyfikatora IMAP4 i rozszerzonej listy w Aspose.Email dla Java
 
 ## Wstęp
@@ -150,16 +145,21 @@ W tym samouczku zbadaliśmy, jak wykorzystać Aspose.Email do funkcji IMAP4 ID i
 Gotowy na głębsze zanurzenie? Spróbuj zastosować te koncepcje w projekcie lub zbadaj [Dokumentacja Aspose.Email](https://reference.aspose.com/email/java/) aby uzyskać więcej informacji.
 
 ## Sekcja FAQ
-1. **Czym jest rozszerzenie identyfikatora IMAP4?**
-   - Klienci używają go do przekazywania serwerowi swoich możliwości i tożsamości.
-2. **Jak radzić sobie z błędami połączenia w Aspose.Email?**
-   - Zaimplementuj bloki try-catch wokół wywołań sieciowych i sprawdź, czy występują określone wyjątki.
-3. **Czy mogę używać Aspose.Email z różnymi dostawcami poczty e-mail?**
-   - Tak, obsługuje szeroką gamę serwerów IMAP, w tym Gmail, Yahoo i inne.
-4. **Jakie są korzyści ze stosowania poleceń rozszerzonej listy w protokole IMAP?**
-   - Umożliwiają one pobieranie szczegółowych atrybutów folderów wykraczających poza same nazwy.
-5. **Czy Aspose.Email Java nadaje się do zastosowań korporacyjnych?**
-   - Zdecydowanie tak, rozbudowany zestaw funkcji sprawia, że jest to idealne rozwiązanie dla rozwiązań poczty e-mail na poziomie korporacyjnym.
+
+**Czym jest rozszerzenie identyfikatora IMAP4?**  
+Klienci używają go do przekazywania serwerowi swoich możliwości i tożsamości.
+
+**Jak radzić sobie z błędami połączenia w Aspose.Email?**  
+Zaimplementuj bloki try-catch wokół wywołań sieciowych i sprawdź, czy występują określone wyjątki.
+
+**Czy mogę używać Aspose.Email z różnymi dostawcami poczty e-mail?**  
+Tak, obsługuje szeroką gamę serwerów IMAP, w tym Gmail, Yahoo i inne.
+
+**Jakie są korzyści ze stosowania poleceń rozszerzonej listy w protokole IMAP?**  
+Umożliwiają one pobieranie szczegółowych atrybutów folderów wykraczających poza same nazwy.
+
+**Czy Aspose.Email Java nadaje się do zastosowań korporacyjnych?**  
+Zdecydowanie tak, rozbudowany zestaw funkcji sprawia, że jest to idealne rozwiązanie dla rozwiązań poczty e-mail na poziomie korporacyjnym.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Gotowy na głębsze zanurzenie? Spróbuj zastosować te koncepcje w projekcie lu
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

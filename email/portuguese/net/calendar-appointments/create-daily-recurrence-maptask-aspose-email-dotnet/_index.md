@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar uma tarefa MapiTask recorrente diária com Aspose.Email para .NET | Guia passo a passo
 
 ## Introdução
@@ -138,16 +133,21 @@ Agora você sabe como criar e configurar um `MapiTask` com recorrência diária 
 Pronto para aprimorar suas habilidades? Experimente implementar esses conceitos em um projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Email for .NET?**
-   - É uma biblioteca abrangente para manipular e-mails, calendários e operações relacionadas a tarefas programaticamente em aplicativos .NET.
-2. **Posso definir outros padrões de recorrência além de diários?**
-   - Sim, você pode configurar padrões de recorrência semanais, mensais ou personalizados usando o `MapiCalendarRecurrencePatternType`.
-3. **É possível salvar tarefas em formatos diferentes de .msg?**
-   - Aspose.Email suporta vários formatos; consulte [FormatoSalvarTarefa](https://reference.aspose.com/email/net/) para mais opções.
-4. **Como lidar com exceções ao salvar tarefas?**
-   - Implemente blocos try-catch em torno da sua lógica de salvamento de tarefas para gerenciar facilmente quaisquer erros.
-5. **Onde posso obter uma licença temporária para o Aspose.Email?**
-   - Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) para solicitar um.
+
+**Para que é usado o Aspose.Email for .NET?**  
+É uma biblioteca abrangente para manipular e-mails, calendários e operações relacionadas a tarefas programaticamente em aplicativos .NET.
+
+**Posso definir outros padrões de recorrência além de diários?**  
+Sim, você pode configurar padrões de recorrência semanais, mensais ou personalizados usando o `MapiCalendarRecurrencePatternType`.
+
+**É possível salvar tarefas em formatos diferentes de .msg?**  
+Aspose.Email suporta vários formatos; consulte [FormatoSalvarTarefa](https://reference.aspose.com/email/net/) para mais opções.
+
+**Como lidar com exceções ao salvar tarefas?**  
+Implemente blocos try-catch em torno da sua lógica de salvamento de tarefas para gerenciar facilmente quaisquer erros.
+
+**Onde posso obter uma licença temporária para o Aspose.Email?**  
+Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) para solicitar um.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Pronto para aprimorar suas habilidades? Experimente implementar esses conceitos 
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

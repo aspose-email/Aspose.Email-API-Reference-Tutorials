@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET और EWS क्लाइंट के लिए Aspose.Email का उपयोग करके Exchange कार्य कैसे बनाएं
 
 ## परिचय
@@ -143,20 +138,20 @@ client.CreateTask(tasksUri, task);
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
-1. **EWSक्लाइंट क्या है?**
-   - The `EWSClient` Aspose.Email में एक वर्ग है जो Microsoft Exchange वेब सेवा के साथ बातचीत की सुविधा देता है।
+**EWSक्लाइंट क्या है?**  
+The `EWSClient` Aspose.Email में एक वर्ग है जो Microsoft Exchange वेब सेवा के साथ बातचीत की सुविधा देता है।
 
-2. **क्या मैं मौजूदा कार्यों को अद्यतन करने के लिए इस पद्धति का उपयोग कर सकता हूँ?**
-   - हां, आप इसी तरह कार्यों को पहले पुनर्प्राप्त करके और फिर परिवर्तन लागू करके संशोधित और अद्यतन कर सकते हैं।
+**क्या मैं मौजूदा कार्यों को अद्यतन करने के लिए इस पद्धति का उपयोग कर सकता हूँ?**  
+हां, आप इसी तरह कार्यों को पहले पुनर्प्राप्त करके और फिर परिवर्तन लागू करके संशोधित और अद्यतन कर सकते हैं।
 
-3. **Exchange में समर्थित कार्य स्थितियाँ क्या हैं?**
-   - सामान्य कार्य स्थितियों में शामिल हैं `NotStarted`, `InProgress`, और `Completed`.
+**Exchange में समर्थित कार्य स्थितियाँ क्या हैं?**  
+सामान्य कार्य स्थितियों में शामिल हैं `NotStarted`, `InProgress`, और `Completed`.
 
-4. **मैं प्रमाणीकरण त्रुटियों से कैसे निपटूँ?**
-   - सुनिश्चित करें कि आपके क्रेडेंशियल सही हैं, नेटवर्क अनुमतियाँ जांचें, और सर्वर URL सटीकता को सत्यापित करें।
+**मैं प्रमाणीकरण त्रुटियों से कैसे निपटूँ?**  
+सुनिश्चित करें कि आपके क्रेडेंशियल सही हैं, नेटवर्क अनुमतियाँ जांचें, और सर्वर URL सटीकता को सत्यापित करें।
 
-5. **क्या Aspose.Email .NET के सभी संस्करणों के साथ संगत है?**
-   - Aspose.Email .NET Framework और .NET Core दोनों संस्करणों का समर्थन करता है, इसलिए संगतता व्यापक होनी चाहिए।
+**क्या Aspose.Email .NET के सभी संस्करणों के साथ संगत है?**  
+Aspose.Email .NET Framework और .NET Core दोनों संस्करणों का समर्थन करता है, इसलिए संगतता व्यापक होनी चाहिए।
 
 ## संसाधन
 
@@ -166,11 +161,3 @@ client.CreateTask(tasksUri, task);
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

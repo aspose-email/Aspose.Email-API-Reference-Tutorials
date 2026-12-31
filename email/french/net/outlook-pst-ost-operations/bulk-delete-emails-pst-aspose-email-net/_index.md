@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter la suppression en masse d'e-mails d'un fichier PST à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -136,16 +131,21 @@ La suppression massive d'e-mails avec Aspose.Email pour .NET peut considérablem
 Découvrez davantage de fonctionnalités d'Aspose.Email, telles que la conversion d'e-mails ou les fonctionnalités de recherche avancées pour améliorer encore vos solutions de gestion des e-mails.
 
 ## Section FAQ
-1. **Puis-je supprimer des e-mails provenant de dossiers autres que la boîte de réception ?**
-   - Oui, remplacez simplement « Boîte de réception » par n’importe quel nom de dossier valide dans `GetSubFolder`.
-2. **Comment gérer efficacement les fichiers PST volumineux ?**
-   - Traitez les suppressions en petits morceaux et surveillez les ressources système.
-3. **Qu'advient-il des e-mails supprimés ? Sont-ils récupérables ?**
-   - Les e-mails supprimés sont irrécupérables à moins d'être sauvegardés au préalable.
-4. **Aspose.Email est-il compatible avec toutes les versions de .NET Framework ?**
-   - Il est compatible avec la plupart des versions modernes de .NET Framework ; vérifiez la compatibilité pour des cas d'utilisation spécifiques.
-5. **Comment gérer les erreurs lors du processus de suppression ?**
-   - Implémentez des blocs try-catch pour gérer les exceptions et consigner tous les problèmes rencontrés.
+
+**Puis-je supprimer des e-mails provenant de dossiers autres que la boîte de réception ?**  
+Oui, remplacez simplement « Boîte de réception » par n’importe quel nom de dossier valide dans `GetSubFolder`.
+
+**Comment gérer efficacement les fichiers PST volumineux ?**  
+Traitez les suppressions en petits morceaux et surveillez les ressources système.
+
+**Qu'advient-il des e-mails supprimés ? Sont-ils récupérables ?**  
+Les e-mails supprimés sont irrécupérables à moins d'être sauvegardés au préalable.
+
+**Aspose.Email est-il compatible avec toutes les versions de .NET Framework ?**  
+Il est compatible avec la plupart des versions modernes de .NET Framework ; vérifiez la compatibilité pour des cas d'utilisation spécifiques.
+
+**Comment gérer les erreurs lors du processus de suppression ?**  
+Implémentez des blocs try-catch pour gérer les exceptions et consigner tous les problèmes rencontrés.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Découvrez davantage de fonctionnalités d'Aspose.Email, telles que la conversio
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTTP proxy beállítása SMTP-hez .NET-ben az Aspose.Email használatával
 ## Bevezetés
 Az e-mailek programozott küldése elengedhetetlen a vállalkozások és a fejlesztők számára, különösen akkor, ha a hálózati korlátozások proxyk használatát igénylik. Ez az útmutató végigvezeti Önt egy HTTP proxy beállításán az Aspose.Email könyvtárral a .NET alkalmazásaiban, biztosítva a zökkenőmentes e-mail kommunikációt még korlátozó hálózatok mögött is.
@@ -131,16 +126,22 @@ mailMessage.Dispose();
 Az útmutató követésével sikeresen konfigurált egy HTTP proxyt az SMTP kommunikációhoz az Aspose.Email használatával a .NET-ben. Ez a beállítás lehetővé teszi az alkalmazásai számára, hogy megbízhatóan küldjenek e-maileket még korlátozó hálózatokon keresztül is.
 Készségeid további fejlesztéséhez érdemes lehet az Aspose.Email könyvtár további funkcióit is felfedezni, és integrálni azokat a bonyolultabb e-mail munkafolyamatokba.
 ## GYIK szekció (H2)
-1. **Hogyan kezeljem a proxy hitelesítést?**
-   - Ha a proxy hitelesítést igényel, akkor a létrehozásakor adja meg a felhasználói hitelesítő adatokat. `HttpProxy` példány.
-2. **Mit tegyek, ha nem küldődnek az e-mailek?**
-   - Ellenőrizze az SMTP-kiszolgáló adatait, ellenőrizze a hálózati kapcsolatot, és győződjön meg arról, hogy a proxy beállítások helyesek.
-3. **Az Aspose.Email képes kezelni az e-mailekben található mellékleteket?**
-   - Igen, csatolmányokat is hozzáadhat a `MailMessage` példányokat küldés előtt.
-4. **Van mód tömeges e-mailek hatékony küldésére?**
-   - Az optimális teljesítmény érdekében érdemes kötegelt feldolgozási technikákat alkalmazni, és figyelni a hálózat használatát.
-5. **Milyen licencelési lehetőségek érhetők el az Aspose.Email esetében?**
-   - Ingyenes próbaverzióval kezdhet, ideiglenes licencet szerezhet, vagy teljes licencet vásárolhat az igényeitől függően.
+
+**Hogyan kezeljem a proxy hitelesítést?**  
+Ha a proxy hitelesítést igényel, akkor a létrehozásakor adja meg a felhasználói hitelesítő adatokat. `HttpProxy` példány.
+
+**Mit tegyek, ha nem küldődnek az e-mailek?**  
+Ellenőrizze az SMTP-kiszolgáló adatait, ellenőrizze a hálózati kapcsolatot, és győződjön meg arról, hogy a proxy beállítások helyesek.
+
+**Az Aspose.Email képes kezelni az e-mailekben található mellékleteket?**  
+Igen, csatolmányokat is hozzáadhat a `MailMessage` példányokat küldés előtt.
+
+**Van mód tömeges e-mailek hatékony küldésére?**  
+Az optimális teljesítmény érdekében érdemes kötegelt feldolgozási technikákat alkalmazni, és figyelni a hálózat használatát.
+
+**Milyen licencelési lehetőségek érhetők el az Aspose.Email esetében?**  
+Ingyenes próbaverzióval kezdhet, ideiglenes licencet szerezhet, vagy teljes licencet vásárolhat az igényeitől függően.
+
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
 - [Legújabb verzió letöltése](https://releases.aspose.com/email/net/)
@@ -148,11 +149,3 @@ Készségeid további fejlesztéséhez érdemes lehet az Aspose.Email könyvtár
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Közösségi támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

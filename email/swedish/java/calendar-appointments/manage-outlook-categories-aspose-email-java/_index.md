@@ -12,11 +12,6 @@ url: /sv/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera Outlook‑kategorier med Aspose.Email för Java
 
 ## Introduktion
@@ -195,29 +190,20 @@ A4: Implementera effektiv minneshantering och batch‑operationer för optimal p
 **Q5: Var kan jag hitta mer dokumentation om Aspose.Email‑funktioner?**  
 A5: Besök [Aspose Email Documentation](https://reference.aspose.com/email/java/) för detaljerade guider och API‑referenser.
 
-## Ytterligare vanliga frågor
-**Q: Stöder Aspose.Email andra e‑postformat som EML eller PST?**  
-A: Ja, biblioteket kan läsa och skriva EML, MSG, PST och andra vanliga format.
+**Q6: Stöder Aspose.Email andra e‑postformat som EML eller PST?**  
+A6: Ja, biblioteket kan läsa och skriva EML, MSG, PST och andra vanliga format.
 
-**Q: Kan jag programatiskt tilldela färger till kategorier?**  
-A: Kategorifärger hanteras av Outlook; du kan ange kategorinamnet, och Outlook kommer att tillämpa den associerade färgen om den finns.
+**Q7: Kan jag programatiskt tilldela färger till kategorier?**  
+A7: Kategorifärger hanteras av Outlook; du kan ange kategorinamnet, och Outlook kommer att tillämpa den associerade färgen om den finns.
 
-**Q: Hur arbetar jag med kategorier i en flertrådad miljö?**  
-A: Skapa separata `MapiMessage`‑instanser per tråd eller synkronisera åtkomst till delade objekt för att undvika samtidighetsproblem.
+**Q8: Hur arbetar jag med kategorier i en flertrådad miljö?**  
+A8: Skapa separata `MapiMessage`‑instanser per tråd eller synkronisera åtkomst till delade objekt för att undvika samtidighetsproblem.
 
-**Q: Finns det ett sätt att lista alla tillgängliga kategorier i Outlook‑profilen?**  
-A: Du kan hämta standardkategorilistan via `FollowUpManager.getAllCategories()`‑metoden (tillgänglig i nyare versioner).
+**Q9: Finns det ett sätt att lista alla tillgängliga kategorier i Outlook‑profilen?**  
+A9: Du kan hämta standardkategorilistan via `FollowUpManager.getAllCategories()`‑metoden (tillgänglig i nyare versioner).
 
 ---
 
 **Senast uppdaterad:** 2026-03-28  
 **Testad med:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

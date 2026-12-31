@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε συνδεδεμένους πόρους από το σώμα μηνύματος ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -34,7 +29,6 @@
 ### Απαιτούμενες βιβλιοθήκες και εκδόσεις
 - **Aspose.Email για .NET**Συνιστάται η έκδοση 21.11 ή νεότερη.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - Ένα περιβάλλον ανάπτυξης με εγκατεστημένο .NET (π.χ., Visual Studio).
 - Βασικές γνώσεις προγραμματισμού C#.
@@ -146,11 +140,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε ότι αυτό το σεμινάριο ήταν χρήσιμο. Μη διστάσετε να ανατρέξετε στους πόρους και την τεκμηρίωση για πιο λεπτομερείς οδηγίες σχετικά με τη χρήση του Aspose.Email με .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

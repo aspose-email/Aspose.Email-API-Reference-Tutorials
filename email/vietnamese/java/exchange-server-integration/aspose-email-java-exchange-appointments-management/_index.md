@@ -64,10 +64,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý các cuộc hẹn Exchange bằng Java với Aspose.Email
 
 ## Giới thiệu
@@ -280,10 +276,3 @@ Hướng dẫn này đã trình bày cách **manage exchange appointments java**
 - [Hướng dẫn kết nối Lịch Exchange với Aspose.Email cho Java | Tích hợp máy chủ Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Lọc các cuộc hẹn Exchange theo ngày](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Cách tạo một thể hiện EWSClient bằng Aspose.Email cho Java: Hướng dẫn tích hợp máy chủ Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

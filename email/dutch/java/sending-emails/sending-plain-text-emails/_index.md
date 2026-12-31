@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mails met platte tekst verzenden met Aspose.Email
-
 
 ## Invoering
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Zijn er beperkingen bij het versturen van e-mails met platte tekst met Aspose.Email voor Java?
    - De beperkingen kunnen afhankelijk zijn van uw e-mailprovider en SMTP-server. Zorg ervoor dat u voldoet aan de verzendlimieten en het e-mailverzendbeleid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

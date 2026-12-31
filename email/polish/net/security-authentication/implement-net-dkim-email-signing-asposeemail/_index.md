@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wdrażanie podpisywania .NET DKIM za pomocą Aspose.Email: przewodnik krok po kroku
 
 ## Wstęp
@@ -213,11 +208,3 @@ Bezpłatne wersje próbne zazwyczaj oferują ograniczoną funkcjonalność lub c
 
 **P5: Jak mogę rozwiązać problemy z logowaniem DKIM w środowisku .NET?**
 Sprawdź format swojego klucza prywatnego, upewnij się, że konfiguracja SMTP jest prawidłowa i upewnij się, że nagłówki, które chcesz podpisać, zostały poprawnie dodane. `DKIMSignatureInfo`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

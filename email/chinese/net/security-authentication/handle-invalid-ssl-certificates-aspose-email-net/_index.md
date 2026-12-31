@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 绕过 .NET 中的无效 SSL 证书
 
 ## 介绍
@@ -140,20 +135,20 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 
 ## 常见问题解答部分
 
-1. **什么是 SSL 证书？**
-   - SSL 证书通过加密数据确保客户端和服务器之间的安全通信。
+**什么是 SSL 证书？**  
+SSL 证书通过加密数据确保客户端和服务器之间的安全通信。
 
-2. **我什么时候应该忽略 SSL 证书？**
-   - 考虑仅在非生产环境中出于测试或开发目的而忽略它们。
+**我什么时候应该忽略 SSL 证书？**  
+考虑仅在非生产环境中出于测试或开发目的而忽略它们。
 
-3. **在生产中绕过 SSL 验证是否安全？**
-   - 不，在实时应用程序中始终强制执行严格的 SSL 验证以维护安全。
+**在生产中绕过 SSL 验证是否安全？**  
+不，在实时应用程序中始终强制执行严格的 SSL 验证以维护安全。
 
-4. **如何获得 Aspose.Email 许可证？**
-   - 访问 Aspose 官方网站，了解试用和购买选项。
+**如何获得 Aspose.Email 许可证？**  
+访问 Aspose 官方网站，了解试用和购买选项。
 
-5. **如果我遇到其他网络问题怎么办？**
-   - 验证您的网络配置并咨询 Aspose 的支持以获得进一步的帮助。
+**如果我遇到其他网络问题怎么办？**  
+验证您的网络配置并咨询 Aspose 的支持以获得进一步的帮助。
 
 ## 资源
 - **文档：** [Aspose 电子邮件文档](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 实施此解决方案可以显著增强您的开发过程，使您能够专注于构建强大的应用程序，而不会受到 SSL 证书中断的影响。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

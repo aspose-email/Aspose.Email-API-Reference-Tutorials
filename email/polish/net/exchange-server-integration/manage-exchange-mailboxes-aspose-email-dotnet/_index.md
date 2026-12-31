@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć i zarządzać skrzynkami pocztowymi Microsoft Exchange przy użyciu Aspose.Email dla .NET. Usprawnij automatyzację poczty e-mail dzięki naszemu przewodnikowi krok po kroku."
-"title": "Jak zarządzać skrzynkami pocztowymi Exchange za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak zarządzać skrzynkami pocztowymi Exchange za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/manage-exchange-mailboxes-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i zarządzać skrzynkami pocztowymi Exchange przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -195,11 +190,3 @@ A5: Bezpłatna wersja próbna umożliwia ograniczoną funkcjonalność. Aby odbl
 - **Pobierać**: [Najnowsza wersja na GitHub](https://releases.aspose.com/email/net/)
 - **Zakup**: [Kup licencję](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

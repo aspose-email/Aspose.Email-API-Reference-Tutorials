@@ -66,10 +66,6 @@ url: /zh-hant/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email 設定 SMTP 伺服器發送 Java 電子郵件
 
 從 Java 應用程式發送電子郵件過去需要處理低階 socket、自行撰寫驗證程式碼，且常常要反覆試驗。**Aspose.Email for Java** 消除了這些阻礙。在本教學中，你將學會 **如何使用 Java 發送電子郵件**，透過設定 SMTP 伺服器、啟用 TLS/STARTTLS，並套用大量郵件的最佳實踐。無論是建置交易型警示、電子報活動，或系統監控通知，穩固的 SMTP 設定都是可靠投遞的基礎。
@@ -173,17 +169,8 @@ A: 函式庫本身沒有大小限制；你需要遵守 SMTP 供應商的最大�
 **測試環境：** Aspose.Email for Java 24.12  
 **作者：** Aspose  
 
-
 ## 相關教學
 
 - [Send Email Java - Choose the Right SMTP Server with Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [How to Set Up an SMTP Client with Aspose.Email for Java: Step‑By‑Step Guide](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

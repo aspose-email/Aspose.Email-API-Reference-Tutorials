@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la creazione e la gestione dei contatti di Outlook con Aspose.Email per Java: una guida completa
 
 ## Introduzione
@@ -157,19 +152,15 @@ Ora hai imparato a creare e gestire i contatti di Outlook utilizzando Aspose.Ema
 Pronti a iniziare? Provate a implementare queste soluzioni nei vostri progetti e scoprite come possono semplificare i processi di gestione dei contatti!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Email per Java utilizzando Maven?**
-   - Aggiungi il frammento di dipendenza fornito sopra nel tuo `pom.xml` file ed eseguire un aggiornamento Maven.
-2. **Posso creare contatti VCard 4.0 con questa libreria?**
-   - Sì, regola il `VCardSaveOptions.setVersion()` metodo da utilizzare `VCardVersion.V40`.
-3. **Cosa succede se la mia patente non viene riconosciuta?**
-   - Prima di creare qualsiasi oggetto, assicurati che il percorso del file di licenza sia corretto e che sia stato applicato.
-4. **Come gestisco le eccezioni durante il salvataggio dei contatti?**
-   - Inserisci l'operazione di salvataggio in un blocco try-catch per gestirla `IOException` o altre eccezioni correlate.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Come faccio a installare Aspose.Email per Java utilizzando Maven?**  
+Aggiungi il frammento di dipendenza fornito sopra nel tuo `pom.xml` file ed eseguire un aggiornamento Maven.
 
-{{< /blocks/products/pf/main-container >}}
+**Posso creare contatti VCard 4.0 con questa libreria?**  
+Sì, regola il `VCardSaveOptions.setVersion()` metodo da utilizzare `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Cosa succede se la mia patente non viene riconosciuta?**  
+Prima di creare qualsiasi oggetto, assicurati che il percorso del file di licenza sia corretto e che sia stato applicato.
 
-{{< blocks/products/products-backtop-button >}}
+**Come gestisco le eccezioni durante il salvataggio dei contatti?**  
+Inserisci l'operazione di salvataggio in un blocco try-catch per gestirla `IOException` o altre eccezioni correlate.

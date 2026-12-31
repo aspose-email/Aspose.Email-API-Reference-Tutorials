@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การทำงานอัตโนมัติของอีเมล: การเชื่อมต่อและการจัดการข้อความด้วย Aspose.Email .NET
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ client.Dispose();
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 ใช้ประโยชน์จากทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและทักษะของคุณด้วย Aspose.Email สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

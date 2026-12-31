@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 管理 Exchange 分发列表
 
 在当今快节奏的数字世界中，对于依赖 Microsoft Exchange Server 等通信工具的组织来说，有效管理电子邮件分发列表至关重要。无论您是 IT 专业人员还是希望简化工作流程的开发人员，集成 Aspose.Email for .NET 都可以显著简化此过程。本指南将指导您如何使用 Aspose.Email for .NET 连接到 Exchange 服务器、创建和配置分发列表以及管理其成员。
@@ -160,25 +155,20 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 
 ## 常见问题解答部分
 
-1. **Aspose.Email for .NET 用于什么？**
-   
-   Aspose.Email for .NET 提供了强大的电子邮件处理和管理工具，包括连接到 Microsoft Exchange 服务器。
+**Aspose.Email for .NET 用于什么？**  
+Aspose.Email for .NET 提供了强大的电子邮件处理和管理工具，包括连接到 Microsoft Exchange 服务器。
 
-2. **连接到 EWS 时如何处理身份验证错误？**
-   
-   确保您的凭据正确并且服务器 URL 与您的环境设置相匹配。
+**连接到 EWS 时如何处理身份验证错误？**  
+确保您的凭据正确并且服务器 URL 与您的环境设置相匹配。
 
-3. **我可以将本教程与任何版本的 .NET 一起使用吗？**
-   
-   是的，只要您使用的是兼容版本（例如，.NET Framework 4.x 或更高版本、.NET Core/5+/6+）。
+**我可以将本教程与任何版本的 .NET 一起使用吗？**  
+是的，只要您使用的是兼容版本（例如，.NET Framework 4.x 或更高版本、.NET Core/5+/6+）。
 
-4. **通讯组列表更新失败怎么办？**
-   
-   检查 `ChangeKey` 在进行更改之前是最新且有效的。
+**通讯组列表更新失败怎么办？**  
+检查 `ChangeKey` 在进行更改之前是最新且有效的。
 
-5. **如何获得 Aspose.Email 问题的支持？**
-   
-   参观他们的 [支持论坛](https://forum.aspose.com/c/email/10) 为您遇到的任何问题提供帮助。
+**如何获得 Aspose.Email 问题的支持？**  
+参观他们的 [支持论坛](https://forum.aspose.com/c/email/10) 为您遇到的任何问题提供帮助。
 
 ## 资源
 
@@ -187,11 +177,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **购买**：考虑购买长期使用许可证 [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用**：从 30 天试用开始 [Aspose 免费试用](https://releases.aspose.com/email/net/)
 - **临时执照**：申请临时驾照 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

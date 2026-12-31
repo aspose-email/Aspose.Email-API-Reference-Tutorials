@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar y recuperar información del buzón mediante Aspose.Email .NET para clientes IMAP
 
 ## Introducción
@@ -174,11 +169,3 @@ A5: Use los comandos de la CLI de .NET o de la consola del Administrador de paqu
 - **Prueba gratuita:** [Pruebe Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

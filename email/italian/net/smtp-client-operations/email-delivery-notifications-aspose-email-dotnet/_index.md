@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare e-mail con notifiche di recapito utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -192,11 +187,3 @@ R5: Non esiste un limite intrinseco nella libreria, ma tieni presente i limiti e
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Ci auguriamo che questo tutorial vi sia stato utile. Buona programmazione e non esitate a scoprire altre funzionalità offerte da Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

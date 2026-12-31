@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer et énumérer les messages d'un serveur Exchange à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -160,20 +155,20 @@ Les prochaines étapes incluent l'exploration d'autres fonctionnalités d'Aspose
 
 ## Section FAQ
 
-**Q1 : Comment configurer plusieurs connexions de boîtes aux lettres ?**
-- Utiliser des instances distinctes de `IEWSClient` pour chaque boîte aux lettres, en fournissant des informations d'identification uniques.
+**Q1: Comment configurer plusieurs connexions de boîtes aux lettres ?**  
+Utiliser des instances distinctes de `IEWSClient` pour chaque boîte aux lettres, en fournissant des informations d'identification uniques.
 
-**Q2 : Aspose.Email peut-il gérer les pièces jointes différemment en fonction du type de fichier ?**
-- Oui, parcourez le `msg.getAttachments()` collecte et applique une logique basée sur les extensions de fichiers ou les types MIME.
+**Q2: Aspose.Email peut-il gérer les pièces jointes différemment en fonction du type de fichier ?**  
+Oui, parcourez le `msg.getAttachments()` collecte et applique une logique basée sur les extensions de fichiers ou les types MIME.
 
-**Q3 : Comment résoudre les problèmes de connexion avec EWS ?**
-- Assurez-vous que l'URL de votre serveur est correcte. Vérifiez vos identifiants et vos paramètres réseau.
+**Q3: Comment résoudre les problèmes de connexion avec EWS ?**  
+Assurez-vous que l'URL de votre serveur est correcte. Vérifiez vos identifiants et vos paramètres réseau.
 
-**Q4 : Quelles sont les meilleures pratiques pour gérer de grands ensembles de données avec la pagination ?**
-- Ajuster le `itemsPerPage` paramètre permettant d'équilibrer les performances et l'utilisation de la mémoire.
+**Q4: Quelles sont les meilleures pratiques pour gérer de grands ensembles de données avec la pagination ?**  
+Ajuster le `itemsPerPage` paramètre permettant d'équilibrer les performances et l'utilisation de la mémoire.
 
-**Q5 : Existe-t-il un support pour d’autres serveurs de messagerie en plus d’Exchange ?**
-- Aspose.Email prend également en charge les protocoles IMAP, POP3 et SMTP ; reportez-vous à leur documentation pour plus de détails.
+**Q5: Existe-t-il un support pour d’autres serveurs de messagerie en plus d’Exchange ?**  
+Aspose.Email prend également en charge les protocoles IMAP, POP3 et SMTP ; reportez-vous à leur documentation pour plus de détails.
 
 ## Ressources
 
@@ -183,11 +178,3 @@ Les prochaines étapes incluent l'exploration d'autres fonctionnalités d'Aspose
 - **Essai gratuit :** [Commencez avec un essai gratuit](https://releases.aspose.com/email/java/)
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Posez des questions et partagez vos connaissances](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

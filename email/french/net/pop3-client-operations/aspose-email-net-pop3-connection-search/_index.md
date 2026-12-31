@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter et rechercher des e-mails POP3 avec Aspose.Email pour .NET
 
 **Maîtrisez la gestion des e-mails avec Aspose.Email pour .NET : guide complet sur la connexion et la recherche POP3**
@@ -200,21 +195,18 @@ Vous avez appris à vous connecter à un serveur POP3 et à appliquer des filtre
 Prêt à mettre en œuvre ces solutions ? Testez-les dans votre prochain projet et constatez par vous-même les gains d'efficacité !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque robuste qui simplifie les opérations de messagerie dans les applications .NET, offrant des fonctionnalités telles que la connexion aux serveurs POP3 et l'application de filtres de recherche.
-2. **Ai-je besoin d’une configuration spéciale pour utiliser Aspose.Email ?**
-   - Assurez-vous de disposer d’un environnement .NET compatible et d’un accès aux informations d’identification de votre serveur POP3.
-3. **Cette bibliothèque peut-elle gérer de gros volumes d’e-mails ?**
-   - Oui, il est conçu pour un traitement efficace des opérations de courrier électronique dans les environnements à petite échelle et d'entreprise.
-4. **Dans quelle mesure l’utilisation d’Aspose.Email pour le traitement des données sensibles est-elle sécurisée ?**
-   - Il prend en charge les connexions sécurisées (POP3S) et adhère aux meilleures pratiques en matière de sécurité et de protection des données.
-5. **Où puis-je trouver plus de ressources ou de soutien ?**
-   - Visitez le [Documentation Aspose](https://docs.aspose.com/email/net/) et des forums communautaires pour une assistance supplémentaire.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque robuste qui simplifie les opérations de messagerie dans les applications .NET, offrant des fonctionnalités telles que la connexion aux serveurs POP3 et l'application de filtres de recherche.
 
-{{< /blocks/products/pf/main-container >}}
+**Ai-je besoin d’une configuration spéciale pour utiliser Aspose.Email ?**  
+Assurez-vous de disposer d’un environnement .NET compatible et d’un accès aux informations d’identification de votre serveur POP3.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Cette bibliothèque peut-elle gérer de gros volumes d’e-mails ?**  
+Oui, il est conçu pour un traitement efficace des opérations de courrier électronique dans les environnements à petite échelle et d'entreprise.
 
-{{< blocks/products/products-backtop-button >}}
+**Dans quelle mesure l’utilisation d’Aspose.Email pour le traitement des données sensibles est-elle sécurisée ?**  
+Il prend en charge les connexions sécurisées (POP3S) et adhère aux meilleures pratiques en matière de sécurité et de protection des données.
+
+**Où puis-je trouver plus de ressources ou de soutien ?**  
+Visitez le [Documentation Aspose](https://docs.aspose.com/email/net/) et des forums communautaires pour une assistance supplémentaire.

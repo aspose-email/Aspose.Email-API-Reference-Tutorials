@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la creazione di e-mail in blocco con Aspose.Email per .NET: integrazione HTML e SMTP
 
 ## Introduzione
@@ -163,16 +158,20 @@ Seguendo questa guida, hai imparato a utilizzare in modo efficiente Aspose.Email
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una potente libreria che consente agli sviluppatori di creare, manipolare e inviare e-mail a livello di programmazione.
-2. **Posso usare Aspose.Email gratuitamente?**
-   - Sì, inizia con una licenza temporanea da [Il sito di Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Come posso personalizzare il corpo HTML di un'e-mail?**
-   - Utilizza i segnaposto all'interno del tuo contenuto HTML e uniscili dinamicamente utilizzando il motore di template di Aspose.Email.
-4. **Quali sono gli errori SMTP più comuni e come posso risolverli?**
-   - I problemi spesso includono credenziali o configurazioni del server errate. Assicurati che tutte le impostazioni siano corrette e consulta [Guide alla risoluzione dei problemi SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **È possibile inviare email in modo asincrono?**
-   - Sì, implementare modelli asincroni per ottenere prestazioni migliori durante le operazioni di invio di e-mail in blocco.
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria che consente agli sviluppatori di creare, manipolare e inviare e-mail a livello di programmazione.
+
+**Posso usare Aspose.Email gratuitamente?**  
+Sì, inizia con una licenza temporanea da [Il sito di Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Come posso personalizzare il corpo HTML di un'e-mail?**  
+Utilizza i segnaposto all'interno del tuo contenuto HTML e uniscili dinamicamente utilizzando il motore di template di Aspose.Email.
+
+**Quali sono gli errori SMTP più comuni e come posso risolverli?**  
+I problemi spesso includono credenziali o configurazioni del server errate. Assicurati che tutte le impostazioni siano corrette e consulta [Guide alla risoluzione dei problemi SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**È possibile inviare email in modo asincrono?**  
+Sì, implementare modelli asincroni per ottenere prestazioni migliori durante le operazioni di invio di e-mail in blocco.
 
 ## Risorse
 
@@ -182,11 +181,3 @@ Seguendo questa guida, hai imparato a utilizzare in modo efficiente Aspose.Email
 - **Prova gratuita**: [Inizia con una prova gratuita](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto e-mail di Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

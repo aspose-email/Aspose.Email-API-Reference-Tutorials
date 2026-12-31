@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MapiTask létrehozása és konfigurálása Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -135,20 +130,21 @@ A MapiTasks létrehozása és konfigurálása az Aspose.Email for .NET segítsé
 **Következő lépések:** Fedezze fel az Aspose.Email fejlettebb funkcióit, például az e-mail-mellékleteket vagy a naptárintegrációt, hogy kibővítse automatizálási eszköztárát.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - Telepítse a .NET CLI, a Package Manager Console vagy a NuGet felhasználói felület használatával a beállítási szakaszban leírtak szerint.
-   
-2. **Használhatom az Aspose.Emailt licenc nélkül?**
-   - Igen, de korlátozásokkal. Szerezzen be egy ideiglenes licencet a teljes funkcionalitás teszteléséhez.
 
-3. **Hogyan tudom a feladatokat a különböző időzónákhoz igazítani?**
-   - Használat `TimeZone.CurrentTimeZone.GetUtcOffset` helyi eltolások alkalmazásához a feladat dátumaira.
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Telepítse a .NET CLI, a Package Manager Console vagy a NuGet felhasználói felület használatával a beállítási szakaszban leírtak szerint.
 
-4. **Milyen előnyei vannak a MapiTask használatának a projektmenedzsmentben?**
-   - Automatizálja az ismétlődő ütemterveket, biztosítva az állandó emlékeztetőket és határidőket.
+**Használhatom az Aspose.Emailt licenc nélkül?**  
+Igen, de korlátozásokkal. Szerezzen be egy ideiglenes licencet a teljes funkcionalitás teszteléséhez.
 
-5. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - Ellenőrizd a kompatibilitást a [hivatalos dokumentációs oldal](https://reference.aspose.com/email/net/).
+**Hogyan tudom a feladatokat a különböző időzónákhoz igazítani?**  
+Használat `TimeZone.CurrentTimeZone.GetUtcOffset` helyi eltolások alkalmazásához a feladat dátumaira.
+
+**Milyen előnyei vannak a MapiTask használatának a projektmenedzsmentben?**  
+Automatizálja az ismétlődő ütemterveket, biztosítva az állandó emlékeztetőket és határidőket.
+
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Ellenőrizd a kompatibilitást a [hivatalos dokumentációs oldal](https://reference.aspose.com/email/net/).
 
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel az átfogó útmutatókat a következő címen: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ A MapiTasks létrehozása és konfigurálása az Aspose.Email for .NET segítsé
 - **Támogatás:** Kérjen segítséget a [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az oktatóanyag segít elsajátítani az Aspose.Email for .NET használatát a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie filtrowania wiadomości e-mail w środowisku .NET za pomocą Aspose.Email: kompleksowy przewodnik IMAP dla programistów
 
 ## Wstęp
@@ -168,20 +163,15 @@ Aby lepiej poznać możliwości pakietu Aspose.Email, zapoznaj się z jego obsze
 Gotowy, aby to wypróbować? Wdróż te techniki w swoim kolejnym projekcie i usprawnij procesy zarządzania pocztą e-mail!
 
 ## Sekcja FAQ
-1. **Czym jest IMAP i czym różni się od POP3?**
-   - IMAP (Internet Message Access Protocol) umożliwia dostęp do wiadomości e-mail bezpośrednio na serwerze, obsługując wiele urządzeń uzyskujących dostęp do tego samego konta. POP3 (Post Office Protocol 3) z kolei pobiera wiadomości do lokalnego przechowywania i zazwyczaj usuwa je z serwera.
-2. **Jak mogę filtrować wiadomości e-mail na podstawie nadawcy za pomocą Aspose.Email?**
-   - Wykorzystać `builder.From.Contains("sender@example.com")` w twoim `ImapQueryBuilder` aby filtrować wiadomości e-mail wysyłane z określonego adresu.
-3. **Co powinienem zrobić, jeśli połączenie IMAP regularnie ulega zerwaniu?**
-   - Sprawdź łączność sieciową, zweryfikuj dane i uprawnienia serwera oraz upewnij się, że żadne ograniczenia zapory sieciowej nie blokują portu (zwykle 143 w przypadku protokołu IMAP).
-4. **Czy Aspose.Email może wydajnie obsługiwać duże ilości wiadomości e-mail?**
-   - Tak, wykorzystując efektywne techniki tworzenia zapytań i zarządzania zasobami.
 
+**Czym jest IMAP i czym różni się od POP3?**  
+IMAP (Internet Message Access Protocol) umożliwia dostęp do wiadomości e-mail bezpośrednio na serwerze, obsługując wiele urządzeń uzyskujących dostęp do tego samego konta. POP3 (Post Office Protocol 3) z kolei pobiera wiadomości do lokalnego przechowywania i zazwyczaj usuwa je z serwera.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Jak mogę filtrować wiadomości e-mail na podstawie nadawcy za pomocą Aspose.Email?**  
+Wykorzystać `builder.From.Contains("sender@example.com")` w twoim `ImapQueryBuilder` aby filtrować wiadomości e-mail wysyłane z określonego adresu.
 
-{{< /blocks/products/pf/main-container >}}
+**Co powinienem zrobić, jeśli połączenie IMAP regularnie ulega zerwaniu?**  
+Sprawdź łączność sieciową, zweryfikuj dane i uprawnienia serwera oraz upewnij się, że żadne ograniczenia zapory sieciowej nie blokują portu (zwykle 143 w przypadku protokołu IMAP).
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Czy Aspose.Email może wydajnie obsługiwać duże ilości wiadomości e-mail?**  
+Tak, wykorzystując efektywne techniki tworzenia zapytań i zarządzania zasobami.

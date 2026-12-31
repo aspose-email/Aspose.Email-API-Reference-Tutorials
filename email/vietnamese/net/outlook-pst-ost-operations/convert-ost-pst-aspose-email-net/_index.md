@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện để chuyển đổi OST sang PST bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và từ 
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích trong việc hướng dẫn bạn qua quá trình chuyển đổi OST sang PST bằng Aspose.Email cho .NET. Nếu bạn có thêm câu hỏi, hãy thoải mái khám phá diễn đàn hỗ trợ của chúng tôi hoặc liên hệ trực tiếp với chúng tôi. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

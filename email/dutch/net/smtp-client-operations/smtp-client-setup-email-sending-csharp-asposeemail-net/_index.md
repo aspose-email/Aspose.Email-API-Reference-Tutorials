@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een SMTP-client instelt en e-mails verzendt in C# met Aspose.Email voor .NET
 
 ## Invoering
@@ -166,16 +161,20 @@ Experimenteer met extra functies van Aspose.Email, zoals bijlagen, HTML-inhoud i
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen `SmtpClient` En `MailMessage`?**
-   - `SmtpClient` verzorgt de verbinding en transmissie via SMTP, terwijl `MailMessage` stelt de inhoud van de e-mail samen.
-2. **Kan ik Aspose.Email gebruiken voor commerciële projecten?**
-   - Ja, Aspose.Email ondersteunt zowel gratis proefversies als betaalde licenties voor commercieel gebruik.
-3. **Hoe verstuur ik efficiënt bulk-e-mails?**
-   - Overweeg batchverwerking en asynchrone methoden te gebruiken om grote hoeveelheden e-mails te beheren.
-4. **Wat als mijn SMTP-server tweefactorauthenticatie (2FA) vereist?**
-   - Mogelijk moet u een app-specifiek wachtwoord genereren en gebruiken in plaats van uw normale accountwachtwoord.
-5. **Hoe los ik problemen met het verzenden van e-mails op?**
-   - Controleer logboeken op uitzonderingen, controleer de netwerkconnectiviteit en zorg dat de SMTP-instellingen correct zijn.
+**Wat is het verschil tussen `SmtpClient` En `MailMessage`?**  
+`SmtpClient` verzorgt de verbinding en transmissie via SMTP, terwijl `MailMessage` stelt de inhoud van de e-mail samen.
+
+**Kan ik Aspose.Email gebruiken voor commerciële projecten?**  
+Ja, Aspose.Email ondersteunt zowel gratis proefversies als betaalde licenties voor commercieel gebruik.
+
+**Hoe verstuur ik efficiënt bulk-e-mails?**  
+Overweeg batchverwerking en asynchrone methoden te gebruiken om grote hoeveelheden e-mails te beheren.
+
+**Wat als mijn SMTP-server tweefactorauthenticatie (2FA) vereist?**  
+Mogelijk moet u een app-specifiek wachtwoord genereren en gebruiken in plaats van uw normale accountwachtwoord.
+
+**Hoe los ik problemen met het verzenden van e-mails op?**  
+Controleer logboeken op uitzonderingen, controleer de netwerkconnectiviteit en zorg dat de SMTP-instellingen correct zijn.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -186,11 +185,3 @@ Experimenteer met extra functies van Aspose.Email, zoals bijlagen, HTML-inhoud i
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u goed op weg met het implementeren van efficiënte e-mailoplossingen in uw .NET-applicaties met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

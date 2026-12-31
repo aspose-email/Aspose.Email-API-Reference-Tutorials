@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails usando Aspose.Email para Java através de um servidor Exchange
 
 ## Introdução
@@ -190,11 +185,3 @@ Para um desempenho ideal:
 
 ## Conclusão
 Seguindo este guia, você aprendeu como inicializar um `ExchangeClient`, crie um `MailMessage`e envie e-mails pelo servidor Exchange da Microsoft usando o Aspose.Email para Java. Esse conhecimento permite a automação confiável de e-mails em seus aplicativos Java, aprimorando a eficiência da comunicação em diversos casos de uso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

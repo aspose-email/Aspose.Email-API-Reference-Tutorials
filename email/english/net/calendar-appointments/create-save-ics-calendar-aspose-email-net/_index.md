@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save Calendar Items as ICS Files Using Aspose.Email for .NET
 
 ## Introduction
@@ -142,20 +137,20 @@ In this tutorial, you've learned how to create and save calendar appointments us
 
 ## FAQ Section
 
-1. **What is an ICS file?**
-   - An ICS file is a universal calendar format used to store event details like start/end times and locations, compatible with most calendar applications.
+**What is an ICS file?**  
+An ICS file is a universal calendar format used to store event details like start/end times and locations, compatible with most calendar applications.
 
-2. **How do I troubleshoot installation issues with Aspose.Email for .NET?**
-   - Ensure you have the correct version installed via NuGet or Package Manager Console, and check your project's dependencies.
+**How do I troubleshoot installation issues with Aspose.Email for .NET?**  
+Ensure you have the correct version installed via NuGet or Package Manager Console, and check your project's dependencies.
 
-3. **Can I use Aspose.Email for .NET in commercial projects?**
-   - Yes, but ensure you acquire a valid license if using it beyond the trial period.
+**Can I use Aspose.Email for .NET in commercial projects?**  
+Yes, but ensure you acquire a valid license if using it beyond the trial period.
 
-4. **What are some common errors when saving an ICS file?**
-   - Common issues include incorrect file paths or insufficient permissions to write files.
+**What are some common errors when saving an ICS file?**  
+Common issues include incorrect file paths or insufficient permissions to write files.
 
-5. **How do I extend functionality for recurring events?**
-   - Explore Aspose.Email's documentation for handling recurring appointments, leveraging additional methods and properties provided by the library.
+**How do I extend functionality for recurring events?**  
+Explore Aspose.Email's documentation for handling recurring appointments, leveraging additional methods and properties provided by the library.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)
@@ -166,11 +161,3 @@ In this tutorial, you've learned how to create and save calendar appointments us
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 We hope this guide empowers you to enhance your calendar management with Aspose.Email for .NET. Try implementing these steps and explore the library's full potential!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

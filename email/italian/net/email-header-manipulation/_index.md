@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dell'intestazione dell'email
-
 
 ## Introduzione
 
@@ -41,11 +34,3 @@ Scopri come personalizzare l'ordine MHTML utilizzando C# e Aspose.Email per .NET
 Scopri come estrarre le intestazioni delle email in C# utilizzando Aspose.Email per .NET. Guida dettagliata con codice sorgente per un'analisi efficiente delle email. 
 ### [Specificare intestazioni personalizzate in C#](./specifying-custom-headers-in-csharp/)
 Scopri come specificare intestazioni personalizzate in C# utilizzando Aspose.Email per .NET per migliorare la comunicazione email. Questa guida dettagliata fornisce spunti per creare intestazioni email personalizzate per un maggiore coinvolgimento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

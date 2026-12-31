@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عمليات عميل IMAP في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -187,16 +182,20 @@ public class FeatureRenameImapFolder
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أتعامل مع أخطاء مصادقة خادم IMAP؟**
-   - تأكد من صحة بيانات الاعتماد وتحقق من أذونات الشبكة.
-2. **ماذا يجب أن أفعل إذا لم يكن المجلد موجودًا عند إعادة تسميته؟**
-   - تأكد من وجود اسم المجلد قبل محاولة إعادة تسميته.
-3. **هل يمكن استخدام Aspose.Email مع بروتوكولات البريد الإلكتروني الأخرى؟**
-   - نعم، يدعم Aspose.Email أيضًا بروتوكولي POP3 وSMTP.
-4. **كيف يمكنني تحسين أداء Aspose.Email في التطبيقات واسعة النطاق؟**
-   - استخدم إعدادات الاتصال الفعالة وقم بإدارة الموارد بشكل صحيح.
-5. **ما هي بعض الكلمات الرئيسية الطويلة المرتبطة بـ Aspose.Email .NET؟**
-   - عمليات عميل Aspose.Email .NET IMAP، تأمين اتصالات IMAP باستخدام Aspose.Email
+**كيف أتعامل مع أخطاء مصادقة خادم IMAP؟**  
+تأكد من صحة بيانات الاعتماد وتحقق من أذونات الشبكة.
+
+**ماذا يجب أن أفعل إذا لم يكن المجلد موجودًا عند إعادة تسميته؟**  
+تأكد من وجود اسم المجلد قبل محاولة إعادة تسميته.
+
+**هل يمكن استخدام Aspose.Email مع بروتوكولات البريد الإلكتروني الأخرى؟**  
+نعم، يدعم Aspose.Email أيضًا بروتوكولي POP3 وSMTP.
+
+**كيف يمكنني تحسين أداء Aspose.Email في التطبيقات واسعة النطاق؟**  
+استخدم إعدادات الاتصال الفعالة وقم بإدارة الموارد بشكل صحيح.
+
+**ما هي بعض الكلمات الرئيسية الطويلة المرتبطة بـ Aspose.Email .NET؟**  
+عمليات عميل Aspose.Email .NET IMAP، تأمين اتصالات IMAP باستخدام Aspose.Email
 
 ## موارد
 - [التوثيق](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ public class FeatureRenameImapFolder
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع عمليات عميل IMAP بثقة باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

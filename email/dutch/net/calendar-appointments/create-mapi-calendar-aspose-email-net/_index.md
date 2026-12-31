@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-agenda-afspraken maken en beheren met Aspose.Email voor .NET
 
 ## Invoering
 
 Efficiënt beheer van agenda's en afspraken is essentieel in de snelle zakenwereld van vandaag. Of u nu vergaderingen organiseert, evenementen bijhoudt of uw planning maakt, een goed georganiseerd systeem bespaart tijd en voorkomt gemiste kansen. Deze handleiding begeleidt u bij het maken van MAPI-agenda-afspraken en het toevoegen ervan aan nieuwe PST-bestanden met Aspose.Email voor .NET, een robuuste bibliotheek voor het beheren van e-mailberichten en bijbehorende gegevensformaten.
-
-**Trefwoorden:** Aspose.Email voor .NET, MAPI-agenda, PST-bestandsbeheer
 
 ### Wat je leert:
 - De Aspose.Email-omgeving instellen
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // Maak een MAPI-agenda-afspraak
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

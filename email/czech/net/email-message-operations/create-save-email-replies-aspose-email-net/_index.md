@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a uložit odpověď pomocí Aspose.Email pro .NET
 
 ## Zavedení
 
 Chcete zefektivnit svou e-mailovou komunikaci automatizací vytváření odpovědí? S Aspose.Email pro .NET můžete tento proces bez námahy automatizovat. Tento tutoriál vás provede vytvářením a ukládáním odpovědí z existujících e-mailů MAPI pomocí komplexních funkcí Aspose.Email.
-
-**Klíčová slova:** Aspose.Email pro .NET, automatizace e-mailů, odpověď na zprávu, MAPI
 
 ### Co se naučíte:
 - Nastavení a používání Aspose.Email pro .NET
@@ -182,11 +175,3 @@ A: Pro formátování obsahu odpovědi použijte libovolný platný HTML/CSS `Re
 - **Bezplatná zkušební verze:** [Vyzkoušejte to hned](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で予定参加者の参加者ステータスを設定する
-
 
 ## Aspose.Email for .NET の紹介
 
@@ -117,11 +110,3 @@ Aspose.Email for .NET ライブラリは、次の Web サイトからダウン�
 ### さらに詳しいドキュメントやリソースはどこで見つかりますか?
 
 より詳細なドキュメントとリソースについては、Aspose.Email for .NET のドキュメントを参照してください。 [Aspose.Email for .NET ドキュメント](https://reference。aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

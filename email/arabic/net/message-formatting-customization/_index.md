@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تنسيق البريد الإلكتروني وتخصيصه لـ Aspose.Email Java
 
 أتقن تنسيق محتوى البريد الإلكتروني مع دروسنا التعليمية المفصلة في جافا Aspose.Email. توضح هذه الأدلة خطوة بخطوة كيفية إنشاء رسائل بريد إلكتروني بتنسيق HTML غني، وتعيين محتوى نصي بديل، ومعالجة عناوين البريد الإلكتروني، وتخصيص مظهر الرسائل. يتضمن كل درس أمثلة عملية على أكواد جافا، وملاحظات تطبيقية، وأفضل الممارسات لمساعدتك في بناء تطبيقات تُنشئ رسائل بريد إلكتروني احترافية بتنسيق وتخصيص مناسبين.
@@ -69,11 +64,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

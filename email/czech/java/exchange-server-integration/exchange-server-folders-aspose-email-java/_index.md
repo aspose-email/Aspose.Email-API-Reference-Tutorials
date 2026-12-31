@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa složek Exchange Serveru pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -172,11 +167,3 @@ Prozkoumejte další funkce na [Dokumentace k Javě v e-mailu Aspose](https://re
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose Email zdarma](https://releases.aspose.com/email/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose - e-mailová sekce](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

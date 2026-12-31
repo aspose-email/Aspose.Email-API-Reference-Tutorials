@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用してメール通信を安全に行う方法を学びましょう。このガイドでは、設定、暗号化プロセス、ベストプラクティスについて説明します。"
-"title": "Aspose.Email を使用した .NET でのメール暗号化&#58; 開発者向け総合ガイド"
+"title": "Aspose.Email を使用した .NET でのメール暗号化: 開発者向け総合ガイド"
 "url": "/ja/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET でのメール暗号化: 開発者向け総合ガイド
 
 ## 導入
@@ -149,20 +144,20 @@ Aspose.Email を使用したメールの暗号化は、データセキュリテ�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET は何に使用されますか?**
-   - これは、.NET アプリケーションでの電子メールの送信、受信、暗号化など、電子メール操作を管理するための包括的なライブラリです。
+**Aspose.Email for .NET は何に使用されますか?**  
+これは、.NET アプリケーションでの電子メールの送信、受信、暗号化など、電子メール操作を管理するための包括的なライブラリです。
 
-2. **Aspose.Email は Windows と Linux の両方で使用できますか?**
-   - はい、Aspose.Email は .NET Core を使用したクロスプラットフォーム開発をサポートしています。
+**Aspose.Email は Windows と Linux の両方で使用できますか?**  
+はい、Aspose.Email は .NET Core を使用したクロスプラットフォーム開発をサポートしています。
 
-3. **暗号化中にエラーが発生した場合、どのように処理すればよいですか?**
-   - 証明書の読み込みまたはメッセージのフォーマットの問題に関連する例外を確認します。
+**暗号化中にエラーが発生した場合、どのように処理すればよいですか?**  
+証明書の読み込みまたはメッセージのフォーマットの問題に関連する例外を確認します。
 
-4. **Aspose.Email の使用には費用がかかりますか?**
-   - 無料トライアルをご利用いただけます。それ以降は、ライセンスを購入する必要がある場合があります。
+**Aspose.Email の使用には費用がかかりますか?**  
+無料トライアルをご利用いただけます。それ以降は、ライセンスを購入する必要がある場合があります。
 
-5. **電子メールの暗号化標準に関する詳細情報はどこで入手できますか?**
-   - 公式サイトをご覧ください [Aspose ドキュメント](https://reference.aspose.com/email/net/) 詳細なガイドと仕様については、こちらをご覧ください。
+**電子メールの暗号化標準に関する詳細情報はどこで入手できますか?**  
+公式サイトをご覧ください [Aspose ドキュメント](https://reference.aspose.com/email/net/) 詳細なガイドと仕様については、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** [Aspose Email .NET リファレンス](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Aspose.Email を使用したメールの暗号化は、データセキュリテ�
 - **無料トライアル:** [Aspose 無料トライアル](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

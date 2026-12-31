@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حذف رسائل البريد الإلكتروني POP3 حسب الفهرس باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -145,11 +140,3 @@ A5: على الرغم من أن Aspose.Email فعال، يجب أن تضع في 
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 قم بتنفيذ هذا الحل في مشاريع .NET الخاصة بك لإدارة صندوق الوارد الخاص ببريدك الإلكتروني بكفاءة واستكشاف المزيد من الإمكانات التي يوفرها Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

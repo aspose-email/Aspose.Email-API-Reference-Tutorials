@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在.NET中處理TNEF附件：使用Aspose.Email的綜合指南
 
 ## 介紹
@@ -188,11 +183,3 @@ A5：目前的實現主要關注圖片更新。您可以透過檢查 MIME 類型
 - **文件**： [Aspose Email for .NET](https://reference.aspose.com/email/net/)
 - **下載庫**： [Aspose 版本](https://releases.aspose.com/email/net/)
 - **購買許可證**： [Aspose 購買](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

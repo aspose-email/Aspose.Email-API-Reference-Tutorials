@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET mestere: EWS visszaállítás implementálása egyéni kivételekkel
 
 ## Bevezetés
@@ -192,17 +187,12 @@ Az oktatóanyag követésével megtanultad, hogyan valósíthatsz meg egyéni ki
 Készen áll a következő lépésre? Alkalmazza ezeket a stratégiákat projektjeiben, és tapasztalja meg a gördülékeny e-mail-kezelést!
 
 ## GYIK szekció
-1. **Mi az az egyéni kivétel a .NET-ben?**
-   - Egy felhasználó által definiált, adott forgatókönyvekhez igazított hibakezelési mechanizmus.
-2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - A csomag projekthez való hozzáadásához használd a NuGet csomagkezelőt vagy a .NET parancssori felületet.
-3. **Használhatom az Aspose.Emailt a .NET Framework régebbi verzióival?**
-   - Igen, de a kompatibilitást a könyvtár dokumentációjának ellenőrzésével kell biztosítani.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Mi az az egyéni kivétel a .NET-ben?**  
+Egy felhasználó által definiált, adott forgatókönyvekhez igazított hibakezelési mechanizmus.
 
-{{< /blocks/products/pf/main-container >}}
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+A csomag projekthez való hozzáadásához használd a NuGet csomagkezelőt vagy a .NET parancssori felületet.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Használhatom az Aspose.Emailt a .NET Framework régebbi verzióival?**  
+Igen, de a kompatibilitást a könyvtár dokumentációjának ellenőrzésével kell biztosítani.

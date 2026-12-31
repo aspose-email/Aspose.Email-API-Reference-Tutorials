@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 建立 HTML 格式的電子郵件
-
 
 ## 介紹
 
@@ -128,13 +121,3 @@ Aspose.Email for Java 提供透過 SMTP 傳送郵件的功能。您可以在 Jav
 Aspose.Email for Java 提供處理電子郵件投遞狀態通知 (DSN) 和追蹤電子郵件投遞的功能。您可以實現邏輯追蹤電子郵件的開啟、退回和其他與投遞相關的事件。
 ### 在哪裡可以找到有關 Aspose.Email for Java 的其他資源和文件？
 您可以在 Aspose.Email for Java API 文件頁面上找到全面的文件、教學和範例： [Aspose.Email for Java API 文檔](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

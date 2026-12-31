@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effiziente E-Mail-Verarbeitung und -Analyse mit Aspose.Email für .NET
-
 
 ## Einführung
 
@@ -51,11 +44,3 @@ Erfahren Sie, wie Sie mit C# und Aspose.Email für .NET Benachrichtigungen zum Z
 Lernen Sie, HTML-E-Mail-Inhalte mit Aspose.Email für .NET mühelos in Klartext zu konvertieren. Detaillierte Anleitung und Code. Jetzt entdecken!
 ### [Beibehalten ursprünglicher Grenzen mit C#-Code](./preserving-original-boundaries-using-csharp-code/)
 Erfahren Sie, wie Sie mit C# und Aspose.Email für .NET die ursprünglichen Grenzen von E-Mail-Anhängen beibehalten. Schritt-für-Schritt-Anleitung mit Quellcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

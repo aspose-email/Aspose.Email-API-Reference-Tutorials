@@ -75,10 +75,6 @@ url: /id/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola berbagi kalender: Panduan Aspose.Email untuk Java
 
 ## Pengenalan mengelola berbagi kalender
@@ -277,11 +273,3 @@ Anda kini memiliki solusi lengkap dari ujung ke ujung untuk **membuat undangan b
 - [Cara Membuat Item Kalender Java Menggunakan Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java Filter Janjian Exchange Berdasarkan Tanggal](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Buat Kalender Exchange Java dengan Aspose.Email – Panduan Lengkap](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF Eklerini Koruma - C# Yöntemi
-
 
 ## TNEF Eklerinin Korunmasına Giriş
 
@@ -103,11 +96,3 @@ Aspose, kütüphanelerine sık sık güncellemeler ve iyileştirmeler yayınlar.
 ### Aspose.Email'i ticari projelerde kullanabilir miyim?
 
 Evet, Aspose.Email'i ticari projelerde kullanabilirsiniz. Ancak, uyumluluğu sağlamak için Aspose'un lisanslama koşullarını incelediğinizden emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

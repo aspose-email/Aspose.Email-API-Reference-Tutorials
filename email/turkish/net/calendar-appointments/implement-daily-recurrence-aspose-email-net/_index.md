@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak günlük yineleme desenlerinin nasıl uygulanacağını öğrenin. Bu kılavuz, yinelenen olaylar oluşturmayı, istisnaları yönetmeyi ve olayları PST dosyalarında depolamayı kapsar."
-"title": "Aspose.Email for .NET ile Günlük Tekrarlama Desenlerini Uygulayın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET ile Günlük Tekrarlama Desenlerini Uygulayın: Adım Adım Kılavuz"
 "url": "/tr/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Günlük Tekrarlama Desenleri Nasıl Uygulanır
 
 ## giriiş
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:**
 - Visual Studio'da NuGet Paket Yöneticisini açın, "Aspose.Email\" ifadesini arayın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

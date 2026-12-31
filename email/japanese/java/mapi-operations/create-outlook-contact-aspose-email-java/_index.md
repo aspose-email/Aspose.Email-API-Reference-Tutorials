@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Outlook の連絡先を作成する方法: 包括的なガイド
 
 ## 導入
@@ -160,11 +155,3 @@ A5: MavenまたはGradleの依存関係を使用して、Aspose.Emailをプロ�
 - **購入**ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**機能が制限された機能を試してみるには、 [無料トライアル](https://releases.aspose.com/email/java/) または一時ライセンスを取得する [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**ご質問は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

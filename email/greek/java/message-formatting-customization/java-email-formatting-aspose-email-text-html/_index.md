@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη μορφοποίηση email σε Java με το Aspose.Email: Επιλογές προσαρμοσμένου κειμένου και HTML
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ system.out.println(formattedHtml);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε έτοιμοι να αξιοποιήσετε τη δύναμη του Aspose.Email για Java για να μορφοποιήσετε τα ραντεβού σας μέσω email σαν επαγγελματίας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

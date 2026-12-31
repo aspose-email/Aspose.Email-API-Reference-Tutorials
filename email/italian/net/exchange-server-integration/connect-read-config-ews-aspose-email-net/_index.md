@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come connettersi e leggere le configurazioni dai servizi Web di Exchange utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -178,16 +173,20 @@ Seguendo questa guida, hai imparato come connetterti ai servizi Web di Microsoft
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - È una libreria progettata per funzionare con protocolli di posta elettronica come EWS, POP3 e IMAP.
-2. **Come gestire gli errori di autenticazione durante la connessione a EWS?**
-   - Controlla attentamente le tue credenziali e assicurati che abbiano le autorizzazioni necessarie.
-3. **Aspose.Email può essere utilizzato con server Exchange locali?**
-   - Sì, ma assicurati che il server supporti EWS e di fornire i dettagli URI corretti.
-4. **Quali sono alcuni problemi di prestazioni comuni quando si utilizza Aspose.Email?**
-   - La latenza della rete, lo smaltimento improprio delle risorse e la gestione inefficiente dei dati possono influire sulle prestazioni.
-5. **Dove posso trovare supporto per Aspose.Email?**
-   - Visita il loro [forum di supporto](https://forum.aspose.com/c/email/10) oppure consulta la documentazione ufficiale.
+**Che cos'è Aspose.Email per .NET?**  
+È una libreria progettata per funzionare con protocolli di posta elettronica come EWS, POP3 e IMAP.
+
+**Come gestire gli errori di autenticazione durante la connessione a EWS?**  
+Controlla attentamente le tue credenziali e assicurati che abbiano le autorizzazioni necessarie.
+
+**Aspose.Email può essere utilizzato con server Exchange locali?**  
+Sì, ma assicurati che il server supporti EWS e di fornire i dettagli URI corretti.
+
+**Quali sono alcuni problemi di prestazioni comuni quando si utilizza Aspose.Email?**  
+La latenza della rete, lo smaltimento improprio delle risorse e la gestione inefficiente dei dati possono influire sulle prestazioni.
+
+**Dove posso trovare supporto per Aspose.Email?**  
+Visita il loro [forum di supporto](https://forum.aspose.com/c/email/10) oppure consulta la documentazione ufficiale.
 
 ## Risorse
 
@@ -196,11 +195,3 @@ Seguendo questa guida, hai imparato come connetterti ai servizi Web di Microsoft
 - **Acquistare**: Acquista una licenza per tutte le funzionalità sul loro [pagina di acquisto](https://purchase.aspose.com/buy)
 - **Prova gratuita**: Inizia a sperimentare con una prova gratuita disponibile su [Download di Aspose](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**Ottienine uno per test più approfonditi dal sito Web di Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

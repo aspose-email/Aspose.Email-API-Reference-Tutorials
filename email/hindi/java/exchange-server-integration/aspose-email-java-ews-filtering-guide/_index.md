@@ -48,11 +48,6 @@ url: /hi/java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ईमेल फ़िल्टरिंग में निपुणता: Aspose.Email Java & EWS के साथ एक संपूर्ण गाइड
 
 ## परिचय
@@ -219,15 +214,6 @@ SearchFilter.Or फ़िल्टरों को मिलाता है त
 - [Aspose.Email for Java का उपयोग करके EWSClient इंस्टेंस कैसे बनाएं: Exchange Server इंटीग्रेशन गाइड](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email Java का उपयोग करके Exchange Server से ईमेल कैसे डाउनलोड करें](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [Aspose.Email for Java का उपयोग करके EWS मेलबॉक्स जानकारी प्रबंधित करें: एक व्यापक गाइड](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.email.MailQueryBuilder;

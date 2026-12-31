@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile E-posta Geri Dönüşlerini Verimli Şekilde Yönetin
 
 ## giriiş
@@ -172,11 +167,3 @@ C: Evet, Aspose.Email'i sistemlerinize entegre ederek ve geri dönen e-postalar�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu öğreticiyi yararlı bulduğunuzu umuyoruz. Bugün Aspose.Email for .NET'i uygulamaya başlayın ve e-posta yönetim sürecinizin kontrolünü elinize alın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

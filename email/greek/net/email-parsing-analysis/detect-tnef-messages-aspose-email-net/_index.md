@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εντοπισμός μηνυμάτων σε μορφή TNEF με το Aspose.Email .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ namespace EmailFeatures
 - **Αγορά**: [Αγοράστε τώρα](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Email δωρεάν.](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Κάντε αίτηση εδώ](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

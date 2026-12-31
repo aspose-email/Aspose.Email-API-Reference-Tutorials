@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerencie com eficiência as rejeições de e-mail com o Aspose.Email para .NET
 
 ## Introdução
@@ -172,11 +167,3 @@ R: Sim, você pode automatizar o processo integrando o Aspose.Email aos seus sis
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Esperamos que este tutorial tenha sido útil. Comece a implementar o Aspose.Email para .NET hoje mesmo e assuma o controle do seu processo de gerenciamento de e-mails!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

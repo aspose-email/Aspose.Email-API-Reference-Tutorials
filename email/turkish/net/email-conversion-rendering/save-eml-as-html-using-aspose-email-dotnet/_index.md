@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Bu ayrıntılı kılavuzla Aspose.Email for .NET kullanarak EML dosyalarını HTML'ye nasıl dönüştüreceğinizi öğrenin. Özelleştirme seçeneklerini keşfedin ve .NET e-posta dönüştürme projelerinizi geliştirin."
-"title": "Aspose.Email for .NET Kullanarak EML'yi HTML'ye Dönüştürme&#58; Tam Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak EML'yi HTML'ye Dönüştürme: Tam Kılavuz"
 "url": "/tr/net/email-conversion-rendering/save-eml-as-html-using-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak EML'yi HTML'ye Dönüştürme
 
 .NET'teki güçlü Aspose.Email kütüphanesini kullanarak EML dosyalarını HTML formatına dönüştürmeye yönelik bu kapsamlı eğitime hoş geldiniz. Bu kılavuz, yapı ve biçimlendirmeyi koruyarak e-posta içeriğini web dostu formatlara dönüştürmenize yardımcı olacak, verilerinizi erişilebilir ve iyi organize edilmiş hale getirecektir.
@@ -192,13 +187,5 @@ Becerilerinizi daha da geliştirmek için Aspose.Email tarafından sunulan ek i�
 
 ## SSS Bölümü
 
-**1. Aspose.Email for .NET nedir?**
-- Geliştiricilerin .NET uygulamalarında e-posta formatlarıyla çalışabilmelerini sağlayan, e-postaları okuma, oluşturma ve dönüştürme gibi özellikler sunan bir kütüphanedir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**1. Aspose.Email for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında e-posta formatlarıyla çalışabilmelerini sağlayan, e-postaları okuma, oluşturma ve dönüştürme gibi özellikler sunan bir kütüphanedir.

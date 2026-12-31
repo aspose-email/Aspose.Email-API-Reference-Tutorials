@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Remove Linked Resources from Email Message Body Using Aspose.Email .NET
 
 ## Introduction
@@ -39,7 +34,6 @@ Before we begin, ensure you have:
 ### Required Libraries and Versions
 - **Aspose.Email for .NET**: Version 21.11 or later is recommended.
   
-
 ### Environment Setup Requirements
 - A development environment with .NET installed (e.g., Visual Studio).
 - Basic knowledge of C# programming.
@@ -131,16 +125,21 @@ For further exploration, consider integrating these practices into larger applic
 - Explore the [Aspose Documentation](https://reference.aspose.com/email/net/) for more advanced use cases.
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - A powerful library that allows developers to process and manipulate email formats in .NET applications.
-2. **Can I remove specific types of attachments only?**
-   - Yes, you can filter attachments by type before removing them.
-3. **How do I handle emails with no linked resources?**
-   - The code will execute without issues; it simply won't find any resources to remove.
-4. **Is Aspose.Email free to use for commercial purposes?**
-   - A trial version is available, but a license must be purchased for commercial use.
-5. **What are the system requirements for using Aspose.Email on .NET?**
-   - Any .NET environment that supports NuGet packages can use Aspose.Email.
+
+**What is Aspose.Email for .NET?**  
+A powerful library that allows developers to process and manipulate email formats in .NET applications.
+
+**Can I remove specific types of attachments only?**  
+Yes, you can filter attachments by type before removing them.
+
+**How do I handle emails with no linked resources?**  
+The code will execute without issues; it simply won't find any resources to remove.
+
+**Is Aspose.Email free to use for commercial purposes?**  
+A trial version is available, but a license must be purchased for commercial use.
+
+**What are the system requirements for using Aspose.Email on .NET?**  
+Any .NET environment that supports NuGet packages can use Aspose.Email.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/email/net/)
@@ -151,11 +150,3 @@ For further exploration, consider integrating these practices into larger applic
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 We hope this tutorial was helpful. Feel free to dive into the resources and documentation for more detailed guidance on using Aspose.Email with .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

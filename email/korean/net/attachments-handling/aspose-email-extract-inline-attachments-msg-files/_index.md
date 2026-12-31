@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MSG 파일에서 인라인 첨부 파일을 추출하는 방법
 
 ## 소개
@@ -179,11 +174,3 @@ A: 비동기 메서드를 사용하고 파일 처리 논리를 최적화하는 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼을 따라 하면 .NET 애플리케이션에서 이메일 데이터를 관리하는 강력한 도구를 사용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

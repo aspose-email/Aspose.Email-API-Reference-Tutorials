@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan autentikasi Google OAuth dan mengelola kalender Gmail menggunakan Aspose.Email untuk .NET. Sederhanakan proses manajemen kalender dan autentikasi pengguna secara efisien."
-"title": "Manajemen Kalender Google OAuth & Gmail dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Manajemen Kalender Google OAuth & Gmail dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Autentikasi Google OAuth dan Mengelola Kalender Gmail dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -156,16 +151,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengau
 Apa selanjutnya? Jelajahi fitur lebih lanjut di [Dokumentasi Aspose](https://reference.aspose.com/email/net/) atau pertimbangkan untuk mengintegrasikan fungsi yang lebih canggih seperti berbagi kalender atau pemberitahuan acara.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kedaluwarsa token OAuth?**
-   - Gunakan token penyegaran untuk mendapatkan token akses baru tanpa campur tangan pengguna.
-2. **Bisakah saya memperbarui beberapa janji temu sekaligus?**
-   - Ya, Anda dapat mengulang ID janji temu dan menerapkan pembaruan sebagaimana mestinya, meskipun perlu memperhatikan batasan kecepatan API.
-3. **Bagaimana jika aplikasi saya perlu menangani layanan kalender yang berbeda?**
-   - Aspose.Email mendukung berbagai klien email; lihat dokumentasi untuk implementasi spesifik.
-4. **Seberapa amankah penggunaan OAuth dengan Aspose.Email?**
-   - Google OAuth menyediakan keamanan yang kuat, dan Aspose memastikan penanganan data yang aman dalam metode pustakanya.
-5. **Apa saja masalah umum saat mengintegrasikan API Gmail?**
-   - Kendala yang umum terjadi meliputi definisi cakupan yang salah atau izin yang hilang; pastikan pengaturan API Anda selaras dengan cakupan yang diperlukan untuk operasi.
+
+**Bagaimana cara menangani kedaluwarsa token OAuth?**  
+Gunakan token penyegaran untuk mendapatkan token akses baru tanpa campur tangan pengguna.
+
+**Bisakah saya memperbarui beberapa janji temu sekaligus?**  
+Ya, Anda dapat mengulang ID janji temu dan menerapkan pembaruan sebagaimana mestinya, meskipun perlu memperhatikan batasan kecepatan API.
+
+**Bagaimana jika aplikasi saya perlu menangani layanan kalender yang berbeda?**  
+Aspose.Email mendukung berbagai klien email; lihat dokumentasi untuk implementasi spesifik.
+
+**Seberapa amankah penggunaan OAuth dengan Aspose.Email?**  
+Google OAuth menyediakan keamanan yang kuat, dan Aspose memastikan penanganan data yang aman dalam metode pustakanya.
+
+**Apa saja masalah umum saat mengintegrasikan API Gmail?**  
+Kendala yang umum terjadi meliputi definisi cakupan yang salah atau izin yang hilang; pastikan pengaturan API Anda selaras dengan cakupan yang diperlukan untuk operasi.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Apa selanjutnya? Jelajahi fitur lebih lanjut di [Dokumentasi Aspose](https://ref
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan pengetahuan ini, Anda kini siap memanfaatkan Aspose.Email for .NET secara maksimal dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

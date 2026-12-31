@@ -7,17 +7,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Giao thức IMAP trong Aspose.Email
 
-
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình làm việc với IMAP (Giao thức truy cập tin nhắn Internet) trong Aspose.Email for Java. IMAP là giao thức được sử dụng rộng rãi để truy cập và quản lý tin nhắn email trên máy chủ thư. Với Aspose.Email for Java, bạn có thể dễ dàng tích hợp chức năng IMAP vào các ứng dụng Java của mình. Hãy bắt đầu nào!
-
 
 ## 1. Giới thiệu về Giao thức IMAP
 
@@ -190,11 +182,3 @@ Bạn đã học cách làm việc với giao thức IMAP trong Aspose.Email for
    Truy cập tài liệu API Aspose.Email cho Java tại [https://reference.aspose.com/email/java/](https://reference.aspose.com/email/java/) để có hướng dẫn toàn diện, tài liệu tham khảo API và mẫu mã.
 
 Bây giờ bạn đã hiểu rõ cách làm việc với giao thức IMAP trong Aspose.Email for Java, bạn có thể xây dựng các giải pháp quản lý email mạnh mẽ phù hợp với nhu cầu cụ thể của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

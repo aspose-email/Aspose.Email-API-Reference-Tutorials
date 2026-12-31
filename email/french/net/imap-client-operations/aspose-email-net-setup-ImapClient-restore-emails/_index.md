@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET : configuration d'ImapClient et restauration des e-mails à partir de fichiers PST
 
 ## Introduction
@@ -145,16 +140,21 @@ Pour garantir le bon déroulement de votre mise en œuvre :
 Prêt à améliorer vos compétences en automatisation des e-mails ? Adoptez ces solutions dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment modifier les paramètres du serveur IMAP dans Aspose.Email pour .NET ?**
-   - Mise à jour `Host`, `Username`, `Password`, et `Port` propriétés du `ImapClient`.
-2. **Puis-je restaurer des e-mails à partir de plusieurs fichiers PST à la fois ?**
-   - Oui, parcourez chaque fichier PST à l’aide d’une boucle et appliquez la méthode de restauration.
-3. **Que dois-je faire si ma connexion au serveur IMAP échoue ?**
-   - Vérifiez la connectivité réseau, vérifiez les informations d’identification et assurez-vous que les paramètres du serveur sont corrects.
-4. **Est-il possible d'utiliser Aspose.Email pour .NET dans un environnement multithread ?**
-   - Oui, mais assurez la sécurité des threads lors de l’accès aux ressources partagées.
-5. **Comment puis-je gérer efficacement de gros volumes d'e-mails avec Aspose.Email ?**
-   - Utilisez des méthodes asynchrones et un traitement par lots lorsque cela est possible pour gérer efficacement l’utilisation de la mémoire.
+
+**Comment modifier les paramètres du serveur IMAP dans Aspose.Email pour .NET ?**  
+Mise à jour `Host`, `Username`, `Password`, et `Port` propriétés du `ImapClient`.
+
+**Puis-je restaurer des e-mails à partir de plusieurs fichiers PST à la fois ?**  
+Oui, parcourez chaque fichier PST à l’aide d’une boucle et appliquez la méthode de restauration.
+
+**Que dois-je faire si ma connexion au serveur IMAP échoue ?**  
+Vérifiez la connectivité réseau, vérifiez les informations d’identification et assurez-vous que les paramètres du serveur sont corrects.
+
+**Est-il possible d'utiliser Aspose.Email pour .NET dans un environnement multithread ?**  
+Oui, mais assurez la sécurité des threads lors de l’accès aux ressources partagées.
+
+**Comment puis-je gérer efficacement de gros volumes d'e-mails avec Aspose.Email ?**  
+Utilisez des méthodes asynchrones et un traitement par lots lorsque cela est possible pour gérer efficacement l’utilisation de la mémoire.
 
 ## Ressources
 - **Documentation**: [Aspose.Email pour .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Prêt à améliorer vos compétences en automatisation des e-mails ? Adoptez ce
 - **Essai gratuit**: [Commencez un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demander maintenant](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

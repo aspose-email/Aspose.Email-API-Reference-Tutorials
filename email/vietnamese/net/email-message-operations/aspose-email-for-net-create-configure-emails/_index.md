@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và cấu hình email với Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập email, cấu hình thuộc tính và lưu ở nhiều định dạng."
-"title": "Aspose.Email cho .NET&#58; Cách tạo và cấu hình email hiệu quả"
+"title": "Aspose.Email cho .NET: Cách tạo và cấu hình email hiệu quả"
 "url": "/vi/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và cấu hình tin nhắn email với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ A5: Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các �
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn toàn diện này cung cấp tất cả các công cụ cần thiết để sử dụng hiệu quả Aspose.Email cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

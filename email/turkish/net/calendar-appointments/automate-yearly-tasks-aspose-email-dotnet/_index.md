@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Yıllık Tekrarlayan Görevleri Otomatikleştirin
 
 Yıllık görevleri otomatikleştirmek zamandan tasarruf sağlayabilir ve teslim tarihlerinin kaçırılmasını önleyebilir. Bu eğitimde, Aspose.Email for .NET kullanarak yıllık tekrar eden bir görevin nasıl ayarlanacağını öğreneceksiniz.
@@ -145,20 +140,20 @@ Aspose.Email'in diğer işlevlerini keşfedin veya üretkenliği artırmak için
 
 ## SSS Bölümü
 
-1. **Tekrarlama sıklığını değiştirebilir miyim?**
-   Evet, ayarlayın `Period` Tekrarlama deseninde farklı frekanslar ayarlama özelliği.
+**Tekrarlama sıklığını değiştirebilir miyim?**  
+Evet, ayarlayın `Period` Tekrarlama deseninde farklı frekanslar ayarlama özelliği.
 
-2. **Ya saat dilimim değişirse?**
-   Güncelle `localZone` ve doğru tarih/saat ayarlarını yansıtacak şekilde zaman aralığını yeniden hesaplayın.
+**Ya saat dilimim değişirse?**  
+Güncelle `localZone` ve doğru tarih/saat ayarlarını yansıtacak şekilde zaman aralığını yeniden hesaplayın.
 
-3. **Tekrarlanan bir görevi nasıl durdurabilirim?**
-   Değiştir `EndType` Görevi depolama sisteminizden silin veya özelliği devre dışı bırakın.
+**Tekrarlanan bir görevi nasıl durdurabilirim?**  
+Değiştir `EndType` Görevi depolama sisteminizden silin veya özelliği devre dışı bırakın.
 
-4. **Aspose.Email .NET'i kullanmak ücretsiz mi?**
-   Ücretsiz deneme sürümü mevcut, ancak ticari kullanım için lisans satın alınması gerekiyor.
+**Aspose.Email .NET'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak ticari kullanım için lisans satın alınması gerekiyor.
 
-5. **Bu diğer sistemlerle entegre edilebilir mi?**
-   Evet, kapsamlı görev planlaması için CRM ve proje yönetimi araçlarıyla birlikte kullanılabilir.
+**Bu diğer sistemlerle entegre edilebilir mi?**  
+Evet, kapsamlı görev planlaması için CRM ve proje yönetimi araçlarıyla birlikte kullanılabilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ Aspose.Email'in diğer işlevlerini keşfedin veya üretkenliği artırmak için
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuz, Aspose.Email for .NET ile yıllık tekrarlayan bir görevi verimli bir şekilde ayarlamanıza yardımcı olacaktır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

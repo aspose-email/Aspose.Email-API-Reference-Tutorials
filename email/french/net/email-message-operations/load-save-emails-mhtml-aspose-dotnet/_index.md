@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et enregistrer des messages électroniques au format MHTML avec Aspose.Email pour .NET
 
 ## Introduction
@@ -156,20 +151,20 @@ Pour approfondir vos connaissances, explorez les fonctionnalités supplémentair
 
 ## Section FAQ
 
-1. **Qu'est-ce que MHTML ?**
-   - MHTML (MIME HTML) est un format d'archive de page Web utilisé pour combiner les ressources liées à la page dans un seul fichier.
+**Qu'est-ce que MHTML ?**  
+MHTML (MIME HTML) est un format d'archive de page Web utilisé pour combiner les ressources liées à la page dans un seul fichier.
 
-2. **Puis-je charger des e-mails directement depuis un serveur à l'aide d'Aspose.Email pour .NET ?**
-   - Oui, Aspose.Email prend en charge le chargement d'e-mails à partir de diverses sources, notamment les serveurs IMAP et POP3.
+**Puis-je charger des e-mails directement depuis un serveur à l'aide d'Aspose.Email pour .NET ?**  
+Oui, Aspose.Email prend en charge le chargement d'e-mails à partir de diverses sources, notamment les serveurs IMAP et POP3.
 
-3. **Comment gérer les pièces jointes volumineuses lors de l'enregistrement au format MHTML ?**
-   - Envisagez de traiter les pièces jointes séparément pour gérer efficacement l’utilisation des ressources.
+**Comment gérer les pièces jointes volumineuses lors de l'enregistrement au format MHTML ?**  
+Envisagez de traiter les pièces jointes séparément pour gérer efficacement l’utilisation des ressources.
 
-4. **Est-il possible de personnaliser davantage l’apparence des fichiers MHT ?**
-   - Oui, vous pouvez styliser vos e-mails à l'aide de CSS dans le fichier MHT pour un look personnalisé.
+**Est-il possible de personnaliser davantage l’apparence des fichiers MHT ?**  
+Oui, vous pouvez styliser vos e-mails à l'aide de CSS dans le fichier MHT pour un look personnalisé.
 
-5. **Quels sont les problèmes courants lors de l’enregistrement d’e-mails au format MHTML ?**
-   - Les problèmes courants incluent des chemins incorrects et des autorisations insuffisantes ; assurez-vous que ces aspects sont correctement configurés.
+**Quels sont les problèmes courants lors de l’enregistrement d’e-mails au format MHTML ?**  
+Les problèmes courants incluent des chemins incorrects et des autorisations insuffisantes ; assurez-vous que ces aspects sont correctement configurés.
 
 ## Ressources
 
@@ -181,11 +176,3 @@ Pour approfondir vos connaissances, explorez les fonctionnalités supplémentair
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer votre implémentation d'Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

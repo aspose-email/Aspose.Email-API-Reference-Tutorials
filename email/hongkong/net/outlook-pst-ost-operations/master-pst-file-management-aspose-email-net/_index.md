@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 檔案管理：逐步指南
 
 ## 介紹
@@ -146,20 +141,20 @@ inbox.ChangeMessages(changeList, updatedProperties);
 
 ## 常見問題部分
 
-1. **什麼是 PST 檔案？**
-   - 個人儲存表 (PST) 檔案儲存 Microsoft Outlook 的電子郵件、聯絡人和行事曆事件。
+**什麼是 PST 檔案？**  
+個人儲存表 (PST) 檔案儲存 Microsoft Outlook 的電子郵件、聯絡人和行事曆事件。
 
-2. **Aspose.Email 可以處理大型 PST 檔案嗎？**
-   - 是的，它透過優化記憶體使用率有效地管理大檔案。
+**Aspose.Email 可以處理大型 PST 檔案嗎？**  
+是的，它透過優化記憶體使用率有效地管理大檔案。
 
-3. **是否支援其他電子郵件格式？**
-   - 當然！ Aspose.Email 支援多種格式，例如 EML、MSG 等。
+**是否支援其他電子郵件格式？**  
+當然！ Aspose.Email 支援多種格式，例如 EML、MSG 等。
 
-4. **如何解決 PST 載入過程中的問題？**
-   - 確保檔案路徑正確並且您的系統具有足夠的權限來存取該檔案。
+**如何解決 PST 載入過程中的問題？**  
+確保檔案路徑正確並且您的系統具有足夠的權限來存取該檔案。
 
-5. **更新可以撤銷嗎？**
-   - 雖然更新通常是永久性的，但在進行更改之前保留備份可以在必要時幫助恢復。
+**更新可以撤銷嗎？**  
+雖然更新通常是永久性的，但在進行更改之前保留備份可以在必要時幫助恢復。
 
 ## 資源
 
@@ -171,11 +166,3 @@ inbox.ChangeMessages(changeList, updatedProperties);
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/email/10)
 
 有了本指南，您就能順利掌握使用 Aspose.Email for .NET 管理 PST 檔案的方法了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

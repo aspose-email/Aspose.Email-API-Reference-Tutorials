@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بخادم Exchange باستخدام EWS مع Aspose.Email لـ Java
 
 ## مقدمة
@@ -177,11 +172,3 @@ A4: على الرغم من أن Aspose.Email قوي، اتبع دائمًا أف
 - [انضم إلى منتدى المجتمع للحصول على الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ بتنفيذ اتصال خادم Exchange الخاص بك بثقة، ولا تنسَ الانضمام إلى منتدى مجتمع Aspose إذا كانت لديك أي أسئلة أخرى. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

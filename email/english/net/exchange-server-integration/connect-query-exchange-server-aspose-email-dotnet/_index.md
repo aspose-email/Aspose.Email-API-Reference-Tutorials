@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect and Query Exchange Server Using Aspose.Email for .NET
 
 Welcome to our comprehensive guide on connecting to the Exchange Web Service (EWS) using Aspose.Email for .NET. This tutorial is perfect for developers seeking to automate email tasks or system administrators aiming to enhance server capabilities.
@@ -170,16 +165,21 @@ In this tutorial, we explored how to connect to Exchange Web Services using Aspo
 To continue your journey with Aspose.Email, explore other features like calendar integration or attachment handling. We encourage you to implement these solutions in your projects and see how they enhance efficiency.
 
 ## FAQ Section
-1. **How do I set up my environment for using Aspose.Email?**
-   - Install the library via .NET CLI or Package Manager Console as shown earlier, and ensure you have access to an Exchange server with EWS enabled.
-2. **Can I connect to any version of Exchange Server?**
-   - Yes, but ensure your server supports EWS and meets any specific requirements for authentication and connectivity.
-3. **What are some common issues when connecting to EWS?**
-   - Incorrect credentials or network restrictions can prevent a successful connection. Ensure all details are correct and consult your IT department if necessary.
-4. **How do I troubleshoot query failures in ExchangeQueryBuilder?**
-   - Double-check the criteria set in `ExchangeQueryBuilder` for any syntax errors or logical issues that may cause unexpected results.
-5. **Is there support available for Aspose.Email users?**
-   - Yes, visit [Aspose Support](https://forum.aspose.com/c/email/10) for help with specific questions or troubleshooting assistance.
+
+**How do I set up my environment for using Aspose.Email?**  
+Install the library via .NET CLI or Package Manager Console as shown earlier, and ensure you have access to an Exchange server with EWS enabled.
+
+**Can I connect to any version of Exchange Server?**  
+Yes, but ensure your server supports EWS and meets any specific requirements for authentication and connectivity.
+
+**What are some common issues when connecting to EWS?**  
+Incorrect credentials or network restrictions can prevent a successful connection. Ensure all details are correct and consult your IT department if necessary.
+
+**How do I troubleshoot query failures in ExchangeQueryBuilder?**  
+Double-check the criteria set in `ExchangeQueryBuilder` for any syntax errors or logical issues that may cause unexpected results.
+
+**Is there support available for Aspose.Email users?**  
+Yes, visit [Aspose Support](https://forum.aspose.com/c/email/10) for help with specific questions or troubleshooting assistance.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ To continue your journey with Aspose.Email, explore other features like calendar
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 We hope this guide has been helpful. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET for Google OAuth and Calendar Management
 
 ## Introduction
@@ -184,25 +179,22 @@ This tutorial covered setting up Aspose.Email for .NET, implementing Google OAut
 For further exploration, consider diving deeper into the [Aspose.Email documentation](https://reference.aspose.com/email/net/) or exploring advanced features like handling attachments and emails.
 
 ## FAQ Section
-1. **What is Aspose.Email?**
-   - A .NET library that simplifies email creation, manipulation, and management.
-2. **How do I obtain OAuth credentials for Google?**
-   - Create a project in the Google Cloud Console to get client ID and secret.
-3. **Can I manage multiple calendars with Aspose.Email?**
-   - Yes, you can create, fetch, and update multiple calendars per user.
-4. **What are common issues when using Aspose.Email for OAuth?**
-   - Ensure credentials are correct; tokens must be refreshed periodically.
-5. **How do I handle email attachments with Aspose.Email?**
-   - Use the library's attachment handling methods to add or retrieve attachments efficiently.
+
+**What is Aspose.Email?**  
+A .NET library that simplifies email creation, manipulation, and management.
+
+**How do I obtain OAuth credentials for Google?**  
+Create a project in the Google Cloud Console to get client ID and secret.
+
+**Can I manage multiple calendars with Aspose.Email?**  
+Yes, you can create, fetch, and update multiple calendars per user.
+
+**What are common issues when using Aspose.Email for OAuth?**  
+Ensure credentials are correct; tokens must be refreshed periodically.
+
+**How do I handle email attachments with Aspose.Email?**  
+Use the library's attachment handling methods to add or retrieve attachments efficiently.
 
 ## Resources
 - **Documentation:** [Aspose Email Documentation](https://reference.aspose.com/email/net/)
 - **Download:** [Aspose Email Release Notes](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

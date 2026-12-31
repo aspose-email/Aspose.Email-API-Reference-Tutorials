@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して EML を HTML 本文付きの MSG に変換する: 包括的なガイド
 
 ## 導入
@@ -113,20 +108,21 @@ Aspose.Email を使用する場合は、次のベスト プラクティスを考
 さらに詳しく調べるには、Aspose.Email の他の機能を調べたり、既存のシステムと統合したりすることを検討してください。
 
 ## FAQセクション
-**Q1: EML 形式と MSG 形式の違いは何ですか?**
-- **答え:** EML ファイルは通常、個々の電子メール メッセージに使用されますが、MSG 形式は Microsoft Outlook に固有であり、追加のメタデータが含まれます。
 
-**Q2: 変換中に HTML フォーマットが保持されるようにするにはどうすればよいですか?**
-- **答え:** セット `ForcedRtfBodyForAppointment` あなたの `MapiConversionOptions`。
+**Q1: EML 形式と MSG 形式の違いは何ですか?**  
+EML ファイルは通常、個々の電子メール メッセージに使用されますが、MSG 形式は Microsoft Outlook に固有であり、追加のメタデータが含まれます。
 
-**Q3: Aspose.Email は EML から MSG への変換中に添付ファイルを処理できますか?**
-- **答え:** はい、電子メールの添付ファイルの変換をシームレスにサポートします。
+**Q2: 変換中に HTML フォーマットが保持されるようにするにはどうすればよいですか?**  
+セット `ForcedRtfBodyForAppointment` あなたの `MapiConversionOptions`。
 
-**Q4: 変換したメールが破損しているように見える場合はどうすればよいですか?**
-- **答え:** 正しいファイル パスを使用していること、およびオプションが正しく設定されていることを確認してください。
+**Q3: Aspose.Email は EML から MSG への変換中に添付ファイルを処理できますか?**  
+はい、電子メールの添付ファイルの変換をシームレスにサポートします。
 
-**Q5: Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-- **答え:** 訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) リクエストするにはページをご覧ください。
+**Q4: 変換したメールが破損しているように見える場合はどうすればよいですか?**  
+正しいファイル パスを使用していること、およびオプションが正しく設定されていることを確認してください。
+
+**Q5: Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) リクエストするにはページをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -137,11 +133,3 @@ Aspose.Email を使用する場合は、次のベスト プラクティスを考
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET で電子メール変換の旅を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

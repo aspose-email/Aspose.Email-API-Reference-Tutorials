@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和儲存 Outlook 便箋
 
 ## 介紹
@@ -132,16 +127,21 @@ note3.Save(outputDir + "MapiNote_out.msg");
 請隨意探索 Aspose.Email 庫的更多功能，例如電子郵件處理或日曆集成，以釋放項目的更多潛力。
 
 ## 常見問題部分
-1. **什麼是 MAPI 註釋？**
-   MAPI 註解是 Outlook 中的一種項目類型，可快速記錄具有可自訂屬性的註解。
-2. **我可以動態更改註解顏色嗎？**
-   是的，您可以根據具體情況或要求設定不同的顏色。
-3. **是否可以將筆記儲存為 MSG 以外的格式？**
-   目前，保存為 `.msg` 使用 Aspose.Email for .NET 可以輕鬆處理文件。
-4. **儲存筆記時如何處理錯誤？**
-   在周圍實作 try-catch 區塊 `Save` 方法來優雅地管理潛在的異常。
-5. **這種方法可以用於 Web 應用程式嗎？**
-   是的，但請確保您的伺服器環境支援必要的 .NET 框架版本和相依性。
+
+**什麼是 MAPI 註釋？**  
+MAPI 註解是 Outlook 中的一種項目類型，可快速記錄具有可自訂屬性的註解。
+
+**我可以動態更改註解顏色嗎？**  
+是的，您可以根據具體情況或要求設定不同的顏色。
+
+**是否可以將筆記儲存為 MSG 以外的格式？**  
+目前，保存為 `.msg` 使用 Aspose.Email for .NET 可以輕鬆處理文件。
+
+**儲存筆記時如何處理錯誤？**  
+在周圍實作 try-catch 區塊 `Save` 方法來優雅地管理潛在的異常。
+
+**這種方法可以用於 Web 應用程式嗎？**  
+是的，但請確保您的伺服器環境支援必要的 .NET 框架版本和相依性。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -152,11 +152,3 @@ note3.Save(outputDir + "MapiNote_out.msg");
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 現在，繼續在您的專案中實施此解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

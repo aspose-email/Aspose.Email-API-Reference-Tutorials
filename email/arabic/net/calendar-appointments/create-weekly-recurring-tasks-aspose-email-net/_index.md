@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مهام متكررة أسبوعيًا باستخدام Aspose.Email .NET للتقويم والمواعيد
 
 ## مقدمة
@@ -196,11 +191,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - تجربة أنماط التكرار المختلفة.
 - استكشف الميزات الأخرى لـ Aspose.Email للحصول على وظائف إضافية.
 - شارك هذا الحل ضمن فريقك أو مؤسستك لتوسيع نطاق تأثيره.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

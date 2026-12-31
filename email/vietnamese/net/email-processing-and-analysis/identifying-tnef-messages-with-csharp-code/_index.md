@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định tin nhắn TNEF bằng mã C#
-
 
 Aspose.Email for .NET là một thư viện mạnh mẽ cung cấp hỗ trợ toàn diện để làm việc với nhiều định dạng và giao thức email khác nhau trong C#. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách xác định các tin nhắn TNEF (Transport Neutral Encapsulation Format) bằng mã C# và thư viện Aspose.Email. TNEF là một định dạng email độc quyền được Microsoft Outlook sử dụng để đóng gói văn bản phong phú và tệp đính kèm trong các tin nhắn email.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Xử lý các tệp đính kèm trong tin nhắn TNEF
 
 Tin nhắn TNEF thường chứa tệp đính kèm. Để trích xuất và lưu các tệp đính kèm này, bạn có thể sử dụng mã sau:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 Trong hướng dẫn này, chúng tôi đã khám phá cách xác định tin nhắn TNEF bằng mã C# và thư viện Aspose.Email cho .NET. Chúng tôi đã học cách tải tin nhắn email, xác định xem chúng có phải là tin nhắn TNEF không, trích xuất văn bản và tệp đính kèm, thậm chí chuyển đổi TNEF sang các định dạng chuẩn. Bằng cách làm theo các bước này, bạn có thể làm việc hiệu quả với tin nhắn TNEF và đảm bảo khả năng tương thích giữa các ứng dụng email khác nhau.
 
-
 ## Câu hỏi thường gặp
 
 ### Làm thế nào để cài đặt thư viện Aspose.Email cho .NET?
@@ -112,11 +103,3 @@ Có, bạn có thể tìm thấy tài liệu chi tiết và mẫu mã về cách
 ### Aspose.Email có thể xử lý email trên nhiều nền tảng khác nhau không?
 
 Hoàn toàn đúng, Aspose.Email là một thư viện đa nền tảng có thể được sử dụng để phát triển các ứng dụng trên nhiều nền tảng khác nhau, bao gồm Windows, macOS và Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

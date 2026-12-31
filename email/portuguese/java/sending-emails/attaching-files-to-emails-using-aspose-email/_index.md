@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anexando arquivos a e-mails usando Aspose.Email
 
 ## Introdução
@@ -142,11 +136,3 @@ Caso tenha alguma dúvida ou precise de ajuda, entre em contato.
 
 ### Há limitações de tamanho para anexos de e-mail?
    Servidores e clientes de e-mail podem ter limitações de tamanho para anexos. Certifique-se de que seus anexos estejam dentro dos limites de tamanho aceitáveis para evitar problemas com o envio ou recebimento de e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में Aspose.Email और POP3 का उपयोग करके ईमेल हेडर कैसे प्राप्त करें: एक व्यापक गाइड
 
 ## परिचय
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Pop3Client इंस्टैंस आरंभ करें
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

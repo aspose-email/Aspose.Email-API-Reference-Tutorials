@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 將 PST 郵件儲存到串流和文件
 
 ## 介紹
@@ -185,20 +180,20 @@ license.setLicense("path/to/your/license.lic");
 
 ## 常見問題部分
 
-1. **如何有效處理大型 PST 檔案？**
-   - 使用串流技術批次處理訊息，減少記憶體開銷。
+**如何有效處理大型 PST 檔案？**  
+使用串流技術批次處理訊息，減少記憶體開銷。
 
-2. **我可以從「我的收件匣」以外的資料夾中儲存電子郵件嗎？**
-   - 是的，調整程式碼中的資料夾路徑以存取不同的子資料夾。
+**我可以從「我的收件匣」以外的資料夾中儲存電子郵件嗎？**  
+是的，調整程式碼中的資料夾路徑以存取不同的子資料夾。
 
-3. **如果郵件主題包含無效的檔案名稱符號怎麼辦？**
-   - 實作清理邏輯，在將無效字元用作檔案名稱之前替換或刪除它們。
+**如果郵件主題包含無效的檔案名稱符號怎麼辦？**  
+實作清理邏輯，在將無效字元用作檔案名稱之前替換或刪除它們。
 
-4. **保存訊息時如何處理異常？**
-   - 在檔案操作周圍使用 try-catch 區塊並記錄錯誤以進行故障排除。
+**保存訊息時如何處理異常？**  
+在檔案操作周圍使用 try-catch 區塊並記錄錯誤以進行故障排除。
 
-5. **Aspose.Email 適合企業應用程式嗎？**
-   - 當然，其可擴展的架構使其成為大規模電子郵件處理任務的理想選擇。
+**Aspose.Email 適合企業應用程式嗎？**  
+當然，其可擴展的架構使其成為大規模電子郵件處理任務的理想選擇。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
@@ -209,11 +204,3 @@ license.setLicense("path/to/your/license.lic");
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for Java 之旅並簡化您的電子郵件管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

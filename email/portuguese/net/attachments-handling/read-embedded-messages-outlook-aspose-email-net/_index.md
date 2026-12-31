@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ler uma mensagem incorporada do Outlook a partir de um anexo MAPI usando Aspose.Email para .NET
 
 ## Introdução
@@ -182,20 +177,20 @@ Pronto para implementar essas soluções? Explore a biblioteca Aspose.Email hoje
 
 ## Seção de perguntas frequentes
 
-1. **O que é um anexo MAPI?**
-   - Um anexo MAPI é uma parte de uma mensagem de e-mail que pode conter vários tipos de dados, incluindo mensagens ou documentos incorporados.
-  
-2. **Como lidar com grandes quantidades de e-mails de forma eficiente com o Aspose.Email?**
-   - Use técnicas de processamento em lote e otimize o manuseio de arquivos para gerenciar recursos de forma eficaz.
+**O que é um anexo MAPI?**  
+Um anexo MAPI é uma parte de uma mensagem de e-mail que pode conter vários tipos de dados, incluindo mensagens ou documentos incorporados.
 
-3. **Posso ler anexos não incorporados usando o Aspose.Email?**
-   - Sim, o Aspose.Email suporta a leitura de todos os tipos de anexos em mensagens MAPI.
-  
-4. **Quais são as limitações de uma licença de teste gratuita para o Aspose.Email?**
-   - O teste gratuito pode impor limites de uso em chamadas de API e recursos acessíveis dentro desse período.
+**Como lidar com grandes quantidades de e-mails de forma eficiente com o Aspose.Email?**  
+Use técnicas de processamento em lote e otimize o manuseio de arquivos para gerenciar recursos de forma eficaz.
 
-5. **Como posso integrar o Aspose.Email com outros sistemas?**
-   - Use as robustas APIs .NET da Aspose para criar integrações com sistemas existentes de processamento de e-mail, CRM ou gerenciamento de dados.
+**Posso ler anexos não incorporados usando o Aspose.Email?**  
+Sim, o Aspose.Email suporta a leitura de todos os tipos de anexos em mensagens MAPI.
+
+**Quais são as limitações de uma licença de teste gratuita para o Aspose.Email?**  
+O teste gratuito pode impor limites de uso em chamadas de API e recursos acessíveis dentro desse período.
+
+**Como posso integrar o Aspose.Email com outros sistemas?**  
+Use as robustas APIs .NET da Aspose para criar integrações com sistemas existentes de processamento de e-mail, CRM ou gerenciamento de dados.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -204,11 +199,3 @@ Pronto para implementar essas soluções? Explore a biblioteca Aspose.Email hoje
 - [Versão de teste gratuita](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

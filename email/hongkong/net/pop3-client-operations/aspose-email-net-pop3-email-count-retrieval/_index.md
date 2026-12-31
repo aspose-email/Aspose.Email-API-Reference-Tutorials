@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 和 POP3 檢索電子郵件數量：綜合指南
 
 ## 介紹
@@ -77,11 +72,4 @@ using Aspose.Email.Clients.Pop3;
 建立一個實例 `Pop3Client` 您的 POP3 伺服器詳細資訊：
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

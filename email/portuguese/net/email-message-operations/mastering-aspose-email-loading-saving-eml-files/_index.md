@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e salvar arquivos EML com Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -173,27 +168,24 @@ Para garantir o desempenho ideal ao trabalhar com Aspose.Email:
 Agora você tem uma base sólida para lidar com dados de e-mail usando o Aspose.Email para .NET. Desde carregar e exibir arquivos EML até salvá-los em diversos formatos, você está preparado para integrar essas funcionalidades aos seus aplicativos de forma eficaz. Considere explorar mais recursos do Aspose.Email ou integrá-lo a outros sistemas para aprimorar suas soluções. As possibilidades são vastas!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com anexos grandes de e-mail usando o Aspose.Email?**
-   - Usar `message.Attachments` coletar e processar cada anexo individualmente para melhor gerenciamento de memória.
-2. **Posso usar o Aspose.Email com o .NET Core?**
-   - Sim, o Aspose.Email é compatível com aplicativos .NET Framework e .NET Core.
-3. **Existe um limite para o número de e-mails que posso processar de uma vez?**
-   - Embora não haja um limite rígido, o processamento de grandes lotes pode exigir considerações adicionais de gerenciamento de memória.
-4. **Como soluciono problemas de conversão de formato de arquivo?**
-   - Certifique-se de que os arquivos de origem estejam formatados corretamente e verifique as mensagens de erro para problemas específicos relacionados aos métodos Aspose.Email.
-5. **E se o e-mail contiver caracteres não ASCII?**
-   - O Aspose.Email suporta várias codificações, garantindo o manuseio adequado de caracteres internacionais.
+
+**Como lidar com anexos grandes de e-mail usando o Aspose.Email?**  
+Usar `message.Attachments` coletar e processar cada anexo individualmente para melhor gerenciamento de memória.
+
+**Posso usar o Aspose.Email com o .NET Core?**  
+Sim, o Aspose.Email é compatível com aplicativos .NET Framework e .NET Core.
+
+**Existe um limite para o número de e-mails que posso processar de uma vez?**  
+Embora não haja um limite rígido, o processamento de grandes lotes pode exigir considerações adicionais de gerenciamento de memória.
+
+**Como soluciono problemas de conversão de formato de arquivo?**  
+Certifique-se de que os arquivos de origem estejam formatados corretamente e verifique as mensagens de erro para problemas específicos relacionados aos métodos Aspose.Email.
+
+**E se o e-mail contiver caracteres não ASCII?**  
+O Aspose.Email suporta várias codificações, garantindo o manuseio adequado de caracteres internacionais.
 
 ## Recursos
 Para mais exploração:
 - **Documentação:** [Referência do Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Download:** [Últimos lançamentos](https://releases.aspose.com/email/net/)
 - **Comprar:** [Compre Aspose.Email para .NET]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

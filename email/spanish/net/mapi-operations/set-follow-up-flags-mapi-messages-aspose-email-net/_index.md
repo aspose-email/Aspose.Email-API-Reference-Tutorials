@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar indicadores de seguimiento en mensajes MAPI mediante Aspose.Email para .NET
 
 ## Introducción
@@ -172,11 +167,3 @@ A5: Explore funciones adicionales como archivos adjuntos de correo electrónico,
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía, podrá mejorar sus aplicaciones de correo electrónico con potentes funciones de seguimiento mediante Aspose.Email para .NET. ¡Pruebe a implementar estos pasos en su próximo proyecto para comprobar los beneficios de primera mano!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

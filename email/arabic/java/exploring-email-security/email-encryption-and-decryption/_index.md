@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير البريد الإلكتروني وفك تشفيره باستخدام Aspose.Email
-
 
 ## مقدمة
 
@@ -103,11 +96,3 @@ String decryptedBody = encryptedMessage.getBodyText();
 قم بزيارة وثائق واجهة برمجة التطبيقات [هنا](https://reference.aspose.com/email/java/) لمزيد من المعلومات والأمثلة التفصيلية.
 
 الآن أصبح لديك فهم شامل لتشفير وفك تشفير البريد الإلكتروني باستخدام Aspose.Email لجافا. ابدأ بتأمين رسائل بريدك الإلكتروني اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

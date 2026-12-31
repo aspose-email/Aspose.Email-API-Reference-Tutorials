@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ควบคุมการเชื่อมต่อ IMAP และการสอบถามด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -233,11 +228,3 @@ A: ใช่ หลังจากดึงข้อความแล้ว ใ
 - **ดาวน์โหลดห้องสมุด**- [การเผยแพร่อีเมล Aspose](https://releases.aspose.com/email/net/)
 - **ซื้อใบอนุญาต**- [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและอนุญาตใช้งานชั่วคราว**- [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

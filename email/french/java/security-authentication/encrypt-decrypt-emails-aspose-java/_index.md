@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment chiffrer et déchiffrer des e-mails avec Aspose.Email pour Java
 
 ## Introduction
@@ -228,11 +223,3 @@ Suivre ces bonnes pratiques peut aider à maintenir des performances optimales l
 Dans ce tutoriel, vous avez appris à chiffrer et déchiffrer des e-mails avec Aspose.Email pour Java. Vous avez exploré le processus de configuration, les étapes d'implémentation détaillées, les applications pratiques et les considérations de performances. 
 
 Pour améliorer davantage vos compétences, essayez d’intégrer ces fonctionnalités dans une application réelle ou explorez les fonctionnalités supplémentaires fournies par Aspose.Email pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

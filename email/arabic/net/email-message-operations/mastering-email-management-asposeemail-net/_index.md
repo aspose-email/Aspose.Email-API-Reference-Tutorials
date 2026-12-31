@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني باستخدام Aspose.Email .NET: إنشاء وإضافة وإدارة علامات مخصصة في صناديق بريد IMAP
 
 في عالمنا الرقمي المتسارع، تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة عبر خادم IMAP أمرًا بالغ الأهمية للأفراد والشركات على حد سواء. يرشدك هذا البرنامج التعليمي إلى كيفية الاستفادة من قوة Aspose.Email لـ .NET لإنشاء وإضافة وإدارة علامات مخصصة في رسائل البريد الإلكتروني داخل صندوق بريد IMAP. سواءً كنت ترغب في أتمتة سير عمل بريدك الإلكتروني أو ضمان تواصل سلس، يوفر هذا الدليل خطوات شاملة مع أمثلة عملية.
@@ -206,11 +201,3 @@ finally
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك نحو إتقان إدارة البريد الإلكتروني باستخدام Aspose.Email لـ .NET وقم بتغيير طريقة تعاملك مع رسائل البريد الإلكتروني في مؤسستك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

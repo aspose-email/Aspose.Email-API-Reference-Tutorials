@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -61,11 +53,6 @@ url: /tr/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ile pst klasörlerini ve mesajlarını nasıl taşırsınız
 
 Büyük Outlook PST dosyalarını yeniden düzenlemeniz gerektiğinde etkili e-posta yönetimi hayati öneme sahiptir. Bu öğreticide, Aspose.Email for Java ile **pst'yi nasıl taşıyacağınızı** programlı olarak öğrenecek, Outlook'u başlatmadan otomatik temizlik, taşıma ve arşivleme imkanı sağlayacaksınız. Tam API detayları için [Aspose Email Java Reference](https://reference.aspose.com/email/java/) sayfasına bakın.
@@ -129,7 +116,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### Adım 1: PST dosyasını yükleyin
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### Adım 2: Önceden tanımlı klasörlere erişin
 - **Gelen Kutusu klasörü**:  
@@ -137,7 +124,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
     ```  
 - **Silinen Öğeler klasörü**:  
-  ```java
+```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
 FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
 ```  
@@ -197,21 +184,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Adım 2: Tüm alt klasörleri taşıyın
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### PST içinde bir alt klasörün tüm içeriğini başka bir klasöre taşıma
 `moveAllContents` (`moveItem` kullanan özel bir döngü), bir alt klasör içindeki tüm mesajları yeniden konumlandırabilir.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Adım 1: Kaynak ve hedef klasörlere erişin
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Adım 2: Gelen Kutusundan belirli bir alt klasör alın
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Adım 3: Alt klasörün tüm içeriğini taşıyın
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Pratik uygulamalar
 Moving pst klasörlerini ve mesajlarını taşımak aşağıdaki durumlar için faydalıdır:
@@ -266,17 +247,8 @@ A: `moveItem` veya `moveSubfolders` çağrısından sonra, hedef klasörü `getC
 **Test Edilen Versiyon:** Aspose.Email for Java 25.4 (JDK 16)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Email for Java ile PST Mesajlarını Toplu Güncelleme: Kapsamlı Rehber](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [Aspose.Email for Java Kullanarak Outlook PST Mesajlarını Nasıl Çıkarılır: Tam Kılavuz](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Aspose.Email for Java Kullanarak PST Dosyaları Arasında Mesaj Transferi: Kapsamlı Rehber](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

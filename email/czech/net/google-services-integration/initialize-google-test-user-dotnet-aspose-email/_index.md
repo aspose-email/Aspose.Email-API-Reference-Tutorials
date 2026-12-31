@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak inicializovat testovacího uživatele Google v .NET pomocí Aspose.Email pro bezproblémovou integraci e-mailů
 
 ## Zavedení
@@ -200,11 +195,3 @@ Pro další zkoumání zvažte hlouběji se ponořit do komplexních funkcí Asp
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu s Aspose.Email pro .NET ještě dnes a odemkněte nové možnosti v integraci e-mailů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

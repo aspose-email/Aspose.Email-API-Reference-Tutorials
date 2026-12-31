@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak E-posta Ekleri Ekleme
-
 
 ## E-posta Eklerine ve .NET için Aspose.Email'e Giriş
 
@@ -100,11 +93,3 @@ Kesinlikle! MailMessage sınıfının Gövde, Konu ve ekler gibi çeşitli özel
 ### Aspose.Email for .NET'in ücretsiz deneme sürümü mevcut mu?
 
 Evet, satın alma işlemi yapmadan önce özelliklerini keşfetmek için Aspose.Email for .NET'in ücretsiz deneme sürümünü indirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

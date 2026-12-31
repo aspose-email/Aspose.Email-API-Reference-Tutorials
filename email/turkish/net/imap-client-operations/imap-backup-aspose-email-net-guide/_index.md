@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir IMAP sunucusundan e-postaları nasıl etkili bir şekilde yedekleyeceğinizi öğrenin. Bu kılavuz bağlantı kurulumunu, klasör yedeklemesini ve performans optimizasyonunu kapsar."
-"title": "Aspose.Email for .NET ile IMAP Yedekleme&#58; Güvenli E-posta Arşivleme için Geliştirici Kılavuzu"
+"title": "Aspose.Email for .NET ile IMAP Yedekleme: Güvenli E-posta Arşivleme için Geliştirici Kılavuzu"
 "url": "/tr/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile IMAP Yedeklemesi Nasıl Uygulanır: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -193,20 +188,20 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak bir IMAP sunucusuna 
 
 ## SSS Bölümü
 
-1. **IMAP'ta kimlik doğrulama hatalarıyla baş etmenin en iyi yolu nedir?**
-   - E-posta hesabınızda kimlik bilgilerinizin doğru olduğundan ve iki faktörlü kimlik doğrulama ayarlarının düzgün şekilde yapılandırıldığından emin olun.
+**IMAP'ta kimlik doğrulama hatalarıyla baş etmenin en iyi yolu nedir?**  
+E-posta hesabınızda kimlik bilgilerinizin doğru olduğundan ve iki faktörlü kimlik doğrulama ayarlarının düzgün şekilde yapılandırıldığından emin olun.
 
-2. **Büyük posta kutuları için yedekleme performansını nasıl optimize edebilirim?**
-   - Çoklu bağlantı modunu kullanın, varsa toplu boyutlarını ayarlayın ve ağ bant genişliği kısıtlamalarını göz önünde bulundurun.
+**Büyük posta kutuları için yedekleme performansını nasıl optimize edebilirim?**  
+Çoklu bağlantı modunu kullanın, varsa toplu boyutlarını ayarlayın ve ağ bant genişliği kısıtlamalarını göz önünde bulundurun.
 
-3. **Aspose.Email farklı IMAP sunucu yapılandırmalarını işleyebilir mi?**
-   - Evet, farklı sunucu gereksinimlerini karşılamak için çeşitli güvenlik seçeneklerini ve bağlantı ayarlarını destekler.
+**Aspose.Email farklı IMAP sunucu yapılandırmalarını işleyebilir mi?**  
+Evet, farklı sunucu gereksinimlerini karşılamak için çeşitli güvenlik seçeneklerini ve bağlantı ayarlarını destekler.
 
-4. **Birden fazla hesaba ait e-postaları aynı anda yedeklemek mümkün müdür?**
-   - Tek bir işlemde doğrudan desteklenmese de, çoklu iş parçacığı tekniklerini kullanarak her hesap için paralel işleme uygulayabilirsiniz.
+**Birden fazla hesaba ait e-postaları aynı anda yedeklemek mümkün müdür?**  
+Tek bir işlemde doğrudan desteklenmese de, çoklu iş parçacığı tekniklerini kullanarak her hesap için paralel işleme uygulayabilirsiniz.
 
-5. **Yedekleme işlemi yarıda kalırsa ne yapmalıyım?**
-   - Belirli sorunlar için hata günlüklerini inceleyin ve PST dosyası oluşturma için yeterli disk alanının mevcut olduğundan emin olun.
+**Yedekleme işlemi yarıda kalırsa ne yapmalıyım?**  
+Belirli sorunlar için hata günlüklerini inceleyin ve PST dosyası oluşturma için yeterli disk alanının mevcut olduğundan emin olun.
 
 ## Kaynaklar
 
@@ -218,11 +213,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak bir IMAP sunucusuna 
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu güçlü e-posta yönetim yeteneklerini bugün .NET uygulamalarınızda uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

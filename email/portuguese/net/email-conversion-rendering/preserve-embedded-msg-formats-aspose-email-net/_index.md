@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como preservar formatos de mensagens incorporados ao carregar e-mails no .NET com Aspose.Email
 
 ## Introdução
@@ -122,20 +117,20 @@ Pronto para se aprofundar? Implemente esta solução em seus projetos e explore 
 
 ## Seção de perguntas frequentes
 
-1. **Como o Aspose.Email lida com arquivos de e-mail grandes de forma eficiente?**
-   - O Aspose.Email foi projetado para gerenciar grandes conjuntos de dados com uso otimizado de recursos, garantindo o mínimo de consumo de memória.
+**Como o Aspose.Email lida com arquivos de e-mail grandes de forma eficiente?**  
+O Aspose.Email foi projetado para gerenciar grandes conjuntos de dados com uso otimizado de recursos, garantindo o mínimo de consumo de memória.
 
-2. **Posso usar o Aspose.Email para processamento em lote de e-mails?**
-   - Sim, ele suporta operações em lote que podem ser agendadas ou acionadas conforme necessário.
+**Posso usar o Aspose.Email para processamento em lote de e-mails?**  
+Sim, ele suporta operações em lote que podem ser agendadas ou acionadas conforme necessário.
 
-3. **Há suporte para outros formatos de e-mail além de MSG e EML?**
-   - Com certeza! O Aspose.Email suporta uma ampla variedade de formatos, incluindo PST, OST e muito mais.
+**Há suporte para outros formatos de e-mail além de MSG e EML?**  
+Com certeza! O Aspose.Email suporta uma ampla variedade de formatos, incluindo PST, OST e muito mais.
 
-4. **E se eu tiver problemas com a preservação de mensagens incorporadas?**
-   - Certifique-se de que está usando a versão mais recente e verifique o [fórum de suporte](https://forum.aspose.com/c/email/10) para orientação.
+**E se eu tiver problemas com a preservação de mensagens incorporadas?**  
+Certifique-se de que está usando a versão mais recente e verifique o [fórum de suporte](https://forum.aspose.com/c/email/10) para orientação.
 
-5. **O Aspose.Email pode ser integrado a outras bibliotecas ou estruturas .NET?**
-   - Sim, ele é altamente compatível com bibliotecas .NET populares e pode ser integrado a arquiteturas de sistemas mais amplas.
+**O Aspose.Email pode ser integrado a outras bibliotecas ou estruturas .NET?**  
+Sim, ele é altamente compatível com bibliotecas .NET populares e pode ser integrado a arquiteturas de sistemas mais amplas.
 
 ## Recursos
 
@@ -145,11 +140,3 @@ Pronto para se aprofundar? Implemente esta solução em seus projetos e explore 
 - **Teste grátis**: Teste o Aspose.Email com uma avaliação gratuita baixando-o [aqui](https://releases.aspose.com/email/net/).
 - **Licença Temporária**: Solicite uma licença temporária para explorar todos os recursos [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**:Para quaisquer dúvidas ou problemas, visite o [fórum de suporte](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

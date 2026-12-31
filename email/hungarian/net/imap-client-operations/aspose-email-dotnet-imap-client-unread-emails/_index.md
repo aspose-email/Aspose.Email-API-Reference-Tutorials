@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan állíthat be egy IMAP-klienst az Aspose.Email for .NET használatával az olvasatlan e-mailek hatékony kezeléséhez ebből az átfogó útmutatóból."
-"title": "Aspose.Email .NET mesterprogram&#58; Hatékonyan lekérheti az olvasatlan e-maileket IMAP-on keresztül"
+"title": "Aspose.Email .NET mesterprogram: Hatékonyan lekérheti az olvasatlan e-maileket IMAP-on keresztül"
 "url": "/hu/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása: Olvasatlan e-mailek hatékony lekérése IMAP-on keresztül
 
 ## Bevezetés
@@ -194,22 +189,14 @@ Készségeid további fejlesztéséhez érdemes lehet felfedezni az Aspose.Email
 
 ## GYIK szekció
 
-1. **Mi a különbség a TLS és az SSL között?**
-   - Mindkettő titkosítási protokoll; azonban a TLS az SSL biztonságosabb változata.
+**Mi a különbség a TLS és az SSL között?**  
+Mindkettő titkosítási protokoll; azonban a TLS az SSL biztonságosabb változata.
 
-2. **Használhatom az Aspose.Email for .NET-et más e-mail protokollokkal, például a POP3-mal?**
-   - Igen, az Aspose.Email számos protokollt támogat, beleértve a POP3-at, az SMTP-t és az Exchange Web Services-t (EWS).
+**Használhatom az Aspose.Email for .NET-et más e-mail protokollokkal, például a POP3-mal?**  
+Igen, az Aspose.Email számos protokollt támogat, beleértve a POP3-at, az SMTP-t és az Exchange Web Services-t (EWS).
 
-3. **Hogyan kezeljem az IMAP-kiszolgálóhoz való csatlakozáskor fellépő hibákat?**
-   - Használjon try-catch blokkokat a kivételek kezelésére és az újrapróbálkozási logika megvalósítására a hálózattal kapcsolatos problémák esetén.
+**Hogyan kezeljem az IMAP-kiszolgálóhoz való csatlakozáskor fellépő hibákat?**  
+Használjon try-catch blokkokat a kivételek kezelésére és az újrapróbálkozási logika megvalósítására a hálózattal kapcsolatos problémák esetén.
 
-4. **Lehetséges mellékleteket letölteni az Aspose.Email .NET segítségével?**
-   - Természetesen! Az Aspose.Email API-jával letöltheted és mentheted az e-mail mellékleteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Lehetséges mellékleteket letölteni az Aspose.Email .NET segítségével?**  
+Természetesen! Az Aspose.Email API-jával letöltheted és mentheted az e-mail mellékleteket.

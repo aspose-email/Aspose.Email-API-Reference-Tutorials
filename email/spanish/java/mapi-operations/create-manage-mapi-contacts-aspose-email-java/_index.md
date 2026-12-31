@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear, guardar y administrar contactos MAPI en Java con Aspose.Email. Mejore la gestión de contactos de sus aplicaciones."
-"title": "Domine los contactos MAPI con Aspose.Email para Java&#58; una guía completa"
+"title": "Domine los contactos MAPI con Aspose.Email para Java: una guía completa"
 "url": "/es/java/mapi-operations/create-manage-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los contactos MAPI con Aspose.Email para Java
 
 ## Introducción
@@ -223,11 +218,3 @@ En este tutorial, aprendiste a crear, guardar, cargar y administrar contactos MA
 
 ## Recursos
 - **Documentación**:Explore guías completas en el sitio de documentación oficial de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

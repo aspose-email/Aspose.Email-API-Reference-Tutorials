@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối với máy chủ POP3 bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm việc xây dựng các truy vấn email phức tạp và các ứng dụng thực tế."
-"title": "Thu thập Email chuyên nghiệp với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện về tích hợp POP3"
+"title": "Thu thập Email chuyên nghiệp với Aspose.Email cho .NET: Hướng dẫn toàn diện về tích hợp POP3"
 "url": "/vi/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thu thập Email chính xác với Aspose.Email cho .NET: Hướng dẫn toàn diện về tích hợp POP3
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ A5: Aspose.Email cũng hỗ trợ tích hợp IMAP; tham khảo tài liệu củ
 - **Tải về**: Nhận phiên bản mới nhất của Aspose.Email cho .NET từ [Trang phát hành](https://releases.aspose.com/email/net/)
 - **Mua**: Mua giấy phép hoặc dùng thử miễn phí tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Tải xuống và thử nghiệm Aspose.Email cho .NET bằng liên kết này: [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

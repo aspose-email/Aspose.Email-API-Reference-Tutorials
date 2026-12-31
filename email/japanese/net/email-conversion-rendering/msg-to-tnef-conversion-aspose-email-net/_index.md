@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MSG を TNEF に変換する: 包括的なガイド
 
 ## 導入
@@ -136,26 +131,23 @@ Aspose.Email を使用する場合:
 **試す準備はできましたか?** これらのソリューションをプロジェクトに実装し、シームレスな電子メール変換を体験してください。
 
 ## FAQセクション
-1. **TNEF とは何ですか? また、なぜ使用するのですか?**
-   - TNEF (Transport Neutral Encapsulation Format) は、すべてのリッチ コンテンツを電子メール内にカプセル化し、転送中にデータが失われないようにします。
-2. **TNEF に変換するときに大きな添付ファイルをどのように処理すればよいですか?**
-   - システムに十分なメモリがあることを確認し、オブジェクトを適切に破棄してリソースを効率的に管理します。
-3. **Aspose.Email は MSG 以外の形式の電子メールを変換できますか?**
-   - はい、読み込みと保存の操作では幅広い電子メール形式をサポートしています。
-4. **Aspose.Email のライセンス オプションは何ですか?**
-   - まずは無料トライアルまたは一時ライセンスから始め、長期間使用したい場合はフルライセンスを購入してください。
-5. **問題が発生した場合、どこでサポートを受けられますか?**
-   - 訪問 [Aspose メールフォーラム](https://forum.aspose.com/c/email/10) コミュニティ サポートとトラブルシューティングのヒントについては、こちらをご覧ください。
+
+**TNEF とは何ですか? また、なぜ使用するのですか?**  
+TNEF (Transport Neutral Encapsulation Format) は、すべてのリッチ コンテンツを電子メール内にカプセル化し、転送中にデータが失われないようにします。
+
+**TNEF に変換するときに大きな添付ファイルをどのように処理すればよいですか?**  
+システムに十分なメモリがあることを確認し、オブジェクトを適切に破棄してリソースを効率的に管理します。
+
+**Aspose.Email は MSG 以外の形式の電子メールを変換できますか?**  
+はい、読み込みと保存の操作では幅広い電子メール形式をサポートしています。
+
+**Aspose.Email のライセンス オプションは何ですか?**  
+まずは無料トライアルまたは一時ライセンスから始め、長期間使用したい場合はフルライセンスを購入してください。
+
+**問題が発生した場合、どこでサポートを受けられますか?**  
+訪問 [Aspose メールフォーラム](https://forum.aspose.com/c/email/10) コミュニティ サポートとトラブルシューティングのヒントについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** 詳細なガイドをご覧ください [Aspose.Email ドキュメント](https://reference。aspose.com/email/net/).
 - **ダウンロード：** 最新バージョンを入手するには [Aspose リリース](https://releases。aspose.com/email/net/).
 - **購入と試用:** ライセンスオプションの詳細については、 [Aspose 購入](https://purchase.aspose.com/buy) そして [無料トライアル](https://releases。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

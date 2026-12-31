@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Outlook वितरण सूचियाँ कैसे पढ़ें: एक संपूर्ण मार्गदर्शिका
 
 ईमेल प्रबंधन और स्वचालन के गतिशील परिदृश्य में, Microsoft Outlook के भीतर वितरण सूचियों को प्रभावी ढंग से संभालना, विशेष रूप से PST फ़ाइलों से, चुनौतीपूर्ण हो सकता है। चाहे आप एंटरप्राइज़ डेवलपर हों या .NET डेवलपमेंट में शुरुआती हों, इस कार्य में महारत हासिल करना निर्बाध संचार वर्कफ़्लो के लिए आवश्यक है। यह व्यापक मार्गदर्शिका आपको .NET के लिए Aspose.Email का उपयोग करके PST फ़ाइलों से वितरण सूचियों को कुशलतापूर्वक पढ़ने के बारे में बताती है।
@@ -58,11 +53,3 @@ Aspose.Email का प्रभावी ढंग से उपयोग क�
    - इनपुट और आउटपुट निर्देशिकाओं को परिभाषित करें, यह सुनिश्चित करते हुए कि वे मौजूद हैं:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

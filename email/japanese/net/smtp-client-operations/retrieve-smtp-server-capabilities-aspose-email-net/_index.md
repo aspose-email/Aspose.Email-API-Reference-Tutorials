@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して SMTP サーバー機能を取得する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -171,27 +166,23 @@ Aspose.Email for .NET を使用する際に最適なパフォーマンスを確�
 
 ## FAQセクション
 
-1. **SMTP サーバーへの接続時にタイムアウト エラーが発生した場合はどうなりますか?**
-   - ネットワーク設定で指定されたポートでの送信接続が許可されており、ファイアウォールの制限がないことを確認します。
-2. **Aspose.Email for .NET は商用アプリケーションで使用できますか?**
-   - はい、ただし無料トライアルで評価した後、本番環境での使用にはライセンスを購入する必要があります。
-3. **接続時に SSL 証明書検証エラーを処理するにはどうすればよいですか?**
-   - システムの日付と時刻が正確であることを確認し、必要に応じてカスタム証明書検証ロジックの実装を検討してください。
-4. **Aspose.Email はどのバージョンの .NET Framework または Core をサポートしていますか?**
-   - Aspose.Email for .NETは幅広い.NETバージョンをサポートしています。 [ドキュメント](https://reference.aspose.com/email/net/) 詳細については。
-5. **Aspose.Email for .NET で問題が発生した場合、サポートを受けることはできますか?**
-   - はい、サポートを受けることができます [サポートフォーラム](https://forum。aspose.com/c/email/10).
+**SMTP サーバーへの接続時にタイムアウト エラーが発生した場合はどうなりますか?**  
+ネットワーク設定で指定されたポートでの送信接続が許可されており、ファイアウォールの制限がないことを確認します。
+
+**Aspose.Email for .NET は商用アプリケーションで使用できますか?**  
+はい、ただし無料トライアルで評価した後、本番環境での使用にはライセンスを購入する必要があります。
+
+**接続時に SSL 証明書検証エラーを処理するにはどうすればよいですか?**  
+システムの日付と時刻が正確であることを確認し、必要に応じてカスタム証明書検証ロジックの実装を検討してください。
+
+**Aspose.Email はどのバージョンの .NET Framework または Core をサポートしていますか?**  
+Aspose.Email for .NETは幅広い.NETバージョンをサポートしています。 [ドキュメント](https://reference.aspose.com/email/net/) 詳細については。
+
+**Aspose.Email for .NET で問題が発生した場合、サポートを受けることはできますか?**  
+はい、サポートを受けることができます [サポートフォーラム](https://forum。aspose.com/c/email/10).
 
 ## リソース
 
 - **ドキュメント**包括的なガイドとAPIリファレンスをご覧ください [Aspose.Email ドキュメント](https://reference。aspose.com/email/net/).
 - **Aspose.Email for .NET をダウンロード**最新バージョンにアクセスするには [リリースページ](https://releases。aspose.com/email/net/).
 - **ライセンスを購入する**ライセンスを取得するには [Aspose 購入ポータル](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

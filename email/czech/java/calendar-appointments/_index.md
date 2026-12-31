@@ -76,10 +76,6 @@ url: /cs/java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování souboru ics java – e‑mailový kalendář a schůzky s Aspose.Email
 
 V tomto tutoriálu se dozvíte, jak **generovat soubor ics java** pomocí Aspose.Email. Ať už vytváříte plánovač schůzek, integrujete se s Microsoft Exchange, nebo jen potřebujete exportovat kalendářová data, provedeme vás kompletním procesem – od vytvoření objektu události až po uložení standardně kompatibilního .ics souboru. Také uvidíte, jak **vytvořit kalendářovou událost java**, kterou lze odeslat, uložit nebo importovat do libovolného kalendářového klienta.
@@ -185,11 +181,3 @@ A: Ano. Načtěte Outlook položku pomocí `MapiMessage.fromFile("appointment.ms
 - [Analyzovat soubor ics java – Číst kalendářové události s Aspose.Email](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Jak exportovat ICS – Nastavit stav – Aspose.Email Java](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [Jak vytvořit kalendářovou položku Java pomocí Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

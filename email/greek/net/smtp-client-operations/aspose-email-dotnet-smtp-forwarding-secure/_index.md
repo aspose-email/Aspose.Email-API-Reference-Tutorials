@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email .NET για ασφαλή προώθηση SMTP και αυτοματοποίηση email
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ private static void SetupSecurityOptions(SmtpClient client)
 - **Αγορά**: [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

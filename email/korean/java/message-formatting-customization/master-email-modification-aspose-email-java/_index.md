@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일 속성을 효율적으로 수정하는 방법을 알아보세요. Java 애플리케이션에서 제목, 본문, 수신자 목록을 업데이트하세요."
-"title": "Aspose.Email for Java를 활용한 이메일 수정 마스터하기&#58; 메시지 서식 및 사용자 지정에 대한 포괄적인 가이드"
+"title": "Aspose.Email for Java를 활용한 이메일 수정 마스터하기: 메시지 서식 및 사용자 지정에 대한 포괄적인 가이드"
 "url": "/ko/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 활용한 이메일 수정 마스터링
 
 ## 소개
@@ -176,20 +171,20 @@ license.setLicense("path/to/your/license.lic");
 
 ## FAQ 섹션(H2)
 
-1. **Java에서 Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - JDK 16 이상이 있는지 확인하고 프로젝트에 라이브러리 종속성을 포함하세요.
+**Java에서 Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+JDK 16 이상이 있는지 확인하고 프로젝트에 라이브러리 종속성을 포함하세요.
 
-2. **이메일 파일을 로드할 때 예외를 어떻게 처리합니까?**
-   - 파일 작업 중에 발생할 수 있는 IOException을 관리하려면 try-catch 블록을 사용합니다.
+**이메일 파일을 로드할 때 예외를 어떻게 처리합니까?**  
+파일 작업 중에 발생할 수 있는 IOException을 관리하려면 try-catch 블록을 사용합니다.
 
-3. **Java용 Aspose.Email로 첨부 파일을 수정할 수 있나요?**
-   - 네, 라이브러리에서 제공하는 메서드를 사용하여 첨부 파일을 조작할 수 있습니다.
+**Java용 Aspose.Email로 첨부 파일을 수정할 수 있나요?**  
+네, 라이브러리에서 제공하는 메서드를 사용하여 첨부 파일을 조작할 수 있습니다.
 
-4. **Aspose.Email을 통해 직접 이메일을 보낼 수 있나요?**
-   - Aspose.Email은 조작과 구문 분석에 중점을 두는 반면, SMTP 클라이언트와의 통합을 통해 전송 기능이 가능합니다.
+**Aspose.Email을 통해 직접 이메일을 보낼 수 있나요?**  
+Aspose.Email은 조작과 구문 분석에 중점을 두는 반면, SMTP 클라이언트와의 통합을 통해 전송 기능이 가능합니다.
 
-5. **대용량 이메일 파일을 처리할 때 메모리 문제를 해결하려면 어떻게 해야 하나요?**
-   - 객체 수명 주기를 신중하게 관리하여 코드를 최적화하고, 이메일을 더 작은 배치로 처리하는 것을 고려하세요.
+**대용량 이메일 파일을 처리할 때 메모리 문제를 해결하려면 어떻게 해야 하나요?**  
+객체 수명 주기를 신중하게 관리하여 코드를 최적화하고, 이메일을 더 작은 배치로 처리하는 것을 고려하세요.
 
 ## 자원
 
@@ -199,11 +194,3 @@ license.setLicense("path/to/your/license.lic");
 - **무료 체험:** [무료 체험판 시작하기](https://releases.aspose.com/email/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

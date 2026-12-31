@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizálja az e-mail-kezelést az Aspose.Email .NET segítségével: Hatékonyan csatlakozhat és kereshet IMAP-kiszolgálókon
 
 ## Bevezetés
@@ -134,15 +129,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan csatlakozhatsz egy IMAP-kiszolgál�
 Készen áll a továbblépésre? Fedezze fel ezen funkciók nagyobb alkalmazásokba való integrálását, vagy az összetettebb feladatok automatizálását további Aspose.Email funkciókkal.
 
 ## GYIK szekció
-1. **Mi az IMAP alapértelmezett portszáma?**
+
+**Mi az IMAP alapértelmezett portszáma?**  
 Az alapértelmezett port a 143-as, de a biztonságos kapcsolatok általában a 993-as portot használják.
-2. **Hogyan kezelhetem az SSL/TLS-t az Aspose.Email-lel?**
+
+**Hogyan kezelhetem az SSL/TLS-t az Aspose.Email-lel?**  
 Konfigurálja a `ImapClient` az SSL igény szerinti engedélyezéséhez: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Rákereshetek a mai napnál régebbi e-mailekre?**
+
+**Rákereshetek a mai napnál régebbi e-mailekre?**  
 Igen, állítsa be a `InternalDate.On` módszer vagy dátumtartományok használata `ImapQueryBuilder`.
-4. **Mi van, ha az IMAP-kiszolgálóm OAuth2-n keresztüli hitelesítést igényel?**
+
+**Mi van, ha az IMAP-kiszolgálóm OAuth2-n keresztüli hitelesítést igényel?**  
 Az Aspose.Email támogatja az OAuth2-t. Végezze el a szükséges lépéseket az OAuth tokenek használatával történő hitelesítéshez.
-5. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
 Használjon kötegelt feldolgozást és optimalizálja a lekérdezéseit, hogy az e-maileket kezelhető darabokban dolgozhassa fel.
 
 ## Erőforrás
@@ -154,11 +154,3 @@ Használjon kötegelt feldolgozást és optimalizálja a lekérdezéseit, hogy a
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el automatizálni e-mail-kezelési feladatait még ma az Aspose.Email for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

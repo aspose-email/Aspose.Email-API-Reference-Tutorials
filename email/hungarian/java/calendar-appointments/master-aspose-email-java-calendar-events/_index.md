@@ -71,11 +71,6 @@ url: /hu/java/calendar-appointments/master-aspose-email-java-calendar-events/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Naptár exportálása PST-be az Aspose.Email for Java segítségével
 
 Ha Java alkalmazást építesz, amelynek meg kell osztania az ütemezési adatokat az Outlookkal, gyakran szükséged lesz a **naptár exportálására PST-be**. Ebben az útmutatóban mindent végigvezetünk, amire szükséged van – egy egyszerű találkozó létrehozásától a résztvevők hozzáadásáig, egészen a események PST-fájlba írásáig, mindezt az Aspose.Email for Java segítségével. A végére egy termék‑kész megoldást kapsz, amely Windows, Linux és macOS rendszereken is működik.
@@ -296,17 +291,8 @@ V: Unicode formátummal (`FileFormatVersion.Unicode`) a PST-fájlok akár 2 TB
 **Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Mesteri Aspose.Email for Java: Outlook PST fájlok hatékony kezelése](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/)
 - [Mesteri naptárelemek létrehozása és mentése Aspose.Email for Java-val](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Hogyan olvassunk több naptáreseményt egy ICS fájlból az Aspose.Email Java-val](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

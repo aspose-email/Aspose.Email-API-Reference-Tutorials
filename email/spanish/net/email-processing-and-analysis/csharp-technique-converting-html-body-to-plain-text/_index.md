@@ -1,20 +1,13 @@
 ---
 "description": "Aprende a convertir fácilmente el contenido de correos electrónicos HTML a texto plano con Aspose.Email para .NET. Guía y código detallados. ¡Explora ahora!"
-"linktitle": "Técnica de C#&#58; Convertir el cuerpo HTML en texto sin formato"
+"linktitle": "Técnica de C#: Convertir el cuerpo HTML en texto sin formato"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Técnica de C#&#58; Convertir el cuerpo HTML en texto sin formato"
+"title": "Técnica de C#: Convertir el cuerpo HTML en texto sin formato"
 "url": "/es/net/email-processing-and-analysis/csharp-technique-converting-html-body-to-plain-text/"
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnica de C#: Convertir el cuerpo HTML en texto sin formato
-
 
 En la era digital actual, la comunicación por correo electrónico desempeña un papel crucial en nuestra vida personal y profesional. A menudo, los correos electrónicos contienen contenido en formato HTML para una mejor presentación. Sin embargo, en ocasiones puede ser necesario extraer el texto sin formato del cuerpo HTML de un correo electrónico. Este artículo le guiará en el proceso para realizar esta tarea de forma eficiente utilizando C#, Aspose.Email y Aspose.Words para .NET.
 
@@ -83,11 +76,3 @@ A4: Sí, Aspose.Email ofrece amplias capacidades para la automatización del cor
 A5: Puede explorar la documentación y los recursos de la API en el sitio web de Aspose en [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) y [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 Ahora que dominas el arte de convertir contenido de correo electrónico HTML a texto sin formato, puedes mejorar tus capacidades de procesamiento de correo electrónico en C#. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

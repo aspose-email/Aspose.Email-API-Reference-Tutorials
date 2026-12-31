@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu trữ và truy xuất tệp email hiệu quả
-
 
 ## Giới thiệu
 
@@ -35,11 +28,3 @@ Tìm hiểu cách đọc tin nhắn lưu trữ Zimbra TGZ bằng C# và Aspose.E
 Tìm hiểu cách đọc tin nhắn lưu trữ NSF bằng C# và Aspose.Email cho .NET. Hướng dẫn từng bước với các ví dụ về mã.
 ### [Lưu tin nhắn từ bộ lưu trữ Zimbra TGZ bằng C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Tìm hiểu cách trích xuất email Zimbra TGZ bằng Aspose.Email cho .NET. Hướng dẫn từng bước với mã nguồn để quản lý email hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

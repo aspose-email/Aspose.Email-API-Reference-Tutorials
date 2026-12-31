@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Exchange Web Servislerinden posta kutusu bilgilerini nasıl bağlayıp alacağınızı öğrenin. Posta kutusu boyutu alma ve URI yönetiminin otomasyonunda ustalaşın."
-"title": "Aspose.Email for Java Kullanarak EWS Posta Kutusu Bilgilerini Yönetin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for Java Kullanarak EWS Posta Kutusu Bilgilerini Yönetin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile EWS Posta Kutusu Bilgilerini Yönetin
 
 ## giriiş
@@ -131,16 +126,20 @@ Aspose.Email'in yeteneklerini daha fazla keşfetmek için ek özelliklere göz a
 
 ## SSS Bölümü
 
-1. **Aspose.Email for Java'yı kullanmak için sistem gereksinimleri nelerdir?**
-   - Bağımlılık yönetimi için uyumlu bir JDK (tercihen 16 veya üzeri) ve Maven.
-2. **EWS'ye bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizi doğrulayın ve Exchange sunucusunda gerekli izinlere sahip olduklarından emin olun.
-3. **Birden fazla posta kutusunu aynı anda yönetebilir miyim?**
-   - Evet, ayrı bir `EWSClient` her posta kutusu için örnekler.
-4. **Uygulamamın performansında yavaşlama olursa ne yapmalıyım?**
-   - Ağ çağrılarını optimize edin ve Java bellek yönetimi uygulamalarınızı gözden geçirin.
-5. **Aspose.Email for Java güncellemelerini nasıl takip edebilirim?**
-   - Resmi dokümanları düzenli olarak kontrol edin ve yeni sürümleri sitelerinden indirin.
+**Aspose.Email for Java'yı kullanmak için sistem gereksinimleri nelerdir?**  
+Bağımlılık yönetimi için uyumlu bir JDK (tercihen 16 veya üzeri) ve Maven.
+
+**EWS'ye bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizi doğrulayın ve Exchange sunucusunda gerekli izinlere sahip olduklarından emin olun.
+
+**Birden fazla posta kutusunu aynı anda yönetebilir miyim?**  
+Evet, ayrı bir `EWSClient` her posta kutusu için örnekler.
+
+**Uygulamamın performansında yavaşlama olursa ne yapmalıyım?**  
+Ağ çağrılarını optimize edin ve Java bellek yönetimi uygulamalarınızı gözden geçirin.
+
+**Aspose.Email for Java güncellemelerini nasıl takip edebilirim?**  
+Resmi dokümanları düzenli olarak kontrol edin ve yeni sürümleri sitelerinden indirin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Aspose.Email'in yeteneklerini daha fazla keşfetmek için ek özelliklere göz a
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, e-posta iş akışlarınızı verimli bir şekilde yönetme ve otomatikleştirme konusunda Aspose.Email for Java'nın gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

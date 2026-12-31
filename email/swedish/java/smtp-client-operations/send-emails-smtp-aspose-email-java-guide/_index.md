@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar e-postmeddelanden via SMTP med Aspose.Email för Java
 
 ## Introduktion
@@ -155,16 +150,20 @@ För att ta nästa steg, utforska fler funktioner som erbjuds av Aspose.Email f�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag bilagor i e-postmeddelanden med Aspose.Email?**
-   - Använda `MailMessage`s `addAttachment()` metod för att inkludera filer i ditt e-postmeddelande.
-2. **Kan jag använda OAuth 2.0 för autentisering istället för ett lösenord?**
-   - Ja, konfigurera SMTP-klienten med OAuth-inloggningsuppgifter enligt Gmails riktlinjer.
-3. **Vilka är vanliga fel när man skickar e-post via Aspose.Email?**
-   - Vanliga problem inkluderar felaktiga serverinställningar och problem med nätverksanslutningen.
-4. **Är det möjligt att skicka e-postmeddelanden i HTML-format?**
-   - Uppsättning `message.isBodyHtml(true);` för att aktivera HTML-innehåll i ditt e-postmeddelande.
-5. **Hur kan jag hantera stora mängder e-postmeddelanden effektivt?**
-   - Överväg att implementera ett kösystem och skicka e-postmeddelanden asynkront.
+**Hur hanterar jag bilagor i e-postmeddelanden med Aspose.Email?**  
+Använda `MailMessage`s `addAttachment()` metod för att inkludera filer i ditt e-postmeddelande.
+
+**Kan jag använda OAuth 2.0 för autentisering istället för ett lösenord?**  
+Ja, konfigurera SMTP-klienten med OAuth-inloggningsuppgifter enligt Gmails riktlinjer.
+
+**Vilka är vanliga fel när man skickar e-post via Aspose.Email?**  
+Vanliga problem inkluderar felaktiga serverinställningar och problem med nätverksanslutningen.
+
+**Är det möjligt att skicka e-postmeddelanden i HTML-format?**  
+Uppsättning `message.isBodyHtml(true);` för att aktivera HTML-innehåll i ditt e-postmeddelande.
+
+**Hur kan jag hantera stora mängder e-postmeddelanden effektivt?**  
+Överväg att implementera ett kösystem och skicka e-postmeddelanden asynkront.
 
 ## Resurser
 
@@ -174,11 +173,3 @@ För att ta nästa steg, utforska fler funktioner som erbjuds av Aspose.Email f�
 - [Gratis provversion nedladdning](https://releases.aspose.com/email/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Forum för samhällsstöd](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

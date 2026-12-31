@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Эффективно управляйте задачами на Microsoft Exchange Server с помощью Aspose.Email для .NET. Научитесь подключать, перечислять, анализировать и удалять задачи с легкостью."
-"title": "Мастер Aspose.Email .NET для управления задачами Exchange&#58; бесшовная интеграция и операции"
+"title": "Мастер Aspose.Email .NET для управления задачами Exchange: бесшовная интеграция и операции"
 "url": "/ru/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: легкое подключение и управление задачами Exchange
 
 ## Введение
@@ -227,11 +222,3 @@ public class DeleteExchangeTask {
 - Отслеживайте задержку сети и нагрузку на сервер для оптимизации времени отклика.
 
 Внедрите эти практики, чтобы повысить масштабируемость и надежность ваших решений по управлению задачами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

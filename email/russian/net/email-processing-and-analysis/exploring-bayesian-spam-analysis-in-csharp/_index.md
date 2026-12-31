@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изучение байесовского анализа спама в C#
-
 
 Борьба со спамом жизненно важна для общения по электронной почте. Байесовский анализ спама — это мощный метод фильтрации нежелательных писем. Это руководство представляет собой комплексное руководство с исходным кодом по внедрению байесовского анализа спама в C# с использованием Aspose.Email для .NET.
 
@@ -160,11 +153,3 @@ namespace BayesianSpamAnalysisDemo
 ### Где можно найти полную документацию по Aspose.Email для .NET?
 
 Для получения полной документации, примеров и ресурсов посетите [Справочник API Aspose.Email для .NET](https://reference.aspose.com/email/net) страница.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση προτύπων email με το Aspose.Email
-
 
 ## Εισαγωγή
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Υπάρχουν βέλτιστες πρακτικές για τον σχεδιασμό αποτελεσματικών προτύπων email;
    - Ναι, υπάρχουν βέλτιστες πρακτικές για τον σχεδιασμό προτύπων email, όπως ο σχεδιασμός με δυνατότητα προσαρμογής, η αποφυγή υπερβολικών εικόνων και η βελτιστοποίηση για διάφορα προγράμματα-πελάτες email. Λάβετε υπόψη αυτές τις πρακτικές κατά τη δημιουργία προτύπων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

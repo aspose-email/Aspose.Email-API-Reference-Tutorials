@@ -12,11 +12,6 @@ url: /pt/java/email-parsing-analysis/aspose-email-java-advanced-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Filtrar e‑mails por assunto com Aspose.Email para Java
 
 ## Introdução
@@ -220,36 +215,28 @@ Otimizar o desempenho é crucial ao lidar com grandes volumes de dados de e‑ma
 ## Seção de Perguntas Frequentes
 
 **P1: Qual é a melhor forma de lidar com ParseException em filtros de data?**  
-- **R:** Sempre envolva chamadas `sdf.parse()` em blocos try‑catch para tratar exceções de análise de forma graciosa.
+Sempre envolva chamadas `sdf.parse()` em blocos try‑catch para tratar exceções de análise de forma graciosa.
 
 **P2: Posso usar Aspose.Email para Java com outros protocolos de e‑mail além do Exchange?**  
-- **R:** Sim, o Aspose.Email suporta vários protocolos, incluindo IMAP e POP3. Consulte a documentação para detalhes.
+Sim, o Aspose.Email suporta vários protocolos, incluindo IMAP e POP3. Consulte a documentação para detalhes.
 
 **P3: Como posso otimizar o desempenho da consulta em caixas de correio grandes?**  
-- **R:** Otimize restringindo ao máximo as condições de filtro e considere usar mecanismos de paginação.
+Otimize restringindo ao máximo as condições de filtro e considere usar mecanismos de paginação.
 
 **P4: É necessário comprar uma licença imediatamente após testar a avaliação gratuita?**  
-- **R:** Embora a avaliação gratuita seja excelente para testes, a compra de uma licença desbloqueia todos os recursos sem limitações.
+Embora a avaliação gratuita seja excelente para testes, a compra de uma licença desbloqueia todos os recursos sem limitações.
 
 **P5: Como integro o Aspose.Email com outras aplicações Java?**  
-- **R:** Use o Aspose.Email como biblioteca nos seus projetos Java. Ele oferece integração direta e simples.
+Use o Aspose.Email como biblioteca nos seus projetos Java. Ele oferece integração direta e simples.
 
 **P6: Posso combinar mais de duas condições com lógica AND/OR?**  
-- **R:** Sim—encadeie condições adicionais no mesmo `MailQueryBuilder` ou aninhe chamadas OR conforme necessário.
+Sim—encadeie condições adicionais no mesmo `MailQueryBuilder` ou aninhe chamadas OR conforme necessário.
 
 **P7: O filtro sensível a maiúsculas/minúsculas funciona também para a linha de assunto?**  
-- **R:** Absolutamente. Passe `true` ao método `contains` para qualquer campo que deseje corresponder de forma sensível a maiúsculas/minúsculas.
+Absolutamente. Passe `true` ao método `contains` para qualquer campo que deseje corresponder de forma sensível a maiúsculas/minúsculas.
 
 ---
 
 **Última atualização:** 2026-04-11  
 **Testado com:** Aspose.Email para Java 25.4 (JDK 16)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

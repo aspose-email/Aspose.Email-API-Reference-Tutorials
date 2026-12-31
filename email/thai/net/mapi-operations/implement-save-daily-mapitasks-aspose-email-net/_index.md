@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ใช้และบันทึก MapiTasks ที่เกิดขึ้นซ้ำทุกวันด้วย Aspose.Email ใน .NET
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ A4: แน่นอน คุณสามารถอัปเดตได้ `R
 
 **คำถามที่ 5: ฉันจะมั่นใจได้อย่างไรว่ามีความเข้ากันได้ระหว่างสภาพแวดล้อม .NET ที่แตกต่างกัน**
 A5: ทดสอบการใช้งานของคุณในแต่ละสภาพแวดล้อมเป้าหมายและใช้การคอมไพล์แบบมีเงื่อนไขหากจำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

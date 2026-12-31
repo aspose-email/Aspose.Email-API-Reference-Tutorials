@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bayesiaanse spamanalyse in C# verkennen
-
 
 Het bestrijden van spam is essentieel voor e-mailcommunicatie. Bayesiaanse spamanalyse is een krachtige techniek om ongewenste e-mails te filteren. Deze handleiding bevat een uitgebreide tutorial met broncode over het implementeren van Bayesiaanse spamanalyse in C# met behulp van Aspose.Email voor .NET.
 
@@ -160,11 +153,3 @@ De Bayesiaanse spamanalyse van Aspose.Email houdt zowel rekening met de inhoud v
 ### Waar kan ik uitgebreide documentatie vinden voor Aspose.Email voor .NET?
 
 Voor uitgebreide documentatie, voorbeelden en bronnen, bezoek de [Aspose.Email voor .NET API-referentie](https://reference.aspose.com/email/net) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

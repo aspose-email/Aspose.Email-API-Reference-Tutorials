@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как форматировать электронные письма в Java с помощью Aspose.Email для настраиваемого текста и HTML-вывода. Это руководство содержит пошаговые инструкции, лучшие практики и практические приложения."
-"title": "Форматирование электронных писем Java с помощью Aspose.Email&#58; Руководство по настройке текста и HTML"
+"title": "Форматирование электронных писем Java с помощью Aspose.Email: Руководство по настройке текста и HTML"
 "url": "/ru/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение форматирования электронных писем Java с помощью Aspose.Email: пользовательский текст и параметры HTML
 
 ## Введение
@@ -170,11 +165,3 @@ system.out.println(formattedHtml);
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Благодаря этому подробному руководству вы будете готовы использовать возможности Aspose.Email для Java, чтобы профессионально форматировать ваши электронные письма с назначениями!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

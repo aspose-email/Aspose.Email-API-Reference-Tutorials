@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل ومعالجة ملفات Outlook PST بكفاءة باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -230,11 +225,3 @@ A5: قد تنشأ مشكلات مثل الملفات التالفة أو الت�
 - **نسخة تجريبية مجانية:** [تجارب مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

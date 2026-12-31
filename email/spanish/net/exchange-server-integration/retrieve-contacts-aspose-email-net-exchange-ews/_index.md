@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar la gestión de contactos con servidores Exchange mediante Aspose.Email para .NET a través de EWS. Esta guía explica la configuración, la conexión y la recuperación eficiente de contactos."
-"title": "Recuperar contactos mediante Aspose.Email y EWS en .NET&#58; una guía completa"
+"title": "Recuperar contactos mediante Aspose.Email y EWS en .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperar contactos con Aspose.Email y EWS en .NET: una guía completa
 
 ## Introducción
@@ -133,16 +128,20 @@ Ya ha aprendido a conectarse a un servidor Exchange y a recuperar contactos con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una biblioteca que facilita la interacción con servidores de correo electrónico como Exchange a través de varios protocolos, incluido EWS.
-2. **¿Cómo manejo los errores de autenticación al conectarme a un servidor Exchange?**
-   - Verifique nuevamente sus credenciales y asegúrese de que la URL del servidor sea correcta.
-3. **¿Puede Aspose.Email funcionar sin conexión?**
-   - Si bien interactúa principalmente con servicios en línea, puede manipular archivos locales como formatos PST o MSG sin conexión.
-4. **¿Existe un límite en la cantidad de contactos que puedo recuperar a la vez?**
-   - Los límites de contacto dependen de la configuración de su servidor Exchange; consulte con su administrador del sistema si es necesario.
-5. **¿Cómo actualizo la información de un contacto usando Aspose.Email?**
-   - Utilice el `UpdateContact` método después de modificar las propiedades de un `MapiContact`.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca que facilita la interacción con servidores de correo electrónico como Exchange a través de varios protocolos, incluido EWS.
+
+**¿Cómo manejo los errores de autenticación al conectarme a un servidor Exchange?**  
+Verifique nuevamente sus credenciales y asegúrese de que la URL del servidor sea correcta.
+
+**¿Puede Aspose.Email funcionar sin conexión?**  
+Si bien interactúa principalmente con servicios en línea, puede manipular archivos locales como formatos PST o MSG sin conexión.
+
+**¿Existe un límite en la cantidad de contactos que puedo recuperar a la vez?**  
+Los límites de contacto dependen de la configuración de su servidor Exchange; consulte con su administrador del sistema si es necesario.
+
+**¿Cómo actualizo la información de un contacto usando Aspose.Email?**  
+Utilice el `UpdateContact` método después de modificar las propiedades de un `MapiContact`.
 
 ## Recursos
 
@@ -152,11 +151,3 @@ Ya ha aprendido a conectarse a un servidor Exchange y a recuperar contactos con 
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

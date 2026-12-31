@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni TestUser osztály létrehozása .NET-ben Aspose.Email használatával MAPI műveletekhez
 
 ## Bevezetés
@@ -187,20 +182,20 @@ Ennek az oktatóanyagnak a követésével megtanultad, hogyan tervezhetsz egyedi
 
 ## GYIK szekció
 
-1. **Mit jelent az operátor túlterhelés C#-ban?**
-   - Az operátorok túlterhelése lehetővé teszi a standard operátorok viselkedésének testreszabását (pl. `==`) a saját óráidhoz.
+**Mit jelent az operátor túlterhelés C#-ban?**  
+Az operátorok túlterhelése lehetővé teszi a standard operátorok viselkedésének testreszabását (pl. `==`) a saját óráidhoz.
 
-2. **Hogyan telepíthetem az Aspose.Emailt NuGet használatával?**
-   - Nyissa meg a NuGet csomagkezelő felhasználói felületét, keressen rá az „Aspose.Email” kifejezésre, majd kattintson a Telepítés gombra.
+**Hogyan telepíthetem az Aspose.Emailt NuGet használatával?**  
+Nyissa meg a NuGet csomagkezelő felhasználói felületét, keressen rá az „Aspose.Email” kifejezésre, majd kattintson a Telepítés gombra.
 
-3. **Használhatom az Aspose.Emailt egy kereskedelmi projektben?**
-   - Igen, de az ingyenes próbaidőszak lejárta után licencet kell vásárolnia.
+**Használhatom az Aspose.Emailt egy kereskedelmi projektben?**  
+Igen, de az ingyenes próbaidőszak lejárta után licencet kell vásárolnia.
 
-4. **Mi az implicit konverzió C#-ban?**
-   - Az implicit konverzió lehetővé teszi, hogy egy adott típusú objektumot egy másikként használjunk explicit konvertálás nélkül.
+**Mi az implicit konverzió C#-ban?**  
+Az implicit konverzió lehetővé teszi, hogy egy adott típusú objektumot egy másikként használjunk explicit konvertálás nélkül.
 
-5. **Hogyan kezeljem a null értékeket a felhasználói összehasonlításokban?**
-   - Biztosítsa a `Equals` A metódus szabályosan kezeli a null ellenőrzéseket, és hamis értéket ad vissza, ha bármelyik operandus null.
+**Hogyan kezeljem a null értékeket a felhasználói összehasonlításokban?**  
+Biztosítsa a `Equals` A metódus szabályosan kezeli a null ellenőrzéseket, és hamis értéket ad vissza, ha bármelyik operandus null.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)
@@ -211,11 +206,3 @@ Ennek az oktatóanyagnak a követésével megtanultad, hogyan tervezhetsz egyedi
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ezen lépések végrehajtásával hatékonyan hozhat létre és kezelhet egyéni felhasználói osztályokat a .NET-ben, miközben kihasználhatja az Aspose.Email hatékony funkcióit a továbbfejlesztett e-mail műveletekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

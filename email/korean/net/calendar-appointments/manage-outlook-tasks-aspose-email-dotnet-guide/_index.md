@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook 작업을 효율적으로 관리하는 방법을 알아보세요. 이 포괄적인 가이드는 .NET 애플리케이션 내에서 MAPI 작업을 생성, 구성 및 관리하는 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 활용한 Outlook 작업 관리 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 활용한 Outlook 작업 관리 마스터하기: 완벽한 가이드"
 "url": "/ko/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 Outlook 작업 관리 마스터하기
 
 ## 소개
@@ -158,16 +153,21 @@ Outlook 작업을 프로그래밍 방식으로 관리하는 것이 유익한 경
 다음 단계로 나아갈 준비가 되셨나요? 지금 바로 이 솔루션을 프로젝트에 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 그리고 임시 면허를 취득하기 위한 지시를 따르세요.
-2. **다른 소프트웨어 시스템과 작업 관리를 통합할 수 있나요?**
-   - 네, API를 사용하면 Aspose.Email 기능을 CRM이나 ERP 시스템에 연결하여 작업 생성 및 업데이트를 자동화할 수 있습니다.
-3. **PST 파일을 생성할 때 흔히 발생하는 오류는 무엇인가요?**
-   - 일반적인 문제로는 파일 경로 오류와 권한 문제가 있습니다. 애플리케이션에 지정된 디렉터리에 대한 쓰기 권한이 있는지 확인하세요.
-4. **기존 MAPI 작업을 업데이트할 수 있나요?**
-   - 예, PST 파일에서 작업을 로드하여 작업을 검색하고 수정할 수 있습니다. `MapiMessage.Load` 그리고 해당 속성을 업데이트합니다.
-5. **대량의 작업을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 성능을 향상시키려면 작업을 일괄적으로 처리하고 비동기 작업에 맞게 코드를 최적화하는 것을 고려하세요.
+
+**Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 그리고 임시 면허를 취득하기 위한 지시를 따르세요.
+
+**다른 소프트웨어 시스템과 작업 관리를 통합할 수 있나요?**  
+네, API를 사용하면 Aspose.Email 기능을 CRM이나 ERP 시스템에 연결하여 작업 생성 및 업데이트를 자동화할 수 있습니다.
+
+**PST 파일을 생성할 때 흔히 발생하는 오류는 무엇인가요?**  
+일반적인 문제로는 파일 경로 오류와 권한 문제가 있습니다. 애플리케이션에 지정된 디렉터리에 대한 쓰기 권한이 있는지 확인하세요.
+
+**기존 MAPI 작업을 업데이트할 수 있나요?**  
+예, PST 파일에서 작업을 로드하여 작업을 검색하고 수정할 수 있습니다. `MapiMessage.Load` 그리고 해당 속성을 업데이트합니다.
+
+**대량의 작업을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+성능을 향상시키려면 작업을 일괄적으로 처리하고 비동기 작업에 맞게 코드를 최적화하는 것을 고려하세요.
 
 ## 자원
 - [Aspose.Email .NET 문서](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Outlook 작업을 프로그래밍 방식으로 관리하는 것이 유익한 경
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

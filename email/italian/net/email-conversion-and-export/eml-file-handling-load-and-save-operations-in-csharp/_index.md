@@ -1,20 +1,13 @@
 ---
 "description": "Scopri come gestire i file EML in C# utilizzando Aspose.Email per .NET. Guida dettagliata con esempi di codice per caricare, modificare e salvare messaggi email."
-"linktitle": "Gestione dei file EML&#58; operazioni di caricamento e salvataggio in C#"
+"linktitle": "Gestione dei file EML: operazioni di caricamento e salvataggio in C#"
 "second_title": "API di elaborazione e-mail Aspose.Email .NET"
-"title": "Gestione dei file EML&#58; operazioni di caricamento e salvataggio in C#"
+"title": "Gestione dei file EML: operazioni di caricamento e salvataggio in C#"
 "url": "/it/net/email-conversion-and-export/eml-file-handling-load-and-save-operations-in-csharp/"
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei file EML: operazioni di caricamento e salvataggio in C#
-
 
 ## Introduzione ai file EML
 
@@ -158,11 +151,3 @@ Sì, Aspose.Email consente di caricare più file EML in batch, rendendo più com
 ### Aspose.Email è adatto ai progetti commerciali?
 
 Sì, Aspose.Email è una libreria versatile adatta sia a progetti personali che commerciali, che offre potenti funzionalità per la manipolazione delle e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

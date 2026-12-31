@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ladda och spara kontakter effektivt med Aspose.Email .NET
 
 ## Introduktion
@@ -139,16 +134,20 @@ Som nästa steg, överväg att utforska fler funktioner i Aspose.Email eller int
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att hantera stora VCF-filer med Aspose.Email?**
-   - Bearbeta i mindre omgångar och kassera resurser omedelbart.
-2. **Kan jag konvertera VCF-kontakter direkt till MSG utan mellanliggande steg?**
-   - Ja, genom att ladda en VCF och omedelbart spara den som MSG.
-3. **Vad händer om min licens löper ut under användning?**
-   - Se till att din ansökan kontrollerar licensens giltighet innan verksamheten påbörjas.
-4. **Hur felsöker jag problem med kontaktkonvertering?**
-   - Kontrollera Aspose-dokumentationen eller forumen för vanliga problem och lösningar.
-5. **Kan Aspose.Email hantera flera VCF-format?**
-   - Ja, den stöder olika versioner av vCard-specifikationer.
+**Vilket är det bästa sättet att hantera stora VCF-filer med Aspose.Email?**  
+Bearbeta i mindre omgångar och kassera resurser omedelbart.
+
+**Kan jag konvertera VCF-kontakter direkt till MSG utan mellanliggande steg?**  
+Ja, genom att ladda en VCF och omedelbart spara den som MSG.
+
+**Vad händer om min licens löper ut under användning?**  
+Se till att din ansökan kontrollerar licensens giltighet innan verksamheten påbörjas.
+
+**Hur felsöker jag problem med kontaktkonvertering?**  
+Kontrollera Aspose-dokumentationen eller forumen för vanliga problem och lösningar.
+
+**Kan Aspose.Email hantera flera VCF-format?**  
+Ja, den stöder olika versioner av vCard-specifikationer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -159,11 +158,3 @@ Som nästa steg, överväg att utforska fler funktioner i Aspose.Email eller int
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Börja utforska de robusta funktionerna i Aspose.Email för .NET och se hur det kan förändra dina kontakthanteringsprocesser!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập và cấu hình máy khách IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập môi trường, tạo tin nhắn email và tối ưu hóa cấu hình đa kết nối."
-"title": "Cách cấu hình ImapClient với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách cấu hình ImapClient với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/aspose-email-net-imapclient-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình ImapClient với Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -160,20 +155,20 @@ Sẵn sàng để thử nó? Hãy đến [Tài liệu Aspose.Email](https://refe
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Email vào dự án của tôi?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet UI như đã nêu chi tiết ở trên.
+**Làm thế nào để cài đặt Aspose.Email vào dự án của tôi?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet UI như đã nêu chi tiết ở trên.
 
-2. **Tôi có thể sử dụng thiết lập này với bất kỳ máy chủ email nào không?**
-   - Có, nhưng hãy đảm bảo máy chủ của bạn hỗ trợ SSL trên cổng 993 để có kết nối an toàn.
+**Tôi có thể sử dụng thiết lập này với bất kỳ máy chủ email nào không?**  
+Có, nhưng hãy đảm bảo máy chủ của bạn hỗ trợ SSL trên cổng 993 để có kết nối an toàn.
 
-3. **Chế độ đa kết nối là gì?**
-   - Cấu hình cho phép nhiều kết nối IMAP đồng thời, nâng cao hiệu suất trong các hoạt động hàng loạt.
+**Chế độ đa kết nối là gì?**  
+Cấu hình cho phép nhiều kết nối IMAP đồng thời, nâng cao hiệu suất trong các hoạt động hàng loạt.
 
-4. **Tôi phải xử lý lỗi kết nối như thế nào?**
-   - Triển khai các khối try-catch và ghi lại các thông báo lỗi chi tiết để khắc phục sự cố một cách hiệu quả.
+**Tôi phải xử lý lỗi kết nối như thế nào?**  
+Triển khai các khối try-catch và ghi lại các thông báo lỗi chi tiết để khắc phục sự cố một cách hiệu quả.
 
-5. **Aspose.Email có phù hợp cho các ứng dụng thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng lâu dài.
+**Aspose.Email có phù hợp cho các ứng dụng thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có giấy phép phù hợp để sử dụng lâu dài.
 
 Khám phá thêm với [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/) hoặc nhận được một [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/). Nếu bạn có thắc mắc, hãy truy cập [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10).
 
@@ -185,11 +180,3 @@ Khám phá thêm với [Bản dùng thử miễn phí của Aspose](https://rele
 - **Dùng thử miễn phí**: Bắt đầu hành trình của bạn với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/)
 
 Việc thực hiện các bước này sẽ cung cấp cho bạn nền tảng vững chắc để quản lý email trong các ứng dụng .NET bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

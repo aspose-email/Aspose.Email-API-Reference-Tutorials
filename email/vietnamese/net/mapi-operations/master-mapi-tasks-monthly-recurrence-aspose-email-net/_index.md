@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và quản lý hiệu quả các tác vụ MAPI với tần suất lặp lại hàng tháng bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cài đặt, tạo tác vụ và thiết lập các mẫu tần suất lặp lại."
-"title": "Làm chủ các tác vụ MAPI với sự lặp lại hàng tháng bằng cách sử dụng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các tác vụ MAPI với sự lặp lại hàng tháng bằng cách sử dụng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/master-mapi-tasks-monthly-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các tác vụ MAPI với tính năng lặp lại hàng tháng bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ A5: Bạn có thể truy cập diễn đàn cộng đồng và hỗ trợ chuyê
 - **Mua:** [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

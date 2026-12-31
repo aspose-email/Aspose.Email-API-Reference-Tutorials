@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldhetünk e-maileket privát terjesztési listára az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -117,11 +112,4 @@ Válasszon ki egy terjesztési listát, és készítse elő az e-mailt:
 ```csharp
 MailAddress distributionListAddress = distributionLists[0].ToMailAddress();
 MailMessage message = new MailMessage("from@host.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

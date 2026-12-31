@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Φόρτωση και εμφάνιση παραληπτών email χρησιμοποιώντας το Aspose.Email για .NET
 ## Εισαγωγή
 Στον σημερινό ψηφιακό κόσμο, η αποτελεσματική διαχείριση δεδομένων email είναι απαραίτητη για τις επιχειρήσεις και τους προγραμματιστές. Είτε αναπτύσσετε ένα εσωτερικό εργαλείο είτε αυτοματοποιείτε ροές εργασίας email, η εξαγωγή και η εμφάνιση πληροφοριών παραληπτών από email μπορεί να ενισχύσει την παραγωγικότητα. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη χρήση του Aspose.Email για .NET για τη φόρτωση ενός μηνύματος email και την εμφάνιση των στοιχείων των παραληπτών του.
@@ -131,11 +126,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 Ελπίζουμε ότι αυτός ο οδηγός σας βοήθησε στην επίδειξη του τρόπου χρήσης του Aspose.Email για .NET για τη διαχείριση των πληροφοριών των παραληπτών email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

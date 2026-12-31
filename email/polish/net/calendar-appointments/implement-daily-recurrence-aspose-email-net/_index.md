@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wdrożyć codzienne wzorce powtarzania za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje tworzenie zdarzeń powtarzających się, obsługę wyjątków i przechowywanie zdarzeń w plikach PST."
-"title": "Wdrażanie wzorców codziennej powtarzalności za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Wdrażanie wzorców codziennej powtarzalności za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć wzorce codziennej powtarzalności za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Interfejs użytkownika Menedżera pakietów NuGet:**
 - Otwórz Menedżera pakietów NuGet w programie Visual Studio i wyszukaj „Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

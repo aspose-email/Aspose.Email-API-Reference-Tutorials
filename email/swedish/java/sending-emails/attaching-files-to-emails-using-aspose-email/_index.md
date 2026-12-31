@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bifoga filer till e-postmeddelanden med Aspose.Email
 
 ## Introduktion
@@ -142,11 +136,3 @@ Om du har ytterligare frågor eller behöver hjälp är du välkommen att kontak
 
 ### Finns det storleksbegränsningar för e-postbilagor?
    E-postservrar och klienter kan ha begränsningar för storleken på bilagor. Se till att dina bilagor håller sig inom acceptabla storleksgränser för att undvika problem med att skicka eller ta emot e-post.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

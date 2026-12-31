@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách quản lý và xóa mật khẩu khỏi tệp PST của Outlook bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -149,20 +144,20 @@ Sẵn sàng thử chưa? Triển khai các giải pháp này vào dự án của
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, hãy bắt đầu với bản dùng thử miễn phí 30 ngày và yêu cầu giấy phép tạm thời để đánh giá mở rộng.
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, hãy bắt đầu với bản dùng thử miễn phí 30 ngày và yêu cầu giấy phép tạm thời để đánh giá mở rộng.
 
-2. **Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**
-   - Sử dụng phương pháp không đồng bộ và xử lý hàng loạt để tối ưu hóa hiệu suất.
+**Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**  
+Sử dụng phương pháp không đồng bộ và xử lý hàng loạt để tối ưu hóa hiệu suất.
 
-3. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ cả .NET Core và .NET Framework đầy đủ. Kiểm tra khả năng tương thích với các phiên bản mới hơn trên trang web chính thức.
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ cả .NET Core và .NET Framework đầy đủ. Kiểm tra khả năng tương thích với các phiên bản mới hơn trên trang web chính thức.
 
-4. **Tôi phải làm gì nếu gặp lỗi cấp phép?**
-   - Đảm bảo tệp giấy phép của bạn được đặt đúng vị trí trong thư mục dự án và được tham chiếu đúng cách.
+**Tôi phải làm gì nếu gặp lỗi cấp phép?**  
+Đảm bảo tệp giấy phép của bạn được đặt đúng vị trí trong thư mục dự án và được tham chiếu đúng cách.
 
-5. **Tôi có thể xóa mật khẩu khỏi tệp PST mà không cần Aspose.Email không?**
-   - Mặc dù có thể sử dụng các công cụ của bên thứ ba, Aspose.Email cung cấp phương pháp tiếp cận theo chương trình được thiết kế riêng cho các ứng dụng .NET.
+**Tôi có thể xóa mật khẩu khỏi tệp PST mà không cần Aspose.Email không?**  
+Mặc dù có thể sử dụng các công cụ của bên thứ ba, Aspose.Email cung cấp phương pháp tiếp cận theo chương trình được thiết kế riêng cho các ứng dụng .NET.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Sẵn sàng thử chưa? Triển khai các giải pháp này vào dự án của
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

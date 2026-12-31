@@ -17,12 +17,6 @@ url: /el/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαβάσετε τις Κεφαλίδες και να Δημιουργήσετε Προσαρμοσμένες Κεφαλίδες Email με το Aspose.Email
 
 ## Εισαγωγή στις Κεφαλίδες Email
@@ -114,11 +108,3 @@ String sender = message.getHeaders().get("From");
 **Τελευταία Ενημέρωση:** 2026-04-02  
 **Δοκιμή Με:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

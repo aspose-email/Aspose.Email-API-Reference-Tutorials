@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách kết nối với máy chủ IMAP và lọc email bằng tìm kiếm phân biệt chữ hoa chữ thường bằng Aspose.Email cho .NET. Nâng cao kỹ năng quản lý email của bạn với hướng dẫn từng bước này."
-"title": "Quản lý Email chính&#58; Kết nối và lọc Email IMAP bằng Aspose.Email cho .NET"
+"title": "Quản lý Email chính: Kết nối và lọc Email IMAP bằng Aspose.Email cho .NET"
 "url": "/vi/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý email với Aspose.Email .NET: Kết nối và lọc email IMAP
 
 ## Giới thiệu
@@ -113,11 +108,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

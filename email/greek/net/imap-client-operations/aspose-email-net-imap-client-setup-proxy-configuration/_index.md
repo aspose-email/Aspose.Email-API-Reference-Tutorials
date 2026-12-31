@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε και να ρυθμίσετε ένα πρόγραμμα-πελάτη IMAP χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ catch (Exception ex)
 - Απόδειξη με έγγραφα: [Τεκμηρίωση για το Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Λήψη: [Λήψεις Τελευταίας Έκδοσης](https://releases.aspose.com/email/net/)
 - Αγορά: [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

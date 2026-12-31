@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email Java 管理 Exchange 訊息
 
 ## 如何使用 Aspose.Email Java 和 SAAJ API 實現 Exchange Server 集成
@@ -220,11 +215,3 @@ public class AutoDiscoverExample {
 透過本指南，您已經學習如何使用 Aspose.Email 和 SAAJ API 連接到 Exchange 伺服器並有效率地管理郵件。您可以進一步嘗試將這些技術整合到您的應用程式中，或探索 Aspose.Email 提供的其他功能。
 
 **後續步驟**：嘗試擴展整合的功能，以實現更複雜的工作流程和自動化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

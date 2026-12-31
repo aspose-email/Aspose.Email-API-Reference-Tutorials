@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zwiększ prędkość pobierania wiadomości e-mail: tryb wielokrotnych połączeń POP3 w Aspose.Email .NET
 
 ## Wstęp
@@ -149,16 +144,9 @@ Teraz powinieneś mieć jasne zrozumienie, jak skonfigurować Aspose.Email dla P
 Kolejne kroki obejmują dokładniejsze zapoznanie się z zaawansowanymi funkcjami Aspose.Email lub dostosowanie konfiguracji klienta POP3 do konkretnych potrzeb Twoich projektów.
 
 ## Sekcja FAQ
-1. **Czym jest tryb wielokrotnego połączenia w Aspose.Email dla .NET?**
-   - Tryb wielokrotnego połączenia umożliwia jednoczesne nawiązywanie wielu połączeń z serwerem POP3, co zwiększa szybkość i wydajność pobierania danych.
-   
-2. **Jak zainstalować Aspose.Email dla .NET?**
-   - Aby dodać Aspose.Email do swojego projektu, użyj udostępnionych poleceń instalacyjnych za pośrednictwem interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Czym jest tryb wielokrotnego połączenia w Aspose.Email dla .NET?**  
+Tryb wielokrotnego połączenia umożliwia jednoczesne nawiązywanie wielu połączeń z serwerem POP3, co zwiększa szybkość i wydajność pobierania danych.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Jak zainstalować Aspose.Email dla .NET?**  
+Aby dodać Aspose.Email do swojego projektu, użyj udostępnionych poleceń instalacyjnych za pośrednictwem interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów.

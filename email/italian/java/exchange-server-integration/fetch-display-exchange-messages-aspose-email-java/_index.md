@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come integrare e visualizzare i messaggi di Exchange utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -172,11 +167,3 @@ A5: Ottimizza il tuo codice gestendo le risorse in modo efficiente, ad esempio c
 - **Prova gratuita:** [Download di e-mail di Aspose](https://releases.aspose.com/email/java/)
 - **Licenza temporanea:** [Richiedi la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

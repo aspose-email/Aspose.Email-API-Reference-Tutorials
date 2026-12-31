@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email로 .NET 애플리케이션을 더욱 강화하세요. HTML 본문을 설정하고, 이메일을 MHTML로 변환하고, 이메일 속성을 손쉽게 관리하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET&#58; HTML, MHTML 및 이메일 속성 조작 마스터"
+"title": "Aspose.Email for .NET: HTML, MHTML 및 이메일 속성 조작 마스터"
 "url": "/ko/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email: HTML, MHTML 및 이메일 속성 조작 마스터하기
 
 ## 소개
@@ -169,20 +164,20 @@ Aspose.Email 사용을 최적화하면 애플리케이션 성능을 크게 향�
 
 ## FAQ 섹션
 
-1. **HTML에서 이메일 서식 문제를 해결하려면 어떻게 해야 하나요?**
-   - HTML이 잘 구성되었는지 확인하고 다양한 이메일 클라이언트에서 테스트하여 호환성을 검증하세요.
+**HTML에서 이메일 서식 문제를 해결하려면 어떻게 해야 하나요?**  
+HTML이 잘 구성되었는지 확인하고 다양한 이메일 클라이언트에서 테스트하여 호환성을 검증하세요.
 
-2. **Aspose.Email을 사용하여 EML 이외의 형식의 이메일을 변환할 수 있나요?**
-   - 네, Aspose.Email은 MSG, MHTML 등 다양한 형식을 지원합니다.
+**Aspose.Email을 사용하여 EML 이외의 형식의 이메일을 변환할 수 있나요?**  
+네, Aspose.Email은 MSG, MHTML 등 다양한 형식을 지원합니다.
 
-3. **Aspose.Email의 라이선스 비용은 얼마입니까?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 현재 가격과 옵션을 확인하세요.
+**Aspose.Email의 라이선스 비용은 얼마입니까?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 현재 가격과 옵션을 확인하세요.
 
-4. **웹 애플리케이션에서 Aspose.Email을 사용할 수 있나요?**
-   - 물론입니다! 데스크톱과 웹 애플리케이션 모두에 완벽하게 통합될 수 있습니다.
+**웹 애플리케이션에서 Aspose.Email을 사용할 수 있나요?**  
+물론입니다! 데스크톱과 웹 애플리케이션 모두에 완벽하게 통합될 수 있습니다.
 
-5. **Aspose.Email을 사용하여 대용량 이메일 첨부 파일을 어떻게 처리하나요?**
-   - 대용량 파일을 처리할 때 스트리밍 기능을 활용하여 메모리를 효율적으로 관리합니다.
+**Aspose.Email을 사용하여 대용량 이메일 첨부 파일을 어떻게 처리하나요?**  
+대용량 파일을 처리할 때 스트리밍 기능을 활용하여 메모리를 효율적으로 관리합니다.
 
 ## 자원
 
@@ -192,11 +187,3 @@ Aspose.Email 사용을 최적화하면 애플리케이션 성능을 크게 향�
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

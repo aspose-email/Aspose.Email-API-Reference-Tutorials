@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Send Messages with Voting Options Using Aspose.Email for .NET
 
 Welcome to this comprehensive guide on leveraging the Aspose.Email for .NET library to create and send emails with voting options. In today's dynamic business environment, effectively gathering feedback is crucial. Whether conducting a survey or seeking team approval, integrating voting buttons into your emails can streamline decision-making processes.
@@ -154,11 +149,3 @@ You’ve now learned how to create and send emails with voting options using Asp
 - [Free Trial](https://releases.aspose.com/email/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

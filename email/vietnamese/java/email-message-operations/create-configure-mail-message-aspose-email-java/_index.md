@@ -48,10 +48,6 @@ url: /vi/java/email-message-operations/create-configure-mail-message-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách gửi email bằng Java với thư viện Aspose.Email
 
 ## Giới thiệu
@@ -238,12 +234,3 @@ A: Truy cập [diễn đàn Aspose](https://forum.aspose.com/c/email/10) để n
 - [Cấu hình máy chủ SMTP Java với Aspose.Email cho Java](/email/java/configuring-smtp-servers/)
 - [Cách cấu hình nhiều máy chủ SMTP với Aspose.Email cho Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
 - [Thành thạo Aspose.Email Java: Đặt tiêu đề email tùy chỉnh và gửi email bằng SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

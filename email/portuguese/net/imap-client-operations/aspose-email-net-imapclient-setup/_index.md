@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar o ImapClient com Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -160,20 +155,20 @@ Pronto para experimentar? Acesse [Documentação do Aspose.Email](https://refere
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Email no meu projeto?**
-   - Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme detalhado anteriormente.
+**Como instalo o Aspose.Email no meu projeto?**  
+Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet, conforme detalhado anteriormente.
 
-2. **Posso usar esta configuração com qualquer servidor de e-mail?**
-   - Sim, mas certifique-se de que seu servidor suporta SSL na porta 993 para conexões seguras.
+**Posso usar esta configuração com qualquer servidor de e-mail?**  
+Sim, mas certifique-se de que seu servidor suporta SSL na porta 993 para conexões seguras.
 
-3. **O que é o Modo de Multiconexão?**
-   - Uma configuração que permite várias conexões IMAP simultâneas, melhorando o desempenho durante operações em massa.
+**O que é o Modo de Multiconexão?**  
+Uma configuração que permite várias conexões IMAP simultâneas, melhorando o desempenho durante operações em massa.
 
-4. **Como lidar com erros de conexão?**
-   - Implemente blocos try-catch e registre mensagens de erro detalhadas para solucionar problemas de forma eficaz.
+**Como lidar com erros de conexão?**  
+Implemente blocos try-catch e registre mensagens de erro detalhadas para solucionar problemas de forma eficaz.
 
-5. **O Aspose.Email é adequado para aplicações comerciais?**
-   - Sim, mas certifique-se de ter a licença apropriada para uso a longo prazo.
+**O Aspose.Email é adequado para aplicações comerciais?**  
+Sim, mas certifique-se de ter a licença apropriada para uso a longo prazo.
 
 Explore mais com [Teste gratuito do Aspose](https://releases.aspose.com/email/net/) ou pegue um [Licença Temporária](https://purchase.aspose.com/temporary-license/). Se você tiver dúvidas, visite o site deles [Fórum de Suporte](https://forum.aspose.com/c/email/10).
 
@@ -185,11 +180,3 @@ Explore mais com [Teste gratuito do Aspose](https://releases.aspose.com/email/ne
 - **Teste grátis**: Comece sua jornada com um teste gratuito em [Testes gratuitos do Aspose](https://releases.aspose.com/email/net/)
 
 A implementação dessas etapas lhe dará uma base sólida para gerenciar e-mails em aplicativos .NET usando o Aspose.Email. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

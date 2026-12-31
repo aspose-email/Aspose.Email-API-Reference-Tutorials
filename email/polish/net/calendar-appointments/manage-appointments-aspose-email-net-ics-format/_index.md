@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zarządzać spotkaniami w formacie ICS przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -196,11 +191,3 @@ A5: Sprawdź, czy ścieżka do pliku jest prawidłowa, format pliku jest prawid�
 - **Wsparcie**: [Forum Aspose - Sekcja e-mail](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony do wdrażania i zarządzania spotkaniami ICS przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

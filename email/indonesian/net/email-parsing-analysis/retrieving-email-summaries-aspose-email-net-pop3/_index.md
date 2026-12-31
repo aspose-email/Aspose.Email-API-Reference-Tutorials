@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pengambilan Ringkasan Email yang Efisien Menggunakan Aspose.Email untuk .NET dan POP3
 
 ## Perkenalan
@@ -137,16 +132,21 @@ Anda telah mempelajari cara mengambil ringkasan email menggunakan klien POP3 Asp
 - Terapkan solusinya dalam proyek Anda untuk mengubah kemampuan penanganan email!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?** 
-   Pustaka canggih yang menyederhanakan manajemen email dalam aplikasi .NET, mendukung protokol POP3, IMAP, SMTP.
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   Daftar melalui [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk akses lebih lanjut selama pengujian.
-3. **Bisakah saya mengambil lampiran email menggunakan metode ini?**
-   Tidak, yang diambil hanya informasi ringkasan seperti subjek dan tanggal.
-4. **Apa yang harus saya lakukan jika koneksi POP3 saya gagal?**
-   Verifikasi kredensial server dan pastikan aksesibilitas server dari jaringan Anda.
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Email dengan protokol email lainnya?**
-   Ya, Aspose.Email mendukung IMAP dan SMTP untuk solusi manajemen email yang serbaguna.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih yang menyederhanakan manajemen email dalam aplikasi .NET, mendukung protokol POP3, IMAP, SMTP.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Daftar melalui [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk akses lebih lanjut selama pengujian.
+
+**Bisakah saya mengambil lampiran email menggunakan metode ini?**  
+Tidak, yang diambil hanya informasi ringkasan seperti subjek dan tanggal.
+
+**Apa yang harus saya lakukan jika koneksi POP3 saya gagal?**  
+Verifikasi kredensial server dan pastikan aksesibilitas server dari jaringan Anda.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Email dengan protokol email lainnya?**  
+Ya, Aspose.Email mendukung IMAP dan SMTP untuk solusi manajemen email yang serbaguna.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -155,11 +155,3 @@ Anda telah mempelajari cara mengambil ringkasan email menggunakan klien POP3 Asp
 - [Dapatkan Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

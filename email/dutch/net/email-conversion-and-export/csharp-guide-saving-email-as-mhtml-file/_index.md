@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-handleiding - E-mail opslaan als MHTML-bestand
-
 
 ## Inleiding tot het opslaan van e-mail als MHTML-bestand
 
@@ -113,11 +106,3 @@ Absoluut! Aspose.Email is ontworpen om te voldoen aan de behoeften van zowel par
 ### Zijn er licentiekosten verbonden aan het gebruik van Aspose.Email voor .NET?
 
 Ja, Aspose.Email is een commerciële bibliotheek. Gedetailleerde informatie over licenties en prijzen vindt u op de [Aspose.E-mail website](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

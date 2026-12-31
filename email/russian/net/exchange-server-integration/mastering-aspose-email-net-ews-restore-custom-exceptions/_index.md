@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно управлять восстановлением электронной почты с помощью Aspose.Email для .NET, включающего настраиваемую обработку исключений и интеграцию с веб-службами Exchange."
-"title": "Мастер Aspose.Email .NET&#58; Реализуйте восстановление EWS с помощью пользовательских исключений"
+"title": "Мастер Aspose.Email .NET: Реализуйте восстановление EWS с помощью пользовательских исключений"
 "url": "/ru/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер Aspose.Email .NET: реализация восстановления EWS с помощью пользовательских исключений
 
 ## Введение
@@ -198,11 +193,3 @@ catch (CustomAbortRestoreException)
    - Используйте диспетчер пакетов NuGet или .NET CLI для добавления пакета в свой проект.
 3. **Могу ли я использовать Aspose.Email со старыми версиями .NET Framework?**
    - Да, но убедитесь в совместимости, проверив документацию библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

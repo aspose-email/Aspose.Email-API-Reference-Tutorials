@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a uložit kontakt VCard pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -208,11 +203,3 @@ tomto tutoriálu jsme prozkoumali, jak vytvořit a uložit kontakt vCard pomocí
 
 5. **Co mám dělat, když se během nastavení setkám s chybami?**
    - Ujistěte se, že máte nainstalovanou správnou verzi rozhraní .NET a že je Aspose.Email správně přidán do závislostí vašeho projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

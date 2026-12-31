@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で PST 内の MAPI タスクを管理する
 
 Microsoft Outlook MAPIタスクを効率的に管理することは、個人の生産性と企業プロジェクトの成功の両方にとって不可欠です。この包括的なガイドでは、強力なAspose.Email for Javaライブラリを使用してMAPIタスクを作成および管理する方法を詳しく説明します。
@@ -156,20 +151,21 @@ Aspose.Email の使用中にパフォーマンスを最適化するには:
 - この知識を同僚と共有してチームの効率を高めます。
 
 ## FAQセクション
-1. **MAPI タスクとは何ですか?**
-   MAPI タスクは、アクティビティと期限を追跡するために使用される Microsoft Outlook の項目です。
 
-2. **大きな PST ファイルを効率的に管理するにはどうすればよいですか?**
-   古いタスクを定期的にアーカイブし、フォルダー構造を最適化し、メモリ使用量を監視します。
+**MAPI タスクとは何ですか?**  
+MAPI タスクは、アクティビティと期限を追跡するために使用される Microsoft Outlook の項目です。
 
-3. **Aspose.Email は複数のファイル形式を処理できますか?**
-   はい、EML、MSG、PST など、さまざまな電子メールおよびストレージ形式をサポートしています。
+**大きな PST ファイルを効率的に管理するにはどうすればよいですか?**  
+古いタスクを定期的にアーカイブし、フォルダー構造を最適化し、メモリ使用量を監視します。
 
-4. **PST 内のタスク数に制限はありますか?**
-   制限はシステム リソースによって異なります。大量のデータを効率的に管理することが重要です。
+**Aspose.Email は複数のファイル形式を処理できますか?**  
+はい、EML、MSG、PST など、さまざまな電子メールおよびストレージ形式をサポートしています。
 
-5. **タスクのプロパティを設定するときによくあるエラーは何ですか?**
-   よくある問題としては、日付形式が正しくなかったり、必須フィールドに null 値が含まれていたりすることなどが挙げられます。
+**PST 内のタスク数に制限はありますか?**  
+制限はシステム リソースによって異なります。大量のデータを効率的に管理することが重要です。
+
+**タスクのプロパティを設定するときによくあるエラーは何ですか?**  
+よくある問題としては、日付形式が正しくなかったり、必須フィールドに null 値が含まれていたりすることなどが挙げられます。
 
 ## リソース
 - [Aspose.Email Java ドキュメント](https://reference.aspose.com/email/java/)
@@ -178,11 +174,3 @@ Aspose.Email の使用中にパフォーマンスを最適化するには:
 - [無料トライアル](https://releases.aspose.com/email/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

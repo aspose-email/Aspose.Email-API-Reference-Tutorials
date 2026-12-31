@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a enviar correos electrónicos sincrónicamente con Aspose.Email para .NET. Esta guía abarca la configuración y las prácticas recomendadas para una entrega de correo electrónico fiable."
-"title": "Cómo enviar correos electrónicos sincrónicamente con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo enviar correos electrónicos sincrónicamente con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/smtp-client-operations/send-emails-synchronously-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correos electrónicos sincrónicamente con Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -156,20 +151,21 @@ Ya aprendió a enviar correos electrónicos sincrónicamente con Aspose.Email pa
 ¡Intenta implementar estas habilidades en tu próximo proyecto para mejorar las funciones de comunicación de tu aplicación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**  
-   Una potente biblioteca diseñada para gestionar la creación, configuración y entrega de correo electrónico dentro de aplicaciones .NET.
 
-2. **¿Cómo puedo solucionar problemas de conexión SMTP?**  
-   Verifique la configuración del servidor, verifique la conectividad de la red y asegúrese de que las credenciales sean correctas.
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca diseñada para gestionar la creación, configuración y entrega de correo electrónico dentro de aplicaciones .NET.
 
-3. **¿Puedo enviar correos electrónicos masivos con Aspose.Email?**  
-   Sí, puedes configurar tu aplicación para gestionar múltiples envíos de correo electrónico de manera eficiente.
+**¿Cómo puedo solucionar problemas de conexión SMTP?**  
+Verifique la configuración del servidor, verifique la conectividad de la red y asegúrese de que las credenciales sean correctas.
 
-4. **¿Aspose.Email es gratuito?**  
-   Hay una versión de prueba disponible; sin embargo, se requiere una licencia para disfrutar de la funcionalidad completa sin limitaciones.
+**¿Puedo enviar correos electrónicos masivos con Aspose.Email?**  
+Sí, puedes configurar tu aplicación para gestionar múltiples envíos de correo electrónico de manera eficiente.
 
-5. **¿Cómo puedo garantizar que mis correos electrónicos sean seguros?**  
-   Utilice la configuración SSL/TLS y valide los certificados del servidor al configurar su `SmtpClient`.
+**¿Aspose.Email es gratuito?**  
+Hay una versión de prueba disponible; sin embargo, se requiere una licencia para disfrutar de la funcionalidad completa sin limitaciones.
+
+**¿Cómo puedo garantizar que mis correos electrónicos sean seguros?**  
+Utilice la configuración SSL/TLS y valide los certificados del servidor al configurar su `SmtpClient`.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -178,11 +174,3 @@ Ya aprendió a enviar correos electrónicos sincrónicamente con Aspose.Email pa
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní načítání a ukládání kontaktů s Aspose.Email .NET
 
 ## Zavedení
@@ -159,11 +154,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí Aspose.Email nebo jeh
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Začněte prozkoumávat robustní funkce Aspose.Email pro .NET a zjistěte, jak může transformovat vaše procesy správy kontaktů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

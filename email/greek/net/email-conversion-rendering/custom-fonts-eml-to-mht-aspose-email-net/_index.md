@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμοσμένες γραμματοσειρές σε μετατροπή EML σε MHT με το Aspose.Email
 
 Κατά τη μετατροπή email από μορφή EML σε μορφή MHT, η προσαρμογή των γραμματοσειρών μπορεί να βελτιώσει την παρουσίαση και να διατηρήσει τη συνέπεια της επωνυμίας. Αυτός ο οδηγός δείχνει πώς να εφαρμόσετε προσαρμοσμένα στυλ γραμματοσειράς χρησιμοποιώντας το Aspose.Email για .NET.
@@ -131,11 +126,3 @@ message.Save(outputFile, mhtSaveOptions);
 - **Αγορά & Άδεια Χρήσης**: [Σελίδα Aspose.Purchase](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose δωρεάν.](https://releases.aspose.com/email/net/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

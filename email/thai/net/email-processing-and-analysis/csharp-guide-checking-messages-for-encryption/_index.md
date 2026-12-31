@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือ C# - การตรวจสอบข้อความสำหรับการเข้ารหัส
-
 
 ในยุคดิจิทัลทุกวันนี้ การรับรองความปลอดภัยของข้อมูลที่ละเอียดอ่อนถือเป็นสิ่งสำคัญที่สุด การเข้ารหัสมีบทบาทสำคัญในการปกป้องข้อมูลจากสายตาที่คอยสอดส่อง หากคุณเป็นนักพัฒนา .NET ที่ทำงานกับการสื่อสารทางอีเมล คุณคงดีใจที่ทราบว่า Aspose.Email มีเครื่องมืออันทรงพลังที่อำนวยความสะดวกในการเข้ารหัสข้อความ ในคู่มือนี้ เราจะพาคุณผ่านกระบวนการทีละขั้นตอนในการตรวจสอบข้อความว่ามีการเข้ารหัสหรือไม่โดยใช้ Aspose.Email สำหรับ .NET มาเริ่มกันเลย!
 
@@ -164,11 +157,3 @@ Aspose.Email รองรับอัลกอริทึมการเข้�
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Email สำหรับ .NET ได้จากที่ใด
 
 สำหรับข้อมูลโดยละเอียด ตัวอย่าง และเอกสารประกอบเพิ่มเติม โปรดไปที่ [เอกสาร Aspose.Email สำหรับ .NET](https://reference.aspose.com/email/net) หน้าหนังสือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

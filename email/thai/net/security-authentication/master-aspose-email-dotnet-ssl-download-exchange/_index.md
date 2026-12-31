@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Email .NET อย่างเชี่ยวชาญ: นำการตรวจสอบใบรับรอง SSL มาใช้และดาวน์โหลดข้อความจาก Exchange Server ซ้ำๆ
 
 ## การแนะนำ
@@ -209,11 +204,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/ex
 
 ## บทสรุป
 การนำการจัดการการตรวจสอบใบรับรอง SSL และการดาวน์โหลดข้อความซ้ำๆ จาก Exchange Server มาใช้จะช่วยให้คุณมั่นใจได้ว่าการเชื่อมต่อจะปลอดภัยและการจัดการอีเมลในแอปพลิเคชัน .NET ของคุณมีประสิทธิภาพ เทคนิคเหล่านี้จะช่วยเพิ่มประสิทธิภาพการทำงานและเพิ่มความปลอดภัยให้กับข้อมูลสำหรับองค์กรที่ใช้เซิร์ฟเวอร์ Microsoft Exchange
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,15 +69,6 @@ url: /th/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # วิธีตรวจสอบสถานะการ Bounce ด้วย Aspose.Email สำหรับ Java
 
 ## บทนำ
@@ -163,22 +154,22 @@ license.setLicense("path_to_your_license.lic");
 
 **ขั้นตอนทีละขั้นตอน:**
 1. **นำเข้าคลาสที่จำเป็น** – นำเนมสเปซของ Aspose.Email ที่ต้องใช้เข้าสู่สโคป.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **โหลดไฟล์ข้อความอีเมล** – ระบุเส้นทางไฟล์และเรียก `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **ตรวจสอบสถานะ Bounce** – เรียก `mailMessage.checkBounced()`; หากผลลัพธ์ไม่เป็น `null` แสดงว่าอีเมล bounce.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **เข้าถึงคุณสมบัติ Bounce** – อ่าน `isBounced`, `action`, และ `recipient` จากอ็อบเจกต์ที่คืนค่า.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -281,21 +272,12 @@ A: ใช่, Aspose.Email เป็นแบบ platform‑agnostic และ�
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
-
-
+**อัปเดตล่าสุด:** 2026-06-13  
+**ทดสอบด้วย:** Aspose.Email for Java 24.12  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีโหลดข้อความอีเมลด้วย Aspose.Email สำหรับ Java: คู่มือขั้นตอนที่ละเอียด](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [บทเรียนการแยกวิเคราะห์อีเมลสำหรับ Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [การตั้งค่า Aspose.Email Java IMAP: คู่มือการกำหนดค่าและการใช้งานอย่างปลอดภัยสำหรับนักพัฒนา](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

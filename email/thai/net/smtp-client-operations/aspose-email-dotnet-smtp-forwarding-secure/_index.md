@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Email .NET สำหรับการส่งต่อ SMTP ที่ปลอดภัยและการทำงานอัตโนมัติของอีเมล
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ private static void SetupSecurityOptions(SmtpClient client)
 - **ซื้อ**- [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

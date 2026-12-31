@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Outlook PST ファイルを効率的に読み込む
 
 ## 導入
@@ -179,20 +174,20 @@ PST ファイルの読み込みをプロジェクトに統合する準備はで�
 
 ## FAQセクション
 
-1. **「FileNotFoundException」が発生した場合はどうなりますか?**
-   - PST ファイルへのパスが正しく、アクセス可能であることを確認します。
+**「FileNotFoundException」が発生した場合はどうなりますか?**  
+PST ファイルへのパスが正しく、アクセス可能であることを確認します。
 
-2. **複数の PST ファイルを同時に読み込むことはできますか?**
-   - はい、別々に作成することで `PersonalStorage` 各ファイルのインスタンス。
+**複数の PST ファイルを同時に読み込むことはできますか?**  
+はい、別々に作成することで `PersonalStorage` 各ファイルのインスタンス。
 
-3. **Aspose.Email はすべての .NET バージョンと互換性がありますか?**
-   - 特定の .NET バージョンとの互換性の詳細については、公式ドキュメントを確認してください。
+**Aspose.Email はすべての .NET バージョンと互換性がありますか?**  
+特定の .NET バージョンとの互換性の詳細については、公式ドキュメントを確認してください。
 
-4. **メモリ不足に陥ることなく大きな PST ファイルを処理するにはどうすればよいですか?**
-   - メールを小さなバッチで処理し、非同期メソッドを使用することを検討してください。
+**メモリ不足に陥ることなく大きな PST ファイルを処理するにはどうすればよいですか?**  
+メールを小さなバッチで処理し、非同期メソッドを使用することを検討してください。
 
-5. **PST ファイルを読み込むときによく発生するエラーにはどのようなものがありますか? また、そのエラーを解決するにはどうすればよいですか?**
-   - よくある問題としては、ファイル パスや権限が正しくないことが挙げられます。パスが正しくアクセス可能であることを確認してください。
+**PST ファイルを読み込むときによく発生するエラーにはどのようなものがありますか? また、そのエラーを解決するにはどうすればよいですか?**  
+よくある問題としては、ファイル パスや権限が正しくないことが挙げられます。パスが正しくアクセス可能であることを確認してください。
 
 ## リソース
 
@@ -202,11 +197,3 @@ PST ファイルの読み込みをプロジェクトに統合する準備はで�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet mellékleteket kinyerni az Outlook MSG fájlokból az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -146,11 +141,3 @@ V: Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) 
 - **Támogatási fórum**: [Aspose e-mail közösség](https://forum.aspose.com/c/email/10)
 
 Tedd meg a következő lépést, és alkalmazd a ma tanultakat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

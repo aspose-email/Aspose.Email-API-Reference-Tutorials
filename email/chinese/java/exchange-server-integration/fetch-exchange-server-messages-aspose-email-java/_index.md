@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 从 Exchange 服务器获取和枚举消息
 
 ## 介绍
@@ -160,20 +155,20 @@ System.out.println("Items retrieved: " + retrievedItems);
 
 ## 常见问题解答部分
 
-**Q1：如何配置多个邮箱连接？**
-- 使用单独的实例 `IEWSClient` 为每个邮箱提供唯一的凭据。
+**如何配置多个邮箱连接？**  
+使用单独的实例 `IEWSClient` 为每个邮箱提供唯一的凭据。
 
-**问题2：Aspose.Email 能否根据文件类型以不同方式处理附件？**
-- 是的，迭代 `msg.getAttachments()` 根据文件扩展名或 MIME 类型收集并应用逻辑。
+**Aspose.Email 能否根据文件类型以不同方式处理附件？**  
+是的，迭代 `msg.getAttachments()` 根据文件扩展名或 MIME 类型收集并应用逻辑。
 
-**问题 3：如何解决 EWS 连接问题？**
-- 确保您的服务器 URL 正确。验证凭据和网络设置。
+**如何解决 EWS 连接问题？**  
+确保您的服务器 URL 正确。验证凭据和网络设置。
 
-**问题 4：使用分页处理大型数据集的最佳实践有哪些？**
-- 调整 `itemsPerPage` 参数来平衡性能和内存使用情况。
+**使用分页处理大型数据集的最佳实践有哪些？**  
+调整 `itemsPerPage` 参数来平衡性能和内存使用情况。
 
-**Q5：除了 Exchange 之外，还支持其他电子邮件服务器吗？**
-- Aspose.Email 还支持 IMAP、POP3 和 SMTP 协议；有关更多详细信息，请参阅其文档。
+**除了 Exchange 之外，还支持其他电子邮件服务器吗？**  
+Aspose.Email 还支持 IMAP、POP3 和 SMTP 协议；有关更多详细信息，请参阅其文档。
 
 ## 资源
 
@@ -183,11 +178,3 @@ System.out.println("Items retrieved: " + retrievedItems);
 - **免费试用：** [开始免费试用](https://releases.aspose.com/email/java/)
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [提出问题并分享知识](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

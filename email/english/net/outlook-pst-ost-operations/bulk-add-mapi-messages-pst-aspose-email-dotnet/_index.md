@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Bulk Add MAPI Messages to PST Files with Aspose.Email for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -215,11 +210,3 @@ By following this guide, you’ve learned how to efficiently manage and process 
 - **Free Trial**: [Get Started with a Free Trial](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

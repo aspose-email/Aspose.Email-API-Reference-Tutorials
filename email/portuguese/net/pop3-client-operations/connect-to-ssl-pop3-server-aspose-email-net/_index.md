@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como se conectar a um servidor POP3 habilitado para SSL usando Aspose.Email para .NET
 
 ## Introdução
@@ -155,16 +150,20 @@ Pronto para implementar esta solução no seu projeto? Experimente e veja como a
 
 ## Seção de perguntas frequentes
 
-1. **O que é POP3 SSL e por que usá-lo?**
-   - Recupera e-mails com segurança do servidor usando criptografia.
-2. **Como lidar com erros de conexão com o Aspose.Email?**
-   - Verifique as configurações de rede e garanta as credenciais corretas.
-3. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, uma versão de teste está disponível, mas alguns recursos podem ser limitados sem uma licença.
-4. **Quais são os benefícios de usar o .NET para aplicativos de e-mail?**
-   - Oferece bibliotecas robustas como Aspose.Email para desenvolvimento eficiente.
-5. **Como posso otimizar o desempenho ao recuperar e-mails em massa?**
-   - Use o processamento em lote e gerencie a memória de forma eficaz.
+**O que é POP3 SSL e por que usá-lo?**  
+Recupera e-mails com segurança do servidor usando criptografia.
+
+**Como lidar com erros de conexão com o Aspose.Email?**  
+Verifique as configurações de rede e garanta as credenciais corretas.
+
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, uma versão de teste está disponível, mas alguns recursos podem ser limitados sem uma licença.
+
+**Quais são os benefícios de usar o .NET para aplicativos de e-mail?**  
+Oferece bibliotecas robustas como Aspose.Email para desenvolvimento eficiente.
+
+**Como posso otimizar o desempenho ao recuperar e-mails em massa?**  
+Use o processamento em lote e gerencie a memória de forma eficaz.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ Pronto para implementar esta solução no seu projeto? Experimente e veja como a
 - [Versão de teste gratuita](https://releases.aspose.com/email/net/)
 - [Informações sobre licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

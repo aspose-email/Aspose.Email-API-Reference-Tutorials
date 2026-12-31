@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 查询和显示 Outlook PST 中的用户创建文件夹
 
 ## 介绍
@@ -159,17 +154,20 @@ finally {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for Java？**
-   - 用于处理电子邮件格式（包括 PST 文件）的综合库。
-   
-2. **如何使用 Maven 设置 Aspose.Email？**
-   - 将上面提供的依赖片段添加到您的 `pom。xml`.
-3. **此解决方案可以与其他电子邮件客户端一起使用吗？**
-   - 是的，但您需要调整文件路径，并且可能对非 Outlook 格式使用不同的方法。
-4. **如果我在加载 PST 文件时遇到错误怎么办？**
-   - 验证路径是否正确并确保您的 Aspose.Email 库配置正确。
-5. **我如何获得 Aspose.Email 问题的支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求帮助。
+**什么是 Aspose.Email for Java？**  
+用于处理电子邮件格式（包括 PST 文件）的综合库。
+
+**如何使用 Maven 设置 Aspose.Email？**  
+将上面提供的依赖片段添加到您的 `pom。xml`.
+
+**此解决方案可以与其他电子邮件客户端一起使用吗？**  
+是的，但您需要调整文件路径，并且可能对非 Outlook 格式使用不同的方法。
+
+**如果我在加载 PST 文件时遇到错误怎么办？**  
+验证路径是否正确并确保您的 Aspose.Email 库配置正确。
+
+**我如何获得 Aspose.Email 问题的支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求帮助。
 
 ## 资源
 
@@ -179,11 +177,3 @@ finally {
 - 免费试用： [下载试用版](https://releases.aspose.com/email/java/)
 
 通过遵循本指南，您可以利用 Aspose.Email for Java 的强大功能更有效地管理您的 Outlook PST 文件！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

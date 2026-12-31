@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": ".NET 환경에서 Aspose.Email을 사용하여 안전한 이메일 전송을 구현하는 방법을 알아보고, SSL/TLS 지원 SMTP 클라이언트 설정에 중점을 둡니다. 이 가이드에서는 구성, 안전한 이메일 생성, 성능 최적화에 대해 다룹니다."
-"title": "Aspose.Email을 사용하여 .NET에서 보안 이메일을 보내는 방법&#58; SSL SMTP 클라이언트 가이드"
+"title": "Aspose.Email을 사용하여 .NET에서 보안 이메일을 보내는 방법: SSL SMTP 클라이언트 가이드"
 "url": "/ko/net/security-authentication/secure-email-sending-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 보안 이메일을 보내는 방법: SSL SMTP 클라이언트 가이드
 
 ## 소개
@@ -188,11 +183,3 @@ catch (Exception ex)
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email for .NET으로 안전한 이메일 여정을 시작하고 애플리케이션의 보안을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

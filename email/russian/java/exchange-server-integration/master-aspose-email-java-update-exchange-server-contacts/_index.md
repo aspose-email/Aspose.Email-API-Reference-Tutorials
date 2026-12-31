@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как обновить контакты на сервере Exchange с помощью Aspose.Email для Java. Это руководство охватывает подключение, извлечение и изменение контактных данных с легкостью."
-"title": "Мастер Aspose.Email для Java&#58; Эффективное обновление контактов Exchange Server"
+"title": "Мастер Aspose.Email для Java: Эффективное обновление контактов Exchange Server"
 "url": "/ru/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email для Java: эффективное обновление контактов Exchange Server
 
 Хотите ли вы более эффективно управлять контактами сервера Exchange вашей организации? Узнайте, как Aspose.Email для Java упрощает взаимодействие с веб-службами Microsoft Exchange (EWS). Это всеобъемлющее руководство проведет вас через подключение к серверу Exchange, извлечение и обновление контактных данных без проблем. К концу этого руководства вы будете умело управлять контактами Exchange с помощью Aspose.Email в ваших приложениях Java.
@@ -151,11 +146,3 @@ A5: Помните об ограничениях скорости, налага�
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к освоению управления контактами с помощью Aspose.Email для Java уже сегодня и произведите революцию в том, как ваша организация обрабатывает взаимодействия с сервером Exchange!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

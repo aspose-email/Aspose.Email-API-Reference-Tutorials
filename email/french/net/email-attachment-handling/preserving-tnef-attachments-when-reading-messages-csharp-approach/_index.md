@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Préserver les pièces jointes TNEF lors de la lecture des messages – Approche C#
-
 
 ## Introduction aux pièces jointes TNEF
 
@@ -140,11 +133,3 @@ Absolument ! Aspose.Email est conçu pour répondre à un large éventail d'app
 ### Aspose.Email est-il régulièrement mis à jour ?
 
 Oui, Aspose maintient des mises à jour régulières pour assurer la compatibilité avec les dernières technologies et plateformes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как оптимизировать обработку электронной почты в ваших приложениях .NET с помощью Aspose.Email. В этом руководстве описывается создание, настройка и оптимизация электронной почты с легкостью."
-"title": "Мастер Aspose.Email для .NET&#58; Настройте свойства электронной почты без усилий"
+"title": "Мастер Aspose.Email для .NET: Настройте свойства электронной почты без усилий"
 "url": "/ru/net/smtp-client-operations/mastering-email-configuration-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер Aspose.Email для .NET: простая настройка свойств электронной почты
 
 ## Введение
@@ -213,11 +208,3 @@ Aspose.Email для .NET — это библиотека, которая упр�
 
 ### Могу ли я настроить уведомления о доставке писем?
 Да, вы можете включить такие опции уведомления о доставке, как `OnSuccess` и `OnError` используя `DeliveryNotificationOptions` свойство.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

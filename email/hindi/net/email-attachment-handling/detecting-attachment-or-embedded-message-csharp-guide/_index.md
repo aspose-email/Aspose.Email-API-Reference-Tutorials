@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अनुलग्नक या अंतर्निहित संदेश का पता लगाना - C# गाइड
-
 
 ## अनुलग्नक या एम्बेडेड संदेश का पता लगाने का परिचय - C# गाइड
 
@@ -114,11 +107,3 @@ foreach (AlternateView alternateView in message.AlternateViews)
 ### क्या मैं अनुलग्नकों और एम्बेडेड संदेशों के प्रसंस्करण को अनुकूलित कर सकता हूं?
 
 बिल्कुल, आप अपने विशिष्ट एप्लिकेशन की ज़रूरतों को पूरा करने के लिए अनुलग्नकों और एम्बेडेड संदेशों की प्रोसेसिंग को अनुकूलित कर सकते हैं। Aspose.Email इस उद्देश्य के लिए लचीले API प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

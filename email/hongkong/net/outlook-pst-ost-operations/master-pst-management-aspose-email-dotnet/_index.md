@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PST 管理：使用 Aspose.Email for .NET 移動 Outlook 子資料夾和郵件
 
 ## 介紹
@@ -217,11 +212,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "/Ou
 
 **Q1：使用 Aspose.Email for .NET 的主要優點是什麼？**
 A1：它提供了強大的功能來以程式設計方式管理電子郵件數據，為處理 Outlook PST 檔案提供了靈活性和效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

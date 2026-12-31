@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak MSG Dosyalarından Gömülü Ekleri Çıkarma
-
 
 ## Gömülü Eklere Giriş
 
@@ -111,11 +104,3 @@ Evet, Aspose.Email ticari bir kütüphanedir. Ayrıntılı lisanslama bilgilerin
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Aspose.Email for .NET'in kullanımıyla ilgili ayrıntılı örnekleri ve belgeleri şu adreste bulabilirsiniz: [belgeleme](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como inicializar um ExchangeClient com Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -156,20 +151,20 @@ Pronto para levar os recursos de e-mail do seu aplicativo para o próximo nível
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os pré-requisitos para usar o Aspose.Email .NET?**
-   - Você precisa de um ambiente .NET compatível e credenciais de acesso ao seu servidor Exchange.
+**Quais são os pré-requisitos para usar o Aspose.Email .NET?**  
+Você precisa de um ambiente .NET compatível e credenciais de acesso ao seu servidor Exchange.
 
-2. **Como lidar com problemas de autenticação com o ExchangeClient?**
-   - Certifique-se de ter inserido as credenciais corretas e verifique se há alguma restrição de rede impedindo o acesso.
+**Como lidar com problemas de autenticação com o ExchangeClient?**  
+Certifique-se de ter inserido as credenciais corretas e verifique se há alguma restrição de rede impedindo o acesso.
 
-3. **Aspose.Email pode gerenciar e-mails de diferentes versões de servidores Exchange?**
-   - Sim, o Aspose.Email suporta uma ampla variedade de versões do servidor Microsoft Exchange.
+**Aspose.Email pode gerenciar e-mails de diferentes versões de servidores Exchange?**  
+Sim, o Aspose.Email suporta uma ampla variedade de versões do servidor Microsoft Exchange.
 
-4. **É possível filtrar mensagens por critérios diferentes de ID?**
-   - Embora este tutorial se concentre em IDs de mensagens, o Aspose.Email oferece métodos adicionais para filtragem por data, remetente e muito mais.
+**É possível filtrar mensagens por critérios diferentes de ID?**  
+Embora este tutorial se concentre em IDs de mensagens, o Aspose.Email oferece métodos adicionais para filtragem por data, remetente e muito mais.
 
-5. **O que devo fazer se o método ListMessagesById não retornar resultados?**
-   - Verifique se o ID da mensagem está correto e verifique a validade do URI da caixa de entrada.
+**O que devo fazer se o método ListMessagesById não retornar resultados?**  
+Verifique se o ID da mensagem está correto e verifique a validade do URI da caixa de entrada.
 
 ## Recursos
 
@@ -178,11 +173,3 @@ Pronto para levar os recursos de e-mail do seu aplicativo para o próximo nível
 - **Comprar**: Considere adquirir uma licença para acesso a todos os recursos via [Comprar](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária**: Teste recursos com [Teste grátis](https://releases.aspose.com/email/net/) ou obter uma licença temporária.
 - **Apoiar**: Precisa de ajuda? Visite o [Fórum Aspose](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

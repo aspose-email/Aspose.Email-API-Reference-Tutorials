@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Klien IMAP di Java dengan Aspose.Email
 
 ## Perkenalan
@@ -198,19 +193,11 @@ Siap membawa otomatisasi email Java Anda ke tingkat berikutnya? Mulailah menerap
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengatur Aspose.Email dalam proyek non-Maven?**
-   Anda dapat mengunduh file JAR secara manual dari situs web Aspose dan menambahkannya ke jalur pembuatan proyek Anda.
+**Bagaimana cara mengatur Aspose.Email dalam proyek non-Maven?**  
+Anda dapat mengunduh file JAR secara manual dari situs web Aspose dan menambahkannya ke jalur pembuatan proyek Anda.
 
-2. **Bagaimana jika server IMAP saya menggunakan port selain 993?**
-   Ubah `setPort` metode dengan nomor port yang sesuai yang disediakan oleh penyedia layanan email Anda.
+**Bagaimana jika server IMAP saya menggunakan port selain 993?**  
+Ubah `setPort` metode dengan nomor port yang sesuai yang disediakan oleh penyedia layanan email Anda.
 
-3. **Dapatkah saya menggunakan pengaturan ini untuk akun Gmail?**
-   Ya, tetapi pastikan Anda mengaktifkan 'Izinkan aplikasi yang kurang aman' di pengaturan akun Google Anda atau gunakan autentikasi OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Dapatkah saya menggunakan pengaturan ini untuk akun Gmail?**  
+Ya, tetapi pastikan Anda mengaktifkan 'Izinkan aplikasi yang kurang aman' di pengaturan akun Google Anda atau gunakan autentikasi OAuth 2.0.

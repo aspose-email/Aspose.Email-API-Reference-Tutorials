@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添付ファイルまたは埋め込みメッセージの検出 - C# ガイド
-
 
 ## 添付ファイルまたは埋め込みメッセージの検出の概要 - C# ガイド
 
@@ -114,11 +107,3 @@ Aspose.Email for .NET ライブラリは Aspose.Releases からダウンロー�
 ### 添付ファイルや埋め込みメッセージの処理をカスタマイズできますか?
 
 もちろんです。添付ファイルや埋め込みメッセージの処理を、特定のアプリケーションのニーズに合わせてカスタマイズできます。Aspose.Email は、この目的のために柔軟な API を提供しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

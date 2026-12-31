@@ -65,10 +65,6 @@ url: /el/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση ραντεβού Exchange java με Aspose.Email
 
 ## Εισαγωγή
@@ -287,10 +283,3 @@ client.cancelAppointment(fetchedAppointment);
 - [Οδηγός σύνδεσης ημερολογίου Exchange με Aspose.Email για Java | Ενσωμάτωση διακομιστή Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Φίλτρο ραντεβού Exchange κατά ημερομηνία](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Πώς να δημιουργήσετε ένα στιγμιότυπο EWSClient χρησιμοποιώντας Aspose.Email για Java: Οδηγός ενσωμάτωσης διακομιστή Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,12 +14,6 @@ url: /el/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DKIM Email Authentication: Υλοποίηση Υπογραφών με Aspose.Email
 
 ## Πώς να Υπογράψετε Email με DKIM χρησιμοποιώντας Aspose.Email
@@ -140,14 +134,6 @@ A: Δεν υπάρχει ενσωματωμένο όριο· τα όρια επ�
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Email for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία Ενημέρωση:** 2026-04-05  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose  

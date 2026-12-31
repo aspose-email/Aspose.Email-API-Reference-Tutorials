@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cập nhật quy tắc hộp thư đến Exchange với Aspose.Email cho .NET
 
 ## Cách kết nối và tự động cập nhật quy tắc hộp thư đến Exchange bằng Aspose.Email cho .NET
@@ -175,11 +170,3 @@ Khám phá thêm bằng cách tích hợp chức năng này với các hệ th�
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

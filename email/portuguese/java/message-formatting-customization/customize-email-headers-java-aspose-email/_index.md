@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a personalização de cabeçalhos de e-mail em Java usando Aspose.Email
 
 ## Introdução
@@ -143,20 +138,20 @@ Agora, você já deve ter uma sólida compreensão de como definir e personaliza
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para Java?**
-   - Uma biblioteca abrangente para criar, enviar e gerenciar e-mails em aplicativos Java.
+**O que é Aspose.Email para Java?**  
+Uma biblioteca abrangente para criar, enviar e gerenciar e-mails em aplicativos Java.
 
-2. **Como defino cabeçalhos personalizados em um e-mail?**
-   - Use o `addHeader` método do `MailMessage` classe para incluir quaisquer metadados adicionais.
+**Como defino cabeçalhos personalizados em um e-mail?**  
+Use o `addHeader` método do `MailMessage` classe para incluir quaisquer metadados adicionais.
 
-3. **Posso usar o Aspose.Email para operações de e-mail em massa?**
-   - Sim, mas garanta que você otimize o desempenho e gerencie os recursos de forma eficaz.
+**Posso usar o Aspose.Email para operações de e-mail em massa?**  
+Sim, mas garanta que você otimize o desempenho e gerencie os recursos de forma eficaz.
 
-4. **Onde posso encontrar mais informações sobre como usar o Aspose.Email?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) para guias detalhados e referências de API.
+**Onde posso encontrar mais informações sobre como usar o Aspose.Email?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) para guias detalhados e referências de API.
 
-5. **E se meus e-mails não forem enviados corretamente?**
-   - Verifique se todos os campos obrigatórios estão definidos e seguem formatos válidos, especialmente endereços de e-mail e cabeçalhos.
+**E se meus e-mails não forem enviados corretamente?**  
+Verifique se todos os campos obrigatórios estão definidos e seguem formatos válidos, especialmente endereços de e-mail e cabeçalhos.
 
 ## Recursos
 
@@ -166,11 +161,3 @@ Agora, você já deve ter uma sólida compreensão de como definir e personaliza
 - **Teste gratuito:** [Experimente o Aspose Email gratuitamente](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 读取和保存 EML/MSG 格式的 Thunderbird 电子邮件
 
 ## 介绍
@@ -165,20 +160,20 @@ while (message != null)
 
 ## 常见问题解答部分
 
-1. **如何处理大型 MBOX 文件？**
-   - 考虑以较小的批次处理消息并确保有效的资源处置以管理内存使用情况。
+**如何处理大型 MBOX 文件？**  
+考虑以较小的批次处理消息并确保有效的资源处置以管理内存使用情况。
 
-2. **我可以将此解决方案用于实时电子邮件系统吗？**
-   - 是的，但在以编程方式访问和操作电子邮件时，请确保遵守安全和隐私法规。
+**我可以将此解决方案用于实时电子邮件系统吗？**  
+是的，但在以编程方式访问和操作电子邮件时，请确保遵守安全和隐私法规。
 
-3. **如果我的主题行包含特殊字符怎么办？**
-   - 使用 `Replace` 方法来替换文件名中可能无效的任何字符。
+**如果我的主题行包含特殊字符怎么办？**  
+使用 `Replace` 方法来替换文件名中可能无效的任何字符。
 
-4. **如何解决阅读或保存消息时出现的错误？**
-   - 检查 Aspose.Email 方法引发的异常并确保您的路径设置正确。
+**如何解决阅读或保存消息时出现的错误？**  
+检查 Aspose.Email 方法引发的异常并确保您的路径设置正确。
 
-5. **保存之前可以过滤电子邮件吗？**
-   - 是的，在循环内应用条件来根据发件人或日期等标准仅处理特定的电子邮件。
+**保存之前可以过滤电子邮件吗？**  
+是的，在循环内应用条件来根据发件人或日期等标准仅处理特定的电子邮件。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -189,11 +184,3 @@ while (message != null)
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始将 Aspose.Email for .NET 集成到您的项目中，以增强您的电子邮件处理工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

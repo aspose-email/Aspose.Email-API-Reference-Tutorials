@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 베이지안 스팸 분석 살펴보기
-
 
 스팸 방지는 이메일 커뮤니케이션에 필수적입니다. 베이지안 스팸 분석은 원치 않는 이메일을 필터링하는 강력한 기법입니다. 이 가이드에서는 Aspose.Email for .NET을 사용하여 C#에서 베이지안 스팸 분석을 구현하는 방법을 소스 코드와 함께 포괄적으로 설명합니다.
 
@@ -160,11 +153,3 @@ Aspose.Email의 베이지안 스팸 분석은 이메일 콘텐츠와 첨부 파�
 ### Aspose.Email for .NET에 대한 포괄적인 문서는 어디에서 찾을 수 있나요?
 
 포괄적인 문서, 예제 및 리소스를 보려면 다음을 방문하세요. [.NET API 참조용 Aspose.Email](https://reference.aspose.com/email/net) 페이지.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

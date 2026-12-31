@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET でメールを読み込む際に埋め込みメッセージ形式を保持する方法
 
 ## 導入
@@ -122,20 +117,20 @@ Aspose.Email for .NET を使用してメールを読み込む際に、埋め込�
 
 ## FAQセクション
 
-1. **Aspose.Email はどのようにして大きな電子メール ファイルを効率的に処理しますか?**
-   - Aspose.Email は、リソース使用を最適化し、メモリ使用量を最小限に抑えながら大規模なデータ セットを管理するように設計されています。
+**Aspose.Email はどのようにして大きな電子メール ファイルを効率的に処理しますか?**  
+Aspose.Email は、リソース使用を最適化し、メモリ使用量を最小限に抑えながら大規模なデータ セットを管理するように設計されています。
 
-2. **Aspose.Email を使用して電子メールをバッチ処理できますか?**
-   - はい、必要に応じてスケジュールまたはトリガーできるバッチ操作をサポートしています。
+**Aspose.Email を使用して電子メールをバッチ処理できますか?**  
+はい、必要に応じてスケジュールまたはトリガーできるバッチ操作をサポートしています。
 
-3. **MSG と EML 以外の電子メール形式はサポートされていますか?**
-   - もちろんです! Aspose.Email は、PST、OST など、幅広い形式をサポートしています。
+**MSG と EML 以外の電子メール形式はサポートされていますか?**  
+もちろんです! Aspose.Email は、PST、OST など、幅広い形式をサポートしています。
 
-4. **埋め込みメッセージの保存に関して問題が発生した場合はどうすればよいですか?**
-   - 最新バージョンを使用していることを確認し、 [サポートフォーラム](https://forum.aspose.com/c/email/10) ガイダンスのため。
+**埋め込みメッセージの保存に関して問題が発生した場合はどうすればよいですか?**  
+最新バージョンを使用していることを確認し、 [サポートフォーラム](https://forum.aspose.com/c/email/10) ガイダンスのため。
 
-5. **Aspose.Email は他の .NET ライブラリまたはフレームワークと統合できますか?**
-   - はい、一般的な .NET ライブラリとの互換性が高く、より広範なシステム アーキテクチャに統合できます。
+**Aspose.Email は他の .NET ライブラリまたはフレームワークと統合できますか?**  
+はい、一般的な .NET ライブラリとの互換性が高く、より広範なシステム アーキテクチャに統合できます。
 
 ## リソース
 
@@ -145,11 +140,3 @@ Aspose.Email for .NET を使用してメールを読み込む際に、埋め込�
 - **無料トライアル**Aspose.Email を無料トライアルでダウンロードして試してみましょう [ここ](https://releases。aspose.com/email/net/).
 - **一時ライセンス**すべての機能を試すには一時ライセンスをリクエストしてください [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ご質問や問題がある場合は、 [サポートフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

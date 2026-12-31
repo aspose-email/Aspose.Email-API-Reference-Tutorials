@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان اتصالات Exchange Server وإدارة المجلدات باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -190,20 +185,20 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - مكتبة تسهل إدارة البريد الإلكتروني من خلال بروتوكولات مختلفة مثل EWS.
-   
-2. **كيف يمكنني الحصول على ترخيص لـ Aspose.Email؟**
-   - يمكنك البدء بفترة تجريبية مجانية، أو التقدم بطلب للحصول على ترخيص مؤقت، أو شراء ترخيص كامل.
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة تسهل إدارة البريد الإلكتروني من خلال بروتوكولات مختلفة مثل EWS.
 
-3. **هل يمكنني استخدام Aspose.Email بدون خادم Exchange؟**
-   - نعم، فهو يدعم بروتوكولات وخدمات البريد الإلكتروني المتعددة والتي تتجاوز مجرد خوادم Exchange.
+**كيف يمكنني الحصول على ترخيص لـ Aspose.Email؟**  
+يمكنك البدء بفترة تجريبية مجانية، أو التقدم بطلب للحصول على ترخيص مؤقت، أو شراء ترخيص كامل.
 
-4. **ما هي فوائد استخدام EWS مع Aspose.Email؟**
-   - إنه يوفر وصولاً تفصيليًا إلى بيانات صندوق بريد Exchange، مما يتيح إمكانيات إدارة متقدمة.
+**هل يمكنني استخدام Aspose.Email بدون خادم Exchange؟**  
+نعم، فهو يدعم بروتوكولات وخدمات البريد الإلكتروني المتعددة والتي تتجاوز مجرد خوادم Exchange.
 
-5. **كيف يمكنني استكشاف مشكلات الاتصال مع خادم Exchange الخاص بي وإصلاحها؟**
-   - تحقق من بيانات اعتماد الشبكة لديك، وتحقق من توفر الخادم، وتأكد من استخدام عنوان URI الصحيح لإعداداتك.
+**ما هي فوائد استخدام EWS مع Aspose.Email؟**  
+إنه يوفر وصولاً تفصيليًا إلى بيانات صندوق بريد Exchange، مما يتيح إمكانيات إدارة متقدمة.
+
+**كيف يمكنني استكشاف مشكلات الاتصال مع خادم Exchange الخاص بي وإصلاحها؟**  
+تحقق من بيانات اعتماد الشبكة لديك، وتحقق من توفر الخادم، وتأكد من استخدام عنوان URI الصحيح لإعداداتك.
 
 ## موارد
 
@@ -211,11 +206,3 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 - **تحميل**: [إصدارات Aspose.Email](https://releases.aspose.com/email/net/)
 - **شراء**: [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [تجربة مجانية لـ Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать почтовую связь с помощью Aspose.Email для .NET. В этом руководстве рассматривается настройка уведомлений о доставке и безопасные операции клиента SMTP."
-"title": "Мастер автоматизации электронной почты с Aspose.Email для .NET&#58; Отправка писем с уведомлениями о доставке"
+"title": "Мастер автоматизации электронной почты с Aspose.Email для .NET: Отправка писем с уведомлениями о доставке"
 "url": "/ru/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -161,11 +156,3 @@ client.Send(msg);
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Сообщество Aspose Email](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

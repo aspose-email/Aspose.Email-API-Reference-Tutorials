@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ गुण हटाकर MSG अनुलग्नकों को अनुकूलित करें
 
 ## परिचय
@@ -176,11 +171,3 @@ A5: लाभों में ईमेल प्रसंस्करण सु
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ ईमेल प्रोसेसिंग में निपुणता प्राप्त करने के लिए अगला कदम उठाएं और आज ही अपने अनुलग्नकों को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

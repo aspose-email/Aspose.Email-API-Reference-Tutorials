@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar um arquivo PST no .NET usando Aspose.Email: um guia abrangente para desenvolvedores
 
 ## Introdução
@@ -125,31 +120,23 @@ Pronto para experimentar? Comece a implementar essas soluções em seus projetos
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email for .NET e por que devo usá-lo?**
-   - Ele simplifica tarefas de processamento de e-mail, como carregar arquivos PST, permitindo que os desenvolvedores integrem funcionalidades avançadas de e-mail em seus aplicativos.
+**O que é Aspose.Email for .NET e por que devo usá-lo?**  
+Ele simplifica tarefas de processamento de e-mail, como carregar arquivos PST, permitindo que os desenvolvedores integrem funcionalidades avançadas de e-mail em seus aplicativos.
 
-2. **Como instalo o Aspose.Email no meu projeto?**
-   - Adicione o pacote Aspose.Email usando o Gerenciador de Pacotes NuGet ou executando `dotnet add package Aspose.Email` via .NET CLI.
+**Como instalo o Aspose.Email no meu projeto?**  
+Adicione o pacote Aspose.Email usando o Gerenciador de Pacotes NuGet ou executando `dotnet add package Aspose.Email` via .NET CLI.
 
-3. **Posso carregar arquivos PST criptografados com o Aspose.Email?**
-   - Sim, o Aspose.Email suporta o carregamento de arquivos PST criptografados se você fornecer as credenciais necessárias.
+**Posso carregar arquivos PST criptografados com o Aspose.Email?**  
+Sim, o Aspose.Email suporta o carregamento de arquivos PST criptografados se você fornecer as credenciais necessárias.
 
-4. **Quais são alguns problemas comuns ao carregar um arquivo PST?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou dependências ausentes. Certifique-se de que sua configuração atenda aos pré-requisitos deste guia.
+**Quais são alguns problemas comuns ao carregar um arquivo PST?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou dependências ausentes. Certifique-se de que sua configuração atenda aos pré-requisitos deste guia.
 
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.Email?**
-   - Visita [Documentação oficial da Aspose](https://reference.aspose.com/email/net/) para guias detalhados e referências de API.
+**Onde posso encontrar mais informações sobre os recursos do Aspose.Email?**  
+Visita [Documentação oficial da Aspose](https://reference.aspose.com/email/net/) para guias detalhados e referências de API.
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes em [Documentação Aspose](https://reference.aspose.com/email/net/).
 - **Download**: Obtenha a versão mais recente do Aspose.Email em [Lançamentos Aspose](https://releases.aspose.com/email/net/).
 - **Compra e Licenciamento**: Adquira uma licença ou teste através de [Aspose Compra](https://purchase.aspose.com/buy) e [Licença Temporária](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**:Para dúvidas, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

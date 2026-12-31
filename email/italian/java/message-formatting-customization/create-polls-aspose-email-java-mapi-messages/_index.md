@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare sondaggi interattivi nelle e-mail utilizzando Aspose.Email Java e messaggi MAPI
 
 ## Introduzione
@@ -160,20 +155,20 @@ Pronti a migliorare le vostre email? Iniziate a implementare queste potenti funz
 
 ## Sezione FAQ
 
-1. **Qual è l'uso principale di Aspose.Email in Java per i sondaggi?**  
-   Aspose.Email consente di incorporare sondaggi interattivi nei messaggi MAPI, migliorando il coinvolgimento e i processi decisionali.
+**Qual è l'uso principale di Aspose.Email in Java per i sondaggi?**  
+Aspose.Email consente di incorporare sondaggi interattivi nei messaggi MAPI, migliorando il coinvolgimento e i processi decisionali.
 
-2. **Posso personalizzare le opzioni del sondaggio oltre alle scelte di base?**  
-   Sì, puoi specificare un numero qualsiasi di pulsanti di voto personalizzati regolando il `setVotingButtons` parametro.
+**Posso personalizzare le opzioni del sondaggio oltre alle scelte di base?**  
+Sì, puoi specificare un numero qualsiasi di pulsanti di voto personalizzati regolando il `setVotingButtons` parametro.
 
-3. **È necessaria una licenza per Aspose.Email?**  
-   Sebbene sia possibile utilizzare la versione di prova gratuita per la valutazione, l'acquisto di una licenza rimuove le limitazioni e sblocca tutte le funzionalità.
+**È necessaria una licenza per Aspose.Email?**  
+Sebbene sia possibile utilizzare la versione di prova gratuita per la valutazione, l'acquisto di una licenza rimuove le limitazioni e sblocca tutte le funzionalità.
 
-4. **Come posso risolvere i problemi relativi al salvataggio dei messaggi MAPI?**  
-   Assicurati che il percorso della directory di output sia corretto e di disporre delle autorizzazioni di scrittura per la posizione specificata.
+**Come posso risolvere i problemi relativi al salvataggio dei messaggi MAPI?**  
+Assicurati che il percorso della directory di output sia corretto e di disporre delle autorizzazioni di scrittura per la posizione specificata.
 
-5. **Posso integrare i sondaggi con altri sistemi utilizzando Aspose.Email?**  
-   Assolutamente sì! I risultati dei sondaggi possono essere estratti e integrati in CRM o piattaforme di analisi per ottenere informazioni più approfondite.
+**Posso integrare i sondaggi con altri sistemi utilizzando Aspose.Email?**  
+Assolutamente sì! I risultati dei sondaggi possono essere estratti e integrati in CRM o piattaforme di analisi per ottenere informazioni più approfondite.
 
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose Email](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Pronti a migliorare le vostre email? Iniziate a implementare queste potenti funz
 - **Forum di supporto e comunità**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Sfruttando Aspose.Email per Java, puoi creare comunicazioni email interattive e coinvolgenti che generano risultati. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

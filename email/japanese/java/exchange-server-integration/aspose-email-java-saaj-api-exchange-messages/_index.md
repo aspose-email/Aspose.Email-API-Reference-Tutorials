@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java を使用して Exchange メッセージを管理する
 
 ## Aspose.Email Java と SAAJ API を使用して Exchange Server と統合する方法
@@ -220,11 +215,3 @@ Aspose.Email と Java を使用する場合は、最適なパフォーマンス�
 このガイドでは、Aspose.Email と SAAJ API を使用して Exchange サーバーに接続し、メッセージを効率的に管理する方法を学習しました。これらのテクニックをアプリケーションに統合したり、Aspose.Email が提供する他の機能を試したりして、さらに詳しく実験してみてください。
 
 **次のステップ**より複雑なワークフローと自動化のために、統合の機能を拡張してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So senden Sie E-Mails mit Alternativtext mit Aspose.Email für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -158,20 +153,20 @@ Sind Sie bereit, diese Lösung in Ihrem Projekt zu implementieren? Probieren Sie
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine Lizenz für Aspose.Email?**
-   - Sie können über die Aspose-Website eine vorübergehende Testversion erwerben, beantragen oder eine kostenlose vorübergehende Lizenz anfordern.
+**Wie erhalte ich eine Lizenz für Aspose.Email?**  
+Sie können über die Aspose-Website eine vorübergehende Testversion erwerben, beantragen oder eine kostenlose vorübergehende Lizenz anfordern.
 
-2. **Kann ich mit Aspose.Email HTML-E-Mails versenden?**
-   - Ja, durch die Erstellung eines `AlternateView` mit HTML-Inhalt und fügen Sie ihn Ihrer E-Mail-Nachricht hinzu.
+**Kann ich mit Aspose.Email HTML-E-Mails versenden?**  
+Ja, durch die Erstellung eines `AlternateView` mit HTML-Inhalt und fügen Sie ihn Ihrer E-Mail-Nachricht hinzu.
 
-3. **Welche Probleme treten häufig bei der Konfiguration von SmtpClient auf?**
-   - Falsche Serverdetails oder Authentifizierungsdaten führen häufig zu Verbindungsfehlern.
+**Welche Probleme treten häufig bei der Konfiguration von SmtpClient auf?**  
+Falsche Serverdetails oder Authentifizierungsdaten führen häufig zu Verbindungsfehlern.
 
-4. **Ist Aspose.Email für den Versand großer E-Mail-Volumina geeignet?**
-   - Ja, mit der richtigen Konfiguration und Optimierung kann es große Mengen effizient verarbeiten.
+**Ist Aspose.Email für den Versand großer E-Mail-Volumina geeignet?**  
+Ja, mit der richtigen Konfiguration und Optimierung kann es große Mengen effizient verarbeiten.
 
-5. **Wie behebe ich Fehler beim Senden von E-Mails, die fehlgeschlagen sind?**
-   - Überprüfen Sie die Ausnahmeprotokolle und stellen Sie sicher, dass Ihre SMTP-Einstellungen korrekt sind. Passen Sie die Konfigurationen bei Bedarf an.
+**Wie behebe ich Fehler beim Senden von E-Mails, die fehlgeschlagen sind?**  
+Überprüfen Sie die Ausnahmeprotokolle und stellen Sie sicher, dass Ihre SMTP-Einstellungen korrekt sind. Passen Sie die Konfigurationen bei Bedarf an.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ Sind Sie bereit, diese Lösung in Ihrem Projekt zu implementieren? Probieren Sie
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

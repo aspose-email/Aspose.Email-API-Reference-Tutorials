@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 代码检测各种文件格式
-
 
 作为开发人员，识别文件格式对于处理和操作至关重要。使用 Aspose.Email for .NET，您可以准确检测文件格式。本指南提供包含源代码的分步教程，讲解如何使用 C# 和 Aspose.Email for .NET 检测各种文件格式。
 
@@ -127,11 +120,3 @@ namespace FileFormatDetectionDemo
 ### 在哪里可以找到 Aspose.Email for .NET 的详细文档？
 
 如需全面的文档、代码示例和资源，请访问 [Aspose.Email for .NET API 参考](https://reference.aspose.com/email/net) 页。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

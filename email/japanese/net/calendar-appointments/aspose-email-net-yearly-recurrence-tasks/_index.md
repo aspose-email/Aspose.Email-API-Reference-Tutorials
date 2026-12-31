@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターする: 年間定期タスクの作成
 
 Aspose.Email for .NET を使用した年間定期タスク作成に関する包括的なガイドへようこそ。このチュートリアルは、経験豊富な開発者と初心者の両方を対象としており、明確な手順とコード例を提供することで、アプリケーションに定期タスクを実装するのに役立ちます。
@@ -149,16 +144,21 @@ Aspose.Email for .NET を使って、毎年定期的に発生するタスクを�
 このソリューションを実装する準備はできましたか？次のプロジェクトでぜひお試しください。
 
 ## FAQセクション
-1. **定期的なタスクで異なるタイムゾーンを処理するにはどうすればよいでしょうか?**
-   - タスクの開始日を調整する `TimeZone` 地域間で正しく配置されていることを確認する方法。
-2. **Aspose.Email を使用して月単位の繰り返しパターンを作成できますか?**
-   - はい、使います `MapiCalendarMonthlyRecurrencePattern` 月間スケジュールをカスタマイズします。
-3. **年間タスクを設定するときによくある落とし穴は何ですか?**
-   - タイムゾーンの処理が正しくなく、終了日または間隔の構成も不適切です。
-4. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - Aspose Web サイトから申し込むと、制限なくすべての機能を評価できます。
-5. **Aspose.Email for .NET の使用に関する詳細なリソースはどこで入手できますか?**
-   - 公式サイトをご覧ください [Aspose ドキュメント](https://reference.aspose.com/email/net/) そして [サポートフォーラム](https://forum.aspose.com/c/email/10) 詳細なガイドとコミュニティのヘルプについては、こちらをご覧ください。
+
+**定期的なタスクで異なるタイムゾーンを処理するにはどうすればよいでしょうか?**  
+タスクの開始日を調整する `TimeZone` 地域間で正しく配置されていることを確認する方法。
+
+**Aspose.Email を使用して月単位の繰り返しパターンを作成できますか?**  
+はい、使います `MapiCalendarMonthlyRecurrencePattern` 月間スケジュールをカスタマイズします。
+
+**年間タスクを設定するときによくある落とし穴は何ですか?**  
+タイムゾーンの処理が正しくなく、終了日または間隔の構成も不適切です。
+
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+Aspose Web サイトから申し込むと、制限なくすべての機能を評価できます。
+
+**Aspose.Email for .NET の使用に関する詳細なリソースはどこで入手できますか?**  
+公式サイトをご覧ください [Aspose ドキュメント](https://reference.aspose.com/email/net/) そして [サポートフォーラム](https://forum.aspose.com/c/email/10) 詳細なガイドとコミュニティのヘルプについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**探索する [Aspose Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ Aspose.Email for .NET を使って、毎年定期的に発生するタスクを�
 - **一時ライセンス**こちらからリクエスト [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Email for .NET のパワーを活用して、タスク管理プロセスを効率化し、アプリケーションの生産性を向上させましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

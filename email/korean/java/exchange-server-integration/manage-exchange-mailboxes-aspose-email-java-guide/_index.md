@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Microsoft Exchange Server 사서함을 자동화하고 관리하는 방법을 알아보세요. 이메일 처리를 간소화하고, 사서함 정보를 검색하고, 메시지를 나열하고, 이메일을 손쉽게 삭제할 수 있습니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange 사서함을 효율적으로 관리하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange 사서함을 효율적으로 관리하기: 포괄적인 가이드"
 "url": "/ko/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Exchange 사서함을 효율적으로 관리하기: 포괄적인 가이드
 
 ## 소개
@@ -201,11 +196,3 @@ A5: Aspose.Email을 종속성으로 가져와서 라이선스로 구성한 다�
 - **구입:** [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose 이메일 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

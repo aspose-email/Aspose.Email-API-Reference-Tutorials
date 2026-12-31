@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการเชื่อมต่อและแสดงรายการข้อความจากเซิร์ฟเวอร์ Exchange ได้อย่างราบรื่นโดยใช้ Aspose.Email สำหรับ .NET EWS ปฏิบัติตามคำแนะนำโดยละเอียดนี้เพื่อการจัดการอีเมลอย่างมีประสิทธิภาพในแอปพลิเคชัน .NET ของคุณ"
-"title": "บูรณาการ Exchange Server กับ Aspose.Email .NET EWS&#58; คำแนะนำทีละขั้นตอน"
+"title": "บูรณาการ Exchange Server กับ Aspose.Email .NET EWS: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บูรณาการ Exchange Server กับ Aspose.Email .NET EWS: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ A: การทำงานอัตโนมัติของอีเมล �
 - **ดาวน์โหลด:** รับ Aspose.Email เวอร์ชันล่าสุดจาก [ลิงค์นี้](https://releases-aspose.com/email/net/).
 - **การซื้อและการออกใบอนุญาต:** สำรวจตัวเลือกการซื้อหรือรับใบอนุญาตชั่วคราว [ที่นี่](https://purchase.aspose.com/buy) และ [ที่นี่](https://purchase.aspose.com/temporary-license/)ตามลำดับ
 - **สนับสนุน:** หากคุณพบปัญหาใดๆ โปรดติดต่อฟอรัมสนับสนุนที่ [การสนับสนุน Aspose](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

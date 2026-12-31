@@ -71,10 +71,6 @@ url: /vi/java/email-parsing-analysis/java-email-extraction-nsf-aspose-email-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Tệp NSF Sử Dụng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -258,9 +254,9 @@ Bạn hiện đã có một lộ trình hoàn chỉnh, sẵn sàng cho sản xu�
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-13  
+**Kiểm tra với:** Aspose.Email 25.4 for Java  
+**Tác giả:** Aspose  
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)
@@ -269,17 +265,8 @@ Bạn hiện đã có một lộ trình hoàn chỉnh, sẵn sàng cho sản xu�
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/email/java/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
-
-
 ## Hướng dẫn liên quan
 
 - [Cách Trích Xuất Tin Nhắn Outlook PST Sử Dụng Aspose.Email cho Java: Hướng Dẫn Toàn Diện](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Cách Trích Xuất Email từ Lưu Trữ Zimbra TGZ Sử Dụng Aspose.Email cho Java: Hướng Dẫn Toàn Diện](/email/java/email-parsing-analysis/extract-emails-zimbra-tgz-aspose-email-java/)
 - [Trích Xuất Tệp Đính Kèm Email Java - Sử Dụng Aspose.Email cho Tệp PST – Hướng Dẫn Từng Bước](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

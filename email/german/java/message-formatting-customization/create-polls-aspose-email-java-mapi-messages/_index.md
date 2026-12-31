@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie interaktive Umfragen in E-Mails mit Aspose.Email Java- und MAPI-Nachrichten
 
 ## Einführung
@@ -160,20 +155,20 @@ Bereit, Ihre E-Mails zu verbessern? Beginnen Sie noch heute mit der Implementier
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.Email in Java für Umfragen?**  
-   Mit Aspose.Email können Sie interaktive Umfragen in MAPI-Nachrichten einbetten und so die Einbindung und Entscheidungsprozesse verbessern.
+**Was ist die Hauptverwendung von Aspose.Email in Java für Umfragen?**  
+Mit Aspose.Email können Sie interaktive Umfragen in MAPI-Nachrichten einbetten und so die Einbindung und Entscheidungsprozesse verbessern.
 
-2. **Kann ich die Umfrageoptionen über die grundlegenden Auswahlmöglichkeiten hinaus anpassen?**  
-   Ja, Sie können eine beliebige Anzahl benutzerdefinierter Abstimmungsschaltflächen angeben, indem Sie die `setVotingButtons` Parameter.
+**Kann ich die Umfrageoptionen über die grundlegenden Auswahlmöglichkeiten hinaus anpassen?**  
+Ja, Sie können eine beliebige Anzahl benutzerdefinierter Abstimmungsschaltflächen angeben, indem Sie die `setVotingButtons` Parameter.
 
-3. **Ist für Aspose.Email eine Lizenz erforderlich?**  
-   Sie können die kostenlose Testversion zwar zur Evaluierung verwenden, durch den Erwerb einer Lizenz werden jedoch Einschränkungen aufgehoben und alle Funktionen freigeschaltet.
+**Ist für Aspose.Email eine Lizenz erforderlich?**  
+Sie können die kostenlose Testversion zwar zur Evaluierung verwenden, durch den Erwerb einer Lizenz werden jedoch Einschränkungen aufgehoben und alle Funktionen freigeschaltet.
 
-4. **Wie behebe ich Probleme beim Speichern von MAPI-Nachrichten?**  
-   Stellen Sie sicher, dass Ihr Ausgabeverzeichnispfad korrekt ist und dass Sie über Schreibberechtigungen für den angegebenen Speicherort verfügen.
+**Wie behebe ich Probleme beim Speichern von MAPI-Nachrichten?**  
+Stellen Sie sicher, dass Ihr Ausgabeverzeichnispfad korrekt ist und dass Sie über Schreibberechtigungen für den angegebenen Speicherort verfügen.
 
-5. **Kann ich mithilfe von Aspose.Email Polling in andere Systeme integrieren?**  
-   Absolut! Umfrageergebnisse können extrahiert und in CRM- oder Analyseplattformen integriert werden, um tiefere Einblicke zu erhalten.
+**Kann ich mithilfe von Aspose.Email Polling in andere Systeme integrieren?**  
+Absolut! Umfrageergebnisse können extrahiert und in CRM- oder Analyseplattformen integriert werden, um tiefere Einblicke zu erhalten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Email Java-Dokumentation](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Bereit, Ihre E-Mails zu verbessern? Beginnen Sie noch heute mit der Implementier
 - **Support- und Community-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Mit Aspose.Email für Java erstellen Sie interaktive und ansprechende E-Mail-Kommunikation, die Ergebnisse liefert. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

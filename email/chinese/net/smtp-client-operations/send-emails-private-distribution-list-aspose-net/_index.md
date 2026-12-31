@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 将电子邮件发送到私人通讯组列表
 
 ## 介绍
@@ -117,11 +112,4 @@ ExchangeDistributionList[] distributionLists = client.ListDistributionLists();
 ```csharp
 MailAddress distributionListAddress = distributionLists[0].ToMailAddress();
 MailMessage message = new MailMessage("from@host.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

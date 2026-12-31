@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a uložit opakující se úkol pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -197,11 +192,3 @@ Další kroky by mohly zahrnovat prozkoumání pokročilejších funkcí, jako j
 - **Fórum podpory**: [Aspose Community](https://forum.aspose.com/c/email/10)
 
 Nebojte se experimentovat s kódem a přizpůsobit si ho svým specifickým potřebám. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

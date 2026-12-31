@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des e-mails en fichiers MHT avec Aspose.Email .NET : guide complet
 
 CATÉGORIE DE TUTORIEL : Conversion et rendu des e-mails
@@ -185,7 +180,7 @@ Les prochaines étapes incluent l’expérimentation d’autres fonctionnalités
 A : Vérifiez les chemins d'accès aux fichiers, vérifiez que la licence est correcte et validez que le `MhtSaveOptions` les paramètres répondent à vos besoins.
 
 **Q : Puis-je utiliser Aspose.Email sans licence ?**
-: Oui, vous pouvez l'utiliser avec une licence d'essai gratuite, qui permet d'accéder temporairement à toutes les fonctionnalités.
+Oui, vous pouvez l'utiliser avec une licence d'essai gratuite, qui permet d'accéder temporairement à toutes les fonctionnalités.
 
 **Q : Que se passe-t-il si ma conversion par e-mail échoue ?**
 A : Vérifiez les erreurs dans les chemins d’accès aux fichiers ou les problèmes de licence. Consultez le `MhtSaveOptions` paramètres également.
@@ -205,11 +200,3 @@ A : Ajuster `MhtFormatOptions` pour exclure les en-têtes si nécessaire.
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Testez ces fonctionnalités et découvrez comment elles peuvent optimiser vos processus de gestion des e-mails. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Send Emails Using Aspose.Email Java through SOCKS and HTTP Proxies
 
 ## Introduction
@@ -165,20 +160,20 @@ Consider exploring more features offered by Aspose.Email or integrating it with 
 
 ## FAQ Section
 
-1. **What is a SOCKS proxy?**
-   - A SOCKS proxy is a type of network proxy that routes traffic at the transport layer, supporting various protocols like HTTP and FTP.
+**What is a SOCKS proxy?**  
+A SOCKS proxy is a type of network proxy that routes traffic at the transport layer, supporting various protocols like HTTP and FTP.
 
-2. **How do I get a temporary license for Aspose.Email?**
-   - Visit [this link](https://purchase.aspose.com/temporary-license/) to apply for a free temporary license.
+**How do I get a temporary license for Aspose.Email?**  
+Visit [this link](https://purchase.aspose.com/temporary-license/) to apply for a free temporary license.
 
-3. **Can proxies affect email delivery time?**
-   - Yes, using a proxy can introduce latency due to the additional routing step.
+**Can proxies affect email delivery time?**  
+Yes, using a proxy can introduce latency due to the additional routing step.
 
-4. **Is SOCKS5 better than HTTP for sending emails?**
-   - It depends on your use case. SOCKS5 supports more protocols and authentication methods compared to HTTP.
+**Is SOCKS5 better than HTTP for sending emails?**  
+It depends on your use case. SOCKS5 supports more protocols and authentication methods compared to HTTP.
 
-5. **How do I troubleshoot connection issues with proxies?**
-   - Ensure correct proxy settings, verify network connectivity, and check logs for any errors.
+**How do I troubleshoot connection issues with proxies?**  
+Ensure correct proxy settings, verify network connectivity, and check logs for any errors.
 
 ## Resources
 
@@ -188,11 +183,3 @@ Consider exploring more features offered by Aspose.Email or integrating it with 
 - [Free Trial Version](https://releases.aspose.com/email/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

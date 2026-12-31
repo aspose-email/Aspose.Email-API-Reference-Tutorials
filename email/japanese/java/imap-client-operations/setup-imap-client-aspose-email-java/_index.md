@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で IMAP クライアントを設定する方法
 
 ## 導入
@@ -144,20 +139,20 @@ imapClient.restore(pst, settings);
 
 ## FAQセクション
 
-1. **Aspose.Email を使用するためのシステム要件は何ですか?**
-   - Aspose.Email を効率的に実行するには、Java Development Kit 16 以降が必要です。
+**Aspose.Email を使用するためのシステム要件は何ですか?**  
+Aspose.Email を効率的に実行するには、Java Development Kit 16 以降が必要です。
 
-2. **IMAP サーバーとの接続の問題をトラブルシューティングするにはどうすればよいですか?**
-   - ホストの詳細と資格情報を確認し、ファイアウォール設定でポート 993 が開いていることを確認します。
+**IMAP サーバーとの接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+ホストの詳細と資格情報を確認し、ファイアウォール設定でポート 993 が開いていることを確認します。
 
-3. **PST ファイルから非再帰コンテンツを復元できますか?**
-   - はい、調整してください `ImapRestoreSettings` 必要に応じて再帰的な復元を無効にします。
+**PST ファイルから非再帰コンテンツを復元できますか?**  
+はい、調整してください `ImapRestoreSettings` 必要に応じて再帰的な復元を無効にします。
 
-4. **IMAP 通信に TLS を使用する利点は何ですか?**
-   - TLS を使用すると、クライアントとサーバー間で交換されるすべてのデータが暗号化され、セキュリティが強化されます。
+**IMAP 通信に TLS を使用する利点は何ですか?**  
+TLS を使用すると、クライアントとサーバー間で交換されるすべてのデータが暗号化され、セキュリティが強化されます。
 
-5. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) 申請するには。
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) 申請するには。
 
 ## リソース
 
@@ -167,11 +162,3 @@ imapClient.restore(pst, settings);
 - **無料トライアル**： [無料トライアルを受ける](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

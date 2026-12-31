@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie połączeń IMAP i zapytań w .NET z Aspose.Email
 
 ## Wstęp
@@ -185,11 +180,3 @@ A: Sprawdź wszystkie parametry połączenia, w tym adres hosta i poświadczenia
 - **Wsparcie:** [Wsparcie forum Aspose](https://forum.aspose.com/c/email/10)
 
 Eksplorując te zasoby, możesz pogłębić swoje zrozumienie i ulepszyć swoje aplikacje za pomocą Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

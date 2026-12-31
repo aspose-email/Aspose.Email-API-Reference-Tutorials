@@ -11,11 +11,6 @@ url: /zh-hant/java/attachments-handling/aspose-email-java-parse-save-attachments
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 解析 Java 電子郵件附件
 
 在當今的數位時代，**parse email attachments java** 的高效處理對於開發自動化工作流程、歸檔解決方案或客戶支援工具的開發者而言至關重要。使用 Aspose.Email for Java，您可以快速載入、檢視並儲存每個附件，同時保持程式碼的清晰與可維護性。本教學將帶您完整走過整個流程——從設定函式庫到處理內嵌訊息——讓您也能在應用程式中**自動化電子郵件附件儲存**。
@@ -197,11 +192,3 @@ A: 取得附件的位元組後，可使用 JDBC 或 ORM 將二進位資料 (BLOB
 **最後更新日期：** 2026-02-11  
 **測試環境：** Aspose.Email for Java 25.4（jdk16 classifier）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange メッセージを統合および表示する方法
 
 ## 導入
@@ -172,11 +167,3 @@ A5: ストリームを閉じたり、オブジェクトの使用を最適化し�
 - **無料トライアル:** [Aspose メールのダウンロード](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

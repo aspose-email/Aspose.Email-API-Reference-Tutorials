@@ -74,10 +74,6 @@ url: /ar/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج مرفقات msg باستخدام Aspose.Email للـ Java
 
 في سير عمل الأعمال الحديثة غالبًا ما تحتاج إلى استخراج الملفات من رسائل Outlook بصيغة *.msg* تلقائيًا. **كيفية استخراج msg** المرفقات باستخدام Aspose.Email للـ Java يتيح لك القيام بذلك دون الحاجة إلى كتابة محلل MIME مخصص، سواء كانت الرسائل موجودة على قرص محلي، أو خادم Exchange، أو داخل أرشيف PST. يوضح هذا الدليل العملية بالكامل، ويشرح لماذا المكتبة هي الخيار المناسب، ويظهر كيفية التعامل مع الصيغ المرتبطة مثل EML و PST.
@@ -157,12 +153,3 @@ weight: 13
 - [استخراج مرفقات البريد الإلكتروني Java باستخدام Aspose.Email – دليل كامل](/email/java/attachments-handling/)
 - [استخراج مرفقات البريد الإلكتروني من PST Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [دليل مرفقات Tnef في Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

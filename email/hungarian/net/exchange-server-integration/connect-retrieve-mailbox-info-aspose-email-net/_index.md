@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Postafiók-információk elérése és lekérése az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -136,16 +131,21 @@ Megtanultad, hogyan csatlakozhatsz egy Exchange webszolgáltatáshoz az Aspose.E
 További felfedezéshez érdemes lehet megfontolni az Aspose.Email által kínált további funkciókat, például az e-mailek küldését vagy a naptárelemekkel való interakciót.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy könyvtár az e-mail funkciók kezeléséhez, beleértve a C# alkalmazásokban az EWS-hez való csatlakozást.
-2. **Használhatom ezt Windows és Linux rendszeren?**
-   - Igen, az Aspose.Email mindkét platformot támogatja, mivel működik a .NET-tel.
-3. **Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**
-   - .NET Framework vagy a Core kompatibilis verziójára, valamint egy támogatott IDE-hez, például a Visual Studio-hoz való hozzáférésre van szükség.
-4. **Vannak-e költségek az Aspose.Email használatáért?**
-   - Kezdje egy ingyenes próbaverzióval, de a folyamatos használathoz licenc vásárlása szükséges.
-5. **Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**
-   - Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a fiók rendelkezik megfelelő jogosultságokkal az Exchange-kiszolgálón.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy könyvtár az e-mail funkciók kezeléséhez, beleértve a C# alkalmazásokban az EWS-hez való csatlakozást.
+
+**Használhatom ezt Windows és Linux rendszeren?**  
+Igen, az Aspose.Email mindkét platformot támogatja, mivel működik a .NET-tel.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**  
+.NET Framework vagy a Core kompatibilis verziójára, valamint egy támogatott IDE-hez, például a Visual Studio-hoz való hozzáférésre van szükség.
+
+**Vannak-e költségek az Aspose.Email használatáért?**  
+Kezdje egy ingyenes próbaverzióval, de a folyamatos használathoz licenc vásárlása szükséges.
+
+**Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a fiók rendelkezik megfelelő jogosultságokkal az Exchange-kiszolgálón.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ További felfedezéshez érdemes lehet megfontolni az Aspose.Email által kíná
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el e-mail-kezelési megoldásainak megvalósítását még ma az Aspose.Email .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

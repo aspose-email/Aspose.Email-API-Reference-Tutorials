@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 비동기 POP3 이메일 쿼리 구현
 
 ## 소개
@@ -151,20 +146,20 @@ client.Password = "password";
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - .NET CLI, 패키지 관리자 콘솔 또는 NuGet UI를 사용하여 패키지로 추가합니다.
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+.NET CLI, 패키지 관리자 콘솔 또는 NuGet UI를 사용하여 패키지로 추가합니다.
 
-2. **POP3 클라이언트를 설정할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 올바른 서버 세부 정보와 자격 증명을 확인하세요. SSL/TLS 구성과 같은 보안 설정을 확인하세요.
+**POP3 클라이언트를 설정할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+올바른 서버 세부 정보와 자격 증명을 확인하세요. SSL/TLS 구성과 같은 보안 설정을 확인하세요.
 
-3. **Aspose.Email을 상업적 목적으로 사용할 수 있나요?**
-   - 네, 상업적으로 사용하려면 Aspose 웹사이트에서 라이센스를 구매하세요.
+**Aspose.Email을 상업적 목적으로 사용할 수 있나요?**  
+네, 상업적으로 사용하려면 Aspose 웹사이트에서 라이센스를 구매하세요.
 
-4. **비동기 쿼리는 어떻게 성능을 향상시키나요?**
-   - 이 기능을 사용하면 애플리케이션이 이메일 데이터를 기다리는 동안에도 다른 작업을 수행할 수 있어 응답성이 향상됩니다.
+**비동기 쿼리는 어떻게 성능을 향상시키나요?**  
+이 기능을 사용하면 애플리케이션이 이메일 데이터를 기다리는 동안에도 다른 작업을 수행할 수 있어 응답성이 향상됩니다.
 
-5. **Aspose.Email과 통합할 수 있는 방법은 무엇이 있나요?**
-   - CRM 시스템과 통합하고, 워크플로를 자동화하고, 맞춤형 이메일 클라이언트를 향상시킵니다.
+**Aspose.Email과 통합할 수 있는 방법은 무엇이 있나요?**  
+CRM 시스템과 통합하고, 워크플로를 자동화하고, 맞춤형 이메일 클라이언트를 향상시킵니다.
 
 ## 자원
 
@@ -174,11 +169,3 @@ client.Password = "password";
 - **무료 체험**: [Aspose.Email을 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

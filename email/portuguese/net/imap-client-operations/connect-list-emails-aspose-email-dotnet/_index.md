@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conectar e listar e-mails usando Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -133,16 +128,21 @@ Para garantir o desempenho ideal ao usar o Aspose.Email:
 Este guia abordou a conexão com o Microsoft Exchange Server e a listagem de mensagens da caixa de entrada usando o Aspose.Email para .NET. Explicamos como configurar a biblioteca, conectar-se ao servidor e recuperar detalhes de e-mail programaticamente. Explore recursos adicionais, como enviar e-mails ou gerenciar eventos de calendário com o Aspose.Email, para aprofundar seu conhecimento.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com erros de autenticação?**
-   - Certifique-se de que as credenciais estejam corretas e que o usuário tenha as permissões necessárias.
-2. **E se eu não conseguir me conectar ao servidor Exchange?**
-   - Verifique sua conexão de rede e verifique se o URL do servidor está acessível.
-3. **O Aspose.Email pode ser usado para outros serviços de e-mail além do Exchange?**
-   - Sim, ele suporta POP3, IMAP, SMTP e muito mais.
-4. **Existe um limite para o número de e-mails que posso recuperar de uma só vez?**
-   - A biblioteca busca mensagens em lotes gerenciáveis para evitar problemas de desempenho.
-5. **Como depuro problemas de conexão com o Aspose.Email?**
-   - Habilite o registro detalhado em seu aplicativo para capturar detalhes de erros para solução de problemas.
+
+**Como lidar com erros de autenticação?**  
+Certifique-se de que as credenciais estejam corretas e que o usuário tenha as permissões necessárias.
+
+**E se eu não conseguir me conectar ao servidor Exchange?**  
+Verifique sua conexão de rede e verifique se o URL do servidor está acessível.
+
+**O Aspose.Email pode ser usado para outros serviços de e-mail além do Exchange?**  
+Sim, ele suporta POP3, IMAP, SMTP e muito mais.
+
+**Existe um limite para o número de e-mails que posso recuperar de uma só vez?**  
+A biblioteca busca mensagens em lotes gerenciáveis para evitar problemas de desempenho.
+
+**Como depuro problemas de conexão com o Aspose.Email?**  
+Habilite o registro detalhado em seu aplicativo para capturar detalhes de erros para solução de problemas.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Este guia abordou a conexão com o Microsoft Exchange Server e a listagem de men
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para automatizar o gerenciamento de e-mail em aplicativos .NET aproveitando a poderosa biblioteca Aspose.Email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

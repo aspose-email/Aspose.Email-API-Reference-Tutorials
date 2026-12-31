@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak ICS Formatında Randevular Nasıl Oluşturulur ve Yönetilir
 
 ## giriiş
@@ -196,11 +191,3 @@ C5: Dosya yolunun doğru olduğundan, dosya formatının geçerli olduğundan ve
 - **Destek**: [Aspose Forum - E-posta Bölümü](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuzla, Aspose.Email for .NET kullanarak ICS randevularını uygulamak ve yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

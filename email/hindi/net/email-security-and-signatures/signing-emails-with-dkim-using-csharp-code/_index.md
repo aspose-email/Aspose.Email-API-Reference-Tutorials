@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# कोड का उपयोग करके DKIM के साथ ईमेल पर हस्ताक्षर करना
-
 
 आज की डिजिटल दुनिया में, ईमेल संचार की प्रामाणिकता और अखंडता सुनिश्चित करना सबसे महत्वपूर्ण है। इसे प्राप्त करने का एक तरीका डोमेनकीज़ आइडेंटिफाइड मेल (DKIM) हस्ताक्षरों का उपयोग करना है। इस चरण-दर-चरण मार्गदर्शिका में, हम C# और शक्तिशाली Aspose.Email for .NET लाइब्रेरी का उपयोग करके DKIM के साथ ईमेल पर हस्ताक्षर करने का तरीका जानेंगे।
 
@@ -131,11 +124,3 @@ DKIM हस्ताक्षर में शामिल किए जान�
 ### प्रश्न 5: क्या DKIM ईमेल प्रमाणीकरण का एकमात्र तरीका है?
 
 नहीं, SPF और DMARC जैसी अन्य विधियां भी हैं जिनका उपयोग ईमेल सुरक्षा को बेहतर बनाने के लिए DKIM के साथ किया जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

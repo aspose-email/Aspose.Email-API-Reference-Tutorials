@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony IMAP e-mail kezelés Java-ban az Aspose.Email használatával: Útmutató a lapozott lekérésekhez és megjelenítésekhez
 
 ## Bevezetés
@@ -148,16 +143,21 @@ Fedezze fel az Aspose.Email további funkcióit a kiterjedt dokumentáció elolv
 Készen állsz kipróbálni? Alkalmazd a ma tanultakat egy tesztprojektben, és fedezd fel a lehetőségeket!
 
 ## GYIK szekció
-1. **Hogyan tudom beállítani az Aspose.Email-t Java-hoz, ha nem Mavent használok?**
-   - Töltsd le a JAR fájlt innen [Aspose letöltések](https://releases.aspose.com/email/java/) és add hozzá a projekted osztályútvonalához.
-2. **Használhatom az Aspose.Emailt Java-ban más e-mail protokollokkal, például SMTP-vel vagy POP3-mal?**
-   - Igen, az Aspose.Email több protokollt is támogat, beleértve az SMTP-t, a POP3-at és egyebeket.
-3. **Mi a legjobb módja a nagy mennyiségű e-mail hatékony kezelésének?**
-   - Használja a lapozást és optimalizálja a rendezési paramétereket a memóriahasználat hatékony kezelése érdekében.
-4. **Hogyan tehetem biztonságossá az e-mail-visszakeresési folyamatomat?**
-   - Használjon SSL/TLS titkosítást, és győződjön meg arról, hogy naprakész biztonsági beállításokkal rendelkezik a `ImapClient`.
-5. **Mi van, ha teljesítményproblémákat tapasztalok az Aspose.Email for Java használatával?**
-   - Tekintse át az erőforrás-kihasználást, optimalizálja a konfigurációkat, és konzultáljon a [Aspose Fórum](https://forum.aspose.com/c/email/10) támogatásért.
+
+**Hogyan tudom beállítani az Aspose.Email-t Java-hoz, ha nem Mavent használok?**  
+Töltsd le a JAR fájlt innen [Aspose letöltések](https://releases.aspose.com/email/java/) és add hozzá a projekted osztályútvonalához.
+
+**Használhatom az Aspose.Emailt Java-ban más e-mail protokollokkal, például SMTP-vel vagy POP3-mal?**  
+Igen, az Aspose.Email több protokollt is támogat, beleértve az SMTP-t, a POP3-at és egyebeket.
+
+**Mi a legjobb módja a nagy mennyiségű e-mail hatékony kezelésének?**  
+Használja a lapozást és optimalizálja a rendezési paramétereket a memóriahasználat hatékony kezelése érdekében.
+
+**Hogyan tehetem biztonságossá az e-mail-visszakeresési folyamatomat?**  
+Használjon SSL/TLS titkosítást, és győződjön meg arról, hogy naprakész biztonsági beállításokkal rendelkezik a `ImapClient`.
+
+**Mi van, ha teljesítményproblémákat tapasztalok az Aspose.Email for Java használatával?**  
+Tekintse át az erőforrás-kihasználást, optimalizálja a konfigurációkat, és konzultáljon a [Aspose Fórum](https://forum.aspose.com/c/email/10) támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email Java dokumentáció](https://reference.aspose.com/email/java/)
@@ -166,11 +166,3 @@ Készen állsz kipróbálni? Alkalmazd a ma tanultakat egy tesztprojektben, és 
 - **Ingyenes próbaverzió**: [Aspose ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum Támogatásért](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

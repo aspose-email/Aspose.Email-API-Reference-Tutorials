@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir sinalizadores de acompanhamento em rascunhos do MapiMessage usando o Aspose.Email para .NET
 
 ## Introdução
@@ -162,11 +157,3 @@ R5: Normalmente envolve o uso da API do Aspose.Email para criar ou manipular e-m
 - **Licença de compra:** [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Comece gratuitamente](https://releases.aspose.com/email/net/)
 - **Licença temporária:** [Solicitar acesso temporário](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

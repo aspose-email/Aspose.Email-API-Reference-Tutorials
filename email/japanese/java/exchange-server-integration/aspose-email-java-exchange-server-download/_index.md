@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java を使用して Exchange Server からメールをダウンロードする方法
 
 ## 導入
@@ -157,16 +152,21 @@ void createDirectory(String directoryName) {
 詳細な情報とサポートについては、以下のリソースを参照してください。
 
 ## FAQセクション
-1. **大量のメールを処理するにはどうすればよいですか?**
-   - データを効率的に管理するには、リクエストをページ分割するか、フィルターを使用することを検討してください。
-2. **このスクリプトはスケジュールに従って実行できますか?**
-   - はい、定期的に実行するために、cron ジョブなどのタスク スケジューラと統合します。
-3. **Exchange サーバーが VPN の背後にある場合はどうなりますか?**
-   - ネットワーク構成で VPN 経由の接続が許可されていることを確認します。
-4. **メッセージの保存形式をカスタマイズするにはどうすればよいですか?**
-   - 変更する `save` さまざまなファイル形式の要件に合わせてメソッド パラメータを変更します。
-5. **Aspose.Email Java は商用目的で無料で使用できますか?**
-   - ライセンスが必要ですが、試用版から始めて、必要に応じて完全なライセンスを購入することもできます。
+
+**大量のメールを処理するにはどうすればよいですか?**  
+データを効率的に管理するには、リクエストをページ分割するか、フィルターを使用することを検討してください。
+
+**このスクリプトはスケジュールに従って実行できますか?**  
+はい、定期的に実行するために、cron ジョブなどのタスク スケジューラと統合します。
+
+**Exchange サーバーが VPN の背後にある場合はどうなりますか?**  
+ネットワーク構成で VPN 経由の接続が許可されていることを確認します。
+
+**メッセージの保存形式をカスタマイズするにはどうすればよいですか?**  
+変更する `save` さまざまなファイル形式の要件に合わせてメソッド パラメータを変更します。
+
+**Aspose.Email Java は商用目的で無料で使用できますか?**  
+ライセンスが必要ですが、試用版から始めて、必要に応じて完全なライセンスを購入することもできます。
 
 ## リソース
 - [Aspose Email ドキュメント](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ void createDirectory(String directoryName) {
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐこのソリューションを実装して、電子メール管理ワークフローを簡単に合理化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

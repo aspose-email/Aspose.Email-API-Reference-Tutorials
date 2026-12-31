@@ -66,10 +66,6 @@ url: /ja/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email SMTPサーバー設定でJavaからメールを送信する方法
 
 Javaアプリケーションからメールを送信するには、低レベルのソケット処理やカスタム認証コード、そして多くの試行錯誤が必要でした。**Aspose.Email for Java** はその摩擦を取り除きます。このチュートリアルでは、SMTPサーバーの設定、TLS/STARTTLSの有効化、そして大量メールのベストプラクティスを適用することで、**Javaでメールを送信する方法** を学びます。トランザクションアラート、ニュースレターキャンペーン、システム監視通知のいずれを構築する場合でも、堅牢なSMTP設定が信頼できる配信の基盤となります。
@@ -188,17 +184,8 @@ A: ライブラリ自体にサイズ制限はありませんが、SMTP プロバ
 **テスト環境:** Aspose.Email for Java 24.12  
 **作者:** Aspose  
 
-
 ## 関連チュートリアル
 
 - [Javaでメール送信 - Aspose.Emailで最適なSMTPサーバーを選択](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Aspose.Email for Java で SMTP クライアントを設定する方法：ステップバイステップガイド](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Aspose.Email Java のマスター：カスタムメールヘッダーの設定と SMTP を使用したメール送信](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

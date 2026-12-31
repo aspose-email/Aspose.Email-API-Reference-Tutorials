@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ IMAP क्लाइंट संचालन में महारत हासिल करना: एक डेवलपर गाइड
 
 ## परिचय
@@ -234,11 +229,3 @@ public class SaveIMAPMessageLocally
 1. **स्वचालित ईमेल संग्रहण**बैकअप रणनीति के भाग के रूप में महत्वपूर्ण ईमेल को स्थानीय रूप से सहेजें।
 2. **ईमेल प्रबंधन प्रणालियाँ**: बड़ी मात्रा में ईमेल को कुशलतापूर्वक प्रबंधित करने के लिए उपकरण विकसित करना।
 3. **डेटा विश्लेषण और रिपोर्टिंग**व्यावसायिक खुफिया उद्देश्यों के लिए ईमेल डेटा निकालना और उसका विश्लेषण करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

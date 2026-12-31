@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email ile .NET uygulamalarında TNEF eklerini nasıl verimli bir şekilde işleyeceğinizi öğrenin. Bu kılavuz, karmaşık ekleri korurken e-posta mesajlarını yüklemeyi, güncellemeyi ve kaydetmeyi kapsar."
-"title": ".NET'te TNEF Eklerini İşleme&#58; Aspose.Email Kullanarak Kapsamlı Bir Kılavuz"
+"title": ".NET'te TNEF Eklerini İşleme: Aspose.Email Kullanarak Kapsamlı Bir Kılavuz"
 "url": "/tr/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te TNEF Eklerini İşleme: Aspose.Email Kullanarak Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -188,11 +183,3 @@ A5: Mevcut uygulama görüntü güncellemelerine odaklanıyor. MIME türlerini k
 - **Belgeleme**: [.NET için Aspose E-posta](https://reference.aspose.com/email/net/)
 - **Kütüphaneyi İndir**: [Aspose Sürümleri](https://releases.aspose.com/email/net/)
 - **Lisans Satın Al**: [Aspose Satın Alma](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

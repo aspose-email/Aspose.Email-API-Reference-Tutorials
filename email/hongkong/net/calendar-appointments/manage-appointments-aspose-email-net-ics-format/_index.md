@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和管理 ICS 格式的預約
 
 ## 介紹
@@ -196,11 +191,3 @@ A5：確保檔案路徑正確、檔案格式合法，並且已經處理載入過
 - **支援**： [Aspose 論壇 - 電子郵件部分](https://forum.aspose.com/c/email/10)
 
 有了這份全面的指南，您將能夠使用 Aspose.Email for .NET 實現和管理 ICS 預約。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

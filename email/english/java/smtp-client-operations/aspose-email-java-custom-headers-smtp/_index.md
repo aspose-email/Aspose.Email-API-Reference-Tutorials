@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email Java&#58; Set Custom Email Headers and Send Emails Using SMTP"
+title: "Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP"
 description: "Learn how to set custom email headers and send emails using SMTP with Aspose.Email for Java. Enhance your email functionality and deliverability."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email Java: Setting Custom Email Headers and Sending Emails via SMTP
 
 ## Introduction
@@ -106,11 +101,4 @@ message.setSubject("test mail");
 
 // Add a custom header
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création d'e-mails en masse avec Aspose.Email pour .NET : intégration HTML et SMTP
 
 ## Introduction
@@ -163,16 +158,20 @@ En suivant ce guide, vous avez appris à utiliser efficacement Aspose.Email pour
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de créer, manipuler et envoyer des e-mails par programmation.
-2. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, commencez avec une licence temporaire de [Le site d'Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Comment personnaliser le corps HTML d'un email ?**
-   - Utilisez des espaces réservés dans votre contenu HTML et fusionnez-les dynamiquement à l'aide du moteur de modèles d'Aspose.Email.
-4. **Quelles sont les erreurs SMTP courantes et comment puis-je les résoudre ?**
-   - Les problèmes proviennent souvent d'identifiants ou de configurations de serveur incorrects. Assurez-vous que tous les paramètres sont corrects et consultez [Guides de dépannage SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Est-il possible d'envoyer des e-mails de manière asynchrone ?**
-   - Oui, implémentez des modèles asynchrones pour de meilleures performances lors des opérations d’envoi de courrier électronique en masse.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de créer, manipuler et envoyer des e-mails par programmation.
+
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, commencez avec une licence temporaire de [Le site d'Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Comment personnaliser le corps HTML d'un email ?**  
+Utilisez des espaces réservés dans votre contenu HTML et fusionnez-les dynamiquement à l'aide du moteur de modèles d'Aspose.Email.
+
+**Quelles sont les erreurs SMTP courantes et comment puis-je les résoudre ?**  
+Les problèmes proviennent souvent d'identifiants ou de configurations de serveur incorrects. Assurez-vous que tous les paramètres sont corrects et consultez [Guides de dépannage SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Est-il possible d'envoyer des e-mails de manière asynchrone ?**  
+Oui, implémentez des modèles asynchrones pour de meilleures performances lors des opérations d’envoi de courrier électronique en masse.
 
 ## Ressources
 
@@ -182,11 +181,3 @@ En suivant ce guide, vous avez appris à utiliser efficacement Aspose.Email pour
 - **Essai gratuit**: [Commencez par un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

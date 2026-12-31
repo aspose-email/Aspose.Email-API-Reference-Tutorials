@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ควบคุมข้อความ MAPI ด้วย Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ public static void Run()
 
 - **เอกสารประกอบ:** [เอกสาร Aspose.Email สำหรับ .NET](https://reference.aspose.com/email/net/)
 - **ดาวน์โหลด:** [การเปิดตัวอีเมล Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

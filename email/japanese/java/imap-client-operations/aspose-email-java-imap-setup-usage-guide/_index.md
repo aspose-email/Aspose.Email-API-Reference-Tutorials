@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java IMAP セットアップ: 開発者向けの安全な構成と使用ガイド
 
 **導入**
@@ -203,11 +198,3 @@ Aspose.Email for Java を使用した IMAP クライアントの設定、セキ�
 **リソース**
 - ドキュメント: [Aspose.Email Java リファレンス](https://reference.aspose.com/email/java/)
 - ダウンロード：
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

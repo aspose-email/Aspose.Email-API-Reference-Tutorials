@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý tác vụ trên máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, lọc tác vụ và xóa."
-"title": "Cách quản lý tác vụ Exchange với Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách quản lý tác vụ Exchange với Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về quản lý tác vụ trao đổi với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -145,16 +140,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách quản lý c�
 Hãy cân nhắc khám phá thêm các tính năng nâng cao do Aspose.Email cung cấp hoặc tích hợp nó với các giải pháp doanh nghiệp khác để nâng cao hơn nữa khả năng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Cài đặt thông qua NuGet bằng các lệnh được cung cấp trước đó.
-2. **Tôi có thể sử dụng Aspose.Email với các dịch vụ email khác không?**
-   - Có, nó hỗ trợ nhiều giao thức bao gồm IMAP, POP3 và SMTP.
-3. **Một số vấn đề phổ biến khi xóa tác vụ là gì?**
-   - Đảm bảo bạn có quyền phù hợp; kiểm tra kết nối máy chủ.
-4. **Có cách nào để lọc nhiệm vụ theo phạm vi ngày không?**
-   - Sử dụng các điều kiện lọc bổ sung trong `FilterAndDeleteTasks` phương pháp cho tiêu chí ngày.
-5. **Làm sao tôi có thể xử lý khối lượng công việc lớn một cách hiệu quả?**
-   - Tối ưu hóa mã của bạn để xử lý hàng loạt và cân nhắc phân trang để truy xuất tác vụ.
+
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Cài đặt thông qua NuGet bằng các lệnh được cung cấp trước đó.
+
+**Tôi có thể sử dụng Aspose.Email với các dịch vụ email khác không?**  
+Có, nó hỗ trợ nhiều giao thức bao gồm IMAP, POP3 và SMTP.
+
+**Một số vấn đề phổ biến khi xóa tác vụ là gì?**  
+Đảm bảo bạn có quyền phù hợp; kiểm tra kết nối máy chủ.
+
+**Có cách nào để lọc nhiệm vụ theo phạm vi ngày không?**  
+Sử dụng các điều kiện lọc bổ sung trong `FilterAndDeleteTasks` phương pháp cho tiêu chí ngày.
+
+**Làm sao tôi có thể xử lý khối lượng công việc lớn một cách hiệu quả?**  
+Tối ưu hóa mã của bạn để xử lý hàng loạt và cân nhắc phân trang để truy xuất tác vụ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Hãy cân nhắc khám phá thêm các tính năng nâng cao do Aspose.Email cun
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình làm chủ khả năng quản lý tác vụ Exchange với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

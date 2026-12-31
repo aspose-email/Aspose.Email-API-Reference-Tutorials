@@ -49,10 +49,6 @@ url: /vi/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn & thay thế tệp đính kèm MSG bằng Aspose.Email Java: hướng dẫn toàn diện
 
 Luồng công việc email dựa trên các tệp Outlook *.MSG* thường cần kiểm soát lập trình đối với các tệp đính kèm nhúng. Dù bạn đang xây dựng dịch vụ lưu trữ tự động hay một trình tạo tin nhắn dựa trên tuân thủ, **cách chèn tệp đính kèm** và **cách thay thế tệp đính kèm** là những kỹ năng thiết yếu. Hướng dẫn này sẽ chỉ cho bạn, từng bước, cách thêm một tệp đính kèm mới và hoán đổi một tệp hiện có bằng Aspose.Email cho Java, đồng thời nêu bật các kịch bản thực tế, mẹo hiệu suất và các lỗi thường gặp.
@@ -289,10 +285,3 @@ Trong hướng dẫn này, bạn đã học **cách chèn tệp đính kèm** v�
 - [Cách trích xuất tệp đính kèm từ tệp msg bằng Aspose.Email cho Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Tự động tạo MSG Outlook trong Java với Aspose.Email: Hướng dẫn đầy đủ](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Cách tải và phân tích tệp Outlook MSG bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

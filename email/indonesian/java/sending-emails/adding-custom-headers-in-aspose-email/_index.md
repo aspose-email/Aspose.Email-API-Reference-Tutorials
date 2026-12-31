@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Header Kustom di Aspose.Email
-
 
 ## Perkenalan
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 Dalam panduan ini, Anda telah mempelajari cara menambahkan header khusus ke email menggunakan Aspose.Email untuk Java. Anda dapat menyesuaikan pesan email dengan berbagai header untuk memenuhi kebutuhan spesifik Anda.
 
-
 ## FAQ (Pertanyaan yang Sering Diajukan)
 
 ### Apa itu header khusus dalam pesan email?
@@ -140,11 +132,3 @@ Dalam panduan ini, Anda telah mempelajari cara menambahkan header khusus ke emai
 
 ### Bagaimana cara mengekstrak header khusus dari email yang diterima?
    Anda dapat menggunakan `getHeaders` metode pada email yang diterima `MailMessage` objek untuk mengambil dan memproses header khusus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

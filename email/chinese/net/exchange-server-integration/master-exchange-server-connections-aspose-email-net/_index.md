@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Exchange Server 连接：分步指南
 
 ## 介绍
@@ -137,20 +132,21 @@ client.DeleteUserConfiguration(userConfigName);
 准备好实施了吗？ [下载 Aspose.Email](https://releases.aspose.com/email/net/) 立即开始增强您的应用程序！
 
 ## 常见问题解答部分
-1. **我可以将 Aspose.Email for .NET 与 Exchange Online（Office 365）一起使用吗？**
-   - 是的，它同时支持本地 Exchange 服务器和 Office 365。
 
-2. **连接到 Exchange 服务器时有哪些常见问题？**
-   - 确保您的凭据具有正确的权限；验证邮箱 URI 是否准确。
+**我可以将 Aspose.Email for .NET 与 Exchange Online（Office 365）一起使用吗？**  
+是的，它同时支持本地 Exchange 服务器和 Office 365。
 
-3. **使用 Aspose.Email for .NET 一次可以处理的电子邮件数量有限制吗？**
-   - 虽然没有硬性限制，但批量处理大量数据可以提高性能和可靠性。
+**连接到 Exchange 服务器时有哪些常见问题？**  
+确保您的凭据具有正确的权限；验证邮箱 URI 是否准确。
 
-4. **使用 Aspose.Email 时如何处理异常？**
-   - 使用 try-catch 块来管理连接或删除任务等操作期间的潜在错误。
+**使用 Aspose.Email for .NET 一次可以处理的电子邮件数量有限制吗？**  
+虽然没有硬性限制，但批量处理大量数据可以提高性能和可靠性。
 
-5. **我可以自定义 Aspose.Email for .NET 处理的电子邮件格式吗？**
-   - 是的，它支持各种格式，包括 EML、MSG 等，允许根据需要进行定制。
+**使用 Aspose.Email 时如何处理异常？**  
+使用 try-catch 块来管理连接或删除任务等操作期间的潜在错误。
+
+**我可以自定义 Aspose.Email for .NET 处理的电子邮件格式吗？**  
+是的，它支持各种格式，包括 EML、MSG 等，允许根据需要进行定制。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ client.DeleteUserConfiguration(userConfigName);
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

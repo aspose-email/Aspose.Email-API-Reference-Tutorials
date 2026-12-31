@@ -17,12 +17,6 @@ url: /es/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer encabezados y crear encabezados personalizados de correo electrónico con Aspose.Email
 
 ## Introducción a los encabezados de correo electrónico
@@ -114,11 +108,3 @@ String sender = message.getHeaders().get("From");
 **Última actualización:** 2026-04-02  
 **Probado con:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

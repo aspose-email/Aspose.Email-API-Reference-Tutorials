@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere il flag di follow-up nelle email di Outlook utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -154,16 +149,20 @@ Come passo successivo, integra queste competenze nei tuoi progetti o automatizza
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria completa per la gestione programmatica delle e-mail nelle applicazioni .NET.
-2. **Posso usare Aspose.Email con altri linguaggi di programmazione?**
-   - Sì, è disponibile per più piattaforme, tra cui Java e C++.
-3. **È necessaria una licenza per utilizzare Aspose.Email?**
-   - È necessaria una licenza completa; iniziare con una prova gratuita o una licenza temporanea.
-4. **Come posso risolvere i problemi più comuni in Aspose.Email?**
-   - Consultare il [Forum di Aspose](https://forum.aspose.com/c/email/10) e documentazione di supporto.
-5. **Quali altre funzionalità di posta elettronica offre Aspose.Email?**
-   - Supporta la creazione, la lettura e l'invio di e-mail, tra le altre cose.
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria completa per la gestione programmatica delle e-mail nelle applicazioni .NET.
+
+**Posso usare Aspose.Email con altri linguaggi di programmazione?**  
+Sì, è disponibile per più piattaforme, tra cui Java e C++.
+
+**È necessaria una licenza per utilizzare Aspose.Email?**  
+È necessaria una licenza completa; iniziare con una prova gratuita o una licenza temporanea.
+
+**Come posso risolvere i problemi più comuni in Aspose.Email?**  
+Consultare il [Forum di Aspose](https://forum.aspose.com/c/email/10) e documentazione di supporto.
+
+**Quali altre funzionalità di posta elettronica offre Aspose.Email?**  
+Supporta la creazione, la lettura e l'invio di e-mail, tra le altre cose.
 
 ## Risorse
 - **Documentazione**: Scopri di più su [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/).
@@ -172,11 +171,3 @@ Come passo successivo, integra queste competenze nei tuoi progetti o automatizza
 - **Prova gratuita**: Inizia con una prova a [Prove gratuite di Aspose](https://releases.aspose.com/email/net/).
 - **Licenza temporanea**: Richiedi qui: [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alle discussioni su [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

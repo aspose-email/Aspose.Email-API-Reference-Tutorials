@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara meningkatkan kecepatan pengambilan email dengan Aspose.Email untuk .NET menggunakan mode multikoneksi di POP3. Panduan ini mencakup penyiapan, konfigurasi, dan perbandingan kinerja."
-"title": "Meningkatkan Kecepatan Pengambilan Email&#58; Mode Multi-Koneksi POP3 Aspose.Email .NET"
+"title": "Meningkatkan Kecepatan Pengambilan Email: Mode Multi-Koneksi POP3 Aspose.Email .NET"
 "url": "/id/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meningkatkan Kecepatan Pengambilan Email: Mode Multi-Koneksi POP3 Aspose.Email .NET
 
 ## Perkenalan
@@ -149,16 +144,9 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang jelas tentang cara menyi
 Langkah berikutnya termasuk mendalami lebih jauh fitur-fitur lanjutan Aspose.Email atau menyesuaikan pengaturan klien POP3 untuk memenuhi kebutuhan spesifik dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa itu mode multi-koneksi di Aspose.Email untuk .NET?**
-   - Mode multikoneksi memungkinkan beberapa koneksi simultan ke server POP3, meningkatkan kecepatan dan efisiensi pengambilan data.
-   
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Package Manager untuk menambahkan Aspose.Email ke proyek Anda.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Apa itu mode multi-koneksi di Aspose.Email untuk .NET?**  
+Mode multikoneksi memungkinkan beberapa koneksi simultan ke server POP3, meningkatkan kecepatan dan efisiensi pengambilan data.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Package Manager untuk menambahkan Aspose.Email ke proyek Anda.

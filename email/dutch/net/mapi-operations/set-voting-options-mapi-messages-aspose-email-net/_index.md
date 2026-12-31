@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stemopties instellen in MAPI-berichten met Aspose.Email voor .NET
 
 ## Invoering
@@ -151,16 +146,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u stemopties in MAPI-bericht
 **Volgende stappen**: Experimenteer met verschillende configuraties en ontdek de extra functionaliteiten die Aspose.Email biedt.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de basisfuncties te testen.
-2. **Hoe verbeteren stemopties de communicatie-efficiëntie?**
-   - Ze maken het mogelijk om snel feedback te verzamelen, zonder dat er aparte vergaderingen of formulieren nodig zijn.
-3. **Wat zijn de licentiekosten voor Aspose.Email?**
-   - Licentiegegevens en prijzen variëren. Kijk op de officiële website van Aspose voor de huidige aanbiedingen.
-4. **Is Aspose.Email compatibel met alle e-mailclients?**
-   - Er wordt ondersteuning geboden voor een groot aantal MAPI-compatibele clients, maar de functies kunnen enigszins variëren.
-5. **Hoe los ik problemen met berichtbezorging op?**
-   - Controleer de netwerkinstellingen en zorg dat de configuraties in uw code correct zijn voor een naadloze berichtverwerking.
+
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode om de basisfuncties te testen.
+
+**Hoe verbeteren stemopties de communicatie-efficiëntie?**  
+Ze maken het mogelijk om snel feedback te verzamelen, zonder dat er aparte vergaderingen of formulieren nodig zijn.
+
+**Wat zijn de licentiekosten voor Aspose.Email?**  
+Licentiegegevens en prijzen variëren. Kijk op de officiële website van Aspose voor de huidige aanbiedingen.
+
+**Is Aspose.Email compatibel met alle e-mailclients?**  
+Er wordt ondersteuning geboden voor een groot aantal MAPI-compatibele clients, maar de functies kunnen enigszins variëren.
+
+**Hoe los ik problemen met berichtbezorging op?**  
+Controleer de netwerkinstellingen en zorg dat de configuraties in uw code correct zijn voor een naadloze berichtverwerking.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u stemopties in MAPI-bericht
 - **Gratis proefperiode**: [Aan de slag](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

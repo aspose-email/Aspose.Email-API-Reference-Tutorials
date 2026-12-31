@@ -6,18 +6,10 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a správa souborů PST pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
 Efektivní správa e-mailových dat je v dnešním digitálním světě klíčová, zejména při práci s velkým množstvím e-mailů uložených v souborech PST aplikace Outlook. Co kdybyste ale tento proces mohli programově zjednodušit? Tento tutoriál vás provede vytvořením nového souboru PST a přidáním podsložek pomocí rozhraní Aspose.Email pro .NET API, čímž se vaše úkoly správy e-mailů stanou bezproblémovými a automatizovanými.
-
-**Primární klíčové slovo:** Aspose.Email .NET
-**Sekundární klíčová slova:** Vytvoření PST, přidání podsložek, správa Outlooku
 
 ### Co se naučíte:
 - Jak vytvořit nový soubor PST s formátem Unicode
@@ -185,11 +177,3 @@ Jste připraveni uvést své nové znalosti do praxe? Zkuste tato řešení impl
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Tato příručka by vám měla sloužit jako komplexní úvod do správy PST souborů pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

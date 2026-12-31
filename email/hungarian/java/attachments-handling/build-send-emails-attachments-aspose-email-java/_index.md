@@ -74,11 +74,6 @@ url: /hu/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML e-mail küldése Java-val mellékletekkel az Aspose.Email segítségével
 
 ## Bevezetés
@@ -255,8 +250,6 @@ A: Tegye a kódját try‑catch blokkba, naplózza a kivétel stack trace‑ét,
 **Q: Milyen biztonsági legjobb gyakorlatokat kell követnem?**  
 A: Ellenőrizze az összes e-mail címet, tisztítsa meg a fájl útvonalakat, és soha ne ágyazza be közvetlenül a felhasználó által megadott adatokat az e-mail törzsbe escape nélkül.
 
-## GyIK (kiegészítő)
-
 **Q: Használhatom ezt a megközelítést SMTP szerver nélkül?**  
 A: Igen—az Aspose.Email lehetővé teszi üzenetek (pl. MSG, EML) létrehozását és mentését anélkül, hogy SMTP-n keresztül küldené őket.
 
@@ -287,11 +280,3 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyammal a **HTML e-ma
 - [Hogyan küldjünk e-maileket az Aspose.Email Java-ban: Átfogó útmutató az SMTP kliens műveletekhez](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Az Aspose.Email Java mesterfokon: Egyéni e-mail fejlécek beállítása és e-mailek küldése SMTP használatával](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Hogyan nyerjünk ki e-mail mellékleteket e-mail üzenetekből az Aspose.Email for Java segítségével](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

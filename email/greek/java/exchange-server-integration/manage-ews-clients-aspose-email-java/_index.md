@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να δημιουργείτε και να διαχειρίζεστε αποτελεσματικά τους πελάτες Exchange Web Services χρησιμοποιώντας το Aspose.Email για Java. Αυτό το σεμινάριο καλύπτει την εγκατάσταση, την ενσωμάτωση και πρακτικές εφαρμογές."
-"title": "Πώς να διαχειριστείτε τους πελάτες EWS με το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να διαχειριστείτε τους πελάτες EWS με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/manage-ews-clients-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαχειριστείτε τους πελάτες EWS με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ ExchangeMailboxInfo mailboxInfo = client.getMailboxInfo("otherUser@domain.com");
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Java για το Aspose.Email](https://reference.aspose.com/email/java/)
 - **Λήψη**: [Τελευταίες εκδόσεις του Aspose.Email για Java](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

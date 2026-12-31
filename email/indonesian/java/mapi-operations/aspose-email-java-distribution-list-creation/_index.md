@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Daftar Distribusi dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -139,16 +134,20 @@ Anda sekarang harus memahami cara membuat dan menyimpan daftar distribusi menggu
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka lengkap untuk tugas pemrosesan email dalam aplikasi Java.
-2. **Bagaimana cara menginstal Aspose.Email untuk Java menggunakan Maven?**
-   - Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan di atas.
-3. **Dapatkah saya menggunakan Aspose.Email untuk manajemen email berskala besar?**
-   - Ya, dirancang untuk menangani operasi massal secara efisien.
-4. **Apa yang harus saya pertimbangkan untuk mengoptimalkan kinerja?**
-   - Kelola penggunaan memori dan jaga ukuran daftar tetap wajar.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) dan halaman unduhan untuk panduan terperinci dan pembaruan.
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka lengkap untuk tugas pemrosesan email dalam aplikasi Java.
+
+**Bagaimana cara menginstal Aspose.Email untuk Java menggunakan Maven?**  
+Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan di atas.
+
+**Dapatkah saya menggunakan Aspose.Email untuk manajemen email berskala besar?**  
+Ya, dirancang untuk menangani operasi massal secara efisien.
+
+**Apa yang harus saya pertimbangkan untuk mengoptimalkan kinerja?**  
+Kelola penggunaan memori dan jaga ukuran daftar tetap wajar.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) dan halaman unduhan untuk panduan terperinci dan pembaruan.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Java Aspose Email](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ Anda sekarang harus memahami cara membuat dan menyimpan daftar distribusi menggu
 - **Pembelian**:Pertimbangkan untuk membeli lisensi penuh untuk penggunaan komersial di [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis & Lisensi Sementara**: Cobalah dengan lisensi gratis atau sementara yang tersedia dari tautannya masing-masing.
 - **Mendukung**: Bergabunglah dengan komunitas dan dapatkan dukungan di [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

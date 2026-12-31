@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in alternativ text för bilder - C#-guide
-
 
 Den här guiden guidar dig genom processen att ställa in alternativ text för bilder i e-postmeddelanden med Aspose.Email för .NET. Alternativ text, även känd som "alt-text", används för att ge en textbeskrivning av en bild ifall bilden inte kan visas. Aspose.Email för .NET är ett kraftfullt bibliotek som låter dig arbeta med e-postmeddelanden och bilagor i olika format. I den här guiden kommer vi att fokusera på att ställa in alternativ text för bilder i e-postmeddelanden med hjälp av C#.
 
@@ -89,11 +82,3 @@ För att lägga till bilder som länkade resurser i ett e-postmeddelande kan du 
 ### Var kan jag hitta mer dokumentation om Aspose.Email för .NET?
 
 Du hittar mer detaljerad dokumentation, handledningar och exempel på hur du arbetar med Aspose.Email för .NET i [API-referens](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

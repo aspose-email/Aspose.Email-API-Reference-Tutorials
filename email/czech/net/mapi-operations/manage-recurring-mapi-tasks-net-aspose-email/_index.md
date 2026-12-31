@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat a spravovat opakující se úlohy MAPI v .NET pomocí Aspose.Email
 
 ## Zavedení
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Uložte úkol**
 Dále uložte tento úkol do souboru ve formátu MSG pomocí `Save` metoda:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Přidání denního opakování k úloze MAPI
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. Uložte úlohu s opakováním**
 Uložte to stejně jako základní úkol:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Přidání týdenního opakování k úkolu MAPI
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Uložte úkol**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Přidání měsíčního opakování k úkolu MAPI
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Uložte úkol**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Přidání ročního opakování k úkolu MAPI
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Uložte úkol**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Praktické aplikace
@@ -218,11 +218,3 @@ Nyní jste zvládli vytváření úloh MAPI s různými vzorci opakování pomoc
 ### Další kroky
 - Experimentujte s různými konfiguracemi opakování.
 - Pro pokročilejší funkce si prohlédněte rozsáhlou dokumentaci k Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

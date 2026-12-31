@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configuration du client SMTP .NET avec Aspose.Email pour l'envoi d'e-mails
 
 ## Introduction
@@ -156,20 +151,20 @@ Pour optimiser votre application, explorez les fonctionnalités supplémentaires
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de gérer les erreurs d’authentification SMTP ?**
-   - Vérifiez les identifiants et l'accès au réseau. Utilisez la journalisation pour obtenir des informations détaillées sur les erreurs.
+**Quelle est la meilleure façon de gérer les erreurs d’authentification SMTP ?**  
+Vérifiez les identifiants et l'accès au réseau. Utilisez la journalisation pour obtenir des informations détaillées sur les erreurs.
 
-2. **Aspose.Email peut-il envoyer des e-mails avec des pièces jointes ?**
-   - Oui, vous pouvez joindre des fichiers en utilisant `MailMessage.Attachments.Add()` méthode.
+**Aspose.Email peut-il envoyer des e-mails avec des pièces jointes ?**  
+Oui, vous pouvez joindre des fichiers en utilisant `MailMessage.Attachments.Add()` méthode.
 
-3. **Comment résoudre les problèmes d’envoi d’e-mails qui ont échoué ?**
-   - Vérifiez les configurations du serveur, assurez-vous que le port SMTP est ouvert et examinez les journaux d’exceptions.
+**Comment résoudre les problèmes d’envoi d’e-mails qui ont échoué ?**  
+Vérifiez les configurations du serveur, assurez-vous que le port SMTP est ouvert et examinez les journaux d’exceptions.
 
-4. **Existe-t-il un moyen de tester l’envoi d’e-mails sans toucher le serveur de production ?**
-   - Utilisez les fonctionnalités de test d'Aspose.Email ou configurez votre client pour un serveur SMTP de test.
+**Existe-t-il un moyen de tester l’envoi d’e-mails sans toucher le serveur de production ?**  
+Utilisez les fonctionnalités de test d'Aspose.Email ou configurez votre client pour un serveur SMTP de test.
 
-5. **Quels protocoles de sécurité Aspose.Email prend-il en charge ?**
-   - Prend en charge SSL/TLS via `SecurityOptions.SSLExplicit` et d'autres configurations.
+**Quels protocoles de sécurité Aspose.Email prend-il en charge ?**  
+Prend en charge SSL/TLS via `SecurityOptions.SSLExplicit` et d'autres configurations.
 
 ## Ressources
 
@@ -179,11 +174,3 @@ Pour optimiser votre application, explorez les fonctionnalités supplémentaires
 - [Accès d'essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

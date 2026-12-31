@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile E-posta Şablonlarının Uygulanması
-
 
 ## giriiş
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Etkili e-posta şablonları tasarlamak için en iyi uygulamalar var mı?
    - Evet, duyarlı tasarım, aşırı görsellerden kaçınma ve çeşitli e-posta istemcileri için optimizasyon dahil olmak üzere e-posta şablonu tasarımı için en iyi uygulamalar vardır. Şablon oluştururken bunları göz önünde bulundurun.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

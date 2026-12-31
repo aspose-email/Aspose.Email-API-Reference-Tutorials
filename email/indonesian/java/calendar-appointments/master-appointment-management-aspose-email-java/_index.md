@@ -71,11 +71,6 @@ url: /id/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Janji dengan Aspose.Email Java: Panduan Komprehensif Integrasi API EWS
 
 ## Pendahuluan
@@ -275,12 +270,3 @@ client.cancelAppointment(app);
 - [Buat Kalender Exchange Java dengan Aspose.Email – Panduan Lengkap](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [Menguasai Pembuatan dan Penyimpanan Item Kalender dengan Aspose.Email untuk Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Buat Undangan Berbagi Kalender dengan Aspose.Email untuk Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

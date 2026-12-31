@@ -51,11 +51,6 @@ url: /zh/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Java 教程：检索电子邮件摘要
 
 ## 介绍
@@ -210,12 +205,3 @@ A: 监控性能指标，启用连接池，并保持库更新至最新的安全�
 - [掌握 Aspose.Email Java 邮件检索：使用序列号和唯一 URI](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [如何在 Java 中使用 Aspose.Email 库设置 POP3 客户端](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Aspose.Email for Java 邮件操作教程](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

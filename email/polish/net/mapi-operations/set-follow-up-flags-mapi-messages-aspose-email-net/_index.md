@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić flagi follow-up w wiadomościach MAPI przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -172,11 +167,3 @@ A5: Zapoznaj się z dodatkowymi funkcjami, takimi jak załączniki do wiadomośc
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, możesz ulepszyć swoje aplikacje e-mailowe o potężne możliwości follow-up, korzystając z Aspose.Email dla .NET. Spróbuj wdrożyć te kroki w swoim następnym projekcie, aby zobaczyć korzyści z pierwszej ręki!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

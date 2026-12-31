@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как отправлять доступные электронные письма с альтернативным текстом с помощью Aspose.Email для .NET. Это руководство охватывает настройку, конфигурацию SMTP и практические приложения."
-"title": "Как отправлять электронные письма с альтернативным текстом с помощью Aspose.Email для .NET&#58; Руководство разработчика"
+"title": "Как отправлять электронные письма с альтернативным текстом с помощью Aspose.Email для .NET: Руководство разработчика"
 "url": "/ru/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Отправка писем с альтернативным текстом с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -201,11 +196,3 @@ class EmailClientConfigurationFeature
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Теперь, когда вы вооружены знаниями, начните экспериментировать с Aspose.Email для .NET, чтобы улучшить функциональность вашей электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

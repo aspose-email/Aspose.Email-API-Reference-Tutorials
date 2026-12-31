@@ -57,11 +57,6 @@ url: /ko/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Email을 사용하여 Exchange 사서함에 액세스하기
 
 ## 소개
@@ -269,21 +264,12 @@ A: 단일 개발자 또는 서버 라이선스로 해당 머신에 무제한 배
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-03  
+**테스트 환경:** Aspose.Email for Java 24.9  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java를 사용하여 EWSClient 인스턴스 생성 방법: Exchange Server 통합 가이드](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Java에서 Aspose.Email을 사용하여 Exchange Server에 연결하는 방법: 단계별 가이드](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java를 사용하여 공유 사서함에 액세스하는 방법: 완전 가이드](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

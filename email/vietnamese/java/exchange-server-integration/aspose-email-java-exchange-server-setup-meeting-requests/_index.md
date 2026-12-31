@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tích hợp Aspose.Email với ứng dụng Java của bạn để tự động hóa các yêu cầu họp trên Microsoft Exchange Server. Làm theo hướng dẫn toàn diện của chúng tôi để thiết lập, cấu hình và các biện pháp thực hành tốt nhất."
-"title": "Thiết lập Aspose.Email cho Java&#58; và Yêu cầu họp trên Exchange Server"
+"title": "Thiết lập Aspose.Email cho Java: và Yêu cầu họp trên Exchange Server"
 "url": "/vi/java/exchange-server-integration/aspose-email-java-exchange-server-setup-meeting-requests/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập và sử dụng Aspose.Email cho Java với Microsoft Exchange Server
 
 ## Giới thiệu
@@ -179,16 +174,21 @@ Kết hợp tin nhắn email với yêu cầu họp sẽ nâng cao hiệu quả 
 Bạn đã thiết lập thành công Aspose.Email cho Java, kết nối với Exchange Server và tạo yêu cầu họp. Những kỹ năng này mở ra nhiều khả năng để nâng cao hiệu quả giao tiếp của tổ chức bạn. Tiếp tục khám phá các tính năng khác của Aspose.Email bằng cách tham khảo [tài liệu](https://reference.aspose.com/email/java/).
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện giúp đơn giản hóa việc tự động hóa email và tích hợp với các giao thức máy chủ như Exchange.
-2. **Làm thế nào để tôi có thể mua được giấy phép sử dụng Aspose.Email?**
-   - Thăm nom [Trang web mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc xin giấy phép tạm thời từ cùng một trang.
-3. **Tôi có thể sử dụng Aspose.Email mà không cần Exchange Server không?**
-   - Có, nó hỗ trợ nhiều giao thức email khác nhau bao gồm SMTP và IMAP.
-4. **Những vấn đề thường gặp khi thiết lập là gì? `ExchangeClient`?**
-   - Lỗi kết nối thường phát sinh do URL máy chủ hoặc thông tin đăng nhập không chính xác.
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất với Aspose.Email?**
-   - Việc cập nhật thường xuyên và thực hành mã hóa hiệu quả giúp duy trì hiệu suất tối ưu.
+
+**Aspose.Email cho Java là gì?**  
+Một thư viện giúp đơn giản hóa việc tự động hóa email và tích hợp với các giao thức máy chủ như Exchange.
+
+**Làm thế nào để tôi có thể mua được giấy phép sử dụng Aspose.Email?**  
+Thăm nom [Trang web mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc xin giấy phép tạm thời từ cùng một trang.
+
+**Tôi có thể sử dụng Aspose.Email mà không cần Exchange Server không?**  
+Có, nó hỗ trợ nhiều giao thức email khác nhau bao gồm SMTP và IMAP.
+
+**Những vấn đề thường gặp khi thiết lập là gì? `ExchangeClient`?**  
+Lỗi kết nối thường phát sinh do URL máy chủ hoặc thông tin đăng nhập không chính xác.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất với Aspose.Email?**  
+Việc cập nhật thường xuyên và thực hành mã hóa hiệu quả giúp duy trì hiệu suất tối ưu.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)
@@ -199,11 +199,3 @@ Bạn đã thiết lập thành công Aspose.Email cho Java, kết nối với E
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình làm chủ công nghệ tự động hóa email với Aspose.Email for Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

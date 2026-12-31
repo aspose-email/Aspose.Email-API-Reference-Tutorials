@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer des tâches Outlook avec Aspose.Email pour .NET
 
 ## Introduction
@@ -152,16 +147,21 @@ Dans ce guide, nous avons découvert comment créer et enregistrer des tâches O
 **Appel à l'action :** Essayez d’implémenter la solution dans votre projet dès aujourd’hui et découvrez une automatisation simplifiée des tâches !
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Email pour .NET ?**
-   - Installez la bibliothèque via NuGet, initialisez-la dans votre projet et explorez leurs [documentation](https://reference.aspose.com/email/net/).
-2. **Quelles sont les options de licence pour Aspose.Email ?**
-   - Les options vont des essais gratuits aux licences et abonnements temporaires. Visitez le [page d'achat](https://purchase.aspose.com/buy) pour plus de détails.
-3. **Puis-je intégrer Aspose.Email avec d'autres systèmes ?**
-   - Oui, il offre un support étendu pour l’intégration avec divers clients et systèmes de messagerie.
-4. **Comment gérer les erreurs lors de l’enregistrement des tâches ?**
-   - Assurez-vous que les chemins d'accès sont corrects et vérifiez les autorisations des fichiers. Consultez la section [forum d'assistance](https://forum.aspose.com/c/email/10) pour obtenir de l'aide.
-5. **Que dois-je prendre en compte pour des performances optimales ?**
-   - Gérez efficacement les ressources, utilisez des méthodes asynchrones et suivez les pratiques de gestion de la mémoire .NET.
+
+**Comment démarrer avec Aspose.Email pour .NET ?**  
+Installez la bibliothèque via NuGet, initialisez-la dans votre projet et explorez leurs [documentation](https://reference.aspose.com/email/net/).
+
+**Quelles sont les options de licence pour Aspose.Email ?**  
+Les options vont des essais gratuits aux licences et abonnements temporaires. Visitez le [page d'achat](https://purchase.aspose.com/buy) pour plus de détails.
+
+**Puis-je intégrer Aspose.Email avec d'autres systèmes ?**  
+Oui, il offre un support étendu pour l’intégration avec divers clients et systèmes de messagerie.
+
+**Comment gérer les erreurs lors de l’enregistrement des tâches ?**  
+Assurez-vous que les chemins d'accès sont corrects et vérifiez les autorisations des fichiers. Consultez la section [forum d'assistance](https://forum.aspose.com/c/email/10) pour obtenir de l'aide.
+
+**Que dois-je prendre en compte pour des performances optimales ?**  
+Gérez efficacement les ressources, utilisez des méthodes asynchrones et suivez les pratiques de gestion de la mémoire .NET.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net/)
@@ -172,11 +172,3 @@ Dans ce guide, nous avons découvert comment créer et enregistrer des tâches O
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Avec ces ressources, vous êtes prêt à exploiter la puissance d'Aspose.Email pour .NET dans vos flux de travail de gestion des tâches !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /th/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รักษาไฟล์แนบ TNEF ใน EML ด้วย Maven Aspose Email
 
 ## บทนำ
@@ -242,10 +238,3 @@ for (Attachment attachment : eml.getAttachments()) {
 - [คู่มือไฟล์แนบ Tnef ของ Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [บันทึก EML พร้อม TNEF ด้วย Aspose.Email for Java – บทแนะนำเต็ม](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [สกัดไฟล์แนบอีเมล Java ด้วย Aspose.Email – คู่มือครบ](/email/java/attachments-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,11 +51,6 @@ url: /vi/java/email-message-operations/load-display-eml-emails-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và hiển thị email EML bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -261,12 +256,3 @@ Bạn đã học cách **read eml file**, tải nó vào một đối tượng `
 - [Trích xuất văn bản thân HTML từ email bằng Aspose.Email cho Java](/email/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/)
 - [Đọc tệp eml java và kiểm tra tệp đính kèm với Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Chuyển đổi EML sang MSG bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

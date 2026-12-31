@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Több PST fájl egyesítése egybe az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -195,11 +190,3 @@ Győződjön meg arról, hogy a megadott elérési utak helyesek, ellenőrizze a
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Email .NET-hez való megértésedet és fejleszd az implementációdat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

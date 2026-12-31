@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の代替テキストの設定 - C# ガイド
-
 
 このガイドでは、Aspose.Email for .NET を使用して、メール内の画像に代替テキストを設定する手順を詳しく説明します。代替テキスト（alt テキストとも呼ばれます）は、画像が表示されない場合に画像の説明をテキストで提供するために使用されます。Aspose.Email for .NET は、様々な形式のメールや添付ファイルを操作できる強力なライブラリです。このガイドでは、C# を使用してメール内の画像に代替テキストを設定する方法に焦点を当てます。
 
@@ -89,11 +82,3 @@ Aspose.Email ライブラリは、Aspose リリースからダウンロードす
 ### Aspose.Email for .NET に関する詳細なドキュメントはどこで入手できますか?
 
 Aspose.Email for .NET のより詳細なドキュメント、チュートリアル、および使用例については、 [APIリファレンス](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

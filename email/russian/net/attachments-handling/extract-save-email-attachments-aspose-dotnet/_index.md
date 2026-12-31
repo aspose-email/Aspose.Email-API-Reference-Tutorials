@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлекать и сохранять вложения электронной почты с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -200,11 +195,3 @@ A3: Да, Aspose предлагает библиотеки для несколь
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы сможете использовать возможности Aspose.Email для .NET для эффективного управления вложениями электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

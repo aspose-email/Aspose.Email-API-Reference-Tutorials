@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak automatizovat správu e-mailů pomocí Aspose.Email pro .NET. Tato příručka popisuje nastavení, ověřování a zobrazování zpráv ze serveru Microsoft Exchange."
-"title": "Automatizace správy e-mailů v .NET&#58; Průvodce integrací Aspose.Email pro Exchange Server"
+"title": "Automatizace správy e-mailů v .NET: Průvodce integrací Aspose.Email pro Exchange Server"
 "url": "/cs/net/exchange-server-integration/automate-emails-aspose-dotnet-exchange-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace správy e-mailů v .NET: Průvodce integrací Aspose.Email pro Exchange Server
 
 ## Zavedení
@@ -167,11 +162,3 @@ A5: Bezplatná verze může mít omezení použití; podrobné informace nalezne
 - **Fórum podpory:** [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 S těmito zdroji a nově nabytými dovednostmi jste dobře vybaveni k využití síly Aspose.Email pro .NET. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

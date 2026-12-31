@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した IMAP サーバーの管理に関する完全ガイド
 
 ## 導入
@@ -70,11 +65,4 @@ using Aspose.Email.Clients.Imap;
 
 // サーバーの詳細を使用して ImapClient を作成します。
 ImapClient client = new ImapClient("your.imapserver.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

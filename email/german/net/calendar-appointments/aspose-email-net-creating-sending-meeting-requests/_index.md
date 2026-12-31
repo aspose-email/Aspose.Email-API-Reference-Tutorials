@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und senden Sie Besprechungsanfragen mit Aspose.Email für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -206,11 +201,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren S
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10) 
 
 Entdecken Sie noch heute Aspose.Email, um die Verwaltung von Meetings und Kommunikation in Ihren Anwendungen zu verändern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

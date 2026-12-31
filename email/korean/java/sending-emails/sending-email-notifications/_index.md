@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용하여 이메일 알림 보내기
-
 
 ## 소개
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### 이메일 알림 전달 상태와 추적을 어떻게 처리할 수 있나요?
    - 추가 도구나 서비스를 사용하면 이메일 배달 상태 알림(DSN)을 처리하고 이메일 열기 및 클릭을 추적하는 논리를 구현할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

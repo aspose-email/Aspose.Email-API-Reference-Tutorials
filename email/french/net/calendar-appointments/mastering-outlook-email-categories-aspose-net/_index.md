@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez les catégories de courrier électronique Outlook avec Aspose.Email .NET : un guide complet
 
 ## Introduction
@@ -148,17 +143,20 @@ Prêt à implémenter ? Commencez à tester les extraits de code fournis et ada
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque conçue pour gérer les opérations de messagerie dans les applications .NET, y compris la manipulation des messages Outlook.
-   
-2. **Comment installer Aspose.Email pour .NET ?**
-   - Utilisez les gestionnaires de packages NuGet ou l’interface de ligne de commande .NET comme décrit dans la section de configuration.
-3. **Puis-je utiliser un essai gratuit d'Aspose.Email ?**
-   - Oui, vous pouvez télécharger une licence temporaire pour évaluer ses fonctionnalités.
-4. **Quels sont les problèmes courants lors de la définition de catégories ?**
-   - Les chemins de fichiers incorrects et les noms de catégories incompatibles sont des problèmes courants ; assurez-vous de l'exactitude pour éviter les erreurs.
-5. **Comment puis-je optimiser les performances en utilisant Aspose.Email ?**
-   - Concentrez-vous sur une utilisation efficace de la mémoire, en particulier lors du traitement de gros volumes de messages.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque conçue pour gérer les opérations de messagerie dans les applications .NET, y compris la manipulation des messages Outlook.
+
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez les gestionnaires de packages NuGet ou l’interface de ligne de commande .NET comme décrit dans la section de configuration.
+
+**Puis-je utiliser un essai gratuit d'Aspose.Email ?**  
+Oui, vous pouvez télécharger une licence temporaire pour évaluer ses fonctionnalités.
+
+**Quels sont les problèmes courants lors de la définition de catégories ?**  
+Les chemins de fichiers incorrects et les noms de catégories incompatibles sont des problèmes courants ; assurez-vous de l'exactitude pour éviter les erreurs.
+
+**Comment puis-je optimiser les performances en utilisant Aspose.Email ?**  
+Concentrez-vous sur une utilisation efficace de la mémoire, en particulier lors du traitement de gros volumes de messages.
 
 ## Ressources
 
@@ -167,11 +165,3 @@ Prêt à implémenter ? Commencez à tester les extraits de code fournis et ada
 - **Licence d'achat :** [Acheter Aspose.Email](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Essayez Aspose.Email gratuitement](https://releases.aspose.com/email/net/)
 - **Forum d'assistance :** [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

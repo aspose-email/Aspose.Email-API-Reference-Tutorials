@@ -93,10 +93,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java का उपयोग करके .ics फ़ाइल जावा कैसे जनरेट करें
 
 इस ट्यूटोरियल में आप Aspose.Email के साथ **कैसे .ics फ़ाइल जावा जनरेट करें** सीखेंगे, आमंत्रण को ईमेल में संलग्न करेंगे, और वैकल्पिक रूप से संदेश पर हस्ताक्षर या एन्क्रिप्शन करेंगे। चाहे आप एक आंतरिक शेड्यूलिंग टूल बना रहे हों या बड़े‑पैमाने पर नोटिफिकेशन सेवा, नीचे दिए गए चरण आपको एक प्रोडक्शन‑रेडी समाधान प्रदान करते हैं जो Windows, Linux और macOS Java रनटाइम्स पर चलता है।
@@ -268,10 +264,3 @@ A: प्राप्तकर्ता का सार्वजनिक प�
 - [Aspose Email Java के साथ कैलेंडर आमंत्रण बनाएं और भेजें](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Aspose Email Java में कई Ics इवेंट्स पढ़ें](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Aspose.Email का उपयोग करके Java में कैलेंडर आइटम कैसे बनाएं](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

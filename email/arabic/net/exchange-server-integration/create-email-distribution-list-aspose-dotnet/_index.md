@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء قائمة توزيع بريد إلكتروني وحفظها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -134,20 +129,20 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - إنها مكتبة شاملة مصممة للعمل مع رسائل البريد الإلكتروني في تطبيقات .NET.
+**ما هو Aspose.Email لـ .NET؟**  
+إنها مكتبة شاملة مصممة للعمل مع رسائل البريد الإلكتروني في تطبيقات .NET.
 
-2. **هل يمكنني إنشاء قوائم التوزيع برمجيًا؟**
-   - نعم، باستخدام الخطوات الموضحة أعلاه.
+**هل يمكنني إنشاء قوائم التوزيع برمجيًا؟**  
+نعم، باستخدام الخطوات الموضحة أعلاه.
 
-3. **كيف أتعامل مع قوائم البريد الإلكتروني الكبيرة؟**
-   - تنفيذ معالجة الدفعات وتقنيات إدارة الذاكرة الفعالة.
+**كيف أتعامل مع قوائم البريد الإلكتروني الكبيرة؟**  
+تنفيذ معالجة الدفعات وتقنيات إدارة الذاكرة الفعالة.
 
-4. **أين يمكنني العثور على المزيد من الموارد حول Aspose.Email لـ .NET؟**
-   - قم بزيارة [الوثائق الرسمية](https://reference.aspose.com/email/net/).
+**أين يمكنني العثور على المزيد من الموارد حول Aspose.Email لـ .NET؟**  
+قم بزيارة [الوثائق الرسمية](https://reference.aspose.com/email/net/).
 
-5. **ماذا يجب أن أفعل إذا انتهت صلاحية رخصتي؟**
-   - فكر في شراء ترخيص جديد أو تجديد ترخيصك الحالي من خلال [موقع Aspose](https://purchase.aspose.com/buy).
+**ماذا يجب أن أفعل إذا انتهت صلاحية رخصتي؟**  
+فكر في شراء ترخيص جديد أو تجديد ترخيصك الحالي من خلال [موقع Aspose](https://purchase.aspose.com/buy).
 
 ## موارد
 - **التوثيق**: [تعرف على المزيد حول Aspose.Email لـ .NET](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 - **نسخة تجريبية مجانية**: [ابدأ بفترة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [ناقش القضايا والحلول هنا](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立帶有 RTF 正文的 Outlook MSG 文件
 ## 介紹
 如果沒有合適的工具，從 HTML 郵件建立 Outlook 訊息 (MSG) 檔案可能是一項複雜的任務。使用 Aspose.Email for .NET，這個過程變得無縫銜接，讓您能夠有效率地將基於 HTML 的郵件轉換為與 Outlook 相容的 MSG 格式。
@@ -114,16 +109,22 @@ outlookMsg.Save(outputFile);
 接下來，探索 Aspose.Email 的其他功能，例如讀取和修改現有的 MSG 檔案或與 SharePoint 或資料庫等其他系統整合。
 嘗試在您的專案中實施此解決方案以簡化電子郵件處理流程！
 ## 常見問題部分
-1. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，您可以下載臨時許可證以不受限制地探索其全部功能。
-2. **建立 MSG 檔案時如何處理附件？**
-   - 使用 `Attachments` 的財產 `MailMessage` 在將其轉換為 `MapiMessage`。
-3. **Aspose.Email 是否與 .NET Core 和 .NET 5/6 相容？**
-   - 是的，Aspose.Email 與現代 .NET 版本完全相容。
-4. **MSG 檔案的檔案大小限制是多少？**
-   - MSG 檔案可能非常大，但實際限制取決於電子郵件內容和附件。
-5. **我可以將 MSG 檔案轉換回 HTML 嗎？**
-   - 是的，您可以使用 Aspose.Email 的方法來讀取 MSG 檔案並提取其 HTML 正文內容。
+
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，您可以下載臨時許可證以不受限制地探索其全部功能。
+
+**建立 MSG 檔案時如何處理附件？**  
+使用 `Attachments` 的財產 `MailMessage` 在將其轉換為 `MapiMessage`。
+
+**Aspose.Email 是否與 .NET Core 和 .NET 5/6 相容？**  
+是的，Aspose.Email 與現代 .NET 版本完全相容。
+
+**MSG 檔案的檔案大小限制是多少？**  
+MSG 檔案可能非常大，但實際限制取決於電子郵件內容和附件。
+
+**我可以將 MSG 檔案轉換回 HTML 嗎？**  
+是的，您可以使用 Aspose.Email 的方法來讀取 MSG 檔案並提取其 HTML 正文內容。
+
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
 - [下載 Aspose.Email for .NET](https://releases.aspose.com/email/net/)
@@ -132,11 +133,3 @@ outlookMsg.Save(outputFile);
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 探索這些資源以加深您對 Aspose.Email 功能的理解並立即開始建立強大的電子郵件解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

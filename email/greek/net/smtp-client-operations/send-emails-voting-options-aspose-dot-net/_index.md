@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να στείλετε μηνύματα με επιλογές ψηφοφορίας χρησιμοποιώντας το Aspose.Email για .NET
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό σχετικά με την αξιοποίηση της βιβλιοθήκης Aspose.Email για .NET για τη δημιουργία και αποστολή email με επιλογές ψηφοφορίας. Στο σημερινό δυναμικό επιχειρηματικό περιβάλλον, η αποτελεσματική συλλογή σχολίων είναι ζωτικής σημασίας. Είτε διεξάγετε μια έρευνα είτε αναζητάτε την έγκριση της ομάδας, η ενσωμάτωση κουμπιών ψηφοφορίας στα email σας μπορεί να βελτιστοποιήσει τις διαδικασίες λήψης αποφάσεων.
@@ -149,11 +144,3 @@ client.Send(message, options);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

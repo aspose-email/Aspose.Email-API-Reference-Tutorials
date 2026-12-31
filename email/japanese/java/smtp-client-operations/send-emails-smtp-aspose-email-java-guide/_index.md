@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して SMTP 経由でメールを送信する方法
 
 ## 導入
@@ -155,16 +150,20 @@ Aspose.Email for Javaのセットアップ、SMTPクライアントの設定、�
 
 ## FAQセクション
 
-1. **Aspose.Email を使用して電子メールの添付ファイルを処理するにはどうすればよいですか?**
-   - 使用 `MailMessage`の `addAttachment()` 電子メールにファイルを含める方法。
-2. **認証にパスワードの代わりに OAuth 2.0 を使用できますか?**
-   - はい、Gmail のガイドラインに従って、OAuth 資格情報を使用して SMTP クライアントを構成します。
-3. **Aspose.Email を通じて電子メールを送信するときによくあるエラーは何ですか?**
-   - 一般的な問題としては、サーバー設定の誤りやネットワーク接続の問題などがあります。
-4. **HTML形式のメールを送信することは可能ですか?**
-   - セット `message.isBodyHtml(true);` メール本文で HTML コンテンツを有効にします。
-5. **大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**
-   - キュー システムを実装し、電子メールを非同期に送信することを検討してください。
+**Aspose.Email を使用して電子メールの添付ファイルを処理するにはどうすればよいですか?**  
+使用 `MailMessage`の `addAttachment()` 電子メールにファイルを含める方法。
+
+**認証にパスワードの代わりに OAuth 2.0 を使用できますか?**  
+はい、Gmail のガイドラインに従って、OAuth 資格情報を使用して SMTP クライアントを構成します。
+
+**Aspose.Email を通じて電子メールを送信するときによくあるエラーは何ですか?**  
+一般的な問題としては、サーバー設定の誤りやネットワーク接続の問題などがあります。
+
+**HTML形式のメールを送信することは可能ですか?**  
+セット `message.isBodyHtml(true);` メール本文で HTML コンテンツを有効にします。
+
+**大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**  
+キュー システムを実装し、電子メールを非同期に送信することを検討してください。
 
 ## リソース
 
@@ -174,11 +173,3 @@ Aspose.Email for Javaのセットアップ、SMTPクライアントの設定、�
 - [無料トライアルダウンロード](https://releases.aspose.com/email/java/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

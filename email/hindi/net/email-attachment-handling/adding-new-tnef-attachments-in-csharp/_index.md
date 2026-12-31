@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नए TNEF अनुलग्नक जोड़ना
-
 
 ## .NET के लिए TNEF अटैचमेंट और Aspose.Email का परिचय
 
@@ -96,11 +89,3 @@ message.Save("path/to/modified_email.eml", emlSaveOptions);
 ### मैं अधिक दस्तावेज और उदाहरण कहां पा सकता हूं?
 
 अधिक विस्तृत दस्तावेज़ीकरण और कोड उदाहरणों के लिए, आप यहां जा सकते हैं [.NET दस्तावेज़ीकरण के लिए Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

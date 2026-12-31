@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してカレンダーアイテムを MSG ファイルとして保存する方法
 
 ## 導入
@@ -142,16 +137,21 @@ Aspose.Email を使用する場合は、次の点を考慮してください。
 これをプロジェクトに実装する準備はできましたか？ 実際に試してみて、ワークフローを効率化できるかどうかを確認してください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - 開発者が電子メール メッセージやカレンダー項目などをシームレスに操作できるようにするライブラリ。
-2. **MSG ファイルを保存するときにファイル権限をどのように処理すればよいですか?**
-   - ディレクトリに書き込み権限があることを確認し、必要に応じてアクセス権を調整します。
-3. **Aspose.Email を使用して既存の MSG ファイルを変更できますか?**
-   - はい、使います `MapiMessage` MSG ファイルを読み込み、更新するためのクラス メソッド。
-4. **カレンダー項目を MSG として保存するときによく発生する問題は何ですか?**
-   - 問題には、不正なパスや、機能を制限するライセンスの未適用などがあります。
-5. **MSG のエクスポートを一括で自動化する方法はありますか?**
-   - はい、繰り返します `MapiCalendar` オブジェクト コレクションを作成し、同様のコード ロジックを使用してそれぞれを保存します。
+
+**Aspose.Email for .NET とは何ですか?**  
+開発者が電子メール メッセージやカレンダー項目などをシームレスに操作できるようにするライブラリ。
+
+**MSG ファイルを保存するときにファイル権限をどのように処理すればよいですか?**  
+ディレクトリに書き込み権限があることを確認し、必要に応じてアクセス権を調整します。
+
+**Aspose.Email を使用して既存の MSG ファイルを変更できますか?**  
+はい、使います `MapiMessage` MSG ファイルを読み込み、更新するためのクラス メソッド。
+
+**カレンダー項目を MSG として保存するときによく発生する問題は何ですか?**  
+問題には、不正なパスや、機能を制限するライセンスの未適用などがあります。
+
+**MSG のエクスポートを一括で自動化する方法はありますか?**  
+はい、繰り返します `MapiCalendar` オブジェクト コレクションを作成し、同様のコード ロジックを使用してそれぞれを保存します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Aspose.Email を使用する場合は、次の点を考慮してください。
 - [無料トライアルアクセス](https://releases.aspose.com/email/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,11 +65,6 @@ url: /vi/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xây dựng Exchange Query Java – Lọc các Cuộc Hẹn theo Ngày
 
 Quản lý cuộc hẹn hiệu quả là rất quan trọng trong môi trường kinh doanh hiện nay, nơi việc lên lịch hợp lý nâng cao năng suất tổ chức. Bằng cách **thêm phụ thuộc Aspose.Email Maven** và **xây dựng một exchange query java** để lọc các cuộc hẹn từ máy chủ Exchange dựa trên các khoảng thời gian cụ thể, bạn có thể tối ưu hoá hoạt động và cải thiện quản lý thời gian. Hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình, từ thiết lập môi trường đến thực thi truy vấn, và cho bạn thấy cách **truy xuất các sự kiện lịch Exchange** một cách đáng tin cậy.
@@ -255,11 +250,3 @@ Lọc các cuộc hẹn trên máy chủ Exchange theo ngày bằng Aspose.Email
 - [Guide to Connecting Exchange Calendar with Aspose.Email for Java | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Java Pagination Best Practices – Implement Paginated Appointments Using Aspose.Email for Exchange Servers](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Manage Exchange Appointments with Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

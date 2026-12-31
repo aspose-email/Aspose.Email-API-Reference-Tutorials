@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 PST 파일이 암호로 보호되어 있는지 확인하는 방법을 알아보세요. 이 단계별 가이드를 통해 이메일 데이터를 안전하게 보호하세요."
-"title": "Aspose.Email .NET을 사용하여 PST 암호 보호를 확인하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email .NET을 사용하여 PST 암호 보호를 확인하는 방법: 종합 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 PST 암호 보호를 확인하는 방법
 
 ## 소개
@@ -125,16 +120,21 @@ PST 파일에 대한 암호 보호를 확인하는 기능을 구현하는 방법
 기술을 더욱 향상시키려면 Aspose.Email이 제공하는 더 많은 기능을 살펴보고 프로젝트에 통합하세요.
 
 ## FAQ 섹션
-1. **PST 파일이란 무엇인가요?**
-   - PST(개인 저장 테이블) 파일은 이메일, 연락처, 일정 이벤트를 포함하여 Microsoft Outlook의 모든 항목을 저장합니다.
-2. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - .NET CLI나 패키지 관리자를 사용하여 Aspose.Email 패키지를 프로젝트에 추가합니다.
-3. **이 기능을 상업용으로 사용할 수 있나요?**
-   - 네, 적절한 라이선스를 통해 상업용 애플리케이션에서 Aspose.Email의 기능을 활용할 수 있습니다.
-4. **PST 파일이 열리지 않으면 어떻게 해야 하나요?**
-   - 파일 경로가 올바른지 확인하고 시스템에 읽기 권한 문제가 있는지 확인하세요.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 커뮤니티 지원을 받으려면 Aspose 포럼을 방문하거나 고객 서비스에 문의하여 도움을 받으세요.
+
+**PST 파일이란 무엇인가요?**  
+PST(개인 저장 테이블) 파일은 이메일, 연락처, 일정 이벤트를 포함하여 Microsoft Outlook의 모든 항목을 저장합니다.
+
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+.NET CLI나 패키지 관리자를 사용하여 Aspose.Email 패키지를 프로젝트에 추가합니다.
+
+**이 기능을 상업용으로 사용할 수 있나요?**  
+네, 적절한 라이선스를 통해 상업용 애플리케이션에서 Aspose.Email의 기능을 활용할 수 있습니다.
+
+**PST 파일이 열리지 않으면 어떻게 해야 하나요?**  
+파일 경로가 올바른지 확인하고 시스템에 읽기 권한 문제가 있는지 확인하세요.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+커뮤니티 지원을 받으려면 Aspose 포럼을 방문하거나 고객 서비스에 문의하여 도움을 받으세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Email .NET 문서](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ PST 파일에 대한 암호 보호를 확인하는 기능을 구현하는 방법
 - **지원하다:** [Aspose 포럼 - 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 Aspose.Email for .NET을 사용하여 PST 파일을 효율적으로 관리하고 보호하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

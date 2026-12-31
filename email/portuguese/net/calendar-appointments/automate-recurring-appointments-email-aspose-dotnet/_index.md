@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize e envie compromissos recorrentes por e-mail usando Aspose.Email para .NET
 
 ## Introdução
@@ -162,16 +157,21 @@ Este tutorial demonstrou como criar e enviar mensagens de e-mail com compromisso
 Explore mais recursos do Aspose.Email verificando seus [documentação](https://reference.aspose.com/email/net/). Integre esta solução aos seus projetos para otimizar os processos de agendamento de forma eficaz.
 
 ## Seção de perguntas frequentes (H2)
-1. **Como lidar com problemas de autenticação com SMTP?**
-   - Verifique as credenciais e certifique-se de que o acesso a aplicativos menos seguros esteja habilitado para contas do Gmail.
-2. **Posso personalizar ainda mais o conteúdo do e-mail?**
-   - Sim, use corpos ou anexos HTML para aprimorar seus e-mails.
-3. **E se minha consulta precisar de recorrência diária em vez de semanal?**
-   - Usar `DailyRecurrencePattern` com parâmetros semelhantes aos `WeeklyRecurrencePattern`.
-4. **Como posso solucionar problemas de envios de e-mail com falha?**
-   - Verifique a conectividade de rede, as configurações do servidor SMTP e os filtros de spam do destinatário.
-5. **É possível integrar o Aspose.Email com sistemas de CRM?**
-   - Sim, use as APIs do Aspose.Email para buscar detalhes de contato do seu CRM antes de enviar e-mails.
+
+**Como lidar com problemas de autenticação com SMTP?**  
+Verifique as credenciais e certifique-se de que o acesso a aplicativos menos seguros esteja habilitado para contas do Gmail.
+
+**Posso personalizar ainda mais o conteúdo do e-mail?**  
+Sim, use corpos ou anexos HTML para aprimorar seus e-mails.
+
+**E se minha consulta precisar de recorrência diária em vez de semanal?**  
+Usar `DailyRecurrencePattern` com parâmetros semelhantes aos `WeeklyRecurrencePattern`.
+
+**Como posso solucionar problemas de envios de e-mail com falha?**  
+Verifique a conectividade de rede, as configurações do servidor SMTP e os filtros de spam do destinatário.
+
+**É possível integrar o Aspose.Email com sistemas de CRM?**  
+Sim, use as APIs do Aspose.Email para buscar detalhes de contato do seu CRM antes de enviar e-mails.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +180,3 @@ Explore mais recursos do Aspose.Email verificando seus [documentação](https://
 - [Versão de teste gratuita](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

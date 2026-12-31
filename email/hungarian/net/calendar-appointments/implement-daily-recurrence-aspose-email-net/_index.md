@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg napi ismétlődési mintákat az Aspose.Email for .NET segítségével?
 
 ## Bevezetés
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **NuGet csomagkezelő felhasználói felület:**
 - Nyisd meg a NuGet csomagkezelőt a Visual Studioban, keresd meg az „Aspose.Email\” kifejezést.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

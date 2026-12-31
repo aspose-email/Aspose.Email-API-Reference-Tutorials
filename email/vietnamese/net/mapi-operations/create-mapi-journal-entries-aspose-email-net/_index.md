@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo mục nhật ký MAPI có tệp đính kèm trong C# bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -125,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo Nhật ký MAPI bằng Aspose.Email .NET. Thư viện giàu tính năng này giúp bạn quản lý các tác vụ email hiệu quả với khả năng tích hợp và tự động hóa dễ dàng. Khám phá thêm bằng cách tích hợp với các hệ thống khác hoặc tùy chỉnh các mục nhật ký của bạn cho các nhu cầu cụ thể.
 
 ## Phần Câu hỏi thường gặp
-1. **MapiJournal là gì?**
-   - Đối tượng MapiJournal biểu thị mục nhập có cấu trúc được sử dụng trong hệ thống email, tương tự như sự kiện lịch có thông tin bổ sung.
-2. **Làm thế nào để xử lý đường dẫn tệp một cách an toàn?**
-   - Luôn xác thực và vệ sinh đường dẫn đầu vào để ngăn chặn lỗ hổng duyệt thư mục.
-3. **Tôi có thể thêm nhiều tệp đính kèm không?**
-   - Có, lặp lại một mảng đường dẫn tệp để đính kèm nhiều tệp vào MapiJournal của bạn.
-4. **Nếu nhật ký của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo thư mục đầu ra có thể ghi được và xác minh rằng tất cả tên tệp đều hợp lệ.
-5. **Có giới hạn về kích thước tệp đính kèm không?**
-   - Kiểm tra tài liệu để biết bất kỳ ràng buộc cụ thể nào liên quan đến nhà cung cấp dịch vụ email hoặc cấu hình hệ thống.
+
+**MapiJournal là gì?**  
+Đối tượng MapiJournal biểu thị mục nhập có cấu trúc được sử dụng trong hệ thống email, tương tự như sự kiện lịch có thông tin bổ sung.
+
+**Làm thế nào để xử lý đường dẫn tệp một cách an toàn?**  
+Luôn xác thực và vệ sinh đường dẫn đầu vào để ngăn chặn lỗ hổng duyệt thư mục.
+
+**Tôi có thể thêm nhiều tệp đính kèm không?**  
+Có, lặp lại một mảng đường dẫn tệp để đính kèm nhiều tệp vào MapiJournal của bạn.
+
+**Nếu nhật ký của tôi không lưu đúng cách thì sao?**  
+Đảm bảo thư mục đầu ra có thể ghi được và xác minh rằng tất cả tên tệp đều hợp lệ.
+
+**Có giới hạn về kích thước tệp đính kèm không?**  
+Kiểm tra tài liệu để biết bất kỳ ràng buộc cụ thể nào liên quan đến nhà cung cấp dịch vụ email hoặc cấu hình hệ thống.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -145,11 +145,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo Nhật 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách thành thạo Aspose.Email .NET, bạn sẽ sắp xếp hợp lý các quy trình làm việc liên quan đến email của mình với khả năng tự động hóa và tổ chức nâng cao. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

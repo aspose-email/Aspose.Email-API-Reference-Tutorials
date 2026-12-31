@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Outlook E-posta Kategorilerine Hakim Olun: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -148,17 +143,20 @@ Uygulamaya hazır mısınız? Sağlanan kod parçacıklarını denemeye başlay�
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - Outlook mesajlarının düzenlenmesi de dahil olmak üzere .NET uygulamalarında e-posta işlemlerini yönetmek için tasarlanmış bir kütüphane.
-   
-2. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Kurulum bölümünde açıklandığı gibi NuGet paket yöneticilerini veya .NET CLI'yi kullanın.
-3. **Aspose.Email'in ücretsiz deneme sürümünü kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için geçici bir lisans indirebilirsiniz.
-4. **Kategorileri ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları ve eşleşmeyen kategori adları tipik sorunlardır; hataları önlemek için doğruluğundan emin olun.
-5. **Aspose.Email kullanarak performansı nasıl optimize edebilirim?**
-   - Özellikle büyük hacimli mesajları işlerken belleğin verimli kullanımına odaklanın.
+**Aspose.Email for .NET nedir?**  
+Outlook mesajlarının düzenlenmesi de dahil olmak üzere .NET uygulamalarında e-posta işlemlerini yönetmek için tasarlanmış bir kütüphane.
+
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Kurulum bölümünde açıklandığı gibi NuGet paket yöneticilerini veya .NET CLI'yi kullanın.
+
+**Aspose.Email'in ücretsiz deneme sürümünü kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için geçici bir lisans indirebilirsiniz.
+
+**Kategorileri ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları ve eşleşmeyen kategori adları tipik sorunlardır; hataları önlemek için doğruluğundan emin olun.
+
+**Aspose.Email kullanarak performansı nasıl optimize edebilirim?**  
+Özellikle büyük hacimli mesajları işlerken belleğin verimli kullanımına odaklanın.
 
 ## Kaynaklar
 
@@ -167,11 +165,3 @@ Uygulamaya hazır mısınız? Sağlanan kod parçacıklarını denemeye başlay�
 - **Lisans Satın Al:** [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Aspose.Email'i Ücretsiz Deneyin](https://releases.aspose.com/email/net/)
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

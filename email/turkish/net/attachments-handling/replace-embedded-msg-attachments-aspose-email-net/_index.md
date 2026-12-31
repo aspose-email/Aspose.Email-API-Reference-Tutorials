@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email Kullanarak Gömülü MSG Ekleri Nasıl Değiştirilir
 
 ## giriiş
@@ -144,20 +139,20 @@ Bu çözümü uygulamaya hazır mısınız? Kaynaklar bölümümüze gidin ve de
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?** 
-   - .NET uygulamaları içerisinde e-posta mesajlarının düzenlenmesini kolaylaştıran kapsamlı bir kütüphane.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamaları içerisinde e-posta mesajlarının düzenlenmesini kolaylaştıran kapsamlı bir kütüphane.
 
-2. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Ücretsiz deneme sürümüyle başlayın ve tüm özelliklerini keşfetmek için geçici bir lisans edinin.
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Ücretsiz deneme sürümüyle başlayın ve tüm özelliklerini keşfetmek için geçici bir lisans edinin.
 
-3. **Aspose.Email kullanarak farklı dosya formatlarını yönetmek mümkün müdür?**
-   - Evet, kütüphane EML, MSG, MHTML vb. gibi çeşitli e-posta formatlarını destekler.
+**Aspose.Email kullanarak farklı dosya formatlarını yönetmek mümkün müdür?**  
+Evet, kütüphane EML, MSG, MHTML vb. gibi çeşitli e-posta formatlarını destekler.
 
-4. **E-posta mesajındaki ekleri nasıl yönetebilirim?**
-   - Kullanın `MapiMessage.Attachments` Bir mesaja ek eklemek, kaldırmak veya değiştirmek için kullanılan koleksiyon.
+**E-posta mesajındaki ekleri nasıl yönetebilirim?**  
+Kullanın `MapiMessage.Attachments` Bir mesaja ek eklemek, kaldırmak veya değiştirmek için kullanılan koleksiyon.
 
-5. **Aspose.Email'i .NET ile kullanmak için en iyi uygulamalar nelerdir?**
-   - Akışları ve bellek nesnelerini uygun şekilde bertaraf ederek uygun kaynak yönetimini sağlayın.
+**Aspose.Email'i .NET ile kullanmak için en iyi uygulamalar nelerdir?**  
+Akışları ve bellek nesnelerini uygun şekilde bertaraf ederek uygun kaynak yönetimini sağlayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -168,11 +163,3 @@ Bu çözümü uygulamaya hazır mısınız? Kaynaklar bölümümüze gidin ve de
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email ile .NET'te e-posta işleme konusunda uzmanlaşma yolculuğunuza çıkın ve uygulama geliştirme becerilerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

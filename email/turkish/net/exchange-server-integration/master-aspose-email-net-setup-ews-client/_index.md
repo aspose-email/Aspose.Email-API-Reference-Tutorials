@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email'de Ustalaşma: Exchange Server Entegrasyonu için Bir EWS İstemcisi Ayarlama
 
 ## giriiş
@@ -186,16 +181,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bugün
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Email for .NET'i kullanabilir miyim?** 
-   Evet, ücretsiz denemeyle başlayabilirsiniz ancak 30 gün sonra sınırlamalarla karşılaşacaksınız.
-2. **Aspose.Email'i kurmanın birincil yöntemleri nelerdir?**
-   Bunu projenize eklemek için .NET CLI'yi veya Paket Yöneticisi Konsolunu kullanın.
-3. **EWS istemcim için saat dilimini nasıl ayarlarım?**
-   Geçerli bir atama yapın `TimezoneId` dizeye `client.TimezoneId` mülk.
-4. **Bağlantım kesilirse ne yapmalıyım?**
-   Ağ kimlik bilgilerinizi, sunucu URL'nizi ve internet bağlantınızı doğrulayın.
-5. **Aspose.Email kullanırken performansı nasıl optimize edebilirim?**
-   Toplu işlemleri gerçekleştirin, kaynakları verimli bir şekilde yönetin ve sorguları etkili bir şekilde filtreleyin.
+**Lisans olmadan Aspose.Email for .NET'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz ancak 30 gün sonra sınırlamalarla karşılaşacaksınız.
+
+**Aspose.Email'i kurmanın birincil yöntemleri nelerdir?**  
+Bunu projenize eklemek için .NET CLI'yi veya Paket Yöneticisi Konsolunu kullanın.
+
+**EWS istemcim için saat dilimini nasıl ayarlarım?**  
+Geçerli bir atama yapın `TimezoneId` dizeye `client.TimezoneId` mülk.
+
+**Bağlantım kesilirse ne yapmalıyım?**  
+Ağ kimlik bilgilerinizi, sunucu URL'nizi ve internet bağlantınızı doğrulayın.
+
+**Aspose.Email kullanırken performansı nasıl optimize edebilirim?**  
+Toplu işlemleri gerçekleştirin, kaynakları verimli bir şekilde yönetin ve sorguları etkili bir şekilde filtreleyin.
 
 ## Kaynaklar
 
@@ -205,11 +204,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bugün
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Edinimi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

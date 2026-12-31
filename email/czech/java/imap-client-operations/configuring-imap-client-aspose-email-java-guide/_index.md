@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konfigurace klienta IMAP s Aspose.Email pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -146,11 +141,3 @@ Nyní jste zvládli nastavení klienta IMAP pomocí Aspose.Email pro Javu. Dodr�
 - [Podpora](https://forum.aspose.com/c/email/10)
 
 Tato příručka poskytuje komplexní návod pro konfiguraci klienta IMAP pomocí Aspose.Email v Javě a zajišťuje, že budete připraveni zvládat úlohy integrace e-mailu s jistotou a efektivitou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

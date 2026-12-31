@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Triển khai xác thực chứng chỉ SSL và tải xuống đệ quy các tin nhắn từ Exchange Server
 
 ## Giới thiệu
@@ -209,11 +204,3 @@ Sau đây là một số trường hợp sử dụng thực tế của các tín
 
 ## Phần kết luận
 Bằng cách triển khai xử lý xác thực chứng chỉ SSL và tải xuống thư theo cách đệ quy từ Exchange Server, bạn có thể đảm bảo kết nối an toàn và quản lý email hiệu quả trong các ứng dụng .NET của mình. Các kỹ thuật này hợp lý hóa hoạt động và tăng cường bảo mật dữ liệu cho các tổ chức tận dụng máy chủ Microsoft Exchange.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

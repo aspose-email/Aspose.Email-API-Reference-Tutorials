@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно массово обновлять сообщения Outlook PST с помощью Aspose.Email для Java. В этом руководстве рассматривается обновление тем, уровней важности и пользовательских свойств."
-"title": "Массовое обновление сообщений PST с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Массовое обновление сообщений PST с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Массовое обновление сообщений PST с помощью Aspose.Email для Java: подробное руководство
 
 ## Введение
@@ -119,11 +114,4 @@ newProperties.add(MapiPropertyTag.PR_ORG_EMAIL_ADDR_W,
 
 long itemIdTag = generateNamedPropertyTag((long) 0, (int) MapiPropertyType.PT_LONG);
 MapiProperty namedProperty1 = new MapiNamedProperty(itemIdTag, "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

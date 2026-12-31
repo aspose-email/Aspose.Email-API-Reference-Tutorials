@@ -77,11 +77,6 @@ url: /vi/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # nhúng hình ảnh email với Aspose.Email cho Java – Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -256,12 +251,3 @@ A: Đảm bảo đường dẫn hình ảnh đúng và tài nguyên được li�
 - [Cách tải và lưu tệp EML trong Java với Aspose.Email: Hướng dẫn đầy đủ](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Chuyển đổi EML sang MSG bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Trích xuất tệp đính kèm nội tuyến Java – Tệp MSG với Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

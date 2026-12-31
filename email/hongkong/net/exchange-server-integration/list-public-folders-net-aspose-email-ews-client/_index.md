@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 的 EWS 用戶端列出 .NET 中的公用資料夾
 
 ## 介紹
@@ -48,8 +43,8 @@
 
 ### 安裝說明
 透過以下方式將 Aspose.Email 加入您的專案：
-- **.NET CLI**： `dotnet add package Aspose。Email`.
-- **套件管理器控制台** 在 Visual Studio 中： `Install-Package Aspose。Email`.
+- **.NET CLI**： `dotnet add package Aspose.Email`.
+- **套件管理器控制台** 在 Visual Studio 中： `Install-Package Aspose.Email`.
 - **NuGet 套件管理器 UI**：搜尋“Aspose.Email”並安裝。
 
 ### 許可證獲取
@@ -155,16 +150,21 @@ client.Dispose();
 ## 常見問題部分
 
 ### 常見問題
-1. **什麼是 EWS，為什麼要將它與 Aspose.Email 一起使用？**
-   - Exchange Web 服務 (EWS) 是一種基於 SOAP 的協議，可讓開發人員與 Microsoft Exchange 信箱進行互動。
-2. **我可以列出公共資料夾中的子資料夾嗎？**
-   - 是的，使用遞歸方法或指定父資料夾 URI 來探索每個資料夾的內容。
-3. **如果我與 EWS 的連線失敗，我該怎麼辦？**
-   - 驗證憑證和網路連線。檢查影響 Exchange 伺服器存取的防火牆規則。
-4. **如何才能有效地處理大量資料夾？**
-   - 在檢索邏輯中實現分頁以實現更好的資源管理。
-5. **還有其他方法可以使用 Aspose.Email 與電子郵件互動嗎？**
-   - 是的，探索透過該庫提供的電子郵件發送、接收和複雜的管理任務等功能。
+
+**什麼是 EWS，為什麼要將它與 Aspose.Email 一起使用？**  
+Exchange Web 服務 (EWS) 是一種基於 SOAP 的協議，可讓開發人員與 Microsoft Exchange 信箱進行互動。
+
+**我可以列出公共資料夾中的子資料夾嗎？**  
+是的，使用遞歸方法或指定父資料夾 URI 來探索每個資料夾的內容。
+
+**如果我與 EWS 的連線失敗，我該怎麼辦？**  
+驗證憑證和網路連線。檢查影響 Exchange 伺服器存取的防火牆規則。
+
+**如何才能有效地處理大量資料夾？**  
+在檢索邏輯中實現分頁以實現更好的資源管理。
+
+**還有其他方法可以使用 Aspose.Email 與電子郵件互動嗎？**  
+是的，探索透過該庫提供的電子郵件發送、接收和複雜的管理任務等功能。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -175,11 +175,3 @@ client.Dispose();
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for .NET 輕鬆管理您的公用資料夾並提高您的工作效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

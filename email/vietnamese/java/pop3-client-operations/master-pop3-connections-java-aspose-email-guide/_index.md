@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối với máy chủ POP3 bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, kết nối an toàn và lấy thông tin hộp thư."
-"title": "Làm chủ kết nối POP3 trong Java bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Làm chủ kết nối POP3 trong Java bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/java/pop3-client-operations/master-pop3-connections-java-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ kết nối POP3 trong Java với Aspose.Email: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -144,20 +139,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối �
 Nếu bạn thích hướng dẫn này, hãy chia sẻ nó với những người khác có thể hưởng lợi từ nó!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện toàn diện để quản lý email trong các ứng dụng Java, hỗ trợ nhiều giao thức khác nhau như POP3, IMAP và SMTP.
 
-2. **Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**
-   - Đảm bảo thông tin đăng nhập được cung cấp là chính xác và tài khoản của bạn có quyền truy cập vào máy chủ.
+**Aspose.Email cho Java là gì?**  
+Một thư viện toàn diện để quản lý email trong các ứng dụng Java, hỗ trợ nhiều giao thức khác nhau như POP3, IMAP và SMTP.
 
-3. **Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá khả năng của nó.
+**Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**  
+Đảm bảo thông tin đăng nhập được cung cấp là chính xác và tài khoản của bạn có quyền truy cập vào máy chủ.
 
-4. **Aspose.Email có hỗ trợ các giao thức email khác không?**
-   - Chắc chắn rồi! Ngoài POP3, nó còn hỗ trợ IMAP và SMTP.
+**Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá khả năng của nó.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email trong Java ở đâu?**
-   - Khám phá [Trang ví dụ Aspose](https://reference.aspose.com/email/java/) cho nhiều trường hợp sử dụng và đoạn mã khác nhau.
+**Aspose.Email có hỗ trợ các giao thức email khác không?**  
+Chắc chắn rồi! Ngoài POP3, nó còn hỗ trợ IMAP và SMTP.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email trong Java ở đâu?**  
+Khám phá [Trang ví dụ Aspose](https://reference.aspose.com/email/java/) cho nhiều trường hợp sử dụng và đoạn mã khác nhau.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Email Aspose](https://reference.aspose.com/email/java/)
@@ -166,11 +162,3 @@ Nếu bạn thích hướng dẫn này, hãy chia sẻ nó với những ngườ
 - **Bản dùng thử miễn phí và giấy phép tạm thời:** [Nhận bản dùng thử miễn phí của bạn](https://releases.aspose.com/email/java/) | [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hướng dẫn này nhằm mục đích cung cấp nền tảng vững chắc để làm việc với máy chủ email trong Java bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

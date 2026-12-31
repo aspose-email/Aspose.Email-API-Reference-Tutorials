@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Impara a gestire in modo efficiente le email respinte e a configurare un client POP3 sicuro utilizzando Aspose.Email per .NET. Migliora le tue operazioni di posta elettronica con questa guida completa."
-"title": "Padroneggia la gestione della posta elettronica con Aspose.Email per .NET&#58; carica e controlla le email non recapitate e configura POP3"
+"title": "Padroneggia la gestione della posta elettronica con Aspose.Email per .NET: carica e controlla le email non recapitate e configura POP3"
 "url": "/it/net/email-message-operations/aspose-email-net-load-check-bounced-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione della posta elettronica con Aspose.Email per .NET: caricare e controllare le email respinte e configurare POP3
 
 ## Introduzione
@@ -191,11 +186,3 @@ Aspose.Email supporta vari formati di dati e protocolli, semplificando l'integra
 - **Acquistare:** [Acquista Aspose.Email](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Prova Aspose Email gratuitamente](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

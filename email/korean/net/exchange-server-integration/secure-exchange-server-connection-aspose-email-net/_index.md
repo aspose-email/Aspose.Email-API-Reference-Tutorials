@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에 안전하게 연결하는 방법
 
 오늘날의 디지털 시대에는 이메일 통신 보안이 매우 중요하며, 특히 Exchange 서버에 연결할 때 더욱 그렇습니다. 이 튜토리얼에서는 .NET 환경에서 Aspose.Email 라이브러리를 사용하여 SSL 암호화를 통해 안전한 연결을 설정하는 방법을 안내합니다. 이 튜토리얼을 마치면 안전하게 이메일에 접근하고 관리할 수 있게 될 것입니다.
@@ -59,11 +54,4 @@ using Aspose.Email.Clients.Imap;
 
 // 서버 자격 증명으로 ImapClient 초기화
 ImapClient imapClient = new ImapClient("server\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

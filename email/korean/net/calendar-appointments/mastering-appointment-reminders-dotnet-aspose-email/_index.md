@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET 애플리케이션에서 오디오, 디스플레이, 이메일 및 절차적 약속 알림을 구현하는 방법을 알아보세요."
-"title": "Aspose.Email을 사용하여 .NET에서 약속 알림 구현하기&#58; 완벽한 가이드"
+"title": "Aspose.Email을 사용하여 .NET에서 약속 알림 구현하기: 완벽한 가이드"
 "url": "/ko/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 약속 알림 구현: 완전한 가이드
 
 **소개**
@@ -217,11 +212,3 @@ target.Save(@"YOUR_OUTPUT_DIRECTORY\savedFile_out.ics");
 ## 결론
 
 Aspose.Email for .NET을 사용하면 동적 미리 알림 기능으로 애플리케이션을 더욱 강화할 수 있습니다. 오디오 알림, 이메일 알림, 절차적 트리거 등 어떤 기능이든 약속을 놓치는 일이 없도록 도와줍니다. 워크플로 효율성과 안정성을 향상시키기 위해 이러한 기능을 더 광범위한 시스템에 통합하여 더욱 심도 있게 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

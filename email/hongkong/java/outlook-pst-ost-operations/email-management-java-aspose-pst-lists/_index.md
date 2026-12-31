@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "學習如何使用 Aspose.Email 在 Java 中以程式設計方式管理電子郵件。本指南涵蓋建立 PST 檔案、新增聯絡人以及管理分發清單。"
-"title": "Java 中的電子郵件管理 &#58; 使用 Aspose.Email 建立 PST 檔案和分發列表"
+"title": "Java 中的電子郵件管理: 使用 Aspose.Email 建立 PST 檔案和分發列表"
 "url": "/zh-hant/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java 中的電子郵件管理：使用 Aspose.Email 建立 PST 檔案並管理分發列表
 
 以程式設計方式管理電子郵件可能會為企業和開發人員帶來翻天覆地的變化，尤其是在處理大量資料或自動執行建立個人儲存表 (PST) 和分發清單等任務時。有了 **Aspose.Email for Java**，您就能有效率地應對這些挑戰。本教學將指導您使用 Aspose.Email for Java 建立 PST 檔案並管理其中的聯絡人。
@@ -74,11 +69,4 @@
        public static void main(String[] args) throws Exception {
            // 以 Unicode 格式建立新的 PST 文件
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

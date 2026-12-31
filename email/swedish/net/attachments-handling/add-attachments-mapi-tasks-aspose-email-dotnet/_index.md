@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här lägger du till bilagor till MAPI-uppgifter med Aspose.Email för .NET
 
 ## Introduktion
@@ -164,11 +159,3 @@ Vi uppmuntrar dig att implementera den här lösningen i dina projekt. För mer 
 - **Gratis provperiod:** [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

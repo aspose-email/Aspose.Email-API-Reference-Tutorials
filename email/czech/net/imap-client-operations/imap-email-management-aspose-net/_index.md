@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy e-mailů IMAP s Aspose.Email .NET: Připojení a načtení informací o poštovní schránce
 
 ## Zavedení
@@ -166,11 +161,3 @@ Jste připraveni jít ještě dál? Zkuste implementovat tato řešení ve svýc
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Prozkoumáním těchto zdrojů se můžete hlouběji ponořit do možností Aspose.Email a využít jeho plný potenciál ve vašich řešeních pro správu e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

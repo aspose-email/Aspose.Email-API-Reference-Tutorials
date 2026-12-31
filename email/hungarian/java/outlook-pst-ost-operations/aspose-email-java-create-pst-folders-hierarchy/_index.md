@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájlok létrehozása beágyazott mappahierarchiákkal az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -133,16 +128,20 @@ További kutatás céljából érdemes lehet további Aspose.Email funkciókat i
 
 ## GYIK szekció
 
-1. **Mi a Java minimális verziója az Aspose.Email használatához?**
-   - A JDK 16 vagy újabb verziója ajánlott az Aspose.Email funkcióival való kompatibilitás biztosítása érdekében.
-2. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/email/java/) a könyvtár letöltéséhez és teszteléséhez.
-3. **Milyen gyakori problémák merülhetnek fel PST fájlok létrehozásakor?**
-   - A helytelen könyvtárútvonalak vagy a nem engedélyezett használat hibákhoz vezethet a fájlok létrehozása során.
-4. **Létrehozhatok három szintnél mélyebb beágyazott mappákat?**
-   - Igen, az Aspose.Email támogatja a mélyen beágyazott mappastruktúrákat, az alkalmazás igényei szerint.
-5. **Hogyan tudom ezt más rendszerekkel integrálni?**
-   - Az Aspose.Email integrációs lehetőségeket kínál különféle e-mail kliensekkel és platformokkal, lehetővé téve a zökkenőmentes adatcserét.
+**Mi a Java minimális verziója az Aspose.Email használatához?**  
+A JDK 16 vagy újabb verziója ajánlott az Aspose.Email funkcióival való kompatibilitás biztosítása érdekében.
+
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/email/java/) a könyvtár letöltéséhez és teszteléséhez.
+
+**Milyen gyakori problémák merülhetnek fel PST fájlok létrehozásakor?**  
+A helytelen könyvtárútvonalak vagy a nem engedélyezett használat hibákhoz vezethet a fájlok létrehozása során.
+
+**Létrehozhatok három szintnél mélyebb beágyazott mappákat?**  
+Igen, az Aspose.Email támogatja a mélyen beágyazott mappastruktúrákat, az alkalmazás igényei szerint.
+
+**Hogyan tudom ezt más rendszerekkel integrálni?**  
+Az Aspose.Email integrációs lehetőségeket kínál különféle e-mail kliensekkel és platformokkal, lehetővé téve a zökkenőmentes adatcserét.
 
 ## Erőforrás
 
@@ -152,11 +151,3 @@ További kutatás céljából érdemes lehet további Aspose.Email funkciókat i
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

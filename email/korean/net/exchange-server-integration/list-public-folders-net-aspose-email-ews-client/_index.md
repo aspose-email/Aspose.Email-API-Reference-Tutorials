@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email의 EWS 클라이언트를 사용하여 .NET에서 공용 폴더를 나열하는 방법
 
 ## 소개
@@ -155,16 +150,21 @@ Aspose.Email의 EWS 클라이언트를 사용하여 .NET 환경에서 모든 공
 ## FAQ 섹션
 
 ### 자주 묻는 질문
-1. **EWS란 무엇이고, Aspose.Email과 함께 사용하는 이유는 무엇입니까?**
-   - Exchange Web Services(EWS)는 개발자가 Microsoft Exchange 사서함과 상호 작용할 수 있도록 하는 SOAP 기반 프로토콜입니다.
-2. **공용 폴더 내에 하위 폴더를 나열할 수 있나요?**
-   - 네, 재귀적 방법을 사용하거나 상위 폴더 URI를 지정하여 각 폴더의 내용을 탐색합니다.
-3. **EWS 연결에 실패하면 어떻게 해야 하나요?**
-   - 자격 증명과 네트워크 연결을 확인하세요. Exchange 서버 액세스에 영향을 미치는 방화벽 규칙을 확인하세요.
-4. **많은 수의 폴더를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 더 나은 리소스 관리를 위해 검색 논리에 페이지 매김을 구현하세요.
-5. **Aspose.Email을 사용하여 이메일과 상호 작용하는 다른 방법이 있나요?**
-   - 네, 라이브러리를 통해 제공되는 이메일 보내기, 받기, 복잡한 관리 업무 등의 기능을 살펴보세요.
+
+**EWS란 무엇이고, Aspose.Email과 함께 사용하는 이유는 무엇입니까?**  
+Exchange Web Services(EWS)는 개발자가 Microsoft Exchange 사서함과 상호 작용할 수 있도록 하는 SOAP 기반 프로토콜입니다.
+
+**공용 폴더 내에 하위 폴더를 나열할 수 있나요?**  
+네, 재귀적 방법을 사용하거나 상위 폴더 URI를 지정하여 각 폴더의 내용을 탐색합니다.
+
+**EWS 연결에 실패하면 어떻게 해야 하나요?**  
+자격 증명과 네트워크 연결을 확인하세요. Exchange 서버 액세스에 영향을 미치는 방화벽 규칙을 확인하세요.
+
+**많은 수의 폴더를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+더 나은 리소스 관리를 위해 검색 논리에 페이지 매김을 구현하세요.
+
+**Aspose.Email을 사용하여 이메일과 상호 작용하는 다른 방법이 있나요?**  
+네, 라이브러리를 통해 제공되는 이메일 보내기, 받기, 복잡한 관리 업무 등의 기능을 살펴보세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -175,11 +175,3 @@ Aspose.Email의 EWS 클라이언트를 사용하여 .NET 환경에서 모든 공
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 사용하여 공용 폴더를 손쉽게 관리하고 오늘부터 생산성을 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

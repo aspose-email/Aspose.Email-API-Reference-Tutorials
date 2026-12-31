@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как управлять списками рассылки сервера Exchange с помощью Aspose.Email .NET. В этом руководстве рассматриваются настройка подключения, управление списками и методы автоматизации."
-"title": "Управление главным сервером Exchange с помощью Aspose.Email .NET&#58; Полное руководство по работе со списками рассылки"
+"title": "Управление главным сервером Exchange с помощью Aspose.Email .NET: Полное руководство по работе со списками рассылки"
 "url": "/ru/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления сервером Exchange с помощью Aspose.Email .NET
 
 ## Введение
@@ -151,11 +146,3 @@ client.DeleteFromDistributionList(distributionLists[0], membersToDelete);
 - **Форум поддержки**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы улучшить свое понимание и применение Aspose.Email .NET для управления списками рассылки Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar och använder du Aspose.Email för Java med Microsoft Exchange Server
 
 ## Introduktion
@@ -179,16 +174,21 @@ För att säkerställa optimal prestanda:
 Du har konfigurerat Aspose.Email för Java, anslutit till en Exchange Server och skapat mötesförfrågningar. Dessa färdigheter öppnar upp många möjligheter för att förbättra din organisations kommunikationseffektivitet. Fortsätt utforska andra funktioner i Aspose.Email genom att hänvisa till [dokumentation](https://reference.aspose.com/email/java/).
 
 ## Vanliga frågor (H2)
-1. **Vad är Aspose.Email för Java?**
-   - Ett bibliotek som förenklar e-postautomation och integration med serverprotokoll som Exchange.
-2. **Hur får jag en licens för Aspose.Email?**
-   - Besök [Asposes köpsajt](https://purchase.aspose.com/buy) eller skaffa en tillfällig licens från samma sida.
-3. **Kan jag använda Aspose.Email utan en Exchange Server?**
-   - Ja, den stöder olika e-postprotokoll inklusive SMTP och IMAP.
-4. **Vilka är vanliga problem vid installation `ExchangeClient`?**
-   - Anslutningsfel uppstår ofta på grund av felaktiga server-URL:er eller inloggningsuppgifter.
-5. **Hur kan jag optimera prestandan med Aspose.Email?**
-   - Regelbundna uppdateringar och effektiva kodningsrutiner hjälper till att upprätthålla optimal prestanda.
+
+**Vad är Aspose.Email för Java?**  
+Ett bibliotek som förenklar e-postautomation och integration med serverprotokoll som Exchange.
+
+**Hur får jag en licens för Aspose.Email?**  
+Besök [Asposes köpsajt](https://purchase.aspose.com/buy) eller skaffa en tillfällig licens från samma sida.
+
+**Kan jag använda Aspose.Email utan en Exchange Server?**  
+Ja, den stöder olika e-postprotokoll inklusive SMTP och IMAP.
+
+**Vilka är vanliga problem vid installation `ExchangeClient`?**  
+Anslutningsfel uppstår ofta på grund av felaktiga server-URL:er eller inloggningsuppgifter.
+
+**Hur kan jag optimera prestandan med Aspose.Email?**  
+Regelbundna uppdateringar och effektiva kodningsrutiner hjälper till att upprätthålla optimal prestanda.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)
@@ -199,11 +199,3 @@ Du har konfigurerat Aspose.Email för Java, anslutit till en Exchange Server och
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa mot att bemästra e-postautomation med Aspose.Email för Java idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

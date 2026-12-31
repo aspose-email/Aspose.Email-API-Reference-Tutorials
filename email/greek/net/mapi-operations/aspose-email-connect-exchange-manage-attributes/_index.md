@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε να συνδέετε και να διαχειρίζεστε εκτεταμένα χαρακτηριστικά email σε διακομιστές Exchange χρησιμοποιώντας το Aspose.Email για .NET. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές."
-"title": "Εξοικείωση με το Aspose.Email&#58; Διαχείριση προσαρμοσμένων χαρακτηριστικών email στον Exchange Server με .NET"
+"title": "Εξοικείωση με το Aspose.Email: Διαχείριση προσαρμοσμένων χαρακτηριστικών email στον Exchange Server με .NET"
 "url": "/el/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Σύνδεση με Exchange Server & Διαχείριση Προσαρμοσμένων Χαρακτηριστικών Email
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ string fetchedValue = mapiMessage.NamedProperties[pd].GetString();
 - **Δωρεάν δοκιμή:** [Ξεκινήστε μια δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

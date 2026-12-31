@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MSG ファイルから MAPI プロパティを抽出する: 完全ガイド
 
 ## 導入
@@ -123,11 +118,21 @@ Aspose.Email for .NET を使用する場合は、次のパフォーマンス最�
 これで、Aspose.Email for .NET を使用してMSGファイルからMAPIプロパティを取得する方法について十分に理解できたはずです。この強力なライブラリは、複雑なタスクを簡素化し、特定のニーズに合わせてカスタマイズできる豊富な機能を提供します。スキルをさらに向上させるには、その他の機能をご覧ください。 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)アプリケーションの要求に応じて、他の機能を統合したり、パフォーマンスをさらに最適化したりすることを検討してください。
 
 ## FAQセクション
-1. **免許を持っていない場合はどうすればいいですか?** ライセンスを購入する前に、無料トライアルで Aspose.Email の機能を評価することができます。
-2. **大きな MSG ファイルを効率的に処理するにはどうすればよいですか?** バッチ処理と非同期メソッドを使用して、リソースを効率的に管理します。
-3. **件名以外のプロパティを抽出できますか?** はい、それぞれのMAPIプロパティを参照することで、さまざまなMAPIプロパティを取得できます。 `MapiPropertyTag`。
-4. **Aspose.Email .NET ではどのオペレーティング システムがサポートされていますか?** Windows、Linux、MacOS 環境をサポートしています。
-5. **問題が発生した場合、どこでサポートを受けられますか?** その [Asposeフォーラム](https://forum.aspose.com/c/email/10) は、質問をしたり、コミュニティや公式のサポートを受けるのに最適な場所です。
+
+**免許を持っていない場合はどうすればいいですか?**  
+ライセンスを購入する前に、無料トライアルで Aspose.Email の機能を評価することができます。
+
+**大きな MSG ファイルを効率的に処理するにはどうすればよいですか?**  
+バッチ処理と非同期メソッドを使用して、リソースを効率的に管理します。
+
+**件名以外のプロパティを抽出できますか?**  
+はい、それぞれのMAPIプロパティを参照することで、さまざまなMAPIプロパティを取得できます。 `MapiPropertyTag`。
+
+**Aspose.Email .NET ではどのオペレーティング システムがサポートされていますか?**  
+Windows、Linux、MacOS 環境をサポートしています。
+
+**問題が発生した場合、どこでサポートを受けられますか?**  
+その [Asposeフォーラム](https://forum.aspose.com/c/email/10) は、質問をしたり、コミュニティや公式のサポートを受けるのに最適な場所です。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -138,11 +143,3 @@ Aspose.Email for .NET を使用する場合は、次のパフォーマンス最�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このソリューションをプロジェクトに実装する準備はできましたか? ドキュメントを読んで、今すぐコーディングを始めましょう!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

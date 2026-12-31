@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 EML 파일을 MailMessage 객체에 효율적으로 로드하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 MailMessage에 EML 로드하기&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MailMessage에 EML 로드하기: 단계별 가이드"
 "url": "/ko/net/email-message-operations/load-eml-mailmessage-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MailMessage에 EML 로드하기: 단계별 가이드
 
 ## 소개
@@ -98,11 +93,4 @@ public class LoadEmailMessage
     {
         // 문서 디렉토리의 경로를 정의하세요
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

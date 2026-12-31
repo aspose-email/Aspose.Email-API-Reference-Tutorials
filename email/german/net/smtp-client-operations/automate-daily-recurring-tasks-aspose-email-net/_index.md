@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie täglich wiederkehrende Aufgaben mit Aspose.Email für .NET
 
 ## Einführung
@@ -194,22 +189,14 @@ Bereit, dies in die Praxis umzusetzen? Versuchen Sie, in Ihrem nächsten Projekt
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Email für .NET verwendet?** 
-   Es wird zum programmgesteuerten Erstellen, Senden und Verwalten von E-Mails und Aufgaben über verschiedene Plattformen hinweg verwendet.
+**Wofür wird Aspose.Email für .NET verwendet?**  
+Es wird zum programmgesteuerten Erstellen, Senden und Verwalten von E-Mails und Aufgaben über verschiedene Plattformen hinweg verwendet.
 
-2. **Wie installiere ich Aspose.Email für .NET?**
-   Installieren Sie es über NuGet mit den bereitgestellten Befehlen oder über die Paket-Manager-Benutzeroberfläche von Visual Studio.
+**Wie installiere ich Aspose.Email für .NET?**  
+Installieren Sie es über NuGet mit den bereitgestellten Befehlen oder über die Paket-Manager-Benutzeroberfläche von Visual Studio.
 
-3. **Kann ich eine Aufgabe so einstellen, dass sie wöchentlich statt täglich wiederkehrt?**
-   Ja, Sie können den Wiederholungsmustertyp und das Intervall nach Bedarf ändern.
+**Kann ich eine Aufgabe so einstellen, dass sie wöchentlich statt täglich wiederkehrt?**  
+Ja, Sie können den Wiederholungsmustertyp und das Intervall nach Bedarf ändern.
 
-4. **Was soll ich tun, wenn meine Aufgaben in Outlook nicht richtig gespeichert werden?**
-   Stellen Sie sicher, dass Ihr Outlook-Client MAPI-Aufgaben unterstützt, und überprüfen Sie beim Speichern, ob der Dateipfad korrekt ist.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Was soll ich tun, wenn meine Aufgaben in Outlook nicht richtig gespeichert werden?**  
+Stellen Sie sicher, dass Ihr Outlook-Client MAPI-Aufgaben unterstützt, und überprüfen Sie beim Speichern, ob der Dateipfad korrekt ist.

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meistern Sie die Handhabung von E-Mail-Anhängen mit Aspose.Email für .NET
 
 ## Einführung
@@ -54,12 +48,3 @@ Erfahren Sie, wie Sie eingebettete Anhänge aus MSG-Dateien mit C# und Aspose.Em
 Erfahren Sie, wie Sie das eingebettete MSG-Format mit Aspose.Email für .NET beibehalten. Schritt-für-Schritt-Anleitung mit Quellcode.
 ### [Beibehalten von TNEF-Anhängen beim Lesen von Nachrichten – C#-Ansatz](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung mit Quellcode, wie Sie TNEF-Anhänge mit Aspose.Email für .NET aufbewahren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

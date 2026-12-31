@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer une liste de diffusion par e-mail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -134,20 +129,20 @@ Pour améliorer davantage vos compétences, explorez les fonctionnalités suppl�
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque complète conçue pour fonctionner avec les e-mails dans les applications .NET.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque complète conçue pour fonctionner avec les e-mails dans les applications .NET.
 
-2. **Puis-je créer des listes de distribution par programmation ?**
-   - Oui, en suivant les étapes décrites ci-dessus.
+**Puis-je créer des listes de distribution par programmation ?**  
+Oui, en suivant les étapes décrites ci-dessus.
 
-3. **Comment gérer de grandes listes de courrier électronique ?**
-   - Mettre en œuvre des techniques de traitement par lots et de gestion efficace de la mémoire.
+**Comment gérer de grandes listes de courrier électronique ?**  
+Mettre en œuvre des techniques de traitement par lots et de gestion efficace de la mémoire.
 
-4. **Où puis-je trouver plus de ressources sur Aspose.Email pour .NET ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/email/net/).
+**Où puis-je trouver plus de ressources sur Aspose.Email pour .NET ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/email/net/).
 
-5. **Que dois-je faire si mon permis expire ?**
-   - Envisagez d'acheter une nouvelle licence ou de renouveler votre licence existante via le [Site Aspose](https://purchase.aspose.com/buy).
+**Que dois-je faire si mon permis expire ?**  
+Envisagez d'acheter une nouvelle licence ou de renouveler votre licence existante via le [Site Aspose](https://purchase.aspose.com/buy).
 
 ## Ressources
 - **Documentation**: [En savoir plus sur Aspose.Email pour .NET](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Pour améliorer davantage vos compétences, explorez les fonctionnalités suppl�
 - **Essai gratuit**: [Commencez par un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Discutez des problèmes et des solutions ici](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi tin nhắn MAPI thành sự kiện lịch bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ A: Cái [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) là nơi tuy�
 - **Dùng thử miễn phí**: Tải xuống phiên bản dùng thử từ [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Yêu cầu một thông qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

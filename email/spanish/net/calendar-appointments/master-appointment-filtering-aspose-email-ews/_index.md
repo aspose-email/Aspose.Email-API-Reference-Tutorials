@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a filtrar citas de manera eficiente utilizando Aspose.Email para .NET y Exchange Web Service (EWS) con esta guía paso a paso."
-"title": "Filtrado de citas maestras en EWS con Aspose.Email para .NET&#58; una guía completa"
+"title": "Filtrado de citas maestras en EWS con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/master-appointment-filtering-aspose-email-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar el filtrado de citas en el servicio web de Exchange (EWS) con Aspose.Email para .NET
 
 ## Introducción
@@ -153,20 +148,20 @@ Ya ha aprendido a conectarse a EWS con Aspose.Email para .NET, filtrar citas por
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo administro diferentes zonas horarias al filtrar citas?**
-   Asegúrese de que el `DateTime` Los objetos utilizados en consultas tienen en cuenta las diferencias de zona horaria utilizando formatos UTC o convirtiendo las horas locales en consecuencia.
+**¿Cómo administro diferentes zonas horarias al filtrar citas?**  
+Asegúrese de que el `DateTime` Los objetos utilizados en consultas tienen en cuenta las diferencias de zona horaria utilizando formatos UTC o convirtiendo las horas locales en consecuencia.
 
-2. **¿Qué debo hacer si encuentro errores de autenticación con EWS?**
-   Verifique nuevamente sus credenciales y asegúrese de que tengan los permisos necesarios para acceder al buzón y a los datos del calendario.
+**¿Qué debo hacer si encuentro errores de autenticación con EWS?**  
+Verifique nuevamente sus credenciales y asegúrese de que tengan los permisos necesarios para acceder al buzón y a los datos del calendario.
 
-3. **¿Se puede utilizar Aspose.Email con otros servicios de correo electrónico además de Exchange?**
-   Aunque está diseñado principalmente para EWS, verifique [Documentación de Aspose](https://reference.aspose.com/email/net/) para obtener soporte sobre otros servicios.
+**¿Se puede utilizar Aspose.Email con otros servicios de correo electrónico además de Exchange?**  
+Aunque está diseñado principalmente para EWS, verifique [Documentación de Aspose](https://reference.aspose.com/email/net/) para obtener soporte sobre otros servicios.
 
-4. **¿Cómo puedo gestionar grandes volúmenes de datos de citas de manera eficiente?**
-   Implementar técnicas de paginación o procesamiento por lotes para administrar recursos y mejorar el rendimiento.
+**¿Cómo puedo gestionar grandes volúmenes de datos de citas de manera eficiente?**  
+Implementar técnicas de paginación o procesamiento por lotes para administrar recursos y mejorar el rendimiento.
 
-5. **¿Hay alguna manera de probar el filtrado sin afectar los datos en vivo?**
-   Considere utilizar un buzón de desarrollo con citas de muestra para fines de prueba.
+**¿Hay alguna manera de probar el filtrado sin afectar los datos en vivo?**  
+Considere utilizar un buzón de desarrollo con citas de muestra para fines de prueba.
 
 ## Recursos
 
@@ -178,11 +173,3 @@ Ya ha aprendido a conectarse a EWS con Aspose.Email para .NET, filtrar citas por
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Con estos recursos y conocimientos, estará bien preparado para implementar soluciones eficientes de filtrado de citas con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

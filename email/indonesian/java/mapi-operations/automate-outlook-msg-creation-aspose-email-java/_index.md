@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan pembuatan dan pengelolaan file MSG Outlook menggunakan Aspose.Email untuk Java. Kuasai teknik seperti kompresi isi dan konversi format."
-"title": "Otomatiskan Pembuatan MSG Outlook di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Otomatiskan Pembuatan MSG Outlook di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembuatan MSG Outlook dengan Aspose.Email untuk Java
 ## Panduan Lengkap untuk Membuat dan Mengelola File Pesan Outlook dengan Aspose.Email untuk Java
 ### Perkenalan
@@ -142,26 +137,24 @@ Dalam tutorial ini, kami mempelajari cara membuat dan mengelola file MSG Outlook
 - Jelajahi kemampuan Aspose.Email lainnya untuk otomatisasi lebih lanjut.
 Siap untuk bertindak? Mulailah menerapkan apa yang telah Anda pelajari hari ini!
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Email untuk Java menggunakan Maven?**
-   - Tambahkan cuplikan dependensi yang disediakan di atas ke dalam `pom.xml`.
-2. **Apa itu kompresi tubuh dalam file MSG dan mengapa menggunakannya?**
-   - Kompresi badan mengurangi ukuran berkas dengan mengompresi konten RTF, membuat penyimpanan lebih efisien.
-3. **Bisakah saya mengonversi pesan Outlook apa pun ke format MIME?**
-   - Ya, Aspose.Email mendukung konversi pesan Outlook ke MIME untuk kompatibilitas yang lebih luas.
-4. **Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**
-   - Gunakan lisensi sementara untuk menghindari gangguan dalam proses pengembangan Anda.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci?**
-   - Mengunjungi [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/) untuk panduan lengkap dan referensi API.
+
+**Bagaimana cara menginstal Aspose.Email untuk Java menggunakan Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke dalam `pom.xml`.
+
+**Apa itu kompresi tubuh dalam file MSG dan mengapa menggunakannya?**  
+Kompresi badan mengurangi ukuran berkas dengan mengompresi konten RTF, membuat penyimpanan lebih efisien.
+
+**Bisakah saya mengonversi pesan Outlook apa pun ke format MIME?**  
+Ya, Aspose.Email mendukung konversi pesan Outlook ke MIME untuk kompatibilitas yang lebih luas.
+
+**Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**  
+Gunakan lisensi sementara untuk menghindari gangguan dalam proses pengembangan Anda.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci?**  
+Mengunjungi [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/) untuk panduan lengkap dan referensi API.
+
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose Email](https://reference.aspose.com/email/java/)
 - **Unduh Aspose.Email:** [Rilis Aspose](https://releases.aspose.com/email/java/)
 - **Beli Lisensi:** [Beli Sekarang](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis Anda](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

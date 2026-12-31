@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير البريد الإلكتروني بسهولة إلى EML باستخدام C#
-
 
 في هذا البرنامج التعليمي، سنستكشف كيفية تصدير رسائل البريد الإلكتروني إلى تنسيق EML باستخدام C# مع Aspose.Email لـ .NET. تُستخدم ملفات EML على نطاق واسع لتخزين رسائل البريد الإلكتروني وأرشفتها، مما يجعل هذه العملية أساسية لتطبيقات مختلفة.
 
@@ -99,11 +92,3 @@ Console.WriteLine("Email exported successfully.");
 
 ### 5. أين يمكنني الحصول على الدعم لـ Aspose.Email؟
    للحصول على الدعم والمساعدة المجتمعية، قم بزيارة [منتدى Aspose.Email](https://forum.aspose.com/c/email/12).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

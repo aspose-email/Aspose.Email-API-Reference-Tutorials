@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή μηνυμάτων MAPI σε συμβάντα ημερολογίου χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ calendar.EndDateTimeZone = timeZone;
 - **Δωρεάν δοκιμή**: Κατεβάστε μια δοκιμαστική έκδοση από [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/email/net/).
 - **Προσωρινή Άδεια**: Αίτημα μέσω [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/).
 - **Φόρουμ Υποστήριξης**: Αλληλεπιδράστε με την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

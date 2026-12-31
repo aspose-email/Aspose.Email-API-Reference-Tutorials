@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で MAPI ジャーナルを作成する方法: ステップバイステップガイド
 
 ## 導入
@@ -170,11 +165,3 @@ MAPI ジャーナルの作成を理解するには、コーディングだけで
 - **サポートフォーラム:** [質問する](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、.NETアプリケーション内でMAPIジャーナルを効果的に管理できるようになります。さらに学習し、探求するために、提供されているリソースをぜひ活用してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

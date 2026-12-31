@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk egyszerű szöveges e-mailt az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -149,20 +144,20 @@ Nyugodtan próbáld ki ezeket a lépéseket a projektjeidben, és nézd meg, hog
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az SMTP hitelesítési hibákat?**
-   - Győződjön meg arról, hogy a felhasználónév, jelszó és host helyes. Ellenőrizze, hogy van-e bármilyen speciális követelmény az SMTP-szolgáltatójától.
+**Hogyan kezeljem az SMTP hitelesítési hibákat?**  
+Győződjön meg arról, hogy a felhasználónév, jelszó és host helyes. Ellenőrizze, hogy van-e bármilyen speciális követelmény az SMTP-szolgáltatójától.
 
-2. **Küldhetek aszinkron módon e-maileket az Aspose.Email for .NET használatával?**
-   - Igen, a könyvtár által biztosított aszinkron metódusok feltárása a skálázható alkalmazások teljesítményének javítása érdekében.
+**Küldhetek aszinkron módon e-maileket az Aspose.Email for .NET használatával?**  
+Igen, a könyvtár által biztosított aszinkron metódusok feltárása a skálázható alkalmazások teljesítményének javítása érdekében.
 
-3. **Lehetséges integrálni más e-mail szolgáltatókkal, például a Gmaillel vagy az Outlookkal?**
-   - Teljesen. Konfigurálja a `SmtpClient` példány a kiválasztott szolgáltató által megkövetelt speciális beállításokkal.
+**Lehetséges integrálni más e-mail szolgáltatókkal, például a Gmaillel vagy az Outlookkal?**  
+Teljesen. Konfigurálja a `SmtpClient` példány a kiválasztott szolgáltató által megkövetelt speciális beállításokkal.
 
-4. **Mi van, ha mellékleteket kell hozzáadnom az e-mailjeimhez?**
-   - Használd a `Attachments` gyűjtemény `MailMessage` fájlokat mellékelni az e-mailhez.
+**Mi van, ha mellékleteket kell hozzáadnom az e-mailjeimhez?**  
+Használd a `Attachments` gyűjtemény `MailMessage` fájlokat mellékelni az e-mailhez.
 
-5. **Hogyan tudok hibakeresést végezni, ha a rendszer nem küld e-maileket?**
-   - Ellenőrizze a naplókat a küldési művelet során észlelt kivételek után, és ellenőrizze a hálózati kapcsolatot és az SMTP-beállításokat.
+**Hogyan tudok hibakeresést végezni, ha a rendszer nem küld e-maileket?**  
+Ellenőrizze a naplókat a küldési művelet során észlelt kivételek után, és ellenőrizze a hálózati kapcsolatot és az SMTP-beállításokat.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Nyugodtan próbáld ki ezeket a lépéseket a projektjeidben, és nézd meg, hog
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

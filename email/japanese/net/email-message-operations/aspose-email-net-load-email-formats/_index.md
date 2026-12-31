@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して EML、HTML、MHTML、MSG ファイルを読み込む方法
 
 ## 導入
@@ -161,17 +156,20 @@ Aspose.Email をデータベースや CRM システムなどの他のエンタ�
 
 ## FAQセクション
 
-1. **Aspose.Email はどのようなファイル形式をサポートしていますか?**
-   - EML、HTML、MHTML、MSG などをサポートします。
-   
-2. **無料試用ライセンスを入手するにはどうすればよいですか?**
-   - 訪問 [Asposeのウェブサイト](https://purchase.aspose.com/temporary-license/) リクエストします。
-3. **Aspose.Email を商用アプリケーションで使用できますか?**
-   - はい、ライセンスを購入すれば商用利用も可能です。
-4. **メールを読み込むときによくある問題は何ですか?**
-   - ファイル パスが正しくなかったり、依存関係が欠落していると、問題が発生することがよくあります。
-5. **Aspose.Email を他のシステムと統合するにはどうすればよいですか?**
-   - 豊富な API を使用して、さまざまなプラットフォーム間で接続し、データを交換します。
+**Aspose.Email はどのようなファイル形式をサポートしていますか?**  
+EML、HTML、MHTML、MSG などをサポートします。
+
+**無料試用ライセンスを入手するにはどうすればよいですか?**  
+訪問 [Asposeのウェブサイト](https://purchase.aspose.com/temporary-license/) リクエストします。
+
+**Aspose.Email を商用アプリケーションで使用できますか?**  
+はい、ライセンスを購入すれば商用利用も可能です。
+
+**メールを読み込むときによくある問題は何ですか?**  
+ファイル パスが正しくなかったり、依存関係が欠落していると、問題が発生することがよくあります。
+
+**Aspose.Email を他のシステムと統合するにはどうすればよいですか?**  
+豊富な API を使用して、さまざまなプラットフォーム間で接続し、データを交換します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Aspose.Email をデータベースや CRM システムなどの他のエンタ�
 - [無料トライアル情報](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

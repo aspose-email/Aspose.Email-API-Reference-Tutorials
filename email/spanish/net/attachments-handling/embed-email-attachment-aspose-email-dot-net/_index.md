@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar correos electrónicos como archivos adjuntos sin problemas con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Incrustar correo electrónico como archivo adjunto con Aspose.Email para .NET&#58; una guía completa"
+"title": "Incrustar correo electrónico como archivo adjunto con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo insertar un correo electrónico como archivo adjunto con Aspose.Email para .NET
 
 ## Introducción
@@ -147,16 +142,20 @@ Ahora tienes el conocimiento para incrustar correos electrónicos como archivos 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo incrustar varios correos electrónicos como archivos adjuntos?**
-   - Sí, puedes agregar varios `MapiMessage` objetos como archivos adjuntos a un único mensaje principal.
-2. **¿Aspose.Email para .NET es compatible con todos los formatos de correo electrónico?**
-   - Admite muchos formatos de correo electrónico populares, incluidos MSG, EML y MHTML.
-3. **¿Cómo manejo los problemas de licencia durante el desarrollo?**
-   - Utilice la prueba gratuita u obtenga una licencia temporal de Aspose para realizar pruebas exhaustivas.
-4. **¿Cuáles son algunos errores comunes al insertar correos electrónicos?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas y no desechar los objetos correctamente después de su uso.
-5. **¿Puede esta funcionalidad integrarse con otros sistemas?**
-   - Sí, se puede integrar con sistemas CRM o aplicaciones personalizadas para una mejor gestión del correo electrónico.
+**¿Puedo incrustar varios correos electrónicos como archivos adjuntos?**  
+Sí, puedes agregar varios `MapiMessage` objetos como archivos adjuntos a un único mensaje principal.
+
+**¿Aspose.Email para .NET es compatible con todos los formatos de correo electrónico?**  
+Admite muchos formatos de correo electrónico populares, incluidos MSG, EML y MHTML.
+
+**¿Cómo manejo los problemas de licencia durante el desarrollo?**  
+Utilice la prueba gratuita u obtenga una licencia temporal de Aspose para realizar pruebas exhaustivas.
+
+**¿Cuáles son algunos errores comunes al insertar correos electrónicos?**  
+Los problemas comunes incluyen rutas de archivos incorrectas y no desechar los objetos correctamente después de su uso.
+
+**¿Puede esta funcionalidad integrarse con otros sistemas?**  
+Sí, se puede integrar con sistemas CRM o aplicaciones personalizadas para una mejor gestión del correo electrónico.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -167,11 +166,3 @@ Ahora tienes el conocimiento para incrustar correos electrónicos como archivos 
 Explora estos recursos para profundizar tu comprensión y aprovecharlos al máximo. **Aspose.Email para .NET**Si tiene más preguntas, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para obtener ayuda.
 
 Siguiendo esta guía completa, estará bien preparado para implementar eficazmente las funciones de incrustación de correo electrónico en sus aplicaciones. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

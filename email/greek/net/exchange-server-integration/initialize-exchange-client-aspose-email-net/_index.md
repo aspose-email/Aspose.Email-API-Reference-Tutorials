@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αρχικοποιήσετε ένα ExchangeClient με το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **Αγορά**: Σκεφτείτε το ενδεχόμενο αγοράς μιας άδειας χρήσης για πλήρη πρόσβαση σε λειτουργίες μέσω [Αγορά](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: Δοκιμή λειτουργιών με [Δωρεάν δοκιμή](https://releases.aspose.com/email/net/) ή να αποκτήσετε προσωρινή άδεια.
 - **Υποστήριξη**Χρειάζεστε βοήθεια; Επισκεφθείτε το [Φόρουμ Aspose](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

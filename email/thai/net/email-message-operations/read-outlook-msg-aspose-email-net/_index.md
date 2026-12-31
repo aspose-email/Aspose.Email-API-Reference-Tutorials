@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีอ่านและประมวลผลไฟล์ .msg ของ Outlook โดยใช้ Aspose.Email สำหรับ .NET ค้นพบบทช่วยสอนแบบทีละขั้นตอนพร้อมตัวอย่างโค้ด ครอบคลุมถึงการตั้งค่า การอ่านข้อความ และการดึงข้อมูลอย่างมีประสิทธิภาพ"
-"title": "วิธีการอ่านไฟล์ Outlook .msg โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการอ่านไฟล์ Outlook .msg โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/email-message-operations/read-outlook-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านไฟล์ Outlook .msg โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -151,11 +146,3 @@ string votingButtons = options.VotingButtons; // ตัวเลือกใน�
 - **ใบอนุญาตชั่วคราว**: ขอร้องเถอะ [ที่นี่](https://purchase.aspose.com/temporary-license/)
 
 อย่าลังเลที่จะติดต่อฟอรัมสนับสนุนหากคุณพบปัญหาใดๆ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email for .NET untuk menyimpan email dari Microsoft Exchange Server sebagai file MSG. Panduan ini mencakup penyiapan, pencantuman pesan, dan penyimpanan dengan contoh-contoh praktis."
-"title": "Cara Menyimpan Email Exchange sebagai MSG Menggunakan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Cara Menyimpan Email Exchange sebagai MSG Menggunakan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Email Exchange sebagai MSG Menggunakan Aspose.Email .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -150,16 +145,21 @@ Dalam tutorial ini, kami mempelajari cara menyiapkan klien Exchange menggunakan 
 Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutnya? Cobalah menerapkan fitur-fitur ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Email for .NET digunakan?**
-   - Ini adalah pustaka yang dirancang untuk memfasilitasi penanganan dan pemrosesan email dalam aplikasi .NET.
-2. **Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**
-   - Pastikan kredensial benar; periksa konektivitas server dan pengaturan firewall.
-3. **Dapatkah saya menggunakan Aspose.Email untuk penerapan berskala besar?**
-   - Ya, ini dapat ditingkatkan skalanya, tetapi pastikan infrastruktur Anda dapat mendukung beban tersebut.
-4. **Format apa saja yang dapat digunakan untuk menyimpan email menggunakan Aspose.Email?**
-   - Terutama file MSG, dengan opsi untuk mengonversi ke format lain seperti EML atau PST.
-5. **Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk rincian tentang cara memperoleh lisensi sementara.
+
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Ini adalah pustaka yang dirancang untuk memfasilitasi penanganan dan pemrosesan email dalam aplikasi .NET.
+
+**Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**  
+Pastikan kredensial benar; periksa konektivitas server dan pengaturan firewall.
+
+**Dapatkah saya menggunakan Aspose.Email untuk penerapan berskala besar?**  
+Ya, ini dapat ditingkatkan skalanya, tetapi pastikan infrastruktur Anda dapat mendukung beban tersebut.
+
+**Format apa saja yang dapat digunakan untuk menyimpan email menggunakan Aspose.Email?**  
+Terutama file MSG, dengan opsi untuk mengonversi ke format lain seperti EML atau PST.
+
+**Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk rincian tentang cara memperoleh lisensi sementara.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutny
 - **Pembelian**: Beli lisensi langsung melalui [Halaman Pembelian Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/)
 - **Mendukung**:Cari bantuan dan bagikan wawasan tentang [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

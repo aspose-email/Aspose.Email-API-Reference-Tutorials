@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET DKIM aláírás megvalósítása Aspose.Email segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -199,25 +194,17 @@ Készen áll a következő lépésre? Alkalmazza ezeket a megoldásokat projektj
 
 ## GYIK szekció
 
-**1. kérdés: Mi a DKIM, és miért érdemes használnom?**
+**Mi a DKIM, és miért érdemes használnom?**  
 A DKIM (DomainKeys Identified Mail) egy e-mail hitelesítési módszer, amely segít megvédeni az e-mail hamisítástól azáltal, hogy lehetővé teszi a címzett számára annak ellenőrzését, hogy az e-mail üzenet valóban a megadott domainről érkezett-e.
 
-**2. kérdés: Hogyan juthatok PEM formátumú privát kulcshoz DKIM aláíráshoz?**
+**Hogyan juthatok PEM formátumú privát kulcshoz DKIM aláíráshoz?**  
 PEM formátumú privát kulcsot generálhatsz olyan eszközökkel, mint az OpenSSL, vagy kérhetsz egyet az e-mail szolgáltatódtól, ha DKIM-támogatást kínálnak.
 
-**3. kérdés: Használhatom az Aspose.Email for .NET-et más programozási nyelvekkel?**
+**Használhatom az Aspose.Email for .NET-et más programozási nyelvekkel?**  
 Az Aspose.Email elsősorban .NET-re készült. Azonban webszolgáltatásokon vagy API-kon keresztül is kommunikálhatsz vele, ha többnyelvű környezetben szükséges.
 
-**4. kérdés: Milyen korlátai vannak az Aspose.Email ingyenes próbaverzióinak?**
+**Milyen korlátai vannak az Aspose.Email ingyenes próbaverzióinak?**  
 Az ingyenes próbaverziók általában korlátozott funkciókat vagy használati időt kínálnak. A teljes funkcionalitás és a hosszabb használat érdekében érdemes megfontolni egy licenc megvásárlását vagy egy ideiglenes licenc beszerzését.
 
-**5. kérdés: Hogyan oldhatom meg a DKIM-bejelentkezéssel kapcsolatos problémákat a .NET-ben?**
+**Hogyan oldhatom meg a DKIM-bejelentkezéssel kapcsolatos problémákat a .NET-ben?**  
 Ellenőrizze a privát kulcs formátumát, gondoskodjon a helyes SMTP-konfigurációkról, és győződjön meg arról, hogy az aláírni kívánt fejlécek helyesen vannak-e hozzáadva. `DKIMSignatureInfo`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

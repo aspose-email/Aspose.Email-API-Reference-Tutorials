@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie das Gebietsschema fest und erstellen eine PST-Datei mit Aspose.Email für Java
 
 ## Einführung
@@ -135,16 +130,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für Java ein Geb
 Bereit für die Umsetzung dieser Lösungen? Probieren Sie die oben beschriebenen Schritte aus und integrieren Sie sie in Ihre Projekte!
 
 ## FAQ-Bereich
-1. **Wie lege ich mit Aspose.Email ein bestimmtes Gebietsschema für meine Java-Anwendung fest?**
-   - Verwenden `CurrentThreadSettings.setLocale()` durch die gewünschte Gebietsschemazeichenfolge, beispielsweise „en-US“.
-2. **Kann ich Aspose.Email für die Stapelverarbeitung von E-Mails verwenden?**
-   - Ja, es ist für die effiziente Abwicklung von Massenvorgängen konzipiert.
-3. **Was passiert, wenn die Erstellung meiner PST-Datei aufgrund unzureichender Berechtigungen fehlschlägt?**
-   - Stellen Sie sicher, dass Ihre Anwendung Schreibzugriff auf den angegebenen Verzeichnispfad hat.
-4. **Wie kann ich eine temporäre Lizenz für Aspose.Email Java erhalten?**
-   - Besuchen [Seite „Temporäre Lizenz“ von Aspose](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
-5. **Wo finde ich eine ausführlichere Dokumentation zu den Funktionen von Aspose.Email?**
-   - Schauen Sie sich die umfassende [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/).
+
+**Wie lege ich mit Aspose.Email ein bestimmtes Gebietsschema für meine Java-Anwendung fest?**  
+Verwenden `CurrentThreadSettings.setLocale()` durch die gewünschte Gebietsschemazeichenfolge, beispielsweise „en-US“.
+
+**Kann ich Aspose.Email für die Stapelverarbeitung von E-Mails verwenden?**  
+Ja, es ist für die effiziente Abwicklung von Massenvorgängen konzipiert.
+
+**Was passiert, wenn die Erstellung meiner PST-Datei aufgrund unzureichender Berechtigungen fehlschlägt?**  
+Stellen Sie sicher, dass Ihre Anwendung Schreibzugriff auf den angegebenen Verzeichnispfad hat.
+
+**Wie kann ich eine temporäre Lizenz für Aspose.Email Java erhalten?**  
+Besuchen [Seite „Temporäre Lizenz“ von Aspose](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
+
+**Wo finde ich eine ausführlichere Dokumentation zu den Funktionen von Aspose.Email?**  
+Schauen Sie sich die umfassende [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/).
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie alle Funktionen [Hier](https://reference.aspose.com/email/java/).
@@ -153,11 +153,3 @@ Bereit für die Umsetzung dieser Lösungen? Probieren Sie die oben beschriebenen
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion von [Kostenlose Testseite von Aspose](https://releases.aspose.com/email/java/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Treten Sie der Community bei oder stellen Sie Fragen auf der [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

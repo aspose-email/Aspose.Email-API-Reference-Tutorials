@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إرسال رسائل البريد الإلكتروني باستخدام Aspose.Email لـ Java
-
-
 
 ## البدء باستخدام Aspose.Email لـ Java
 
@@ -46,11 +38,3 @@
 تعرّف على كيفية تحسين رسائل بريدك الإلكتروني بإضافة عناوين مخصصة باستخدام Aspose.Email لجافا. حسّن بيانات البريد الإلكتروني الوصفية وحسّن تنظيمه.
 ### [إرسال إشعارات البريد الإلكتروني باستخدام Aspose.Email](./sending-email-notifications/)
 تعلم كيفية إرسال إشعارات البريد الإلكتروني بفعالية باستخدام Aspose.Email لجافا. دليل شامل يتضمن أمثلة برمجية وأسئلة شائعة لتواصل سلس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

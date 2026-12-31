@@ -50,12 +50,6 @@ url: /it/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inviare email Java con allegati usando Aspose.Email
 
 In questo tutorial imparerai **come inviare email java** con uno o più allegati di documento utilizzando la potente libreria Aspose.Email per Java. Che tu stia costruendo un sistema di notifiche automatizzato, uno strumento di invio massivo di email o un servizio di reportistica, la gestione degli allegati è una necessità frequente, e Aspose.Email la rende semplice e affidabile.
@@ -178,11 +172,3 @@ public class ExtractAttachments {
 - [Come inviare email con allegati usando Aspose.Email per Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Estrarre gli allegati dalle email usando Aspose.Email per Java](/email/java/advanced-email-attachments/)
 - [Gestire le email in Java con Aspose.Email: creare e salvare email senza sforzo](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

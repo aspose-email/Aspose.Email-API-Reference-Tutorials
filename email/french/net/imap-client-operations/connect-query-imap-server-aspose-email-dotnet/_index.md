@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connexion et interrogation d'un serveur IMAP avec Aspose.Email pour .NET
 
 ## Introduction
@@ -213,20 +208,20 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 
 ## Section FAQ
 
-1. **Comment gérer les délais d’expiration du serveur IMAP ?**
-   - Assurez-vous que les paramètres réseau permettent des connexions stables ; ajustez les valeurs de délai d'expiration si nécessaire.
+**Comment gérer les délais d’expiration du serveur IMAP ?**  
+Assurez-vous que les paramètres réseau permettent des connexions stables ; ajustez les valeurs de délai d'expiration si nécessaire.
 
-2. **Aspose.Email peut-il être utilisé avec des serveurs IMAP non standard ?**
-   - Oui, à condition qu'ils prennent en charge les protocoles IMAP standard.
+**Aspose.Email peut-il être utilisé avec des serveurs IMAP non standard ?**  
+Oui, à condition qu'ils prennent en charge les protocoles IMAP standard.
 
-3. **Quels sont les avantages de l’utilisation d’Aspose.Email par rapport aux bibliothèques .NET natives ?**
-   - Il offre un ensemble de fonctionnalités plus complet et est plus facile à intégrer pour des tâches complexes comme les requêtes.
+**Quels sont les avantages de l’utilisation d’Aspose.Email par rapport aux bibliothèques .NET natives ?**  
+Il offre un ensemble de fonctionnalités plus complet et est plus facile à intégrer pour des tâches complexes comme les requêtes.
 
-4. **Existe-t-il un support pour les connexions SSL/TLS ?**
-   - Oui, vous pouvez configurer `ImapClient` utiliser des connexions sécurisées.
+**Existe-t-il un support pour les connexions SSL/TLS ?**  
+Oui, vous pouvez configurer `ImapClient` utiliser des connexions sécurisées.
 
-5. **Comment gérer efficacement de gros volumes d’e-mails ?**
-   - Utilisez la pagination et limitez le nombre de messages traités par requête.
+**Comment gérer efficacement de gros volumes d’e-mails ?**  
+Utilisez la pagination et limitez le nombre de messages traités par requête.
 
 ## Ressources
 
@@ -238,11 +233,3 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce tutoriel, vous serez prêt à intégrer les fonctionnalités IMAP à vos applications .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

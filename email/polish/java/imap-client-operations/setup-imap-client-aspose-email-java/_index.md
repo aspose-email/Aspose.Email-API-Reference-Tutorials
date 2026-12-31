@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować klienta IMAP z Aspose.Email dla Java
 
 ## Wstęp
@@ -144,20 +139,20 @@ Kolejne kroki obejmują zapoznanie się z zaawansowanymi funkcjami Aspose.Email 
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Email?**
-   - Do efektywnego działania Aspose.Email wymagany jest Java Development Kit w wersji 16 lub nowszej.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Email?**  
+Do efektywnego działania Aspose.Email wymagany jest Java Development Kit w wersji 16 lub nowszej.
 
-2. **Jak mogę rozwiązać problemy z połączeniem z serwerem IMAP?**
-   - Sprawdź dane swojego hosta, dane uwierzytelniające i upewnij się, że port 993 jest otwarty w ustawieniach zapory.
+**Jak mogę rozwiązać problemy z połączeniem z serwerem IMAP?**  
+Sprawdź dane swojego hosta, dane uwierzytelniające i upewnij się, że port 993 jest otwarty w ustawieniach zapory.
 
-3. **Czy mogę przywrócić nierekurencyjną zawartość z pliku PST?**
-   - Tak, dostosuj `ImapRestoreSettings` aby w razie potrzeby wyłączyć przywracanie rekurencyjne.
+**Czy mogę przywrócić nierekurencyjną zawartość z pliku PST?**  
+Tak, dostosuj `ImapRestoreSettings` aby w razie potrzeby wyłączyć przywracanie rekurencyjne.
 
-4. **Jakie są korzyści ze stosowania protokołu TLS w komunikacji IMAP?**
-   - Użycie protokołu TLS gwarantuje, że wszystkie dane wymieniane między klientem a serwerem są szyfrowane, co zwiększa bezpieczeństwo.
+**Jakie są korzyści ze stosowania protokołu TLS w komunikacji IMAP?**  
+Użycie protokołu TLS gwarantuje, że wszystkie dane wymieniane między klientem a serwerem są szyfrowane, co zwiększa bezpieczeństwo.
 
-5. **Jak mogę uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby się o nie ubiegać.
+**Jak mogę uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby się o nie ubiegać.
 
 ## Zasoby
 
@@ -167,11 +162,3 @@ Kolejne kroki obejmują zapoznanie się z zaawansowanymi funkcjami Aspose.Email 
 - **Bezpłatna wersja próbna**: [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

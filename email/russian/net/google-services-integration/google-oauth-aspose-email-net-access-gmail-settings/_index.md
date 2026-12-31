@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать Google OAuth с Aspose.Email для .NET для безопасного доступа к настройкам Gmail. Следуйте этому руководству для настройки, получения токена и практических приложений."
-"title": "Реализуйте Google OAuth в .NET&#58; Получите доступ к настройкам Gmail с помощью Aspose.Email для .NET"
+"title": "Реализуйте Google OAuth в .NET: Получите доступ к настройкам Gmail с помощью Aspose.Email для .NET"
 "url": "/ru/net/google-services-integration/google-oauth-aspose-email-net-access-gmail-settings/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация Google OAuth в .NET: безопасный доступ к настройкам Gmail с помощью Aspose.Email
 
 ## Введение
@@ -180,11 +175,3 @@ foreach (KeyValuePair<string, string> pair in settings)
    - Да, однако вам необходимо обеспечить совместимость, соответствующим образом настроив учетные данные OAuth для других поставщиков электронной почты.
 4. **Какие распространенные проблемы возникают с Google OAuth в .NET?**
    - К распространенным проблемам относятся неправильная конфигурация клиента и обработка истечения срока действия токенов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

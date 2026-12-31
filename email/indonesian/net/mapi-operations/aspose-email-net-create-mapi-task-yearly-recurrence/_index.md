@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Tugas MAPI Berulang Tahunan Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -127,21 +122,18 @@ Anda kini telah mempelajari cara membuat dan menyimpan tugas MAPI dengan pengula
 - Jelajahi fungsionalitas lebih lanjut yang disediakan oleh Aspose.Email untuk .NET dalam manajemen tugas dan seterusnya.
 **Ajakan untuk Bertindak**:Coba terapkan solusi ini dalam proyek Anda berikutnya untuk menyederhanakan penjadwalan tugas!
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka canggih yang memungkinkan manipulasi pesan email, kalender, dan tugas dalam aplikasi .NET.
-2. **Bagaimana cara menangani masalah lisensi dengan Aspose.Email?**
-   - Mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk fungsionalitas penuh selama fase pengujian.
-3. **Bisakah saya menggunakan ini di lingkungan non-Windows?**
-   - Ya, Aspose.Email bersifat lintas-platform dan berfungsi di Linux maupun Windows.
-4. **Bagaimana jika pola pengulangan saya tidak berlaku seperti yang diharapkan?**
-   - Periksa kembali `DayOfMonth` Dan `MonthOfYear` pengaturan untuk memastikannya sesuai dengan jadwal yang Anda inginkan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang MapiTasks?**
-   - Kunjungi [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih yang memungkinkan manipulasi pesan email, kalender, dan tugas dalam aplikasi .NET.
 
-{{< /blocks/products/pf/main-container >}}
+**Bagaimana cara menangani masalah lisensi dengan Aspose.Email?**  
+Mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk fungsionalitas penuh selama fase pengujian.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Bisakah saya menggunakan ini di lingkungan non-Windows?**  
+Ya, Aspose.Email bersifat lintas-platform dan berfungsi di Linux maupun Windows.
 
-{{< blocks/products/products-backtop-button >}}
+**Bagaimana jika pola pengulangan saya tidak berlaku seperti yang diharapkan?**  
+Periksa kembali `DayOfMonth` Dan `MonthOfYear` pengaturan untuk memastikannya sesuai dengan jadwal yang Anda inginkan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang MapiTasks?**  
+Kunjungi [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.

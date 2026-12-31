@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बायेसियन स्पैम विश्लेषण का अन्वेषण
-
 
 ईमेल संचार के लिए स्पैम से निपटना बहुत ज़रूरी है। बेयसियन स्पैम विश्लेषण अवांछित ईमेल को फ़िल्टर करने की एक शक्तिशाली तकनीक है। यह गाइड .NET के लिए Aspose.Email का उपयोग करके C# में बेयसियन स्पैम विश्लेषण को लागू करने पर स्रोत कोड के साथ एक व्यापक ट्यूटोरियल प्रस्तुत करता है।
 
@@ -160,11 +153,3 @@ Aspose.Email का बायेसियन स्पैम विश्ले�
 ### मैं .NET के लिए Aspose.Email हेतु व्यापक दस्तावेज़ कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण, उदाहरण और संसाधनों के लिए, यहां जाएं [.NET API संदर्भ के लिए Aspose.Email](https://reference.aspose.com/email/net) पृष्ठ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

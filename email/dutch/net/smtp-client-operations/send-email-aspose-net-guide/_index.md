@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u programmatisch e-mails kunt verzenden met Aspose.Email voor .NET. Deze handleiding behandelt het maken van e-mailberichten, het configureren van SMTP-clients en het effectief afhandelen van uitzonderingen."
-"title": "E-mails programmatisch verzenden in .NET met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "E-mails programmatisch verzenden in .NET met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/net/smtp-client-operations/send-email-aspose-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails programmatisch verzenden met Aspose.Email in .NET: een complete handleiding
 
 ## Invoering
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // Initialiseren met de SMTP-servergegevens van Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

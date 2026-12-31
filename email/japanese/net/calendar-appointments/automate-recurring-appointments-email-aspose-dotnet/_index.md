@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して定期的な予定を自動化し、電子メールで送信する
 
 ## 導入
@@ -162,16 +157,21 @@ Aspose.Email を使用する際のパフォーマンスを向上させるには:
 Aspose.Emailのその他の機能については、 [ドキュメント](https://reference.aspose.com/email/net/)このソリューションをプロジェクトに統合して、スケジュール プロセスを効率的に合理化します。
 
 ## FAQセクション（H2）
-1. **SMTP の認証問題をどのように処理すればよいですか?**
-   - 資格情報を確認し、Gmail アカウントに対して安全性の低いアプリ アクセスが有効になっていることを確認します。
-2. **メールの内容をさらにカスタマイズできますか?**
-   - はい、HTML 本文または添付ファイルを使用して電子メールを強化します。
-3. **予約を毎週ではなく毎日繰り返す必要がある場合はどうなりますか?**
-   - 使用 `DailyRecurrencePattern` 同様のパラメータを持つ `WeeklyRecurrencePattern`。
-4. **メール送信に失敗した場合にトラブルシューティングするにはどうすればよいですか?**
-   - ネットワーク接続、SMTP サーバー設定、受信者のスパム フィルターを確認します。
-5. **Aspose.Email を CRM システムと統合することは可能ですか?**
-   - はい、Aspose.Email API を使用して、電子メールを送信する前に CRM から連絡先の詳細を取得します。
+
+**SMTP の認証問題をどのように処理すればよいですか?**  
+資格情報を確認し、Gmail アカウントに対して安全性の低いアプリ アクセスが有効になっていることを確認します。
+
+**メールの内容をさらにカスタマイズできますか?**  
+はい、HTML 本文または添付ファイルを使用して電子メールを強化します。
+
+**予約を毎週ではなく毎日繰り返す必要がある場合はどうなりますか?**  
+使用 `DailyRecurrencePattern` 同様のパラメータを持つ `WeeklyRecurrencePattern`。
+
+**メール送信に失敗した場合にトラブルシューティングするにはどうすればよいですか?**  
+ネットワーク接続、SMTP サーバー設定、受信者のスパム フィルターを確認します。
+
+**Aspose.Email を CRM システムと統合することは可能ですか?**  
+はい、Aspose.Email API を使用して、電子メールを送信する前に CRM から連絡先の詳細を取得します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -180,11 +180,3 @@ Aspose.Emailのその他の機能については、 [ドキュメント](https:/
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

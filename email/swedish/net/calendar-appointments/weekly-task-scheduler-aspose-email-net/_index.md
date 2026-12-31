@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du skapar en robust veckovis uppgiftsschemaläggare med Aspose.Email för .NET. Den här guiden beskriver hur du konfigurerar återkommande uppgifter, konfigurerar flerdagarsupprepningar och beräknar förekomster effektivt."
-"title": "Veckovis uppgiftsschemaläggare med Aspose.Email .NET &#5; Behärskar kalender och möten"
+"title": "Veckovis uppgiftsschemaläggare med Aspose.Email .NET: Behärskar kalender och möten"
 "url": "/sv/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Veckoschemaläggare med Aspose.Email .NET: Bemästra kalender och möten
 
 ## Introduktion
@@ -144,11 +139,3 @@ A: Felaktig konfigurering av tidszoner eller användning av felaktig RRULE-synta
 - **Stöd:** Delta i diskussioner eller sök hjälp i [Aspose-forumet](https://forum.aspose.com/c/email/10).
 
 Genom att använda Aspose.Email för .NET kan du skapa kraftfulla schemaläggningsprogram som förbättrar produktiviteten och effektiviserar uppgiftshanteringen. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

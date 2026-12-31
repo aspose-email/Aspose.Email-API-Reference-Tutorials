@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 中的 MAPI 任务管理
 
 高效的任务管理对于生产力和组织至关重要。借助合适的工具，您可以无缝简化此流程。在本指南中，我们将探讨如何使用 Aspose.Email for Java 创建、保存、读取和操作类似 Microsoft Outlook 的 MAPI 任务。利用 Aspose.Email，您可以轻松地在应用程序中实现任务管理的自动化。无论您是经验丰富的开发人员还是刚刚入门，本指南都能帮助您掌握 MAPI 任务管理所需的技能。
@@ -113,7 +108,7 @@ task.setBilling("测试账单信息");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +148,7 @@ task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 
 2. **转换并保存任务：**
 
-   ```java
+```java
 任务.保存（YOUR_OUTPUT_DIRECTORY + “Test_out.msg”，TaskSaveFormat.Msg）；
 ```
 
@@ -164,7 +159,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +171,7 @@ Date date = calendar.getTime();
 
 2. **创建带有提醒的任务：**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(日期);
@@ -185,7 +180,7 @@ testTask.setReminderFileParameter(YOUR_DOCUMENT_DIRECTORY + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +210,7 @@ testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 
 3. **使用附件保存任务：**
 
-   ```java
+```java
 任务.保存（YOUR_OUTPUT_DIRECTORY + “MapiTask_with_Attachment.msg”，TaskSaveFormat.Msg）；
 ```
 
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ Aspose.Email لـ Java: إرسال رسائل البريد الإلكتروني مع خيارات التصويت
 
 في عالمنا الرقمي سريع الخطى، يُعدّ التواصل الفعال أمرًا بالغ الأهمية، خاصةً عندما يتعلق الأمر بمشاركة جهات متعددة في عمليات صنع القرار. يُمكن للتصويت عبر البريد الإلكتروني تبسيط إدارة المشاريع من خلال جمع الملاحظات بسرعة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Email لـ Java لإرسال رسائل بريد إلكتروني تتضمن خيارات التصويت، مما يُحسّن استراتيجية التواصل لديك بشكل كبير.
@@ -195,11 +190,3 @@ A3: أثناء اختباره على JDKs معينة، راجع دائمًا [د
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

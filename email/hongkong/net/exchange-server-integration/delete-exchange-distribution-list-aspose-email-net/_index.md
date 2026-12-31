@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 刪除 Exchange 分發列表
 
 ## 介紹
@@ -142,16 +137,21 @@ client.Dispose();
 準備好實施此解決方案了嗎？立即試用，簡化您的 Exchange 管理任務！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email .NET？**
-   - 一個強大的庫，允許與電子郵件伺服器（包括 Microsoft Exchange）無縫互動。
-2. **刪除清單時如何處理異常？**
-   - 使用 try-catch 區塊來管理刪除過程中的潛在錯誤。
-3. **此方法可以用於其他類型的清單嗎？**
-   - 雖然主要關注分發列表，但聯絡人群組和資源列表也存在類似的方法。
-4. **使用 Aspose.Email .NET 時常見的陷阱有哪些？**
-   - 常見問題包括憑證不正確和網路連線問題。
-5. **有沒有辦法在刪除之前列出所有分發清單？**
-   - 是的，你可以使用 `client.ListDistributionLists()` 檢索所有可供審查的清單。
+
+**什麼是 Aspose.Email .NET？**  
+一個強大的庫，允許與電子郵件伺服器（包括 Microsoft Exchange）無縫互動。
+
+**刪除清單時如何處理異常？**  
+使用 try-catch 區塊來管理刪除過程中的潛在錯誤。
+
+**此方法可以用於其他類型的清單嗎？**  
+雖然主要關注分發列表，但聯絡人群組和資源列表也存在類似的方法。
+
+**使用 Aspose.Email .NET 時常見的陷阱有哪些？**  
+常見問題包括憑證不正確和網路連線問題。
+
+**有沒有辦法在刪除之前列出所有分發清單？**  
+是的，你可以使用 `client.ListDistributionLists()` 檢索所有可供審查的清單。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ client.Dispose();
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 探索這些資源以獲取有關使用方面的更多詳細資訊和支持 **Aspose.Email .NET** 有效地。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

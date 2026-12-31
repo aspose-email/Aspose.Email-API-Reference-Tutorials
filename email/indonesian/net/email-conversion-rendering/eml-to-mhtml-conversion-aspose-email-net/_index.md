@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengonversi file EML ke format MHTML menggunakan Aspose.Email untuk .NET, yang memastikan penyimpanan email lengkap dengan lampiran. Tingkatkan kemampuan pengarsipan dan berbagi email Anda."
-"title": "Konversi EML ke MHTML Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Konversi EML ke MHTML Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-conversion-rendering/eml-to-mhtml-conversion-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Konversi EML ke MHTML dengan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -123,16 +118,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi file EML k
 Langkah selanjutnya? Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Email seperti membuat pesan email baru atau mengintegrasikan dengan sistem seperti Outlook dan Exchange.
 
 ## Bagian FAQ
-1. **Bisakah saya mengonversi beberapa file EML sekaligus?** 
-   Ya, Anda dapat mengulangi direktori file EML dan menerapkan proses konversi ke masing-masing file.
-2. **Bagaimana jika email saya berisi lampiran?**
-   Format MHTML menyimpan lampiran sebagai bagian dari konten HTML, sehingga akan disertakan dalam berkas keluaran Anda.
-3. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Email untuk .NET?**
-   Meskipun uji coba gratis tersedia, penggunaan lanjutan memerlukan pembelian lisensi.
-4. **Bisakah saya mengonversi EML ke format lain selain MHTML?**
-   Ya, Aspose.Email mendukung berbagai format email termasuk MSG dan EMLX.
-5. **Platform apa yang didukung Aspose.Email?**
-   Kompatibel dengan .NET Framework dan .NET Core di berbagai sistem operasi.
+
+**Bisakah saya mengonversi beberapa file EML sekaligus?**  
+Ya, Anda dapat mengulangi direktori file EML dan menerapkan proses konversi ke masing-masing file.
+
+**Bagaimana jika email saya berisi lampiran?**  
+Format MHTML menyimpan lampiran sebagai bagian dari konten HTML, sehingga akan disertakan dalam berkas keluaran Anda.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Email untuk .NET?**  
+Meskipun uji coba gratis tersedia, penggunaan lanjutan memerlukan pembelian lisensi.
+
+**Bisakah saya mengonversi EML ke format lain selain MHTML?**  
+Ya, Aspose.Email mendukung berbagai format email termasuk MSG dan EMLX.
+
+**Platform apa yang didukung Aspose.Email?**  
+Kompatibel dengan .NET Framework dan .NET Core di berbagai sistem operasi.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose Email untuk .NET](https://reference.aspose.com/email/net/)
@@ -143,11 +143,3 @@ Langkah selanjutnya? Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Ema
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah bereksperimen dengan Aspose.Email hari ini dan sederhanakan proses penanganan email Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

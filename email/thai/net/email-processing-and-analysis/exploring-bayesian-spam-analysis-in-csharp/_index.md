@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสำรวจการวิเคราะห์สแปมแบบเบย์เซียนใน C#
-
 
 การต่อต้านสแปมถือเป็นสิ่งสำคัญสำหรับการสื่อสารทางอีเมล การวิเคราะห์สแปมแบบเบย์เซียนเป็นเทคนิคที่มีประสิทธิภาพในการกรองอีเมลที่ไม่ต้องการ คู่มือนี้นำเสนอบทช่วยสอนแบบครอบคลุมพร้อมโค้ดต้นฉบับเกี่ยวกับการใช้การวิเคราะห์สแปมแบบเบย์เซียนใน C# โดยใช้ Aspose.Email สำหรับ .NET
 
@@ -160,11 +153,3 @@ namespace BayesianSpamAnalysisDemo
 ### ฉันสามารถหาเอกสารประกอบโดยละเอียดเกี่ยวกับ Aspose.Email สำหรับ .NET ได้จากที่ใด
 
 สำหรับเอกสาร ตัวอย่าง และทรัพยากรที่ครอบคลุม โปรดไปที่ [เอกสารอ้างอิง API ของ Aspose.Email สำหรับ .NET](https://reference.aspose.com/email/net) หน้าหนังสือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

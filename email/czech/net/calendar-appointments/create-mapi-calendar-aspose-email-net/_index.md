@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a spravovat schůzky v kalendáři MAPI pomocí Aspose.Email pro .NET
 
 ## Zavedení
 
 Efektivní správa kalendářů a schůzek je v dnešním rychle se měnícím obchodním světě nezbytná. Ať už organizujete schůzky, sledujete události nebo plánujete svůj rozvrh, dobře organizovaný systém vám může ušetřit čas a zabránit promarněným příležitostem. Tato příručka vás provede vytvářením schůzek v kalendáři MAPI a jejich přidáváním do nových souborů PST pomocí Aspose.Email pro .NET – robustní knihovny pro správu e-mailových zpráv a souvisejících datových formátů.
-
-**Klíčová slova:** Aspose.Email pro .NET, kalendář MAPI, správu souborů PST
 
 ### Co se naučíte:
 - Nastavení prostředí Aspose.Email
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // Vytvoření schůzky v kalendáři MAPI
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

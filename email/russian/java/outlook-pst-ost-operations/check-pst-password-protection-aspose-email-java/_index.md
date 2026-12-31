@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как программно проверять и подтверждать защиту паролем PST-файла с помощью Aspose.Email на Java, обеспечивая безопасное управление данными электронной почты."
-"title": "Проверьте защиту пароля PST с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Проверьте защиту пароля PST с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по проверке защиты пароля PST с помощью Aspose.Email Java
 
 ## Введение
@@ -190,11 +185,3 @@ System.out.println("Password is valid - " + isValidPassword);
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы изучить возможности без ограничений [здесь](https://releases.aspose.com/email/java/).
 - **Временная лицензия**: Подайте заявку на продленный период оценки через эту ссылку [связь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Для получения помощи присоединяйтесь к [Форум поддержки Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

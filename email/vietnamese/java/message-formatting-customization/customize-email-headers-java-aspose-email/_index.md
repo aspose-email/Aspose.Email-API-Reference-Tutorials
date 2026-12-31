@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập và tùy chỉnh tiêu đề email bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, thực hành mã hóa và ứng dụng thực tế."
-"title": "Làm chủ việc tùy chỉnh tiêu đề email trong Java với Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ việc tùy chỉnh tiêu đề email trong Java với Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tùy chỉnh tiêu đề email trong Java bằng Aspose.Email
 
 ## Giới thiệu
@@ -143,20 +138,20 @@ Bây giờ, bạn đã hiểu rõ cách thiết lập và tùy chỉnh tiêu đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện toàn diện để tạo, gửi và quản lý email trong các ứng dụng Java.
+**Aspose.Email cho Java là gì?**  
+Một thư viện toàn diện để tạo, gửi và quản lý email trong các ứng dụng Java.
 
-2. **Làm thế nào để thiết lập tiêu đề tùy chỉnh trong email?**
-   - Sử dụng `addHeader` phương pháp của `MailMessage` lớp để bao gồm bất kỳ siêu dữ liệu bổ sung nào.
+**Làm thế nào để thiết lập tiêu đề tùy chỉnh trong email?**  
+Sử dụng `addHeader` phương pháp của `MailMessage` lớp để bao gồm bất kỳ siêu dữ liệu bổ sung nào.
 
-3. **Tôi có thể sử dụng Aspose.Email cho hoạt động gửi email hàng loạt không?**
-   - Có, nhưng hãy đảm bảo bạn tối ưu hóa hiệu suất và quản lý tài nguyên một cách hiệu quả.
+**Tôi có thể sử dụng Aspose.Email cho hoạt động gửi email hàng loạt không?**  
+Có, nhưng hãy đảm bảo bạn tối ưu hóa hiệu suất và quản lý tài nguyên một cách hiệu quả.
 
-4. **Tôi có thể tìm thêm thông tin về cách sử dụng Aspose.Email ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thêm thông tin về cách sử dụng Aspose.Email ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
-5. **Nếu email của tôi không được gửi đúng cách thì sao?**
-   - Kiểm tra xem tất cả các trường bắt buộc đã được thiết lập và tuân theo định dạng hợp lệ chưa, đặc biệt là địa chỉ email và tiêu đề.
+**Nếu email của tôi không được gửi đúng cách thì sao?**  
+Kiểm tra xem tất cả các trường bắt buộc đã được thiết lập và tuân theo định dạng hợp lệ chưa, đặc biệt là địa chỉ email và tiêu đề.
 
 ## Tài nguyên
 
@@ -166,11 +161,3 @@ Bây giờ, bạn đã hiểu rõ cách thiết lập và tùy chỉnh tiêu đ�
 - **Dùng thử miễn phí:** [Dùng thử Aspose Email miễn phí](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

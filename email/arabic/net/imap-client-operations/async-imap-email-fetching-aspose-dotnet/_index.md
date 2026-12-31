@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # جلب البريد الإلكتروني عبر IMAP غير المتزامن باستخدام Aspose.Email .NET: دليل شامل
 
 ## مقدمة
@@ -206,11 +201,3 @@ ThreadPool.QueueUserWorkItem(delegate(object o)
 - **تحميل**: [إصدارات البريد الإلكتروني من Aspose](https://releases.aspose.com/email/net/)
 - **شراء الترخيص**: [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

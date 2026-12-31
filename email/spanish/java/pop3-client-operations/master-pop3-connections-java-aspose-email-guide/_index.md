@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectarse a un servidor POP3 con Aspose.Email para Java. Esta guía abarca la configuración, las conexiones seguras y la recuperación de información del buzón."
-"title": "Domine las conexiones POP3 en Java con Aspose.Email&#58; Guía paso a paso"
+"title": "Domine las conexiones POP3 en Java con Aspose.Email: Guía paso a paso"
 "url": "/es/java/pop3-client-operations/master-pop3-connections-java-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando las conexiones POP3 en Java con Aspose.Email: una guía completa
 
 ## Introducción
@@ -144,20 +139,21 @@ Para mayor exploración:
 Si te ha gustado esta guía, ¡no dudes en compartirla con tus compañeros a quienes les pueda resultar útil!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para Java?**
-   - Una biblioteca completa para la gestión de correo electrónico en aplicaciones Java, compatible con varios protocolos como POP3, IMAP y SMTP.
 
-2. **¿Cómo manejo los errores de autenticación con Aspose.Email?**
-   - Asegúrese de que las credenciales proporcionadas sean correctas y que su cuenta tenga permiso para acceder al servidor.
+**¿Qué es Aspose.Email para Java?**  
+Una biblioteca completa para la gestión de correo electrónico en aplicaciones Java, compatible con varios protocolos como POP3, IMAP y SMTP.
 
-3. **¿Puedo utilizar Aspose.Email sin una licencia?**
-   - Sí, puedes comenzar con una licencia de prueba gratuita para evaluar sus capacidades.
+**¿Cómo manejo los errores de autenticación con Aspose.Email?**  
+Asegúrese de que las credenciales proporcionadas sean correctas y que su cuenta tenga permiso para acceder al servidor.
 
-4. **¿Hay soporte para otros protocolos de correo electrónico en Aspose.Email?**
-   - ¡Por supuesto! Además de POP3, es compatible con IMAP y SMTP.
+**¿Puedo utilizar Aspose.Email sin una licencia?**  
+Sí, puedes comenzar con una licencia de prueba gratuita para evaluar sus capacidades.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email en Java?**
-   - Explora el [Página de ejemplos de Aspose](https://reference.aspose.com/email/java/) para una variedad de casos de uso y fragmentos de código.
+**¿Hay soporte para otros protocolos de correo electrónico en Aspose.Email?**  
+¡Por supuesto! Además de POP3, es compatible con IMAP y SMTP.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email en Java?**  
+Explora el [Página de ejemplos de Aspose](https://reference.aspose.com/email/java/) para una variedad de casos de uso y fragmentos de código.
 
 ## Recursos
 - **Documentación:** [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/)
@@ -166,11 +162,3 @@ Si te ha gustado esta guía, ¡no dudes en compartirla con tus compañeros a qui
 - **Prueba gratuita y licencias temporales:** [Obtenga su prueba gratuita](https://releases.aspose.com/email/java/) | [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Esta guía ofrece una base sólida para trabajar con servidores de correo electrónico en Java mediante Aspose.Email. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

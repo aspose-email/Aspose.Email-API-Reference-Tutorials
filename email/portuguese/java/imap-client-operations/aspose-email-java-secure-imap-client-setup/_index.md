@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar um cliente IMAP seguro com Aspose.Email para Java
 
 ## Introdução
@@ -171,25 +166,22 @@ Seguindo este guia, você aprendeu a inicializar com segurança um cliente IMAP 
 Como próximos passos, considere explorar mais recursos da biblioteca Aspose.Email ou integrá-la a outros sistemas, como CRM ou plataformas de tickets. Se estiver pronto, por que não se aprofundar na implementação dessas soluções em seus projetos?
 
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença de teste gratuita para o Aspose.Email?**
-   - Visita [Lançamentos Aspose](https://releases.aspose.com/email/java/) para baixar a biblioteca e começar com um teste gratuito.
-2. **Quais protocolos de criptografia o Aspose.Email suporta?**
-   - Ele suporta TLS e SSLImplicit, entre outros, garantindo comunicação segura por e-mail.
-3. **Posso integrar o Aspose.Email com outras bibliotecas ou frameworks Java?**
-   - Sim, ele se integra perfeitamente com frameworks Java populares, como o Spring Boot, para desenvolvimento robusto de aplicativos.
-4. **Como posso solucionar problemas de conexão com o cliente IMAP?**
-   - Verifique suas configurações de rede, verifique os detalhes do servidor e garanta as configurações SSL corretas.
-5. **Quais são alguns casos de uso comuns para criar várias mensagens de e-mail programaticamente?**
-   - Notificações em massa, campanhas de marketing, automação de suporte ao cliente e personalização de e-mail orientada por dados.
+
+**Como obtenho uma licença de teste gratuita para o Aspose.Email?**  
+Visita [Lançamentos Aspose](https://releases.aspose.com/email/java/) para baixar a biblioteca e começar com um teste gratuito.
+
+**Quais protocolos de criptografia o Aspose.Email suporta?**  
+Ele suporta TLS e SSLImplicit, entre outros, garantindo comunicação segura por e-mail.
+
+**Posso integrar o Aspose.Email com outras bibliotecas ou frameworks Java?**  
+Sim, ele se integra perfeitamente com frameworks Java populares, como o Spring Boot, para desenvolvimento robusto de aplicativos.
+
+**Como posso solucionar problemas de conexão com o cliente IMAP?**  
+Verifique suas configurações de rede, verifique os detalhes do servidor e garanta as configurações SSL corretas.
+
+**Quais são alguns casos de uso comuns para criar várias mensagens de e-mail programaticamente?**  
+Notificações em massa, campanhas de marketing, automação de suporte ao cliente e personalização de e-mail orientada por dados.
 
 ## Recursos
 Para obter mais assistência e informações mais detalhadas:
 - **Documentação**: [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

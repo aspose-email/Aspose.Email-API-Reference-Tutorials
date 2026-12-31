@@ -73,10 +73,6 @@ url: /ko/java/email-message-operations/load-save-eml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Email을 사용하여 eml 파일 저장하는 방법
 
 ## 소개
@@ -261,19 +257,12 @@ A: 예, 각 스레드가 자체 `MailMessage` 인스턴스를 사용하고, 공�
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-21  
+**테스트 환경:** Aspose.Email 25.4 (jdk16 classifier)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [How to Load EML with Aspose.Email for Java: Best Practices](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Convert EML to MSG with Aspose.Email for Java – Step‑by‑Step Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [How to Preserve Embedded Messages in EML Files Using Aspose.Email for Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

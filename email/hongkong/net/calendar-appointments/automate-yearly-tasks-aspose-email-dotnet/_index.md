@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 自動執行年度重複任務
 
 自動執行年度任務可以節省時間並避免錯過截止日期。在本教學中，您將學習如何使用 Aspose.Email for .NET 設定年度重複任務。
@@ -145,20 +140,20 @@ task.Save("YOUR_OUTPUT_DIRECTORY\SetYearlyNeverEndRecurrence_out.msg", TaskSaveF
 
 ## 常見問題部分
 
-1. **我可以更改重複頻率嗎？**
-   是的，調整 `Period` 重複模式中的屬性來設定不同的頻率。
+**我可以更改重複頻率嗎？**  
+是的，調整 `Period` 重複模式中的屬性來設定不同的頻率。
 
-2. **如果我的時區發生變化怎麼辦？**
-   更新 `localZone` 並重新計算時間跨度以反映準確的日期時間設定。
+**如果我的時區發生變化怎麼辦？**  
+更新 `localZone` 並重新計算時間跨度以反映準確的日期時間設定。
 
-3. **如何停止重複任務？**
-   修改 `EndType` 屬性或從儲存系統中刪除該任務。
+**如何停止重複任務？**  
+修改 `EndType` 屬性或從儲存系統中刪除該任務。
 
-4. **Aspose.Email .NET 可以免費使用嗎？**
-   它可以免費試用，但商業用途需要購買許可證。
+**Aspose.Email .NET 可以免費使用嗎？**  
+它可以免費試用，但商業用途需要購買許可證。
 
-5. **這可以與其他系統整合嗎？**
-   是的，它可以與 CRM 和專案管理工具一起使用，以實現全面的任務調度。
+**這可以與其他系統整合嗎？**  
+是的，它可以與 CRM 和專案管理工具一起使用，以實現全面的任務調度。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ task.Save("YOUR_OUTPUT_DIRECTORY\SetYearlyNeverEndRecurrence_out.msg", TaskSaveF
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 本指南將協助您有效率地使用 Aspose.Email for .NET 設定年度重複任務。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

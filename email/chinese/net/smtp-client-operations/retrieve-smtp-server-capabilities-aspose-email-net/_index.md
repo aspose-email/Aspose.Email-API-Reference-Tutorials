@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 检索 SMTP 服务器功能：分步指南
 
 ## 介绍
@@ -171,27 +166,23 @@ catch (Exception ex)
 
 ## 常见问题解答部分
 
-1. **如果我在连接 SMTP 服务器时遇到超时错误怎么办？**
-   - 确保网络设置允许指定端口上的传出连接并且没有防火墙限制。
-2. **Aspose.Email for .NET 可以用于商业应用吗？**
-   - 是的，但是您需要在免费试用评估后购买生产使用的许可证。
-3. **如何处理连接时出现的 SSL 证书验证错误？**
-   - 确保系统的日期和时间准确，并考虑在必要时实施自定义证书验证逻辑。
-4. **Aspose.Email 支持哪些版本的 .NET Framework 或 Core？**
-   - Aspose.Email for .NET 支持多种 .NET 版本；请参阅 [文档](https://reference.aspose.com/email/net/) 了解详情。
-5. **如果我遇到 Aspose.Email for .NET 的问题，可以获得支持吗？**
-   - 是的，你可以向他们寻求帮助 [支持论坛](https://forum。aspose.com/c/email/10).
+**如果我在连接 SMTP 服务器时遇到超时错误怎么办？**  
+确保网络设置允许指定端口上的传出连接并且没有防火墙限制。
+
+**Aspose.Email for .NET 可以用于商业应用吗？**  
+是的，但是您需要在免费试用评估后购买生产使用的许可证。
+
+**如何处理连接时出现的 SSL 证书验证错误？**  
+确保系统的日期和时间准确，并考虑在必要时实施自定义证书验证逻辑。
+
+**Aspose.Email 支持哪些版本的 .NET Framework 或 Core？**  
+Aspose.Email for .NET 支持多种 .NET 版本；请参阅 [文档](https://reference.aspose.com/email/net/) 了解详情。
+
+**如果我遇到 Aspose.Email for .NET 的问题，可以获得支持吗？**  
+是的，你可以向他们寻求帮助 [支持论坛](https://forum。aspose.com/c/email/10).
 
 ## 资源
 
 - **文档**：探索综合指南和 API 参考 [Aspose.Email文档](https://reference。aspose.com/email/net/).
 - **下载 Aspose.Email for .NET**：从访问最新版本 [发布页面](https://releases。aspose.com/email/net/).
 - **购买许可证**：通过 [Aspose 购买门户](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

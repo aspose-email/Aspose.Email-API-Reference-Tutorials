@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าไคลเอนต์ SMTP ด้วย Aspose.Email สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน ความสามารถในการส่งอีเมลผ่านโปรแกรมถือเป็นสิ่งสำคัญสำหรับแอปพลิเคชันต่างๆ เช่น การแจ้งเตือนลูกค้าและระบบรายงานอัตโนมัติ คู่มือนี้ช่วยลดความยุ่งยากในการตั้งค่าไคลเอนต์อีเมลที่เชื่อถือได้และปลอดภัยโดยใช้ Aspose.Email สำหรับ Java
@@ -196,11 +191,3 @@ client.noop();
 - **ทดลองใช้งานฟรี**: เริ่มทดลองใช้งานฟรีที่นี่: [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว**: ขอใบอนุญาตชั่วคราวจาก [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**:เข้าร่วมการสนทนาได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างงานประจำสัปดาห์โดยใช้ Aspose.Email .NET สำหรับปฏิทินและการนัดหมาย
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - ทดลองกับรูปแบบการเกิดซ้ำที่แตกต่างกัน
 - สำรวจคุณลักษณะอื่น ๆ ของ Aspose.Email เพื่อดูฟังก์ชันเพิ่มเติม
 - แบ่งปันโซลูชันนี้ภายในทีมหรือองค์กรของคุณเพื่อขยายผลกระทบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

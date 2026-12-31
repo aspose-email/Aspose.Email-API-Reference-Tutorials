@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les connexions et requêtes IMAP dans .NET avec Aspose.Email
 
 ## Introduction
@@ -162,7 +157,7 @@ Les prochaines étapes incluent l’expérimentation de différents types de req
 
 ## Section FAQ
 **Q : Puis-je utiliser Aspose.Email gratuitement ?**
-: Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire pour un accès complet aux fonctionnalités pendant le développement.
+Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire pour un accès complet aux fonctionnalités pendant le développement.
 
 **Q : Quels sont les encodages pris en charge dans les requêtes IMAP ?**
 R : Aspose.Email prend en charge divers encodages, notamment UTF-8, pour gérer efficacement les caractères internationaux.
@@ -185,11 +180,3 @@ R : Vérifiez tous les paramètres de connexion, y compris l’adresse de l’h
 - **Soutien:** [Assistance du forum Aspose](https://forum.aspose.com/c/email/10)
 
 En explorant ces ressources, vous pourrez approfondir votre compréhension et améliorer vos applications avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

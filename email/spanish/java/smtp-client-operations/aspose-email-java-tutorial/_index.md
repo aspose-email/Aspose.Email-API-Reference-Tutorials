@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a dominar la automatización de correos electrónicos con Aspose.Email para Java. Esta guía completa explica cómo configurar, crear correos electrónicos, configurar los ajustes SMTP y enviar correos electrónicos de forma eficiente."
-"title": "Domine la automatización del correo electrónico con Aspose.Email para Java&#58; una guía completa del cliente SMTP"
+"title": "Domine la automatización del correo electrónico con Aspose.Email para Java: una guía completa del cliente SMTP"
 "url": "/es/java/smtp-client-operations/aspose-email-java-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la automatización del correo electrónico con Aspose.Email para Java: un tutorial completo de envío de correos electrónicos
 
 ## Introducción
@@ -187,11 +182,3 @@ Cumplir con las mejores prácticas garantiza que su aplicación siga siendo rece
 
 ## Conclusión
 Ya dominas los conceptos básicos del envío de correos electrónicos con Aspose.Email para Java. Con este conocimiento, puedes automatizar diversas tareas relacionadas con la comunicación por correo electrónico en tus aplicaciones. Experimenta más explorando funciones avanzadas como los archivos adjuntos o la integración con otros servicios.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

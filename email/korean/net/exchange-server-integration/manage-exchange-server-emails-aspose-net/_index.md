@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server 이메일을 손쉽게 관리하세요
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 기업은 효율적인 이메일 관리 시스템에 크게 의존합니다. 많은 기업이 강력한 기능과 원활한 통합 기능을 갖춘 Microsoft Exchange Server를 기본 솔루션으로 사용합니다. 하지만 Exchange Server에 프로그래밍 방식으로 연결하는 것은, 특히 공유 사서함을 사용하거나 이메일 검색 프로세스를 자동화할 때 어려울 수 있습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 Exchange Server에 손쉽게 연결하고, 공유 사서함의 항목을 나열하고, 이메일 제목을 가져오는 방법을 안내합니다.
@@ -163,11 +158,3 @@ A: 이메일을 일괄 처리하고 리소스를 효율적으로 관리하여 �
 - **무료 체험**: 시험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/email/net/).
 - **임시 면허**: 여기에서 요청하세요: [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

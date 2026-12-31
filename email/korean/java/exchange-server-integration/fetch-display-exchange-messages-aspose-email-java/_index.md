@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange 메시지를 통합하고 표시하는 방법
 
 ## 소개
@@ -172,11 +167,3 @@ A5: 스트림을 닫고 객체 사용을 최적화하여 메모리 사용량을 
 - **무료 체험:** [Aspose 이메일 다운로드](https://releases.aspose.com/email/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

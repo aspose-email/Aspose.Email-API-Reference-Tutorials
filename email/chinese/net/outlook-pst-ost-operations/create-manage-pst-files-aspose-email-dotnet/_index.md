@@ -6,18 +6,10 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 创建和管理 PST 文件：综合指南
 
 ## 介绍
 在当今的数字世界中，高效管理电子邮件数据至关重要，尤其是在处理存储在 Outlook PST 文件中的大量电子邮件时。但是，如果您可以通过编程方式简化此过程会怎样呢？本教程将指导您使用 Aspose.Email for .NET API 创建新的 PST 文件并添加子文件夹，从而使您的电子邮件管理任务无缝且自动化。
-
-**主要关键字：** Aspose.Email .NET
-**次要关键词：** 创建 PST、添加子文件夹、Outlook 管理
 
 ### 您将学到什么：
 - 如何创建 Unicode 格式的新 PST 文件
@@ -161,20 +153,20 @@ personalStorage.RootFolder.AddSubFolder("SentItems");
 
 ## 常见问题解答部分
 
-1. **如何使用 Aspose.Email for .NET 高效处理大型 PST 文件？**
-   - 考虑将任务分解为更小、更易于管理的部分，并使用批处理技术。
+**如何使用 Aspose.Email for .NET 高效处理大型 PST 文件？**  
+考虑将任务分解为更小、更易于管理的部分，并使用批处理技术。
 
-2. **我可以在 PST 文件中创建嵌套子文件夹吗？**
-   - 是的，您可以递归添加子文件夹来进一步组织您的电子邮件。
+**我可以在 PST 文件中创建嵌套子文件夹吗？**  
+是的，您可以递归添加子文件夹来进一步组织您的电子邮件。
 
-3. **使用 Aspose.Email for .NET 创建 PST 文件有哪些限制？**
-   - 虽然功能强大，但在使用 Unicode 或 ANSI 格式时请确保符合 Outlook 的格式规范。
+**使用 Aspose.Email for .NET 创建 PST 文件有哪些限制？**  
+虽然功能强大，但在使用 Unicode 或 ANSI 格式时请确保符合 Outlook 的格式规范。
 
-4. **如何解决 PST 创建期间的文件路径问题？**
-   - 仔细检查目录权限和路径以确保您的应用程序可以访问。
+**如何解决 PST 创建期间的文件路径问题？**  
+仔细检查目录权限和路径以确保您的应用程序可以访问。
 
-5. **Aspose.Email 可以在多线程环境中用于同时处理多个 PST 文件吗？**
-   - 是的，但要小心管理线程安全，以避免访问共享资源时发生冲突。
+**Aspose.Email 可以在多线程环境中用于同时处理多个 PST 文件吗？**  
+是的，但要小心管理线程安全，以避免访问共享资源时发生冲突。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -185,11 +177,3 @@ personalStorage.RootFolder.AddSubFolder("SentItems");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 本指南将全面介绍如何使用 Aspose.Email for .NET 管理 PST 文件。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

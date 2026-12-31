@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acessando Propriedades MAPI em .NET com Aspose.Email: Um Guia Completo
 
 ## Introdução
@@ -195,11 +190,3 @@ Sim, gerencie as operações de arquivo com eficiência e use técnicas adequada
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email para .NET](https://reference.aspose.com/email/net/)
 - **Download**: [Comunicados de e-mail do Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

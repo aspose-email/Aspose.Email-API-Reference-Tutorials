@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Mengelola Catatan Outlook Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -170,20 +165,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membua
 
 ## Bagian FAQ
 
-1. **Apa itu Catatan MAPI?**
-   - Catatan MAPI adalah jenis pesan yang digunakan di Microsoft Outlook untuk menyimpan catatan dengan format teks kaya.
+**Apa itu Catatan MAPI?**  
+Catatan MAPI adalah jenis pesan yang digunakan di Microsoft Outlook untuk menyimpan catatan dengan format teks kaya.
 
-2. **Bagaimana cara menangani pengecualian saat menyimpan catatan?**
-   - Gunakan blok try-catch untuk mengelola potensi IOException selama operasi file.
+**Bagaimana cara menangani pengecualian saat menyimpan catatan?**  
+Gunakan blok try-catch untuk mengelola potensi IOException selama operasi file.
 
-3. **Bisakah saya menyesuaikan tampilan catatan saya lebih lanjut?**
-   - Ya, jelajahi properti dan metode tambahan yang tersedia di `MapiNote` untuk penyesuaian.
+**Bisakah saya menyesuaikan tampilan catatan saya lebih lanjut?**  
+Ya, jelajahi properti dan metode tambahan yang tersedia di `MapiNote` untuk penyesuaian.
 
-4. **Apa saja masalah umum dengan integrasi Aspose.Email?**
-   - Pastikan semua dependensi dikonfigurasikan dengan benar di jalur build Anda untuk menghindari kesalahan runtime.
+**Apa saja masalah umum dengan integrasi Aspose.Email?**  
+Pastikan semua dependensi dikonfigurasikan dengan benar di jalur build Anda untuk menghindari kesalahan runtime.
 
-5. **Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan komunitas atau hubungi layanan pelanggan mereka.
+**Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan komunitas atau hubungi layanan pelanggan mereka.
 
 ## Sumber daya
 
@@ -193,11 +188,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membua
 - **Uji Coba Gratis**Unduh dan uji perpustakaan tanpa batasan dari [Uji Coba Gratis Aspose](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara pada [Halaman Lisensi Aspose](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dalam diskusi atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und verwalten Sie Termine im ICS-Format mit Aspose.Email für .NET
 
 ## Einführung
@@ -196,11 +191,3 @@ A5: Stellen Sie sicher, dass der Dateipfad korrekt und das Dateiformat gültig i
 - **Unterstützung**: [Aspose-Forum – E-Mail-Bereich](https://forum.aspose.com/c/email/10)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um ICS-Termine mit Aspose.Email für .NET zu implementieren und zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

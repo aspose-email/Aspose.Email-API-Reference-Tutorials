@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Berichten ophalen van Exchange-webservice met Aspose.Email .NET
 
 ## Invoering
@@ -176,20 +171,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u effectief verbinding kunt mak
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met authenticatiefouten?**  
-   Zorg ervoor dat uw inloggegevens correct zijn en dat uw account toegang heeft tot EWS.
+**Hoe ga ik om met authenticatiefouten?**  
+Zorg ervoor dat uw inloggegevens correct zijn en dat uw account toegang heeft tot EWS.
 
-2. **Kan ik berichten uit submappen ophalen?**  
-   Ja, geef de map-URI op in `ListMessages` methode.
+**Kan ik berichten uit submappen ophalen?**  
+Ja, geef de map-URI op in `ListMessages` methode.
 
-3. **Wat als mijn verbinding verbroken wordt?**  
-   Controleer de netwerkverbinding en overweeg de time-outinstellingen te verhogen.
+**Wat als mijn verbinding verbroken wordt?**  
+Controleer de netwerkverbinding en overweeg de time-outinstellingen te verhogen.
 
-4. **Hoe filter ik e-mails op datum of afzender?**  
-   Gebruik EWS-filteropties om de lijst te verfijnen voordat u berichten ophaalt.
+**Hoe filter ik e-mails op datum of afzender?**  
+Gebruik EWS-filteropties om de lijst te verfijnen voordat u berichten ophaalt.
 
-5. **Is Aspose.Email compatibel met alle .NET-versies?**  
-   Ja, het ondersteunt een reeks .NET-frameworks vanaf versie 2.0.
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Ja, het ondersteunt een reeks .NET-frameworks vanaf versie 2.0.
 
 ## Bronnen
 
@@ -201,11 +196,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u effectief verbinding kunt mak
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u nu in staat een robuuste oplossing te implementeren voor het ophalen van berichten van een Exchange-server met behulp van Aspose.Email in .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

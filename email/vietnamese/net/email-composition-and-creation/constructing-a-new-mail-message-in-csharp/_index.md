@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây dựng một tin nhắn thư mới trong C#
-
 
 Bạn có muốn cải thiện ứng dụng C# của mình bằng cách thêm khả năng gửi email theo chương trình không? Với sức mạnh của Aspose.Email for .NET, bạn có thể tích hợp liền mạch các chức năng email vào ứng dụng của mình. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình xây dựng một tin nhắn email mới bằng Aspose.Email for .NET, hoàn chỉnh với các ví dụ về mã nguồn.
 
@@ -131,11 +124,3 @@ Xin chúc mừng! Bạn đã học thành công cách xây dựng một tin nh�
    Bạn có thể tìm thấy tài liệu toàn diện và ví dụ mã trên [Tài liệu tham khảo API Aspose.Email](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

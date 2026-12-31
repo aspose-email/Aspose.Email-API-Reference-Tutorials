@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Основная обработка вложений электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -54,12 +48,3 @@
 Узнайте, как сохранить встроенный формат MSG с помощью Aspose.Email для .NET. Пошаговое руководство с исходным кодом.
 ### [Сохранение вложений TNEF при чтении сообщений — подход C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Узнайте, как сохранить вложения TNEF с помощью Aspose.Email для .NET, в этом пошаговом руководстве с исходным кодом.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

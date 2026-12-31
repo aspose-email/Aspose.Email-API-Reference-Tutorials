@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 配置带有 HTTP 代理的 IMAP 客户端：完整指南
 
 ## 介绍
@@ -133,16 +128,21 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 准备好运用这些知识了吗？在您的项目中实施这些解决方案，体验无缝的电子邮件管理！
 
 ## 常见问题解答部分
-1. **什么是 HTTP 代理？为什么我需要它来访问 IMAP？**
-   - HTTP 代理充当客户端和服务器之间的中介，提供额外的安全性和网络控制。
-2. **Aspose.Email 除了 IMAP 之外还能处理其他电子邮件协议吗？**
-   - 是的，它支持 POP3、SMTP 等，提供多种电子邮件管理解决方案。
-3. **如何解决配置的代理的连接问题？**
-   - 验证您的代理设置是否与网络管理员提供的设置相符，并确保没有防火墙限制。
-4. **如果我的应用程序消耗了太多内存，我该怎么办？**
-   - 审查资源使用情况，尤其是在处理大型邮箱时，并优化代码以有效地处理资源。
-5. **在哪里可以找到有关 Aspose.Email for .NET 的更详细文档？**
-   - 访问 [官方文档](https://reference.aspose.com/email/net/) 以获得全面的指南和 API 参考。
+
+**什么是 HTTP 代理？为什么我需要它来访问 IMAP？**  
+HTTP 代理充当客户端和服务器之间的中介，提供额外的安全性和网络控制。
+
+**Aspose.Email 除了 IMAP 之外还能处理其他电子邮件协议吗？**  
+是的，它支持 POP3、SMTP 等，提供多种电子邮件管理解决方案。
+
+**如何解决配置的代理的连接问题？**  
+验证您的代理设置是否与网络管理员提供的设置相符，并确保没有防火墙限制。
+
+**如果我的应用程序消耗了太多内存，我该怎么办？**  
+审查资源使用情况，尤其是在处理大型邮箱时，并优化代码以有效地处理资源。
+
+**在哪里可以找到有关 Aspose.Email for .NET 的更详细文档？**  
+访问 [官方文档](https://reference.aspose.com/email/net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档**： [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email for .NET 简化工作流程并增强安全性，自信地投入您的电子邮件项目。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả các hoạt động email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, xóa và đổi tên thư mục IMAP một cách an toàn."
-"title": "Làm chủ các hoạt động của máy khách IMAP trong .NET với Aspose.Email&#58; Kết nối, xóa và đổi tên thư mục"
+"title": "Làm chủ các hoạt động của máy khách IMAP trong .NET với Aspose.Email: Kết nối, xóa và đổi tên thư mục"
 "url": "/vi/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các hoạt động của máy khách IMAP trong .NET với Aspose.Email
 
 ## Giới thiệu
@@ -187,16 +182,20 @@ Bây giờ bạn đã học cách kết nối, xóa và đổi tên thư mục b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực máy chủ IMAP như thế nào?**
-   - Đảm bảo thông tin đăng nhập chính xác và kiểm tra quyền mạng.
-2. **Tôi phải làm gì nếu thư mục không tồn tại khi đổi tên?**
-   - Xác nhận tên thư mục đã tồn tại trước khi đổi tên.
-3. **Aspose.Email có thể sử dụng với các giao thức email khác không?**
-   - Có, Aspose.Email cũng hỗ trợ POP3 và SMTP.
-4. **Làm thế nào tôi có thể tối ưu hóa hiệu suất Aspose.Email trong các ứng dụng quy mô lớn?**
-   - Sử dụng cài đặt kết nối hiệu quả và quản lý tài nguyên hợp lý.
-5. **Một số từ khóa đuôi dài liên quan đến Aspose.Email .NET là gì?**
-   - "Hoạt động của máy khách Aspose.Email .NET IMAP", "kết nối IMAP an toàn với Aspose.Email"
+**Tôi phải xử lý lỗi xác thực máy chủ IMAP như thế nào?**  
+Đảm bảo thông tin đăng nhập chính xác và kiểm tra quyền mạng.
+
+**Tôi phải làm gì nếu thư mục không tồn tại khi đổi tên?**  
+Xác nhận tên thư mục đã tồn tại trước khi đổi tên.
+
+**Aspose.Email có thể sử dụng với các giao thức email khác không?**  
+Có, Aspose.Email cũng hỗ trợ POP3 và SMTP.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất Aspose.Email trong các ứng dụng quy mô lớn?**  
+Sử dụng cài đặt kết nối hiệu quả và quản lý tài nguyên hợp lý.
+
+**Một số từ khóa đuôi dài liên quan đến Aspose.Email .NET là gì?**  
+"Hoạt động của máy khách Aspose.Email .NET IMAP", "kết nối IMAP an toàn với Aspose.Email"
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ Bây giờ bạn đã học cách kết nối, xóa và đổi tên thư mục b
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tự tin xử lý các hoạt động của máy khách IMAP bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

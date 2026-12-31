@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ईमेल सत्यापन और सत्यापन
-
 
 ## परिचय
 
@@ -31,11 +24,3 @@
 ## ईमेल सत्यापन और सत्यापन ट्यूटोरियल
 ### [C# कोड में ईमेल सत्यापन तकनीकें](./email-validation-techniques-in-csharp-code/)
 .NET के लिए Aspose.Email का उपयोग करके C# में ईमेल पतों को प्रभावी ढंग से सत्यापित करना सीखें। स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका प्रदान की गई है। डेटा सटीकता और उपयोगकर्ता अनुभव को बेहतर बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

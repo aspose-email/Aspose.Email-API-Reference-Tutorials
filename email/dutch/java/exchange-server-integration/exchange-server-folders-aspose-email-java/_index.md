@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u mappen op een Exchange-server beheert met Aspose.Email voor Java. Maak verbinding via EWS, geef submappen weer en verwerk maptypen efficiënt."
-"title": "Beheer Exchange Server-mappen met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Beheer Exchange Server-mappen met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer Exchange Server-mappen met Aspose.Email voor Java
 
 ## Invoering
@@ -154,16 +149,20 @@ Ontdek meer functies door de [Aspose-e-mail voor Java-documentatie](https://refe
 
 ## FAQ-sectie
 
-1. **Wat is EWS?**
-   - Exchange Web Services (EWS) is een protocol dat programmatische interactie met Microsoft Exchange-servers mogelijk maakt.
-2. **Kan ik Aspose.Email voor Java gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te ontdekken.
-3. **Hoe ga ik om met authenticatiefouten?**
-   - Zorg ervoor dat de URL en inloggegevens van uw server correct zijn. Controleer de netwerkverbinding als de problemen aanhouden.
-4. **Wordt er ondersteuning geboden voor andere protocollen naast EWS?**
-   - Aspose.Email ondersteunt meerdere protocollen, zoals IMAP, POP3 en SMTP, naast EWS.
-5. **Kan ik Aspose.Email integreren met andere Java-frameworks?**
-   - Ja, het kan naadloos worden geïntegreerd in Spring Boot-applicaties of elk Java-gebaseerd project.
+**Wat is EWS?**  
+Exchange Web Services (EWS) is een protocol dat programmatische interactie met Microsoft Exchange-servers mogelijk maakt.
+
+**Kan ik Aspose.Email voor Java gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te ontdekken.
+
+**Hoe ga ik om met authenticatiefouten?**  
+Zorg ervoor dat de URL en inloggegevens van uw server correct zijn. Controleer de netwerkverbinding als de problemen aanhouden.
+
+**Wordt er ondersteuning geboden voor andere protocollen naast EWS?**  
+Aspose.Email ondersteunt meerdere protocollen, zoals IMAP, POP3 en SMTP, naast EWS.
+
+**Kan ik Aspose.Email integreren met andere Java-frameworks?**  
+Ja, het kan naadloos worden geïntegreerd in Spring Boot-applicaties of elk Java-gebaseerd project.
 
 ## Bronnen
 - **Documentatie**: [Aspose-e-mail voor Java-documentatie](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ Ontdek meer functies door de [Aspose-e-mail voor Java-documentatie](https://refe
 - **Gratis proefperiode**: [Probeer Aspose Email gratis](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum - E-mailsectie](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

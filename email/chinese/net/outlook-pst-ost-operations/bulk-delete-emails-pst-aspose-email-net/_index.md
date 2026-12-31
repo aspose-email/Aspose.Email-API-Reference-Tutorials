@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 PST 文件批量删除电子邮件
 
 ## 介绍
@@ -136,16 +131,21 @@ inbox.DeleteChildItems(deleteList);
 探索 Aspose.Email 的更多功能，例如电子邮件转换或高级搜索功能，以进一步增强您的电子邮件管理解决方案。
 
 ## 常见问题解答部分
-1. **我可以从收件箱以外的文件夹中删除电子邮件吗？**
-   - 是的，只需将“收件箱”替换为任何有效的文件夹名称 `GetSubFolder`。
-2. **如何有效地处理大型 PST 文件？**
-   - 以较小的块处理删除并监控系统资源。
-3. **已删除的电子邮件会怎样？它们可以恢复吗？**
-   - 除非事先备份，否则已删除的电子邮件是无法恢复的。
-4. **Aspose.Email 是否与所有版本的 .NET Framework 兼容？**
-   - 它与大多数现代 .NET Framework 版本兼容；请检查特定用例的兼容性。
-5. **如何处理删除过程中的错误？**
-   - 实现 try-catch 块来管理异常并记录遇到的任何问题。
+
+**我可以从收件箱以外的文件夹中删除电子邮件吗？**  
+是的，只需将“收件箱”替换为任何有效的文件夹名称 `GetSubFolder`。
+
+**如何有效地处理大型 PST 文件？**  
+以较小的块处理删除并监控系统资源。
+
+**已删除的电子邮件会怎样？它们可以恢复吗？**  
+除非事先备份，否则已删除的电子邮件是无法恢复的。
+
+**Aspose.Email 是否与所有版本的 .NET Framework 兼容？**  
+它与大多数现代 .NET Framework 版本兼容；请检查特定用例的兼容性。
+
+**如何处理删除过程中的错误？**  
+实现 try-catch 块来管理异常并记录遇到的任何问题。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ inbox.DeleteChildItems(deleteList);
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

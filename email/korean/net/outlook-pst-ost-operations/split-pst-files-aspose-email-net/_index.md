@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 대용량 PST 파일을 분할하는 방법
 
 ## 소개
@@ -143,16 +138,21 @@ Aspose.Email for .NET을 사용하여 PST 파일을 작은 단위로 분할하�
 ## FAQ 섹션
 
 ### 자주 묻는 질문
-1. **분할 프로세스 중에 예외를 어떻게 처리합니까?**
-   - 예기치 않은 오류를 우아하게 관리하려면 try-catch 블록을 사용하세요.
-2. **파일 내용에 따라 청크 크기를 동적으로 사용자 지정할 수 있나요?**
-   - 네, 조정하세요 `SplitInto` 귀하의 특정 요구 사항에 맞게 필요한 메서드 매개변수를 사용할 수 있습니다.
-3. **PST 파일을 분할하는 동안 진행 상황을 추적할 수 있나요?**
-   - 다음과 같은 이벤트에 가입하세요 `StorageProcessed` 그리고 `ItemMoved` 진행 상황을 모니터링합니다.
-4. **분할 중에 애플리케이션의 메모리가 부족하면 어떻게 해야 합니까?**
-   - 더 작은 부분을 점진적으로 처리하여 메모리 사용을 개선하려면 코드를 최적화하세요.
-5. **PST 파일을 분할한 후 데이터 무결성을 어떻게 보장할 수 있나요?**
-   - 각 청크를 검증하여 모든 이메일과 첨부 파일이 올바르게 전송되었는지 확인합니다.
+
+**분할 프로세스 중에 예외를 어떻게 처리합니까?**  
+예기치 않은 오류를 우아하게 관리하려면 try-catch 블록을 사용하세요.
+
+**파일 내용에 따라 청크 크기를 동적으로 사용자 지정할 수 있나요?**  
+네, 조정하세요 `SplitInto` 귀하의 특정 요구 사항에 맞게 필요한 메서드 매개변수를 사용할 수 있습니다.
+
+**PST 파일을 분할하는 동안 진행 상황을 추적할 수 있나요?**  
+다음과 같은 이벤트에 가입하세요 `StorageProcessed` 그리고 `ItemMoved` 진행 상황을 모니터링합니다.
+
+**분할 중에 애플리케이션의 메모리가 부족하면 어떻게 해야 합니까?**  
+더 작은 부분을 점진적으로 처리하여 메모리 사용을 개선하려면 코드를 최적화하세요.
+
+**PST 파일을 분할한 후 데이터 무결성을 어떻게 보장할 수 있나요?**  
+각 청크를 검증하여 모든 이메일과 첨부 파일이 올바르게 전송되었는지 확인합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ Aspose.Email for .NET을 사용하여 PST 파일을 작은 단위로 분할하�
 - **무료 체험**: [Aspose.Email을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

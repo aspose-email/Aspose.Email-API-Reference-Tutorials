@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لتكوين عميل SMTP وإعادة توجيه رسائل البريد الإلكتروني باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -147,16 +142,21 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 هل أنت مستعد لتطبيق هذه الحلول؟ ابدأ بإعداد بيئتك وانغمس في الإمكانيات مع Aspose.Email!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو استخدام SMTP في تكوينات البريد الإلكتروني؟**
-   - يتم استخدام SMTP (بروتوكول نقل البريد البسيط) لإرسال رسائل البريد الإلكتروني عبر الشبكات، مما يضمن تسليمًا آمنًا من المرسل إلى المتلقي.
-2. **كيف يمكنني استكشاف مشكلات المصادقة وإصلاحها مع Aspose.Email؟**
-   - تأكد جيدًا من صحة اسم المستخدم وكلمة المرور. تأكد مما إذا كان الخادم يتطلب خيارات أو منافذ أمان محددة.
-3. **هل يمكن لـ Aspose.Email التعامل مع المرفقات في الرسائل المعاد توجيهها؟**
-   - نعم، يدعم Aspose.Email إدارة مرفقات البريد الإلكتروني بسلاسة أثناء عمليات إعادة التوجيه.
-4. **ما هو دور SecurityOptions.SSLExplicit في تكوين SMTP؟**
-   - وينص على أنه ينبغي أن يتم بدء تشفير SSL بشكل صريح من قبل العميل، مما يضمن الاتصال الآمن مع الخادم.
-5. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   - يزور [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/) لطلب ترخيص مؤقت للوصول الموسع دون قيود التقييم.
+
+**ما هو استخدام SMTP في تكوينات البريد الإلكتروني؟**  
+يتم استخدام SMTP (بروتوكول نقل البريد البسيط) لإرسال رسائل البريد الإلكتروني عبر الشبكات، مما يضمن تسليمًا آمنًا من المرسل إلى المتلقي.
+
+**كيف يمكنني استكشاف مشكلات المصادقة وإصلاحها مع Aspose.Email؟**  
+تأكد جيدًا من صحة اسم المستخدم وكلمة المرور. تأكد مما إذا كان الخادم يتطلب خيارات أو منافذ أمان محددة.
+
+**هل يمكن لـ Aspose.Email التعامل مع المرفقات في الرسائل المعاد توجيهها؟**  
+نعم، يدعم Aspose.Email إدارة مرفقات البريد الإلكتروني بسلاسة أثناء عمليات إعادة التوجيه.
+
+**ما هو دور SecurityOptions.SSLExplicit في تكوين SMTP؟**  
+وينص على أنه ينبغي أن يتم بدء تشفير SSL بشكل صريح من قبل العميل، مما يضمن الاتصال الآمن مع الخادم.
+
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+يزور [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/) لطلب ترخيص مؤقت للوصول الموسع دون قيود التقييم.
 
 ## موارد
 - **التوثيق**: [مرجع جافا لـ Aspose Email](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية لمدة 30 يومًا](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

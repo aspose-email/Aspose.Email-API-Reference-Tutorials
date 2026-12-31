@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email có thể truy cập được với văn bản thay thế bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình SMTP và các ứng dụng thực tế."
-"title": "Cách gửi email có văn bản thay thế bằng Aspose.Email cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách gửi email có văn bản thay thế bằng Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gửi email với văn bản thay thế bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -180,16 +175,20 @@ Sẵn sàng triển khai giải pháp này vào dự án của bạn? Hãy chuy�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**  
-   Đây là thư viện được thiết kế để giúp các nhà phát triển tạo, thao tác và gửi email theo chương trình trong các ứng dụng .NET.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Email?**  
-   Bắt đầu bằng cách cài đặt gói thông qua NuGet và thiết lập cấu hình SMTP như trong hướng dẫn này.
-3. **Tôi có thể sử dụng Aspose.Email cho các dự án thương mại không?**  
-   Có, sau khi mua giấy phép hoặc sử dụng phiên bản dùng thử để đánh giá các tính năng.
-4. **Chế độ xem thay thế trong email là gì?**  
-   Chúng cho phép bạn gửi cả phiên bản HTML và văn bản thuần túy của email, đảm bảo khả năng tương thích với tất cả các ứng dụng email.
-5. **Tôi phải xử lý những trường hợp ngoại lệ khi gửi email như thế nào?**  
-   Triển khai các khối try-catch xung quanh bạn `SmtpClient.Send` gọi phương thức như được trình bày trong hướng dẫn.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện được thiết kế để giúp các nhà phát triển tạo, thao tác và gửi email theo chương trình trong các ứng dụng .NET.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Email?**  
+Bắt đầu bằng cách cài đặt gói thông qua NuGet và thiết lập cấu hình SMTP như trong hướng dẫn này.
+
+**Tôi có thể sử dụng Aspose.Email cho các dự án thương mại không?**  
+Có, sau khi mua giấy phép hoặc sử dụng phiên bản dùng thử để đánh giá các tính năng.
+
+**Chế độ xem thay thế trong email là gì?**  
+Chúng cho phép bạn gửi cả phiên bản HTML và văn bản thuần túy của email, đảm bảo khả năng tương thích với tất cả các ứng dụng email.
+
+**Tôi phải xử lý những trường hợp ngoại lệ khi gửi email như thế nào?**  
+Triển khai các khối try-catch xung quanh bạn `SmtpClient.Send` gọi phương thức như được trình bày trong hướng dẫn.
 
 ## Tài nguyên
 
@@ -201,11 +200,3 @@ Sẵn sàng triển khai giải pháp này vào dự án của bạn? Hãy chuy�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bây giờ bạn đã có đủ kiến thức, hãy bắt đầu thử nghiệm với Aspose.Email cho .NET để nâng cao chức năng email của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -85,11 +85,6 @@ url: /zh/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 设置 Outlook 标记（Java）
 
 ## 介绍
@@ -313,17 +308,8 @@ FollowUpOptions options = FollowUpManager.getOptions(mapi);
 **测试环境：** Aspose.Email for Java 25.4 (JDK 16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Email for Java 管理 Outlook 类别 - 综合指南](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [使用 Aspose.Email 创建 Outlook 笔记 Java – 完整指南](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [使用 Aspose.Email for Java 在 Microsoft Exchange 中创建任务：完整指南](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

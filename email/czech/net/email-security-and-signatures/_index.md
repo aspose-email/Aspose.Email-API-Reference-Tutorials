@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečení e-mailů a podpisy
-
 
 ## Zavedení
 
@@ -28,16 +21,7 @@ Výukové programy o zabezpečení e-mailů se ponořují do složitostí implem
 
 Výukové programy pro e-mailové podpisy se zaměřují na to, aby vývojáři mohli vytvářet a spravovat personalizované e-mailové podpisy pomocí Aspose.Email pro .NET. Vývojáři si mohou prohlédnout techniky, jak do e-mailových podpisů začlenit prvky značky, kontaktní informace a prohlášení o vyloučení odpovědnosti. Tyto návody nabízejí podrobné pokyny k nastavení šablon e-mailových podpisů, vkládání obrázků a odkazů a automatizaci vkládání podpisů. Aspose.Email pro .NET zjednodušuje správu e-mailových podpisů a umožňuje vývojářům vylepšit jejich aplikace profesionálním a konzistentním brandingem e-mailů.
 
-
 ## Výukové programy pro zabezpečení e-mailů a podpisy
 
 ### [Podepisování e-mailů pomocí DKIM v kódu C#](./signing-emails-with-dkim-using-csharp-code/)
 Naučte se zabezpečit e-maily pomocí DKIM v jazyce C# a Aspose.Email pro .NET. Podrobný návod se zdrojovým kódem. Zvyšte důvěryhodnost a autenticitu e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

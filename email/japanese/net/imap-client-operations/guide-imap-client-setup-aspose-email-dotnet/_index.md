@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET の実装に関する包括的なガイド: IMAP クライアントの設定とメール フォルダーの管理
 
 ## 導入
@@ -168,11 +163,3 @@ A: よくある課題としては、サーバー設定の誤り、認証の問�
 - **無料トライアル**： [Aspose.Emailを無料でお試しください](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

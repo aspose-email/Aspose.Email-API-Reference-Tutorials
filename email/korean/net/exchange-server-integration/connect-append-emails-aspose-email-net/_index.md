@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일을 원활하게 연결하고 추가하는 방법을 알아보세요. 이 가이드에서는 IMAP 서버 연결, 이메일 메시지 작성 및 실제 활용 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 이메일을 연결하고 추가하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일을 연결하고 추가하는 방법: 완벽한 가이드"
 "url": "/ko/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일을 연결하고 추가하는 방법
 
 ## 소개
@@ -169,16 +164,21 @@ Aspose.Email을 .NET 애플리케이션과 통합하는 실제 사용 사례는 
 Aspose.Email의 기능을 계속 살펴보려면 서버에서 이메일을 가져오고 처리하는 등의 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email을 사용하기 위한 전제 조건은 무엇입니까?**
-   - C#과 .NET 개발 환경에 대한 기본적인 이해가 필요합니다.
-2. **Aspose.Email 라이선스를 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 임시 면허를 구매하거나 요청합니다.
-3. **Aspose.Email을 POP3 등 다른 이메일 프로토콜과 함께 사용할 수 있나요?**
-   - 네, Aspose.Email은 POP3, SMTP 등 다양한 프로토콜을 지원합니다.
-4. **연결 문제가 발생하면 어떻게 해야 하나요?**
-   - 네트워크 설정을 확인하고 IMAP 서버가 포트 993에서 접근 가능한지 확인하세요.
-5. **Aspose.Email을 사용하여 대량의 이메일을 어떻게 처리할 수 있나요?**
-   - 최적의 성능을 위해 일괄 처리와 효율적인 리소스 관리를 고려하세요.
+
+**Aspose.Email을 사용하기 위한 전제 조건은 무엇입니까?**  
+C#과 .NET 개발 환경에 대한 기본적인 이해가 필요합니다.
+
+**Aspose.Email 라이선스를 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 임시 면허를 구매하거나 요청합니다.
+
+**Aspose.Email을 POP3 등 다른 이메일 프로토콜과 함께 사용할 수 있나요?**  
+네, Aspose.Email은 POP3, SMTP 등 다양한 프로토콜을 지원합니다.
+
+**연결 문제가 발생하면 어떻게 해야 하나요?**  
+네트워크 설정을 확인하고 IMAP 서버가 포트 993에서 접근 가능한지 확인하세요.
+
+**Aspose.Email을 사용하여 대량의 이메일을 어떻게 처리할 수 있나요?**  
+최적의 성능을 위해 일괄 처리와 효율적인 리소스 관리를 고려하세요.
 
 ## 자원
 - [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ Aspose.Email의 기능을 계속 살펴보려면 서버에서 이메일을 가�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 탐색하여 Aspose.Email에 대한 이해를 높이고 .NET 애플리케이션에서 Aspose.Email의 잠재력을 극대화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

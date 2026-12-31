@@ -10,12 +10,6 @@ url: /hu/java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SMTP hibák kezelése és hibakeresés az Aspose.Email segítségével
 
 ## Bevezetés az SMTP hibákba
@@ -153,11 +147,3 @@ A: Meghívhatja a `message.getMimeContent();` metódust, hogy lekérje a nyers M
 **Utolsó frissítés:** 2026-03-31  
 **Tesztelve:** Aspose.Email for Java 23.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

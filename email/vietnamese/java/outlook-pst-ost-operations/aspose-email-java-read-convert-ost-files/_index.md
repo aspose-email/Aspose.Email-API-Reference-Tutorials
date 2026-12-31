@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Email for Java để đọc và chuyển đổi các tệp OST sang định dạng PST, giúp hợp lý hóa quy trình quản lý email của bạn một cách dễ dàng."
-"title": "Aspose.Email Java&#58; Đọc và Chuyển đổi Tệp OST Hiệu quả để Quản lý Outlook"
+"title": "Aspose.Email Java: Đọc và Chuyển đổi Tệp OST Hiệu quả để Quản lý Outlook"
 "url": "/vi/java/outlook-pst-ost-operations/aspose-email-java-read-convert-ost-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java: Cách đọc và chuyển đổi tệp OST
 
 ## Giới thiệu
@@ -210,11 +205,3 @@ A2: Đảm bảo JDK 16 trở lên được cài đặt cùng với IDE tương 
 
 **Câu hỏi 3: Làm thế nào để xử lý các tệp OST lớn một cách hiệu quả?**
 A3: Xử lý theo từng đợt, quản lý việc sử dụng bộ nhớ cẩn thận và cân nhắc các hoạt động không đồng bộ khi có thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,11 +53,6 @@ url: /sv/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar e‑post i Java med Aspose.Email
 
 ## Introduktion
@@ -191,9 +186,9 @@ A: Verifiera nätverksbrandväggsregler, bekräfta åtkomst till SMTP‑porten o
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-18  
+**Testad med:** Aspose.Email for Java 25.4  
+**Författare:** Aspose  
 
 ## Resurser
 - [Documentation](https://reference.aspose.com/email/java/)
@@ -208,12 +203,3 @@ A: Verifiera nätverksbrandväggsregler, bekräfta åtkomst till SMTP‑porten o
 - [Behärska Aspose.Email för Java: Omfattande guide till e‑postautomation och SMTP‑klientoperationer](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Skicka e‑post via Exchange Server med Aspose.Email för Java: En omfattande guide](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Skicka e‑post med röstningsalternativ med Aspose.Email för Java: En omfattande guide](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять и извлекать информацию о папках с сервера Exchange с помощью Aspose.Email для .NET, уделяя особое внимание поддержке разбиения на страницы."
-"title": "Эффективное извлечение папок из Exchange Server с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Эффективное извлечение папок из Exchange Server с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное извлечение папок из Exchange Server с помощью Aspose.Email для .NET
 ## Введение
 Хотите ли вы эффективно управлять и извлекать информацию о папках из Exchange Server с помощью .NET? Независимо от того, являетесь ли вы разработчиком, поддерживающим решения электронной почты корпоративного уровня, или просто стремитесь оптимизировать производительность своей системы, извлечение папок с поддержкой пейджинга может оптимизировать ваш рабочий процесс. В этом руководстве мы рассмотрим, как Aspose.Email для .NET обеспечивает бесперебойное взаимодействие с серверами Microsoft Exchange, уделяя особое внимание эффективному извлечению информации о папках.
@@ -126,11 +121,3 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

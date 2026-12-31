@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar un cliente EWS eficiente utilizando Aspose.Email para .NET para recuperar tareas de Microsoft Exchange Server según criterios específicos."
-"title": "Domine la gestión de tareas con Aspose.Email para .NET&#58; configuración eficiente del cliente EWS y recuperación de tareas"
+"title": "Domine la gestión de tareas con Aspose.Email para .NET: configuración eficiente del cliente EWS y recuperación de tareas"
 "url": "/es/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión de tareas con Aspose.Email para .NET
 ## Introducción
 La gestión eficiente de tareas es crucial en los entornos de trabajo dinámicos actuales, especialmente al interactuar con Microsoft Exchange Server. Este tutorial muestra cómo automatizar la recuperación de tareas con Aspose.Email para .NET mediante la configuración de un cliente EWS y la recuperación de tareas según criterios específicos.
@@ -179,27 +174,24 @@ Ya aprendió a configurar un cliente EWS con Aspose.Email para .NET y a recupera
 ¡Pruebe implementar estas soluciones en sus proyectos hoy mismo y vea cómo agilizan sus procesos de gestión de tareas!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los errores de autenticación con Aspose.Email?**
-   - Asegúrese de que las credenciales proporcionadas sean correctas y tengan los permisos necesarios para acceder a EWS.
-2. **¿Puedo recuperar tareas de varios buzones usando esta configuración?**
-   - Sí, modificando el `mailboxUri` para señalar diferentes buzones de correo.
-3. **¿Qué pasa si mi servidor requiere conexiones SSL/TLS?**
-   - Configure su cliente de red para imponer conexiones seguras según sea necesario.
-4. **¿Aspose.Email para .NET es compatible con todas las versiones de Exchange?**
-   - Admite varias versiones, pero verifique siempre la compatibilidad de la versión específica en la documentación.
-5. **¿Cómo puedo solucionar problemas de conexión con EWS?**
-   - Verificar la disponibilidad del servidor y las configuraciones de red; revisar los registros para obtener mensajes de error detallados.
+
+**¿Cómo manejo los errores de autenticación con Aspose.Email?**  
+Asegúrese de que las credenciales proporcionadas sean correctas y tengan los permisos necesarios para acceder a EWS.
+
+**¿Puedo recuperar tareas de varios buzones usando esta configuración?**  
+Sí, modificando el `mailboxUri` para señalar diferentes buzones de correo.
+
+**¿Qué pasa si mi servidor requiere conexiones SSL/TLS?**  
+Configure su cliente de red para imponer conexiones seguras según sea necesario.
+
+**¿Aspose.Email para .NET es compatible con todas las versiones de Exchange?**  
+Admite varias versiones, pero verifique siempre la compatibilidad de la versión específica en la documentación.
+
+**¿Cómo puedo solucionar problemas de conexión con EWS?**  
+Verificar la disponibilidad del servidor y las configuraciones de red; revisar los registros para obtener mensajes de error detallados.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
 - [Descargar](https://releases.aspose.com/email/net/)
 - [Compra](https://purchase.aspose.com/buy)
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

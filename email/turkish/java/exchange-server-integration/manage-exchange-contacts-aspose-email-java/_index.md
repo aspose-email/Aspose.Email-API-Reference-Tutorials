@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Exchange Kişilerini Bağlama ve Yönetme
 
 ## giriiş
@@ -143,16 +138,21 @@ Tebrikler! Bir Exchange Server'a nasıl bağlanacağınızı, Contacts dizininde
 **Sonraki Adımlar:** Üretkenliğinizi artırmak için Aspose.Email kullanarak e-posta gönderme veya takvim etkinliklerini yönetme gibi ek işlevleri deneyin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Email nedir?**
-   - Geliştiricilerin Exchange Server da dahil olmak üzere e-posta protokolleri ve formatlarıyla etkileşim kurmasını sağlayan bir kütüphanedir.
-2. **Aspose.Email için lisans nasıl alabilirim?**
-   - Resmi web sitesi üzerinden geçici ücretsiz deneme sürümü alabilir veya tam lisansı satın alabilirsiniz.
-3. **Aspose.Email'i kullanarak diğer e-posta servislerini yönetebilir miyim?**
-   - Evet, Microsoft Exchange'in ötesinde birçok protokolü ve formatı destekler.
-4. **Kişilerde alt klasör kullanmanın faydaları nelerdir?**
-   - Alt klasörler, kişileri departmanlar veya projeler gibi kategorilere göre düzenlemeye yardımcı olarak erişilebilirliği ve yönetim verimliliğini artırır.
-5. **Exchange Server'daki bağlantı sorunlarını nasıl giderebilirim?**
-   - Sunucu URL'nizi, kimlik bilgilerinizi ve ağ ayarlarınızı doğrulayın; yaygın hatalar için Aspose.Email belgelerini kontrol edin.
+
+**Java için Aspose.Email nedir?**  
+Geliştiricilerin Exchange Server da dahil olmak üzere e-posta protokolleri ve formatlarıyla etkileşim kurmasını sağlayan bir kütüphanedir.
+
+**Aspose.Email için lisans nasıl alabilirim?**  
+Resmi web sitesi üzerinden geçici ücretsiz deneme sürümü alabilir veya tam lisansı satın alabilirsiniz.
+
+**Aspose.Email'i kullanarak diğer e-posta servislerini yönetebilir miyim?**  
+Evet, Microsoft Exchange'in ötesinde birçok protokolü ve formatı destekler.
+
+**Kişilerde alt klasör kullanmanın faydaları nelerdir?**  
+Alt klasörler, kişileri departmanlar veya projeler gibi kategorilere göre düzenlemeye yardımcı olarak erişilebilirliği ve yönetim verimliliğini artırır.
+
+**Exchange Server'daki bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu URL'nizi, kimlik bilgilerinizi ve ağ ayarlarınızı doğrulayın; yaygın hatalar için Aspose.Email belgelerini kontrol edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta Java Referansı](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Tebrikler! Bir Exchange Server'a nasıl bağlanacağınızı, Contacts dizininde
 - **Destek:** [Aspose Forumları](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java ile ilgili anlayışınızı ve yeteneklerinizi genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

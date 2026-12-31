@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавьте кнопки голосования в электронные письма Outlook с помощью Aspose.Email .NET
 
 ## Введение
@@ -165,11 +160,3 @@ mapi.Save(dataDir + "/UpdatedMessage_out.msg");
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 С этими ресурсами и новыми навыками вы хорошо подготовлены к улучшению ваших электронных коммуникаций с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

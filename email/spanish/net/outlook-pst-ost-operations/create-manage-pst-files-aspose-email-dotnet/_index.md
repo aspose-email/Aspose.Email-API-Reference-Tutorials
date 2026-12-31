@@ -1,23 +1,15 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear y administrar eficientemente archivos PST de Outlook con Aspose.Email para .NET, incluyendo la adición de subcarpetas como \"Bandeja de entrada\" o \"Elementos enviados\". Optimice sus tareas de administración de correo electrónico mediante programación."
-"title": "Cree y administre archivos PST con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cree y administre archivos PST con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree y administre archivos PST con Aspose.Email para .NET: una guía completa
 
 ## Introducción
 Gestionar los datos de correo electrónico de forma eficiente es crucial en el mundo digital actual, especialmente al gestionar grandes volúmenes de correos electrónicos almacenados en archivos PST de Outlook. Pero ¿y si pudiera agilizar este proceso mediante programación? Este tutorial le guiará en la creación de un nuevo archivo PST y la adición de subcarpetas mediante la API de Aspose.Email para .NET, lo que simplificará y automatizará la gestión de su correo electrónico.
-
-**Palabra clave principal:** Aspose.Email .NET
-**Palabras clave secundarias:** Crear PST, agregar subcarpetas, administración de Outlook
 
 ### Lo que aprenderás:
 - Cómo crear un nuevo archivo PST con formato Unicode
@@ -161,20 +153,20 @@ estas alturas, deberías saber crear nuevos archivos PST y agregar subcarpetas c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PST grandes de manera eficiente usando Aspose.Email para .NET?**
-   - Considere dividir las tareas en partes más pequeñas y manejables y utilizar técnicas de procesamiento por lotes.
+**¿Cómo puedo manejar archivos PST grandes de manera eficiente usando Aspose.Email para .NET?**  
+Considere dividir las tareas en partes más pequeñas y manejables y utilizar técnicas de procesamiento por lotes.
 
-2. **¿Puedo crear subcarpetas anidadas dentro de un archivo PST?**
-   - Sí, puedes agregar subcarpetas de forma recursiva para organizar mejor tus correos electrónicos.
+**¿Puedo crear subcarpetas anidadas dentro de un archivo PST?**  
+Sí, puedes agregar subcarpetas de forma recursiva para organizar mejor tus correos electrónicos.
 
-3. **¿Cuáles son las limitaciones de la creación de archivos PST con Aspose.Email para .NET?**
-   - Si bien es potente, garantiza el cumplimiento de las especificaciones de formato de Outlook al utilizar formatos Unicode o ANSI.
+**¿Cuáles son las limitaciones de la creación de archivos PST con Aspose.Email para .NET?**  
+Si bien es potente, garantiza el cumplimiento de las especificaciones de formato de Outlook al utilizar formatos Unicode o ANSI.
 
-4. **¿Cómo resuelvo problemas de ruta de archivo durante la creación de PST?**
-   - Verifique nuevamente los permisos y rutas del directorio para garantizar la accesibilidad por parte de su aplicación.
+**¿Cómo resuelvo problemas de ruta de archivo durante la creación de PST?**  
+Verifique nuevamente los permisos y rutas del directorio para garantizar la accesibilidad por parte de su aplicación.
 
-5. **¿Se puede utilizar Aspose.Email en un entorno multiproceso para procesar varios archivos PST simultáneamente?**
-   - Sí, pero gestione la seguridad de los subprocesos con cuidado para evitar conflictos al acceder a recursos compartidos.
+**¿Se puede utilizar Aspose.Email en un entorno multiproceso para procesar varios archivos PST simultáneamente?**  
+Sí, pero gestione la seguridad de los subprocesos con cuidado para evitar conflictos al acceder a recursos compartidos.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -185,11 +177,3 @@ estas alturas, deberías saber crear nuevos archivos PST y agregar subcarpetas c
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Esta guía le servirá como introducción completa a la gestión de archivos PST con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить IMAP-клиент с помощью Aspose.Email для .NET, настроить прокси-сервер SOCKS и безопасно управлять папками электронной почты."
-"title": "Aspose.Email для .NET&#58; Настройка IMAP-клиента и настройка прокси-сервера"
+"title": "Aspose.Email для .NET: Настройка IMAP-клиента и настройка прокси-сервера"
 "url": "/ru/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключить и настроить IMAP-клиент с помощью Aspose.Email для .NET
 
 ## Введение
@@ -178,11 +173,3 @@ catch (Exception ex)
 - Документация: [Документация Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Скачать: [Последние загрузки релиза](https://releases.aspose.com/email/net/)
 - Покупка: [Купить Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

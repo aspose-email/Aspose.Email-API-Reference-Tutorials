@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia il rilevamento e la conversione del formato email con Aspose.Email per .NET
 
 Nell'attuale panorama digitale, una comunicazione email efficace è fondamentale sia per le interazioni personali che professionali. Gestire diversi formati email può essere complicato, soprattutto quando si ha a che fare con formati proprietari come il Transport Neutral Encapsulation Format (TNEF). Questa guida completa illustra come rilevare se un messaggio email è in formato TNEF e convertirlo in altri formati utilizzando Aspose.Email per .NET.
@@ -172,11 +167,3 @@ La documentazione ufficiale e i forum della community sono ottimi posti per espl
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/email/10)
 
 Buona programmazione ed esplora il mondo dell'elaborazione delle email con Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

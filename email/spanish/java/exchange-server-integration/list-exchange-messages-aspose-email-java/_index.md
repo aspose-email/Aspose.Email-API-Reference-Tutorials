@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a listar correos electrónicos de un servidor Exchange de forma eficiente con Aspose.Email para Java. Esta guía abarca la configuración, el listado de mensajes en varias carpetas y aplicaciones prácticas."
-"title": "Cómo listar mensajes de Exchange usando Aspose.Email para Java&#58; una guía completa"
+"title": "Cómo listar mensajes de Exchange usando Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/list-exchange-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo listar mensajes de Exchange con Aspose.Email para Java: una guía completa
 
 ## Introducción
@@ -199,11 +194,3 @@ Por supuesto. Asegúrate de que la URL de tu servidor esté actualizada para ref
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Comience su viaje con Aspose.Email para Java para optimizar la gestión del correo electrónico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar e renomear pastas usando Aspose.Email .NET ImapClient
 
 ## Introdução
@@ -129,20 +124,21 @@ Agora você já domina como configurar um `ImapClient` e renomear pastas usando 
 Como próximos passos, considere explorar recursos mais avançados da biblioteca Aspose.Email ou integrar essas funcionalidades em aplicativos maiores.
 
 ## Seção de perguntas frequentes
-**T1: O que é Aspose.Email para .NET?**
-- **UM**: É uma biblioteca abrangente que simplifica o trabalho com protocolos de e-mail em ambientes .NET.
 
-**P2: Como lidar com exceções ao renomear pastas?**
-- **UM**: Use blocos try-catch para capturar e resolver quaisquer problemas durante operações de pasta com elegância.
+**O que é Aspose.Email para .NET?**  
+**UM**: É uma biblioteca abrangente que simplifica o trabalho com protocolos de e-mail em ambientes .NET.
 
-**T3: O Aspose.Email for .NET pode funcionar com outros provedores de e-mail além do Gmail?**
-- **UM**:Sim, ele suporta vários servidores IMAP; apenas certifique-se de fornecer os detalhes corretos do servidor.
+**Como lidar com exceções ao renomear pastas?**  
+**UM**: Use blocos try-catch para capturar e resolver quaisquer problemas durante operações de pasta com elegância.
 
-**P4: O que acontece se eu encontrar o erro "Pasta não encontrada" ao renomear?**
-- **UM**: Verifique se o nome da pasta está escrito corretamente e existe na sua caixa de correio antes de tentar renomeá-la.
+**O Aspose.Email for .NET pode funcionar com outros provedores de e-mail além do Gmail?**  
+**UM**:Sim, ele suporta vários servidores IMAP; apenas certifique-se de fornecer os detalhes corretos do servidor.
 
-**P5: Existe uma maneira de testar essas funcionalidades sem usar minhas credenciais de e-mail reais?**
-- **UM**: Considere configurar uma conta de teste dedicada no seu servidor IMAP ou use serviços simulados para fins de desenvolvimento.
+**O que acontece se eu encontrar o erro "Pasta não encontrada" ao renomear?**  
+**UM**: Verifique se o nome da pasta está escrito corretamente e existe na sua caixa de correio antes de tentar renomeá-la.
+
+**Existe uma maneira de testar essas funcionalidades sem usar minhas credenciais de e-mail reais?**  
+**UM**: Considere configurar uma conta de teste dedicada no seu servidor IMAP ou use serviços simulados para fins de desenvolvimento.
 
 ## Recursos
 Para leitura adicional e recursos, confira os seguintes links:
@@ -152,11 +148,3 @@ Para leitura adicional e recursos, confira os seguintes links:
 - [Download de teste gratuito](https://releases.aspose.com/email/net/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

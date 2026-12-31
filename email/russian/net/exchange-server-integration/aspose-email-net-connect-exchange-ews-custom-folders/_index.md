@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как интегрировать функции электронной почты в ваши приложения .NET, подключившись к Microsoft Exchange Web Service с помощью Aspose.Email. В этом руководстве рассматриваются настройка, подключение и доступ к пользовательским папкам."
-"title": "Подключение к веб-службе Exchange с помощью Aspose.Email для .NET&#58; Доступ к пользовательским папкам и управление электронной почтой"
+"title": "Подключение к веб-службе Exchange с помощью Aspose.Email для .NET: Доступ к пользовательским папкам и управление электронной почтой"
 "url": "/ru/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение к веб-службе Exchange с помощью Aspose.Email для .NET: доступ к пользовательским папкам и управление электронными письмами
 
 ## Введение
@@ -180,11 +175,3 @@ public class AccessCustomFolder
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

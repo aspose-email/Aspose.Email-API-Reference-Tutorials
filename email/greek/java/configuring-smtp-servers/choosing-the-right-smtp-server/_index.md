@@ -10,12 +10,6 @@ url: /el/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποστολή Email Java: Επιλέξτε τον Κατάλληλο Διακομιστή SMTP με Aspose.Email
 
 ## Εισαγωγή
@@ -160,11 +154,3 @@ A: Ναι, αλλά να είστε ενήμεροι για τα όρια ρυθ
 **Τελευταία Ενημέρωση:** 2026-03-31  
 **Δοκιμάστηκε Με:** Aspose.Email for Java 24.11 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

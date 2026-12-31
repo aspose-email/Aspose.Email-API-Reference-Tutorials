@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Heti ismétlődő feladatok létrehozása az Aspose.Email .NET naptár- és találkozókezeléséhez
 
 ## Bevezetés
@@ -196,11 +191,3 @@ Az útmutató követésével megtanultad, hogyan automatizálhatod hatékonyan a
 - Kísérletezzen különböző ismétlődési mintákkal.
 - Fedezze fel az Aspose.Email további funkcióit a további lehetőségekért.
 - Oszd meg ezt a megoldást a csapatoddal vagy a szervezeteddel a hatásának növelése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

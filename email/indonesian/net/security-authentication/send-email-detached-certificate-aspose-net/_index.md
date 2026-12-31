@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara meningkatkan keamanan email dengan mengirim email dengan sertifikat terpisah menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Mengirim Email dengan Sertifikat Terpisah menggunakan Aspose.Email untuk .NET&#58; Pendekatan yang Aman"
+"title": "Cara Mengirim Email dengan Sertifikat Terpisah menggunakan Aspose.Email untuk .NET: Pendekatan yang Aman"
 "url": "/id/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email dengan Sertifikat Terpisah Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -154,11 +149,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menerapkan fitur kirim email den
 Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan Aspose.Email atau pengintegrasian kemampuan email ini ke dalam aplikasi yang lebih besar. Kami mendorong Anda untuk bereksperimen dan mengembangkan apa yang telah Anda pelajari di sini.
 
 ## Bagian FAQ
-1. **Apa itu sertifikat terpisah?** Tanda tangan sertifikat terpisah memberikan keaslian tanpa menanamkan tanda tangan digital dalam konten email.
-2. **Bagaimana cara menangani pengecualian saat mengirim email?** Gunakan blok try-catch untuk menangkap dan mencatat kesalahan apa pun selama operasi SMTP.
-3. **Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?** Ya, Aspose.Email tersedia untuk berbagai platform, termasuk Java dan C++.
-4. **Apa saja masalah umum saat mengonfigurasi pengaturan SMTP?** Kredensial atau konfigurasi port yang salah sering kali menyebabkan kegagalan koneksi.
-5. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?** Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan meminta lisensi sementara gratis.
+
+**Apa itu sertifikat terpisah?**  
+Tanda tangan sertifikat terpisah memberikan keaslian tanpa menanamkan tanda tangan digital dalam konten email.
+
+**Bagaimana cara menangani pengecualian saat mengirim email?**  
+Gunakan blok try-catch untuk menangkap dan mencatat kesalahan apa pun selama operasi SMTP.
+
+**Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**  
+Ya, Aspose.Email tersedia untuk berbagai platform, termasuk Java dan C++.
+
+**Apa saja masalah umum saat mengonfigurasi pengaturan SMTP?**  
+Kredensial atau konfigurasi port yang salah sering kali menyebabkan kegagalan koneksi.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) dan meminta lisensi sementara gratis.
 
 ## Sumber daya
 - **Dokumentasi:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan Aspose.Email atau
 - **Uji Coba Gratis:** https://releases.aspose.com/email/net/
 - **Lisensi Sementara:** https://purchase.aspose.com/lisensi-sementara/
 - **Forum Dukungan:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

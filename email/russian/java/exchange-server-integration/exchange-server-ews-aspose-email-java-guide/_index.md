@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как подключиться к серверу Exchange с помощью EWS с Aspose.Email для Java. Это руководство охватывает настройку, конфигурацию и практические приложения."
-"title": "Как подключиться к серверу Exchange с помощью EWS с Aspose.Email для Java&#58; Подробное руководство"
+"title": "Как подключиться к серверу Exchange с помощью EWS с Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться к Exchange Server с помощью EWS с Aspose.Email для Java
 
 ## Введение
@@ -177,11 +172,3 @@ A5: Aspose.Email предлагает широкий спектр функций
 - [Присоединяйтесь к форуму сообщества для поддержки](https://forum.aspose.com/c/email/10)
 
 Погрузитесь в реализацию подключения к серверу Exchange с уверенностью и рассмотрите возможность присоединения к форуму сообщества Aspose, если у вас есть дополнительные вопросы. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

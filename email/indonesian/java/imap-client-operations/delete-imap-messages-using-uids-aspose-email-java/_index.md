@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penghapusan Pesan IMAP Secara Efisien Menggunakan UID dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -192,16 +187,20 @@ Kini Anda memiliki pemahaman yang mendalam tentang cara menggunakan Aspose.Email
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi?**
-   - Verifikasi bahwa kredensial sudah benar dan cocok dengan pengaturan server IMAP di `ImapClient`.
-2. **Bisakah saya menghapus pesan dari folder selain Kotak Masuk?**
-   - Ya, gunakan `client.selectFolder()` untuk memilih folder mana pun sebelum melakukan penghapusan.
-3. **Apakah mungkin untuk membatalkan penghapusan dengan Aspose.Email?**
-   - Setelah dihapus, server IMAP biasanya tidak mendukung pemulihan pesan. Selalu pastikan Anda memiliki cadangan atau arsip sesuai kebutuhan.
-4. **Bagaimana jika saya mengalami batas waktu koneksi?**
-   - Tingkatkan pengaturan batas waktu di `ImapClient` konfigurasi atau memeriksa stabilitas jaringan.
-5. **Bisakah Aspose.Email menangani email terenkripsi untuk dihapus?**
-   - Ya, tetapi pastikan klien Anda mendukung protokol enkripsi yang digunakan oleh server IMAP Anda.
+**Bagaimana cara menangani kesalahan autentikasi?**  
+Verifikasi bahwa kredensial sudah benar dan cocok dengan pengaturan server IMAP di `ImapClient`.
+
+**Bisakah saya menghapus pesan dari folder selain Kotak Masuk?**  
+Ya, gunakan `client.selectFolder()` untuk memilih folder mana pun sebelum melakukan penghapusan.
+
+**Apakah mungkin untuk membatalkan penghapusan dengan Aspose.Email?**  
+Setelah dihapus, server IMAP biasanya tidak mendukung pemulihan pesan. Selalu pastikan Anda memiliki cadangan atau arsip sesuai kebutuhan.
+
+**Bagaimana jika saya mengalami batas waktu koneksi?**  
+Tingkatkan pengaturan batas waktu di `ImapClient` konfigurasi atau memeriksa stabilitas jaringan.
+
+**Bisakah Aspose.Email menangani email terenkripsi untuk dihapus?**  
+Ya, tetapi pastikan klien Anda mendukung protokol enkripsi yang digunakan oleh server IMAP Anda.
 
 ## Sumber daya
 
@@ -211,11 +210,3 @@ Kini Anda memiliki pemahaman yang mendalam tentang cara menggunakan Aspose.Email
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/email/java/)
 
 Untuk bantuan lebih lanjut, kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk terhubung dengan pengguna dan pakar lainnya. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

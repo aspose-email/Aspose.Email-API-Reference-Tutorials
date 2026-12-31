@@ -74,11 +74,6 @@ url: /es/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enviar correo electrónico HTML Java con archivos adjuntos usando Aspose.Email
 
 ## Introducción
@@ -251,8 +246,6 @@ R: Envuelve tu código en un bloque try‑catch, registra la traza de la excepci
 **Q: ¿Qué buenas prácticas de seguridad debo seguir?**  
 R: Valida todas las direcciones de correo, sanitiza las rutas de archivo y nunca incrustes datos proporcionados por el usuario directamente en el cuerpo del correo sin escaparlos.
 
-## Preguntas frecuentes (Adicionales)
-
 **Q: ¿Puedo usar este enfoque sin un servidor SMTP?**  
 R: Sí—Aspose.Email te permite crear y guardar mensajes (p.ej., MSG, EML) sin enviarlos a través de SMTP.
 
@@ -276,20 +269,12 @@ Ahora tienes un flujo de trabajo completo y listo para producción para **send H
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Última actualización:** 2026-07-22  
+**Probado con:** Aspose.Email 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Cómo enviar correos electrónicos usando Aspose.Email en Java: Guía completa para operaciones de cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Domina Aspose.Email Java: Configura encabezados de correo personalizados y envía correos usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Cómo extraer adjuntos de correos electrónicos usando Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

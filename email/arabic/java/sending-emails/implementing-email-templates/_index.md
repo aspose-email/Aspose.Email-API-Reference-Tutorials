@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ قوالب البريد الإلكتروني باستخدام Aspose.Email
-
 
 ## مقدمة
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. هل هناك أي ممارسات أفضل لتصميم قوالب البريد الإلكتروني الفعالة؟
    - نعم، هناك أفضل الممارسات لتصميم قوالب البريد الإلكتروني، بما في ذلك التصميم المتجاوب، وتجنب الصور الزائدة، وتحسين أداء مختلف برامج البريد الإلكتروني. ضع هذه الممارسات في اعتبارك عند إنشاء القوالب.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

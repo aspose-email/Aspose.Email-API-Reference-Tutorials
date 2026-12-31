@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak podpisywać wiadomości e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje ładowanie certyfikatów X.509, tworzenie i cyfrowe podpisywanie obiektów MailMessage w języku C#. Zwiększ bezpieczeństwo wiadomości e-mail już dziś."
-"title": "Jak podpisywać wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak podpisywać wiadomości e-mail za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak podpisywać wiadomości e-mail za pomocą Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -124,16 +119,21 @@ W tym samouczku omówiliśmy, jak ładować certyfikaty X.509 i podpisywać wiad
 **Następne kroki**: Poznaj dodatkowe funkcje Aspose.Email, takie jak wysyłanie podpisanych wiadomości e-mail przez SMTP lub integrację z innymi aplikacjami.
 
 ## Sekcja FAQ
-1. **Czym jest podpis cyfrowy?**
-   - Podpis cyfrowy potwierdza autentyczność i integralność wiadomości e-mail.
-2. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, możesz zacząć od wersji próbnej; kup licencję na rozszerzone funkcje.
-3. **Jak rozwiązywać problemy z certyfikatami?**
-   - Sprawdź dokładnie ścieżki plików i hasła oraz upewnij się, że certyfikaty są ważne.
-4. **Jakie są najczęstsze problemy przy podpisywania wiadomości e-mail?**
-   - Do typowych problemów zaliczają się nieprawidłowa konfiguracja i problemy z siecią występujące podczas wysyłania.
-5. **Czy Aspose.Email można zintegrować z innymi systemami?**
-   - Tak, można go zintegrować z różnymi platformami w celu uzyskania rozszerzonej funkcjonalności.
+
+**Czym jest podpis cyfrowy?**  
+Podpis cyfrowy potwierdza autentyczność i integralność wiadomości e-mail.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, możesz zacząć od wersji próbnej; kup licencję na rozszerzone funkcje.
+
+**Jak rozwiązywać problemy z certyfikatami?**  
+Sprawdź dokładnie ścieżki plików i hasła oraz upewnij się, że certyfikaty są ważne.
+
+**Jakie są najczęstsze problemy przy podpisywania wiadomości e-mail?**  
+Do typowych problemów zaliczają się nieprawidłowa konfiguracja i problemy z siecią występujące podczas wysyłania.
+
+**Czy Aspose.Email można zintegrować z innymi systemami?**  
+Tak, można go zintegrować z różnymi platformami w celu uzyskania rozszerzonej funkcjonalności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ W tym samouczku omówiliśmy, jak ładować certyfikaty X.509 i podpisywać wiad
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Gotowy, aby przenieść bezpieczeństwo poczty e-mail na wyższy poziom? Zanurz się w Aspose.Email dla .NET i zacznij wdrażać bezpieczne rozwiązania poczty e-mail już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

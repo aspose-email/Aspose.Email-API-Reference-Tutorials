@@ -82,10 +82,6 @@ url: /hu/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az e-mailek teljes körű kezelése Aspose.Email for Java-val Exchange Serveren
 
 ## Gyors válaszok
@@ -255,9 +251,9 @@ A leírás követésével most már tudod, **hogyan használjuk az exchange web 
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-17  
+**Tesztelve:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Szerző:** Aspose
 
 ```xml
     <dependency>
@@ -266,18 +262,10 @@ A leírás követésével most már tudod, **hogyan használjuk az exchange web 
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## Kapcsolódó oktatóanyagok
 
 - [How to Connect to Exchange Server using Aspose.Email in Java: Step-by-Step Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Efficiently Connect and List Exchange Messages Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [How to Download Emails from Exchange Server Using Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

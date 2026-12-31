@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連接 Exchange 伺服器
 
 ## 介紹
@@ -159,20 +154,20 @@ ExchangeClient client = new ExchangeClient(serverUrl, username, await password);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個使用 .NET 促進 Exchange 伺服器上電子郵件自動化的程式庫。
+**什麼是 Aspose.Email for .NET？**  
+它是一個使用 .NET 促進 Exchange 伺服器上電子郵件自動化的程式庫。
 
-2. **我可以將 Aspose.Email 與不同版本的 .NET 一起使用嗎？**
-   - 是的，它支援.NET Framework 和 .NET Core/5+/6+。
+**我可以將 Aspose.Email 與不同版本的 .NET 一起使用嗎？**  
+是的，它支援.NET Framework 和 .NET Core/5+/6+。
 
-3. **我是否需要網路連線才能連接到本機 Exchange 伺服器？**
-   - 只有當您的伺服器需要透過網路進行身份驗證時才需要網路連線。
+**我是否需要網路連線才能連接到本機 Exchange 伺服器？**  
+只有當您的伺服器需要透過網路進行身份驗證時才需要網路連線。
 
-4. **如何處理 Aspose.Email 的許可證到期？**
-   - 透過以下方式更新您的許可證 [Aspose購買頁面](https://purchase.aspose.com/buy) 到期之前。
+**如何處理 Aspose.Email 的許可證到期？**  
+透過以下方式更新您的許可證 [Aspose購買頁面](https://purchase.aspose.com/buy) 到期之前。
 
-5. **連線到 Exchange Server 時有哪些常見問題？**
-   - 常見問題包括伺服器 URL 不正確、憑證無效以及網路連線問題。
+**連線到 Exchange Server 時有哪些常見問題？**  
+常見問題包括伺服器 URL 不正確、憑證無效以及網路連線問題。
 
 ## 資源
 
@@ -184,11 +179,3 @@ ExchangeClient client = new ExchangeClient(serverUrl, username, await password);
 - **支持：** [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 本教學旨在幫助您高效入門，但請務必參考官方文件以獲取更詳細的指導和更新。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

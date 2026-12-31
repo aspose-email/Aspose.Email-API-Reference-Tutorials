@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET IMAP kliens implementálása Aspose.Email segítségével MIME üzenetazonosítók listázásához
 
 ## Bevezetés
@@ -161,20 +156,20 @@ Próbálja ki ezt a megoldást még ma, hogy korszerűsítse e-mail-kezelési fo
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - Használja a .NET CLI-t, a Package Managert vagy a NuGet Package Manager felhasználói felületét a fent leírtak szerint.
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Használja a .NET CLI-t, a Package Managert vagy a NuGet Package Manager felhasználói felületét a fent leírtak szerint.
 
-2. **Mire használják a MIME üzenetazonosítókat?**
-   - Egyedileg azonosítják az IMAP-kiszolgálón lévő összes üzenetet, ami hasznos az e-mail-feldolgozási feladatokhoz.
+**Mire használják a MIME üzenetazonosítókat?**  
+Egyedileg azonosítják az IMAP-kiszolgálón lévő összes üzenetet, ami hasznos az e-mail-feldolgozási feladatokhoz.
 
-3. **Használhatom az Aspose.Emailt licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet kiértékelési célokra.
+**Használhatom az Aspose.Emailt licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy szerezhet ideiglenes licencet kiértékelési célokra.
 
-4. **Milyen gyakori problémák merülnek fel a MIME azonosítók listázásakor?**
-   - Gyakori problémák lehetnek a helytelen hitelesítő adatok vagy a hálózati hibák; győződjön meg arról, hogy a szerver adatai pontosak.
+**Milyen gyakori problémák merülnek fel a MIME azonosítók listázásakor?**  
+Gyakori problémák lehetnek a helytelen hitelesítő adatok vagy a hálózati hibák; győződjön meg arról, hogy a szerver adatai pontosak.
 
-5. **Hogyan javítja az Aspose.Email az e-mail-kezelést a .NET alkalmazásokban?**
-   - Robusztus és hatékony eszközöket biztosít az e-mailek kezelésére különböző protokollon keresztül, egyszerűsítve az integrációt és a feldolgozási feladatokat.
+**Hogyan javítja az Aspose.Email az e-mail-kezelést a .NET alkalmazásokban?**  
+Robusztus és hatékony eszközöket biztosít az e-mailek kezelésére különböző protokollon keresztül, egyszerűsítve az integrációt és a feldolgozási feladatokat.
 
 ## Erőforrás
 
@@ -184,11 +179,3 @@ Próbálja ki ezt a megoldást még ma, hogy korszerűsítse e-mail-kezelési fo
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

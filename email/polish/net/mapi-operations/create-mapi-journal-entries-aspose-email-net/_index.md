@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wpisy dziennika MAPI z załącznikami w języku C# przy użyciu Aspose.Email .NET
 
 ## Wstęp
@@ -125,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak utworzyć dziennik MAPI przy użyciu Aspose.Email .NET. Ta bogata w funkcje biblioteka umożliwia wydajne zarządzanie zadaniami e-mailowymi z łatwością integracji i automatyzacji. Poznaj ją dalej, integrując się z innymi systemami lub dostosowując wpisy dziennika do konkretnych potrzeb.
 
 ## Sekcja FAQ
-1. **Czym jest MapiJournal?**
-   - Obiekt MapiJournal reprezentuje ustrukturyzowany wpis używany w systemach poczty elektronicznej, podobny do wydarzeń w kalendarzu, z dodatkowymi informacjami.
-2. **Jak bezpiecznie obsługiwać ścieżki plików?**
-   - Zawsze sprawdzaj poprawność i oczyszczaj ścieżki wejściowe, aby zapobiec zagrożeniom związanym z przechodzeniem przez katalogi.
-3. **Czy mogę dodać wiele załączników?**
-   - Tak, przejrzyj tablicę ścieżek plików, aby dołączyć wiele plików do MapiJournal.
-4. **Co zrobić, jeśli mój dziennik nie zapisze się prawidłowo?**
-   - Upewnij się, że katalog wyjściowy jest zapisywalny i sprawdź, czy wszystkie nazwy plików są prawidłowe.
-5. **Czy istnieją ograniczenia dotyczące rozmiarów załączników?**
-   - Sprawdź dokumentację pod kątem konkretnych ograniczeń związanych z dostawcami usług poczty e-mail lub konfiguracjami systemu.
+
+**Czym jest MapiJournal?**  
+Obiekt MapiJournal reprezentuje ustrukturyzowany wpis używany w systemach poczty elektronicznej, podobny do wydarzeń w kalendarzu, z dodatkowymi informacjami.
+
+**Jak bezpiecznie obsługiwać ścieżki plików?**  
+Zawsze sprawdzaj poprawność i oczyszczaj ścieżki wejściowe, aby zapobiec zagrożeniom związanym z przechodzeniem przez katalogi.
+
+**Czy mogę dodać wiele załączników?**  
+Tak, przejrzyj tablicę ścieżek plików, aby dołączyć wiele plików do MapiJournal.
+
+**Co zrobić, jeśli mój dziennik nie zapisze się prawidłowo?**  
+Upewnij się, że katalog wyjściowy jest zapisywalny i sprawdź, czy wszystkie nazwy plików są prawidłowe.
+
+**Czy istnieją ograniczenia dotyczące rozmiarów załączników?**  
+Sprawdź dokumentację pod kątem konkretnych ograniczeń związanych z dostawcami usług poczty e-mail lub konfiguracjami systemu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -145,11 +145,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak utworzyć dziennik
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Dzięki opanowaniu Aspose.Email .NET możesz usprawnić swoje przepływy pracy związane z pocztą e-mail dzięki ulepszonej automatyzacji i organizacji. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

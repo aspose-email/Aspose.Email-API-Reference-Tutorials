@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تطبيق ترخيص Aspose.Email في Java
 
 ## مقدمة
@@ -171,11 +166,3 @@ A3: تأكد من توفير المسار أو التدفق الصحيح وأن 
 - **نسخة تجريبية مجانية**:جرب الميزات مع [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت على [موقع Aspose](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:احصل على المساعدة من منتديات دعم Aspose أو الوثائق إذا واجهت مشكلات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

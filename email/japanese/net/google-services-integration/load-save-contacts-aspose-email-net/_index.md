@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で連絡先を効率的に読み込み、保存する
 
 ## 導入
@@ -139,16 +134,20 @@ Aspose.Email for .NET を使用して、VCF から連絡先を読み込み、MSG
 
 ## FAQセクション
 
-1. **Aspose.Email で大きな VCF ファイルを処理する最適な方法は何ですか?**
-   - 少量ずつ処理し、リソースを速やかに処分します。
-2. **中間ステップなしで VCF 連絡先を MSG に直接変換できますか?**
-   - はい、VCF をロードしてすぐに MSG として保存します。
-3. **使用中にライセンスの有効期限が切れた場合はどうなりますか?**
-   - 操作を開始する前に、アプリケーションがライセンスの有効性をチェックしていることを確認してください。
-4. **連絡先変換に関する問題をトラブルシューティングするにはどうすればよいですか?**
-   - 一般的な問題と解決策については、Aspose のドキュメントまたはフォーラムを確認してください。
-5. **Aspose.Email は複数の VCF 形式を処理できますか?**
-   - はい、vCard 仕様のさまざまなバージョンをサポートしています。
+**Aspose.Email で大きな VCF ファイルを処理する最適な方法は何ですか?**  
+少量ずつ処理し、リソースを速やかに処分します。
+
+**中間ステップなしで VCF 連絡先を MSG に直接変換できますか?**  
+はい、VCF をロードしてすぐに MSG として保存します。
+
+**使用中にライセンスの有効期限が切れた場合はどうなりますか?**  
+操作を開始する前に、アプリケーションがライセンスの有効性をチェックしていることを確認してください。
+
+**連絡先変換に関する問題をトラブルシューティングするにはどうすればよいですか?**  
+一般的な問題と解決策については、Aspose のドキュメントまたはフォーラムを確認してください。
+
+**Aspose.Email は複数の VCF 形式を処理できますか?**  
+はい、vCard 仕様のさまざまなバージョンをサポートしています。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -159,11 +158,3 @@ Aspose.Email for .NET を使用して、VCF から連絡先を読み込み、MSG
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET の強力な機能を調べて、連絡先管理プロセスをどのように変革できるかを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

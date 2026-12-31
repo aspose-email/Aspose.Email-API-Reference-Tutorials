@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 C#에서 보안 POP3 이메일 검색 구현
 
 ## 소개
@@ -144,20 +139,20 @@ for (int i = 0; i < messageList.Count; i++)
 
 ## FAQ 섹션
 
-1. **POP3 서버란 무엇인가요?**
-   - POP3(Post Office Protocol 3) 서버는 이메일 서비스 제공자로부터 이메일을 검색하는 것을 관리합니다.
+**POP3 서버란 무엇인가요?**  
+POP3(Post Office Protocol 3) 서버는 이메일 서비스 제공자로부터 이메일을 검색하는 것을 관리합니다.
 
-2. **Aspose.Email for .NET에서 SSL 연결을 어떻게 처리하나요?**
-   - 사용 `SecurityOptions.Auto` 보안 프로토콜의 자동 선택을 허용하거나 지정하려면 `SecurityOptions.SSLExplicit`.
+**Aspose.Email for .NET에서 SSL 연결을 어떻게 처리하나요?**  
+사용 `SecurityOptions.Auto` 보안 프로토콜의 자동 선택을 허용하거나 지정하려면 `SecurityOptions.SSLExplicit`.
 
-3. **이메일과 함께 첨부파일도 다운로드할 수 있나요?**
-   - 네, 사용하세요 `SaveMessage` 방법을 사용하여 이메일 항목에서 첨부 파일을 추출합니다.
+**이메일과 함께 첨부파일도 다운로드할 수 있나요?**  
+네, 사용하세요 `SaveMessage` 방법을 사용하여 이메일 항목에서 첨부 파일을 추출합니다.
 
-4. **잘못된 자격 증명으로 인해 연결이 실패하면 어떻게 되나요?**
-   - 사용자 이름과 비밀번호가 정확하고 이메일 서비스 제공자가 제공한 것과 일치하는지 확인하세요.
+**잘못된 자격 증명으로 인해 연결이 실패하면 어떻게 되나요?**  
+사용자 이름과 비밀번호가 정확하고 이메일 서비스 제공자가 제공한 것과 일치하는지 확인하세요.
 
-5. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 메시지를 검색할 때 페이지 분할이나 일괄 처리 기술을 구현합니다.
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메시지를 검색할 때 페이지 분할이나 일괄 처리 기술을 구현합니다.
 
 ## 자원
 
@@ -169,11 +164,3 @@ for (int i = 0; i < messageList.Count; i++)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 이제 Aspose.Email for .NET을 사용하여 POP3 클라이언트 연결을 구현하고 최적화할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /hu/java/attachments-handling/extract-inline-attachments-msg-files-java-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # msg fájlok olvasása Java-ban és beágyazott mellékletek kinyerése
 
 ## Bevezetés
@@ -268,20 +264,12 @@ A: Lásd az alábbi hivatalos Aspose dokumentációt.
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-02  
+**Tesztelve:** Aspose.Email for Java 25.4 (JDK 16)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Hogyan töltsük be és elemezzük az Outlook MSG fájlokat az Aspose.Email for Java segítségével: Átfogó útmutató](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Hogyan nyerjünk ki mellékleteket msg fájlokból az Aspose.Email for Java használatával](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Aspose Email Java Master Msg mellékletek elemzése](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

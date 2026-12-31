@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีเชื่อมต่อกับเซิร์ฟเวอร์ Exchange Web Services (EWS) อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET บทช่วยสอนนี้ครอบคลุมถึงการตั้งค่าการเชื่อมต่อ การแสดงรายการ และการลบรายชื่อการแจกจ่าย"
-"title": "เชี่ยวชาญการจัดการ EWS ด้วย Aspose.Email สำหรับ .NET&#58; เชื่อมต่อและจัดการรายชื่อการแจกจ่าย"
+"title": "เชี่ยวชาญการจัดการ EWS ด้วย Aspose.Email สำหรับ .NET: เชื่อมต่อและจัดการรายชื่อการแจกจ่าย"
 "url": "/th/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการจัดการ EWS ด้วย Aspose.Email สำหรับ .NET: เชื่อมต่อและจัดการรายชื่อการแจกจ่าย
 
 **การแนะนำ**
@@ -197,11 +192,3 @@ client.DeleteDistributionList(distributionLists[0], true); // 'true' ช่ว�
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

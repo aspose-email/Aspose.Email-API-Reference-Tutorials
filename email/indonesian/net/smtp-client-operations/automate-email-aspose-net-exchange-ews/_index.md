@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Pengiriman Email dengan Aspose.Email untuk .NET Menggunakan Exchange Web Services (EWS)
 
 ## Perkenalan
@@ -149,20 +144,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Jelajahi kemampuan Aspose.Email un
 
 ## Bagian FAQ
 
-**Q1: Berapa versi minimum .NET yang diperlukan untuk menggunakan Aspose.Email?**
-- A1: Setidaknya .NET Framework 4.5 atau .NET Core 2.0.
+**Q1: Berapa versi minimum .NET yang diperlukan untuk menggunakan Aspose.Email?**  
+Setidaknya .NET Framework 4.5 atau .NET Core 2.0.
 
-**Q2: Bagaimana cara menangani kegagalan autentikasi saat menghubungkan ke server Exchange?**
-- A2: Verifikasi kredensial dan keakuratan domain, dan periksa konektivitas jaringan.
+**Q2: Bagaimana cara menangani kegagalan autentikasi saat menghubungkan ke server Exchange?**  
+Verifikasi kredensial dan keakuratan domain, dan periksa konektivitas jaringan.
 
-**Q3: Dapatkah saya mengirim email dengan lampiran menggunakan Aspose.Email untuk .NET?**
-- A3: Ya, tambahkan file ke `Attachments` koleksi suatu `MailMessage`.
+**Q3: Dapatkah saya mengirim email dengan lampiran menggunakan Aspose.Email untuk .NET?**  
+Ya, tambahkan file ke `Attachments` koleksi suatu `MailMessage`.
 
-**Q4: Apakah mungkin untuk mengintegrasikan solusi ini ke dalam aplikasi web ASP.NET Core?**
-- A4: Tentu saja! Pengaturan ini berfungsi di lingkungan .NET apa pun, termasuk ASP.NET Core.
+**Q4: Apakah mungkin untuk mengintegrasikan solusi ini ke dalam aplikasi web ASP.NET Core?**  
+Tentu saja! Pengaturan ini berfungsi di lingkungan .NET apa pun, termasuk ASP.NET Core.
 
-**Q5: Bagaimana cara menangani banyak penerima saat mengirim email?**
-- A5: Gunakan string yang dipisahkan dengan titik koma atau tambahkan setiap penerima dengan `msg.To.Add()` metode.
+**Q5: Bagaimana cara menangani banyak penerima saat mengirim email?**  
+Gunakan string yang dipisahkan dengan titik koma atau tambahkan setiap penerima dengan `msg.To.Add()` metode.
 
 ## Sumber daya
 
@@ -172,11 +167,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Jelajahi kemampuan Aspose.Email un
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

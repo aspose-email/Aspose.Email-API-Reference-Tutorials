@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wstawiać niestandardowe nagłówki do wiadomości e-mail za pomocą Aspose.Email dla .NET: kompleksowy samouczek
 
 ## Wstęp
@@ -151,20 +146,20 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest niestandardowy nagłówek wiadomości e-mail?**
-   - Niestandardowy nagłówek wiadomości e-mail to dodatkowe metadane wstawiane do wiadomości e-mail, które nie są widoczne w jej treści, ale mogą być wykorzystane do różnych celów, np. śledzenia lub zapewnienia zgodności z przepisami.
+**Czym jest niestandardowy nagłówek wiadomości e-mail?**  
+Niestandardowy nagłówek wiadomości e-mail to dodatkowe metadane wstawiane do wiadomości e-mail, które nie są widoczne w jej treści, ale mogą być wykorzystane do różnych celów, np. śledzenia lub zapewnienia zgodności z przepisami.
 
-2. **Jak zapewnić kompatybilność z różnymi klientami poczty e-mail?**
-   - W miarę możliwości używaj standardowych nagłówków i testuj je w popularnych klientach poczty e-mail, aby zapewnić spójne działanie.
+**Jak zapewnić kompatybilność z różnymi klientami poczty e-mail?**  
+W miarę możliwości używaj standardowych nagłówków i testuj je w popularnych klientach poczty e-mail, aby zapewnić spójne działanie.
 
-3. **Czy niestandardowe nagłówki mogą mieć wpływ na dostarczalność wiadomości e-mail?**
-   - Generalnie nie, ale należy unikać nadmiernego stosowania niestandardowych nagłówków, ponieważ niektóre filtry antyspamowe mogą je oznaczać.
+**Czy niestandardowe nagłówki mogą mieć wpływ na dostarczalność wiadomości e-mail?**  
+Generalnie nie, ale należy unikać nadmiernego stosowania niestandardowych nagłówków, ponieważ niektóre filtry antyspamowe mogą je oznaczać.
 
-4. **Jak radzić sobie z błędami w operacjach Aspose.Email?**
-   - Zaimplementuj bloki try-catch w swoim kodzie i rejestruj wszystkie wyjątki w celu rozwiązywania problemów.
+**Jak radzić sobie z błędami w operacjach Aspose.Email?**  
+Zaimplementuj bloki try-catch w swoim kodzie i rejestruj wszystkie wyjątki w celu rozwiązywania problemów.
 
-5. **Czy mogę modyfikować istniejące nagłówki zamiast dodawać nowe?**
-   - Tak, użyj `Headers["header-name"] = "new-value"` składnia umożliwiająca aktualizację istniejących nagłówków.
+**Czy mogę modyfikować istniejące nagłówki zamiast dodawać nowe?**  
+Tak, użyj `Headers["header-name"] = "new-value"` składnia umożliwiająca aktualizację istniejących nagłówków.
 
 ## Zasoby
 
@@ -176,11 +171,3 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je już dziś!
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Ten przewodnik powinien zapewnić Ci wszystkie narzędzia i wiedzę potrzebną do efektywnego zarządzania niestandardowymi nagłówkami w Twoich wiadomościach e-mail przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

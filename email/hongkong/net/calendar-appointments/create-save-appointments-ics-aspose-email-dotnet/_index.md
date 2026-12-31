@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 建立和儲存 ICS 格式的約會
 
 ## 介紹
@@ -145,16 +140,20 @@ Console.WriteLine($"Appointment saved as {icsFileName}");
 
 ## 常見問題部分
 
-1. **建立約會時如何處理時區？**
-   設定 `TimeZone` 財產使用 `TimeZoneInfo`。
-2. **我可以一次增加多個與會者嗎？**
-   是的，使用循環或集合來新增多個 `MailAddress` 對象。
-3. **如果儲存 ICS 檔案時檔案路徑不正確怎麼辦？**
-   確保您的應用程式具有必要的權限，並在儲存之前驗證目錄存在。
-4. **如何確保與不同日曆應用程式的兼容性？**
-   嚴格遵循 ICS 標準，盡可能在多個平台上進行測試。
-5. **Aspose.Email 可以處理重複的約會嗎？**
-   是的，探索 `RecurrencePattern` 用於設定重複事件。
+**建立約會時如何處理時區？**  
+設定 `TimeZone` 財產使用 `TimeZoneInfo`。
+
+**我可以一次增加多個與會者嗎？**  
+是的，使用循環或集合來新增多個 `MailAddress` 對象。
+
+**如果儲存 ICS 檔案時檔案路徑不正確怎麼辦？**  
+確保您的應用程式具有必要的權限，並在儲存之前驗證目錄存在。
+
+**如何確保與不同日曆應用程式的兼容性？**  
+嚴格遵循 ICS 標準，盡可能在多個平台上進行測試。
+
+**Aspose.Email 可以處理重複的約會嗎？**  
+是的，探索 `RecurrencePattern` 用於設定重複事件。
 
 ## 資源
 - **文件:** [Aspose Email .NET 文檔](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Console.WriteLine($"Appointment saved as {icsFileName}");
 - **免費試用：** [嘗試 Aspose.Email](https://releases.aspose.com/email/net/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

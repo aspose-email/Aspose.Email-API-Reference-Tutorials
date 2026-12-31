@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Mengonfigurasi MapiTask Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -135,20 +130,21 @@ Membuat dan mengonfigurasi MapiTasks dengan Aspose.Email untuk .NET mudah dilaku
 **Langkah Berikutnya:** Jelajahi fitur Aspose.Email yang lebih canggih, seperti lampiran email atau integrasi kalender, untuk memperluas perangkat otomatisasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Instal menggunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet seperti yang dijelaskan di bagian pengaturan.
-   
-2. **Bisakah saya menggunakan Aspose.Email tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Dapatkan lisensi sementara untuk pengujian fungsionalitas penuh.
 
-3. **Bagaimana cara menyesuaikan tugas untuk zona waktu yang berbeda?**
-   - Menggunakan `TimeZone.CurrentTimeZone.GetUtcOffset` untuk menerapkan offset lokal pada tanggal tugas Anda.
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Instal menggunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet seperti yang dijelaskan di bagian pengaturan.
 
-4. **Apa manfaat menggunakan MapiTask untuk manajemen proyek?**
-   - Mengotomatiskan jadwal berulang, memastikan pengingat dan tenggat waktu yang konsisten.
+**Bisakah saya menggunakan Aspose.Email tanpa lisensi?**  
+Ya, tetapi ada batasannya. Dapatkan lisensi sementara untuk pengujian fungsionalitas penuh.
 
-5. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Periksa kompatibilitasnya di [halaman dokumentasi resmi](https://reference.aspose.com/email/net/).
+**Bagaimana cara menyesuaikan tugas untuk zona waktu yang berbeda?**  
+Menggunakan `TimeZone.CurrentTimeZone.GetUtcOffset` untuk menerapkan offset lokal pada tanggal tugas Anda.
+
+**Apa manfaat menggunakan MapiTask untuk manajemen proyek?**  
+Mengotomatiskan jadwal berulang, memastikan pengingat dan tenggat waktu yang konsisten.
+
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Periksa kompatibilitasnya di [halaman dokumentasi resmi](https://reference.aspose.com/email/net/).
 
 ## Sumber daya
 - **Dokumentasi:** Jelajahi panduan lengkap di [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ Membuat dan mengonfigurasi MapiTasks dengan Aspose.Email untuk .NET mudah dilaku
 - **Mendukung:** Cari bantuan di [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap tutorial ini membantu Anda menguasai Aspose.Email for .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

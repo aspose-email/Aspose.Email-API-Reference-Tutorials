@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET को क्रियान्वित करने के लिए व्यापक गाइड: IMAP क्लाइंट सेट करना और ईमेल फ़ोल्डर्स का प्रबंधन करना
 
 ## परिचय
@@ -168,11 +163,3 @@ A: फ़ोल्डर जानकारी पुनर्प्राप्
 - **मुफ्त परीक्षण**: [Aspose.Email को निःशुल्क आज़माएँ](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

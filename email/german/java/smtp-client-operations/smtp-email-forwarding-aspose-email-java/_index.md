@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP-E-Mail-Weiterleitung mit Aspose.Email für Java: Ein umfassender Leitfaden
 
 Im digitalen Zeitalter ist die programmgesteuerte Verwaltung von E-Mails für Entwickler, die an Unternehmens- oder Kundenkommunikationssystemen arbeiten, unerlässlich. Diese Anleitung bietet eine detaillierte Anleitung zur Einrichtung eines SMTP-Clients mit Aspose.Email für Java, um E-Mails effizient weiterzuleiten, ohne `MailMessage`. Lassen Sie uns untersuchen, wie dieses leistungsstarke Tool Ihren Bedarf an E-Mail-Automatisierung erfüllen kann.
@@ -127,11 +122,4 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Leiten Sie die E-Mail mithilfe der SmtpClient-Instanz und der Empfängersammlung weiter.
     client.forward("Sender@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

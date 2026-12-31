@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握電子郵件建立和轉換
 
 ## 介紹
@@ -105,16 +100,22 @@ email.Save(Path.Combine(outputDirectory, "email.msg"), SaveOptions.DefaultMsgUni
 - 嘗試將此解決方案整合到您現有的 .NET 應用程式中。
 - 探索 Aspose.Email 提供的附加功能以增強您的電子郵件處理能力。
 ## 常見問題部分
-1. **如何處理大型配件？**
-   - 使用 `Attachment` 明智地分類和管理資源。
-2. **Aspose.Email 可以處理 HTML 電子郵件嗎？**
-   - 是的，設定 `IsBodyHtml = true` 在 `MailMessage`。
-3. **電子郵件編碼問題怎麼樣？**
-   - 如果遇到非標準字元的問題，請指定字元編碼。
-4. **如何解決轉換錯誤？**
-   - 檢查是否有任何缺失的依賴項或不正確的檔案路徑。
-5. **Aspose.Email 可以處理大量電子郵件操作嗎？**
-   - 是的，它針對高效處理大量電子郵件進行了最佳化。
+
+**如何處理大型配件？**  
+使用 `Attachment` 明智地分類和管理資源。
+
+**Aspose.Email 可以處理 HTML 電子郵件嗎？**  
+是的，設定 `IsBodyHtml = true` 在 `MailMessage`。
+
+**電子郵件編碼問題怎麼樣？**  
+如果遇到非標準字元的問題，請指定字元編碼。
+
+**如何解決轉換錯誤？**  
+檢查是否有任何缺失的依賴項或不正確的檔案路徑。
+
+**Aspose.Email 可以處理大量電子郵件操作嗎？**  
+是的，它針對高效處理大量電子郵件進行了最佳化。
+
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
 - [下載 Aspose.Email](https://releases.aspose.com/email/net/)
@@ -124,11 +125,3 @@ email.Save(Path.Combine(outputDirectory, "email.msg"), SaveOptions.DefaultMsgUni
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 我們希望本指南對您有所幫助，並希望您發現 Aspose.Email for .NET 是您開發工具包中不可或缺的工具。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

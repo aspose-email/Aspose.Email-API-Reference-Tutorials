@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 초안 메시지 처리 - 이메일을 초안으로 저장
-
 
 ## 소개
 
@@ -111,11 +104,3 @@ Aspose.Email for .NET 라이브러리는 다음에서 다운로드할 수 있습
 ### Aspose.Email 라이브러리는 다른 이메일 관련 기능을 지원합니까?
 
 네, Aspose.Email 라이브러리는 이메일 및 첨부 파일 전송, 수신, 조작 등 이메일 메시지 작업에 필요한 다양한 기능을 제공합니다. 자세한 내용은 다음 문서를 참조하세요. [여기](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

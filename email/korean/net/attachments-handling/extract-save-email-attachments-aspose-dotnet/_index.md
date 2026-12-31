@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 첨부 파일을 추출하고 저장하는 방법: 단계별 가이드
 
 ## 소개
@@ -200,11 +195,3 @@ A5: 방문 [Aspose의 라이선스 페이지](https://purchase.aspose.com/buy) �
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 Aspose.Email for .NET의 강력한 기능을 활용하여 이메일 첨부 파일을 효과적으로 관리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

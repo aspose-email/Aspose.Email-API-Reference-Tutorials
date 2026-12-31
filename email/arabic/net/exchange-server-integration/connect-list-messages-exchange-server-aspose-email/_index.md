@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال وإدراج الرسائل من خادم Exchange باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -137,17 +132,22 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 حاول تطبيق هذه الحلول في مشروعك القادم!
 
 ## قسم الأسئلة الشائعة
-1. **كيف يمكنني استكشاف مشكلات الاتصال مع Aspose.Email وإصلاحها؟**
-   - تأكد من صحة عناوين URL الخاصة بالخادم وبيانات الاعتماد.
-   - التحقق من اتصال الشبكة بخادم Exchange.
-2. **هل يمكن لـ Aspose.Email التعامل مع صناديق البريد الكبيرة بكفاءة؟**
-   - نعم، من خلال استخدام تقنيات الترقيم والتصفية لإدارة أحمال البيانات بشكل فعال.
-3. **هل من الممكن استخدام Aspose.Email مع خوادم غير Exchange؟**
-   - تم تصميمه في المقام الأول لخوادم Exchange؛ ومع ذلك، استكشف واجهات برمجة التطبيقات البديلة لأنواع الخوادم الأخرى.
-4. **ما هي تكاليف الترخيص لـ Aspose.Email؟**
-   - يزور [صفحة شراء Aspose](https://purchase.aspose.com/buy) للحصول على الأسعار والخيارات التفصيلية.
-5. **كيف يمكنني المساهمة في منتديات دعم مجتمع Aspose؟**
-   - شارك بأفكارك أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
+
+**كيف يمكنني استكشاف مشكلات الاتصال مع Aspose.Email وإصلاحها؟**  
+تأكد من صحة عناوين URL الخاصة بالخادم وبيانات الاعتماد.
+- التحقق من اتصال الشبكة بخادم Exchange.
+
+**هل يمكن لـ Aspose.Email التعامل مع صناديق البريد الكبيرة بكفاءة؟**  
+نعم، من خلال استخدام تقنيات الترقيم والتصفية لإدارة أحمال البيانات بشكل فعال.
+
+**هل من الممكن استخدام Aspose.Email مع خوادم غير Exchange؟**  
+تم تصميمه في المقام الأول لخوادم Exchange؛ ومع ذلك، استكشف واجهات برمجة التطبيقات البديلة لأنواع الخوادم الأخرى.
+
+**ما هي تكاليف الترخيص لـ Aspose.Email؟**  
+يزور [صفحة شراء Aspose](https://purchase.aspose.com/buy) للحصول على الأسعار والخيارات التفصيلية.
+
+**كيف يمكنني المساهمة في منتديات دعم مجتمع Aspose؟**  
+شارك بأفكارك أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
 
 ## موارد
 - **التوثيق:** استكشف الأدلة المتعمقة حول [وثائق Aspose](https://reference.aspose.com/email/net/)
@@ -157,11 +157,3 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 - **رخصة مؤقتة:** الحصول على ترخيص مؤقت من [الحصول على الترخيص](https://purchase.aspose.com/temporary-license/)
 
 يساعدك هذا الدليل على دمج Aspose.Email في تطبيقات Java، والاستفادة من ميزاته الفعّالة لإدارة ومعالجة رسائل البريد الإلكتروني على خوادم Exchange. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

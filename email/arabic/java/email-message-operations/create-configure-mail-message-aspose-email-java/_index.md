@@ -48,10 +48,6 @@ url: /ar/java/email-message-operations/create-configure-mail-message-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إرسال البريد الإلكتروني باستخدام Java ومكتبة Aspose.Email
 
 ## مقدمة
@@ -236,11 +232,3 @@ try {
 - [تكوين خادم SMTP Java باستخدام Aspose.Email لـ Java](/email/java/configuring-smtp-servers/)
 - [كيفية تكوين خوادم SMTP متعددة باستخدام Aspose.Email لـ Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
 - [إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل باستخدام SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Tugas Tahunan yang Berulang Menggunakan Aspose.Email untuk .NET
 
 Mengotomatiskan tugas tahunan dapat menghemat waktu dan mencegah tenggat waktu terlewati. Dalam tutorial ini, Anda akan mempelajari cara menyiapkan tugas berulang tahunan menggunakan Aspose.Email untuk .NET.
@@ -145,20 +140,20 @@ Jelajahi fungsionalitas Aspose.Email lebih lanjut atau coba integrasikan dengan 
 
 ## Bagian FAQ
 
-1. **Bisakah saya mengubah frekuensi pengulangan?**
-   Ya, sesuaikan `Period` properti dalam pola pengulangan untuk mengatur frekuensi yang berbeda.
+**Bisakah saya mengubah frekuensi pengulangan?**  
+Ya, sesuaikan `Period` properti dalam pola pengulangan untuk mengatur frekuensi yang berbeda.
 
-2. **Bagaimana jika zona waktu saya berubah?**
-   Perbarui `localZone` dan menghitung ulang rentang waktu untuk mencerminkan pengaturan tanggal dan waktu yang akurat.
+**Bagaimana jika zona waktu saya berubah?**  
+Perbarui `localZone` dan menghitung ulang rentang waktu untuk mencerminkan pengaturan tanggal dan waktu yang akurat.
 
-3. **Bagaimana cara menghentikan tugas yang berulang?**
-   Ubah `EndType` properti atau menghapus tugas dari sistem penyimpanan Anda.
+**Bagaimana cara menghentikan tugas yang berulang?**  
+Ubah `EndType` properti atau menghapus tugas dari sistem penyimpanan Anda.
 
-4. **Apakah Aspose.Email .NET gratis untuk digunakan?**
-   Tersedia untuk uji coba gratis, tetapi penggunaan komersial memerlukan pembelian lisensi.
+**Apakah Aspose.Email .NET gratis untuk digunakan?**  
+Tersedia untuk uji coba gratis, tetapi penggunaan komersial memerlukan pembelian lisensi.
 
-5. **Bisakah ini diintegrasikan dengan sistem lain?**
-   Ya, dapat digunakan bersama CRM dan alat manajemen proyek untuk penjadwalan tugas yang komprehensif.
+**Bisakah ini diintegrasikan dengan sistem lain?**  
+Ya, dapat digunakan bersama CRM dan alat manajemen proyek untuk penjadwalan tugas yang komprehensif.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ Jelajahi fungsionalitas Aspose.Email lebih lanjut atau coba integrasikan dengan 
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Panduan lengkap ini akan membantu Anda menyiapkan tugas rutin tahunan dengan Aspose.Email untuk .NET secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

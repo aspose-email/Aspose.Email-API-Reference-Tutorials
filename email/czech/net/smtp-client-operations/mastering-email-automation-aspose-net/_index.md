@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak automatizovat správu e-mailů na serveru Exchange pomocí Aspose.Email pro .NET. Tato příručka se zabývá inicializací, výpisem zpráv a ukládáním e-mailů do paměťových streamů."
-"title": "Zvládnutí automatizace e-mailů s Aspose.Email pro .NET&#58; Průvodce operacemi s SMTP klientem"
+"title": "Zvládnutí automatizace e-mailů s Aspose.Email pro .NET: Průvodce operacemi s SMTP klientem"
 "url": "/cs/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace e-mailů s Aspose.Email pro .NET: Komplexní průvodce operacemi s SMTP klientem
 
 ## Zavedení
@@ -161,11 +156,3 @@ Tento tutoriál se zabýval základy používání Aspose.Email pro .NET ke spr�
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí automatizace e-mailů s Aspose.Email pro .NET. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

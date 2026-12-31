@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Zvládněte vyhledávání e-mailů pomocí Aspose.Email pro .NET. Naučte se připojit a dotazovat se na server IMAP, filtrovat e-maily podle data, odesílatele nebo domény a optimalizovat výkon."
-"title": "Ultimátní průvodce&#58; Načítání e-mailů pomocí Aspose.Email pro .NET s klientskými operacemi IMAP"
+"title": "Ultimátní průvodce: Načítání e-mailů pomocí Aspose.Email pro .NET s klientskými operacemi IMAP"
 "url": "/cs/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vyhledávání e-mailů s Aspose.Email pro .NET: Váš dokonalý průvodce klientem IMAP a dotazováním
 
 ## Zavedení
@@ -218,11 +213,3 @@ Prozkoumejte dále integrací dalších funkcí Aspose.Email nebo se ponořte do
    - Pro efektivní správu zdrojů používejte dávkové zpracování a efektivní struktury dotazů.
 4. **Jaké jsou alternativy k Aspose.Email pro vyhledávání e-mailů v .NET?**
    - Zvažte knihovny jako MailKit nebo System.Net.Mail, ale Aspose.Email nabízí širší funkcionalitu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Java에서 Aspose.Email을 사용하여 PST 파일 암호 보호를 프로그래밍 방식으로 검사하고 검증하는 방법을 알아보고 안전한 이메일 데이터 관리를 보장합니다."
-"title": "Aspose.Email for Java를 사용하여 PST 비밀번호 보호 확인하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for Java를 사용하여 PST 비밀번호 보호 확인하기: 완벽한 가이드"
 "url": "/ko/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 사용하여 PST 암호 보호 확인에 대한 포괄적인 가이드
 
 ## 소개
@@ -171,16 +166,20 @@ PST 파일 생성이나 수정, 메시지 추출 등 Aspose.Email이 제공하�
 
 ## FAQ 섹션
 
-1. **PST 파일이 암호로 보호되어 있는지 확인하는 목적은 무엇입니까?**
-   - 데이터 보안을 보장하고 이메일 보관소에 대한 접근 제어 조치를 검증합니다.
-2. **디렉토리에 있는 여러 PST 파일을 어떻게 처리합니까?**
-   - Java의 파일 처리 기능을 사용하여 파일을 반복하고 각 파일에 동일한 논리를 적용합니다.
-3. **Aspose.Email은 PST 파일 내의 암호화된 이메일을 처리할 수 있나요?**
-   - 네, 이메일 저장 및 암호화의 다양한 측면을 관리할 수 있습니다.
-4. **만약 내가 어떻게 해야 하나요? `isPasswordValid()` false를 반환하나요?**
-   - 비밀번호 입력을 확인하거나 PST 파일이 다른 메커니즘으로 보호되는지 확인하세요.
-5. **Java용 Aspose.Email에 대한 추가 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 공식 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
+**PST 파일이 암호로 보호되어 있는지 확인하는 목적은 무엇입니까?**  
+데이터 보안을 보장하고 이메일 보관소에 대한 접근 제어 조치를 검증합니다.
+
+**디렉토리에 있는 여러 PST 파일을 어떻게 처리합니까?**  
+Java의 파일 처리 기능을 사용하여 파일을 반복하고 각 파일에 동일한 논리를 적용합니다.
+
+**Aspose.Email은 PST 파일 내의 암호화된 이메일을 처리할 수 있나요?**  
+네, 이메일 저장 및 암호화의 다양한 측면을 관리할 수 있습니다.
+
+**만약 내가 어떻게 해야 하나요? `isPasswordValid()` false를 반환하나요?**  
+비밀번호 입력을 확인하거나 PST 파일이 다른 메커니즘으로 보호되는지 확인하세요.
+
+**Java용 Aspose.Email에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 공식 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
 
 ## 자원
 
@@ -190,11 +189,3 @@ PST 파일 생성이나 수정, 메시지 추출 등 Aspose.Email이 제공하�
 - **무료 체험**: 제한 없이 기능을 탐색하려면 무료 체험판을 시작하세요. [여기](https://releases.aspose.com/email/java/).
 - **임시 면허**: 이것을 통해 연장된 평가 기간을 신청하세요. [링크](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움이 필요하면 가입하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

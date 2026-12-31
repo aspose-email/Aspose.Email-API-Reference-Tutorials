@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando o Google OAuth no .NET: Acesse as configurações do Gmail com segurança usando Aspose.Email
 
 ## Introdução
@@ -172,19 +167,15 @@ Neste tutorial, exploramos como implementar o Google OAuth no .NET usando Aspose
 Mergulhe mais fundo visitando o [Documentação Aspose](https://reference.aspose.com/email/net/) para desbloquear mais usos potenciais e recursos avançados. Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - É uma biblioteca que simplifica o gerenciamento de e-mail em aplicativos .NET, oferecendo integração perfeita com vários protocolos e serviços de e-mail.
-2. **Como lidar com tokens de acesso expirados?**
-   - Use o token de atualização para obter novos tokens de acesso sem exigir reautenticação do usuário.
-3. **Esta configuração pode ser usada para contas que não sejam do Gmail?**
-   - Sim, embora você precise garantir a compatibilidade configurando as credenciais do OAuth adequadamente para outros provedores de e-mail.
-4. **Quais são os problemas comuns com o Google OAuth no .NET?**
-   - Os desafios comuns incluem configuração incorreta do cliente e tratamento de expiração de token.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca que simplifica o gerenciamento de e-mail em aplicativos .NET, oferecendo integração perfeita com vários protocolos e serviços de e-mail.
 
-{{< /blocks/products/pf/main-container >}}
+**Como lidar com tokens de acesso expirados?**  
+Use o token de atualização para obter novos tokens de acesso sem exigir reautenticação do usuário.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Esta configuração pode ser usada para contas que não sejam do Gmail?**  
+Sim, embora você precise garantir a compatibilidade configurando as credenciais do OAuth adequadamente para outros provedores de e-mail.
 
-{{< blocks/products/products-backtop-button >}}
+**Quais são os problemas comuns com o Google OAuth no .NET?**  
+Os desafios comuns incluem configuração incorreta do cliente e tratamento de expiração de token.

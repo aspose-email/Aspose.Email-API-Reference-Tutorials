@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak PST dosyalarını nasıl etkili bir şekilde oluşturacağınızı, yöneteceğinizi ve arayacağınızı öğrenin. E-posta iş akışlarınızı sorunsuz bir şekilde otomatikleştirin."
-"title": "Aspose.Email ile .NET PST Dosya Yönetiminde Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile .NET PST Dosya Yönetiminde Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET PST Dosya Yönetiminde Ustalaşın
 
 ## giriiş
@@ -90,11 +85,4 @@ Gelen Kutusu klasörü olan yeni bir PST dosyası oluşturmak için Aspose.Email
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

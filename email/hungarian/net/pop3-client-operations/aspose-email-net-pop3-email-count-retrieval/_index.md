@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail számláló lekérése az Aspose.Email .NET segítségével POP3 használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -77,11 +72,4 @@ Egy e-mail szerverhez való csatlakozás és az e-mail számlálók lekérése a
 Hozz létre egy példányt a következőből: `Pop3Client` a POP3-kiszolgáló adataival:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

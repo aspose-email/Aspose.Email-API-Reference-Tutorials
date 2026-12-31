@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET&#58; Step-by-Step Guide to Setting Up an IMAP Client and Folder Management"
+title: "Aspose.Email .NET: Step-by-Step Guide to Setting Up an IMAP Client and Folder Management"
 description: "Learn how to set up Aspose.Email for .NET's IMAP client, manage email folders efficiently, and optimize your .NET applications with this comprehensive guide."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Implementing Aspose.Email .NET: Setting Up an IMAP Client & Managing Email Folders
 
 ## Introduction
@@ -173,11 +168,3 @@ A: Common challenges include incorrect server configurations, authentication pro
 - **Free Trial**: [Try Aspose.Email for Free](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Email Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

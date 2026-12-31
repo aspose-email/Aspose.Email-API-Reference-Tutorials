@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή κειμένου HTML ως απλού κειμένου χρησιμοποιώντας το Aspose.Email .NET για επεξεργασία δεδομένων email
 
 ## Εισαγωγή
@@ -149,11 +144,3 @@ string body_without_url = mail.GetHtmlBodyText(false); // 'false' για εξα�
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Email .NET σήμερα και βελτιστοποιήστε τις εργασίες επεξεργασίας email σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

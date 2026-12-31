@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için Outlook PST ve OST Dosya İşlemleri Eğitimleri
 
 Kapsamlı Aspose.Email Java eğitimlerimizi kullanarak Microsoft Outlook depolama dosyalarıyla çalışmayı öğrenin. Bu ayrıntılı kılavuzlar, PST ve OST dosyalarının nasıl oluşturulacağını, yükleneceğini ve düzenleneceğini, iletilerin nasıl çıkarılacağını ve kaydedileceğini, klasörlerin ve alt klasörlerin nasıl yönetileceğini ve Outlook veri depolarında programatik olarak gelişmiş işlemlerin nasıl gerçekleştirileceğini gösterir. Her eğitim, Outlook kişisel depolama dosyalarını etkili bir şekilde işleyebilen ve yönetebilen uygulamalar oluşturmanıza yardımcı olan yaygın PST/OST senaryoları için çalışan Java kod örnekleri içerir.
@@ -96,11 +91,3 @@ Aspose.Email for Java kullanarak Outlook PST dosyaları arasında sorunsuz bir �
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

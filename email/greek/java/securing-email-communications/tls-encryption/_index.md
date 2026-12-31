@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση TLS με Aspose.Email
-
 
 Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε στη διαδικασία εφαρμογής της κρυπτογράφησης TLS (Transport Layer Security) χρησιμοποιώντας το ευέλικτο Aspose.Email για Java API. Η κρυπτογράφηση TLS διασφαλίζει ασφαλή και ιδιωτική επικοινωνία μέσω email, προστατεύοντας τα ευαίσθητα στοιχεία σας.
 
@@ -87,11 +80,3 @@
 ---
 
 Αυτός ο οδηγός βήμα προς βήμα, μαζί με αποσπάσματα πηγαίου κώδικα και συχνές ερωτήσεις, θα σας βοηθήσει να εφαρμόσετε την κρυπτογράφηση TLS με το Aspose.Email για Java χωρίς κόπο. Προστατέψτε την επικοινωνία μέσω email με την ισχυρή ασφάλεια που παρέχει η κρυπτογράφηση TLS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Management in Java mit der Aspose.Email-Bibliothek meistern
 
 ## Einführung
@@ -224,13 +219,3 @@ public class SaveAsMHTM {
 
 ### Abschluss
 In diesem Leitfaden haben wir untersucht, wie Sie E-Mail-Formate wie EML und MSG mit Aspose.Email für Java effizient verwalten können. Wir haben das Laden und Speichern von E-Mails unter Beibehaltung wichtiger Funktionen wie Anhängen und Originalgrenzen, die Konvertierung zwischen Formaten und sogar die Darstellung von Nachrichten im MHTML-Format für die Webanzeige behandelt. Mit diesen Schritten können Sie erweiterte E-Mail-Verwaltungsfunktionen nahtlos in Ihre Java-Anwendungen integrieren.
-
-**Keyword-Empfehlungen**: „Aspose.Email für Java“, „EML-zu-MSG-Konvertierung“, „E-Mail-Dateiverwaltung in Java“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 메시지를 만들고 구성하는 방법
 
 ## 소개
@@ -186,20 +181,20 @@ Aspose.Email을 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - Visual Studio에서 NuGet 패키지 관리자 또는 .NET CLI 명령을 사용하세요. `dotnet add package Aspose.Email`.
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+Visual Studio에서 NuGet 패키지 관리자 또는 .NET CLI 명령을 사용하세요. `dotnet add package Aspose.Email`.
 
-2. **EML이 아닌 다른 형식으로 이메일을 저장할 수 있나요?**
-   - 네, Aspose.Email은 MSG, MHTML 등을 지원합니다.
+**EML이 아닌 다른 형식으로 이메일을 저장할 수 있나요?**  
+네, Aspose.Email은 MSG, MHTML 등을 지원합니다.
 
-3. **EML 파일 형식이란 무엇인가요?**
-   - EML은 대부분의 이메일 클라이언트에서 읽을 수 있는 이메일 메시지를 저장하는 형식입니다.
+**EML 파일 형식이란 무엇인가요?**  
+EML은 대부분의 이메일 클라이언트에서 읽을 수 있는 이메일 메시지를 저장하는 형식입니다.
 
-4. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리와 효율적인 메모리 관리 관행을 고려해보세요.
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리와 효율적인 메모리 관리 관행을 고려해보세요.
 
-5. **Aspose.Email에 라이선스 비용이 있나요?**
-   - 무료 체험판을 이용할 수 있으며, 모든 기능을 사용하려면 구매 옵션도 제공됩니다.
+**Aspose.Email에 라이선스 비용이 있나요?**  
+무료 체험판을 이용할 수 있으며, 모든 기능을 사용하려면 구매 옵션도 제공됩니다.
 
 ## 자원
 
@@ -209,11 +204,3 @@ Aspose.Email을 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 - [무료 체험판 다운로드](https://releases.aspose.com/email/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

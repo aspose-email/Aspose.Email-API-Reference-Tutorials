@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Odesílání žádostí o schůzku EWS pomocí Aspose.Email .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -74,11 +69,4 @@ Vytváření a odesílání žádostí o schůzku prostřednictvím EWS zahrnuje
 Začněte tím, že si domluvíte schůzku:
 ```csharp
 // Inicializace klienta EWS\IEWSClient = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

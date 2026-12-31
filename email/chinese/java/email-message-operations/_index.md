@@ -34,11 +34,6 @@ url: /zh/java/email-message-operations/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 转换电子邮件格式（Java）
 
 在本综合指南中，您将了解如何使用强大的 Aspose.Email for Java 库 **转换电子邮件格式（Java）**。无论是需要将旧版 MSG 文件迁移到现代 EML，生成用于网页存档的 MHTML 预览，还是批量处理数千条消息，本教程都将一步步引导您完成从加载消息到保存为新格式的全过程。
@@ -159,20 +154,12 @@ A: 当然可以。`MailMessage` 对象会保留 `DateSent` 和 `DateReceived` �
 **Q: 生产环境有哪些许可证选项？**  
 A: Aspose 提供永久、订阅和临时许可证；临时许可证足以满足评估和短期项目的需求。
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest stable)  
-**Author:** Aspose
+**最后更新：** 2026-05-23  
+**测试环境：** Aspose.Email for Java 24.12 (latest stable)  
+**作者：** Aspose
 
 ## 相关教程
 
 - [将 EML 转换为 MSG 的 Aspose.Email for Java – 指南](/email/java/email-conversion-rendering/)
 - [使用 Aspose.Email for Java 加载电子邮件的最佳实践&#58; 综合指南](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Aspose.Email for Java 邮件操作教程](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

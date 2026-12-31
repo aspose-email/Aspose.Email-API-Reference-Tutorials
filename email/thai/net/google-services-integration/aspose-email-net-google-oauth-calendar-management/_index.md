@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมสำหรับการนำ Aspose.Email ไปใช้กับ .NET: การจัดการ Google Calendars ด้วย OAuth
 
 ## การแนะนำ
@@ -162,20 +157,20 @@ Install-Package Aspose.Email
 
 ## ส่วนคำถามที่พบบ่อย
 
-1. **Aspose.Email สำหรับ .NET คืออะไร?**
-   - ไลบรารีที่ให้ฟังก์ชันการจัดการอีเมล รวมถึงการตรวจสอบสิทธิ์ OAuth และการจัดการปฏิทิน Google
+**Aspose.Email สำหรับ .NET คืออะไร?**  
+ไลบรารีที่ให้ฟังก์ชันการจัดการอีเมล รวมถึงการตรวจสอบสิทธิ์ OAuth และการจัดการปฏิทิน Google
 
-2. **ฉันจะได้รับโทเค็นรีเฟรชได้อย่างไร**
-   - ใช้ `GoogleOAuthHelper.GetAccessToken` วิธีการดึงข้อมูลการเข้าถึงและการรีเฟรชโทเค็น
+**ฉันจะได้รับโทเค็นรีเฟรชได้อย่างไร**  
+ใช้ `GoogleOAuthHelper.GetAccessToken` วิธีการดึงข้อมูลการเข้าถึงและการรีเฟรชโทเค็น
 
-3. **ฉันสามารถอัปเดตปฏิทินหลายรายการพร้อมกันได้ไหม**
-   - แม้ว่า Aspose.Email จัดการปฏิทินหนึ่งรายการต่อการดำเนินการหนึ่งรายการ แต่คุณสามารถวนซ้ำผ่าน ID ปฏิทินเพื่ออัปเดตเป็นชุดได้
+**ฉันสามารถอัปเดตปฏิทินหลายรายการพร้อมกันได้ไหม**  
+แม้ว่า Aspose.Email จัดการปฏิทินหนึ่งรายการต่อการดำเนินการหนึ่งรายการ แต่คุณสามารถวนซ้ำผ่าน ID ปฏิทินเพื่ออัปเดตเป็นชุดได้
 
-4. **ฉันควรทำอย่างไรหากโทเค็นการเข้าถึงของฉันหมดอายุ?**
-   - ใช้โทเค็นการรีเฟรชเพื่อรับโทเค็นการเข้าถึงใหม่โดยเรียก `GoogleOAuthHelper.GetAccessToken` อีกครั้ง.
+**ฉันควรทำอย่างไรหากโทเค็นการเข้าถึงของฉันหมดอายุ?**  
+ใช้โทเค็นการรีเฟรชเพื่อรับโทเค็นการเข้าถึงใหม่โดยเรียก `GoogleOAuthHelper.GetAccessToken` อีกครั้ง.
 
-5. **ฉันสามารถหาตัวอย่างฟีเจอร์ของ Aspose.Email เพิ่มเติมได้ที่ไหน**
-   - เยี่ยมชม [เอกสารประกอบ Aspose](https://reference.aspose.com/email/net/) สำหรับคำแนะนำและตัวอย่างโค้ดที่ครอบคลุม
+**ฉันสามารถหาตัวอย่างฟีเจอร์ของ Aspose.Email เพิ่มเติมได้ที่ไหน**  
+เยี่ยมชม [เอกสารประกอบ Aspose](https://reference.aspose.com/email/net/) สำหรับคำแนะนำและตัวอย่างโค้ดที่ครอบคลุม
 
 ## ทรัพยากร
 
@@ -185,11 +180,3 @@ Install-Package Aspose.Email
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรี [ที่นี่](https://releases-aspose.com/email/net/).
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เยี่ยมชมฟอรัม Aspose เพื่อรับการสนับสนุนได้ที่ [ลิงค์นี้](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

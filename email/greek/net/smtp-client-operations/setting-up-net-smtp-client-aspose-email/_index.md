@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε ένα πρόγραμμα-πελάτη SMTP .NET με το Aspose.Email: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ SmtpClient client = new SmtpClient("smtp.domain.com", 25);
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Τώρα που είστε εξοπλισμένοι με τις γνώσεις και τα εργαλεία, ξεκινήστε την εφαρμογή του Aspose.Email στα έργα .NET σας για απρόσκοπτη ενσωμάτωση email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

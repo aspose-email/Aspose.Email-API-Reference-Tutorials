@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des e-mails au format HTML avec Aspose.Email
-
 
 ## Introduction
 
@@ -128,13 +121,3 @@ Oui, Aspose.Email pour Java convient à la création d'e-mails HTML simples et c
 Aspose.Email pour Java offre des fonctionnalités de gestion des notifications d'état de livraison (DSN) et de suivi des e-mails. Vous pouvez implémenter une logique pour suivre les ouvertures, les retours et autres événements liés à la livraison.
 ### Où puis-je trouver des ressources et de la documentation supplémentaires pour Aspose.Email pour Java ?
 Vous pouvez trouver une documentation complète, des tutoriels et des exemples sur la page de documentation de l'API Aspose.Email pour Java : [Documentation de l'API Aspose.Email pour Java](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

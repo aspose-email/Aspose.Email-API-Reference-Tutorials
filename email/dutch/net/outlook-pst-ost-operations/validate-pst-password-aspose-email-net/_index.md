@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u wachtwoorden in wachtwoordbeveiligde PST-bestanden kunt controleren en valideren met Aspose.Email voor .NET, zodat u uw e-mails veilig kunt beheren."
-"title": "Hoe u PST-wachtwoorden kunt valideren met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u PST-wachtwoorden kunt valideren met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-wachtwoorden valideren met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -141,16 +136,20 @@ Voor verdere verkenning kunt u de documentatie van Aspose.Email verder bestudere
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als het pad naar het PST-bestand onjuist is?**
-   - Ervoor zorgen `dataDir` verwijst naar de juiste map waar uw PST-bestanden zijn opgeslagen.
-2. **Hoe los ik problemen met wachtwoordvalidatie op?**
-   - Controleer het opgegeven wachtwoord nogmaals en zorg ervoor dat het overeenkomt met het wachtwoord in het PST-bestand.
-3. **Kan deze methode grote PST-bestanden efficiënt verwerken?**
-   - Ja, Aspose.Email is geoptimaliseerd voor het verwerken van grote bestanden. Houd echter wel het geheugengebruik in prestatiekritieke toepassingen in de gaten.
-4. **Is er een gratis versie van Aspose.Email beschikbaar?**
-   - Er is een proefversie beschikbaar waarmee u de mogelijkheden van de bibliotheek kunt testen voordat u tot aanschaf overgaat.
-5. **Waar kan ik meer informatie vinden over .NET-e-mailbeheer met Aspose?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en voorbeelden.
+**Wat moet ik doen als het pad naar het PST-bestand onjuist is?**  
+Ervoor zorgen `dataDir` verwijst naar de juiste map waar uw PST-bestanden zijn opgeslagen.
+
+**Hoe los ik problemen met wachtwoordvalidatie op?**  
+Controleer het opgegeven wachtwoord nogmaals en zorg ervoor dat het overeenkomt met het wachtwoord in het PST-bestand.
+
+**Kan deze methode grote PST-bestanden efficiënt verwerken?**  
+Ja, Aspose.Email is geoptimaliseerd voor het verwerken van grote bestanden. Houd echter wel het geheugengebruik in prestatiekritieke toepassingen in de gaten.
+
+**Is er een gratis versie van Aspose.Email beschikbaar?**  
+Er is een proefversie beschikbaar waarmee u de mogelijkheden van de bibliotheek kunt testen voordat u tot aanschaf overgaat.
+
+**Waar kan ik meer informatie vinden over .NET-e-mailbeheer met Aspose?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 
@@ -160,11 +159,3 @@ Voor verdere verkenning kunt u de documentatie van Aspose.Email verder bestudere
 - **Gratis proefperiode:** [Probeer Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

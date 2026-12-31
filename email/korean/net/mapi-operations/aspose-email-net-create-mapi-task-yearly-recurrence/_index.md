@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 연간 반복 MAPI 작업 만들기
 
 ## 소개
@@ -127,21 +122,18 @@ task.Save(filePath, TaskSaveFormat.Msg);
 - .NET용 Aspose.Email이 작업 관리 및 기타 분야에서 제공하는 추가 기능을 살펴보세요.
 **행동 촉구**: 다음 프로젝트에서 이 솔루션을 구현하여 작업 일정을 간소화해보세요!
 ## FAQ 섹션
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 이메일 메시지, 일정 및 작업을 조작할 수 있는 강력한 라이브러리입니다.
-2. **Aspose.Email의 라이선스 문제는 어떻게 처리하나요?**
-   - 무료 체험판으로 시작하거나 테스트 단계에서는 모든 기능을 사용할 수 있는 임시 라이선스를 구입하세요.
-3. **Windows가 아닌 환경에서도 사용할 수 있나요?**
-   - 네, Aspose.Email은 크로스 플랫폼으로 Linux와 Windows에서도 작동합니다.
-4. **예상대로 반복 패턴이 적용되지 않으면 어떻게 되나요?**
-   - 다시 한번 확인하세요 `DayOfMonth` 그리고 `MonthOfYear` 의도한 일정과 일치하도록 설정을 변경하세요.
-5. **MapiTasks에 대한 더 많은 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Email 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 API 참조를 확인하세요.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 이메일 메시지, 일정 및 작업을 조작할 수 있는 강력한 라이브러리입니다.
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email의 라이선스 문제는 어떻게 처리하나요?**  
+무료 체험판으로 시작하거나 테스트 단계에서는 모든 기능을 사용할 수 있는 임시 라이선스를 구입하세요.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Windows가 아닌 환경에서도 사용할 수 있나요?**  
+네, Aspose.Email은 크로스 플랫폼으로 Linux와 Windows에서도 작동합니다.
 
-{{< blocks/products/products-backtop-button >}}
+**예상대로 반복 패턴이 적용되지 않으면 어떻게 되나요?**  
+다시 한번 확인하세요 `DayOfMonth` 그리고 `MonthOfYear` 의도한 일정과 일치하도록 설정을 변경하세요.
+
+**MapiTasks에 대한 더 많은 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Email 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 API 참조를 확인하세요.

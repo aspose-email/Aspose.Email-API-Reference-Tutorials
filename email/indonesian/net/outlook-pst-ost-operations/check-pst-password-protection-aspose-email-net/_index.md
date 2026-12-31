@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memeriksa apakah file PST dilindungi kata sandi menggunakan Aspose.Email untuk .NET. Amankan data email Anda dengan panduan langkah demi langkah ini."
-"title": "Cara Memeriksa Proteksi Kata Sandi PST Menggunakan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Cara Memeriksa Proteksi Kata Sandi PST Menggunakan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memeriksa Proteksi Kata Sandi PST Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -125,16 +120,21 @@ Anda telah mempelajari cara menerapkan fitur yang memeriksa perlindungan kata sa
 Untuk lebih meningkatkan keterampilan Anda, jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Email dan integrasikan ke dalam proyek Anda.
 
 ## Bagian FAQ
-1. **Apa itu berkas PST?**
-   - File Tabel Penyimpanan Pribadi (PST) menyimpan semua item dalam Microsoft Outlook, termasuk email, kontak, dan acara kalender.
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan .NET CLI atau Manajer Paket untuk menambahkan paket Aspose.Email ke proyek Anda.
-3. **Dapatkah saya menggunakan fitur ini dalam aplikasi komersial?**
-   - Ya, Anda dapat memanfaatkan fitur Aspose.Email dalam aplikasi komersial dengan lisensi yang sesuai.
-4. **Apa yang harus saya lakukan jika berkas PST saya tidak dapat dibuka?**
-   - Pastikan jalur berkas sudah benar dan periksa apakah ada masalah izin baca pada sistem Anda.
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi forum Aspose untuk dukungan komunitas atau hubungi layanan pelanggan mereka untuk bantuan.
+
+**Apa itu berkas PST?**  
+File Tabel Penyimpanan Pribadi (PST) menyimpan semua item dalam Microsoft Outlook, termasuk email, kontak, dan acara kalender.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan .NET CLI atau Manajer Paket untuk menambahkan paket Aspose.Email ke proyek Anda.
+
+**Dapatkah saya menggunakan fitur ini dalam aplikasi komersial?**  
+Ya, Anda dapat memanfaatkan fitur Aspose.Email dalam aplikasi komersial dengan lisensi yang sesuai.
+
+**Apa yang harus saya lakukan jika berkas PST saya tidak dapat dibuka?**  
+Pastikan jalur berkas sudah benar dan periksa apakah ada masalah izin baca pada sistem Anda.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi forum Aspose untuk dukungan komunitas atau hubungi layanan pelanggan mereka untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi lebih banyak fitur yang dit
 - **Mendukung:** [Forum Aspose - Dukungan Email](https://forum.aspose.com/c/email/10)
 
 Panduan lengkap ini akan membantu Anda mengelola dan mengamankan file PST secara efisien menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

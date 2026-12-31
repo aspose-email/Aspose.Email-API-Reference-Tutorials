@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và gửi tệp EML dễ dàng bằng Aspose.Email cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để tích hợp chức năng email vào ứng dụng .NET của bạn."
-"title": "Cách tải và gửi tệp EML bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách tải và gửi tệp EML bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và gửi tệp EML bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -165,20 +160,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý tệp đính kèm khi tải tệp EML như thế nào?**
-   - Sử dụng `MailMessage.Attachments` Thuộc tính quản lý tệp đính kèm.
+**Tôi phải xử lý tệp đính kèm khi tải tệp EML như thế nào?**  
+Sử dụng `MailMessage.Attachments` Thuộc tính quản lý tệp đính kèm.
 
-2. **Aspose.Email có thể hỗ trợ các định dạng email khác ngoài EML không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm MSG và MHT.
+**Aspose.Email có thể hỗ trợ các định dạng email khác ngoài EML không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm MSG và MHT.
 
-3. **Nếu máy chủ SMTP của tôi yêu cầu SSL/TLS thì sao?**
-   - Cấu hình của bạn `SmtpClient` với các thiết lập bảo mật phù hợp bằng cách sử dụng `client.SecurityOptions`.
+**Nếu máy chủ SMTP của tôi yêu cầu SSL/TLS thì sao?**  
+Cấu hình của bạn `SmtpClient` với các thiết lập bảo mật phù hợp bằng cách sử dụng `client.SecurityOptions`.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-5. **Một số lỗi thường gặp khi gửi email là gì và tôi có thể khắc phục chúng như thế nào?**
-   - Các vấn đề thường gặp bao gồm thông tin đăng nhập hoặc cài đặt máy chủ không chính xác. Đảm bảo tất cả cấu hình đều phù hợp với yêu cầu của nhà cung cấp SMTP của bạn.
+**Một số lỗi thường gặp khi gửi email là gì và tôi có thể khắc phục chúng như thế nào?**  
+Các vấn đề thường gặp bao gồm thông tin đăng nhập hoặc cài đặt máy chủ không chính xác. Đảm bảo tất cả cấu hình đều phù hợp với yêu cầu của nhà cung cấp SMTP của bạn.
 
 ## Tài nguyên
 
@@ -191,11 +186,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn toàn diện này, bạn đã được trang bị đầy đủ để bắt đầu tận dụng Aspose.Email cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

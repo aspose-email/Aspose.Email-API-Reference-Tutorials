@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε ένα πρόγραμμα-πελάτη IMAP με διακομιστή μεσολάβησης HTTP χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Βυθιστείτε στα έργα email σας με σιγουριά, αξιοποιώντας το Aspose.Email για .NET για να βελτιστοποιήσετε τις ροές εργασίας και να βελτιώσετε την ασφάλεια. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

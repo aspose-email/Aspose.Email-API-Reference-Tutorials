@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка и верификация электронной почты
-
 
 ## Введение
 
@@ -31,11 +24,3 @@
 ## Учебники по проверке и верификации электронной почты
 ### [Методы проверки электронной почты в коде C#](./email-validation-techniques-in-csharp-code/)
 Узнайте, как эффективно проверять адреса электронной почты в C# с помощью Aspose.Email для .NET. Пошаговое руководство с исходным кодом. Повысьте точность данных и удобство для пользователей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

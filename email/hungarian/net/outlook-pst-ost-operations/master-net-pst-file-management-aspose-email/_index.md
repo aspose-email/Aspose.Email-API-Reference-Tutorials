@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET PST fájlkezelés elsajátítása az Aspose.Email segítségével
 
 ## Bevezetés
@@ -90,11 +85,4 @@ Az Aspose.Email könyvtár segítségével hozzon létre egy új PST fájlt egy 
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

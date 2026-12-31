@@ -55,10 +55,6 @@ url: /sv/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bilder i e‑post med Aspose.Email för Java
 
 Att bädda in bilder direkt i ett HTML‑mail gör inte bara meddelandet snyggt, det **minskar också storleken på e‑postbilagor** eftersom bilden blir en del av MIME‑kroppen snarare än en separat fil. I den här handledningen kommer du att lära dig hur du **skapar e‑post med bild**, bäddar in bilden med en CID‑referens och tillämpar bästa praxis‑tips för att **optimera bild för e‑post** så att den slutliga nyttolasten hålls väl under vanliga brevlådestak.
@@ -189,10 +185,3 @@ Lägg till varje bild som en separat bilaga, skapa en egen `LinkedResource` för
 - [Hantera storleksgräns för e‑postbilagor med Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Bygg och skicka e‑postbilagor med Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Hur man extraherar bilagor från msg‑filer med Aspose.Email för Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

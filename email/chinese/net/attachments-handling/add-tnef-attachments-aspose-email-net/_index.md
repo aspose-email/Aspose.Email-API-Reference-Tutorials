@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 将 TNEF 附件添加到电子邮件
 
 ## 介绍
@@ -124,16 +119,20 @@ Aspose.Email for .NET 适用于各种应用程序：
 
 ## 常见问题解答部分
 
-1. **我可以将此库用于其他电子邮件格式吗？**
-   - 是的，Aspose.Email 支持 MSG、MHT 等格式。
-2. **保存带有附件的电子邮件时常见问题有哪些？**
-   - 确保文件路径和权限正确，以避免访问错误。
-3. **如何有效地处理大型附件？**
-   - 直接传输附件以节省内存，而不是将它们完全加载到内存中。
-4. **Aspose.Email 是否与所有 .NET 版本兼容？**
-   - 它支持多种 .NET 框架；检查其最新的兼容性 [发布页面](https://releases。aspose.com/email/net/).
-5. **如果我的 TNEF 附件未保留，我该怎么办？**
-   - 仔细检查你的 `EmlSaveOptions` 配置以确保你已经设置 `FileCompatibilityMode` 正确。
+**我可以将此库用于其他电子邮件格式吗？**  
+是的，Aspose.Email 支持 MSG、MHT 等格式。
+
+**保存带有附件的电子邮件时常见问题有哪些？**  
+确保文件路径和权限正确，以避免访问错误。
+
+**如何有效地处理大型附件？**  
+直接传输附件以节省内存，而不是将它们完全加载到内存中。
+
+**Aspose.Email 是否与所有 .NET 版本兼容？**  
+它支持多种 .NET 框架；检查其最新的兼容性 [发布页面](https://releases。aspose.com/email/net/).
+
+**如果我的 TNEF 附件未保留，我该怎么办？**  
+仔细检查你的 `EmlSaveOptions` 配置以确保你已经设置 `FileCompatibilityMode` 正确。
 
 ## 资源
 
@@ -144,11 +143,3 @@ Aspose.Email for .NET 适用于各种应用程序：
 - [免费试用和临时许可证](https://releases.aspose.com/email/net/)
 
 与社区互动或寻求支持 [Aspose 论坛](https://forum.aspose.com/c/email/10) 如有任何疑问，欢迎垂询。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

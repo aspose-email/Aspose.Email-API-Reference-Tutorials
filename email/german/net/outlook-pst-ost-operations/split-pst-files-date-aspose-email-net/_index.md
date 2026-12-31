@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anleitung zum Aufteilen von PST-Dateien nach Datum mit Aspose.Email für .NET
 
 ## Einführung
@@ -171,16 +166,20 @@ Zur weiteren Erkundung können Sie mit zusätzlichen Abfragekriterien experiment
 
 ## FAQ-Bereich
 
-1. **Kann ich PST-Dateien nach anderen Kriterien als dem Datum aufteilen?**
-   - Ja, Aspose.Email unterstützt neben Daten verschiedene Filteroptionen, wie z. B. Absender und Betreff.
-2. **Wie gehe ich mit überlappenden Datumsbereichen in meinen Abfragen um?**
-   - Stellen Sie sicher, dass sich Ihre Datumsbereiche gegenseitig ausschließen, es sei denn, für bestimmte Anwendungsfälle ist eine absichtliche Überlappung erforderlich.
-3. **Was passiert, wenn der Ausgabeverzeichnispfad falsch ist?**
-   - Überprüfen Sie die Pfadsyntax noch einmal und stellen Sie sicher, dass sie vorhanden ist, oder erstellen Sie sie, bevor Sie den Aufteilungsvorgang ausführen.
-4. **Gibt es eine Begrenzung für die Anzahl der PST-Dateien, die aus einer einzelnen Aufteilung generiert werden können?**
-   - Die Anzahl der resultierenden Dateien hängt von Ihren Kriterien ab. Stellen Sie jedoch sicher, dass die Systemressourcen für die Verarbeitung mehrerer Ausgaben ausreichen.
-5. **Kann ich diese Methode auf PST-Dateien anwenden, die größer als 2 GB sind?**
-   - Ja, Aspose.Email verarbeitet große PST-Dateien effizient. Wenn jedoch Leistungsprobleme auftreten, sollten Sie in Erwägung ziehen, sie in kleinere Segmente aufzuteilen.
+**Kann ich PST-Dateien nach anderen Kriterien als dem Datum aufteilen?**  
+Ja, Aspose.Email unterstützt neben Daten verschiedene Filteroptionen, wie z. B. Absender und Betreff.
+
+**Wie gehe ich mit überlappenden Datumsbereichen in meinen Abfragen um?**  
+Stellen Sie sicher, dass sich Ihre Datumsbereiche gegenseitig ausschließen, es sei denn, für bestimmte Anwendungsfälle ist eine absichtliche Überlappung erforderlich.
+
+**Was passiert, wenn der Ausgabeverzeichnispfad falsch ist?**  
+Überprüfen Sie die Pfadsyntax noch einmal und stellen Sie sicher, dass sie vorhanden ist, oder erstellen Sie sie, bevor Sie den Aufteilungsvorgang ausführen.
+
+**Gibt es eine Begrenzung für die Anzahl der PST-Dateien, die aus einer einzelnen Aufteilung generiert werden können?**  
+Die Anzahl der resultierenden Dateien hängt von Ihren Kriterien ab. Stellen Sie jedoch sicher, dass die Systemressourcen für die Verarbeitung mehrerer Ausgaben ausreichen.
+
+**Kann ich diese Methode auf PST-Dateien anwenden, die größer als 2 GB sind?**  
+Ja, Aspose.Email verarbeitet große PST-Dateien effizient. Wenn jedoch Leistungsprobleme auftreten, sollten Sie in Erwägung ziehen, sie in kleinere Segmente aufzuteilen.
 
 ## Ressourcen
 
@@ -192,11 +191,3 @@ Zur weiteren Erkundung können Sie mit zusätzlichen Abfragekriterien experiment
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute mit Aspose.Email für .NET auf die Reise zu effizientem E-Mail-Management!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

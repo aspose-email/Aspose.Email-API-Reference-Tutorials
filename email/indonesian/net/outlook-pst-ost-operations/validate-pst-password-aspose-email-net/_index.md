@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memeriksa dan memvalidasi kata sandi pada file PST yang dilindungi kata sandi menggunakan Aspose.Email untuk .NET, guna memastikan manajemen email yang aman."
-"title": "Cara Memvalidasi Kata Sandi PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memvalidasi Kata Sandi PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memvalidasi Kata Sandi PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -141,16 +136,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami dokumentasi Aspose.
 
 ## Bagian FAQ
 
-1. **Bagaimana jika jalur file PST salah?**
-   - Memastikan `dataDir` menunjuk ke direktori yang benar tempat file PST Anda disimpan.
-2. **Bagaimana cara mengatasi kegagalan validasi kata sandi?**
-   - Periksa kembali kata sandi yang diberikan dan pastikan cocok dengan kata sandi yang ditetapkan pada berkas PST.
-3. **Bisakah metode ini menangani file PST besar secara efisien?**
-   - Ya, Aspose.Email dioptimalkan untuk menangani file besar; namun, pantau penggunaan memori dalam aplikasi yang penting bagi kinerja.
-4. **Apakah ada versi gratis Aspose.Email yang tersedia?**
-   - Versi uji coba tersedia untuk menguji kemampuan perpustakaan sebelum membeli.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang manajemen email .NET dengan Aspose?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan dan contoh yang lengkap.
+**Bagaimana jika jalur file PST salah?**  
+Memastikan `dataDir` menunjuk ke direktori yang benar tempat file PST Anda disimpan.
+
+**Bagaimana cara mengatasi kegagalan validasi kata sandi?**  
+Periksa kembali kata sandi yang diberikan dan pastikan cocok dengan kata sandi yang ditetapkan pada berkas PST.
+
+**Bisakah metode ini menangani file PST besar secara efisien?**  
+Ya, Aspose.Email dioptimalkan untuk menangani file besar; namun, pantau penggunaan memori dalam aplikasi yang penting bagi kinerja.
+
+**Apakah ada versi gratis Aspose.Email yang tersedia?**  
+Versi uji coba tersedia untuk menguji kemampuan perpustakaan sebelum membeli.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang manajemen email .NET dengan Aspose?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 
@@ -160,11 +159,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami dokumentasi Aspose.
 - **Uji Coba Gratis:** [Coba Aspose.Email Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

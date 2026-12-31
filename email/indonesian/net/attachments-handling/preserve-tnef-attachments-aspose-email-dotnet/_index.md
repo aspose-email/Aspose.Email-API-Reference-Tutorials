@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Lampiran TNEF dalam Pesan Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -124,16 +119,21 @@ Menyimpan lampiran TNEF dalam pesan email sangat penting bagi pengembang yang me
 Jelajahi fitur tambahan yang ditawarkan oleh Aspose.Email untuk .NET dan pertimbangkan untuk mengintegrasikannya ke dalam proyek Anda untuk meningkatkan fungsionalitas lebih lanjut.
 
 ## Bagian FAQ
-1. **Apa itu TNEF?**
-   - TNEF adalah singkatan dari Transport Neutral Encapsulation Format, yang terutama digunakan dalam email Outlook untuk merangkum lampiran.
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet seperti yang dijelaskan sebelumnya.
-3. **Dapatkah saya menggunakan uji coba gratis Aspose.Email?**
-   - Ya, unduh dan uji coba gratis dari situs web Aspose.
-4. **Apa yang harus saya lakukan jika lampiran masih hilang setelah menyetel PreserveTnefAttachments ke true?**
-   - Periksa ulang jalur direktori Anda dan pastikan semua konfigurasi diterapkan dengan benar.
-5. **Apakah ada alternatif untuk menggunakan Aspose.Email untuk menyimpan lampiran TNEF?**
-   - Sementara pustaka lain mungkin menawarkan fungsionalitas serupa, Aspose.Email menyediakan solusi komprehensif dengan dukungan dan dokumentasi yang kuat.
+
+**Apa itu TNEF?**  
+TNEF adalah singkatan dari Transport Neutral Encapsulation Format, yang terutama digunakan dalam email Outlook untuk merangkum lampiran.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet seperti yang dijelaskan sebelumnya.
+
+**Dapatkah saya menggunakan uji coba gratis Aspose.Email?**  
+Ya, unduh dan uji coba gratis dari situs web Aspose.
+
+**Apa yang harus saya lakukan jika lampiran masih hilang setelah menyetel PreserveTnefAttachments ke true?**  
+Periksa ulang jalur direktori Anda dan pastikan semua konfigurasi diterapkan dengan benar.
+
+**Apakah ada alternatif untuk menggunakan Aspose.Email untuk menyimpan lampiran TNEF?**  
+Sementara pustaka lain mungkin menawarkan fungsionalitas serupa, Aspose.Email menyediakan solusi komprehensif dengan dukungan dan dokumentasi yang kuat.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ Jelajahi fitur tambahan yang ditawarkan oleh Aspose.Email untuk .NET dan pertimb
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

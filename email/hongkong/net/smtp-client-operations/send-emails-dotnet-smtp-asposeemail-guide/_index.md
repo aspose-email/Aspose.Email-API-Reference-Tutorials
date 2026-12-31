@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 綜合指南：使用 Aspose.Email 在 .NET 中以程式設計方式傳送電子郵件
 
 ## 介紹
@@ -163,11 +158,3 @@ A5：當然！ Aspose.Email 與各種應用程式類型中使用的 .NET Framewo
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 透過本指南，您將能夠順利掌握使用 Aspose.Email 在 .NET 應用程式中實現電子郵件功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

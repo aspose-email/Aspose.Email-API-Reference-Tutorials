@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu tin nhắn trao đổi dưới dạng EML và MSG bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -182,12 +177,3 @@ A: Xác minh rằng URI và thư mục tin nhắn tồn tại và được chỉ
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/email/java/)
 - **Mua**: [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して ICS 形式で予定を作成し保存する
 
 ## 導入
@@ -145,16 +140,20 @@ Aspose.Email for .NET を使用して予定を作成し、保存する方法を�
 
 ## FAQセクション
 
-1. **予定を作成するときにタイムゾーンをどのように処理しますか?**
-   設定する `TimeZone` プロパティ使用 `TimeZoneInfo`。
-2. **一度で複数の参加者を追加できますか?**
-   はい、ループまたはコレクションを使用して複数の `MailAddress` オブジェクト。
-3. **ICS ファイルを保存する際にファイル パスが間違っている場合はどうなりますか?**
-   保存する前に、アプリケーションに必要な権限があることを確認し、ディレクトリが存在することを確認してください。
-4. **さまざまなカレンダー アプリとの互換性を確保するにはどうすればよいですか?**
-   ICS 標準に厳密に従い、可能な場合は複数のプラットフォームでテストします。
-5. **Aspose.Email は定期的な予定を処理できますか?**
-   はい、探検しましょう `RecurrencePattern` 繰り返しイベントを設定します。
+**予定を作成するときにタイムゾーンをどのように処理しますか?**  
+設定する `TimeZone` プロパティ使用 `TimeZoneInfo`。
+
+**一度で複数の参加者を追加できますか?**  
+はい、ループまたはコレクションを使用して複数の `MailAddress` オブジェクト。
+
+**ICS ファイルを保存する際にファイル パスが間違っている場合はどうなりますか?**  
+保存する前に、アプリケーションに必要な権限があることを確認し、ディレクトリが存在することを確認してください。
+
+**さまざまなカレンダー アプリとの互換性を確保するにはどうすればよいですか?**  
+ICS 標準に厳密に従い、可能な場合は複数のプラットフォームでテストします。
+
+**Aspose.Email は定期的な予定を処理できますか?**  
+はい、探検しましょう `RecurrencePattern` 繰り返しイベントを設定します。
 
 ## リソース
 - **ドキュメント:** [Aspose Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Aspose.Email for .NET を使用して予定を作成し、保存する方法を�
 - **無料トライアル:** [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

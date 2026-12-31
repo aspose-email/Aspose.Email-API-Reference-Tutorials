@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać zadaniami programu Outlook przy użyciu Aspose.Email dla .NET. Ten kompleksowy przewodnik obejmuje tworzenie, konfigurowanie i zarządzanie zadaniami MAPI w aplikacjach .NET."
-"title": "Opanuj zarządzanie zadaniami programu Outlook dzięki Aspose.Email dla .NET&#58; Twój kompletny przewodnik"
+"title": "Opanuj zarządzanie zadaniami programu Outlook dzięki Aspose.Email dla .NET: Twój kompletny przewodnik"
 "url": "/pl/net/calendar-appointments/manage-outlook-tasks-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania zadaniami programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -158,16 +153,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć i konfigurować zadani
 Gotowy na kolejny krok? Wdróż to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z ich instrukcjami, aby uzyskać tymczasową licencję.
-2. **Czy mogę zintegrować zarządzanie zadaniami z innymi systemami oprogramowania?**
-   - Tak, możesz używać interfejsów API do łączenia funkcjonalności Aspose.Email z systemami CRM lub ERP w celu automatyzacji tworzenia zadań i aktualizacji.
-3. **Jakie są najczęstsze błędy przy tworzeniu plików PST?**
-   - Typowe problemy obejmują błędy ścieżki pliku i problemy z uprawnieniami. Upewnij się, że Twoja aplikacja ma dostęp do zapisu w określonym katalogu.
-4. **Czy można zaktualizować istniejące zadanie MAPI?**
-   - Tak, możesz pobierać i modyfikować zadania, ładując je z pliku PST za pomocą `MapiMessage.Load` i aktualizowanie ich właściwości.
-5. **Jak efektywnie obsługiwać dużą liczbę zadań?**
-   - Rozważ przetwarzanie zadań w partiach i zoptymalizuj kod pod kątem operacji asynchronicznych, aby zwiększyć wydajność.
+
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z ich instrukcjami, aby uzyskać tymczasową licencję.
+
+**Czy mogę zintegrować zarządzanie zadaniami z innymi systemami oprogramowania?**  
+Tak, możesz używać interfejsów API do łączenia funkcjonalności Aspose.Email z systemami CRM lub ERP w celu automatyzacji tworzenia zadań i aktualizacji.
+
+**Jakie są najczęstsze błędy przy tworzeniu plików PST?**  
+Typowe problemy obejmują błędy ścieżki pliku i problemy z uprawnieniami. Upewnij się, że Twoja aplikacja ma dostęp do zapisu w określonym katalogu.
+
+**Czy można zaktualizować istniejące zadanie MAPI?**  
+Tak, możesz pobierać i modyfikować zadania, ładując je z pliku PST za pomocą `MapiMessage.Load` i aktualizowanie ich właściwości.
+
+**Jak efektywnie obsługiwać dużą liczbę zadań?**  
+Rozważ przetwarzanie zadań w partiach i zoptymalizuj kod pod kątem operacji asynchronicznych, aby zwiększyć wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Gotowy na kolejny krok? Wdróż to rozwiązanie w swoich projektach już dziś!
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

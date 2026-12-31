@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z serwerem Exchange przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -159,20 +154,20 @@ Spróbuj już dziś wdrożyć to połączenie w swoim projekcie i zobacz, jak mo
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Jest to biblioteka ułatwiająca automatyzację poczty e-mail na serwerach Exchange przy użyciu platformy .NET.
+**Czym jest Aspose.Email dla .NET?**  
+Jest to biblioteka ułatwiająca automatyzację poczty e-mail na serwerach Exchange przy użyciu platformy .NET.
 
-2. **Czy mogę używać Aspose.Email z różnymi wersjami .NET?**
-   - Tak, obsługuje .NET Framework i .NET Core/5+/6+.
+**Czy mogę używać Aspose.Email z różnymi wersjami .NET?**  
+Tak, obsługuje .NET Framework i .NET Core/5+/6+.
 
-3. **Czy potrzebuję połączenia internetowego, aby połączyć się z lokalnym serwerem Exchange?**
-   - Połączenie internetowe jest konieczne tylko wtedy, gdy serwer wymaga uwierzytelnienia przez sieć.
+**Czy potrzebuję połączenia internetowego, aby połączyć się z lokalnym serwerem Exchange?**  
+Połączenie internetowe jest konieczne tylko wtedy, gdy serwer wymaga uwierzytelnienia przez sieć.
 
-4. **Jak postępować w przypadku wygaśnięcia licencji Aspose.Email?**
-   - Odnów swoją licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy) zanim wygaśnie.
+**Jak postępować w przypadku wygaśnięcia licencji Aspose.Email?**  
+Odnów swoją licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy) zanim wygaśnie.
 
-5. **Jakie są najczęstsze problemy występujące podczas łączenia się z serwerem Exchange?**
-   - Do typowych problemów zaliczają się nieprawidłowe adresy URL serwerów, nieprawidłowe dane uwierzytelniające i problemy z łącznością sieciową.
+**Jakie są najczęstsze problemy występujące podczas łączenia się z serwerem Exchange?**  
+Do typowych problemów zaliczają się nieprawidłowe adresy URL serwerów, nieprawidłowe dane uwierzytelniające i problemy z łącznością sieciową.
 
 ## Zasoby
 
@@ -184,11 +179,3 @@ Spróbuj już dziś wdrożyć to połączenie w swoim projekcie i zobacz, jak mo
 - **Wsparcie:** [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Ten samouczek został zaprojektowany, aby pomóc Ci zacząć efektywnie, ale zawsze zapoznaj się z oficjalną dokumentacją, aby uzyskać bardziej szczegółowe wskazówki i aktualizacje. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

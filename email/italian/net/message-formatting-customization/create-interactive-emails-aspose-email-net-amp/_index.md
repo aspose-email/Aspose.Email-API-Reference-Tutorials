@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come creare email interattive e coinvolgenti utilizzando la tecnologia AMP di Aspose.Email per .NET. Migliora la tua strategia di email marketing con contenuti dinamici come animazioni, caroselli e moduli."
-"title": "Crea email interattive con Aspose.Email .NET AMP&#58; una guida completa"
+"title": "Crea email interattive con Aspose.Email .NET AMP: una guida completa"
 "url": "/it/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea email interattive con Aspose.Email .NET AMP: una guida completa
 
 ## Introduzione
@@ -301,11 +296,3 @@ Seguendo questa guida, puoi creare email AMP interattive e coinvolgenti utilizza
 - Sperimenta diversi componenti AMP per trovare quello più adatto alle tue campagne.
 - Testa le tue email su diversi dispositivi e client di posta elettronica per garantirne la compatibilità.
 - Monitora le metriche di coinvolgimento per misurare l'impatto delle tue e-mail interattive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

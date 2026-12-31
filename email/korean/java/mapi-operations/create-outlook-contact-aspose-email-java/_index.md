@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook 연락처를 효율적으로 만들고 관리하는 방법을 알아보세요. 코드 예제와 모범 사례를 바탕으로 단계별 가이드를 따라 해 보세요."
-"title": "Aspose.Email for Java를 사용하여 Outlook 연락처를 만드는 방법&#58; 단계별 가이드"
+"title": "Aspose.Email for Java를 사용하여 Outlook 연락처를 만드는 방법: 단계별 가이드"
 "url": "/ko/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Outlook 연락처를 만드는 방법: 포괄적인 가이드
 
 ## 소개
@@ -160,11 +155,3 @@ A5: Maven 또는 Gradle 종속성을 사용하여 프로젝트에 Aspose.Email�
 - **구입**: 라이센스를 구매하려면 방문하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 기능이 제한된 기능을 사용해 보세요. [무료 체험](https://releases.aspose.com/email/java/) 또는 임시 면허를 취득하세요 [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

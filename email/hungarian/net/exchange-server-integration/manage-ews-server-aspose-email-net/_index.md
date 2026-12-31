@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sajátítsa el az EWS-kezelést az Aspose.Email for .NET segítségével: Terjesztési listák csatlakoztatása és kezelése
 
 **Bevezetés**
@@ -178,16 +173,20 @@ A következő lépések közé tartozik az Aspose.Email fejlettebb funkcióinak 
 
 ## GYIK szekció
 
-1. **Mi az elsődleges célja az EWS szerverhez való csatlakozásnak az Aspose.Email használatával?**
-   - E-mailek és terjesztési listák programozott kezelése.
-2. **Listázhatom az összes e-mail mappát, nem csak a terjesztési listákat?**
-   - Igen, hasonló módszerek állnak rendelkezésre a különböző típusú e-mail adatok listázására.
-3. **Lehetséges egyéni tagokat törölni egy terjesztési listáról?**
-   - Bár ez az oktatóanyag a teljes listák törlését tárgyalja, az Aspose.Email a tagkezelési műveleteket is támogatja.
-4. **Mit tegyek, ha nem sikerül csatlakozni az EWS szerverhez?**
-   - Ellenőrizd a hitelesítő adataidat, a hálózati kapcsolatot és az esetlegesen hozzáférést zavaró tűzfalszabályokat.
-5. **Vannak-e teljesítménybeli változások a nagy terjesztési listák kezelésekor?**
-   - A teljesítmény optimalizálható kötegelt feldolgozással és aszinkron módszerekkel.
+**Mi az elsődleges célja az EWS szerverhez való csatlakozásnak az Aspose.Email használatával?**  
+E-mailek és terjesztési listák programozott kezelése.
+
+**Listázhatom az összes e-mail mappát, nem csak a terjesztési listákat?**  
+Igen, hasonló módszerek állnak rendelkezésre a különböző típusú e-mail adatok listázására.
+
+**Lehetséges egyéni tagokat törölni egy terjesztési listáról?**  
+Bár ez az oktatóanyag a teljes listák törlését tárgyalja, az Aspose.Email a tagkezelési műveleteket is támogatja.
+
+**Mit tegyek, ha nem sikerül csatlakozni az EWS szerverhez?**  
+Ellenőrizd a hitelesítő adataidat, a hálózati kapcsolatot és az esetlegesen hozzáférést zavaró tűzfalszabályokat.
+
+**Vannak-e teljesítménybeli változások a nagy terjesztési listák kezelésekor?**  
+A teljesítmény optimalizálható kötegelt feldolgozással és aszinkron módszerekkel.
 
 ## Erőforrás
 
@@ -197,11 +196,3 @@ A következő lépések közé tartozik az Aspose.Email fejlettebb funkcióinak 
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

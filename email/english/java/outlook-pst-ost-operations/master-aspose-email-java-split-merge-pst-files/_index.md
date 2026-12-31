@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email Java&#58; Split and Merge PST Files for Outlook Management"
+title: "Mastering Aspose.Email Java: Split and Merge PST Files for Outlook Management"
 description: "Learn how to efficiently split large Outlook PST files and merge multiple ones using Aspose.Email for Java, enhancing your email management process."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email Java: Splitting and Merging PST Files for Efficient Email Management
 
 ## Introduction
@@ -230,11 +225,3 @@ Explore more advanced features of Aspose.Email and consider integrating it with 
 ## FAQ Section
 **Q1: How do I ensure the merged PST is not corrupted?**
 A1: Always validate source PST files before merging. Use Aspose.Email's validation tools to check for errors or corruption.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

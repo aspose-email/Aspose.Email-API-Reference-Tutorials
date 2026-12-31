@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-maildistributielijsten efficiënt kunt beheren met Aspose.Email en EWS in .NET. Ga aan de slag met onze stapsgewijze handleiding."
-"title": "E-mailbeheer onder de knie krijgen&#58; verbinding maken met Exchange Web Services met Aspose.Email voor .NET"
+"title": "E-mailbeheer onder de knie krijgen: verbinding maken met Exchange Web Services met Aspose.Email voor .NET"
 "url": "/nl/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailbeheer onder de knie krijgen: verbinding maken met Exchange Web Services met Aspose.Email voor .NET
 
 Wilt u e-mailbeheer binnen uw bedrijfsomgeving stroomlijnen? Of u nu een ontwikkelaar bent die taken wil automatiseren of een IT-professional die communicatieworkflows wil verbeteren, verbinding maken met Exchange Web Services (EWS) met Aspose.Email voor .NET is essentieel. Deze tutorial begeleidt u bij het instellen van verbindingen en het efficiënt beheren van distributielijsten.
@@ -175,11 +170,3 @@ A: Het Aspose-team biedt uitgebreide ondersteuning via hun forums, documentatie 
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Met deze hulpmiddelen bent u goed toegerust om e-maildistributielijsten efficiënt te beheren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

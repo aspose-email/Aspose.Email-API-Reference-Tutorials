@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les calendriers et rendez-vous par e-mail avec Aspose.Email pour Java
 
 Découvrez comment gérer les fonctionnalités de calendrier dans vos applications grâce à nos tutoriels Java complets sur Aspose.Email. Ces guides pas à pas vous expliquent comment créer et manipuler des éléments de calendrier, générer des demandes de réunion, traiter les réponses aux rendez-vous et utiliser les fichiers de calendrier ICS. Chaque tutoriel fournit des exemples pratiques de code Java pour les opérations de calendrier courantes, vous aidant à créer des applications plus efficaces, capables de gérer la planification et les rendez-vous avec des résultats professionnels.
@@ -144,11 +139,3 @@ Découvrez comment créer un planificateur de tâches hebdomadaires performant a
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

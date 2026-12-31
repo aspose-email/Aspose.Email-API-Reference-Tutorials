@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Connections and Queries in .NET with Aspose.Email&#58; A Comprehensive Guide"
+title: "Master IMAP Connections and Queries in .NET with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to efficiently implement IMAP connections and queries using Aspose.Email for .NET. This guide covers setup, connection, querying, and optimization techniques."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering IMAP Connections & Queries in .NET with Aspose.Email
 
 ## Introduction
@@ -190,11 +185,3 @@ A: Check all connection parameters, including host address and credentials. Ensu
 - **Support:** [Aspose Forum Support](https://forum.aspose.com/c/email/10)
 
 By exploring these resources, you can deepen your understanding and enhance your applications with Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

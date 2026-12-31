@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать загрузку шаблонов Outlook с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и устранение неполадок."
-"title": "Как загрузить шаблоны Outlook в .NET с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Как загрузить шаблоны Outlook в .NET с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/net/outlook-pst-ost-operations/load-outlook-template-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебник: Как загрузить файл шаблона Outlook в .NET с помощью Aspose.Email
 
 ## Введение
@@ -148,11 +143,3 @@ MailMessage message = MailMessage.Load(dataDir + "sample.oft");
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Благодаря этим знаниям вы теперь готовы эффективно загружать и управлять шаблонами Outlook в своих приложениях .NET с помощью Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

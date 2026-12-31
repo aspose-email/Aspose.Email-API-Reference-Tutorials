@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Руководство по разделению PST-файлов по дате с использованием Aspose.Email для .NET
 
 ## Введение
@@ -192,11 +187,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "Per
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к эффективному управлению электронной почтой с Aspose.Email для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

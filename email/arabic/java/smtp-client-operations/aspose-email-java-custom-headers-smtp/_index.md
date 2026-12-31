@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Email في Java: إعداد عناوين البريد الإلكتروني المخصصة وإرسال رسائل البريد الإلكتروني عبر SMTP
 
 ## مقدمة
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // إضافة رأس مخصص
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте ежегодно повторяющиеся задачи с помощью Aspose.Email для .NET
 
 Автоматизация ежегодных задач может сэкономить время и предотвратить пропуск сроков. В этом руководстве вы узнаете, как настроить ежегодную повторяющуюся задачу с помощью Aspose.Email для .NET.
@@ -169,11 +164,3 @@ task.Save("YOUR_OUTPUT_DIRECTORY\SetYearlyNeverEndRecurrence_out.msg", TaskSaveF
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Это всеобъемлющее руководство должно помочь вам эффективно настроить ежегодную повторяющуюся задачу с Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

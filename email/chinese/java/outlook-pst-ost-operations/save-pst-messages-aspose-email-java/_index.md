@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 将 PST 邮件保存到流和文件
 
 ## 介绍
@@ -185,20 +180,20 @@ license.setLicense("path/to/your/license.lic");
 
 ## 常见问题解答部分
 
-1. **如何有效地处理大型 PST 文件？**
-   - 使用流技术批量处理消息，减少内存开销。
+**如何有效地处理大型 PST 文件？**  
+使用流技术批量处理消息，减少内存开销。
 
-2. **我可以从“我的收件箱”以外的文件夹中保存电子邮件吗？**
-   - 是的，调整代码中的文件夹路径以访问不同的子文件夹。
+**我可以从“我的收件箱”以外的文件夹中保存电子邮件吗？**  
+是的，调整代码中的文件夹路径以访问不同的子文件夹。
 
-3. **如果邮件主题包含无效的文件名字符怎么办？**
-   - 实施清理逻辑，在将无效字符用作文件名之前替换或删除它们。
+**如果邮件主题包含无效的文件名字符怎么办？**  
+实施清理逻辑，在将无效字符用作文件名之前替换或删除它们。
 
-4. **保存消息时如何处理异常？**
-   - 在文件操作周围使用 try-catch 块并记录错误以进行故障排除。
+**保存消息时如何处理异常？**  
+在文件操作周围使用 try-catch 块并记录错误以进行故障排除。
 
-5. **Aspose.Email 适合企业应用吗？**
-   - 当然，其可扩展的架构使其成为大规模电子邮件处理任务的理想选择。
+**Aspose.Email 适合企业应用吗？**  
+当然，其可扩展的架构使其成为大规模电子邮件处理任务的理想选择。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)
@@ -209,11 +204,3 @@ license.setLicense("path/to/your/license.lic");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for Java 之旅并简化您的电子邮件管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

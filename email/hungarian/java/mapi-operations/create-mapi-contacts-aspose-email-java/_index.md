@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-kapcsolatok létrehozása Java-ban az Aspose.Email használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **CRM rendszerek:** Automatizálja a kapcsolatfelvételt az ügyfélkapcsolat-kezelő szoftverben.
 2. **E-mail kliensek:** Javítsa az e-mail kliensek teljesítményét robusztus kapcsolatkezelési funkciók integrálásával.
 3. **Címjegyzék szinkronizálása:** Ezzel a funkcióval szinkronizálhatja a névjegyeket különböző platformok és eszközök között.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

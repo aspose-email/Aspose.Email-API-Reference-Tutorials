@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκμάθηση: Πώς να φορτώσετε ένα αρχείο προτύπου Outlook στο .NET χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ MailMessage message = MailMessage.Load(dataDir + "sample.oft");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Με αυτές τις γνώσεις, είστε πλέον εξοπλισμένοι για να φορτώνετε και να διαχειρίζεστε αποτελεσματικά πρότυπα του Outlook στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

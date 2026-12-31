@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn C# - Trích xuất tiêu đề email
-
 
 Bạn đã bao giờ tự hỏi làm thế nào để trích xuất tiêu đề email bằng C# chưa? Tiêu đề email chứa thông tin có giá trị về người gửi, người nhận, chủ đề và nhiều chi tiết khác. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước để trích xuất tiêu đề email bằng thư viện Aspose.Email mạnh mẽ cho .NET. Thư viện này cung cấp một bộ tính năng toàn diện để làm việc với email trong các ứng dụng .NET của bạn.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Tôi có thể truy cập tài liệu Aspose.Email và tải xuống thư viện ở đâu?
 
 Bạn có thể tìm thấy tài liệu tại [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/). Để tải xuống thư viện, hãy truy cập [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare intestazioni personalizzate in C#
-
-
 
 ## Introduzione
 
@@ -105,11 +97,3 @@ Certamente, Aspose.Email per .NET soddisfa un'ampia gamma di esigenze di manipol
 Nel dinamico mondo della comunicazione via email, le intestazioni personalizzate possono fare la differenza, consentendo interazioni personalizzate ed efficaci. Con Aspose.Email per .NET, il processo di definizione delle intestazioni personalizzate in C# diventa snello ed efficiente. Seguendo i passaggi descritti in questa guida, è possibile sfruttare la potenza delle intestazioni personalizzate per migliorare la categorizzazione, la personalizzazione e il coinvolgimento nelle proprie attività di comunicazione via email.
 
 Se sei pronto a portare la tua comunicazione email a un livello superiore, immergiti nel mondo delle intestazioni personalizzate con Aspose.Email per .NET. Padroneggiando questa tecnica, puoi inviare email che colpiscono i destinatari e offrire un'esperienza fluida e coinvolgente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

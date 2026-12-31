@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как повысить производительность извлечения электронной почты вашим приложением Java с помощью Aspose.Email для Java, сравнив режимы с несколькими и одним подключением."
-"title": "Оптимизация производительности POP3 в Java с помощью Aspose.Email&#58; Руководство по использованию нескольких и одного подключений"
+"title": "Оптимизация производительности POP3 в Java с помощью Aspose.Email: Руководство по использованию нескольких и одного подключений"
 "url": "/ru/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Оптимизация производительности POP3 в Java с помощью Aspose.Email: руководство по множественным и одиночным соединениям
 
 ## Введение
@@ -164,11 +159,3 @@ pop3Client.setUseMultiConnection(MultiConnectionMode.Enable);
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Попробуйте внедрить эти стратегии сегодня, чтобы оптимизировать процессы поиска электронной почты и повысить производительность!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

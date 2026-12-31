@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как создавать, настраивать и управлять сообщениями MAPI с помощью Aspose.Email для .NET. Узнайте о методах добавления кнопок голосования и оптимизации рабочих процессов электронной почты в ваших приложениях C#."
-"title": "Мастер сообщений MAPI с Aspose.Email для .NET&#58; Создавайте и управляйте электронными письмами программным способом"
+"title": "Мастер сообщений MAPI с Aspose.Email для .NET: Создавайте и управляйте электронными письмами программным способом"
 "url": "/ru/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение сообщений MAPI с помощью Aspose.Email для .NET
 
 В сегодняшнюю цифровую эпоху эффективное управление электронной почтой имеет решающее значение для бесперебойной коммуникации в бизнесе и личных задачах. Вам когда-нибудь приходилось программно создавать электронные письма, которые включают в себя определенные параметры для последующих действий или кнопки голосования? Это руководство проведет вас через использование мощного **Aspose.Email** библиотека в .NET для достижения именно этого.
@@ -192,11 +187,3 @@ msgWithPoll.Save(dataDir + "/MapiMsgUpdated.msg");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Расширьте свои возможности обработки электронной почты с помощью Aspose.Email для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

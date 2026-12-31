@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση και αποθήκευση καθημερινών επαναλαμβανόμενων MapiTasks με το Aspose.Email σε .NET
 
 ## Εισαγωγή
@@ -213,11 +208,3 @@ A4: Απολύτως. Μπορείτε να ενημερώσετε το `Recurre
 
 **Ε5: Πώς μπορώ να διασφαλίσω τη συμβατότητα σε διαφορετικά περιβάλλοντα .NET;**
 A5: Δοκιμάστε την υλοποίησή σας σε κάθε περιβάλλον-στόχο και χρησιμοποιήστε μεταγλώττιση υπό όρους, εάν είναι απαραίτητο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

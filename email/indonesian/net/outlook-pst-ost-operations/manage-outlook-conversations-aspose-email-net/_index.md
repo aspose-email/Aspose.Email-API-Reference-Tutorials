@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mengelola Percakapan Outlook dengan Aspose.Email .NET
 
 ## Perkenalan
@@ -159,17 +154,21 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspo
 
 ## Bagian FAQ
 
-1. **Apa keuntungan menggunakan Aspose.Email untuk .NET?**
-   - Menyediakan kemampuan manajemen email yang tangguh.
-   - Terintegrasi secara mulus dengan EWS, menawarkan kontrol menyeluruh atas kotak surat Exchange.
-2. **Dapatkah saya menggunakan pustaka ini untuk Outlook 365?**
-   - Ya, Aspose.Email mendukung koneksi ke berbagai versi Outlook, termasuk Outlook 365.
-3. **Apa persyaratan sistem untuk Aspose.Email .NET?**
-   - Kompatibel dengan lingkungan apa pun yang mendukung .NET Framework atau .NET Core.
-4. **Bagaimana cara menangani kesalahan autentikasi saat mengatur koneksi klien EWS?**
-   - Pastikan kredensial dan domain Anda dikonfigurasi dengan benar, dan verifikasi akses jaringan ke server Exchange Anda.
-5. **Apakah ada dukungan untuk pemrosesan email multi-utas?**
-   - Ya, Aspose.Email mendukung operasi asinkron, yang memungkinkan penanganan beberapa tugas email secara bersamaan secara efisien.
+**Apa keuntungan menggunakan Aspose.Email untuk .NET?**  
+Menyediakan kemampuan manajemen email yang tangguh.
+- Terintegrasi secara mulus dengan EWS, menawarkan kontrol menyeluruh atas kotak surat Exchange.
+
+**Dapatkah saya menggunakan pustaka ini untuk Outlook 365?**  
+Ya, Aspose.Email mendukung koneksi ke berbagai versi Outlook, termasuk Outlook 365.
+
+**Apa persyaratan sistem untuk Aspose.Email .NET?**  
+Kompatibel dengan lingkungan apa pun yang mendukung .NET Framework atau .NET Core.
+
+**Bagaimana cara menangani kesalahan autentikasi saat mengatur koneksi klien EWS?**  
+Pastikan kredensial dan domain Anda dikonfigurasi dengan benar, dan verifikasi akses jaringan ke server Exchange Anda.
+
+**Apakah ada dukungan untuk pemrosesan email multi-utas?**  
+Ya, Aspose.Email mendukung operasi asinkron, yang memungkinkan penanganan beberapa tugas email secara bersamaan secara efisien.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)
@@ -178,11 +177,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspo
 - **Uji Coba Gratis:** [Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

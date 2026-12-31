@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีจัดรูปแบบอีเมลใน Java โดยใช้ Aspose.Email สำหรับข้อความที่กำหนดเองและเอาต์พุต HTML คู่มือนี้ครอบคลุมคำแนะนำทีละขั้นตอน แนวทางปฏิบัติที่ดีที่สุด และการใช้งานจริง"
-"title": "การจัดรูปแบบอีเมล Java ด้วย Aspose.Email&#58; คำแนะนำการปรับแต่งข้อความอีเมลและ HTML"
+"title": "การจัดรูปแบบอีเมล Java ด้วย Aspose.Email: คำแนะนำการปรับแต่งข้อความอีเมลและ HTML"
 "url": "/th/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดรูปแบบอีเมล Java ด้วย Aspose.Email: ตัวเลือกข้อความและ HTML แบบกำหนดเอง
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ system.out.println(formattedHtml);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณพร้อมที่จะใช้ประโยชน์จากพลังของ Aspose.Email สำหรับ Java เพื่อจัดรูปแบบการนัดหมายอีเมลของคุณเหมือนมืออาชีพแล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

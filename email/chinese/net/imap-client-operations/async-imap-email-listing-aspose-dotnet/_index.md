@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 实现异步 IMAP 电子邮件列表
 
 ## 介绍
@@ -141,16 +136,21 @@ finally
 探索 Aspose.Email 提供的更多功能，并考虑将其集成到更复杂的工作流程或系统中。立即尝试在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **如何处理异步操作期间的错误？**
-   - 使用 try-catch 块捕获异常并记录错误消息以进行故障排除。
-2. **除了 Gmail 之外，我还可以将其与其他电子邮件提供商一起使用吗？**
-   - 是的，调整 `Host`， `Username`， `Password`， 和 `Port` 进行相应的设置。
-3. **如果我的连接超时，我该怎么办？**
-   - 检查网络稳定性，并考虑在代码中实现重试逻辑。
-4. **Aspose.Email .NET 是否与所有版本的 .NET Core/5+ 兼容？**
-   - 是的，它支持广泛的 .NET 框架和版本。
-5. **如何按日期而不是主题过滤电子邮件？**
-   - 使用 `builder.Date` 属性来指定查询中的日期范围。
+
+**如何处理异步操作期间的错误？**  
+使用 try-catch 块捕获异常并记录错误消息以进行故障排除。
+
+**除了 Gmail 之外，我还可以将其与其他电子邮件提供商一起使用吗？**  
+是的，调整 `Host`， `Username`， `Password`， 和 `Port` 进行相应的设置。
+
+**如果我的连接超时，我该怎么办？**  
+检查网络稳定性，并考虑在代码中实现重试逻辑。
+
+**Aspose.Email .NET 是否与所有版本的 .NET Core/5+ 兼容？**  
+是的，它支持广泛的 .NET 框架和版本。
+
+**如何按日期而不是主题过滤电子邮件？**  
+使用 `builder.Date` 属性来指定查询中的日期范围。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ finally
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

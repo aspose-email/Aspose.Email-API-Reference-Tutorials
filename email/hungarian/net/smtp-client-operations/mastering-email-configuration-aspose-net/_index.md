@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email mestere .NET-hez: E-mail-tulajdonságok egyszerű konfigurálása
 
 ## Bevezetés
@@ -213,11 +208,3 @@ Az e-mail prioritását a következő hozzárendeléssel állíthatja be: `MailP
 
 ### Beállíthatom az e-mailek kézbesítési értesítéseit?
 Igen, engedélyezheti a kézbesítési értesítési beállításokat, például `OnSuccess` és `OnError` a `DeliveryNotificationOptions` ingatlan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

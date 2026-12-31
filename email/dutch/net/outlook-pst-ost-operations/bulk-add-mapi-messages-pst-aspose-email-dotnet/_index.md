@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-berichten in bulk toevoegen aan PST-bestanden met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -210,11 +205,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u grote hoeveelheden e-mailb
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

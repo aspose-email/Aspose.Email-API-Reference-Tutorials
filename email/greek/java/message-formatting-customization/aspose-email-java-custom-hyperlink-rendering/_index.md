@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμοσμένη απόδοση υπερσυνδέσμων σε email Java χρησιμοποιώντας Aspose.Email
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ private static String renderHyperlinkWithoutHref(String source) {
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμές ηλεκτρονικού ταχυδρομείου Aspose](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Κοινότητα ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

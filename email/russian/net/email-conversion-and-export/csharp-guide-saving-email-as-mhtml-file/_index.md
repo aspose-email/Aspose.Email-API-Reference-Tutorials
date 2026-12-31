@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по C# — Сохранение электронной почты в виде файла MHTML
-
 
 ## Введение в сохранение электронной почты в виде файла MHTML
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### Существуют ли какие-либо лицензионные сборы, связанные с использованием Aspose.Email для .NET?
 
 Да, Aspose.Email — это коммерческая библиотека. Подробную информацию о лицензировании и ценах можно найти на [Веб-сайт Aspose.Email](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

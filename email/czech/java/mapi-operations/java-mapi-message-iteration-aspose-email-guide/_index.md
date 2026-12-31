@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně iterovat přes zprávy MAPI v Javě pomocí Aspose.Email. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi pro automatizaci e-mailů."
-"title": "Iterace zpráv Java MAPI s Aspose.Email&#58; Kompletní průvodce"
+"title": "Iterace zpráv Java MAPI s Aspose.Email: Kompletní průvodce"
 "url": "/cs/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Iterace zpráv Java MAPI s Aspose.Email: Komplexní průvodce
 
 ## Zavedení
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### Závěr
 
 Tato příručka poskytla komplexní návod k nastavení Aspose.Email pro Javu a implementaci iterovatelné kolekce zpráv MAPI. Dodržováním těchto kroků můžete efektivně vylepšit své procesy automatizace e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

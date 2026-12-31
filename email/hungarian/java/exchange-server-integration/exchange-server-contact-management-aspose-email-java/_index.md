@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-kapcsolatok kezelése az Aspose.Email for Java segítségével
 
 Szeretnéd zökkenőmentesen csatlakozni és kezelni a névjegyeidet egy Exchange szerveren Java használatával, ezzel javítva az e-mail-kezelésedet? Ez az átfogó útmutató végigvezet a hatékony Aspose.Email könyvtár használatán, hogy hatékonyan elvégezhesd ezeket a feladatokat.
@@ -29,7 +24,6 @@ Mielőtt belevágna a megvalósításba, győződjön meg arról, hogy rendelkez
 ### Szükséges könyvtárak és verziók
 - **Aspose.Email Java-hoz** 25.4-es (vagy újabb) verziójú könyvtár.
   
-
 ### Környezet beállítása
 - Győződjön meg arról, hogy telepítve van egy Java fejlesztői készlet (JDK), lehetőleg JDK16, hogy megfeleljen a függőségi konfigurációnknak.
 - Állíts be egy Maven projektet a kívánt IDE-ben.
@@ -64,11 +58,4 @@ public class Main {
     public static void main(String[] args) {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

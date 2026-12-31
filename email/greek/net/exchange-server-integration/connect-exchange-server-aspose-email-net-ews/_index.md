@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση του Exchange Server με το Aspose.Email .NET EWS: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ int messageCount = inboxMessages.Count; // Ανακτά τον αριθμό τω
 - **Λήψη:** Αποκτήστε την τελευταία έκδοση του Aspose.Email από [αυτός ο σύνδεσμος](https://releases.aspose.com/email/net/).
 - **Αγορά και Άδεια Χρήσης:** Εξερευνήστε τις επιλογές αγοράς ή αποκτήστε μια προσωρινή άδεια [εδώ](https://purchase.aspose.com/buy) και [εδώ](https://purchase.aspose.com/temporary-license/), αντίστοιχα.
 - **Υποστήριξη:** Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα, επικοινωνήστε με το φόρουμ υποστήριξης στη διεύθυνση [Υποστήριξη Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

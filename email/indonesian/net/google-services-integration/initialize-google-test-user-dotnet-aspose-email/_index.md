@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menginisialisasi Pengguna Uji Google di .NET Menggunakan Aspose.Email untuk Integrasi Email yang Lancar
 
 ## Perkenalan
@@ -175,20 +170,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mempelajari lebih dalam fitur
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memperoleh kredensial OAuth2 untuk Pengguna Uji Google?**
-   - Buat proyek di [Konsol Pengembang Google](https://console.developers.google.com/), aktifkan Gmail API, dan buat kredensial OAuth 2.0.
+**Bagaimana cara memperoleh kredensial OAuth2 untuk Pengguna Uji Google?**  
+Buat proyek di [Konsol Pengembang Google](https://console.developers.google.com/), aktifkan Gmail API, dan buat kredensial OAuth 2.0.
 
-2. **Bisakah Aspose.Email digunakan dengan penyedia email lain selain Google?**
-   - Ya, ia mendukung berbagai protokol seperti IMAP, POP3, SMTP untuk berbagai layanan email.
+**Bisakah Aspose.Email digunakan dengan penyedia email lain selain Google?**  
+Ya, ia mendukung berbagai protokol seperti IMAP, POP3, SMTP untuk berbagai layanan email.
 
-3. **Apa pentingnya token penyegaran dalam konteks ini?**
-   - Token penyegaran memungkinkan aplikasi Anda mengakses data pengguna tanpa perlu login berulang kali, sehingga lingkungan pengujian menjadi lebih lancar.
+**Apa pentingnya token penyegaran dalam konteks ini?**  
+Token penyegaran memungkinkan aplikasi Anda mengakses data pengguna tanpa perlu login berulang kali, sehingga lingkungan pengujian menjadi lebih lancar.
 
-4. **Bagaimana saya dapat memecahkan masalah umum dengan inisialisasi Aspose.Email?**
-   - Periksa koneksi jaringan Anda, verifikasi kunci API dan token, dan lihat [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk langkah pemecahan masalah terperinci.
+**Bagaimana saya dapat memecahkan masalah umum dengan inisialisasi Aspose.Email?**  
+Periksa koneksi jaringan Anda, verifikasi kunci API dan token, dan lihat [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk langkah pemecahan masalah terperinci.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**
-   - Kunjungi [Repositori GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) dan menjelajahi berbagai contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**  
+Kunjungi [Repositori GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) dan menjelajahi berbagai contoh kode.
 
 ## Sumber daya
 
@@ -200,11 +195,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mempelajari lebih dalam fitur
 - Mendukung: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda dengan Aspose.Email untuk .NET hari ini dan buka kemungkinan baru dalam integrasi email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

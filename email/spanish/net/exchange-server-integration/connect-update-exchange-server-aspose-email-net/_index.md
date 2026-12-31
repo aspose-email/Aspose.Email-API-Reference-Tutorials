@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectar y actualizar las configuraciones de usuario en servidores Microsoft Exchange utilizando Aspose.Email para .NET, mejorando las capacidades de administración de correo electrónico de su aplicación."
-"title": "Cómo conectar y actualizar la configuración de Exchange Server mediante Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo conectar y actualizar la configuración de Exchange Server mediante Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/connect-update-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectar y actualizar la configuración de Exchange Server con Aspose.Email para .NET
 
 ## Introducción
@@ -72,11 +67,4 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Inicializar credenciales de red\NetworkCredential credenciales = new NetworkCredential("nombreusuario@dominio.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

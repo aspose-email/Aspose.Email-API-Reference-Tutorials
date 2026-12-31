@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést vícedílný e-mail MSG na TNEF pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -163,11 +158,3 @@ Jste připraveni začít s implementací? Ponořte se hlouběji do [Dokumentace 
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu ke zvládnutí konverzí e-mailů a vylepšete interoperabilitu svého systému ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

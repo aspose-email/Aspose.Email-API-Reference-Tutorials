@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση email σε .NET με το Aspose.Email: Ένας ολοκληρωμένος οδηγός για το ImapClient
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ using (ImapClient client = new ImapClient("host.domain.com", "username", "passwo
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Aspose.Email](https://reference.aspose.com/email/net/)
 - **Λήψη**: [Εκδόσεις Aspose.Email](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

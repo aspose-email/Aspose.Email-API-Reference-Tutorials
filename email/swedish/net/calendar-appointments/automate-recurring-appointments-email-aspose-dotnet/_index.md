@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera och skicka återkommande möten via e-post med Aspose.Email för .NET
 
 ## Introduktion
@@ -162,16 +157,21 @@ Den här handledningen visade hur man skapar och skickar e-postmeddelanden med �
 Utforska fler funktioner i Aspose.Email genom att kolla deras [dokumentation](https://reference.aspose.com/email/net/)Integrera den här lösningen i dina projekt för att effektivisera schemaläggningsprocesser.
 
 ## Vanliga frågor (H2)
-1. **Hur hanterar jag autentiseringsproblem med SMTP?**
-   - Verifiera inloggningsuppgifter och se till att åtkomst till mindre säkra appar är aktiverad för Gmail-konton.
-2. **Kan jag anpassa e-postinnehållet ytterligare?**
-   - Ja, använd HTML-texter eller bilagor för att förbättra dina e-postmeddelanden.
-3. **Vad händer om mitt möte behöver återkomma dagligen istället för veckovis?**
-   - Använda `DailyRecurrencePattern` med liknande parametrar som `WeeklyRecurrencePattern`.
-4. **Hur felsöker jag misslyckade e-postutskick?**
-   - Kontrollera nätverksanslutningen, SMTP-serverinställningarna och mottagarens skräppostfilter.
-5. **Är det möjligt att integrera Aspose.Email med CRM-system?**
-   - Ja, använd Aspose.Email API:er för att hämta kontaktuppgifter från ditt CRM innan du skickar e-postmeddelanden.
+
+**Hur hanterar jag autentiseringsproblem med SMTP?**  
+Verifiera inloggningsuppgifter och se till att åtkomst till mindre säkra appar är aktiverad för Gmail-konton.
+
+**Kan jag anpassa e-postinnehållet ytterligare?**  
+Ja, använd HTML-texter eller bilagor för att förbättra dina e-postmeddelanden.
+
+**Vad händer om mitt möte behöver återkomma dagligen istället för veckovis?**  
+Använda `DailyRecurrencePattern` med liknande parametrar som `WeeklyRecurrencePattern`.
+
+**Hur felsöker jag misslyckade e-postutskick?**  
+Kontrollera nätverksanslutningen, SMTP-serverinställningarna och mottagarens skräppostfilter.
+
+**Är det möjligt att integrera Aspose.Email med CRM-system?**  
+Ja, använd Aspose.Email API:er för att hämta kontaktuppgifter från ditt CRM innan du skickar e-postmeddelanden.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -180,11 +180,3 @@ Utforska fler funktioner i Aspose.Email genom att kolla deras [dokumentation](ht
 - [Gratis provversion](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat SMTP a automatizaci schůzek v Javě pomocí Aspose.Email
 
 ## Zavedení
@@ -234,11 +229,3 @@ Zde je několik reálných případů použití, kde můžete tyto funkce apliko
 3. **HR softwarová řešení**Vylepšete HR nástroje o automatické nastavování schůzek pro pohovory nebo hodnocení výkonu.
 
 Využitím Aspose.Email pro Javu můžete zefektivnit e-mailovou komunikaci a správu schůzek ve svých aplikacích, což vede k efektivnějším pracovním postupům a vyšší produktivitě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

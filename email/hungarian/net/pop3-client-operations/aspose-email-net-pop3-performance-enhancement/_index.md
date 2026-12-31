@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Növelje az e-mailek lekérésének sebességét: Az Aspose.Email .NET POP3 többszörös kapcsolati módja
 
 ## Bevezetés
@@ -149,16 +144,9 @@ Mostanra már tisztában kell lenned azzal, hogyan kell beállítani és konfigu
 A következő lépések közé tartozik az Aspose.Email haladó funkcióinak mélyebb megismerése, vagy a POP3 kliens beállításainak testreszabása a projektek konkrét igényeihez igazítva.
 
 ## GYIK szekció
-1. **Mi a többkapcsolatos mód az Aspose.Email for .NET-ben?**
-   - A többkapcsolatos mód lehetővé teszi több egyidejű csatlakozást egy POP3-kiszolgálóhoz, növelve az adatlekérési sebességet és hatékonyságot.
-   
-2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - A .NET CLI-n vagy a Package Manageren keresztül a megadott telepítési parancsokkal adhatod hozzá az Aspose.Emailt a projektedhez.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Mi a többkapcsolatos mód az Aspose.Email for .NET-ben?**  
+A többkapcsolatos mód lehetővé teszi több egyidejű csatlakozást egy POP3-kiszolgálóhoz, növelve az adatlekérési sebességet és hatékonyságot.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+A .NET CLI-n vagy a Package Manageren keresztül a megadott telepítési parancsokkal adhatod hozzá az Aspose.Emailt a projektedhez.

@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول التقويم والمواعيد عبر البريد الإلكتروني باستخدام Aspose.Email لـ Java
 
 اكتشف كيفية إدارة وظائف التقويم في تطبيقاتك من خلال دروسنا التعليمية الشاملة لـ Aspose.Email Java. تُعلّمك هذه الأدلة خطوة بخطوة كيفية إنشاء عناصر التقويم ومعالجتها، وتوليد طلبات الاجتماعات، ومعالجة ردود المواعيد، والعمل مع ملفات تقويم ICS. يوفر كل درس أمثلة عملية على أكواد Java لعمليات التقويم الشائعة، مما يساعدك على بناء تطبيقات أكثر كفاءةً تُمكّنك من إدارة الجدولة والمواعيد بكفاءة عالية.
@@ -144,11 +139,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

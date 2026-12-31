@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u asynchrone IMAP-e-mailvermelding implementeert met Aspose.Email voor .NET. Verbeter de prestaties van uw applicatie en verbeter de gebruikerservaring."
-"title": "Async IMAP-e-mailvermelding in .NET met Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "Async IMAP-e-mailvermelding in .NET met Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van asynchrone IMAP-e-maillijst met Aspose.Email voor .NET
 
 ## Invoering
@@ -141,16 +136,21 @@ U zou nu een goed begrip moeten hebben van hoe u asynchrone IMAP-e-maillijsten k
 Ontdek de verdere mogelijkheden van Aspose.Email en overweeg de integratie ervan in complexere workflows of systemen. Probeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met fouten tijdens de asynchrone bewerking?**
-   - Gebruik try-catch-blokken om uitzonderingen op te vangen en foutmeldingen te loggen voor probleemoplossing.
-2. **Kan ik dit gebruiken met andere e-mailproviders dan Gmail?**
-   - Ja, pas de `Host`, `Username`, `Password`, En `Port` instellingen dienovereenkomstig.
-3. **Wat moet ik doen als mijn verbinding verbroken wordt?**
-   - Controleer de stabiliteit van het netwerk en overweeg om opnieuw te proberen logica in uw code te implementeren.
-4. **Is Aspose.Email .NET compatibel met alle versies van .NET Core/5+?**
-   - Ja, het ondersteunt een breed scala aan .NET-frameworks en -versies.
-5. **Hoe kan ik e-mails filteren op datum in plaats van op onderwerp?**
-   - Gebruik de `builder.Date` eigenschap om datumbereiken in uw query op te geven.
+
+**Hoe ga ik om met fouten tijdens de asynchrone bewerking?**  
+Gebruik try-catch-blokken om uitzonderingen op te vangen en foutmeldingen te loggen voor probleemoplossing.
+
+**Kan ik dit gebruiken met andere e-mailproviders dan Gmail?**  
+Ja, pas de `Host`, `Username`, `Password`, En `Port` instellingen dienovereenkomstig.
+
+**Wat moet ik doen als mijn verbinding verbroken wordt?**  
+Controleer de stabiliteit van het netwerk en overweeg om opnieuw te proberen logica in uw code te implementeren.
+
+**Is Aspose.Email .NET compatibel met alle versies van .NET Core/5+?**  
+Ja, het ondersteunt een breed scala aan .NET-frameworks en -versies.
+
+**Hoe kan ik e-mails filteren op datum in plaats van op onderwerp?**  
+Gebruik de `builder.Date` eigenschap om datumbereiken in uw query op te geven.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ Ontdek de verdere mogelijkheden van Aspose.Email en overweeg de integratie ervan
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

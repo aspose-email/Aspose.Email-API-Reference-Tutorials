@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como validar endereços de e-mail usando Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -137,20 +132,20 @@ Pronto para colocar isso em prática? Comece testando uma implementação simple
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca abrangente para gerenciar operações de e-mail, incluindo validação, em aplicativos .NET.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca abrangente para gerenciar operações de e-mail, incluindo validação, em aplicativos .NET.
 
-2. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, há um teste gratuito disponível para testar os recursos antes da compra ou aquisição de uma licença temporária.
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, há um teste gratuito disponível para testar os recursos antes da compra ou aquisição de uma licença temporária.
 
-3. **Como lidar com endereços de e-mail inválidos?**
-   - Use o `ValidationResult` objeto para obter mensagens de erro detalhadas e resolver problemas adequadamente.
+**Como lidar com endereços de e-mail inválidos?**  
+Use o `ValidationResult` objeto para obter mensagens de erro detalhadas e resolver problemas adequadamente.
 
-4. **A consulta de DNS é necessária durante a validação?**
-   - Para uma validação completa, pesquisas de DNS podem ser realizadas como uma etapa opcional para verificar a existência do domínio.
+**A consulta de DNS é necessária durante a validação?**  
+Para uma validação completa, pesquisas de DNS podem ser realizadas como uma etapa opcional para verificar a existência do domínio.
 
-5. **Quais são algumas armadilhas comuns na validação de e-mail?**
-   - Ignorar domínios internacionalizados ou não verificar endereços de e-mail descartáveis são descuidos comuns.
+**Quais são algumas armadilhas comuns na validação de e-mail?**  
+Ignorar domínios internacionalizados ou não verificar endereços de e-mail descartáveis são descuidos comuns.
 
 ## Recursos
 
@@ -162,11 +157,3 @@ Pronto para colocar isso em prática? Comece testando uma implementação simple
 - **Apoiar**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Este guia fornece as ferramentas para implementar e aproveitar com eficácia a validação de e-mail em seus aplicativos .NET usando o Aspose.Email. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

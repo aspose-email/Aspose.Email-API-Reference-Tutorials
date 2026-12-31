@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 管理 Exchange 分發列表
 
 在當今快節奏的數位世界中，對於依賴 Microsoft Exchange Server 等通訊工具的組織來說，有效管理電子郵件分發清單至關重要。無論您是 IT 專業人員還是希望簡化工作流程的開發人員，整合 Aspose.Email for .NET 都可以顯著簡化此流程。本指南將指導您如何使用 Aspose.Email for .NET 連接到 Exchange 伺服器、建立和設定分發清單以及管理其成員。
@@ -160,25 +155,20 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 
 ## 常見問題部分
 
-1. **Aspose.Email for .NET 用於什麼？**
-   
-   Aspose.Email for .NET 提供了強大的電子郵件處理和管理工具，包括連接到 Microsoft Exchange 伺服器。
+**Aspose.Email for .NET 用於什麼？**  
+Aspose.Email for .NET 提供了強大的電子郵件處理和管理工具，包括連接到 Microsoft Exchange 伺服器。
 
-2. **連接到 EWS 時如何處理身份驗證錯誤？**
-   
-   確保您的憑證正確且伺服器 URL 與您的環境設定相符。
+**連接到 EWS 時如何處理身份驗證錯誤？**  
+確保您的憑證正確且伺服器 URL 與您的環境設定相符。
 
-3. **我可以將本教學與任何版本的 .NET 一起使用嗎？**
-   
-   是的，只要您使用的是相容版本（例如，.NET Framework 4.x 或更高版本、.NET Core/5+/6+）。
+**我可以將本教學與任何版本的 .NET 一起使用嗎？**  
+是的，只要您使用的是相容版本（例如，.NET Framework 4.x 或更高版本、.NET Core/5+/6+）。
 
-4. **通訊群組清單更新失敗怎麼辦？**
-   
-   檢查 `ChangeKey` 在進行更改之前是最新且有效的。
+**通訊群組清單更新失敗怎麼辦？**  
+檢查 `ChangeKey` 在進行更改之前是最新且有效的。
 
-5. **如何獲得 Aspose.Email 問題的支援？**
-   
-   參觀他們的 [支援論壇](https://forum.aspose.com/c/email/10) 為您遇到的任何問題提供協助。
+**如何獲得 Aspose.Email 問題的支援？**  
+參觀他們的 [支援論壇](https://forum.aspose.com/c/email/10) 為您遇到的任何問題提供協助。
 
 ## 資源
 
@@ -187,11 +177,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **購買**：考慮購買長期使用許可證 [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用**：從 30 天試用開始 [Aspose 免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**：申請臨時駕照 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

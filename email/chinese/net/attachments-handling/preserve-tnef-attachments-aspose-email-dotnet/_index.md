@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在电子邮件中保留 TNEF 附件
 
 ## 介绍
@@ -124,16 +119,21 @@ MailMessage eml = MailMessage.Load(dataDir + "EmbeddedImage1.msg");
 探索 Aspose.Email for .NET 提供的其他功能，并考虑将它们集成到您的项目中以进一步增强功能。
 
 ## 常见问题解答部分
-1. **什么是 TNEF？**
-   - TNEF 代表传输中性封装格式，主要用于 Outlook 电子邮件中封装附件。
-2. **如何安装 Aspose.Email for .NET？**
-   - 使用前面所述的 .NET CLI、包管理器控制台或 NuGet 包管理器 UI。
-3. **我可以免费试用 Aspose.Email 吗？**
-   - 是的，请从 Aspose 网站下载并测试免费试用版。
-4. **如果将 PreserveTnefAttachments 设置为 true 后附件仍然丢失，该怎么办？**
-   - 仔细检查您的目录路径并确保所有配置都已正确应用。
-5. **除了使用 Aspose.Email 保存 TNEF 附件之外，还有其他方法吗？**
-   - 虽然其他库可能提供类似的功能，但 Aspose.Email 提供了具有强大支持和文档的全面解决方案。
+
+**什么是 TNEF？**  
+TNEF 代表传输中性封装格式，主要用于 Outlook 电子邮件中封装附件。
+
+**如何安装 Aspose.Email for .NET？**  
+使用前面所述的 .NET CLI、包管理器控制台或 NuGet 包管理器 UI。
+
+**我可以免费试用 Aspose.Email 吗？**  
+是的，请从 Aspose 网站下载并测试免费试用版。
+
+**如果将 PreserveTnefAttachments 设置为 true 后附件仍然丢失，该怎么办？**  
+仔细检查您的目录路径并确保所有配置都已正确应用。
+
+**除了使用 Aspose.Email 保存 TNEF 附件之外，还有其他方法吗？**  
+虽然其他库可能提供类似的功能，但 Aspose.Email 提供了具有强大支持和文档的全面解决方案。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ MailMessage eml = MailMessage.Load(dataDir + "EmbeddedImage1.msg");
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

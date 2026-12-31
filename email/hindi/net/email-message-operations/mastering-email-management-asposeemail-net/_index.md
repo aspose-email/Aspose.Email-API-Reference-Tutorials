@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ ईमेल प्रबंधन में महारत हासिल करें: IMAP मेलबॉक्स में कस्टम फ़्लैग बनाएँ, जोड़ें और प्रबंधित करें
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, IMAP सर्वर के माध्यम से ईमेल को कुशलतापूर्वक प्रबंधित करना व्यक्तियों और व्यवसायों दोनों के लिए महत्वपूर्ण है। यह ट्यूटोरियल आपको IMAP मेलबॉक्स के भीतर ईमेल संदेशों में कस्टम फ़्लैग बनाने, जोड़ने और प्रबंधित करने के लिए .NET के लिए Aspose.Email की शक्ति का लाभ उठाने के बारे में मार्गदर्शन करता है। चाहे आपके ईमेल वर्कफ़्लो को स्वचालित करना हो या निर्बाध संचार सुनिश्चित करना हो, यह गाइड व्यावहारिक उदाहरणों के साथ व्यापक कदम प्रदान करता है।
@@ -206,11 +201,3 @@ A5: पर जाएँ [Aspose.Email .NET दस्तावेज़](https://
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ ईमेल प्रबंधन में निपुणता प्राप्त करने की अपनी यात्रा शुरू करें और अपने संगठन में ईमेल प्रबंधन के तरीके में बदलाव लाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

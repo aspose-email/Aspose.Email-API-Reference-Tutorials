@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してアンケート機能を備えたインタラクティブな MAPI メッセージを作成する
 
 アンケートなどのインタラクティブな機能を備えたプロフェッショナルなメールを作成することで、組織内のコミュニケーションを大幅に強化できます。この包括的なガイドでは、Aspose.Email for .NET を使用して、アンケートオプションを埋め込んだMAPIメッセージを作成および保存する方法を説明します。この機能は、受信者がメール内で特定のトピックに直接投票できるようにすることで、エンゲージメントを高めます。
@@ -170,11 +165,3 @@ A5: はい、MAPI メッセージは CRM やプロジェクト管理ツールな
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドがお役に立てば幸いです。ご質問やご不明な点がございましたら、Aspose コミュニティフォーラムまでお気軽にお問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

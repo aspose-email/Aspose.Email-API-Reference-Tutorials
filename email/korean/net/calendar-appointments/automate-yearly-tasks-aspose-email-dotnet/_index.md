@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 연간 반복 작업 자동화
 
 연간 작업을 자동화하면 시간을 절약하고 마감일을 놓치는 것을 방지할 수 있습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 연간 반복 작업을 설정하는 방법을 알아봅니다.
@@ -145,20 +140,20 @@ Aspose.Email의 추가 기능을 살펴보거나 다른 시스템과 통합하�
 
 ## FAQ 섹션
 
-1. **반복 빈도를 변경할 수 있나요?**
-   네, 조정하세요 `Period` 반복 패턴의 속성을 사용하여 다양한 빈도를 설정합니다.
+**반복 빈도를 변경할 수 있나요?**  
+네, 조정하세요 `Period` 반복 패턴의 속성을 사용하여 다양한 빈도를 설정합니다.
 
-2. **시간대가 바뀌면 어떻게 되나요?**
-   업데이트 `localZone` 정확한 날짜/시간 설정을 반영하기 위해 시간 범위를 다시 계산합니다.
+**시간대가 바뀌면 어떻게 되나요?**  
+업데이트 `localZone` 정확한 날짜/시간 설정을 반영하기 위해 시간 범위를 다시 계산합니다.
 
-3. **반복되는 작업을 어떻게 중지합니까?**
-   수정하다 `EndType` 작업을 저장 시스템에서 삭제하거나 속성을 변경하세요.
+**반복되는 작업을 어떻게 중지합니까?**  
+수정하다 `EndType` 작업을 저장 시스템에서 삭제하거나 속성을 변경하세요.
 
-4. **Aspose.Email .NET은 무료로 사용할 수 있나요?**
-   무료 체험판은 제공되지만, 상업적으로 사용하려면 라이선스를 구매해야 합니다.
+**Aspose.Email .NET은 무료로 사용할 수 있나요?**  
+무료 체험판은 제공되지만, 상업적으로 사용하려면 라이선스를 구매해야 합니다.
 
-5. **다른 시스템과 통합이 가능합니까?**
-   네, CRM 및 프로젝트 관리 도구와 함께 사용하여 포괄적인 작업 일정을 수립할 수 있습니다.
+**다른 시스템과 통합이 가능합니까?**  
+네, CRM 및 프로젝트 관리 도구와 함께 사용하여 포괄적인 작업 일정을 수립할 수 있습니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ Aspose.Email의 추가 기능을 살펴보거나 다른 시스템과 통합하�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 종합 가이드는 Aspose.Email for .NET을 사용하여 연간 반복 작업을 효율적으로 설정하는 데 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

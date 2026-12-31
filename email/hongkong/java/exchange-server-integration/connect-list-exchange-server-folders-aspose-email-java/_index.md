@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 連線並列出 Exchange 伺服器資料夾
 
 在當今的數位化工作場所中，高效管理電子郵件對於提高生產力至關重要。無論您是自動化電子郵件任務的開發人員，還是尋求更好地控制電子郵件管理的IT專業人員，連接到Exchange伺服器都可以帶來變革。本教學將指導您使用Aspose.Email for Java連線並列出Exchange伺服器中的資料夾，從而簡化您的電子郵件管理工作流程。
@@ -196,11 +191,3 @@ public class ListSubFoldersRecursively {
 
 ## 結論
 到目前為止，您應該已經對如何使用 Aspose.Email for Java 連接並列出 Exchange 伺服器中的資料夾有了深入的了解。這項技能可以大大增強您以程式設計方式管理電子郵件資料的能力，在開發和 IT 營運環境中帶來許多好處。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

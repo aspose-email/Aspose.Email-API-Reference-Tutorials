@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sửa đổi địa chỉ email trong C# bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -143,20 +138,20 @@ Bây giờ bạn đã học cách sửa đổi địa chỉ email trong C# bằn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ưu điểm chính của việc sử dụng Aspose.Email cho .NET là gì?**
-   - Nó đơn giản hóa các hoạt động email phức tạp với API mạnh mẽ, giúp các tác vụ như sửa đổi địa chỉ trở nên đơn giản và hiệu quả.
+**Ưu điểm chính của việc sử dụng Aspose.Email cho .NET là gì?**  
+Nó đơn giản hóa các hoạt động email phức tạp với API mạnh mẽ, giúp các tác vụ như sửa đổi địa chỉ trở nên đơn giản và hiệu quả.
 
-2. **Tôi có thể sử dụng Aspose.Email cho .NET trong ứng dụng thương mại không?**
-   - Có, bạn có thể mua giấy phép để sử dụng nó cho mục đích thương mại. Truy cập [trang mua hàng](https://purchase.aspose.com/buy) để biết thêm chi tiết.
+**Tôi có thể sử dụng Aspose.Email cho .NET trong ứng dụng thương mại không?**  
+Có, bạn có thể mua giấy phép để sử dụng nó cho mục đích thương mại. Truy cập [trang mua hàng](https://purchase.aspose.com/buy) để biết thêm chi tiết.
 
-3. **Tôi phải xử lý lỗi như thế nào khi sửa đổi địa chỉ email?**
-   - Triển khai xử lý ngoại lệ xung quanh các khối mã của bạn và kiểm tra tài liệu Aspose.Email để biết mã lỗi cụ thể.
+**Tôi phải xử lý lỗi như thế nào khi sửa đổi địa chỉ email?**  
+Triển khai xử lý ngoại lệ xung quanh các khối mã của bạn và kiểm tra tài liệu Aspose.Email để biết mã lỗi cụ thể.
 
-4. **Có hỗ trợ ký tự không phải tiếng Anh trong tên thân thiện không?**
-   - Có, Aspose.Email hỗ trợ mã hóa UTF-8, cho phép sử dụng các ký tự quốc tế trong tiêu đề email.
+**Có hỗ trợ ký tự không phải tiếng Anh trong tên thân thiện không?**  
+Có, Aspose.Email hỗ trợ mã hóa UTF-8, cho phép sử dụng các ký tự quốc tế trong tiêu đề email.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email .NET ở đâu?**
-   - Kiểm tra các [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email .NET ở đâu?**  
+Kiểm tra các [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: Tìm hiểu thêm tại [Tài liệu Aspose](https://reference.aspose.com/email/net/)
@@ -166,11 +161,3 @@ Bây giờ bạn đã học cách sửa đổi địa chỉ email trong C# bằn
 - **Ủng hộ**: Đối với các câu hỏi, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này đã giúp bạn bắt đầu sử dụng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

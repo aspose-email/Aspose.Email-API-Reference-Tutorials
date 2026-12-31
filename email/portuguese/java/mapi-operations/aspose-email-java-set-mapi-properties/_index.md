@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir várias propriedades MAPI em Java com Aspose.Email: um guia completo
 
 ## Introdução
@@ -294,11 +289,3 @@ Esta seção aborda a configuração e validação de diversas propriedades em m
 ## Conclusão
 
 Este guia oferece uma abordagem abrangente para gerenciar múltiplas propriedades em mensagens MAPI usando o Aspose.Email para Java. Seguindo esses passos, você poderá armazenar e gerenciar com eficiência diversos tipos de dados em seus aplicativos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

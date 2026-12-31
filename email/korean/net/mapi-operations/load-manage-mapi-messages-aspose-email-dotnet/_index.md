@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MAPI 메시지를 로드하고 관리하는 방법을 알아보세요. 이 종합 가이드에서는 MAPI 메시지 로드, 메모 작성, PST 파일 관리에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 MAPI 메시지를 로드하고 관리하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MAPI 메시지를 로드하고 관리하기: 포괄적인 가이드"
 "url": "/ko/net/mapi-operations/load-manage-mapi-messages-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 메시지 로드 및 관리: 포괄적인 가이드
 
 ## 소개
@@ -136,11 +131,4 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // 메모를 저장하려면 '메모' 폴더를 만드세요.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

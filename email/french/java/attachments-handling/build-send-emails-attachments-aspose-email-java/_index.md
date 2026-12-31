@@ -74,11 +74,6 @@ url: /fr/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Envoyer un e‑mail HTML Java avec pièces jointes en utilisant Aspose.Email
 
 ## Introduction
@@ -255,16 +250,14 @@ A : Wrap your code in a try‑catch block, log the exception stack trace, and 
 **Q : What security best practices should I follow?**  
 A : Validate all email addresses, sanitize file paths, and never embed user‑provided data directly into the email body without escaping.
 
-## FAQ (Supplémentaire)
+**Q: Can I use this approach without an SMTP server?**  
+A: Yes—Aspose.Email lets you create and save messages (e.g., MSG, EML) without sending them through SMTP.
 
-**Q : Can I use this approach without an SMTP server?**  
-A : Yes—Aspose.Email lets you create and save messages (e.g., MSG, EML) without sending them through SMTP.
+**Q: Does Aspose.Email support encrypting attachments?**  
+A: Yes, you can encrypt the entire message or specific attachments using the API’s security features.
 
-**Q : Does Aspose.Email support encrypting attachments?**  
-A : Yes, you can encrypt the entire message or specific attachments using the API’s security features.
-
-**Q : What is the maximum number of attachments I can add?**  
-A : Practically, the limit is governed by memory and the receiving mail server’s policies, not the library itself.
+**Q: What is the maximum number of attachments I can add?**  
+A: Practically, the limit is governed by memory and the receiving mail server’s policies, not the library itself.
 
 ## Conclusion
 
@@ -280,21 +273,12 @@ You now have a complete, production‑ready workflow for **send HTML email java*
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-22  
+**Testé avec :** Aspose.Email 25.4 (JDK 16)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [How to Send Emails Using Aspose.Email in Java: A Comprehensive Guide for SMTP Client Operations](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [How to Extract Email Attachments from Email Messages Using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

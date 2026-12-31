@@ -83,10 +83,6 @@ url: /ru/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка письма в письмо – конвертация MSG в EML с помощью Aspose.Email для Java
 
 ## Введение
@@ -299,8 +295,6 @@ A: Ensure you reference the correct attachment index and verify that the embedde
 **Тестировано с:** Aspose.Email 25.4 for Java (JDK 16)  
 **Автор:** Aspose
 
-
-
 ## Связанные учебники
 
 - [Как загрузить и разобрать файлы Outlook MSG с помощью Aspose.Email for Java: Полное руководство](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
@@ -317,10 +311,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

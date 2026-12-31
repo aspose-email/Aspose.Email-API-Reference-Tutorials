@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come impostare testo alternativo nelle email utilizzando Aspose.Email per .NET. Migliora l'accessibilità e la compatibilità delle email tra diversi client."
-"title": "Come impostare un testo alternativo nelle e-mail utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come impostare un testo alternativo nelle e-mail utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare un testo alternativo nelle e-mail con Aspose.Email per .NET
 
 ## Introduzione
@@ -143,11 +138,3 @@ Puoi aggiungere più di una vista alternativa al tuo `MailMessage`, consentendo 
 - **Prova gratuita**: [Prova Aspose.Email gratuitamente](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

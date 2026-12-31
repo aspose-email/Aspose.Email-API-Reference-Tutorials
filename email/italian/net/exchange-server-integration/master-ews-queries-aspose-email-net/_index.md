@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare la gestione delle email gestendo query complesse utilizzando operazioni logiche AND/OR in Aspose.Email per .NET. Connettiti a Exchange Web Service (EWS) e ottimizza il tuo flusso di lavoro."
-"title": "Padroneggia le query EWS con la logica AND/OR utilizzando Aspose.Email per .NET&#58; una guida completa all'automazione delle e-mail"
+"title": "Padroneggia le query EWS con la logica AND/OR utilizzando Aspose.Email per .NET: una guida completa all'automazione delle e-mail"
 "url": "/it/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le query EWS con logica AND/OR utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -157,16 +152,21 @@ Ora hai acquisito dimestichezza con la connessione a EWS e con la creazione di q
 - Integra la tua soluzione in applicazioni più grandi.
 
 ## Sezione FAQ
-1. **Come gestisco gli errori di autenticazione?**
-   - Assicurati che le tue credenziali siano corrette e di disporre delle autorizzazioni necessarie per accedere a EWS.
-2. **Posso usarlo per cassette postali di grandi dimensioni?**
-   - Sì, ma valuta la possibilità di ottimizzare le query per migliorare le prestazioni.
-3. **Cosa succede se la mia query non restituisce risultati?**
-   - Ricontrolla le tue condizioni e assicurati che corrispondano agli indirizzi email che stai cercando.
-4. **Come posso gestire i limiti di velocità delle API?**
-   - Implementare la logica di ripetizione e rispettare le linee guida sui limiti di frequenza fornite da Microsoft.
-5. **Posso usare Aspose.Email con altri provider di posta elettronica?**
-   - Sì, Aspose.Email supporta più protocolli oltre a EWS.
+
+**Come gestisco gli errori di autenticazione?**  
+Assicurati che le tue credenziali siano corrette e di disporre delle autorizzazioni necessarie per accedere a EWS.
+
+**Posso usarlo per cassette postali di grandi dimensioni?**  
+Sì, ma valuta la possibilità di ottimizzare le query per migliorare le prestazioni.
+
+**Cosa succede se la mia query non restituisce risultati?**  
+Ricontrolla le tue condizioni e assicurati che corrispondano agli indirizzi email che stai cercando.
+
+**Come posso gestire i limiti di velocità delle API?**  
+Implementare la logica di ripetizione e rispettare le linee guida sui limiti di frequenza fornite da Microsoft.
+
+**Posso usare Aspose.Email con altri provider di posta elettronica?**  
+Sì, Aspose.Email supporta più protocolli oltre a EWS.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Email per .NET](https://reference.aspose.com/email/net/)
@@ -177,11 +177,3 @@ Ora hai acquisito dimestichezza con la connessione a EWS e con la creazione di q
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, sarai pronto a sfruttare al meglio la potenza di Aspose.Email per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

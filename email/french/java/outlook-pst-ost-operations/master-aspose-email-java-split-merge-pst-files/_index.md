@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à diviser efficacement de gros fichiers Outlook PST et à en fusionner plusieurs à l'aide d'Aspose.Email pour Java, améliorant ainsi votre processus de gestion des e-mails."
-"title": "Maîtriser Aspose.Email Java &#58; Fractionner et fusionner des fichiers PST pour la gestion d'Outlook"
+"title": "Maîtriser Aspose.Email Java: Fractionner et fusionner des fichiers PST pour la gestion d'Outlook"
 "url": "/fr/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email Java : fractionnement et fusion de fichiers PST pour une gestion efficace des e-mails
 
 ## Introduction
@@ -225,11 +220,3 @@ Explorez des fonctionnalités plus avancées d'Aspose.Email et envisagez de l'in
 ## Section FAQ
 **Q1 : Comment puis-je m’assurer que le fichier PST fusionné n’est pas corrompu ?**
 A1 : Validez toujours les fichiers PST sources avant de les fusionner. Utilisez les outils de validation d'Aspose.Email pour vérifier les erreurs ou les corruptions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak tworzyć prywatne listy dystrybucyjne w programie Microsoft Exchange przy użyciu Aspose.Email dla platformy .NET. Usprawnij zarządzanie pocztą e-mail dzięki temu kompleksowemu samouczkowi."
-"title": "Tworzenie prywatnej listy dystrybucyjnej z Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie prywatnej listy dystrybucyjnej z Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie prywatnej listy dystrybucyjnej z Aspose.Email dla .NET
 
 ## Wstęp
@@ -131,16 +126,21 @@ W tym samouczku dowiedziałeś się, jak utworzyć prywatną listę dystrybucyjn
 Zacznij wdrażać to rozwiązanie w swoich projektach i już dziś zwiększ możliwości zarządzania pocztą e-mail!
 
 ## Sekcja FAQ
-1. **Jaki jest główny sposób użycia Aspose.Email przy tworzeniu list dystrybucyjnych?**
-   - Automatyzacja tworzenia i zarządzania grupami e-mail w systemie Microsoft Exchange.
-2. **Czy mogę utworzyć prywatną listę dystrybucyjną nie posiadając wiedzy programistycznej?**
-   - Chociaż ten samouczek wymaga pewnego kodowania w języku C#, użycie gotowych bibliotek, takich jak Aspose.Email, znacznie upraszcza proces.
-3. **Jakie są najczęstsze problemy podczas konfigurowania uwierzytelniania klienta EWS?**
-   - Nieprawidłowe dane uwierzytelniające lub formaty adresów URL często powodują błędy uwierzytelniania; sprawdź dokładnie te ustawienia.
-4. **W jaki sposób mogę skalować rozwiązania poczty e-mail za pomocą Aspose.Email?**
-   - Wykorzystaj funkcje przeznaczone do operacji zbiorczych i zintegruj je z większymi strukturami automatyzacji.
-5. **Czy liczba list dystrybucyjnych, które mogę utworzyć, jest ograniczona?**
-   - Ograniczenia mogą wynikać z konfiguracji serwera Exchange. W razie potrzeby skonsultuj się z administratorem.
+
+**Jaki jest główny sposób użycia Aspose.Email przy tworzeniu list dystrybucyjnych?**  
+Automatyzacja tworzenia i zarządzania grupami e-mail w systemie Microsoft Exchange.
+
+**Czy mogę utworzyć prywatną listę dystrybucyjną nie posiadając wiedzy programistycznej?**  
+Chociaż ten samouczek wymaga pewnego kodowania w języku C#, użycie gotowych bibliotek, takich jak Aspose.Email, znacznie upraszcza proces.
+
+**Jakie są najczęstsze problemy podczas konfigurowania uwierzytelniania klienta EWS?**  
+Nieprawidłowe dane uwierzytelniające lub formaty adresów URL często powodują błędy uwierzytelniania; sprawdź dokładnie te ustawienia.
+
+**W jaki sposób mogę skalować rozwiązania poczty e-mail za pomocą Aspose.Email?**  
+Wykorzystaj funkcje przeznaczone do operacji zbiorczych i zintegruj je z większymi strukturami automatyzacji.
+
+**Czy liczba list dystrybucyjnych, które mogę utworzyć, jest ograniczona?**  
+Ograniczenia mogą wynikać z konfiguracji serwera Exchange. W razie potrzeby skonsultuj się z administratorem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -149,11 +149,3 @@ Zacznij wdrażać to rozwiązanie w swoich projektach i już dziś zwiększ moż
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come firmare le email utilizzando Aspose.Email per .NET. Questa guida illustra come caricare certificati X.509, creare e firmare digitalmente oggetti MailMessage in C#. Migliora la sicurezza delle email oggi stesso."
-"title": "Come firmare le email con Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come firmare le email con Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come firmare le email con Aspose.Email per .NET: una guida passo passo
 
 ## Introduzione
@@ -124,16 +119,21 @@ In questo tutorial abbiamo spiegato come caricare certificati X.509 e firmare le
 **Prossimi passi**: Esplora le funzionalità aggiuntive di Aspose.Email, come l'invio di e-mail firmate tramite SMTP o l'integrazione con altre applicazioni.
 
 ## Sezione FAQ
-1. **Che cosa è una firma digitale?**
-   - Una firma digitale verifica l'autenticità e l'integrità di un messaggio di posta elettronica.
-2. **Posso usare Aspose.Email gratuitamente?**
-   - Sì, puoi iniziare con una versione di prova e acquistare le licenze per le funzionalità estese.
-3. **Come posso risolvere gli errori dei certificati?**
-   - Controllare attentamente i percorsi dei file, le password e assicurarsi che i certificati siano validi.
-4. **Quali sono i problemi più comuni quando si firmano le email?**
-   - Tra i problemi più comuni rientrano configurazioni errate e problemi di rete durante l'invio.
-5. **Aspose.Email può essere integrato con altri sistemi?**
-   - Sì, può essere integrato con diverse piattaforme per migliorarne le funzionalità.
+
+**Che cosa è una firma digitale?**  
+Una firma digitale verifica l'autenticità e l'integrità di un messaggio di posta elettronica.
+
+**Posso usare Aspose.Email gratuitamente?**  
+Sì, puoi iniziare con una versione di prova e acquistare le licenze per le funzionalità estese.
+
+**Come posso risolvere gli errori dei certificati?**  
+Controllare attentamente i percorsi dei file, le password e assicurarsi che i certificati siano validi.
+
+**Quali sono i problemi più comuni quando si firmano le email?**  
+Tra i problemi più comuni rientrano configurazioni errate e problemi di rete durante l'invio.
+
+**Aspose.Email può essere integrato con altri sistemi?**  
+Sì, può essere integrato con diverse piattaforme per migliorarne le funzionalità.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ In questo tutorial abbiamo spiegato come caricare certificati X.509 e firmare le
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Pronti a portare la sicurezza della vostra email a un livello superiore? Scoprite Aspose.Email per .NET e iniziate a implementare soluzioni di email sicure oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

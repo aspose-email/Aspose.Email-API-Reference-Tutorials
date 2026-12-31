@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az IMAP levelezés kezeléséhez Java nyelven az Aspose.Email segítségével
 
 mai digitális környezetben az e-mailek hatékony, programozással történő kezelése elengedhetetlen a fejlesztők és a vállalkozások számára egyaránt. Az e-mail munkafolyamatok automatizálásához vagy az e-mail funkciók alkalmazásokba való integrálásához hatékony eszközökre van szükség. Ez az útmutató részletesen bemutatja az Aspose.Email Java-ban való használatát IMAP-mappák létrehozásához, kezeléséhez és a velük való interakcióhoz.
@@ -206,21 +201,17 @@ Ez az útmutató azt mutatta be, hogyan használható az Aspose.Email Java-ban a
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az IMAP csatlakozási hibákat?**
-   - Győződjön meg a szerver hitelesítő adatainak helyességéről, és ellenőrizze a hálózati kapcsolatot.
-2. **Használhatom ezt a könyvtárat más e-mail protokollokkal, például SMTP-vel?**
-   - Igen, az Aspose.Email többek között az SMTP-t is támogatja.
-3. **Mi van, ha a szerverem OAuth hitelesítést igényel?**
-   - Lásd a [Aspose dokumentáció](https://reference.aspose.com/email/java/) az OAuth beállításához.
-4. **Hogyan tudom hatékonyan kezelni a nagy mennyiségű e-mailt?**
-   - Kötegelt feldolgozás implementálása és a kapcsolatok újrafelhasználásának optimalizálása.
-5. **Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**
-   - Igen, úgy tervezték, hogy az üzleti igényekhez igazodjon, és számos fejlett funkciót támogat.
+**Hogyan kezeljem az IMAP csatlakozási hibákat?**  
+Győződjön meg a szerver hitelesítő adatainak helyességéről, és ellenőrizze a hálózati kapcsolatot.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Használhatom ezt a könyvtárat más e-mail protokollokkal, például SMTP-vel?**  
+Igen, az Aspose.Email többek között az SMTP-t is támogatja.
 
-{{< /blocks/products/pf/main-container >}}
+**Mi van, ha a szerverem OAuth hitelesítést igényel?**  
+Lásd a [Aspose dokumentáció](https://reference.aspose.com/email/java/) az OAuth beállításához.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Hogyan tudom hatékonyan kezelni a nagy mennyiségű e-mailt?**  
+Kötegelt feldolgozás implementálása és a kapcsolatok újrafelhasználásának optimalizálása.
 
-{{< blocks/products/products-backtop-button >}}
+**Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**  
+Igen, úgy tervezték, hogy az üzleti igényekhez igazodjon, és számos fejlett funkciót támogat.

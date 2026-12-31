@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách quản lý cấu hình người dùng Microsoft Exchange bằng Aspose.Email for Java. Đơn giản hóa việc đọc, tạo, cập nhật và xóa cài đặt để quản lý email hiệu quả."
-"title": "Làm chủ Aspose.Email Java&#58; Quản lý cấu hình người dùng Exchange để quản lý email hiệu quả"
+"title": "Làm chủ Aspose.Email Java: Quản lý cấu hình người dùng Exchange để quản lý email hiệu quả"
 "url": "/vi/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java: Quản lý cấu hình người dùng trong Exchange
 
 Quản lý cấu hình người dùng trên Microsoft Exchange có thể là một thách thức, nhưng Aspose.Email for Java đơn giản hóa quá trình này đáng kể. Hướng dẫn này hướng dẫn bạn cách quản lý cấu hình người dùng trên máy chủ Exchange bằng Aspose.Email for Java, bao gồm đọc, tạo, cập nhật và xóa cấu hình.
@@ -183,11 +178,3 @@ A: Vâng, [Tài liệu Aspose](https://reference.aspose.com/email/java/) cung c�
 - **Mua**: Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để cấp phép.
 - **Dùng thử miễn phí**: Kiểm tra các tính năng mà không cần cam kết [trang tải xuống dùng thử](https://releases.aspose.com/email/java/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời qua [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

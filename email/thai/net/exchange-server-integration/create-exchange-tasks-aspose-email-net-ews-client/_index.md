@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างงาน Exchange โดยใช้ Aspose.Email สำหรับไคลเอนต์ .NET และ EWS
 
 ## การแนะนำ
@@ -143,20 +138,20 @@ client.CreateTask(tasksUri, task);
 
 ## ส่วนคำถามที่พบบ่อย
 
-1. **EWSClient คืออะไร?**
-   - การ `EWSClient` เป็นคลาสใน Aspose.Email ที่ช่วยอำนวยความสะดวกในการโต้ตอบกับ Microsoft Exchange Web Service
+**EWSClient คืออะไร?**  
+การ `EWSClient` เป็นคลาสใน Aspose.Email ที่ช่วยอำนวยความสะดวกในการโต้ตอบกับ Microsoft Exchange Web Service
 
-2. **ฉันสามารถใช้วิธีนี้เพื่ออัปเดตงานที่มีอยู่ได้หรือไม่**
-   - ใช่ คุณสามารถปรับเปลี่ยนและอัปเดตงานในลักษณะเดียวกันได้ โดยการดึงข้อมูลก่อนแล้วจึงนำการเปลี่ยนแปลงไปใช้
+**ฉันสามารถใช้วิธีนี้เพื่ออัปเดตงานที่มีอยู่ได้หรือไม่**  
+ใช่ คุณสามารถปรับเปลี่ยนและอัปเดตงานในลักษณะเดียวกันได้ โดยการดึงข้อมูลก่อนแล้วจึงนำการเปลี่ยนแปลงไปใช้
 
-3. **สถานะงานที่รองรับใน Exchange คืออะไร**
-   - สถานะงานทั่วไปรวมถึง `NotStarted`- `InProgress`, และ `Completed`-
+**สถานะงานที่รองรับใน Exchange คืออะไร**  
+สถานะงานทั่วไปรวมถึง `NotStarted`- `InProgress`, และ `Completed`-
 
-4. **ฉันจะจัดการกับข้อผิดพลาดในการยืนยันตัวตนได้อย่างไร**
-   - ตรวจสอบให้แน่ใจว่าข้อมูลประจำตัวของคุณถูกต้อง ตรวจสอบการอนุญาตเครือข่าย และตรวจสอบความถูกต้องของ URL เซิร์ฟเวอร์
+**ฉันจะจัดการกับข้อผิดพลาดในการยืนยันตัวตนได้อย่างไร**  
+ตรวจสอบให้แน่ใจว่าข้อมูลประจำตัวของคุณถูกต้อง ตรวจสอบการอนุญาตเครือข่าย และตรวจสอบความถูกต้องของ URL เซิร์ฟเวอร์
 
-5. **Aspose.Email สามารถทำงานร่วมกับ .NET ทุกเวอร์ชันได้หรือไม่**
-   - Aspose.Email รองรับทั้งเวอร์ชันของ .NET Framework และ .NET Core ดังนั้นความเข้ากันได้จึงควรมีอย่างกว้างขวาง
+**Aspose.Email สามารถทำงานร่วมกับ .NET ทุกเวอร์ชันได้หรือไม่**  
+Aspose.Email รองรับทั้งเวอร์ชันของ .NET Framework และ .NET Core ดังนั้นความเข้ากันได้จึงควรมีอย่างกว้างขวาง
 
 ## ทรัพยากร
 
@@ -166,11 +161,3 @@ client.CreateTask(tasksUri, task);
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

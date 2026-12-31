@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du skapar och anpassar MAPI-meddelanden med Aspose.Email för .NET. Den här guiden beskriver hur du anger mottagaruppgifter, anpassade egenskaper och meddelandeflaggor."
-"title": "Master MAPI-meddelandeegenskaper i .NET med hjälp av Aspose.Email &#58; En steg-för-steg-guide"
+"title": "Master MAPI-meddelandeegenskaper i .NET med hjälp av Aspose.Email: En steg-för-steg-guide"
 "url": "/sv/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Behärska MAPI-meddelandeegenskaper i .NET med Aspose.Email: En steg-för-steg-guide
 
 ## Introduktion
@@ -173,16 +168,21 @@ Du har nu bemästrat hur du skapar och anger egenskaper i MapiMessages med hjäl
 **Uppmaning till handling:** Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur hanterar jag flera mottagare?**
-   - Lägg till varje mottagare med hjälp av `mapiMsg.Recipients.Add()` med olika `MapiRecipientType` värden.
-2. **Kan anpassade egenskaper ändras senare?**
-   - Ja, använd `mapiMsg.SetProperty()` för att uppdatera eller lägga till nya egenskaper.
-3. **Vad händer om jag stöter på minnesproblem?**
-   - Säkerställ korrekt kassering av objekt och överväg att använda asynkrona metoder för bättre resurshantering.
-4. **Är Aspose.Email lämpligt för hantering av stora e-postvolymer?**
-   - Absolut! Den är utformad för effektivitet, men övervaka alltid prestandan i produktionsmiljöer.
-5. **Hur felsöker jag integration med andra system?**
-   - Se detaljerade loggar och använd tillgängliga supportresurser om du stöter på problem under integrationen.
+
+**Hur hanterar jag flera mottagare?**  
+Lägg till varje mottagare med hjälp av `mapiMsg.Recipients.Add()` med olika `MapiRecipientType` värden.
+
+**Kan anpassade egenskaper ändras senare?**  
+Ja, använd `mapiMsg.SetProperty()` för att uppdatera eller lägga till nya egenskaper.
+
+**Vad händer om jag stöter på minnesproblem?**  
+Säkerställ korrekt kassering av objekt och överväg att använda asynkrona metoder för bättre resurshantering.
+
+**Är Aspose.Email lämpligt för hantering av stora e-postvolymer?**  
+Absolut! Den är utformad för effektivitet, men övervaka alltid prestandan i produktionsmiljöer.
+
+**Hur felsöker jag integration med andra system?**  
+Se detaljerade loggar och använd tillgängliga supportresurser om du stöter på problem under integrationen.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)
@@ -191,11 +191,3 @@ Du har nu bemästrat hur du skapar och anger egenskaper i MapiMessages med hjäl
 - **Gratis provperiod:** [Kom igång med en gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

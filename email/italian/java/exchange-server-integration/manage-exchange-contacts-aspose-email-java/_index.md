@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come connettere e gestire i contatti su Microsoft Exchange Server in modo semplice utilizzando Aspose.Email per Java. Questa guida copre tutto, dalla configurazione alla gestione avanzata dei contatti."
-"title": "Come gestire i contatti di Exchange utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come gestire i contatti di Exchange utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/manage-exchange-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come connettere e gestire i contatti di Exchange utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -143,16 +138,21 @@ Congratulazioni! Hai imparato come connetterti a un server Exchange, creare sott
 **Prossimi passi:** Per una maggiore produttività, sperimenta funzionalità aggiuntive come l'invio di e-mail o la gestione di eventi del calendario tramite Aspose.Email.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per Java?**
-   - Si tratta di una libreria che consente agli sviluppatori di interagire con protocolli e formati di posta elettronica, incluso Exchange Server.
-2. **Come posso ottenere una licenza per Aspose.Email?**
-   - È possibile ottenere una prova gratuita temporanea o acquistare una licenza completa tramite il sito Web ufficiale.
-3. **Posso gestire altri servizi di posta elettronica utilizzando Aspose.Email?**
-   - Sì, supporta numerosi protocolli e formati oltre a Microsoft Exchange.
-4. **Quali sono i vantaggi dell'utilizzo delle sottocartelle in Contatti?**
-   - Le sottocartelle aiutano a organizzare i contatti in base a categorie come reparti o progetti, migliorando l'accessibilità e l'efficienza della gestione.
-5. **Come posso risolvere i problemi di connessione con Exchange Server?**
-   - Verifica l'URL del server, le credenziali e le impostazioni di rete; consulta la documentazione di Aspose.Email per errori comuni.
+
+**Che cos'è Aspose.Email per Java?**  
+Si tratta di una libreria che consente agli sviluppatori di interagire con protocolli e formati di posta elettronica, incluso Exchange Server.
+
+**Come posso ottenere una licenza per Aspose.Email?**  
+È possibile ottenere una prova gratuita temporanea o acquistare una licenza completa tramite il sito Web ufficiale.
+
+**Posso gestire altri servizi di posta elettronica utilizzando Aspose.Email?**  
+Sì, supporta numerosi protocolli e formati oltre a Microsoft Exchange.
+
+**Quali sono i vantaggi dell'utilizzo delle sottocartelle in Contatti?**  
+Le sottocartelle aiutano a organizzare i contatti in base a categorie come reparti o progetti, migliorando l'accessibilità e l'efficienza della gestione.
+
+**Come posso risolvere i problemi di connessione con Exchange Server?**  
+Verifica l'URL del server, le credenziali e le impostazioni di rete; consulta la documentazione di Aspose.Email per errori comuni.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose Email](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Congratulazioni! Hai imparato come connetterti a un server Exchange, creare sott
 - **Supporto:** [Forum di Aspose](https://forum.aspose.com/c/email/10)
 
 Esplora queste risorse per ampliare la tua conoscenza e le tue capacità con Aspose.Email per Java. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

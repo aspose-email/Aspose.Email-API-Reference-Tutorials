@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일 프로세스를 자동화하는 방법을 알아보세요. 이 가이드에서는 설정, EWSClient를 통한 이메일 전송, 그리고 효율적인 메시지 동기화 방법을 다룹니다."
-"title": "Aspose.Email for Java를 활용한 이메일 자동화 마스터하기&#58; SMTP 클라이언트 작업에 대한 포괄적인 가이드"
+"title": "Aspose.Email for Java를 활용한 이메일 자동화 마스터하기: SMTP 클라이언트 작업에 대한 포괄적인 가이드"
 "url": "/ko/java/smtp-client-operations/aspose-email-java-automation-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 활용한 이메일 자동화 마스터링: 메시지 전송 및 동기화
 
 ## 소개
@@ -163,11 +158,3 @@ Java 이메일 자동화 기술을 한 단계 더 발전시킬 준비가 되셨�
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/email/java/)
 
 이 가이드를 따라 하면 Aspose.Email Java의 모든 기능을 활용하여 이메일 프로세스를 효율적으로 자동화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập Aspose.Email Java IMAP: Hướng dẫn sử dụng và cấu hình an toàn cho nhà phát triển
 
 **Giới thiệu**
@@ -203,11 +198,3 @@ Bạn đã khám phá cách thiết lập máy khách IMAP bằng Aspose.Email f
 **Tài nguyên**
 - Tài liệu: [Tài liệu tham khảo Java Aspose.Email](https://reference.aspose.com/email/java/)
 - Tải xuống:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

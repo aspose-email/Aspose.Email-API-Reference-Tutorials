@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyimpan Janji Temu dalam Format ICS dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -145,16 +140,20 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda hari ini
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani zona waktu saat membuat janji temu?**
-   Mengatur `TimeZone` properti menggunakan `TimeZoneInfo`.
-2. **Bisakah saya menambahkan beberapa peserta sekaligus?**
-   Ya, gunakan loop atau koleksi untuk menambahkan beberapa `MailAddress` objek.
-3. **Bagaimana jika jalur berkas saya salah saat menyimpan berkas ICS?**
-   Pastikan aplikasi Anda memiliki izin yang diperlukan dan verifikasi keberadaan direktori sebelum menyimpan.
-4. **Bagaimana cara memastikan kompatibilitas dengan aplikasi kalender yang berbeda?**
-   Ikuti standar ICS dengan ketat, uji pada berbagai platform jika memungkinkan.
-5. **Bisakah Aspose.Email menangani janji temu berulang?**
-   Ya, jelajahi `RecurrencePattern` untuk menyiapkan acara yang berulang.
+**Bagaimana cara menangani zona waktu saat membuat janji temu?**  
+Mengatur `TimeZone` properti menggunakan `TimeZoneInfo`.
+
+**Bisakah saya menambahkan beberapa peserta sekaligus?**  
+Ya, gunakan loop atau koleksi untuk menambahkan beberapa `MailAddress` objek.
+
+**Bagaimana jika jalur berkas saya salah saat menyimpan berkas ICS?**  
+Pastikan aplikasi Anda memiliki izin yang diperlukan dan verifikasi keberadaan direktori sebelum menyimpan.
+
+**Bagaimana cara memastikan kompatibilitas dengan aplikasi kalender yang berbeda?**  
+Ikuti standar ICS dengan ketat, uji pada berbagai platform jika memungkinkan.
+
+**Bisakah Aspose.Email menangani janji temu berulang?**  
+Ya, jelajahi `RecurrencePattern` untuk menyiapkan acara yang berulang.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda hari ini
 - **Uji Coba Gratis:** [Coba Aspose.Email](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

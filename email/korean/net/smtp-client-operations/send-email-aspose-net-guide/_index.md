@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 프로그래밍 방식으로 이메일을 보내는 방법을 알아보세요. 이 가이드에서는 이메일 메시지 작성, SMTP 클라이언트 구성, 그리고 효과적인 예외 처리에 대해 다룹니다."
-"title": "Aspose.Email을 사용하여 .NET에서 프로그래밍 방식으로 이메일 보내기&#58; 포괄적인 가이드"
+"title": "Aspose.Email을 사용하여 .NET에서 프로그래밍 방식으로 이메일 보내기: 포괄적인 가이드"
 "url": "/ko/net/smtp-client-operations/send-email-aspose-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 Aspose.Email을 사용하여 프로그래밍 방식으로 이메일을 보내는 방법: 전체 가이드
 
 ## 소개
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // Gmail의 SMTP 서버 세부 정보로 초기화
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

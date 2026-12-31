@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 이메일에서 내장 객체 추출
-
 
 ## 이메일에 포함된 객체 소개
 
@@ -121,11 +114,3 @@ Aspose.Email for .NET은 상용 라이브러리이므로 프로젝트에서 사�
 ### .NET에서 Aspose.Email을 사용하는 더 많은 예는 어디에서 볼 수 있나요?
 
 더 많은 코드 예제와 튜토리얼을 다음에서 찾을 수 있습니다. [API 참조](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

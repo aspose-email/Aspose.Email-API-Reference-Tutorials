@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và liệt kê các thư mục Exchange Server bằng Aspose.Email cho Java
 
 Trong môi trường làm việc kỹ thuật số ngày nay, việc quản lý email hiệu quả là rất quan trọng đối với năng suất. Cho dù bạn là nhà phát triển tự động hóa các tác vụ email hay chuyên gia CNTT đang tìm kiếm khả năng kiểm soát tốt hơn đối với việc quản lý email, việc kết nối với máy chủ Exchange có thể mang tính chuyển đổi. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Email for Java để kết nối và liệt kê các thư mục trong máy chủ Exchange, hợp lý hóa quy trình quản lý email của bạn.
@@ -196,11 +191,3 @@ Khi làm việc với Aspose.Email, hãy cân nhắc những mẹo sau để t�
 
 ## Phần kết luận
 Bây giờ, bạn đã hiểu rõ cách kết nối và liệt kê các thư mục trong máy chủ Exchange bằng Aspose.Email for Java. Kỹ năng này có thể nâng cao đáng kể khả năng quản lý dữ liệu email theo chương trình của bạn, mang lại nhiều lợi ích trong cả bối cảnh phát triển và hoạt động CNTT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

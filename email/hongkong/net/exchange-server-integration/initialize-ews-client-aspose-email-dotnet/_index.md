@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 初始化和檢索統一訊息配置
 
 ## 介紹
@@ -144,20 +139,21 @@ catch (Exception ex)
 為了進一步探索 Aspose.Email 提供的功能，請考慮深入了解其廣泛的文件或嘗試日曆管理或聯絡人同步等附加功能。
 
 ## 常見問題部分
-**Q1：初始化EWS客戶端時出現異常如何處理？**
-- 使用 try-catch 區塊有效地管理異常並提供有意義的錯誤訊息。
 
-**問題2：Aspose.Email 可以與非 Microsoft 電子郵件伺服器一起使用嗎？**
-- 主要為 Microsoft Exchange 設計，但第三方擴充或替代品可能適用於其他平台。
+**初始化EWS客戶端時出現異常如何處理？**  
+使用 try-catch 區塊有效地管理異常並提供有意義的錯誤訊息。
 
-**Q3：什麼是統一訊息配置？**
-- 統一訊息 (UM) 配置允許整合語音和電子郵件服務，從而實現語音郵件到電子郵件等功能。
+**Aspose.Email 可以與非 Microsoft 電子郵件伺服器一起使用嗎？**  
+主要為 Microsoft Exchange 設計，但第三方擴充或替代品可能適用於其他平台。
 
-**Q4：如何在大型應用程式中優化Aspose.Email的效能？**
-- 遵循記憶體管理的最佳實踐並考慮非同步處理以減少載入時間。
+**什麼是統一訊息配置？**  
+統一訊息 (UM) 配置允許整合語音和電子郵件服務，從而實現語音郵件到電子郵件等功能。
 
-**Q5：與其他函式庫相比，使用 Aspose.Email 有哪些好處？**
-- 它為 Exchange 特定功能提供全面支持，包括無縫日曆和聯絡人整合。
+**如何在大型應用程式中優化Aspose.Email的效能？**  
+遵循記憶體管理的最佳實踐並考慮非同步處理以減少載入時間。
+
+**與其他函式庫相比，使用 Aspose.Email 有哪些好處？**  
+它為 Exchange 特定功能提供全面支持，包括無縫日曆和聯絡人整合。
 
 ## 資源
 更多資訊和資源：
@@ -169,11 +165,3 @@ catch (Exception ex)
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 立即開始實施這些功能，並充分發揮應用程式中電子郵件整合的潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mempertahankan Lampiran TNEF saat Membaca Pesan - Pendekatan C#
-
 
 ## Pengenalan Lampiran TNEF
 
@@ -140,11 +133,3 @@ Tentu saja! Aspose.Email dirancang untuk memenuhi berbagai macam aplikasi, mulai
 ### Apakah Aspose.Email diperbarui secara berkala?
 
 Ya, Aspose memelihara pembaruan rutin untuk memastikan kompatibilitas dengan teknologi dan platform terkini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

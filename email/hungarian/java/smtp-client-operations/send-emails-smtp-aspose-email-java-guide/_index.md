@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk e-maileket SMTP-n keresztül az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -155,16 +150,20 @@ következő lépéshez fedezze fel az Aspose.Email for Java által kínált tov�
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem az e-mailekben található mellékleteket az Aspose.Email használatával?**
-   - Használat `MailMessage`'s `addAttachment()` Módszer fájlok beillesztésére az e-mailbe.
-2. **Használhatom az OAuth 2.0-t hitelesítéshez jelszó helyett?**
-   - Igen, a Gmail irányelveit követve konfigurálja az SMTP-klienst OAuth hitelesítő adatokkal.
-3. **Milyen gyakori hibák fordulnak elő az Aspose.Email-en keresztül küldött e-mailek során?**
-   - Gyakori problémák közé tartoznak a helytelen szerverbeállítások és a hálózati kapcsolódási problémák.
-4. **Lehet HTML formátumú e-maileket küldeni?**
-   - Készlet `message.isBodyHtml(true);` HTML tartalom engedélyezése az e-mail törzsében.
-5. **Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**
-   - Fontolja meg egy sorrendszer bevezetését és az e-mailek aszinkron küldését.
+**Hogyan kezelhetem az e-mailekben található mellékleteket az Aspose.Email használatával?**  
+Használat `MailMessage`'s `addAttachment()` Módszer fájlok beillesztésére az e-mailbe.
+
+**Használhatom az OAuth 2.0-t hitelesítéshez jelszó helyett?**  
+Igen, a Gmail irányelveit követve konfigurálja az SMTP-klienst OAuth hitelesítő adatokkal.
+
+**Milyen gyakori hibák fordulnak elő az Aspose.Email-en keresztül küldött e-mailek során?**  
+Gyakori problémák közé tartoznak a helytelen szerverbeállítások és a hálózati kapcsolódási problémák.
+
+**Lehet HTML formátumú e-maileket küldeni?**  
+Készlet `message.isBodyHtml(true);` HTML tartalom engedélyezése az e-mail törzsében.
+
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**  
+Fontolja meg egy sorrendszer bevezetését és az e-mailek aszinkron küldését.
 
 ## Erőforrás
 
@@ -174,11 +173,3 @@ következő lépéshez fedezze fel az Aspose.Email for Java által kínált tov�
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

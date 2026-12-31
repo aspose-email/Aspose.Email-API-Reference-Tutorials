@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit POP3 klienta s proxy pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -157,11 +152,3 @@ A5: Pro simulaci interakcí POP3 použijte nastavení lokálního e-mailového s
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/email/net/)
 
 Vydejte se na svou cestu s Aspose.Email ještě dnes a odemkněte plný potenciál e-mailové komunikace v rámci .NET aplikací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

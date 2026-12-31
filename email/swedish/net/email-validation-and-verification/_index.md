@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-postvalidering och verifiering
-
 
 ## Introduktion
 
@@ -31,11 +24,3 @@ Handledningarna för e-postverifiering fokuserar på att göra det möjligt för
 ## Handledningar för e-postvalidering och verifiering
 ### [Tekniker för e-postvalidering i C#-kod](./email-validation-techniques-in-csharp-code/)
 Lär dig hur du validerar e-postadresser effektivt i C# med hjälp av Aspose.Email för .NET. Steg-för-steg-guide med tillhandahållen källkod. Förbättra datanoggrannheten och användarupplevelsen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u distributielijsten in Outlook PST-bestanden efficiënt kunt lezen en beheren met Aspose.Email voor .NET met deze gedetailleerde handleiding. Verbeter vandaag nog uw vaardigheden op het gebied van e-mailautomatisering."
-"title": "Outlook-distributielijsten lezen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Outlook-distributielijsten lezen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-distributielijsten lezen met Aspose.Email voor .NET: een complete handleiding
 
 In het dynamische landschap van e-mailbeheer en -automatisering kan het effectief verwerken van distributielijsten in Microsoft Outlook, met name vanuit PST-bestanden, een uitdaging zijn. Of u nu een enterprise-ontwikkelaar bent of een beginner in .NET-ontwikkeling, het beheersen van deze taak is essentieel voor naadloze communicatieworkflows. Deze uitgebreide handleiding begeleidt u bij het efficiënt lezen van distributielijsten uit PST-bestanden met Aspose.Email voor .NET.
@@ -58,11 +53,3 @@ Zodra je Aspose.Email hebt geïnstalleerd, is het eenvoudig om het in je project
    - Definieer invoer- en uitvoermappen en zorg ervoor dat ze bestaan:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

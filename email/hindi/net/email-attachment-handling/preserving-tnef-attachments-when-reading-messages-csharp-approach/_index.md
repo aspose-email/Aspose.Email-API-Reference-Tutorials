@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संदेश पढ़ते समय TNEF अनुलग्नकों को संरक्षित करना - C# दृष्टिकोण
-
 
 ## टीएनईएफ अनुलग्नकों का परिचय
 
@@ -140,11 +133,3 @@ namespace TnefAttachmentExample
 ### क्या Aspose.Email नियमित रूप से अपडेट किया जाता है?
 
 हां, Aspose नवीनतम तकनीकों और प्लेटफार्मों के साथ संगतता सुनिश्चित करने के लिए नियमित अपडेट बनाए रखता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

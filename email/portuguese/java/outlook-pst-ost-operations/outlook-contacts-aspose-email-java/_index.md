@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a criação e o gerenciamento de contatos do Outlook com o Aspose.Email para Java: um guia completo
 
 ## Introdução
@@ -157,19 +152,15 @@ Agora você aprendeu a criar e gerenciar contatos do Outlook usando o Aspose.Ema
 Pronto para começar? Experimente implementar essas soluções em seus projetos e veja como elas podem otimizar seus processos de gerenciamento de contatos!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Email para Java usando o Maven?**
-   - Adicione o snippet de dependência fornecido acima em seu `pom.xml` arquivo e execute uma atualização do Maven.
-2. **Posso criar contatos do VCard 4.0 com esta biblioteca?**
-   - Sim, ajuste o `VCardSaveOptions.setVersion()` método de uso `VCardVersion.V40`.
-3. **E se minha carteira não for reconhecida?**
-   - Certifique-se de que o caminho do arquivo de licença esteja correto e que ele tenha sido aplicado antes de criar qualquer objeto.
-4. **Como lidar com exceções ao salvar contatos?**
-   - Envolva sua operação de salvamento em um bloco try-catch para gerenciar `IOException` ou outras exceções relacionadas.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Como instalo o Aspose.Email para Java usando o Maven?**  
+Adicione o snippet de dependência fornecido acima em seu `pom.xml` arquivo e execute uma atualização do Maven.
 
-{{< /blocks/products/pf/main-container >}}
+**Posso criar contatos do VCard 4.0 com esta biblioteca?**  
+Sim, ajuste o `VCardSaveOptions.setVersion()` método de uso `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**E se minha carteira não for reconhecida?**  
+Certifique-se de que o caminho do arquivo de licença esteja correto e que ele tenha sido aplicado antes de criar qualquer objeto.
 
-{{< blocks/products/products-backtop-button >}}
+**Como lidar com exceções ao salvar contatos?**  
+Envolva sua operação de salvamento em um bloco try-catch para gerenciar `IOException` ou outras exceções relacionadas.

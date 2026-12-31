@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar um servidor Exchange usando Aspose.Email para .NET
 
 ## Introdução
@@ -159,20 +154,20 @@ Experimente implementar essa conexão em seu projeto hoje mesmo e veja como ela 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - É uma biblioteca que facilita a automação de e-mail em servidores Exchange usando .NET.
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca que facilita a automação de e-mail em servidores Exchange usando .NET.
 
-2. **Posso usar o Aspose.Email com diferentes versões do .NET?**
-   - Sim, ele suporta .NET Framework e .NET Core/5+/6+.
+**Posso usar o Aspose.Email com diferentes versões do .NET?**  
+Sim, ele suporta .NET Framework e .NET Core/5+/6+.
 
-3. **Preciso de uma conexão com a Internet para me conectar ao meu servidor Exchange local?**
-   - Uma conexão com a Internet só será necessária se o seu servidor exigir autenticação pela web.
+**Preciso de uma conexão com a Internet para me conectar ao meu servidor Exchange local?**  
+Uma conexão com a Internet só será necessária se o seu servidor exigir autenticação pela web.
 
-4. **Como lidar com a expiração da licença do Aspose.Email?**
-   - Renove sua licença através do [Página de compra Aspose](https://purchase.aspose.com/buy) antes que expire.
+**Como lidar com a expiração da licença do Aspose.Email?**  
+Renove sua licença através do [Página de compra Aspose](https://purchase.aspose.com/buy) antes que expire.
 
-5. **Quais são alguns problemas comuns ao se conectar ao Exchange Server?**
-   - Problemas comuns incluem URLs de servidor incorretos, credenciais inválidas e problemas de conectividade de rede.
+**Quais são alguns problemas comuns ao se conectar ao Exchange Server?**  
+Problemas comuns incluem URLs de servidor incorretos, credenciais inválidas e problemas de conectividade de rede.
 
 ## Recursos
 
@@ -184,11 +179,3 @@ Experimente implementar essa conexão em seu projeto hoje mesmo e veja como ela 
 - **Apoiar:** [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Este tutorial foi criado para você começar com eficiência, mas sempre consulte a documentação oficial para obter orientações e atualizações mais detalhadas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

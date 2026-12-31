@@ -63,10 +63,6 @@ url: /tr/java/email-message-operations/save-emails-as-mht-using-aspose-email-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email lisansı kullanarak e-postaları MHT olarak kaydetme
 
 ## Giriş
@@ -260,20 +256,12 @@ Aspose.Email for Java, tüm belgeyi belleğe yüklemeden 500 MB'a kadar dosyal
 
 Aspose.Email for Java ile e-posta işleme süreçlerinizi keşfedin, uygulayın ve dönüştürün!
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-09-22  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 
 - [Aspose.Email for Java'da Uzmanlaşma: Lisans ve E-posta İşleme Rehberi](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [Aspose.Email for Java ile MSG'yi MHT'ye Dönüştürme – Adım‑adım Kılavuz](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Aspose.Email for Java ile MSG E-postalarını Kaydetme](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

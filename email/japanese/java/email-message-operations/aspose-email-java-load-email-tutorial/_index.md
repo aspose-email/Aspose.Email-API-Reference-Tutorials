@@ -67,11 +67,6 @@ url: /ja/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Javaでメールメッセージを読み込む方法 – メールの読み込み
 
 ## はじめに
@@ -220,9 +215,9 @@ Aspose.Email for Java を使用して **メールの読み込み** 方法を、�
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-06-03  
+**テスト環境:** Aspose.Email for Java 24.12  
+**作者:** Aspose  
 
 **Resources**
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)
@@ -237,12 +232,3 @@ Aspose.Email for Java を使用して **メールの読み込み** 方法を、�
 - [JavaでEMLファイルを読み込み保存する方法：完全ガイド](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [JavaでEMLファイルを読み取り添付ファイルを検査する](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [JavaでEMLをMSGに変換する方法：包括的ガイド](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

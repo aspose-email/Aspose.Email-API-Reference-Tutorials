@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 从 MAPI 消息中提取投票结果
 
 您是否希望简化直接从电子邮件中读取投票结果的流程？在当今的数字通信领域，高效地管理和分析回复至关重要。本指南将指导您使用 Aspose.Email for .NET 轻松地从 MAPI 消息中提取投票信息。
@@ -122,16 +117,21 @@ foreach (MapiRecipient recipient in msg.Recipients)
 下一步，考虑探索 Aspose.Email 的其他功能，例如以编程方式创建或修改电子邮件。
 
 ## 常见问题解答部分
-1. **从 MAPI 消息中提取投票结果的主要用例是什么？**
-   - 它是自动化调查和反馈收集过程的理想选择。
-2. **我可以使用此方法阅读非投票电子邮件的回复吗？**
-   - 此特定功能针对的是 MAPI 消息中的投票属性。
-3. **如何处理消息加载过程中的错误？**
-   - 实现 try-catch 块来优雅地处理诸如文件未找到或访问问题之类的异常。
-4. **可处理的收件人回复数量是否有限制？**
-   - 没有具体限制，但性能可能因系统资源和消息复杂性而异。
-5. **处理电子邮件回复时如何确保数据隐私？**
-   - 始终遵守 GDPR 等数据保护法规，确保敏感信息得到适当处理。
+
+**从 MAPI 消息中提取投票结果的主要用例是什么？**  
+它是自动化调查和反馈收集过程的理想选择。
+
+**我可以使用此方法阅读非投票电子邮件的回复吗？**  
+此特定功能针对的是 MAPI 消息中的投票属性。
+
+**如何处理消息加载过程中的错误？**  
+实现 try-catch 块来优雅地处理诸如文件未找到或访问问题之类的异常。
+
+**可处理的收件人回复数量是否有限制？**  
+没有具体限制，但性能可能因系统资源和消息复杂性而异。
+
+**处理电子邮件回复时如何确保数据隐私？**  
+始终遵守 GDPR 等数据保护法规，确保敏感信息得到适当处理。
 
 ## 资源
 - **文档**： [Aspose.Email for .NET 文档](https://reference.aspose.com/email/net/)
@@ -140,11 +140,3 @@ foreach (MapiRecipient recipient in msg.Recipients)
 - **免费试用**： [Aspose Email 免费试用](https://releases.aspose.com/email/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna písem během konverze MHT pomocí C#
-
 
 V dnešní digitální době hraje formátování a prezentace dokumentů klíčovou roli v efektivním sdělování informací. Pokud jde o e-mailovou komunikaci, je nanejvýš důležité zajistit, aby vaše e-maily vypadaly konzistentně a profesionálně. Tento článek vás provede procesem změny písem během konverze MHT (MIME HTML) pomocí jazyka C# s knihovnou Aspose.Email pro .NET.
 
@@ -114,11 +107,3 @@ Nyní, když máte znalosti a nástroje pro manipulaci s fonty ve vašich MHT so
 ### 5. Mohu automatizovat proces změny písma ve svých aplikacích?
 
    Ano, změny písma ve vašich aplikacích můžete automatizovat integrací Aspose.Email pro .NET do kódu. To umožňuje dynamické přizpůsobení písma na základě logiky vaší aplikace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

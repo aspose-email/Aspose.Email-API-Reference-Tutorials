@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET과 POP3 프로토콜을 사용하여 이메일 개수를 효율적으로 조회하는 방법을 알아보세요. 워크플로를 자동화하고 이메일 관리를 간소화하세요."
-"title": "POP3를 사용하여 Aspose.Email .NET으로 이메일 개수 검색하기&#58; 종합 가이드"
+"title": "POP3를 사용하여 Aspose.Email .NET으로 이메일 개수 검색하기: 종합 가이드"
 "url": "/ko/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3를 사용하여 Aspose.Email .NET으로 이메일 개수 검색: 종합 가이드
 
 ## 소개
@@ -77,11 +72,4 @@ using Aspose.Email.Clients.Pop3;
 인스턴스를 생성합니다 `Pop3Client` POP3 서버 세부 정보 포함:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

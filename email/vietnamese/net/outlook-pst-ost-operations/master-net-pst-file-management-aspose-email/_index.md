@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, quản lý và tìm kiếm tệp PST hiệu quả bằng Aspose.Email cho .NET. Tự động hóa quy trình làm việc email của bạn một cách liền mạch."
-"title": "Làm chủ quản lý tệp .NET PST với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý tệp .NET PST với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tập tin PST .NET thành thạo với Aspose.Email
 
 ## Giới thiệu
@@ -90,11 +85,4 @@ Sử dụng thư viện Aspose.Email để tạo tệp PST mới có thư mục 
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

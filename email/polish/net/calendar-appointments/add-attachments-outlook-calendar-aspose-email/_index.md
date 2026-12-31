@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać załączniki do wydarzeń w kalendarzu programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -168,11 +163,3 @@ Aspose.Email obsługuje różne klienty poczty e-mail, ale konkretne funkcjonaln
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Skorzystaj z tych zasobów, aby uzyskać dodatkową pomoc i informacje podczas wdrażania tego rozwiązania w swoich aplikacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

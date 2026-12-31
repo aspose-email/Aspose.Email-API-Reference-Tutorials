@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 MailMessage를 만들고 구성하는 방법을 알아보세요. 수신자, 참조, 숨은 참조를 포함한 이메일 설정을 완벽하게 숙지하고 성능을 최적화하세요."
-"title": "Aspose.Email for .NET을 사용하여 MailMessage 만들기 및 구성하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MailMessage 만들기 및 구성하기: 종합 가이드"
 "url": "/ko/net/message-formatting-customization/aspose-email-net-create-mailmessage/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MailMessage 만들기 및 구성
 
 이 포괄적인 가이드에 오신 것을 환영합니다. `MailMessage` 강력한 Aspose.Email for .NET 라이브러리를 사용합니다. 이메일 커뮤니케이션을 프로그래밍 방식으로 관리하든, 애플리케이션에 이메일 기능을 통합하든, 이메일을 효율적으로 구성하는 방법을 숙지하는 것은 매우 중요합니다. 이 튜토리얼에서는 수신자, 참조, 숨은 참조를 포함한 메일 메시지를 설정하는 방법을 안내하여 커뮤니케이션 흐름을 원활하고 체계적으로 유지하는 방법을 안내합니다.
@@ -156,20 +151,20 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면 다음 사항�
 
 ## FAQ 섹션
 
-**질문 1: MailMessage를 구성할 때 예외를 어떻게 처리하나요?**
-- 중요한 작업 주변에는 try-catch 블록을 사용하고 분석을 위해 오류를 기록합니다.
+**질문 1: MailMessage를 구성할 때 예외를 어떻게 처리하나요?**  
+중요한 작업 주변에는 try-catch 블록을 사용하고 분석을 위해 오류를 기록합니다.
 
-**질문 2: Aspose.Email을 멀티스레드 환경에서 사용할 수 있나요?**
-- 네, 공유 리소스를 적절히 관리하여 스레드 안전을 보장하세요.
+**질문 2: Aspose.Email을 멀티스레드 환경에서 사용할 수 있나요?**  
+네, 공유 리소스를 적절히 관리하여 스레드 안전을 보장하세요.
 
-**질문 3: 이메일 주소가 동적으로 생성되는 경우는 어떻게 되나요?**
-- MailMessage 속성에 추가하기 전에 동적으로 가져온 주소의 유효성을 검사합니다.
+**질문 3: 이메일 주소가 동적으로 생성되는 경우는 어떻게 되나요?**  
+MailMessage 속성에 추가하기 전에 동적으로 가져온 주소의 유효성을 검사합니다.
 
-**질문 4: 이메일의 제목이나 본문을 사용자 지정하려면 어떻게 해야 하나요?**
-- 사용 `message.Subject` 그리고 `message.Body` 사용자 정의 콘텐츠를 설정하는 속성입니다.
+**질문 4: 이메일의 제목이나 본문을 사용자 지정하려면 어떻게 해야 하나요?**  
+사용 `message.Subject` 그리고 `message.Body` 사용자 정의 콘텐츠를 설정하는 속성입니다.
 
-**질문 5: 받는 사람, 참조, 숨은 참조 필드에 입력할 수 있는 수신자 수에 제한이 있나요?**
-- Aspose.Email은 엄격한 제한을 두지 않지만 대량 이메일을 보낼 때는 서버 제한을 고려하세요.
+**질문 5: 받는 사람, 참조, 숨은 참조 필드에 입력할 수 있는 수신자 수에 제한이 있나요?**  
+Aspose.Email은 엄격한 제한을 두지 않지만 대량 이메일을 보낼 때는 서버 제한을 고려하세요.
 
 ## 자원
 
@@ -182,11 +177,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면 다음 사항�
 - **지원 포럼**: [Aspose.Email 지원](https://forum.aspose.com/c/email/10)
 
 추가 질문이 있으시면 언제든지 문의해 주시거나 Aspose 커뮤니티 토론에 참여해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

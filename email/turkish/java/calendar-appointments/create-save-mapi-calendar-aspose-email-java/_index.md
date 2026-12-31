@@ -69,10 +69,6 @@ url: /tr/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email – Java ile Outlook Takvim PST'si Dışa Aktar
 
 ## Giriş
@@ -292,11 +288,3 @@ Daha derin keşif için resmi [documentation](https://reference.aspose.com/email
 - [Aspose.Email for Java Kullanarak Outlook PST Dosyalarını Oluşturma ve Yönetme](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-pst-files/)
 - [Aspose.Email for Java ile PST Dosyaları Oluşturma](/email/java/email-parsing-analysis/aspose-email-java-create-pst-guide/)
 - [Aspose.Email Kullanarak Java Takvim Öğesi Oluşturma](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

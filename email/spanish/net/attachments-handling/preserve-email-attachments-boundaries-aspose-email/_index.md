@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conserve los límites originales en archivos adjuntos de correo electrónico con Aspose.Email para .NET
 
 ## Introducción
@@ -150,11 +145,3 @@ A: Verifique que su archivo de licencia esté correctamente colocado e inicializ
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Obtener una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

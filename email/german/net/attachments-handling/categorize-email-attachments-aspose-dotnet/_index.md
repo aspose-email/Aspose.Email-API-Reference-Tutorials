@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email .NET E-Mail-Anhänge effizient als Inline- oder Standardanhänge kategorisieren. Verbessern Sie Ihre E-Mail-Verwaltung mit dieser ausführlichen Anleitung."
-"title": "E-Mail-Anhänge mit Aspose.Email .NET kategorisieren&#58; Inline- und reguläre Anhänge identifizieren"
+"title": "E-Mail-Anhänge mit Aspose.Email .NET kategorisieren: Inline- und reguläre Anhänge identifizieren"
 "url": "/de/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Anhänge mit Aspose.Email .NET kategorisieren: Inline- und reguläre Anhänge identifizieren
 
 ## Einführung
@@ -133,11 +128,21 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie Sie E-Mail-Anhänge 
 Um die Funktionen von Aspose.Email noch weiter zu erkunden, können Sie tiefer in die Materie eintauchen oder zusätzliche Integrationsmöglichkeiten mit anderen Systemen erkunden, um das volle Potenzial auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen Inline- und normalen Anhängen?**  Inline-Anhänge sind in den E-Mail-Text eingebettet (z. B. Bilder in HTML-E-Mails), während normale Anhänge separate Dateien sind, die an die E-Mail angehängt werden.
-2. **Wie verarbeite ich große Mengen an E-Mails effizient mit Aspose.Email?** Erwägen Sie die Stapelverarbeitung von E-Mails und die Nutzung asynchroner Vorgänge, sofern möglich.
-3. **Kann Aspose.Email mit anderen E-Mail-Formaten als MSG arbeiten?** Ja, Aspose.Email unterstützt verschiedene E-Mail-Formate, darunter EML, MBOX und mehr.
-4. **Was passiert, wenn beim Laden der Nachrichten ein Fehler auftritt?** Stellen Sie sicher, dass die Dateipfade korrekt sind und dass Sie über die entsprechenden Berechtigungen für den Zugriff auf die Dateien verfügen.
-5. **Wie kann ich die Speichernutzung beim Arbeiten mit großen Anhängen optimieren?** Entsorgen Sie Objekte entsprechend und verwenden Sie Streaming-Techniken zur Verarbeitung großer Datenmengen.
+
+**Was ist der Unterschied zwischen Inline- und normalen Anhängen?**  
+Inline-Anhänge sind in den E-Mail-Text eingebettet (z. B. Bilder in HTML-E-Mails), während normale Anhänge separate Dateien sind, die an die E-Mail angehängt werden.
+
+**Wie verarbeite ich große Mengen an E-Mails effizient mit Aspose.Email?**  
+Erwägen Sie die Stapelverarbeitung von E-Mails und die Nutzung asynchroner Vorgänge, sofern möglich.
+
+**Kann Aspose.Email mit anderen E-Mail-Formaten als MSG arbeiten?**  
+Ja, Aspose.Email unterstützt verschiedene E-Mail-Formate, darunter EML, MBOX und mehr.
+
+**Was passiert, wenn beim Laden der Nachrichten ein Fehler auftritt?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und dass Sie über die entsprechenden Berechtigungen für den Zugriff auf die Dateien verfügen.
+
+**Wie kann ich die Speichernutzung beim Arbeiten mit großen Anhängen optimieren?**  
+Entsorgen Sie Objekte entsprechend und verwenden Sie Streaming-Techniken zur Verarbeitung großer Datenmengen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ Um die Funktionen von Aspose.Email noch weiter zu erkunden, können Sie tiefer i
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

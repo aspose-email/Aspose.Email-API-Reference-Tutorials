@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách truy vấn và hiển thị các thư mục do người dùng tạo trong Outlook PST bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -159,17 +154,20 @@ Bây giờ, bạn đã hiểu rõ cách truy vấn và hiển thị các thư m�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện toàn diện để xử lý các định dạng email, bao gồm cả tệp PST.
-   
-2. **Làm thế nào để thiết lập Aspose.Email bằng Maven?**
-   - Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
-3. **Giải pháp này có thể sử dụng với các ứng dụng email khác không?**
-   - Có, nhưng bạn sẽ cần phải điều chỉnh đường dẫn tệp và có thể sử dụng các phương pháp khác nhau cho các định dạng không phải của Outlook.
-4. **Tôi phải làm sao nếu gặp lỗi khi tải tệp PST?**
-   - Xác minh đường dẫn là chính xác và đảm bảo thư viện Aspose.Email của bạn được cấu hình đúng.
-5. **Tôi có thể nhận được hỗ trợ về các vấn đề liên quan đến Aspose.Email như thế nào?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ.
+**Aspose.Email cho Java là gì?**  
+Một thư viện toàn diện để xử lý các định dạng email, bao gồm cả tệp PST.
+
+**Làm thế nào để thiết lập Aspose.Email bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
+
+**Giải pháp này có thể sử dụng với các ứng dụng email khác không?**  
+Có, nhưng bạn sẽ cần phải điều chỉnh đường dẫn tệp và có thể sử dụng các phương pháp khác nhau cho các định dạng không phải của Outlook.
+
+**Tôi phải làm sao nếu gặp lỗi khi tải tệp PST?**  
+Xác minh đường dẫn là chính xác và đảm bảo thư viện Aspose.Email của bạn được cấu hình đúng.
+
+**Tôi có thể nhận được hỗ trợ về các vấn đề liên quan đến Aspose.Email như thế nào?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ.
 
 ## Tài nguyên
 
@@ -179,11 +177,3 @@ Bây giờ, bạn đã hiểu rõ cách truy vấn và hiển thị các thư m�
 - Dùng thử miễn phí: [Tải xuống bản dùng thử](https://releases.aspose.com/email/java/)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tận dụng sức mạnh của Aspose.Email for Java để quản lý các tệp Outlook PST hiệu quả hơn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

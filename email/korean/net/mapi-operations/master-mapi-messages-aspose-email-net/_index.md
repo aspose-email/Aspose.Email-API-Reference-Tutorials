@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MAPI 메시지를 생성, 구성 및 관리하는 방법을 알아보세요. C# 애플리케이션에서 투표 버튼을 추가하고 이메일 워크플로를 최적화하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET을 사용하여 MAPI 메시지 마스터하기&#58; 프로그래밍 방식으로 이메일 생성 및 관리"
+"title": "Aspose.Email for .NET을 사용하여 MAPI 메시지 마스터하기: 프로그래밍 방식으로 이메일 생성 및 관리"
 "url": "/ko/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 메시지 마스터하기
 
 오늘날의 디지털 시대에 효과적인 이메일 관리는 기업 내 원활한 소통과 개인 업무 모두에 필수적입니다. 특정 팔로우업 옵션이나 투표 버튼이 포함된 이메일을 프로그래밍 방식으로 제작해야 했던 적이 있으신가요? 이 튜토리얼에서는 강력한 이메일 관리 도구의 사용법을 안내합니다. **Aspose.Email** 이를 달성하기 위해 .NET에서 라이브러리를 사용합니다.
@@ -172,16 +167,21 @@ Aspose.Email을 사용하는 동안 성능을 최적화하려면:
 이러한 솔루션을 귀하의 프로젝트에 통합하거나 Aspose.Email에서 제공하는 더욱 고급 기능을 탐색하여 다음 단계로 나아가세요!
 
 ## FAQ 섹션
-1. **MapiMessage란 무엇인가요?**
-   - MAPI 메시지는 이메일을 나타내는 객체로, 플래그와 투표 옵션과 같은 다양한 속성을 설정할 수 있습니다.
-2. **라이선스를 바로 구매하지 않고도 Aspose.Email을 사용할 수 있나요?**
-   - 네, 무료 체험판이나 임시 라이선스를 통해 먼저 기능을 체험해 보세요.
-3. **메시지에서 특정 투표 버튼을 제거하려면 어떻게 해야 하나요?**
-   - 사용 `FollowUpManager.RemoveVotingButton()` 메시지 객체와 버튼 텍스트를 전달하는 메서드입니다.
-4. **이 라이브러리를 사용하여 임시 이메일을 만드는 것이 가능합니까?**
-   - 네, 토글하여 `MSGFLAG_UNSENT` 적절하게 플래그를 지정하세요.
-5. **Aspose.Email을 사용할 때 성능과 관련하여 고려해야 할 사항은 무엇입니까?**
-   - 효율적인 메모리 관리가 중요합니다. 더 이상 필요하지 않은 객체를 삭제하고, 더 나은 애플리케이션 응답성을 위해 비동기 작업을 고려하세요.
+
+**MapiMessage란 무엇인가요?**  
+MAPI 메시지는 이메일을 나타내는 객체로, 플래그와 투표 옵션과 같은 다양한 속성을 설정할 수 있습니다.
+
+**라이선스를 바로 구매하지 않고도 Aspose.Email을 사용할 수 있나요?**  
+네, 무료 체험판이나 임시 라이선스를 통해 먼저 기능을 체험해 보세요.
+
+**메시지에서 특정 투표 버튼을 제거하려면 어떻게 해야 하나요?**  
+사용 `FollowUpManager.RemoveVotingButton()` 메시지 객체와 버튼 텍스트를 전달하는 메서드입니다.
+
+**이 라이브러리를 사용하여 임시 이메일을 만드는 것이 가능합니까?**  
+네, 토글하여 `MSGFLAG_UNSENT` 적절하게 플래그를 지정하세요.
+
+**Aspose.Email을 사용할 때 성능과 관련하여 고려해야 할 사항은 무엇입니까?**  
+효율적인 메모리 관리가 중요합니다. 더 이상 필요하지 않은 객체를 삭제하고, 더 나은 애플리케이션 응답성을 위해 비동기 작업을 고려하세요.
 
 ## 자원
 - [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -192,11 +192,3 @@ Aspose.Email을 사용하는 동안 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email for .NET으로 이메일 처리 역량을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

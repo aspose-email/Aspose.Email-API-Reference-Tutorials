@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a mejorar la seguridad del correo electrónico enviando correos con certificados separados mediante Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo enviar correos electrónicos con certificados separados usando Aspose.Email para .NET&#58; un enfoque seguro"
+"title": "Cómo enviar correos electrónicos con certificados separados usando Aspose.Email para .NET: un enfoque seguro"
 "url": "/es/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correos electrónicos con certificados separados usando Aspose.Email para .NET
 
 ## Introducción
@@ -154,11 +149,21 @@ En este tutorial, aprendió a implementar la función de envío de correo electr
 Los próximos pasos podrían incluir explorar funciones adicionales de Aspose.Email o integrar estas funciones de correo electrónico en aplicaciones más grandes. Le animamos a experimentar y ampliar lo aprendido aquí.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un certificado separado?** Una firma de certificado separada proporciona autenticidad sin incrustar la firma digital en el contenido del correo electrónico.
-2. **¿Cómo manejo las excepciones al enviar correos electrónicos?** Utilice bloques try-catch para capturar y registrar cualquier error durante la operación SMTP.
-3. **¿Puedo utilizar Aspose.Email con otros lenguajes de programación?** Sí, Aspose.Email está disponible para múltiples plataformas, incluidas Java y C++.
-4. **¿Cuáles son algunos problemas comunes al configurar los ajustes SMTP?** Las credenciales o configuraciones de puertos incorrectas a menudo provocan fallas de conexión.
-5. **¿Cómo obtengo una licencia temporal para Aspose.Email?** Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y solicitar una licencia temporal gratuita.
+
+**¿Qué es un certificado separado?**  
+Una firma de certificado separada proporciona autenticidad sin incrustar la firma digital en el contenido del correo electrónico.
+
+**¿Cómo manejo las excepciones al enviar correos electrónicos?**  
+Utilice bloques try-catch para capturar y registrar cualquier error durante la operación SMTP.
+
+**¿Puedo utilizar Aspose.Email con otros lenguajes de programación?**  
+Sí, Aspose.Email está disponible para múltiples plataformas, incluidas Java y C++.
+
+**¿Cuáles son algunos problemas comunes al configurar los ajustes SMTP?**  
+Las credenciales o configuraciones de puertos incorrectas a menudo provocan fallas de conexión.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y solicitar una licencia temporal gratuita.
 
 ## Recursos
 - **Documentación:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ Los próximos pasos podrían incluir explorar funciones adicionales de Aspose.Em
 - **Prueba gratuita:** https://releases.aspose.com/email/net/
 - **Licencia temporal:** https://purchase.aspose.com/licencia-temporal/
 - **Foro de soporte:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

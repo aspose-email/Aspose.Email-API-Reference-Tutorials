@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية دمج وعرض رسائل Exchange باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -172,11 +167,3 @@ A5: قم بتحسين الكود الخاص بك من خلال إدارة الم
 - **نسخة تجريبية مجانية:** [تنزيلات البريد الإلكتروني من Aspose](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة:** [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# コードでメール通知を受信する
-
-
 
 デジタル時代において、コミュニケーションは不可欠であり、電子メールは依然として情報交換の最も一般的な手段の一つです。開発者として、アプリケーション内でメール通知の送受信が必要になる場面に遭遇するかもしれません。このステップバイステップのチュートリアルでは、Aspose.Email for .NET を使用してC#でメール通知を受信する方法を説明します。
 
@@ -29,7 +21,7 @@
 
 1. Aspose.Email をインストールします。まず、Aspose.Email for .NET ライブラリをプロジェクトにインストールします。NuGet パッケージ マネージャーからインストールできます。
 
-2. Aspose.Email 名前空間をインポート: C# コードでは、必要な名前空間を必ず含めてください。 `using Aspose。Email;`.
+2. Aspose.Email 名前空間をインポート: C# コードでは、必要な名前空間を必ず含めてください。 `using Aspose.Email;`.
 
 ## 電子メールメッセージの作成
 
@@ -96,11 +88,3 @@ client.Send(msg);
    Aspose.Email では、送受信できる電子メールの数に厳密な制限はありませんが、電子メール サーバーの制限の影響を受ける場合があります。
 
 Aspose.Email for .NET を使用した C# でのメール通知受信に関するチュートリアルはこれで終了です。このガイドが、アプリケーションへのメール通知実装のお役に立てば幸いです。 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

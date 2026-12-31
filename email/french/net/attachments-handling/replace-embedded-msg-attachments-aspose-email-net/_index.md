@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment remplacer les pièces jointes MSG intégrées avec Aspose.Email pour .NET
 
 ## Introduction
@@ -144,20 +139,20 @@ Prêt à mettre en œuvre cette solution ? Consultez notre section Ressources e
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?** 
-   - Une bibliothèque complète qui facilite la manipulation des messages électroniques dans les applications .NET.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète qui facilite la manipulation des messages électroniques dans les applications .NET.
 
-2. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Commencez par un essai gratuit et obtenez une licence temporaire pour explorer toutes ses capacités.
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Commencez par un essai gratuit et obtenez une licence temporaire pour explorer toutes ses capacités.
 
-3. **Est-il possible de gérer différents formats de fichiers à l'aide d'Aspose.Email ?**
-   - Oui, la bibliothèque prend en charge divers formats de courrier électronique, notamment EML, MSG, MHTML, etc.
+**Est-il possible de gérer différents formats de fichiers à l'aide d'Aspose.Email ?**  
+Oui, la bibliothèque prend en charge divers formats de courrier électronique, notamment EML, MSG, MHTML, etc.
 
-4. **Comment gérer les pièces jointes dans un message électronique ?**
-   - Utilisez le `MapiMessage.Attachments` collection pour ajouter, supprimer ou remplacer des pièces jointes dans un message.
+**Comment gérer les pièces jointes dans un message électronique ?**  
+Utilisez le `MapiMessage.Attachments` collection pour ajouter, supprimer ou remplacer des pièces jointes dans un message.
 
-5. **Quelles sont les meilleures pratiques pour utiliser Aspose.Email avec .NET ?**
-   - Assurez une gestion appropriée des ressources en éliminant les flux et les objets mémoire de manière appropriée.
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Email avec .NET ?**  
+Assurez une gestion appropriée des ressources en éliminant les flux et les objets mémoire de manière appropriée.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -168,11 +163,3 @@ Prêt à mettre en œuvre cette solution ? Consultez notre section Ressources e
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dans votre voyage pour maîtriser le traitement des e-mails dans .NET avec Aspose.Email et faites passer vos compétences en développement d'applications au niveau supérieur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

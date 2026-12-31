@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Tiêu đề Tùy chỉnh trong Aspose.Email
-
 
 ## Giới thiệu
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 Trong hướng dẫn này, bạn đã học cách thêm tiêu đề tùy chỉnh vào email bằng Aspose.Email for Java. Bạn có thể tùy chỉnh tin nhắn email của mình bằng nhiều tiêu đề khác nhau để đáp ứng các yêu cầu cụ thể của bạn.
 
-
 ## FAQ (Câu hỏi thường gặp)
 
 ### Tiêu đề tùy chỉnh trong email là gì?
@@ -140,11 +132,3 @@ Trong hướng dẫn này, bạn đã học cách thêm tiêu đề tùy chỉnh
 
 ### Làm thế nào tôi có thể trích xuất tiêu đề tùy chỉnh từ email đã nhận?
    Bạn có thể sử dụng `getHeaders` phương pháp trên email đã nhận `MailMessage` đối tượng để truy xuất và xử lý tiêu đề tùy chỉnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất sự kiện lịch sử dụng mã C#
-
-
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý các sự kiện lịch hiệu quả là rất quan trọng đối với cả doanh nghiệp và cá nhân. Aspose.Email for .NET cung cấp một bộ công cụ mạnh mẽ để làm việc với các sự kiện lịch và tận dụng tối đa nhu cầu lập lịch của bạn. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình kết xuất các sự kiện lịch bằng mã C# với Aspose.Email for .NET.
 
@@ -98,11 +90,3 @@ Bây giờ bạn có thể khai thác sức mạnh của Aspose.Email cho .NET �
    Có, Aspose.Email cung cấp nhiều tính năng quản lý email, bao gồm gửi, nhận và xử lý email.
 
 Hãy thoải mái khám phá [Tài liệu API Aspose.Email](https://reference.aspose.com/email/net/) để biết thêm chi tiết và các tình huống sử dụng nâng cao. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat opakující se události v .NET s Aspose.Email: Podrobný návod
 
 ## Zavedení
@@ -147,11 +142,3 @@ Pro další informace a podporu:
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 S tímto tutoriálem jste dobře vybaveni k implementaci opakujících se událostí pomocí knihovny Aspose.Email ve vašich .NET projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a obtener eficientemente listas de distribución privadas y sus miembros desde un servidor Exchange con Aspose.Email para .NET. Optimice la gestión del correo electrónico en sus aplicaciones con esta guía paso a paso."
-"title": "Cómo obtener listas de distribución privadas de Exchange Server mediante Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo obtener listas de distribución privadas de Exchange Server mediante Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo obtener listas de distribución privadas de Exchange Server con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -68,11 +63,4 @@ Primero, crea una instancia de `IEWSClient` proporcionando la URL de su servidor
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

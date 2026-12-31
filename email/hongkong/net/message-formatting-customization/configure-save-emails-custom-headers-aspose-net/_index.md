@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 設定和儲存帶有自訂標頭的電子郵件
 
 ## 介紹
@@ -148,11 +143,21 @@ msg.Save(dstEmail, SaveOptions.DefaultMsgUnicode);
 深入了解 Aspose.Email 的更多功能 [文件](https://reference.aspose.com/email/net/)。嘗試實施不同的配置，看看它們如何影響電子郵件傳遞和處理。
 
 ## 常見問題部分
-1. **如何新增多個自訂標題？** 使用 `Headers.Add` 方法，確保名稱唯一。
-2. **Aspose.Email 可以處理附件嗎？** 是的，它支援透過其附件管理功能添加各種類型的附件。
-3. **使用 Aspose.Email 儲存電子郵件時，其大小是否有限制？** 雖然 .msg 檔案有固有的限制，通常在 20-25 MB 左右，但有效管理大型電子郵件可能需要拆分或壓縮技術。
-4. **如何處理電子郵件處理中的異常？** 實作 try-catch 區塊以優雅地管理電子郵件建立和儲存過程中的錯誤。
-5. **使用帶有自訂標題的 Aspose.Email 有哪些最佳實踐？** 確保標題符合適用的 RFC 標準，避免敏感資料洩露，並在不同的電子郵件用戶端進行徹底測試。
+
+**如何新增多個自訂標題？**  
+使用 `Headers.Add` 方法，確保名稱唯一。
+
+**Aspose.Email 可以處理附件嗎？**  
+是的，它支援透過其附件管理功能添加各種類型的附件。
+
+**使用 Aspose.Email 儲存電子郵件時，其大小是否有限制？**  
+雖然 .msg 檔案有固有的限制，通常在 20-25 MB 左右，但有效管理大型電子郵件可能需要拆分或壓縮技術。
+
+**如何處理電子郵件處理中的異常？**  
+實作 try-catch 區塊以優雅地管理電子郵件建立和儲存過程中的錯誤。
+
+**使用帶有自訂標題的 Aspose.Email 有哪些最佳實踐？**  
+確保標題符合適用的 RFC 標準，避免敏感資料洩露，並在不同的電子郵件用戶端進行徹底測試。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -161,11 +166,3 @@ msg.Save(dstEmail, SaveOptions.DefaultMsgUnicode);
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

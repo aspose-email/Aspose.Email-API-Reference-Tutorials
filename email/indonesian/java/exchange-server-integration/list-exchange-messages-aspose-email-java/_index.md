@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mencantumkan email dari server Exchange secara efisien menggunakan Aspose.Email untuk Java. Panduan ini mencakup penyiapan, mencantumkan pesan dalam berbagai folder, dan aplikasi praktis."
-"title": "Cara Membuat Daftar Pesan Exchange menggunakan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Cara Membuat Daftar Pesan Exchange menggunakan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/exchange-server-integration/list-exchange-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Daftar Pesan Exchange Menggunakan Aspose.Email untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Tentu saja. Pastikan URL server Anda diperbarui untuk mencerminkan titik akhir O
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda dengan Aspose.Email untuk Java untuk menyederhanakan manajemen email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

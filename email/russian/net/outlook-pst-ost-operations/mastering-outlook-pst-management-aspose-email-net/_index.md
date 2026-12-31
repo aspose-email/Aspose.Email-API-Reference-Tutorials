@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять файлами Outlook PST с помощью Aspose.Email для .NET. В этом руководстве описывается загрузка, чтение и удаление писем с легкостью."
-"title": "Мастер управления файлами Outlook PST с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Мастер управления файлами Outlook PST с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/outlook-pst-ost-operations/mastering-outlook-pst-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления файлами Outlook PST с помощью Aspose.Email для .NET
 
 ## Введение
@@ -185,11 +180,3 @@ Console.WriteLine("Deleted message with subject: " + message.Subject);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Используя Aspose.Email для .NET, вы можете взять под контроль управление файлами Outlook PST и интегрировать мощные функции электронной почты в свои приложения. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

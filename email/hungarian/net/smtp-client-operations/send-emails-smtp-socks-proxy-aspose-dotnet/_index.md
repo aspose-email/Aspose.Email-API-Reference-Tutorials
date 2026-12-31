@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek küldése SMTP kliens és SOCKS proxy használatával az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -175,20 +170,20 @@ Javasoljuk, hogy kísérletezzen tovább, és használja ki az Aspose.Email erej
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem az SMTP hitelesítési hibáit?**
+**Hogyan kezeljem az SMTP hitelesítési hibáit?**  
 1. válasz: Ellenőrizze, hogy a felhasználóneve, jelszava és szerveradatai helyesek-e. Ellenőrizze, hogy a hálózata megköveteli-e az SMTP-hozzáféréshez szükséges speciális konfigurációkat.
 
-**2. kérdés: Használhatom a SOCKS proxyt más e-mail protokollokkal?**
-V2: Igen, a SOCKS proxyk konfigurálhatók különféle e-mail protokollokkal, amennyiben a függvénykönyvtár támogatja azokat.
+**Használhatom a SOCKS proxyt más e-mail protokollokkal?**  
+Igen, a SOCKS proxyk konfigurálhatók különféle e-mail protokollokkal, amennyiben a függvénykönyvtár támogatja azokat.
 
-**3. kérdés: Mi történik, ha az SMTP-kiszolgálóm nem érhető el?**
-A3: Hibakezelés implementálása a kivételek észlelésére és a hibák naplózására a hibaelhárítás érdekében.
+**Mi történik, ha az SMTP-kiszolgálóm nem érhető el?**  
+Hibakezelés implementálása a kivételek észlelésére és a hibák naplózására a hibaelhárítás érdekében.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**  
 4. válasz: Fontolja meg a szálkezelés vagy az aszinkron műveletek használatát az e-mail-küldések egyidejű kezeléséhez.
 
-**5. kérdés: Az implicit SSL az egyetlen elérhető biztonsági lehetőség?**
-V5: Nem, az Aspose.Email más biztonsági beállításokat is támogat, például az SSL/TLS-t. Válasszon a szerver konfigurációja és követelményei alapján.
+**Az implicit SSL az egyetlen elérhető biztonsági lehetőség?**  
+Nem, az Aspose.Email más biztonsági beállításokat is támogat, például az SSL/TLS-t. Válasszon a szerver konfigurációja és követelményei alapján.
 
 ## Erőforrás
 - [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)
@@ -197,11 +192,3 @@ V5: Nem, az Aspose.Email más biztonsági beállításokat is támogat, példáu
 - [Az Aspose.Email ingyenes próbaverziója](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して毎年定期的に実行される MAPI タスクを作成する
 
 ## 導入
@@ -127,21 +122,18 @@ Aspose.Email for .NET を使用して、年間繰り返しの MAPI タスクを�
 - タスク管理などにおいて Aspose.Email for .NET が提供するさらなる機能をご覧ください。
 **行動喚起**次のプロジェクトでこのソリューションを実装して、タスクのスケジュールを簡素化してみてください。
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - .NET アプリケーション内で電子メール メッセージ、カレンダー、タスクを操作できる強力なライブラリです。
-2. **Aspose.Email のライセンスの問題をどのように処理すればよいですか?**
-   - 無料トライアルから始めるか、テスト段階で全機能を使用するための一時ライセンスを取得してください。
-3. **Windows 以外の環境でも使用できますか?**
-   - はい、Aspose.Email はクロスプラットフォームであり、Windows だけでなく Linux でも動作します。
-4. **繰り返しパターンが予想どおりに適用されない場合はどうなりますか?**
-   - もう一度確認してください `DayOfMonth` そして `MonthOfYear` 設定を確認して、意図したスケジュールと一致するようにします。
-5. **MapiTasks に関するその他のリソースはどこで見つかりますか?**
-   - 訪問 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email for .NET とは何ですか?**  
+.NET アプリケーション内で電子メール メッセージ、カレンダー、タスクを操作できる強力なライブラリです。
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email のライセンスの問題をどのように処理すればよいですか?**  
+無料トライアルから始めるか、テスト段階で全機能を使用するための一時ライセンスを取得してください。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Windows 以外の環境でも使用できますか?**  
+はい、Aspose.Email はクロスプラットフォームであり、Windows だけでなく Linux でも動作します。
 
-{{< blocks/products/products-backtop-button >}}
+**繰り返しパターンが予想どおりに適用されない場合はどうなりますか?**  
+もう一度確認してください `DayOfMonth` そして `MonthOfYear` 設定を確認して、意図したスケジュールと一致するようにします。
+
+**MapiTasks に関するその他のリソースはどこで見つかりますか?**  
+訪問 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie treści HTML do wiadomości e-mail — przykład w języku C#
-
 
 Komunikacja e-mailowa stała się integralną częścią nowoczesnych interakcji biznesowych i osobistych. Podczas gdy wiadomości e-mail w postaci zwykłego tekstu spełniają swoje zadanie, włączenie treści HTML do wiadomości e-mail może znacznie poprawić ich atrakcyjność wizualną i funkcjonalność. W tym artykule przedstawimy Ci kompleksowy przewodnik krok po kroku, wraz z przykładami kodu źródłowego w języku C#, dotyczący dodawania treści HTML do wiadomości e-mail przy użyciu Aspose.Email dla .NET.
 
@@ -88,11 +81,3 @@ Włączenie treści HTML do wiadomości e-mail przy użyciu Aspose.Email dla .NE
 
 ### Gdzie mogę znaleźć kompleksową dokumentację Aspose.Email dla platformy .NET?
    Dokumentację Aspose można znaleźć pod adresem [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

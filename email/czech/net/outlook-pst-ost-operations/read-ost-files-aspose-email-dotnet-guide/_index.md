@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst soubory OST pomocí Aspose.Email pro .NET: Komplexní průvodce pro vývojáře
 
 ## Zavedení
@@ -164,11 +159,3 @@ V této příručce jsme se zabývali nastavením a používáním Aspose.Email 
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Tato příručka by vám měla poskytnout znalosti potřebné k zahájení práce s OST soubory pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

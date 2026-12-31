@@ -68,10 +68,6 @@ url: /pl/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak połączyć się z Exchange i wyświetlić publiczne foldery w Javie
 
 ## Wprowadzenie
@@ -277,10 +273,3 @@ Masz teraz kompletny, gotowy do produkcji przepis na **jak połączyć się z Ex
 - [Jak połączyć się z serwerem Exchange przy użyciu Aspose.Email w Javie: przewodnik krok po kroku](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Jak połączyć się i wyświetlić foldery serwera Exchange przy użyciu Aspose.Email dla Javy](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Zarządzanie folderami serwera Exchange przy użyciu Aspose.Email dla Javy: kompleksowy przewodnik](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

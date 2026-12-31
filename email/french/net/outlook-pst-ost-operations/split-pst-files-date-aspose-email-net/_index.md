@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide de division des fichiers PST par date avec Aspose.Email pour .NET
 
 ## Introduction
@@ -171,16 +166,20 @@ Pour une exploration plus approfondie, envisagez d’expérimenter des critères
 
 ## Section FAQ
 
-1. **Puis-je diviser les fichiers PST selon d’autres critères que la date ?**
-   - Oui, Aspose.Email prend en charge diverses options de filtrage au-delà des dates, telles que l'expéditeur et l'objet.
-2. **Comment gérer les plages de dates qui se chevauchent dans mes requêtes ?**
-   - Assurez-vous que vos plages de dates s'excluent mutuellement, sauf si un chevauchement intentionnel est requis pour des cas d'utilisation spécifiques.
-3. **Que faire si le chemin du répertoire de sortie est incorrect ?**
-   - Vérifiez la syntaxe du chemin et assurez-vous qu'il existe ou créez-le avant d'exécuter l'opération de fractionnement.
-4. **Existe-t-il une limite au nombre de fichiers PST pouvant être générés à partir d'une seule division ?**
-   - Le nombre de fichiers résultants dépend de vos critères ; cependant, assurez-vous que les ressources système sont suffisantes pour gérer plusieurs sorties.
-5. **Puis-je appliquer cette méthode aux fichiers PST de plus de 2 Go ?**
-   - Oui, Aspose.Email gère efficacement les fichiers PST volumineux, mais envisagez de les diviser en segments plus petits si des problèmes de performances surviennent.
+**Puis-je diviser les fichiers PST selon d’autres critères que la date ?**  
+Oui, Aspose.Email prend en charge diverses options de filtrage au-delà des dates, telles que l'expéditeur et l'objet.
+
+**Comment gérer les plages de dates qui se chevauchent dans mes requêtes ?**  
+Assurez-vous que vos plages de dates s'excluent mutuellement, sauf si un chevauchement intentionnel est requis pour des cas d'utilisation spécifiques.
+
+**Que faire si le chemin du répertoire de sortie est incorrect ?**  
+Vérifiez la syntaxe du chemin et assurez-vous qu'il existe ou créez-le avant d'exécuter l'opération de fractionnement.
+
+**Existe-t-il une limite au nombre de fichiers PST pouvant être générés à partir d'une seule division ?**  
+Le nombre de fichiers résultants dépend de vos critères ; cependant, assurez-vous que les ressources système sont suffisantes pour gérer plusieurs sorties.
+
+**Puis-je appliquer cette méthode aux fichiers PST de plus de 2 Go ?**  
+Oui, Aspose.Email gère efficacement les fichiers PST volumineux, mais envisagez de les diviser en segments plus petits si des problèmes de performances surviennent.
 
 ## Ressources
 
@@ -192,11 +191,3 @@ Pour une exploration plus approfondie, envisagez d’expérimenter des critères
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers une gestion efficace des e-mails avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

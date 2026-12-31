@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar un correo electrónico de texto sin formato utilizando Aspose.Email para .NET
 
 ## Introducción
@@ -149,20 +144,20 @@ En este tutorial, exploramos cómo enviar correos electrónicos de texto sin for
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación SMTP?**
-   - Asegúrese de que el nombre de usuario, la contraseña y el host sean correctos. Compruebe si su proveedor SMTP tiene algún requisito especial.
+**¿Cómo manejo los errores de autenticación SMTP?**  
+Asegúrese de que el nombre de usuario, la contraseña y el host sean correctos. Compruebe si su proveedor SMTP tiene algún requisito especial.
 
-2. **¿Puedo enviar correos electrónicos de forma asincrónica utilizando Aspose.Email para .NET?**
-   - Sí, explore los métodos asincrónicos proporcionados por la biblioteca para mejorar el rendimiento en aplicaciones escalables.
+**¿Puedo enviar correos electrónicos de forma asincrónica utilizando Aspose.Email para .NET?**  
+Sí, explore los métodos asincrónicos proporcionados por la biblioteca para mejorar el rendimiento en aplicaciones escalables.
 
-3. **¿Es posible integrarlo con otros proveedores de correo electrónico como Gmail o Outlook?**
-   - Por supuesto. Configurar el `SmtpClient` instancia con configuraciones específicas requeridas por el proveedor elegido.
+**¿Es posible integrarlo con otros proveedores de correo electrónico como Gmail o Outlook?**  
+Por supuesto. Configurar el `SmtpClient` instancia con configuraciones específicas requeridas por el proveedor elegido.
 
-4. **¿Qué pasa si necesito agregar archivos adjuntos a mis correos electrónicos?**
-   - Utilice el `Attachments` colección en `MailMessage` para incluir archivos con su correo electrónico.
+**¿Qué pasa si necesito agregar archivos adjuntos a mis correos electrónicos?**  
+Utilice el `Attachments` colección en `MailMessage` para incluir archivos con su correo electrónico.
 
-5. **¿Cómo puedo depurar problemas cuando no se envían correos electrónicos?**
-   - Verifique los registros para detectar excepciones detectadas durante la operación de envío y verifique la conectividad de red y la configuración SMTP.
+**¿Cómo puedo depurar problemas cuando no se envían correos electrónicos?**  
+Verifique los registros para detectar excepciones detectadas durante la operación de envío y verifique la conectividad de red y la configuración SMTP.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ En este tutorial, exploramos cómo enviar correos electrónicos de texto sin for
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

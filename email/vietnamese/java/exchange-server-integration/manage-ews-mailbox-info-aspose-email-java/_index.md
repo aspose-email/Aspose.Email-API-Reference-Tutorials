@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối và truy xuất thông tin hộp thư từ Exchange Web Services bằng Aspose.Email cho Java. Làm chủ tự động hóa việc truy xuất kích thước hộp thư và quản lý URI."
-"title": "Quản lý thông tin hộp thư EWS bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý thông tin hộp thư EWS bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý thông tin hộp thư EWS với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -131,16 +126,20 @@ Bây giờ bạn đã hiểu toàn diện về cách kết nối với EWS bằn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Email cho Java là gì?**
-   - JDK tương thích (tốt nhất là phiên bản 16 trở lên) và Maven để quản lý phụ thuộc.
-2. **Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**
-   - Xác minh thông tin đăng nhập của bạn và đảm bảo chúng có các quyền cần thiết trên máy chủ Exchange.
-3. **Tôi có thể quản lý nhiều hộp thư cùng lúc không?**
-   - Có, bằng cách tạo ra riêng biệt `EWSClient` trường hợp cho mỗi hộp thư.
-4. **Tôi phải làm gì nếu ứng dụng của tôi hoạt động chậm?**
-   - Tối ưu hóa các cuộc gọi mạng và xem xét lại các hoạt động quản lý bộ nhớ Java của bạn.
-5. **Làm thế nào tôi có thể theo dõi các bản cập nhật của Aspose.Email for Java?**
-   - Kiểm tra tài liệu chính thức thường xuyên và tải xuống bản phát hành mới từ trang web của họ.
+**Yêu cầu hệ thống để sử dụng Aspose.Email cho Java là gì?**  
+JDK tương thích (tốt nhất là phiên bản 16 trở lên) và Maven để quản lý phụ thuộc.
+
+**Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**  
+Xác minh thông tin đăng nhập của bạn và đảm bảo chúng có các quyền cần thiết trên máy chủ Exchange.
+
+**Tôi có thể quản lý nhiều hộp thư cùng lúc không?**  
+Có, bằng cách tạo ra riêng biệt `EWSClient` trường hợp cho mỗi hộp thư.
+
+**Tôi phải làm gì nếu ứng dụng của tôi hoạt động chậm?**  
+Tối ưu hóa các cuộc gọi mạng và xem xét lại các hoạt động quản lý bộ nhớ Java của bạn.
+
+**Làm thế nào tôi có thể theo dõi các bản cập nhật của Aspose.Email for Java?**  
+Kiểm tra tài liệu chính thức thường xuyên và tải xuống bản phát hành mới từ trang web của họ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Bây giờ bạn đã hiểu toàn diện về cách kết nối với EWS bằn
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác sức mạnh của Aspose.Email for Java trong việc quản lý và tự động hóa quy trình làm việc email của mình một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

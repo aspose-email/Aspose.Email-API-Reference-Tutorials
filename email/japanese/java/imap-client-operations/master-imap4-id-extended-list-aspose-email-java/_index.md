@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java の IMAP4 ID と拡張リスト機能をマスターする
 
 ## 導入
@@ -150,16 +145,21 @@ IMAP4 ID拡張機能は、クライアントとサーバー間の双方向通信
 もっと深く掘り下げてみませんか？これらの概念をプロジェクトに適用したり、 [Aspose.Email ドキュメント](https://reference.aspose.com/email/java/) さらに詳しい情報をご覧ください。
 
 ## FAQセクション
-1. **IMAP4 ID 拡張機能とは何ですか?**
-   - これは、クライアントが自身の機能と ID をサーバーに伝達するために使用されます。
-2. **Aspose.Email で接続エラーを処理するにはどうすればよいですか?**
-   - ネットワーク呼び出しの周囲に try-catch ブロックを実装し、特定の例外をチェックします。
-3. **Aspose.Email を異なるメールプロバイダーで使用できますか?**
-   - はい、Gmail、Yahoo など幅広い IMAP サーバーをサポートしています。
-4. **IMAP で拡張リスト コマンドを使用する利点は何ですか?**
-   - 名前だけでなく詳細なフォルダー属性を取得できます。
-5. **Aspose.Email Java はエンタープライズ アプリケーションに適していますか?**
-   - 確かに、その強力な機能セットは、エンタープライズ レベルの電子メール ソリューションに最適です。
+
+**IMAP4 ID 拡張機能とは何ですか?**  
+これは、クライアントが自身の機能と ID をサーバーに伝達するために使用されます。
+
+**Aspose.Email で接続エラーを処理するにはどうすればよいですか?**  
+ネットワーク呼び出しの周囲に try-catch ブロックを実装し、特定の例外をチェックします。
+
+**Aspose.Email を異なるメールプロバイダーで使用できますか?**  
+はい、Gmail、Yahoo など幅広い IMAP サーバーをサポートしています。
+
+**IMAP で拡張リスト コマンドを使用する利点は何ですか?**  
+名前だけでなく詳細なフォルダー属性を取得できます。
+
+**Aspose.Email Java はエンタープライズ アプリケーションに適していますか?**  
+確かに、その強力な機能セットは、エンタープライズ レベルの電子メール ソリューションに最適です。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ IMAP4 ID拡張機能は、クライアントとサーバー間の双方向通信
 - [無料トライアル](https://releases.aspose.com/email/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Научитесь эффективно управлять возвращенными письмами и настройте безопасный клиент POP3 с помощью Aspose.Email для .NET. Улучшите свои операции с электронной почтой с помощью этого всеобъемлющего руководства."
-"title": "Мастер управления электронной почтой с помощью Aspose.Email для .NET&#58; Загрузка и проверка возвращенных писем и настройка POP3"
+"title": "Мастер управления электронной почтой с помощью Aspose.Email для .NET: Загрузка и проверка возвращенных писем и настройка POP3"
 "url": "/ru/net/email-message-operations/aspose-email-net-load-check-bounced-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой с помощью Aspose.Email для .NET: загрузка и проверка возвращенных писем и настройка POP3
 
 ## Введение
@@ -191,11 +186,3 @@ Aspose.Email поддерживает различные форматы данн
 - **Покупка:** [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Попробуйте Aspose Email бесплатно](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

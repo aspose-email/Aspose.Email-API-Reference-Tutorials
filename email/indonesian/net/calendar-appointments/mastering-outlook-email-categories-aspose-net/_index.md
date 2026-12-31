@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola dan mengkategorikan email Anda secara efisien di Outlook menggunakan Aspose.Email for .NET. Ikuti panduan ini untuk meningkatkan pengaturan dan produktivitas email."
-"title": "Kuasai Kategori Email Outlook dengan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Kuasai Kategori Email Outlook dengan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Kategori Email Outlook dengan Aspose.Email .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -148,17 +143,20 @@ Siap untuk menerapkannya? Mulailah bereksperimen dengan potongan kode yang dised
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang dirancang untuk mengelola operasi email dalam aplikasi .NET, termasuk manipulasi pesan Outlook.
-   
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan pengelola paket NuGet atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
-3. **Dapatkah saya menggunakan uji coba gratis Aspose.Email?**
-   - Ya, Anda dapat mengunduh lisensi sementara untuk mengevaluasi fitur-fiturnya.
-4. **Apa saja masalah umum saat menetapkan kategori?**
-   - Jalur berkas yang salah dan nama kategori yang tidak cocok merupakan masalah umum; pastikan keakuratan untuk menghindari kesalahan.
-5. **Bagaimana saya dapat mengoptimalkan kinerja menggunakan Aspose.Email?**
-   - Berfokuslah pada penggunaan memori yang efisien, terutama saat memproses pesan dalam jumlah besar.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang dirancang untuk mengelola operasi email dalam aplikasi .NET, termasuk manipulasi pesan Outlook.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan pengelola paket NuGet atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
+
+**Dapatkah saya menggunakan uji coba gratis Aspose.Email?**  
+Ya, Anda dapat mengunduh lisensi sementara untuk mengevaluasi fitur-fiturnya.
+
+**Apa saja masalah umum saat menetapkan kategori?**  
+Jalur berkas yang salah dan nama kategori yang tidak cocok merupakan masalah umum; pastikan keakuratan untuk menghindari kesalahan.
+
+**Bagaimana saya dapat mengoptimalkan kinerja menggunakan Aspose.Email?**  
+Berfokuslah pada penggunaan memori yang efisien, terutama saat memproses pesan dalam jumlah besar.
 
 ## Sumber daya
 
@@ -167,11 +165,3 @@ Siap untuk menerapkannya? Mulailah bereksperimen dengan potongan kode yang dised
 - **Beli Lisensi:** [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Coba Aspose.Email Gratis](https://releases.aspose.com/email/net/)
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการโฟลเดอร์ Exchange Server ด้วย Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -154,16 +149,20 @@ for (ExchangeFolderInfo folderInfo : folderInfoCol) {
 
 ## ส่วนคำถามที่พบบ่อย
 
-1. **EWS คืออะไร?**
-   - Exchange Web Services (EWS) เป็นโปรโตคอลที่อนุญาตให้มีการโต้ตอบทางโปรแกรมกับเซิร์ฟเวอร์ Microsoft Exchange
-2. **ฉันสามารถใช้ Aspose.Email สำหรับ Java ได้โดยไม่ต้องซื้อใบอนุญาตหรือไม่**
-   - ใช่ เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจฟีเจอร์ต่างๆ
-3. **ฉันจะจัดการกับข้อผิดพลาดในการยืนยันตัวตนได้อย่างไร**
-   - ตรวจสอบให้แน่ใจว่า URL เซิร์ฟเวอร์และข้อมูลรับรองของคุณถูกต้อง ตรวจสอบการเชื่อมต่อเครือข่ายหากปัญหายังคงมีอยู่
-4. **มีการสนับสนุนโปรโตคอลอื่นนอกเหนือจาก EWS หรือไม่**
-   - Aspose.Email รองรับหลายโปรโตคอล เช่น IMAP, POP3 และ SMTP นอกเหนือจาก EWS
-5. **ฉันสามารถรวม Aspose.Email เข้ากับเฟรมเวิร์ก Java อื่นๆ ได้หรือไม่**
-   - ใช่ สามารถผสานเข้ากับแอปพลิเคชัน Spring Boot หรือโปรเจ็กต์ที่ใช้ Java ได้อย่างราบรื่น
+**EWS คืออะไร?**  
+Exchange Web Services (EWS) เป็นโปรโตคอลที่อนุญาตให้มีการโต้ตอบทางโปรแกรมกับเซิร์ฟเวอร์ Microsoft Exchange
+
+**ฉันสามารถใช้ Aspose.Email สำหรับ Java ได้โดยไม่ต้องซื้อใบอนุญาตหรือไม่**  
+ใช่ เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจฟีเจอร์ต่างๆ
+
+**ฉันจะจัดการกับข้อผิดพลาดในการยืนยันตัวตนได้อย่างไร**  
+ตรวจสอบให้แน่ใจว่า URL เซิร์ฟเวอร์และข้อมูลรับรองของคุณถูกต้อง ตรวจสอบการเชื่อมต่อเครือข่ายหากปัญหายังคงมีอยู่
+
+**มีการสนับสนุนโปรโตคอลอื่นนอกเหนือจาก EWS หรือไม่**  
+Aspose.Email รองรับหลายโปรโตคอล เช่น IMAP, POP3 และ SMTP นอกเหนือจาก EWS
+
+**ฉันสามารถรวม Aspose.Email เข้ากับเฟรมเวิร์ก Java อื่นๆ ได้หรือไม่**  
+ใช่ สามารถผสานเข้ากับแอปพลิเคชัน Spring Boot หรือโปรเจ็กต์ที่ใช้ Java ได้อย่างราบรื่น
 
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสารประกอบการใช้อีเมล Aspose สำหรับ Java](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ for (ExchangeFolderInfo folderInfo : folderInfoCol) {
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose Email ฟรี](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose - ส่วนอีเมล](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

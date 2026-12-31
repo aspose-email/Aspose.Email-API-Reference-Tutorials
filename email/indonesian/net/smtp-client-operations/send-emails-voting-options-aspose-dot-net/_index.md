@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengirim Pesan dengan Opsi Pemungutan Suara Menggunakan Aspose.Email untuk .NET
 
 Selamat datang di panduan lengkap tentang cara memanfaatkan pustaka Aspose.Email for .NET untuk membuat dan mengirim email dengan opsi pemungutan suara. Dalam lingkungan bisnis yang dinamis saat ini, pengumpulan umpan balik secara efektif sangatlah penting. Baik saat melakukan survei atau mencari persetujuan tim, mengintegrasikan tombol pemungutan suara ke dalam email Anda dapat memperlancar proses pengambilan keputusan.
@@ -149,11 +144,3 @@ Anda kini telah mempelajari cara membuat dan mengirim email dengan opsi pemungut
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

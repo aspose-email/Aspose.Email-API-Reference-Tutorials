@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar och räknar upp meddelanden från en Exchange-server med hjälp av Aspose.Email för Java
 
 ## Introduktion
@@ -160,20 +155,20 @@ Nästa steg inkluderar att utforska andra funktioner inom Aspose.Email eller int
 
 ## FAQ-sektion
 
-**F1: Hur konfigurerar jag flera brevlådeanslutningar?**
-- Använd separata instanser av `IEWSClient` för varje postlåda, vilket ger unika inloggningsuppgifter.
+**F1: Hur konfigurerar jag flera brevlådeanslutningar?**  
+Använd separata instanser av `IEWSClient` för varje postlåda, vilket ger unika inloggningsuppgifter.
 
-**F2: Kan Aspose.Email hantera bilagor olika beroende på filtyp?**
-- Ja, iterera igenom `msg.getAttachments()` insamling och tillämpning av logik baserad på filändelser eller MIME-typer.
+**F2: Kan Aspose.Email hantera bilagor olika beroende på filtyp?**  
+Ja, iterera igenom `msg.getAttachments()` insamling och tillämpning av logik baserad på filändelser eller MIME-typer.
 
-**F3: Hur felsöker jag anslutningsproblem med EWS?**
-- Se till att din server-URL är korrekt. Verifiera inloggningsuppgifter och nätverksinställningar.
+**F3: Hur felsöker jag anslutningsproblem med EWS?**  
+Se till att din server-URL är korrekt. Verifiera inloggningsuppgifter och nätverksinställningar.
 
-**F4: Vilka är några bästa metoder för att hantera stora datamängder med paging?**
-- Justera `itemsPerPage` parameter för att balansera mellan prestanda och minnesanvändning.
+**F4: Vilka är några bästa metoder för att hantera stora datamängder med paging?**  
+Justera `itemsPerPage` parameter för att balansera mellan prestanda och minnesanvändning.
 
-**F5: Finns det stöd för andra e-postservrar förutom Exchange?**
-- Aspose.Email stöder även IMAP-, POP3- och SMTP-protokoll; se deras dokumentation för mer information.
+**F5: Finns det stöd för andra e-postservrar förutom Exchange?**  
+Aspose.Email stöder även IMAP-, POP3- och SMTP-protokoll; se deras dokumentation för mer information.
 
 ## Resurser
 
@@ -183,11 +178,3 @@ Nästa steg inkluderar att utforska andra funktioner inom Aspose.Email eller int
 - **Gratis provperiod:** [Kom igång med en gratis provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Ställ frågor och dela kunskap](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

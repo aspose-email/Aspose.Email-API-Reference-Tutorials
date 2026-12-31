@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear, modificar y administrar archivos PST de Microsoft Outlook con Aspose.Email para .NET. Esta guía abarca todo, desde la configuración hasta las operaciones avanzadas."
-"title": "Cómo crear y administrar archivos PST de Outlook con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo crear y administrar archivos PST de Outlook con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/create-manage-outlook-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y administrar archivos PST de Outlook con Aspose.Email para .NET
 
 ## Introducción
@@ -158,20 +153,20 @@ Siguiendo esta guía, ahora cuenta con las herramientas para crear, modificar y 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo PST?**
-   - Un archivo PST es la tabla de almacenamiento personal de Microsoft Outlook, que se utiliza para almacenar copias de mensajes, eventos del calendario y otros elementos.
+**¿Qué es un archivo PST?**  
+Un archivo PST es la tabla de almacenamiento personal de Microsoft Outlook, que se utiliza para almacenar copias de mensajes, eventos del calendario y otros elementos.
 
-2. **¿Cómo puedo gestionar archivos PST grandes de manera eficiente con Aspose.Email?**
-   - Considere utilizar el procesamiento por lotes y estructuras de datos eficientes para optimizar el rendimiento.
+**¿Cómo puedo gestionar archivos PST grandes de manera eficiente con Aspose.Email?**  
+Considere utilizar el procesamiento por lotes y estructuras de datos eficientes para optimizar el rendimiento.
 
-3. **¿Puedo agregar archivos adjuntos a correos electrónicos en el archivo PST?**
-   - Sí, puedes utilizarlo `MapiMessage` Métodos para incluir archivos adjuntos al agregar mensajes.
+**¿Puedo agregar archivos adjuntos a correos electrónicos en el archivo PST?**  
+Sí, puedes utilizarlo `MapiMessage` Métodos para incluir archivos adjuntos al agregar mensajes.
 
-4. **¿Qué pasa si mi licencia expira durante el desarrollo?**
-   - Continúe probando con una versión de prueba gratuita limitada y considere comprar una licencia extendida para obtener acceso ininterrumpido.
+**¿Qué pasa si mi licencia expira durante el desarrollo?**  
+Continúe probando con una versión de prueba gratuita limitada y considere comprar una licencia extendida para obtener acceso ininterrumpido.
 
-5. **¿Cómo migro datos de un archivo PST a otro?**
-   - Cargue los archivos PST de origen y destino y luego transfiera elementos utilizando los métodos API de Aspose.Email.
+**¿Cómo migro datos de un archivo PST a otro?**  
+Cargue los archivos PST de origen y destino y luego transfiera elementos utilizando los métodos API de Aspose.Email.
 
 ## Recursos
 
@@ -183,11 +178,3 @@ Siguiendo esta guía, ahora cuenta con las herramientas para crear, modificar y 
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Con esta guía completa, estarás bien preparado para empezar a crear y administrar archivos PST con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zarządzać plikami PST programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -158,20 +153,20 @@ Postępując zgodnie z tym przewodnikiem, masz teraz narzędzia do tworzenia, mo
 
 ## Sekcja FAQ
 
-1. **Czym jest plik PST?**
-   - Plik PST to osobista tabela pamięci masowej programu Microsoft Outlook służąca do przechowywania kopii wiadomości, wydarzeń w kalendarzu i innych elementów.
+**Czym jest plik PST?**  
+Plik PST to osobista tabela pamięci masowej programu Microsoft Outlook służąca do przechowywania kopii wiadomości, wydarzeń w kalendarzu i innych elementów.
 
-2. **Jak mogę wydajnie obsługiwać duże pliki PST za pomocą Aspose.Email?**
-   - Aby zoptymalizować wydajność, należy rozważyć wykorzystanie przetwarzania wsadowego i wydajnych struktur danych.
+**Jak mogę wydajnie obsługiwać duże pliki PST za pomocą Aspose.Email?**  
+Aby zoptymalizować wydajność, należy rozważyć wykorzystanie przetwarzania wsadowego i wydajnych struktur danych.
 
-3. **Czy mogę dodawać załączniki do wiadomości e-mail w pliku PST?**
-   - Tak, możesz użyć `MapiMessage` metody dołączania załączników podczas dodawania wiadomości.
+**Czy mogę dodawać załączniki do wiadomości e-mail w pliku PST?**  
+Tak, możesz użyć `MapiMessage` metody dołączania załączników podczas dodawania wiadomości.
 
-4. **Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**
-   - Kontynuuj testowanie, korzystając z ograniczonej bezpłatnej wersji próbnej, a także rozważ zakup rozszerzonej licencji zapewniającej nieprzerwany dostęp.
+**Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**  
+Kontynuuj testowanie, korzystając z ograniczonej bezpłatnej wersji próbnej, a także rozważ zakup rozszerzonej licencji zapewniającej nieprzerwany dostęp.
 
-5. **Jak przenieść dane z jednego pliku PST do innego?**
-   - Załaduj pliki PST źródłowe i docelowe, a następnie prześlij elementy za pomocą metod API Aspose.Email.
+**Jak przenieść dane z jednego pliku PST do innego?**  
+Załaduj pliki PST źródłowe i docelowe, a następnie prześlij elementy za pomocą metod API Aspose.Email.
 
 ## Zasoby
 
@@ -183,11 +178,3 @@ Postępując zgodnie z tym przewodnikiem, masz teraz narzędzia do tworzenia, mo
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby zacząć tworzyć i zarządzać plikami PST przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

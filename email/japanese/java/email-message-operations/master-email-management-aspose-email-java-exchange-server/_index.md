@@ -80,10 +80,6 @@ url: /ja/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exchange Server 上の Aspose.Email for Java を使用したメール管理のマスター
 
 ## クイック回答
@@ -262,18 +258,10 @@ A: 資格情報を再確認し、アカウントがロックされていない�
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## 関連チュートリアル
 
 - [Java で Aspose.Email を使用して Exchange Server に接続する方法: ステップバイステップガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java を使用した Exchange メッセージの効率的な接続と一覧表示: 包括的ガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email Java を使用して Exchange Server からメールをダウンロードする方法](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

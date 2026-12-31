@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して PST ファイルを作成および削除する方法: 完全ガイド
 
 ## 導入
@@ -193,11 +188,3 @@ A: はい、Aspose.Email はさまざまな形式をサポートしており、O
 - **無料トライアル**Aspose.Email を無料トライアルでお試しください [ここ](https://releases。aspose.com/email/net/).
 - **一時ライセンス**一時ライセンスを申請する [このリンク](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム**ご質問や問題がある場合は、 [Aspose Email サポートフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

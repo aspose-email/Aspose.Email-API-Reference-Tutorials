@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana příloh TNEF - metoda C#
-
 
 ## Úvod do ochrany příloh TNEF
 
@@ -103,11 +96,3 @@ Aspose často vydává aktualizace a vylepšení svých knihoven. Doporučuje se
 ### Mohu Aspose.Email použít v komerčních projektech?
 
 Ano, Aspose.Email můžete používat v komerčních projektech. Nezapomeňte si však prostudovat licenční podmínky Aspose, abyste se ujistili, že s nimi souhlasíte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

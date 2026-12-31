@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 將 EML 轉換為 HTML
 
 歡迎學習本教學課程，了解如何使用 .NET 中強大的 Aspose.Email 程式庫將 EML 檔案轉換為 HTML 格式。本指南將協助您將電子郵件內容轉換為 Web 友善的格式，同時保持其結構和格式，使您的資料易於存取且井然有序。
@@ -192,13 +187,5 @@ license.SetLicense("Path to your license file");
 
 ## 常見問題部分
 
-**1.什麼是Aspose.Email for .NET？**
-- 它是一個庫，使開發人員能夠在 .NET 應用程式中處理電子郵件格式，提供閱讀、建立和轉換電子郵件等功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**1.什麼是Aspose.Email for .NET？**  
+它是一個庫，使開發人員能夠在 .NET 應用程式中處理電子郵件格式，提供閱讀、建立和轉換電子郵件等功能。

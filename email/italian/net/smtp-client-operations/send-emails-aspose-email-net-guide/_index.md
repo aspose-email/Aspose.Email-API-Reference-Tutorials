@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare l'invio di e-mail con Aspose.Email .NET, inclusa la gestione degli eventi e l'integrazione delle funzionalità del client EWS."
-"title": "Come inviare e-mail utilizzando Aspose.Email .NET&#58; una guida completa per le operazioni del client SMTP"
+"title": "Come inviare e-mail utilizzando Aspose.Email .NET: una guida completa per le operazioni del client SMTP"
 "url": "/it/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare un'e-mail utilizzando Aspose.Email .NET: una guida completa
 
 ## Introduzione
@@ -151,20 +146,20 @@ Come passo successivo, valuta la possibilità di esplorare funzionalità più av
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra Invia e Invia in Aspose.Email?**
-   - *Inviare* invia immediatamente un'e-mail tramite il server; *Invia* lo mette in coda localmente prima dell'invio.
-   
-2. **Come gestisco gli errori di autenticazione quando utilizzo EWSClient?**
-   - Assicurati che le credenziali siano corrette e controlla la connettività di rete al server Exchange.
+**Qual è la differenza tra Invia e Invia in Aspose.Email?**  
+*Inviare* invia immediatamente un'e-mail tramite il server; *Invia* lo mette in coda localmente prima dell'invio.
 
-3. **Posso inviare email HTML con Aspose.Email?**
-   - Sì, puoi costruire `MailMessage` oggetti con contenuto HTML nel corpo.
+**Come gestisco gli errori di autenticazione quando utilizzo EWSClient?**  
+Assicurati che le credenziali siano corrette e controlla la connettività di rete al server Exchange.
 
-4. **Come posso risolvere i problemi relativi alla gestione degli eventi?**
-   - Controllare il codice di registrazione dell'evento per individuare eventuali errori e assicurarsi che i gestori siano definiti correttamente.
+**Posso inviare email HTML con Aspose.Email?**  
+Sì, puoi costruire `MailMessage` oggetti con contenuto HTML nel corpo.
 
-5. **Esiste un limite al numero di email che posso inviare tramite Aspose.Email?**
-   - I limiti di utilizzo dipendono dalla configurazione del server; se necessario, consultare il provider.
+**Come posso risolvere i problemi relativi alla gestione degli eventi?**  
+Controllare il codice di registrazione dell'evento per individuare eventuali errori e assicurarsi che i gestori siano definiti correttamente.
+
+**Esiste un limite al numero di email che posso inviare tramite Aspose.Email?**  
+I limiti di utilizzo dipendono dalla configurazione del server; se necessario, consultare il provider.
 
 ## Risorse
 
@@ -174,11 +169,3 @@ Come passo successivo, valuta la possibilità di esplorare funzionalità più av
 - **Prova gratuita:** [Prova Aspose Email .NET](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

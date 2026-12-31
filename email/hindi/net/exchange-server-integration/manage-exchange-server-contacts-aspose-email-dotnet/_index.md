@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Exchange सर्वर संपर्कों को कुशलतापूर्वक प्रबंधित करें
 
 ## परिचय
@@ -187,11 +182,3 @@ Aspose.Email के साथ काम करते समय प्रदर�
 
 ### कार्यवाई के लिए बुलावा
 अपनी संपर्क प्रबंधन प्रक्रियाओं को बेहतर बनाने के लिए तैयार हैं? आज ही इन समाधानों को लागू करने का प्रयास करें और देखें कि Aspose.Email for .NET आपके वर्कफ़्लो को कैसे बदल सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

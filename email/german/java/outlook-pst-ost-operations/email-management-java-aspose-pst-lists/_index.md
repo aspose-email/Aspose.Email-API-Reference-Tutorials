@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie E-Mails programmgesteuert in Java mit Aspose.Email verwalten. Diese Anleitung behandelt das Erstellen von PST-Dateien, das Hinzufügen von Kontakten und die Verwaltung von Verteilerlisten."
-"title": "E-Mail-Verwaltung in Java&#58; Erstellen Sie PST-Dateien und Verteilerlisten mit Aspose.Email"
+"title": "E-Mail-Verwaltung in Java: Erstellen Sie PST-Dateien und Verteilerlisten mit Aspose.Email"
 "url": "/de/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Verwaltung in Java: Erstellen Sie PST-Dateien und verwalten Sie Verteilerlisten mit Aspose.Email
 
 Die programmgesteuerte Verwaltung von E-Mails kann für Unternehmen und Entwickler von entscheidender Bedeutung sein, insbesondere bei der Verarbeitung großer Datenmengen oder der Automatisierung von Aufgaben wie der Erstellung persönlicher Speichertabellen (PST) und Verteilerlisten. Mit **Aspose.Email für Java**sind Sie bestens gerüstet, diese Herausforderungen effizient zu meistern. Dieses umfassende Tutorial führt Sie durch die Verwendung von Aspose.Email für Java zum Erstellen von PST-Dateien und zur Verwaltung der darin enthaltenen Kontakte.
@@ -74,11 +69,4 @@ Nach der Einrichtung initialisieren Sie Ihr Projekt, indem Sie die erforderliche
        public static void main(String[] args) throws Exception {
            // Erstellen Sie eine neue PST-Datei im Unicode-Format
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

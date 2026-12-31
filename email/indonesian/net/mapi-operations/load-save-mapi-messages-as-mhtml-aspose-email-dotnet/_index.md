@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Pesan MAPI sebagai MHTML Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -164,19 +159,15 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat pesan MAPI dari file dan 
 - Jelajahi fungsionalitas tambahan yang disediakan oleh Aspose.Email untuk .NET.
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis 30 hari untuk menguji kemampuan penuh tanpa batasan.
-2. **Format apa yang didukung Aspose.Email selain MAPI dan MHTML?**
-   - Mendukung berbagai format email termasuk EML, MSG, PST, dan banyak lagi.
-3. **Bagaimana cara menangani file besar di Aspose.Email?**
-   - Gunakan teknik hemat memori seperti streaming untuk membaca/menulis file besar.
-4. **Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi web?**
-   - Tentu saja! Fungsionalitas ini ideal untuk aplikasi web yang memerlukan fitur manajemen email.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis 30 hari untuk menguji kemampuan penuh tanpa batasan.
 
-{{< /blocks/products/pf/main-container >}}
+**Format apa yang didukung Aspose.Email selain MAPI dan MHTML?**  
+Mendukung berbagai format email termasuk EML, MSG, PST, dan banyak lagi.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Bagaimana cara menangani file besar di Aspose.Email?**  
+Gunakan teknik hemat memori seperti streaming untuk membaca/menulis file besar.
 
-{{< blocks/products/products-backtop-button >}}
+**Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi web?**  
+Tentu saja! Fungsionalitas ini ideal untuk aplikasi web yang memerlukan fitur manajemen email.

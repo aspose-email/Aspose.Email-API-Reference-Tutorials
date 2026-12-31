@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Időpont-résztvevői állapot beállítása az Aspose.Email for .NET segítségével
 ## A résztvevők állapotának kezelése az időpontokban az Aspose.Email for .NET használatával
 mai gyors tempójú üzleti környezetben kulcsfontosságú a megbeszélések hatékony szervezése és lebonyolítása. A résztvevők állapotának, például az „Elfogadva” vagy az „Elutasítva” beállításával jelentősen leegyszerűsíthető az időpont-ütemezés folyamata. Ez az útmutató végigvezeti Önt a funkció megvalósításán az Aspose.Email for .NET használatával.
@@ -160,11 +155,3 @@ V: Igen, az Aspose.Email több platformot is támogat, beleértve a Javát és a
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Próbálja ki ezeket a megoldásokat a projektjeiben, és tapasztalja meg az Aspose.Email for .NET leegyszerűsített erejét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

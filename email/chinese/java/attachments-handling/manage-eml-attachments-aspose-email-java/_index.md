@@ -61,10 +61,6 @@ url: /zh/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解析 EML 文件 Java – 使用 Aspose.Email 提取电子邮件附件
 
 ## 介绍
@@ -273,11 +269,3 @@ for (int index = 0; index < attachments.size(); index++) {
 - [使用 Aspose.Email for Java 读取 EML 文件并显示](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [使用 Aspose.Email for Java 将 EML 转换为 MSG – 分步指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email：在 EML 中保留 TNEF 附件 (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

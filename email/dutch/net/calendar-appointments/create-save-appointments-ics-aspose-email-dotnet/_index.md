@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afspraken maken en opslaan in ICS-formaat met Aspose.Email voor .NET
 
 ## Invoering
@@ -145,16 +140,20 @@ Klaar om dieper te duiken? Implementeer deze oplossing vandaag nog in uw project
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met tijdzones bij het maken van afspraken?**
-   Stel de `TimeZone` eigendom met behulp van `TimeZoneInfo`.
-2. **Kan ik meerdere deelnemers tegelijk toevoegen?**
-   Ja, gebruik een lus of verzameling om meerdere `MailAddress` objecten.
-3. **Wat moet ik doen als het bestandspad onjuist is tijdens het opslaan van een ICS-bestand?**
-   Zorg ervoor dat uw toepassing de juiste machtigingen heeft en controleer of de map bestaat voordat u opslaat.
-4. **Hoe zorg ik voor compatibiliteit met verschillende agenda-apps?**
-   Volg de ICS-normen nauwgezet en test waar mogelijk op meerdere platforms.
-5. **Kan Aspose.Email terugkerende afspraken verwerken?**
-   Ja, verkennen `RecurrencePattern` voor het instellen van herhalende evenementen.
+**Hoe ga ik om met tijdzones bij het maken van afspraken?**  
+Stel de `TimeZone` eigendom met behulp van `TimeZoneInfo`.
+
+**Kan ik meerdere deelnemers tegelijk toevoegen?**  
+Ja, gebruik een lus of verzameling om meerdere `MailAddress` objecten.
+
+**Wat moet ik doen als het bestandspad onjuist is tijdens het opslaan van een ICS-bestand?**  
+Zorg ervoor dat uw toepassing de juiste machtigingen heeft en controleer of de map bestaat voordat u opslaat.
+
+**Hoe zorg ik voor compatibiliteit met verschillende agenda-apps?**  
+Volg de ICS-normen nauwgezet en test waar mogelijk op meerdere platforms.
+
+**Kan Aspose.Email terugkerende afspraken verwerken?**  
+Ja, verkennen `RecurrencePattern` voor het instellen van herhalende evenementen.
 
 ## Bronnen
 - **Documentatie:** [Aspose Email .NET-documentatie](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Klaar om dieper te duiken? Implementeer deze oplossing vandaag nog in uw project
 - **Gratis proefperiode:** [Probeer Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

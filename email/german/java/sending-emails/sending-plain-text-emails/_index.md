@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Senden von Nur-Text-E-Mails mit Aspose.Email
-
 
 ## Einführung
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Gibt es Einschränkungen beim Senden von Nur-Text-E-Mails mit Aspose.Email für Java?
    - Die Einschränkungen können von Ihrem E-Mail-Anbieter und SMTP-Server abhängen. Stellen Sie sicher, dass Sie alle Sendebeschränkungen und E-Mail-Versandrichtlinien einhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

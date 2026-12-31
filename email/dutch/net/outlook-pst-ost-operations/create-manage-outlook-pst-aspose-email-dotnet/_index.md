@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Microsoft Outlook PST-bestanden kunt maken, wijzigen en beheren met Aspose.Email voor .NET. Deze handleiding behandelt alles van installatie tot geavanceerde handelingen."
-"title": "Outlook PST-bestanden maken en beheren met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Outlook PST-bestanden maken en beheren met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/create-manage-outlook-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST-bestanden maken en beheren met Aspose.Email voor .NET
 
 ## Invoering
@@ -158,20 +153,20 @@ Door deze handleiding te volgen, beschikt u nu over de tools om PST-bestanden te
 
 ## FAQ-sectie
 
-1. **Wat is een PST-bestand?**
-   - Een PST-bestand is de persoonlijke opslagtabel van Microsoft Outlook en wordt gebruikt voor het opslaan van kopieën van berichten, agenda-items en andere items.
+**Wat is een PST-bestand?**  
+Een PST-bestand is de persoonlijke opslagtabel van Microsoft Outlook en wordt gebruikt voor het opslaan van kopieën van berichten, agenda-items en andere items.
 
-2. **Hoe kan ik grote PST-bestanden efficiënt verwerken met Aspose.Email?**
-   - Overweeg batchverwerking en efficiënte datastructuren te gebruiken om de prestaties te optimaliseren.
+**Hoe kan ik grote PST-bestanden efficiënt verwerken met Aspose.Email?**  
+Overweeg batchverwerking en efficiënte datastructuren te gebruiken om de prestaties te optimaliseren.
 
-3. **Kan ik bijlagen toevoegen aan e-mails in het PST-bestand?**
-   - Ja, je kunt gebruiken `MapiMessage` Methoden om bijlagen mee te sturen bij het toevoegen van berichten.
+**Kan ik bijlagen toevoegen aan e-mails in het PST-bestand?**  
+Ja, je kunt gebruiken `MapiMessage` Methoden om bijlagen mee te sturen bij het toevoegen van berichten.
 
-4. **Wat als mijn licentie tijdens de ontwikkeling verloopt?**
-   - Blijf testen met een beperkte gratis proefversie en overweeg de aanschaf van een uitgebreide licentie voor ononderbroken toegang.
+**Wat als mijn licentie tijdens de ontwikkeling verloopt?**  
+Blijf testen met een beperkte gratis proefversie en overweeg de aanschaf van een uitgebreide licentie voor ononderbroken toegang.
 
-5. **Hoe migreer ik gegevens van het ene PST-bestand naar het andere?**
-   - Laad zowel de bron- als de doel-PST-bestanden en verstuur vervolgens de items met behulp van de API-methoden van Aspose.Email.
+**Hoe migreer ik gegevens van het ene PST-bestand naar het andere?**  
+Laad zowel de bron- als de doel-PST-bestanden en verstuur vervolgens de items met behulp van de API-methoden van Aspose.Email.
 
 ## Bronnen
 
@@ -183,11 +178,3 @@ Door deze handleiding te volgen, beschikt u nu over de tools om PST-bestanden te
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Met deze uitgebreide handleiding bent u goed toegerust om PST-bestanden te maken en beheren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

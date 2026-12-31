@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Konversi Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -105,16 +100,22 @@ Untuk mengeksplorasi lebih lanjut kemampuan Aspose.Email, pertimbangkan untuk me
 - Cobalah integrasikan solusi ini ke dalam aplikasi .NET Anda yang sudah ada.
 - Jelajahi fungsionalitas tambahan yang ditawarkan oleh Aspose.Email untuk meningkatkan kemampuan penanganan email Anda.
 ## Bagian FAQ
-1. **Bagaimana cara menangani lampiran berukuran besar?**
-   - Gunakan `Attachment` kelas dan mengelola sumber daya secara bijak.
-2. **Bisakah Aspose.Email bekerja dengan email HTML?**
-   - Ya, sudah diatur `IsBodyHtml = true` pada `MailMessage`.
-3. **Bagaimana dengan masalah pengkodean email?**
-   - Tentukan pengkodean karakter jika Anda mengalami masalah dengan karakter nonstandar.
-4. **Bagaimana cara memecahkan masalah kesalahan konversi?**
-   - Periksa apakah ada dependensi yang hilang atau jalur berkas yang salah.
-5. **Bisakah Aspose.Email menangani operasi email massal?**
-   - Ya, dioptimalkan untuk menangani email bervolume besar secara efisien.
+
+**Bagaimana cara menangani lampiran berukuran besar?**  
+Gunakan `Attachment` kelas dan mengelola sumber daya secara bijak.
+
+**Bisakah Aspose.Email bekerja dengan email HTML?**  
+Ya, sudah diatur `IsBodyHtml = true` pada `MailMessage`.
+
+**Bagaimana dengan masalah pengkodean email?**  
+Tentukan pengkodean karakter jika Anda mengalami masalah dengan karakter nonstandar.
+
+**Bagaimana cara memecahkan masalah kesalahan konversi?**  
+Periksa apakah ada dependensi yang hilang atau jalur berkas yang salah.
+
+**Bisakah Aspose.Email menangani operasi email massal?**  
+Ya, dioptimalkan untuk menangani email bervolume besar secara efisien.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
 - [Unduh Aspose.Email](https://releases.aspose.com/email/net/)
@@ -124,11 +125,3 @@ Untuk mengeksplorasi lebih lanjut kemampuan Aspose.Email, pertimbangkan untuk me
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap panduan ini bermanfaat dan Anda akan menganggap Aspose.Email for .NET sebagai alat yang sangat penting dalam perangkat pengembangan Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

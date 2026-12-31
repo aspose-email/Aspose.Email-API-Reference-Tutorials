@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java elsajátítása: Hatékony e-mail-kezelés EWS-sel
 
 ## Bevezetés
@@ -162,20 +157,20 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz a Microsoft Exchange
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogatás [Az Aspose licencelési oldala](https://purchase.aspose.com/temporary-license/) ingyenes próbalicenc igényléséhez.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose licencelési oldala](https://purchase.aspose.com/temporary-license/) ingyenes próbalicenc igényléséhez.
 
-2. **Használhatom az Aspose.Emailt más e-mail szerverekkel is az Exchange-en kívül?**
-   - Igen, az Aspose.Email számos protokollt támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t az EWS mellett.
+**Használhatom az Aspose.Emailt más e-mail szerverekkel is az Exchange-en kívül?**  
+Igen, az Aspose.Email számos protokollt támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t az EWS mellett.
 
-3. **Mit tegyek, ha kapcsolódási problémákat tapasztalok?**
-   - Ellenőrizze a hálózati beállításokat, győződjön meg arról, hogy a helyes hitelesítő adatokat használja, és ellenőrizze a tűzfal konfigurációját, amely blokkolhatja a kiszolgáló URL-címéhez való hozzáférést.
+**Mit tegyek, ha kapcsolódási problémákat tapasztalok?**  
+Ellenőrizze a hálózati beállításokat, győződjön meg arról, hogy a helyes hitelesítő adatokat használja, és ellenőrizze a tűzfal konfigurációját, amely blokkolhatja a kiszolgáló URL-címéhez való hozzáférést.
 
-4. **Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**
-   - Használja az Aspose.Email által biztosított lapozási vagy kötegelt feldolgozási technikákat a memóriahasználat hatékony kezeléséhez.
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**  
+Használja az Aspose.Email által biztosított lapozási vagy kötegelt feldolgozási technikákat a memóriahasználat hatékony kezeléséhez.
 
-5. **Hol találok további forrásokat az Aspose.Email Java-ban való használatáról?**
-   - Fedezze fel az átfogó [dokumentáció](https://reference.aspose.com/email/java/) és közösségi fórumokon további útmutatásért.
+**Hol találok további forrásokat az Aspose.Email Java-ban való használatáról?**  
+Fedezze fel az átfogó [dokumentáció](https://reference.aspose.com/email/java/) és közösségi fórumokon további útmutatásért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose Email Java referencia](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz a Microsoft Exchange
 - Ingyenes próbaverzió: [Ideiglenes engedély és próbaverziók](https://releases.aspose.com/email/java/)
 - Ideiglenes engedély: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

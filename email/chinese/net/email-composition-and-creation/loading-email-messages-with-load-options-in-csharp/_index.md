@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 中的加载选项加载电子邮件消息
-
 
 ## Aspose.Email for .NET简介
 
@@ -165,11 +158,3 @@ var email = MailMessage.Load(filePath, loadOptions);
 ### 如果我在加载电子邮件时遇到错误，该怎么办？
 
 如果您在电子邮件加载过程中遇到错误，请务必将加载代码封装在 try-catch 块中以处理异常。这将帮助您识别并解决出现的任何问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

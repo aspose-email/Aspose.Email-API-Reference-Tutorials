@@ -45,11 +45,6 @@ url: /el/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ανάκτηση κεφαλίδων email φορτώνοντας EML με Aspose.Email for Java
 
 ## Εισαγωγή
@@ -264,17 +259,8 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **Δοκιμή με:** Aspose.Email for Java 25.4 (JDK 16)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά μαθήματα
 
 - [Φόρτωση και εμφάνιση EML Emails αποδοτικά με Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Αποκτήστε έλεγχο στην επεξεργασία email σε Java: Φόρτωση αρχείων EML με Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [Μετατροπή EML σε MSG με Aspose.Email for Java – Ένας ολοκληρωμένος οδηγός](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

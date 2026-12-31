@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でプロパティを削除して MSG 添付ファイルを最適化する
 
 ## 導入
@@ -176,11 +171,3 @@ A5: 利点としては、電子メール処理機能の強力なサポート、�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使用して電子メール処理を習得し、今すぐ添付ファイルを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

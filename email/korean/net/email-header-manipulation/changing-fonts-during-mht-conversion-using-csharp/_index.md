@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 MHT 변환 중 글꼴 변경
-
 
 오늘날 디지털 시대에 문서 서식과 프레젠테이션은 효과적인 정보 전달에 중요한 역할을 합니다. 이메일 커뮤니케이션에서는 이메일이 일관되고 전문적으로 보이도록 하는 것이 매우 중요합니다. 이 글에서는 Aspose.Email for .NET 라이브러리를 사용하여 C#을 사용하여 MHT(MIME HTML) 변환 과정에서 글꼴을 변경하는 과정을 안내합니다.
 
@@ -114,11 +107,3 @@ message.Save("output.mht", SaveOptions.DefaultMhtml);
 ### 5. 내 애플리케이션에서 글꼴 변경 프로세스를 자동화할 수 있나요?
 
    네, Aspose.Email for .NET을 코드에 통합하여 애플리케이션의 글꼴 변경을 자동화할 수 있습니다. 이를 통해 애플리케이션 로직에 따라 동적으로 글꼴을 사용자 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

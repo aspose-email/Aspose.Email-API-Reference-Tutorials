@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompletní průvodce správou IMAP serveru s Aspose.Email pro .NET
 
 ## Zavedení
@@ -70,11 +65,4 @@ using Aspose.Email.Clients.Imap;
 
 // Vytvořte ImapClient s údaji o vašem serveru.
 ImapClient client = new ImapClient("your.imapserver.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

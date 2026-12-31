@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijlagen uit e-mails verwijderen - C#-implementatie
-
 
 ## Inleiding tot het verwijderen van bijlagen uit e-mails
 
@@ -105,11 +98,3 @@ Voor meer gedetailleerde informatie en documentatie over Aspose.Email voor .NET,
 ### Kan ik de Aspose.Email-bibliotheek testen voordat ik deze in mijn project integreer?
 
 Ja, Aspose biedt proefversies van zijn bibliotheken aan die u kunt downloaden en testen voordat u besluit ze te kopen. Bezoek hun website voor meer informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

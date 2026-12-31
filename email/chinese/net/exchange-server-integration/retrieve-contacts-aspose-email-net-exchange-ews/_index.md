@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中使用 Aspose.Email 和 EWS 检索联系人：综合指南
 
 ## 介绍
@@ -133,16 +128,20 @@ foreach (MapiContact contact in contacts)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 它是一个通过各种协议（包括 EWS）促进与 Exchange 等电子邮件服务器交互的库。
-2. **连接到 Exchange 服务器时如何处理身份验证错误？**
-   - 仔细检查您的凭据并确保服务器 URL 正确。
-3. **Aspose.Email 可以离线工作吗？**
-   - 虽然它主要与在线服务交互，但您可以离线操作本地文件，例如 PST 或 MSG 格式。
-4. **我一次可以检索的联系人数量有限制吗？**
-   - 联系限制取决于您的 Exchange 服务器配置；如有需要，请咨询您的系统管理员。
-5. **如何使用 Aspose.Email 更新联系人信息？**
-   - 利用 `UpdateContact` 修改属性后的方法 `MapiContact`。
+**什么是 Aspose.Email for .NET？**  
+它是一个通过各种协议（包括 EWS）促进与 Exchange 等电子邮件服务器交互的库。
+
+**连接到 Exchange 服务器时如何处理身份验证错误？**  
+仔细检查您的凭据并确保服务器 URL 正确。
+
+**Aspose.Email 可以离线工作吗？**  
+虽然它主要与在线服务交互，但您可以离线操作本地文件，例如 PST 或 MSG 格式。
+
+**我一次可以检索的联系人数量有限制吗？**  
+联系限制取决于您的 Exchange 服务器配置；如有需要，请咨询您的系统管理员。
+
+**如何使用 Aspose.Email 更新联系人信息？**  
+利用 `UpdateContact` 修改属性后的方法 `MapiContact`。
 
 ## 资源
 
@@ -152,11 +151,3 @@ foreach (MapiContact contact in contacts)
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

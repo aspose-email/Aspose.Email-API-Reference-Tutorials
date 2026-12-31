@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et envoyer des fichiers EML avec Aspose.Email pour .NET
 
 ## Introduction
@@ -165,20 +160,20 @@ Prêt à mettre ces connaissances en pratique ? Essayez de mettre en œuvre une
 
 ## Section FAQ
 
-1. **Comment gérer les pièces jointes lors du chargement de fichiers EML ?**
-   - Utilisez le `MailMessage.Attachments` propriété pour gérer les pièces jointes.
+**Comment gérer les pièces jointes lors du chargement de fichiers EML ?**  
+Utilisez le `MailMessage.Attachments` propriété pour gérer les pièces jointes.
 
-2. **Aspose.Email peut-il prendre en charge d'autres formats de courrier électronique en plus d'EML ?**
-   - Oui, il prend en charge divers formats, notamment MSG et MHT.
+**Aspose.Email peut-il prendre en charge d'autres formats de courrier électronique en plus d'EML ?**  
+Oui, il prend en charge divers formats, notamment MSG et MHT.
 
-3. **Que faire si mon serveur SMTP nécessite SSL/TLS ?**
-   - Configurez votre `SmtpClient` avec les paramètres de sécurité appropriés en utilisant `client.SecurityOptions`.
+**Que faire si mon serveur SMTP nécessite SSL/TLS ?**  
+Configurez votre `SmtpClient` avec les paramètres de sécurité appropriés en utilisant `client.SecurityOptions`.
 
-4. **Comment obtenir une licence temporaire pour Aspose.Email ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
-5. **Quelles sont les erreurs courantes lors de l’envoi d’e-mails et comment puis-je les corriger ?**
-   - Les problèmes courants incluent des identifiants ou des paramètres de serveur incorrects. Assurez-vous que toutes les configurations correspondent aux exigences de votre fournisseur SMTP.
+**Quelles sont les erreurs courantes lors de l’envoi d’e-mails et comment puis-je les corriger ?**  
+Les problèmes courants incluent des identifiants ou des paramètres de serveur incorrects. Assurez-vous que toutes les configurations correspondent aux exigences de votre fournisseur SMTP.
 
 ## Ressources
 
@@ -191,11 +186,3 @@ Pour un apprentissage et un soutien supplémentaires, pensez à ces ressources 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide complet, vous êtes prêt à exploiter Aspose.Email pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

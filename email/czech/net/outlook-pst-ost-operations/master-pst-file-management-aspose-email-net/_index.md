@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy souborů PST pomocí Aspose.Email pro .NET: Podrobný průvodce
 
 ## Zavedení
@@ -171,11 +166,3 @@ Nyní byste měli mít důkladné znalosti o tom, jak spravovat soubory PST pomo
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/email/10)
 
 tímto průvodcem jste na dobré cestě k zvládnutí správy souborů PST s Aspose.Email pro .NET. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

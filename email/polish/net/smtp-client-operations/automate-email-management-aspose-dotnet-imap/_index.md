@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie pocztą e-mail za pomocą Aspose.Email dla .NET. Łącz się z serwerami IMAP, wykonuj zapytania wyszukiwania i programowo usprawniaj działanie skrzynki odbiorczej."
-"title": "Zautomatyzuj zarządzanie pocztą e-mail dzięki Aspose.Email .NET&#58; Łącz się i przeszukuj serwery IMAP efektywnie"
+"title": "Zautomatyzuj zarządzanie pocztą e-mail dzięki Aspose.Email .NET: Łącz się i przeszukuj serwery IMAP efektywnie"
 "url": "/pl/net/smtp-client-operations/automate-email-management-aspose-dotnet-imap/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj zarządzanie pocztą e-mail za pomocą Aspose.Email .NET: Łącz się i przeszukuj serwery IMAP efektywnie
 
 ## Wstęp
@@ -134,15 +129,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak połączyć się z serwerem IMAP,
 Gotowy, aby pójść dalej? Odkryj integrację tych funkcji z większymi aplikacjami lub automatyzację bardziej złożonych zadań za pomocą dodatkowych funkcjonalności Aspose.Email.
 
 ## Sekcja FAQ
-1. **Jaki jest domyślny numer portu dla protokołu IMAP?**
+
+**Jaki jest domyślny numer portu dla protokołu IMAP?**  
 Domyślnym portem jest 143, ale bezpieczne połączenia zazwyczaj korzystają z portu 993.
-2. **Jak obsługiwać protokół SSL/TLS w Aspose.Email?**
+
+**Jak obsługiwać protokół SSL/TLS w Aspose.Email?**  
 Skonfiguruj swój `ImapClient` aby włączyć SSL w razie potrzeby: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Czy mogę wyszukiwać wiadomości e-mail starsze niż dzisiejsze?**
+
+**Czy mogę wyszukiwać wiadomości e-mail starsze niż dzisiejsze?**  
 Tak, dostosuj `InternalDate.On` metoda lub wykorzystanie zakresów dat w `ImapQueryBuilder`.
-4. **Co zrobić, jeśli mój serwer IMAP wymaga uwierzytelnienia za pomocą protokołu OAuth2?**
+
+**Co zrobić, jeśli mój serwer IMAP wymaga uwierzytelnienia za pomocą protokołu OAuth2?**  
 Aspose.Email obsługuje OAuth2. Wdróż niezbędne kroki, aby uwierzytelnić się za pomocą tokenów OAuth.
-5. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
+
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
 Korzystaj z przetwarzania wsadowego i optymalizuj zapytania, aby przetwarzać wiadomości e-mail w łatwych do opanowania fragmentach.
 
 ## Zasoby
@@ -154,11 +154,3 @@ Korzystaj z przetwarzania wsadowego i optymalizuj zapytania, aby przetwarzać wi
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Rozpocznij automatyzację zadań związanych z zarządzaniem pocztą e-mail już dziś dzięki Aspose.Email dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

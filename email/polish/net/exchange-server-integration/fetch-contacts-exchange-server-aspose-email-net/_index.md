@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wydajnie pobierać kontakty z serwera Exchange przy użyciu potężnego interfejsu API Aspose.Email dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby zapewnić bezproblemową integrację i zarządzanie."
-"title": "Jak pobrać kontakty z serwera Exchange przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak pobrać kontakty z serwera Exchange przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać kontakty z serwera Exchange przy użyciu Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -138,20 +133,20 @@ Gotowy, aby pójść dalej? Przeglądaj oficjalną dokumentację, aby zagłębi�
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Email w środowisku .NET?**
-   - Do programowego zarządzania wiadomościami e-mail, kalendarzami i kontaktami na serwerach Exchange.
+**Jakie jest główne zastosowanie Aspose.Email w środowisku .NET?**  
+Do programowego zarządzania wiadomościami e-mail, kalendarzami i kontaktami na serwerach Exchange.
 
-2. **Czy mogę pobrać wiele kontaktów jednocześnie korzystając z Aspose.Email?**
-   - Tak, można pobrać listę kontaktów i przeglądać ją, aby wykonywać operacje zbiorcze.
+**Czy mogę pobrać wiele kontaktów jednocześnie korzystając z Aspose.Email?**  
+Tak, można pobrać listę kontaktów i przeglądać ją, aby wykonywać operacje zbiorcze.
 
-3. **Czy można filtrować kontakty podczas wyszukiwania?**
-   - Choć podstawowe wywołanie API nie obsługuje filtrowania bezpośredniego, możesz zaimplementować logikę w swojej aplikacji po pobraniu wszystkich kontaktów.
+**Czy można filtrować kontakty podczas wyszukiwania?**  
+Choć podstawowe wywołanie API nie obsługuje filtrowania bezpośredniego, możesz zaimplementować logikę w swojej aplikacji po pobraniu wszystkich kontaktów.
 
-4. **Jak radzić sobie z błędami podczas korzystania z Aspose.Email dla .NET?**
-   - Wdrożenie obsługi wyjątków za pomocą bloków try-catch i rejestrowanie szczegółów błędów w celu rozwiązywania problemów.
+**Jak radzić sobie z błędami podczas korzystania z Aspose.Email dla .NET?**  
+Wdrożenie obsługi wyjątków za pomocą bloków try-catch i rejestrowanie szczegółów błędów w celu rozwiązywania problemów.
 
-5. **Jakie są najczęstsze problemy z wydajnością Aspose.Email?**
-   - Do typowych problemów zalicza się nadmierną liczbę wywołań API, niewłaściwe zarządzanie zasobami i nieefektywne metody przetwarzania danych.
+**Jakie są najczęstsze problemy z wydajnością Aspose.Email?**  
+Do typowych problemów zalicza się nadmierną liczbę wywołań API, niewłaściwe zarządzanie zasobami i nieefektywne metody przetwarzania danych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Gotowy, aby pójść dalej? Przeglądaj oficjalną dokumentację, aby zagłębi�
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zrób kolejny krok w swojej podróży z Aspose.Email for .NET i odkryj nowe możliwości w zarządzaniu pocztą e-mail już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

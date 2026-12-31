@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Exchange-agenda verbinden met Aspose.Email voor Java
 
 ## Invoering
@@ -213,11 +208,3 @@ Om efficiënte prestaties te garanderen bij het werken met grote hoeveelheden ag
 
 ## Conclusie
 In deze tutorial hebben we besproken hoe je verbinding kunt maken met een Exchange-server en agenda-items kunt beheren met Aspose.Email voor Java. Door deze stappen te volgen, kun je de agendafunctionaliteit van Exchange effectief integreren in je Java-applicaties, wat de productiviteit en automatiseringsmogelijkheden verbetert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

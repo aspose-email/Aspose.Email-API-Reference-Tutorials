@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí inicializace a konfigurace klienta IMAP v Javě s Aspose.Email
 
 ## Zavedení
@@ -63,11 +58,4 @@ Vytvořte `ImapClient` objekt s uvedením podrobností a přihlašovacích údaj
 ```java
 // Navázat připojení k serveru IMAP
 ImapClient client = new ImapClient("server.domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

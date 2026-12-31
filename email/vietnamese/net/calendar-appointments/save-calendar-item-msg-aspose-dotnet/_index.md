@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu mục lịch dưới dạng tệp MSG bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -142,16 +137,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách lưu mục l�
 Bạn đã sẵn sàng triển khai điều này vào dự án của mình chưa? Hãy thử nghiệm và xem nó có thể hợp lý hóa quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển làm việc với email, mục lịch và nhiều chức năng khác một cách liền mạch.
-2. **Tôi phải xử lý quyền đối với tệp khi lưu tệp MSG như thế nào?**
-   - Đảm bảo thư mục có quyền ghi; điều chỉnh quyền truy cập nếu cần thiết.
-3. **Tôi có thể chỉnh sửa tệp MSG hiện có bằng Aspose.Email không?**
-   - Có, sử dụng `MapiMessage` phương thức lớp để tải và cập nhật tệp MSG.
-4. **Một số vấn đề thường gặp khi lưu mục lịch dưới dạng MSG là gì?**
-   - Các vấn đề bao gồm đường dẫn không chính xác hoặc giấy phép chưa được áp dụng làm hạn chế chức năng.
-5. **Có cách nào để tự động xuất MSG hàng loạt không?**
-   - Vâng, lặp lại `MapiCalendar` bộ sưu tập đối tượng và lưu từng đối tượng bằng logic mã tương tự.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển làm việc với email, mục lịch và nhiều chức năng khác một cách liền mạch.
+
+**Tôi phải xử lý quyền đối với tệp khi lưu tệp MSG như thế nào?**  
+Đảm bảo thư mục có quyền ghi; điều chỉnh quyền truy cập nếu cần thiết.
+
+**Tôi có thể chỉnh sửa tệp MSG hiện có bằng Aspose.Email không?**  
+Có, sử dụng `MapiMessage` phương thức lớp để tải và cập nhật tệp MSG.
+
+**Một số vấn đề thường gặp khi lưu mục lịch dưới dạng MSG là gì?**  
+Các vấn đề bao gồm đường dẫn không chính xác hoặc giấy phép chưa được áp dụng làm hạn chế chức năng.
+
+**Có cách nào để tự động xuất MSG hàng loạt không?**  
+Vâng, lặp lại `MapiCalendar` bộ sưu tập đối tượng và lưu từng đối tượng bằng logic mã tương tự.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Bạn đã sẵn sàng triển khai điều này vào dự án của mình chưa
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

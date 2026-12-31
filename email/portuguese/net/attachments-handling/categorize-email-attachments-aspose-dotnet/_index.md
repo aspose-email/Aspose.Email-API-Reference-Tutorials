@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Categorize anexos de e-mail com Aspose.Email .NET: Identifique anexos regulares e em linha
 
 ## Introdução
@@ -133,11 +128,21 @@ Parabéns! Você aprendeu com sucesso a identificar e categorizar anexos de e-ma
 Para uma exploração mais aprofundada, considere se aprofundar em outros recursos oferecidos pelo Aspose.Email ou explorar possibilidades adicionais de integração com outros sistemas para aproveitar ao máximo seus recursos.
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre anexos em linha e regulares?**  Anexos embutidos são incorporados ao corpo do e-mail (por exemplo, imagens em e-mails HTML), enquanto anexos regulares são arquivos separados anexados ao e-mail.
-2. **Como lidar com grandes volumes de e-mails de forma eficiente com o Aspose.Email?** Considere processar e-mails em lotes e utilizar operações assíncronas sempre que possível.
-3. **O Aspose.Email funciona com formatos de e-mail diferentes do MSG?** Sim, o Aspose.Email suporta vários formatos de e-mail, incluindo EML, MBOX e mais.
-4. **E se eu encontrar um erro ao carregar mensagens?** Certifique-se de que os caminhos dos arquivos estejam corretos e que você tenha permissões apropriadas para acessar os arquivos.
-5. **Como posso otimizar o uso de memória ao trabalhar com anexos grandes?** Descarte objetos adequadamente e use técnicas de streaming para lidar com grandes volumes de dados.
+
+**Qual é a diferença entre anexos em linha e regulares?**  
+Anexos embutidos são incorporados ao corpo do e-mail (por exemplo, imagens em e-mails HTML), enquanto anexos regulares são arquivos separados anexados ao e-mail.
+
+**Como lidar com grandes volumes de e-mails de forma eficiente com o Aspose.Email?**  
+Considere processar e-mails em lotes e utilizar operações assíncronas sempre que possível.
+
+**O Aspose.Email funciona com formatos de e-mail diferentes do MSG?**  
+Sim, o Aspose.Email suporta vários formatos de e-mail, incluindo EML, MBOX e mais.
+
+**E se eu encontrar um erro ao carregar mensagens?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que você tenha permissões apropriadas para acessar os arquivos.
+
+**Como posso otimizar o uso de memória ao trabalhar com anexos grandes?**  
+Descarte objetos adequadamente e use técnicas de streaming para lidar com grandes volumes de dados.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ Para uma exploração mais aprofundada, considere se aprofundar em outros recurs
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

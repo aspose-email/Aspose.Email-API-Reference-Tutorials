@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 將行事曆項目儲存為 MSG 文件
 
 ## 介紹
@@ -142,16 +137,21 @@ calendar.Save(
 準備好在你的專案中實現它了嗎？試試看它如何簡化你的工作流程！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個允許開發人員無縫處理電子郵件訊息、日曆專案等的函式庫。
-2. **儲存 MSG 檔案時如何處理檔案權限？**
-   - 確保目錄具有寫入權限；如有必要，調整存取權限。
-3. **我可以使用 Aspose.Email 修改現有的 MSG 檔案嗎？**
-   - 是的，使用 `MapiMessage` 類別方法來載入和更新 MSG 檔案。
-4. **將日曆項目儲存為 MSG 時有哪些常見問題？**
-   - 問題包括不正確的路徑或未應用的許可證限制功能。
-5. **有沒有辦法自動批次匯出 MSG？**
-   - 是的，迭代 `MapiCalendar` 物件集合並使用類似的程式碼邏輯保存每一個。
+
+**什麼是 Aspose.Email for .NET？**  
+一個允許開發人員無縫處理電子郵件訊息、日曆專案等的函式庫。
+
+**儲存 MSG 檔案時如何處理檔案權限？**  
+確保目錄具有寫入權限；如有必要，調整存取權限。
+
+**我可以使用 Aspose.Email 修改現有的 MSG 檔案嗎？**  
+是的，使用 `MapiMessage` 類別方法來載入和更新 MSG 檔案。
+
+**將日曆項目儲存為 MSG 時有哪些常見問題？**  
+問題包括不正確的路徑或未應用的許可證限制功能。
+
+**有沒有辦法自動批次匯出 MSG？**  
+是的，迭代 `MapiCalendar` 物件集合並使用類似的程式碼邏輯保存每一個。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ calendar.Save(
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

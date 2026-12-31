@@ -76,10 +76,6 @@ url: /java/exchange-server-integration/aspose-email-java-access-shared-mailbox/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Access a Shared Mailbox in Java with Aspose.Email
 
 ## Introduction
@@ -248,15 +244,6 @@ A: Post questions on the official [Aspose forum](https://forum.aspose.com/c/emai
 - [How to Create an EWSClient Instance Using Aspose.Email for Java: Exchange Server Integration Guide](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Efficiently Connect and List Exchange Messages Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 
-
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -265,10 +252,3 @@ A: Post questions on the official [Aspose forum](https://forum.aspose.com/c/emai
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

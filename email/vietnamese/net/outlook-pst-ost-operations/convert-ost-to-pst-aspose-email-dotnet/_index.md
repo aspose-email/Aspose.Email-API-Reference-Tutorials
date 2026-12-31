@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách chuyển đổi tệp Outlook OST sang định dạng PST tương thích phổ biến bằng Aspose.Email cho .NET. Làm theo hướng dẫn từng bước của chúng tôi và nâng cao khả năng quản lý dữ liệu email của bạn."
-"title": "Chuyển đổi OST sang PST bằng Aspose.Email cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Chuyển đổi OST sang PST bằng Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/outlook-pst-ost-operations/convert-ost-to-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi OST sang PST bằng Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -142,20 +137,20 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này và nâng cao khả
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa tệp OST và PST là gì?**  
-   - Tệp OST (Bảng lưu trữ ngoại tuyến) được sử dụng để truy cập ngoại tuyến trong Microsoft Outlook, trong khi tệp PST (Bảng lưu trữ cá nhân) là định dạng chuẩn để lưu trữ thư email và các mục khác.
+**Sự khác biệt giữa tệp OST và PST là gì?**  
+Tệp OST (Bảng lưu trữ ngoại tuyến) được sử dụng để truy cập ngoại tuyến trong Microsoft Outlook, trong khi tệp PST (Bảng lưu trữ cá nhân) là định dạng chuẩn để lưu trữ thư email và các mục khác.
 
-2. **Tôi có thể chuyển đổi các tệp OST lớn mà không gặp vấn đề về hiệu suất không?**  
-   - Có, với khả năng quản lý bộ nhớ phù hợp và có thể xử lý tệp theo phân đoạn, bạn có thể xử lý các tệp OST lớn một cách hiệu quả.
+**Tôi có thể chuyển đổi các tệp OST lớn mà không gặp vấn đề về hiệu suất không?**  
+Có, với khả năng quản lý bộ nhớ phù hợp và có thể xử lý tệp theo phân đoạn, bạn có thể xử lý các tệp OST lớn một cách hiệu quả.
 
-3. **Tôi có cần giấy phép để sử dụng Aspose.Email không?**  
-   - Có thể dùng thử miễn phí các tính năng cơ bản; tuy nhiên, để có quyền truy cập đầy đủ, bạn nên mua giấy phép hoặc đăng ký giấy phép tạm thời.
+**Tôi có cần giấy phép để sử dụng Aspose.Email không?**  
+Có thể dùng thử miễn phí các tính năng cơ bản; tuy nhiên, để có quyền truy cập đầy đủ, bạn nên mua giấy phép hoặc đăng ký giấy phép tạm thời.
 
-4. **Những lỗi thường gặp trong quá trình chuyển đổi là gì?**  
-   - Các vấn đề thường gặp bao gồm lỗi hỏng tệp và lỗi cấp phép. Luôn kiểm tra tính toàn vẹn của tệp và quyền thư mục.
+**Những lỗi thường gặp trong quá trình chuyển đổi là gì?**  
+Các vấn đề thường gặp bao gồm lỗi hỏng tệp và lỗi cấp phép. Luôn kiểm tra tính toàn vẹn của tệp và quyền thư mục.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email?**  
-   - Hãy cập nhật thư viện của bạn, quản lý tài nguyên hiệu quả và cân nhắc xử lý các tệp lớn thành nhiều phần để nâng cao hiệu suất.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email?**  
+Hãy cập nhật thư viện của bạn, quản lý tài nguyên hiệu quả và cân nhắc xử lý các tệp lớn thành nhiều phần để nâng cao hiệu suất.
 
 ## Tài nguyên
 
@@ -165,11 +160,3 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này và nâng cao khả
 - [Dùng thử miễn phí Aspose.Email](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

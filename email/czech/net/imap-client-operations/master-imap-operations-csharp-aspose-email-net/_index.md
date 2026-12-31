@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte operace IMAP v C# pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -163,11 +158,3 @@ A5: Mezi běžné problémy patří nesprávné nastavení serveru a nesprávné
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Nyní, když máte znalosti pro zvládnutí operací IMAP pomocí Aspose.Email pro .NET, můžete automatizovat své úkoly správy e-mailů jako profesionál!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

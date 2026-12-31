@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση της Ανανέωσης Πρόσβασης σε Token σε .NET με το Aspose.Email
 
 ## Εισαγωγή
@@ -210,11 +205,3 @@ public static string GetAccessToken(string clientId, string clientSecret, string
 
 ### Μπορεί το Aspose.Email να χρησιμοποιηθεί τόσο για την αποστολή όσο και για τη λήψη email;
 Ναι! Υποστηρίζει ένα ευρύ φάσμα πρωτοκόλλων, συμπεριλαμβανομένων των SMTP, IMAP και POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

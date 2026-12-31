@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 删除和撤销 POP3 电子邮件
 
 在当今的数字时代，高效的电子邮件管理对于保持生产力和安全性至关重要。管理电子邮件可能很复杂，尤其是在涉及删除和恢复重要邮件时。本教程将指导您使用 Aspose.Email for .NET 连接到 POP3 服务器、删除电子邮件以及随后取消删除。读完本文后，您将学会如何无缝地实现这些功能。
@@ -85,11 +80,4 @@ license.SetLicense("path_to_license_file");
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

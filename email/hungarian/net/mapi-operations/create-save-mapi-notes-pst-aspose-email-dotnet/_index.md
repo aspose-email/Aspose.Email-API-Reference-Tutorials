@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-jegyzetek létrehozása és mentése PST-fájlokba az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -148,20 +143,21 @@ Most már elsajátítottad, hogyan hozhatsz létre és menthetsz MAPI jegyzeteke
 Készen állsz arra, hogy továbbfejleszd a képességeidet? Vezesd be ezt a megoldást egy kis projektben, és élvezd az előnyöket valós időben!
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Emailt .NET-hez Linuxon?**
-- Igen, az Aspose.Email kompatibilis a többplatformos környezetekkel, mint például a .NET Core.
 
-**2. kérdés: Lehetséges a hangjegyek színeinek dinamikus módosítása a tartalom alapján?**
-- Természetesen! Logikailag beállíthatod a jegyzetek színtulajdonságát a tartalmuk vagy más kritériumok alapján.
+**Használhatom az Aspose.Emailt .NET-hez Linuxon?**  
+Igen, az Aspose.Email kompatibilis a többplatformos környezetekkel, mint például a .NET Core.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**
-- A memóriahasználat hatékony kezelése érdekében érdemes lehet darabolási műveleteket és folyamatos átviteli technikákat alkalmazni.
+**Lehetséges a hangjegyek színeinek dinamikus módosítása a tartalom alapján?**  
+Természetesen! Logikailag beállíthatod a jegyzetek színtulajdonságát a tartalmuk vagy más kritériumok alapján.
 
-**4. kérdés: Az Aspose.Email képes egyszerre több PST fájlt létrehozni?**
-- Igen, de ajánlott minden fájlhoz külön szálakat vagy folyamatokat használni az erőforrás-versengés elkerülése érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**  
+A memóriahasználat hatékony kezelése érdekében érdemes lehet darabolási műveleteket és folyamatos átviteli technikákat alkalmazni.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Email oldalon?**
-- Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/) és [Közösségi fórum](https://forum.aspose.com/c/email/10) átfogó útmutatókért és támogatásért.
+**Az Aspose.Email képes egyszerre több PST fájlt létrehozni?**  
+Igen, de ajánlott minden fájlhoz külön szálakat vagy folyamatokat használni az erőforrás-versengés elkerülése érdekében.
+
+**Hol találok további forrásokat az Aspose.Email oldalon?**  
+Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/) és [Közösségi fórum](https://forum.aspose.com/c/email/10) átfogó útmutatókért és támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Látogasson el ide](https://reference.aspose.com/email/net/)
@@ -172,11 +168,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Vezesd be ezt a meg
 - **Támogatási fórum**: [Csatlakozz a beszélgetéshez](https://forum.aspose.com/c/email/10)
 
 Most már rendelkezel a szükséges tudással ahhoz, hogy az Aspose.Email for .NET segítségével kezelhesd a MAPI jegyzeteket PST fájlokban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

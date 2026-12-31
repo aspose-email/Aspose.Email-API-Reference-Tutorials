@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar SMTP y a crear citas en Java con la potente biblioteca Aspose.Email. Esta guía explica cómo inicializar un cliente SMTP, crear mensajes de correo, programar reuniones y enviar solicitudes de correo electrónico."
-"title": "Tutorial de SMTP y automatización de citas en Java&#58; Aspose.Email"
+"title": "Tutorial de SMTP y automatización de citas en Java: Aspose.Email"
 "url": "/es/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar SMTP y automatización de citas en Java con Aspose.Email
 
 ## Introducción
@@ -234,11 +229,3 @@ A continuación se muestran algunos casos de uso reales en los que puedes aplica
 3. **Soluciones de software de RR.HH.**:Mejore las herramientas de RR.HH. con la configuración automatizada de citas para entrevistas o evaluaciones de desempeño.
 
 Al aprovechar Aspose.Email para Java, puede optimizar la comunicación por correo electrónico y la gestión de citas en sus aplicaciones, lo que genera flujos de trabajo más eficientes y una mayor productividad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

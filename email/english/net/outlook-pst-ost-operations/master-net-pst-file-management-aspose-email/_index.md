@@ -1,5 +1,5 @@
 ---
-title: "Master .NET PST File Management with Aspose.Email&#58; A Comprehensive Guide"
+title: "Master .NET PST File Management with Aspose.Email: A Comprehensive Guide"
 description: "Learn how to efficiently create, manage, and search PST files using Aspose.Email for .NET. Automate your email workflows seamlessly."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master .NET PST File Management with Aspose.Email
 
 ## Introduction
@@ -95,11 +90,4 @@ Use the Aspose.Email library to create a new PST file with an Inbox folder.
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

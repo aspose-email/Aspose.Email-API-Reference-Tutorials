@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn kết nối và lấy lại Mail Tips trong Aspose.Email .NET for Exchange Server Integration
 
 Quản lý email doanh nghiệp hiệu quả là điều tối quan trọng đối với các doanh nghiệp. Sử dụng Aspose.Email .NET để kết nối với máy chủ Exchange và lấy các mẹo về email có thể cải thiện đáng kể hiệu quả của hệ thống email của bạn. Hướng dẫn này sẽ hướng dẫn bạn thực hiện quy trình, nâng cao cách bạn xử lý thông báo email.
@@ -191,11 +186,3 @@ Kết nối với Exchange Server và lấy các mẹo về email bằng Aspose.
 4. **Làm thế nào tôi có thể cập nhật gói Aspose.Email cho .NET?**
    - Sử dụng NuGet Package Manager hoặc lệnh CLI để tải phiên bản mới nhất của thư viện.
 5. **Có cách nào để sử dụng mẹo gửi thư trong n không?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

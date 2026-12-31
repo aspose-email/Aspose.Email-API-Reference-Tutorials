@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách truy cập hộp thư POP3 thông qua proxy HTTP với Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, ví dụ mã và mẹo khắc phục sự cố."
-"title": "Truy cập hộp thư POP3 qua Proxy HTTP bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Truy cập hộp thư POP3 qua Proxy HTTP bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập hộp thư POP3 qua Proxy HTTP bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -144,16 +139,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có nền t�
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu sâu hơn về tài liệu Aspose.Email và thử nghiệm các chức năng bổ sung như tích hợp SMTP hoặc IMAP.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ được thiết kế để xử lý các giao thức email trong các ứng dụng .NET.
-2. **Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Email?**
-   - Yêu cầu cấp giấy phép tạm thời thông qua [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Tôi có thể sử dụng thiết lập này với các máy chủ email khác không?**
-   - Có, hãy đảm bảo bạn cập nhật thông tin chi tiết và thông tin đăng nhập của máy chủ cho phù hợp.
-4. **Tôi phải làm gì nếu ứng dụng của tôi không kết nối được qua proxy?**
-   - Kiểm tra lại cài đặt proxy và quyền mạng; tham khảo nhật ký để biết thông báo lỗi chi tiết.
-5. **Làm thế nào tôi có thể cải thiện hiệu suất nhận email?**
-   - Sử dụng các phương pháp không đồng bộ khi có thể và tối ưu hóa cấu hình proxy của bạn.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ được thiết kế để xử lý các giao thức email trong các ứng dụng .NET.
+
+**Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Email?**  
+Yêu cầu cấp giấy phép tạm thời thông qua [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Tôi có thể sử dụng thiết lập này với các máy chủ email khác không?**  
+Có, hãy đảm bảo bạn cập nhật thông tin chi tiết và thông tin đăng nhập của máy chủ cho phù hợp.
+
+**Tôi phải làm gì nếu ứng dụng của tôi không kết nối được qua proxy?**  
+Kiểm tra lại cài đặt proxy và quyền mạng; tham khảo nhật ký để biết thông báo lỗi chi tiết.
+
+**Làm thế nào tôi có thể cải thiện hiệu suất nhận email?**  
+Sử dụng các phương pháp không đồng bộ khi có thể và tối ưu hóa cấu hình proxy của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có nền t�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách tích hợp các thông tin chi tiết và đoạn mã từ hướng dẫn này, bạn có thể triển khai hiệu quả quyền truy cập POP3 qua HTTP Proxy trong các ứng dụng .NET của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

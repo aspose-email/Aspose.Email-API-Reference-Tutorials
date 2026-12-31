@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criar e gerenciar contatos MAPI com Aspose.Email para .NET: Guia do desenvolvedor
 
 ## Introdução
@@ -204,20 +199,20 @@ Para uma exploração mais aprofundada, considere explorar funcionalidades mais 
 
 ## Seção de perguntas frequentes
 
-1. **O que é MAPI?**
-   - MAPI (Messaging Application Programming Interface) é um protocolo que permite que aplicativos enviem e recebam e-mails e gerenciem contatos.
-   
-2. **Posso usar o Aspose.Email para .NET em projetos comerciais?**
-   - Sim, mas você precisará adquirir uma licença da Aspose.
+**O que é MAPI?**  
+MAPI (Messaging Application Programming Interface) é um protocolo que permite que aplicativos enviem e recebam e-mails e gerenciem contatos.
 
-3. **Como lidar com grandes volumes de dados de contato?**
-   - Use técnicas eficientes de gerenciamento de memória e considere operações assíncronas.
+**Posso usar o Aspose.Email para .NET em projetos comerciais?**  
+Sim, mas você precisará adquirir uma licença da Aspose.
 
-4. **Há suporte disponível para solução de problemas com o Aspose.Email?**
-   - Sim, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10) para ajuda.
+**Como lidar com grandes volumes de dados de contato?**  
+Use técnicas eficientes de gerenciamento de memória e considere operações assíncronas.
 
-5. **Posso personalizar campos definidos pelo usuário em um contato MAPI?**
-   - Com certeza! Você pode adicionar qualquer campo personalizado conforme necessário usando `OtherFields`.
+**Há suporte disponível para solução de problemas com o Aspose.Email?**  
+Sim, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10) para ajuda.
+
+**Posso personalizar campos definidos pelo usuário em um contato MAPI?**  
+Com certeza! Você pode adicionar qualquer campo personalizado conforme necessário usando `OtherFields`.
 
 ## Recursos
 
@@ -227,11 +222,3 @@ Para uma exploração mais aprofundada, considere explorar funcionalidades mais 
 - **Teste gratuito e licença temporária**: Experimente os recursos gratuitamente ou solicite uma licença temporária em [Downloads do Aspose](https://releases.aspose.com/email/net/). 
 
 Dê o primeiro passo hoje,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

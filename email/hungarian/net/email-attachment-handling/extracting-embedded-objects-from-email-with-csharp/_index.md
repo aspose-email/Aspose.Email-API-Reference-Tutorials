@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott objektumok kinyerése e-mailből C#-val
-
 
 ## Bevezetés az e-mailekbe ágyazott objektumokba
 
@@ -121,11 +114,3 @@ Igen, a kibontott beágyazott objektumokat a mentés előtt módosíthatja. Az A
 ### Hol találok további példákat az Aspose.Email .NET-hez való használatára?
 
 További kódpéldákat és oktatóanyagokat találhatsz a [API-referencia](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

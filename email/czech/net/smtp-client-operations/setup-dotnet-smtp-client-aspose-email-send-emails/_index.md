@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení .NET SMTP klienta s Aspose.Email pro odesílání e-mailů
 
 ## Zavedení
@@ -179,11 +174,3 @@ Chcete-li svou aplikaci dále vylepšit, prozkoumejte další funkce Aspose.Emai
 - [Bezplatný zkušební přístup](https://releases.aspose.com/email/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

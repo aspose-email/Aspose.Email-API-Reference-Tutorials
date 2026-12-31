@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à créer et configurer des e-mails avec Aspose.Email pour .NET. Ce guide explique la configuration des e-mails, la configuration des propriétés et l'enregistrement dans plusieurs formats."
-"title": "Aspose.Email pour .NET &#58; Comment créer et configurer efficacement des e-mails"
+"title": "Aspose.Email pour .NET: Comment créer et configurer efficacement des e-mails"
 "url": "/fr/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et configurer des messages électroniques avec Aspose.Email pour .NET : Guide du développeur
 
 ## Introduction
@@ -165,11 +160,3 @@ A5 : Optimisez l’utilisation de la mémoire en supprimant correctement les ob
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Ce guide complet fournit tous les outils nécessaires pour utiliser efficacement Aspose.Email pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

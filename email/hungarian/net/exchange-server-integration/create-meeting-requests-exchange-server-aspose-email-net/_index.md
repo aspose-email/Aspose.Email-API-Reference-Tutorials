@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és küldhet értekezlet-összehívásokat Exchange Serveren keresztül az Aspose.Email for .NET használatával?
 
 A mai gyors tempójú üzleti környezetben a hatékony kommunikáció kulcsfontosságú. Az Exchange szerveren keresztüli megbeszélések kezelése jelentősen leegyszerűsítheti a munkafolyamatokat. Ez az oktatóanyag bemutatja, hogyan csatlakozhat egy Exchange szerverhez a WebDAV protokoll használatával, és hogyan hozhat létre/küldhet megbeszélés-összehívásokat az Aspose.Email for .NET használatával.
@@ -183,20 +178,20 @@ Javasoljuk, hogy próbálja ki ennek a megoldásnak a megvalósítását a proje
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, elérhető egy próbaverzió, amellyel felfedezhető a funkciói.
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, elérhető egy próbaverzió, amellyel felfedezhető a funkciói.
 
-2. **Hogyan kezeljem a hitelesítési hibákat az Exchange Serverhez való csatlakozáskor?**
-   - Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver engedélyezi a hálózatáról érkező kapcsolatokat.
+**Hogyan kezeljem a hitelesítési hibákat az Exchange Serverhez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver engedélyezi a hálózatáról érkező kapcsolatokat.
 
-3. **Mit tegyek, ha a találkozóm nem jelenik meg a címzettek naptárában?**
-   - Ellenőrizze, hogy az e-mail tartalmaz-e érvényes naptármeghívót alternatív nézetként.
+**Mit tegyek, ha a találkozóm nem jelenik meg a címzettek naptárában?**  
+Ellenőrizze, hogy az e-mail tartalmaz-e érvényes naptármeghívót alternatív nézetként.
 
-4. **Használható ez a módszer különböző típusú szerverekhez?**
-   - Ez az oktatóanyag az Exchange szerverekre összpontosít, de az Aspose.Email számos protokollt támogat.
+**Használható ez a módszer különböző típusú szerverekhez?**  
+Ez az oktatóanyag az Exchange szerverekre összpontosít, de az Aspose.Email számos protokollt támogat.
 
-5. **Hogyan kezelhetem a megbeszélések lemondását a kód segítségével?**
-   - Módosítsa az időpont részleteit, és küldje el újra a frissített információkkal a résztvevők értesítése érdekében.
+**Hogyan kezelhetem a megbeszélések lemondását a kód segítségével?**  
+Módosítsa az időpont részleteit, és küldje el újra a frissített információkkal a résztvevők értesítése érdekében.
 
 ## Erőforrás
 
@@ -208,11 +203,3 @@ Javasoljuk, hogy próbálja ki ennek a megoldásnak a megvalósítását a proje
 - [Támogatás](https://forum.aspose.com/c/email/10)
 
 Ezekkel az anyagokkal többet is felfedezhetsz és alkalmazhatod az Aspose.Email képességeit a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

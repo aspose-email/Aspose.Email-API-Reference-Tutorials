@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter Aspose.Email pour Java pour supprimer les e-mails des fichiers PST Outlook
 
 ## Introduction
@@ -139,16 +134,22 @@ Intégrez Aspose.Email à d'autres systèmes tels que des bases de données ou u
 En suivant ce guide, vous avez appris à utiliser Aspose.Email pour Java pour supprimer des éléments de fichiers PST, individuellement ou en masse. Testez différentes conditions et requêtes pour adapter la solution à vos besoins. Explorez davantage en intégrant ces fonctionnalités à des systèmes de gestion de messagerie plus importants.
 Prêt à améliorer vos compétences en gestion de messagerie ? Essayez cette solution dès aujourd'hui !
 ## Section FAQ
-**Q : Qu'est-ce qu'Aspose.Email pour Java ?**
-R : C'est une bibliothèque qui permet aux développeurs de manipuler et de traiter des e-mails dans divers formats, y compris les fichiers PST.
-**Q : Comment configurer mon environnement pour utiliser Aspose.Email ?**
-R : Installez JDK 16 ou une version ultérieure, ajoutez Aspose.Email en tant que dépendance Maven et configurez votre IDE.
-**Q : Puis-je supprimer des éléments en fonction d’autres critères que l’objet de l’e-mail ?**
-R : Oui, vous pouvez modifier les requêtes pour filtrer par expéditeur, date ou autres attributs.
-**Q : Quels sont les problèmes courants lors de la suppression d’e-mails à partir de fichiers PST ?**
-A : Assurez-vous que les définitions de chemin sont correctes et gérez les exceptions pour les erreurs d’accès aux fichiers.
-**Q : Comment obtenir une licence pour Aspose.Email ?**
-R : Visitez le site Web d’Aspose pour acheter une licence ou demander une licence temporaire à des fins d’évaluation.
+
+**Q: Qu'est-ce qu'Aspose.Email pour Java ?**  
+C'est une bibliothèque qui permet aux développeurs de manipuler et de traiter des e-mails dans divers formats, y compris les fichiers PST.
+
+**Q: Comment configurer mon environnement pour utiliser Aspose.Email ?**  
+Installez JDK 16 ou une version ultérieure, ajoutez Aspose.Email en tant que dépendance Maven et configurez votre IDE.
+
+**Q: Puis-je supprimer des éléments en fonction d’autres critères que l’objet de l’e-mail ?**  
+Oui, vous pouvez modifier les requêtes pour filtrer par expéditeur, date ou autres attributs.
+
+**Q: Quels sont les problèmes courants lors de la suppression d’e-mails à partir de fichiers PST ?**  
+Assurez-vous que les définitions de chemin sont correctes et gérez les exceptions pour les erreurs d’accès aux fichiers.
+
+**Q: Comment obtenir une licence pour Aspose.Email ?**  
+Visitez le site Web d’Aspose pour acheter une licence ou demander une licence temporaire à des fins d’évaluation.
+
 ## Ressources
 - **Documentation:** [Documentation Java sur la messagerie électronique Aspose](https://reference.aspose.com/email/java/)
 - **Télécharger:** [Versions Java d'Aspose Email](https://releases.aspose.com/email/java/)
@@ -156,11 +157,3 @@ R : Visitez le site Web d’Aspose pour acheter une licence ou demander une lice
 - **Essai gratuit :** [Essais gratuits d'Aspose Email](https://releases.aspose.com/email/java/)
 - **Licence temporaire :** [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

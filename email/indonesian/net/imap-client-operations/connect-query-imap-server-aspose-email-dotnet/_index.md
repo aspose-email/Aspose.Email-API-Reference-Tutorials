@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan meminta informasi ke server IMAP menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, koneksi, teknik permintaan informasi, dan praktik terbaik."
-"title": "Menghubungkan dan Menanyakan Server IMAP dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menghubungkan dan Menanyakan Server IMAP dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan dan Menanyakan Server IMAP dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -213,20 +208,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan be
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani batas waktu server IMAP?**
-   - Pastikan pengaturan jaringan memungkinkan koneksi yang stabil; sesuaikan nilai batas waktu jika perlu.
+**Bagaimana cara menangani batas waktu server IMAP?**  
+Pastikan pengaturan jaringan memungkinkan koneksi yang stabil; sesuaikan nilai batas waktu jika perlu.
 
-2. **Bisakah Aspose.Email digunakan dengan server IMAP nonstandar?**
-   - Ya, selama mereka mendukung protokol IMAP standar.
+**Bisakah Aspose.Email digunakan dengan server IMAP nonstandar?**  
+Ya, selama mereka mendukung protokol IMAP standar.
 
-3. **Apa keuntungan menggunakan Aspose.Email dibandingkan pustaka .NET asli?**
-   - Ia menawarkan serangkaian fitur yang lebih komprehensif dan lebih mudah diintegrasikan untuk tugas-tugas kompleks seperti pembuatan kueri.
+**Apa keuntungan menggunakan Aspose.Email dibandingkan pustaka .NET asli?**  
+Ia menawarkan serangkaian fitur yang lebih komprehensif dan lebih mudah diintegrasikan untuk tugas-tugas kompleks seperti pembuatan kueri.
 
-4. **Apakah ada dukungan untuk koneksi SSL/TLS?**
-   - Ya, Anda dapat mengonfigurasi `ImapClient` untuk menggunakan koneksi yang aman.
+**Apakah ada dukungan untuk koneksi SSL/TLS?**  
+Ya, Anda dapat mengonfigurasi `ImapClient` untuk menggunakan koneksi yang aman.
 
-5. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Gunakan pagination dan batasi jumlah pesan yang diproses per kueri.
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Gunakan pagination dan batasi jumlah pesan yang diproses per kueri.
 
 ## Sumber daya
 
@@ -238,11 +233,3 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan be
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti tutorial ini, Anda akan siap untuk mulai mengintegrasikan fungsi-fungsi IMAP ke dalam aplikasi .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

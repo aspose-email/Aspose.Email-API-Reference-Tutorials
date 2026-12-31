@@ -74,11 +74,6 @@ url: /hi/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके अटैचमेंट के साथ HTML ईमेल जावा भेजें
 
 ## परिचय
@@ -255,8 +250,6 @@ Aspose.Email for Java कई वास्तविक‑दुनिया क�
 **Q: मुझे कौनसी सुरक्षा सर्वोत्तम प्रथाएँ अपनानी चाहिए?**  
 सभी ईमेल पते वैध करें, फ़ाइल पाथ को सैनिटाइज़ करें, और उपयोगकर्ता‑द्वारा प्रदान किए गए डेटा को बिना एस्केप किए सीधे ईमेल बॉडी में कभी न एम्बेड करें।
 
-## अतिरिक्त FAQ
-
 **Q: क्या मैं इस तरीके को बिना SMTP सर्वर के उपयोग कर सकता हूँ?**  
 हाँ—Aspose.Email आपको संदेश (जैसे MSG, EML) बनाकर सहेजने देता है बिना उन्हें SMTP के माध्यम से भेजे।
 
@@ -289,12 +282,3 @@ Aspose.Email for Java कई वास्तविक‑दुनिया क�
 - [Aspose.Email का उपयोग करके जावा में ईमेल कैसे भेजें: SMTP क्लाइंट ऑपरेशन्स के लिए व्यापक गाइड](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Aspose.Email जावा में महारत: कस्टम ईमेल हेडर सेट करें और SMTP के माध्यम से ईमेल भेजें](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java का उपयोग करके ईमेल संदेशों से अटैचमेंट निकालना](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

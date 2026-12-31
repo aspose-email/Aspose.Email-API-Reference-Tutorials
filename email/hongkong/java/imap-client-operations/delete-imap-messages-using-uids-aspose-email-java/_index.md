@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 的 UID 有效率地刪除 IMAP 郵件
 
 ## 介紹
@@ -192,16 +187,20 @@ client.commitDeletes();
 
 ## 常見問題部分
 
-1. **如何處理身份驗證錯誤？**
-   - 驗證憑證是否正確，並與你的 `ImapClient`。
-2. **我可以從收件匣以外的資料夾中刪除郵件嗎？**
-   - 是的，使用 `client.selectFolder()` 在執行刪除之前選擇任意資料夾。
-3. **是否可以使用 Aspose.Email 撤銷刪除？**
-   - 一旦刪除，IMAP 伺服器通常不支援郵件恢復。請務必根據需要備份或存檔。
-4. **如果遇到連線逾時怎麼辦？**
-   - 增加您的超時設置 `ImapClient` 配置或檢查網路穩定性。
-5. **Aspose.Email 可以處理加密的電子郵件並刪除嗎？**
-   - 是的，但請確保您的用戶端支援 IMAP 伺服器使用的加密協定。
+**如何處理身份驗證錯誤？**  
+驗證憑證是否正確，並與你的 `ImapClient`。
+
+**我可以從收件匣以外的資料夾中刪除郵件嗎？**  
+是的，使用 `client.selectFolder()` 在執行刪除之前選擇任意資料夾。
+
+**是否可以使用 Aspose.Email 撤銷刪除？**  
+一旦刪除，IMAP 伺服器通常不支援郵件恢復。請務必根據需要備份或存檔。
+
+**如果遇到連線逾時怎麼辦？**  
+增加您的超時設置 `ImapClient` 配置或檢查網路穩定性。
+
+**Aspose.Email 可以處理加密的電子郵件並刪除嗎？**  
+是的，但請確保您的用戶端支援 IMAP 伺服器使用的加密協定。
 
 ## 資源
 
@@ -211,11 +210,3 @@ client.commitDeletes();
 - [免費試用和臨時許可證](https://releases.aspose.com/email/java/)
 
 如需進一步協助，請訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 與其他用戶和專家交流。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

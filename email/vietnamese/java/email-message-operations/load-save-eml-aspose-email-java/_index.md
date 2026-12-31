@@ -75,10 +75,6 @@ url: /vi/java/email-message-operations/load-save-eml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tệp eml trong Java bằng Aspose.Email
 
 ## Giới thiệu
@@ -272,10 +268,3 @@ Khám phá các tài nguyên này thêm và liên hệ hỗ trợ nếu cần. C
 - [Cách tải EML với Aspose.Email cho Java: Thực hành tốt nhất](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Chuyển đổi EML sang MSG với Aspose.Email cho Java – Hướng dẫn từng bước](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Cách bảo tồn tin nhắn nhúng trong tệp EML bằng Aspose.Email cho Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

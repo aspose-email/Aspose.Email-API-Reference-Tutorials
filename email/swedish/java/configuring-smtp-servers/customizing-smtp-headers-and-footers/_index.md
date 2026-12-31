@@ -76,10 +76,6 @@ url: /sv/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till sidfot och anpassar SMTP‑rubriker i Java
 
 ## Introduktion
@@ -217,11 +213,3 @@ A: Använd de SMTP‑inställningar som din e‑posttjänstleverantör eller din
 - [Hur man lägger till rubriker i Java‑e‑post med Aspose.Email](/email/java/customizing-email-headers/)
 - [Hur man skickar e‑post med Aspose.Email i Java: En omfattande guide för SMTP‑klientoperationer](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Skapa och konfigurera e‑postmeddelande Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para gerenciamento de mensagens IMAP em Java com Aspose.Email
 
 No ambiente digital atual, gerenciar e-mails com eficiência por meio da programação é essencial para desenvolvedores e empresas. Automatizar fluxos de trabalho de e-mail ou integrar funcionalidades de e-mail em aplicativos requer ferramentas poderosas. Este guia fornece um passo a passo completo sobre como usar o Aspose.Email para Java para criar, gerenciar e interagir com pastas IMAP.
@@ -206,21 +201,17 @@ Este guia explorou como usar o Aspose.Email para Java para gerenciar mensagens d
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros de conexão IMAP?**
-   - Certifique-se das credenciais corretas do servidor e verifique a conectividade de rede.
-2. **Posso usar esta biblioteca com outros protocolos de e-mail, como SMTP?**
-   - Sim, o Aspose.Email também suporta SMTP entre outros protocolos.
-3. **E se meu servidor exigir autenticação OAuth?**
-   - Consulte o [Documentação Aspose](https://reference.aspose.com/email/java/) para configurar o OAuth.
-4. **Como posso gerenciar grandes volumes de e-mails com eficiência?**
-   - Implemente o processamento em lote e otimize a reutilização de conexões.
-5. **O Aspose.Email é adequado para aplicações empresariais?**
-   - Sim, ele foi projetado para se adaptar às necessidades do negócio e oferece suporte a vários recursos avançados.
+**Como lidar com erros de conexão IMAP?**  
+Certifique-se das credenciais corretas do servidor e verifique a conectividade de rede.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Posso usar esta biblioteca com outros protocolos de e-mail, como SMTP?**  
+Sim, o Aspose.Email também suporta SMTP entre outros protocolos.
 
-{{< /blocks/products/pf/main-container >}}
+**E se meu servidor exigir autenticação OAuth?**  
+Consulte o [Documentação Aspose](https://reference.aspose.com/email/java/) para configurar o OAuth.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Como posso gerenciar grandes volumes de e-mails com eficiência?**  
+Implemente o processamento em lote e otimize a reutilização de conexões.
 
-{{< blocks/products/products-backtop-button >}}
+**O Aspose.Email é adequado para aplicações empresariais?**  
+Sim, ele foi projetado para se adaptar às necessidades do negócio e oferece suporte a vários recursos avançados.

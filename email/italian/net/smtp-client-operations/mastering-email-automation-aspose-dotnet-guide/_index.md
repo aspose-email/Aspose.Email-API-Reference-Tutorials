@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'automazione delle e-mail con Aspose.Email per .NET
 
 ## Introduzione
@@ -139,20 +134,20 @@ Ora hai imparato a creare e inviare email con notifiche di recapito utilizzando 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una potente libreria per gestire la creazione e la gestione delle e-mail a livello di programmazione all'interno delle applicazioni .NET.
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria per gestire la creazione e la gestione delle e-mail a livello di programmazione all'interno delle applicazioni .NET.
 
-2. **Come posso gestire le consegne e-mail non riuscite?**
-   - Utilizza le opzioni di notifica di consegna impostate nel tuo `MailMessage` per avvisarti dei guasti.
+**Come posso gestire le consegne e-mail non riuscite?**  
+Utilizza le opzioni di notifica di consegna impostate nel tuo `MailMessage` per avvisarti dei guasti.
 
-3. **Posso inviare email in blocco utilizzando Aspose.Email?**
-   - Sì, configura il tuo client SMTP per l'invio in batch e gestisci le risorse in modo efficiente.
+**Posso inviare email in blocco utilizzando Aspose.Email?**  
+Sì, configura il tuo client SMTP per l'invio in batch e gestisci le risorse in modo efficiente.
 
-4. **A cosa servono le intestazioni MIME?**
-   - Forniscono informazioni aggiuntive sull'e-mail, come notifiche di consegna o metadati personalizzati.
+**A cosa servono le intestazioni MIME?**  
+Forniscono informazioni aggiuntive sull'e-mail, come notifiche di consegna o metadati personalizzati.
 
-5. **Come posso ottenere una prova gratuita di Aspose.Email?**
-   - Visitate il loro sito web per richiedere una licenza temporanea a scopo di valutazione.
+**Come posso ottenere una prova gratuita di Aspose.Email?**  
+Visitate il loro sito web per richiedere una licenza temporanea a scopo di valutazione.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ Ora hai imparato a creare e inviare email con notifiche di recapito utilizzando 
 - **Prova gratuita**: [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Comunità di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

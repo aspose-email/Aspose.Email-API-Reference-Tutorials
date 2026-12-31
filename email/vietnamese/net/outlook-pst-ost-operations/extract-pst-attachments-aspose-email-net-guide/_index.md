@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách trích xuất tệp đính kèm hiệu quả từ tệp Outlook PST bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp hướng dẫn toàn diện với các ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Cách trích xuất tệp đính kèm từ tệp PST của Outlook bằng Aspose.Email .NET&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất tệp đính kèm từ tệp PST của Outlook bằng Aspose.Email .NET: Hướng dẫn từng bước"
 "url": "/vi/net/outlook-pst-ost-operations/extract-pst-attachments-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất tệp đính kèm từ tệp PST của Outlook bằng Aspose.Email .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ Khám phá [Tài liệu Aspose](https://reference.aspose.com/email/net/) và di�
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để hỗ trợ và thảo luận cộng đồng.
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể trích xuất tệp đính kèm từ tệp PST bằng Aspose.Email .NET một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

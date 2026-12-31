@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 새로 고침 토큰 액세스 구현
 
 ## 소개
@@ -210,11 +205,3 @@ HTTP 요청 시 예외를 포착하세요. 필요한 경우 재시도 로직을 
 
 ### Aspose.Email을 이메일 보내기와 받기에 모두 사용할 수 있나요?
 네! SMTP, IMAP, POP3 등 다양한 프로토콜을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

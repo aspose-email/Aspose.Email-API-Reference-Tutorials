@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer jaarlijks terugkerende taken met Aspose.Email voor .NET
 
 Het automatiseren van jaarlijkse taken kan tijd besparen en het missen van deadlines voorkomen. In deze tutorial leert u hoe u een jaarlijks terugkerende taak instelt met Aspose.Email voor .NET.
@@ -145,20 +140,20 @@ Ontdek de verdere functionaliteiten van Aspose.Email of probeer de integratie me
 
 ## FAQ-sectie
 
-1. **Kan ik de herhalingsfrequentie wijzigen?**
-   Ja, pas de `Period` eigenschap in het herhalingspatroon om verschillende frequenties in te stellen.
+**Kan ik de herhalingsfrequentie wijzigen?**  
+Ja, pas de `Period` eigenschap in het herhalingspatroon om verschillende frequenties in te stellen.
 
-2. **Wat als mijn tijdzone verandert?**
-   Werk de `localZone` en herbereken de tijdsperiode om nauwkeurige datum- en tijdinstellingen weer te geven.
+**Wat als mijn tijdzone verandert?**  
+Werk de `localZone` en herbereken de tijdsperiode om nauwkeurige datum- en tijdinstellingen weer te geven.
 
-3. **Hoe stop ik een terugkerende taak?**
-   Wijzig de `EndType` eigenschap of verwijder de taak uit uw opslagsysteem.
+**Hoe stop ik een terugkerende taak?**  
+Wijzig de `EndType` eigenschap of verwijder de taak uit uw opslagsysteem.
 
-4. **Is Aspose.Email .NET gratis te gebruiken?**
-   Er is een gratis proefversie beschikbaar, maar voor commercieel gebruik moet u een licentie aanschaffen.
+**Is Aspose.Email .NET gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor commercieel gebruik moet u een licentie aanschaffen.
 
-5. **Kan dit geïntegreerd worden met andere systemen?**
-   Ja, het kan samen met CRM- en projectmanagementtools worden gebruikt voor uitgebreide taakplanning.
+**Kan dit geïntegreerd worden met andere systemen?**  
+Ja, het kan samen met CRM- en projectmanagementtools worden gebruikt voor uitgebreide taakplanning.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ Ontdek de verdere functionaliteiten van Aspose.Email of probeer de integratie me
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Deze uitgebreide handleiding helpt je bij het efficiënt instellen van een jaarlijks terugkerende taak met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

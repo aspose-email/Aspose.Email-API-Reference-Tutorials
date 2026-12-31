@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать отправку электронной почты и управлять почтовыми ящиками Exchange с помощью Aspose.Email для .NET. Оптимизируйте свои рабочие процессы с помощью этого всеобъемлющего руководства."
-"title": "Мастер автоматизации электронной почты с Aspose.Email для .NET&#58; Руководство по эксплуатации SMTP-клиента"
+"title": "Мастер автоматизации электронной почты с Aspose.Email для .NET: Руководство по эксплуатации SMTP-клиента"
 "url": "/ru/net/smtp-client-operations/master-email-automation-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -188,11 +183,3 @@ Console.WriteLine(result.ChangedItems.Count);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы хорошо подготовлены к улучшению процессов автоматизации электронной почты с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

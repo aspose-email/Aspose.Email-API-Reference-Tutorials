@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Exchange Web Services (EWS) Client trong Java bằng Aspose.Email
 
 ## Giới thiệu
@@ -226,11 +221,3 @@ A5: Ghé thăm [Trang Giấy phép tạm thời của Aspose](https://purchase.a
 - **Tài liệu:** [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Tải xuống:** [Bản phát hành Aspose.Email](https://releases.aspose.com/email/net/)
 - **Mua:** [Mua Aspose Email cho giấy phép .NET](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy lại thư mục PST do người dùng tạo bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -142,16 +137,21 @@ Trong suốt hướng dẫn này, bạn đã học cách sử dụng hiệu qu�
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu thêm các tính năng nâng cao hơn của Aspose.Email hoặc tích hợp nó với các hệ thống khác như cơ sở dữ liệu để có giải pháp quản lý dữ liệu toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email?**
-   - Sử dụng NuGet Package Manager trong Visual Studio để thêm thư viện.
-2. **Tôi có thể sử dụng Aspose.Email trên Windows và Linux không?**
-   - Có, nó hỗ trợ nhiều nền tảng tương thích với .NET Core.
-3. **Cách tốt nhất để quản lý bộ nhớ khi sử dụng Aspose.Email là gì?**
-   - Luôn vứt bỏ đồ vật đúng cách sau khi sử dụng để giải phóng tài nguyên.
-4. **Có cần giấy phép để sử dụng cho mục đích sản xuất không?**
-   - Sau thời gian dùng thử, bạn cần phải mua hoặc có giấy phép tạm thời.
-5. **Làm thế nào tôi có thể lọc thư mục theo các tiêu chí khác?**
-   - Biến đổi `PersonalStorageQueryBuilder` điều kiện dựa trên nhu cầu của bạn.
+
+**Làm thế nào để cài đặt Aspose.Email?**  
+Sử dụng NuGet Package Manager trong Visual Studio để thêm thư viện.
+
+**Tôi có thể sử dụng Aspose.Email trên Windows và Linux không?**  
+Có, nó hỗ trợ nhiều nền tảng tương thích với .NET Core.
+
+**Cách tốt nhất để quản lý bộ nhớ khi sử dụng Aspose.Email là gì?**  
+Luôn vứt bỏ đồ vật đúng cách sau khi sử dụng để giải phóng tài nguyên.
+
+**Có cần giấy phép để sử dụng cho mục đích sản xuất không?**  
+Sau thời gian dùng thử, bạn cần phải mua hoặc có giấy phép tạm thời.
+
+**Làm thế nào tôi có thể lọc thư mục theo các tiêu chí khác?**  
+Biến đổi `PersonalStorageQueryBuilder` điều kiện dựa trên nhu cầu của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Trong suốt hướng dẫn này, bạn đã học cách sử dụng hiệu qu�
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Email miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

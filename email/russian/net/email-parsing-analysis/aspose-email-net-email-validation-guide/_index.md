@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как реализовать проверку электронной почты с помощью Aspose.Email для .NET, чтобы обеспечить точность и надежность адресов электронной почты в вашем приложении."
-"title": "Как проверить адреса электронной почты с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как проверить адреса электронной почты с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как проверить адреса электронной почты с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -162,11 +157,3 @@ else
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Это руководство предоставляет вам инструменты для эффективного внедрения и использования проверки электронной почты в ваших .NET-приложениях с использованием Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

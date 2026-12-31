@@ -39,11 +39,6 @@ url: /hu/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Web Services Java integrációs oktatóanyagok az Aspose.Email-hez
 
 Az **exchange web services java** integrálása az alkalmazásaiba lehetővé teszi, hogy közvetlenül a Microsoft Exchange Serverrel kommunikáljon, programozott hozzáférést biztosítva a postafiókokhoz, mappákhoz, találkozókhoz és névjegyekhez. Ebben a központban egy gondosan összeállított lépésről‑lépésre útmutató sorozatot talál, amely bemutatja, hogyan használja az Aspose.Email for Java‑t robusztus, vállalati szintű e‑mail megoldások építéséhez. Akár e‑maileket kell áthelyeznie, mappákat mentenie, vagy naptári eseményeket automatizálnia, ezek az útmutatók minden gyakori forgatókönyvet lefednek, kész‑Java kóddal.
@@ -158,11 +153,3 @@ A: Java 8 vagy újabb; a könyvtár teljesen kompatibilis a Java 11, 17 és 
 - [Kapcsolódás az Exchange Serverhez az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Exchange postafiókok elérése Java-ban az Aspose.Email használatával: Átfogó útmutató](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [Exchange mappák egyszerű mentése az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik Validasi Email dalam Kode C#
 
-
 Validasi email merupakan aspek penting dalam pengembangan perangkat lunak, yang memastikan bahwa alamat email yang dimasukkan oleh pengguna akurat dan diformat dengan benar. Aspose.Email untuk .NET menyediakan alat yang ampuh untuk menerapkan teknik validasi email yang efektif dalam kode C#. Dalam artikel ini, kami akan memandu Anda melalui proses ini langkah demi langkah, menggunakan cuplikan kode dan contoh.
-
 
 ## Pengantar Validasi Email
 
@@ -230,11 +222,3 @@ Meskipun validasi sintaksis adalah
 ### Bagaimana saya dapat mencegah penyalahgunaan fitur validasi email?
 
 Terapkan pembatasan kecepatan dan mekanisme CAPTCHA untuk mencegah penyalahgunaan layanan validasi email Anda dan memastikan penggunaan yang sah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

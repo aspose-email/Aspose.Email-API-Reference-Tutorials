@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration des en-têtes d'e-mail en C#
-
 
 La communication par e-mail fait désormais partie intégrante des interactions professionnelles et personnelles modernes. Si le contenu d'un e-mail est crucial, les en-têtes qui l'accompagnent le sont tout autant. Ils fournissent des informations précieuses sur le message, l'expéditeur, le destinataire, etc. La configuration des en-têtes en C# avec Aspose.Email pour .NET offre un moyen puissant de personnaliser et de contrôler les informations intégrées aux e-mails. Dans cet article, nous allons découvrir comment configurer les en-têtes étape par étape à l'aide de la bibliothèque Aspose.Email pour .NET.
 
@@ -141,11 +134,3 @@ Aspose.Email propose des fonctionnalités de validation pour garantir que les en
 ### Les en-têtes des e-mails sont-ils sensibles à la casse ?
 
 Oui, les en-têtes d'e-mails ne sont pas sensibles à la casse. Cependant, il est recommandé de conserver une utilisation cohérente des majuscules et des minuscules pour une meilleure compatibilité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

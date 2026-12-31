@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 发送带有替代文本的电子邮件：分步指南
 
 ## 介绍
@@ -158,20 +153,20 @@ SmtpClient client = new SmtpClient();
 
 ## 常见问题解答部分
 
-1. **如何获得 Aspose.Email 的许可证？**
-   - 您可以通过 Aspose 网站购买、申请临时试用或申请免费临时许可证。
+**如何获得 Aspose.Email 的许可证？**  
+您可以通过 Aspose 网站购买、申请临时试用或申请免费临时许可证。
 
-2. **我可以使用 Aspose.Email 发送 HTML 电子邮件吗？**
-   - 是的，通过创建一个 `AlternateView` 包含 HTML 内容并将其添加到您的电子邮件中。
+**我可以使用 Aspose.Email 发送 HTML 电子邮件吗？**  
+是的，通过创建一个 `AlternateView` 包含 HTML 内容并将其添加到您的电子邮件中。
 
-3. **配置 SmtpClient 时常见问题有哪些？**
-   - 不正确的服务器详细信息或身份验证凭据通常会导致连接失败。
+**配置 SmtpClient 时常见问题有哪些？**  
+不正确的服务器详细信息或身份验证凭据通常会导致连接失败。
 
-4. **Aspose.Email 适合大容量电子邮件发送吗？**
-   - 是的，通过适当的配置和优化，它可以有效地处理大量数据。
+**Aspose.Email 适合大容量电子邮件发送吗？**  
+是的，通过适当的配置和优化，它可以有效地处理大量数据。
 
-5. **如何调试失败的电子邮件发送？**
-   - 检查异常日志并确保您的 SMTP 设置正确。根据需要调整配置。
+**如何调试失败的电子邮件发送？**  
+检查异常日志并确保您的 SMTP 设置正确。根据需要调整配置。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ SmtpClient client = new SmtpClient();
 - [免费试用版](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

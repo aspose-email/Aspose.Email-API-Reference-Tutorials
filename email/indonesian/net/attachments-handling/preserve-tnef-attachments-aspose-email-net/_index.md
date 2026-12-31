@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menyimpan lampiran TNEF saat menyimpan email sebagai EML dengan Aspose.Email untuk .NET. Panduan ini menawarkan petunjuk langkah demi langkah dan kasus penggunaan praktis."
-"title": "Pertahankan Lampiran TNEF Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Pertahankan Lampiran TNEF Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Simpan Lampiran TNEF Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 Apakah Anda menghadapi tantangan dalam menjaga integritas lampiran TNEF selama konversi email? Banyak pengembang berjuang dengan file yang rusak atau tidak lengkap karena batas asli yang hilang. Panduan ini akan menunjukkan kepada Anda cara menggunakan Aspose.Email untuk .NET untuk menjaga batas lampiran penting ini dengan lancar.
@@ -127,16 +122,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyimpan lampiran TNE
 Siap untuk menerapkannya? Cobalah terapkan solusi ini dan lihat bagaimana solusi ini meningkatkan proses pengelolaan email Anda!
 
 ## Bagian FAQ
-1. **Apa itu TNEF, dan mengapa melestarikannya?**
-   *TNEF adalah singkatan dari Transport Neutral Encapsulation Format, yang terutama digunakan oleh Microsoft Outlook. Mempertahankannya memastikan bahwa konten yang kaya dalam lampiran tetap utuh.*
-2. **Dapatkah saya menggunakan Aspose.Email dengan .NET Core atau .NET 5/6+?**
-   *Ya, Aspose.Email mendukung versi terbaru .NET.*
-3. **Bagaimana cara memecahkan masalah pada pelestarian pemasangan TNEF?**
-   *Memastikan `PreserveTnefAttachments` diatur ke benar dan verifikasi bahwa jalur berkas Anda benar.*
-4. **Apa yang harus saya lakukan jika file EML saya masih rusak setelah konversi?**
-   *Periksa pembaruan di Aspose.Email, karena versi yang lebih baru mungkin berisi perbaikan. Pertimbangkan juga untuk menyesuaikan opsi muat dan simpan.*
-5. **Apakah ada cara untuk mengotomatiskan proses ini untuk email massal?**
-   *Ya, Anda dapat menerapkan pemrosesan batch dengan mengulangi file email dalam logika aplikasi Anda.*
+
+**Apa itu TNEF, dan mengapa melestarikannya?**  
+*TNEF adalah singkatan dari Transport Neutral Encapsulation Format, yang terutama digunakan oleh Microsoft Outlook. Mempertahankannya memastikan bahwa konten yang kaya dalam lampiran tetap utuh.*
+
+**Dapatkah saya menggunakan Aspose.Email dengan .NET Core atau .NET 5/6+?**  
+*Ya, Aspose.Email mendukung versi terbaru .NET.*
+
+**Bagaimana cara memecahkan masalah pada pelestarian pemasangan TNEF?**  
+*Memastikan `PreserveTnefAttachments` diatur ke benar dan verifikasi bahwa jalur berkas Anda benar.*
+
+**Apa yang harus saya lakukan jika file EML saya masih rusak setelah konversi?**  
+*Periksa pembaruan di Aspose.Email, karena versi yang lebih baru mungkin berisi perbaikan. Pertimbangkan juga untuk menyesuaikan opsi muat dan simpan.*
+
+**Apakah ada cara untuk mengotomatiskan proses ini untuk email massal?**  
+*Ya, Anda dapat menerapkan pemrosesan batch dengan mengulangi file email dalam logika aplikasi Anda.*
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -147,11 +147,3 @@ Siap untuk menerapkannya? Cobalah terapkan solusi ini dan lihat bagaimana solusi
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap panduan ini membantu Anda mengelola lampiran TNEF secara efektif dalam proyek .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

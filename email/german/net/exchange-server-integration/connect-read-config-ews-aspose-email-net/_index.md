@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbindung zu Microsoft Exchange Web Services herstellen. Diese Anleitung behandelt die Einrichtung eines EWS-Clients, das Lesen von Benutzerkonfigurationen und die Leistungsoptimierung."
-"title": "So stellen Sie eine Verbindung zu EWS her und lesen Konfigurationen aus dem EWS mithilfe des Aspose.Email für .NET&#58; Exchange Server-Integrationshandbuchs"
+"title": "So stellen Sie eine Verbindung zu EWS her und lesen Konfigurationen aus dem EWS mithilfe des Aspose.Email für .NET: Exchange Server-Integrationshandbuchs"
 "url": "/de/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So stellen Sie eine Verbindung zu Exchange-Webdiensten her und lesen Konfigurationen von diesen mit Aspose.Email für .NET
 
 ## Einführung
@@ -178,16 +173,20 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbin
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine Bibliothek, die für die Arbeit mit E-Mail-Protokollen wie EWS, POP3 und IMAP entwickelt wurde.
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**
-   - Überprüfen Sie Ihre Anmeldeinformationen noch einmal und stellen Sie sicher, dass sie über die erforderlichen Berechtigungen verfügen.
-3. **Kann Aspose.Email mit lokalen Exchange-Servern verwendet werden?**
-   - Ja, aber stellen Sie sicher, dass der Server EWS unterstützt und dass Sie die richtigen URI-Details angeben.
-4. **Welche Leistungsprobleme treten häufig bei der Verwendung von Aspose.Email auf?**
-   - Netzwerklatenz, unsachgemäße Ressourcenverteilung und ineffiziente Datenverarbeitung können die Leistung beeinträchtigen.
-5. **Wo finde ich Support für Aspose.Email?**
-   - Besuchen Sie ihre [Support-Forum](https://forum.aspose.com/c/email/10) oder konsultieren Sie die offizielle Dokumentation.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine Bibliothek, die für die Arbeit mit E-Mail-Protokollen wie EWS, POP3 und IMAP entwickelt wurde.
+
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**  
+Überprüfen Sie Ihre Anmeldeinformationen noch einmal und stellen Sie sicher, dass sie über die erforderlichen Berechtigungen verfügen.
+
+**Kann Aspose.Email mit lokalen Exchange-Servern verwendet werden?**  
+Ja, aber stellen Sie sicher, dass der Server EWS unterstützt und dass Sie die richtigen URI-Details angeben.
+
+**Welche Leistungsprobleme treten häufig bei der Verwendung von Aspose.Email auf?**  
+Netzwerklatenz, unsachgemäße Ressourcenverteilung und ineffiziente Datenverarbeitung können die Leistung beeinträchtigen.
+
+**Wo finde ich Support für Aspose.Email?**  
+Besuchen Sie ihre [Support-Forum](https://forum.aspose.com/c/email/10) oder konsultieren Sie die offizielle Dokumentation.
 
 ## Ressourcen
 
@@ -196,11 +195,3 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbin
 - **Kaufen**: Kaufen Sie eine Lizenz für alle Funktionen auf ihrer [Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Beginnen Sie mit dem Experimentieren mit einer kostenlosen Testversion unter [Aspose Downloads](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**Besorgen Sie sich eines für ausführlichere Tests von der Aspose-Website
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

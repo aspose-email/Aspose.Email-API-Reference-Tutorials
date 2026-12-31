@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configuração Java IMAP do Aspose.Email: Guia de configuração e uso seguro para desenvolvedores
 
 **Introdução**
@@ -203,11 +198,3 @@ Para uma exploração mais aprofundada, considere experimentar recursos adiciona
 **Recursos**
 - Documentação: [Referência Java do Aspose.Email](https://reference.aspose.com/email/java/)
 - Download:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

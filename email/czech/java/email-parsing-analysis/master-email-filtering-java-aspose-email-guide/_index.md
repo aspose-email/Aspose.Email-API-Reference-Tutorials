@@ -59,11 +59,6 @@ url: /cs/java/email-parsing-analysis/master-email-filtering-java-aspose-email-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak filtrovat e‑maily v Javě s Aspere.Email – Průvodce pro vývojáře
 
 ## Úvod
@@ -348,21 +343,12 @@ A: Dočasná licence odstraňuje vodoznak a omezení zkušební verze; plná lic
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-23  
+**Testováno s:** Aspose.Email for Java 24.9  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Stáhnout e‑maily z IMAP serveru pomocí Aspose.Email pro Java: krok za krokem](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
 - [Mistrovství inicializace IMAP klienta v Javě s Aspose.Email: komplexní průvodce](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
 - [Jak zálohovat IMAP e‑maily s Aspose.Email pro Java: krok za krokem](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

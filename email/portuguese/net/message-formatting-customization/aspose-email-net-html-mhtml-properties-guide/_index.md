@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email para .NET: Domine HTML, MHTML e manipulação de propriedades de e-mail
 
 ## Introdução
@@ -169,20 +164,20 @@ Agora você tem um conhecimento sólido de como usar o Aspose.Email para .NET pa
 
 ## Seção de perguntas frequentes
 
-1. **Como soluciono problemas de formatação de e-mail em HTML?**
-   - Certifique-se de que seu HTML esteja bem formado e teste-o em diferentes clientes de e-mail para verificar a compatibilidade.
+**Como soluciono problemas de formatação de e-mail em HTML?**  
+Certifique-se de que seu HTML esteja bem formado e teste-o em diferentes clientes de e-mail para verificar a compatibilidade.
 
-2. **Posso converter e-mails de formatos diferentes de EML usando o Aspose.Email?**
-   - Sim, o Aspose.Email suporta vários formatos como MSG, MHTML, etc.
+**Posso converter e-mails de formatos diferentes de EML usando o Aspose.Email?**  
+Sim, o Aspose.Email suporta vários formatos como MSG, MHTML, etc.
 
-3. **Quais são os custos de licenciamento do Aspose.Email?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para verificar preços e opções atuais.
+**Quais são os custos de licenciamento do Aspose.Email?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para verificar preços e opções atuais.
 
-4. **É possível usar o Aspose.Email em um aplicativo web?**
-   - Com certeza! Ele pode ser integrado perfeitamente a aplicativos desktop e web.
+**É possível usar o Aspose.Email em um aplicativo web?**  
+Com certeza! Ele pode ser integrado perfeitamente a aplicativos desktop e web.
 
-5. **Como lidar com anexos grandes de e-mail com o Aspose.Email?**
-   - Utilize recursos de streaming para gerenciar a memória de forma eficiente ao lidar com arquivos grandes.
+**Como lidar com anexos grandes de e-mail com o Aspose.Email?**  
+Utilize recursos de streaming para gerenciar a memória de forma eficiente ao lidar com arquivos grandes.
 
 ## Recursos
 
@@ -192,11 +187,3 @@ Agora você tem um conhecimento sólido de como usar o Aspose.Email para .NET pa
 - [Versão de teste gratuita](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

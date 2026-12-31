@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 读取和导出 TGZ 文件
 
 欢迎阅读本教程，了解如何使用 .NET 中强大的 Aspose.Email 库提取和导出 TGZ 文件。无论您是管理电子邮件存档还是处理压缩文件格式，本教程都能帮助您掌握高效处理 TGZ 文件所需的技能。
@@ -160,16 +155,20 @@ if (!Directory.Exists(outputDirectory))
 
 ## 常见问题解答部分
 
-1. **什么是 TGZ 文件？**
-   - TGZ 文件是使用 GZIP 压缩的 tarball，常用于基于 Unix 的系统。
-2. **我可以在 Windows 上使用 Aspose.Email for .NET 吗？**
-   - 是的，Aspose.Email 与 Windows 环境完全兼容。
-3. **如何高效地处理大文件？**
-   - 优化内存使用并考虑分块处理文件。
-4. **我需要许可证才能使用 Aspose.Email 吗？**
-   - 最初可以使用免费试用版；但是，对于生产，需要购买许可证。
-5. **使用此库的系统要求是什么？**
-   - 确保您的环境支持 .NET Framework 或 .NET Core。
+**什么是 TGZ 文件？**  
+TGZ 文件是使用 GZIP 压缩的 tarball，常用于基于 Unix 的系统。
+
+**我可以在 Windows 上使用 Aspose.Email for .NET 吗？**  
+是的，Aspose.Email 与 Windows 环境完全兼容。
+
+**如何高效地处理大文件？**  
+优化内存使用并考虑分块处理文件。
+
+**我需要许可证才能使用 Aspose.Email 吗？**  
+最初可以使用免费试用版；但是，对于生产，需要购买许可证。
+
+**使用此库的系统要求是什么？**  
+确保您的环境支持 .NET Framework 或 .NET Core。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/email/net/)
@@ -179,11 +178,3 @@ if (!Directory.Exists(outputDirectory))
 - [临时执照](https://purchase.aspose.com/temporary-license/) 
 
 立即利用 Aspose.Email for .NET 的强大功能来简化您的文件处理和提取流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

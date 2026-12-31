@@ -53,10 +53,6 @@ url: /zh-hant/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Email for Java 中嵌入圖片於電郵
 
 將圖片直接嵌入 HTML 電郵不僅能讓訊息看起來更精緻，還能 **減少電郵附件大小**，因為圖片會成為 MIME 主體的一部份，而不是獨立檔案。在本教學中，你將學習如何 **建立含圖片的電郵**、使用 CID 參考嵌入圖片，並套用最佳實踐技巧來 **優化電郵圖片**，使最終負載遠低於一般信箱限制。
@@ -185,10 +181,3 @@ A: 雖然 SMTP 本身沒有嚴格限制，但大多數郵件服務提供者建�
 - [使用 Aspose.Email 管理電郵附件大小限制](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [建立與傳送電郵附件（Aspose Email Java）](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 從 msg 檔案提取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

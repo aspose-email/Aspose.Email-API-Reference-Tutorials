@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java benutzerdefinierte E-Mail-Header festlegen und E-Mails per SMTP versenden. Verbessern Sie Ihre E-Mail-Funktionalität und Zustellbarkeit."
-"title": "Aspose.Email Java beherrschen&#58; Benutzerdefinierte E-Mail-Header festlegen und E-Mails mit SMTP senden"
+"title": "Aspose.Email Java beherrschen: Benutzerdefinierte E-Mail-Header festlegen und E-Mails mit SMTP senden"
 "url": "/de/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java beherrschen: Benutzerdefinierte E-Mail-Header festlegen und E-Mails über SMTP senden
 
 ## Einführung
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // Hinzufügen einer benutzerdefinierten Kopfzeile
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

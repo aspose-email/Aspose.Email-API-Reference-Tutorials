@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать удаление писем POP3 по индексу с помощью Aspose.Email для .NET. Это всеобъемлющее руководство охватывает настройку, подключение и написание сценариев с лучшими практиками."
-"title": "Как удалить электронные письма POP3 по индексу с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как удалить электронные письма POP3 по индексу с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/pop3-client-operations/delete-pop3-emails-using-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить электронные письма POP3 по индексу с помощью Aspose.Email для .NET
 
 ## Введение
@@ -145,11 +140,3 @@ A5: Несмотря на эффективность Aspose.Email, помнит�
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Внедрите это решение в свои проекты .NET, чтобы эффективно управлять входящими сообщениями электронной почты и изучить дополнительные возможности, предлагаемые Aspose.Email для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

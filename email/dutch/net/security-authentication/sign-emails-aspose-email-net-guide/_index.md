@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails ondertekent met Aspose.Email voor .NET. Deze handleiding behandelt het laden van X.509-certificaten en het maken en digitaal ondertekenen van MailMessage-objecten in C#. Verbeter vandaag nog de e-mailbeveiliging."
-"title": "E-mails ondertekenen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "E-mails ondertekenen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails ondertekenen met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -124,16 +119,21 @@ In deze tutorial hebben we uitgelegd hoe u X.509-certificaten kunt laden en e-ma
 **Volgende stappen**: Ontdek de extra functies van Aspose.Email, zoals het versturen van ondertekende e-mails via SMTP of integratie met andere applicaties.
 
 ## FAQ-sectie
-1. **Wat is een digitale handtekening?**
-   - Een digitale handtekening bevestigt de authenticiteit en integriteit van een e-mailbericht.
-2. **Kan ik Aspose.Email gratis gebruiken?**
-   - Ja, u kunt beginnen met een proefversie en licenties kopen voor uitgebreide functies.
-3. **Hoe los ik certificaatfouten op?**
-   - Controleer de bestandspaden en wachtwoorden nogmaals en zorg ervoor dat de certificaten geldig zijn.
-4. **Wat zijn veelvoorkomende problemen bij het ondertekenen van e-mails?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste configuraties en netwerkproblemen tijdens het verzenden.
-5. **Kan Aspose.Email worden geïntegreerd met andere systemen?**
-   - Ja, het kan worden geïntegreerd met verschillende platforms voor verbeterde functionaliteit.
+
+**Wat is een digitale handtekening?**  
+Een digitale handtekening bevestigt de authenticiteit en integriteit van een e-mailbericht.
+
+**Kan ik Aspose.Email gratis gebruiken?**  
+Ja, u kunt beginnen met een proefversie en licenties kopen voor uitgebreide functies.
+
+**Hoe los ik certificaatfouten op?**  
+Controleer de bestandspaden en wachtwoorden nogmaals en zorg ervoor dat de certificaten geldig zijn.
+
+**Wat zijn veelvoorkomende problemen bij het ondertekenen van e-mails?**  
+Veelvoorkomende problemen zijn onder meer onjuiste configuraties en netwerkproblemen tijdens het verzenden.
+
+**Kan Aspose.Email worden geïntegreerd met andere systemen?**  
+Ja, het kan worden geïntegreerd met verschillende platforms voor verbeterde functionaliteit.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ In deze tutorial hebben we uitgelegd hoe u X.509-certificaten kunt laden en e-ma
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Klaar om uw e-mailbeveiliging naar een hoger niveau te tillen? Duik in Aspose.Email voor .NET en begin vandaag nog met de implementatie van veilige e-mailoplossingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

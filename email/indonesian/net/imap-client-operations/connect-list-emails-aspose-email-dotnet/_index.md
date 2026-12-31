@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung ke Exchange Web Services dengan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, pencantuman email di kotak masuk, dan penanganan masalah umum."
-"title": "Hubungkan dan Daftarkan Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap untuk Operasi Klien IMAP"
+"title": "Hubungkan dan Daftarkan Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap untuk Operasi Klien IMAP"
 "url": "/id/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hubungkan dan Daftarkan Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -133,16 +128,21 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Email:
 Panduan ini membahas cara menghubungkan ke Microsoft Exchange Server dan membuat daftar pesan kotak masuk menggunakan Aspose.Email untuk .NET. Kami membahas cara menyiapkan pustaka, menghubungkan ke server, dan mengambil detail email secara terprogram. Jelajahi fitur tambahan seperti mengirim email atau mengelola acara kalender dengan Aspose.Email untuk memperdalam pemahaman Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan autentikasi?**
-   - Pastikan kredensial benar dan pengguna memiliki izin yang diperlukan.
-2. **Bagaimana jika saya tidak dapat terhubung ke server Exchange?**
-   - Periksa koneksi jaringan Anda dan verifikasi apakah URL server dapat diakses.
-3. **Bisakah Aspose.Email digunakan untuk layanan email lain selain Exchange?**
-   - Ya, mendukung POP3, IMAP, SMTP, dan banyak lagi.
-4. **Apakah ada batasan jumlah email yang dapat saya ambil sekaligus?**
-   - Pustaka mengambil pesan dalam kelompok yang dapat dikelola untuk menghindari masalah kinerja.
-5. **Bagaimana cara men-debug masalah koneksi dengan Aspose.Email?**
-   - Aktifkan pencatatan terperinci dalam aplikasi Anda untuk menangkap detail kesalahan untuk pemecahan masalah.
+
+**Bagaimana cara menangani kesalahan autentikasi?**  
+Pastikan kredensial benar dan pengguna memiliki izin yang diperlukan.
+
+**Bagaimana jika saya tidak dapat terhubung ke server Exchange?**  
+Periksa koneksi jaringan Anda dan verifikasi apakah URL server dapat diakses.
+
+**Bisakah Aspose.Email digunakan untuk layanan email lain selain Exchange?**  
+Ya, mendukung POP3, IMAP, SMTP, dan banyak lagi.
+
+**Apakah ada batasan jumlah email yang dapat saya ambil sekaligus?**  
+Pustaka mengambil pesan dalam kelompok yang dapat dikelola untuk menghindari masalah kinerja.
+
+**Bagaimana cara men-debug masalah koneksi dengan Aspose.Email?**  
+Aktifkan pencatatan terperinci dalam aplikasi Anda untuk menangkap detail kesalahan untuk pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Panduan ini membahas cara menghubungkan ke Microsoft Exchange Server dan membuat
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk mengotomatiskan manajemen email dalam aplikasi .NET hari ini dengan memanfaatkan pustaka Aspose.Email yang canggih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

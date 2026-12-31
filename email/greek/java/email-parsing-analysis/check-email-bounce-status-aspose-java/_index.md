@@ -69,15 +69,6 @@ url: /el/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Πώς να Ελέγξετε την Κατάσταση Bounce με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -165,22 +156,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Βήμα‑βήμα:**
 1. **Εισαγωγή Απαιτούμενων Κλάσεων** – φέρτε τα απαραίτητα namespaces του Aspose.Email στο πεδίο ορατότητας.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Φόρτωση Αρχείου Μηνύματος Email** – καθορίστε τη διαδρομή του αρχείου και καλέστε `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Έλεγχος Κατάστασης Bounce** – καλέστε `mailMessage.checkBounced()`· εάν το αποτέλεσμα δεν είναι `null`, το email bounce.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Πρόσβαση στις Ιδιότητες Bounce** – διαβάστε `isBounced`, `action` και `recipient` από το επιστρεφόμενο αντικείμενο.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -293,17 +284,8 @@ BounceResult result = mail.checkBounced();
 **Δοκιμάστηκε Με:** Aspose.Email for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Φορτώσετε Μηνύματα Email με το Aspose.Email για Java: Οδηγός Βήμα‑Βήμα](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Μαθήματα Ανάλυσης και Επεξεργασίας Email για το Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Ρύθμιση Aspose.Email Java IMAP: Οδηγός Ασφαλούς Διαμόρφωσης και Χρήσης για Προγραμματιστές](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

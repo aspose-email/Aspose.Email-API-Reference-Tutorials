@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak MAPI kişilerini nasıl oluşturacağınızı, dolduracağınızı ve kaydedeceğinizi öğrenin. Bu kılavuz kurulumdan gelişmiş özelliklere kadar her şeyi kapsar."
-"title": "Aspose.Email for .NET ile MAPI Kişileri Oluşturun ve Yönetin&#58; Geliştirici Kılavuzu"
+"title": "Aspose.Email for .NET ile MAPI Kişileri Oluşturun ve Yönetin: Geliştirici Kılavuzu"
 "url": "/tr/net/mapi-operations/manage-mapi-contacts-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile MAPI Kişileri Oluşturun ve Yönetin: Geliştirici Kılavuzu
 
 ## giriiş
@@ -204,20 +199,20 @@ Daha fazla araştırma için Aspose.Email tarafından sunulan daha gelişmiş i�
 
 ## SSS Bölümü
 
-1. **MAPI Nedir?**
-   - MAPI (Mesajlaşma Uygulama Programlama Arayüzü), uygulamaların e-posta gönderip almasını ve kişileri yönetmesini sağlayan bir protokoldür.
-   
-2. **Aspose.Email for .NET'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak Aspose'dan lisans almanız gerekecek.
+**MAPI Nedir?**  
+MAPI (Mesajlaşma Uygulama Programlama Arayüzü), uygulamaların e-posta gönderip almasını ve kişileri yönetmesini sağlayan bir protokoldür.
 
-3. **Büyük miktardaki iletişim verilerini nasıl işlerim?**
-   - Verimli bellek yönetim tekniklerini kullanın ve asenkron işlemleri göz önünde bulundurun.
+**Aspose.Email for .NET'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak Aspose'dan lisans almanız gerekecek.
 
-4. **Aspose.Email ile ilgili sorunların giderilmesine yönelik destek mevcut mu?**
-   - Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) yardım için.
+**Büyük miktardaki iletişim verilerini nasıl işlerim?**  
+Verimli bellek yönetim tekniklerini kullanın ve asenkron işlemleri göz önünde bulundurun.
 
-5. **MAPI kişisindeki kullanıcı tanımlı alanları özelleştirebilir miyim?**
-   - Kesinlikle! İhtiyacınıza göre herhangi bir özel alanı ekleyebilirsiniz. `OtherFields`.
+**Aspose.Email ile ilgili sorunların giderilmesine yönelik destek mevcut mu?**  
+Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) yardım için.
+
+**MAPI kişisindeki kullanıcı tanımlı alanları özelleştirebilir miyim?**  
+Kesinlikle! İhtiyacınıza göre herhangi bir özel alanı ekleyebilirsiniz. `OtherFields`.
 
 ## Kaynaklar
 
@@ -227,11 +222,3 @@ Daha fazla araştırma için Aspose.Email tarafından sunulan daha gelişmiş i�
 - **Ücretsiz Deneme ve Geçici Lisans**: Özellikleri ücretsiz deneyin veya geçici bir lisans talep edin [Aspose İndirmeleri](https://releases.aspose.com/email/net/). 
 
 Bugün ilk adımı atın,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

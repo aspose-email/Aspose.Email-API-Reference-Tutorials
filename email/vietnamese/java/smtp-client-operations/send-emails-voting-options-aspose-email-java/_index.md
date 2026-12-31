@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email hiệu quả với tùy chọn bỏ phiếu trong Java bằng Aspose.Email, nâng cao khả năng ra quyết định và chiến lược giao tiếp."
-"title": "Gửi email có tùy chọn bỏ phiếu bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Gửi email có tùy chọn bỏ phiếu bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai Aspose.Email cho Java: Gửi email có tùy chọn bỏ phiếu
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, giao tiếp hiệu quả là rất quan trọng—đặc biệt là khi có sự tham gia của nhiều bên liên quan trong quá trình ra quyết định. Bỏ phiếu qua email có thể hợp lý hóa việc quản lý dự án bằng cách nhanh chóng thu thập phản hồi. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Email for Java để gửi email có tùy chọn bỏ phiếu, giúp cải thiện đáng kể chiến lược giao tiếp của bạn.
@@ -195,11 +190,3 @@ A5: Có, nó có thể được tích hợp với nhiều khung và ứng dụng
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email の EWS クライアントを使用して .NET でパブリック フォルダーを一覧表示する方法
 
 ## 導入
@@ -48,8 +43,8 @@ Exchange メールボックス管理を最適化する準備はできていま�
 
 ### インストール手順
 次の方法で Aspose.Email をプロジェクトに追加します。
-- **.NET CLI**： `dotnet add package Aspose。Email`.
-- **パッケージマネージャーコンソール** Visual Studioの場合: `Install-Package Aspose。Email`.
+- **.NET CLI**： `dotnet add package Aspose.Email`.
+- **パッケージマネージャーコンソール** Visual Studioの場合: `Install-Package Aspose.Email`.
 - **NuGet パッケージ マネージャー UI**：「Aspose.Email」を検索してインストールします。
 
 ### ライセンス取得
@@ -155,16 +150,21 @@ Aspose.Email の EWS クライアントを使用して .NET 環境内のすべ�
 ## FAQセクション
 
 ### よくある質問
-1. **EWS とは何ですか? また、なぜ Aspose.Email で使用するのですか?**
-   - Exchange Web サービス (EWS) は、開発者が Microsoft Exchange メールボックスと対話できるようにする SOAP ベースのプロトコルです。
-2. **パブリック フォルダー内のサブフォルダーを一覧表示できますか?**
-   - はい、再帰的な方法を使用するか、親フォルダーの URI を指定して、各フォルダーの内容を調べます。
-3. **EWS への接続に失敗した場合はどうすればよいですか?**
-   - 資格情報とネットワーク接続を確認してください。Exchange サーバーへのアクセスに影響するファイアウォール ルールを確認してください。
-4. **多数のフォルダーを効率的に処理するにはどうすればよいでしょうか?**
-   - リソース管理を改善するために、検索ロジックにページ区切りを実装します。
-5. **Aspose.Email を使用して電子メールを操作する他の方法はありますか?**
-   - はい、ライブラリを通じて利用できる電子メールの送信、受信、複雑な管理タスクなどの機能を調べてください。
+
+**EWS とは何ですか? また、なぜ Aspose.Email で使用するのですか?**  
+Exchange Web サービス (EWS) は、開発者が Microsoft Exchange メールボックスと対話できるようにする SOAP ベースのプロトコルです。
+
+**パブリック フォルダー内のサブフォルダーを一覧表示できますか?**  
+はい、再帰的な方法を使用するか、親フォルダーの URI を指定して、各フォルダーの内容を調べます。
+
+**EWS への接続に失敗した場合はどうすればよいですか?**  
+資格情報とネットワーク接続を確認してください。Exchange サーバーへのアクセスに影響するファイアウォール ルールを確認してください。
+
+**多数のフォルダーを効率的に処理するにはどうすればよいでしょうか?**  
+リソース管理を改善するために、検索ロジックにページ区切りを実装します。
+
+**Aspose.Email を使用して電子メールを操作する他の方法はありますか?**  
+はい、ライブラリを通じて利用できる電子メールの送信、受信、複雑な管理タスクなどの機能を調べてください。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -175,11 +175,3 @@ Aspose.Email の EWS クライアントを使用して .NET 環境内のすべ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使用してパブリック フォルダーを簡単に管理し、今すぐ生産性を向上しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

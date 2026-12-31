@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý email hiệu quả với Aspose.Email for Java. Hướng dẫn này bao gồm kết nối, truy xuất và hiển thị email qua IMAP, đảm bảo xử lý email an toàn và tối ưu."
-"title": "Xử lý Email IMAP hiệu quả trong Java bằng Aspose.Email&#58; Hướng dẫn về Hiển thị và Truy xuất Phân trang"
+"title": "Xử lý Email IMAP hiệu quả trong Java bằng Aspose.Email: Hướng dẫn về Hiển thị và Truy xuất Phân trang"
 "url": "/vi/java/imap-client-operations/imap-email-handling-aspose-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xử lý Email IMAP hiệu quả trong Java bằng Aspose.Email: Hướng dẫn về Hiển thị và Truy xuất Phân trang
 
 ## Giới thiệu
@@ -148,16 +143,21 @@ Khám phá thêm các tính năng của Aspose.Email bằng cách tìm hiểu t�
 Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học hôm nay vào một dự án thử nghiệm và khám phá các khả năng!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập Aspose.Email cho Java nếu không sử dụng Maven?**
-   - Tải xuống tệp JAR từ [Tải xuống Aspose](https://releases.aspose.com/email/java/) và thêm nó vào classpath của dự án bạn.
-2. **Tôi có thể sử dụng Aspose.Email for Java với các giao thức email khác như SMTP hoặc POP3 không?**
-   - Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm SMTP, POP3, v.v.
-3. **Cách tốt nhất để xử lý khối lượng email lớn một cách hiệu quả là gì?**
-   - Sử dụng phân trang và tối ưu hóa các tham số sắp xếp để quản lý việc sử dụng bộ nhớ hiệu quả.
-4. **Làm thế nào tôi có thể bảo mật quá trình truy xuất email của mình?**
-   - Sử dụng mã hóa SSL/TLS và đảm bảo bạn đã cập nhật cài đặt bảo mật trong `ImapClient`.
-5. **Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi sử dụng Aspose.Email for Java?**
-   - Xem xét việc sử dụng tài nguyên, tối ưu hóa cấu hình và tham khảo ý kiến [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ.
+
+**Làm thế nào để thiết lập Aspose.Email cho Java nếu không sử dụng Maven?**  
+Tải xuống tệp JAR từ [Tải xuống Aspose](https://releases.aspose.com/email/java/) và thêm nó vào classpath của dự án bạn.
+
+**Tôi có thể sử dụng Aspose.Email for Java với các giao thức email khác như SMTP hoặc POP3 không?**  
+Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm SMTP, POP3, v.v.
+
+**Cách tốt nhất để xử lý khối lượng email lớn một cách hiệu quả là gì?**  
+Sử dụng phân trang và tối ưu hóa các tham số sắp xếp để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Làm thế nào tôi có thể bảo mật quá trình truy xuất email của mình?**  
+Sử dụng mã hóa SSL/TLS và đảm bảo bạn đã cập nhật cài đặt bảo mật trong `ImapClient`.
+
+**Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi sử dụng Aspose.Email for Java?**  
+Xem xét việc sử dụng tài nguyên, tối ưu hóa cấu hình và tham khảo ý kiến [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Email Aspose](https://reference.aspose.com/email/java/)
@@ -166,11 +166,3 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

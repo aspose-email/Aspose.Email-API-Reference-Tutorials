@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Email từ Máy chủ POP3 bằng Aspose.Email
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình lấy email từ máy chủ POP3 bằng thư viện Aspose.Email for Java mạnh mẽ. Cho dù bạn đang xây dựng ứng dụng email, tự động hóa xử lý email hay chỉ cần lấy email từ máy chủ POP3, hướng dẫn từng bước này sẽ cung cấp cho bạn kiến thức và mã nguồn bạn cần.
@@ -167,11 +161,3 @@ Có, Aspose.Email for Java tương thích với nhiều phiên bản Java khác 
 
 ### 4. Tôi có thể lên lịch các tác vụ nhận email bằng Aspose.Email for Java không?
 Có, bạn có thể lên lịch các tác vụ nhận email bằng các thư viện hoặc khung lập lịch của Java như Quartz Scheduler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

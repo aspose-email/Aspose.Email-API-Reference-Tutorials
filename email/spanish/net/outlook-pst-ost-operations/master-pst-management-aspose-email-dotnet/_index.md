@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar eficientemente archivos PST moviendo subcarpetas y mensajes con Aspose.Email para .NET. Optimice su organización de correo electrónico con ejemplos prácticos de código."
-"title": "Administración avanzada de PST&#58; mover subcarpetas y mensajes de Outlook con Aspose.Email para .NET"
+"title": "Administración avanzada de PST: mover subcarpetas y mensajes de Outlook con Aspose.Email para .NET"
 "url": "/es/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar la gestión de PST: mover subcarpetas y mensajes de Outlook con Aspose.Email para .NET
 
 ## Introducción
@@ -217,11 +212,3 @@ Dominar el movimiento de subcarpetas y mensajes dentro de los archivos PST de Ou
 
 **P1: ¿Cuál es la principal ventaja de utilizar Aspose.Email para .NET?**
 A1: Proporciona una funcionalidad sólida para administrar datos de correo electrónico de forma programada, ofreciendo flexibilidad y eficiencia en el manejo de archivos PST de Outlook.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /de/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Anhänge mit Aspose Email für Java speichert
 
 Wenn Sie **E-Mail-Anhänge** aus MSG- oder EML-Dateien speichern müssen, zeigt Ihnen dieser Leitfaden **wie man Anhänge** mit Aspose Email für Java speichert und macht die Aufgabe mühelos. Am Ende des Tutorials haben Sie ein einsatzbereites Java‑Programm, das jeden Anhang aus einer Nachricht extrahiert und in einem von Ihnen gewählten Ordner speichert.
@@ -162,14 +158,6 @@ Das Speichern von E‑Mail‑Anhängen ist eine gängige Aufgabe in E‑Mail‑V
 - [Inline‑Anhänge aus MSG‑Dateien in Java mit Aspose Email extrahieren](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master: MSG‑Anhänge parsen](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.email.MailMessage;
 import com.aspose.email.Attachment;
@@ -187,10 +175,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

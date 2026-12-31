@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir Exchange sunucusunda e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, başlatma, mesaj listeleme ve e-postaları bellek akışlarına kaydetmeyi kapsar."
-"title": "Aspose.Email for .NET&#58; SMTP İstemci İşlemleri Kılavuzu ile E-posta Otomasyonunda Ustalaşma"
+"title": "Aspose.Email for .NET: SMTP İstemci İşlemleri Kılavuzu ile E-posta Otomasyonunda Ustalaşma"
 "url": "/tr/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile E-posta Otomasyonunda Ustalaşma: Kapsamlı Bir SMTP İstemci İşlemleri Kılavuzu
 
 ## giriiş
@@ -161,11 +156,3 @@ Bu eğitim, bir Exchange sunucusunda mesajları yönetmek için Aspose.Email for
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, Aspose.Email for .NET ile e-posta otomasyonunda ustalaşma yolunda iyi bir mesafe kat etmiş olacaksınız. Keyifli kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

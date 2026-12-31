@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj zarządzanie kontaktami w Gmailu za pomocą Aspose.Email dla .NET. Dowiedz się, jak zautomatyzować uwierzytelnianie OAuth i skutecznie zarządzać kontaktami."
-"title": "Zarządzanie kontaktami w Gmailu z Aspose.Email dla .NET&#58; Uwierzytelnianie OAuth i integracja z IGmailClient"
+"title": "Zarządzanie kontaktami w Gmailu z Aspose.Email dla .NET: Uwierzytelnianie OAuth i integracja z IGmailClient"
 "url": "/pl/net/google-services-integration/mastering-gmail-contact-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie kontaktami w Gmailu z Aspose.Email dla .NET: uwierzytelnianie OAuth i integracja z IGmailClient
 
 ## Wstęp
@@ -171,16 +166,20 @@ Gotowy pójść o krok dalej? Spróbuj wdrożyć te rozwiązania w swoich projek
 
 ## Sekcja FAQ
 
-1. **Jak postępować w przypadku wygaśnięcia tokena?**
-   - Użyj tokena odświeżania, aby w razie potrzeby uzyskać nowe tokeny dostępu.
-2. **Czy mogę tworzyć kontakty z polami niestandardowymi?**
-   - Tak, Aspose.Email obsługuje szeroki zakres atrybutów kontaktu.
-3. **Co się stanie, jeśli moje wywołania API będą się okresowo kończyć niepowodzeniem?**
-   - Przed wykonaniem żądań wdroż logikę ponawiania prób i zapewnij stabilność sieci.
-4. **Czy istnieje wsparcie dla środowisk wielojęzycznych?**
-   - Aspose.Email został zaprojektowany tak, aby był wszechstronny i kompatybilny z różnymi platformami programistycznymi.
-5. **Jak mogę zabezpieczyć dane uwierzytelniające klienta?**
-   - Przechowuj je bezpiecznie, korzystając ze zmiennych środowiskowych lub bezpiecznego systemu sejfów.
+**Jak postępować w przypadku wygaśnięcia tokena?**  
+Użyj tokena odświeżania, aby w razie potrzeby uzyskać nowe tokeny dostępu.
+
+**Czy mogę tworzyć kontakty z polami niestandardowymi?**  
+Tak, Aspose.Email obsługuje szeroki zakres atrybutów kontaktu.
+
+**Co się stanie, jeśli moje wywołania API będą się okresowo kończyć niepowodzeniem?**  
+Przed wykonaniem żądań wdroż logikę ponawiania prób i zapewnij stabilność sieci.
+
+**Czy istnieje wsparcie dla środowisk wielojęzycznych?**  
+Aspose.Email został zaprojektowany tak, aby był wszechstronny i kompatybilny z różnymi platformami programistycznymi.
+
+**Jak mogę zabezpieczyć dane uwierzytelniające klienta?**  
+Przechowuj je bezpiecznie, korzystając ze zmiennych środowiskowych lub bezpiecznego systemu sejfów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ Gotowy pójść o krok dalej? Spróbuj wdrożyć te rozwiązania w swoich projek
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

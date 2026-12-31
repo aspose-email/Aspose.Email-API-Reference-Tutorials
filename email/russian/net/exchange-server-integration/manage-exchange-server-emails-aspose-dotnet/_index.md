@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и управлять электронной почтой на сервере Exchange с помощью Aspose.Email .NET
 
 В сегодняшней быстро меняющейся бизнес-среде эффективное управление электронной почтой через сервер Exchange имеет решающее значение для оптимизированной коммуникации и производительности. Это руководство шаг за шагом проведет вас по подключению к серверу Exchange с помощью библиотеки Aspose.Email .NET. Мы сосредоточимся конкретно на перемещении писем в вашем почтовом ящике на основе определенных критериев.
@@ -194,11 +189,3 @@ client.MoveItems(msgInfo.UniqueUri, processedFolderUri);
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Возьмите эти концепции и адаптируйте их к вашей уникальной среде. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

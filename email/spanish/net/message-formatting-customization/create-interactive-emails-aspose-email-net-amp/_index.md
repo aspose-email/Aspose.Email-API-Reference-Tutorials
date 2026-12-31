@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear correos electrónicos interactivos y atractivos con la tecnología AMP de Aspose.Email para .NET. Mejore su estrategia de email marketing con contenido dinámico como animaciones, carruseles y formularios."
-"title": "Cree correos electrónicos interactivos con Aspose.Email .NET AMP&#58; una guía completa"
+"title": "Cree correos electrónicos interactivos con Aspose.Email .NET AMP: una guía completa"
 "url": "/es/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree correos electrónicos interactivos con Aspose.Email .NET AMP: una guía completa
 
 ## Introducción
@@ -301,11 +296,3 @@ Siguiendo esta guía, podrá crear correos electrónicos AMP interactivos y atra
 - Experimente con diferentes componentes AMP para encontrar el que mejor se adapte a sus campañas.
 - Pruebe sus correos electrónicos en varios dispositivos y clientes de correo electrónico para garantizar la compatibilidad.
 - Supervise las métricas de participación para medir el impacto de sus correos electrónicos interactivos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

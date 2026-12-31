@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إنشاء رسائل Outlook باستخدام Aspose.Email لـ Java
 ## دليل شامل لإنشاء وإدارة ملفات رسائل Outlook باستخدام Aspose.Email لـ Java
 ### مقدمة
@@ -142,26 +137,24 @@ MapiMessage msg = new MapiMessage("sender@test.com", "recipient@test.com",
 - استكشف الإمكانيات الأخرى لـ Aspose.Email لمزيد من الأتمتة.
 هل أنت مستعد للتحرك؟ ابدأ بتطبيق ما تعلمته اليوم!
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Email لـ Java باستخدام Maven؟**
-   - أضف مقتطف التبعية المقدم أعلاه إلى `pom.xml`.
-2. **ما هو ضغط الجسم في ملفات MSG ولماذا نستخدمه؟**
-   - يؤدي ضغط الجسم إلى تقليل حجم الملف عن طريق ضغط محتوى RTF، مما يجعل التخزين أكثر كفاءة.
-3. **هل يمكنني تحويل أي رسالة Outlook إلى تنسيق MIME؟**
-   - نعم، يدعم Aspose.Email تحويل رسائل Outlook إلى MIME لتحقيق توافق أوسع.
-4. **ماذا لو انتهت صلاحية ترخيصي أثناء التطوير؟**
-   - استخدم ترخيصًا مؤقتًا لتجنب الانقطاعات في عملية التطوير الخاصة بك.
-5. **أين يمكنني العثور على المزيد من الوثائق التفصيلية؟**
-   - يزور [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/java/) للحصول على أدلة شاملة ومراجع API.
+
+**كيف أقوم بتثبيت Aspose.Email لـ Java باستخدام Maven؟**  
+أضف مقتطف التبعية المقدم أعلاه إلى `pom.xml`.
+
+**ما هو ضغط الجسم في ملفات MSG ولماذا نستخدمه؟**  
+يؤدي ضغط الجسم إلى تقليل حجم الملف عن طريق ضغط محتوى RTF، مما يجعل التخزين أكثر كفاءة.
+
+**هل يمكنني تحويل أي رسالة Outlook إلى تنسيق MIME؟**  
+نعم، يدعم Aspose.Email تحويل رسائل Outlook إلى MIME لتحقيق توافق أوسع.
+
+**ماذا لو انتهت صلاحية ترخيصي أثناء التطوير؟**  
+استخدم ترخيصًا مؤقتًا لتجنب الانقطاعات في عملية التطوير الخاصة بك.
+
+**أين يمكنني العثور على المزيد من الوثائق التفصيلية؟**  
+يزور [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/java/) للحصول على أدلة شاملة ومراجع API.
+
 ## موارد
 - **التوثيق:** [مرجع جافا لـ Aspose Email](https://reference.aspose.com/email/java/)
 - **تنزيل Aspose.البريد الإلكتروني:** [إصدارات Aspose](https://releases.aspose.com/email/java/)
 - **رخصة الشراء:** [اشتري الآن](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [ابدأ تجربتك المجانية](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

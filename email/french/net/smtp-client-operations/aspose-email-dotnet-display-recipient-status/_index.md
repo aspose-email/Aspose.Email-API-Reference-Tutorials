@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment afficher le statut du destinataire dans les demandes de réunion avec Aspose.Email pour .NET
 
 ## Introduction
@@ -120,16 +115,21 @@ Vous devriez maintenant maîtriser parfaitement la lecture et l'affichage des st
 Prêt à implémenter cette fonctionnalité dans vos projets ? Commencez par tester un fichier d'exemple et explorez les fonctionnalités supplémentaires offertes par Aspose.Email.
 
 ## Section FAQ
-1. **Qu'est-ce que MAPI ?**  
-   MAPI (Messaging Application Programming Interface) est un protocole utilisé pour la gestion des e-mails, en particulier dans Microsoft Outlook.
-2. **Comment gérer les différentes valeurs de statut des destinataires ?**  
-   Vérifiez le `RecipientTrackStatus` propriété par rapport aux énumérations définies pour déterminer si elles ont accepté, refusé ou n'ont pas répondu.
-3. **Cela peut-il être intégré à d’autres plateformes ?**  
-   Oui, Aspose.Email peut s'intégrer à divers systèmes, notamment les outils CRM et de gestion de projet.
-4. **Quelles sont les meilleures pratiques de gestion de la mémoire dans .NET lors de l’utilisation d’Aspose.Email ?**  
-   Éliminez les objets correctement et gérez les exceptions pour garantir une utilisation efficace des ressources.
-5. **Comment résoudre les problèmes de chemin de fichier ?**  
-   Vérifiez que le répertoire spécifié existe et que votre application dispose des autorisations de lecture/écriture.
+
+**Qu'est-ce que MAPI ?**  
+MAPI (Messaging Application Programming Interface) est un protocole utilisé pour la gestion des e-mails, en particulier dans Microsoft Outlook.
+
+**Comment gérer les différentes valeurs de statut des destinataires ?**  
+Vérifiez le `RecipientTrackStatus` propriété par rapport aux énumérations définies pour déterminer si elles ont accepté, refusé ou n'ont pas répondu.
+
+**Cela peut-il être intégré à d’autres plateformes ?**  
+Oui, Aspose.Email peut s'intégrer à divers systèmes, notamment les outils CRM et de gestion de projet.
+
+**Quelles sont les meilleures pratiques de gestion de la mémoire dans .NET lors de l’utilisation d’Aspose.Email ?**  
+Éliminez les objets correctement et gérez les exceptions pour garantir une utilisation efficace des ressources.
+
+**Comment résoudre les problèmes de chemin de fichier ?**  
+Vérifiez que le répertoire spécifié existe et que votre application dispose des autorisations de lecture/écriture.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -138,11 +138,3 @@ Prêt à implémenter cette fonctionnalité dans vos projets ? Commencez par te
 - [Version d'essai gratuite](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

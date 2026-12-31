@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola kalender secara efisien menggunakan Aspose.Email .NET. Panduan ini mencakup cara menghubungkan ke EWS, mendelegasikan izin akses, dan mengirim undangan berbagi kalender."
-"title": "Kuasai Manajemen Kalender dengan Aspose.Email .NET&#58; Hubungkan, Delegasikan, dan Bagikan Kalender Menggunakan EWS"
+"title": "Kuasai Manajemen Kalender dengan Aspose.Email .NET: Hubungkan, Delegasikan, dan Bagikan Kalender Menggunakan EWS"
 "url": "/id/net/calendar-appointments/aspose-email-net-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Manajemen Kalender dengan Aspose.Email .NET: Hubungkan, Delegasikan, dan Bagikan Kalender Menggunakan EWS
 
 ## Perkenalan
@@ -197,11 +192,3 @@ Untuk informasi dan dukungan lebih lanjut:
 - **Forum Dukungan**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menyederhanakan manajemen kalender dengan Aspose.Email .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

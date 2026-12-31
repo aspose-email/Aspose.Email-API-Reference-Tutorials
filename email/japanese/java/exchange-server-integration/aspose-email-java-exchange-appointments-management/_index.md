@@ -62,10 +62,6 @@ url: /ja/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用した Java での Exchange アポイントメント管理
 
 ## はじめに
@@ -274,10 +270,3 @@ A: 基盤となる Exchange サーバーは 500 名までの出席者を許容�
 - [Aspose.Email for Java を使用した Exchange カレンダー接続ガイド | Exchange Server 統合](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java で Exchange アポイントメントを日付でフィルタリング](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Aspose.Email for Java を使用した EWSClient インスタンスの作成方法: Exchange Server 統合ガイド](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

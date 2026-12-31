@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e excluir pastas IMAP usando Aspose.Email para .NET
 
 ## Introdução
@@ -142,20 +137,21 @@ Para uma exploração mais aprofundada, mergulhe no [Documentação Aspose](http
 - Integre esta solução em aplicativos maiores para automatizar seu fluxo de trabalho.
 
 ## Seção de perguntas frequentes
-**P1: Posso me conectar a servidores IMAP além do Gmail?**
-- Sim, você pode. Basta mudar o `Host` parâmetro no `ImapClient` configuração.
 
-**P2: E se minha conexão falhar devido a problemas de rede?**
-- Certifique-se de que sua conexão com a internet esteja estável. Se os problemas persistirem, verifique a disponibilidade do servidor.
+**Posso me conectar a servidores IMAP além do Gmail?**  
+Sim, você pode. Basta mudar o `Host` parâmetro no `ImapClient` configuração.
 
-**T3: Como lidar com conexões SSL/TLS manualmente?**
-- Usar `SecurityOptions.SSLImplicit` ou `SecurityOptions.SSLOnConnect` para controle manual sobre configurações de segurança.
+**E se minha conexão falhar devido a problemas de rede?**  
+Certifique-se de que sua conexão com a internet esteja estável. Se os problemas persistirem, verifique a disponibilidade do servidor.
 
-**P4: Existe um limite para o número de pastas que posso excluir de uma vez?**
-- Não há limite específico, mas considere a carga do servidor e os tempos de resposta ao executar operações em massa.
+**Como lidar com conexões SSL/TLS manualmente?**  
+Usar `SecurityOptions.SSLImplicit` ou `SecurityOptions.SSLOnConnect` para controle manual sobre configurações de segurança.
 
-**P5: Posso usar o Aspose.Email em projetos comerciais?**
-- Sim. Adquira uma licença apropriada de [Página de compras da Aspose](https://purchase.aspose.com/buy).
+**Existe um limite para o número de pastas que posso excluir de uma vez?**  
+Não há limite específico, mas considere a carga do servidor e os tempos de resposta ao executar operações em massa.
+
+**Posso usar o Aspose.Email em projetos comerciais?**  
+Sim. Adquira uma licença apropriada de [Página de compras da Aspose](https://purchase.aspose.com/buy).
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -164,11 +160,3 @@ Para uma exploração mais aprofundada, mergulhe no [Documentação Aspose](http
 - **Teste grátis**: [Comece um teste gratuito](https://releases.aspose.com/email/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

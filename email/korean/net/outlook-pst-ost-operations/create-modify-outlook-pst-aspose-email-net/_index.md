@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook PST 파일을 효율적으로 생성 및 수정
 
 ## 소개
@@ -163,11 +158,3 @@ A5: Aspose.Email의 설명서를 탐색하여 기본 작업을 넘어 PST 파일
 - **지원하다**: [Aspose 포럼 - 이메일 섹션](https://forum.aspose.com/c/email/10)
 
 Aspose.Email .NET을 사용하여 PST 파일 조작을 마스터하는 여정을 시작하고 오늘부터 이메일 관리 역량을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

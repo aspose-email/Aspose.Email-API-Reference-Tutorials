@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าไคลเอนต์ EWS และอัปเดตข้อมูลติดต่อโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -204,11 +199,3 @@ A5: ใช้การเชื่อมต่อที่ปลอดภัย 
 - **ทดลองใช้งานฟรี:** [ลองใช้ Aspose.Email](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

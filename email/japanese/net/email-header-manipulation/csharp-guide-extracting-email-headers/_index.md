@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ガイド - メールヘッダーの抽出
-
 
 C#を使ってメールヘッダーを抽出する方法を考えたことはありませんか？メールヘッダーには、送信者、受信者、件名、その他さまざまな詳細情報が含まれています。このガイドでは、強力なAspose.Email for .NETライブラリを使ってメールヘッダーを抽出する手順を、ステップバイステップで解説します。このライブラリは、.NETアプリケーションでメールを操作するための包括的な機能を提供します。
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Aspose.Email のドキュメントにアクセスしてライブラリをダウンロードするにはどこからすればよいですか?
 
 ドキュメントは次の場所にあります。 [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)ライブラリをダウンロードするには、 [https://releases.aspose.com/email/net/](https://releases。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

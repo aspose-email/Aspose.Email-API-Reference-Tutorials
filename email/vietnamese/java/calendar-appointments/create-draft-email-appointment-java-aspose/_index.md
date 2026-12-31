@@ -32,7 +32,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -61,17 +61,10 @@ url: /vi/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo tệp ics java và bản nháp cuộc hẹn với Aspose
 
 ## Giới thiệu
 Nếu bạn cần **generate ics file java** và tự động hoá việc tạo bản nháp cuộc họp Outlook, bạn đang ở đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách tạo một tệp ICS tuân thủ tiêu chuẩn, đính kèm nó vào một bản nháp .msg, và lưu mọi thứ bằng Aspose.Email cho Java. Khi hoàn thành, bạn sẽ có một quy trình toàn diện—from cài đặt phụ thuộc Maven đến một yêu cầu cuộc hẹn bản nháp sẵn sàng gửi.
-
-**Từ khóa:** Aspose.Email Java, Draft Email Appointment, Java Programming
 
 Trong hướng dẫn này, chúng ta sẽ đề cập tới:
 - Thiết lập môi trường với Aspose.Email (bao gồm phụ thuộc Maven aspose email)
@@ -203,7 +196,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### Bước 4: Lưu Yêu cầu Bản nháp
 Chuyển tin nhắn và tệp đính kèm thành `MapiMessage` và lưu lại. `MapiMessage` là đại diện định dạng Outlook .msg dùng để lưu các mục email dưới dạng .msg.
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **Tại sao?** Lưu dưới định dạng `.msg` cho phép tích hợp dễ dàng với Microsoft Outlook hoặc các client email khác hỗ trợ định dạng này, thực hiện **save draft outlook msg**.
 
 ## Mẹo khắc phục sự cố
@@ -257,12 +249,3 @@ A: Tham khảo tài liệu chính thức tại [Trang Tài liệu của Aspose](
 - [How to Read Multiple Calendar Events from an ICS File Using Aspose.Email in Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Create Calendar Sharing Invitation with Aspose.Email for Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [How to Extract Outlook Calendar Items to ICS Using Aspose.Email for Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

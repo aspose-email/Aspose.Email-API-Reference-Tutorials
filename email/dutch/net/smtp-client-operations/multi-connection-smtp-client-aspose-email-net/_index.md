@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een SMTP-client configureren voor het verzenden van e-mails met meerdere verbindingen met Aspose.Email voor .NET
 
 ## Invoering
@@ -185,15 +180,8 @@ Klaar om je nieuwe kennis in de praktijk te brengen? Duik in complexere scenario
 
 ## FAQ-sectie
 
-1. **Wat is het voordeel van het gebruik van meerdere SMTP-verbindingen?**
-   - Met meerdere verbindingen kunt u de tijd die nodig is om grote hoeveelheden e-mails te versturen, verkorten door gelijktijdige verzendingen mogelijk te maken.
-2. **Kan ik Aspose.Email gebruiken voor toepassingen buiten .NET?**
-   - Ja, Aspose biedt bibliotheken voor Java, C++ en andere platforms, elk met vergelijkbare functies.
+**Wat is het voordeel van het gebruik van meerdere SMTP-verbindingen?**  
+Met meerdere verbindingen kunt u de tijd die nodig is om grote hoeveelheden e-mails te versturen, verkorten door gelijktijdige verzendingen mogelijk te maken.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kan ik Aspose.Email gebruiken voor toepassingen buiten .NET?**  
+Ja, Aspose biedt bibliotheken voor Java, C++ en andere platforms, elk met vergelijkbare functies.

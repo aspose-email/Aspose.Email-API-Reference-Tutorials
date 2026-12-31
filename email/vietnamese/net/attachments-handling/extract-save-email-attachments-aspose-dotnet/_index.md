@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất và lưu tệp đính kèm email bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ A5: Ghé thăm [Trang cấp phép của Aspose](https://purchase.aspose.com/buy)
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể khai thác sức mạnh của Aspose.Email cho .NET để quản lý tệp đính kèm email hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

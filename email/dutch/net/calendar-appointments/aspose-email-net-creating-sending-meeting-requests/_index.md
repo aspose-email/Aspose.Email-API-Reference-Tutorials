@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u de planning van vergaderingen kunt automatiseren met Aspose.Email voor .NET door e-mailuitnodigingen te maken en te versturen. Deze handleiding behandelt de installatie, configuratie en integratie."
-"title": "Vergaderverzoeken maken en verzenden met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Vergaderverzoeken maken en verzenden met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/calendar-appointments/aspose-email-net-creating-sending-meeting-requests/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vergaderverzoeken maken en verzenden met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -206,11 +201,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Probeer het eens uit e
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10) 
 
 Ontdek Aspose.Email vandaag nog en transformeer de manier waarop u vergaderingen en communicatie in uw toepassingen beheert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

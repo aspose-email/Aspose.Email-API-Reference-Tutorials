@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 连接并列出 Exchange 服务器文件夹
 
 在当今的数字化工作场所中，高效管理电子邮件对于提高生产力至关重要。无论您是自动化电子邮件任务的开发人员，还是寻求更好地控制电子邮件管理的IT专业人员，连接到Exchange服务器都可以带来变革。本教程将指导您使用Aspose.Email for Java连接并列出Exchange服务器中的文件夹，从而简化您的电子邮件管理工作流程。
@@ -196,11 +191,3 @@ public class ListSubFoldersRecursively {
 
 ## 结论
 到目前为止，您应该已经对如何使用 Aspose.Email for Java 连接并列出 Exchange 服务器中的文件夹有了深入的了解。这项技能可以极大地增强您以编程方式管理电子邮件数据的能力，在开发和 IT 运营环境中带来诸多益处。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

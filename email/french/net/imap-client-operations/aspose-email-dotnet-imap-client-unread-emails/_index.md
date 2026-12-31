@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET : Récupérer efficacement les e-mails non lus via IMAP
 
 ## Introduction
@@ -194,22 +189,14 @@ Pour améliorer vos compétences, explorez les fonctionnalités supplémentaires
 
 ## Section FAQ
 
-1. **Quelle est la différence entre TLS et SSL ?**
-   - Les deux sont des protocoles de cryptage ; cependant, TLS est une version plus sécurisée de SSL.
+**Quelle est la différence entre TLS et SSL ?**  
+Les deux sont des protocoles de cryptage ; cependant, TLS est une version plus sécurisée de SSL.
 
-2. **Puis-je utiliser Aspose.Email pour .NET avec d'autres protocoles de messagerie comme POP3 ?**
-   - Oui, Aspose.Email prend en charge divers protocoles, notamment POP3, SMTP et Exchange Web Services (EWS).
+**Puis-je utiliser Aspose.Email pour .NET avec d'autres protocoles de messagerie comme POP3 ?**  
+Oui, Aspose.Email prend en charge divers protocoles, notamment POP3, SMTP et Exchange Web Services (EWS).
 
-3. **Comment gérer les erreurs lors de la connexion à un serveur IMAP ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions et implémenter une logique de nouvelle tentative pour les problèmes liés au réseau.
+**Comment gérer les erreurs lors de la connexion à un serveur IMAP ?**  
+Utilisez des blocs try-catch pour gérer les exceptions et implémenter une logique de nouvelle tentative pour les problèmes liés au réseau.
 
-4. **Est-il possible de télécharger des pièces jointes avec Aspose.Email .NET ?**
-   - Absolument ! Vous pouvez récupérer et enregistrer des pièces jointes à vos e-mails grâce à l'API d'Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Est-il possible de télécharger des pièces jointes avec Aspose.Email .NET ?**  
+Absolument ! Vous pouvez récupérer et enregistrer des pièces jointes à vos e-mails grâce à l'API d'Aspose.Email.

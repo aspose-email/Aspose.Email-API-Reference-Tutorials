@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Pengingat Audio ke Acara Kalender Menggunakan Aspose.Email .NET
 
 Apakah Anda melewatkan rapat penting atau tenggat waktu karena kalender digital tidak cukup efektif? Dengan maraknya kerja jarak jauh dan penjadwalan digital, mudah untuk mengabaikan acara penting tanpa pengingat yang tepat. Tutorial ini akan menunjukkan kepada Anda cara menyempurnakan acara kalender Anda dengan pengingat audio menggunakan Aspose.Email for .NET.
@@ -166,11 +161,3 @@ A: Mulailah dengan uji coba gratis. Untuk penggunaan jangka panjang, pertimbangk
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda telah membekali diri dengan pengetahuan untuk menerapkan pengingat audio di acara kalender Anda menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

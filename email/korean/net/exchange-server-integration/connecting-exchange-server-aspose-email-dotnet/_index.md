@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에 연결하는 방법을 알아보세요. 이 가이드에서는 설정, 인증 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에 연결하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에 연결하기: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에 연결
 
 ## 소개
@@ -178,11 +173,3 @@ A5: 네, Aspose.Email은 더욱 광범위한 이메일 서비스 호환성을 �
 - **무료 체험**: [Aspose 이메일 무료 체험판](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼 - 이메일 섹션](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

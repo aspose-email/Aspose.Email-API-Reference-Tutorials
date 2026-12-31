@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menentukan Header Kustom di C#
-
-
 
 ## Perkenalan
 
@@ -105,11 +97,3 @@ Tentu saja, Aspose.Email untuk .NET melayani berbagai kebutuhan manipulasi email
 Dalam dunia komunikasi email yang dinamis, header kustom dapat menjadi pengubah permainan, yang memungkinkan interaksi yang disesuaikan dan efektif. Dengan Aspose.Email untuk .NET, proses menentukan header kustom dalam C# menjadi lebih mudah dan efisien. Dengan mengikuti langkah-langkah yang diuraikan dalam panduan ini, Anda dapat memanfaatkan kekuatan header kustom untuk meningkatkan kategorisasi, personalisasi, dan keterlibatan dalam upaya komunikasi email Anda.
 
 Jika Anda siap membawa komunikasi email Anda ke tingkat berikutnya, selami dunia header kustom menggunakan Aspose.Email untuk .NET. Dengan menguasai teknik ini, Anda dapat menyampaikan email yang menarik bagi penerima dan memberikan pengalaman yang lancar dan menarik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

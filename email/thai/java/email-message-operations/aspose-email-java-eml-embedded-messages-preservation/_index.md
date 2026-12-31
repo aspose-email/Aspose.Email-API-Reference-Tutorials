@@ -55,11 +55,6 @@ url: /th/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการรักษาข้อความที่ฝังอยู่ในไฟล์ EML ด้วย Aspose.Email สำหรับ Java
 
 ## บทนำ
@@ -209,21 +204,12 @@ A: ตรวจสอบให้แน่ใจว่าสตรีมเน�
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-28  
+**ทดสอบด้วย:** Aspose.Email for Java 24.9  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีการโหลดและบันทึกไฟล์ EML ใน Java ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [การรักษาไฟล์แนบ TNEF ในไฟล์ EML ด้วย Aspose.Email สำหรับ Java - คู่มือเชิงลึก](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [เชี่ยวชาญการประมวลผลอีเมลใน Java: โหลดไฟล์ EML ด้วย Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

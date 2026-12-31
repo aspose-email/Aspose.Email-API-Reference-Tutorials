@@ -10,12 +10,6 @@ url: /sv/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till rubriker i Java-e-post med Aspose.Email
 
 E‑postrubriker är det osynliga stödstrukturen i alla meddelanden och talar om för e‑postservrar och klienter *vem som skickade dem, hur de ska routas och hur de ska behandlas*. Om du behöver **lägga till rubriker** i ett Java‑mail—oavsett om du vill förbättra leveransförmågan, infoga spårningsdata eller uppfylla företagsstandarder—ger Aspose.Email för Java dig ett rent, programatiskt sätt att göra det. I den här handledningen går vi igenom de vanligaste scenarierna, från att ställa in standardfält som `Priority` till att infoga anpassade `X‑`‑rubriker och till och med tillämpa DKIM‑signaturer.
@@ -114,11 +108,3 @@ A: Tekniskt sett nej, men håll den totala storleken rimlig (under 8 KB) för 
 **Senast uppdaterad:** 2026-03-31  
 **Testad med:** Aspose.Email for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

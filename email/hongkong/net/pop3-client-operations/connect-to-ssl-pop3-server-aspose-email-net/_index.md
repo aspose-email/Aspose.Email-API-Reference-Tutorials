@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線到啟用 SSL 的 POP3 伺服器
 
 ## 介紹
@@ -155,16 +150,20 @@ catch (Exception ex)
 
 ## 常見問題部分
 
-1. **什麼是 POP3 SSL，為什麼要使用它？**
-   - 使用加密技術從伺服器安全地檢索電子郵件。
-2. **如何處理 Aspose.Email 的連線錯誤？**
-   - 檢查網路設定並確保憑證正確。
-3. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，有試用版可用，但如果沒有許可證，某些功能可能會受到限制。
-4. **使用 .NET 開發電子郵件應用程式有哪些好處？**
-   - 提供像 Aspose.Email 這樣的強大函式庫，以實現高效開發。
-5. **如何優化批次檢索電子郵件時的效能？**
-   - 使用批次並有效管理記憶體。
+**什麼是 POP3 SSL，為什麼要使用它？**  
+使用加密技術從伺服器安全地檢索電子郵件。
+
+**如何處理 Aspose.Email 的連線錯誤？**  
+檢查網路設定並確保憑證正確。
+
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，有試用版可用，但如果沒有許可證，某些功能可能會受到限制。
+
+**使用 .NET 開發電子郵件應用程式有哪些好處？**  
+提供像 Aspose.Email 這樣的強大函式庫，以實現高效開發。
+
+**如何優化批次檢索電子郵件時的效能？**  
+使用批次並有效管理記憶體。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ catch (Exception ex)
 - [免費試用版](https://releases.aspose.com/email/net/)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

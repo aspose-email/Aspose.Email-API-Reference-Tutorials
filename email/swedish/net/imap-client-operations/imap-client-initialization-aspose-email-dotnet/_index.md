@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra IMAP-klientinitialisering och konfiguration med Aspose.Email .NET
 
 ## Introduktion
@@ -35,7 +30,6 @@ För att kunna följa den här handledningen effektivt, se till att några saker
 - En körande instans av en IMAP-server (t.ex. Gmail, Outlook).
 - Korrekta åtkomstuppgifter för det e-postkonto du kommer att använda med Aspose.Email.
   
-
 ### Kunskapsförkunskaper
 - Grundläggande förståelse för C# och .NET programmering.
 - Kunskap om e-postprotokoll, särskilt IMAP.
@@ -158,11 +152,3 @@ A5: Vanliga användningsområden inkluderar e-postfiltrering, automatiserade sva
 - **Gratis provperiod**: [Starta en gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

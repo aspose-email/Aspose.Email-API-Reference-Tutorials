@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Információk egyéni sorrendjének meghatározása MHTML-ben C#-val
-
 
 Az e-mail-kezelés területén értékes funkció az MHTML e-mailekben található információk sorrendjének testreszabása. Az Aspose.Email for .NET robusztus megoldást kínál erre. Ebben a cikkben lépésről lépésre végigvezetjük a folyamaton.
 
@@ -88,12 +81,3 @@ Egy olyan világban, ahol a hatékony e-mail-kezelés kiemelkedő fontosságú, 
 ### 5. Hol találok további forrásokat és támogatást az Aspose.Email for .NET-hez?
 
 - Kiterjedt dokumentációhoz, kódpéldákhoz és támogatáshoz férhet hozzá a következő címen: [Aspose.Email .NET API dokumentációhoz](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

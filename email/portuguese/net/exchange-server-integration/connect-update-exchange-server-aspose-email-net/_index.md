@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e atualizar a configuração do Exchange Server com Aspose.Email para .NET
 
 ## Introdução
@@ -72,11 +67,4 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Inicializar credenciais de rede\Credenciais de NetworkCredential = new NetworkCredential("nomedeusuário@domínio.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

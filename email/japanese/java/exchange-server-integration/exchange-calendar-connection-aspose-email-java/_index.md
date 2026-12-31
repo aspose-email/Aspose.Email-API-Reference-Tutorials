@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange カレンダーを接続する方法
 
 ## 導入
@@ -213,11 +208,3 @@ for (MapiCalendar cal : mapiCalendarList) {
 
 ## 結論
 このチュートリアルでは、Aspose.Email for Java を使用して Exchange サーバーに接続し、カレンダーアイテムを管理する方法について説明しました。これらの手順に従うことで、Exchange カレンダー機能を Java アプリケーションに効果的に統合し、生産性と自動化機能を向上させることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

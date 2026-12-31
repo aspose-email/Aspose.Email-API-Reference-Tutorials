@@ -59,10 +59,6 @@ url: /zh/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 初始化 ExchangeClient Java 并检索邮箱信息
 
 ## 介绍
@@ -76,7 +72,7 @@ weight: 1
 
 让我们准备好您的开发环境。
 
-## 常见问题快速解答
+## 快速答案
 - **ExchangeClient 的作用是什么？** 它提供了一个高级 API，用于与 Exchange Web Services (EWS) 通信以执行邮箱操作。  
 - **需要哪个版本的 Aspose？** 版本 25.4 或更高版本支持最新的 Exchange 功能。  
 - **开发是否需要许可证？** 免费试用可用于测试；生产环境需要永久许可证。  
@@ -278,10 +274,3 @@ A: 访问 [temporary license](https://purchase.aspose.com/temporary-license/) �
 - [如何使用 Aspose.Email for Java 和 EWS 连接到 Microsoft Exchange 服务器](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [使用 Aspose.Email for Java 高效连接并列出 Exchange 消息：综合指南](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [如何使用 Aspose.Email for Java 连接并列出 Exchange 服务器文件夹](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

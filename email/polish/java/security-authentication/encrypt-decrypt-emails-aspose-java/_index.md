@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak szyfrować i deszyfrować wiadomości e-mail za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -228,11 +223,3 @@ Przestrzeganie tych najlepszych praktyk może pomóc utrzymać optymalną wydajn
 tym samouczku nauczyłeś się, jak szyfrować i odszyfrowywać wiadomości e-mail za pomocą Aspose.Email dla Java. Poznałeś proces konfiguracji, szczegółowe kroki implementacji, praktyczne zastosowania i kwestie wydajności. 
 
 Aby jeszcze bardziej rozwinąć swoje umiejętności, spróbuj zintegrować te funkcjonalności z aplikacją działającą w rzeczywistym świecie lub zapoznaj się z dodatkowymi funkcjami udostępnianymi przez Aspose.Email dla języka Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

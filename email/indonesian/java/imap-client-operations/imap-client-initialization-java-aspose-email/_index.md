@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menginisialisasi dan mengonfigurasi klien IMAP secara efisien menggunakan Aspose.Email untuk Java. Temukan teknik pagination untuk pemrosesan email yang optimal."
-"title": "Inisialisasi Klien IMAP Master di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Inisialisasi Klien IMAP Master di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/imap-client-operations/imap-client-initialization-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Inisialisasi dan Konfigurasi Klien IMAP di Java dengan Aspose.Email
 
 ## Perkenalan
@@ -63,11 +58,4 @@ Membuat sebuah `ImapClient` objek, yang menentukan detail dan kredensial server 
 ```java
 // Membuat koneksi ke server IMAP
 ImapClient client = new ImapClient("server.domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

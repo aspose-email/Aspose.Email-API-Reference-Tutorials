@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET でのリフレッシュ トークン アクセスの実装
 
 ## 導入
@@ -210,11 +205,3 @@ HTTPリクエストを行う際には、例外をキャッチするようにし�
 
 ### Aspose.Email は電子メールの送信と受信の両方に使用できますか?
 はい！SMTP、IMAP、POP3 など幅広いプロトコルをサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

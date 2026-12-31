@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý danh bạ Exchange Server hiệu quả với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Bây giờ, bạn đã hiểu rõ cách kết nối với máy chủ Exchange b�
 
 ### Kêu gọi hành động
 Sẵn sàng cải thiện quy trình quản lý liên hệ của bạn? Hãy thử triển khai các giải pháp này ngay hôm nay và xem Aspose.Email for .NET có thể biến đổi quy trình làm việc của bạn như thế nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

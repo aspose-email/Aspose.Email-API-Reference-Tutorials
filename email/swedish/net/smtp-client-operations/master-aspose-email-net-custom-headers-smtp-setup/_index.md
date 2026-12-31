@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du lägger till anpassade e-postrubriker och konfigurerar en SMTP-klient med Aspose.Email för .NET med den här omfattande guiden."
-"title": "Master Aspose.Email .NET&#50; Lägg till anpassade rubriker och konfigurera SMTP-klient"
+"title": "Master Aspose.Email .NET: Lägg till anpassade rubriker och konfigurera SMTP-klient"
 "url": "/sv/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: En omfattande guide till anpassade e-postrubriker och SMTP-konfiguration
 
 ## Introduktion
@@ -185,11 +180,3 @@ A: Använd try-catch-block runt din SMTP-klients send-metod för att fånga upp 
 - **Gratis provperiod**: [Kom igång med en gratislicens](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Ansök om tillfällig åtkomst](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

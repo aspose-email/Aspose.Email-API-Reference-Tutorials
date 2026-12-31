@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและส่งข้อความพร้อมตัวเลือกการโหวตโดยใช้ Aspose.Email สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการใช้ประโยชน์จากไลบรารี Aspose.Email สำหรับ .NET เพื่อสร้างและส่งอีเมลพร้อมตัวเลือกการลงคะแนนเสียง ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงตลอดเวลาในปัจจุบัน การรวบรวมคำติชมอย่างมีประสิทธิผลถือเป็นสิ่งสำคัญ ไม่ว่าจะเป็นการทำแบบสำรวจหรือขออนุมัติจากทีม การรวมปุ่มการลงคะแนนเสียงเข้ากับอีเมลของคุณจะช่วยปรับปรุงกระบวนการตัดสินใจให้มีประสิทธิภาพยิ่งขึ้น
@@ -149,11 +144,3 @@ client.Send(message, options);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

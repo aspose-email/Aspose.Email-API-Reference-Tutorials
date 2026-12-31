@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailek fogadása az Aspose.Email for Java segítségével
-
 
 ## E-mailek fogadása könnyedén
 
@@ -37,11 +30,3 @@ Kezdj el elsajátítani az e-mailek fogadásának művészetét Java nyelven az 
 Tanuld meg, hogyan használhatod az IMAP protokollt az Aspose.Email for Java programban az e-mail kommunikáció hatékony kezeléséhez.
 ### [E-mail mellékletek kezelése az Aspose.Emailben](./handling-email-attachments/)
 Tanuld meg az e-mail mellékletek kezelését az Aspose.Email for Java programban. Lépésről lépésre útmutató forráskóddal és GYIK-kel az e-mail mellékletek hatékony kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

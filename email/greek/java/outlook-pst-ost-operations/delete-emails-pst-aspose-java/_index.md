@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να διαγράφετε αποτελεσματικά email από αρχεία PST χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει τόσο τις μεμονωμένες όσο και τις μαζικές διαγραφές με οδηγίες βήμα προς βήμα."
-"title": "Διαγραφή email από αρχεία PST χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Διαγραφή email από αρχεία PST χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/outlook-pst-ost-operations/delete-emails-pst-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε το Aspose.Email για Java για να διαγράψετε μηνύματα ηλεκτρονικού ταχυδρομείου από αρχεία PST του Outlook
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ A: Εγκαταστήστε το JDK 16 ή νεότερη έκδοση, προσ
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμές ηλεκτρονικού ταχυδρομείου Aspose](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

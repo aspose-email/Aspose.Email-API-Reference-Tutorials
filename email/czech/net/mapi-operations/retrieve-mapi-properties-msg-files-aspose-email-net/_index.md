@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce vlastností MAPI ze souborů MSG pomocí Aspose.Email pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -138,11 +133,3 @@ Nyní byste měli mít solidní představu o tom, jak načíst vlastnosti MAPI z
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Jste připraveni implementovat toto řešení do svých projektů? Ponořte se do dokumentace a začněte programovat ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

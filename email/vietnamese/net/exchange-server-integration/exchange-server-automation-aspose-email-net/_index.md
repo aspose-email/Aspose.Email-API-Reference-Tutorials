@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa kết nối máy chủ Exchange và truy xuất các quy tắc hộp thư đến bằng Aspose.Email cho .NET. Thực hiện theo hướng dẫn từng bước này để quản lý email hiệu quả."
-"title": "Tự động hóa Exchange Server với Aspose.Email cho .NET&#58; Kết nối và Truy xuất Quy tắc"
+"title": "Tự động hóa Exchange Server với Aspose.Email cho .NET: Kết nối và Truy xuất Quy tắc"
 "url": "/vi/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa Exchange Server với Aspose.Email cho .NET: Kết nối và truy xuất quy tắc
 
 ## Giới thiệu
@@ -154,16 +149,21 @@ Trong hướng dẫn này, bạn đã học cách kết nối với máy chủ E
 **Các bước tiếp theo**:Khám phá các tính năng khác do Aspose.Email cung cấp, chẳng hạn như gửi email hoặc quản lý lịch, để nâng cao hơn nữa khả năng của ứng dụng.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**
-   - Đảm bảo thông tin đăng nhập là chính xác và có đủ quyền cần thiết.
-2. **Aspose.Email có thể được sử dụng miễn phí trong môi trường sản xuất không?**
-   - Có bản dùng thử miễn phí, nhưng phải mua giấy phép để sử dụng đầy đủ.
-3. **Yêu cầu hệ thống để sử dụng Aspose.Email với .NET là gì?**
-   - Yêu cầu .NET 4.5 trở lên và máy chủ Exchange có bật EWS.
-4. **Làm thế nào để quản lý hiệu quả nhiều quy tắc hộp thư đến?**
-   - Sử dụng xử lý hàng loạt và kỹ thuật truy vấn hiệu quả để giảm thiểu mức tiêu thụ tài nguyên.
-5. **Có thể tích hợp Aspose.Email với các ứng dụng email khác ngoài Exchange không?**
-   - Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP, POP3 và SMTP.
+
+**Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**  
+Đảm bảo thông tin đăng nhập là chính xác và có đủ quyền cần thiết.
+
+**Aspose.Email có thể được sử dụng miễn phí trong môi trường sản xuất không?**  
+Có bản dùng thử miễn phí, nhưng phải mua giấy phép để sử dụng đầy đủ.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Email với .NET là gì?**  
+Yêu cầu .NET 4.5 trở lên và máy chủ Exchange có bật EWS.
+
+**Làm thế nào để quản lý hiệu quả nhiều quy tắc hộp thư đến?**  
+Sử dụng xử lý hàng loạt và kỹ thuật truy vấn hiệu quả để giảm thiểu mức tiêu thụ tài nguyên.
+
+**Có thể tích hợp Aspose.Email với các ứng dụng email khác ngoài Exchange không?**  
+Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP, POP3 và SMTP.
 
 ## Tài nguyên
 - [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -174,11 +174,3 @@ Trong hướng dẫn này, bạn đã học cách kết nối với máy chủ E
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình đơn giản hóa việc quản lý và tự động hóa email với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

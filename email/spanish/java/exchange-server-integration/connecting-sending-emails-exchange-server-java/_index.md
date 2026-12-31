@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectar y enviar correos electrónicos a través de Exchange Server usando Java con Aspose.Email
 
 En el mundo interconectado actual, gestionar eficientemente los flujos de trabajo de correo electrónico es crucial para empresas de todos los tamaños. Ya sea para enviar boletines informativos, procesar consultas de clientes o comunicarse internamente, el correo electrónico desempeña un papel fundamental en la comunicación organizacional. Sin embargo, configurar un sistema de correo electrónico automatizado que se integre a la perfección con su infraestructura actual puede ser un desafío. Este tutorial le guiará en el proceso de conexión y envío de correos electrónicos a través de Exchange Server con Aspose.Email para Java.
@@ -169,26 +164,22 @@ Explora las funciones adicionales que ofrece Aspose.Email, como la recepción de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Una biblioteca integral para la gestión de correo electrónico que admite el envío, la recepción y el procesamiento de correos electrónicos mediante diferentes protocolos, incluido EWS.
-2. **¿Cómo puedo obtener una licencia de prueba para Aspose.Email?**
-   - Visita el [Página de prueba gratuita de Aspose](https://releases.aspose.com/email/java/) para descargar una licencia temporal.
-3. **¿Puedo utilizar esta biblioteca con otros marcos de Java como Spring o Hibernate?**
-   - Sí, puedes integrar Aspose.Email dentro de cualquier marco de aplicación basado en Java sin problemas.
-4. **¿Cuáles son los problemas comunes al conectarse a un servidor Exchange?**
-   - Los problemas típicos que se pueden encontrar son URL de servidor incorrectas, credenciales no válidas y problemas de conectividad de red.
-5. **¿Cómo puedo solucionar problemas de entregas de correo electrónico fallidas?**
-   - Revise los registros para ver si hay mensajes de error, verifique el estado del servidor y asegúrese de que el contenido de su correo electrónico cumpla con los formatos estándar.
+**¿Qué es Aspose.Email para Java?**  
+Una biblioteca integral para la gestión de correo electrónico que admite el envío, la recepción y el procesamiento de correos electrónicos mediante diferentes protocolos, incluido EWS.
+
+**¿Cómo puedo obtener una licencia de prueba para Aspose.Email?**  
+Visita el [Página de prueba gratuita de Aspose](https://releases.aspose.com/email/java/) para descargar una licencia temporal.
+
+**¿Puedo utilizar esta biblioteca con otros marcos de Java como Spring o Hibernate?**  
+Sí, puedes integrar Aspose.Email dentro de cualquier marco de aplicación basado en Java sin problemas.
+
+**¿Cuáles son los problemas comunes al conectarse a un servidor Exchange?**  
+Los problemas típicos que se pueden encontrar son URL de servidor incorrectas, credenciales no válidas y problemas de conectividad de red.
+
+**¿Cómo puedo solucionar problemas de entregas de correo electrónico fallidas?**  
+Revise los registros para ver si hay mensajes de error, verifique el estado del servidor y asegúrese de que el contenido de su correo electrónico cumpla con los formatos estándar.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)
 - [Descargar Aspose.Email](https://releases.aspose.com/email/java/)
 - [Comprar una licencia](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

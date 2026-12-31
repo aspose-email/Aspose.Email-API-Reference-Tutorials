@@ -49,10 +49,6 @@ tags:
 title: Hromadné ukládání e‑mailů pomocí Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dávkové ukládání e‑mailů pomocí Aspose.Email pro Java
 
 V tomto průvodci se dozvíte, jak **dávkově ukládat e‑maily** a upravovat jejich obsah pomocí Aspose.Email pro Java. Ať už potřebujete archivovat tisíce zpráv, přejmenovat předměty nebo převést soubory e‑mailu EML, níže uvedené kroky pokrývají vše – od licencování po integraci s Maven a ukládání ve formátech MSG nebo EML.
@@ -176,11 +172,3 @@ A: Procházejte seznam cest k souborům, načtěte každou zprávu, aplikujte ú
 - [Jak uložit Exchange zprávy jako EML a MSG pomocí Aspose.Email pro Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Jak uložit MSG e‑maily pomocí Aspose.Email pro Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Převod EML na MSG s Aspose.Email pro Java – průvodce krok za krokem](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

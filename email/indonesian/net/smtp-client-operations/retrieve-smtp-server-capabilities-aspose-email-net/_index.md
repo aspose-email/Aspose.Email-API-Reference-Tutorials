@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email untuk .NET agar dapat terhubung dengan aman dan mengambil kemampuan server SMTP. Ikuti panduan langkah demi langkah ini untuk otomatisasi email yang efisien."
-"title": "Cara Mendapatkan Kemampuan Server SMTP Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mendapatkan Kemampuan Server SMTP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smtp-client-operations/retrieve-smtp-server-capabilities-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mendapatkan Kemampuan Server SMTP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -171,27 +166,23 @@ Siap untuk menyempurnakan aplikasi Anda? Cobalah menerapkan solusi ini hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana jika saya mengalami kesalahan batas waktu saat menghubungkan ke server SMTP?**
-   - Pastikan pengaturan jaringan mengizinkan koneksi keluar pada port yang ditentukan dan tidak ada batasan firewall.
-2. **Bisakah Aspose.Email untuk .NET digunakan dalam aplikasi komersial?**
-   - Ya, tetapi Anda harus membeli lisensi untuk penggunaan produksi setelah mengevaluasi dengan uji coba gratis.
-3. **Bagaimana cara menangani kesalahan validasi sertifikat SSL saat menghubungkan?**
-   - Pastikan tanggal dan waktu sistem Anda akurat, dan pertimbangkan untuk menerapkan logika validasi sertifikat khusus jika perlu.
-4. **Versi .NET Framework atau Core apa yang didukung Aspose.Email?**
-   - Aspose.Email untuk .NET mendukung berbagai versi .NET; lihat [dokumentasi](https://reference.aspose.com/email/net/) untuk mengetahui secara spesifik.
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Email untuk .NET?**
-   - Ya, Anda dapat mencari bantuan di [forum dukungan](https://forum.aspose.com/c/email/10).
+**Bagaimana jika saya mengalami kesalahan batas waktu saat menghubungkan ke server SMTP?**  
+Pastikan pengaturan jaringan mengizinkan koneksi keluar pada port yang ditentukan dan tidak ada batasan firewall.
+
+**Bisakah Aspose.Email untuk .NET digunakan dalam aplikasi komersial?**  
+Ya, tetapi Anda harus membeli lisensi untuk penggunaan produksi setelah mengevaluasi dengan uji coba gratis.
+
+**Bagaimana cara menangani kesalahan validasi sertifikat SSL saat menghubungkan?**  
+Pastikan tanggal dan waktu sistem Anda akurat, dan pertimbangkan untuk menerapkan logika validasi sertifikat khusus jika perlu.
+
+**Versi .NET Framework atau Core apa yang didukung Aspose.Email?**  
+Aspose.Email untuk .NET mendukung berbagai versi .NET; lihat [dokumentasi](https://reference.aspose.com/email/net/) untuk mengetahui secara spesifik.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Email untuk .NET?**  
+Ya, Anda dapat mencari bantuan di [forum dukungan](https://forum.aspose.com/c/email/10).
 
 ## Sumber daya
 
 - **Dokumentasi**:Jelajahi panduan lengkap dan referensi API di [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/).
 - **Unduh Aspose.Email untuk .NET**:Akses versi terbaru dari [Halaman Rilis](https://releases.aspose.com/email/net/).
 - **Beli Lisensi**: Dapatkan lisensi Anda melalui [Portal Pembelian Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

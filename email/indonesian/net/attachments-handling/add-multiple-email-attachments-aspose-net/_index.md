@@ -1,23 +1,16 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menambahkan beberapa lampiran ke email secara efisien dengan Aspose.Email untuk .NET. Panduan ini menawarkan petunjuk langkah demi langkah dan praktik terbaik."
-"title": "Cara Menambahkan Beberapa Lampiran Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Beberapa Lampiran Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Beberapa Lampiran Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
 
 Di dunia digital saat ini, mengirim email dengan lampiran merupakan tugas yang umum—baik itu berbagi dokumen, gambar, atau spreadsheet. Namun, melampirkan setiap file secara manual dapat merepotkan dan rawan kesalahan. Panduan lengkap ini akan menunjukkan kepada Anda cara menyederhanakan proses ini menggunakan Aspose.Email for .NET, pustaka canggih yang menyederhanakan penanganan email.
-
-**Kata kunci:** Aspose.Email .NET, menambahkan beberapa lampiran
 
 ### Apa yang Akan Anda Pelajari
 - Cara mengatur lingkungan Anda dengan Aspose.Email untuk .NET.
@@ -149,16 +142,21 @@ Jelajahi fitur Aspose.Email lainnya untuk lebih meningkatkan kemampuan penangana
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini pada proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani lampiran besar dengan Aspose.Email?**
-   - Pertimbangkan untuk menggunakan API streaming dan mengompres file sebelum melampirkan.
-2. **Bisakah Aspose.Email menangani format file yang berbeda?**
-   - Ya, ia mendukung berbagai jenis MIME untuk berbagai format file.
-3. **Apa saja kesalahan SMTP umum dengan Aspose.Email?**
-   - Masalah umum meliputi kegagalan autentikasi dan konfigurasi server yang salah.
-4. **Apakah ada batasan jumlah lampiran yang dapat saya tambahkan?**
-   - Batasannya bergantung pada penyedia email Anda, tetapi umumnya disarankan untuk tetap di bawah 20.
-5. **Bagaimana cara mengatasi kesalahan lampiran?**
-   - Pastikan jalur berkas sudah benar, periksa izin yang memadai, dan verifikasi pengaturan SMTP.
+
+**Bagaimana cara menangani lampiran besar dengan Aspose.Email?**  
+Pertimbangkan untuk menggunakan API streaming dan mengompres file sebelum melampirkan.
+
+**Bisakah Aspose.Email menangani format file yang berbeda?**  
+Ya, ia mendukung berbagai jenis MIME untuk berbagai format file.
+
+**Apa saja kesalahan SMTP umum dengan Aspose.Email?**  
+Masalah umum meliputi kegagalan autentikasi dan konfigurasi server yang salah.
+
+**Apakah ada batasan jumlah lampiran yang dapat saya tambahkan?**  
+Batasannya bergantung pada penyedia email Anda, tetapi umumnya disarankan untuk tetap di bawah 20.
+
+**Bagaimana cara mengatasi kesalahan lampiran?**  
+Pastikan jalur berkas sudah benar, periksa izin yang memadai, dan verifikasi pengaturan SMTP.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -167,11 +165,3 @@ Jelajahi fitur Aspose.Email lainnya untuk lebih meningkatkan kemampuan penangana
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

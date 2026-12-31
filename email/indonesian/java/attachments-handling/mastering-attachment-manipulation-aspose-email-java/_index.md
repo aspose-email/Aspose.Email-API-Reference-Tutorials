@@ -50,10 +50,6 @@ url: /id/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan & ganti lampiran MSG menggunakan Aspose.Email Java: panduan komprehensif
 
 Alur kerja email yang bergantung pada file Outlook *.MSG* sering memerlukan kontrol programatik atas lampiran yang disematkan. Baik Anda membangun layanan pengarsipan otomatis atau generator pesan yang berorientasi kepatuhan, **cara menyisipkan lampiran** dan **cara mengganti lampiran** adalah keterampilan penting. Tutorial ini menunjukkan, langkah demi langkah, cara menambahkan lampiran baru dan menukar yang sudah ada dengan Aspose.Email untuk Java, sambil menyoroti skenario dunia nyata, tips kinerja, dan jebakan umum.
@@ -280,19 +276,12 @@ Untuk memperdalam pemahaman, coba lampirkan format email berbeda dan tinjau [Dok
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-07  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Cara mengekstrak lampiran dari file msg menggunakan Aspose.Email untuk Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Otomatisasi Pembuatan Outlook MSG di Java dengan Aspose.Email: Panduan Lengkap](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Cara Memuat dan Mengurai File Outlook MSG Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

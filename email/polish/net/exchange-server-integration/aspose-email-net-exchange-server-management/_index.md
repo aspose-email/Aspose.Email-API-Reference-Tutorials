@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zarządzać listami dystrybucyjnymi serwera Exchange przy użyciu Aspose.Email .NET. Ten przewodnik obejmuje konfigurację połączenia, zarządzanie listami i techniki automatyzacji."
-"title": "Zarządzanie serwerem Exchange Server za pomocą Aspose.Email .NET&#58; Kompletny przewodnik po obsłudze list dystrybucyjnych"
+"title": "Zarządzanie serwerem Exchange Server za pomocą Aspose.Email .NET: Kompletny przewodnik po obsłudze list dystrybucyjnych"
 "url": "/pl/net/exchange-server-integration/aspose-email-net-exchange-server-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania serwerem Exchange za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -126,20 +121,21 @@ Optymalizacja wydajności może mieć kluczowe znaczenie przy zarządzaniu duż�
 Wykorzystując Aspose.Email .NET z klientem EWS, nauczyłeś się, jak skutecznie zarządzać listami dystrybucyjnymi na serwerze Exchange. Te umiejętności pozwalają Ci usprawnić procesy komunikacji w Twojej organizacji. Rozważ zbadanie dalszych integracji lub automatyzację dodatkowych zadań związanych z pocztą e-mail!
 
 ## Sekcja FAQ
-**P1: Jak rozwiązywać problemy z połączeniem z serwerem Exchange?**
-- Sprawdź poprawność danych uwierzytelniających i adresów URL oraz sprawdź łączność sieciową.
 
-**P2: Czy Aspose.Email może zarządzać innymi aspektami serwera Exchange?**
-- Tak, obsługuje różne operacje, takie jak zarządzanie wiadomościami i dostęp do kalendarza.
+**P1: Jak rozwiązywać problemy z połączeniem z serwerem Exchange?**  
+Sprawdź poprawność danych uwierzytelniających i adresów URL oraz sprawdź łączność sieciową.
 
-**P3: Czy możliwe jest zintegrowanie tego rozwiązania z aplikacjami innych firm?**
-- Oczywiście, pod warunkiem, że będą mogły komunikować się poprzez API i usługi sieciowe.
+**P2: Czy Aspose.Email może zarządzać innymi aspektami serwera Exchange?**  
+Tak, obsługuje różne operacje, takie jak zarządzanie wiadomościami i dostęp do kalendarza.
 
-**P4: Jakie są ograniczenia bezpłatnej licencji próbnej?**
-- Bezpłatne wersje próbne mogą mieć ograniczenia funkcji lub limity użytkowania.
+**P3: Czy możliwe jest zintegrowanie tego rozwiązania z aplikacjami innych firm?**  
+Oczywiście, pod warunkiem, że będą mogły komunikować się poprzez API i usługi sieciowe.
 
-**P5: Jak efektywnie obsługiwać duże listy dystrybucyjne?**
-- Wprowadź paginację i przetwarzanie wsadowe, aby lepiej zarządzać zasobami.
+**P4: Jakie są ograniczenia bezpłatnej licencji próbnej?**  
+Bezpłatne wersje próbne mogą mieć ograniczenia funkcji lub limity użytkowania.
+
+**P5: Jak efektywnie obsługiwać duże listy dystrybucyjne?**  
+Wprowadź paginację i przetwarzanie wsadowe, aby lepiej zarządzać zasobami.
 
 ## Zasoby
 Dalsze informacje i narzędzia znajdziesz pod poniższymi linkami:
@@ -151,11 +147,3 @@ Dalsze informacje i narzędzia znajdziesz pod poniższymi linkami:
 - **Forum wsparcia**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Zapoznaj się z tymi zasobami, aby lepiej zrozumieć i zastosować Aspose.Email .NET w zarządzaniu listami dystrybucyjnymi programu Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

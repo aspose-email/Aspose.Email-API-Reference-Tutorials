@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 첨부 파일 또는 내장 메시지 감지 - C# 가이드
-
 
 ## 첨부 파일 또는 내장 메시지 감지 소개 - C# 가이드
 
@@ -114,11 +107,3 @@ Aspose.Releases에서 Aspose.Email for .NET 라이브러리를 다운로드할 �
 ### 첨부 파일과 내장된 메시지의 처리를 사용자 정의할 수 있나요?
 
 물론입니다. 특정 애플리케이션의 요구에 맞게 첨부 파일 및 내장 메시지 처리를 맞춤 설정할 수 있습니다. Aspose.Email은 이러한 목적을 위해 유연한 API를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

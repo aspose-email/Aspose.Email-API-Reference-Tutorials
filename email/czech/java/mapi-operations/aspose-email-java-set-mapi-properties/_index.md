@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení více vlastností MAPI v Javě pomocí Aspose.Email: Komplexní průvodce
 
 ## Zavedení
@@ -294,11 +289,3 @@ Tato část popisuje nastavení a ověřování více vlastností ve zprávách 
 ## Závěr
 
 Tato příručka poskytla komplexní přístup ke správě více vlastností ve zprávách MAPI pomocí Aspose.Email pro Javu. Dodržováním těchto kroků můžete efektivně ukládat a spravovat různé datové typy ve svých aplikacích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

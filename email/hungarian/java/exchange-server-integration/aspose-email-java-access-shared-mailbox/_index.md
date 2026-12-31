@@ -76,11 +76,6 @@ url: /hu/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Megosztott postafiók Java elérése az Aspose.Email segítségével – Útmutató
 
 ## Bevezetés
@@ -248,15 +243,6 @@ A: Tegyél fel kérdéseket a hivatalos [Aspose forum](https://forum.aspose.com/
 - [Hogyan csatlakozzunk Exchange szerverhez az Aspose.Email Java-ban: Lépésről lépésre útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hogyan hozzunk létre egy EWSClient példányt az Aspose.Email for Java használatával: Exchange Server integrációs útmutató](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Hatékony csatlakozás és Exchange üzenetek listázása az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

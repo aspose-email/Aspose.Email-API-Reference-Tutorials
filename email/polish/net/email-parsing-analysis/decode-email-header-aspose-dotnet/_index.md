@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dekodować wartości nagłówka wiadomości e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -190,11 +185,3 @@ Sprawdź `null` zwraca z `GetDecodedValue` i w razie potrzeby wdrożyć logikę 
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu przewodnikowi jesteś teraz przygotowany do podjęcia wyzwań dekodowania nagłówków wiadomości e-mail w aplikacjach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

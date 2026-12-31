@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een nieuw e-mailbericht construeren in C#
-
 
 Wilt u uw C#-applicatie uitbreiden met de mogelijkheid om e-mails programmatisch te versturen? Met de kracht van Aspose.Email voor .NET kunt u e-mailfunctionaliteit naadloos integreren in uw applicatie. In deze stapsgewijze handleiding leiden we u door het proces van het samenstellen van een nieuw e-mailbericht met Aspose.Email voor .NET, compleet met broncodevoorbeelden.
 
@@ -131,11 +124,3 @@ Gefeliciteerd! Je hebt succesvol geleerd hoe je een nieuw e-mailbericht kunt mak
    Uitgebreide documentatie en codevoorbeelden vindt u op de [Aspose.Email API-referentie](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan lampiran email dengan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penambahan beberapa lampiran, dan penyimpanan email secara efisien."
-"title": "Otomatiskan Lampiran Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Otomatiskan Lampiran Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Lampiran Email dengan Aspose.Email untuk .NET
 ## Cara Menambahkan Beberapa Lampiran ke Email Menggunakan Aspose.Email untuk .NET
 ### Perkenalan
@@ -147,11 +142,3 @@ J: Batas praktis bergantung pada lingkungan Anda, tetapi umumnya disarankan untu
 - **Uji Coba Gratis**: [Unduh Versi Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

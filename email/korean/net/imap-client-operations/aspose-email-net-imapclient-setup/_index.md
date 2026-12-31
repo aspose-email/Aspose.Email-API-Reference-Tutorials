@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email을 사용하여 ImapClient를 구성하는 방법: 단계별 가이드
 
 ## 소개
@@ -160,20 +155,20 @@ Aspose.Email을 통합하여 애플리케이션을 어떻게 향상시킬 수 �
 
 ## FAQ 섹션
 
-1. **내 프로젝트에 Aspose.Email을 어떻게 설치하나요?**
-   - 이전에 설명한 대로 .NET CLI, 패키지 관리자 또는 NuGet UI를 사용합니다.
+**내 프로젝트에 Aspose.Email을 어떻게 설치하나요?**  
+이전에 설명한 대로 .NET CLI, 패키지 관리자 또는 NuGet UI를 사용합니다.
 
-2. **이 설정을 모든 이메일 서버에서 사용할 수 있나요?**
-   - 네, 하지만 보안 연결을 위해 서버가 포트 993에서 SSL을 지원하는지 확인하세요.
+**이 설정을 모든 이메일 서버에서 사용할 수 있나요?**  
+네, 하지만 보안 연결을 위해 서버가 포트 993에서 SSL을 지원하는지 확인하세요.
 
-3. **다중 연결 모드란 무엇인가요?**
-   - 대량 작업 시 성능을 향상시켜 주는, 동시에 여러 개의 IMAP 연결을 허용하는 구성입니다.
+**다중 연결 모드란 무엇인가요?**  
+대량 작업 시 성능을 향상시켜 주는, 동시에 여러 개의 IMAP 연결을 허용하는 구성입니다.
 
-4. **연결 오류를 어떻게 처리하나요?**
-   - 문제를 효과적으로 해결하기 위해 try-catch 블록을 구현하고 자세한 오류 메시지를 기록합니다.
+**연결 오류를 어떻게 처리하나요?**  
+문제를 효과적으로 해결하기 위해 try-catch 블록을 구현하고 자세한 오류 메시지를 기록합니다.
 
-5. **Aspose.Email은 상업용 애플리케이션에 적합합니까?**
-   - 네, 하지만 장기간 사용하려면 적절한 라이선스가 있는지 확인하세요.
+**Aspose.Email은 상업용 애플리케이션에 적합합니까?**  
+네, 하지만 장기간 사용하려면 적절한 라이선스가 있는지 확인하세요.
 
 더 많은 것을 탐색하세요 [Aspose의 무료 체험판](https://releases.aspose.com/email/net/) 또는 얻을 [임시 면허](https://purchase.aspose.com/temporary-license/). 질문이 있으시면 해당 사이트를 방문하세요. [지원 포럼](https://forum.aspose.com/c/email/10).
 
@@ -185,11 +180,3 @@ Aspose.Email을 통합하여 애플리케이션을 어떻게 향상시킬 수 �
 - **무료 체험**: 무료 체험판으로 여정을 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/email/net/)
 
 이 단계를 구현하면 Aspose.Email을 사용하여 .NET 애플리케이션에서 이메일을 관리할 수 있는 탄탄한 기반을 마련할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

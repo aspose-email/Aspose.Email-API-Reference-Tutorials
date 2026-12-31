@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memperbarui kontak di server Exchange menggunakan Aspose.Email untuk Java. Panduan ini mencakup cara menghubungkan, mengambil, dan mengubah detail kontak dengan mudah."
-"title": "Master Aspose.Email untuk Java&#58; Memperbarui Kontak Exchange Server Secara Efisien"
+"title": "Master Aspose.Email untuk Java: Memperbarui Kontak Exchange Server Secara Efisien"
 "url": "/id/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email untuk Java: Perbarui Kontak Exchange Server Secara Efisien
 
 Apakah Anda ingin mengelola kontak server Exchange organisasi Anda dengan lebih efisien? Temukan bagaimana Aspose.Email untuk Java menyederhanakan interaksi dengan Microsoft Exchange Web Services (EWS). Panduan lengkap ini akan memandu Anda untuk terhubung ke server Exchange, mengambil, dan memperbarui detail kontak dengan mudah. Di akhir tutorial ini, Anda akan mahir mengelola kontak Exchange menggunakan Aspose.Email dalam aplikasi Java Anda.
@@ -151,11 +146,3 @@ A5: Waspadai batasan kecepatan yang diberlakukan oleh server Exchange dan tangan
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menguasai manajemen kontak dengan Aspose.Email untuk Java hari ini, dan revolusikan cara organisasi Anda menangani interaksi server Exchange!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

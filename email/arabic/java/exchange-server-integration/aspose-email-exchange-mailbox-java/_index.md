@@ -57,11 +57,6 @@ url: /ar/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى صناديق بريد Exchange في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -268,21 +263,12 @@ public class FetchMessageDetails {
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-03  
+**تم الاختبار مع:** Aspose.Email for Java 24.9  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 
 - [كيفية إنشاء مثيل EWSClient باستخدام Aspose.Email لـ Java: دليل دمج خادم Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [كيفية الاتصال بخادم Exchange باستخدام Aspose.Email في Java: دليل خطوة بخطوة](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [كيفية الوصول إلى صناديق البريد المشتركة باستخدام Aspose.Email لـ Java: دليل شامل](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

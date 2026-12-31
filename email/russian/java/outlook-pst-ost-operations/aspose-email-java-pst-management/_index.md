@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать Aspose.Email Java: создание и управление файлами PST
 
 ## Введение
@@ -208,11 +203,3 @@ A: Распространенные проблемы включают непра
 - **Документация**: [Справочник по Java Aspose.Email](https://reference.aspose.com/email/java/)
 - **Загрузить Aspose.Email для Java**: [Страница релизов](https://releases.aspose.com/email/java/)
 - **Покупка или пробная лицензия**: [Покупка Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 EML, HTML, MHTML 및 MSG 파일을 로드하는 방법
 
 ## 소개
@@ -161,17 +156,20 @@ Aspose.Email을 데이터베이스나 CRM 시스템 등의 다른 엔터프라�
 
 ## FAQ 섹션
 
-1. **Aspose.Email은 어떤 파일 형식을 지원하나요?**
-   - EML, HTML, MHTML, MSG 등을 지원합니다.
-   
-2. **무료 평가판 라이센스를 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 요청하려면.
-3. **Aspose.Email을 상업용으로 사용할 수 있나요?**
-   - 네, 라이선스를 구매한 후에는 상업적 목적으로 사용할 수 있습니다.
-4. **이메일을 로딩할 때 흔히 발생하는 문제는 무엇인가요?**
-   - 잘못된 파일 경로나 종속성 누락으로 인해 문제가 발생하는 경우가 많습니다.
-5. **Aspose.Email을 다른 시스템과 통합하려면 어떻게 해야 하나요?**
-   - 광범위한 API를 활용해 다양한 플랫폼 간에 데이터를 연결하고 교환하세요.
+**Aspose.Email은 어떤 파일 형식을 지원하나요?**  
+EML, HTML, MHTML, MSG 등을 지원합니다.
+
+**무료 평가판 라이센스를 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 요청하려면.
+
+**Aspose.Email을 상업용으로 사용할 수 있나요?**  
+네, 라이선스를 구매한 후에는 상업적 목적으로 사용할 수 있습니다.
+
+**이메일을 로딩할 때 흔히 발생하는 문제는 무엇인가요?**  
+잘못된 파일 경로나 종속성 누락으로 인해 문제가 발생하는 경우가 많습니다.
+
+**Aspose.Email을 다른 시스템과 통합하려면 어떻게 해야 하나요?**  
+광범위한 API를 활용해 다양한 플랫폼 간에 데이터를 연결하고 교환하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Aspose.Email을 데이터베이스나 CRM 시스템 등의 다른 엔터프라�
 - [무료 체험 정보](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

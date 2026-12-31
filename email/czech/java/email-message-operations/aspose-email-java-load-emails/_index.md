@@ -45,11 +45,6 @@ url: /cs/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahování hlaviček e‑mailů načítáním EML pomocí Aspose.Email pro Java
 
 ## Úvod
@@ -264,17 +259,8 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **Testováno s:** Aspose.Email pro Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Načíst a zobrazit e‑maily EML efektivně s Aspose.Email pro Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Mistrovství v zpracování e‑mailů v Javě: Načíst soubory EML s Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [Převod EML na MSG pomocí Aspose.Email pro Java – Kompletní průvodce](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

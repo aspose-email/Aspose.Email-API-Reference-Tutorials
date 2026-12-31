@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中实现和管理重复的 MAPI 任务
 
 ## 介绍
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2.保存任务**
 接下来，使用 `Save` 方法：
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### 向 MAPI 任务添加每日重复
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. 重复保存任务**
 像基本任务一样保存它：
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### 向 MAPI 任务添加每周重复
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2.保存任务**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### 向 MAPI 任务添加每月重复
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2.保存任务**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### 为 MAPI 任务添加年度重复
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2.保存任务**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## 实际应用
@@ -218,11 +218,3 @@ task.Recurrence = yearlyRecurrence;
 ### 后续步骤
 - 尝试不同的重复配置。
 - 探索 Aspose.Email 的详细文档以了解更多高级功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Tugas Exchange Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -149,20 +144,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan menyimpan 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan .NET CLI, Manajer Paket, atau UI NuGet untuk menambahkannya ke proyek Anda.
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan .NET CLI, Manajer Paket, atau UI NuGet untuk menambahkannya ke proyek Anda.
 
-2. **Apa itu lisensi sementara?**
-   - Lisensi sementara memungkinkan akses penuh ke fitur tanpa pembelian, ideal untuk evaluasi.
+**Apa itu lisensi sementara?**  
+Lisensi sementara memungkinkan akses penuh ke fitur tanpa pembelian, ideal untuk evaluasi.
 
-3. **Dapatkah saya menggunakan Aspose.Email dalam proyek komersial?**
-   - Ya, tetapi Anda harus memperoleh lisensi yang sesuai dari Aspose.
+**Dapatkah saya menggunakan Aspose.Email dalam proyek komersial?**  
+Ya, tetapi Anda harus memperoleh lisensi yang sesuai dari Aspose.
 
-4. **Bagaimana cara menyimpan tugas sebagai file .msg?**
-   - Gunakan `Save` metode dengan jalur berkas yang valid pada sistem Anda.
+**Bagaimana cara menyimpan tugas sebagai file .msg?**  
+Gunakan `Save` metode dengan jalur berkas yang valid pada sistem Anda.
 
-5. **Apa saja masalah umum saat menggunakan Aspose.Email?**
-   - Periksa lisensi yang benar, pastikan ada jalur untuk menyimpan file, dan verifikasi kompatibilitas API.
+**Apa saja masalah umum saat menggunakan Aspose.Email?**  
+Periksa lisensi yang benar, pastikan ada jalur untuk menyimpan file, dan verifikasi kompatibilitas API.
 
 ## Sumber daya
 
@@ -172,11 +167,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan menyimpan 
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

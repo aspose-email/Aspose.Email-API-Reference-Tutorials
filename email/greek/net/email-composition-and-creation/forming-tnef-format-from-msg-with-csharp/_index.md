@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχηματισμός μορφής TNEF από MSG με C#
-
 
 ##  Εισαγωγή στη μορφή TNEF και στα αρχεία MSG
 
@@ -110,11 +103,3 @@ catch (Exception ex)
 ### Πού μπορώ να μάθω περισσότερα για το Aspose.Email για .NET;
 
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και πόρους για το Aspose.Email for .NET στη διεύθυνση [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Αυτή η τεκμηρίωση θα σας βοηθήσει να εξερευνήσετε τις λειτουργίες και τις δυνατότητες της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

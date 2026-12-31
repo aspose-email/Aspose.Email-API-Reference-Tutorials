@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách phân loại hiệu quả các tệp đính kèm email thành nội tuyến hoặc thông thường bằng Aspose.Email .NET. Nâng cao kỹ năng quản lý email của bạn với hướng dẫn chi tiết này."
-"title": "Phân loại tệp đính kèm email với Aspose.Email .NET&#58; Xác định tệp đính kèm nội tuyến và thông thường"
+"title": "Phân loại tệp đính kèm email với Aspose.Email .NET: Xác định tệp đính kèm nội tuyến và thông thường"
 "url": "/vi/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phân loại tệp đính kèm email bằng Aspose.Email .NET: Xác định tệp đính kèm nội tuyến và thông thường
 
 ## Giới thiệu
@@ -133,11 +128,21 @@ Xin chúc mừng! Bạn đã học thành công cách xác định và phân lo�
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu sâu hơn các tính năng khác do Aspose.Email cung cấp hoặc khám phá thêm các khả năng tích hợp với các hệ thống khác để tận dụng tối đa khả năng của nó.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa tệp đính kèm nội tuyến và tệp đính kèm thông thường là gì?**  Tệp đính kèm nội tuyến được nhúng vào nội dung email (ví dụ: hình ảnh trong email HTML), trong khi tệp đính kèm thông thường là các tệp riêng biệt được đính kèm vào email.
-2. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả bằng Aspose.Email?** Hãy cân nhắc xử lý email theo từng đợt và sử dụng các hoạt động không đồng bộ khi có thể.
-3. **Aspose.Email có thể hoạt động với các định dạng email khác ngoài MSG không?** Có, Aspose.Email hỗ trợ nhiều định dạng email khác nhau bao gồm EML, MBOX, v.v.
-4. **Tôi phải làm sao nếu gặp lỗi khi tải tin nhắn?** Đảm bảo đường dẫn tệp là chính xác và bạn có quyền thích hợp để truy cập tệp.
-5. **Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ khi làm việc với các tệp đính kèm lớn?** Xử lý các đối tượng một cách thích hợp và sử dụng các kỹ thuật phát trực tuyến để xử lý dữ liệu lớn.
+
+**Sự khác biệt giữa tệp đính kèm nội tuyến và tệp đính kèm thông thường là gì?**  
+Tệp đính kèm nội tuyến được nhúng vào nội dung email (ví dụ: hình ảnh trong email HTML), trong khi tệp đính kèm thông thường là các tệp riêng biệt được đính kèm vào email.
+
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả bằng Aspose.Email?**  
+Hãy cân nhắc xử lý email theo từng đợt và sử dụng các hoạt động không đồng bộ khi có thể.
+
+**Aspose.Email có thể hoạt động với các định dạng email khác ngoài MSG không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng email khác nhau bao gồm EML, MBOX, v.v.
+
+**Tôi phải làm sao nếu gặp lỗi khi tải tin nhắn?**  
+Đảm bảo đường dẫn tệp là chính xác và bạn có quyền thích hợp để truy cập tệp.
+
+**Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ khi làm việc với các tệp đính kèm lớn?**  
+Xử lý các đối tượng một cách thích hợp và sử dụng các kỹ thuật phát trực tuyến để xử lý dữ liệu lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ Xin chúc mừng! Bạn đã học thành công cách xác định và phân lo�
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

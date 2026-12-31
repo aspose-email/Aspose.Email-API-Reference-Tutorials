@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie tworzyć i zarządzać zadaniami MAPI z miesięczną rekurencją przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje instalację, tworzenie zadań i konfigurowanie wzorców rekurencji."
-"title": "Zadania MAPI z miesięczną powtarzalnością przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zadania MAPI z miesięczną powtarzalnością przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/mapi-operations/master-mapi-tasks-monthly-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zadania MAPI z miesięczną powtarzalnością przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -162,11 +157,3 @@ A5: Możesz uzyskać dostęp do forów społecznościowych i profesjonalnego wsp
 - **Zakup:** [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

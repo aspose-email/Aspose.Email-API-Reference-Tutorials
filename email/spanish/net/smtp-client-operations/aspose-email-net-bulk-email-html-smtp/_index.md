@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear y enviar correos electrónicos masivos personalizados mediante programación con Aspose.Email para .NET. Optimice sus campañas de correo electrónico con la integración de HTML y SMTP."
-"title": "Domine la creación y el envío masivo de correos electrónicos con Aspose.Email para .NET&#58; integración HTML y SMTP"
+"title": "Domine la creación y el envío masivo de correos electrónicos con Aspose.Email para .NET: integración HTML y SMTP"
 "url": "/es/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la creación de correos electrónicos masivos con Aspose.Email para .NET: Integración HTML y SMTP
 
 ## Introducción
@@ -163,16 +158,20 @@ Siguiendo esta guía, has aprendido a usar Aspose.Email para .NET de forma efici
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores crear, manipular y enviar correos electrónicos mediante programación.
-2. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, comience con una licencia temporal de [El sitio de Aspose](https://purchase.aspose.com/temporary-license/).
-3. **¿Cómo personalizo el cuerpo HTML de un correo electrónico?**
-   - Utilice marcadores de posición dentro de su contenido HTML y combínelos dinámicamente utilizando el motor de plantillas de Aspose.Email.
-4. **¿Cuáles son los errores SMTP más comunes y cómo puedo solucionarlos?**
-   - Los problemas suelen incluir credenciales o configuraciones de servidor incorrectas. Asegúrese de que todas las configuraciones sean correctas y consulte [Guías de solución de problemas de SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **¿Es posible enviar correos electrónicos de forma asincrónica?**
-   - Sí, implemente patrones asincrónicos para un mejor rendimiento durante las operaciones de correo electrónico masivo.
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca que permite a los desarrolladores crear, manipular y enviar correos electrónicos mediante programación.
+
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, comience con una licencia temporal de [El sitio de Aspose](https://purchase.aspose.com/temporary-license/).
+
+**¿Cómo personalizo el cuerpo HTML de un correo electrónico?**  
+Utilice marcadores de posición dentro de su contenido HTML y combínelos dinámicamente utilizando el motor de plantillas de Aspose.Email.
+
+**¿Cuáles son los errores SMTP más comunes y cómo puedo solucionarlos?**  
+Los problemas suelen incluir credenciales o configuraciones de servidor incorrectas. Asegúrese de que todas las configuraciones sean correctas y consulte [Guías de solución de problemas de SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**¿Es posible enviar correos electrónicos de forma asincrónica?**  
+Sí, implemente patrones asincrónicos para un mejor rendimiento durante las operaciones de correo electrónico masivo.
 
 ## Recursos
 
@@ -182,11 +181,3 @@ Siguiendo esta guía, has aprendido a usar Aspose.Email para .NET de forma efici
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

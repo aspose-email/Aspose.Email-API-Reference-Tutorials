@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lire les fichiers OST avec Aspose.Email pour .NET : Guide complet du développeur
 
 ## Introduction
@@ -140,20 +135,20 @@ Dans ce guide, nous avons abordé la configuration et l'utilisation d'Aspose.Ema
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Email pour .NET dans mon projet ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme décrit précédemment pour l’ajouter à votre projet.
+**Comment installer Aspose.Email pour .NET dans mon projet ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme décrit précédemment pour l’ajouter à votre projet.
 
-2. **Puis-je utiliser Aspose.Email pour .NET avec d'autres formats de fichiers en plus d'OST ?**
-   - Oui, Aspose.Email prend en charge une large gamme de formats de courrier électronique et de stockage de données, notamment PST et MSG.
+**Puis-je utiliser Aspose.Email pour .NET avec d'autres formats de fichiers en plus d'OST ?**  
+Oui, Aspose.Email prend en charge une large gamme de formats de courrier électronique et de stockage de données, notamment PST et MSG.
 
-3. **Que dois-je faire si mon application plante lors de la lecture de fichiers OST volumineux ?**
-   - Assurez une bonne gestion de la mémoire en supprimant correctement les objets et envisagez le traitement en morceaux plus petits.
+**Que dois-je faire si mon application plante lors de la lecture de fichiers OST volumineux ?**  
+Assurez une bonne gestion de la mémoire en supprimant correctement les objets et envisagez le traitement en morceaux plus petits.
 
-4. **Existe-t-il un support pour les opérations asynchrones avec Aspose.Email ?**
-   - Oui, Aspose.Email propose des méthodes asynchrones pour améliorer les performances.
+**Existe-t-il un support pour les opérations asynchrones avec Aspose.Email ?**  
+Oui, Aspose.Email propose des méthodes asynchrones pour améliorer les performances.
 
-5. **Où puis-je trouver plus d'informations sur la résolution des problèmes avec Aspose.Email ?**
-   - Visitez le [Forums Aspose](https://forum.aspose.com/c/email/10) pour le soutien communautaire et officiel.
+**Où puis-je trouver plus d'informations sur la résolution des problèmes avec Aspose.Email ?**  
+Visitez le [Forums Aspose](https://forum.aspose.com/c/email/10) pour le soutien communautaire et officiel.
 
 ## Ressources
 - **Documentation:** [Référence de l'API .NET de messagerie Aspose](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ Dans ce guide, nous avons abordé la configuration et l'utilisation d'Aspose.Ema
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Ce guide devrait vous donner les connaissances nécessaires pour commencer à travailler avec des fichiers OST avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ανάκτηση Κύριας Ηλεκτρονικής Διεύθυνσης με το Aspose.Email Java: Χρήση Αριθμών Ακολουθίας και Μοναδικών URI
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ for (int i = 1; i < iMessageCount; i++) {
 2. **Μετεγκατάσταση Δεδομένων**Μεταφέρετε email μεταξύ διακομιστών ή πλατφορμών, διατηρώντας τη δομή και τα μεταδεδομένα τους.
 3. **Συστήματα φιλτραρίσματος ανεπιθύμητης αλληλογραφίας**Προεπεξεργαστείτε τα email για να εντοπίσετε και να φιλτράρετε τα ανεπιθύμητα μηνύματα πριν φτάσουν στους χρήστες.
 4. **Αυτοματοποίηση Υποστήριξης Πελατών**Εξαγωγή απαραίτητων δεδομένων από email για βελτιστοποιημένες διαδικασίες υποστήριξης πελατών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

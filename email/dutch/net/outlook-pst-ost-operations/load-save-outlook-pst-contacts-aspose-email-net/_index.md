@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Outlook PST-contacten efficiënt kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt het laden, extraheren en opslaan van contactgegevens in vCard-formaat."
-"title": "Hoe u Outlook PST-contacten kunt laden en opslaan met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u Outlook PST-contacten kunt laden en opslaan met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST-contacten laden en opslaan met Aspose.Email voor .NET
 
 ## Invoering
@@ -168,20 +163,20 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Experimenteer met ver
 
 ## FAQ-sectie
 
-1. **Kan ik PST-bestanden laden vanuit cloudopslag?**
-   - Ja, u moet aanvullende stappen doorlopen om het bestand lokaal te downloaden voordat u het kunt laden.
+**Kan ik PST-bestanden laden vanuit cloudopslag?**  
+Ja, u moet aanvullende stappen doorlopen om het bestand lokaal te downloaden voordat u het kunt laden.
 
-2. **Wat als mijn PST-bestand versleuteld is?**
-   - Zorg ervoor dat u het juiste wachtwoord hebt ingesteld wanneer u het PST-bestand opent met Aspose.Email.
+**Wat als mijn PST-bestand versleuteld is?**  
+Zorg ervoor dat u het juiste wachtwoord hebt ingesteld wanneer u het PST-bestand opent met Aspose.Email.
 
-3. **Hoe kan ik grote PST-bestanden verwerken zonder dat het geheugen vol raakt?**
-   - Overweeg om contacten in kleinere hoeveelheden te verwerken en voorwerpen zo snel mogelijk weg te gooien.
+**Hoe kan ik grote PST-bestanden verwerken zonder dat het geheugen vol raakt?**  
+Overweeg om contacten in kleinere hoeveelheden te verwerken en voorwerpen zo snel mogelijk weg te gooien.
 
-4. **Kan deze methode worden gebruikt met oudere versies van Outlook?**
-   - Ja, zolang het PST-formaat door deze versies wordt ondersteund.
+**Kan deze methode worden gebruikt met oudere versies van Outlook?**  
+Ja, zolang het PST-formaat door deze versies wordt ondersteund.
 
-5. **Welke fouten kan ik vaak tegenkomen?**
-   - Ontbrekende mappen of onjuiste bestandspaden kunnen tot uitzonderingen leiden. Zorg ervoor dat uw directorystructuren correct zijn.
+**Welke fouten kan ik vaak tegenkomen?**  
+Ontbrekende mappen of onjuiste bestandspaden kunnen tot uitzonderingen leiden. Zorg ervoor dat uw directorystructuren correct zijn.
 
 ## Bronnen
 
@@ -193,11 +188,3 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Experimenteer met ver
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Deze tutorial dient als uw toegangspoort tot efficiënt e-mailcontactbeheer met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

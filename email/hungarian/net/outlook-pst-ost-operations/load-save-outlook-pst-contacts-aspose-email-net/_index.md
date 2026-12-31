@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST-névjegyek betöltése és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -168,20 +163,20 @@ Készen állsz, hogy újonnan megszerzett készségeidet a gyakorlatban is alkal
 
 ## GYIK szekció
 
-1. **Betölthetek PST fájlokat felhőalapú tárhelyről?**
-   - Igen, további lépésekre lesz szükség a fájl helyi letöltéséhez a betöltés előtt.
+**Betölthetek PST fájlokat felhőalapú tárhelyről?**  
+Igen, további lépésekre lesz szükség a fájl helyi letöltéséhez a betöltés előtt.
 
-2. **Mi van, ha a PST fájlom titkosítva van?**
-   - Győződjön meg arról, hogy a helyes jelszó van beállítva, amikor az Aspose.Email segítségével éri el a PST fájlt.
+**Mi van, ha a PST fájlom titkosítva van?**  
+Győződjön meg arról, hogy a helyes jelszó van beállítva, amikor az Aspose.Email segítségével éri el a PST fájlt.
 
-3. **Hogyan kezelhetek nagy PST fájlokat anélkül, hogy elfogyna a memória?**
-   - Fontolja meg a kontaktlencsék kisebb tételekben történő feldolgozását és a tárgyak azonnali megsemmisítését.
+**Hogyan kezelhetek nagy PST fájlokat anélkül, hogy elfogyna a memória?**  
+Fontolja meg a kontaktlencsék kisebb tételekben történő feldolgozását és a tárgyak azonnali megsemmisítését.
 
-4. **Használható ez a módszer az Outlook régebbi verzióival?**
-   - Igen, amennyiben a PST formátumot támogatják ezek a verziók.
+**Használható ez a módszer az Outlook régebbi verzióival?**  
+Igen, amennyiben a PST formátumot támogatják ezek a verziók.
 
-5. **Milyen gyakori hibákkal találkozhatok?**
-   - Hiányzó mappák vagy helytelen fájlelérési utak kivételekhez vezethetnek; győződjön meg arról, hogy a könyvtárszerkezet pontos.
+**Milyen gyakori hibákkal találkozhatok?**  
+Hiányzó mappák vagy helytelen fájlelérési utak kivételekhez vezethetnek; győződjön meg arról, hogy a könyvtárszerkezet pontos.
 
 ## Erőforrás
 
@@ -193,11 +188,3 @@ Készen állsz, hogy újonnan megszerzett készségeidet a gyakorlatban is alkal
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ez az oktatóanyag az Aspose.Email for .NET hatékony e-mail-kapcsolatkezelésének kapujaként szolgál. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

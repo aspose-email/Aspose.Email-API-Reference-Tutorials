@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективная обработка и анализ электронной почты с Aspose.Email для .NET
-
 
 ## Введение
 
@@ -51,11 +44,3 @@
 Научитесь без усилий преобразовывать содержимое HTML-электронной почты в обычный текст с помощью Aspose.Email для .NET. Подробное руководство и код. Изучите сейчас!
 ### [Сохранение исходных границ с использованием кода C#](./preserving-original-boundaries-using-csharp-code/)
 Узнайте, как сохранить исходные границы вложений электронной почты с помощью C# и Aspose.Email для .NET. Пошаговое руководство с исходным кодом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbessern Sie die Kommunikation mit E-Mail-Benachrichtigungen und Tracking
-
 
 ## Einführung
 
@@ -35,11 +28,3 @@ Erfahren Sie, wie Sie E-Mail-Benachrichtigungen in C# mit Aspose.Email für .NET
 Erfahren Sie, wie Sie mit C#-Code mithilfe von Aspose.Email für .NET E-Mail-Lesebestätigungen anfordern und so die Kommunikationsverfolgung verbessern.
 ### [Verfolgen des Konvertierungsfortschritts von E-Mail-Dokumenten mit C#-Code](./tracking-email-document-conversion-progress-with-csharp-code/)
 Erfahren Sie, wie Sie E-Mail-Benachrichtigungen und -Tracking mit Aspose.Email für .NET implementieren. Schritt-für-Schritt-Anleitung mit Codebeispielen. Verbessern Sie noch heute Ihre E-Mail-Kommunikation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

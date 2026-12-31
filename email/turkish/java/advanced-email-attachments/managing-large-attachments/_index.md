@@ -51,10 +51,6 @@ url: /tr/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Büyük e-posta eklerini Aspose.Email ile nasıl gönderilir
 
 Bu öğreticide, Java için Aspose.Email kullanarak **büyük e-posta eklerini göndermeyi** öğreneceksiniz ve tipik e-posta ek boyutu sınırları içinde kalacaksınız. Ek nesnelerini nasıl oluşturacağınızı, büyük dosyaları belleği tüketmeden akıtacağınızı ve alınan ekleri güvenli bir şekilde indireceğinizi göreceksiniz. Sonunda **2 GB**'a kadar dosyaları işleyebilecek, **%70'e kadar** sıkıştırabilecek ve uygulamalarınızın yanıt vermesini sağlayabileceksiniz.
@@ -227,10 +223,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

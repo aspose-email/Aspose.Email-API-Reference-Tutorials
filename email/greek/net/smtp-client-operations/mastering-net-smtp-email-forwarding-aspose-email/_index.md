@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προωθήσετε ηλεκτρονικά μηνύματα μέσω προγραμματισμού στο .NET χρησιμοποιώντας το Aspose.Email SmtpClient
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ using (SmtpClient client = new SmtpClient(host, smtpPort, username, password, Se
 - **Δωρεάν δοκιμή:** [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ υποστήριξης ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

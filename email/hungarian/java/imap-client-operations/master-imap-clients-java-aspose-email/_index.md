@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliensek elsajátítása Java nyelven az Aspose.Email segítségével
 
 ## Bevezetés
@@ -198,19 +193,11 @@ Készen állsz arra, hogy a Java e-mail automatizálásodat a következő szintr
 
 ## GYIK szekció
 
-1. **Hogyan állíthatom be az Aspose.Emailt egy nem Maven projektben?**
-   A JAR fájlokat manuálisan letöltheted az Aspose weboldaláról, és hozzáadhatod őket a projekted építési útvonalához.
+**Hogyan állíthatom be az Aspose.Emailt egy nem Maven projektben?**  
+A JAR fájlokat manuálisan letöltheted az Aspose weboldaláról, és hozzáadhatod őket a projekted építési útvonalához.
 
-2. **Mi van, ha az IMAP-kiszolgálóm nem a 993-as portot használja?**
-   Módosítsa a `setPort` metódust a megfelelő portszámmal, amelyet az e-mail szolgáltatója biztosított.
+**Mi van, ha az IMAP-kiszolgálóm nem a 993-as portot használja?**  
+Módosítsa a `setPort` metódust a megfelelő portszámmal, amelyet az e-mail szolgáltatója biztosított.
 
-3. **Használhatom ezt a beállítást Gmail-fiókokhoz?**
-   Igen, de győződjön meg róla, hogy engedélyezve van a „Kevésbé biztonságos alkalmazások engedélyezése” a Google-fiók beállításaiban, vagy OAuth 2.0 hitelesítést használ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Használhatom ezt a beállítást Gmail-fiókokhoz?**  
+Igen, de győződjön meg róla, hogy engedélyezve van a „Kevésbé biztonságos alkalmazások engedélyezése” a Google-fiók beállításaiban, vagy OAuth 2.0 hitelesítést használ.

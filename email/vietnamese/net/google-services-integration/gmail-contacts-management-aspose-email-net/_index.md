@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý danh bạ Gmail hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, xác thực OAuth, truy xuất và xóa danh bạ."
-"title": "Làm chủ quản lý danh bạ Gmail với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý danh bạ Gmail với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/google-services-integration/gmail-contacts-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý danh bạ Gmail với Aspose.Email cho .NET
 
 Trong bối cảnh kỹ thuật số ngày nay, quản lý danh bạ email hiệu quả là điều cần thiết, cho dù là sử dụng cá nhân hay giao tiếp kinh doanh. Hướng dẫn toàn diện này sẽ hướng dẫn bạn sử dụng Aspose.Email cho .NET để quản lý danh bạ Gmail của bạn một cách liền mạch. Đến cuối hướng dẫn này, bạn sẽ thành thạo trong việc khởi tạo trình trợ giúp Google OAuth, truy xuất tất cả danh bạ Gmail của bạn và xóa các danh bạ cụ thể—tất cả đều trong môi trường .NET.
@@ -190,11 +185,3 @@ A3: Hoàn toàn đúng. Sử dụng `UpdateContact` phương pháp trong `IGmail
 
 **Câu hỏi 4: Việc lưu trữ mã thông báo OAuth có tác động gì đến vấn đề bảo mật?**
 A4: Lưu trữ an toàn mã thông báo truy cập và làm mới, tốt nhất là được mã hóa, để ngăn chặn truy cập trái phép.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

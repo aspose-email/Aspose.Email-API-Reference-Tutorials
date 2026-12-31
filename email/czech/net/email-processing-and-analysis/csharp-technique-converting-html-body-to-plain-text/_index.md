@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Technika C# - Převod HTML těla na prostý text
-
 
 dnešní digitální době hraje e-mailová komunikace klíčovou roli v našem osobním i profesním životě. E-maily často obsahují obsah ve formátu HTML pro lepší prezentaci. Existují však situace, kdy může být nutné extrahovat prostý text z těla e-mailu v HTML. Tento článek vás provede procesem efektivního dosažení tohoto úkolu pomocí C#, Aspose.Email a Aspose.Words pro .NET.
 
@@ -83,11 +76,3 @@ A4: Ano, Aspose.Email nabízí rozsáhlé funkce pro automatizaci e-mailů, což
 A5: Dokumentaci a zdroje k API si můžete prohlédnout na webových stránkách Aspose na adrese [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) a [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 Nyní, když jste zvládli umění převodu HTML obsahu e-mailů do prostého textu, můžete vylepšit své schopnosti zpracování e-mailů v jazyce C#. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

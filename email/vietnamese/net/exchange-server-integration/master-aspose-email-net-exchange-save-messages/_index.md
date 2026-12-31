@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để lưu email từ Microsoft Exchange Server dưới dạng tệp MSG. Hướng dẫn này bao gồm thiết lập, liệt kê tin nhắn và lưu với các ví dụ thực tế."
-"title": "Cách lưu email Exchange dưới dạng MSG bằng Aspose.Email .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách lưu email Exchange dưới dạng MSG bằng Aspose.Email .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu email Exchange dưới dạng MSG bằng Aspose.Email .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -150,16 +145,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thiết lập máy 
 Sẵn sàng nâng cao kỹ năng tự động hóa email của bạn lên một tầm cao mới? Hãy thử triển khai các tính năng này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email for .NET được sử dụng để làm gì?**
-   - Đây là thư viện được thiết kế để hỗ trợ việc xử lý email trong các ứng dụng .NET.
-2. **Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**
-   - Đảm bảo thông tin đăng nhập là chính xác; kiểm tra kết nối máy chủ và cài đặt tường lửa.
-3. **Tôi có thể sử dụng Aspose.Email cho các triển khai quy mô lớn không?**
-   - Có, nó có khả năng mở rộng nhưng hãy đảm bảo cơ sở hạ tầng của bạn có thể hỗ trợ được tải.
-4. **Aspose.Email có thể lưu email ở những định dạng nào?**
-   - Chủ yếu là tệp MSG, với tùy chọn chuyển đổi sang các định dạng khác như EML hoặc PST.
-5. **Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**
-   - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để biết thông tin chi tiết về việc xin giấy phép tạm thời.
+
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Đây là thư viện được thiết kế để hỗ trợ việc xử lý email trong các ứng dụng .NET.
+
+**Tôi phải xử lý lỗi xác thực với Aspose.Email như thế nào?**  
+Đảm bảo thông tin đăng nhập là chính xác; kiểm tra kết nối máy chủ và cài đặt tường lửa.
+
+**Tôi có thể sử dụng Aspose.Email cho các triển khai quy mô lớn không?**  
+Có, nó có khả năng mở rộng nhưng hãy đảm bảo cơ sở hạ tầng của bạn có thể hỗ trợ được tải.
+
+**Aspose.Email có thể lưu email ở những định dạng nào?**  
+Chủ yếu là tệp MSG, với tùy chọn chuyển đổi sang các định dạng khác như EML hoặc PST.
+
+**Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**  
+Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để biết thông tin chi tiết về việc xin giấy phép tạm thời.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ Sẵn sàng nâng cao kỹ năng tự động hóa email của bạn lên một 
 - **Mua**: Mua giấy phép trực tiếp qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/net/)
 - **Ủng hộ**: Tìm kiếm sự giúp đỡ và chia sẻ hiểu biết về [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

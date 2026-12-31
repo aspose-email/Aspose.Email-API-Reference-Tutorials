@@ -69,15 +69,6 @@ url: /it/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Come verificare lo stato di bounce con Aspose.Email per Java
 
 ## Introduzione
@@ -166,22 +157,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Passo‑per‑passo:**
 1. **Importa le classi necessarie** – porta gli spazi dei nomi Aspose.Email richiesti nello scope.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Carica un file di messaggio email** – specifica il percorso del file e invoca `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Verifica lo stato di bounce** – chiama `mailMessage.checkBounced()`; se il risultato non è `null`, l'email è stata respinta.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Accedi alle proprietà del bounce** – leggi `isBounced`, `action` e `recipient` dall'oggetto restituito.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -291,17 +282,8 @@ Pronto per implementare? Inizia con la dipendenza Maven, carica un'email di esem
 **Testato con:** Aspose.Email per Java 24.12  
 **Autore:** Aspose  
 
-
-
 ## Tutorial correlati
 
 - [Come caricare i messaggi email con Aspose.Email per Java: Guida passo passo](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Tutorial di parsing e analisi email per Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Configurazione IMAP Aspose.Email Java: Guida sicura di configurazione e utilizzo per sviluppatori](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregando mensagens de e-mail com opções de carregamento em C#
-
 
 ## Introdução ao Aspose.Email para .NET
 
@@ -165,11 +158,3 @@ Com certeza! O Aspose.Email para .NET suporta o carregamento e o processamento d
 ### O que devo fazer se encontrar erros ao carregar e-mails?
 
 Se você encontrar erros durante o carregamento do e-mail, certifique-se de encapsular o código de carregamento em um bloco try-catch para lidar com exceções. Isso ajudará você a identificar e resolver quaisquer problemas que possam surgir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Google 캘린더를 원활하게 관리하는 방법을 알아보세요. 이 가이드에서는 OAuth 인증 및 캘린더 작업을 효율적으로 처리하는 방법을 다룹니다."
-"title": "OAuth 통합을 통한 Aspose.Email for .NET&#58; Google 캘린더 관리 마스터하기"
+"title": "OAuth 통합을 통한 Aspose.Email for .NET: Google 캘린더 관리 마스터하기"
 "url": "/ko/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email 구현에 대한 포괄적인 가이드: OAuth를 사용한 Google 캘린더 관리
 
 ## 소개
@@ -162,20 +157,20 @@ Aspose.Email을 사용하여 기존 Google 캘린더를 가져와서 정보를 �
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - OAuth 인증 및 Google 캘린더 관리를 포함한 이메일 처리 기능을 제공하는 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+OAuth 인증 및 Google 캘린더 관리를 포함한 이메일 처리 기능을 제공하는 라이브러리입니다.
 
-2. **새로고침 토큰은 어떻게 얻을 수 있나요?**
-   - 사용하세요 `GoogleOAuthHelper.GetAccessToken` 액세스 토큰과 새로 고침 토큰을 모두 검색하는 방법입니다.
+**새로고침 토큰은 어떻게 얻을 수 있나요?**  
+사용하세요 `GoogleOAuthHelper.GetAccessToken` 액세스 토큰과 새로 고침 토큰을 모두 검색하는 방법입니다.
 
-3. **여러 개의 캘린더를 동시에 업데이트할 수 있나요?**
-   - Aspose.Email은 작업당 하나의 캘린더를 처리하지만, 일괄 업데이트를 위해 캘린더 ID를 반복할 수 있습니다.
+**여러 개의 캘린더를 동시에 업데이트할 수 있나요?**  
+Aspose.Email은 작업당 하나의 캘린더를 처리하지만, 일괄 업데이트를 위해 캘린더 ID를 반복할 수 있습니다.
 
-4. **액세스 토큰이 만료되면 어떻게 해야 하나요?**
-   - 새로 고침 토큰을 사용하여 호출하여 새 액세스 토큰을 얻습니다. `GoogleOAuthHelper.GetAccessToken` 다시.
+**액세스 토큰이 만료되면 어떻게 해야 하나요?**  
+새로 고침 토큰을 사용하여 호출하여 새 액세스 토큰을 얻습니다. `GoogleOAuthHelper.GetAccessToken` 다시.
 
-5. **Aspose.Email 기능에 대한 더 많은 예를 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+**Aspose.Email 기능에 대한 더 많은 예를 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 
@@ -185,11 +180,3 @@ Aspose.Email을 사용하여 기존 Google 캘린더를 가져와서 정보를 �
 - **무료 체험**: 무료 체험판으로 시작하세요 [여기](https://releases.aspose.com/email/net/).
 - **임시 면허**: 임시면허 취득 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 지원을 받으려면 Aspose 포럼을 방문하세요. [이 링크](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

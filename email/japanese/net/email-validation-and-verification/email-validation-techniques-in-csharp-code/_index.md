@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# コードでのメール検証テクニック
 
-
 メール検証はソフトウェア開発において非常に重要なプロセスであり、ユーザーが入力したメールアドレスが正確かつ適切な形式であることを確認する必要があります。Aspose.Email for .NET は、C# コードで効果的なメール検証手法を実装するための強力なツールを提供します。この記事では、コードスニペットとサンプルを用いて、そのプロセスを段階的に解説します。
-
 
 ## メール検証の概要
 
@@ -230,11 +222,3 @@ Aspose.Email は使い捨てメールの検出機能を直接提供していま�
 ### 電子メール検証機能の不正使用を防ぐにはどうすればよいですか?
 
 レート制限と CAPTCHA メカニズムを実装して、電子メール検証サービスの不正使用を防ぎ、正当な使用を確保します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

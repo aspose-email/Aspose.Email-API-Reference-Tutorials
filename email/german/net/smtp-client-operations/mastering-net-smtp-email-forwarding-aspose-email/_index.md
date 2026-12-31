@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So leiten Sie E-Mails programmgesteuert in .NET mit Aspose.Email SmtpClient weiter
 
 ## Einführung
@@ -144,16 +139,21 @@ Sie haben nun gelernt, wie Sie SMTP-E-Mail-Weiterleitung mit Aspose.Email für .
 Sind Sie bereit, Ihre Fähigkeiten zur E-Mail-Automatisierung auf die nächste Stufe zu heben? Versuchen Sie noch heute, diese Lösung in Ihre Projekte zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine umfassende Bibliothek, die verschiedene E-Mail-bezogene Vorgänge, einschließlich SMTP-Weiterleitung, erleichtert.
-2. **Wie richte ich Aspose.Email für .NET ein?**
-   - Installieren Sie über den NuGet-Paketmanager oder verwenden Sie die im Setup-Abschnitt bereitgestellten CLI-Befehle.
-3. **Kann ich E-Mails asynchron weiterleiten?**
-   - Ja, ziehen Sie in Erwägung, asynchrone Methoden zu erkunden, um die Anwendungsleistung zu verbessern.
-4. **Was soll ich tun, wenn meine SMTP-Verbindung fehlschlägt?**
-   - Überprüfen Sie Ihre Serverdetails und Netzwerkeinstellungen und stellen Sie sicher, dass keine Firewall die Verbindung blockiert.
-5. **Gibt es Einschränkungen hinsichtlich der E-Mail-Größe beim Weiterleiten mit Aspose.Email?**
-   - Beachten Sie die Größenbeschränkungen Ihres SMTP-Servers. Große E-Mails müssen möglicherweise anders behandelt werden.
+
+**Was ist Aspose.Email für .NET?**  
+Eine umfassende Bibliothek, die verschiedene E-Mail-bezogene Vorgänge, einschließlich SMTP-Weiterleitung, erleichtert.
+
+**Wie richte ich Aspose.Email für .NET ein?**  
+Installieren Sie über den NuGet-Paketmanager oder verwenden Sie die im Setup-Abschnitt bereitgestellten CLI-Befehle.
+
+**Kann ich E-Mails asynchron weiterleiten?**  
+Ja, ziehen Sie in Erwägung, asynchrone Methoden zu erkunden, um die Anwendungsleistung zu verbessern.
+
+**Was soll ich tun, wenn meine SMTP-Verbindung fehlschlägt?**  
+Überprüfen Sie Ihre Serverdetails und Netzwerkeinstellungen und stellen Sie sicher, dass keine Firewall die Verbindung blockiert.
+
+**Gibt es Einschränkungen hinsichtlich der E-Mail-Größe beim Weiterleiten mit Aspose.Email?**  
+Beachten Sie die Größenbeschränkungen Ihres SMTP-Servers. Große E-Mails müssen möglicherweise anders behandelt werden.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Email für .NET Dokumentation](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Sind Sie bereit, Ihre Fähigkeiten zur E-Mail-Automatisierung auf die nächste S
 - **Kostenlose Testversion:** [Kostenlose Testversion starten](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose E-Mail-Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

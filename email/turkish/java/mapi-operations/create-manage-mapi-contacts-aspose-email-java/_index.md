@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile MAPI Kişilerini Yönetme
 
 ## giriiş
@@ -223,11 +218,3 @@ Hemen harekete geçin ve verilen örnekleri deneyerek bunların özel ihtiyaçla
 
 ## Kaynaklar
 - **Belgeleme**: Aspose'un resmi dokümantasyon sitesinde kapsamlı kılavuzları keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

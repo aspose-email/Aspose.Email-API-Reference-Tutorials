@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email Java: Manajemen Email yang Efisien dengan EWS
 
 ## Perkenalan
@@ -162,20 +157,20 @@ Dalam tutorial ini, Anda telah mempelajari cara terhubung ke Microsoft Exchange 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Mengunjungi [Halaman lisensi Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan lisensi percobaan gratis.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Mengunjungi [Halaman lisensi Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukan lisensi percobaan gratis.
 
-2. **Dapatkah saya menggunakan Aspose.Email dengan server email lain selain Exchange?**
-   - Ya, Aspose.Email mendukung berbagai protokol termasuk IMAP, POP3, dan SMTP selain EWS.
+**Dapatkah saya menggunakan Aspose.Email dengan server email lain selain Exchange?**  
+Ya, Aspose.Email mendukung berbagai protokol termasuk IMAP, POP3, dan SMTP selain EWS.
 
-3. **Apa yang harus saya lakukan jika saya mengalami masalah koneksi?**
-   - Verifikasi pengaturan jaringan, pastikan kredensial yang benar digunakan, dan periksa konfigurasi firewall yang dapat memblokir akses ke URL server.
+**Apa yang harus saya lakukan jika saya mengalami masalah koneksi?**  
+Verifikasi pengaturan jaringan, pastikan kredensial yang benar digunakan, dan periksa konfigurasi firewall yang dapat memblokir akses ke URL server.
 
-4. **Bagaimana saya dapat menangani email bervolume besar secara efisien?**
-   - Gunakan teknik pemrosesan paging atau batch yang disediakan oleh Aspose.Email untuk mengelola penggunaan memori secara efektif.
+**Bagaimana saya dapat menangani email bervolume besar secara efisien?**  
+Gunakan teknik pemrosesan paging atau batch yang disediakan oleh Aspose.Email untuk mengelola penggunaan memori secara efektif.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk Java?**
-   - Jelajahi komprehensif [dokumentasi](https://reference.aspose.com/email/java/) dan forum komunitas untuk panduan tambahan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk Java?**  
+Jelajahi komprehensif [dokumentasi](https://reference.aspose.com/email/java/) dan forum komunitas untuk panduan tambahan.
 
 ## Sumber daya
 - Dokumentasi: [Referensi Java Aspose Email](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Dalam tutorial ini, Anda telah mempelajari cara terhubung ke Microsoft Exchange 
 - Uji Coba Gratis: [Lisensi Sementara dan Uji Coba](https://releases.aspose.com/email/java/)
 - Lisensi Sementara: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Mendukung: [Forum Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول التعامل مع مرفقات البريد الإلكتروني باستخدام Aspose.Email Java
 
 توفر دروسنا التعليمية حول التعامل مع المرفقات إرشادات مفصلة للتعامل مع مرفقات البريد الإلكتروني بلغة جافا. اتبع هذه الأدلة العملية لتتعلم كيفية إضافة المرفقات واستخراجها وإزالتها وحفظها من مختلف تنسيقات الرسائل، والتعامل مع المرفقات المضمنة والعادية، ومعالجة الكائنات المضمنة، وتنفيذ عمليات متقدمة للمرفقات. تتضمن هذه الدروس أمثلة برمجية كاملة بلغة جافا لحالات المرفقات الشائعة، مما يساعدك على بناء تطبيقات لإدارة مرفقات البريد الإلكتروني بفعالية.
@@ -93,11 +88,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

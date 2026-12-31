@@ -6,18 +6,10 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 建立和管理 PST 檔案：綜合指南
 
 ## 介紹
 在當今的數位世界中，高效管理電子郵件資料至關重要，尤其是在處理儲存在 Outlook PST 檔案中的大量電子郵件時。但是，如果您可以透過程式簡化此過程會怎樣呢？本教學將指導您使用 Aspose.Email for .NET API 建立新的 PST 檔案並新增子資料夾，從而使您的電子郵件管理任務無縫且自動化。
-
-**主要關鍵字：** Aspose.Email .NET
-**次要關鍵字：** 建立 PST、新增子資料夾、Outlook 管理
 
 ### 您將學到什麼：
 - 如何建立 Unicode 格式的新 PST 文件
@@ -161,20 +153,20 @@ personalStorage.RootFolder.AddSubFolder("SentItems");
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Email for .NET 高效處理大型 PST 檔案？**
-   - 考慮將任務分解為更小、更易於管理的部分，並使用批次技術。
+**如何使用 Aspose.Email for .NET 高效處理大型 PST 檔案？**  
+考慮將任務分解為更小、更易於管理的部分，並使用批次技術。
 
-2. **我可以在 PST 檔案中建立嵌套子資料夾嗎？**
-   - 是的，您可以遞歸新增子資料夾來進一步組織您的電子郵件。
+**我可以在 PST 檔案中建立嵌套子資料夾嗎？**  
+是的，您可以遞歸新增子資料夾來進一步組織您的電子郵件。
 
-3. **使用 Aspose.Email for .NET 建立 PST 檔案有哪些限制？**
-   - 雖然功能強大，但在使用 Unicode 或 ANSI 格式時請確保符合 Outlook 的格式規格。
+**使用 Aspose.Email for .NET 建立 PST 檔案有哪些限制？**  
+雖然功能強大，但在使用 Unicode 或 ANSI 格式時請確保符合 Outlook 的格式規格。
 
-4. **如何解決 PST 建立期間的檔案路徑問題？**
-   - 仔細檢查目錄權限和路徑以確保您的應用程式可以存取。
+**如何解決 PST 建立期間的檔案路徑問題？**  
+仔細檢查目錄權限和路徑以確保您的應用程式可以存取。
 
-5. **Aspose.Email 可以在多執行緒環境中用於同時處理多個 PST 檔案嗎？**
-   - 是的，但要小心管理線程安全，以避免存取共享資源時發生衝突。
+**Aspose.Email 可以在多執行緒環境中用於同時處理多個 PST 檔案嗎？**  
+是的，但要小心管理線程安全，以避免存取共享資源時發生衝突。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -185,11 +177,3 @@ personalStorage.RootFolder.AddSubFolder("SentItems");
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 本指南將全面介紹如何使用 Aspose.Email for .NET 管理 PST 檔案。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

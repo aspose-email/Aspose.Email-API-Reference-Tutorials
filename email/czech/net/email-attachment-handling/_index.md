@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování hlavních e-mailových příloh pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -54,12 +48,3 @@ Naučte se, jak extrahovat vložené přílohy ze souborů MSG pomocí C# a Aspo
 Naučte se, jak zachovat vložený formát MSG pomocí Aspose.Email pro .NET. Podrobný návod se zdrojovým kódem.
 ### [Zachování příloh TNEF při čtení zpráv - přístup v C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Naučte se, jak uchovávat přílohy TNEF pomocí Aspose.Email pro .NET v tomto podrobném návodu se zdrojovým kódem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

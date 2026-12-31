@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปกป้องไฟล์แนบ TNEF - วิธี C#
-
 
 ## บทนำสู่การปกป้องไฟล์แนบ TNEF
 
@@ -103,11 +96,3 @@ Aspose เผยแพร่การอัปเดตและการปร�
 ### ฉันสามารถใช้ Aspose.Email ในโครงการเชิงพาณิชย์ได้หรือไม่
 
 ใช่ คุณสามารถใช้ Aspose.Email ในโครงการเชิงพาณิชย์ได้ อย่างไรก็ตาม โปรดตรวจสอบเงื่อนไขการอนุญาตสิทธิ์ของ Aspose เพื่อให้แน่ใจว่าเป็นไปตามข้อกำหนด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

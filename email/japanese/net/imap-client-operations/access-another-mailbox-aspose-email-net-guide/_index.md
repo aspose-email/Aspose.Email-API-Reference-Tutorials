@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して別のメールボックスにアクセスする: 包括的なガイド
 
 ## 導入
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // 資格情報を使用して ExchangeClient を初期化する
 ExchangeClient client = new ExchangeClient(
     "http://マシン名/exchange/ユーザー名\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập máy khách IMAP an toàn trong Java với Aspose.Email, triển khai mã hóa TLS và chế độ đa kết nối để tăng cường bảo mật và hiệu suất."
-"title": "Thiết lập máy khách IMAP an toàn trong Java bằng Aspose.Email&#58; TLS và Hướng dẫn kết nối đa"
+"title": "Thiết lập máy khách IMAP an toàn trong Java bằng Aspose.Email: TLS và Hướng dẫn kết nối đa"
 "url": "/vi/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cấu hình máy khách IMAP an toàn trong Java bằng Aspose.Email
 
 ## Giới thiệu
@@ -138,20 +133,20 @@ Hãy thử áp dụng các giải pháp này vào dự án của bạn ngay hôm
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xác minh xem máy chủ của tôi có hỗ trợ TLS không?**
-   - Kiểm tra nhà cung cấp email hoặc tài liệu máy chủ của bạn để biết các giao thức và cổng được hỗ trợ.
+**Làm thế nào để xác minh xem máy chủ của tôi có hỗ trợ TLS không?**  
+Kiểm tra nhà cung cấp email hoặc tài liệu máy chủ của bạn để biết các giao thức và cổng được hỗ trợ.
 
-2. **Tôi phải làm gì nếu gặp lỗi xác thực?**
-   - Đảm bảo thông tin đăng nhập là chính xác và trùng khớp với thông tin đăng nhập được sử dụng bởi các ứng dụng IMAP khác như Thunderbird hoặc Outlook.
+**Tôi phải làm gì nếu gặp lỗi xác thực?**  
+Đảm bảo thông tin đăng nhập là chính xác và trùng khớp với thông tin đăng nhập được sử dụng bởi các ứng dụng IMAP khác như Thunderbird hoặc Outlook.
 
-3. **Tôi có thể tùy chỉnh thêm các tùy chọn bảo mật không?**
-   - Vâng, khám phá `SecurityOptions` để tinh chỉnh cài đặt kết nối của bạn dựa trên các yêu cầu cụ thể của máy chủ.
+**Tôi có thể tùy chỉnh thêm các tùy chọn bảo mật không?**  
+Vâng, khám phá `SecurityOptions` để tinh chỉnh cài đặt kết nối của bạn dựa trên các yêu cầu cụ thể của máy chủ.
 
-4. **Tại sao chế độ đa kết nối lại quan trọng đối với hiệu suất?**
-   - Nó cho phép tải nhiều email cùng lúc, giảm thời gian chờ và cải thiện thông lượng trong các ứng dụng xử lý khối lượng lớn dữ liệu email.
+**Tại sao chế độ đa kết nối lại quan trọng đối với hiệu suất?**  
+Nó cho phép tải nhiều email cùng lúc, giảm thời gian chờ và cải thiện thông lượng trong các ứng dụng xử lý khối lượng lớn dữ liệu email.
 
-5. **Tôi phải làm sao nếu cần phiên bản khác của Aspose.Email?**
-   - Ghé thăm [Tải xuống Aspose](https://releases.aspose.com/email/java/) trang để tìm các phiên bản khác hoặc kiểm tra các bản cập nhật trên chúng [Trang mua hàng](https://purchase.aspose.com/buy).
+**Tôi phải làm sao nếu cần phiên bản khác của Aspose.Email?**  
+Ghé thăm [Tải xuống Aspose](https://releases.aspose.com/email/java/) trang để tìm các phiên bản khác hoặc kiểm tra các bản cập nhật trên chúng [Trang mua hàng](https://purchase.aspose.com/buy).
 
 ## Tài nguyên
 
@@ -161,11 +156,3 @@ Hãy thử áp dụng các giải pháp này vào dự án của bạn ngay hôm
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

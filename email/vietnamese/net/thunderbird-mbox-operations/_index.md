@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn sử dụng Thunderbird và MBOX File Operations cho Aspose.Email Java
 
 Hướng dẫn Thunderbird và MBOX của chúng tôi cung cấp hướng dẫn toàn diện để xử lý các định dạng email nguồn mở với Aspose.Email trong Java. Các hướng dẫn chi tiết này trình bày cách truy cập kho lưu trữ thư Thunderbird, xử lý tệp MBOX, trích xuất tin nhắn từ kho lưu trữ và làm việc với các định dạng email nguồn mở theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho các hoạt động phổ biến, giúp bạn xây dựng các ứng dụng có thể tích hợp liền mạch với Thunderbird và xử lý các bộ sưu tập tệp MBOX chuẩn trong khi vẫn duy trì tính toàn vẹn của nội dung email.
@@ -42,11 +37,3 @@ Tìm hiểu cách sử dụng Aspose.Email cho .NET để đọc kích thước 
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

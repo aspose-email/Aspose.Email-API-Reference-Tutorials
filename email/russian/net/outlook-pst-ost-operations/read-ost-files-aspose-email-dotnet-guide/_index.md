@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как читать и управлять файлами Outlook OST с помощью Aspose.Email для .NET в этом комплексном руководстве для разработчиков. Эффективно оптимизируйте операции с данными электронной почты."
-"title": "Как читать OST-файлы с помощью Aspose.Email для .NET&#58; Руководство разработчика"
+"title": "Как читать OST-файлы с помощью Aspose.Email для .NET: Руководство разработчика"
 "url": "/ru/net/outlook-pst-ost-operations/read-ost-files-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как читать OST-файлы с помощью Aspose.Email для .NET: полное руководство разработчика
 
 ## Введение
@@ -164,11 +159,3 @@ task<PersonalStorage> personalStorage = PersonalStorage.FromFileAsync(dataDir + 
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Это руководство должно снабдить вас знаниями, необходимыми для начала работы с файлами OST с использованием Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

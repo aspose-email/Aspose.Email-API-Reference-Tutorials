@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь встроенные вложения из файлов MSG с помощью Aspose.Email для .NET
 
 ## Введение
@@ -179,11 +174,3 @@ A: Рассмотрите возможность использования ас
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы открыли мощный инструмент для управления данными электронной почты в ваших .NET-приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

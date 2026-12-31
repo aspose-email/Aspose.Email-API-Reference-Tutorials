@@ -85,11 +85,6 @@ url: /zh-hant/java/calendar-appointments/aspose-email-java-outlook-follow-up-fla
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 設定 Outlook 旗標 (Java)
 
 ## 介紹
@@ -313,17 +308,8 @@ A: 迭代您的訊息集合，對每個 `MapiMessage` 呼叫 `FollowUpManager.cl
 **測試環境：** Aspose.Email for Java 25.4 (JDK 16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Email for Java 管理 Outlook 類別 – 完整指南](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [使用 Aspose.Email 建立 Outlook 註解 Java – 完整指南](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [使用 Aspose.Email for Java 在 Microsoft Exchange 建立任務 – 完整指南](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

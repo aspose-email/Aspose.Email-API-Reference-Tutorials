@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Koduyla E-posta Bildirimleri Alma
-
-
 
 Dijital çağda iletişim olmazsa olmazdır ve e-posta, bilgi alışverişinin en popüler yollarından biri olmaya devam etmektedir. Bir geliştirici olarak, uygulamalarınızda e-posta bildirimleri göndermeniz ve almanız gerekebilir. Bu adım adım eğitimde, .NET için Aspose.Email kullanarak C# ile e-posta bildirimlerinin nasıl alınacağını keşfedeceğiz.
 
@@ -96,11 +88,3 @@ Bu adımları izleyerek e-posta bildirimlerini C# uygulamalarınıza sorunsuz bi
    Aspose.Email, gönderebileceğiniz veya alabileceğiniz e-posta sayısı konusunda katı sınırlamalar getirmez, ancak e-posta sunucunuzun sınırlamalarına tabi olabilir.
 
 Aspose.Email for .NET kullanarak C# ile e-posta bildirimleri alma eğitimimizi burada sonlandırıyoruz. Bu kılavuzun uygulamalarınızda e-posta bildirimlerini uygulamada faydalı olduğunu umuyoruz. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

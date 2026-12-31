@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách truy cập và đọc tệp OLM hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm mọi thứ từ thiết lập đến ứng dụng thực tế."
-"title": "Truy cập và đọc các tệp OLM bằng Aspose.Email .NET&#58; Hướng dẫn đầy đủ cho các nhà phát triển"
+"title": "Truy cập và đọc các tệp OLM bằng Aspose.Email .NET: Hướng dẫn đầy đủ cho các nhà phát triển"
 "url": "/vi/net/outlook-pst-ost-operations/aspose-email-net-access-olm-files-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và đọc các tệp OLM bằng Aspose.Email .NET: Hướng dẫn đầy đủ cho các nhà phát triển
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A5: Sử dụng NuGet Package Manager trong IDE của bạn hoặc chạy `dotne
 - **Dùng thử miễn phí**: [Dùng thử Aspose Email miễn phí](https://releases.aspose.com/email/net/)
 - **Yêu cầu cấp giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

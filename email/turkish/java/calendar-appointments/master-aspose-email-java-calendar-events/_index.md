@@ -71,11 +71,6 @@ url: /tr/java/calendar-appointments/master-aspose-email-java-calendar-events/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile takvimi PST'ye dışa aktar
 
 Java uygulaması geliştiriyor ve Outlook ile takvim verilerini paylaşmanız gerekiyorsa, genellikle **takvimi PST'ye dışa aktarmanız** gerekir. Bu öğreticide ihtiyacınız olan her şeyi adım adım göstereceğiz—basit bir randevu oluşturulmasından katılımcı eklemeye ve sonunda olayları bir PST dosyasına yazmaya kadar, tümü Aspose.Email for Java ile. Sonunda Windows, Linux ve macOS'ta çalışan üretim‑hazır bir çözümünüz olacak.
@@ -300,17 +295,8 @@ A: Unicode formatı (`FileFormatVersion.Unicode`) ile PST dosyaları, yalnızca 
 **Test Edilen Versiyon:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Email for Java'ı Ustalaştırın: Outlook PST Dosyalarını Verimli Yönetme](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/)
 - [Aspose.Email for Java ile Takvim Öğeleri Oluşturma ve Kaydetme](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose.Email kullanarak Java'da bir ICS Dosyasından Birden Çok Takvim Etkinliğini Okuma](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

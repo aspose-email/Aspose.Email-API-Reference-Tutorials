@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Làm chủ việc áp dụng giấy phép Aspose.Email trong Java bằng hai phương pháp. Tìm hiểu các ứng dụng tệp và luồng để xử lý email liền mạch."
-"title": "Cách áp dụng giấy phép Aspose.Email trong Java&#58; Hướng dẫn đầy đủ & Mẹo"
+"title": "Cách áp dụng giấy phép Aspose.Email trong Java: Hướng dẫn đầy đủ & Mẹo"
 "url": "/vi/java/getting-started/apply-aspose-email-license-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách áp dụng giấy phép Aspose.Email trong Java
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ A5: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) đ
 - **Dùng thử miễn phí**: Hãy thử các tính năng với [phiên bản dùng thử miễn phí](https://releases.aspose.com/email/java/).
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời vào [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Nhận trợ giúp từ diễn đàn hỗ trợ hoặc tài liệu của Aspose nếu bạn gặp sự cố.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

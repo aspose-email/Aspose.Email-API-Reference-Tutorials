@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเรียกค้นอีเมล IMAP ด้วย Aspose.Email .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ A5: ดึงเฉพาะข้อมูลที่จำเป็น ใช
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10) 
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมแล้วสำหรับการเริ่มใช้ Aspose.Email สำหรับโปรเจ็กต์ .NET ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

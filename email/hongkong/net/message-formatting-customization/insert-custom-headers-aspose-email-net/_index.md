@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在電子郵件中插入自訂標題：綜合教學課程
 
 ## 介紹
@@ -151,20 +146,20 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 
 ## 常見問題部分
 
-1. **什麼是自訂電子郵件標題？**
-   - 自訂電子郵件標題是插入電子郵件中的附加元數據，它在正文中不可見，但可用於追蹤或合規等各種目的。
+**什麼是自訂電子郵件標題？**  
+自訂電子郵件標題是插入電子郵件中的附加元數據，它在正文中不可見，但可用於追蹤或合規等各種目的。
 
-2. **如何確保與不同電子郵件用戶端的相容性？**
-   - 盡可能使用標準標題，並在流行的電子郵件用戶端上進行測試，以確保一致的行為。
+**如何確保與不同電子郵件用戶端的相容性？**  
+盡可能使用標準標題，並在流行的電子郵件用戶端上進行測試，以確保一致的行為。
 
-3. **自訂標題會影響電子郵件的傳遞率嗎？**
-   - 一般來說，不需要，但要避免過度使用非標準標頭，因為某些垃圾郵件過濾器可能會標記它們。
+**自訂標題會影響電子郵件的傳遞率嗎？**  
+一般來說，不需要，但要避免過度使用非標準標頭，因為某些垃圾郵件過濾器可能會標記它們。
 
-4. **如何處理 Aspose.Email 操作中的錯誤？**
-   - 在您的程式碼周圍實作 try-catch 區塊並記錄任何異常以進行故障排除。
+**如何處理 Aspose.Email 操作中的錯誤？**  
+在您的程式碼周圍實作 try-catch 區塊並記錄任何異常以進行故障排除。
 
-5. **我可以修改現有的標題而不是新增新的標題嗎？**
-   - 是的，使用 `Headers["header-name"] = "new-value"` 語法來更新現有的標題。
+**我可以修改現有的標題而不是新增新的標題嗎？**  
+是的，使用 `Headers["header-name"] = "new-value"` 語法來更新現有的標題。
 
 ## 資源
 
@@ -176,11 +171,3 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 本指南將為您提供使用 Aspose.Email for .NET 有效管理電子郵件自訂標頭所需的所有工具和知識。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

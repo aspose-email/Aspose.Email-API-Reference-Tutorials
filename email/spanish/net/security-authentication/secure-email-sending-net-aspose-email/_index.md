@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar el envío seguro de correo electrónico con Aspose.Email en .NET, centrándose en la configuración de un cliente SMTP con SSL/TLS. Esta guía abarca la configuración, la creación segura de correos electrónicos y la optimización del rendimiento."
-"title": "Cómo enviar correos electrónicos seguros en .NET con Aspose.Email&#58; una guía para clientes SMTP SSL"
+"title": "Cómo enviar correos electrónicos seguros en .NET con Aspose.Email: una guía para clientes SMTP SSL"
 "url": "/es/net/security-authentication/secure-email-sending-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correos electrónicos seguros en .NET con Aspose.Email: una guía para clientes SMTP SSL
 
 ## Introducción
@@ -188,11 +183,3 @@ Sí, Aspose.Email permite agregar archivos adjuntos. Usar `MailMessage.Attachmen
 - **Foro de soporte:** [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje de correo electrónico seguro con Aspose.Email para .NET y mejore la seguridad de sus aplicaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ tags:
 title: E-Mails stapelweise speichern mit Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-Mails stapelweise speichern mit Aspose.Email für Java
 
 In diesem Leitfaden erfahren Sie, wie Sie **E-Mails stapelweise speichern** und deren Inhalt mit Aspose.Email für Java ändern können. Egal, ob Sie Tausende von Nachrichten archivieren, Betreffzeilen umbenennen oder EML‑Dateien konvertieren müssen – die nachfolgenden Schritte decken alles ab, von der Lizenzierung über die Maven‑Integration bis hin zum Speichern im MSG‑ oder EML‑Format.
@@ -176,11 +172,3 @@ A: Durchlaufen Sie eine Liste von Dateipfaden, laden Sie jede Nachricht, wenden 
 - [How to Save Exchange Messages as EML and MSG Using Aspose.Email for Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [How to Save MSG Emails with Aspose.Email for Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Convert EML to MSG with Aspose.Email for Java – Step‑by‑Step Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

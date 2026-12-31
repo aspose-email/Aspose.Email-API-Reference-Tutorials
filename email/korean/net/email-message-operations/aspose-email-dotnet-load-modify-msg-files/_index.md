@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MSG 파일을 로드하고 수정하는 방법
 
 ## 소개
@@ -167,20 +162,20 @@ Aspose.Email을 .NET에 사용하면 다양한 실용적인 응용 프로그램�
 
 ## FAQ 섹션
 
-1. **MSG 파일을 로딩할 때 오류를 어떻게 처리합니까?**
-   - 파일 경로가 올바르고 파일이 손상되지 않았는지 확인하세요. try-catch 블록을 사용하여 예외를 원활하게 관리하세요.
-   
-2. **Aspose.Email은 일괄 모드로 이메일을 처리할 수 있나요?**
-   - 네, 메시지 파일 컬렉션을 반복하여 여러 이메일 처리를 자동화할 수 있습니다.
+**MSG 파일을 로딩할 때 오류를 어떻게 처리합니까?**  
+파일 경로가 올바르고 파일이 손상되지 않았는지 확인하세요. try-catch 블록을 사용하여 예외를 원활하게 관리하세요.
 
-3. **Aspose.Email의 라이선싱 모델은 무엇입니까?**
-   - Aspose는 평가판과 상용 라이선스를 모두 제공하므로 사용 요구 사항에 따라 유연하게 사용할 수 있습니다.
+**Aspose.Email은 일괄 모드로 이메일을 처리할 수 있나요?**  
+네, 메시지 파일 컬렉션을 반복하여 여러 이메일 처리를 자동화할 수 있습니다.
 
-4. **Aspose.Email은 다른 프로그래밍 언어와 호환됩니까?**
-   - 이 튜토리얼은 .NET에 초점을 맞추고 있지만 Aspose는 Java, C++ 등에 대한 라이브러리도 제공합니다.
+**Aspose.Email의 라이선싱 모델은 무엇입니까?**  
+Aspose는 평가판과 상용 라이선스를 모두 제공하므로 사용 요구 사항에 따라 유연하게 사용할 수 있습니다.
 
-5. **Aspose 개발 커뮤니티에 어떻게 기여할 수 있나요?**
-   - 다음과 같은 포럼에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 또는 기여를 위해 GitHub 저장소를 탐색해 보세요.
+**Aspose.Email은 다른 프로그래밍 언어와 호환됩니까?**  
+이 튜토리얼은 .NET에 초점을 맞추고 있지만 Aspose는 Java, C++ 등에 대한 라이브러리도 제공합니다.
+
+**Aspose 개발 커뮤니티에 어떻게 기여할 수 있나요?**  
+다음과 같은 포럼에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 또는 기여를 위해 GitHub 저장소를 탐색해 보세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -189,11 +184,3 @@ Aspose.Email을 .NET에 사용하면 다양한 실용적인 응용 프로그램�
 - **무료 체험**: [무료 체험판을 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

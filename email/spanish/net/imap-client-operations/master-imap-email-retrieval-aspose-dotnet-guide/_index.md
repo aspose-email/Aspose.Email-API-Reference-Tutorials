@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a usar Aspose.Email para .NET para recuperar correos electrónicos de forma segura mediante IMAP. Esta guía paso a paso abarca la configuración, la inicialización y la recuperación de mensajes."
-"title": "Domine la recuperación de correo electrónico IMAP con Aspose.Email .NET&#58; una guía completa"
+"title": "Domine la recuperación de correo electrónico IMAP con Aspose.Email .NET: una guía completa"
 "url": "/es/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar la recuperación de correo electrónico IMAP con Aspose.Email .NET: una guía paso a paso
 
 ## Introducción
@@ -171,11 +166,3 @@ A5: Obtenga únicamente los datos necesarios, utilice filtros para limitar los r
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10) 
 
 Con estos recursos, estás bien preparado para empezar a usar Aspose.Email en tus proyectos .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

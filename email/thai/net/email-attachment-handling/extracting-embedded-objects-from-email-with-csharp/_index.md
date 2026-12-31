@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกวัตถุที่ฝังตัวจากอีเมลด้วย C#
-
 
 ## บทนำเกี่ยวกับวัตถุที่ฝังไว้ในอีเมล
 
@@ -121,11 +114,3 @@ Aspose.Email สำหรับ .NET เป็นไลบรารีเชิ�
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมเกี่ยวกับการใช้ Aspose.Email สำหรับ .NET ได้จากที่ไหน
 
 คุณสามารถค้นหาตัวอย่างโค้ดและบทช่วยสอนเพิ่มเติมได้ใน [เอกสารอ้างอิง API](https://reference-aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

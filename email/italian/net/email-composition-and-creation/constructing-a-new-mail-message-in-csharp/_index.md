@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di un nuovo messaggio di posta in C#
-
 
 Desideri migliorare la tua applicazione C# aggiungendo la possibilità di inviare email tramite codice? Grazie alla potenza di Aspose.Email per .NET, puoi integrare perfettamente le funzionalità email nella tua applicazione. In questa guida dettagliata, ti guideremo attraverso il processo di creazione di un nuovo messaggio email utilizzando Aspose.Email per .NET, corredato da esempi di codice sorgente.
 
@@ -131,11 +124,3 @@ Congratulazioni! Hai imparato a creare un nuovo messaggio di posta elettronica u
    Puoi trovare documentazione completa ed esempi di codice su [Riferimento API Aspose.Email](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

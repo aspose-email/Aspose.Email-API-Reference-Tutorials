@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận thông báo qua email bằng mã C#
-
-
 
 Trong thời đại kỹ thuật số, giao tiếp là điều cần thiết và email vẫn là một trong những phương tiện phổ biến nhất để trao đổi thông tin. Là một nhà phát triển, bạn có thể thấy mình cần gửi và nhận thông báo qua email trong các ứng dụng của mình. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách nhận thông báo qua email bằng C# sử dụng Aspose.Email cho .NET.
 
@@ -96,11 +88,3 @@ Bằng cách làm theo các bước này, bạn có thể tích hợp thông bá
    Aspose.Email không áp đặt giới hạn nghiêm ngặt về số lượng email bạn có thể gửi hoặc nhận, nhưng có thể phải tuân theo giới hạn của máy chủ email của bạn.
 
 Như vậy là kết thúc hướng dẫn của chúng tôi về việc nhận thông báo email bằng C# sử dụng Aspose.Email cho .NET. Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích trong việc triển khai thông báo email trong ứng dụng của mình. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

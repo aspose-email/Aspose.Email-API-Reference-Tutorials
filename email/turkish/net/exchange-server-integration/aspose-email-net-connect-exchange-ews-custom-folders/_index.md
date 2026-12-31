@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Microsoft Exchange Web Service'e Aspose.Email ile bağlanarak e-posta işlevlerini .NET uygulamalarınıza nasıl entegre edeceğinizi öğrenin. Bu kılavuz, kurulum, bağlantı ve özel klasörlere erişimi kapsar."
-"title": ".NET için Aspose.Email kullanarak Exchange Web Hizmetine bağlanma&#58; Özel Klasörlere Erişim ve E-postaları Yönetme"
+"title": ".NET için Aspose.Email kullanarak Exchange Web Hizmetine bağlanma: Özel Klasörlere Erişim ve E-postaları Yönetme"
 "url": "/tr/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET kullanarak Exchange Web Hizmetine bağlanma: Özel Klasörlere Erişim ve E-postaları Yönetme
 
 ## giriiş
@@ -180,11 +175,3 @@ Aspose.Email'in kapsamlı dokümanlarını inceleyerek ve farklı işlevleri den
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

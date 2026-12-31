@@ -74,11 +74,6 @@ url: /sv/java/email-parsing-analysis/java-email-spam-filter-aspose-email-trainin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bygg Java Spamfilter med Aspose.Email: En omfattande tränings- och testguide
 
 ## Introduktion
@@ -326,12 +321,3 @@ Aspose.Email stödjer **30+ e‑postformat** (inklusive EML, MSG, MBOX, PST) och
 - [E‑postparsning och analyshandledningar för Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP‑inställning: Säker konfiguration och användningsguide för utvecklare](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
 - [Aspose.Email Java: Omfattande guide till SMTP‑klientinställning och hämtning av serverkapaciteter](/email/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

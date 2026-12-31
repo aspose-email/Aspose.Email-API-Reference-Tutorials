@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um arquivo PST com hierarquia de pastas usando Aspose.Email para .NET
 
 ## Introdução
@@ -132,20 +127,20 @@ Tente implementar essas técnicas em seus projetos e compartilhe suas experiênc
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo PST?**
-   - Um arquivo PST (Tabela de Armazenamento Pessoal) é usado pelo Microsoft Outlook para armazenar mensagens de e-mail, eventos de calendário e outros itens localmente no computador de um usuário.
+**O que é um arquivo PST?**  
+Um arquivo PST (Tabela de Armazenamento Pessoal) é usado pelo Microsoft Outlook para armazenar mensagens de e-mail, eventos de calendário e outros itens localmente no computador de um usuário.
 
-2. **Posso criar pastas aninhadas dentro do arquivo PST?**
-   - Sim, você pode definir vários níveis de hierarquia de pastas usando a notação de string, como mostrado neste tutorial.
+**Posso criar pastas aninhadas dentro do arquivo PST?**  
+Sim, você pode definir vários níveis de hierarquia de pastas usando a notação de string, como mostrado neste tutorial.
 
-3. **O Aspose.Email para .NET é gratuito?**
-   - O Aspose.Email oferece um teste gratuito com funcionalidades limitadas. Para acesso completo, você precisa comprar uma licença ou solicitar uma temporária.
+**O Aspose.Email para .NET é gratuito?**  
+O Aspose.Email oferece um teste gratuito com funcionalidades limitadas. Para acesso completo, você precisa comprar uma licença ou solicitar uma temporária.
 
-4. **Como posso garantir a integridade dos dados ao criar arquivos PST?**
-   - Sempre trate as exceções corretamente e valide seus caminhos antes das operações. Descarte recursos usando o `Dispose()` método.
+**Como posso garantir a integridade dos dados ao criar arquivos PST?**  
+Sempre trate as exceções corretamente e valide seus caminhos antes das operações. Descarte recursos usando o `Dispose()` método.
 
-5. **O Aspose.Email pode ser usado em aplicações web?**
-   - Sim, ele foi projetado para funcionar perfeitamente em vários ambientes .NET, incluindo aplicativos web.
+**O Aspose.Email pode ser usado em aplicações web?**  
+Sim, ele foi projetado para funcionar perfeitamente em vários ambientes .NET, incluindo aplicativos web.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -154,11 +149,3 @@ Tente implementar essas técnicas em seus projetos e compartilhe suas experiênc
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

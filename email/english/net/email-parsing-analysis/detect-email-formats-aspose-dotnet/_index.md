@@ -1,5 +1,5 @@
 ---
-title: "Detecting Email File Formats with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Detecting Email File Formats with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to detect email formats like .msg and .eml using Aspose.Email for .NET. Follow our step-by-step guide to enhance your email processing workflows."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Detecting Email File Formats with Aspose.Email for .NET
 
 ## Introduction
@@ -183,11 +178,3 @@ A5: Yes, it supports .NET Core and other compatible environments, making it vers
 - **Free Trial**: [Try Aspose.Email for Free](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Visit the Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

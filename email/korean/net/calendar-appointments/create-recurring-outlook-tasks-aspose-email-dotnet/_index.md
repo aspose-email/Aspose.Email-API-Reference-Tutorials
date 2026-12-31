@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Outlook에서 반복 작업을 생성하고 자동화하는 방법을 알아보세요. 이 가이드에서는 설치, 설정 및 실제 활용 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 반복적인 Outlook 작업 만들기&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 반복적인 Outlook 작업 만들기: 완벽한 가이드"
 "url": "/ko/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 반복 작업을 만들고 저장하는 방법
 
 ## 소개
@@ -197,11 +192,3 @@ Aspose.Email for .NET을 사용하여 반복적인 작업을 만드는 데는 �
 - **지원 포럼**: [Aspose 커뮤니티](https://forum.aspose.com/c/email/10)
 
 자유롭게 코드를 실험하고 자신의 필요에 맞게 수정해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

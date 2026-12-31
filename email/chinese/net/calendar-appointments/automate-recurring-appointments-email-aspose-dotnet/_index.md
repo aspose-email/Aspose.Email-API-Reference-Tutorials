@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 通过电子邮件自动发送定期预约
 
 ## 介绍
@@ -162,16 +157,21 @@ client.Send(msg1);
 探索 Aspose.Email 的更多功能，请查看 [文档](https://reference.aspose.com/email/net/)将此解决方案集成到您的项目中，以有效简化调度流程。
 
 ## 常见问题解答部分（H2）
-1. **如何处理 SMTP 的身份验证问题？**
-   - 验证凭证并确保为 Gmail 帐户启用安全性较低的应用程序访问。
-2. **我可以进一步自定义电子邮件内容吗？**
-   - 是的，使用 HTML 正文或附件来增强您的电子邮件。
-3. **如果我的预约需要每天重复而不是每周重复怎么办？**
-   - 使用 `DailyRecurrencePattern` 具有类似参数 `WeeklyRecurrencePattern`。
-4. **如何解决电子邮件发送失败的问题？**
-   - 检查网络连接、SMTP 服务器设置和收件人的垃圾邮件过滤器。
-5. **可以将 Aspose.Email 与 CRM 系统集成吗？**
-   - 是的，在发送电子邮件之前，使用 Aspose.Email API 从您的 CRM 中获取联系人详细信息。
+
+**如何处理 SMTP 的身份验证问题？**  
+验证凭证并确保为 Gmail 帐户启用安全性较低的应用程序访问。
+
+**我可以进一步自定义电子邮件内容吗？**  
+是的，使用 HTML 正文或附件来增强您的电子邮件。
+
+**如果我的预约需要每天重复而不是每周重复怎么办？**  
+使用 `DailyRecurrencePattern` 具有类似参数 `WeeklyRecurrencePattern`。
+
+**如何解决电子邮件发送失败的问题？**  
+检查网络连接、SMTP 服务器设置和收件人的垃圾邮件过滤器。
+
+**可以将 Aspose.Email 与 CRM 系统集成吗？**  
+是的，在发送电子邮件之前，使用 Aspose.Email API 从您的 CRM 中获取联系人详细信息。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -180,11 +180,3 @@ client.Send(msg1);
 - [免费试用版](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

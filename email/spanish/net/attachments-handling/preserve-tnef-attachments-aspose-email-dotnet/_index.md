@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conservar archivos adjuntos TNEF en mensajes de correo electrónico con Aspose.Email para .NET
 
 ## Introducción
@@ -124,16 +119,21 @@ Preservar los archivos adjuntos TNEF en los correos electrónicos es vital para 
 Explore las características adicionales que ofrece Aspose.Email para .NET y considere integrarlas en sus proyectos para mejorar aún más la funcionalidad.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es TNEF?**
-   - TNEF significa Formato de encapsulación neutral de transporte, utilizado principalmente en correos electrónicos de Outlook para encapsular archivos adjuntos.
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet como se describió anteriormente.
-3. **¿Puedo utilizar una prueba gratuita de Aspose.Email?**
-   - Sí, descargue y pruebe una versión de prueba gratuita desde el sitio web de Aspose.
-4. **¿Qué debo hacer si aún faltan archivos adjuntos después de configurar PreserveTnefAttachments como verdadero?**
-   - Verifique nuevamente las rutas de su directorio y asegúrese de que todas las configuraciones se apliquen correctamente.
-5. **¿Existen alternativas al uso de Aspose.Email para conservar archivos adjuntos TNEF?**
-   - Si bien otras bibliotecas pueden ofrecer una funcionalidad similar, Aspose.Email proporciona una solución integral con soporte y documentación sólidos.
+
+**¿Qué es TNEF?**  
+TNEF significa Formato de encapsulación neutral de transporte, utilizado principalmente en correos electrónicos de Outlook para encapsular archivos adjuntos.
+
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario del administrador de paquetes NuGet como se describió anteriormente.
+
+**¿Puedo utilizar una prueba gratuita de Aspose.Email?**  
+Sí, descargue y pruebe una versión de prueba gratuita desde el sitio web de Aspose.
+
+**¿Qué debo hacer si aún faltan archivos adjuntos después de configurar PreserveTnefAttachments como verdadero?**  
+Verifique nuevamente las rutas de su directorio y asegúrese de que todas las configuraciones se apliquen correctamente.
+
+**¿Existen alternativas al uso de Aspose.Email para conservar archivos adjuntos TNEF?**  
+Si bien otras bibliotecas pueden ofrecer una funcionalidad similar, Aspose.Email proporciona una solución integral con soporte y documentación sólidos.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ Explore las características adicionales que ofrece Aspose.Email para .NET y con
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

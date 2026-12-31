@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek csatlakoztatása és kezelése Exchange szerveren az Aspose.Email .NET használatával
 
 A mai gyors tempójú üzleti környezetben az e-mailek hatékony kezelése egy Exchange szerveren keresztül kulcsfontosságú a gördülékeny kommunikáció és a termelékenység szempontjából. Ez az oktatóanyag lépésről lépésre bemutatja, hogyan csatlakozhat egy Exchange szerverhez az Aspose.Email .NET könyvtár használatával. Kifejezetten az e-mailek beérkező levelek mappában történő áthelyezésére fogunk összpontosítani, meghatározott kritériumok alapján.
@@ -194,11 +189,3 @@ Megtanultad, hogyan tudsz e-maileket csatlakoztatni, listázni és áthelyezni e
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/email/10)
 
 Használd ezeket a koncepciókat, és adaptáld őket a saját egyedi környezetedhez. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

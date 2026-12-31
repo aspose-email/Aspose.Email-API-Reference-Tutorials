@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके ईमेल को MHT फ़ाइलों में बदलें: एक व्यापक गाइड
 
 ट्यूटोरियल श्रेणी: ईमेल रूपांतरण और रेंडरिंग
@@ -205,11 +200,3 @@ A: समायोजित करें `MhtFormatOptions` आवश्यक�
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 इन सुविधाओं के साथ प्रयोग करें और देखें कि वे आपकी ईमेल हैंडलिंग प्रक्रियाओं को कैसे सरल बना सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk kézbesítési értesítéssel ellátott e-maileket az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -168,20 +163,21 @@ Ebben az oktatóanyagban bemutattuk, hogyan hozhatsz létre és küldhetsz kézb
 Javasoljuk, hogy próbálja ki ennek a megoldásnak a bevezetését, és nézze meg, hogyan javíthatja e-mail-kezelési folyamatait. Ha további kérdései vannak, forduljon hozzánk bizalommal az alábbi támogatási csatornákon keresztül.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem a hitelesítési hibákat az SmtpClient használatával?**
+
+**Hogyan kezelhetem a hitelesítési hibákat az SmtpClient használatával?**  
 1. válasz: Ellenőrizze a felhasználónév és a jelszó pontosságát. Ha Gmailt használ, győződjön meg arról, hogy a kétfaktoros hitelesítés le van tiltva, vagy megfelelően van konfigurálva.
 
-**2. kérdés: Mit tegyek, ha nem küldik el az e-mailjeimet?**
+**Mit tegyek, ha nem küldik el az e-mailjeimet?**  
 2. válasz: Ellenőrizze az SMTP-kiszolgáló beállításait, beleértve a gazdagépet, a portot és a biztonsági beállításokat. Ellenőrizze a hálózati kapcsolatot és a tűzfal beállításait is.
 
-**3. kérdés: Használhatom az Aspose.Email for .NET-et az SMTP-n kívül más e-mail protokollokkal is?**
-V3: Igen, az Aspose.Email támogatja a POP3, IMAP és Exchange Web Services (EWS) protokollokat.
+**Használhatom az Aspose.Email for .NET-et az SMTP-n kívül más e-mail protokollokkal is?**  
+Igen, az Aspose.Email támogatja a POP3, IMAP és Exchange Web Services (EWS) protokollokat.
 
-**4. kérdés: Hogyan működnek a kézbesítési értesítések a gyakorlatban?**
-A4: A kézbesítési értesítések tájékoztatják Önt arról, ha egy e-mail sikeresen megérkezett, vagy ha nem sikerült, lehetővé téve a gyors további intézkedéseket.
+**Hogyan működnek a kézbesítési értesítések a gyakorlatban?**  
+A kézbesítési értesítések tájékoztatják Önt arról, ha egy e-mail sikeresen megérkezett, vagy ha nem sikerült, lehetővé téve a gyors további intézkedéseket.
 
-**5. kérdés: Van-e korlátozás az Aspose.Email segítségével küldhető e-mailek számára?**
-V5: A függvénytáron belül nincsenek inherens korlátozások, de vegye figyelembe az SMTP-kiszolgáló küldési korlátait és szabályzatait.
+**Van-e korlátozás az Aspose.Email segítségével küldhető e-mailek számára?**  
+A függvénytáron belül nincsenek inherens korlátozások, de vegye figyelembe az SMTP-kiszolgáló küldési korlátait és szabályzatait.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -192,11 +188,3 @@ V5: A függvénytáron belül nincsenek inherens korlátozások, de vegye figyel
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hasznosnak találtad ezt az oktatóanyagot. Jó kódolást, és ne habozz felfedezni az Aspose.Email .NET további funkcióit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

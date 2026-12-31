@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-meddelande- och egenskapshandledning för Aspose.Email Java
 
 Bemästra MAPI-meddelandehantering med våra detaljerade Aspose.Email-handledningar för Java-utvecklare. Dessa steg-för-steg-guider visar hur du arbetar med MAPI-egenskaper, skapar och modifierar Outlook-kompatibla objekt som kontakter, uppgifter och anteckningar, och implementerar avancerad meddelandeanpassning med hjälp av MAPI-attribut. Varje handledning ger praktiska Java-kodexempel för att arbeta med det underliggande meddelandeformatet för Outlook-objekt, vilket hjälper dig att bygga specialiserade e-postprogram som kräver direkt åtkomst till meddelandeegenskaper.
@@ -129,11 +124,3 @@ Lär dig att ansluta och hantera utökade e-postattribut på Exchange-servrar me
 - [Aspose.E-postforum](https://forum.aspose.com/c/email)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

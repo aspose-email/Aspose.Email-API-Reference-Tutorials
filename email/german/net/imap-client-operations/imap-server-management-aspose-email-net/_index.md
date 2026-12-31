@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vollständige Anleitung zur Verwaltung eines IMAP-Servers mit Aspose.Email für .NET
 
 ## Einführung
@@ -70,11 +65,4 @@ using Aspose.Email.Clients.Imap;
 
 // Erstellen Sie einen ImapClient mit Ihren Serverdetails.
 ImapClient client = new ImapClient("your.imapserver.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

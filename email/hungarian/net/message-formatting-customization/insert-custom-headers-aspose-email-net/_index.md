@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan szúrhatunk be egyéni fejléceket e-mailekbe az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -151,20 +146,20 @@ Készen áll a megoldás bevezetésére? Próbálja ki még ma!
 
 ## GYIK szekció
 
-1. **Mi az az egyéni e-mail fejléc?**
-   - Az egyéni e-mail-fejléc egy további metaadat, amelyet az e-mailbe illesztenek be, és amely nem látható a törzsben, de különféle célokra felhasználható, például nyomon követésre vagy megfelelőségre.
+**Mi az az egyéni e-mail fejléc?**  
+Az egyéni e-mail-fejléc egy további metaadat, amelyet az e-mailbe illesztenek be, és amely nem látható a törzsben, de különféle célokra felhasználható, például nyomon követésre vagy megfelelőségre.
 
-2. **Hogyan biztosíthatom a kompatibilitást a különböző e-mail kliensekkel?**
-   - Használjon szabványos fejléceket, ahol lehetséges, és tesztelje őket a népszerű e-mail kliensekben az egységes működés biztosítása érdekében.
+**Hogyan biztosíthatom a kompatibilitást a különböző e-mail kliensekkel?**  
+Használjon szabványos fejléceket, ahol lehetséges, és tesztelje őket a népszerű e-mail kliensekben az egységes működés biztosítása érdekében.
 
-3. **Befolyásolhatják-e az egyéni fejlécek az e-mailek kézbesítését?**
-   - Általában nem, de kerüld a nem szabványos fejlécek túlzott használatát, mivel egyes spamszűrők megjelölhetik azokat.
+**Befolyásolhatják-e az egyéni fejlécek az e-mailek kézbesítését?**  
+Általában nem, de kerüld a nem szabványos fejlécek túlzott használatát, mivel egyes spamszűrők megjelölhetik azokat.
 
-4. **Hogyan kezeljem a hibákat az Aspose.Email műveletekben?**
-   - Implementálj try-catch blokkokat a kódod köré, és naplózd a kivételeket a hibaelhárítás érdekében.
+**Hogyan kezeljem a hibákat az Aspose.Email műveletekben?**  
+Implementálj try-catch blokkokat a kódod köré, és naplózd a kivételeket a hibaelhárítás érdekében.
 
-5. **Módosíthatom a meglévő fejléceket újak hozzáadása helyett?**
-   - Igen, használd a `Headers["header-name"] = "new-value"` szintaxis a meglévő fejlécek frissítéséhez.
+**Módosíthatom a meglévő fejléceket újak hozzáadása helyett?**  
+Igen, használd a `Headers["header-name"] = "new-value"` szintaxis a meglévő fejlécek frissítéséhez.
 
 ## Erőforrás
 
@@ -176,11 +171,3 @@ Készen áll a megoldás bevezetésére? Próbálja ki még ma!
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ez az útmutató minden olyan eszközt és tudást biztosít, amelyre szükséged van ahhoz, hogy hatékonyan kezelhesd az e-mailekben található egyéni fejléceket az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

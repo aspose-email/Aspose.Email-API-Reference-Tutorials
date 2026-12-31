@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear un programador de tareas semanal robusto con Aspose.Email para .NET. Esta guía explica cómo configurar tareas recurrentes, configurar recurrencias de varios días y calcular las incidencias de forma eficiente."
-"title": "Programador de tareas semanales con Aspose.Email .NET&#58; Domina el calendario y las citas"
+"title": "Programador de tareas semanales con Aspose.Email .NET: Domina el calendario y las citas"
 "url": "/es/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Programador de tareas semanales con Aspose.Email .NET: Dominando el calendario y las citas
 
 ## Introducción
@@ -144,11 +139,3 @@ R: La configuración incorrecta de zonas horarias o el uso de una sintaxis RRULE
 - **Apoyo:** Únase a las discusiones o busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/email/10).
 
 Al aprovechar Aspose.Email para .NET, puede crear potentes aplicaciones de programación que mejoran la productividad y optimizan la gestión de tareas. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

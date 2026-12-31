@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Google Takvim Randevularını Yönetin
 
 ## giriiş
@@ -173,11 +168,3 @@ Daha detaylı araştırma için şu kaynaklara başvurun:
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Bu eğitimi takip ederek artık Aspose.Email for .NET'i kullanarak Google Takvim randevularını etkili bir şekilde yönetmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

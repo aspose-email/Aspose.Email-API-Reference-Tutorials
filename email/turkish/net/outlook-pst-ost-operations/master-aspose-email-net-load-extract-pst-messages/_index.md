@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook PST dosyalarından takvim öğeleri de dahil olmak üzere e-postaları etkin bir şekilde yüklemeyi ve çıkarmayı öğrenin."
-"title": "Aspose.Email .NET&#58;te Ustalaşma PST Dosyalarından E-postaları Yükleme ve Çıkarma"
+"title": "Aspose.Email .NET:te Ustalaşma PST Dosyalarından E-postaları Yükleme ve Çıkarma"
 "url": "/tr/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET'te Ustalaşma: PST Dosyalarından E-postaları Yükleme ve Çıkarma
 
 ## giriiş
@@ -152,11 +147,3 @@ C: Aspose.Email, MSG, EML ve daha fazlası dahil olmak üzere çeşitli formatla
 - **Destek:** [Aspose Forum Desteği](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile e-posta yönetiminde ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 读取 Outlook .msg 文件：完整指南
 
 ## 介绍
@@ -132,16 +127,21 @@ string votingButtons = options.VotingButtons; // 投票选项以分号分隔的�
 ## 常见问题解答部分
 
 ### 常见问题
-1. **如果我使用不同的 IDE，如何安装 Aspose.Email for .NET？**
-   - 您可以通过任何受支持的开发环境搜索“Aspose.Email”来使用 NuGet 包管理器。
-2. **读取消息文件时处理错误的最佳方法是什么？**
-   - 实现 try-catch 块并记录异常以实现更好的错误管理。
-3. **我可以使用 Aspose.Email 从 .msg 文件中提取附件吗？**
-   - 是的，使用 `MapiMessage.Attachments` 访问电子邮件附件。
-4. **Aspose.Email 需要许可费用吗？**
-   - 有免费试用版可用；但是，继续使用通常需要购买许可证。
-5. **我如何对 Aspose.Email 做出贡献或提供反馈？**
-   - 加入 Aspose 社区论坛 [这里](https://forum.aspose.com/c/email/10) 分享您的想法并提出问题。
+
+**如果我使用不同的 IDE，如何安装 Aspose.Email for .NET？**  
+您可以通过任何受支持的开发环境搜索“Aspose.Email”来使用 NuGet 包管理器。
+
+**读取消息文件时处理错误的最佳方法是什么？**  
+实现 try-catch 块并记录异常以实现更好的错误管理。
+
+**我可以使用 Aspose.Email 从 .msg 文件中提取附件吗？**  
+是的，使用 `MapiMessage.Attachments` 访问电子邮件附件。
+
+**Aspose.Email 需要许可费用吗？**  
+有免费试用版可用；但是，继续使用通常需要购买许可证。
+
+**我如何对 Aspose.Email 做出贡献或提供反馈？**  
+加入 Aspose 社区论坛 [这里](https://forum.aspose.com/c/email/10) 分享您的想法并提出问题。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -151,11 +151,3 @@ string votingButtons = options.VotingButtons; // 投票选项以分号分隔的�
 - **临时执照**请求它 [这里](https://purchase.aspose.com/temporary-license/)
 
 如果您遇到任何问题，请随时通过支持论坛联系我们。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

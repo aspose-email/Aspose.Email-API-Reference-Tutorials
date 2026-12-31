@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 IMAP 서버에서 이메일 가져오기: 단계별 가이드
 
 ## 소개
@@ -150,16 +145,21 @@ Aspose.Email for Java는 다양한 사용 사례에 맞는 다목적 솔루션�
 첨부 파일 처리나 POP3, SMTP 등 다른 이메일 프로토콜과의 통합 등 Aspose.Email의 고급 기능을 살펴보는 것을 고려해 보세요. 지금 바로 이러한 솔루션을 구현하여 이메일 처리 작업을 간소화하세요!
 
 ## FAQ 섹션(H2)
-1. **Java에서 Aspose.Email을 사용하는 주요 이점은 무엇입니까?**
-   - 이를 통해 이메일 서버에 연결하고 이메일을 프로그래밍 방식으로 관리하는 작업이 간소화되어 생산성이 향상됩니다.
-2. **이메일을 가져올 때 오류를 어떻게 처리하나요?**
-   - 예외를 우아하게 관리하기 위해 코드 주변에 try-catch 블록과 같은 오류 처리 메커니즘을 구현합니다.
-3. **Aspose.Email을 Spring Boot와 같은 다른 Java 프레임워크와 함께 사용할 수 있나요?**
-   - 네, 원활한 이메일 관리를 위해 다양한 Java 기반 애플리케이션에 통합할 수 있습니다.
-4. **Aspose.Email에서 지원하는 보안 프로토콜은 무엇입니까?**
-   - 안전한 연결을 보장하기 위해 SSL/TLS 암호화 프로토콜을 지원합니다.
-5. **대량의 이메일을 가져올 때 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 일괄 처리와 효율적인 메모리 관리 기술을 활용하여 성능을 향상시킵니다.
+
+**Java에서 Aspose.Email을 사용하는 주요 이점은 무엇입니까?**  
+이를 통해 이메일 서버에 연결하고 이메일을 프로그래밍 방식으로 관리하는 작업이 간소화되어 생산성이 향상됩니다.
+
+**이메일을 가져올 때 오류를 어떻게 처리하나요?**  
+예외를 우아하게 관리하기 위해 코드 주변에 try-catch 블록과 같은 오류 처리 메커니즘을 구현합니다.
+
+**Aspose.Email을 Spring Boot와 같은 다른 Java 프레임워크와 함께 사용할 수 있나요?**  
+네, 원활한 이메일 관리를 위해 다양한 Java 기반 애플리케이션에 통합할 수 있습니다.
+
+**Aspose.Email에서 지원하는 보안 프로토콜은 무엇입니까?**  
+안전한 연결을 보장하기 위해 SSL/TLS 암호화 프로토콜을 지원합니다.
+
+**대량의 이메일을 가져올 때 성능을 최적화하려면 어떻게 해야 하나요?**  
+일괄 처리와 효율적인 메모리 관리 기술을 활용하여 성능을 향상시킵니다.
 
 ## 자원
 - [Aspose 이메일 문서](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Aspose.Email for Java는 다양한 사용 사례에 맞는 다목적 솔루션�
 - [무료 체험](https://releases.aspose.com/email/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

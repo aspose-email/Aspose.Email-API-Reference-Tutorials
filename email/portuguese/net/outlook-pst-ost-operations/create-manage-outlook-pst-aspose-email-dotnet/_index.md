@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e gerenciar arquivos PST do Outlook usando Aspose.Email para .NET
 
 ## Introdução
@@ -158,20 +153,20 @@ Seguindo este guia, você agora tem as ferramentas para criar, modificar e aprim
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo PST?**
-   - Um arquivo PST é uma Tabela de Armazenamento Pessoal do Microsoft Outlook, usada para armazenar cópias de mensagens, eventos de calendário e outros itens.
+**O que é um arquivo PST?**  
+Um arquivo PST é uma Tabela de Armazenamento Pessoal do Microsoft Outlook, usada para armazenar cópias de mensagens, eventos de calendário e outros itens.
 
-2. **Como posso lidar com arquivos PST grandes de forma eficiente com o Aspose.Email?**
-   - Considere usar processamento em lote e estruturas de dados eficientes para otimizar o desempenho.
+**Como posso lidar com arquivos PST grandes de forma eficiente com o Aspose.Email?**  
+Considere usar processamento em lote e estruturas de dados eficientes para otimizar o desempenho.
 
-3. **Posso adicionar anexos a e-mails no arquivo PST?**
-   - Sim, você pode usar `MapiMessage` métodos para incluir anexos ao adicionar mensagens.
+**Posso adicionar anexos a e-mails no arquivo PST?**  
+Sim, você pode usar `MapiMessage` métodos para incluir anexos ao adicionar mensagens.
 
-4. **E se minha licença expirar durante o desenvolvimento?**
-   - Continue testando com uma versão de avaliação gratuita limitada e considere comprar uma licença estendida para acesso ininterrupto.
+**E se minha licença expirar durante o desenvolvimento?**  
+Continue testando com uma versão de avaliação gratuita limitada e considere comprar uma licença estendida para acesso ininterrupto.
 
-5. **Como faço para migrar dados de um arquivo PST para outro?**
-   - Carregue os arquivos PST de origem e de destino e transfira os itens usando os métodos de API do Aspose.Email.
+**Como faço para migrar dados de um arquivo PST para outro?**  
+Carregue os arquivos PST de origem e de destino e transfira os itens usando os métodos de API do Aspose.Email.
 
 ## Recursos
 
@@ -183,11 +178,3 @@ Seguindo este guia, você agora tem as ferramentas para criar, modificar e aprim
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Com este guia completo, você estará bem equipado para começar a criar e gerenciar arquivos PST usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

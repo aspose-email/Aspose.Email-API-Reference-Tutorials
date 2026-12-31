@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoofdlettergevoelige e-mailfiltering in .NET onder de knie krijgen met Aspose.Email voor Exchange-servers
 
 ## Invoering
@@ -150,20 +145,20 @@ Om uw vaardigheden verder te verbeteren, kunt u de extra functies verkennen die 
 
 ## FAQ-sectie
 
-**1. Hoe installeer ik Aspose.Email voor .NET?**
-- Gebruik de .NET CLI-opdracht `dotnet add package Aspose.Email`, of via Pakketbeheer met `Install-Package Aspose.Email`.
+**1. Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de .NET CLI-opdracht `dotnet add package Aspose.Email`, of via Pakketbeheer met `Install-Package Aspose.Email`.
 
-**2. Wat is hoofdlettergevoelige e-mailfiltering?**
-- Het verwijst naar het zoeken naar e-mails waarvan de exacte hoofdlettergebruik in het onderwerp of de inhoud overeenkomt met de zoekcriteria.
+**2. Wat is hoofdlettergevoelige e-mailfiltering?**  
+Het verwijst naar het zoeken naar e-mails waarvan de exacte hoofdlettergebruik in het onderwerp of de inhoud overeenkomt met de zoekcriteria.
 
-**3. Kan ik Aspose.Email gratis gebruiken?**
-- Ja, u kunt beginnen met een gratis proefperiode. Voor een uitgebreide evaluatie kunt u een tijdelijke licentie aanschaffen.
+**3. Kan ik Aspose.Email gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode. Voor een uitgebreide evaluatie kunt u een tijdelijke licentie aanschaffen.
 
-**4. Wat zijn enkele veelvoorkomende problemen bij het verbinden met een Exchange-server?**
-- Zorg ervoor dat uw inloggegevens en server-URL correct zijn. Controleer de netwerkconnectiviteit en firewallinstellingen die de verbinding mogelijk blokkeren.
+**4. Wat zijn enkele veelvoorkomende problemen bij het verbinden met een Exchange-server?**  
+Zorg ervoor dat uw inloggegevens en server-URL correct zijn. Controleer de netwerkconnectiviteit en firewallinstellingen die de verbinding mogelijk blokkeren.
 
-**5. Hoe ga ik om met grote hoeveelheden e-mailfilters?**
-- Optimaliseer query's door specifieke voorwaarden te gebruiken en paginagewijs resultaten te genereren, indien nodig, om het geheugengebruik effectief te beheren.
+**5. Hoe ga ik om met grote hoeveelheden e-mailfilters?**  
+Optimaliseer query's door specifieke voorwaarden te gebruiken en paginagewijs resultaten te genereren, indien nodig, om het geheugengebruik effectief te beheren.
 
 ## Bronnen
 
@@ -173,11 +168,3 @@ Om uw vaardigheden verder te verbeteren, kunt u de extra functies verkennen die 
 - **Gratis proefperiode**: [Probeer Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

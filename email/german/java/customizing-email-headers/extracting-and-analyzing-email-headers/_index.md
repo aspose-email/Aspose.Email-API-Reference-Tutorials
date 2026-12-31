@@ -16,12 +16,6 @@ url: /de/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-Mail-Header mit Aspose.Email extrahieren – Java‑Tutorial
 
 ## Einführung in das Extrahieren und Analysieren von E-Mail-Headern mit Aspose.Email
@@ -145,14 +139,6 @@ Dieses **Tutorial zur Analyse von E‑Mail‑Headern** hat Ihnen gezeigt, wie ma
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Email for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-04-05  
+**Getestet mit:** Aspose.Email for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  

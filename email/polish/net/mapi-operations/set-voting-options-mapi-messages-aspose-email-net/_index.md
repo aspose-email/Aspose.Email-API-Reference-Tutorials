@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić opcje głosowania w wiadomościach MAPI przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -151,16 +146,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ustawiać opcje 
 **Następne kroki**:Eksperymentuj z różnymi konfiguracjami i odkryj dodatkowe funkcjonalności oferowane przez Aspose.Email.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować podstawowe funkcje.
-2. **W jaki sposób opcje głosowania zwiększają efektywność komunikacji?**
-   - Umożliwiają szybkie zbieranie opinii, bez konieczności wypełniania oddzielnych spotkań i formularzy.
-3. **Jakie są koszty licencji na Aspose.Email?**
-   - Szczegóły dotyczące licencji i cen mogą się różnić; sprawdź oficjalną stronę internetową Aspose, aby zapoznać się z aktualnymi ofertami.
-4. **Czy Aspose.Email jest kompatybilny ze wszystkimi klientami poczty e-mail?**
-   - Obsługuje szeroką gamę klientów zgodnych z MAPI, choć funkcje mogą się nieznacznie różnić.
-5. **Jak rozwiązywać problemy z dostarczaniem wiadomości?**
-   - Sprawdź ustawienia sieciowe i upewnij się, że konfiguracja kodu jest prawidłowa, aby zapewnić płynne przetwarzanie wiadomości.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować podstawowe funkcje.
+
+**W jaki sposób opcje głosowania zwiększają efektywność komunikacji?**  
+Umożliwiają szybkie zbieranie opinii, bez konieczności wypełniania oddzielnych spotkań i formularzy.
+
+**Jakie są koszty licencji na Aspose.Email?**  
+Szczegóły dotyczące licencji i cen mogą się różnić; sprawdź oficjalną stronę internetową Aspose, aby zapoznać się z aktualnymi ofertami.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi klientami poczty e-mail?**  
+Obsługuje szeroką gamę klientów zgodnych z MAPI, choć funkcje mogą się nieznacznie różnić.
+
+**Jak rozwiązywać problemy z dostarczaniem wiadomości?**  
+Sprawdź ustawienia sieciowe i upewnij się, że konfiguracja kodu jest prawidłowa, aby zapewnić płynne przetwarzanie wiadomości.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ustawiać opcje 
 - **Bezpłatna wersja próbna**: [Rozpocznij](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

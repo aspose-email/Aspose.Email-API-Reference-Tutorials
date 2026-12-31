@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용한 .NET에서의 이메일 암호화: 개발자를 위한 종합 가이드
 
 ## 소개
@@ -149,20 +144,20 @@ Aspose.Email을 사용하여 이메일을 암호화하는 것은 데이터 보�
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET은 무엇에 사용되나요?**
-   - .NET 애플리케이션에서 이메일을 보내고, 받고, 암호화하는 등 이메일 작업을 관리하기 위한 포괄적인 라이브러리입니다.
+**Aspose.Email for .NET은 무엇에 사용되나요?**  
+.NET 애플리케이션에서 이메일을 보내고, 받고, 암호화하는 등 이메일 작업을 관리하기 위한 포괄적인 라이브러리입니다.
 
-2. **Aspose.Email을 Windows와 Linux에서 모두 사용할 수 있나요?**
-   - 네, Aspose.Email은 .NET Core를 사용한 크로스 플랫폼 개발을 지원합니다.
+**Aspose.Email을 Windows와 Linux에서 모두 사용할 수 있나요?**  
+네, Aspose.Email은 .NET Core를 사용한 크로스 플랫폼 개발을 지원합니다.
 
-3. **암호화 중에 오류가 발생하면 어떻게 처리합니까?**
-   - 인증서 로딩이나 메시지 형식 문제와 관련된 예외가 있는지 확인하세요.
+**암호화 중에 오류가 발생하면 어떻게 처리합니까?**  
+인증서 로딩이나 메시지 형식 문제와 관련된 예외가 있는지 확인하세요.
 
-4. **Aspose.Email을 사용하는 데 비용이 발생합니까?**
-   - 무료 체험판을 이용할 수 있으며, 체험판을 초과하여 사용하려면 라이선스를 구매해야 할 수도 있습니다.
+**Aspose.Email을 사용하는 데 비용이 발생합니까?**  
+무료 체험판을 이용할 수 있으며, 체험판을 초과하여 사용하려면 라이선스를 구매해야 할 수도 있습니다.
 
-5. **이메일 암호화 표준에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 자세한 가이드와 사양은 여기에서 확인하세요.
+**이메일 암호화 표준에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 자세한 가이드와 사양은 여기에서 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Email .NET 참조](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Aspose.Email을 사용하여 이메일을 암호화하는 것은 데이터 보�
 - **무료 체험:** [Aspose 무료 체험판](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

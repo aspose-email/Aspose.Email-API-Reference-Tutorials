@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak łatwo ładować i wysyłać pliki EML za pomocą Aspose.Email dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby zintegrować funkcje poczty e-mail z aplikacjami .NET."
-"title": "Jak ładować i wysyłać pliki EML za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak ładować i wysyłać pliki EML za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i wysyłać pliki EML za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -165,20 +160,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj wdrożyć prostą apli
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać załączniki podczas ładowania plików EML?**
-   - Użyj `MailMessage.Attachments` właściwość umożliwiająca zarządzanie załącznikami plików.
+**Jak obsługiwać załączniki podczas ładowania plików EML?**  
+Użyj `MailMessage.Attachments` właściwość umożliwiająca zarządzanie załącznikami plików.
 
-2. **Czy Aspose.Email obsługuje inne formaty wiadomości e-mail poza EML?**
-   - Tak, obsługuje różne formaty, w tym MSG i MHT.
+**Czy Aspose.Email obsługuje inne formaty wiadomości e-mail poza EML?**  
+Tak, obsługuje różne formaty, w tym MSG i MHT.
 
-3. **Co zrobić, jeśli mój serwer SMTP wymaga protokołu SSL/TLS?**
-   - Skonfiguruj swój `SmtpClient` z odpowiednimi ustawieniami zabezpieczeń przy użyciu `client.SecurityOptions`.
+**Co zrobić, jeśli mój serwer SMTP wymaga protokołu SSL/TLS?**  
+Skonfiguruj swój `SmtpClient` z odpowiednimi ustawieniami zabezpieczeń przy użyciu `client.SecurityOptions`.
 
-4. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-5. **Jakie są najczęstsze błędy występujące przy wysyłaniu wiadomości e-mail i jak mogę je naprawić?**
-   - Typowe problemy obejmują nieprawidłowe poświadczenia lub ustawienia serwera. Upewnij się, że wszystkie konfiguracje są zgodne z wymaganiami dostawcy SMTP.
+**Jakie są najczęstsze błędy występujące przy wysyłaniu wiadomości e-mail i jak mogę je naprawić?**  
+Typowe problemy obejmują nieprawidłowe poświadczenia lub ustawienia serwera. Upewnij się, że wszystkie konfiguracje są zgodne z wymaganiami dostawcy SMTP.
 
 ## Zasoby
 
@@ -191,11 +186,3 @@ Jeśli chcesz dowiedzieć się więcej i uzyskać wsparcie, zapoznaj się z poni
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby zacząć korzystać z Aspose.Email dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

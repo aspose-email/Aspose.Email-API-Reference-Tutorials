@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de calendário e compromissos por e-mail com Aspose.Email para Java
 
 Descubra como gerenciar a funcionalidade de calendário em seus aplicativos com nossos tutoriais Java abrangentes do Aspose.Email. Estes guias passo a passo ensinam como criar e manipular itens de calendário, gerar solicitações de reunião, processar respostas a compromissos e trabalhar com arquivos de calendário ICS. Cada tutorial fornece exemplos práticos de código Java para operações comuns de calendário, ajudando você a criar aplicativos mais eficientes que podem lidar com agendamento e gerenciamento de compromissos com resultados profissionais.
@@ -144,11 +139,3 @@ Aprenda a criar um agendador de tarefas semanal robusto usando o Aspose.Email pa
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

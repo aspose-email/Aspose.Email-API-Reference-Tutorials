@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a automação de e-mail: criando e gerenciando regras de caixa de entrada do Exchange com Aspose.Email para Java
 
 No ambiente digital acelerado de hoje, gerenciar e-mails com eficiência é essencial para manter a produtividade. Automatizar a classificação de mensagens recebidas com base em critérios específicos pode economizar tempo e reduzir o risco de perder comunicações importantes. Este tutorial guiará você pelo uso do Aspose.Email para Java para se conectar a um servidor Exchange e gerenciar regras de caixa de entrada com eficácia.
@@ -201,12 +196,3 @@ A5: Use blocos try-catch em chamadas de rede e operações que podem falhar, for
 - **Comprar:** Saiba mais sobre como obter uma licença no [página de compra](https://purchase.aspose.com/buy).
 - **Teste gratuito:** Teste os recursos com um teste gratuito disponível em [Página de lançamentos da Aspose](https://releases.aspose.com/email/java/).
 - **Licença temporária:** Adquira uma licença temporária para acesso completo aos recursos do Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

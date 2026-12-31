@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a usar Aspose.Email para Java para cifrar y descifrar correos electrónicos. Proteja sus comunicaciones con esta guía completa sobre cifrado de correo electrónico."
-"title": "Cómo cifrar y descifrar correos electrónicos con Aspose.Email para Java&#58; guía paso a paso"
+"title": "Cómo cifrar y descifrar correos electrónicos con Aspose.Email para Java: guía paso a paso"
 "url": "/es/java/security-authentication/encrypt-decrypt-emails-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cifrar y descifrar correos electrónicos con Aspose.Email para Java
 
 ## Introducción
@@ -228,11 +223,3 @@ Seguir estas prácticas recomendadas puede ayudar a mantener un rendimiento ópt
 En este tutorial, aprendiste a cifrar y descifrar mensajes de correo electrónico con Aspose.Email para Java. Exploraste el proceso de configuración, los pasos detallados de implementación, las aplicaciones prácticas y las consideraciones de rendimiento. 
 
 Para mejorar aún más sus habilidades, intente integrar estas funcionalidades en una aplicación del mundo real o explore las características adicionales proporcionadas por Aspose.Email para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

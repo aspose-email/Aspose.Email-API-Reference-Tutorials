@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email para Java: Guia completo para automação de e-mail e operações de cliente SMTP
 
 ## Introdução
@@ -180,11 +175,3 @@ R: Implemente sistemas de processamento em lote ou enfileiramento para gerenciar
 - **Apoiar:** Junte-se à comunidade e procure ajuda em [Fórum Aspose](https://forum.aspose.com/c/email/10).
 
 Pronto para começar a enviar e-mails com Java? Experimente o Aspose.Email hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

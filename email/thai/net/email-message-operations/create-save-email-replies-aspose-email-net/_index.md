@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกข้อความตอบกลับโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
 
 คุณกำลังมองหาวิธีปรับปรุงการสื่อสารทางอีเมลของคุณโดยการสร้างข้อความตอบกลับอัตโนมัติหรือไม่ ด้วย Aspose.Email สำหรับ .NET คุณสามารถทำให้กระบวนการนี้เป็นอัตโนมัติได้อย่างง่ายดาย บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการสร้างและบันทึกข้อความตอบกลับจากอีเมล MAPI ที่มีอยู่โดยใช้คุณลักษณะที่ครอบคลุมของ Aspose.Email
-
-**คำสำคัญ:** Aspose.Email สำหรับ .NET, การทำงานอัตโนมัติของอีเมล, ตอบกลับข้อความ, MAPI
 
 ### สิ่งที่คุณจะได้เรียนรู้:
 - การตั้งค่าและการใช้ Aspose.Email สำหรับ .NET
@@ -182,11 +175,3 @@ A: ใช้ HTML/CSS ที่ถูกต้องเพื่อจัดร�
 - **ทดลองใช้งานฟรี:** [ลองเลยตอนนี้](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

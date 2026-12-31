@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中實作 Exchange Web 服務（EWS）用戶端
 
 ## 介紹
@@ -226,11 +221,3 @@ A5：參觀 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/tempor
 - **文件:** [Aspose.Email .NET文檔](https://reference.aspose.com/email/net/)
 - **下載：** [Aspose.Email 發布](https://releases.aspose.com/email/net/)
 - **購買：** [購買 Aspose Email for .NET 許可證](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

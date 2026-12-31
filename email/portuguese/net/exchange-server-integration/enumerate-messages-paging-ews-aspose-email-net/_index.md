@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciamento eficiente de e-mail: enumere mensagens com paginação no EWS usando Aspose.Email para .NET
 
 ## Introdução
@@ -127,15 +122,20 @@ Agora você tem um conhecimento sólido sobre como paginar mensagens usando o As
 - Integre com outros sistemas, como CRM ou ferramentas de análise, para melhorar a funcionalidade.
 
 ## Seção de perguntas frequentes
-1. **Qual é o número máximo de itens que posso definir por página?**
+
+**Qual é o número máximo de itens que posso definir por página?**  
 O limite depende da configuração do seu servidor Exchange, mas definir um número razoável como 10-50 ajuda a gerenciar o desempenho de forma eficaz.
-2. **Como lidar com interrupções de rede durante a paginação?**
+
+**Como lidar com interrupções de rede durante a paginação?**  
 Implemente lógica de nova tentativa e tratamento de exceções para garantir robustez em caso de problemas temporários de conectividade.
-3. **Posso usar o Aspose.Email com outros protocolos de e-mail além do EWS?**
+
+**Posso usar o Aspose.Email com outros protocolos de e-mail além do EWS?**  
 Sim, o Aspose.Email suporta IMAP, POP3 e mais, permitindo opções de integração versáteis.
-4. **A paginação é necessária se minha caixa de correio for pequena?**
+
+**A paginação é necessária se minha caixa de correio for pequena?**  
 Embora nem sempre seja necessário, a paginação ainda pode oferecer benefícios em termos de gerenciamento de desempenho consistente.
-5. **O que acontece se a URL do servidor mudar após a configuração inicial?**
+
+**O que acontece se a URL do servidor mudar após a configuração inicial?**  
 Atualize seu `IEWSClient` instância com a nova URL para manter a conectividade.
 
 ## Recursos
@@ -147,11 +147,3 @@ Atualize seu `IEWSClient` instância com a nova URL para manter a conectividade.
 - **Apoiar**: Visite o [Fórum Aspose para e-mail](https://forum.aspose.com/c/email/10)
 
 Embarque em sua jornada para dominar o gerenciamento de e-mail com o Aspose.Email para .NET e transforme a maneira como você lida com grandes conjuntos de dados em seus aplicativos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

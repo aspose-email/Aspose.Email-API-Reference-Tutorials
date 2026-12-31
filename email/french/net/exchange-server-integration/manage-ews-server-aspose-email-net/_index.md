@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment vous connecter efficacement à un serveur Exchange Web Services (EWS) avec Aspose.Email pour .NET. Ce tutoriel couvre la configuration, la création et la suppression de connexions avec des listes de distribution."
-"title": "Maîtrisez la gestion EWS avec Aspose.Email pour .NET &#58; connectez et gérez les listes de distribution"
+"title": "Maîtrisez la gestion EWS avec Aspose.Email pour .NET: connectez et gérez les listes de distribution"
 "url": "/fr/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la gestion EWS avec Aspose.Email pour .NET : connectez et gérez les listes de distribution
 
 **Introduction**
@@ -178,16 +173,20 @@ Les prochaines étapes incluent l’exploration de fonctionnalités plus avancé
 
 ## Section FAQ
 
-1. **Quel est l’objectif principal de la connexion à un serveur EWS à l’aide d’Aspose.Email ?**
-   - Pour gérer les e-mails et les listes de distribution par programmation.
-2. **Puis-je répertorier tous les dossiers de courrier électronique, pas seulement les listes de distribution ?**
-   - Oui, des méthodes similaires sont disponibles pour répertorier différents types de données de courrier électronique.
-3. **Est-il possible de supprimer des membres individuels d'une liste de distribution ?**
-   - Bien que ce didacticiel couvre la suppression de listes entières, Aspose.Email prend également en charge les opérations de gestion des membres.
-4. **Que dois-je faire si la connexion au serveur EWS échoue ?**
-   - Vérifiez vos informations d’identification, votre connectivité réseau et toutes les règles de pare-feu susceptibles d’interférer avec l’accès.
-5. **La gestion de grandes listes de diffusion a-t-elle des impacts sur les performances ?**
-   - Les performances peuvent être optimisées en utilisant le traitement par lots et les méthodes asynchrones.
+**Quel est l’objectif principal de la connexion à un serveur EWS à l’aide d’Aspose.Email ?**  
+Pour gérer les e-mails et les listes de distribution par programmation.
+
+**Puis-je répertorier tous les dossiers de courrier électronique, pas seulement les listes de distribution ?**  
+Oui, des méthodes similaires sont disponibles pour répertorier différents types de données de courrier électronique.
+
+**Est-il possible de supprimer des membres individuels d'une liste de distribution ?**  
+Bien que ce didacticiel couvre la suppression de listes entières, Aspose.Email prend également en charge les opérations de gestion des membres.
+
+**Que dois-je faire si la connexion au serveur EWS échoue ?**  
+Vérifiez vos informations d’identification, votre connectivité réseau et toutes les règles de pare-feu susceptibles d’interférer avec l’accès.
+
+**La gestion de grandes listes de diffusion a-t-elle des impacts sur les performances ?**  
+Les performances peuvent être optimisées en utilisant le traitement par lots et les méthodes asynchrones.
 
 ## Ressources
 
@@ -197,11 +196,3 @@ Les prochaines étapes incluent l’exploration de fonctionnalités plus avancé
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

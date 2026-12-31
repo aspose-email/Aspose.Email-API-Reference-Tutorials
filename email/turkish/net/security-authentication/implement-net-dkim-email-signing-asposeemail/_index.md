@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Güvenli e-posta iletişimleri için Aspose.Email kullanarak .NET'te DomainKeys Identified Mail (DKIM) imzalamayı nasıl uygulayacağınızı öğrenin. Bu kapsamlı kılavuz, özel anahtarları yüklemeyi, DKIM imzalarını yapılandırmayı ve SMTP aracılığıyla imzalı e-postalar göndermeyi kapsar."
-"title": "Aspose.Email ile .NET DKIM İmzalamanın Uygulanması&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email ile .NET DKIM İmzalamanın Uygulanması: Adım Adım Kılavuz"
 "url": "/tr/net/security-authentication/implement-net-dkim-email-signing-asposeemail/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET DKIM İmzalamanın Uygulanması: Adım Adım Kılavuz
 
 ## giriiş
@@ -213,11 +208,3 @@ Aspose.Email öncelikli olarak .NET için tasarlanmıştır. Ancak, çok dilli b
 
 **S5: .NET'te DKIM imzalamayla ilgili sorunları nasıl giderebilirim?**
 Özel anahtar biçiminizi kontrol edin, doğru SMTP yapılandırmalarını sağlayın ve imzalamak istediğiniz başlıkların doğru şekilde eklendiğini doğrulayın. `DKIMSignatureInfo`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

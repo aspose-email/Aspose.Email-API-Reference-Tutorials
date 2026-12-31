@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prozkoumání Bayesovské analýzy spamu v C#
-
 
 Boj proti spamu je pro e-mailovou komunikaci zásadní. Bayesovská analýza spamu je účinná technika pro filtrování nežádoucích e-mailů. Tato příručka představuje komplexní tutoriál se zdrojovým kódem o implementaci Bayesovské analýzy spamu v jazyce C# pomocí Aspose.Email pro .NET.
 
@@ -160,11 +153,3 @@ Bayesovská analýza spamu v Aspose.Emailu bere v úvahu jak obsah e-mailů, tak
 ### Kde najdu komplexní dokumentaci k Aspose.Email pro .NET?
 
 Úplnou dokumentaci, příklady a zdroje naleznete na [Referenční příručka k Aspose.Email pro .NET API](https://reference.aspose.com/email/net) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

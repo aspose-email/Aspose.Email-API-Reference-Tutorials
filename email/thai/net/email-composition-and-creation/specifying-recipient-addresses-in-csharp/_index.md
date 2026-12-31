@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การระบุที่อยู่ผู้รับใน C#
-
-
 
 คู่มือนี้จะแนะนำคุณเกี่ยวกับขั้นตอนในการระบุที่อยู่ผู้รับใน C# โดยใช้ไลบรารี Aspose.Email สำหรับ .NET Aspose.Email เป็น API ของ .NET ที่มีประสิทธิภาพซึ่งช่วยให้คุณสามารถทำงานกับข้อความอีเมลและงานต่างๆ ที่เกี่ยวข้องกับอีเมลได้ ในบทช่วยสอนนี้ เราจะกล่าวถึงวิธีการเพิ่มที่อยู่ผู้รับในข้อความอีเมลโดยใช้ไลบรารี
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 สำหรับข้อมูลเพิ่มเติมและคุณลักษณะขั้นสูงของ Aspose.Email สำหรับ .NET โปรดดูที่ [เอกสารอ้างอิง API ของ Aspose](https://reference-aspose.com/email/net/).
 
 บทความนี้เป็นบทสรุปของคู่มือการระบุที่อยู่ผู้รับใน C# โดยใช้ Aspose.Email สำหรับ .NET คุณได้เรียนรู้วิธีสร้างข้อความอีเมล เพิ่มที่อยู่ผู้รับ และส่งอีเมลโดยใช้คุณลักษณะของไลบรารีแล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

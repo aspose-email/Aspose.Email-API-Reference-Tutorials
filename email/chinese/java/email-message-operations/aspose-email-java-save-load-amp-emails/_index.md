@@ -62,11 +62,6 @@ url: /zh/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 创建交互式 AMP 邮件：主邮件管理 – 使用 Aspose.Email for Java 保存和加载 AMP 邮件
 
 ## 介绍
@@ -210,12 +205,3 @@ A: 将 Maven `<dependency>` 条目中的版本号改为最新发布版本并重�
 - [在 Java 中使用 Aspose.Email 实现主邮件管理：轻松创建和保存邮件](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [使用 Aspose.Email for Java 加载邮件消息：分步指南](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [使用 Aspose.Email Java 和 MAPI 消息在邮件中创建交互式投票](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

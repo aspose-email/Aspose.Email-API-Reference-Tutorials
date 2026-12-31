@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste headers toevoegen in Aspose.Email
-
 
 ## Invoering
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 In deze handleiding hebt u geleerd hoe u aangepaste headers aan een e-mail toevoegt met Aspose.Email voor Java. U kunt uw e-mailberichten aanpassen met verschillende headers om aan uw specifieke wensen te voldoen.
 
-
 ## Veelgestelde vragen (FAQ)
 
 ### Wat zijn aangepaste headers in e-mailberichten?
@@ -140,11 +132,3 @@ In deze handleiding hebt u geleerd hoe u aangepaste headers aan een e-mail toevo
 
 ### Hoe kan ik aangepaste headers uit ontvangen e-mails halen?
    Je kunt de `getHeaders` methode op de ontvangen e-mail `MailMessage` object om aangepaste headers op te halen en te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

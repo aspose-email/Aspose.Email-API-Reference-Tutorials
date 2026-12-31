@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente i calendari utilizzando Aspose.Email .NET. Questa guida illustra la connessione a EWS, la delega delle autorizzazioni di accesso e l'invio di inviti alla condivisione del calendario."
-"title": "Gestione del calendario principale con Aspose.Email .NET&#58; connetti, delega e condividi calendari tramite EWS"
+"title": "Gestione del calendario principale con Aspose.Email .NET: connetti, delega e condividi calendari tramite EWS"
 "url": "/it/net/calendar-appointments/aspose-email-net-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestione del calendario principale con Aspose.Email .NET: connetti, delega e condividi calendari tramite EWS
 
 ## Introduzione
@@ -197,11 +192,3 @@ Per ulteriori informazioni e supporto:
 - **Forum di supporto**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo viaggio per semplificare la gestione del calendario con Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

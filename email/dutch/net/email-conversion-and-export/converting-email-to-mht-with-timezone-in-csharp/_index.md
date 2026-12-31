@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail converteren naar MHT met tijdzone in C#
-
 
 ## Inleiding tot e-mailconversie E-mail naar MHT met tijdzone
 
@@ -113,11 +106,3 @@ Voor uitgebreide informatie en updates kunt u de documentatie raadplegen: [Aspos
 ### Hoe kan ik de nieuwste versie van Aspose.Email voor .NET downloaden?
 
 U kunt de nieuwste versie downloaden vanaf de releasepagina: [Download Aspose.Email voor .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Gmail Kişi Yönetiminde Ustalaşma
 
 Günümüzün dijital ortamında, kişisel kullanım veya iş iletişimleri için olsun, etkili e-posta iletişim yönetimi olmazsa olmazdır. Bu kapsamlı kılavuz, Gmail kişilerinizi sorunsuz bir şekilde yönetmek için Aspose.Email for .NET'i kullanma konusunda size yol gösterecektir. Bu eğitimin sonunda, Google OAuth yardımcılarını başlatma, tüm Gmail kişilerinizi alma ve belirli kişileri silme konusunda uzmanlaşacaksınız; hepsi bir .NET ortamında.
@@ -190,11 +185,3 @@ A3: Kesinlikle. Şunu kullanın: `UpdateContact` yöntemde `IGmailClient` ileti�
 
 **S4: OAuth token'larını saklamanın güvenlik açısından etkileri nelerdir?**
 C4: Yetkisiz erişimi önlemek için erişim ve yenileme belirteçlerini tercihen şifrelenmiş şekilde güvenli bir şekilde saklayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

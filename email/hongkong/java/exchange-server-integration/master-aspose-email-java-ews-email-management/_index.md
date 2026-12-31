@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java：使用 EWS 進行高效率的電子郵件管理
 
 ## 介紹
@@ -162,20 +157,20 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 
 ## 常見問題部分
 
-1. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [Aspose 的許可頁面](https://purchase.aspose.com/temporary-license/) 申請免費試用許可證。
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [Aspose 的許可頁面](https://purchase.aspose.com/temporary-license/) 申請免費試用許可證。
 
-2. **我可以將 Aspose.Email 與 Exchange 以外的其他電子郵件伺服器一起使用嗎？**
-   - 是的，除了 EWS 之外，Aspose.Email 還支援各種協議，包括 IMAP、POP3 和 SMTP。
+**我可以將 Aspose.Email 與 Exchange 以外的其他電子郵件伺服器一起使用嗎？**  
+是的，除了 EWS 之外，Aspose.Email 還支援各種協議，包括 IMAP、POP3 和 SMTP。
 
-3. **如果遇到連線問題該怎麼辦？**
-   - 驗證網路設置，確保使用正確的憑證，並檢查可能阻止存取伺服器 URL 的防火牆配置。
+**如果遇到連線問題該怎麼辦？**  
+驗證網路設置，確保使用正確的憑證，並檢查可能阻止存取伺服器 URL 的防火牆配置。
 
-4. **如何有效率地處理大量電子郵件？**
-   - 使用 Aspose.Email 提供的分頁或批次技術有效地管理記憶體使用情況。
+**如何有效率地處理大量電子郵件？**  
+使用 Aspose.Email 提供的分頁或批次技術有效地管理記憶體使用情況。
 
-5. **在哪裡可以找到有關使用 Aspose.Email for Java 的更多資源？**
-   - 探索全面 [文件](https://reference.aspose.com/email/java/) 以及社區論壇以獲取更多指導。
+**在哪裡可以找到有關使用 Aspose.Email for Java 的更多資源？**  
+探索全面 [文件](https://reference.aspose.com/email/java/) 以及社區論壇以獲取更多指導。
 
 ## 資源
 - 文件: [Aspose Email Java 參考](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 - 免費試用： [臨時許可證和試用](https://releases.aspose.com/email/java/)
 - 臨時執照： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 論壇](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

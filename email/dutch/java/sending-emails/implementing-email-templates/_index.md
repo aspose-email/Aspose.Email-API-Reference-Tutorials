@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailsjablonen implementeren met Aspose.Email
-
 
 ## Invoering
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Zijn er best practices voor het ontwerpen van effectieve e-mailsjablonen?
    - Ja, er zijn best practices voor het ontwerpen van e-mailsjablonen, waaronder responsief ontwerp, het vermijden van overmatige afbeeldingen en optimalisatie voor verschillende e-mailclients. Houd hier rekening mee bij het maken van sjablonen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

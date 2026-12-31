@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: IMAP을 통해 읽지 않은 이메일을 효율적으로 가져오기
 
 ## 소개
@@ -194,22 +189,14 @@ ImapQueryBuilder는 읽지 않은 이메일을 필터링하여 아직 읽지 않
 
 ## FAQ 섹션
 
-1. **TLS와 SSL의 차이점은 무엇인가요?**
-   - 둘 다 암호화 프로토콜이지만, TLS는 SSL보다 보안성이 더 높은 버전입니다.
+**TLS와 SSL의 차이점은 무엇인가요?**  
+둘 다 암호화 프로토콜이지만, TLS는 SSL보다 보안성이 더 높은 버전입니다.
 
-2. **POP3와 같은 다른 이메일 프로토콜과 함께 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, Aspose.Email은 POP3, SMTP, EWS(Exchange Web Services) 등 다양한 프로토콜을 지원합니다.
+**POP3와 같은 다른 이메일 프로토콜과 함께 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, Aspose.Email은 POP3, SMTP, EWS(Exchange Web Services) 등 다양한 프로토콜을 지원합니다.
 
-3. **IMAP 서버에 연결할 때 오류가 발생하면 어떻게 처리합니까?**
-   - try-catch 블록을 사용하여 예외를 관리하고 네트워크 관련 문제에 대한 재시도 논리를 구현합니다.
+**IMAP 서버에 연결할 때 오류가 발생하면 어떻게 처리합니까?**  
+try-catch 블록을 사용하여 예외를 관리하고 네트워크 관련 문제에 대한 재시도 논리를 구현합니다.
 
-4. **Aspose.Email .NET으로 첨부 파일을 다운로드할 수 있나요?**
-   - 물론입니다! Aspose.Email의 API를 사용하면 이메일 첨부 파일을 가져오고 저장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email .NET으로 첨부 파일을 다운로드할 수 있나요?**  
+물론입니다! Aspose.Email의 API를 사용하면 이메일 첨부 파일을 가져오고 저장할 수 있습니다.

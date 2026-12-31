@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách giải mã giá trị tiêu đề email bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Kiểm tra cho `null` trở về từ `GetDecodedValue` và triển khai logic d
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn này, giờ đây bạn đã được trang bị để giải quyết các thách thức giải mã tiêu đề email trong các ứng dụng .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

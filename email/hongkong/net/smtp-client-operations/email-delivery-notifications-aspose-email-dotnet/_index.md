@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 發送帶有送達通知的電子郵件
 
 ## 介紹
@@ -192,11 +187,3 @@ A5：圖書館內沒有固有的限制，但要注意 SMTP 伺服器的傳送限
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 希望本教學對您有所幫助。祝您編程愉快，也歡迎您探索 Aspose.Email .NET 提供的更多功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

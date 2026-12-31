@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε μια λίστα διανομής με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **Αγορά**: Σκεφτείτε το ενδεχόμενο να αγοράσετε μια πλήρη άδεια χρήσης για εμπορική χρήση στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε το με μια δωρεάν ή προσωρινή άδεια χρήσης που διατίθεται από τους αντίστοιχους συνδέσμους.
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας και λάβετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

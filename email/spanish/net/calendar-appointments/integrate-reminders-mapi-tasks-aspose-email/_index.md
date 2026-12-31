@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar recordatorios en tareas MAPI con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo dominar los recordatorios de tareas MAPI con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo dominar los recordatorios de tareas MAPI con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar los recordatorios de tareas MAPI con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -114,20 +109,21 @@ En este tutorial, aprendió a agregar recordatorios a las tareas MAPI con Aspose
 Explore más características de Aspose.Email para .NET y considere integrarlo con otros sistemas para obtener soluciones integrales de automatización de correo electrónico.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo puedo configurar un recordatorio para una hora específica?**
-- Establezca el `ReminderTime` propiedad a la hora de notificación deseada.
 
-**P2: ¿Puedo desactivar los recordatorios después de configurarlos?**
-- Sí, simplemente configúrelo `ReminderSet` a falso.
+**P1: ¿Cómo puedo configurar un recordatorio para una hora específica?**  
+Establezca el `ReminderTime` propiedad a la hora de notificación deseada.
 
-**P3: ¿Cuáles son algunos errores comunes al utilizar Aspose.Email?**
-- Los problemas comunes incluyen rutas de directorio incorrectas y versiones de biblioteca incompatibles.
+**P2: ¿Puedo desactivar los recordatorios después de configurarlos?**  
+Sí, simplemente configúrelo `ReminderSet` a falso.
 
-**P4: ¿Cómo integro esto con otros sistemas?**
-- Utilice la API de Aspose.Email para conectarse con varios clientes y servicios de correo electrónico.
+**P3: ¿Cuáles son algunos errores comunes al utilizar Aspose.Email?**  
+Los problemas comunes incluyen rutas de directorio incorrectas y versiones de biblioteca incompatibles.
 
-**P5: ¿Existe algún límite en la cantidad de recordatorios?**
-- No existen limitaciones específicas, pero se garantiza una gestión eficiente de la memoria.
+**P4: ¿Cómo integro esto con otros sistemas?**  
+Utilice la API de Aspose.Email para conectarse con varios clientes y servicios de correo electrónico.
+
+**P5: ¿Existe algún límite en la cantidad de recordatorios?**  
+No existen limitaciones específicas, pero se garantiza una gestión eficiente de la memoria.
 
 ## Recursos
 Para obtener más información y recursos, visite:
@@ -139,11 +135,3 @@ Para obtener más información y recursos, visite:
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje para mejorar la gestión de tareas con Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

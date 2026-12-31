@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET'te Güvenli E-postalar Nasıl Gönderilir: Bir SSL SMTP İstemcisi Kılavuzu
 
 ## giriiş
@@ -188,11 +183,3 @@ Elbette! E-postaları toplu olarak verimli bir şekilde göndermek için alıcı
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile güvenli e-posta yolculuğunuza bugün başlayın ve uygulamalarınızın güvenliğini artırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

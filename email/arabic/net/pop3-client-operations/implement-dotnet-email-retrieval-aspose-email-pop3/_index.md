@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ استرداد البريد الإلكتروني .NET باستخدام Aspose.Email وبروتوكول POP3
 
 ## مقدمة
@@ -152,11 +147,3 @@ A3: بعد جلب رسائل البريد الإلكتروني، يمكنك تط
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ بتنفيذ حل استرجاع البريد الإلكتروني الخاص بك اليوم واستفد من القوة الكاملة لـ Aspose.Email في مشاريع .NET الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook에서 이메일을 효율적으로 관리하고 분류하는 방법을 알아보세요. 이 가이드를 따라 이메일 정리 및 생산성을 향상하세요."
-"title": "Aspose.Email .NET&#58;을 사용한 Outlook 이메일 범주 마스터하기 - 종합 가이드"
+"title": "Aspose.Email .NET:을 사용한 Outlook 이메일 범주 마스터하기 - 종합 가이드"
 "url": "/ko/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 활용한 Outlook 이메일 범주 마스터하기: 종합 가이드
 
 ## 소개
@@ -148,17 +143,20 @@ FollowUpManager.ClearCategories(msg);
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - Outlook 메시지 조작을 포함하여 .NET 애플리케이션에서 이메일 작업을 관리하도록 설계된 라이브러리입니다.
-   
-2. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - 설정 섹션에 설명된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
-3. **Aspose.Email 무료 체험판을 사용할 수 있나요?**
-   - 네, 임시 라이선스를 다운로드하여 기능을 평가해 볼 수 있습니다.
-4. **카테고리를 설정할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 잘못된 파일 경로와 일치하지 않는 카테고리 이름은 일반적인 문제입니다. 오류를 방지하려면 정확성을 보장하세요.
-5. **Aspose.Email을 사용하여 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 특히 대량의 메시지를 처리할 때 효율적인 메모리 사용에 집중하세요.
+**Aspose.Email for .NET이란 무엇인가요?**  
+Outlook 메시지 조작을 포함하여 .NET 애플리케이션에서 이메일 작업을 관리하도록 설계된 라이브러리입니다.
+
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+설정 섹션에 설명된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
+
+**Aspose.Email 무료 체험판을 사용할 수 있나요?**  
+네, 임시 라이선스를 다운로드하여 기능을 평가해 볼 수 있습니다.
+
+**카테고리를 설정할 때 흔히 발생하는 문제는 무엇입니까?**  
+잘못된 파일 경로와 일치하지 않는 카테고리 이름은 일반적인 문제입니다. 오류를 방지하려면 정확성을 보장하세요.
+
+**Aspose.Email을 사용하여 성능을 최적화하려면 어떻게 해야 하나요?**  
+특히 대량의 메시지를 처리할 때 효율적인 메모리 사용에 집중하세요.
 
 ## 자원
 
@@ -167,11 +165,3 @@ FollowUpManager.ClearCategories(msg);
 - **라이센스 구매:** [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose.Email을 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

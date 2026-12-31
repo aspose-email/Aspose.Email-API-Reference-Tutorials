@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando arquivos PST com Aspose.Email para .NET: um guia completo para carregar e acessar dados do Outlook
 
 ## Introdução
@@ -117,16 +112,21 @@ Agora você domina os conceitos básicos de carregamento e acesso a arquivos PST
 **Próximos passos**: Experimente diferentes recursos oferecidos pelo Aspose.Email e integre-os aos seus aplicativos para solucionar necessidades comerciais complexas.
 
 ## Seção de perguntas frequentes
-1. **Como soluciono problemas de acesso a arquivos?**
-   - Verifique o caminho do arquivo PST, as permissões e certifique-se de que ele não esteja corrompido.
-2. **O Aspose.Email pode lidar com arquivos PST grandes de forma eficiente?**
-   - Sim, com o gerenciamento adequado de recursos, você pode processar até mesmo arquivos PST grandes.
-3. **Existe uma maneira de filtrar e-mails por data ao acessá-los de um arquivo PST?**
-   - Implementar lógica personalizada usando `MailMessage` propriedades para filtrar com base em datas.
-4. **E se eu encontrar erros durante a instalação?**
-   - Certifique-se de que seu ambiente atenda aos pré-requisitos e verifique se há problemas de rede ou conflitos de pacotes.
-5. **Como posso obter suporte se tiver problemas com o Aspose.Email?**
-   - Utilize o [Fóruns Aspose](https://forum.aspose.com/c/email/10) para obter suporte da comunidade ou entre em contato diretamente com a equipe técnica.
+
+**Como soluciono problemas de acesso a arquivos?**  
+Verifique o caminho do arquivo PST, as permissões e certifique-se de que ele não esteja corrompido.
+
+**O Aspose.Email pode lidar com arquivos PST grandes de forma eficiente?**  
+Sim, com o gerenciamento adequado de recursos, você pode processar até mesmo arquivos PST grandes.
+
+**Existe uma maneira de filtrar e-mails por data ao acessá-los de um arquivo PST?**  
+Implementar lógica personalizada usando `MailMessage` propriedades para filtrar com base em datas.
+
+**E se eu encontrar erros durante a instalação?**  
+Certifique-se de que seu ambiente atenda aos pré-requisitos e verifique se há problemas de rede ou conflitos de pacotes.
+
+**Como posso obter suporte se tiver problemas com o Aspose.Email?**  
+Utilize o [Fóruns Aspose](https://forum.aspose.com/c/email/10) para obter suporte da comunidade ou entre em contato diretamente com a equipe técnica.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -134,11 +134,3 @@ Agora você domina os conceitos básicos de carregamento e acesso a arquivos PST
 - **Comprar**: [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Teste grátis do Aspose Email](https://releases.aspose.com/email/net/)
 - **Licença Temporária**: [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

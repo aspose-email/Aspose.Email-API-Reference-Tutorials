@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 중첩 폴더 계층 구조가 있는 PST 파일 만들기
 
 ## 소개
@@ -133,16 +128,20 @@ Aspose.Email 및 대규모 데이터 세트를 사용할 때 다음 사항을 �
 
 ## FAQ 섹션
 
-1. **Aspose.Email에 필요한 최소 Java 버전은 무엇입니까?**
-   - Aspose.Email 기능과의 호환성을 보장하려면 JDK 16 이상을 권장합니다.
-2. **무료 체험판 라이센스를 받으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 무료 체험 페이지](https://releases.aspose.com/email/java/) 라이브러리를 다운로드하고 테스트하세요.
-3. **PST 파일을 만들 때 흔히 발생하는 문제는 무엇입니까?**
-   - 잘못된 디렉토리 경로나 라이선스 없이 사용하면 파일 생성 중 오류가 발생할 수 있습니다.
-4. **3단계 이상의 중첩 폴더를 만들 수 있나요?**
-   - 네, Aspose.Email은 애플리케이션의 필요에 따라 깊이 중첩된 폴더 구조를 지원합니다.
-5. **이것을 다른 시스템과 어떻게 통합할 수 있나요?**
-   - Aspose.Email은 다양한 이메일 클라이언트 및 플랫폼과의 통합 기능을 제공하여 원활한 데이터 교환이 가능합니다.
+**Aspose.Email에 필요한 최소 Java 버전은 무엇입니까?**  
+Aspose.Email 기능과의 호환성을 보장하려면 JDK 16 이상을 권장합니다.
+
+**무료 체험판 라이센스를 받으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 무료 체험 페이지](https://releases.aspose.com/email/java/) 라이브러리를 다운로드하고 테스트하세요.
+
+**PST 파일을 만들 때 흔히 발생하는 문제는 무엇입니까?**  
+잘못된 디렉토리 경로나 라이선스 없이 사용하면 파일 생성 중 오류가 발생할 수 있습니다.
+
+**3단계 이상의 중첩 폴더를 만들 수 있나요?**  
+네, Aspose.Email은 애플리케이션의 필요에 따라 깊이 중첩된 폴더 구조를 지원합니다.
+
+**이것을 다른 시스템과 어떻게 통합할 수 있나요?**  
+Aspose.Email은 다양한 이메일 클라이언트 및 플랫폼과의 통합 기능을 제공하여 원활한 데이터 교환이 가능합니다.
 
 ## 자원
 
@@ -152,11 +151,3 @@ Aspose.Email 및 대규모 데이터 세트를 사용할 때 다음 사항을 �
 - [무료 체험판 액세스](https://releases.aspose.com/email/java/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

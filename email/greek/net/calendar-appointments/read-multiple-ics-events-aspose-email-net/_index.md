@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαβάσετε πολλά συμβάντα από ένα αρχείο ICS χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -146,11 +141,3 @@ do {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις λύσεις σήμερα και βελτιστοποιήστε τη διαδικασία διαχείρισης εκδηλώσεών σας χρησιμοποιώντας το Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

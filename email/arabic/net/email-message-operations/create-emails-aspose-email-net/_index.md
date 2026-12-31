@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء رسائل البريد الإلكتروني وتكوينها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -186,20 +181,20 @@ message.Save(dstEmail, SaveOptions.DefaultEml);
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - استخدم NuGet Package Manager في Visual Studio، أو أمر .NET CLI `dotnet add package Aspose.Email`.
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم NuGet Package Manager في Visual Studio، أو أمر .NET CLI `dotnet add package Aspose.Email`.
 
-2. **هل يمكنني حفظ رسائل البريد الإلكتروني بتنسيقات أخرى غير EML؟**
-   - نعم، يدعم Aspose.Email لغتي MSG وMHTML وغيرها.
+**هل يمكنني حفظ رسائل البريد الإلكتروني بتنسيقات أخرى غير EML؟**  
+نعم، يدعم Aspose.Email لغتي MSG وMHTML وغيرها.
 
-3. **ما هو تنسيق ملف EML؟**
-   - EML هو تنسيق لتخزين رسائل البريد الإلكتروني، ويمكن قراءته بواسطة معظم عملاء البريد الإلكتروني.
+**ما هو تنسيق ملف EML؟**  
+EML هو تنسيق لتخزين رسائل البريد الإلكتروني، ويمكن قراءته بواسطة معظم عملاء البريد الإلكتروني.
 
-4. **كيف أتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**
-   - خذ بعين الاعتبار معالجة الدفعات وممارسات إدارة الذاكرة الفعالة.
+**كيف أتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**  
+خذ بعين الاعتبار معالجة الدفعات وممارسات إدارة الذاكرة الفعالة.
 
-5. **هل هناك رسوم ترخيص لـ Aspose.Email؟**
-   - تتوفر نسخة تجريبية مجانية؛ كما يتم توفير خيارات الشراء للحصول على الوظائف الكاملة.
+**هل هناك رسوم ترخيص لـ Aspose.Email؟**  
+تتوفر نسخة تجريبية مجانية؛ كما يتم توفير خيارات الشراء للحصول على الوظائف الكاملة.
 
 ## موارد
 
@@ -209,11 +204,3 @@ message.Save(dstEmail, SaveOptions.DefaultEml);
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

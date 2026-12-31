@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai gửi email an toàn với Aspose.Email trong .NET, tập trung vào việc thiết lập máy khách SMTP hỗ trợ SSL/TLS. Hướng dẫn này bao gồm cấu hình, tạo email an toàn và tối ưu hóa hiệu suất."
-"title": "Cách gửi email an toàn trong .NET bằng Aspose.Email&#58; Hướng dẫn về máy khách SSL SMTP"
+"title": "Cách gửi email an toàn trong .NET bằng Aspose.Email: Hướng dẫn về máy khách SSL SMTP"
 "url": "/vi/net/security-authentication/secure-email-sending-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email an toàn trong .NET bằng Aspose.Email: Hướng dẫn về máy khách SSL SMTP
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ Chắc chắn rồi! Bạn có thể cấu hình và lặp qua danh sách ngư�
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình email an toàn của bạn với Aspose.Email cho .NET ngay hôm nay và tăng cường bảo mật cho ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

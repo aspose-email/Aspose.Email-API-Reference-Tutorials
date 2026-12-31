@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java開発者向け入門チュートリアル
 
 Aspose.Email の入門チュートリアルでは、インストール、ライセンス設定、そしてJavaで初めてのメールアプリケーションを作成する手順を解説します。初心者向けのガイドでは、開発環境のセットアップ、Aspose.Email ライブラリの初期化、そして基本的なメール操作の実行方法を解説します。これらのチュートリアルに沿って、基本を素早く習得し、Javaアプリケーションでより高度なメール処理タスクを実行する準備をしましょう。
@@ -30,11 +25,3 @@ Aspose.Email for Java で従量制ライセンスを適用し、メール操作�
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

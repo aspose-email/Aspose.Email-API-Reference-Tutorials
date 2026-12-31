@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で PST ファイルを読み込む方法: 包括的な開発者ガイド
 
 ## 導入
@@ -125,31 +120,23 @@ PST ファイルを読み込むことが有益なシナリオをいくつか示�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか? また、なぜ使用する必要があるのですか?**
-   - PST ファイルの読み込みなどの電子メール処理タスクが簡素化され、開発者は高度な電子メール機能をアプリケーションに統合できるようになります。
+**Aspose.Email for .NET とは何ですか? また、なぜ使用する必要があるのですか?**  
+PST ファイルの読み込みなどの電子メール処理タスクが簡素化され、開発者は高度な電子メール機能をアプリケーションに統合できるようになります。
 
-2. **プロジェクトに Aspose.Email をインストールするにはどうすればよいですか?**
-   - NuGetパッケージマネージャーを使用するか、次のコマンドを実行してAspose.Emailパッケージを追加します。 `dotnet add package Aspose.Email` .NET CLI 経由。
+**プロジェクトに Aspose.Email をインストールするにはどうすればよいですか?**  
+NuGetパッケージマネージャーを使用するか、次のコマンドを実行してAspose.Emailパッケージを追加します。 `dotnet add package Aspose.Email` .NET CLI 経由。
 
-3. **Aspose.Email で暗号化された PST ファイルを読み込むことはできますか?**
-   - はい、必要な資格情報を提供すれば、Aspose.Email は暗号化された PST ファイルの読み込みをサポートします。
+**Aspose.Email で暗号化された PST ファイルを読み込むことはできますか?**  
+はい、必要な資格情報を提供すれば、Aspose.Email は暗号化された PST ファイルの読み込みをサポートします。
 
-4. **PST ファイルを読み込むときによくある問題は何ですか?**
-   - よくある問題としては、ファイルパスの誤りや依存関係の不足などが挙げられます。設定がこのガイドの前提条件を満たしていることを確認してください。
+**PST ファイルを読み込むときによくある問題は何ですか?**  
+よくある問題としては、ファイルパスの誤りや依存関係の不足などが挙げられます。設定がこのガイドの前提条件を満たしていることを確認してください。
 
-5. **Aspose.Email の機能に関する詳細情報はどこで入手できますか?**
-   - 訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/email/net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Email の機能に関する詳細情報はどこで入手できますか?**  
+訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/email/net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**包括的なガイドをご覧ください [Aspose ドキュメント](https://reference。aspose.com/email/net/).
 - **ダウンロード**Aspose.Emailの最新バージョンを入手するには [Aspose リリース](https://releases。aspose.com/email/net/).
 - **購入とライセンス**ライセンスまたはトライアルを取得するには [Aspose 購入](https://purchase.aspose.com/buy) そして [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**ご質問は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

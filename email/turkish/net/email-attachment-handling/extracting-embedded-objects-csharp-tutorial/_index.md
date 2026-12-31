@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü Nesneleri Çıkarma - C# Eğitimi
-
 
 ## Gömülü Nesneleri Çıkarmaya Giriş - C# Eğitimi
 
@@ -113,11 +106,3 @@ Kesinlikle! Aspose.Email for .NET, ASP.NET web uygulamaları, masaüstü uygulam
 ### Aspose.Email hakkında daha fazla dokümanı nerede bulabilirim?
 
 Aspose.Email için detaylı dokümantasyon ve kod örneklerini şu adreste bulabilirsiniz: [Aspose.Email for .NET API Referansı](https://reference.aspose.com/email/net/) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

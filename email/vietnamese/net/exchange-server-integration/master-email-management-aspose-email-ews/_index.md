@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả danh sách phân phối email bằng Aspose.Email và EWS trong .NET. Bắt đầu với hướng dẫn từng bước của chúng tôi."
-"title": "Quản lý Email chuyên nghiệp&#58; Kết nối với Dịch vụ Web Exchange với Aspose.Email cho .NET"
+"title": "Quản lý Email chuyên nghiệp: Kết nối với Dịch vụ Web Exchange với Aspose.Email cho .NET"
 "url": "/vi/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý email: Kết nối với dịch vụ web Exchange bằng Aspose.Email cho .NET
 
 Bạn có muốn hợp lý hóa việc quản lý email trong môi trường doanh nghiệp của mình không? Cho dù bạn là nhà phát triển muốn tự động hóa các tác vụ hay chuyên gia CNTT muốn cải thiện quy trình làm việc giao tiếp, thì việc kết nối với Exchange Web Services (EWS) bằng Aspose.Email cho .NET là điều cần thiết. Hướng dẫn này sẽ hướng dẫn bạn cách thiết lập kết nối và quản lý danh sách phân phối hiệu quả.
@@ -175,11 +170,3 @@ A: Nhóm Aspose cung cấp hỗ trợ mạnh mẽ thông qua diễn đàn, tài 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Với các tài nguyên này, bạn sẽ được trang bị đầy đủ để quản lý danh sách phân phối email hiệu quả bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

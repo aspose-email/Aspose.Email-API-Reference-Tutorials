@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for .NET 掌握電子郵件撰寫和創建
-
 
 Aspose.Email for .NET 教學課程「電子郵件撰寫與建立」為開發人員提供了全面的見解，幫助他們以程式設計方式編寫和產生電子郵件。這些教程是掌握創建包含動態內容的自訂電子郵件的藝術，增強溝通工作流程的寶貴資源。透過利用 Aspose.Email for .NET 的強大功能，開發人員可以將電子郵件撰寫和創建功能無縫整合到他們的應用程式中，從而簡化產生個人化且引人入勝的電子郵件內容的流程。透過清晰的逐步說明和範例程式碼，這些教學使開發人員能夠有效地利用進階電子郵件撰寫功能。
 
@@ -47,11 +40,3 @@ Aspose.Email for .NET 教學課程「電子郵件撰寫與建立」為開發人�
 學習如何使用 Aspose.Email for .NET 在 C# 中指定收件者位址。有效率地建立、設定和發送電子郵件。
 ### [使用 C# 中的載入選項載入電子郵件訊息](./loading-email-messages-with-load-options-in-csharp/)
 學習如何使用 C# 中的 Aspose.Email for .NET 載入電子郵件訊息。探索逐步指南和原始程式碼範例，以實現高效的電子郵件處理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg és kezeljünk ismétlődő MAPI feladatokat .NET-ben az Aspose.Email segítségével?
 
 ## Bevezetés
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Mentse el a feladatot**
 Ezután mentse el ezt a feladatot egy MSG formátumú fájlba a következővel: `Save` módszer:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Napi ismétlődés hozzáadása egy MAPI feladathoz
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. Mentse el a feladatot ismétlődéssel**
 Mentsd el, mint egy alapvető feladatot:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Heti ismétlődés hozzáadása egy MAPI feladathoz
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Mentse el a feladatot**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Havi ismétlődés hozzáadása egy MAPI feladathoz
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Mentse el a feladatot**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Éves ismétlődés hozzáadása egy MAPI feladathoz
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Mentse el a feladatot**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Gyakorlati alkalmazások
@@ -218,11 +218,3 @@ Most már elsajátítottad a MAPI-feladatok létrehozását különféle ismétl
 ### Következő lépések
 - Kísérletezzen különböző ismétlődési konfigurációkkal.
 - Fedezze fel az Aspose.Email kiterjedt dokumentációját a haladóbb funkciókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

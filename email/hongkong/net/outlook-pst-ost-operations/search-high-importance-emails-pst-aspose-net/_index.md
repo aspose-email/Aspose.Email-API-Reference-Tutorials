@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 高效搜尋 PST 檔案中的重要郵件
 
 ## 介紹
@@ -155,11 +150,3 @@ Aspose.Email 的功能遠不止於以重要性搜尋。以下是一些實際應�
 - **支援**：如需更多協助，請與社區聯繫 [Aspose 支援論壇](https://forum。aspose.com/c/email/10). 
 
 透過使用 Aspose.Email for .NET，您可以大幅提升管理和搜尋 PST 檔案的能力。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

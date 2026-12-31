@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Manajemen Tugas dengan Aspose.Email untuk .NET
 ## Perkenalan
 Manajemen tugas yang efisien sangat penting dalam lingkungan kerja yang serba cepat saat ini, terutama saat berinteraksi dengan Microsoft Exchange Server. Tutorial ini menunjukkan cara mengotomatiskan pengambilan tugas menggunakan Aspose.Email untuk .NET dengan menyiapkan klien EWS dan mengambil tugas berdasarkan kriteria tertentu.
@@ -179,27 +174,24 @@ Anda kini telah mempelajari cara menyiapkan klien EWS dengan Aspose.Email untuk 
 Cobalah menerapkan solusi ini dalam proyek Anda hari ini, dan lihat bagaimana mereka menyederhanakan proses manajemen tugas Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**
-   - Pastikan kredensial yang diberikan benar dan memiliki izin yang diperlukan untuk mengakses EWS.
-2. **Bisakah saya mengambil tugas dari beberapa kotak surat menggunakan pengaturan ini?**
-   - Ya, dengan memodifikasi `mailboxUri` untuk menunjuk ke kotak surat yang berbeda.
-3. **Bagaimana jika server saya memerlukan koneksi SSL/TLS?**
-   - Konfigurasikan klien jaringan Anda untuk menerapkan koneksi aman sesuai kebutuhan.
-4. **Apakah Aspose.Email untuk .NET kompatibel dengan semua versi Exchange?**
-   - Mendukung beberapa versi, tetapi selalu periksa kompatibilitas versi tertentu dalam dokumentasi.
-5. **Bagaimana cara memecahkan masalah koneksi dengan EWS?**
-   - Verifikasi ketersediaan server dan konfigurasi jaringan; tinjau log untuk pesan kesalahan terperinci.
+
+**Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**  
+Pastikan kredensial yang diberikan benar dan memiliki izin yang diperlukan untuk mengakses EWS.
+
+**Bisakah saya mengambil tugas dari beberapa kotak surat menggunakan pengaturan ini?**  
+Ya, dengan memodifikasi `mailboxUri` untuk menunjuk ke kotak surat yang berbeda.
+
+**Bagaimana jika server saya memerlukan koneksi SSL/TLS?**  
+Konfigurasikan klien jaringan Anda untuk menerapkan koneksi aman sesuai kebutuhan.
+
+**Apakah Aspose.Email untuk .NET kompatibel dengan semua versi Exchange?**  
+Mendukung beberapa versi, tetapi selalu periksa kompatibilitas versi tertentu dalam dokumentasi.
+
+**Bagaimana cara memecahkan masalah koneksi dengan EWS?**  
+Verifikasi ketersediaan server dan konfigurasi jaringan; tinjau log untuk pesan kesalahan terperinci.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
 - [Unduh](https://releases.aspose.com/email/net/)
 - [Pembelian](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

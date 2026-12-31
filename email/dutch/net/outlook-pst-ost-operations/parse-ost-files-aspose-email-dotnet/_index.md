@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OST-bestanden parseren en mapnamen ophalen met Aspose.Email voor .NET
 
 ## Invoering
@@ -178,16 +173,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u OST-bestanden kunt parsere
 Klaar om deze oplossing in uw projecten te implementeren? Probeer het vandaag nog!
 
 ## FAQ-sectie
-1. **Wat is een OST-bestand?**
-   - Een OST-bestand (Offline Storage Table) slaat een kopie van Exchange-e-mails lokaal op uw apparaat op.
-2. **Kan ik geneste mappen binnen een OST-bestand verwerken?**
-   - Ja, de recursieve methode `WalkFolders` gaat effectief om met geneste mapstructuren.
-3. **Hoe kan ik grote OST-bestanden efficiënt verwerken?**
-   - Gebruik efficiënte parsingtechnieken en controleer het resourcegebruik om de prestaties te optimaliseren.
-4. **Is er een licentie vereist voor Aspose.Email?**
-   - Een gratis proefversie of tijdelijke licentie is in eerste instantie voldoende, maar overweeg een aanschaf voor langer gebruik.
-5. **Wat zijn enkele veelvoorkomende problemen bij het werken met Aspose.Email?**
-   - Veelvoorkomende problemen zijn onder meer fouten in het bestandspad en geheugenlekken. Zorg voor een goede afhandeling van uitzonderingen en beheer van bronnen.
+
+**Wat is een OST-bestand?**  
+Een OST-bestand (Offline Storage Table) slaat een kopie van Exchange-e-mails lokaal op uw apparaat op.
+
+**Kan ik geneste mappen binnen een OST-bestand verwerken?**  
+Ja, de recursieve methode `WalkFolders` gaat effectief om met geneste mapstructuren.
+
+**Hoe kan ik grote OST-bestanden efficiënt verwerken?**  
+Gebruik efficiënte parsingtechnieken en controleer het resourcegebruik om de prestaties te optimaliseren.
+
+**Is er een licentie vereist voor Aspose.Email?**  
+Een gratis proefversie of tijdelijke licentie is in eerste instantie voldoende, maar overweeg een aanschaf voor langer gebruik.
+
+**Wat zijn enkele veelvoorkomende problemen bij het werken met Aspose.Email?**  
+Veelvoorkomende problemen zijn onder meer fouten in het bestandspad en geheugenlekken. Zorg voor een goede afhandeling van uitzonderingen en beheer van bronnen.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -196,11 +196,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Probeer het vandaag no
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

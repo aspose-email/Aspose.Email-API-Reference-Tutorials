@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να συνδέεστε και να ανακτάτε πληροφορίες γραμματοκιβωτίου από τις υπηρεσίες Exchange Web Services χρησιμοποιώντας το Aspose.Email για Java. Εξοικειωθείτε με την αυτοματοποίηση της ανάκτησης μεγέθους γραμματοκιβωτίου και της διαχείρισης URI."
-"title": "Διαχείριση πληροφοριών γραμματοκιβωτίου EWS χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Διαχείριση πληροφοριών γραμματοκιβωτίου EWS χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση πληροφοριών γραμματοκιβωτίου EWS με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ System.out.println("Drafts URI: " + draftsUri);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Email για Java στη διαχείριση και αυτοματοποίηση των ροών εργασίας του email σας αποτελεσματικά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

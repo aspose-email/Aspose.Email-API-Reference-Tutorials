@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý quyền thư mục trên Microsoft Exchange Server bằng Aspose.Email for Java. Hướng dẫn từng bước này bao gồm thiết lập, liệt kê thư mục và quản lý quyền."
-"title": "Quản lý quyền thư mục Exchange với Aspose.Email cho Java&#58; Hướng dẫn từng bước"
+"title": "Quản lý quyền thư mục Exchange với Aspose.Email cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về quản lý quyền thư mục Exchange với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -67,11 +62,4 @@ import com.aspose.email.IEWSClient;
 
 IEWSClient client = EWSClient.getEWSClient(
     "https://triển vọng.office365.com/exchangeews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

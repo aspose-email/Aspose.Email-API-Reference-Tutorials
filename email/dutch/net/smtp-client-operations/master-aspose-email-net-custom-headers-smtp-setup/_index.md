@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u aangepaste e-mailheaders toevoegt en een SMTP-client configureert met Aspose.Email voor .NET met deze uitgebreide handleiding."
-"title": "Master Aspose.Email .NET&#58; aangepaste headers toevoegen en SMTP-client configureren"
+"title": "Master Aspose.Email .NET: aangepaste headers toevoegen en SMTP-client configureren"
 "url": "/nl/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen: een uitgebreide handleiding voor aangepaste e-mailheaders en SMTP-configuratie
 
 ## Invoering
@@ -185,11 +180,3 @@ A: Gebruik try-catch-blokken rond de verzendmethode van uw SMTP-client om fouten
 - **Gratis proefperiode**: [Aan de slag met een gratis licentie](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke toegang aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

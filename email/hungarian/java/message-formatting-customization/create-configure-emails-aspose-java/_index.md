@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail üzenetek létrehozása és konfigurálása az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Tudj meg többet ezekkel a linkekkel:
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

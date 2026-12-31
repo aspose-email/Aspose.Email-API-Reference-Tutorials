@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree tareas recurrentes semanales con Aspose.Email .NET para calendario y citas
 
 ## Introducción
@@ -196,11 +191,3 @@ Siguiendo esta guía, ha aprendido a automatizar eficientemente las tareas recur
 - Experimente con diferentes patrones de recurrencia.
 - Explore otras características de Aspose.Email para obtener funcionalidades adicionales.
 - Comparta esta solución dentro de su equipo u organización para escalar su impacto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

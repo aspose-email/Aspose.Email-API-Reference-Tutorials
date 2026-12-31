@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 SMTP 클라이언트를 설정하는 방법: 단계별 가이드
 
 오늘날의 디지털 환경에서 고객 알림 및 자동 보고 시스템과 같은 다양한 애플리케이션에 프로그래밍 방식으로 이메일을 발송하는 기능은 필수적입니다. 이 가이드는 Aspose.Email for Java를 사용하여 안정적이고 안전한 이메일 클라이언트를 설정하는 방법을 설명합니다.
@@ -196,11 +191,3 @@ client.noop();
 - **무료 체험**: 여기에서 무료 체험판을 시작하세요: [Aspose 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허**: 임시 면허를 요청하세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: 토론에 참여하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar la creación de tareas en Microsoft Exchange con Aspose.Email para Java. Optimice su flujo de trabajo y mejore su productividad."
-"title": "Crear tareas en Microsoft Exchange con Aspose.Email para Java&#58; una guía completa"
+"title": "Crear tareas en Microsoft Exchange con Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear una nueva tarea en Microsoft Exchange usando Aspose.Email para Java
 
 ## Introducción
@@ -144,16 +139,21 @@ Siguiendo este tutorial, has aprendido a aprovechar **Aspose.Email para Java** P
 ¿Listo para llevar tu proyecto al siguiente nivel? ¡Implementa estos conceptos hoy mismo y comprueba de primera mano las mejoras en la eficiencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Email para Java?**
-   - Es una potente biblioteca diseñada para interactuar con clientes de correo electrónico como Microsoft Exchange a través de EWS.
-2. **¿Puedo utilizar Aspose.Email sin comprarlo inmediatamente?**
-   - Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal.
-3. **¿Cuáles son algunos errores comunes al conectarse a Exchange?**
-   - Las credenciales incorrectas, las URL de servidor no válidas y los problemas de red son los culpables más frecuentes.
-4. **¿Cómo puedo solucionar problemas de rendimiento con Aspose.Email?**
-   - Asegúrese de gestionar la memoria de manera eficiente y considere optimizar los procesos de creación de tareas mediante la agrupación de solicitudes.
-5. **¿Puede Aspose.Email integrarse con otras aplicaciones Java?**
-   - ¡Por supuesto! Es muy versátil y se integra fácilmente con diversos sistemas basados en Java.
+
+**¿Para qué se utiliza Aspose.Email para Java?**  
+Es una potente biblioteca diseñada para interactuar con clientes de correo electrónico como Microsoft Exchange a través de EWS.
+
+**¿Puedo utilizar Aspose.Email sin comprarlo inmediatamente?**  
+Sí, puedes comenzar con una prueba gratuita u obtener una licencia temporal.
+
+**¿Cuáles son algunos errores comunes al conectarse a Exchange?**  
+Las credenciales incorrectas, las URL de servidor no válidas y los problemas de red son los culpables más frecuentes.
+
+**¿Cómo puedo solucionar problemas de rendimiento con Aspose.Email?**  
+Asegúrese de gestionar la memoria de manera eficiente y considere optimizar los procesos de creación de tareas mediante la agrupación de solicitudes.
+
+**¿Puede Aspose.Email integrarse con otras aplicaciones Java?**  
+¡Por supuesto! Es muy versátil y se integra fácilmente con diversos sistemas basados en Java.
 
 ## Recursos
 - [Documentación de Aspose.Email para Java](https://reference.aspose.com/email/java/)
@@ -162,11 +162,3 @@ Siguiendo este tutorial, has aprendido a aprovechar **Aspose.Email para Java** P
 - [Versión de prueba gratuita](https://releases.aspose.com/email/java/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

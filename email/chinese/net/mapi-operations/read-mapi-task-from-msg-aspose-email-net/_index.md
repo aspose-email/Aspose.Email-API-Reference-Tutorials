@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 MSG 文件读取 MAPI 任务
 
 ## 介绍
@@ -133,20 +128,20 @@ MapiTask task = (MapiTask)msg.ToMapiMessageItem();
 
 ## 常见问题解答部分
 
-1. **什么是 MAPI 任务？** 
-   MAPI 任务代表支持 MAPI 协议的电子邮件客户端内的计划任务或提醒，通常存储在 MSG 文件中。
+**什么是 MAPI 任务？**  
+MAPI 任务代表支持 MAPI 协议的电子邮件客户端内的计划任务或提醒，通常存储在 MSG 文件中。
 
-2. **Aspose.Email 能否有效处理大量 .msg 文件？**
-   是的，按照上面概述的方式进行适当的资源管理和优化。
+**Aspose.Email 能否有效处理大量 .msg 文件？**  
+是的，按照上面概述的方式进行适当的资源管理和优化。
 
-3. **我是否需要商业许可证才能使用 Aspose.Email 进行生产？**
-   试用期结束后，生产环境需要商业许可证。
+**我是否需要商业许可证才能使用 Aspose.Email 进行生产？**  
+试用期结束后，生产环境需要商业许可证。
 
-4. **如果我的 .msg 文件无法正确加载，我该如何排除故障？**
-   验证文件路径并确保它是有效的 MAPI 消息文件。
+**如果我的 .msg 文件无法正确加载，我该如何排除故障？**  
+验证文件路径并确保它是有效的 MAPI 消息文件。
 
-5. **Aspose.Email 有哪些常见的集成？**
-   与 CRM 系统、任务调度程序或自定义应用程序集成，以增强工作流自动化。
+**Aspose.Email 有哪些常见的集成？**  
+与 CRM 系统、任务调度程序或自定义应用程序集成，以增强工作流自动化。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -155,11 +150,3 @@ MapiTask task = (MapiTask)msg.ToMapiMessageItem();
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

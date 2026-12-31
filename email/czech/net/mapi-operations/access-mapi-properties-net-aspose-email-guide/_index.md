@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k vlastnostem MAPI v .NET pomocí Aspose.Email: Komplexní průvodce
 
 ## Zavedení
@@ -195,11 +190,3 @@ Ano, efektivně spravujte operace se soubory a používejte vhodné techniky spr
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Email pro .NET](https://reference.aspose.com/email/net/)
 - **Stáhnout**: [Aspose.Emailové zprávy](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как освоить управление электронной почтой IMAP с помощью мощной библиотеки Aspose.Email for .NET. В этом руководстве рассматривается подключение к серверу IMAP, получение информации о почтовом ящике, такой как «Входящие» и «Отправленные», а также устранение распространенных неполадок."
-"title": "Мастер управления электронной почтой IMAP с помощью Aspose.Email .NET&#58; Подключайтесь и извлекайте информацию о почтовых ящиках"
+"title": "Мастер управления электронной почтой IMAP с помощью Aspose.Email .NET: Подключайтесь и извлекайте информацию о почтовых ящиках"
 "url": "/ru/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой IMAP с помощью Aspose.Email .NET: подключение и извлечение информации о почтовых ящиках
 
 ## Введение
@@ -166,11 +161,3 @@ string trashUri = mailboxInfo.Trash;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Изучая эти ресурсы, вы сможете глубже изучить возможности Aspose.Email и использовать весь его потенциал в своих решениях по управлению электронной почтой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

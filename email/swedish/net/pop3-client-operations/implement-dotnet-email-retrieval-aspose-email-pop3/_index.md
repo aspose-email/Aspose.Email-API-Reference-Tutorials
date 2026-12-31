@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar .NET e-posthämtning med hjälp av Aspose.Email och POP3-protokollet
 
 ## Introduktion
@@ -152,11 +147,3 @@ A5: Använd säkra lösenord, SSL-anslutningar och håll ditt bibliotek uppdater
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/email/10)
 
 Börja implementera din e-posthämtningslösning idag och utnyttja Aspose.Emails fulla kraft i dina .NET-projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

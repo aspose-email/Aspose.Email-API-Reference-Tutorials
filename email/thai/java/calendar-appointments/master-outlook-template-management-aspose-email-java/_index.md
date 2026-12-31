@@ -51,11 +51,6 @@ url: /th/java/calendar-appointments/master-outlook-template-management-aspose-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง oft เป็น msg – การจัดการเทมเพลต Outlook อย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ Java
 
 ในคู่มือฉบับครอบคลุมนี้คุณจะได้ค้นพบ **วิธีแปลง OFT เป็น MSG** ปรับปรุงคุณสมบัติเครื่องมือเทมเพลต Outlook และบันทึกไฟล์ MSG ของเทมเพลต Outlook — ทั้งหมดนี้ด้วยไลบรารี Aspose.Email ที่ทรงพลังสำหรับ Java ไม่ว่าคุณจะสร้างแคมเปญอีเมลอัตโนมัติหรือสร้างคำเชิญประชุม การเชี่ยวชาญกระบวนการ **convert oft to msg** จะช่วยประหยัดเวลาและลดข้อผิดพลาดจากการทำมือ
@@ -243,17 +238,8 @@ A5: แน่นอน — เมื่อทำการประมวลผ�
 **ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Automate Outlook MSG Creation in Java with Aspose.Email: A Complete Guide](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)  
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)  
 - [Master Email Management in Java: Convert EML to MSG with Aspose.Email Library](/email/java/exchange-server-integration/master-email-management-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posta Güvenliği: Aspose.Email .NET ile E-postaları Şifreleyin ve Şifresini Çözün
 
 ## E-posta Güvenliğinde Ustalaşma: Aspose.Email for .NET Kullanarak E-postaları Şifreleme ve Şifresini Çözme Konusunda Kapsamlı Bir Kılavuz
@@ -157,16 +152,20 @@ Artık, Aspose.Email for .NET kullanarak e-postaları nasıl yükleyeceğinizi, 
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamaları içinde mesaj yükleme, gönderme ve alma dahil olmak üzere e-postaları yönetmek için bir kütüphane.
-2. **Şifreleme hatasını nasıl giderebilirim?**
-   - Sertifikaların geçerli olduğundan ve süresinin dolmadığından emin olun. Dosya yollarınızı ve izinlerinizi kontrol edin.
-3. **Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose Java ve Android de dahil olmak üzere birçok platform için kütüphaneler sağlıyor.
-4. **Aspose.Email kullanarak hangi tür e-postaları şifreleyebilirim?**
-   - Herhangi bir MIME uyumlu e-posta mesajını şifreleyebilirsiniz.
-5. **Birden fazla e-postayı şifreleme veya şifre çözme için toplu olarak işlemek mümkün müdür?**
-   - Evet, bir mesaj koleksiyonu üzerinde yineleme yapın ve aynı mantığı bir döngüde uygulayın.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamaları içinde mesaj yükleme, gönderme ve alma dahil olmak üzere e-postaları yönetmek için bir kütüphane.
+
+**Şifreleme hatasını nasıl giderebilirim?**  
+Sertifikaların geçerli olduğundan ve süresinin dolmadığından emin olun. Dosya yollarınızı ve izinlerinizi kontrol edin.
+
+**Aspose.Email'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java ve Android de dahil olmak üzere birçok platform için kütüphaneler sağlıyor.
+
+**Aspose.Email kullanarak hangi tür e-postaları şifreleyebilirim?**  
+Herhangi bir MIME uyumlu e-posta mesajını şifreleyebilirsiniz.
+
+**Birden fazla e-postayı şifreleme veya şifre çözme için toplu olarak işlemek mümkün müdür?**  
+Evet, bir mesaj koleksiyonu üzerinde yineleme yapın ve aynı mantığı bir döngüde uygulayın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -177,11 +176,3 @@ Artık, Aspose.Email for .NET kullanarak e-postaları nasıl yükleyeceğinizi, 
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu izleyerek, e-posta iletişimlerinizin güvenli kalmasını ve en yüksek veri koruma standartlarına uygun olmasını sağlayabilirsiniz. Dijital yazışmalarınızı korumak için hemen şifrelemeye ve şifresini çözmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

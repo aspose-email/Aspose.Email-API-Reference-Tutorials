@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 中的主任務管理：使用 Aspose.Email 建立每月重複的 MapiTask
 
 ## 介紹
@@ -167,16 +162,20 @@ public class Feature2
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個提供電子郵件相關功能的函式庫，包括在 .NET 應用程式中建立和排程任務。
-2. **建立任務時如何處理時區差異？**
-   - 使用 `TimeZone.CurrentTimeZone.GetUtcOffset` 根據本機系統設定調整日期。
-3. **我可以使用 Aspose.Email 設定不同的重複模式嗎？**
-   - 是的，除了每月重複之外，您還可以配置每日或每年的模式。
-4. **Aspose.Email 有哪些授權選項？**
-   - 從免費試用開始，申請臨時許可證，或購買長期使用的訂閱。
-5. **如何解決任務創建過程中的常見問題？**
-   - 驗證時區設定和重複參數以確保任務能如預期運作。
+**什麼是 Aspose.Email for .NET？**  
+它是一個提供電子郵件相關功能的函式庫，包括在 .NET 應用程式中建立和排程任務。
+
+**建立任務時如何處理時區差異？**  
+使用 `TimeZone.CurrentTimeZone.GetUtcOffset` 根據本機系統設定調整日期。
+
+**我可以使用 Aspose.Email 設定不同的重複模式嗎？**  
+是的，除了每月重複之外，您還可以配置每日或每年的模式。
+
+**Aspose.Email 有哪些授權選項？**  
+從免費試用開始，申請臨時許可證，或購買長期使用的訂閱。
+
+**如何解決任務創建過程中的常見問題？**  
+驗證時區設定和重複參數以確保任務能如預期運作。
 
 ## 資源
 
@@ -187,11 +186,3 @@ public class Feature2
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 透過將 Aspose.Email for .NET 整合到您的專案中，您可以有效率地簡化任務管理流程。立即嘗試實現這些功能，親身體驗其優勢！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

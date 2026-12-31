@@ -89,11 +89,6 @@ url: /tr/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ile Aspose.Email kullanarak randevuları sayfalama
 
 ## Giriş
@@ -270,9 +265,9 @@ C: Evet, `Appointment` nesneleri tam zaman dilimi bilgisiyle başlangıç ve bit
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-16  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Yazar:** Aspose
 
 ```xml
 <dependency>
@@ -356,11 +351,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Aspose.Email Java Kullanarak Exchange Alt Klasörlerini Sayfalama: Etkili Bir Rehber](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Aspose.Email for Java ile Exchange Randevularını Yönetme: Kapsamlı Bir Rehber](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Aspose.Email ile Exchange Takvim Java Oluşturma – Tam Bir Rehber](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

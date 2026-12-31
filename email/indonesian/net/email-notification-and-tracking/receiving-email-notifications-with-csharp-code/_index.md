@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerima Pemberitahuan Email dengan Kode C#
-
-
 
 Di era digital, komunikasi sangatlah penting, dan email tetap menjadi salah satu cara paling populer untuk bertukar informasi. Sebagai pengembang, Anda mungkin perlu mengirim dan menerima pemberitahuan email di aplikasi Anda. Dalam tutorial langkah demi langkah ini, kita akan membahas cara menerima pemberitahuan email dengan C# menggunakan Aspose.Email untuk .NET.
 
@@ -96,11 +88,3 @@ Dengan mengikuti langkah-langkah ini, Anda dapat mengintegrasikan pemberitahuan 
    Aspose.Email tidak memberlakukan batasan ketat pada jumlah email yang dapat Anda kirim atau terima, tetapi mungkin tunduk pada batasan server email Anda.
 
 Itulah simpulan tutorial kami tentang menerima notifikasi email dengan C# menggunakan Aspose.Email untuk .NET. Kami harap panduan ini bermanfaat bagi Anda dalam mengimplementasikan notifikasi email di aplikasi Anda. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

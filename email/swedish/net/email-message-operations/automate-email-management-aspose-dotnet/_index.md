@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera e-posthantering i .NET med Aspose.Email: En omfattande guide för Exchange Server-integration
 
 ## Introduktion
@@ -173,20 +168,20 @@ För ytterligare utforskning kan du överväga att integrera dessa funktioner me
 
 ## FAQ-sektion
 
-**F1: Hur autentiserar jag mig om mina inloggningsuppgifter är felaktiga?**
-- Se till att du har rätt användarnamn och lösenord. Använd en säker metod för att lagra och hämta inloggningsuppgifter.
+**F1: Hur autentiserar jag mig om mina inloggningsuppgifter är felaktiga?**  
+Se till att du har rätt användarnamn och lösenord. Använd en säker metod för att lagra och hämta inloggningsuppgifter.
 
-**F2: Vad ska jag göra om `MoveMessageToFolder` misslyckas?**
-- Kontrollera att både käll- och destinations-URI:erna är giltiga och kontrollera att behörigheterna är tillräckliga.
+**F2: Vad ska jag göra om `MoveMessageToFolder` misslyckas?**  
+Kontrollera att både käll- och destinations-URI:erna är giltiga och kontrollera att behörigheterna är tillräckliga.
 
-**F3: Kan jag filtrera e-postmeddelanden efter datum med Aspose.Email?**
-- Ja, använd egenskaper som `ReceivedTime` för att filtrera meddelanden baserat på mottagningsdatum.
+**F3: Kan jag filtrera e-postmeddelanden efter datum med Aspose.Email?**  
+Ja, använd egenskaper som `ReceivedTime` för att filtrera meddelanden baserat på mottagningsdatum.
 
-**F4: Finns det en gräns för hur många e-postmeddelanden jag kan behandla samtidigt?**
-- Även om det inte finns någon hård gräns, hjälper optimering av batchstorlekar till att hantera prestanda effektivt.
+**F4: Finns det en gräns för hur många e-postmeddelanden jag kan behandla samtidigt?**  
+Även om det inte finns någon hård gräns, hjälper optimering av batchstorlekar till att hantera prestanda effektivt.
 
-**F5: Var kan jag hitta fler exempel på Aspose.Email-funktioner?**
-- Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och kodexempel.
+**F5: Var kan jag hitta fler exempel på Aspose.Email-funktioner?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och kodexempel.
 
 ## Resurser
 För att fördjupa dig i Aspose.Emails funktioner, utforska följande resurser:
@@ -194,11 +189,3 @@ För att fördjupa dig i Aspose.Emails funktioner, utforska följande resurser:
 - **Ladda ner**Hämta den senaste versionen från [Aspose-nedladdningar](https://releases.aspose.com/email/net/)
 - **Köpa**Överväg att köpa en licens på [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en gratis provperiod via [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

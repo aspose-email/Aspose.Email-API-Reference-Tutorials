@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server 통합을 위한 Aspose.Email을 사용한 .NET EWS 일정 관리 마스터하기
 
 ## 소개
@@ -215,11 +210,3 @@ public static void CancelAppointment(IEWSClient client, string newCalendarFolder
 ## 결론
 
 이 가이드를 따라 하면 Aspose.Email for .NET을 사용하여 Exchange Web Services 일정을 효율적으로 관리할 수 있는 도구와 지식을 갖추게 됩니다. 새 약속 생성, 기존 약속 업데이트, 일정 폴더 관리 등 어떤 작업을 하든 이러한 기술은 기업 환경에서 워크플로우를 간소화하고 생산성을 향상시키는 데 도움이 될 것입니다. 더 자세히 알아보려면 Aspose.Email 및 EWS의 고급 기능을 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

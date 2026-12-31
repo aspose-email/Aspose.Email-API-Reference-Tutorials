@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit instanci EWSClient pomocí Aspose.Email pro Javu
 ## Zavedení
 Orientace ve světě automatizace e-mailů může být náročná, zejména při práci s Exchange Web Services (EWS). Ať už spravujete e-maily velkého podniku nebo integrujete služby třetích stran, vytvoření robustního připojení je klíčové. Tento tutoriál vás provede nastavením instance EWSClient pomocí Aspose.Email pro Javu, což umožní bezproblémovou integraci a vylepšené funkce.
@@ -105,11 +100,3 @@ Prozkoumejte další funkce v knihovně Aspose.Email, jako je správa událostí
 - [Nabídka bezplatné zkušební verze](https://releases.aspose.com/email/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Podpora komunity Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

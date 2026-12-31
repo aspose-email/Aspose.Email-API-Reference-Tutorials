@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
-"description": "Узнайте, как автоматизировать управление электронной почтой с помощью Aspose.Email Java&#58; от составления списка входящих сообщений до расширенных операций IMAP."
+"description": "Узнайте, как автоматизировать управление электронной почтой с помощью Aspose.Email Java: от составления списка входящих сообщений до расширенных операций IMAP."
 "title": "Освойте Aspose.Email Java для эффективной обработки сообщений IMAP"
 "url": "/ru/java/imap-client-operations/mastering-aspose-email-java-imap-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте Aspose.Email Java для эффективной обработки сообщений IMAP
 
 ## Введение
@@ -187,11 +182,3 @@ ImapMessageInfoCollection coll = client.listMessages(5);
 
 ## Заключение
 Этот учебник снабдил вас знаниями, чтобы использовать Aspose.Email Java для эффективной обработки операций сообщений IMAP. Освоив эти методы, вы сможете автоматизировать и оптимизировать процессы управления электронной почтой, повышая производительность и возможности интеграции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

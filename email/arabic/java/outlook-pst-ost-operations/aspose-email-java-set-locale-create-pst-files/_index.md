@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين الإعدادات المحلية وإنشاء ملف PST باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -135,16 +130,21 @@ Aspose.Email Java متعدد الاستخدامات. إليك بعض السين�
 هل أنت مستعد لتطبيق هذه الحلول؟ جرّب الخطوات المذكورة أعلاه وأدمجها في مشاريعك!
 
 ## قسم الأسئلة الشائعة
-1. **كيف يمكنني تعيين إعدادات محلية محددة لتطبيق Java الخاص بي باستخدام Aspose.Email؟**
-   - يستخدم `CurrentThreadSettings.setLocale()` مع سلسلة الإعدادات المحلية المطلوبة، مثل "en-US".
-2. **هل يمكنني استخدام Aspose.Email لمعالجة دفعات من رسائل البريد الإلكتروني؟**
-   - نعم، تم تصميمه للتعامل مع العمليات الضخمة بكفاءة.
-3. **ماذا لو فشلت عملية إنشاء ملف PST بسبب عدم وجود أذونات كافية؟**
-   - تأكد من أن تطبيقك لديه حق الوصول للكتابة إلى مسار الدليل المحدد.
-4. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email Java؟**
-   - يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) واتبع التعليمات المقدمة.
-5. **أين يمكنني العثور على المزيد من الوثائق التفصيلية حول ميزات Aspose.Email؟**
-   - تحقق من الشامل [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/java/).
+
+**كيف يمكنني تعيين إعدادات محلية محددة لتطبيق Java الخاص بي باستخدام Aspose.Email؟**  
+يستخدم `CurrentThreadSettings.setLocale()` مع سلسلة الإعدادات المحلية المطلوبة، مثل "en-US".
+
+**هل يمكنني استخدام Aspose.Email لمعالجة دفعات من رسائل البريد الإلكتروني؟**  
+نعم، تم تصميمه للتعامل مع العمليات الضخمة بكفاءة.
+
+**ماذا لو فشلت عملية إنشاء ملف PST بسبب عدم وجود أذونات كافية؟**  
+تأكد من أن تطبيقك لديه حق الوصول للكتابة إلى مسار الدليل المحدد.
+
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email Java؟**  
+يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) واتبع التعليمات المقدمة.
+
+**أين يمكنني العثور على المزيد من الوثائق التفصيلية حول ميزات Aspose.Email؟**  
+تحقق من الشامل [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/java/).
 
 ## موارد
 - **التوثيق**:استكشف جميع الوظائف [هنا](https://reference.aspose.com/email/java/).
@@ -153,11 +153,3 @@ Aspose.Email Java متعدد الاستخدامات. إليك بعض السين�
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية من [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/email/java/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المجتمع أو اطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

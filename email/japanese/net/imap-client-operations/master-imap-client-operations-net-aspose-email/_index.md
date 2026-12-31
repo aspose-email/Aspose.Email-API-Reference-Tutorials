@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET での IMAP クライアント操作の習得
 
 ## 導入
@@ -187,16 +182,20 @@ Aspose.Email .NETライブラリを使用して、フォルダーへの接続、
 
 ## FAQセクション
 
-1. **IMAP サーバー認証エラーをどのように処理すればよいですか?**
-   - 資格情報が正しいことを確認し、ネットワーク権限をチェックしてください。
-2. **名前を変更するときにフォルダーが存在しない場合はどうすればいいですか?**
-   - 名前を変更する前に、フォルダー名が存在することを確認してください。
-3. **Aspose.Email は他の電子メール プロトコルでも使用できますか?**
-   - はい、Aspose.Email は POP3 と SMTP もサポートしています。
-4. **大規模アプリケーションで Aspose.Email のパフォーマンスを最適化するにはどうすればよいですか?**
-   - 効率的な接続設定を使用し、リソースを適切に管理します。
-5. **Aspose.Email .NET に関連するロングテール キーワードにはどのようなものがありますか?**
-   - 「Aspose.Email .NET IMAP クライアント操作」、「Aspose.Email による安全な IMAP 接続」
+**IMAP サーバー認証エラーをどのように処理すればよいですか?**  
+資格情報が正しいことを確認し、ネットワーク権限をチェックしてください。
+
+**名前を変更するときにフォルダーが存在しない場合はどうすればいいですか?**  
+名前を変更する前に、フォルダー名が存在することを確認してください。
+
+**Aspose.Email は他の電子メール プロトコルでも使用できますか?**  
+はい、Aspose.Email は POP3 と SMTP もサポートしています。
+
+**大規模アプリケーションで Aspose.Email のパフォーマンスを最適化するにはどうすればよいですか?**  
+効率的な接続設定を使用し、リソースを適切に管理します。
+
+**Aspose.Email .NET に関連するロングテール キーワードにはどのようなものがありますか?**  
+「Aspose.Email .NET IMAP クライアント操作」、「Aspose.Email による安全な IMAP 接続」
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ Aspose.Email .NETライブラリを使用して、フォルダーへの接続、
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、Aspose.Email for .NET を使用して IMAP クライアント操作を自信を持って処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

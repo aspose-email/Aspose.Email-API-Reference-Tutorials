@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างและการกำหนดค่า MailMessage ด้วย Aspose.Email สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการสร้างและกำหนดค่า `MailMessage` การใช้ไลบรารี Aspose.Email สำหรับ .NET ที่ทรงพลัง ไม่ว่าคุณจะจัดการการสื่อสารทางอีเมลด้วยโปรแกรมหรือผสานรวมฟังก์ชันอีเมลเข้ากับแอปพลิเคชันของคุณ การฝึกฝนวิธีการกำหนดค่าอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าข้อความอีเมลที่สมบูรณ์พร้อมผู้รับ สำเนาถึง และสำเนาลับถึง เพื่อให้แน่ใจว่าการสื่อสารของคุณราบรื่นและเป็นระเบียบ
@@ -182,11 +177,3 @@ Aspose.Email สำหรับ .NET มีความยืดหยุ่น�
 - **ฟอรั่มสนับสนุน**- [Aspose.การสนับสนุนอีเมล](https://forum.aspose.com/c/email/10)
 
 หากคุณมีคำถามเพิ่มเติม โปรดอย่าลังเลที่จะติดต่อขอความช่วยเหลือหรือเข้าร่วมการสนทนาในชุมชน Aspose ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

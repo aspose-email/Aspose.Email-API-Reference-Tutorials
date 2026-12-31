@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java での IMAP クライアントの習得
 
 ## 導入
@@ -190,7 +185,7 @@ Java で Aspose.Email を使用する際に最適なパフォーマンスを確�
 
 **次のステップ:**
 
-- より高度な機能を試してみる `Aspose。Email`.
+- より高度な機能を試してみる `Aspose.Email`.
 - POP3 や SMTP など、ライブラリでサポートされている他のプロトコルを調べます。
 - 理解を深めるために提供されている追加のリソースを確認してください。
 
@@ -198,19 +193,11 @@ Java 電子メール自動化を次のレベルに引き上げる準備はでき
 
 ## FAQセクション
 
-1. **Maven 以外のプロジェクトで Aspose.Email を設定するにはどうすればよいですか?**
-   Aspose Web サイトから JAR ファイルを手動でダウンロードし、プロジェクトのビルド パスに追加できます。
+**Maven 以外のプロジェクトで Aspose.Email を設定するにはどうすればよいですか?**  
+Aspose Web サイトから JAR ファイルを手動でダウンロードし、プロジェクトのビルド パスに追加できます。
 
-2. **IMAP サーバーが 993 以外のポートを使用する場合はどうなりますか?**
-   変更する `setPort` 電子メール サービス プロバイダーから提供された適切なポート番号を使用してメソッドを実行します。
+**IMAP サーバーが 993 以外のポートを使用する場合はどうなりますか?**  
+変更する `setPort` 電子メール サービス プロバイダーから提供された適切なポート番号を使用してメソッドを実行します。
 
-3. **この設定を Gmail アカウントに使用できますか?**
-   はい。ただし、Google アカウント設定で「安全性の低いアプリを許可する」を有効にするか、OAuth 2.0 認証を使用してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**この設定を Gmail アカウントに使用できますか?**  
+はい。ただし、Google アカウント設定で「安全性の低いアプリを許可する」を有効にするか、OAuth 2.0 認証を使用してください。

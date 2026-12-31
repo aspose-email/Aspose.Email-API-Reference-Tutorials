@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการรายชื่อผู้ติดต่อ Exchange Server โดยใช้ Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ในโลกที่เชื่อมต่อถึงกันทุกวันนี้ การจัดการรายชื่อติดต่ออย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและบุคคล การสื่อสารที่เน้นอีเมลจำเป็นต้องมีการจัดการรายชื่อติดต่อที่ราบรื่นบนเซิร์ฟเวอร์ Exchange คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Email สำหรับ Java เพื่อเชื่อมต่อกับเซิร์ฟเวอร์ Exchange สร้างรายชื่อติดต่อใหม่ และกรอกรายละเอียดที่ครอบคลุม เช่น หมายเลขโทรศัพท์ บุคคลที่เกี่ยวข้อง URL และอีเมล
@@ -256,17 +251,3 @@ try {
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/email/java/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email) 
-
-## คำแนะนำคีย์เวิร์ด
-
-- "จัดการรายชื่อผู้ติดต่อ Exchange Server"
-- "ไลบรารี Java Aspose.Email"
-- "การรวมระบบ Exchange Server"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

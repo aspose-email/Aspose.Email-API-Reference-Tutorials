@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook Feladatkezelés elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -158,16 +153,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és konfigurál
 Készen áll a következő lépésre? Alkalmazza ezt a megoldást még ma a projektjeiben!
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) és kövesse az utasításaikat az ideiglenes engedély megszerzéséhez.
-2. **Integrálhatom a feladatkezelést más szoftverrendszerekkel?**
-   - Igen, API-k segítségével összekapcsolhatja az Aspose.Email funkcióit a CRM vagy ERP rendszerekkel, így automatizálhatja a feladatok létrehozását és frissítését.
-3. **Milyen gyakori hibákat követek el PST fájlok létrehozásakor?**
-   - Gyakori problémák lehetnek a fájlelérési útvonal hibák és az engedélyezési problémák. Győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a megadott könyvtárhoz.
-4. **Lehetséges frissíteni egy meglévő MAPI feladatot?**
-   - Igen, a feladatokat PST fájlból betöltéssel is lekérheti és módosíthatja a következő használatával: `MapiMessage.Load` és frissítik a tulajdonságaikat.
-5. **Hogyan kezeljem hatékonyan a nagy mennyiségű feladatot?**
-   - Fontolja meg a feladatok kötegelt feldolgozását, és optimalizálja a kódját az aszinkron műveletekhez a teljesítmény javítása érdekében.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) és kövesse az utasításaikat az ideiglenes engedély megszerzéséhez.
+
+**Integrálhatom a feladatkezelést más szoftverrendszerekkel?**  
+Igen, API-k segítségével összekapcsolhatja az Aspose.Email funkcióit a CRM vagy ERP rendszerekkel, így automatizálhatja a feladatok létrehozását és frissítését.
+
+**Milyen gyakori hibákat követek el PST fájlok létrehozásakor?**  
+Gyakori problémák lehetnek a fájlelérési útvonal hibák és az engedélyezési problémák. Győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a megadott könyvtárhoz.
+
+**Lehetséges frissíteni egy meglévő MAPI feladatot?**  
+Igen, a feladatokat PST fájlból betöltéssel is lekérheti és módosíthatja a következő használatával: `MapiMessage.Load` és frissítik a tulajdonságaikat.
+
+**Hogyan kezeljem hatékonyan a nagy mennyiségű feladatot?**  
+Fontolja meg a feladatok kötegelt feldolgozását, és optimalizálja a kódját az aszinkron műveletekhez a teljesítmény javítása érdekében.
 
 ## Erőforrás
 - [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Készen áll a következő lépésre? Alkalmazza ezt a megoldást még ma a proj
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

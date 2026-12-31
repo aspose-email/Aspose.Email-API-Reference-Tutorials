@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 繞過 .NET 中的無效 SSL 憑證
 
 ## 介紹
@@ -140,20 +135,20 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 
 ## 常見問題部分
 
-1. **什麼是 SSL 憑證？**
-   - SSL 憑證透過加密資料確保客戶端和伺服器之間的安全通訊。
+**什麼是 SSL 憑證？**  
+SSL 憑證透過加密資料確保客戶端和伺服器之間的安全通訊。
 
-2. **我什麼時候應該忽略 SSL 憑證？**
-   - 考慮僅在非生產環境中出於測試或開發目的而忽略它們。
+**我什麼時候應該忽略 SSL 憑證？**  
+考慮僅在非生產環境中出於測試或開發目的而忽略它們。
 
-3. **在生產中繞過 SSL 驗證是否安全？**
-   - 不，在即時應用程式中始終強制執行嚴格的 SSL 驗證以維護安全性。
+**在生產中繞過 SSL 驗證是否安全？**  
+不，在即時應用程式中始終強制執行嚴格的 SSL 驗證以維護安全性。
 
-4. **如何獲得 Aspose.Email 許可證？**
-   - 請造訪 Aspose 官方網站，了解試用和購買選項。
+**如何獲得 Aspose.Email 許可證？**  
+請造訪 Aspose 官方網站，了解試用和購買選項。
 
-5. **如果我遇到其他網路問題怎麼辦？**
-   - 驗證您的網路配置並諮詢 Aspose 的支援以獲得進一步的協助。
+**如果我遇到其他網路問題怎麼辦？**  
+驗證您的網路配置並諮詢 Aspose 的支援以獲得進一步的協助。
 
 ## 資源
 - **文件:** [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 實施此解決方案可以顯著增強您的開發過程，使您能夠專注於建立強大的應用程序，而不會受到 SSL 憑證中斷的影響。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MSG ファイルを読み込み、変更する方法
 
 ## 導入
@@ -167,20 +162,20 @@ Aspose.Email for .NET を使用すると、数多くの実用的なアプリケ�
 
 ## FAQセクション
 
-1. **MSG ファイルを読み込むときにエラーを処理するにはどうすればよいですか?**
-   - ファイルパスが正しく、ファイルが破損していないことを確認してください。try-catchブロックを使用して、例外を適切に管理してください。
-   
-2. **Aspose.Email は電子メールをバッチモードで処理できますか?**
-   - はい、メッセージ ファイルのコレクションを反復処理することで、複数の電子メールの処理を自動化できます。
+**MSG ファイルを読み込むときにエラーを処理するにはどうすればよいですか?**  
+ファイルパスが正しく、ファイルが破損していないことを確認してください。try-catchブロックを使用して、例外を適切に管理してください。
 
-3. **Aspose.Email のライセンス モデルは何ですか?**
-   - Aspose は試用ライセンスと商用ライセンスの両方を提供しており、使用ニーズに応じた柔軟性を実現します。
+**Aspose.Email は電子メールをバッチモードで処理できますか?**  
+はい、メッセージ ファイルのコレクションを反復処理することで、複数の電子メールの処理を自動化できます。
 
-4. **Aspose.Email は他のプログラミング言語と互換性がありますか?**
-   - このチュートリアルでは .NET に重点を置いていますが、Aspose は Java、C++ などのライブラリも提供しています。
+**Aspose.Email のライセンス モデルは何ですか?**  
+Aspose は試用ライセンスと商用ライセンスの両方を提供しており、使用ニーズに応じた柔軟性を実現します。
 
-5. **Aspose の開発コミュニティに貢献するにはどうすればよいですか?**
-   - 次のようなフォーラムに参加する [Asposeフォーラム](https://forum.aspose.com/c/email/10) または、GitHub リポジトリを参照して貢献を探してください。
+**Aspose.Email は他のプログラミング言語と互換性がありますか?**  
+このチュートリアルでは .NET に重点を置いていますが、Aspose は Java、C++ などのライブラリも提供しています。
+
+**Aspose の開発コミュニティに貢献するにはどうすればよいですか?**  
+次のようなフォーラムに参加する [Asposeフォーラム](https://forum.aspose.com/c/email/10) または、GitHub リポジトリを参照して貢献を探してください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -189,11 +184,3 @@ Aspose.Email for .NET を使用すると、数多くの実用的なアプリケ�
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

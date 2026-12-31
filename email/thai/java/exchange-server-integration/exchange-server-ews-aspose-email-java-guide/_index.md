@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเชื่อมต่อกับ Exchange Server โดยใช้ EWS กับ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ A5: Aspose.Email นำเสนอฟีเจอร์มากมาย เ�
 - [เข้าร่วมฟอรัมชุมชนเพื่อรับการสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ลงมือปฏิบัติการเชื่อมต่อเซิร์ฟเวอร์ Exchange ของคุณอย่างมั่นใจ และพิจารณาเข้าร่วมฟอรัมชุมชนของ Aspose หากคุณมีคำถามเพิ่มเติม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

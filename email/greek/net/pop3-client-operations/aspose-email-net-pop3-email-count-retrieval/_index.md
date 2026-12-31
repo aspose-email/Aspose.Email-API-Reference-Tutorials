@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να ανακτάτε αποτελεσματικά τον αριθμό των email χρησιμοποιώντας το Aspose.Email για .NET και το πρωτόκολλο POP3. Αυτοματοποιήστε τις ροές εργασίας και βελτιστοποιήστε τη διαχείριση του email σας."
-"title": "Ανάκτηση αριθμού email με το Aspose.Email .NET χρησιμοποιώντας POP3&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Ανάκτηση αριθμού email με το Aspose.Email .NET χρησιμοποιώντας POP3: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ανάκτηση αριθμού email με το Aspose.Email .NET χρησιμοποιώντας POP3: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -77,11 +72,4 @@ using Aspose.Email.Clients.Pop3;
 Δημιουργήστε μια παρουσία του `Pop3Client` με τα στοιχεία του διακομιστή POP3 σας:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

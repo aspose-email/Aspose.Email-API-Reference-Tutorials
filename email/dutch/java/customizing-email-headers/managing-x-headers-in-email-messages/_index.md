@@ -16,12 +16,6 @@ url: /nl/java/customizing-email-headers/managing-x-headers-in-email-messages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe e‑mail EML opslaan en headers toevoegen – X‑Headers beheren met Aspose.Email
 
 ## Inleiding
@@ -145,11 +139,3 @@ A: Absoluut. Het biedt een uitgebreide API voor het maken, verzenden, ontvangen 
 **Laatst bijgewerkt:** 2026-04-05  
 **Getest met:** Aspose.Email for Java 24.11 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

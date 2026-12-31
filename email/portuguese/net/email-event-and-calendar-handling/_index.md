@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tratamento eficiente de eventos de e-mail e calendário
-
 
 ## Introdução
 
@@ -40,11 +33,3 @@ Aprenda a gerenciar o status dos participantes de compromissos usando C# e Aspos
 Aprenda a usar o Aspose.Email para .NET para criar rascunhos de e-mails de solicitação de agendamento em C#. Aprimore a comunicação e a eficiência empresarial.
 ### [Alterando ProdID em arquivos ICS com C#](./altering-prodid-in-ics-files-with-csharp/)
 Aprenda a alterar o ProdID em arquivos ICS usando C# e Aspose.Email para .NET. Guia passo a passo e código. Garanta a integridade e a compatibilidade dos dados. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

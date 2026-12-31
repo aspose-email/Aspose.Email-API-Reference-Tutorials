@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrace OAuth Gmail Access & Contact Management s Aspose.Email pro .NET
 
 ## Zavedení
@@ -176,11 +171,3 @@ Dodržováním tohoto průvodce jste získali znalosti pro integraci přístupu 
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Začněte implementovat tyto techniky ve svých projektech ještě dnes a vylepšete funkčnost svých .NET aplikací pomocí bezpečné a efektivní správy e-mailů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

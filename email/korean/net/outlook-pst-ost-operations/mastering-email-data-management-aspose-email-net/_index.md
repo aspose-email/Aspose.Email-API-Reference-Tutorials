@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET을 사용하여 이메일 데이터를 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 OLM 파일의 하위 폴더를 로드, 추출 및 읽는 방법을 다룹니다."
-"title": "효율적인 이메일 데이터 관리&#58; Aspose.Email .NET을 사용한 OLM 파일 로드 및 추출"
+"title": "효율적인 이메일 데이터 관리: Aspose.Email .NET을 사용한 OLM 파일 로드 및 추출"
 "url": "/ko/net/outlook-pst-ost-operations/mastering-email-data-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 효율적인 이메일 데이터 관리: Aspose.Email .NET을 사용한 OLM 파일 로드 및 추출
 
 ## 소개
@@ -157,16 +152,20 @@ OLM 파일을 처리할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **라이선스 없이 Aspose.Email을 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 전체 이용 권한을 얻으려면 임시 라이선스를 구매하는 것을 고려해 보세요.
-2. **대용량 OLM 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 객체를 신속하게 폐기하고 데이터를 청크로 처리하는 등의 메모리 관리 기술을 사용합니다.
-3. **Aspose.Email을 다른 시스템과 통합하는 가장 좋은 방법은 무엇입니까?**
-   - 원활한 통합을 위해 .NET을 지원하는 API와 라이브러리를 활용합니다.
-4. **하위 폴더를 읽을 때 제한이 있나요?**
-   - 액세스하는 OLM 파일에 적절한 권한이 설정되어 있는지 확인하세요.
-5. **이메일 메시지를 추출한 후에 수정할 수 있나요?**
-   - 네, 필요한 경우 MapiMessage 객체를 사용하여 변경 사항을 편집하고 저장소에 다시 저장합니다.
+**라이선스 없이 Aspose.Email을 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 전체 이용 권한을 얻으려면 임시 라이선스를 구매하는 것을 고려해 보세요.
+
+**대용량 OLM 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+객체를 신속하게 폐기하고 데이터를 청크로 처리하는 등의 메모리 관리 기술을 사용합니다.
+
+**Aspose.Email을 다른 시스템과 통합하는 가장 좋은 방법은 무엇입니까?**  
+원활한 통합을 위해 .NET을 지원하는 API와 라이브러리를 활용합니다.
+
+**하위 폴더를 읽을 때 제한이 있나요?**  
+액세스하는 OLM 파일에 적절한 권한이 설정되어 있는지 확인하세요.
+
+**이메일 메시지를 추출한 후에 수정할 수 있나요?**  
+네, 필요한 경우 MapiMessage 객체를 사용하여 변경 사항을 편집하고 저장소에 다시 저장합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -177,11 +176,3 @@ OLM 파일을 처리할 때 최적의 성능을 보장하려면:
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 활용하면 이메일 데이터 관리 워크플로를 손쉽게 개선할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

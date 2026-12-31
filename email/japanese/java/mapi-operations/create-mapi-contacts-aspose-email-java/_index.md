@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して Java で MAPI 連絡先を作成する方法: ステップバイステップガイド
 
 ## 導入
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **CRM システム:** 顧客関係管理ソフトウェアで連絡先の作成を自動化します。
 2. **電子メールクライアント:** 強力な連絡先管理機能を統合して電子メール クライアントを強化します。
 3. **アドレス帳の同期:** この機能を使用して、さまざまなプラットフォームやデバイス間で連絡先を同期します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

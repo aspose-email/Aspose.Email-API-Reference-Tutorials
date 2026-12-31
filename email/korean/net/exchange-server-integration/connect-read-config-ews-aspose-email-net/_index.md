@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Web Services에 연결하는 방법을 알아보세요. 이 가이드에서는 EWS 클라이언트 설정, 사용자 구성 확인, 성능 최적화 방법을 다룹니다."
-"title": "Aspose.Email for .NET&#58; Exchange Server 통합 가이드를 사용하여 EWS에서 구성을 연결하고 읽는 방법"
+"title": "Aspose.Email for .NET: Exchange Server 통합 가이드를 사용하여 EWS에서 구성을 연결하고 읽는 방법"
 "url": "/ko/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 웹 서비스에서 구성을 연결하고 읽는 방법
 
 ## 소개
@@ -178,16 +173,20 @@ EWS와 함께 Aspose.Email을 사용할 때 애플리케이션 성능을 최적�
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - 이는 EWS, POP3, IMAP 등의 이메일 프로토콜과 함께 작동하도록 설계된 라이브러리입니다.
-2. **EWS에 연결할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명을 다시 한번 확인하고 필요한 권한이 있는지 확인하세요.
-3. **Aspose.Email을 온프레미스 Exchange 서버와 함께 사용할 수 있나요?**
-   - 네, 하지만 서버가 EWS를 지원하는지, 올바른 URI 세부 정보를 제공하는지 확인하세요.
-4. **Aspose.Email을 사용할 때 흔히 발생하는 성능 문제는 무엇입니까?**
-   - 네트워크 지연, 부적절한 리소스 처리, 비효율적인 데이터 처리는 성능에 영향을 미칠 수 있습니다.
-5. **Aspose.Email에 대한 지원은 어디에서 받을 수 있나요?**
-   - 방문하세요 [지원 포럼](https://forum.aspose.com/c/email/10) 또는 공식 문서를 참조하세요.
+**Aspose.Email for .NET이란 무엇인가요?**  
+이는 EWS, POP3, IMAP 등의 이메일 프로토콜과 함께 작동하도록 설계된 라이브러리입니다.
+
+**EWS에 연결할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명을 다시 한번 확인하고 필요한 권한이 있는지 확인하세요.
+
+**Aspose.Email을 온프레미스 Exchange 서버와 함께 사용할 수 있나요?**  
+네, 하지만 서버가 EWS를 지원하는지, 올바른 URI 세부 정보를 제공하는지 확인하세요.
+
+**Aspose.Email을 사용할 때 흔히 발생하는 성능 문제는 무엇입니까?**  
+네트워크 지연, 부적절한 리소스 처리, 비효율적인 데이터 처리는 성능에 영향을 미칠 수 있습니다.
+
+**Aspose.Email에 대한 지원은 어디에서 받을 수 있나요?**  
+방문하세요 [지원 포럼](https://forum.aspose.com/c/email/10) 또는 공식 문서를 참조하세요.
 
 ## 자원
 
@@ -196,11 +195,3 @@ EWS와 함께 Aspose.Email을 사용할 때 애플리케이션 성능을 최적�
 - **구입**: 해당 제품의 모든 기능에 대한 라이센스를 구매하세요. [구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험**: 무료 체험판을 통해 실험을 시작하세요. [Aspose 다운로드](https://releases.aspose.com/email/net/)
 - **임시 면허**Aspose 웹사이트에서 보다 광범위한 테스트를 위해 하나를 얻으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

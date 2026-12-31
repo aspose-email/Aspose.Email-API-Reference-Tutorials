@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat asynchronní odesílání e-mailů s Aspose.Email .NET a konfigurací SMTP
 
 ## Zavedení
@@ -202,11 +197,3 @@ A: Aspose.Email je navržen pro kompatibilitu napříč různými frameworky .NE
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto komplexního průvodce můžete efektivně implementovat asynchronní odesílání e-mailů ve vašich .NET aplikacích pomocí Aspose.Email. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java による Exchange Server 管理の習得
 ## 導入
 今日のめまぐるしく変化するビジネス環境において、効率的なメール管理は不可欠です。企業のIT担当者でも、ワークフローの自動化を目指す開発者でも、Exchangeサーバーに接続することで業務を大幅に効率化できます。この包括的なガイドでは、Aspose.Email for Javaを使用してMicrosoft Exchange Serverに接続し、管理する方法を詳しく説明します。
@@ -172,19 +167,15 @@ JavaアプリケーションをExchange Serverに接続することで、プロ�
 この包括的なガイドでは、Aspose.Email for Java を使用して Exchange Server に接続し、管理する手順を説明しました。これらの手順に従うことで、アプリケーションのメール管理機能を大幅に強化できます。
 次のステップでは、Aspose.Emailライブラリのより高度な機能の探求と、ワークフロー内の他のシステムとの統合について説明します。さらに詳しく知りたい場合は、 [Aspose ドキュメント](https://reference.aspose.com/email/java/) さらに詳しい情報をご覧ください！
 ## FAQセクション
-1. **接続の問題をトラブルシューティングするにはどうすればよいですか?**
-   - サーバー URI、ユーザー名、パスワード、ドメインが正しいことを確認します。
-2. **Aspose.Email は大きなメールボックスを処理できますか?**
-   - はい。ただし、大規模なデータセットの場合はパフォーマンスの最適化を検討してください。
-3. **実稼働環境での使用に必要なライセンス要件は何ですか?**
-   - 制限なく全機能を使用するには、有効な購入ライセンスまたは一時ライセンスが必要です。
-4. **Java 16 は厳しい要件ですか?**
-   - 推奨されていますが、JDK バージョンとの互換性を確認してください。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+サーバー URI、ユーザー名、パスワード、ドメインが正しいことを確認します。
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email は大きなメールボックスを処理できますか?**  
+はい。ただし、大規模なデータセットの場合はパフォーマンスの最適化を検討してください。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**実稼働環境での使用に必要なライセンス要件は何ですか?**  
+制限なく全機能を使用するには、有効な購入ライセンスまたは一時ライセンスが必要です。
 
-{{< blocks/products/products-backtop-button >}}
+**Java 16 は厳しい要件ですか?**  
+推奨されていますが、JDK バージョンとの互換性を確認してください。

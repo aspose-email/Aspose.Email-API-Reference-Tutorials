@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 解析 OST 檔案並檢索資料夾名稱
 
 ## 介紹
@@ -178,16 +173,21 @@ using (Stream s = File.OpenRead(path))
 準備好在您的專案中實施此解決方案了嗎？立即試用！
 
 ## 常見問題部分
-1. **什麼是 OST 檔？**
-   - OST（離線儲存表）檔案將 Exchange 電子郵件的副本儲存在您的裝置上。
-2. **我可以處理 OST 檔案中的巢狀資料夾嗎？**
-   - 是的，遞歸方法 `WalkFolders` 有效地處理嵌套資料夾結構。
-3. **如何有效處理大型 OST 檔案？**
-   - 使用高效的解析技術並監控資源使用以優化效能。
-4. **Aspose.Email 需要許可證嗎？**
-   - 最初免費試用或臨時許可證就足夠了，但可以考慮購買以延長使用時間。
-5. **使用 Aspose.Email 時有哪些常見問題？**
-   - 常見問題包括檔案路徑錯誤和記憶體洩漏；確保正確的異常處理和資源管理。
+
+**什麼是 OST 檔？**  
+OST（離線儲存表）檔案將 Exchange 電子郵件的副本儲存在您的裝置上。
+
+**我可以處理 OST 檔案中的巢狀資料夾嗎？**  
+是的，遞歸方法 `WalkFolders` 有效地處理嵌套資料夾結構。
+
+**如何有效處理大型 OST 檔案？**  
+使用高效的解析技術並監控資源使用以優化效能。
+
+**Aspose.Email 需要許可證嗎？**  
+最初免費試用或臨時許可證就足夠了，但可以考慮購買以延長使用時間。
+
+**使用 Aspose.Email 時有哪些常見問題？**  
+常見問題包括檔案路徑錯誤和記憶體洩漏；確保正確的異常處理和資源管理。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -196,11 +196,3 @@ using (Stream s = File.OpenRead(path))
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

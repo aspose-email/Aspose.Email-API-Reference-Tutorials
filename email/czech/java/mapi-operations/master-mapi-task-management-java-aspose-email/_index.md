@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy úloh MAPI v Javě s Aspose.Email
 
 Efektivní správa úloh je nezbytná pro produktivitu a organizaci. Se správnými nástroji můžete tento proces bez problémů zefektivnit. V této komplexní příručce prozkoumáme, jak vytvářet, ukládat, číst a manipulovat s úlohami MAPI ve stylu Microsoft Outlooku pomocí Aspose.Email pro Javu. Využitím Aspose.Email můžete snadno automatizovat správu úloh ve svých aplikacích. Ať už jste zkušený vývojář, nebo teprve začínáte, tato příručka vás vybaví dovednostmi potřebnými k zvládnutí správy úloh MAPI.
@@ -113,7 +108,7 @@ task.setBilling("Test fakturačních informací");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +148,7 @@ Tato část popisuje čtení a převod souboru ICS do úlohy MAPI.
 
 2. **Převést a uložit úlohu:**
 
-   ```java
+```java
 task.save(VÁŠ_VÝSTUPNÍ_ADRESÁŘ + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +159,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +171,7 @@ Date date = calendar.getTime();
 
 2. **Vytvořit úkol s připomenutím:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(date);
@@ -185,7 +180,7 @@ testTask.setReminderFileParameter(ADRESÁŘ_VAŠEHO_DOKUMENTU + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +210,7 @@ Vylepšete své úkoly přílohami, které vám poskytnou další kontext a info
 
 3. **Uložit úkol s přílohou:**
 
-   ```java
+```java
 task.save(VÁŠ_VÝSTUPNÍ_ADRESÁŘ + "MapiTask_with_Attachment.msg", TaskSaveFormat.Msg);
 ```
 
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

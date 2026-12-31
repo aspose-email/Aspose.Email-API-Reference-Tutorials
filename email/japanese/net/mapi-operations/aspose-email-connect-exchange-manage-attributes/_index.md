@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して、Exchange サーバー上の拡張メール属性に接続し、管理する方法を学びます。このガイドでは、セットアップ、実装、そして実践的な応用例を解説します。"
-"title": "Aspose.Email をマスターする&#58; .NET で Exchange Server のカスタム電子メール属性を管理する"
+"title": "Aspose.Email をマスターする: .NET で Exchange Server のカスタム電子メール属性を管理する"
 "url": "/ja/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターする: Exchange Server に接続し、カスタム電子メール属性を管理する
 
 ## 導入
@@ -182,11 +177,3 @@ Aspose.Email は主に Exchange サーバー向けに設計されていますが
 - **無料トライアル:** [無料トライアルを始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

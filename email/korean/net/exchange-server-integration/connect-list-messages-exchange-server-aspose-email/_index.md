@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에서 메시지를 연결하고 나열하는 방법
 
 ## 소개
@@ -137,17 +132,22 @@ Aspose.Email for .NET을 사용하여 Exchange 서버에 연결하고 다양한 
 다음 프로젝트에 이러한 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email에서 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 올바른 서버 URL과 자격 증명을 확인하세요.
-   - Exchange 서버에 대한 네트워크 연결을 확인하세요.
-2. **Aspose.Email은 대용량 사서함을 효율적으로 처리할 수 있나요?**
-   - 네, 페이지 분할과 필터링 기술을 사용하여 데이터 부하를 효과적으로 관리합니다.
-3. **Exchange 서버가 아닌 곳에서도 Aspose.Email을 사용할 수 있나요?**
-   - 원래는 Exchange 서버용으로 설계되었지만, 다른 서버 유형을 위한 대체 API도 살펴보세요.
-4. **Aspose.Email의 라이선스 비용은 얼마입니까?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 자세한 가격과 옵션은 여기에서 확인하세요.
-5. **Aspose 커뮤니티 지원 포럼에 어떻게 기여할 수 있나요?**
-   - 귀하의 통찰력을 공유하거나 도움을 요청하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10).
+
+**Aspose.Email에서 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+올바른 서버 URL과 자격 증명을 확인하세요.
+- Exchange 서버에 대한 네트워크 연결을 확인하세요.
+
+**Aspose.Email은 대용량 사서함을 효율적으로 처리할 수 있나요?**  
+네, 페이지 분할과 필터링 기술을 사용하여 데이터 부하를 효과적으로 관리합니다.
+
+**Exchange 서버가 아닌 곳에서도 Aspose.Email을 사용할 수 있나요?**  
+원래는 Exchange 서버용으로 설계되었지만, 다른 서버 유형을 위한 대체 API도 살펴보세요.
+
+**Aspose.Email의 라이선스 비용은 얼마입니까?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 자세한 가격과 옵션은 여기에서 확인하세요.
+
+**Aspose 커뮤니티 지원 포럼에 어떻게 기여할 수 있나요?**  
+귀하의 통찰력을 공유하거나 도움을 요청하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10).
 
 ## 자원
 - **선적 서류 비치:** 심층적인 가이드를 탐색하세요 [Aspose 문서](https://reference.aspose.com/email/net/)
@@ -157,11 +157,3 @@ Aspose.Email for .NET을 사용하여 Exchange 서버에 연결하고 다양한 
 - **임시 면허:** 임시 면허를 취득하다 [라이센스 취득](https://purchase.aspose.com/temporary-license/)
 
 이 가이드는 Aspose.Email을 Java 애플리케이션에 통합하여 Exchange 서버에서 이메일을 관리하고 처리하는 강력한 기능을 활용하는 방법을 설명합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

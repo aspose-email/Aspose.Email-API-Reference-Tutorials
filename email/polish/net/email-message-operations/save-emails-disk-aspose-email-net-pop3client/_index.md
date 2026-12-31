@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisywać wiadomości e-mail na dysku bez analizowania ich za pomocą Aspose.Email .NET i Pop3Client
 
 ## Wstęp
@@ -144,16 +139,21 @@ W tym samouczku nauczysz się, jak zapisywać wiadomości e-mail bezpośrednio n
 - Poznaj inne funkcje oferowane przez Aspose.Email dla platformy .NET, takie jak analiza składniowa i przetwarzanie wiadomości e-mail.
 
 ## Sekcja FAQ
-1. **Jaka jest korzyść z zapisywania wiadomości e-mail bez ich analizowania?**
-   - Zachowuje pełną strukturę i metadane wiadomości e-mail.
-2. **Czy mogę zapisać wiele wiadomości e-mail jednocześnie, korzystając z tej metody?**
-   - Tak, poprzez iterację numerów sekwencji wiadomości.
-3. **Jak radzić sobie z wyjątkami podczas zapisywania wiadomości e-mail?**
-   - Wdrażaj bloki try-catch w celu efektywnego zarządzania błędami.
-4. **Co zrobić, jeśli mój serwer POP wymaga innych metod uwierzytelniania?**
-   - Dostosuj `SecurityOptions` odpowiednio nieruchomość.
-5. **Czy można zapisywać wiadomości e-mail w formatach innych niż .eml?**
-   - Chociaż ten samouczek koncentruje się na zapisywaniu jako `.eml`Aspose.Email obsługuje różne formaty wiadomości e-mail na potrzeby eksportu i konwersji.
+
+**Jaka jest korzyść z zapisywania wiadomości e-mail bez ich analizowania?**  
+Zachowuje pełną strukturę i metadane wiadomości e-mail.
+
+**Czy mogę zapisać wiele wiadomości e-mail jednocześnie, korzystając z tej metody?**  
+Tak, poprzez iterację numerów sekwencji wiadomości.
+
+**Jak radzić sobie z wyjątkami podczas zapisywania wiadomości e-mail?**  
+Wdrażaj bloki try-catch w celu efektywnego zarządzania błędami.
+
+**Co zrobić, jeśli mój serwer POP wymaga innych metod uwierzytelniania?**  
+Dostosuj `SecurityOptions` odpowiednio nieruchomość.
+
+**Czy można zapisywać wiadomości e-mail w formatach innych niż .eml?**  
+Chociaż ten samouczek koncentruje się na zapisywaniu jako `.eml`Aspose.Email obsługuje różne formaty wiadomości e-mail na potrzeby eksportu i konwersji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ W tym samouczku nauczysz się, jak zapisywać wiadomości e-mail bezpośrednio n
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

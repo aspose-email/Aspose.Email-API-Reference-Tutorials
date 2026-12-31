@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้าง MapiTask ที่เกิดขึ้นซ้ำทุกวันโดยใช้ Aspose.Email สำหรับ .NET | คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -138,16 +133,21 @@ task.Save(dataDir + "/SetDailyNeverEndRecurrence_out.msg", TaskSaveFormat.Msg);
 พร้อมที่จะพัฒนาทักษะของคุณให้ก้าวหน้ายิ่งขึ้นหรือยัง ลองนำแนวคิดเหล่านี้ไปใช้ในโครงการวันนี้เลย!
 
 ## ส่วนคำถามที่พบบ่อย
-1. **Aspose.Email สำหรับ .NET ใช้ทำอะไร?**
-   - เป็นไลบรารีที่ครอบคลุมสำหรับการจัดการอีเมล ปฏิทิน และการดำเนินการที่เกี่ยวข้องกับงานในโปรแกรมแอปพลิเคชัน .NET
-2. **ฉันสามารถตั้งรูปแบบการเกิดซ้ำอื่น ๆ นอกจากรายวันได้หรือไม่**
-   - ใช่ คุณสามารถกำหนดค่ารูปแบบการเกิดซ้ำรายสัปดาห์ รายเดือน หรือแบบกำหนดเองได้โดยใช้ `MapiCalendarRecurrencePatternType`-
-3. **สามารถบันทึกงานในรูปแบบอื่นนอกเหนือจาก .msg ได้หรือไม่**
-   - Aspose.Email รองรับรูปแบบต่างๆ อ้างอิง [รูปแบบการบันทึกงาน](https://reference.aspose.com/email/net/) เพื่อดูตัวเลือกเพิ่มเติม
-4. **ฉันจะจัดการข้อยกเว้นในขณะบันทึกงานได้อย่างไร**
-   - นำบล็อก try-catch มาใช้งานรอบตรรกะการบันทึกงานของคุณเพื่อจัดการข้อผิดพลาดต่างๆ อย่างสวยงาม
-5. **ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Email ได้จากที่ใด**
-   - เยี่ยมชม [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อขออันหนึ่ง
+
+**Aspose.Email สำหรับ .NET ใช้ทำอะไร?**  
+เป็นไลบรารีที่ครอบคลุมสำหรับการจัดการอีเมล ปฏิทิน และการดำเนินการที่เกี่ยวข้องกับงานในโปรแกรมแอปพลิเคชัน .NET
+
+**ฉันสามารถตั้งรูปแบบการเกิดซ้ำอื่น ๆ นอกจากรายวันได้หรือไม่**  
+ใช่ คุณสามารถกำหนดค่ารูปแบบการเกิดซ้ำรายสัปดาห์ รายเดือน หรือแบบกำหนดเองได้โดยใช้ `MapiCalendarRecurrencePatternType`-
+
+**สามารถบันทึกงานในรูปแบบอื่นนอกเหนือจาก .msg ได้หรือไม่**  
+Aspose.Email รองรับรูปแบบต่างๆ อ้างอิง [รูปแบบการบันทึกงาน](https://reference.aspose.com/email/net/) เพื่อดูตัวเลือกเพิ่มเติม
+
+**ฉันจะจัดการข้อยกเว้นในขณะบันทึกงานได้อย่างไร**  
+นำบล็อก try-catch มาใช้งานรอบตรรกะการบันทึกงานของคุณเพื่อจัดการข้อผิดพลาดต่างๆ อย่างสวยงาม
+
+**ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Email ได้จากที่ใด**  
+เยี่ยมชม [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อขออันหนึ่ง
 
 ## ทรัพยากร
 - [เอกสารประกอบ](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ task.Save(dataDir + "/SetDailyNeverEndRecurrence_out.msg", TaskSaveFormat.Msg);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

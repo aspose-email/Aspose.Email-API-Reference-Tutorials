@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji SMTP z Aspose.Email .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -162,16 +157,20 @@ Opanowałeś już konfigurację klienta SMTP przy użyciu Aspose.Email .NET, prz
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email .NET?**
-   - Kompleksowa biblioteka umożliwiająca obsługę poczty e-mail, w tym wysyłanie i odbieranie wiadomości, w aplikacjach .NET.
-2. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o tymczasową licencję.
-3. **Czy Aspose.Email można używać do masowego wysyłania wiadomości e-mail?**
-   - Tak, obsługuje zarządzanie kolejkami i przetwarzanie wsadowe w celu zwiększenia wydajności operacji wysyłania masowych wiadomości e-mail.
-4. **Jakie protokoły szyfrowania obsługuje Aspose.Email?**
-   - Obsługuje protokoły TLS/SSL zapewniające bezpieczną transmisję poczty elektronicznej.
-5. **Jak poradzić sobie z nieudanymi wysyłkami wiadomości e-mail za pomocą Aspose.Email?**
-   - Użyj obsługi zdarzeń, takich jak `FailedQueueSending` aby skutecznie zarządzać awariami i rejestrować je.
+**Czym jest Aspose.Email .NET?**  
+Kompleksowa biblioteka umożliwiająca obsługę poczty e-mail, w tym wysyłanie i odbieranie wiadomości, w aplikacjach .NET.
+
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o tymczasową licencję.
+
+**Czy Aspose.Email można używać do masowego wysyłania wiadomości e-mail?**  
+Tak, obsługuje zarządzanie kolejkami i przetwarzanie wsadowe w celu zwiększenia wydajności operacji wysyłania masowych wiadomości e-mail.
+
+**Jakie protokoły szyfrowania obsługuje Aspose.Email?**  
+Obsługuje protokoły TLS/SSL zapewniające bezpieczną transmisję poczty elektronicznej.
+
+**Jak poradzić sobie z nieudanymi wysyłkami wiadomości e-mail za pomocą Aspose.Email?**  
+Użyj obsługi zdarzeń, takich jak `FailedQueueSending` aby skutecznie zarządzać awariami i rejestrować je.
 
 ## Zasoby
 
@@ -183,11 +182,3 @@ Opanowałeś już konfigurację klienta SMTP przy użyciu Aspose.Email .NET, prz
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony do implementacji wydajnej automatyzacji poczty e-mail w swoich aplikacjach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

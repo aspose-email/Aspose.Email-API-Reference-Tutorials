@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook MSG fájlok betöltése és elemzése az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -160,16 +155,20 @@ Készen állsz a kezdésre? Próbáld ki ezt a megoldást a következő projekte
 
 ## GYIK szekció
 
-1. **Hogyan tudom beállítani az Aspose.Emailt Mavennel?**
-   - Adja hozzá a korábban látható függőségi blokkot a `pom.xml`.
-2. **Mi van, ha az alkalmazásomnak egyszerre több MSG fájlt kell kezelnie?**
-   - A hatékonyság érdekében érdemes lehet többszálú vagy aszinkron feldolgozást használni.
-3. **Használhatom az Aspose.Emailt licenc nélkül?**
-   - Igen, de értékelési korlátozásokkal, kivéve, ha ideiglenes engedélyt igényel.
-4. **Hogyan kezeljem a kivételeket MSG fájlok betöltésekor?**
-   - Használj try-catch blokkokat a fájlbetöltési kódod körül a potenciális hibák hatékony kezelése érdekében.
-5. **Hol találok további forrásokat az Aspose.Email for Java-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) és [Letöltési oldal](https://releases.aspose.com/email/java/).
+**Hogyan tudom beállítani az Aspose.Emailt Mavennel?**  
+Adja hozzá a korábban látható függőségi blokkot a `pom.xml`.
+
+**Mi van, ha az alkalmazásomnak egyszerre több MSG fájlt kell kezelnie?**  
+A hatékonyság érdekében érdemes lehet többszálú vagy aszinkron feldolgozást használni.
+
+**Használhatom az Aspose.Emailt licenc nélkül?**  
+Igen, de értékelési korlátozásokkal, kivéve, ha ideiglenes engedélyt igényel.
+
+**Hogyan kezeljem a kivételeket MSG fájlok betöltésekor?**  
+Használj try-catch blokkokat a fájlbetöltési kódod körül a potenciális hibák hatékony kezelése érdekében.
+
+**Hol találok további forrásokat az Aspose.Email for Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) és [Letöltési oldal](https://releases.aspose.com/email/java/).
 
 ## Erőforrás
 
@@ -179,11 +178,3 @@ Készen állsz a kezdésre? Próbáld ki ezt a megoldást a következő projekte
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Email-t](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Csatlakozz a beszélgetéshez](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

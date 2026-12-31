@@ -69,11 +69,6 @@ url: /tr/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posta Yönetiminde Uzmanlaşma: Aspose.Email Java ile EWS İstemci Kullanıcı ve Taklit
 
 ## Giriş
@@ -254,12 +249,3 @@ C: Şifreleri şifreli yapılandırma dosyalarında saklayın veya Azure Key Vau
 - [Aspose.Email for Java ile bir EWSClient Örneği Oluşturma: Exchange Server Entegrasyon Kılavuzu](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java ve EWS ile Microsoft Exchange Server'a Bağlanma](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Aspose.Email ve Java EWS İstemcisi ile E-posta Yönetimini Otomatikleştirme: Kapsamlı Kılavuz](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

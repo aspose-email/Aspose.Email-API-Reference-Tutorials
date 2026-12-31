@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать извлечение электронной почты .NET с использованием Aspose.Email и протокола POP3
 
 ## Введение
@@ -152,11 +147,3 @@ A5: Используйте надежные пароли, SSL-соединени
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/email/10)
 
 Начните внедрять решение для извлечения электронной почты уже сегодня и используйте всю мощь Aspose.Email в своих проектах .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

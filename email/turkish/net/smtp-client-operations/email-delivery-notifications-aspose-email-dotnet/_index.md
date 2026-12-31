@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Teslimat Bildirimleriyle E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -192,11 +187,3 @@ C5: Kütüphanenin kendisinde herhangi bir sınır yoktur, ancak SMTP sunucunuzu
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu öğreticiyi içgörülü bulduğunuzu umuyoruz. Mutlu kodlamalar ve Aspose.Email .NET tarafından sunulan diğer işlevleri keşfetmekten çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να χρησιμοποιήσετε το Aspose.Email .NET για να διαβάσετε και να αποθηκεύσετε μηνύματα ηλεκτρονικού ταχυδρομείου Thunderbird σε μορφή EML/MSG
 
 ## Εισαγωγή
@@ -189,11 +184,3 @@ while (message != null)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε την ενσωμάτωση του Aspose.Email για .NET στα έργα σας σήμερα για να βελτιώσετε τις ροές εργασίας επεξεργασίας email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

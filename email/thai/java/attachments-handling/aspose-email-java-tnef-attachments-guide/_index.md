@@ -78,10 +78,6 @@ url: /th/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการเพิ่มไฟล์แนบลงใน eml และแปลง msg เป็น eml ด้วย Java ด้วย Aspose.Email Java: การจัดการ TNEF และไฟล์แนบอีเมล  
 
 ในแอปพลิเคชันที่เน้นอีเมลสมัยใหม่ คุณมักต้อง **add attachment to eml**, **convert msg to eml java**, และรักษารูปแบบพิเศษเช่น TNEF ไม่ให้เสียหาย ไม่ว่าคุณจะสร้างบริการจัดเก็บข้อมูล, เครื่องมือย้ายข้อมูล, หรือโปรแกรมดูเมลฝั่งไคลเอนต์ Aspose.Email for Java จะมอบวิธีการที่สะอาดและโปรแกรมเมติกให้คุณทำได้อย่างง่ายดาย ในบทแนะนำนี้คุณจะได้เห็นวิธี **add attachment to eml**, **convert msg to eml java**, การทำงานกับสถานการณ์ batch msg to eml, และการจัดการข้อมูล TNEF ด้วยไลบรารี Aspose.Email Java
@@ -241,42 +237,33 @@ A2: ใช่, คุณสามารถเริ่มต้นด้วย�
 A3: Aspose.Email รองรับการแปลงระหว่างรูปแบบที่นิยมส่วนใหญ่ รวมถึง EML, MSG, และ MHTML – แต่ควรตรวจสอบการสนับสนุนรูปแบบเฉพาะใน [documentation](https://reference.aspose.com/email/java/).
 
 **Q4: ฉันจะแก้ไขข้อผิดพลาด file‑not‑found กับ Aspose.Email อย่างไร?**  
-A5: ตรวจสอบให้แน่ใจว่าเส้นทางไฟล์ที่ส่งให้ API ถูกต้อง, ไฟล์มีอยู่จริง, และกระบวนการทำงานมีสิทธิ์อ่าน/เขียนในไดเรกทอรีนั้น.
+A4: ตรวจสอบให้แน่ใจว่าเส้นทางไฟล์ที่ส่งให้ API ถูกต้อง, ไฟล์มีอยู่จริง, และกระบวนการทำงานมีสิทธิ์อ่าน/เขียนในไดเรกทอรีนั้น.
 
 **Q5: วิธีที่ดีที่สุดในการจัดการไฟล์แนบขนาดใหญ่กับ Aspose.Email คืออะไร?**  
 A5: ประมวลผลไฟล์แนบเป็นสตรีมหรือชิ้นเล็ก ๆ และปิดสตรีมโดยเร็ว ซึ่งจะลดภาระหน่วยความจำและป้องกัน `OutOfMemoryError`.
 
-## คำถามที่พบบ่อยเพิ่มเติม
+**Q6: Aspose.Email จะลบ TNEF อัตโนมัติเมื่อแปลงเป็น EML หรือไม่?**  
+A6: ไม่. โดยค่าเริ่มต้นข้อมูล TNEF จะถูกเก็บไว้ คุณสามารถควบคุมพฤติกรรมนี้ด้วย `MailConversionOptions.setConvertAsTnef`.
 
-**Q: Aspose.Email จะลบ TNEF อัตโนมัติเมื่อแปลงเป็น EML หรือไม่?**  
-A: ไม่. โดยค่าเริ่มต้นข้อมูล TNEF จะถูกเก็บไว้ คุณสามารถควบคุมพฤติกรรมนี้ด้วย `MailConversionOptions.setConvertAsTnef`.
+**Q7: ฉันสามารถรายการไฟล์แนบทั้งหมดในข้อความที่โหลดได้หรือไม่?**  
+A7: ได้ – ใช้ `mail.getAttachments()` ซึ่งคืนคอลเลกชันที่คุณสามารถวนลูปได้.
 
-**Q: ฉันสามารถรายการไฟล์แนบทั้งหมดในข้อความที่โหลดได้หรือไม่?**  
-A: ได้ – ใช้ `mail.getAttachments()` ซึ่งคืนคอลเลกชันที่คุณสามารถวนลูปได้.
-
-**Q: มีวิธี batch convert msg files to eml ในการรันเดียวหรือไม่?**  
-A: มีแน่นอน. วนลูปผ่านไฟล์, ใช้ขั้นตอนการแปลงที่แสดงข้างต้น, แล้วบันทึกผลลัพธ์แต่ละไฟล์.
+**Q8: มีวิธี batch convert msg files to eml ในการรันเดียวหรือไม่?**  
+A8: มีแน่นอน. วนลูปผ่านไฟล์, ใช้ขั้นตอนการแปลงที่แสดงข้างต้น, แล้วบันทึกผลลัพธ์แต่ละไฟล์.
 
 **แหล่งข้อมูลที่เกี่ยวข้อง:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | ดาวน์โหลดไลเซนส์ชั่วคราวจากหน้า releases ของ Aspose.Email Java: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-11-03  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (JDK 16)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Maven Aspose Email: Preserve TNEF Attachments in EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [How to Add Aspose.Email Maven Dependency and Retrieve Email Attachment Content Descriptions (Java)](/email/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/)
 - [Extract Email Attachments Java with Aspose.Email – Complete Guide](/email/java/attachments-handling/)
-
-
-
-
-
-
-
 
 ```xml
 <dependency>
@@ -286,10 +273,3 @@ A: มีแน่นอน. วนลูปผ่านไฟล์, ใช้�
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

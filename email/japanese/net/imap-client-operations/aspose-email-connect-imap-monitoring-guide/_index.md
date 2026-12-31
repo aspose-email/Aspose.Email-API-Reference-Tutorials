@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET: IMAP サーバーへの接続と監視 - 総合ガイド
 
 ## 導入
@@ -186,20 +181,20 @@ manualResetEvent.WaitOne(5000); // すべてのイベントが処理されるこ
 
 ## FAQセクション
 
-**Q1: Aspose.Email での接続エラーをどのように処理すればよいですか?**
-- サーバーのアドレスと認証情報が正しいことを確認してください。接続ロジックの前後にtry-catchブロックを実装し、例外を適切に処理してください。
+**Q1: Aspose.Email での接続エラーをどのように処理すればよいですか?**  
+サーバーのアドレスと認証情報が正しいことを確認してください。接続ロジックの前後にtry-catchブロックを実装し、例外を適切に処理してください。
 
-**Q2: 複数の IMAP フォルダーを同時に監視できますか?**
-- はい、異なるフォルダの監視を開始するには、 `StartMonitoring` 各フォルダごとに。
+**Q2: 複数の IMAP フォルダーを同時に監視できますか?**  
+はい、異なるフォルダの監視を開始するには、 `StartMonitoring` 各フォルダごとに。
 
-**Q3: アプリケーションが電子メール通知をすぐに受信しない場合はどうなりますか?**
-- ネットワーク接続を確認し、サーバーが IDLE などのリアルタイム通知プロトコルをサポートしていることを確認します。
+**Q3: アプリケーションが電子メール通知をすぐに受信しない場合はどうなりますか?**  
+ネットワーク接続を確認し、サーバーが IDLE などのリアルタイム通知プロトコルをサポートしていることを確認します。
 
-**Q4: Aspose.Email で SMTP 接続をセキュリティ保護するにはどうすればよいですか?**
-- SSL/TLS設定を使用する `SmtpClient` 通信を安全にするための構成。
+**Q4: Aspose.Email で SMTP 接続をセキュリティ保護するにはどうすればよいですか?**  
+SSL/TLS設定を使用する `SmtpClient` 通信を安全にするための構成。
 
-**Q5: メール監視を一時的に一時停止する方法はありますか?**
-- 直接サポートされていませんが、必要に応じて監視を停止して再開することができます。 `StopMonitoring` そして `StartMonitoring`。
+**Q5: メール監視を一時的に一時停止する方法はありますか?**  
+直接サポートされていませんが、必要に応じて監視を停止して再開することができます。 `StopMonitoring` そして `StartMonitoring`。
 
 ## リソース
 
@@ -213,11 +208,3 @@ Aspose.Email for .NET の詳細情報とリソース:
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 次のステップに進み、Aspose.Email for .NET を使用して、今すぐ強力な電子メール ソリューションの構築を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gmail-contactbeheer met Aspose.Email voor .NET: OAuth-authenticatie en IGmailClient-integratie
 
 ## Invoering
@@ -171,16 +166,20 @@ Klaar om een stap verder te gaan? Probeer deze oplossingen vandaag nog in uw pro
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met het verlopen van tokens?**
-   - Gebruik het vernieuwingstoken om indien nodig nieuwe toegangstokens te verkrijgen.
-2. **Kan ik contacten aanmaken met aangepaste velden?**
-   - Ja, Aspose.Email ondersteunt een breed scala aan contactattributen.
-3. **Wat als mijn API-aanroepen af en toe mislukken?**
-   - Implementeer retry-logica en zorg voor netwerkstabiliteit voordat u verzoeken uitvoert.
-4. **Is er ondersteuning voor meertalige omgevingen?**
-   - Aspose.Email is ontworpen voor veelzijdig gebruik op verschillende ontwikkelplatformen.
-5. **Hoe kan ik de inloggegevens van mijn cliënten beveiligen?**
-   - Sla ze veilig op met behulp van omgevingsvariabelen of een beveiligd kluissysteem.
+**Hoe ga ik om met het verlopen van tokens?**  
+Gebruik het vernieuwingstoken om indien nodig nieuwe toegangstokens te verkrijgen.
+
+**Kan ik contacten aanmaken met aangepaste velden?**  
+Ja, Aspose.Email ondersteunt een breed scala aan contactattributen.
+
+**Wat als mijn API-aanroepen af en toe mislukken?**  
+Implementeer retry-logica en zorg voor netwerkstabiliteit voordat u verzoeken uitvoert.
+
+**Is er ondersteuning voor meertalige omgevingen?**  
+Aspose.Email is ontworpen voor veelzijdig gebruik op verschillende ontwikkelplatformen.
+
+**Hoe kan ik de inloggegevens van mijn cliënten beveiligen?**  
+Sla ze veilig op met behulp van omgevingsvariabelen of een beveiligd kluissysteem.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ Klaar om een stap verder te gaan? Probeer deze oplossingen vandaag nog in uw pro
 - [Gratis proeftoegang](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar y administrar buzones de correo de Microsoft Exchange Server con Aspose.Email para Java. Optimice el procesamiento de correo electrónico, recupere información del buzón, cree listas de mensajes y elimínelos fácilmente."
-"title": "Administre buzones de Exchange de forma eficiente con Aspose.Email para Java&#58; una guía completa"
+"title": "Administre buzones de Exchange de forma eficiente con Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administre buzones de Exchange de forma eficiente con Aspose.Email para Java: una guía completa
 
 ## Introducción
@@ -201,11 +196,3 @@ A5: Importe Aspose.Email como una dependencia, configúrelo con su licencia y us
 - **Compra:** [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Pruebas gratuitas de Aspose Email](https://releases.aspose.com/email/java/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

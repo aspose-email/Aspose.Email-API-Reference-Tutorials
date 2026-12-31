@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como usar o Aspose.Email .NET para ler e salvar e-mails do Thunderbird no formato EML/MSG
 
 ## Introdução
@@ -165,20 +160,20 @@ Os próximos passos podem incluir explorar recursos adicionais oferecidos pelo A
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos MBOX grandes?**
-   - Considere processar mensagens em lotes menores e garanta o descarte eficiente de recursos para gerenciar o uso de memória.
+**Como lidar com arquivos MBOX grandes?**  
+Considere processar mensagens em lotes menores e garanta o descarte eficiente de recursos para gerenciar o uso de memória.
 
-2. **Posso usar esta solução para sistemas de e-mail ativos?**
-   - Sim, mas garanta a conformidade com os regulamentos de segurança e privacidade ao acessar e manipular e-mails programaticamente.
+**Posso usar esta solução para sistemas de e-mail ativos?**  
+Sim, mas garanta a conformidade com os regulamentos de segurança e privacidade ao acessar e manipular e-mails programaticamente.
 
-3. **E se o assunto do meu e-mail contiver caracteres especiais?**
-   - Use o `Replace` método para substituir quaisquer caracteres que possam não ser válidos em nomes de arquivos.
+**E se o assunto do meu e-mail contiver caracteres especiais?**  
+Use o `Replace` método para substituir quaisquer caracteres que possam não ser válidos em nomes de arquivos.
 
-4. **Como soluciono erros ao ler ou salvar mensagens?**
-   - Verifique se há exceções geradas pelos métodos Aspose.Email e certifique-se de que seus caminhos estejam configurados corretamente.
+**Como soluciono erros ao ler ou salvar mensagens?**  
+Verifique se há exceções geradas pelos métodos Aspose.Email e certifique-se de que seus caminhos estejam configurados corretamente.
 
-5. **É possível filtrar e-mails antes de salvar?**
-   - Sim, aplique condições dentro do loop para processar apenas e-mails específicos com base em critérios como remetente ou data.
+**É possível filtrar e-mails antes de salvar?**  
+Sim, aplique condições dentro do loop para processar apenas e-mails específicos com base em critérios como remetente ou data.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -189,11 +184,3 @@ Os próximos passos podem incluir explorar recursos adicionais oferecidos pelo A
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Comece a integrar o Aspose.Email para .NET em seus projetos hoje mesmo para aprimorar seus fluxos de trabalho de processamento de e-mail!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

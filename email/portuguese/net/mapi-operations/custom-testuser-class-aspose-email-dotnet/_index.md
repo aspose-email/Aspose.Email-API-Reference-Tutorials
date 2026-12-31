@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando uma classe TestUser personalizada no .NET usando Aspose.Email para operações MAPI
 
 ## Introdução
@@ -187,20 +182,20 @@ Seguindo este tutorial, você aprendeu como criar um projeto personalizado `Test
 
 ## Seção de perguntas frequentes
 
-1. **O que é sobrecarga de operadores em C#?**
-   - A sobrecarga de operadores permite personalizar o comportamento de operadores padrão (por exemplo, `==`) para suas próprias aulas.
+**O que é sobrecarga de operadores em C#?**  
+A sobrecarga de operadores permite personalizar o comportamento de operadores padrão (por exemplo, `==`) para suas próprias aulas.
 
-2. **Como instalo o Aspose.Email usando o NuGet?**
-   - Abra a interface do Gerenciador de Pacotes NuGet, procure por "Aspose.Email" e clique em Instalar.
+**Como instalo o Aspose.Email usando o NuGet?**  
+Abra a interface do Gerenciador de Pacotes NuGet, procure por "Aspose.Email" e clique em Instalar.
 
-3. **Posso usar o Aspose.Email em um projeto comercial?**
-   - Sim, mas você precisa comprar uma licença após o término do período de teste gratuito.
+**Posso usar o Aspose.Email em um projeto comercial?**  
+Sim, mas você precisa comprar uma licença após o término do período de teste gratuito.
 
-4. **O que é conversão implícita em C#?**
-   - A conversão implícita permite que um objeto de um tipo seja usado como outro sem conversão explícita.
+**O que é conversão implícita em C#?**  
+A conversão implícita permite que um objeto de um tipo seja usado como outro sem conversão explícita.
 
-5. **Como lidar com valores nulos em comparações de usuários?**
-   - Garanta o seu `Equals` O método lida com verificações nulas com elegância, retornando falso se qualquer operando for nulo.
+**Como lidar com valores nulos em comparações de usuários?**  
+Garanta o seu `Equals` O método lida com verificações nulas com elegância, retornando falso se qualquer operando for nulo.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email para .NET](https://reference.aspose.com/email/net/)
@@ -211,11 +206,3 @@ Seguindo este tutorial, você aprendeu como criar um projeto personalizado `Test
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Ao implementar essas etapas, você pode criar e gerenciar efetivamente classes de usuários personalizadas no .NET, aproveitando os recursos poderosos do Aspose.Email para operações de e-mail aprimoradas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

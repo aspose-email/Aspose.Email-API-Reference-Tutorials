@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect & Retrieve Mailbox Information Using Aspose.Email .NET
 
 ## Introduction
@@ -141,16 +136,21 @@ You've learned how to connect to an Exchange Web Service using Aspose.Email for 
 For further exploration, consider diving into additional features offered by Aspose.Email, such as sending emails or interacting with calendar items.
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - A library for managing email functionalities, including connecting to EWS in C# applications.
-2. **Can I use this on Windows and Linux?**
-   - Yes, Aspose.Email supports both platforms as it works with .NET.
-3. **What are the system requirements for using Aspose.Email?**
-   - A compatible version of .NET Framework or Core is required along with access to a supported IDE like Visual Studio.
-4. **Is there any cost involved in using Aspose.Email?**
-   - Start with a free trial, but purchasing a license is necessary for continued use.
-5. **How do I handle authentication errors when connecting to EWS?**
-   - Ensure your credentials are correct and that the account has sufficient permissions on the Exchange server.
+
+**What is Aspose.Email for .NET?**  
+A library for managing email functionalities, including connecting to EWS in C# applications.
+
+**Can I use this on Windows and Linux?**  
+Yes, Aspose.Email supports both platforms as it works with .NET.
+
+**What are the system requirements for using Aspose.Email?**  
+A compatible version of .NET Framework or Core is required along with access to a supported IDE like Visual Studio.
+
+**Is there any cost involved in using Aspose.Email?**  
+Start with a free trial, but purchasing a license is necessary for continued use.
+
+**How do I handle authentication errors when connecting to EWS?**  
+Ensure your credentials are correct and that the account has sufficient permissions on the Exchange server.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ For further exploration, consider diving into additional features offered by Asp
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Start implementing your email management solutions with Aspose.Email .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

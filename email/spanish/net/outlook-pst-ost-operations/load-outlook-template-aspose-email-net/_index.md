@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar la carga de plantillas de Outlook con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y la solución de problemas."
-"title": "Cómo cargar plantillas de Outlook en .NET con Aspose.Email&#58; una guía completa"
+"title": "Cómo cargar plantillas de Outlook en .NET con Aspose.Email: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/load-outlook-template-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Cómo cargar un archivo de plantilla de Outlook en .NET usando Aspose.Email
 
 ## Introducción
@@ -127,16 +122,20 @@ Explore más funciones de Aspose.Email para .NET para ampliar las capacidades de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo OFT?**
-   - Un archivo de plantilla de Outlook utilizado para crear plantillas de correo electrónico estandarizadas.
-2. **¿Puedo modificar la plantilla cargada programáticamente?**
-   - Sí, una vez cargado en un `MailMessage`, puede editar campos y propiedades según sea necesario.
-3. **¿Cómo manejo los errores al cargar plantillas?**
-   - Utilice bloques try-catch para administrar excepciones relacionadas con el acceso a archivos o problemas de formato.
-4. **¿Aspose.Email para .NET es compatible con todas las versiones de Outlook?**
-   - Admite varios formatos de correo electrónico, pero la compatibilidad puede variar según las características específicas utilizadas en sus archivos OFT.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Email?**
-   - Visita sus [página de documentación](https://reference.aspose.com/email/net/) para guías completas y referencias API.
+**¿Qué es un archivo OFT?**  
+Un archivo de plantilla de Outlook utilizado para crear plantillas de correo electrónico estandarizadas.
+
+**¿Puedo modificar la plantilla cargada programáticamente?**  
+Sí, una vez cargado en un `MailMessage`, puede editar campos y propiedades según sea necesario.
+
+**¿Cómo manejo los errores al cargar plantillas?**  
+Utilice bloques try-catch para administrar excepciones relacionadas con el acceso a archivos o problemas de formato.
+
+**¿Aspose.Email para .NET es compatible con todas las versiones de Outlook?**  
+Admite varios formatos de correo electrónico, pero la compatibilidad puede variar según las características específicas utilizadas en sus archivos OFT.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Email?**  
+Visita sus [página de documentación](https://reference.aspose.com/email/net/) para guías completas y referencias API.
 
 ## Recursos
 
@@ -148,11 +147,3 @@ Explore más funciones de Aspose.Email para .NET para ampliar las capacidades de
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 Con este conocimiento, ya está preparado para cargar y administrar eficientemente plantillas de Outlook en sus aplicaciones .NET con Aspose.Email. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

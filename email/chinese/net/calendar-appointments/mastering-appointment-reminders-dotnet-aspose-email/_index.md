@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 .NET 中实现预约提醒：完整指南
 
 **介绍**
@@ -217,11 +212,3 @@ target.Save(@"YOUR_OUTPUT_DIRECTORY\savedFile_out.ics");
 ## 结论
 
 使用 Aspose.Email for .NET，您可以利用动态提醒功能增强您的应用程序。无论是音频警报、电子邮件通知还是程序触发器，这些功能都有助于确保不会错过任何预约。您可以进一步探索，将它们集成到更广泛的系统中，以提高工作流程的效率和可靠性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

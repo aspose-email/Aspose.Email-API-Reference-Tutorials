@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Email sang MHT với Múi giờ trong C#
-
 
 ## Giới thiệu về Chuyển đổi Email Email sang MHT với Múi giờ
 
@@ -113,11 +106,3 @@ Bạn có thể tham khảo tài liệu để biết thông tin đầy đủ và
 ### Làm thế nào tôi có thể tải xuống phiên bản mới nhất của Aspose.Email cho .NET?
 
 Bạn có thể tải xuống phiên bản mới nhất từ trang phát hành: [Tải xuống Aspose.Email cho .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

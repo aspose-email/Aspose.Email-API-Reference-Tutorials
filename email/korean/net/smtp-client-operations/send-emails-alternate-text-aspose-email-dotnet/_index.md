@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 이메일을 보내는 방법: 단계별 가이드
 
 ## 소개
@@ -158,20 +153,20 @@ Aspose.Email for .NET을 사용하여 대체 텍스트를 포함한 이메일을
 
 ## FAQ 섹션
 
-1. **Aspose.Email 라이선스를 어떻게 얻을 수 있나요?**
-   - Aspose 웹사이트를 통해 구매, 임시 체험판 신청 또는 무료 임시 라이선스 요청을 할 수 있습니다.
+**Aspose.Email 라이선스를 어떻게 얻을 수 있나요?**  
+Aspose 웹사이트를 통해 구매, 임시 체험판 신청 또는 무료 임시 라이선스 요청을 할 수 있습니다.
 
-2. **Aspose.Email을 사용하여 HTML 이메일을 보낼 수 있나요?**
-   - 네, 생성하여 `AlternateView` HTML 콘텐츠를 이메일 메시지에 추가하는 방법입니다.
+**Aspose.Email을 사용하여 HTML 이메일을 보낼 수 있나요?**  
+네, 생성하여 `AlternateView` HTML 콘텐츠를 이메일 메시지에 추가하는 방법입니다.
 
-3. **SmtpClient를 구성할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 잘못된 서버 세부 정보나 인증 자격 증명으로 인해 연결이 실패하는 경우가 많습니다.
+**SmtpClient를 구성할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+잘못된 서버 세부 정보나 인증 자격 증명으로 인해 연결이 실패하는 경우가 많습니다.
 
-4. **Aspose.Email은 대량 이메일 전송에 적합합니까?**
-   - 네, 적절한 구성과 최적화를 통해 대량의 데이터를 효율적으로 처리할 수 있습니다.
+**Aspose.Email은 대량 이메일 전송에 적합합니까?**  
+네, 적절한 구성과 최적화를 통해 대량의 데이터를 효율적으로 처리할 수 있습니다.
 
-5. **실패한 이메일 전송을 디버깅하려면 어떻게 해야 하나요?**
-   - 예외 로그를 확인하고 SMTP 설정이 올바른지 확인하세요. 필요에 따라 구성을 조정하세요.
+**실패한 이메일 전송을 디버깅하려면 어떻게 해야 하나요?**  
+예외 로그를 확인하고 SMTP 설정이 올바른지 확인하세요. 필요에 따라 구성을 조정하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ Aspose.Email for .NET을 사용하여 대체 텍스트를 포함한 이메일을
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

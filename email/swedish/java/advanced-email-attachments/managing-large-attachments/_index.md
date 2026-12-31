@@ -49,10 +49,6 @@ url: /sv/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skickar stora e‑postbilagor med Aspose.Email
 
 I den här handledningen kommer du att lära dig hur du **skickar stora e‑postbilagor** med Aspose.Email för Java samtidigt som du håller dig inom vanliga storleksgränser för e‑postbilagor. Du kommer att se hur du skapar bilageobjekt, strömmar stora filer utan att tömma minnet, och laddar ner mottagna bilagor på ett säkert sätt. I slutet kommer du att kunna hantera filer upp till **2 GB**, komprimera dem med **upp till 70 %**, och hålla dina applikationer responsiva.
@@ -225,10 +221,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

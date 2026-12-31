@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola tugas MAPI di Java dengan Aspose.Email. Buat, baca, dan tingkatkan tugas bergaya Outlook secara efisien."
-"title": "Menguasai Manajemen Tugas MAPI di Java menggunakan Aspose.Email&#58; Panduan Lengkap"
+"title": "Menguasai Manajemen Tugas MAPI di Java menggunakan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Tugas MAPI di Java dengan Aspose.Email
 
 Manajemen tugas yang efisien sangat penting untuk produktivitas dan organisasi. Dengan alat yang tepat, Anda dapat menyederhanakan proses ini dengan lancar. Dalam panduan komprehensif ini, kita akan membahas cara membuat, menyimpan, membaca, dan memanipulasi tugas MAPI bergaya Microsoft Outlook menggunakan Aspose.Email untuk Java. Dengan memanfaatkan Aspose.Email, Anda dapat mengotomatiskan manajemen tugas dalam aplikasi Anda dengan mudah. Baik Anda seorang pengembang berpengalaman atau baru memulai, panduan ini akan membekali Anda dengan keterampilan yang dibutuhkan untuk menguasai manajemen tugas MAPI.
@@ -113,7 +108,7 @@ task.setBilling("Uji informasi penagihan");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +148,7 @@ Bagian ini mencakup membaca dan mengonversi berkas ICS menjadi tugas MAPI.
 
 2. **Konversi dan Simpan Tugas:**
 
-   ```java
+```java
 tugas.simpan(DIREKTORI_KELUARAN_ANDA + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +159,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +171,7 @@ Date date = calendar.getTime();
 
 2. **Buat Tugas dengan Pengingat:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(benar);
 testTask.setReminderTime(tanggal);
@@ -185,7 +180,7 @@ testTask.setReminderFileParameter(DIREKTORI_DOKUMEN_ANDA + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +210,7 @@ Tingkatkan tugas Anda dengan lampiran untuk konteks dan informasi tambahan.
 
 3. **Simpan Tugas dengan Lampiran:**
 
-   ```java
+```java
 task.save(DIREKTORI_OUTPUT_ANDA + "MapiTask_dengan_Lampiran.msg", TaskSaveFormat.Msg);
 ```
 
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

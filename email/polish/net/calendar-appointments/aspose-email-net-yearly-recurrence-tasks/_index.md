@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak efektywnie tworzyć roczne zadania cykliczne za pomocą Aspose.Email dla platformy .NET, korzystając z tego przewodnika krok po kroku, który zawiera przykłady kodu i praktyczne zastosowania."
-"title": "Tworzenie rocznych zadań powtarzających się przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie rocznych zadań powtarzających się przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET: Tworzenie zadań powtarzających się co roku
 
 Witamy w kompleksowym przewodniku po tworzeniu corocznych zadań cyklicznych przy użyciu Aspose.Email dla .NET. Ten samouczek jest przeznaczony zarówno dla doświadczonych programistów, jak i początkujących, zapewniając jasne instrukcje i przykłady kodu, które pomogą Ci wdrożyć zadania cykliczne w Twoich aplikacjach.
@@ -149,16 +144,21 @@ Opanowałeś już tworzenie corocznych zadań cyklicznych za pomocą Aspose.Emai
 Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z różnymi strefami czasowymi w przypadku zadań cyklicznych?**
-   - Dostosuj daty rozpoczęcia zadań za pomocą `TimeZone` metody zapewniające ich prawidłowe dopasowanie do poszczególnych regionów.
-2. **Czy mogę utworzyć miesięczne wzorce powtarzania za pomocą Aspose.Email?**
-   - Tak, użyj `MapiCalendarMonthlyRecurrencePattern` dla niestandardowych harmonogramów miesięcznych.
-3. **Jakie pułapki można najczęściej napotkać przy ustalaniu zadań rocznych?**
-   - Nieprawidłowa obsługa stref czasowych i nieprawidłowa konfiguracja dat końcowych lub interwałów.
-4. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Złóż wniosek za pośrednictwem strony internetowej Aspose, aby ocenić jego pełne możliwości bez ograniczeń.
-5. **Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z Aspose.Email dla .NET?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/email/net/) I [Forum wsparcia](https://forum.aspose.com/c/email/10) aby uzyskać szczegółowe przewodniki i pomoc społeczności.
+
+**Jak radzić sobie z różnymi strefami czasowymi w przypadku zadań cyklicznych?**  
+Dostosuj daty rozpoczęcia zadań za pomocą `TimeZone` metody zapewniające ich prawidłowe dopasowanie do poszczególnych regionów.
+
+**Czy mogę utworzyć miesięczne wzorce powtarzania za pomocą Aspose.Email?**  
+Tak, użyj `MapiCalendarMonthlyRecurrencePattern` dla niestandardowych harmonogramów miesięcznych.
+
+**Jakie pułapki można najczęściej napotkać przy ustalaniu zadań rocznych?**  
+Nieprawidłowa obsługa stref czasowych i nieprawidłowa konfiguracja dat końcowych lub interwałów.
+
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Złóż wniosek za pośrednictwem strony internetowej Aspose, aby ocenić jego pełne możliwości bez ograniczeń.
+
+**Gdzie mogę znaleźć więcej materiałów dotyczących korzystania z Aspose.Email dla .NET?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/email/net/) I [Forum wsparcia](https://forum.aspose.com/c/email/10) aby uzyskać szczegółowe przewodniki i pomoc społeczności.
 
 ## Zasoby
 - **Dokumentacja**:Odkryj w [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoim następnym projekci
 - **Licencja tymczasowa**: Zapytaj tutaj [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Skorzystaj z mocy Aspose.Email dla .NET, aby usprawnić procesy zarządzania zadaniami i zwiększyć produktywność w swoich aplikacjach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

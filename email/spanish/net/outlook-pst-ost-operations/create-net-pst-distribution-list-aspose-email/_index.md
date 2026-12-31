@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar la creación de listas de distribución en Outlook con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo crear una lista de distribución PST .NET con Aspose.Email&#58; guía paso a paso"
+"title": "Cómo crear una lista de distribución PST .NET con Aspose.Email: guía paso a paso"
 "url": "/es/net/outlook-pst-ost-operations/create-net-pst-distribution-list-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear una lista de distribución PST .NET con Aspose.Email: guía paso a paso
 
 ## Introducción
@@ -150,11 +145,3 @@ R: Asegúrese de que su sistema cumpla con los requisitos de versión de .NET Fr
 - **Apoyo**:Visite el [Foro de Aspose](https://forum.aspose.com/c/email/10) para obtener más ayuda.
 
 Con esta guía, estará bien preparado para implementar listas de distribución PST con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

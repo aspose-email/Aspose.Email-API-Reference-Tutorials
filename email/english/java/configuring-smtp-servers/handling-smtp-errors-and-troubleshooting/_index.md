@@ -8,12 +8,6 @@ url: /java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 date: 2026-03-31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handling SMTP Errors and Troubleshooting with Aspose.Email
 
 ## Introduction to SMTP Errors
@@ -149,11 +143,3 @@ A: You can call `message.getMimeContent();` to retrieve the raw MIME string for 
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.Email for Java 23.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

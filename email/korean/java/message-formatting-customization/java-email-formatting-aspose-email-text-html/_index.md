@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java로 이메일 형식을 지정하고 사용자 정의 가능한 텍스트 및 HTML 출력을 만드는 방법을 알아보세요. 이 가이드에서는 단계별 지침, 모범 사례 및 실용적인 응용 프로그램을 다룹니다."
-"title": "Aspose.Email을 사용한 Java 이메일 서식 지정&#58; 텍스트 및 HTML 사용자 지정 가이드"
+"title": "Aspose.Email을 사용한 Java 이메일 서식 지정: 텍스트 및 HTML 사용자 지정 가이드"
 "url": "/ko/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용한 Java 이메일 서식 마스터링: 사용자 정의 텍스트 및 HTML 옵션
 
 ## 소개
@@ -150,16 +145,21 @@ system.out.println(formattedHtml);
 더 나아가고 싶으신가요? 아래 리소스를 통해 더 많은 정보와 지원을 받아보세요!
 
 ## FAQ 섹션
-1. **다른 시간대에 대한 약속을 어떻게 처리하나요?**
-   - 사용 `Appointment` 다음과 같은 방법 `setTimeZone()` 시간대 차이를 효과적으로 관리합니다.
-2. **반복되는 약속을 포맷할 수 있나요?**
-   - 네, Aspose.Email은 시리즈 내 각 항목에 대한 서식 세부 정보를 지원합니다.
-3. **내 서식이 이메일에 올바르게 표시되지 않으면 어떻게 해야 하나요?**
-   - 이메일 클라이언트가 HTML을 지원하는지 확인하고 다양한 클라이언트에서 호환성을 테스트하세요.
-4. **다른 언어나 문자 집합에 대한 지원이 있나요?**
-   - 네, 서식 옵션에서 적절한 로캘을 설정하여 국제화를 처리하세요.
-5. **Aspose.Email의 문제를 해결하려면 어떻게 해야 하나요?**
-   - 구체적인 지침이 필요하면 Aspose 포럼이나 문서를 참조하거나 지원팀에 문의하세요.
+
+**다른 시간대에 대한 약속을 어떻게 처리하나요?**  
+사용 `Appointment` 다음과 같은 방법 `setTimeZone()` 시간대 차이를 효과적으로 관리합니다.
+
+**반복되는 약속을 포맷할 수 있나요?**  
+네, Aspose.Email은 시리즈 내 각 항목에 대한 서식 세부 정보를 지원합니다.
+
+**내 서식이 이메일에 올바르게 표시되지 않으면 어떻게 해야 하나요?**  
+이메일 클라이언트가 HTML을 지원하는지 확인하고 다양한 클라이언트에서 호환성을 테스트하세요.
+
+**다른 언어나 문자 집합에 대한 지원이 있나요?**  
+네, 서식 옵션에서 적절한 로캘을 설정하여 국제화를 처리하세요.
+
+**Aspose.Email의 문제를 해결하려면 어떻게 해야 하나요?**  
+구체적인 지침이 필요하면 Aspose 포럼이나 문서를 참조하거나 지원팀에 문의하세요.
 
 ## 자원
 - [Aspose.Email Java 문서](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ system.out.println(formattedHtml);
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 Aspose.Email for Java의 힘을 활용해 전문가처럼 이메일 약속을 포맷할 준비가 되었습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

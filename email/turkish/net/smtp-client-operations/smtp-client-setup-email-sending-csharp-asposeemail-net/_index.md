@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email Kullanarak C#'ta SMTP İstemcisi Nasıl Kurulur ve E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -166,16 +161,20 @@ Uygulamanızı daha da geliştirmek için Aspose.Email'in ekler, e-postalardaki 
 
 ## SSS Bölümü
 
-1. **Aradaki fark nedir? `SmtpClient` Ve `MailMessage`?**
-   - `SmtpClient` SMTP üzerinden bağlantıyı ve iletimi yönetirken `MailMessage` e-posta içeriğini oluşturur.
-2. **Aspose.Email'i ticari projelerde kullanabilir miyim?**
-   - Evet, Aspose.Email hem ücretsiz denemeleri hem de ticari kullanım için ücretli lisansları destekliyor.
-3. **Toplu e-posta gönderimini nasıl verimli bir şekilde yönetebilirim?**
-   - Büyük miktardaki e-postaları yönetmek için toplu işleme ve eşzamansız yöntemleri kullanmayı düşünün.
-4. **SMTP sunucum iki faktörlü kimlik doğrulamayı (2FA) gerektiriyorsa ne olur?**
-   - Normal hesap şifreniz yerine uygulamaya özel bir şifre oluşturmanız ve kullanmanız gerekebilir.
-5. **E-posta gönderme hatalarını nasıl giderebilirim?**
-   - İstisnalar için günlükleri kontrol edin, ağ bağlantısını doğrulayın ve doğru SMTP ayarlarından emin olun.
+**Aradaki fark nedir? `SmtpClient` Ve `MailMessage`?**  
+`SmtpClient` SMTP üzerinden bağlantıyı ve iletimi yönetirken `MailMessage` e-posta içeriğini oluşturur.
+
+**Aspose.Email'i ticari projelerde kullanabilir miyim?**  
+Evet, Aspose.Email hem ücretsiz denemeleri hem de ticari kullanım için ücretli lisansları destekliyor.
+
+**Toplu e-posta gönderimini nasıl verimli bir şekilde yönetebilirim?**  
+Büyük miktardaki e-postaları yönetmek için toplu işleme ve eşzamansız yöntemleri kullanmayı düşünün.
+
+**SMTP sunucum iki faktörlü kimlik doğrulamayı (2FA) gerektiriyorsa ne olur?**  
+Normal hesap şifreniz yerine uygulamaya özel bir şifre oluşturmanız ve kullanmanız gerekebilir.
+
+**E-posta gönderme hatalarını nasıl giderebilirim?**  
+İstisnalar için günlükleri kontrol edin, ağ bağlantısını doğrulayın ve doğru SMTP ayarlarından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -186,11 +185,3 @@ Uygulamanızı daha da geliştirmek için Aspose.Email'in ekler, e-postalardaki 
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, Aspose.Email ile .NET uygulamalarınızda etkili e-posta çözümleri uygulamaya doğru iyi bir yoldasınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra OAuth-autentisering och kalenderåtkomsthantering med Aspose.Email för .NET
 
 ## Introduktion
@@ -178,11 +173,3 @@ A5: Definiera regler med hjälp av `AccessControlRule` med specifika omfattninga
 - **Stöd:** [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här guiden bör du nu vara väl rustad för att implementera OAuth-autentisering och hantera kalenderåtkomstregler med hjälp av Aspose.Email för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

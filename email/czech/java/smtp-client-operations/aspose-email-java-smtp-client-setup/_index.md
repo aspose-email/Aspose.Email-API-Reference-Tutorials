@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit SMTP klienta s Aspose.Email pro Javu: Podrobný návod
 
 dnešní digitální krajině je schopnost programově odesílat e-maily nezbytná pro různé aplikace, jako jsou například oznámení zákazníkům a automatizované systémy pro vytváření reportů. Tato příručka zjednodušuje nastavení spolehlivého a bezpečného e-mailového klienta pomocí Aspose.Email pro Javu.
@@ -196,11 +191,3 @@ Navštivte [Dokumentace Aspose](https://reference.aspose.com/email/java/) pro po
 - **Bezplatná zkušební verze**Začněte svou bezplatnou zkušební verzi zde: [Bezplatná zkušební verze Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence**Požádejte o dočasnou licenci od [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**Zapojte se do diskusí na [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

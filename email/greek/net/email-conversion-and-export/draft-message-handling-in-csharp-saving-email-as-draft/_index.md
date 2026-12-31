@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός μηνυμάτων σε πρόχειρο σε C# - Αποθήκευση μηνύματος ηλεκτρονικού ταχυδρομείου ως πρόχειρο
-
 
 ## Εισαγωγή
 
@@ -111,11 +104,3 @@ loadedDraft.Save("updated_draft.eml", SaveOptions.DefaultEml);
 ### Υποστηρίζει η βιβλιοθήκη Aspose.Email άλλες λειτουργίες που σχετίζονται με το email;
 
 Ναι, η βιβλιοθήκη Aspose.Email προσφέρει ένα ευρύ φάσμα λειτουργιών για την εργασία με μηνύματα email, όπως η αποστολή, η λήψη και ο χειρισμός email και συνημμένων. Μπορείτε να ανατρέξετε στην τεκμηρίωση για περισσότερες λεπτομέρειες: [εδώ](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

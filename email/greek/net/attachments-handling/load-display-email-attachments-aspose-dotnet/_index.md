@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να εμφανίσετε συνημμένα ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -136,11 +131,3 @@ foreach (Attachment attachment in message.Attachments)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Εξερευνήστε αυτούς τους πόρους για να βελτιώσετε περαιτέρω τις γνώσεις και τις δυνατότητές σας με το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

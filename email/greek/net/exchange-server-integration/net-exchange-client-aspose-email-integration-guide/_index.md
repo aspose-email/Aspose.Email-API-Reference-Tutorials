@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση του .NET Exchange Client με το Aspose.Email: Ένας ολοκληρωμένος οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ A5: Ελέγξτε τα δικαιώματα των φακέλων και βεβ
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/email/10)
 
 Αυτός ο ολοκληρωμένος οδηγός θα σας εξοπλίσει με τις γνώσεις για την αποτελεσματική ενσωμάτωση και διαχείριση email χρησιμοποιώντας το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

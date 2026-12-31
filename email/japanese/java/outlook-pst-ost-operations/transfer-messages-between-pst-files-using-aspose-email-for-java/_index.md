@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して PST ファイル間でメッセージを転送する
 
 ## 導入
@@ -169,16 +164,21 @@ public class PSTIntegration {
 このソリューションをプロジェクトに実装し、Aspose.Email for Java のさらなる可能性を探ってみることをお勧めします。
 
 ## FAQセクション
-1. **異なるマシン上の PST ファイル間でメッセージを転送できますか?**
-   - はい、PST ファイルがアプリケーションの環境からアクセスできる限り可能です。
-2. **メッセージの転送に失敗した場合はどうすればいいですか?**
-   - コード内のエラーをチェックし、ソース メッセージが破損していないことを確認します。
-3. **大きな PST ファイルを効率的に処理するにはどうすればよいですか?**
-   - リソース枯渇を防ぐために、バッチ処理を使用し、メモリ使用量を厳密に監視します。
-4. **メッセージを転送する前にフィルタリングすることは可能ですか?**
-   - はい、日付や送信者などの基準に基づいてメッセージをフィルターするカスタム ロジックを実装します。
-5. **Aspose.Email for Java を商用アプリケーションで使用できますか?**
-   - はい、可能です。ただし、Aspose から適切なライセンスを取得するようにしてください。
+
+**異なるマシン上の PST ファイル間でメッセージを転送できますか?**  
+はい、PST ファイルがアプリケーションの環境からアクセスできる限り可能です。
+
+**メッセージの転送に失敗した場合はどうすればいいですか?**  
+コード内のエラーをチェックし、ソース メッセージが破損していないことを確認します。
+
+**大きな PST ファイルを効率的に処理するにはどうすればよいですか?**  
+リソース枯渇を防ぐために、バッチ処理を使用し、メモリ使用量を厳密に監視します。
+
+**メッセージを転送する前にフィルタリングすることは可能ですか?**  
+はい、日付や送信者などの基準に基づいてメッセージをフィルターするカスタム ロジックを実装します。
+
+**Aspose.Email for Java を商用アプリケーションで使用できますか?**  
+はい、可能です。ただし、Aspose から適切なライセンスを取得するようにしてください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/java/)
@@ -187,11 +187,3 @@ public class PSTIntegration {
 - [無料トライアル](https://releases.aspose.com/email/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

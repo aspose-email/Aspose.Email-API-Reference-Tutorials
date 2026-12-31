@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ρύθμιση παραμέτρων προγράμματος-πελάτη IMAP με το Aspose.Email για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -146,11 +141,3 @@ imapClient.setSecurityOptions(SecurityOptions.SSLImplicit); // Το έμμεσο
 - [Υποστήριξη](https://forum.aspose.com/c/email/10)
 
 Αυτός ο οδηγός παρέχει μια ολοκληρωμένη επεξήγηση για τη διαμόρφωση ενός προγράμματος-πελάτη IMAP χρησιμοποιώντας το Aspose.Email σε Java, διασφαλίζοντας ότι είστε εξοπλισμένοι για να χειρίζεστε εργασίες ενοποίησης email με σιγουριά και αποτελεσματικότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

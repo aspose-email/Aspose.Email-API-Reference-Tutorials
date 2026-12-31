@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyświetlić listę wiadomości Exchange przy użyciu Aspose.Email dla Java: kompletny przewodnik
 
 ## Wstęp
@@ -199,11 +194,3 @@ Oczywiście. Upewnij się, że adres URL serwera jest aktualizowany, aby odzwier
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij swoją przygodę z Aspose.Email for Java, aby usprawnić zarządzanie pocztą e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

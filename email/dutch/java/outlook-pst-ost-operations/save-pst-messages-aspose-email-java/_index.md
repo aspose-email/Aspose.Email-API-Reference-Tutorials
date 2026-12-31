@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u PST-berichten kunt opslaan en beheren met Aspose.Email voor Java. Deze handleiding behandelt het opslaan van e-mails als streams of bestanden, waarmee u uw e-mailbeheerworkflow kunt verbeteren."
-"title": "PST-berichten opslaan in streams en bestanden met Aspose.Email voor Java&#58; uitgebreide handleiding"
+"title": "PST-berichten opslaan in streams en bestanden met Aspose.Email voor Java: uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/save-pst-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-berichten opslaan in streams en bestanden met Aspose.Email voor Java
 
 ## Invoering
@@ -185,20 +180,20 @@ Experimenteer met verschillende configuraties en ontdek de extra functies van As
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote PST-bestanden efficiënt verwerken?**
-   - Gebruik streamingtechnieken om berichten in batches te verwerken en zo de geheugenbelasting te beperken.
+**Hoe kan ik grote PST-bestanden efficiënt verwerken?**  
+Gebruik streamingtechnieken om berichten in batches te verwerken en zo de geheugenbelasting te beperken.
 
-2. **Kan ik e-mails opslaan uit andere mappen dan 'MijnInbox'?**
-   - Ja, u kunt het mappad in uw code aanpassen om toegang te krijgen tot verschillende submappen.
+**Kan ik e-mails opslaan uit andere mappen dan 'MijnInbox'?**  
+Ja, u kunt het mappad in uw code aanpassen om toegang te krijgen tot verschillende submappen.
 
-3. **Wat moet ik doen als het onderwerp van een bericht ongeldige tekens in de bestandsnaam bevat?**
-   - Implementeer saneringslogica om ongeldige tekens te vervangen of te verwijderen voordat u ze als bestandsnamen gebruikt.
+**Wat moet ik doen als het onderwerp van een bericht ongeldige tekens in de bestandsnaam bevat?**  
+Implementeer saneringslogica om ongeldige tekens te vervangen of te verwijderen voordat u ze als bestandsnamen gebruikt.
 
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van berichten?**
-   - Gebruik try-catch-blokken rond bestandsbewerkingen en logfouten voor probleemoplossing.
+**Hoe ga ik om met uitzonderingen bij het opslaan van berichten?**  
+Gebruik try-catch-blokken rond bestandsbewerkingen en logfouten voor probleemoplossing.
 
-5. **Is Aspose.Email geschikt voor zakelijke applicaties?**
-   - Absoluut, dankzij de schaalbare architectuur is het ideaal voor grootschalige e-mailverwerkingstaken.
+**Is Aspose.Email geschikt voor zakelijke applicaties?**  
+Absoluut, dankzij de schaalbare architectuur is het ideaal voor grootschalige e-mailverwerkingstaken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)
@@ -209,11 +204,3 @@ Experimenteer met verschillende configuraties en ontdek de extra functies van As
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met Aspose.Email voor Java en stroomlijn uw e-mailbeheerprocessen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

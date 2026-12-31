@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Optimieren Sie Ihre .NET-Anwendungen mit Aspose.Email. Lernen Sie, HTML-Texte zu erstellen, E-Mails in MHTML zu konvertieren und E-Mail-Eigenschaften mühelos zu verwalten."
-"title": "Aspose.Email für .NET&#58; Master HTML, MHTML und E-Mail-Eigenschaftenmanipulation"
+"title": "Aspose.Email für .NET: Master HTML, MHTML und E-Mail-Eigenschaftenmanipulation"
 "url": "/de/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email für .NET: Meistern Sie die Manipulation von HTML-, MHTML- und E-Mail-Eigenschaften
 
 ## Einführung
@@ -169,20 +164,20 @@ Sie verfügen nun über ein fundiertes Verständnis für die Verwendung von Aspo
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Probleme mit der E-Mail-Formatierung in HTML?**
-   - Stellen Sie sicher, dass Ihr HTML wohlgeformt ist, und testen Sie es in verschiedenen E-Mail-Clients, um die Kompatibilität zu überprüfen.
+**Wie behebe ich Probleme mit der E-Mail-Formatierung in HTML?**  
+Stellen Sie sicher, dass Ihr HTML wohlgeformt ist, und testen Sie es in verschiedenen E-Mail-Clients, um die Kompatibilität zu überprüfen.
 
-2. **Kann ich mit Aspose.Email E-Mails aus anderen Formaten als EML konvertieren?**
-   - Ja, Aspose.Email unterstützt verschiedene Formate wie MSG, MHTML usw.
+**Kann ich mit Aspose.Email E-Mails aus anderen Formaten als EML konvertieren?**  
+Ja, Aspose.Email unterstützt verschiedene Formate wie MSG, MHTML usw.
 
-3. **Wie hoch sind die Lizenzkosten für Aspose.Email?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um aktuelle Preise und Optionen zu prüfen.
+**Wie hoch sind die Lizenzkosten für Aspose.Email?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um aktuelle Preise und Optionen zu prüfen.
 
-4. **Ist es möglich, Aspose.Email in einer Webanwendung zu verwenden?**
-   - Absolut! Es lässt sich nahtlos in Desktop- und Webanwendungen integrieren.
+**Ist es möglich, Aspose.Email in einer Webanwendung zu verwenden?**  
+Absolut! Es lässt sich nahtlos in Desktop- und Webanwendungen integrieren.
 
-5. **Wie verarbeite ich große E-Mail-Anhänge mit Aspose.Email?**
-   - Nutzen Sie Streaming-Funktionen, um den Speicher beim Umgang mit großen Dateien effizient zu verwalten.
+**Wie verarbeite ich große E-Mail-Anhänge mit Aspose.Email?**  
+Nutzen Sie Streaming-Funktionen, um den Speicher beim Umgang mit großen Dateien effizient zu verwalten.
 
 ## Ressourcen
 
@@ -192,11 +187,3 @@ Sie verfügen nun über ein fundiertes Verständnis für die Verwendung von Aspo
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

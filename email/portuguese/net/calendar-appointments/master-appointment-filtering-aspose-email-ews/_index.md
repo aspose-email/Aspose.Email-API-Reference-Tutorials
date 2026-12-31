@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a filtragem de compromissos no Exchange Web Service (EWS) usando Aspose.Email para .NET
 
 ## Introdução
@@ -153,20 +148,20 @@ Agora você aprendeu a se conectar ao EWS usando o Aspose.Email para .NET, filtr
 
 ## Seção de perguntas frequentes
 
-1. **Como gerencio diferentes fusos horários ao filtrar compromissos?**
-   Assegurar que o `DateTime` os objetos usados em consultas levam em conta as diferenças de fuso horário usando formatos UTC ou convertendo horários locais adequadamente.
+**Como gerencio diferentes fusos horários ao filtrar compromissos?**  
+Assegurar que o `DateTime` os objetos usados em consultas levam em conta as diferenças de fuso horário usando formatos UTC ou convertendo horários locais adequadamente.
 
-2. **O que devo fazer se encontrar erros de autenticação com o EWS?**
-   Verifique novamente suas credenciais e certifique-se de que eles tenham as permissões necessárias para acessar os dados da caixa de correio e do calendário.
+**O que devo fazer se encontrar erros de autenticação com o EWS?**  
+Verifique novamente suas credenciais e certifique-se de que eles tenham as permissões necessárias para acessar os dados da caixa de correio e do calendário.
 
-3. **O Aspose.Email pode ser usado com outros serviços de e-mail além do Exchange?**
-   Embora projetado principalmente para EWS, verifique [Documentação Aspose](https://reference.aspose.com/email/net/) para suporte em outros serviços.
+**O Aspose.Email pode ser usado com outros serviços de e-mail além do Exchange?**  
+Embora projetado principalmente para EWS, verifique [Documentação Aspose](https://reference.aspose.com/email/net/) para suporte em outros serviços.
 
-4. **Como lidar com grandes volumes de dados de agendamentos de forma eficiente?**
-   Implemente técnicas de paginação ou processamento em lote para gerenciar recursos e melhorar o desempenho.
+**Como lidar com grandes volumes de dados de agendamentos de forma eficiente?**  
+Implemente técnicas de paginação ou processamento em lote para gerenciar recursos e melhorar o desempenho.
 
-5. **Existe uma maneira de testar a filtragem sem afetar os dados ao vivo?**
-   Considere usar uma caixa de correio de desenvolvimento com exemplos de compromissos para fins de teste.
+**Existe uma maneira de testar a filtragem sem afetar os dados ao vivo?**  
+Considere usar uma caixa de correio de desenvolvimento com exemplos de compromissos para fins de teste.
 
 ## Recursos
 
@@ -178,11 +173,3 @@ Agora você aprendeu a se conectar ao EWS usando o Aspose.Email para .NET, filtr
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Com esses recursos e conhecimento, você estará bem equipado para implementar soluções eficientes de filtragem de compromissos usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

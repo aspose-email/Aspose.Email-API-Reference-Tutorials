@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa tài nguyên được liên kết khỏi nội dung tin nhắn email bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -34,7 +29,6 @@ Trước khi bắt đầu, hãy đảm bảo bạn có:
 ### Thư viện và phiên bản bắt buộc
 - **Aspose.Email cho .NET**: Khuyến nghị sử dụng phiên bản 21.11 trở lên.
   
-
 ### Yêu cầu thiết lập môi trường
 - Môi trường phát triển có cài đặt .NET (ví dụ: Visual Studio).
 - Kiến thức cơ bản về lập trình C#.
@@ -126,16 +120,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách xóa tài ng
 - Khám phá [Tài liệu Aspose](https://reference.aspose.com/email/net/) cho những trường hợp sử dụng nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển xử lý và thao tác các định dạng email trong các ứng dụng .NET.
-2. **Tôi chỉ có thể xóa một số loại tệp đính kèm nhất định phải không?**
-   - Có, bạn có thể lọc tệp đính kèm theo loại trước khi xóa chúng.
-3. **Tôi phải xử lý email không có tài nguyên liên kết như thế nào?**
-   - Mã sẽ thực thi mà không có vấn đề gì; nó chỉ không tìm thấy bất kỳ tài nguyên nào để loại bỏ.
-4. **Aspose.Email có được sử dụng miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử nhưng phải mua giấy phép để sử dụng cho mục đích thương mại.
-5. **Yêu cầu hệ thống để sử dụng Aspose.Email trên .NET là gì?**
-   - Bất kỳ môi trường .NET nào hỗ trợ các gói NuGet đều có thể sử dụng Aspose.Email.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển xử lý và thao tác các định dạng email trong các ứng dụng .NET.
+
+**Tôi chỉ có thể xóa một số loại tệp đính kèm nhất định phải không?**  
+Có, bạn có thể lọc tệp đính kèm theo loại trước khi xóa chúng.
+
+**Tôi phải xử lý email không có tài nguyên liên kết như thế nào?**  
+Mã sẽ thực thi mà không có vấn đề gì; nó chỉ không tìm thấy bất kỳ tài nguyên nào để loại bỏ.
+
+**Aspose.Email có được sử dụng miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử nhưng phải mua giấy phép để sử dụng cho mục đích thương mại.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Email trên .NET là gì?**  
+Bất kỳ môi trường .NET nào hỗ trợ các gói NuGet đều có thể sử dụng Aspose.Email.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách xóa tài ng
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Hãy thoải mái tìm hiểu các tài nguyên và tài liệu để biết hướng dẫn chi tiết hơn về cách sử dụng Aspose.Email với .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

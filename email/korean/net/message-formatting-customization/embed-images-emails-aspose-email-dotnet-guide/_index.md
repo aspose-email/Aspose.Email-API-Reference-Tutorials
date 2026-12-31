@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일에 이미지를 포함하는 방법: 포괄적인 단계별 가이드
 
 이메일 마케팅은 현대 비즈니스 커뮤니케이션의 필수적인 부분이며, 이메일을 시각적으로 매력적으로 만들면 참여율을 크게 높일 수 있습니다. 이를 위한 한 가지 방법은 이메일 콘텐츠에 이미지를 직접 삽입하는 것입니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 이메일에 이미지를 삽입하는 과정을 안내합니다.
@@ -193,11 +188,3 @@ Aspose.Email은 JPEG, PNG, GIF와 같은 일반적인 이미지 형식을 지원
 - **무료 체험:** [무료 체험판을 받아보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

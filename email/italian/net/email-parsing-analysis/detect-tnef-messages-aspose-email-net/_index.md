@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rilevamento dei messaggi in formato TNEF con Aspose.Email .NET: una guida completa
 
 ## Introduzione
@@ -169,11 +164,3 @@ Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/email/10) per ri
 - **Acquistare**: [Acquista ora](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Prova Aspose.Email gratuitamente](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Fai domanda qui](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

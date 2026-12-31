@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Anhänge aus Outlook-MSG-Dateien mit Aspose.Email für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -146,11 +141,3 @@ A: Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/emai
 - **Support-Forum**: [Aspose E-Mail-Community](https://forum.aspose.com/c/email/10)
 
 Machen Sie den nächsten Schritt und setzen Sie das heute Gelernte um!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

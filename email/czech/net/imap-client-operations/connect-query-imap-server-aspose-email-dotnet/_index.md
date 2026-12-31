@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Připojení a dotazování IMAP serveru pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -238,11 +233,3 @@ Doporučujeme vám, abyste tato řešení vyzkoušeli implementovat do svých pr
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto tutoriálu budete dobře vybaveni k integraci funkcí IMAP do vašich .NET aplikací pomocí Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

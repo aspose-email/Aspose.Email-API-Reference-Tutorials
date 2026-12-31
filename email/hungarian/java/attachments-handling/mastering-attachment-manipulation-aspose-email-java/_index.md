@@ -52,10 +52,6 @@ url: /hu/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MSG mellékletek beszúrása és cseréje Aspose.Email Java használatával: átfogó útmutató
 
 Az Outlook *.MSG* fájlokra támaszkodó e‑mail munkafolyamatok gyakran igényelnek programozott vezérlést a beágyazott mellékletek felett. Akár automatizált archiválási szolgáltatást épít, akár megfelelőségi‑alapú üzenetgenerátort, a **how to insert attachment** és **how to replace attachment** alapvető készségek. Ez az útmutató lépésről lépésre bemutatja, hogyan adjon hozzá egy új mellékletet és cserélje le egy meglévőt az Aspose.Email for Java segítségével, miközben valós példákat, teljesítmény tippeket és gyakori buktatókat emel ki.
@@ -292,10 +288,3 @@ A megértés mélyítéséhez próbáljon meg különböző e‑mail formátumok
 - [Hogyan nyerjen ki mellékleteket msg fájlokból az Aspose.Email for Java használatával](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Outlook MSG létrehozás automatizálása Java-ban az Aspose.Email segítségével: Teljes útmutató](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Hogyan töltse be és elemezze az Outlook MSG fájlokat az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

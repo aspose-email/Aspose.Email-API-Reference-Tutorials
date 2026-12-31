@@ -1,5 +1,5 @@
 ---
-title: "Secure IMAP Connection Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Secure IMAP Connection Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to connect securely to an IMAP server using SSL with Aspose.Email for .NET. Follow this step-by-step guide to enhance email security in your applications."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Secure IMAP Connection Using Aspose.Email for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -175,11 +170,3 @@ Ready to implement? Start securing your email communications today!
 - [Free Trial](https://releases.aspose.com/email/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

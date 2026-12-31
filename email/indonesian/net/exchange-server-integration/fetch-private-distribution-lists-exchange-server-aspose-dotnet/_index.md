@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil daftar distribusi pribadi dan anggotanya secara efisien dari server Exchange menggunakan Aspose.Email untuk .NET. Sederhanakan pengelolaan email di aplikasi Anda dengan panduan langkah demi langkah ini."
-"title": "Cara Mengambil Daftar Distribusi Pribadi dari Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengambil Daftar Distribusi Pribadi dari Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Daftar Distribusi Pribadi dari Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -68,11 +63,4 @@ Pertama, buatlah sebuah instance dari `IEWSClient` dengan memberikan URL server 
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

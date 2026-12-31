@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как повысить скорость получения электронной почты с помощью Aspose.Email для .NET, используя режим множественного подключения в POP3. В этом руководстве рассматриваются настройка, конфигурирование и сравнение производительности."
-"title": "Увеличьте скорость получения электронной почты&#58; режим множественного подключения POP3 в Aspose.Email .NET"
+"title": "Увеличьте скорость получения электронной почты: режим множественного подключения POP3 в Aspose.Email .NET"
 "url": "/ru/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Увеличьте скорость получения электронной почты: режим множественного подключения POP3 в Aspose.Email .NET
 
 ## Введение
@@ -154,11 +149,3 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
    
 2. **Как установить Aspose.Email для .NET?**
    - Используйте предоставленные команды установки через .NET CLI или диспетчер пакетов, чтобы добавить Aspose.Email в свой проект.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man vidarebefordrar e-postmeddelanden programmatiskt i .NET med hjälp av Aspose.Email SmtpClient
 
 ## Introduktion
@@ -144,16 +139,21 @@ Du har nu bemästrat hur man implementerar SMTP-e-postvidarebefordran med Aspose
 Redo att ta dina kunskaper om e-postautomation till nästa nivå? Testa att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett omfattande bibliotek som underlättar olika e-postrelaterade operationer, inklusive SMTP-vidarebefordran.
-2. **Hur konfigurerar jag Aspose.Email för .NET?**
-   - Installera via NuGet Package Manager eller använd CLI-kommandona som finns i installationsavsnittet.
-3. **Kan jag vidarebefordra e-postmeddelanden asynkront?**
-   - Ja, överväg att utforska asynkrona metoder för att förbättra applikationens prestanda.
-4. **Vad ska jag göra om min SMTP-anslutning misslyckas?**
-   - Kontrollera dina serveruppgifter, nätverksinställningar och se till att ingen brandvägg blockerar anslutningen.
-5. **Finns det begränsningar för e-poststorlekar vid vidarebefordran med Aspose.Email?**
-   - Var uppmärksam på din SMTP-servers storleksbegränsningar; stora e-postmeddelanden kan behöva hanteras annorlunda.
+
+**Vad är Aspose.Email för .NET?**  
+Ett omfattande bibliotek som underlättar olika e-postrelaterade operationer, inklusive SMTP-vidarebefordran.
+
+**Hur konfigurerar jag Aspose.Email för .NET?**  
+Installera via NuGet Package Manager eller använd CLI-kommandona som finns i installationsavsnittet.
+
+**Kan jag vidarebefordra e-postmeddelanden asynkront?**  
+Ja, överväg att utforska asynkrona metoder för att förbättra applikationens prestanda.
+
+**Vad ska jag göra om min SMTP-anslutning misslyckas?**  
+Kontrollera dina serveruppgifter, nätverksinställningar och se till att ingen brandvägg blockerar anslutningen.
+
+**Finns det begränsningar för e-poststorlekar vid vidarebefordran med Aspose.Email?**  
+Var uppmärksam på din SMTP-servers storleksbegränsningar; stora e-postmeddelanden kan behöva hanteras annorlunda.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Email för .NET-dokumentation](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Redo att ta dina kunskaper om e-postautomation till nästa nivå? Testa att impl
 - **Gratis provperiod:** [Starta gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการสร้างและจัดการงานที่เกิดขึ้นซ้ำใน Microsoft Outlook โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการติดตั้ง การตั้งค่า และแอปพลิเคชันจริง"
-"title": "สร้างงาน Outlook ที่เกิดขึ้นซ้ำโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "สร้างงาน Outlook ที่เกิดขึ้นซ้ำโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกงานประจำโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -197,11 +192,3 @@ task.Save(dataDir + "\TaskWithRecurrence.msg", TaskSaveFormat.Msg);
 - **ฟอรั่มสนับสนุน**- [ชุมชนอาโพส](https://forum.aspose.com/c/email/10)
 
 อย่าลังเลที่จะทดลองใช้โค้ดและปรับแต่งให้เหมาะกับความต้องการของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

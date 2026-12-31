@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Properti MAPI Bernama dari Lampiran Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -178,11 +173,3 @@ A: Mereka sering dimanfaatkan untuk metadata khusus dalam lampiran, membantu dal
 - **Forum Dukungan**: [Dukungan Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan mendapatkan manfaat maksimal dari Aspose.Email untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

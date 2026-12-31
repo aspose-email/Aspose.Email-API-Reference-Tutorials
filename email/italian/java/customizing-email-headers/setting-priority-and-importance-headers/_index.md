@@ -38,12 +38,6 @@ url: /it/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare le intestazioni di Priorità e Importanza con Aspose.Email
 
 In questo tutorial completo, **imparerai a impostare le intestazioni di priorità** e importanza nei tuoi messaggi email Java usando Aspose.Email. Che tu abbia bisogno di **inviare email ad alta priorità** per proposte commerciali critiche o semplicemente desideri contrassegnare un messaggio come importante, i passaggi seguenti ti guidano attraverso l'intero processo—dalla configurazione del progetto all'invio del messaggio finale.
@@ -157,11 +151,3 @@ client.send(message);
 - [Guida completa alla personalizzazione delle intestazioni email in Java con Aspose.Email](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Padroneggiare Aspose.Email Java: impostare intestazioni email personalizzate e inviare email usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email per Java: guida completa alla creazione e invio di email via SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

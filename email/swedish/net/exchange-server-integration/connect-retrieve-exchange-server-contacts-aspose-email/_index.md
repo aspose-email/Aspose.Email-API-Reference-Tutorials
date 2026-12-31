@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och hämtar kontakter från en Exchange-server med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -126,16 +121,21 @@ När du arbetar med Aspose.Email och Exchange Server, tänk på följande:
 Du har nu lärt dig hur du ansluter till en Exchange Server med Aspose.Email för .NET och hämtar kontakter. Den här funktionen kan förbättra applikationer som CRM-system eller e-posthanteringsverktyg. Utforska vidare genom att kontrollera [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/) för ytterligare funktioner.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek som möjliggör e-posthantering, inklusive anslutning till Exchange-servrar.
-2. **Hur hanterar jag autentiseringsfel?**
-   - Dubbelkolla dina inloggningsuppgifter och domäninställningar. Se till att nödvändiga behörigheter är beviljade.
-3. **Kan jag hämta kontakter från flera konton samtidigt?**
-   - Ja, initiera separat `ExchangeClient` instanser för varje konto.
-4. **Vilka är vanliga prestandaproblem med Aspose.Email?**
-   - Ineffektiv minnesanvändning vid bearbetning av stora datamängder. Optimera genom batch-operationer och användning av asynkrona metoder.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för communitysupport eller kontrollera officiell dokumentation för felsökningsguider.
+
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek som möjliggör e-posthantering, inklusive anslutning till Exchange-servrar.
+
+**Hur hanterar jag autentiseringsfel?**  
+Dubbelkolla dina inloggningsuppgifter och domäninställningar. Se till att nödvändiga behörigheter är beviljade.
+
+**Kan jag hämta kontakter från flera konton samtidigt?**  
+Ja, initiera separat `ExchangeClient` instanser för varje konto.
+
+**Vilka är vanliga prestandaproblem med Aspose.Email?**  
+Ineffektiv minnesanvändning vid bearbetning av stora datamängder. Optimera genom batch-operationer och användning av asynkrona metoder.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för communitysupport eller kontrollera officiell dokumentation för felsökningsguider.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Du har nu lärt dig hur du ansluter till en Exchange Server med Aspose.Email fö
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

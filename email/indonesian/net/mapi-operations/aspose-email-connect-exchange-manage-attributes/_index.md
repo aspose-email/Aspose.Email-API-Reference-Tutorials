@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan mengelola atribut email yang diperluas di server Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, implementasi, dan aplikasi praktis."
-"title": "Menguasai Aspose.Email&#58; Mengelola Atribut Email Kustom di Exchange Server dengan .NET"
+"title": "Menguasai Aspose.Email: Mengelola Atribut Email Kustom di Exchange Server dengan .NET"
 "url": "/id/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Menghubungkan ke Exchange Server & Mengelola Atribut Email Kustom
 
 ## Perkenalan
@@ -182,11 +177,3 @@ Tinjau konfigurasi jaringan Anda dan optimalkan kode dengan mengurangi panggilan
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как легко подключиться к серверу Exchange с помощью Aspose.Email для .NET. В этом руководстве рассматривается подключение, управление электронными письмами в папках, таких как «Удаленные», и практические приложения."
-"title": "Интеграция Exchange Server с Aspose.Email .NET&#58; Легко подключайтесь и управляйте электронной почтой"
+"title": "Интеграция Exchange Server с Aspose.Email .NET: Легко подключайтесь и управляйте электронной почтой"
 "url": "/ru/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение интеграции Exchange Server с Aspose.Email .NET
 
 Устали от громоздких процессов при подключении к серверам Microsoft Exchange? Узнайте, как Aspose.Email для .NET упрощает эти задачи, обеспечивая бесшовную интеграцию с веб-службами Microsoft Exchange (EWS). Это руководство проведет вас через подключение к серверу Exchange и управление электронными письмами в папке «Удаленные». Изучите эффективные методы с использованием надежных инструментов Aspose.Email.
@@ -156,11 +151,3 @@ A4: Конечно, вы можете изменить `client.MailboxInfo.Delet
 - **Поддерживать**: Присоединяйтесь к форуму сообщества для вопросов и поддержки по адресу [Форум Aspose](https://forum.aspose.com/c/email/10).
 
 Готовы начать управлять своей электронной почтой Exchange как профессионал? Погрузитесь в Aspose.Email для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

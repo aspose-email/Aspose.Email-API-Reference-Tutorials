@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for Java：连接和自定义 EWS 请求
 
 在当今快节奏的数字世界中，高效管理电子邮件通信对于企业和开发人员都至关重要。Aspose.Email for Java 提供了一个强大的解决方案，可以简化与 Microsoft Exchange Web 服务 (EWS) 的交互。本教程将指导您如何使用 Aspose.Email for Java 连接到 EWS，在请求中添加自定义标头，以及列出收件箱消息——这些技能对于任何希望增强电子邮件管理能力的人来说都是必不可少的。
@@ -151,11 +146,3 @@ Aspose.Email for Java可以集成到各种系统中，例如：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即踏上 Aspose.Email for Java 之旅，彻底改变您处理电子邮件操作的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /el/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε γραμματοκιβώτια Exchange σε Java χρησιμοποιώντας Aspose.Email
 
 ## Εισαγωγή
@@ -272,21 +267,12 @@ public class FetchMessageDetails {
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-07-03  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.9  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να δημιουργήσετε ένα στιγμιότυπο EWSClient χρησιμοποιώντας Aspose.Email for Java: Οδηγός Ενσωμάτωσης Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Πώς να συνδεθείτε σε Exchange Server χρησιμοποιώντας Aspose.Email σε Java: Βήμα‑βήμα Οδηγός](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Πώς να έχετε πρόσβαση σε κοινόχρηστα γραμματοκιβώτια χρησιμοποιώντας Aspose.Email for Java: Πλήρης Οδηγός](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

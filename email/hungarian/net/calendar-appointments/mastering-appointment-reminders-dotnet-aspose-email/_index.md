@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Időpont-emlékeztetők implementálása .NET-ben az Aspose.Email segítségével: Teljes körű útmutató
 
 **Bevezetés**
@@ -217,11 +212,3 @@ A teljesítmény optimalizálása kulcsfontosságú az emlékeztetőkkel való m
 ## Következtetés
 
 Az Aspose.Email for .NET segítségével dinamikus emlékeztető funkciókkal bővítheti alkalmazásait. Legyen szó hangriasztásokról, e-mail értesítésekről vagy eljárási eseményekről, ezek a funkciók segítenek biztosítani, hogy egyetlen találkozóról se maradjon le. Fedezze fel a lehetőségeket szélesebb rendszerekbe integrálva őket a munkafolyamatok hatékonyságának és megbízhatóságának javítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

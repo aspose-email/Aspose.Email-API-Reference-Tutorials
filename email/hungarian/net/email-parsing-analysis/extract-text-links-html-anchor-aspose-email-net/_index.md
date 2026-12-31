@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet szöveget és linkeket kinyerni HTML horgonycímkékből az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -162,16 +157,21 @@ Kísérletezz különböző HTML struktúrákkal, vagy bővítsd a funkcionalit�
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani ezeket a megoldásokat a projektjeidben, hogy első kézből tapasztald meg az előnyöket!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy hatékony könyvtár e-mailek feldolgozásához és elemzéséhez, beleértve a HTML tartalom kinyerését is.
-2. **Használhatom ezt a módszert összetett HTML struktúrákkal?**
-   - Igen, de biztosítson további logikát a beágyazott címkékhez vagy attribútumokhoz.
-3. **Hogyan kezeljem a helytelenül formázott HTML-t?**
-   - Hibakezelés implementálása a váratlan címkezárások vagy hiányzó elemek kezelésére.
-4. **Van-e korlátozás a feldolgozott horgonycímkék számára?**
-   - Nincs inherens korlát, de nagy adathalmazok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
-5. **Használhatók ezek a metódusok webes alkalmazásokban?**
-   - Abszolút! Zökkenőmentesen integrálhatók ASP.NET projektekbe szerveroldali feldolgozás céljából.
+
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy hatékony könyvtár e-mailek feldolgozásához és elemzéséhez, beleértve a HTML tartalom kinyerését is.
+
+**Használhatom ezt a módszert összetett HTML struktúrákkal?**  
+Igen, de biztosítson további logikát a beágyazott címkékhez vagy attribútumokhoz.
+
+**Hogyan kezeljem a helytelenül formázott HTML-t?**  
+Hibakezelés implementálása a váratlan címkezárások vagy hiányzó elemek kezelésére.
+
+**Van-e korlátozás a feldolgozott horgonycímkék számára?**  
+Nincs inherens korlát, de nagy adathalmazok esetén vegye figyelembe a teljesítményre gyakorolt hatásokat.
+
+**Használhatók ezek a metódusok webes alkalmazásokban?**  
+Abszolút! Zökkenőmentesen integrálhatók ASP.NET projektekbe szerveroldali feldolgozás céljából.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -182,11 +182,3 @@ Kísérletezz különböző HTML struktúrákkal, vagy bővítsd a funkcionalit�
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével felvértezve magát azzal a tudással rendelkezik, amellyel hatékonyan kinyerheti és kezelheti a hiperhivatkozások adatait .NET alkalmazásokban az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

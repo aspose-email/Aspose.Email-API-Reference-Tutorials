@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรับอีเมล์ด้วย Aspose.Email สำหรับ Java
-
 
 ## รับอีเมล์ได้อย่างง่ายดาย
 
@@ -37,11 +30,3 @@ Aspose.Email for Java นำเสนอคุณลักษณะขั้น�
 เรียนรู้วิธีการทำงานกับโปรโตคอล IMAP ใน Aspose.Email สำหรับ Java เพื่อจัดการการสื่อสารทางอีเมลของคุณอย่างมีประสิทธิภาพ
 ### [การจัดการไฟล์แนบในอีเมลใน Aspose.Email](./handling-email-attachments/)
 เรียนรู้การจัดการไฟล์แนบอีเมลใน Aspose.Email สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับและคำถามที่พบบ่อยสำหรับการจัดการไฟล์แนบอีเมลอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

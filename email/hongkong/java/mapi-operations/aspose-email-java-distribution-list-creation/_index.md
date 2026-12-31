@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 建立分發列表
 
 ## 介紹
@@ -139,16 +134,20 @@ dlist.save(outputDir + "/distlist_out.msg");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for Java？**
-   - 用於 Java 應用程式中電子郵件處理任務的綜合庫。
-2. **如何使用 Maven 安裝 Aspose.Email for Java？**
-   - 將依賴項新增至您的 `pom.xml` 如上所示。
-3. **我可以使用 Aspose.Email 進行大規模電子郵件管理嗎？**
-   - 是的，它旨在有效地處理批量操作。
-4. **我應該考慮什麼來優化效能？**
-   - 管理記憶體使用情況並保持清單大小合理。
-5. **在哪裡可以找到有關使用 Aspose.Email for Java 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 並下載頁面以獲取詳細指南和更新。
+**什麼是 Aspose.Email for Java？**  
+用於 Java 應用程式中電子郵件處理任務的綜合庫。
+
+**如何使用 Maven 安裝 Aspose.Email for Java？**  
+將依賴項新增至您的 `pom.xml` 如上所示。
+
+**我可以使用 Aspose.Email 進行大規模電子郵件管理嗎？**  
+是的，它旨在有效地處理批量操作。
+
+**我應該考慮什麼來優化效能？**  
+管理記憶體使用情況並保持清單大小合理。
+
+**在哪裡可以找到有關使用 Aspose.Email for Java 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 並下載頁面以獲取詳細指南和更新。
 
 ## 資源
 - **文件**：探索綜合指南 [Aspose Email Java 文檔](https://reference。aspose.com/email/java/).
@@ -156,11 +155,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **購買**：考慮購買商業用途的完整許可證 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：從各自的連結試用免費或臨時許可證。
 - **支援**：加入社區並獲得支持 [Aspose 論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

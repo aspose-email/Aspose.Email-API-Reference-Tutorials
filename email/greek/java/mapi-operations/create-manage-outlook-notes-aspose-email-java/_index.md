@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να δημιουργείτε και να διαχειρίζεστε σημειώσεις του Outlook χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τη δημιουργία σημειώσεων MAPI, την αποθήκευσή τους σε μορφή MSG και την ανάγνωση υπαρχουσών σημειώσεων."
-"title": "Πώς να δημιουργήσετε και να διαχειριστείτε σημειώσεις του Outlook με το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να δημιουργήσετε και να διαχειριστείτε σημειώσεις του Outlook με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/mapi-operations/create-manage-outlook-notes-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και διαχείριση σημειώσεων του Outlook χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ MapiNote note2 = (MapiNote) note.toMapiMessageItem();
 - **Δωρεάν δοκιμή**Λήψη και δοκιμή της βιβλιοθήκης χωρίς περιορισμούς από [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια στις [Σελίδα Αδειοδότησης του Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

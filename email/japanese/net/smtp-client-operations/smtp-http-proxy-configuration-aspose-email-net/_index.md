@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で SMTP 用の HTTP プロキシを設定する方法
 ## 導入
 プログラムによるメール送信は、企業や開発者にとって不可欠です。特にネットワーク制限によりプロキシの使用が必要な場合、その重要性は増します。このガイドでは、.NETアプリケーションでAspose.Emailライブラリを使用してHTTPプロキシを設定する方法を解説し、制限の厳しいネットワーク環境でもシームレスなメール通信を実現します。
@@ -131,16 +126,22 @@ mailMessage.Dispose();
 このガイドに従うことで、.NETでAspose.Emailを使用したSMTP通信用のHTTPプロキシの設定が完了しました。この設定により、アプリケーションは制限の厳しいネットワークでも確実にメールを送信できるようになります。
 スキルをさらに強化するには、Aspose.Email ライブラリの追加機能を調べて、より複雑な電子メール ワークフローに統合することを検討してください。
 ## FAQセクション（H2）
-1. **プロキシ認証をどのように処理しますか?**
-   - プロキシが認証を必要とする場合は、作成時にユーザー資格情報を指定します。 `HttpProxy` 実例。
-2. **メールが送信されない場合はどうすればいいですか?**
-   - SMTP サーバーの詳細を確認し、ネットワーク接続をチェックし、プロキシ設定が正しいことを確認します。
-3. **Aspose.Email は電子メールの添付ファイルを処理できますか?**
-   - はい、添付ファイルを追加できます `MailMessage` 送信する前にインスタンスを確認します。
-4. **大量のメールを効率的に送信する方法はありますか?**
-   - バッチ処理手法を考慮し、ネットワークの使用状況を監視し、最適なパフォーマンスを実現します。
-5. **Aspose.Email で利用できるライセンス オプションは何ですか?**
-   - ニーズに応じて、無料トライアルから開始したり、一時ライセンスを取得したり、完全なライセンスを購入したりすることができます。
+
+**プロキシ認証をどのように処理しますか?**  
+プロキシが認証を必要とする場合は、作成時にユーザー資格情報を指定します。 `HttpProxy` 実例。
+
+**メールが送信されない場合はどうすればいいですか?**  
+SMTP サーバーの詳細を確認し、ネットワーク接続をチェックし、プロキシ設定が正しいことを確認します。
+
+**Aspose.Email は電子メールの添付ファイルを処理できますか?**  
+はい、添付ファイルを追加できます `MailMessage` 送信する前にインスタンスを確認します。
+
+**大量のメールを効率的に送信する方法はありますか?**  
+バッチ処理手法を考慮し、ネットワークの使用状況を監視し、最適なパフォーマンスを実現します。
+
+**Aspose.Email で利用できるライセンス オプションは何ですか?**  
+ニーズに応じて、無料トライアルから開始したり、一時ライセンスを取得したり、完全なライセンスを購入したりすることができます。
+
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
 - [最新バージョンをダウンロード](https://releases.aspose.com/email/net/)
@@ -148,11 +149,3 @@ mailMessage.Dispose();
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [コミュニティサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

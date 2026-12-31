@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và quản lý hộp thư Microsoft Exchange bằng Aspose.Email cho .NET. Tối ưu hóa tự động hóa email với hướng dẫn từng bước của chúng tôi."
-"title": "Cách quản lý hộp thư Exchange bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách quản lý hộp thư Exchange bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/manage-exchange-mailboxes-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và quản lý hộp thư Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ A5: Bản dùng thử miễn phí cho phép chức năng hạn chế. Để mở
 - **Tải về**: [Phiên bản mới nhất trên GitHub](https://releases.aspose.com/email/net/)
 - **Mua**: [Mua giấy phép](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

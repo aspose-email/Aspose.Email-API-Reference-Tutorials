@@ -7,14 +7,7 @@ weight: 15
 url: /net/email-attachment-handling/preserving-tnef-attachments-when-reading-messages-csharp-approach/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preserving TNEF Attachments when Reading Messages - C# Approach
-
 
 ## Introduction to TNEF Attachments
 
@@ -140,11 +133,3 @@ Absolutely! Aspose.Email is designed to cater to a wide range of applications, f
 ### Is Aspose.Email regularly updated?
 
 Yes, Aspose maintains regular updates to ensure compatibility with the latest technologies and platforms.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

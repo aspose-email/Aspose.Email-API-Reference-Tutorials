@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать и управлять задачами MAPI в файле PST с помощью Aspose.Email для Java. Следуйте этому пошаговому руководству, чтобы улучшить возможности управления задачами."
-"title": "Управление задачами MAPI в PST с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Управление задачами MAPI в PST с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/mapi-operations/manage-mapi-tasks-pst-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление задачами MAPI в PST с помощью Aspose.Email для Java
 
 Эффективное управление задачами Microsoft Outlook MAPI имеет решающее значение как для личной производительности, так и для успеха корпоративного проекта. Это всеобъемлющее руководство проведет вас через создание и управление задачами MAPI с помощью мощной библиотеки Aspose.Email для Java.
@@ -178,11 +173,3 @@ taskFolder.addMapiMessageItem(task);
 - [Бесплатная пробная версия](https://releases.aspose.com/email/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

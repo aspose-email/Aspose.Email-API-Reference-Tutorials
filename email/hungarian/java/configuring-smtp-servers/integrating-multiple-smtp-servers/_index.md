@@ -52,12 +52,6 @@ url: /hu/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több SMTP kiszolgáló konfigurálása az Aspose.Email for Java-val
 
 ## Bevezetés a több SMTP kiszolgáló konfigurálásába az Aspose.Email for Java-val
@@ -195,11 +189,3 @@ A: Igen—engedélyezze a `SmtpClient.setLogEnabled(true)`‑t, hogy rögzítse 
 - [Az Aspose.Email for Java mesterfokon: Átfogó útmutató az e‑mail automatizáláshoz és SMTP kliens műveletekhez](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Az e‑mail automatizálás mestersége az Aspose.Email for Java-val: Átfogó útmutató az SMTP kliens műveletekről](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [Hogyan adjon hozzá e‑mail láblécet és testreszabja az SMTP fejléceket Java-ban az Aspose.Email használatával](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

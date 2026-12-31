@@ -1,5 +1,5 @@
 ---
-title: "Master MBOX File Management in .NET with Aspose.Email&#58; A Comprehensive Guide for Thunderbird Users"
+title: "Master MBOX File Management in .NET with Aspose.Email: A Comprehensive Guide for Thunderbird Users"
 description: "Learn to efficiently manage MBOX files using Aspose.Email for .NET. This guide covers reading and writing MBOX archives, optimizing performance, and integrating into your applications."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering MBOX File Management with Aspose.Email for .NET
 
 ## Introduction
@@ -197,11 +192,3 @@ A5: Check the [Aspose Support Forum](https://forum.aspose.com/c/email/10) for tr
 - **Free Trial**: Test features with a free trial [here](https://releases.aspose.com/email/net/).
 - **Temporary License**: Obtain a temporary license for comprehensive testing [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: Visit the [Aspose Support Forum](https://forum.aspose.com/c/email/10) for help.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

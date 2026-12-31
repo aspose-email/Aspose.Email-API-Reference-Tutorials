@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý dữ liệu email hiệu quả bằng Aspose.Email cho .NET bằng cách tải tệp PST và tùy chỉnh thuộc tính MAPI. Nâng cao ứng dụng .NET của bạn ngay hôm nay."
-"title": "Quản lý Email chuyên nghiệp&#58; Tải tệp PST và tùy chỉnh thuộc tính MAPI với Aspose.Email .NET"
+"title": "Quản lý Email chuyên nghiệp: Tải tệp PST và tùy chỉnh thuộc tính MAPI với Aspose.Email .NET"
 "url": "/vi/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email chuyên nghiệp: Tải tệp PST và tùy chỉnh thuộc tính MAPI bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -132,11 +127,4 @@ class Program
 
         // Tạo và thêm các thuộc tính có tên tùy chỉnh
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

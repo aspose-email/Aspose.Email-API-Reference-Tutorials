@@ -67,10 +67,6 @@ url: /id/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pertahankan lampiran TNEF dalam EML dengan Maven Aspose Email
 
 ## Pendahuluan
@@ -242,10 +238,3 @@ A: Tentu saja. Setelah Anda memiliki objek `MailMessage`, Anda dapat menggunakan
 - [Panduan Lampiran Tnef Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Simpan EML dengan TNEF menggunakan Aspose.Email untuk Java – Tutorial Lengkap](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [Ekstrak Lampiran Email Java dengan Aspose.Email – Panduan Lengkap](/email/java/attachments-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

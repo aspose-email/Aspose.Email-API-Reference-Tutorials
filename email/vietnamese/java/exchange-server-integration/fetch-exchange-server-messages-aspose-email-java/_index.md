@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy và liệt kê tin nhắn từ máy chủ Exchange bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -160,20 +155,20 @@ Các bước tiếp theo bao gồm khám phá các chức năng khác trong Aspo
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để cấu hình nhiều kết nối hộp thư?**
-- Sử dụng các trường hợp riêng biệt của `IEWSClient` cho mỗi hộp thư, cung cấp thông tin xác thực duy nhất.
+**Câu hỏi 1: Làm thế nào để cấu hình nhiều kết nối hộp thư?**  
+Sử dụng các trường hợp riêng biệt của `IEWSClient` cho mỗi hộp thư, cung cấp thông tin xác thực duy nhất.
 
-**Câu hỏi 2: Aspose.Email có thể xử lý tệp đính kèm theo nhiều cách khác nhau tùy theo loại tệp không?**
-- Vâng, lặp lại thông qua `msg.getAttachments()` thu thập và áp dụng logic dựa trên phần mở rộng tệp hoặc loại MIME.
+**Câu hỏi 2: Aspose.Email có thể xử lý tệp đính kèm theo nhiều cách khác nhau tùy theo loại tệp không?**  
+Vâng, lặp lại thông qua `msg.getAttachments()` thu thập và áp dụng logic dựa trên phần mở rộng tệp hoặc loại MIME.
 
-**Câu hỏi 3: Làm thế nào để khắc phục sự cố kết nối với EWS?**
-- Đảm bảo URL máy chủ của bạn là chính xác. Xác minh thông tin đăng nhập và cài đặt mạng.
+**Câu hỏi 3: Làm thế nào để khắc phục sự cố kết nối với EWS?**  
+Đảm bảo URL máy chủ của bạn là chính xác. Xác minh thông tin đăng nhập và cài đặt mạng.
 
-**Câu hỏi 4: Một số biện pháp tốt nhất để xử lý các tập dữ liệu lớn bằng phân trang là gì?**
-- Điều chỉnh `itemsPerPage` tham số để cân bằng giữa hiệu suất và việc sử dụng bộ nhớ.
+**Câu hỏi 4: Một số biện pháp tốt nhất để xử lý các tập dữ liệu lớn bằng phân trang là gì?**  
+Điều chỉnh `itemsPerPage` tham số để cân bằng giữa hiệu suất và việc sử dụng bộ nhớ.
 
-**Câu hỏi 5: Có hỗ trợ cho các máy chủ email khác ngoài Exchange không?**
-- Aspose.Email cũng hỗ trợ các giao thức IMAP, POP3 và SMTP; hãy tham khảo tài liệu của họ để biết thêm chi tiết.
+**Câu hỏi 5: Có hỗ trợ cho các máy chủ email khác ngoài Exchange không?**  
+Aspose.Email cũng hỗ trợ các giao thức IMAP, POP3 và SMTP; hãy tham khảo tài liệu của họ để biết thêm chi tiết.
 
 ## Tài nguyên
 
@@ -183,11 +178,3 @@ Các bước tiếp theo bao gồm khám phá các chức năng khác trong Aspo
 - **Dùng thử miễn phí:** [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Đặt câu hỏi và chia sẻ kiến thức](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez l'envoi d'e-mails avec Aspose.Email pour .NET à l'aide des services Web Exchange (EWS)
 
 ## Introduction
@@ -149,20 +144,20 @@ Prêt à implémenter ces solutions dans votre projet ? Découvrez dès aujourd
 
 ## Section FAQ
 
-**Q1 : Quelle est la version minimale de .NET requise pour utiliser Aspose.Email ?**
-- A1 : Au moins .NET Framework 4.5 ou .NET Core 2.0.
+**Q1: Quelle est la version minimale de .NET requise pour utiliser Aspose.Email ?**  
+Au moins .NET Framework 4.5 ou .NET Core 2.0.
 
-**Q2 : Comment gérer les échecs d’authentification lors de la connexion à un serveur Exchange ?**
-- A2 : Vérifiez les informations d’identification et l’exactitude du domaine, et vérifiez la connectivité réseau.
+**Q2: Comment gérer les échecs d’authentification lors de la connexion à un serveur Exchange ?**  
+Vérifiez les informations d’identification et l’exactitude du domaine, et vérifiez la connectivité réseau.
 
-**Q3 : Puis-je envoyer des e-mails avec des pièces jointes à l’aide d’Aspose.Email pour .NET ?**
-- A3 : Oui, ajoutez des fichiers au `Attachments` collection d'un `MailMessage`.
+**Q3: Puis-je envoyer des e-mails avec des pièces jointes à l’aide d’Aspose.Email pour .NET ?**  
+Oui, ajoutez des fichiers au `Attachments` collection d'un `MailMessage`.
 
-**Q4 : Est-il possible d'intégrer cette solution dans une application Web ASP.NET Core ?**
-- A4 : Absolument ! Cette configuration fonctionne dans n’importe quel environnement .NET, y compris ASP.NET Core.
+**Q4: Est-il possible d'intégrer cette solution dans une application Web ASP.NET Core ?**  
+Absolument ! Cette configuration fonctionne dans n’importe quel environnement .NET, y compris ASP.NET Core.
 
-**Q5 : Comment gérer plusieurs destinataires lors de l'envoi d'e-mails ?**
-- A5 : Utilisez une chaîne séparée par des points-virgules ou ajoutez chaque destinataire avec `msg.To.Add()` méthode.
+**Q5: Comment gérer plusieurs destinataires lors de l'envoi d'e-mails ?**  
+Utilisez une chaîne séparée par des points-virgules ou ajoutez chaque destinataire avec `msg.To.Add()` méthode.
 
 ## Ressources
 
@@ -172,11 +167,3 @@ Prêt à implémenter ces solutions dans votre projet ? Découvrez dès aujourd
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

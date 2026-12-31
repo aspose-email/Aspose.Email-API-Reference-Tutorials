@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Üzenetek lekérése és felsorolása Exchange szerverről az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -160,20 +155,20 @@ A következő lépések közé tartozik az Aspose.Email egyéb funkcióinak felt
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan konfigurálhatok több postaláda-kapcsolatot?**
-- Használjon különálló példányokat `IEWSClient` minden postaládához egyedi hitelesítő adatokat biztosítva.
+**Hogyan konfigurálhatok több postaláda-kapcsolatot?**  
+Használjon különálló példányokat `IEWSClient` minden postaládához egyedi hitelesítő adatokat biztosítva.
 
-**2. kérdés: Az Aspose.Email fájltípustól függően eltérően kezeli-e a mellékleteket?**
-- Igen, ismételje meg a `msg.getAttachments()` gyűjtemény és fájlkiterjesztéseken vagy MIME-típusokon alapuló logika alkalmazása.
+**Az Aspose.Email fájltípustól függően eltérően kezeli-e a mellékleteket?**  
+Igen, ismételje meg a `msg.getAttachments()` gyűjtemény és fájlkiterjesztéseken vagy MIME-típusokon alapuló logika alkalmazása.
 
-**3. kérdés: Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**
-- Győződjön meg arról, hogy a szerver URL-címe helyes. Ellenőrizze a hitelesítő adatokat és a hálózati beállításokat.
+**Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**  
+Győződjön meg arról, hogy a szerver URL-címe helyes. Ellenőrizze a hitelesítő adatokat és a hálózati beállításokat.
 
-**4. kérdés: Milyen ajánlott eljárások vannak nagy adathalmazok lapozással történő kezelésére?**
-- Állítsa be a `itemsPerPage` paraméter a teljesítmény és a memóriahasználat közötti egyensúly megteremtéséhez.
+**Milyen ajánlott eljárások vannak nagy adathalmazok lapozással történő kezelésére?**  
+Állítsa be a `itemsPerPage` paraméter a teljesítmény és a memóriahasználat közötti egyensúly megteremtéséhez.
 
-**5. kérdés: Az Exchange-en kívül más e-mail-kiszolgálók is támogatottak?**
-- Az Aspose.Email támogatja az IMAP, POP3 és SMTP protokollokat is; további részletekért lásd a dokumentációjukat.
+**Az Exchange-en kívül más e-mail-kiszolgálók is támogatottak?**  
+Az Aspose.Email támogatja az IMAP, POP3 és SMTP protokollokat is; további részletekért lásd a dokumentációjukat.
 
 ## Erőforrás
 
@@ -183,11 +178,3 @@ A következő lépések közé tartozik az Aspose.Email egyéb funkcióinak felt
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Kérdezz és oszd meg a tudásodat](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e-mails HTML profissionais usando Aspose.Email para Java
 
 ## Introdução
@@ -154,11 +149,3 @@ Aspose.Email fornece métodos para anexar arquivos facilmente ao seu `MailMessag
 - [Teste grátis](https://releases.aspose.com/email/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Apoiar](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

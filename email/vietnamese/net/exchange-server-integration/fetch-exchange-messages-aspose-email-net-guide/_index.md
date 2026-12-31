@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lấy email hiệu quả từ máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, kết nối và lấy tin nhắn."
-"title": "Cách lấy tin nhắn trao đổi bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách lấy tin nhắn trao đổi bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy tin nhắn trao đổi bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Sử dụng `Dispose()` phương pháp trên `MailMessage` trường hợp giả
 - **Dùng thử miễn phí:** [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

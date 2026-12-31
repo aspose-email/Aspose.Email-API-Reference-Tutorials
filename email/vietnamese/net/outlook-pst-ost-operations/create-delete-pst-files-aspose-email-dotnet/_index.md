@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động tạo và xóa tệp Outlook PST bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm các bước thiết yếu, ví dụ mã và ứng dụng thực tế."
-"title": "Cách tạo và xóa tệp PST bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách tạo và xóa tệp PST bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/outlook-pst-ost-operations/create-delete-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và xóa tệp PST bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ A: Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau và có thể 
 - **Dùng thử miễn phí**: Hãy dùng thử Aspose.Email miễn phí với bản dùng thử từ [đây](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời tại [liên kết này](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**: Đối với các câu hỏi hoặc vấn đề, hãy truy cập [Diễn đàn hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp và hiển thị màu lịch Gmail trong ứng dụng của bạn bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, xác thực OAuth2 và các trường hợp sử dụng thực tế."
-"title": "Truy cập Màu Lịch Gmail bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Truy cập Màu Lịch Gmail bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/google-services-integration/access-gmail-calendar-colors-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập Màu Lịch Gmail bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 Tích hợp và quản lý dữ liệu màu lịch từ tài khoản Gmail của người dùng một cách liền mạch bằng Aspose.Email cho .NET.
@@ -175,11 +170,3 @@ A5: Chức năng của thư viện có thể phụ thuộc vào giới hạn h�
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình tích hợp màu lịch của Gmail vào ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

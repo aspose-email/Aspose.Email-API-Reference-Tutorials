@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn thao tác tệp Outlook PST và OST cho Aspose.Email Java
 
 Học cách làm việc với các tệp lưu trữ Microsoft Outlook bằng hướng dẫn Java Aspose.Email toàn diện của chúng tôi. Các hướng dẫn chi tiết này trình bày cách tạo, tải và thao tác các tệp PST và OST, trích xuất và lưu tin nhắn, quản lý thư mục và thư mục con, và thực hiện các thao tác nâng cao trên kho dữ liệu Outlook theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java hoạt động cho các tình huống PST/OST phổ biến, giúp bạn xây dựng các ứng dụng có thể xử lý và quản lý hiệu quả các tệp lưu trữ cá nhân Outlook.
@@ -165,11 +160,3 @@ Tìm hiểu cách tải và quản lý tệp Outlook PST bằng Aspose.Email cho
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

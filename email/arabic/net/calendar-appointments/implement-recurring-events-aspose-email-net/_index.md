@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "تعرّف على كيفية إدارة الأحداث المتكررة بكفاءة في تطبيقات .NET باستخدام مكتبة Aspose.Email. يتناول هذا الدليل إنشاء أحداث التقويم، وتحديد قواعد التكرار، ومعالجة الاستثناءات."
-"title": "كيفية تنفيذ الأحداث المتكررة في .NET باستخدام Aspose.Email&#58; دليل خطوة بخطوة"
+"title": "كيفية تنفيذ الأحداث المتكررة في .NET باستخدام Aspose.Email: دليل خطوة بخطوة"
 "url": "/ar/net/calendar-appointments/implement-recurring-events-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ الأحداث المتكررة في .NET باستخدام Aspose.Email: دليل خطوة بخطوة
 
 ## مقدمة
@@ -147,11 +142,3 @@ app1.Recurrence.RecurrencePattern = MapiCalendarRecurrencePatternFactory.FromStr
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 مع هذا البرنامج التعليمي، ستكون جاهزًا تمامًا لتنفيذ الأحداث المتكررة باستخدام مكتبة Aspose.Email في مشاريع .NET الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

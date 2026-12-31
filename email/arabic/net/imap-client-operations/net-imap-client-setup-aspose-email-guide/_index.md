@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لتنفيذ إعداد عميل .NET IMAP باستخدام Aspose.Email لإدارة البريد الإلكتروني بكفاءة
 
 في العصر الرقمي، تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية للتواصل الشخصي والمهني. قد يكون إعداد عميل بريد إلكتروني للتفاعل بسلاسة مع خادم البريد الإلكتروني أمرًا شاقًا. يُبسّط هذا البرنامج التعليمي هذه العملية من خلال شرح كيفية إعداد عميل .NET IMAP باستخدام مكتبة Aspose.Email الفعّالة.
@@ -178,11 +173,3 @@ imapClient.Backup(infos, backupPath, BackupOptions.Recursive);
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 هل أنت مستعد للخطوة التالية؟ جرّب تطبيق هذه الحلول في تطبيقات .NET الخاصة بك واكتشف الإمكانات الكاملة لإدارة البريد الإلكتروني مع Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

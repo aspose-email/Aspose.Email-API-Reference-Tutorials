@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar y administrar sin problemas los contactos de Gmail en sus aplicaciones .NET utilizando la poderosa biblioteca Aspose.Email."
-"title": "Acceda a los contactos de Gmail mediante Aspose.Email para .NET&#58; una guía completa"
+"title": "Acceda a los contactos de Gmail mediante Aspose.Email para .NET: una guía completa"
 "url": "/es/net/google-services-integration/access-gmail-contacts-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceda a los contactos de Gmail con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -168,11 +163,3 @@ Ahora cuenta con una base sólida para acceder a los contactos de Gmail con Aspo
 - **Foro de soporte y comunidad:** [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Esta guía pretende ser un recurso completo que le permita administrar eficazmente los contactos de Gmail en sus aplicaciones .NET mediante Aspose.Email. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come eliminare e annullare l'eliminazione delle email POP3 utilizzando Aspose.Email per .NET
 
 Nell'era digitale odierna, una gestione efficiente della posta elettronica è fondamentale per mantenere produttività e sicurezza. Gestire le email può essere complesso, soprattutto quando comporta l'eliminazione e il recupero di messaggi importanti. Questo tutorial vi guiderà nella connessione a un server POP3 utilizzando Aspose.Email per .NET, nell'eliminazione delle email e nel successivo annullamento di tali eliminazioni. Al termine di questo articolo, avrete imparato a implementare queste funzionalità in modo impeccabile.
@@ -85,11 +80,4 @@ La connessione a un server POP3 è il primo passo per gestire programmaticamente
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 函式庫掌握 Java 中的 IMAP 操作
 
 ## 介紹
@@ -240,16 +235,3 @@ public class DeleteFolder {
 - 確保您的網路連線穩定，以實現一致的 IMAP 通訊。
 - 限制同時操作的數量，以防止伺服器過載並提高回應時間。
 - 在適當的時候快取經常存取的數據，減少重複的伺服器請求。
-
-### 關鍵字推薦
-- “Java 中的 IMAP 操作”
-- “Aspose.Email for Java”
-- 《Java電子郵件管理》
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

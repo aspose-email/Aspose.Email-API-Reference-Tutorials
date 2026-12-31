@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-kapcsolatok létrehozása és kezelése az Aspose.Email for .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -204,20 +199,20 @@ További információkért érdemes lehet belemerülni az Aspose.Email által k�
 
 ## GYIK szekció
 
-1. **Mi az a MAPI?**
-   - A MAPI (Messaging Application Programming Interface) egy olyan protokoll, amely lehetővé teszi az alkalmazások számára e-mailek küldését és fogadását, valamint a névjegyek kezelését.
-   
-2. **Használhatom az Aspose.Email for .NET-et kereskedelmi projektekben?**
-   - Igen, de ehhez licencet kell szerezned az Aspose-tól.
+**Mi az a MAPI?**  
+A MAPI (Messaging Application Programming Interface) egy olyan protokoll, amely lehetővé teszi az alkalmazások számára e-mailek küldését és fogadását, valamint a névjegyek kezelését.
 
-3. **Hogyan kezeljem a nagy mennyiségű kapcsolattartási adatot?**
-   - Használjon hatékony memóriakezelési technikákat, és vegye figyelembe az aszinkron műveleteket.
+**Használhatom az Aspose.Email for .NET-et kereskedelmi projektekben?**  
+Igen, de ehhez licencet kell szerezned az Aspose-tól.
 
-4. **Van elérhető támogatás az Aspose.Email hibáinak elhárításához?**
-   - Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) segítségért.
+**Hogyan kezeljem a nagy mennyiségű kapcsolattartási adatot?**  
+Használjon hatékony memóriakezelési technikákat, és vegye figyelembe az aszinkron műveleteket.
 
-5. **Testreszabhatom a felhasználó által definiált mezőket egy MAPI-kapcsolatban?**
-   - Természetesen! Bármilyen egyéni mezőt hozzáadhatsz szükség szerint a `OtherFields`.
+**Van elérhető támogatás az Aspose.Email hibáinak elhárításához?**  
+Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) segítségért.
+
+**Testreszabhatom a felhasználó által definiált mezőket egy MAPI-kapcsolatban?**  
+Természetesen! Bármilyen egyéni mezőt hozzáadhatsz szükség szerint a `OtherFields`.
 
 ## Erőforrás
 
@@ -227,11 +222,3 @@ További információkért érdemes lehet belemerülni az Aspose.Email által k�
 - **Ingyenes próbaverzió és ideiglenes licenc**Próbálja ki ingyenesen a funkciókat, vagy igényeljen ideiglenes licencet a következő címen: [Aspose letöltések](https://releases.aspose.com/email/net/). 
 
 Tedd meg az első lépést még ma,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

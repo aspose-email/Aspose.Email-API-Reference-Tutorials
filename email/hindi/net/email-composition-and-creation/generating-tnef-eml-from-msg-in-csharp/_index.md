@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में MSG से TNEF EML उत्पन्न करना
-
 
 ## परिचय
 
@@ -105,11 +98,3 @@ eml.Save("path/to/save/tnef.eml", SaveOptions.DefaultEml);
 
 ### 5. मुझे अधिक दस्तावेज कहां मिल सकते हैं?
 आप .NET के लिए Aspose.Email पर विस्तृत API दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

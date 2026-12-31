@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การรวมไคลเอนต์ Exchange ของ .NET กับ Aspose.Email: คู่มือที่ครอบคลุมสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -197,11 +192,3 @@ A5: ตรวจสอบสิทธิ์โฟลเดอร์และใ�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณมีความรู้ในการบูรณาการและจัดการอีเมลโดยใช้ Aspose.Email สำหรับ .NET อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

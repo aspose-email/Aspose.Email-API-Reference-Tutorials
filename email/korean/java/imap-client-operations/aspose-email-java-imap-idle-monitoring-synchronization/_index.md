@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 실시간 이메일 알림을 구현하는 방법을 알아보세요. IMAP 유휴 모니터링 및 동기화에 대한 자세한 가이드를 통해 애플리케이션의 효율성을 높여보세요."
-"title": "Aspose.Email을 사용한 Java에서의 IMAP 유휴 모니터링 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email을 사용한 Java에서의 IMAP 유휴 모니터링 마스터하기: 종합 가이드"
 "url": "/ko/java/imap-client-operations/aspose-email-java-imap-idle-monitoring-synchronization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 IMAP 유휴 모니터링 마스터하기
 
 ## 소개
@@ -186,11 +181,3 @@ public class SendEmails {
 - 다른 시스템이나 서비스와의 통합 가능성을 탐색합니다.
 
 Java 애플리케이션을 한 단계 업그레이드할 준비가 되셨나요? 지금 바로 이 솔루션을 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar MapiTasks recorrentes semanais no .NET usando Aspose.Email
 
 ## Introdução
@@ -190,11 +185,3 @@ R: Uma MapiTask representa uma tarefa do Outlook com propriedades como assunto, 
 
 **P: Posso personalizar ainda mais os padrões de recorrência?**
 R: Sim, você pode usar diferentes tipos de recorrência, como diária ou mensal, ajustando o `PatternType` propriedade de `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

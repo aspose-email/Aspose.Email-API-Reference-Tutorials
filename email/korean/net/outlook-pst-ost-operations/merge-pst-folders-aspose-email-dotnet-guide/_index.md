@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 PST 폴더를 병합하는 방법을 알아보세요. 이 가이드는 설정부터 실행까지 단계별 접근 방식을 제공하여 Outlook PST 및 OST 관리를 향상시킵니다."
-"title": "Aspose.Email for .NET을 사용하여 PST 폴더를 병합하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 PST 폴더를 병합하는 방법: 종합 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 PST 폴더를 병합하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -166,11 +161,3 @@ PST(개인 저장 테이블) 파일은 Microsoft Outlook에서 이메일, 연락
 - **지원 포럼**: [Aspose 커뮤니티](https://forum.aspose.com/c/email/10)
 
 이 가이드가 Aspose.Email for .NET을 사용하여 PST 파일을 효율적으로 관리하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

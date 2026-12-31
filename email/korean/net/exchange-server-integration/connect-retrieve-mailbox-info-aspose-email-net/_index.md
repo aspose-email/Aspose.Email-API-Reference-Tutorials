@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 사서함 정보를 연결하고 검색하는 방법
 
 ## 소개
@@ -136,16 +131,21 @@ Aspose.Email for .NET을 사용하여 Exchange 웹 서비스에 연결하고 중
 더 자세히 알아보려면 Aspose.Email이 제공하는 이메일 보내기나 일정 항목과의 상호작용 등 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - C# 애플리케이션에서 EWS에 연결하는 것을 포함하여 이메일 기능을 관리하기 위한 라이브러리입니다.
-2. **Windows와 Linux에서 사용할 수 있나요?**
-   - 네, Aspose.Email은 .NET과 함께 작동하므로 두 플랫폼을 모두 지원합니다.
-3. **Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - 지원되는 IDE(예: Visual Studio)에 대한 액세스와 함께 .NET Framework 또는 Core의 호환 버전이 필요합니다.
-4. **Aspose.Email을 사용하는 데 비용이 발생합니까?**
-   - 무료 체험판으로 시작하지만, 계속 사용하려면 라이선스를 구매해야 합니다.
-5. **EWS에 연결할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명이 올바른지 확인하고 해당 계정에 Exchange 서버에 대한 충분한 권한이 있는지 확인하세요.
+
+**Aspose.Email for .NET이란 무엇인가요?**  
+C# 애플리케이션에서 EWS에 연결하는 것을 포함하여 이메일 기능을 관리하기 위한 라이브러리입니다.
+
+**Windows와 Linux에서 사용할 수 있나요?**  
+네, Aspose.Email은 .NET과 함께 작동하므로 두 플랫폼을 모두 지원합니다.
+
+**Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+지원되는 IDE(예: Visual Studio)에 대한 액세스와 함께 .NET Framework 또는 Core의 호환 버전이 필요합니다.
+
+**Aspose.Email을 사용하는 데 비용이 발생합니까?**  
+무료 체험판으로 시작하지만, 계속 사용하려면 라이선스를 구매해야 합니다.
+
+**EWS에 연결할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명이 올바른지 확인하고 해당 계정에 Exchange 서버에 대한 충분한 권한이 있는지 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Aspose.Email for .NET을 사용하여 Exchange 웹 서비스에 연결하고 중
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email .NET으로 이메일 관리 솔루션 구현을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

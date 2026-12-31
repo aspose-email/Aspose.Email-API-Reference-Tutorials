@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak połączyć serwer Exchange przez IMAP za pomocą Aspose.Email for Java. Ten przewodnik obejmuje konfigurację, implementację i optymalizację wydajności dla zarządzania pocztą e-mail."
-"title": "Łączenie serwera Exchange z protokołem IMAP przy użyciu Aspose.Email dla Java&#58; Kompletny przewodnik"
+"title": "Łączenie serwera Exchange z protokołem IMAP przy użyciu Aspose.Email dla Java: Kompletny przewodnik"
 "url": "/pl/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Łączenie serwera Exchange z protokołem IMAP przy użyciu Aspose.Email dla języka Java
 
 ## Wstęp
@@ -181,20 +176,20 @@ Ten przewodnik wyposażył Cię w wiedzę, jak połączyć się z serwerem Excha
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email Java?**
-   - Służy do zarządzania pocztą e-mail, np. łączenia się z serwerami za pomocą protokołu IMAP i przetwarzania wiadomości e-mail.
+**Do czego służy Aspose.Email Java?**  
+Służy do zarządzania pocztą e-mail, np. łączenia się z serwerami za pomocą protokołu IMAP i przetwarzania wiadomości e-mail.
 
-2. **Jak poradzić sobie z błędami występującymi podczas łączenia?**
-   - Użyj bloków try-catch w kodzie połączenia, aby sprawnie zarządzać wyjątkami i rejestrować problemy.
+**Jak poradzić sobie z błędami występującymi podczas łączenia?**  
+Użyj bloków try-catch w kodzie połączenia, aby sprawnie zarządzać wyjątkami i rejestrować problemy.
 
-3. **Czy Aspose.Email Java można używać z innymi protokołami poza IMAP?**
-   - Tak, obsługuje również protokoły POP3 i SMTP do różnych zadań zarządzania pocztą e-mail.
+**Czy Aspose.Email Java można używać z innymi protokołami poza IMAP?**  
+Tak, obsługuje również protokoły POP3 i SMTP do różnych zadań zarządzania pocztą e-mail.
 
-4. **Czy istnieje limit liczby wiadomości, które mogę pobrać jednocześnie?**
-   - Chociaż nie ma sztywnego limitu, należy wziąć pod uwagę wydajność i obciążenie serwera przy pobieraniu dużej liczby wiadomości e-mail.
+**Czy istnieje limit liczby wiadomości, które mogę pobrać jednocześnie?**  
+Chociaż nie ma sztywnego limitu, należy wziąć pod uwagę wydajność i obciążenie serwera przy pobieraniu dużej liczby wiadomości e-mail.
 
-5. **Jak zarządzać licencjami na Aspose.Email Java?**
-   - Uzyskaj bezpłatną wersję próbną lub kup licencję na ich stronie internetowej i zastosuj ją, korzystając z `License` klasa w Twojej aplikacji.
+**Jak zarządzać licencjami na Aspose.Email Java?**  
+Uzyskaj bezpłatną wersję próbną lub kup licencję na ich stronie internetowej i zastosuj ją, korzystając z `License` klasa w Twojej aplikacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)
@@ -203,11 +198,3 @@ Ten przewodnik wyposażył Cię w wiedzę, jak połączyć się z serwerem Excha
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/email/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

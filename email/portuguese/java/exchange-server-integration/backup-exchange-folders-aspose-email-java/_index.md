@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e fazer backup de pastas do Exchange Server usando Aspose.Email para Java
 
 ## Introdução
@@ -201,11 +196,3 @@ Pronto para implementar essas soluções em seus projetos? Explore nossos recurs
 - **Comprar uma licença:** [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Iniciar teste gratuito](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

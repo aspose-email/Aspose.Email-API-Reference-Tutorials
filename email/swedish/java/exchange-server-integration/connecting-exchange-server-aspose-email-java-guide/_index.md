@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ansluter du till Exchange Server med Aspose.Email för Java: Steg-för-steg-guide
 
 ## Introduktion
@@ -151,20 +146,20 @@ Redo att implementera den här lösningen? Börja med att konfigurera din miljö
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Email för Java till?**
-   - Det underlättar e-posthantering, kalendersynkronisering och kontakthantering via Exchange Web Services (EWS).
+**Vad används Aspose.Email för Java till?**  
+Det underlättar e-posthantering, kalendersynkronisering och kontakthantering via Exchange Web Services (EWS).
 
-2. **Hur felsöker jag anslutningsproblem med EWS?**
-   - Verifiera nätverksanslutning, korrekt URL och autentiseringsuppgifter.
+**Hur felsöker jag anslutningsproblem med EWS?**  
+Verifiera nätverksanslutning, korrekt URL och autentiseringsuppgifter.
 
-3. **Kan jag använda Aspose.Email gratis?**
-   - Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för att utforska funktioner utan att behöva köpa något.
+**Kan jag använda Aspose.Email gratis?**  
+Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för att utforska funktioner utan att behöva köpa något.
 
-4. **Vilka är de bästa metoderna för att hantera Java-minne med Aspose.Email?**
-   - Kassera föremål omedelbart och säkerställ effektiv datahantering för att optimera prestandan.
+**Vilka är de bästa metoderna för att hantera Java-minne med Aspose.Email?**  
+Kassera föremål omedelbart och säkerställ effektiv datahantering för att optimera prestandan.
 
-5. **Hur utökar jag funktionaliteten med EWS API?**
-   - Använd de omfattande metoder som erbjuds av `IEWSClient` att interagera med olika Exchange-resurser.
+**Hur utökar jag funktionaliteten med EWS API?**  
+Använd de omfattande metoder som erbjuds av `IEWSClient` att interagera med olika Exchange-resurser.
 
 ## Resurser
 
@@ -174,11 +169,3 @@ Redo att implementera den här lösningen? Börja med att konfigurera din miljö
 - **Gratis provperiod:** [Starta din gratis provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Ansök här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

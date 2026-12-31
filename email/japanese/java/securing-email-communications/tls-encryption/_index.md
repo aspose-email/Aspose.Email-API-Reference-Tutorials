@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email による TLS 暗号化
-
 
 この包括的なガイドでは、汎用性の高いAspose.Email for Java APIを使用してTLS（トランスポート層セキュリティ）暗号化を実装するプロセスを詳しく説明します。TLS暗号化は、安全でプライベートな電子メール通信を保証し、機密情報を保護します。
 
@@ -87,11 +80,3 @@ TLS (トランスポート層セキュリティ) 暗号化は、電子メール 
 ---
 
 ソースコードスニペットとFAQを網羅したこのステップバイステップガイドは、Aspose.Email for JavaでTLS暗号化を簡単に実装するのに役立ちます。TLS暗号化による堅牢なセキュリティで、メール通信を保護しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

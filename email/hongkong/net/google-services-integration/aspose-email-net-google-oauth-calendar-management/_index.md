@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 無縫管理 Google 行事曆。本指南涵蓋 OAuth 身份驗證和高效的日曆操作。"
-"title": "Aspose.Email for .NET&#58; 透過 OAuth 整合掌握 Google 行事曆管理"
+"title": "Aspose.Email for .NET: 透過 OAuth 整合掌握 Google 行事曆管理"
 "url": "/zh-hant/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 實作 Aspose.Email for .NET 的綜合指南：使用 OAuth 管理 Google 行事曆
 
 ## 介紹
@@ -162,20 +157,20 @@ Install-Package Aspose.Email
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 提供電子郵件處理功能的程式庫，包括 OAuth 驗證和 Google 日曆管理。
+**什麼是 Aspose.Email for .NET？**  
+提供電子郵件處理功能的程式庫，包括 OAuth 驗證和 Google 日曆管理。
 
-2. **如何取得刷新令牌？**
-   - 使用 `GoogleOAuthHelper.GetAccessToken` 方法來檢索存取令牌和刷新令牌。
+**如何取得刷新令牌？**  
+使用 `GoogleOAuthHelper.GetAccessToken` 方法來檢索存取令牌和刷新令牌。
 
-3. **我可以一次更新多個日曆嗎？**
-   - 雖然 Aspose.Email 每個操作處理一個日曆，但您可以循環瀏覽日曆 ID 進行批次更新。
+**我可以一次更新多個日曆嗎？**  
+雖然 Aspose.Email 每個操作處理一個日曆，但您可以循環瀏覽日曆 ID 進行批次更新。
 
-4. **如果我的訪問令牌過期了該怎麼辦？**
-   - 使用刷新令牌透過呼叫取得新的存取令牌 `GoogleOAuthHelper.GetAccessToken` 再次。
+**如果我的訪問令牌過期了該怎麼辦？**  
+使用刷新令牌透過呼叫取得新的存取令牌 `GoogleOAuthHelper.GetAccessToken` 再次。
 
-5. **在哪裡可以找到更多 Aspose.Email 功能的範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和程式碼範例。
+**在哪裡可以找到更多 Aspose.Email 功能的範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/net/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 
@@ -185,11 +180,3 @@ Install-Package Aspose.Email
 - **免費試用**：從免費試用開始 [這裡](https://releases。aspose.com/email/net/).
 - **臨時執照**：取得臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：請造訪 Aspose 論壇獲取支持 [此連結](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

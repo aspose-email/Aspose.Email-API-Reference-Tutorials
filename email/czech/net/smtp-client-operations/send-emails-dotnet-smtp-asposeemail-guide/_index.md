@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce: Programové odesílání e-mailů v .NET pomocí Aspose.Email
 
 ## Zavedení
@@ -163,11 +158,3 @@ A5: Rozhodně! Aspose.Email je kompatibilní s .NET Frameworky používanými v 
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 S tímto průvodcem jste na dobré cestě k zvládnutí e-mailových funkcí v .NET aplikacích s využitím Aspose.Email. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

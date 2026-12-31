@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como modificar endereços de e-mail em C# usando Aspose.Email para .NET
 
 ## Introdução
@@ -143,20 +138,20 @@ Para ir mais além, explore recursos adicionais do Aspose.Email, como gerenciame
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a principal vantagem de usar o Aspose.Email para .NET?**
-   - Ele simplifica operações complexas de e-mail com sua API robusta, tornando tarefas como modificação de endereço diretas e eficientes.
+**Qual é a principal vantagem de usar o Aspose.Email para .NET?**  
+Ele simplifica operações complexas de e-mail com sua API robusta, tornando tarefas como modificação de endereço diretas e eficientes.
 
-2. **Posso usar o Aspose.Email para .NET em um aplicativo comercial?**
-   - Sim, você pode adquirir uma licença para uso comercial. Visite o [página de compra](https://purchase.aspose.com/buy) para mais detalhes.
+**Posso usar o Aspose.Email para .NET em um aplicativo comercial?**  
+Sim, você pode adquirir uma licença para uso comercial. Visite o [página de compra](https://purchase.aspose.com/buy) para mais detalhes.
 
-3. **Como lidar com erros ao modificar endereços de e-mail?**
-   - Implemente o tratamento de exceções em torno dos seus blocos de código e verifique a documentação do Aspose.Email para códigos de erro específicos.
+**Como lidar com erros ao modificar endereços de e-mail?**  
+Implemente o tratamento de exceções em torno dos seus blocos de código e verifique a documentação do Aspose.Email para códigos de erro específicos.
 
-4. **Há suporte para caracteres não ingleses em nomes amigáveis?**
-   - Sim, o Aspose.Email suporta codificação UTF-8, permitindo o uso de caracteres internacionais em cabeçalhos de e-mail.
+**Há suporte para caracteres não ingleses em nomes amigáveis?**  
+Sim, o Aspose.Email suporta codificação UTF-8, permitindo o uso de caracteres internacionais em cabeçalhos de e-mail.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Email .NET?**
-   - Confira o [Documentação Aspose](https://reference.aspose.com/email/net/) para guias abrangentes e exemplos de código.
+**Onde posso encontrar mais exemplos de uso do Aspose.Email .NET?**  
+Confira o [Documentação Aspose](https://reference.aspose.com/email/net/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 - **Documentação**: Saiba mais em [Documentação Aspose](https://reference.aspose.com/email/net/)
@@ -166,11 +161,3 @@ Para ir mais além, explore recursos adicionais do Aspose.Email, como gerenciame
 - **Apoiar**:Para dúvidas, visite o [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Esperamos que este tutorial tenha ajudado você a começar a usar o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

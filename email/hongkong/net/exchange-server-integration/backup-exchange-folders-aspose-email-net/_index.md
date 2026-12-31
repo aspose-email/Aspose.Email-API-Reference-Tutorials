@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 備份 Exchange 資料夾
 
 ## 介紹
@@ -170,11 +165,3 @@ A5：試用版可讓您測試所有功能，但可能會在輸出檔案（例如
 - **購買許可證**： [購買 Aspose.Email](https://purchase.aspose.com/buy)
 - **免費試用**： [開始免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchaselicense.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

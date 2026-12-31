@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail üzenetek létrehozása és konfigurálása az Aspose.Email for .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -140,19 +135,19 @@ Most már elsajátítottad az e-mail üzenetek létrehozásának és konfigurál
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email .NET-hez?**
-A1: Ez egy olyan könyvtár, amely megkönnyíti az e-mailek létrehozását, kezelését és küldését .NET alkalmazásokban.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely megkönnyíti az e-mailek létrehozását, kezelését és küldését .NET alkalmazásokban.
 
-**2. kérdés: Hogyan menthetek el egy e-mail üzenetet több formátumban?**
-A2: Használja a `Save` módszer különböző `SaveOptions` üzenetek exportálása EML, MSG stb. formátumba
+**Hogyan menthetek el egy e-mail üzenetet több formátumban?**  
+Használja a `Save` módszer különböző `SaveOptions` üzenetek exportálása EML, MSG stb. formátumba
 
-**3. kérdés: Az Aspose.Email képes kezelni az e-mailekben található HTML tartalmat?**
-A3: Igen, beállíthatja a `HtmlBody` tulajdonság a gazdag szöveg formázásához.
+**Az Aspose.Email képes kezelni az e-mailekben található HTML tartalmat?**  
+Igen, beállíthatja a `HtmlBody` tulajdonság a gazdag szöveg formázásához.
 
-**4. kérdés: Lehetséges több címzettet hozzáadni?**
-V4: Természetesen! Több Címzett és Másolatot kapó címet is hozzáadhat a használatával `To.Add()` és `CC.Add()` mód.
+**Lehetséges több címzettet hozzáadni?**  
+Természetesen! Több Címzett és Másolatot kapó címet is hozzáadhat a használatával `To.Add()` és `CC.Add()` mód.
 
-**5. kérdés: Milyen teljesítménynövelő tippeket adhatunk az Aspose.Email használatakor?**
+**Milyen teljesítménynövelő tippeket adhatunk az Aspose.Email használatakor?**  
 5. válasz: Optimalizálja a memóriahasználatot az objektumok megfelelő megsemmisítésével, fontolja meg a kötegelt feldolgozást nagy mennyiségű e-mail esetén, és használjon aszinkron műveleteket a válaszidő javítása érdekében.
 
 ## Erőforrás
@@ -165,11 +160,3 @@ V4: Természetesen! Több Címzett és Másolatot kapó címet is hozzáadhat a 
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ez az átfogó útmutató minden szükséges eszközt biztosít az Aspose.Email for .NET hatékony használatához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

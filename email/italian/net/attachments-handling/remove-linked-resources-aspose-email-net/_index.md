@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere le risorse collegate dal corpo del messaggio di posta elettronica utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -34,7 +29,6 @@ Prima di iniziare, assicurati di avere:
 ### Librerie e versioni richieste
 - **Aspose.Email per .NET**: Si consiglia la versione 21.11 o successiva.
   
-
 ### Requisiti di configurazione dell'ambiente
 - Un ambiente di sviluppo con .NET installato (ad esempio, Visual Studio).
 - Conoscenza di base della programmazione C#.
@@ -126,16 +120,21 @@ Per ulteriori approfondimenti, si consiglia di integrare queste pratiche in appl
 - Esplora il [Documentazione di Aspose](https://reference.aspose.com/email/net/) per casi d'uso più avanzati.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una potente libreria che consente agli sviluppatori di elaborare e manipolare i formati di posta elettronica nelle applicazioni .NET.
-2. **Posso rimuovere solo specifici tipi di allegati?**
-   - Sì, puoi filtrare gli allegati per tipo prima di rimuoverli.
-3. **Come gestisco le email senza risorse collegate?**
-   - Il codice verrà eseguito senza problemi; semplicemente non troverà risorse da rimuovere.
-4. **Aspose.Email può essere utilizzato gratuitamente per scopi commerciali?**
-   - È disponibile una versione di prova, ma per l'uso commerciale è necessario acquistare una licenza.
-5. **Quali sono i requisiti di sistema per utilizzare Aspose.Email su .NET?**
-   - Qualsiasi ambiente .NET che supporta i pacchetti NuGet può utilizzare Aspose.Email.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria che consente agli sviluppatori di elaborare e manipolare i formati di posta elettronica nelle applicazioni .NET.
+
+**Posso rimuovere solo specifici tipi di allegati?**  
+Sì, puoi filtrare gli allegati per tipo prima di rimuoverli.
+
+**Come gestisco le email senza risorse collegate?**  
+Il codice verrà eseguito senza problemi; semplicemente non troverà risorse da rimuovere.
+
+**Aspose.Email può essere utilizzato gratuitamente per scopi commerciali?**  
+È disponibile una versione di prova, ma per l'uso commerciale è necessario acquistare una licenza.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Email su .NET?**  
+Qualsiasi ambiente .NET che supporta i pacchetti NuGet può utilizzare Aspose.Email.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ Per ulteriori approfondimenti, si consiglia di integrare queste pratiche in appl
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Speriamo che questo tutorial ti sia stato utile. Non esitare a consultare le risorse e la documentazione per una guida più dettagliata sull'utilizzo di Aspose.Email con .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

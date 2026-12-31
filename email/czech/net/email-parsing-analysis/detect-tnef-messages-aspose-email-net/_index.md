@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Detekce zpráv ve formátu TNEF pomocí Aspose.Email .NET: Komplexní průvodce
 
 ## Zavedení
@@ -169,11 +164,3 @@ Návštěva [Fórum podpory Aspose](https://forum.aspose.com/c/email/10) za pomo
 - **Nákup**: [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Email zdarma](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Přihlaste se zde](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

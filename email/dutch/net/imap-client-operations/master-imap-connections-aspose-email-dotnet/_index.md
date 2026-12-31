@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer in deze stapsgewijze handleiding hoe u verbinding maakt met een IMAP-server, complexe e-mailquery's bouwt en e-mails efficiënt beheert met Aspose.Email voor .NET."
-"title": "Beheers IMAP-verbindingen en -query's met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheers IMAP-verbindingen en -query's met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers IMAP-verbindingen en -query's met Aspose.Email voor .NET
 
 ## Invoering
@@ -233,11 +228,3 @@ A: Ja, na het ophalen van berichten, gebruik de `DownloadAttachment()` methode d
 - **Download Bibliotheek**: [Aspose e-mailreleases](https://releases.aspose.com/email/net/)
 - **Licentie kopen**: [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode en tijdelijke licentie**: [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

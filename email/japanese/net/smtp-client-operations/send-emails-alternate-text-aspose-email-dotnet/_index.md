@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して代替テキスト付きのメールを送信する方法: ステップバイステップガイド
 
 ## 導入
@@ -158,20 +153,20 @@ Aspose.Email for .NET を使用して代替テキスト付きのメールを送�
 
 ## FAQセクション
 
-1. **Aspose.Email のライセンスを取得するにはどうすればよいですか?**
-   - Aspose Web サイトから購入したり、一時試用版を申請したり、無料の一時ライセンスをリクエストしたりできます。
+**Aspose.Email のライセンスを取得するにはどうすればよいですか?**  
+Aspose Web サイトから購入したり、一時試用版を申請したり、無料の一時ライセンスをリクエストしたりできます。
 
-2. **Aspose.Email で HTML メールを送信できますか?**
-   - はい、 `AlternateView` HTML コンテンツを作成し、電子メール メッセージに追加します。
+**Aspose.Email で HTML メールを送信できますか?**  
+はい、 `AlternateView` HTML コンテンツを作成し、電子メール メッセージに追加します。
 
-3. **SmtpClient を構成するときによくある問題は何ですか?**
-   - サーバーの詳細や認証資格情報が正しくないと、接続に失敗することがよくあります。
+**SmtpClient を構成するときによくある問題は何ですか?**  
+サーバーの詳細や認証資格情報が正しくないと、接続に失敗することがよくあります。
 
-4. **Aspose.Email は大量の電子メールの送信に適していますか?**
-   - はい、適切な構成と最適化を行うと、大量のデータを効率的に処理できます。
+**Aspose.Email は大量の電子メールの送信に適していますか?**  
+はい、適切な構成と最適化を行うと、大量のデータを効率的に処理できます。
 
-5. **失敗した電子メール送信をデバッグするにはどうすればよいですか?**
-   - 例外ログを確認し、SMTP設定が正しいことを確認してください。必要に応じて設定を調整してください。
+**失敗した電子メール送信をデバッグするにはどうすればよいですか?**  
+例外ログを確認し、SMTP設定が正しいことを確認してください。必要に応じて設定を調整してください。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ Aspose.Email for .NET を使用して代替テキスト付きのメールを送�
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

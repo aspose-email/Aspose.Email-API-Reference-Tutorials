@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการรักษาไฟล์แนบ TNEF ในข้อความอีเมลโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -124,16 +119,21 @@ MailMessage eml = MailMessage.Load(dataDir + "EmbeddedImage1.msg");
 สำรวจคุณลักษณะเพิ่มเติมที่นำเสนอโดย Aspose.Email สำหรับ .NET และพิจารณาผสานรวมเข้าในโครงการของคุณเพื่อเพิ่มประสิทธิภาพการทำงานให้ดียิ่งขึ้น
 
 ## ส่วนคำถามที่พบบ่อย
-1. **TNEF คืออะไร?**
-   - TNEF ย่อมาจาก Transport Neutral Encapsulation Format ซึ่งใช้เป็นหลักในอีเมล Outlook เพื่อรวมไฟล์แนบ
-2. **ฉันจะติดตั้ง Aspose.Email สำหรับ .NET ได้อย่างไร?**
-   - ใช้ .NET CLI, คอนโซลตัวจัดการแพ็คเกจ หรือ UI ตัวจัดการแพ็คเกจ NuGet ตามที่อธิบายไว้ก่อนหน้านี้
-3. **ฉันสามารถใช้รุ่นทดลองใช้งานฟรีของ Aspose.Email ได้หรือไม่?**
-   - ใช่ ดาวน์โหลดและทดลองใช้งานฟรีจากเว็บไซต์ Aspose
-4. **ฉันควรทำอย่างไรหากไฟล์แนบยังหายไปหลังจากตั้งค่า PreserveTnefAttachments เป็น true แล้ว?**
-   - ตรวจสอบเส้นทางไดเร็กทอรีของคุณอีกครั้งและตรวจสอบให้แน่ใจว่าการกำหนดค่าทั้งหมดถูกนำไปใช้ถูกต้อง
-5. **มีทางเลือกอื่นในการใช้ Aspose.Email เพื่อเก็บรักษาไฟล์แนบ TNEF หรือไม่**
-   - แม้ว่าไลบรารีอื่นอาจมีฟังก์ชันการทำงานที่คล้ายคลึงกัน แต่ Aspose.Email มอบโซลูชันที่ครอบคลุมพร้อมด้วยการรองรับและเอกสารประกอบที่แข็งแกร่ง
+
+**TNEF คืออะไร?**  
+TNEF ย่อมาจาก Transport Neutral Encapsulation Format ซึ่งใช้เป็นหลักในอีเมล Outlook เพื่อรวมไฟล์แนบ
+
+**ฉันจะติดตั้ง Aspose.Email สำหรับ .NET ได้อย่างไร?**  
+ใช้ .NET CLI, คอนโซลตัวจัดการแพ็คเกจ หรือ UI ตัวจัดการแพ็คเกจ NuGet ตามที่อธิบายไว้ก่อนหน้านี้
+
+**ฉันสามารถใช้รุ่นทดลองใช้งานฟรีของ Aspose.Email ได้หรือไม่?**  
+ใช่ ดาวน์โหลดและทดลองใช้งานฟรีจากเว็บไซต์ Aspose
+
+**ฉันควรทำอย่างไรหากไฟล์แนบยังหายไปหลังจากตั้งค่า PreserveTnefAttachments เป็น true แล้ว?**  
+ตรวจสอบเส้นทางไดเร็กทอรีของคุณอีกครั้งและตรวจสอบให้แน่ใจว่าการกำหนดค่าทั้งหมดถูกนำไปใช้ถูกต้อง
+
+**มีทางเลือกอื่นในการใช้ Aspose.Email เพื่อเก็บรักษาไฟล์แนบ TNEF หรือไม่**  
+แม้ว่าไลบรารีอื่นอาจมีฟังก์ชันการทำงานที่คล้ายคลึงกัน แต่ Aspose.Email มอบโซลูชันที่ครอบคลุมพร้อมด้วยการรองรับและเอกสารประกอบที่แข็งแกร่ง
 
 ## ทรัพยากร
 - [เอกสารประกอบอีเมล Aspose](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ MailMessage eml = MailMessage.Load(dataDir + "EmbeddedImage1.msg");
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

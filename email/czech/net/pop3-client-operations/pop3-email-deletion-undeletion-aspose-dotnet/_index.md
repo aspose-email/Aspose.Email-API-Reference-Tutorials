@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit a vrátit zpět odstranění e-mailů POP3 pomocí Aspose.Email pro .NET
 
 V dnešní digitální době je efektivní správa e-mailů klíčová pro udržení produktivity a zabezpečení. Správa e-mailů může být složitá, zejména pokud zahrnuje mazání a obnovu důležitých zpráv. Tento tutoriál vás provede připojením k serveru POP3 pomocí Aspose.Email pro .NET, mazáním e-mailů a následným zrušením těchto smazání. Do konce tohoto článku se naučíte, jak tyto funkce bezproblémově implementovat.
@@ -85,11 +80,4 @@ Připojení k POP3 serveru je prvním krokem k programovému řízení e-mailů.
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

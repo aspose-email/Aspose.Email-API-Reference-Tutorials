@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Outlook PST 檔案管理
 
 ## 介紹
@@ -161,20 +156,21 @@ Console.WriteLine("Deleted message with subject: " + message.Subject);
 我們鼓勵您運用今天學到的知識並在您的專案中探索 Aspose.Email 的全部潛力！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Email？** 
-   依照前面所述，透過 .NET CLI、套件管理器或 NuGet 套件管理器 UI 安裝。
 
-2. **我可以在不載入整個 PST 檔案的情況下刪除郵件嗎？**
-   雖然需要載入才能存取訊息內容，但可以透過關注特定資料夾來優化操作。
+**如何安裝 Aspose.Email？**  
+依照前面所述，透過 .NET CLI、套件管理器或 NuGet 套件管理器 UI 安裝。
 
-3. **如果我的應用程式在管理大型 PST 檔案時崩潰，我該怎麼辦？**
-   嘗試以較小的批次進行處理並確保有足夠的系統資源可用。
+**我可以在不載入整個 PST 檔案的情況下刪除郵件嗎？**  
+雖然需要載入才能存取訊息內容，但可以透過關注特定資料夾來優化操作。
 
-4. **有沒有辦法用 Aspose.Email 處理加密的 PST 檔案？**
-   是的，但根據您的環境，可能需要額外的步驟來解密或驗證存取。
+**如果我的應用程式在管理大型 PST 檔案時崩潰，我該怎麼辦？**  
+嘗試以較小的批次進行處理並確保有足夠的系統資源可用。
 
-5. **處理大量電子郵件時如何優化效能？**
-   利用高效的循環和批次技術，同時有效管理資源。
+**有沒有辦法用 Aspose.Email 處理加密的 PST 檔案？**  
+是的，但根據您的環境，可能需要額外的步驟來解密或驗證存取。
+
+**處理大量電子郵件時如何優化效能？**  
+利用高效的循環和批次技術，同時有效管理資源。
 
 ## 資源
 - [Aspose.Email for .NET 文檔](https://reference.aspose.com/email/net/)
@@ -185,11 +181,3 @@ Console.WriteLine("Deleted message with subject: " + message.Subject);
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email for .NET，您可以掌控 Outlook PST 檔案管理，並將強大的電子郵件功能整合到您的應用程式中。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

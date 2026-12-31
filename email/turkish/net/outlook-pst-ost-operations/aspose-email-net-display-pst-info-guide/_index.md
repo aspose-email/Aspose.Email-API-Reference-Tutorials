@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook PST Dosya Bilgilerini Görüntüleme
 
 ## giriiş
@@ -143,20 +138,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri bir sonraki projenizde uy
 
 ## SSS Bölümü
 
-1. **PST dosyası nedir?** 
-   PST (Kişisel Depolama Tablosu) dosyası, Microsoft Outlook tarafından e-postaları, kişileri ve diğer öğeleri yerel olarak bilgisayarınızda depolamak için kullanılır.
+**PST dosyası nedir?**  
+PST (Kişisel Depolama Tablosu) dosyası, Microsoft Outlook tarafından e-postaları, kişileri ve diğer öğeleri yerel olarak bilgisayarınızda depolamak için kullanılır.
 
-2. **Aspose.Email for .NET'i nasıl yüklerim?**
-   Bu kılavuzda daha önce gösterildiği gibi .NET CLI'yi veya Paket Yöneticisini kullanın.
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Bu kılavuzda daha önce gösterildiği gibi .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-3. **Aspose.Email kullanarak bir PST dosyasının içindeki alt klasörlere erişebilir miyim?**
-   Evet, bir PST dosyası içindeki tüm alt klasörleri kullanarak alabilir ve bunlarla etkileşim kurabilirsiniz. `GetSubFolders()` yöntem.
+**Aspose.Email kullanarak bir PST dosyasının içindeki alt klasörlere erişebilir miyim?**  
+Evet, bir PST dosyası içindeki tüm alt klasörleri kullanarak alabilir ve bunlarla etkileşim kurabilirsiniz. `GetSubFolders()` yöntem.
 
-4. **PST klasöründen ne tür bilgiler çıkarılabilir?**
-   Klasörün adı, toplam öğe sayısı ve okunmamış öğe sayısı gibi ayrıntıları çıkarabilirsiniz.
+**PST klasöründen ne tür bilgiler çıkarılabilir?**  
+Klasörün adı, toplam öğe sayısı ve okunmamış öğe sayısı gibi ayrıntıları çıkarabilirsiniz.
 
-5. **Büyük PST dosyalarına erişimde herhangi bir sınırlama var mı?**
-   Büyük PST dosyaları performans sorunlarını önlemek için etkili bellek yönetimi gerektirebilir.
+**Büyük PST dosyalarına erişimde herhangi bir sınırlama var mı?**  
+Büyük PST dosyaları performans sorunlarını önlemek için etkili bellek yönetimi gerektirebilir.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri bir sonraki projenizde uy
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

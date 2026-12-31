@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email for .NET&#58; Configure Email Properties Effortlessly"
+title: "Master Aspose.Email for .NET: Configure Email Properties Effortlessly"
 description: "Learn how to streamline email handling in your .NET applications using Aspose.Email. This tutorial covers creating, configuring, and optimizing emails with ease."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email for .NET: Configure Email Properties Effortlessly
 
 ## Introduction
@@ -218,11 +213,3 @@ You can set the email's priority by assigning `MailPriority.High`, `MailPriority
 
 ### Can I configure delivery notifications for emails?
 Yes, you can enable delivery notification options such as `OnSuccess` and `OnError` using the `DeliveryNotificationOptions` property.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách xây dựng và gửi email hiệu quả bằng cách sử dụng máy khách SMTP của Aspose.Email .NET. Hướng dẫn này bao gồm việc tạo email, cấu hình và khắc phục sự cố để nâng cao năng suất."
-"title": "Aspose.Email .NET SMTP Client&#58; Xây dựng và gửi email với Aspose.Email bằng C#"
+"title": "Aspose.Email .NET SMTP Client: Xây dựng và gửi email với Aspose.Email bằng C#"
 "url": "/vi/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xây dựng và gửi email bằng Aspose.Email .NET: Hướng dẫn toàn diện về máy khách SMTP
 
 Trong thế giới kỹ thuật số ngày nay, việc tự động hóa giao tiếp qua email là điều cần thiết đối với các doanh nghiệp và nhà phát triển. Xử lý email hiệu quả có thể tiết kiệm thời gian và tăng năng suất. Hướng dẫn này hướng dẫn bạn cách xây dựng và gửi email bằng các khả năng mạnh mẽ của Aspose.Email .NET với thiết lập máy khách SMTP.
@@ -165,11 +160,3 @@ Hoàn toàn. Sử dụng `message.To.Add()` cho mỗi địa chỉ người nh�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Hãy tham gia Aspose.Email cho .NET ngay hôm nay và hợp lý hóa quy trình giao tiếp qua email của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

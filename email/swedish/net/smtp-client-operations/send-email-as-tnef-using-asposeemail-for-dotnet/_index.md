@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar e-postmeddelanden som TNEF med Aspose.Email för .NET: En utvecklarguide
 
 ## Introduktion
@@ -160,20 +155,20 @@ Du har nu bemästrat hur man skickar e-post som TNEF med Aspose.Email för .NET.
 
 ## FAQ-sektion
 
-1. **Vad är TNEF?**
-   - TNEF står för Transport Neutral Encapsulation Format och används av Outlook för att skicka bilagor med rikt innehåll.
-   
-2. **Kan jag använda Aspose.Email med andra .NET-ramverk?**
-   - Ja, säkerställ kompatibilitet med din specifika version av .NET.
+**Vad är TNEF?**  
+TNEF står för Transport Neutral Encapsulation Format och används av Outlook för att skicka bilagor med rikt innehåll.
 
-3. **Hur hanterar jag e-postkryptering med TNEF?**
-   - Använd `SecurityOptions` egendom i `SmtpClient` för att konfigurera säkerhetsinställningar.
+**Kan jag använda Aspose.Email med andra .NET-ramverk?**  
+Ja, säkerställ kompatibilitet med din specifika version av .NET.
 
-4. **Vad händer om min SMTP-server inte stöder TNEF?**
-   - Du kan behöva välja en annan server eller justera programmets funktionalitet.
+**Hur hanterar jag e-postkryptering med TNEF?**  
+Använd `SecurityOptions` egendom i `SmtpClient` för att konfigurera säkerhetsinställningar.
 
-5. **Hur kan jag felsöka vanliga problem med Aspose.Email för .NET?**
-   - Se [Aspose-forumet](https://forum.aspose.com/c/email/10) för communitysupport och felsökningstips.
+**Vad händer om min SMTP-server inte stöder TNEF?**  
+Du kan behöva välja en annan server eller justera programmets funktionalitet.
+
+**Hur kan jag felsöka vanliga problem med Aspose.Email för .NET?**  
+Se [Aspose-forumet](https://forum.aspose.com/c/email/10) för communitysupport och felsökningstips.
 
 ## Resurser
 
@@ -184,11 +179,3 @@ Du har nu bemästrat hur man skickar e-post som TNEF med Aspose.Email för .NET.
 - **Tillfällig licens**Erhåll en tillfällig licens via [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/)
 
 Redo att testa det? Genom att implementera den här lösningen i dina projekt kommer du att förbättra hur du hanterar e-postkommunikation och säkerställa att rikt innehåll levereras korrekt och effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

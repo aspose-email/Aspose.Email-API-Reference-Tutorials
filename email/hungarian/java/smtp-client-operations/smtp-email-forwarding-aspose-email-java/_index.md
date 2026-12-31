@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP e-mail továbbítás Aspose.Email használatával Java-ban: Átfogó útmutató
 
 digitális korban az e-mailek programozott kezelése elengedhetetlen a vállalati vagy ügyfélkommunikációs rendszereken dolgozó fejlesztők számára. Ez az útmutató részletesen bemutatja, hogyan állíthat be egy SMTP-klienst az Aspose.Email for Java segítségével, hogy hatékonyan továbbíthassa az e-maileket anélkül, hogy... `MailMessage`Fedezzük fel, hogyan elégítheti ki ez a hatékony eszköz az e-mail-automatizálási igényeit.
@@ -127,11 +122,4 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Továbbítsa az e-mailt az SmtpClient példány és a címzettek gyűjtemény használatával.
     client.forward("Sender@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

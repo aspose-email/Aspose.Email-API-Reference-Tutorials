@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt PST-bestanden kunt maken, beheren en doorzoeken met Aspose.Email voor .NET. Automatiseer uw e-mailworkflows naadloos."
-"title": "Beheer .NET PST-bestandsbeheer met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Beheer .NET PST-bestandsbeheer met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer .NET PST-bestandsbeheer met Aspose.Email
 
 ## Invoering
@@ -90,11 +85,4 @@ Gebruik de Aspose.Email-bibliotheek om een nieuw PST-bestand met een Inbox-map t
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

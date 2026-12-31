@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý tệp Outlook PST theo chương trình bằng Aspose.Email for Java. Hướng dẫn này bao gồm cách tải, điều hướng và sửa đổi cấu trúc tệp PST hiệu quả."
-"title": "Thao tác với các tệp PST bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thao tác với các tệp PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thao tác với các tệp PST bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -157,15 +152,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác c�
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp này vào dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Email cho Java là gì?**
+
+**Câu hỏi 1: Aspose.Email cho Java là gì?**  
 A: Đây là thư viện cung cấp các công cụ để xử lý email, bao gồm cả việc xử lý các tệp PST.
-**Câu hỏi 2: Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**
+
+**Câu hỏi 2: Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**  
 A: Bạn có thể dùng thử miễn phí hoặc mua giấy phép đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
-**Câu hỏi 3: Tôi có thể sử dụng Aspose.Email với các IDE Java khác ngoài IntelliJ IDEA không?**
+
+**Câu hỏi 3: Tôi có thể sử dụng Aspose.Email với các IDE Java khác ngoài IntelliJ IDEA không?**  
 A: Có, nó tương thích với bất kỳ Java IDE nào hỗ trợ các phụ thuộc Maven.
-**Câu 4: Mục đích của việc thay đổi lớp chứa thư mục là gì?**
+
+**Mục đích của việc thay đổi lớp chứa thư mục là gì?**  
 A: Nó giúp sắp xếp và quản lý dữ liệu email hiệu quả hơn trong các tệp PST.
-**Câu hỏi 5: Làm thế nào để xử lý các tệp PST lớn một cách hiệu quả?**
+
+**Câu hỏi 5: Làm thế nào để xử lý các tệp PST lớn một cách hiệu quả?**  
 A: Xử lý chúng thành từng đợt nhỏ hơn và đảm bảo quản lý tài nguyên phù hợp để tối ưu hóa hiệu suất.
 
 ## Tài nguyên
@@ -177,11 +177,3 @@ A: Xử lý chúng thành từng đợt nhỏ hơn và đảm bảo quản lý t
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách tận dụng thư viện Aspose.Email, bạn có thể quản lý hiệu quả các tệp PST của mình trong Java. Hãy bắt đầu thử nghiệm và tích hợp các tính năng mạnh mẽ này vào ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

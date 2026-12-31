@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm thành viên vào danh sách phân phối Exchange hiệu quả bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -68,11 +63,4 @@ Khởi tạo máy khách của bạn trước khi thêm thành viên:
 ```csharp
 IEWSClient client = EWSClient.GetEWSClient(
     "https://triển vọng.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

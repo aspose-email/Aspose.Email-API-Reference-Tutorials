@@ -74,11 +74,6 @@ url: /id/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kirim Email HTML Java dengan Lampiran Menggunakan Aspose.Email
 
 ## Pendahuluan
@@ -255,8 +250,6 @@ J: Bungkus kode Anda dalam blok try‑catch, log jejak stack exception, dan akti
 **T: Praktik keamanan apa yang harus saya ikuti?**  
 J: Validasi semua alamat email, sanitasi jalur file, dan jangan pernah menyisipkan data yang diberikan pengguna langsung ke dalam isi email tanpa escaping.
 
-## FAQ (Tambahan)
-
 **T: Bisakah saya menggunakan pendekatan ini tanpa server SMTP?**  
 J: Ya—Aspose.Email memungkinkan Anda membuat dan menyimpan pesan (misalnya MSG, EML) tanpa mengirimnya melalui SMTP.
 
@@ -289,12 +282,3 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **mengirim email 
 - [Cara Mengirim Email Menggunakan Aspose.Email di Java: Panduan Komprehensif untuk Operasi Klien SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Menguasai Aspose.Email Java: Menetapkan Header Email Kustom dan Mengirim Email Menggunakan SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Cara Mengekstrak Lampiran Email dari Pesan Email Menggunakan Aspose.Email untuk Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

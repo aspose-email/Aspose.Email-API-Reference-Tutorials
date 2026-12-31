@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carregue arquivos PST do Outlook com eficiência com Aspose.Email para .NET
 
 ## Introdução
@@ -179,20 +174,20 @@ Pronto para integrar o carregamento de arquivos PST ao seu projeto? Experimente 
 
 ## Seção de perguntas frequentes
 
-1. **E se eu encontrar uma "FileNotFoundException"?**
-   - Certifique-se de que o caminho para o seu arquivo PST esteja correto e acessível.
+**E se eu encontrar uma "FileNotFoundException"?**  
+Certifique-se de que o caminho para o seu arquivo PST esteja correto e acessível.
 
-2. **Posso carregar vários arquivos PST simultaneamente?**
-   - Sim, criando separadamente `PersonalStorage` instâncias para cada arquivo.
+**Posso carregar vários arquivos PST simultaneamente?**  
+Sim, criando separadamente `PersonalStorage` instâncias para cada arquivo.
 
-3. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - Verifique a documentação oficial para obter detalhes de compatibilidade com versões específicas do .NET.
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Verifique a documentação oficial para obter detalhes de compatibilidade com versões específicas do .NET.
 
-4. **Como posso lidar com arquivos PST grandes sem ficar sem memória?**
-   - Considere processar e-mails em lotes menores e usar métodos assíncronos.
+**Como posso lidar com arquivos PST grandes sem ficar sem memória?**  
+Considere processar e-mails em lotes menores e usar métodos assíncronos.
 
-5. **Quais são alguns erros comuns ao carregar arquivos PST e como eles podem ser resolvidos?**
-   - Problemas comuns incluem caminhos de arquivo ou permissões incorretos; certifique-se de que os caminhos estejam corretos e acessíveis.
+**Quais são alguns erros comuns ao carregar arquivos PST e como eles podem ser resolvidos?**  
+Problemas comuns incluem caminhos de arquivo ou permissões incorretos; certifique-se de que os caminhos estejam corretos e acessíveis.
 
 ## Recursos
 
@@ -202,11 +197,3 @@ Pronto para integrar o carregamento de arquivos PST ao seu projeto? Experimente 
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

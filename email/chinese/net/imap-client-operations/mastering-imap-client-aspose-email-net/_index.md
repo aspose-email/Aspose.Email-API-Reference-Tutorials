@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 中的 IMAP 客户端操作：综合指南
 
 在当今的数字环境中，以编程方式管理电子邮件可以显著简化业务流程并提高生产力。无论您是想要自动化电子邮件任务的开发人员，还是寻求高效服务器通信解决方案的 IT 专业人员，掌握 Aspose.Email for .NET 等库都至关重要。本教程将指导您使用 Aspose.Email for .NET 设置和配置 IMAP 客户端，以实现与电子邮件服务器的无缝交互。
@@ -185,11 +180,3 @@ public static void SaveMessagesToLocal(ImapClient client, ImapMessageInfoCollect
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
 - [下载 Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

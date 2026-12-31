@@ -70,10 +70,6 @@ url: /zh-hant/java/email-parsing-analysis/java-email-extraction-nsf-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email for Java 提取 NSF 檔案
 
 ## 簡介
@@ -257,9 +253,9 @@ A: 將 `.lic` 檔案放入 classpath，並如前所示呼叫 `License.setLicense
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-06-13  
+**測試環境：** Aspose.Email 25.4 for Java  
+**作者：** Aspose  
 
 ## 資源
 - [Documentation](https://reference.aspose.com/email/java/)
@@ -268,17 +264,8 @@ A: 將 `.lic` 檔案放入 classpath，並如前所示呼叫 `License.setLicense
 - [Free Trial and Temporary License](https://releases.aspose.com/email/java/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
-
-
 ## 相關教學
 
 - [How to Extract Outlook PST Messages Using Aspose.Email for Java: A Complete Guide](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [How to Extract Emails from Zimbra TGZ Archives Using Aspose.Email for Java: A Comprehensive Guide](/email/java/email-parsing-analysis/extract-emails-zimbra-tgz-aspose-email-java/)
 - [Extract Email Attachments Java - Using Aspose.Email for PST Files – A Step‑by‑Step Guide](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ru/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подключить Exchange и вывести список публичных папок в Java
 
 ## Введение
@@ -268,7 +264,7 @@ void listMessagesFromSubFolders(IEWSClient client, ExchangeFolderInfo folder) {
 
 ---
 
-**Last Updated:** 2026-10-02  
+**Последнее обновление:** 2026-10-02  
 **Тестировано с:** Aspose.Email for Java 25.4  
 **Автор:** Aspose
 
@@ -277,11 +273,3 @@ void listMessagesFromSubFolders(IEWSClient client, ExchangeFolderInfo folder) {
 - [Как подключить к серверу Exchange с помощью Aspose.Email в Java: пошаговое руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Как подключить и вывести список папок сервера Exchange с помощью Aspose.Email для Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Управление папками сервера Exchange с помощью Aspose.Email для Java: полное руководство](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

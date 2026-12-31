@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して Exchange Web Service (EWS) クライアントを効率的にセットアップする方法を学びます。メールワークフローを自動化し、カレンダーをシームレスに管理します。"
-"title": "Master Aspose.Email for .NET&#58; Exchange Server 統合のための EWS クライアントのセットアップ"
+"title": "Master Aspose.Email for .NET: Exchange Server 統合のための EWS クライアントのセットアップ"
 "url": "/ja/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET をマスターする: Exchange Server 統合のための EWS クライアントのセットアップ
 
 ## 導入
@@ -186,16 +181,20 @@ Aspose.Email for .NET を使用した Exchange Web サービスクライアン�
 
 ## FAQセクション
 
-1. **ライセンスなしで Aspose.Email for .NET を使用できますか?** 
-   はい、無料トライアルから始めることができますが、30 日後には制限が発生します。
-2. **Aspose.Email をインストールする主な方法は何ですか?**
-   プロジェクトに追加するには、.NET CLI またはパッケージ マネージャー コンソールを使用します。
-3. **EWS クライアントのタイムゾーンを設定するにはどうすればよいですか?**
-   有効な `TimezoneId` 文字列を `client.TimezoneId` 財産。
-4. **接続に失敗した場合はどうすればいいですか?**
-   ネットワーク資格情報、サーバー URL、およびインターネット接続を確認します。
-5. **Aspose.Email を使用する際にパフォーマンスを最適化するにはどうすればよいですか?**
-   バッチ操作、リソースの効率的な管理、クエリの効果的なフィルタリングを行います。
+**ライセンスなしで Aspose.Email for .NET を使用できますか?**  
+はい、無料トライアルから始めることができますが、30 日後には制限が発生します。
+
+**Aspose.Email をインストールする主な方法は何ですか?**  
+プロジェクトに追加するには、.NET CLI またはパッケージ マネージャー コンソールを使用します。
+
+**EWS クライアントのタイムゾーンを設定するにはどうすればよいですか?**  
+有効な `TimezoneId` 文字列を `client.TimezoneId` 財産。
+
+**接続に失敗した場合はどうすればいいですか?**  
+ネットワーク資格情報、サーバー URL、およびインターネット接続を確認します。
+
+**Aspose.Email を使用する際にパフォーマンスを最適化するにはどうすればよいですか?**  
+バッチ操作、リソースの効率的な管理、クエリの効果的なフィルタリングを行います。
 
 ## リソース
 
@@ -205,11 +204,3 @@ Aspose.Email for .NET を使用した Exchange Web サービスクライアン�
 - [無料トライアルダウンロード](https://releases.aspose.com/email/net/)
 - [一時ライセンスの取得](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

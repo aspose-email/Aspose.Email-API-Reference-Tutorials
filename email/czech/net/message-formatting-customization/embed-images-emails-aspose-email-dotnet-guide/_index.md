@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vkládat obrázky do e-mailů pomocí Aspose.Email pro .NET: Komplexní podrobný návod
 
 E-mailový marketing je nezbytnou součástí moderní obchodní komunikace a vizuální atraktivita e-mailů může výrazně zvýšit míru zapojení. Jedním ze způsobů, jak toho dosáhnout, je vkládání obrázků přímo do obsahu e-mailu. Tento tutoriál vás provede procesem vkládání obrázků do e-mailů pomocí Aspose.Email pro .NET.
@@ -193,11 +188,3 @@ Někteří klienti blokují obrázky ve výchozím nastavení. Ujistěte se, že
 - **Bezplatná zkušební verze:** [Získejte bezplatnou zkušební verzi](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

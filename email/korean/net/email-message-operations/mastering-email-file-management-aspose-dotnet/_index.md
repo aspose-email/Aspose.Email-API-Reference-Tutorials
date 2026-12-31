@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일 파일을 효율적으로 관리하고, 첨부 파일과 인라인 이미지를 추출하는 방법을 알아보세요. 지금 바로 개발 워크플로우를 향상시키세요!"
-"title": "Aspose.Email을 활용한 .NET 기반 이메일 파일 관리 마스터하기&#58; 첨부 파일 및 인라인 이미지 추출 가이드"
+"title": "Aspose.Email을 활용한 .NET 기반 이메일 파일 관리 마스터하기: 첨부 파일 및 인라인 이미지 추출 가이드"
 "url": "/ko/net/email-message-operations/mastering-email-file-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 이메일 파일 관리 마스터하기
 
 ## 소개
@@ -177,16 +172,20 @@ foreach (LinkedResource lr in mailMsg.LinkedResources)
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET은 어떤 형식을 처리할 수 있나요?**
-   - EML, MSG, MHTML 등 다양한 이메일 형식을 지원합니다.
-2. **암호화된 이메일에서 첨부 파일을 추출할 수 있나요?**
-   - 네, 하지만 Aspose.Email로 이메일을 처리하기 전에 먼저 이메일을 해독해야 합니다.
-3. **첨부 파일을 저장하기 전에 이메일을 수정할 수 있나요?**
-   - 물론입니다! `MailMessage` 필요에 따라 이메일을 편집하거나 업데이트하는 데 반대합니다.
-4. **대용량 이메일 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 파일을 청크로 처리하고 사용 후 스트림을 삭제하는 것과 같은 메모리 관리 기술을 사용합니다.
-5. **Aspose.Email을 사용하여 이메일을 보낼 수 있나요?**
-   - 네, 이메일을 프로그래밍 방식으로 보내기 위한 SMTP를 포함한 다양한 프로토콜을 지원합니다.
+**Aspose.Email for .NET은 어떤 형식을 처리할 수 있나요?**  
+EML, MSG, MHTML 등 다양한 이메일 형식을 지원합니다.
+
+**암호화된 이메일에서 첨부 파일을 추출할 수 있나요?**  
+네, 하지만 Aspose.Email로 이메일을 처리하기 전에 먼저 이메일을 해독해야 합니다.
+
+**첨부 파일을 저장하기 전에 이메일을 수정할 수 있나요?**  
+물론입니다! `MailMessage` 필요에 따라 이메일을 편집하거나 업데이트하는 데 반대합니다.
+
+**대용량 이메일 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+파일을 청크로 처리하고 사용 후 스트림을 삭제하는 것과 같은 메모리 관리 기술을 사용합니다.
+
+**Aspose.Email을 사용하여 이메일을 보낼 수 있나요?**  
+네, 이메일을 프로그래밍 방식으로 보내기 위한 SMTP를 포함한 다양한 프로토콜을 지원합니다.
 
 ## 자원
 
@@ -196,11 +195,3 @@ foreach (LinkedResource lr in mailMsg.LinkedResources)
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

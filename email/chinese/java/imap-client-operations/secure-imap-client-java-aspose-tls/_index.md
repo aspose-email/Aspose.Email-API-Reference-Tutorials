@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中配置安全 IMAP 客户端
 
 ## 介绍
@@ -138,20 +133,20 @@ imapClient.setUseMultiConnection(MultiConnectionMode.Enable);
 
 ## 常见问题解答部分
 
-1. **如何验证我的服务器是否支持 TLS？**
-   - 请向您的电子邮件提供商或服务器文档查询支持的协议和端口。
+**如何验证我的服务器是否支持 TLS？**  
+请向您的电子邮件提供商或服务器文档查询支持的协议和端口。
 
-2. **如果遇到身份验证错误该怎么办？**
-   - 确保凭据正确且与其他 IMAP 客户端（如 Thunderbird 或 Outlook）使用的凭据相匹配。
+**如果遇到身份验证错误该怎么办？**  
+确保凭据正确且与其他 IMAP 客户端（如 Thunderbird 或 Outlook）使用的凭据相匹配。
 
-3. **我可以进一步自定义安全选项吗？**
-   - 是的，探索 `SecurityOptions` 根据特定的服务器要求微调您的连接设置。
+**我可以进一步自定义安全选项吗？**  
+是的，探索 `SecurityOptions` 根据特定的服务器要求微调您的连接设置。
 
-4. **为什么多连接模式对性能很重要？**
-   - 它允许同时获取多封电子邮件，减少等待时间并提高处理大量电子邮件数据的应用程序的吞吐量。
+**为什么多连接模式对性能很重要？**  
+它允许同时获取多封电子邮件，减少等待时间并提高处理大量电子邮件数据的应用程序的吞吐量。
 
-5. **如果我需要不同版本的 Aspose.Email 怎么办？**
-   - 访问 [Aspose 下载](https://releases.aspose.com/email/java/) 页面来查找其他版本或检查其更新 [购买页面](https://purchase。aspose.com/buy).
+**如果我需要不同版本的 Aspose.Email 怎么办？**  
+访问 [Aspose 下载](https://releases.aspose.com/email/java/) 页面来查找其他版本或检查其更新 [购买页面](https://purchase。aspose.com/buy).
 
 ## 资源
 
@@ -161,11 +156,3 @@ imapClient.setUseMultiConnection(MultiConnectionMode.Enable);
 - **免费试用**： [Aspose 免费试用](https://releases.aspose.com/email/java/)
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

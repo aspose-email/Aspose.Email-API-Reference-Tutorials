@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter à EWS et définir des propriétés de messagerie personnalisées avec Aspose.Email pour Java
 
 ## Introduction
@@ -172,25 +167,21 @@ Vous devriez maintenant maîtriser la connexion à EWS et la gestion des propri�
 
 ## Section FAQ
 
-1. **Puis-je utiliser une version d'essai d'Aspose.Email pour Java ?**
-   - Oui, vous pouvez accéder à toutes les fonctionnalités en utilisant un essai gratuit disponible sur le site Web d'Aspose.
-2. **Quels sont les principaux avantages des propriétés de courrier électronique personnalisées ?**
-   - Ils vous permettent de joindre des métadonnées supplémentaires pour une meilleure gestion et intégration des données.
-3. **Est-il possible d'envoyer des e-mails de manière asynchrone avec Aspose.Email ?**
-   - Bien que la prise en charge asynchrone directe puisse nécessiter une gestion supplémentaire, vous pouvez gérer le traitement des messages dans des threads non bloquants.
-4. **Comment résoudre les problèmes de connexion avec EWS ?**
-   - Vérifiez l’URL de votre serveur, vos informations d’identification et assurez la connectivité réseau.
-5. **Que dois-je prendre en compte pour optimiser les performances ?**
-   - Tenez compte de la réutilisation des connexions, de la gestion efficace de la mémoire et des techniques de traitement asynchrone.
+**Puis-je utiliser une version d'essai d'Aspose.Email pour Java ?**  
+Oui, vous pouvez accéder à toutes les fonctionnalités en utilisant un essai gratuit disponible sur le site Web d'Aspose.
+
+**Quels sont les principaux avantages des propriétés de courrier électronique personnalisées ?**  
+Ils vous permettent de joindre des métadonnées supplémentaires pour une meilleure gestion et intégration des données.
+
+**Est-il possible d'envoyer des e-mails de manière asynchrone avec Aspose.Email ?**  
+Bien que la prise en charge asynchrone directe puisse nécessiter une gestion supplémentaire, vous pouvez gérer le traitement des messages dans des threads non bloquants.
+
+**Comment résoudre les problèmes de connexion avec EWS ?**  
+Vérifiez l’URL de votre serveur, vos informations d’identification et assurez la connectivité réseau.
+
+**Que dois-je prendre en compte pour optimiser les performances ?**  
+Tenez compte de la réutilisation des connexions, de la gestion efficace de la mémoire et des techniques de traitement asynchrone.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)
 - [Télécharger Aspose.Email pour Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

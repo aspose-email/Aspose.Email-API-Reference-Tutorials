@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando conexões do Exchange Server e gerenciamento de pastas com Aspose.Email .NET
 
 ## Introdução
@@ -190,20 +185,20 @@ Pronto para dar o próximo passo? Experimente implementar esta solução no seu 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca que facilita o gerenciamento de e-mail por meio de vários protocolos, como o EWS.
-   
-2. **Como obtenho uma licença para o Aspose.Email?**
-   - Você pode começar com um teste gratuito, solicitar uma licença temporária ou comprar uma licença completa.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca que facilita o gerenciamento de e-mail por meio de vários protocolos, como o EWS.
 
-3. **Posso usar o Aspose.Email sem um servidor Exchange?**
-   - Sim, ele suporta vários protocolos e serviços de e-mail além dos servidores Exchange.
+**Como obtenho uma licença para o Aspose.Email?**  
+Você pode começar com um teste gratuito, solicitar uma licença temporária ou comprar uma licença completa.
 
-4. **Quais são os benefícios de usar o EWS com o Aspose.Email?**
-   - Ele fornece acesso detalhado aos dados da caixa de correio do Exchange, permitindo recursos avançados de gerenciamento.
+**Posso usar o Aspose.Email sem um servidor Exchange?**  
+Sim, ele suporta vários protocolos e serviços de e-mail além dos servidores Exchange.
 
-5. **Como soluciono problemas de conectividade com meu servidor Exchange?**
-   - Verifique suas credenciais de rede, confira a disponibilidade do servidor e certifique-se de que está usando o URI correto para sua configuração.
+**Quais são os benefícios de usar o EWS com o Aspose.Email?**  
+Ele fornece acesso detalhado aos dados da caixa de correio do Exchange, permitindo recursos avançados de gerenciamento.
+
+**Como soluciono problemas de conectividade com meu servidor Exchange?**  
+Verifique suas credenciais de rede, confira a disponibilidade do servidor e certifique-se de que está usando o URI correto para sua configuração.
 
 ## Recursos
 
@@ -211,11 +206,3 @@ Pronto para dar o próximo passo? Experimente implementar esta solução no seu 
 - **Download**: [Comunicados de e-mail do Aspose](https://releases.aspose.com/email/net/)
 - **Comprar**: [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Teste grátis do Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

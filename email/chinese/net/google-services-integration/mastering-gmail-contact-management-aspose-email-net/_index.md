@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "使用 Aspose.Email for .NET 掌握 Gmail 联系人管理。了解如何自动化 OAuth 身份验证并高效管理联系人。"
-"title": "使用 Aspose.Email for .NET&#58; OAuth 身份验证和 IGmailClient 集成进行 Gmail 联系人管理"
+"title": "使用 Aspose.Email for .NET: OAuth 身份验证和 IGmailClient 集成进行 Gmail 联系人管理"
 "url": "/zh/net/google-services-integration/mastering-gmail-contact-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 进行 Gmail 联系人管理：OAuth 身份验证和 IGmailClient 集成
 
 ## 介绍
@@ -171,16 +166,20 @@ OAuth 身份验证对于安全访问 Gmail 联系人至关重要。设置方法�
 
 ## 常见问题解答部分
 
-1. **我该如何处理令牌过期？**
-   - 根据需要使用刷新令牌获取新的访问令牌。
-2. **我可以创建具有自定义字段的联系人吗？**
-   - 是的，Aspose.Email 支持多种联系人属性。
-3. **如果我的 API 调用间歇性失败怎么办？**
-   - 实现重试逻辑，并确保网络稳定性后再执行请求。
-4. **是否支持多语言环境？**
-   - Aspose.Email 的设计使其能够跨不同的开发平台。
-5. **我如何确保客户端凭证的安全？**
-   - 使用环境变量或安全保险库系统安全地存储它们。
+**我该如何处理令牌过期？**  
+根据需要使用刷新令牌获取新的访问令牌。
+
+**我可以创建具有自定义字段的联系人吗？**  
+是的，Aspose.Email 支持多种联系人属性。
+
+**如果我的 API 调用间歇性失败怎么办？**  
+实现重试逻辑，并确保网络稳定性后再执行请求。
+
+**是否支持多语言环境？**  
+Aspose.Email 的设计使其能够跨不同的开发平台。
+
+**我如何确保客户端凭证的安全？**  
+使用环境变量或安全保险库系统安全地存储它们。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ OAuth 身份验证对于安全访问 Gmail 联系人至关重要。设置方法�
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

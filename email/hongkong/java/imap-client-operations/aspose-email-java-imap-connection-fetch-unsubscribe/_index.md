@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 連線到 IMAP 伺服器：綜合指南
 
 ## 介紹
@@ -143,16 +138,21 @@ for (ImapMessageInfo imapMessageInfo : messageInfoCol) {
 透過在實際場景中應用此解決方案或探索 Aspose.Email for Java 提供的更多進階功能來採取下一步！
 
 ## 常見問題部分
-1. **如何使用 Aspose.Email 連接到 IMAP 伺服器？**
-   - 設定你的 `ImapClient` 包括主機、連接埠、使用者名稱和密碼。
-2. **Aspose.Email 中有哪些安全選項？**
-   - 使用 TLS 加密協定和 SSL 隱式安全性實現安全連線。
-3. **我可以使用此設定從多個資料夾中取得電子郵件嗎？**
-   - 是的，使用類似方法 `selectFolder` 在獲取訊息之前在資料夾之間切換。
-4. **如何有效率地處理大量電子郵件？**
-   - 分批取得並透過處理後處置資源來管理記憶體使用情況。
-5. **在哪裡可以找到有關 Aspose.Email for Java 的更多資訊？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 以獲得詳細的指南和範例。
+
+**如何使用 Aspose.Email 連接到 IMAP 伺服器？**  
+設定你的 `ImapClient` 包括主機、連接埠、使用者名稱和密碼。
+
+**Aspose.Email 中有哪些安全選項？**  
+使用 TLS 加密協定和 SSL 隱式安全性實現安全連線。
+
+**我可以使用此設定從多個資料夾中取得電子郵件嗎？**  
+是的，使用類似方法 `selectFolder` 在獲取訊息之前在資料夾之間切換。
+
+**如何有效率地處理大量電子郵件？**  
+分批取得並透過處理後處置資源來管理記憶體使用情況。
+
+**在哪裡可以找到有關 Aspose.Email for Java 的更多資訊？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 以獲得詳細的指南和範例。
 
 ## 資源
 - **文件**： [Aspose 電子郵件文檔](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ for (ImapMessageInfo imapMessageInfo : messageInfoCol) {
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email for Java 將您的電子郵件自動化技能提升到一個新的水平，如果您有任何問題，請隨時與我們聯繫！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

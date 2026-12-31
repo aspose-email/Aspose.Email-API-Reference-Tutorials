@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -61,11 +53,6 @@ url: /ru/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как переместить папки PST и сообщения с помощью Aspose.Email Java
 
 Эффективное управление электронной почтой имеет решающее значение, когда необходимо реорганизовать большие файлы Outlook PST. В этом руководстве вы узнаете, **как переместить PST** папки и сообщения программно с помощью Aspose.Email для Java, что позволяет автоматизировать очистку, миграцию и архивирование без запуска Outlook. Для полной информации об API см. [Справочник Aspose Email Java](https://reference.aspose.com/email/java/).
@@ -129,7 +116,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### Шаг 1: Загрузка PST‑файла
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### Шаг 2: Доступ к предопределённым папкам
 - **Папка «Входящие»**:  
@@ -137,7 +124,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
     ```  
 - **Папка «Удалённые элементы»**:  
-  ```java
+```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
 FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
 ```  
@@ -197,21 +184,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Шаг 2: Переместить все подпапки
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Перемещение всего содержимого подпапки в другую папку PST
 `moveAllContents` (пользовательский цикл с использованием `moveItem`) может переместить каждое сообщение внутри подпапки.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Шаг 1: Доступ к исходной и целевой папкам
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Шаг 2: Получить конкретную подпапку из «Входящих»
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Шаг 3: Переместить всё содержимое подпапки
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Практические применения
 Перемещение папок PST и сообщений полезно для:
@@ -265,17 +246,8 @@ CODE_BLOCK_PLACEHOLDER_19_END
 **Тестировано с:** Aspose.Email for Java 25.4 (JDK 16)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Массовое обновление сообщений PST с Aspose.Email для Java: Полное руководство](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [Как извлечь сообщения Outlook PST с помощью Aspose.Email для Java: Полное руководство](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Перенос сообщений между PST‑файлами с Aspose.Email для Java: Полное руководство](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

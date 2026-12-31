@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a extraer eficientemente propiedades MAPI con nombre de correos electrónicos y archivos adjuntos con Aspose.Email para Java. Esta guía paso a paso abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Leer propiedades MAPI con nombre en Java con Aspose.Email&#58; una guía completa"
+"title": "Leer propiedades MAPI con nombre en Java con Aspose.Email: una guía completa"
 "url": "/es/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo leer propiedades MAPI con nombre usando Aspose.Email en Java
 
 ## Introducción
@@ -195,17 +190,11 @@ En este tutorial, aprendió a leer propiedades MAPI con nombre desde ambos `Mapi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo gestionar correos electrónicos grandes de manera eficiente con Aspose.Email?**
-   - Utilice API de transmisión para procesar archivos adjuntos sin cargar archivos completos en la memoria.
-2. **¿Puedo leer propiedades de varios archivos adjuntos simultáneamente?**
-   - Sí, itere sobre la colección de archivos adjuntos y aplique una lógica de extracción de propiedades similar para cada elemento.
-3. **¿Qué pasa si mi aplicación necesita manejar correos electrónicos en formatos distintos de MSG o EML?**
-   - Aspose.Email admite varios formatos de correo electrónico; consulte [Documentación de Aspose](https://docs.aspose.com/email/java/) Para más detalles.
+**¿Cómo puedo gestionar correos electrónicos grandes de manera eficiente con Aspose.Email?**  
+Utilice API de transmisión para procesar archivos adjuntos sin cargar archivos completos en la memoria.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**¿Puedo leer propiedades de varios archivos adjuntos simultáneamente?**  
+Sí, itere sobre la colección de archivos adjuntos y aplique una lógica de extracción de propiedades similar para cada elemento.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**¿Qué pasa si mi aplicación necesita manejar correos electrónicos en formatos distintos de MSG o EML?**  
+Aspose.Email admite varios formatos de correo electrónico; consulte [Documentación de Aspose](https://docs.aspose.com/email/java/) Para más detalles.

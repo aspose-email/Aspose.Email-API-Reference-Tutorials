@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно настроить клиент Exchange Web Service (EWS) с помощью Aspose.Email для .NET. Автоматизируйте рабочие процессы электронной почты и легко управляйте календарями."
-"title": "Мастер Aspose.Email для .NET&#58; Настройка клиента EWS для интеграции с Exchange Server"
+"title": "Мастер Aspose.Email для .NET: Настройка клиента EWS для интеграции с Exchange Server"
 "url": "/ru/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email для .NET: настройка клиента EWS для интеграции с Exchange Server
 
 ## Введение
@@ -205,11 +200,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://ваш_сервер_обме
 - [Бесплатная пробная загрузка](https://releases.aspose.com/email/net/)
 - [Приобретение временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

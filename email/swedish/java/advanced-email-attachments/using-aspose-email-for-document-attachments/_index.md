@@ -50,12 +50,6 @@ url: /sv/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skickar e‑post Java med bilagor med Aspose.Email
 
 I den här handledningen kommer du att lära dig **hur man skickar e‑post java** med en eller flera dokumentbilagor genom att använda det kraftfulla Aspose.Email för Java‑biblioteket. Oavsett om du bygger ett automatiserat meddelandesystem, ett massutskickverktyg eller en rapporteringstjänst, är hantering av bilagor ett vanligt krav, och Aspose.Email gör det enkelt och pålitligt.
@@ -189,11 +183,3 @@ public class ExtractAttachments {
 - [Hur man skickar e‑post med bilagor med Aspose.Email för Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Extrahera bilagor från e‑post med Aspose.Email för Java](/email/java/advanced-email-attachments/)
 - [Behärska e‑posthantering i Java med Aspose.Email: Skapa och spara e‑postmeddelanden enkelt](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

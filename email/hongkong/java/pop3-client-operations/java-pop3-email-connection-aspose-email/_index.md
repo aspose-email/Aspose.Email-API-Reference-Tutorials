@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 實現 Java POP3 電子郵件連接
 
 **介紹**
@@ -143,20 +138,20 @@ public class RetrieveEmailHeaders {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for Java？**
-   - 它是一個提供全面電子郵件處理功能的函式庫，包括 POP3 支援。
+**什麼是 Aspose.Email for Java？**  
+它是一個提供全面電子郵件處理功能的函式庫，包括 POP3 支援。
 
-2. **連接到 POP3 伺服器時如何處理錯誤？**
-   - 使用 try-catch 區塊實作錯誤處理並檢查與網路問題或驗證失敗相關的特定異常。
+**連接到 POP3 伺服器時如何處理錯誤？**  
+使用 try-catch 區塊實作錯誤處理並檢查與網路問題或驗證失敗相關的特定異常。
 
-3. **Aspose.Email 也可以與 IMAP 伺服器一起使用嗎？**
-   - 是的，Aspose.Email 支援多種協議，包括 IMAP、SMTP 和 Exchange Web Services (EWS)。
+**Aspose.Email 也可以與 IMAP 伺服器一起使用嗎？**  
+是的，Aspose.Email 支援多種協議，包括 IMAP、SMTP 和 Exchange Web Services (EWS)。
 
-4. **Aspose.Email 有哪些授權選項？**
-   - 選項包括免費試用、用於延長測試的臨時許可證以及用於生產用途的完整購買許可證。
+**Aspose.Email 有哪些授權選項？**  
+選項包括免費試用、用於延長測試的臨時許可證以及用於生產用途的完整購買許可證。
 
-5. **如何使用 Aspose.Email 優化電子郵件檢索效能？**
-   - 使用連線池、限制訊息提取大小並有效管理資源以提高效能。
+**如何使用 Aspose.Email 優化電子郵件檢索效能？**  
+使用連線池、限制訊息提取大小並有效管理資源以提高效能。
 
 ## 資源
 
@@ -166,11 +161,3 @@ public class RetrieveEmailHeaders {
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

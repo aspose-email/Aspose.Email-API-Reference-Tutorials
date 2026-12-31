@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit k Exchange Serveru pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -184,11 +179,3 @@ Zkuste toto propojení implementovat ve svém projektu ještě dnes a uvidíte, 
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Tento tutoriál je navržen tak, aby vám pomohl efektivně začít, ale vždy se podívejte do oficiální dokumentace, kde najdete podrobnější pokyny a aktualizace. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

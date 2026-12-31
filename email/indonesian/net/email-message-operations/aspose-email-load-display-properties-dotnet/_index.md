@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menampilkan Properti Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -157,11 +152,3 @@ A5: Tentu saja! Aspose.Email dapat menangani operasi batch secara efisien, sehin
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Jangan ragu untuk menjelajahi sumber daya ini saat Anda melanjutkan perjalanan Anda dengan Aspose.Email untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

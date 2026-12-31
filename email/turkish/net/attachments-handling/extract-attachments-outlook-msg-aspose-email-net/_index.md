@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook MSG Dosyalarından Ekler Nasıl Çıkarılır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -146,11 +141,3 @@ A: Şuna bir bakın [Aspose belgeleri](https://reference.aspose.com/email/net/) 
 - **Destek Forumu**: [Aspose E-posta Topluluğu](https://forum.aspose.com/c/email/10)
 
 Bir sonraki adımı atın ve bugün öğrendiklerinizi uygulayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Gelişmiş İşleme Seçenekleriyle E-postaları MHTML Olarak Nasıl Kaydedebilirsiniz
 
 ## giriiş
@@ -144,20 +139,20 @@ Aspose.Email for .NET'i kullanarak e-posta mesajlarını MHT dosyaları olarak y
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında e-postaları, takvim öğelerini ve Outlook veri dosyalarını yönetmek için kapsamlı bir kütüphane.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında e-postaları, takvim öğelerini ve Outlook veri dosyalarını yönetmek için kapsamlı bir kütüphane.
 
-2. **Aspose.Email kullanarak bir e-postayı PDF olarak nasıl kaydederim?**
-   - Kullanın `SaveOptions.SaveFormat.Pdf` seçeneği ile `MailMessage.Save()` yöntem.
+**Aspose.Email kullanarak bir e-postayı PDF olarak nasıl kaydederim?**  
+Kullanın `SaveOptions.SaveFormat.Pdf` seçeneği ile `MailMessage.Save()` yöntem.
 
-3. **E-postanın hangi bölümlerinin kaydedileceğini özelleştirebilir miyim?**
-   - Evet, ayrıntılı yapılandırma yoluyla `MhtSaveOptions`.
+**E-postanın hangi bölümlerinin kaydedileceğini özelleştirebilir miyim?**  
+Evet, ayrıntılı yapılandırma yoluyla `MhtSaveOptions`.
 
-4. **Aspose.Email ile hangi tür e-postalar yüklenebilir?**
-   - Aşağıdakiler de dahil olmak üzere çeşitli formatları destekler: `.msg`, `.eml`ve daha fazlası.
+**Aspose.Email ile hangi tür e-postalar yüklenebilir?**  
+Aşağıdakiler de dahil olmak üzere çeşitli formatları destekler: `.msg`, `.eml`ve daha fazlası.
 
-5. **Kaydedebileceğim e-postaların boyutunda bir sınır var mı?**
-   - Performans sistem kaynaklarına bağlı olarak değişebilir, ancak genellikle daha büyük e-postalar desteklenir.
+**Kaydedebileceğim e-postaların boyutunda bir sınır var mı?**  
+Performans sistem kaynaklarına bağlı olarak değişebilir, ancak genellikle daha büyük e-postalar desteklenir.
 
 ## Kaynaklar
 
@@ -167,11 +162,3 @@ Aspose.Email for .NET'i kullanarak e-posta mesajlarını MHT dosyaları olarak y
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

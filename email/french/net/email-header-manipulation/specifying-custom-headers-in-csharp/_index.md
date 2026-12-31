@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécification des en-têtes personnalisés en C#
-
-
 
 ## Introduction
 
@@ -105,11 +97,3 @@ Absolument, Aspose.Email pour .NET répond à un large éventail de besoins de m
 Dans le monde dynamique de la communication par e-mail, les en-têtes personnalisés peuvent changer la donne, permettant des interactions personnalisées et efficaces. Avec Aspose.Email pour .NET, la spécification d'en-têtes personnalisés en C# devient plus simple et plus efficace. En suivant les étapes décrites dans ce guide, vous pourrez exploiter la puissance des en-têtes personnalisés pour améliorer la catégorisation, la personnalisation et l'engagement dans vos communications par e-mail.
 
 Si vous êtes prêt à donner une nouvelle dimension à vos communications par e-mail, découvrez l'univers des en-têtes personnalisés avec Aspose.Email pour .NET. En maîtrisant cette technique, vous pourrez envoyer des e-mails qui intéressent vos destinataires et leur offrir une expérience fluide et engageante.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

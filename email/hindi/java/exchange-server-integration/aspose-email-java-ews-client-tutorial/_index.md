@@ -66,11 +66,6 @@ url: /hi/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EWS क्लाइंट जावा बनाएं – Aspose.Email के साथ ईमेल स्वचालित करें
 
 ## परिचय
@@ -276,15 +271,8 @@ A: हाँ। लाइब्रेरी **200,000+ संदेशों** �
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Exchange सर्वर के लिए Aspose.Email Java को प्रारंभ करें: मेलबॉक्स जानकारी प्राप्त करें](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Aspose.Email for Java का उपयोग करके Exchange संदेशों को कुशलतापूर्वक कनेक्ट और सूचीबद्ध करें: एक व्यापक गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java के साथ EWS का उपयोग करके Exchange सर्वर से कनेक्ट कैसे करें: एक व्यापक गाइड](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

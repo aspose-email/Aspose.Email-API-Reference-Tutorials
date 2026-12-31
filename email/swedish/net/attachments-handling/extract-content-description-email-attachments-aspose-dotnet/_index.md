@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar "Content-Description" från e-postbilagor med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -113,16 +108,21 @@ Den här handledningen guidade dig genom hur du extraherar rubriken 'Content-Des
 **Nästa steg**Utforska ytterligare funktioner i Aspose.Email eller andra funktioner som hantering av inbäddade bilder i e-postmeddelanden.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email?**
-   - Ett omfattande bibliotek för e-posthantering i .NET-applikationer.
-2. **Hur hanterar jag bilagor utan 'Content-Description'?**
-   - Implementera reservmekanismer, såsom loggning eller manuella granskningsflaggor.
-3. **Kan jag extrahera andra rubriker med Aspose.Email?**
-   - Ja, få åtkomst till olika rubriker genom att ange deras namn i `Headers` samling.
-4. **Vad ska jag göra om en bilaga saknas?**
-   - Inkludera felhantering för att hantera e-postmeddelanden utan bilagor på ett smidigt sätt.
-5. **Är Aspose.Email lämplig för storskaliga applikationer?**
-   - Absolut, men tänk på prestandaoptimeringar och bästa praxis för resurshantering.
+
+**Vad är Aspose.Email?**  
+Ett omfattande bibliotek för e-posthantering i .NET-applikationer.
+
+**Hur hanterar jag bilagor utan 'Content-Description'?**  
+Implementera reservmekanismer, såsom loggning eller manuella granskningsflaggor.
+
+**Kan jag extrahera andra rubriker med Aspose.Email?**  
+Ja, få åtkomst till olika rubriker genom att ange deras namn i `Headers` samling.
+
+**Vad ska jag göra om en bilaga saknas?**  
+Inkludera felhantering för att hantera e-postmeddelanden utan bilagor på ett smidigt sätt.
+
+**Är Aspose.Email lämplig för storskaliga applikationer?**  
+Absolut, men tänk på prestandaoptimeringar och bästa praxis för resurshantering.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email .NET-referens](https://reference.aspose.com/email/net/)
@@ -131,11 +131,3 @@ Den här handledningen guidade dig genom hur du extraherar rubriken 'Content-Des
 - **Gratis provperiod**: [Testa Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

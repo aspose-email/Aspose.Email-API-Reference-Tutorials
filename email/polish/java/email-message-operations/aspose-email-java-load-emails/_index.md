@@ -47,11 +47,6 @@ url: /pl/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnianie nagłówków e‑maili przy ładowaniu EML za pomocą Aspose.Email dla Javy
 
 ## Wprowadzenie
@@ -260,21 +255,12 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **P:** *Czy mogę odczytywać zaszyfrowane lub chronione hasłem e‑maile?*  
 **O:** Tak. Użyj przeciążenia `MailMessage.load`, które przyjmuje argument hasła, aby odszyfrować chronione wiadomości.
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-08-16  
+**Testowano z:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 
 - [Ładowanie i wyświetlanie e‑maili EML efektywnie z Aspose.Email dla Javy](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Mistrzostwo przetwarzania e‑maili w Javie: ładowanie plików EML z Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [Konwersja EML do MSG przy użyciu Aspose.Email dla Javy – Kompletny przewodnik](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

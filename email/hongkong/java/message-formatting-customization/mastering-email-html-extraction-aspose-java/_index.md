@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 從電子郵件中擷取 HTML 正文
 
 在當今的數位時代，對於希望利用寶貴數據的企業來說，有效率地從電子郵件中提取資訊至關重要。本教學將指導您使用功能強大的 Aspose.Email for Java 程式庫，從包含或不包含 URL 的電子郵件中提取 HTML 正文。無論是清理電子郵件內容進行分析，還是過濾掉不必要的鏈接，這項技能都能顯著增強您的電子郵件處理工作流程。
@@ -138,20 +133,20 @@ import com.aspose.email.MailMessage;
 
 ## 常見問題部分
 
-1. **如何有效處理大量電子郵件？**
-   - 使用批次技術並優化Java記憶體設定。
+**如何有效處理大量電子郵件？**  
+使用批次技術並優化Java記憶體設定。
 
-2. **Aspose.Email 也可以擷取純文字正文嗎？**
-   - 是的，使用 `getHtmlBodyText(false)` 將 HTML 轉換為沒有連結的純文字。
+**Aspose.Email 也可以擷取純文字正文嗎？**  
+是的，使用 `getHtmlBodyText(false)` 將 HTML 轉換為沒有連結的純文字。
 
-3. **如果提取的內容包含格式錯誤的 HTML 怎麼辦？**
-   - 考慮使用 Jsoup 等附加程式庫來進一步清理 HTML。
+**如果提取的內容包含格式錯誤的 HTML 怎麼辦？**  
+考慮使用 Jsoup 等附加程式庫來進一步清理 HTML。
 
-4. **是否可以自訂 URL 提取行為？**
-   - 目前，Aspose.Email 透過布林參數提供基本的包含/排除功能；高級自訂可能需要後期處理。
+**是否可以自訂 URL 提取行為？**  
+目前，Aspose.Email 透過布林參數提供基本的包含/排除功能；高級自訂可能需要後期處理。
 
-5. **如何解決 Aspose.Email 的授權問題？**
-   - 確保您的許可證文件正確放置並載入到您的應用程式上下文中。
+**如何解決 Aspose.Email 的授權問題？**  
+確保您的許可證文件正確放置並載入到您的應用程式上下文中。
 
 ## 資源
 
@@ -163,11 +158,3 @@ import com.aspose.email.MailMessage;
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for Java 踏上您的電子郵件處理之旅，開啟資料擷取和分析的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

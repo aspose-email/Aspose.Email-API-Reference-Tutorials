@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar inbäddade bilagor från MSG-filer med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -179,11 +174,3 @@ A: Överväg att använda asynkrona metoder och optimera din filhanteringslogik.
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här handledningen har du låst upp ett kraftfullt verktyg för att hantera e-postdata i dina .NET-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

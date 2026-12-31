@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion efficace des e-mails avec Aspose.Email .NET : chargement et affichage des pièces jointes EML
 
 ## Introduction
@@ -140,16 +135,21 @@ Dans ce tutoriel, vous avez appris à charger et gérer efficacement les pièces
 **Prochaines étapes**: Expérimentez différents types de fichiers de courrier électronique ou explorez les fonctionnalités supplémentaires offertes par Aspose.Email pour améliorer davantage vos applications.
 
 ## Section FAQ
-1. **Comment gérer les pièces jointes volumineuses ?**
-   - Envisagez d’utiliser des techniques de streaming et de surveiller l’utilisation de la mémoire.
-2. **Puis-je utiliser Aspose.Email pour .NET dans des projets commerciaux ?**
-   - Oui, mais assurez-vous d’avoir la licence appropriée.
-3. **Quels sont les problèmes courants lors du chargement de fichiers EML ?**
-   - Des erreurs de chemin de fichier ou des spécifications de format incorrectes peuvent entraîner des échecs.
-4. **Existe-t-il un support pour d’autres formats de courrier électronique en plus d’EML ?**
-   - Aspose.Email prend en charge divers formats, notamment MSG et MHTML.
-5. **Comment puis-je obtenir de l’aide pour le dépannage ?**
-   - Visitez le [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10) pour l'aide communautaire.
+
+**Comment gérer les pièces jointes volumineuses ?**  
+Envisagez d’utiliser des techniques de streaming et de surveiller l’utilisation de la mémoire.
+
+**Puis-je utiliser Aspose.Email pour .NET dans des projets commerciaux ?**  
+Oui, mais assurez-vous d’avoir la licence appropriée.
+
+**Quels sont les problèmes courants lors du chargement de fichiers EML ?**  
+Des erreurs de chemin de fichier ou des spécifications de format incorrectes peuvent entraîner des échecs.
+
+**Existe-t-il un support pour d’autres formats de courrier électronique en plus d’EML ?**  
+Aspose.Email prend en charge divers formats, notamment MSG et MHTML.
+
+**Comment puis-je obtenir de l’aide pour le dépannage ?**  
+Visitez le [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10) pour l'aide communautaire.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation d'Aspose](https://reference.aspose.com/email/net/).
@@ -158,11 +158,3 @@ Dans ce tutoriel, vous avez appris à charger et gérer efficacement les pièces
 - **Essai gratuit**: Commencez par un essai gratuit sur [Page d'essai gratuite d'Aspose](https://releases.aspose.com/email/net/).
 - **Licence temporaire**: Obtenez un accès temporaire aux fonctionnalités complètes via [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance**:Rejoignez la communauté sur le [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

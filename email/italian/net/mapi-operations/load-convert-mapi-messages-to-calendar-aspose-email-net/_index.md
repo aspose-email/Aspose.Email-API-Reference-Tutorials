@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire i messaggi MAPI in eventi del calendario utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -165,11 +160,3 @@ A: Il [Forum di Aspose](https://forum.aspose.com/c/email/10) sono un ottimo post
 - **Prova gratuita**: Scarica una versione di prova da [Prove gratuite di Aspose](https://releases.aspose.com/email/net/).
 - **Licenza temporanea**: Richiedine uno tramite [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
 - **Forum di supporto**: Interagisci con la comunità su [Forum di Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

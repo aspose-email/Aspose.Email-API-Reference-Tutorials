@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment télécharger des e-mails depuis Exchange Server avec Aspose.Email Java
 
 ## Introduction
@@ -157,16 +152,21 @@ Vous maîtrisez désormais le téléchargement de messages à partir de dossiers
 Pour des informations plus détaillées et une assistance, reportez-vous aux ressources ci-dessous.
 
 ## Section FAQ
-1. **Comment gérer de gros volumes d’e-mails ?**
-   - Envisagez de paginer les demandes ou d’utiliser des filtres pour gérer efficacement les données.
-2. **Ce script peut-il s’exécuter de manière planifiée ?**
-   - Oui, intégrez-le à des planificateurs de tâches comme des tâches cron pour une exécution régulière.
-3. **Que faire si mon serveur Exchange est derrière un VPN ?**
-   - Assurez-vous que vos configurations réseau permettent la connectivité via le VPN.
-4. **Comment puis-je personnaliser les formats d’enregistrement des messages ?**
-   - Modifier le `save` paramètres de méthode pour s'adapter aux différentes exigences de format de fichier.
-5. **Aspose.Email Java est-il gratuit à utiliser à des fins commerciales ?**
-   - Cela nécessite une licence ; cependant, vous pouvez commencer par une version d'essai et acheter une licence complète si nécessaire.
+
+**Comment gérer de gros volumes d’e-mails ?**  
+Envisagez de paginer les demandes ou d’utiliser des filtres pour gérer efficacement les données.
+
+**Ce script peut-il s’exécuter de manière planifiée ?**  
+Oui, intégrez-le à des planificateurs de tâches comme des tâches cron pour une exécution régulière.
+
+**Que faire si mon serveur Exchange est derrière un VPN ?**  
+Assurez-vous que vos configurations réseau permettent la connectivité via le VPN.
+
+**Comment puis-je personnaliser les formats d’enregistrement des messages ?**  
+Modifier le `save` paramètres de méthode pour s'adapter aux différentes exigences de format de fichier.
+
+**Aspose.Email Java est-il gratuit à utiliser à des fins commerciales ?**  
+Cela nécessite une licence ; cependant, vous pouvez commencer par une version d'essai et acheter une licence complète si nécessaire.
 
 ## Ressources
 - [Documentation par e-mail Aspose](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ Pour des informations plus détaillées et une assistance, reportez-vous aux res
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Implémentez cette solution dès aujourd’hui et rationalisez votre flux de travail de gestion des e-mails en toute simplicité !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

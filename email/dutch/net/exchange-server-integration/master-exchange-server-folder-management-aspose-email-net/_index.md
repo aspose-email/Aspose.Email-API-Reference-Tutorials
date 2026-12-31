@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u mappen op uw Exchange-server beheert met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, het maken van mappen en beheertechnieken."
-"title": "Beheer uw Exchange Server-map met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheer uw Exchange Server-map met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersing van Exchange Server-mappen met Aspose.Email voor .NET
 
 Effectief beheer van mappen in een Exchange Server-mailbox is essentieel voor georganiseerde e-mailcommunicatie en verbeterde productiviteit. Deze uitgebreide handleiding laat u zien hoe u de Aspose.Email voor .NET-bibliotheek kunt gebruiken om mappen op uw Exchange-server te maken, beheren en verwijderen, en daarbij de krachtige functies ervan optimaal te benutten.
@@ -246,11 +241,3 @@ Om de prestaties te optimaliseren bij gebruik van Aspose.Email voor .NET:
 - **Batchverwerking:** Verwerk mapbewerkingen in batches om de serverbelasting te verminderen.
 - **Foutbehandeling:** Implementeer robuuste foutbehandeling voor netwerkproblemen en ongeautoriseerde toegang.
 - **Geheugenbeheer:** Gooi ongebruikte objecten zo snel mogelijk weg om grondstoffen vrij te maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

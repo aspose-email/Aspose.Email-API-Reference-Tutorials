@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET と POP3 を使用した効率的なメール概要の取得
 
 ## 導入
@@ -137,16 +132,21 @@ Aspose.Email の POP3 クライアントを .NET で使用してメールのサ�
 - プロジェクトにソリューションを実装して、電子メール処理機能を変革しましょう。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?** 
-   POP3、IMAP、SMTP プロトコルをサポートし、.NET アプリケーション内での電子メール管理を簡素化する強力なライブラリです。
-2. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   応募はこちら [Aspose ウェブサイト](https://purchase.aspose.com/temporary-license/) テスト中にさらにアクセスできるようにします。
-3. **この方法を使用して電子メールの添付ファイルを取得できますか?**
-   いいえ、件名や日付などの概要情報のみが取得されます。
-4. **POP3 接続に失敗した場合はどうすればいいですか?**
-   サーバーの資格情報を確認し、ネットワークからサーバーにアクセスできることを確認します。
-5. **Aspose.Email を他の電子メール プロトコルと統合することは可能ですか?**
-   はい、Aspose.Email は、多目的な電子メール管理ソリューションとして IMAP と SMTP をサポートしています。
+
+**Aspose.Email for .NET とは何ですか?**  
+POP3、IMAP、SMTP プロトコルをサポートし、.NET アプリケーション内での電子メール管理を簡素化する強力なライブラリです。
+
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+応募はこちら [Aspose ウェブサイト](https://purchase.aspose.com/temporary-license/) テスト中にさらにアクセスできるようにします。
+
+**この方法を使用して電子メールの添付ファイルを取得できますか?**  
+いいえ、件名や日付などの概要情報のみが取得されます。
+
+**POP3 接続に失敗した場合はどうすればいいですか?**  
+サーバーの資格情報を確認し、ネットワークからサーバーにアクセスできることを確認します。
+
+**Aspose.Email を他の電子メール プロトコルと統合することは可能ですか?**  
+はい、Aspose.Email は、多目的な電子メール管理ソリューションとして IMAP と SMTP をサポートしています。
 
 ## リソース
 - [Aspose.Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -155,11 +155,3 @@ Aspose.Email の POP3 クライアントを .NET で使用してメールのサ�
 - [無料トライアルを受ける](https://releases.aspose.com/email/net/)
 - [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server に接続し、メッセージを一覧表示する方法
 
 ## 導入
@@ -137,17 +132,22 @@ Aspose.Email for .NET を使用して、Exchange サーバーに接続し、さ�
 次のプロジェクトでこれらのソリューションを実装してみてください。
 
 ## FAQセクション
-1. **Aspose.Email との接続の問題をトラブルシューティングするにはどうすればよいですか?**
-   - サーバーの URL と資格情報が正しいことを確認します。
-   - Exchange サーバーへのネットワーク接続を確認します。
-2. **Aspose.Email は大きなメールボックスを効率的に処理できますか?**
-   - はい、ページ区切りとフィルタリング技術を使用してデータの読み込みを効率的に管理できます。
-3. **Aspose.Email を Exchange 以外のサーバーで使用することは可能ですか?**
-   - 主に Exchange サーバー向けに設計されていますが、他のサーバー タイプ用の代替 API を検討してください。
-4. **Aspose.Email のライセンス費用はいくらですか?**
-   - 訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 詳細な価格とオプションについてはこちらをご覧ください。
-5. **Aspose のコミュニティ サポート フォーラムに貢献するにはどうすればよいですか?**
-   - あなたの洞察を共有したり、助けを求めたりしてください [Asposeフォーラム](https://forum。aspose.com/c/email/10).
+
+**Aspose.Email との接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+サーバーの URL と資格情報が正しいことを確認します。
+- Exchange サーバーへのネットワーク接続を確認します。
+
+**Aspose.Email は大きなメールボックスを効率的に処理できますか?**  
+はい、ページ区切りとフィルタリング技術を使用してデータの読み込みを効率的に管理できます。
+
+**Aspose.Email を Exchange 以外のサーバーで使用することは可能ですか?**  
+主に Exchange サーバー向けに設計されていますが、他のサーバー タイプ用の代替 API を検討してください。
+
+**Aspose.Email のライセンス費用はいくらですか?**  
+訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 詳細な価格とオプションについてはこちらをご覧ください。
+
+**Aspose のコミュニティ サポート フォーラムに貢献するにはどうすればよいですか?**  
+あなたの洞察を共有したり、助けを求めたりしてください [Asposeフォーラム](https://forum。aspose.com/c/email/10).
 
 ## リソース
 - **ドキュメント:** 詳細なガイドをご覧ください [Aspose ドキュメント](https://reference.aspose.com/email/net/)
@@ -157,11 +157,3 @@ Aspose.Email for .NET を使用して、Exchange サーバーに接続し、さ�
 - **一時ライセンス:** 臨時免許証を取得する [ライセンス取得](https://purchase.aspose.com/temporary-license/)
 
 このガイドは、Aspose.Email の強力な機能を活用して Exchange サーバー上のメールを管理および処理し、Java アプリケーションに統合する方法を説明します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

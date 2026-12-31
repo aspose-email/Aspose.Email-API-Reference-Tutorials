@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメール受信者を読み込んで表示する
 ## 導入
 今日のデジタル世界において、メールデータを効果的に管理することは、企業や開発者にとって不可欠です。社内ツールの開発でも、メールワークフローの自動化でも、メールから受信者情報を抽出して表示することで、生産性を大幅に向上させることができます。この包括的なガイドでは、Aspose.Email for .NET を使用してメールメッセージを読み込み、受信者の詳細を表示する方法を解説します。
@@ -113,16 +108,22 @@ foreach (MapiRecipient recip in message.Recipients)
 このチュートリアルでは、Aspose.Email を使用してメールメッセージを読み込み、受信者情報を表示する方法を学習しました。この基礎知識を活用することで、より複雑なメール処理アプリケーションを構築したり、他のシステムと統合したりすることができます。
 次のステップとして、メールの送信や異なるメール形式間の変換など、Aspose.Email for .NET の追加機能の活用をご検討ください。ライブラリを実際に使ってみて、プロジェクトへの適合性をご確認ください。
 ## FAQセクション
-1. **MapiMessageとは何ですか？**
-   - これは、MAPI 形式のメッセージを処理するために使用される Aspose.Email のクラスです。
-2. **Aspose.Email for .NET を使い始めるにはどうすればよいですか?**
-   - NuGet 経由でライブラリをインストールし、ライセンスを設定します。
-3. **MSG 以外の形式のメールを処理できますか?**
-   - はい、Aspose.Email は EML、MBOX などのさまざまな電子メール形式をサポートしています。
-4. **Aspose.Email for .NET を使用する際によくある問題は何ですか?**
-   - 一般的な問題には、ファイル パス エラーやライセンスのない機能の制限などがあります。これらを回避するには、適切なセットアップを確実に行ってください。
-5. **大規模な電子メール データセットでパフォーマンスを最適化するにはどうすればよいですか?**
-   - 非同期処理を使用し、使用後のオブジェクトを破棄することでメモリを効率的に管理します。
+
+**MapiMessageとは何ですか？**  
+これは、MAPI 形式のメッセージを処理するために使用される Aspose.Email のクラスです。
+
+**Aspose.Email for .NET を使い始めるにはどうすればよいですか?**  
+NuGet 経由でライブラリをインストールし、ライセンスを設定します。
+
+**MSG 以外の形式のメールを処理できますか?**  
+はい、Aspose.Email は EML、MBOX などのさまざまな電子メール形式をサポートしています。
+
+**Aspose.Email for .NET を使用する際によくある問題は何ですか?**  
+一般的な問題には、ファイル パス エラーやライセンスのない機能の制限などがあります。これらを回避するには、適切なセットアップを確実に行ってください。
+
+**大規模な電子メール データセットでパフォーマンスを最適化するにはどうすればよいですか?**  
+非同期処理を使用し、使用後のオブジェクトを破棄することでメモリを効率的に管理します。
+
 ## リソース
 - **ドキュメント**： [Aspose.Email .NET ドキュメント](https://reference.aspose.com/email/net/)
 - **ダウンロード**： [Aspose 電子メールリリース](https://releases.aspose.com/email/net/)
@@ -131,11 +132,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 このガイドが、Aspose.Email for .NET を使用してメール受信者情報を管理する方法を説明する上でお役に立てば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

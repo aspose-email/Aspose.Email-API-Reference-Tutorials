@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zarządzać klientami EWS za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -164,11 +159,3 @@ Zoptymalizuj swój kod, skutecznie zarządzając cyklami życia obiektów i uży
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email Java](https://reference.aspose.com/email/java/)
 - **Pobierać**: [Najnowsze wersje Aspose.Email dla Java](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte správu e-mailů v .NET s Aspose.Email: Komplexní průvodce integrací Exchange Serveru
 
 ## Zavedení
@@ -194,11 +189,3 @@ Chcete-li se hlouběji ponořit do funkcí Aspose.Email, prozkoumejte následuj�
 - **Stáhnout**Získejte nejnovější verzi z [Soubory ke stažení Aspose](https://releases.aspose.com/email/net/)
 - **Nákup**Zvažte zakoupení licence na [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí přes [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

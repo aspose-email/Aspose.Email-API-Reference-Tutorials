@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Kuasai Aspose.Email untuk Java dengan menyiapkan klien IMAP dengan protokol aman, membuat kueri, dan memanfaatkan mode baca-saja. Ideal untuk mengotomatiskan tugas email dalam aplikasi Java."
-"title": "Panduan Konfigurasi Aman dan Penggunaan Aspose.Email Java IMAP Setup&#58; untuk Pengembang"
+"title": "Panduan Konfigurasi Aman dan Penggunaan Aspose.Email Java IMAP Setup: untuk Pengembang"
 "url": "/id/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pengaturan Java IMAP Aspose.Email: Panduan Konfigurasi dan Penggunaan Aman untuk Pengembang
 
 **Perkenalan**
@@ -203,11 +198,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur ta
 **Sumber daya**
 - Dokumentasi: [Referensi Java Aspose.Email](https://reference.aspose.com/email/java/)
 - Unduh:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

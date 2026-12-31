@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här hämtar du e-postrubriker med Aspose.Email och POP3 i .NET: En omfattande guide
 
 ## Introduktion
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Initiera Pop3Client-instansen
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

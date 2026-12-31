@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP 서버에 연결하고 쿼리하는 방법을 알아보세요. 이 가이드에서는 설정, 연결, 쿼리 기술 및 모범 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 IMAP 서버 연결 및 쿼리하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 IMAP 서버 연결 및 쿼리하기: 포괄적인 가이드"
 "url": "/ko/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 IMAP 서버 연결 및 쿼리
 
 ## 소개
@@ -213,20 +208,20 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **IMAP 서버 시간 초과는 어떻게 처리하나요?**
-   - 네트워크 설정이 안정적인 연결을 허용하는지 확인하세요. 필요한 경우 시간 초과 값을 조정하세요.
+**IMAP 서버 시간 초과는 어떻게 처리하나요?**  
+네트워크 설정이 안정적인 연결을 허용하는지 확인하세요. 필요한 경우 시간 초과 값을 조정하세요.
 
-2. **Aspose.Email을 비표준 IMAP 서버와 함께 사용할 수 있나요?**
-   - 네, 표준 IMAP 프로토콜을 지원하는 한 가능합니다.
+**Aspose.Email을 비표준 IMAP 서버와 함께 사용할 수 있나요?**  
+네, 표준 IMAP 프로토콜을 지원하는 한 가능합니다.
 
-3. **기본 .NET 라이브러리 대신 Aspose.Email을 사용하면 어떤 이점이 있나요?**
-   - 더욱 포괄적인 기능 세트를 제공하며 쿼리와 같은 복잡한 작업을 통합하기가 더 쉽습니다.
+**기본 .NET 라이브러리 대신 Aspose.Email을 사용하면 어떤 이점이 있나요?**  
+더욱 포괄적인 기능 세트를 제공하며 쿼리와 같은 복잡한 작업을 통합하기가 더 쉽습니다.
 
-4. **SSL/TLS 연결을 지원합니까?**
-   - 네, 구성할 수 있습니다 `ImapClient` 보안 연결을 사용합니다.
+**SSL/TLS 연결을 지원합니까?**  
+네, 구성할 수 있습니다 `ImapClient` 보안 연결을 사용합니다.
 
-5. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 페이지 분할을 사용하고 쿼리당 처리되는 메시지 수를 제한합니다.
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+페이지 분할을 사용하고 쿼리당 처리되는 메시지 수를 제한합니다.
 
 ## 자원
 
@@ -238,11 +233,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼을 따라 하면 Aspose.Email을 사용하여 .NET 애플리케이션에 IMAP 기능을 통합할 준비가 완료됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

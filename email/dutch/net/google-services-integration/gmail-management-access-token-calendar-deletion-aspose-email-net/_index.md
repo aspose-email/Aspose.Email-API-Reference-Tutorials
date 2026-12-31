@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers uw Gmail-agenda met Aspose.Email .NET: ophalen van toegangstokens en automatisch verwijderen
 
 ## Invoering
@@ -166,11 +161,3 @@ Ontdek de extra functionaliteiten van Aspose.Email voor .NET om uw e-mailbeheero
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u goed toegerust om de kracht van Aspose.Email voor .NET te benutten bij het optimaliseren van uw Gmail-beheertaken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

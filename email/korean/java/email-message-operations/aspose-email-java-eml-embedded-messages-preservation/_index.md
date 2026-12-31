@@ -54,11 +54,6 @@ url: /ko/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 EML 파일에서 임베디드 메시지 보존하는 방법
 
 ## 소개
@@ -217,11 +212,3 @@ A: 첨부 파일의 콘텐츠 스트림에 접근할 수 있는지 확인하고,
 - [Aspose.Email를 사용한 Java에서 EML 파일 로드 및 저장 방법: 완전 가이드](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java를 사용하여 EML 파일에서 TNEF 첨부 파일 보존 - 종합 가이드](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Java에서 이메일 처리 마스터하기: Aspose.Email로 EML 파일 로드](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập máy khách IMAP Aspose.Email trong C# với bảo mật nâng cao. Hướng dẫn toàn diện này bao gồm khởi tạo, cấu hình và khắc phục sự cố."
-"title": "Thiết lập Aspose.Email IMAP Client trong C#&#58; Hướng dẫn đầy đủ cho các nhà phát triển .NET"
+"title": "Thiết lập Aspose.Email IMAP Client trong C#: Hướng dẫn đầy đủ cho các nhà phát triển .NET"
 "url": "/vi/net/imap-client-operations/comprehensive-guide-setup-aspose-email-imap-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập Aspose.Email IMAP Client trong C#: Hướng dẫn đầy đủ cho các nhà phát triển .NET
 
 ## Giới thiệu
@@ -100,11 +95,4 @@ Tạo và cấu hình một phiên bản của `ImapClient`:
 static void Main()
 {
     using (ImapClient client = new ImapClient("imap.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

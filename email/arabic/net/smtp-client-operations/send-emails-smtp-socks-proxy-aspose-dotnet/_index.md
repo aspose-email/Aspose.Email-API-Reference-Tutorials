@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل البريد الإلكتروني باستخدام عميل SMTP ووكيل SOCKS مع Aspose.Email لـ .NET
 
 ## مقدمة
@@ -197,11 +192,3 @@ A3: تنفيذ معالجة الأخطاء للقبض على الاستثناء�
 - [نسخة تجريبية مجانية من Aspose.Email](https://releases.aspose.com/email/net/)
 - [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

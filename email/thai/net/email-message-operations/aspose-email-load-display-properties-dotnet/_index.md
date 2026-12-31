@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและแสดงคุณสมบัติอีเมลโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ A5: แน่นอน! Aspose.Email สามารถจัดการกา�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 โปรดอย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้ในขณะที่คุณยังคงเดินทางกับ Aspose.Email สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

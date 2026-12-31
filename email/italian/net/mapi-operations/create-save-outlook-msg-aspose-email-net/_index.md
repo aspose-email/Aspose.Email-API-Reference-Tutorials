@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come creare e salvare file MSG di Outlook utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, la codifica e le applicazioni pratiche."
-"title": "Crea e salva file MSG di Outlook con Aspose.Email per .NET&#58; una guida completa"
+"title": "Crea e salva file MSG di Outlook con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/mapi-operations/create-save-outlook-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e salvare un file MSG di Outlook utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -158,11 +153,3 @@ A: Assicurati che il tuo ambiente .NET sia configurato correttamente. Verifica l
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Sperimenta con il codice ed esplora ulteriormente per sfruttare tutto ciò che Aspose.Email per .NET ha da offrire!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

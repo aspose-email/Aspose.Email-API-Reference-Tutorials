@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailverzending kunt automatiseren met Aspose.Email .NET, inclusief het verwerken van gebeurtenissen en het integreren van EWS-clientfuncties."
-"title": "E-mails verzenden met Aspose.Email .NET&#58; een complete handleiding voor SMTP-clientbewerkingen"
+"title": "E-mails verzenden met Aspose.Email .NET: een complete handleiding voor SMTP-clientbewerkingen"
 "url": "/nl/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail verzenden met Aspose.Email .NET: een complete handleiding
 
 ## Invoering
@@ -151,20 +146,20 @@ Als volgende stap kunt u overwegen om meer geavanceerde functies van Aspose.Emai
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen Send en Submit in Aspose.Email?**
-   - *Versturen* stuurt onmiddellijk een e-mail via de server; *Indienen* zet het lokaal in de wachtrij voordat het wordt verzonden.
-   
-2. **Hoe ga ik om met authenticatiefouten bij gebruik van EWSClient?**
-   - Zorg ervoor dat de inloggegevens juist zijn en controleer de netwerkconnectiviteit met uw Exchange-server.
+**Wat is het verschil tussen Send en Submit in Aspose.Email?**  
+*Versturen* stuurt onmiddellijk een e-mail via de server; *Indienen* zet het lokaal in de wachtrij voordat het wordt verzonden.
 
-3. **Kan ik HTML-e-mails versturen met Aspose.Email?**
-   - Ja, je kunt bouwen `MailMessage` objecten met HTML-inhoud in de hoofdtekst.
+**Hoe ga ik om met authenticatiefouten bij gebruik van EWSClient?**  
+Zorg ervoor dat de inloggegevens juist zijn en controleer de netwerkconnectiviteit met uw Exchange-server.
 
-4. **Hoe los ik problemen met gebeurtenisafhandeling op?**
-   - Controleer de gebeurtenisregistratiecode op fouten en zorg dat handlers correct zijn gedefinieerd.
+**Kan ik HTML-e-mails versturen met Aspose.Email?**  
+Ja, je kunt bouwen `MailMessage` objecten met HTML-inhoud in de hoofdtekst.
 
-5. **Zit er een limiet aan het aantal e-mails dat ik met Aspose.Email kan versturen?**
-   - Gebruikslimieten zijn afhankelijk van de configuratie van uw server. Neem indien nodig contact op met uw provider.
+**Hoe los ik problemen met gebeurtenisafhandeling op?**  
+Controleer de gebeurtenisregistratiecode op fouten en zorg dat handlers correct zijn gedefinieerd.
+
+**Zit er een limiet aan het aantal e-mails dat ik met Aspose.Email kan versturen?**  
+Gebruikslimieten zijn afhankelijk van de configuratie van uw server. Neem indien nodig contact op met uw provider.
 
 ## Bronnen
 
@@ -174,11 +169,3 @@ Als volgende stap kunt u overwegen om meer geavanceerde functies van Aspose.Emai
 - **Gratis proefperiode:** [Probeer Aspose Email .NET](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

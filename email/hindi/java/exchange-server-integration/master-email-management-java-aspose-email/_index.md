@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "शक्तिशाली Aspose.Email for Java लाइब्रेरी का उपयोग करके EML और MSG जैसे ईमेल प्रारूपों को कुशलतापूर्वक प्रबंधित करना सीखें। अपने अनुप्रयोगों में सहज एकीकरण के लिए तकनीकों की खोज करें।"
-"title": "जावा में ईमेल प्रबंधन में महारत हासिल करें&#58; Aspose.Email लाइब्रेरी के साथ EML को MSG में बदलें"
+"title": "जावा में ईमेल प्रबंधन में महारत हासिल करें: Aspose.Email लाइब्रेरी के साथ EML को MSG में बदलें"
 "url": "/hi/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email लाइब्रेरी के साथ जावा में ईमेल प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -224,13 +219,3 @@ public class SaveAsMHTM {
 
 ### निष्कर्ष
 इस गाइड में, हमने जावा के लिए Aspose.Email का उपयोग करके EML और MSG जैसे ईमेल प्रारूपों को कुशलतापूर्वक प्रबंधित करने का तरीका खोजा है। हमने अटैचमेंट और मूल सीमाओं जैसी महत्वपूर्ण सुविधाओं को संरक्षित करते हुए ईमेल लोड करना और सहेजना, प्रारूपों के बीच रूपांतरण करना और यहां तक कि वेब देखने के लिए MHTML प्रारूप में संदेश प्रस्तुत करना शामिल किया है। इन चरणों का पालन करके, आप अपने जावा अनुप्रयोगों में उन्नत ईमेल प्रबंधन क्षमताओं को सहजता से एकीकृत कर सकते हैं।
-
-**कीवर्ड अनुशंसाएँ**: "Java के लिए Aspose.Email", "EML से MSG रूपांतरण", "Java में ईमेल फ़ाइल प्रबंधन"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación del encabezado del correo electrónico
-
 
 ## Introducción
 
@@ -41,11 +34,3 @@ Aprende a personalizar el orden MHTML con C# y Aspose.Email para .NET. Guía pas
 Aprenda a extraer encabezados de correo electrónico en C# con Aspose.Email para .NET. Guía paso a paso con código fuente para un análisis eficiente de correo electrónico. 
 ### [Cómo especificar encabezados personalizados en C#](./specifying-custom-headers-in-csharp/)
 Aprenda a especificar encabezados personalizados en C# con Aspose.Email para .NET para optimizar la comunicación por correo electrónico. Esta guía paso a paso ofrece información sobre cómo crear encabezados de correo electrónico personalizados para una mayor interacción.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

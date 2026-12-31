@@ -7,12 +7,6 @@ url: /ar/java/email-parsing-analysis/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تحليل واستخراج البريد الإلكتروني لـ Aspose.Email Java
 
 تُظهر لك دروسنا في استخراج وتحليل البريد الإلكتروني كيفية **التحقق من ارتداد البريد**، واستخراج معلومات قيّمة، وبناء حلول معالجة بريد إلكتروني ذكية باستخدام Aspose.Email في Java. سواءً كنت بحاجة إلى تشخيص مشاكل التسليم، أو سحب البيانات من الأرشيفات، أو تحليل محتوى الرسائل، فإن هذه الأدلة خطوة بخطوة توفر لك الشيفرة والسياق اللازمين للنجاح.
@@ -65,11 +59,3 @@ weight: 14
 
 **آخر تحديث:** 2026-03-09  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

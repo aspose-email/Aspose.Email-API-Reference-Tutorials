@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Affichage des informations du fichier PST Outlook à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -143,20 +138,20 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans votre proc
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier PST ?** 
-   Un fichier PST (Personal Storage Table) est utilisé par Microsoft Outlook pour stocker des e-mails, des contacts et d'autres éléments localement sur votre ordinateur.
+**Qu'est-ce qu'un fichier PST ?**  
+Un fichier PST (Personal Storage Table) est utilisé par Microsoft Outlook pour stocker des e-mails, des contacts et d'autres éléments localement sur votre ordinateur.
 
-2. **Comment installer Aspose.Email pour .NET ?**
-   Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué précédemment dans ce guide.
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué précédemment dans ce guide.
 
-3. **Puis-je accéder aux sous-dossiers d'un fichier PST à l'aide d'Aspose.Email ?**
-   Oui, vous pouvez récupérer et interagir avec tous les sous-dossiers d'un fichier PST en utilisant `GetSubFolders()` méthode.
+**Puis-je accéder aux sous-dossiers d'un fichier PST à l'aide d'Aspose.Email ?**  
+Oui, vous pouvez récupérer et interagir avec tous les sous-dossiers d'un fichier PST en utilisant `GetSubFolders()` méthode.
 
-4. **Quel type d’informations peut être extrait d’un dossier PST ?**
-   Vous pouvez extraire des détails tels que le nom du dossier, le nombre total d'éléments et le nombre d'éléments non lus.
+**Quel type d’informations peut être extrait d’un dossier PST ?**  
+Vous pouvez extraire des détails tels que le nom du dossier, le nombre total d'éléments et le nombre d'éléments non lus.
 
-5. **Existe-t-il des limitations lors de l’accès à des fichiers PST volumineux ?**
-   Les fichiers PST volumineux peuvent nécessiter une gestion efficace de la mémoire pour éviter les problèmes de performances.
+**Existe-t-il des limitations lors de l’accès à des fichiers PST volumineux ?**  
+Les fichiers PST volumineux peuvent nécessiter une gestion efficace de la mémoire pour éviter les problèmes de performances.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans votre proc
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

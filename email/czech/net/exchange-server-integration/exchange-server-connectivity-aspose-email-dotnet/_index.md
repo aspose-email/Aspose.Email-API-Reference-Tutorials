@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí připojení k Exchange Serveru s Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // Vytvořte instanci ExchangeClient s přihlašovacími údaji a identifikátorem URI.
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrátor\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

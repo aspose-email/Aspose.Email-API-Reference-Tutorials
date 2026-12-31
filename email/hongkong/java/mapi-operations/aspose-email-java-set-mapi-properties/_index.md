@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中設定多個 MAPI 屬性：綜合指南
 
 ## 介紹
@@ -294,11 +289,3 @@ APPTIME 屬性可以有效地儲存時間持續時間：
 ## 結論
 
 本指南提供了使用 Aspose.Email for Java 管理 MAPI 訊息中多種屬性的全面方法。按照以下步驟，您可以有效率地在應用程式中儲存和管理各種資料類型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

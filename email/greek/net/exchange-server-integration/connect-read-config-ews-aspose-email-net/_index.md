@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε και να διαβάσετε ρυθμίσεις παραμέτρων από τις υπηρεσίες Exchange Web Services χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -196,11 +191,3 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 - **Αγορά**: Αγοράστε μια άδεια χρήσης για πλήρεις λειτουργίες στο [σελίδα αγοράς](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**Ξεκινήστε να πειραματίζεστε με μια δωρεάν δοκιμαστική έκδοση που είναι διαθέσιμη στο [Λήψεις Aspose](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**Αποκτήστε ένα για πιο εκτεταμένες δοκιμές από τον ιστότοπο της Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

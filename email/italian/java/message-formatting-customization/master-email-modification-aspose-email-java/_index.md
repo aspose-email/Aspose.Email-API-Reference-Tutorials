@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come modificare in modo efficiente le proprietà delle email con Aspose.Email per Java. Aggiorna oggetto, corpo ed elenchi di destinatari nelle tue applicazioni Java."
-"title": "Modifica delle e-mail con Aspose.Email per Java&#58; una guida completa alla formattazione e alla personalizzazione dei messaggi"
+"title": "Modifica delle e-mail con Aspose.Email per Java: una guida completa alla formattazione e alla personalizzazione dei messaggi"
 "url": "/it/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la modifica delle e-mail con Aspose.Email per Java
 
 ## Introduzione
@@ -176,20 +171,20 @@ Seguendo questa guida, hai imparato a modificare diverse proprietà di un'email 
 
 ## Sezione FAQ (H2)
 
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.Email per Java?**
-   - Assicurati di avere JDK 16 o versione successiva e di includere la dipendenza della libreria nel tuo progetto.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Email per Java?**  
+Assicurati di avere JDK 16 o versione successiva e di includere la dipendenza della libreria nel tuo progetto.
 
-2. **Come gestisco le eccezioni quando carico un file di posta elettronica?**
-   - Utilizzare blocchi try-catch per gestire potenziali IOException durante le operazioni sui file.
+**Come gestisco le eccezioni quando carico un file di posta elettronica?**  
+Utilizzare blocchi try-catch per gestire potenziali IOException durante le operazioni sui file.
 
-3. **Posso modificare gli allegati con Aspose.Email per Java?**
-   - Sì, è possibile manipolare gli allegati utilizzando i metodi forniti dalla libreria.
+**Posso modificare gli allegati con Aspose.Email per Java?**  
+Sì, è possibile manipolare gli allegati utilizzando i metodi forniti dalla libreria.
 
-4. **È possibile inviare email direttamente tramite Aspose.Email?**
-   - Sebbene Aspose.Email si concentri sulla manipolazione e sull'analisi, per le funzionalità di invio è possibile l'integrazione con i client SMTP.
+**È possibile inviare email direttamente tramite Aspose.Email?**  
+Sebbene Aspose.Email si concentri sulla manipolazione e sull'analisi, per le funzionalità di invio è possibile l'integrazione con i client SMTP.
 
-5. **Come posso risolvere i problemi di memoria durante l'elaborazione di file di posta elettronica di grandi dimensioni?**
-   - Ottimizza il tuo codice gestendo attentamente i cicli di vita degli oggetti e prendi in considerazione l'elaborazione delle email in batch più piccoli.
+**Come posso risolvere i problemi di memoria durante l'elaborazione di file di posta elettronica di grandi dimensioni?**  
+Ottimizza il tuo codice gestendo attentamente i cicli di vita degli oggetti e prendi in considerazione l'elaborazione delle email in batch più piccoli.
 
 ## Risorse
 
@@ -199,11 +194,3 @@ Seguendo questa guida, hai imparato a modificare diverse proprietà di un'email 
 - **Prova gratuita:** [Inizia la prova gratuita](https://releases.aspose.com/email/java/)
 - **Licenza temporanea:** [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto e-mail di Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

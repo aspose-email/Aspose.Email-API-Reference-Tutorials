@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP tétlenségi monitorozás elsajátítása Java nyelven az Aspose.Email segítségével
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Most már elsajátítottad az IMAP tétlenségi monitorozás és az e-mail szink
 - Fedezze fel az integrációs lehetőségeket más rendszerekkel vagy szolgáltatásokkal.
 
 Készen állsz, hogy Java alkalmazásaidat a következő szintre emeld? Vezesd be ezeket a megoldásokat még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

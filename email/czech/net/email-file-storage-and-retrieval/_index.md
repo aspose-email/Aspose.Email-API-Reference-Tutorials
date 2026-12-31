@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní ukládání a načítání e-mailových souborů
-
 
 ## Zavedení
 
@@ -35,11 +28,3 @@ Naučte se, jak číst zprávy úložiště Zimbra TGZ pomocí C# a Aspose.Email
 Naučte se, jak číst zprávy úložiště NSF pomocí C# a Aspose.Email pro .NET. Podrobný návod s příklady kódu.
 ### [Ukládání zpráv z úložiště Zimbra TGZ pomocí C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Naučte se, jak extrahovat e-maily Zimbra TGZ pomocí Aspose.Email pro .NET. Podrobný návod se zdrojovým kódem pro efektivní správu e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

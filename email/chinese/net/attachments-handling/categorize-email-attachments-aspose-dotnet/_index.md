@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 对电子邮件附件进行分类：识别内联和常规附件
 
 ## 介绍
@@ -133,11 +128,21 @@ for (int i = 0; i < attachments.Count; i++)
 为了进一步探索，请考虑深入了解 Aspose.Email 提供的其他功能或探索与其他系统的其他集成可能性，以充分利用其功能。
 
 ## 常见问题解答部分
-1. **内联附件和常规附件之间有什么区别？**  内联附件嵌入在电子邮件正文中（例如，HTML 电子邮件中的图像），而常规附件是附加到电子邮件的单独文件。
-2. **如何使用 Aspose.Email 高效处理大量电子邮件？** 考虑批量处理电子邮件并尽可能利用异步操作。
-3. **Aspose.Email 能否支持 MSG 以外的电子邮件格式？** 是的，Aspose.Email 支持各种电子邮件格式，包括 EML、MBOX 等。
-4. **如果我在加载消息时遇到错误怎么办？** 确保文件路径正确并且您具有访问文件的适当权限。
-5. **处理大型附件时如何优化内存使用？** 适当地处理对象并使用流技术来处理大数据。
+
+**内联附件和常规附件之间有什么区别？**  
+内联附件嵌入在电子邮件正文中（例如，HTML 电子邮件中的图像），而常规附件是附加到电子邮件的单独文件。
+
+**如何使用 Aspose.Email 高效处理大量电子邮件？**  
+考虑批量处理电子邮件并尽可能利用异步操作。
+
+**Aspose.Email 能否支持 MSG 以外的电子邮件格式？**  
+是的，Aspose.Email 支持各种电子邮件格式，包括 EML、MBOX 等。
+
+**如果我在加载消息时遇到错误怎么办？**  
+确保文件路径正确并且您具有访问文件的适当权限。
+
+**处理大型附件时如何优化内存使用？**  
+适当地处理对象并使用流技术来处理大数据。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ for (int i = 0; i < attachments.Count; i++)
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

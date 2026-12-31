@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 멤버를 나열하지 않고 Exchange 배포 목록을 삭제하는 방법을 알아보고, 개인 정보 보호와 효율성을 확보하세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 메일링 리스트 삭제하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 메일링 리스트 삭제하기: 완벽한 가이드"
 "url": "/ko/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 배포 목록 삭제
 
 ## 소개
@@ -142,16 +137,21 @@ client.Dispose();
 이 솔루션을 구현할 준비가 되셨나요? 지금 바로 사용해 보고 Exchange 관리 업무를 간소화해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email .NET이란 무엇인가요?**
-   - Microsoft Exchange를 포함한 이메일 서버와의 원활한 상호작용을 가능하게 하는 강력한 라이브러리입니다.
-2. **목록을 삭제할 때 예외가 발생하면 어떻게 처리합니까?**
-   - 삭제 프로세스 중에 발생할 수 있는 오류를 관리하려면 try-catch 블록을 사용합니다.
-3. **이 방법을 다른 유형의 목록에도 사용할 수 있나요?**
-   - 배포 목록에 초점을 맞추었지만 연락처 그룹과 리소스 목록에도 유사한 방법이 있습니다.
-4. **Aspose.Email .NET을 사용할 때 흔히 저지르는 실수는 무엇인가요?**
-   - 일반적인 문제로는 잘못된 자격 증명, 네트워크 연결 문제 등이 있습니다.
-5. **삭제하기 전에 모든 배포 목록을 나열하는 방법이 있나요?**
-   - 네, 사용할 수 있습니다 `client.ListDistributionLists()` 검토를 위해 사용 가능한 모든 목록을 검색합니다.
+
+**Aspose.Email .NET이란 무엇인가요?**  
+Microsoft Exchange를 포함한 이메일 서버와의 원활한 상호작용을 가능하게 하는 강력한 라이브러리입니다.
+
+**목록을 삭제할 때 예외가 발생하면 어떻게 처리합니까?**  
+삭제 프로세스 중에 발생할 수 있는 오류를 관리하려면 try-catch 블록을 사용합니다.
+
+**이 방법을 다른 유형의 목록에도 사용할 수 있나요?**  
+배포 목록에 초점을 맞추었지만 연락처 그룹과 리소스 목록에도 유사한 방법이 있습니다.
+
+**Aspose.Email .NET을 사용할 때 흔히 저지르는 실수는 무엇인가요?**  
+일반적인 문제로는 잘못된 자격 증명, 네트워크 연결 문제 등이 있습니다.
+
+**삭제하기 전에 모든 배포 목록을 나열하는 방법이 있나요?**  
+네, 사용할 수 있습니다 `client.ListDistributionLists()` 검토를 위해 사용 가능한 모든 목록을 검색합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ client.Dispose();
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 더 자세한 정보와 사용에 대한 지원을 위해 다음 리소스를 탐색하세요. **Aspose.Email .NET** 효과적으로.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

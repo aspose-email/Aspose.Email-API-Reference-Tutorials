@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-contactpersonen maken en beheren met Aspose.Email voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -157,19 +152,15 @@ U hebt nu geleerd hoe u Outlook-contacten kunt aanmaken en beheren met Aspose.Em
 Klaar om aan de slag te gaan? Implementeer deze oplossingen in uw projecten en ontdek hoe ze uw contactbeheerprocessen kunnen stroomlijnen!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Email voor Java met Maven?**
-   - Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml` bestand en voer een Maven-update uit.
-2. **Kan ik VCard 4.0-contacten aanmaken met deze bibliotheek?**
-   - Ja, pas de `VCardSaveOptions.setVersion()` methode om te gebruiken `VCardVersion.V40`.
-3. **Wat als mijn rijbewijs niet wordt herkend?**
-   - Zorg ervoor dat het pad naar uw licentiebestand correct is en dat het is toegepast voordat u objecten aanmaakt.
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van contacten?**
-   - Wikkel uw opslagbewerking in een try-catch-blok om `IOException` of andere gerelateerde uitzonderingen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Hoe installeer ik Aspose.Email voor Java met Maven?**  
+Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml` bestand en voer een Maven-update uit.
 
-{{< /blocks/products/pf/main-container >}}
+**Kan ik VCard 4.0-contacten aanmaken met deze bibliotheek?**  
+Ja, pas de `VCardSaveOptions.setVersion()` methode om te gebruiken `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Wat als mijn rijbewijs niet wordt herkend?**  
+Zorg ervoor dat het pad naar uw licentiebestand correct is en dat het is toegepast voordat u objecten aanmaakt.
 
-{{< blocks/products/products-backtop-button >}}
+**Hoe ga ik om met uitzonderingen bij het opslaan van contacten?**  
+Wikkel uw opslagbewerking in een try-catch-blok om `IOException` of andere gerelateerde uitzonderingen.

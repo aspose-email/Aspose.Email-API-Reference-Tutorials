@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un MapiTask ricorrente giornaliero con Aspose.Email per .NET | Guida passo passo
 
 ## Introduzione
@@ -138,16 +133,21 @@ Ora sai come creare e configurare un `MapiTask` con ricorrenza giornaliera utili
 Pronti a mettere a frutto le vostre competenze? Provate a implementare questi concetti in un progetto oggi stesso!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Email per .NET?**
-   - Si tratta di una libreria completa per la gestione a livello di programmazione di operazioni relative a e-mail, calendario e attività nelle applicazioni .NET.
-2. **Posso impostare altri schemi di ricorrenza oltre a quello giornaliero?**
-   - Sì, puoi configurare modelli di ricorrenza settimanali, mensili o personalizzati utilizzando `MapiCalendarRecurrencePatternType`.
-3. **È possibile salvare le attività in formati diversi da .msg?**
-   - Aspose.Email supporta vari formati; fare riferimento a [TaskSaveFormat](https://reference.aspose.com/email/net/) per ulteriori opzioni.
-4. **Come gestisco le eccezioni durante il salvataggio delle attività?**
-   - Implementa blocchi try-catch attorno alla logica di salvataggio delle attività per gestire in modo efficiente eventuali errori.
-5. **Dove posso ottenere una licenza temporanea per Aspose.Email?**
-   - Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per richiederne uno.
+
+**A cosa serve Aspose.Email per .NET?**  
+Si tratta di una libreria completa per la gestione a livello di programmazione di operazioni relative a e-mail, calendario e attività nelle applicazioni .NET.
+
+**Posso impostare altri schemi di ricorrenza oltre a quello giornaliero?**  
+Sì, puoi configurare modelli di ricorrenza settimanali, mensili o personalizzati utilizzando `MapiCalendarRecurrencePatternType`.
+
+**È possibile salvare le attività in formati diversi da .msg?**  
+Aspose.Email supporta vari formati; fare riferimento a [TaskSaveFormat](https://reference.aspose.com/email/net/) per ulteriori opzioni.
+
+**Come gestisco le eccezioni durante il salvataggio delle attività?**  
+Implementa blocchi try-catch attorno alla logica di salvataggio delle attività per gestire in modo efficiente eventuali errori.
+
+**Dove posso ottenere una licenza temporanea per Aspose.Email?**  
+Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per richiederne uno.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Pronti a mettere a frutto le vostre competenze? Provate a implementare questi co
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

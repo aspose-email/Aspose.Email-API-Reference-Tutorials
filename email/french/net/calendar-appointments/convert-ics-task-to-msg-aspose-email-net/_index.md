@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment convertir des tâches VCalendar (.ics) au format MSG avec Aspose.Email pour .NET. Ce guide propose une approche étape par étape pour une conversion fluide des tâches."
-"title": "Convertir des tâches ICS au format MSG à l'aide d'Aspose.Email pour .NET &#58; un guide étape par étape"
+"title": "Convertir des tâches ICS au format MSG à l'aide d'Aspose.Email pour .NET: un guide étape par étape"
 "url": "/fr/net/calendar-appointments/convert-ics-task-to-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des tâches ICS au format MSG avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -153,11 +148,3 @@ A5 : Implémentez des blocs try-catch pour gérer les erreurs avec élégance, 
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dans votre voyage vers la maîtrise d'Aspose.Email pour .NET et rationalisez vos processus de gestion des tâches dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

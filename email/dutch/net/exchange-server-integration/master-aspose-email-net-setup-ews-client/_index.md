@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt een Exchange Web Service (EWS)-client instelt met Aspose.Email voor .NET. Automatiseer e-mailworkflows en beheer agenda's naadloos."
-"title": "Master Aspose.Email voor .NET&#58; een EWS-client instellen voor Exchange Server-integratie"
+"title": "Master Aspose.Email voor .NET: een EWS-client instellen voor Exchange Server-integratie"
 "url": "/nl/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email voor .NET onder de knie krijgen: een EWS-client instellen voor Exchange Server-integratie
 
 ## Invoering
@@ -186,16 +181,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing vandaag n
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Email voor .NET gebruiken zonder licentie?** 
-   Ja, u kunt beginnen met een gratis proefperiode, maar na 30 dagen loopt u tegen beperkingen aan.
-2. **Wat zijn de belangrijkste methoden voor het installeren van Aspose.Email?**
-   Gebruik de .NET CLI of Package Manager Console om het aan uw project toe te voegen.
-3. **Hoe stel ik de tijdzone in voor mijn EWS-client?**
-   Wijs een geldige toe `TimezoneId` touwtje naar de `client.TimezoneId` eigendom.
-4. **Wat moet ik doen als mijn verbinding mislukt?**
-   Controleer uw netwerkreferenties, server-URL en internetverbinding.
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email?**
-   Batchbewerkingen, beheer bronnen efficiënt en filter query's effectief.
+**Kan ik Aspose.Email voor .NET gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proefperiode, maar na 30 dagen loopt u tegen beperkingen aan.
+
+**Wat zijn de belangrijkste methoden voor het installeren van Aspose.Email?**  
+Gebruik de .NET CLI of Package Manager Console om het aan uw project toe te voegen.
+
+**Hoe stel ik de tijdzone in voor mijn EWS-client?**  
+Wijs een geldige toe `TimezoneId` touwtje naar de `client.TimezoneId` eigendom.
+
+**Wat moet ik doen als mijn verbinding mislukt?**  
+Controleer uw netwerkreferenties, server-URL en internetverbinding.
+
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van Aspose.Email?**  
+Batchbewerkingen, beheer bronnen efficiënt en filter query's effectief.
 
 ## Bronnen
 
@@ -205,11 +204,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing vandaag n
 - [Gratis proefversie downloaden](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

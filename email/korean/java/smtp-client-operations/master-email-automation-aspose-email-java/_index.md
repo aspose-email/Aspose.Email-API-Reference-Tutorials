@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 자동화 마스터하기: Aspose.Email for Java를 사용하여 Exchange 받은 편지함 규칙 만들기 및 관리
 
 오늘날처럼 빠르게 변화하는 디지털 환경에서 효율적인 이메일 관리는 생산성 유지에 필수적입니다. 특정 기준에 따라 수신 메시지를 자동으로 분류하면 시간을 절약하고 중요한 메시지를 놓칠 위험을 줄일 수 있습니다. 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 Exchange 서버에 연결하고 받은 편지함 규칙을 효과적으로 관리하는 방법을 안내합니다.
@@ -201,12 +196,3 @@ A5: 실패할 가능성이 있는 네트워크 호출과 작업에 대해 try-ca
 - **구입:** 라이센스 취득에 대해 자세히 알아보세요 [구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험:** 무료 체험판을 통해 기능을 테스트해보세요. [Aspose의 릴리스 페이지](https://releases.aspose.com/email/java/).
 - **임시 면허:** Aspose에서 모든 기능에 액세스할 수 있는 임시 라이선스를 구입하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

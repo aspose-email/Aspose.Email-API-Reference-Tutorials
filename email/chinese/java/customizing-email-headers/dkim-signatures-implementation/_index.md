@@ -12,12 +12,6 @@ url: /zh/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DKIM 电子邮件身份验证：使用 Aspose.Email 实现签名
 
 ## 如何使用 Aspose.Email 对电子邮件进行 DKIM 签名
@@ -154,11 +148,3 @@ A: 没有固有限制；限制仅由您的 SMTP 提供商设定。
 **最后更新：** 2026-04-05  
 **已测试：** Aspose.Email for Java 24.12 (latest)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

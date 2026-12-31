@@ -47,10 +47,6 @@ url: /ja/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用して大容量メール添付ファイルを送信する方法
 
 このチュートリアルでは、Aspose.Email for Java を使用して **大容量メール添付ファイルを送信** する方法を学びます。一般的なメール添付サイズの上限内で操作できます。添付オブジェクトの作成方法、メモリを使い切らずに巨大ファイルをストリーミングする方法、受信した添付ファイルを安全にダウンロードする方法を紹介します。最終的に **2 GB** までのファイルを扱い、**最大 70 %** 圧縮し、アプリケーションを応答性の高い状態に保つことができます。
@@ -223,10 +219,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

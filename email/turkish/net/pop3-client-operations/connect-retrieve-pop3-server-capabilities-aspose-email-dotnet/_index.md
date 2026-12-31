@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET'i C# ile kullanarak POP3 Sunucusu Yeteneklerine Nasıl Bağlanılır ve Alınır
 
 ## giriiş
@@ -81,11 +76,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Pop3Client sınıfının bir örneğini oluşturun
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

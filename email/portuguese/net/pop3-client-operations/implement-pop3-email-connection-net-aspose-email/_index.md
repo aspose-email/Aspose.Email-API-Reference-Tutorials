@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar uma conexão de e-mail POP3 no .NET usando Aspose.Email
 
 ## Introdução
@@ -134,20 +129,20 @@ Agora você aprendeu a se conectar a um servidor POP3 usando o Aspose.Email para
 
 ## Seção de perguntas frequentes
 
-1. **O que é POP3?**
-   - POP3 significa Post Office Protocol versão 3, usado para recuperar e-mails de um servidor.
+**O que é POP3?**  
+POP3 significa Post Office Protocol versão 3, usado para recuperar e-mails de um servidor.
 
-2. **Como lidar com erros de conexão com o Aspose.Email?**
-   - Use blocos try-catch em sua lógica de conexão e verifique as mensagens de erro do servidor.
+**Como lidar com erros de conexão com o Aspose.Email?**  
+Use blocos try-catch em sua lógica de conexão e verifique as mensagens de erro do servidor.
 
-3. **O Aspose.Email pode ser usado em aplicativos multiplataforma?**
-   - Sim, ele suporta .NET Core/Standard, tornando-o adequado para desenvolvimento multiplataforma.
+**O Aspose.Email pode ser usado em aplicativos multiplataforma?**  
+Sim, ele suporta .NET Core/Standard, tornando-o adequado para desenvolvimento multiplataforma.
 
-4. **Quais são as considerações de segurança ao usar POP3?**
-   - Sempre use portas seguras (como 995) e ative SSL/TLS para proteger suas credenciais e dados.
+**Quais são as considerações de segurança ao usar POP3?**  
+Sempre use portas seguras (como 995) e ative SSL/TLS para proteger suas credenciais e dados.
 
-5. **Como posso personalizar a recuperação de e-mail com o Aspose.Email?**
-   - Use filtros ou critérios de pesquisa fornecidos pela biblioteca para personalizar quais e-mails você deseja baixar.
+**Como posso personalizar a recuperação de e-mail com o Aspose.Email?**  
+Use filtros ou critérios de pesquisa fornecidos pela biblioteca para personalizar quais e-mails você deseja baixar.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Agora você aprendeu a se conectar a um servidor POP3 usando o Aspose.Email para
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

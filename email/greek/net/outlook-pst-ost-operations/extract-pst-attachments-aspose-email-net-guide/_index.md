@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε συνημμένα από αρχεία PST του Outlook χρησιμοποιώντας το Aspose.Email .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -173,11 +168,3 @@ foreach (var messageInfo in folder.EnumerateMessagesEntryId())
 - **Υποστήριξη**: Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/email/10) για υποστήριξη και συζητήσεις στην κοινότητα.
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να εξαγάγετε συνημμένα από αρχεία PST χρησιμοποιώντας αποτελεσματικά το Aspose.Email .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

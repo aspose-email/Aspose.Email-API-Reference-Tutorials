@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Menanyakan Exchange Server Menggunakan Aspose.Email untuk .NET
 
 Selamat datang di panduan lengkap kami tentang cara menghubungkan ke Exchange Web Service (EWS) menggunakan Aspose.Email untuk .NET. Tutorial ini sangat cocok untuk pengembang yang ingin mengotomatiskan tugas email atau administrator sistem yang ingin meningkatkan kemampuan server.
@@ -165,16 +160,21 @@ Dalam tutorial ini, kami mempelajari cara terhubung ke Exchange Web Services men
 Untuk melanjutkan perjalanan Anda dengan Aspose.Email, jelajahi fitur-fitur lain seperti integrasi kalender atau penanganan lampiran. Kami mendorong Anda untuk menerapkan solusi-solusi ini dalam proyek-proyek Anda dan melihat bagaimana solusi-solusi ini meningkatkan efisiensi.
 
 ## Bagian FAQ
-1. **Bagaimana cara mengatur lingkungan saya untuk menggunakan Aspose.Email?**
-   - Instal pustaka melalui .NET CLI atau Konsol Manajer Paket seperti yang ditunjukkan sebelumnya, dan pastikan Anda memiliki akses ke server Exchange dengan EWS diaktifkan.
-2. **Dapatkah saya terhubung ke Exchange Server versi mana pun?**
-   - Ya, tetapi pastikan server Anda mendukung EWS dan memenuhi persyaratan khusus untuk autentikasi dan konektivitas.
-3. **Apa saja masalah umum saat menghubungkan ke EWS?**
-   - Kredensial yang salah atau batasan jaringan dapat mencegah koneksi yang berhasil. Pastikan semua detail sudah benar dan konsultasikan dengan departemen TI Anda jika perlu.
-4. **Bagaimana cara memecahkan masalah kegagalan kueri di ExchangeQueryBuilder?**
-   - Periksa kembali kriteria yang ditetapkan di `ExchangeQueryBuilder` untuk kesalahan sintaksis atau masalah logika apa pun yang dapat menyebabkan hasil yang tidak diharapkan.
-5. **Apakah ada dukungan yang tersedia untuk pengguna Aspose.Email?**
-   - Ya, kunjungi [Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan dengan pertanyaan spesifik atau bantuan pemecahan masalah.
+
+**Bagaimana cara mengatur lingkungan saya untuk menggunakan Aspose.Email?**  
+Instal pustaka melalui .NET CLI atau Konsol Manajer Paket seperti yang ditunjukkan sebelumnya, dan pastikan Anda memiliki akses ke server Exchange dengan EWS diaktifkan.
+
+**Dapatkah saya terhubung ke Exchange Server versi mana pun?**  
+Ya, tetapi pastikan server Anda mendukung EWS dan memenuhi persyaratan khusus untuk autentikasi dan konektivitas.
+
+**Apa saja masalah umum saat menghubungkan ke EWS?**  
+Kredensial yang salah atau batasan jaringan dapat mencegah koneksi yang berhasil. Pastikan semua detail sudah benar dan konsultasikan dengan departemen TI Anda jika perlu.
+
+**Bagaimana cara memecahkan masalah kegagalan kueri di ExchangeQueryBuilder?**  
+Periksa kembali kriteria yang ditetapkan di `ExchangeQueryBuilder` untuk kesalahan sintaksis atau masalah logika apa pun yang dapat menyebabkan hasil yang tidak diharapkan.
+
+**Apakah ada dukungan yang tersedia untuk pengguna Aspose.Email?**  
+Ya, kunjungi [Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan dengan pertanyaan spesifik atau bantuan pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -184,11 +184,3 @@ Untuk melanjutkan perjalanan Anda dengan Aspose.Email, jelajahi fitur-fitur lain
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Kami harap panduan ini bermanfaat. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

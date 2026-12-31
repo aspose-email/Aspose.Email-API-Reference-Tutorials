@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Sunucuları için Aspose.Email ile .NET'te Büyük/Küçük Harfe Duyarlı E-posta Filtrelemede Ustalaşma
 
 ## giriiş
@@ -150,20 +145,20 @@ Becerilerinizi daha da geliştirmek için Aspose.Email'in sunduğu programlı e-
 
 ## SSS Bölümü
 
-**1. Aspose.Email for .NET'i nasıl yüklerim?**
-- .NET CLI komutunu kullanın `dotnet add package Aspose.Email`, veya Paket Yöneticisi aracılığıyla `Install-Package Aspose.Email`.
+**1. Aspose.Email for .NET'i nasıl yüklerim?**  
+.NET CLI komutunu kullanın `dotnet add package Aspose.Email`, veya Paket Yöneticisi aracılığıyla `Install-Package Aspose.Email`.
 
-**2. Büyük/küçük harfe duyarlı e-posta filtrelemesi nedir?**
-- Konu veya içerikteki tam büyük harf kullanımının arama kriterleriyle uyuştuğu e-postaları aramak anlamına gelir.
+**2. Büyük/küçük harfe duyarlı e-posta filtrelemesi nedir?**  
+Konu veya içerikteki tam büyük harf kullanımının arama kriterleriyle uyuştuğu e-postaları aramak anlamına gelir.
 
-**3. Aspose.Email'i ücretsiz kullanabilir miyim?**
-- Evet, ücretsiz denemeyle başlayabilirsiniz. Uzun süreli değerlendirme için geçici bir lisans edinin.
+**3. Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz. Uzun süreli değerlendirme için geçici bir lisans edinin.
 
-**4. Exchange sunucusuna bağlanırken karşılaşılan yaygın sorunlar nelerdir?**
-- Kimlik bilgilerinizin ve sunucu URL'nizin doğru olduğundan emin olun. Bağlantıyı engelleyebilecek ağ bağlantısını ve güvenlik duvarı ayarlarını kontrol edin.
+**4. Exchange sunucusuna bağlanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Kimlik bilgilerinizin ve sunucu URL'nizin doğru olduğundan emin olun. Bağlantıyı engelleyebilecek ağ bağlantısını ve güvenlik duvarı ayarlarını kontrol edin.
 
-**5. Büyük miktarda e-posta filtrelemesini nasıl yönetebilirim?**
-- Bellek kullanımını etkili bir şekilde yönetmek için belirli koşulları kullanarak sorguları optimize edin ve gerekirse sonuçları sayfalandırın.
+**5. Büyük miktarda e-posta filtrelemesini nasıl yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için belirli koşulları kullanarak sorguları optimize edin ve gerekirse sonuçları sayfalandırın.
 
 ## Kaynaklar
 
@@ -173,11 +168,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Email'in sunduğu programlı e-
 - **Ücretsiz Deneme**: [Aspose.Email'i deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

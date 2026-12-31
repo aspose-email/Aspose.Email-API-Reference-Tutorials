@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar y renombrar carpetas usando Aspose.Email .NET ImapClient
 
 ## Introducción
@@ -129,20 +124,21 @@ Ahora ya dominas cómo configurar un `ImapClient` y renombrar carpetas con Aspos
 Como próximos pasos, considere explorar características más avanzadas de la biblioteca Aspose.Email o integrar estas funcionalidades en aplicaciones más grandes.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Qué es Aspose.Email para .NET?**
-- **A**:Es una biblioteca completa que simplifica el trabajo con protocolos de correo electrónico en entornos .NET.
 
-**P2: ¿Cómo manejo las excepciones al cambiar el nombre de las carpetas?**
-- **A**:Utilice bloques try-catch para capturar y abordar cualquier problema durante las operaciones de carpeta de manera elegante.
+**P1: ¿Qué es Aspose.Email para .NET?**  
+**A**:Es una biblioteca completa que simplifica el trabajo con protocolos de correo electrónico en entornos .NET.
 
-**P3: ¿Puede Aspose.Email para .NET funcionar con otros proveedores de correo electrónico además de Gmail?**
-- **A**:Sí, admite varios servidores IMAP; solo asegúrese de proporcionar los detalles correctos del servidor.
+**P2: ¿Cómo manejo las excepciones al cambiar el nombre de las carpetas?**  
+**A**:Utilice bloques try-catch para capturar y abordar cualquier problema durante las operaciones de carpeta de manera elegante.
 
-**P4: ¿Qué pasa si encuentro un error de "Carpeta no encontrada" al cambiar el nombre?**
-- **A**:Verifique que el nombre de la carpeta esté escrito correctamente y exista en su buzón antes de intentar cambiarle el nombre.
+**P3: ¿Puede Aspose.Email para .NET funcionar con otros proveedores de correo electrónico además de Gmail?**  
+**A**:Sí, admite varios servidores IMAP; solo asegúrese de proporcionar los detalles correctos del servidor.
 
-**P5: ¿Hay alguna manera de probar estas funcionalidades sin utilizar mis credenciales de correo electrónico reales?**
-- **A**Considere configurar una cuenta de prueba dedicada en su servidor IMAP o utilice servicios simulados para fines de desarrollo.
+**P4: ¿Qué pasa si encuentro un error de "Carpeta no encontrada" al cambiar el nombre?**  
+**A**:Verifique que el nombre de la carpeta esté escrito correctamente y exista en su buzón antes de intentar cambiarle el nombre.
+
+**P5: ¿Hay alguna manera de probar estas funcionalidades sin utilizar mis credenciales de correo electrónico reales?**  
+**A**Considere configurar una cuenta de prueba dedicada en su servidor IMAP o utilice servicios simulados para fines de desarrollo.
 
 ## Recursos
 Para obtener más información y recursos, consulte los siguientes enlaces:
@@ -152,11 +148,3 @@ Para obtener más información y recursos, consulte los siguientes enlaces:
 - [Descarga de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

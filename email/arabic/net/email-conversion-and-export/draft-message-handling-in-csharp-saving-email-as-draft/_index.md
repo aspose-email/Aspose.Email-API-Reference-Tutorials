@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة مسودة الرسائل في C# - حفظ البريد الإلكتروني كمسودة
-
 
 ## مقدمة
 
@@ -111,11 +104,3 @@ loadedDraft.Save("updated_draft.eml", SaveOptions.DefaultEml);
 ### هل تدعم مكتبة Aspose.Email وظائف أخرى متعلقة بالبريد الإلكتروني؟
 
 نعم، تُقدّم مكتبة Aspose.Email مجموعةً واسعةً من الميزات للتعامل مع رسائل البريد الإلكتروني، بما في ذلك إرسال واستقبال ومعالجة رسائل البريد الإلكتروني والمرفقات. لمزيد من التفاصيل، يُرجى مراجعة الوثائق: [هنا](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

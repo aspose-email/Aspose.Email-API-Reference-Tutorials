@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για την υλοποίηση του Aspose.Email για .NET: Διαχείριση ημερολογίων Google με OAuth
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ Install-Package Aspose.Email
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δωρεάν δοκιμή [εδώ](https://releases.aspose.com/email/net/).
 - **Προσωρινή Άδεια**: Αποκτήστε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Επισκεφθείτε το φόρουμ Aspose για υποστήριξη στη διεύθυνση [αυτός ο σύνδεσμος](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

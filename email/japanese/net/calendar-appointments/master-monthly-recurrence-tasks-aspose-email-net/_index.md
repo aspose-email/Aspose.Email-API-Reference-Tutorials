@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターする: 月次定期タスクの実装
 
 ## 導入
@@ -160,11 +155,3 @@ A5: ログを確認し、日付の計算が正確であることを確認して�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドでは、Aspose.Email for .NET を使用して、アプリケーションに高度なスケジュール機能を追加します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

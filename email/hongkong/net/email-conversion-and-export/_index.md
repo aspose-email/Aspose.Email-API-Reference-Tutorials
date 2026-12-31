@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 探索電子郵件轉換和匯出
-
 
 ## 介紹
 
@@ -47,11 +40,3 @@ Aspose.Email for .NET 提供的電子郵件轉換和匯出教學課程為開發�
 學習如何使用 C# 和 Aspose.Email for .NET 建立 HTML 電子郵件檔案。包含原始碼的逐步指南，幫助您實現無縫電子郵件客製化。
 ### [從訊息產生 OFT 檔案 - C# 教程](./generating-oft-files-from-messages-csharp-tutorial/)
 學習如何使用 Aspose.Email for .NET 從郵件建立 OFT 檔案。包含原始碼的逐步指南，幫助您有效率地產生電子郵件範本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

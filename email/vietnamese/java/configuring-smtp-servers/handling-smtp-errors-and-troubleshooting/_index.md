@@ -9,12 +9,6 @@ url: /vi/java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý lỗi SMTP và khắc phục sự cố với Aspose.Email
 
 ## Giới thiệu về lỗi SMTP
@@ -150,11 +144,3 @@ A: Bạn có thể gọi `message.getMimeContent();` để lấy chuỗi MIME th
 **Cập nhật lần cuối:** 2026-03-31  
 **Kiểm tra với:** Aspose.Email for Java 23.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

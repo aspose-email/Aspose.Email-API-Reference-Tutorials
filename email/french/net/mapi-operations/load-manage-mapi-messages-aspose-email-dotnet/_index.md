@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Charger et gérer les messages MAPI avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -136,11 +131,4 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // Créez un dossier « Notes » pour stocker vos notes.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

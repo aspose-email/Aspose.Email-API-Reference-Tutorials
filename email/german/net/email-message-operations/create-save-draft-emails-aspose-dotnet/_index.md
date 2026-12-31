@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Speichern von E-Mail-Entwürfen mit Aspose.Email für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -152,11 +147,3 @@ A: Ja, Sie können Nachrichteneigenschaften bearbeiten, bevor Sie sie konvertier
 - **Unterstützung:** [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Machen Sie noch heute den nächsten Schritt und beginnen Sie mit der Implementierung dieser leistungsstarken E-Mail-Verwaltungslösung in Ihren .NET-Anwendungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

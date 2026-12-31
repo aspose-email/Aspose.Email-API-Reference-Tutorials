@@ -53,11 +53,6 @@ url: /th/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีส่งอีเมลใน Java ด้วย Aspose.Email
 
 ## บทนำ
@@ -207,12 +202,3 @@ A: ตรวจสอบกฎไฟร์วอลล์เครือข่�
 - [เชี่ยวชาญ Aspose.Email for Java: คู่มือครบวงจรสำหรับการทำอัตโนมัติอีเมลและการดำเนินการ SMTP Client](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [ส่งอีเมลผ่าน Exchange Server ด้วย Aspose.Email for Java: คู่มือครบวงจร](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [ส่งอีเมลพร้อมตัวเลือกโหวตด้วย Aspose.Email for Java: คู่มือครบวงจร](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

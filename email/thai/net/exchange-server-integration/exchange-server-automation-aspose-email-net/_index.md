@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การทำงานอัตโนมัติของ Exchange Server ด้วย Aspose.Email สำหรับ .NET: เชื่อมต่อและเรียกค้นกฎ
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ foreach (InboxRule inboxRule in inboxRules)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณในการปรับปรุงการทำงานอัตโนมัติและการจัดการอีเมลด้วย Aspose.Email สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Outlook 电子邮件类别：综合指南
 
 ## 介绍
@@ -148,17 +143,20 @@ FollowUpManager.ClearCategories(msg);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 一个用于管理 .NET 应用程序中的电子邮件操作（包括 Outlook 消息的操作）的库。
-   
-2. **如何安装 Aspose.Email for .NET？**
-   - 按照设置部分中的说明使用 NuGet 包管理器或 .NET CLI。
-3. **我可以免费试用 Aspose.Email 吗？**
-   - 是的，您可以下载临时许可证来评估其功能。
-4. **设置类别时有哪些常见问题？**
-   - 不正确的文件路径和不匹配的类别名称是典型问题；确保准确性以避免错误。
-5. **如何使用 Aspose.Email 优化性能？**
-   - 注重高效的内存使用，尤其是在处理大量消息时。
+**什么是 Aspose.Email for .NET？**  
+一个用于管理 .NET 应用程序中的电子邮件操作（包括 Outlook 消息的操作）的库。
+
+**如何安装 Aspose.Email for .NET？**  
+按照设置部分中的说明使用 NuGet 包管理器或 .NET CLI。
+
+**我可以免费试用 Aspose.Email 吗？**  
+是的，您可以下载临时许可证来评估其功能。
+
+**设置类别时有哪些常见问题？**  
+不正确的文件路径和不匹配的类别名称是典型问题；确保准确性以避免错误。
+
+**如何使用 Aspose.Email 优化性能？**  
+注重高效的内存使用，尤其是在处理大量消息时。
 
 ## 资源
 
@@ -167,11 +165,3 @@ FollowUpManager.ClearCategories(msg);
 - **购买许可证：** [购买 Aspose.Email](https://purchase.aspose.com/buy)
 - **免费试用：** [免费试用 Aspose.Email](https://releases.aspose.com/email/net/)
 - **支持论坛：** [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

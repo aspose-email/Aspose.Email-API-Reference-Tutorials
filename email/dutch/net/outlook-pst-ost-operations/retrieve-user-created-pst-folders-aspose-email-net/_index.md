@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u door de gebruiker gemaakte PST-mappen kunt ophalen met Aspose.Email voor .NET
 
 ## Invoering
@@ -142,16 +137,21 @@ In deze tutorial hebt u geleerd hoe u Aspose.Email voor .NET effectief kunt gebr
 Voor verdere verkenning kunt u de geavanceerdere functies van Aspose.Email verkennen of deze integreren met andere systemen, zoals databases, voor uitgebreide oplossingen voor gegevensbeheer.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Email?**
-   - Gebruik NuGet Package Manager in Visual Studio om de bibliotheek toe te voegen.
-2. **Kan ik Aspose.Email gebruiken op Windows en Linux?**
-   - Ja, het ondersteunt meerdere platforms die compatibel zijn met .NET Core.
-3. **Wat is de beste manier om geheugen te beheren bij gebruik van Aspose.Email?**
-   - Gooi voorwerpen na gebruik altijd op de juiste manier weg om grondstoffen vrij te maken.
-4. **Is er een licentie vereist voor productiegebruik?**
-   - Na de proefperiode is een aangeschafte of tijdelijke licentie nodig.
-5. **Hoe kan ik mappen filteren op andere criteria?**
-   - Bewerken `PersonalStorageQueryBuilder` voorwaarden op basis van uw behoeften.
+
+**Hoe installeer ik Aspose.Email?**  
+Gebruik NuGet Package Manager in Visual Studio om de bibliotheek toe te voegen.
+
+**Kan ik Aspose.Email gebruiken op Windows en Linux?**  
+Ja, het ondersteunt meerdere platforms die compatibel zijn met .NET Core.
+
+**Wat is de beste manier om geheugen te beheren bij gebruik van Aspose.Email?**  
+Gooi voorwerpen na gebruik altijd op de juiste manier weg om grondstoffen vrij te maken.
+
+**Is er een licentie vereist voor productiegebruik?**  
+Na de proefperiode is een aangeschafte of tijdelijke licentie nodig.
+
+**Hoe kan ik mappen filteren op andere criteria?**  
+Bewerken `PersonalStorageQueryBuilder` voorwaarden op basis van uw behoeften.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Voor verdere verkenning kunt u de geavanceerdere functies van Aspose.Email verke
 - **Gratis proefperiode**: [Probeer Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

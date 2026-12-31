@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용한 이메일 메시지 작업 튜토리얼
 
 이메일 메시지 운영 튜토리얼은 Java로 프로그래밍 방식으로 이메일 파일을 처리하는 방법에 대한 포괄적인 지침을 제공합니다. 이 단계별 가이드를 따라 새 이메일 메시지를 만들고, 다양한 소스에서 기존 파일을 열고, 다양한 형식으로 저장하고, 널리 사용되는 이메일 형식 간에 변환하는 방법을 알아보세요. 이 실용적인 튜토리얼에는 메시지 변환, 이메일 속성 관리, 그리고 Java로 강력한 이메일 처리 애플리케이션을 구축하기 위한 최적화 기법에 대한 완전한 코드 예제가 포함되어 있습니다.
@@ -126,11 +121,3 @@ Aspose.Email for .NET을 사용하여 Microsoft Exchange에서 이메일 작업�
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

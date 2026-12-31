@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for .NET：輕鬆設定電子郵件屬性
 
 ## 介紹
@@ -213,11 +208,3 @@ Aspose.Email for .NET 是一個函式庫，有助於在 .NET 應用程式中建�
 
 ### 我可以設定電子郵件的送達通知嗎？
 是的，您可以啟用遞送通知選項，例如 `OnSuccess` 和 `OnError` 使用 `DeliveryNotificationOptions` 財產。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

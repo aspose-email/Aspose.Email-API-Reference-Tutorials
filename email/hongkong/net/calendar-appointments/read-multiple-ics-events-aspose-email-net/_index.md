@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 ICS 檔案讀取多個事件：綜合指南
 
 ## 介紹
@@ -125,16 +120,20 @@ do {
 
 ## 常見問題部分
 
-1. **什麼是 ICS 文件？**
-   - 一個 `.ics` 文件以數位日曆的標準化格式儲存事件資訊。
-2. **如何有效地處理大型 .ics 檔案？**
-   - 考慮以較小的批次處理事件並使用非同步方法。
-3. **Aspose.Email 可以讀取其他日曆格式嗎？**
-   - 是的，它支援各種日曆相關功能 `.ics` 文件。
-4. **如果我的檔案路徑不正確該怎麼辦？**
-   - 仔細檢查目錄路徑並確保應用程式具有必要的權限。
-5. **使用 Aspose.Email 免費試用版有什麼限制嗎？**
-   - 免費試用可能有使用限制；請考慮升級以獲得完整功能。
+**什麼是 ICS 文件？**  
+一個 `.ics` 文件以數位日曆的標準化格式儲存事件資訊。
+
+**如何有效地處理大型 .ics 檔案？**  
+考慮以較小的批次處理事件並使用非同步方法。
+
+**Aspose.Email 可以讀取其他日曆格式嗎？**  
+是的，它支援各種日曆相關功能 `.ics` 文件。
+
+**如果我的檔案路徑不正確該怎麼辦？**  
+仔細檢查目錄路徑並確保應用程式具有必要的權限。
+
+**使用 Aspose.Email 免費試用版有什麼限制嗎？**  
+免費試用可能有使用限制；請考慮升級以獲得完整功能。
 
 ## 資源
 
@@ -146,11 +145,3 @@ do {
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始實施這些解決方案並使用 Aspose.Email for .NET 簡化您的活動管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

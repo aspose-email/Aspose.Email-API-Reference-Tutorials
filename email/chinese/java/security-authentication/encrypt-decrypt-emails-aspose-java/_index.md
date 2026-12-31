@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 加密和解密电子邮件
 
 ## 介绍
@@ -228,11 +223,3 @@ if (dMsg != null && !dMsg.isEncrypted()) {
 在本教程中，您学习了如何使用 Aspose.Email for Java 加密和解密电子邮件。您还探索了设置过程、详细实施步骤、实际应用以及性能考量。 
 
 为了进一步提高您的技能，请尝试将这些功能集成到实际应用程序中或探索 Aspose.Email for Java 提供的其他功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

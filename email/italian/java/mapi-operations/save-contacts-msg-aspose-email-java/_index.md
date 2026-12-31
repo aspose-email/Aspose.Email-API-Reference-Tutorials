@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come salvare le informazioni di contatto come file MSG utilizzando Aspose.Email per Java (operazioni MAPI)
 
 ## Introduzione
@@ -135,20 +130,20 @@ Pronto a portare il tuo progetto al livello successivo? Prova a implementare que
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Email per Java?**
-   - Si tratta di una potente libreria per la gestione dei formati e-mail e delle informazioni di contatto all'interno delle applicazioni Java.
+**A cosa serve Aspose.Email per Java?**  
+Si tratta di una potente libreria per la gestione dei formati e-mail e delle informazioni di contatto all'interno delle applicazioni Java.
 
-2. **Posso usare Aspose.Email con altri linguaggi di programmazione?**
-   - Sì, Aspose fornisce librerie simili per .NET, C++ e altro ancora.
+**Posso usare Aspose.Email con altri linguaggi di programmazione?**  
+Sì, Aspose fornisce librerie simili per .NET, C++ e altro ancora.
 
-3. **Come posso gestire in modo efficiente i file PST di grandi dimensioni?**
-   - Utilizzare l'elaborazione asincrona e ottimizzare la gestione della memoria per mantenere le prestazioni.
+**Come posso gestire in modo efficiente i file PST di grandi dimensioni?**  
+Utilizzare l'elaborazione asincrona e ottimizzare la gestione della memoria per mantenere le prestazioni.
 
-4. **Quali sono le opzioni di licenza per Aspose.Email?**
-   - Sono disponibili prove gratuite, licenze temporanee per la valutazione e opzioni di acquisto complete.
+**Quali sono le opzioni di licenza per Aspose.Email?**  
+Sono disponibili prove gratuite, licenze temporanee per la valutazione e opzioni di acquisto complete.
 
-5. **Dove posso trovare maggiori informazioni sulla gestione dei formati MSG?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/email/java/) per guide dettagliate ed esempi.
+**Dove posso trovare maggiori informazioni sulla gestione dei formati MSG?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/email/java/) per guide dettagliate ed esempi.
 
 ## Risorse
 
@@ -158,11 +153,3 @@ Pronto a portare il tuo progetto al livello successivo? Prova a implementare que
 - **Prova gratuita**: [Inizia la tua prova gratuita](https://releases.aspose.com/email/java/)
 - **Licenza temporanea**: [Ottieni accesso temporaneo](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

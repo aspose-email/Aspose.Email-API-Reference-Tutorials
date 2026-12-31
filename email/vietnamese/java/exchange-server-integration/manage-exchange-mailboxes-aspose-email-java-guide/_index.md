@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa và quản lý hộp thư Microsoft Exchange Server bằng Aspose.Email for Java. Tối ưu hóa quá trình xử lý email, truy xuất thông tin hộp thư, liệt kê tin nhắn và xóa email dễ dàng."
-"title": "Quản lý hộp thư Exchange hiệu quả bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý hộp thư Exchange hiệu quả bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý hộp thư Exchange hiệu quả bằng Aspose.Email cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ A5: Nhập Aspose.Email dưới dạng phần phụ thuộc, cấu hình nó b�
 - **Mua:** [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí Email Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

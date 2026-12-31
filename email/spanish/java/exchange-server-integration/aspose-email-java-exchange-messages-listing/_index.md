@@ -68,10 +68,6 @@ url: /es/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo conectar Exchange y enumerar carpetas públicas en Java
 
 ## Introducción
@@ -275,11 +271,3 @@ Ahora tienes una receta completa y lista para producción de **cómo conectar Ex
 - [Cómo conectar al servidor Exchange usando Aspose.Email en Java: Guía paso a paso](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Cómo conectar y enumerar carpetas del servidor Exchange usando Aspose.Email para Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Administrar carpetas del servidor Exchange usando Aspose.Email para Java: Guía completa](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

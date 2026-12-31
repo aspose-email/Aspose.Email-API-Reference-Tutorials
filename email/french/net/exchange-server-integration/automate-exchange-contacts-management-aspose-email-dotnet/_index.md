@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez la gestion des contacts Exchange avec Aspose.Email pour .NET
 
 ## Comment supprimer et gérer les contacts Exchange avec Aspose.Email pour .NET
@@ -190,11 +185,3 @@ A5 : Utilisez les API d'Aspose.Email pour exporter les données de contact dans
 - **Achat**: [Acheter Aspose Email](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essais gratuits d'Aspose Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server üzenetek listázása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -168,20 +163,20 @@ A készségeid további bővítéséhez:
 
 ## GYIK szekció
 
-1. **Mi a minimális .NET verzió az Aspose.Email használatához?**
-   - Az Aspose.Email támogatja a .NET Framework 4.6.1-es és újabb verzióit, beleértve a .NET Core-t és a .NET Standardot is.
+**Mi a minimális .NET verzió az Aspose.Email használatához?**  
+Az Aspose.Email támogatja a .NET Framework 4.6.1-es és újabb verzióit, beleértve a .NET Core-t és a .NET Standardot is.
 
-2. **Hogyan kezeljem a hitelesítési hibákat az Exchange-hez való csatlakozáskor?**
-   - Győződjön meg arról, hogy a hitelesítő adatok helyesek, és hogy a szerver URI-ja elérhető a hálózatáról.
+**Hogyan kezeljem a hitelesítési hibákat az Exchange-hez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatok helyesek, és hogy a szerver URI-ja elérhető a hálózatáról.
 
-3. **Listázhatom a Beérkezett üzenetek mappán kívüli postaládákból származó üzeneteket is?**
-   - Igen, módosítás `MailboxInfo` a kívánt mappa URI-jával.
+**Listázhatom a Beérkezett üzenetek mappán kívüli postaládákból származó üzeneteket is?**  
+Igen, módosítás `MailboxInfo` a kívánt mappa URI-jával.
 
-4. **Mit tegyek, ha az alkalmazásomban elfogy a memória az e-mailek feldolgozása közben?**
-   - Fontolja meg az e-mailek kisebb kötegekben történő feldolgozását, vagy optimalizálja a kódját a nagy adathalmazok hatékony kezelése érdekében.
+**Mit tegyek, ha az alkalmazásomban elfogy a memória az e-mailek feldolgozása közben?**  
+Fontolja meg az e-mailek kisebb kötegekben történő feldolgozását, vagy optimalizálja a kódját a nagy adathalmazok hatékony kezelése érdekében.
 
-5. **Hogyan integrálhatom az Aspose.Emailt más Microsoft-szolgáltatásokkal, például az Azure Active Directoryval?**
-   - Használja az Aspose.Email által biztosított megfelelő csatlakozókat és hitelesítési mechanizmusokat a Microsoft más ökoszisztémáival való integrációhoz.
+**Hogyan integrálhatom az Aspose.Emailt más Microsoft-szolgáltatásokkal, például az Azure Active Directoryval?**  
+Használja az Aspose.Email által biztosított megfelelő csatlakozókat és hitelesítési mechanizmusokat a Microsoft más ökoszisztémáival való integrációhoz.
 
 ## Erőforrás
 
@@ -191,11 +186,3 @@ A készségeid további bővítéséhez:
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

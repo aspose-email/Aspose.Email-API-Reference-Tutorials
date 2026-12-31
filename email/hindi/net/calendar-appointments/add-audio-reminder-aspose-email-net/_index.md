@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके कैलेंडर ईवेंट में ऑडियो रिमाइंडर कैसे जोड़ें
 
 क्या आप महत्वपूर्ण मीटिंग या डेडलाइन मिस कर रहे हैं क्योंकि डिजिटल कैलेंडर पर्याप्त प्रभावी नहीं हैं? रिमोट वर्क और डिजिटल शेड्यूलिंग के बढ़ने के साथ, उचित रिमाइंडर के बिना महत्वपूर्ण ईवेंट को अनदेखा करना आसान है। यह ट्यूटोरियल आपको दिखाएगा कि .NET के लिए Aspose.Email का उपयोग करके ऑडियो रिमाइंडर के साथ अपने कैलेंडर ईवेंट को कैसे बढ़ाया जाए।
@@ -166,11 +161,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics); // ICS प्रारू�
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 इस गाइड का पालन करके, आपने .NET के लिए Aspose.Email का उपयोग करके अपने कैलेंडर ईवेंट में ऑडियो रिमाइंडर लागू करने के ज्ञान से खुद को सुसज्जित किया है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

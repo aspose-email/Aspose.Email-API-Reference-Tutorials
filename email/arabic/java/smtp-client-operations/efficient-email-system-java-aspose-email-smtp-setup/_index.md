@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # نظام بريد إلكتروني فعال في Java باستخدام Aspose.Email
 ## عمليات عميل SMTP
 **عنوان URL الحالي لـ SEO:** نظام بريد إلكتروني فعال - جافا - إعداد بريد إلكتروني aspose - smtp
@@ -161,11 +156,3 @@ smtpClient.send(messages); // إرسال دفعة من رسائل البريد �
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 الآن بعد أن أصبحت مجهزًا بالمعرفة والأدوات، ابدأ في تحسين عمليات إرسال البريد الإلكتروني باستخدام Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

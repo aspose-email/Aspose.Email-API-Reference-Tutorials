@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 코드를 사용하여 다양한 파일 형식 감지
-
 
 개발자에게 파일 형식을 식별하는 것은 처리 및 조작에 매우 중요합니다. Aspose.Email for .NET을 사용하면 파일 형식을 정확하게 감지할 수 있습니다. 이 가이드에서는 C# 및 Aspose.Email for .NET을 사용하여 다양한 파일 형식을 감지하는 방법에 대한 단계별 튜토리얼을 소스 코드와 함께 제공합니다.
 
@@ -127,11 +120,3 @@ namespace FileFormatDetectionDemo
 ### Aspose.Email for .NET에 대한 자세한 문서는 어디에서 찾을 수 있나요?
 
 포괄적인 문서, 코드 샘플 및 리소스를 보려면 다음을 방문하세요. [.NET API 참조용 Aspose.Email](https://reference.aspose.com/email/net) 페이지.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

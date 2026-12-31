@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使用して、プログラムでメールを作成し、送信する方法を学びましょう。コード例や設定のヒントを紹介するこの詳細なガイドで、SMTP クライアントの操作をマスターしましょう。"
-"title": "Aspose.Email for Java&#58; SMTP 経由でメールを作成して送信するための包括的なガイド"
+"title": "Aspose.Email for Java: SMTP 経由でメールを作成して送信するための包括的なガイド"
 "url": "/ja/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用したメールの作成と送信に関する包括的なガイド
 ## 導入
 Javaアプリケーションからプログラム的にメールを送信することは、マーケティングキャンペーンの管理や顧客とのコミュニケーションの自動化など、様々なタスクにとって不可欠です。このチュートリアルでは、 **Aspose.Email for Java** SMTP 経由で電子メール メッセージを作成して送信し、環境の設定、メッセージのプロパティの構成、送信操作の効率的な処理を行うことができます。
@@ -152,16 +147,21 @@ Aspose.Email を使用する場合:
 **行動喚起:** Java と Aspose.Email を使用してプログラム的に電子メールを送信する機能を活用するには、プロジェクトにこれらの手順を実装してみてください。
 
 ## FAQセクション
-1. **Aspose.Email を使用して大量のメールを送信できますか?**
-   - はい、受信者のリストを反復処理し、大量の送信に対応するように SMTP クライアントを構成することで可能です。
-2. **SMTP サーバーで認証エラーが発生した場合はどうなりますか?**
-   - ユーザー名とパスワードの設定を再確認し、SMTP サーバーがアプリケーションの IP アドレスからの接続を受け入れるように設定されていることを確認します。
-3. **電子メールの添付ファイルをどのように処理すればよいですか?**
-   - 使用 `message.getAttachments().add()` メールを送信する前にファイルを添付します。
-4. **HTML形式のメッセージを送信することは可能ですか?**
-   - もちろんです！メッセージ本文は `setHtmlBody()` 必要に応じて HTML タグを追加します。
-5. **問題が発生した場合、どこでサポートを受けられますか?**
-   - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティのサポートを依頼するか、公式ドキュメントを参照してガイダンスを入手してください。
+
+**Aspose.Email を使用して大量のメールを送信できますか?**  
+はい、受信者のリストを反復処理し、大量の送信に対応するように SMTP クライアントを構成することで可能です。
+
+**SMTP サーバーで認証エラーが発生した場合はどうなりますか?**  
+ユーザー名とパスワードの設定を再確認し、SMTP サーバーがアプリケーションの IP アドレスからの接続を受け入れるように設定されていることを確認します。
+
+**電子メールの添付ファイルをどのように処理すればよいですか?**  
+使用 `message.getAttachments().add()` メールを送信する前にファイルを添付します。
+
+**HTML形式のメッセージを送信することは可能ですか?**  
+もちろんです！メッセージ本文は `setHtmlBody()` 必要に応じて HTML タグを追加します。
+
+**問題が発生した場合、どこでサポートを受けられますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティのサポートを依頼するか、公式ドキュメントを参照してガイダンスを入手してください。
 
 ## リソース
 - **ドキュメント:** [公式ドキュメント](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Aspose.Email を使用する場合:
 - **無料トライアル:** [無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

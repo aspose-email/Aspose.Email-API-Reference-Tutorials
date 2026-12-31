@@ -61,10 +61,6 @@ url: /nl/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Initialiseer ExchangeClient Java en haal mailbox‑informatie op
 
 ## Introductie
@@ -272,20 +268,12 @@ A: Bezoek de [temporary license](https://purchase.aspose.com/temporary-license/)
 - **Gratis proefversie:** Probeer Aspose.Email met een gratis proefversie op [Aspose Free Trials](https://releases.aspose.com/email/java/).  
 - **Ondersteuning:** Neem contact op via het officiële Aspose‑ondersteuningsportaal voor persoonlijke hulp.
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-27  
+**Getest met:** Aspose.Email for Java 25.4  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Hoe te verbinden met Microsoft Exchange Server met Aspose.Email voor Java en EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Efficiënt verbinden en Exchange‑berichten opsommen met Aspose.Email voor Java: Een uitgebreide gids](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Hoe Exchange‑servermappen te verbinden en op te sommen met Aspose.Email voor Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

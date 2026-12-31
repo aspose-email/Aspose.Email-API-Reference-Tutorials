@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で安全な IMAP クライアントを設定する方法
 
 ## 導入
@@ -171,25 +166,22 @@ Java で Aspose.Email を使用する場合は、次のヒントを考慮して�
 次のステップとして、Aspose.Email ライブラリのさらなる機能の活用や、CRM やチケットプラットフォームなどの他のシステムとの統合をご検討ください。準備が整いましたら、ぜひこれらのソリューションをプロジェクトに導入してみてください。
 
 ## FAQセクション
-1. **Aspose.Email の無料試用ライセンスを入手するにはどうすればよいですか?**
-   - 訪問 [Aspose リリース](https://releases.aspose.com/email/java/) ライブラリをダウンロードして無料トライアルを開始してください。
-2. **Aspose.Email はどのような暗号化プロトコルをサポートしていますか?**
-   - TLS や SSLImplicit などをサポートし、安全な電子メール通信を保証します。
-3. **Aspose.Email を他の Java ライブラリまたはフレームワークと統合できますか?**
-   - はい、Spring Boot などの一般的な Java フレームワークとシームレスに統合され、堅牢なアプリケーション開発が可能になります。
-4. **IMAP クライアントとの接続の問題をトラブルシューティングするにはどうすればよいですか?**
-   - ネットワーク設定を確認し、サーバーの詳細を検証し、SSL 構成が正しいことを確認します。
-5. **プログラムで複数の電子メール メッセージを作成する一般的な使用例にはどのようなものがありますか?**
-   - 一括通知、マーケティング キャンペーン、顧客サポートの自動化、データに基づく電子メールのパーソナライズ。
+
+**Aspose.Email の無料試用ライセンスを入手するにはどうすればよいですか?**  
+訪問 [Aspose リリース](https://releases.aspose.com/email/java/) ライブラリをダウンロードして無料トライアルを開始してください。
+
+**Aspose.Email はどのような暗号化プロトコルをサポートしていますか?**  
+TLS や SSLImplicit などをサポートし、安全な電子メール通信を保証します。
+
+**Aspose.Email を他の Java ライブラリまたはフレームワークと統合できますか?**  
+はい、Spring Boot などの一般的な Java フレームワークとシームレスに統合され、堅牢なアプリケーション開発が可能になります。
+
+**IMAP クライアントとの接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+ネットワーク設定を確認し、サーバーの詳細を検証し、SSL 構成が正しいことを確認します。
+
+**プログラムで複数の電子メール メッセージを作成する一般的な使用例にはどのようなものがありますか?**  
+一括通知、マーケティング キャンペーン、顧客サポートの自動化、データに基づく電子メールのパーソナライズ。
 
 ## リソース
 さらに詳しいサポートと情報については、以下をご覧ください。
 - **ドキュメント**： [Aspose.Email Java ドキュメント](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo listar carpetas públicas en .NET usando el cliente EWS de Aspose.Email
 
 ## Introducción
@@ -155,16 +150,21 @@ Aprendió a enumerar todas las carpetas públicas en un entorno .NET utilizando 
 ## Sección de preguntas frecuentes
 
 ### Preguntas frecuentes
-1. **¿Qué es EWS y por qué usarlo con Aspose.Email?**
-   - Exchange Web Services (EWS) es un protocolo basado en SOAP que permite a los desarrolladores interactuar con buzones de correo de Microsoft Exchange.
-2. **¿Puedo enumerar subcarpetas dentro de carpetas públicas?**
-   - Sí, explore el contenido de cada carpeta utilizando métodos recursivos o especificando la URI de la carpeta principal.
-3. **¿Qué debo hacer si falla mi conexión a EWS?**
-   - Verifique las credenciales y la conectividad de red. Revise las reglas del firewall que afectan el acceso al servidor Exchange.
-4. **¿Cómo puedo gestionar grandes cantidades de carpetas de manera eficiente?**
-   - Implemente la paginación en su lógica de recuperación para una mejor gestión de recursos.
-5. **¿Existen otras formas de interactuar con correos electrónicos utilizando Aspose.Email?**
-   - Sí, explore funcionalidades como el envío y la recepción de correo electrónico y tareas de gestión complejas disponibles a través de la biblioteca.
+
+**¿Qué es EWS y por qué usarlo con Aspose.Email?**  
+Exchange Web Services (EWS) es un protocolo basado en SOAP que permite a los desarrolladores interactuar con buzones de correo de Microsoft Exchange.
+
+**¿Puedo enumerar subcarpetas dentro de carpetas públicas?**  
+Sí, explore el contenido de cada carpeta utilizando métodos recursivos o especificando la URI de la carpeta principal.
+
+**¿Qué debo hacer si falla mi conexión a EWS?**  
+Verifique las credenciales y la conectividad de red. Revise las reglas del firewall que afectan el acceso al servidor Exchange.
+
+**¿Cómo puedo gestionar grandes cantidades de carpetas de manera eficiente?**  
+Implemente la paginación en su lógica de recuperación para una mejor gestión de recursos.
+
+**¿Existen otras formas de interactuar con correos electrónicos utilizando Aspose.Email?**  
+Sí, explore funcionalidades como el envío y la recepción de correo electrónico y tareas de gestión complejas disponibles a través de la biblioteca.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -175,11 +175,3 @@ Aprendió a enumerar todas las carpetas públicas en un entorno .NET utilizando 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Comience a administrar sus carpetas públicas fácilmente usando Aspose.Email para .NET y aumente su productividad hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie den E-Mail-Versand mit Aspose.Email .NET automatisieren, einschließlich der Ereignisbehandlung und der Integration von EWS-Clientfunktionen."
-"title": "So senden Sie E-Mails mit Aspose.Email .NET&#58; Eine vollständige Anleitung für SMTP-Client-Operationen"
+"title": "So senden Sie E-Mails mit Aspose.Email .NET: Eine vollständige Anleitung für SMTP-Client-Operationen"
 "url": "/de/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So senden Sie eine E-Mail mit Aspose.Email .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -151,20 +146,20 @@ Erwägen Sie als nächsten Schritt, erweiterte Funktionen von Aspose.Email zu er
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen Senden und Übermitteln in Aspose.Email?**
-   - *Schicken* sendet sofort eine E-Mail über den Server; *Einreichen* stellt es vor dem Senden lokal in die Warteschlange.
-   
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verwendung von EWSClient um?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind, und überprüfen Sie die Netzwerkkonnektivität zu Ihrem Exchange-Server.
+**Was ist der Unterschied zwischen Senden und Übermitteln in Aspose.Email?**  
+*Schicken* sendet sofort eine E-Mail über den Server; *Einreichen* stellt es vor dem Senden lokal in die Warteschlange.
 
-3. **Kann ich mit Aspose.Email HTML-E-Mails versenden?**
-   - Ja, Sie können konstruieren `MailMessage` Objekte mit HTML-Inhalt im Textkörper.
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verwendung von EWSClient um?**  
+Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind, und überprüfen Sie die Netzwerkkonnektivität zu Ihrem Exchange-Server.
 
-4. **Wie behebe ich Probleme mit der Ereignisbehandlung?**
-   - Überprüfen Sie den Ereignisregistrierungscode auf Fehler und stellen Sie sicher, dass die Handler richtig definiert sind.
+**Kann ich mit Aspose.Email HTML-E-Mails versenden?**  
+Ja, Sie können konstruieren `MailMessage` Objekte mit HTML-Inhalt im Textkörper.
 
-5. **Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich mit Aspose.Email senden kann?**
-   - Die Nutzungsbeschränkungen hängen von der Konfiguration Ihres Servers ab. Wenden Sie sich bei Bedarf an Ihren Anbieter.
+**Wie behebe ich Probleme mit der Ereignisbehandlung?**  
+Überprüfen Sie den Ereignisregistrierungscode auf Fehler und stellen Sie sicher, dass die Handler richtig definiert sind.
+
+**Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich mit Aspose.Email senden kann?**  
+Die Nutzungsbeschränkungen hängen von der Konfiguration Ihres Servers ab. Wenden Sie sich bei Bedarf an Ihren Anbieter.
 
 ## Ressourcen
 
@@ -174,11 +169,3 @@ Erwägen Sie als nächsten Schritt, erweiterte Funktionen von Aspose.Email zu er
 - **Kostenlose Testversion:** [Testen Sie Aspose Email .NET](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

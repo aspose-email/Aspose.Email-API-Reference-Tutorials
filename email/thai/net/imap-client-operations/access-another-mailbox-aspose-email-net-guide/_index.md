@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการบัญชีอีเมลหลายบัญชีด้วย Aspose.Email .NET ในแอปพลิเคชัน .NET ของคุณ คู่มือนี้ครอบคลุมถึงการตั้งค่า การเข้าถึงกล่องจดหมาย และการแก้ไขปัญหา"
-"title": "เข้าถึงกล่องจดหมายอื่นโดยใช้ Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เข้าถึงกล่องจดหมายอื่นโดยใช้ Aspose.Email .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงกล่องจดหมายอื่นโดยใช้ Aspose.Email .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // เริ่มต้น ExchangeClient ด้วยข้อมูลประจำตัว
 ExchangeClient client = new ExchangeClient(
     "http://ชื่อเครื่อง/exchange/ชื่อผู้ใช้\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

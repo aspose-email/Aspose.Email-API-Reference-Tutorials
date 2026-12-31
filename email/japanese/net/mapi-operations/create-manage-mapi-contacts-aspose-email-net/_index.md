@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MAPI 連絡先を作成および管理する方法: ステップバイステップガイド
 
 ## 導入
@@ -143,20 +138,20 @@ Microsoft Outlook や Google Workspace などの他のプラットフォーム�
 
 ## FAQセクション
 
-1. **MAPI とは何ですか?**
-   - MAPI は、メッセージング アプリケーションと他のサービスの統合を容易にするメッセージング アプリケーション プログラミング インターフェイスの略です。
+**MAPI とは何ですか?**  
+MAPI は、メッセージング アプリケーションと他のサービスの統合を容易にするメッセージング アプリケーション プログラミング インターフェイスの略です。
 
-2. **大規模な連絡先データセットをどのように処理すればよいですか?**
-   - 効率的なメモリ管理技術を使用し、I/O 操作を最適化して、大規模なデータセットを効果的に管理します。
+**大規模な連絡先データセットをどのように処理すればよいですか?**  
+効率的なメモリ管理技術を使用し、I/O 操作を最適化して、大規模なデータセットを効果的に管理します。
 
-3. **Aspose.Email の連絡先を Outlook と統合できますか?**
-   - はい、Aspose.Email は Microsoft Outlook と互換性のある形式での連絡先のエクスポートをサポートしており、シームレスな統合を可能にします。
+**Aspose.Email の連絡先を Outlook と統合できますか?**  
+はい、Aspose.Email は Microsoft Outlook と互換性のある形式での連絡先のエクスポートをサポートしており、シームレスな統合を可能にします。
 
-4. **MAPI 連絡先を作成するときによくある問題は何ですか?**
-   - パスが正しくなかったり、ライブラリ参照が欠落していたりする問題はよく発生します。環境が正しく設定されていることを確認してください。
+**MAPI 連絡先を作成するときによくある問題は何ですか?**  
+パスが正しくなかったり、ライブラリ参照が欠落していたりする問題はよく発生します。環境が正しく設定されていることを確認してください。
 
-5. **連絡先の更新はサポートされていますか?**
-   - はい、既存の連絡先を読み込むことで変更できます。 `MapiContact` オブジェクトを作成し、保存する前にそのプロパティを更新します。
+**連絡先の更新はサポートされていますか?**  
+はい、既存の連絡先を読み込むことで変更できます。 `MapiContact` オブジェクトを作成し、保存する前にそのプロパティを更新します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -167,11 +162,3 @@ Microsoft Outlook や Google Workspace などの他のプラットフォーム�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email for .NET のMAPI連絡先管理に関する理解を深め、実装を強化しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

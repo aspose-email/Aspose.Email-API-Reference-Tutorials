@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 載入和管理 MAPI 訊息：綜合指南
 
 ## 介紹
@@ -136,11 +131,4 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // 建立一個「Notes」資料夾來儲存您的筆記。
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un e-mail avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -148,20 +143,20 @@ Essayez et mettez en pratique ce que vous avez appris aujourd’hui !
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Email pour .NET dans des applications commerciales ?**
-   - Oui, à condition que vous disposiez de la licence appropriée d'Aspose.
+**Puis-je utiliser Aspose.Email pour .NET dans des applications commerciales ?**  
+Oui, à condition que vous disposiez de la licence appropriée d'Aspose.
 
-2. **Quels formats de fichiers Aspose.Email peut-il gérer ?**
-   - Il prend en charge plusieurs formats, notamment EML, MSG et MHTML, entre autres.
+**Quels formats de fichiers Aspose.Email peut-il gérer ?**  
+Il prend en charge plusieurs formats, notamment EML, MSG et MHTML, entre autres.
 
-3. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il est compatible avec la plupart des frameworks .NET les plus récents.
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Oui, il est compatible avec la plupart des frameworks .NET les plus récents.
 
-4. **Comment gérer de gros volumes de courrier électronique ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et de traitement par lots lorsque cela est possible.
+**Comment gérer de gros volumes de courrier électronique ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et de traitement par lots lorsque cela est possible.
 
-5. **Que faire si je rencontre une erreur lors de l’enregistrement des e-mails ?**
-   - Assurez-vous que les chemins sont corrects et que les autorisations de fichiers sont définies de manière appropriée.
+**Que faire si je rencontre une erreur lors de l’enregistrement des e-mails ?**  
+Assurez-vous que les chemins sont corrects et que les autorisations de fichiers sont définies de manière appropriée.
 
 ## Ressources
 
@@ -174,11 +169,3 @@ Pour obtenir de l’aide et des informations détaillées, visitez ces ressource
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Commencez à créer vos solutions de gestion de messagerie dès aujourd'hui avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

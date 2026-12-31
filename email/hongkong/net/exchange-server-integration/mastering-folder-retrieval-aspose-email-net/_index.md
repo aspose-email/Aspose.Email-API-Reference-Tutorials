@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 從 Exchange Server 有效地擷取資料夾
 ## 介紹
 您是否希望使用 .NET 有效率地管理和檢索 Exchange Server 中的資料夾資訊？無論您是維護企業級電子郵件解決方案的開發人員，還是僅僅希望優化系統效能，支援分頁檢索資料夾都能簡化您的工作流程。在本指南中，我們將深入探討 Aspose.Email for .NET 如何實現與 Microsoft Exchange Server 的無縫交互，重點在於如何有效地擷取資料夾資訊。
@@ -109,16 +104,22 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 在本教學中，您學習如何使用支援分頁的 Aspose.Email for .NET 從 Exchange 伺服器有效地擷取資料夾資訊。您還探索如何設定環境、連接伺服器以及如何實現分頁以獲得最佳效能。 
 **後續步驟：** 透過將這些功能整合到更大的應用程式中或探索 Aspose.Email 庫中的其他功能來進一步實驗。
 ## 常見問題部分
-1. **Aspose.Email 如何處理大型資料集？**
-   - 透過利用分頁支持，它可以有效地管理大型資料夾列表，以防止記憶體過載。
-2. **我可以在 Web 應用程式中使用 Aspose.Email for .NET 嗎？**
-   - 是的，它足夠靈活，適用於桌面和網路應用程式。
-3. **使用 Aspose.Email 的系統需求是什麼？**
-   - 它需要 .NET Framework 4.6 或更高版本或 .NET Core/5+。
-4. **有沒有辦法在不購買的情況下測試 Aspose.Email？**
-   - 臨時許可證可讓您在購買之前評估其功能。
-5. **如何解決 Exchange Server 的連線問題？**
-   - 確保使用正確的伺服器 URL、憑證和網路設定。
+
+**Aspose.Email 如何處理大型資料集？**  
+透過利用分頁支持，它可以有效地管理大型資料夾列表，以防止記憶體過載。
+
+**我可以在 Web 應用程式中使用 Aspose.Email for .NET 嗎？**  
+是的，它足夠靈活，適用於桌面和網路應用程式。
+
+**使用 Aspose.Email 的系統需求是什麼？**  
+它需要 .NET Framework 4.6 或更高版本或 .NET Core/5+。
+
+**有沒有辦法在不購買的情況下測試 Aspose.Email？**  
+臨時許可證可讓您在購買之前評估其功能。
+
+**如何解決 Exchange Server 的連線問題？**  
+確保使用正確的伺服器 URL、憑證和網路設定。
+
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
 - [下載 Aspose.Email for .NET](https://releases.aspose.com/email/net/)
@@ -126,11 +127,3 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

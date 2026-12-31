@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการอีเมลอย่างมีประสิทธิภาพด้วยโปรแกรมโดยใช้ Aspose.Email สำหรับ .NET เชื่อมต่อ ผนวก แสดงรายการ และลบข้อความบนเซิร์ฟเวอร์ IMAP ได้อย่างง่ายดาย"
-"title": "เรียนรู้การใช้งาน IMAP อย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เรียนรู้การใช้งาน IMAP อย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การทำงานของเซิร์ฟเวอร์ IMAP ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -247,11 +242,3 @@ A: ปัจจุบัน การดำเนินการผนวกจ�
 
 **ถาม: ฉันควรทำอย่างไร หากเซิร์ฟเวอร์ IMAP ของฉันไม่รองรับ UIDPLUS?**
 A: ปรับแต่งการใช้งานของคุณให้ใช้งานได้โดยไม่ต้องพึ่งพาฟีเจอร์ UIDPLUS ดูกลยุทธ์ทางเลือกในเอกสาร Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

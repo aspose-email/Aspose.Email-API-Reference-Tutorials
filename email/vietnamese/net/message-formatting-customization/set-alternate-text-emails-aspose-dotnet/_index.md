@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập văn bản thay thế trong email bằng Aspose.Email cho .NET. Nâng cao khả năng truy cập và tương thích email trên nhiều máy khách khác nhau."
-"title": "Cách thiết lập văn bản thay thế trong email bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách thiết lập văn bản thay thế trong email bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập văn bản thay thế trong email với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -143,11 +138,3 @@ Bạn có thể thêm nhiều hơn một chế độ xem thay thế vào `MailMe
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Email miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

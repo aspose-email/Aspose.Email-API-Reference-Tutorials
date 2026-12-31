@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja bezpiecznego pobierania poczty e-mail POP3 w języku C# przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -144,20 +139,20 @@ W tym samouczku przyjrzeliśmy się, jak używać Aspose.Email dla .NET, aby utw
 
 ## Sekcja FAQ
 
-1. **Czym jest serwer POP3?**
-   - Serwer protokołu POP3 (Post Office Protocol 3) zarządza pobieraniem wiadomości e-mail od dostawcy usług poczty elektronicznej.
+**Czym jest serwer POP3?**  
+Serwer protokołu POP3 (Post Office Protocol 3) zarządza pobieraniem wiadomości e-mail od dostawcy usług poczty elektronicznej.
 
-2. **Jak obsługiwać połączenia SSL w Aspose.Email dla .NET?**
-   - Używać `SecurityOptions.Auto` aby zezwolić na automatyczny wybór protokołów bezpieczeństwa lub określić `SecurityOptions.SSLExplicit`.
+**Jak obsługiwać połączenia SSL w Aspose.Email dla .NET?**  
+Używać `SecurityOptions.Auto` aby zezwolić na automatyczny wybór protokołów bezpieczeństwa lub określić `SecurityOptions.SSLExplicit`.
 
-3. **Czy mogę pobierać załączniki wraz z wiadomościami e-mail?**
-   - Tak, użyj `SaveMessage` i wyodrębnić załączniki z wiadomości e-mail.
+**Czy mogę pobierać załączniki wraz z wiadomościami e-mail?**  
+Tak, użyj `SaveMessage` i wyodrębnić załączniki z wiadomości e-mail.
 
-4. **Co się stanie, jeśli połączenie zostanie przerwane z powodu nieprawidłowych danych logowania?**
-   - Sprawdź, czy Twoja nazwa użytkownika i hasło są prawidłowe i zgodne z tymi dostarczonymi przez Twojego dostawcę poczty e-mail.
+**Co się stanie, jeśli połączenie zostanie przerwane z powodu nieprawidłowych danych logowania?**  
+Sprawdź, czy Twoja nazwa użytkownika i hasło są prawidłowe i zgodne z tymi dostarczonymi przez Twojego dostawcę poczty e-mail.
 
-5. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Wprowadź techniki paginacji i przetwarzania wsadowego podczas pobierania wiadomości.
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Wprowadź techniki paginacji i przetwarzania wsadowego podczas pobierania wiadomości.
 
 ## Zasoby
 
@@ -169,11 +164,3 @@ W tym samouczku przyjrzeliśmy się, jak używać Aspose.Email dla .NET, aby utw
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz gotowy do wdrożenia i optymalizacji połączenia klienta POP3 przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

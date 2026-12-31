@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターして Google OAuth とカレンダー管理を実現
 
 ## 導入
@@ -179,25 +174,22 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 さらに詳しく知りたい場合は、 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/) または、添付ファイルや電子メールの処理などの高度な機能を探索します。
 
 ## FAQセクション
-1. **Aspose.Email とは何ですか?**
-   - 電子メールの作成、操作、管理を簡素化する .NET ライブラリ。
-2. **Google の OAuth 認証情報を取得するにはどうすればよいですか?**
-   - Google Cloud Console でプロジェクトを作成し、クライアント ID とシークレットを取得します。
-3. **Aspose.Email で複数のカレンダーを管理できますか?**
-   - はい、ユーザーごとに複数のカレンダーを作成、取得、更新できます。
-4. **OAuth に Aspose.Email を使用するときによくある問題は何ですか?**
-   - 資格情報が正しいことを確認してください。トークンは定期的に更新する必要があります。
-5. **Aspose.Email で電子メールの添付ファイルを処理するにはどうすればよいですか?**
-   - ライブラリの添付ファイル処理メソッドを使用して、添付ファイルを効率的に追加または取得します。
+
+**Aspose.Email とは何ですか?**  
+電子メールの作成、操作、管理を簡素化する .NET ライブラリ。
+
+**Google の OAuth 認証情報を取得するにはどうすればよいですか?**  
+Google Cloud Console でプロジェクトを作成し、クライアント ID とシークレットを取得します。
+
+**Aspose.Email で複数のカレンダーを管理できますか?**  
+はい、ユーザーごとに複数のカレンダーを作成、取得、更新できます。
+
+**OAuth に Aspose.Email を使用するときによくある問題は何ですか?**  
+資格情報が正しいことを確認してください。トークンは定期的に更新する必要があります。
+
+**Aspose.Email で電子メールの添付ファイルを処理するにはどうすればよいですか?**  
+ライブラリの添付ファイル処理メソッドを使用して、添付ファイルを効率的に追加または取得します。
 
 ## リソース
 - **ドキュメント:** [Aspose Email ドキュメント](https://reference.aspose.com/email/net/)
 - **ダウンロード：** [Aspose Email リリースノート](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

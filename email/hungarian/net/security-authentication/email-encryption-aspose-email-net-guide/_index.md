@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail titkosítás .NET-ben az Aspose.Email segítségével: Átfogó útmutató fejlesztőknek
 
 ## Bevezetés
@@ -149,20 +144,20 @@ Készen áll arra, hogy megvédje e-mailjeit? Próbálja ki a megoldást még ma
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Email for .NET-et?**
-   - Ez egy átfogó könyvtár az e-mail műveletek kezeléséhez, beleértve az e-mailek küldését, fogadását és titkosítását .NET alkalmazásokban.
+**Mire használják az Aspose.Email for .NET-et?**  
+Ez egy átfogó könyvtár az e-mail műveletek kezeléséhez, beleértve az e-mailek küldését, fogadását és titkosítását .NET alkalmazásokban.
 
-2. **Használhatom az Aspose.Emailt Windows és Linux rendszeren is?**
-   - Igen, az Aspose.Email támogatja a platformfüggetlen fejlesztést a .NET Core-ral.
+**Használhatom az Aspose.Emailt Windows és Linux rendszeren is?**  
+Igen, az Aspose.Email támogatja a platformfüggetlen fejlesztést a .NET Core-ral.
 
-3. **Hogyan kezeljem a titkosítás során fellépő hibákat?**
-   - Ellenőrizze a tanúsítvány betöltésével vagy az üzenet formázásával kapcsolatos kivételeket.
+**Hogyan kezeljem a titkosítás során fellépő hibákat?**  
+Ellenőrizze a tanúsítvány betöltésével vagy az üzenet formázásával kapcsolatos kivételeket.
 
-4. **Vannak-e költségei az Aspose.Email használatának?**
-   - Ingyenes próbaverzió érhető el; ezen felül előfordulhat, hogy licencet kell vásárolnia.
+**Vannak-e költségei az Aspose.Email használatának?**  
+Ingyenes próbaverzió érhető el; ezen felül előfordulhat, hogy licencet kell vásárolnia.
 
-5. **Hol találok további információt az e-mail titkosítási szabványokról?**
-   - Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/email/net/) részletes útmutatókért és specifikációkért.
+**Hol találok további információt az e-mail titkosítási szabványokról?**  
+Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/email/net/) részletes útmutatókért és specifikációkért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email .NET referencia](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Készen áll arra, hogy megvédje e-mailjeit? Próbálja ki a megoldást még ma
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

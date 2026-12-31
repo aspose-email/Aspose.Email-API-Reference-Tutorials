@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε έναν πελάτη POP3 με Proxy χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ A5: Χρησιμοποιήστε μια τοπική ρύθμιση διακομ
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/email/net/)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Email σήμερα και ξεκλειδώστε όλες τις δυνατότητες της επικοινωνίας μέσω email σε εφαρμογές .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

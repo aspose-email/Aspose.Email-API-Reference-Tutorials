@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil kontak dari server Exchange secara efisien menggunakan Aspose.Email for .NET API yang canggih. Ikuti panduan langkah demi langkah kami untuk integrasi dan pengelolaan yang lancar."
-"title": "Cara Mengambil Kontak dari Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengambil Kontak dari Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Kontak dari Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -138,20 +133,20 @@ Siap untuk melangkah lebih jauh? Jelajahi dokumentasi resmi untuk mempelajari le
 
 ## Bagian FAQ
 
-1. **Apa kegunaan utama Aspose.Email untuk .NET?**
-   - Untuk mengelola email, kalender, dan kontak pada server Exchange secara terprogram.
+**Apa kegunaan utama Aspose.Email untuk .NET?**  
+Untuk mengelola email, kalender, dan kontak pada server Exchange secara terprogram.
 
-2. **Bisakah saya mengambil beberapa kontak sekaligus menggunakan Aspose.Email?**
-   - Ya, Anda dapat mengambil daftar kontak dan mengulanginya untuk melakukan operasi massal.
+**Bisakah saya mengambil beberapa kontak sekaligus menggunakan Aspose.Email?**  
+Ya, Anda dapat mengambil daftar kontak dan mengulanginya untuk melakukan operasi massal.
 
-3. **Apakah mungkin untuk memfilter kontak selama pengambilan?**
-   - Meskipun penyaringan langsung tidak didukung dalam panggilan API dasar, Anda dapat menerapkan logika dalam aplikasi Anda setelah mengambil semua kontak.
+**Apakah mungkin untuk memfilter kontak selama pengambilan?**  
+Meskipun penyaringan langsung tidak didukung dalam panggilan API dasar, Anda dapat menerapkan logika dalam aplikasi Anda setelah mengambil semua kontak.
 
-4. **Bagaimana cara menangani kesalahan saat menggunakan Aspose.Email untuk .NET?**
-   - Terapkan penanganan pengecualian menggunakan blok try-catch dan catat detail kesalahan untuk pemecahan masalah.
+**Bagaimana cara menangani kesalahan saat menggunakan Aspose.Email untuk .NET?**  
+Terapkan penanganan pengecualian menggunakan blok try-catch dan catat detail kesalahan untuk pemecahan masalah.
 
-5. **Apa saja masalah kinerja umum dengan Aspose.Email?**
-   - Masalah umum meliputi panggilan API yang berlebihan, manajemen sumber daya yang tidak tepat, dan metode pemrosesan data yang tidak efisien.
+**Apa saja masalah kinerja umum dengan Aspose.Email?**  
+Masalah umum meliputi panggilan API yang berlebihan, manajemen sumber daya yang tidak tepat, dan metode pemrosesan data yang tidak efisien.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Siap untuk melangkah lebih jauh? Jelajahi dokumentasi resmi untuk mempelajari le
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Ambil langkah berikutnya dalam perjalanan Anda dengan Aspose.Email untuk .NET dan buka kemungkinan baru dalam manajemen email hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

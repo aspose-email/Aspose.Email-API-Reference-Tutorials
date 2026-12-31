@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email .NET: Προσθήκη και αφαίρεση συνημμένων ηλεκτρονικού ταχυδρομείου
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ A5: Ναι, μπορεί να αναπτυχθεί σε οποιαδήποτε �
 - **Δωρεάν δοκιμή:** [Ξεκινήστε με Δωρεάν Δοκιμή](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

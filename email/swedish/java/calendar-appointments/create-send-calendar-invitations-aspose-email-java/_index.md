@@ -74,10 +74,6 @@ url: /sv/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera kalendersamdelning: Aspose.Email för Java guide
 
 ## Introduktion till hantering av kalendersamdelning
@@ -276,10 +272,3 @@ Du har nu en komplett, end‑to‑end‑lösning för att **skapa inbjudan för 
 - [Hur man skapar kalenderelement i Java med Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java filtrera Exchange‑möten efter datum](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Skapa Exchange‑kalender i Java med Aspose.Email – En komplett guide](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

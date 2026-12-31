@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "이 포괄적인 가이드를 통해 Aspose.Email for .NET을 사용하여 사용자 지정 이메일 헤더를 추가하고 SMTP 클라이언트를 구성하는 방법을 알아보세요."
-"title": "Aspose.Email .NET 마스터하기&#58; 사용자 정의 헤더 추가 및 SMTP 클라이언트 구성"
+"title": "Aspose.Email .NET 마스터하기: 사용자 정의 헤더 추가 및 SMTP 클라이언트 구성"
 "url": "/ko/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: 사용자 지정 이메일 헤더 및 SMTP 구성에 대한 포괄적인 가이드
 
 ## 소개
@@ -185,11 +180,3 @@ A: 네, 하지만 적절한 면허가 있는지 확인하세요.
 - **무료 체험**: [무료 라이센스로 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 접근 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

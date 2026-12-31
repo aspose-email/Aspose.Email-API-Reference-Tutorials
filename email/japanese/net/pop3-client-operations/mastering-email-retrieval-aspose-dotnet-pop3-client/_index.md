@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET & POP3 を使用したメール取得をマスターする: 開発者ガイド
 
 ## 導入
@@ -177,20 +172,20 @@ long nOccupiedSize = info.OccupiedSize;
 
 ## FAQセクション
 
-1. **POP3 サーバーでの認証エラーをどのように処理しますか?**
-   - ユーザー名、パスワード、サーバー設定を再度ご確認ください。Gmailをご利用の場合は、アカウントで安全性の低いアプリが許可されていることを確認してください。
+**POP3 サーバーでの認証エラーをどのように処理しますか?**  
+ユーザー名、パスワード、サーバー設定を再度ご確認ください。Gmailをご利用の場合は、アカウントで安全性の低いアプリが許可されていることを確認してください。
 
-2. **Aspose.Email for .NET はどのプラットフォームでも使用できますか?**
-   - はい、Windows、Linux、macOS を含むさまざまなプラットフォームをサポートしています。
+**Aspose.Email for .NET はどのプラットフォームでも使用できますか?**  
+はい、Windows、Linux、macOS を含むさまざまなプラットフォームをサポートしています。
 
-3. **IMAP よりも POP3 を使用するとセキュリティにどのような影響がありますか?**
-   - POP3 は通常、電子メールをローカル デバイスにダウンロードしますが、電子メールをサーバー上に保存する IMAP と比べて、適切に管理されていない場合は安全性が低くなる可能性があります。
+**IMAP よりも POP3 を使用するとセキュリティにどのような影響がありますか?**  
+POP3 は通常、電子メールをローカル デバイスにダウンロードしますが、電子メールをサーバー上に保存する IMAP と比べて、適切に管理されていない場合は安全性が低くなる可能性があります。
 
-4. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) 提供された指示に従ってください。
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) 提供された指示に従ってください。
 
-5. **Pop3Client を構成する際によくある問題は何ですか?**
-   - 一般的な問題としては、サーバー設定が正しくない、ファイアウォールの制限がある、または古い資格情報を使用していることなどが挙げられます。
+**Pop3Client を構成する際によくある問題は何ですか?**  
+一般的な問題としては、サーバー設定が正しくない、ファイアウォールの制限がある、または古い資格情報を使用していることなどが挙げられます。
 
 ## リソース
 
@@ -200,11 +195,3 @@ long nOccupiedSize = info.OccupiedSize;
 - **無料トライアル:** [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

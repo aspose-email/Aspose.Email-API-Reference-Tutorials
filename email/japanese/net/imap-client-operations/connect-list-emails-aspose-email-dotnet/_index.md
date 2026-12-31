@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用したメールの接続と一覧表示: 包括的なガイド
 
 ## 導入
@@ -133,16 +128,21 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 このガイドでは、Aspose.Email for .NET を使用して Microsoft Exchange Server に接続し、受信トレイのメッセージの一覧を表示する方法について説明しました。ライブラリの設定、サーバーへの接続、プログラムによるメールの詳細取得についても順を追って説明しました。Aspose.Email のメール送信やカレンダーイベントの管理といった追加機能についても解説し、理解を深めてください。
 
 ## FAQセクション
-1. **認証エラーをどのように処理すればよいですか?**
-   - 資格情報が正しいこと、およびユーザーに必要な権限があることを確認します。
-2. **Exchange サーバーに接続できない場合はどうすればよいですか?**
-   - ネットワーク接続を確認し、サーバー URL にアクセスできることを確認してください。
-3. **Aspose.Email は Exchange 以外の電子メール サービスでも使用できますか?**
-   - はい、POP3、IMAP、SMTP などをサポートしています。
-4. **一度に取得できるメールの数に制限はありますか?**
-   - ライブラリは、パフォーマンスの問題を回避するために、管理しやすいバッチでメッセージを取得します。
-5. **Aspose.Email との接続の問題をデバッグするにはどうすればよいですか?**
-   - アプリケーション内で詳細なログ記録を有効にして、トラブルシューティングのためにエラーの詳細を取得します。
+
+**認証エラーをどのように処理すればよいですか?**  
+資格情報が正しいこと、およびユーザーに必要な権限があることを確認します。
+
+**Exchange サーバーに接続できない場合はどうすればよいですか?**  
+ネットワーク接続を確認し、サーバー URL にアクセスできることを確認してください。
+
+**Aspose.Email は Exchange 以外の電子メール サービスでも使用できますか?**  
+はい、POP3、IMAP、SMTP などをサポートしています。
+
+**一度に取得できるメールの数に制限はありますか?**  
+ライブラリは、パフォーマンスの問題を回避するために、管理しやすいバッチでメッセージを取得します。
+
+**Aspose.Email との接続の問題をデバッグするにはどうすればよいですか?**  
+アプリケーション内で詳細なログ記録を有効にして、トラブルシューティングのためにエラーの詳細を取得します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 強力な Aspose.Email ライブラリを活用して、今すぐ .NET アプリケーションでの電子メール管理を自動化する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

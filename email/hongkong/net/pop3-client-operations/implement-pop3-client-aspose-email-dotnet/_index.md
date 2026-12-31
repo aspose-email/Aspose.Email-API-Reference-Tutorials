@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中實作 POP3 用戶端
 
 ## 介紹
@@ -170,19 +165,15 @@ finally
 恭喜！您已成功設定 POP3 用戶端連接，並學習如何使用 Aspose.Email for .NET 取得和儲存電子郵件。該庫簡化了應用程式中的電子郵件處理，使整合複雜的電子郵件功能更加容易。為了進一步拓展您的技能，您可以考慮探索 Aspose.Email 程式庫的其他功能，或將其與其他系統（例如 CRM 平台）整合。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 用於處理 .NET 應用程式中的電子郵件操作的綜合庫，支援包括 POP3 在內的各種協定。
-2. **如何設定使用 Aspose.Email 的開發環境？**
-   - 透過 NuGet 安裝 Aspose.Email 套件並確保您的 .NET 環境配置正確。
-3. **我可以將此設定與 Gmail 以外的電子郵件提供者一起使用嗎？**
-   - 是的，只需更新 `host` 變數以符合您的提供者的 POP3 伺服器位址。
-4. **使用 Aspose.Email 取得電子郵件時應考慮哪些安全措施？**
-   - 始終確保安全連接並負責任地處理密碼等敏感資料。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什麼是 Aspose.Email for .NET？**  
+用於處理 .NET 應用程式中的電子郵件操作的綜合庫，支援包括 POP3 在內的各種協定。
 
-{{< /blocks/products/pf/main-container >}}
+**如何設定使用 Aspose.Email 的開發環境？**  
+透過 NuGet 安裝 Aspose.Email 套件並確保您的 .NET 環境配置正確。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**我可以將此設定與 Gmail 以外的電子郵件提供者一起使用嗎？**  
+是的，只需更新 `host` 變數以符合您的提供者的 POP3 伺服器位址。
 
-{{< blocks/products/products-backtop-button >}}
+**使用 Aspose.Email 取得電子郵件時應考慮哪些安全措施？**  
+始終確保安全連接並負責任地處理密碼等敏感資料。

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีใช้รูปแบบการเกิดซ้ำรายวันโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการสร้างเหตุการณ์ที่เกิดซ้ำ การจัดการข้อยกเว้น และการจัดเก็บเหตุการณ์ในไฟล์ PST"
-"title": "การนำรูปแบบการเกิดซ้ำรายวันไปใช้งานกับ Aspose.Email สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "การนำรูปแบบการเกิดซ้ำรายวันไปใช้งานกับ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้รูปแบบการเกิดซ้ำรายวันกับ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **UI ตัวจัดการแพ็กเกจ NuGet:**
 - เปิดตัวจัดการแพ็คเกจ NuGet ใน Visual Studio ค้นหา "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

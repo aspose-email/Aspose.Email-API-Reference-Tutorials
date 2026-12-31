@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google OAuth ve Takvim Yönetimi için Aspose.Email .NET'te Uzmanlaşma
 
 ## giriiş
@@ -179,25 +174,22 @@ Bu eğitim, Aspose.Email for .NET'i kurmayı, Google OAuth kimlik doğrulamasın
 Daha fazla keşif için daha derinlere dalmayı düşünün [Aspose.E-posta belgeleri](https://reference.aspose.com/email/net/) veya ekleri ve e-postaları yönetme gibi gelişmiş özellikleri keşfetme.
 
 ## SSS Bölümü
-1. **Aspose.Email nedir?**
-   - E-posta oluşturmayı, düzenlemeyi ve yönetimini basitleştiren bir .NET kütüphanesi.
-2. **Google için OAuth kimlik bilgilerini nasıl edinebilirim?**
-   - İstemci kimliğini ve sırrını almak için Google Cloud Console'da bir proje oluşturun.
-3. **Aspose.Email ile birden fazla takvimi yönetebilir miyim?**
-   - Evet, kullanıcı başına birden fazla takvim oluşturabilir, alabilir ve güncelleyebilirsiniz.
-4. **Aspose.Email'i OAuth için kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Kimlik bilgilerinizin doğru olduğundan emin olun; belirteçler periyodik olarak yenilenmelidir.
-5. **Aspose.Email ile e-posta eklerini nasıl işlerim?**
-   - Ekleri etkin bir şekilde eklemek veya almak için kütüphanenin ek işleme yöntemlerini kullanın.
+
+**Aspose.Email nedir?**  
+E-posta oluşturmayı, düzenlemeyi ve yönetimini basitleştiren bir .NET kütüphanesi.
+
+**Google için OAuth kimlik bilgilerini nasıl edinebilirim?**  
+İstemci kimliğini ve sırrını almak için Google Cloud Console'da bir proje oluşturun.
+
+**Aspose.Email ile birden fazla takvimi yönetebilir miyim?**  
+Evet, kullanıcı başına birden fazla takvim oluşturabilir, alabilir ve güncelleyebilirsiniz.
+
+**Aspose.Email'i OAuth için kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Kimlik bilgilerinizin doğru olduğundan emin olun; belirteçler periyodik olarak yenilenmelidir.
+
+**Aspose.Email ile e-posta eklerini nasıl işlerim?**  
+Ekleri etkin bir şekilde eklemek veya almak için kütüphanenin ek işleme yöntemlerini kullanın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)
 - **İndirmek:** [Aspose E-posta Sürüm Notları](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

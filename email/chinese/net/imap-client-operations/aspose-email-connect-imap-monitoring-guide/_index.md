@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 连接和监控 IMAP 服务器。本指南涵盖连接、实时监控、使用 SMTP 发送电子邮件等内容。"
-"title": "Aspose.Email for .NET&#58; 连接和监控 IMAP 服务器 - 综合指南"
+"title": "Aspose.Email for .NET: 连接和监控 IMAP 服务器 - 综合指南"
 "url": "/zh/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET：连接和监控IMAP服务器 - 综合指南
 
 ## 介绍
@@ -186,20 +181,20 @@ manualResetEvent.WaitOne(5000); // 确保所有事件都得到处理
 
 ## 常见问题解答部分
 
-**问题 1：如何处理 Aspose.Email 的连接错误？**
-- 确保您的服务器地址和凭据正确无误。在连接逻辑周围实现 try-catch 代码块，以便妥善处理异常。
+**如何处理 Aspose.Email 的连接错误？**  
+确保您的服务器地址和凭据正确无误。在连接逻辑周围实现 try-catch 代码块，以便妥善处理异常。
 
-**Q2：我可以同时监控多个 IMAP 文件夹吗？**
-- 是的，您可以通过调用以下方式开始监视不同的文件夹 `StartMonitoring` 对于每个文件夹。
+**我可以同时监控多个 IMAP 文件夹吗？**  
+是的，您可以通过调用以下方式开始监视不同的文件夹 `StartMonitoring` 对于每个文件夹。
 
-**问题 3：如果我的应用程序没有立即收到电子邮件通知怎么办？**
-- 检查网络连接并确保您的服务器支持 IDLE 等实时通知协议。
+**如果我的应用程序没有立即收到电子邮件通知怎么办？**  
+检查网络连接并确保您的服务器支持 IDLE 等实时通知协议。
 
-**问题 4：如何使用 Aspose.Email 保护 SMTP 连接？**
-- 使用 `SmtpClient` 配置以确保通信安全。
+**如何使用 Aspose.Email 保护 SMTP 连接？**  
+使用 `SmtpClient` 配置以确保通信安全。
 
-**问题5：有没有办法暂时暂停电子邮件监控？**
-- 虽然不直接支持，但您可以根据需要停止监控并重新启动它 `StopMonitoring` 和 `StartMonitoring`。
+**有没有办法暂时暂停电子邮件监控？**  
+虽然不直接支持，但您可以根据需要停止监控并重新启动它 `StopMonitoring` 和 `StartMonitoring`。
 
 ## 资源
 
@@ -213,11 +208,3 @@ manualResetEvent.WaitOne(5000); // 确保所有事件都得到处理
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 采取下一步行动，立即开始使用 Aspose.Email for .NET 构建强大的电子邮件解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้การสำรองข้อมูล IMAP กับ Aspose.Email สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -218,11 +213,3 @@ imapClient.Backup(folderInfos, dataDir + "/YOUR_OUTPUT_DIRECTORY/ImapBackup.pst"
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มนำความสามารถการจัดการอีเมลอันทรงพลังเหล่านี้ไปใช้งานในแอปพลิเคชัน .NET ของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF mellékletek megőrzése üzenetek olvasása közben - C# megközelítés
-
 
 ## Bevezetés a TNEF mellékletekbe
 
@@ -140,11 +133,3 @@ Abszolút! Az Aspose.Emailt úgy tervezték, hogy széles körű alkalmazásokat
 ### Rendszeresen frissül az Aspose.Email?
 
 Igen, az Aspose rendszeres frissítéseket tart fenn a legújabb technológiákkal és platformokkal való kompatibilitás biztosítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

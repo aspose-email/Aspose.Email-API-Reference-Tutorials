@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 약속 참석자의 참가자 상태 설정
-
 
 ## .NET용 Aspose.Email 소개
 
@@ -117,11 +110,3 @@ appointment.Attendees[1].ParticipantStatus = AppointmentParticipantStatus.Declin
 ### 더 많은 문서와 자료는 어디에서 찾을 수 있나요?
 
 더 자세한 설명서와 리소스를 보려면 Aspose.Email for .NET 설명서를 참조하세요. [.NET용 Aspose.Email 문서](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

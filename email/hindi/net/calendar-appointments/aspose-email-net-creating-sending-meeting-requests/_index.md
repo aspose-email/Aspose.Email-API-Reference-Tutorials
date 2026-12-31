@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके मीटिंग अनुरोध कैसे बनाएं और भेजें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -206,11 +201,3 @@ catch (Exception ex)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10) 
 
 अपने अनुप्रयोगों में मीटिंग्स और संचार का प्रबंधन करने के तरीके को बदलने के लिए आज ही Aspose.Email का अन्वेषण शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

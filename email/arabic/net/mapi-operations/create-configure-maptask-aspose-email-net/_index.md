@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء وتكوين MapiTask باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -135,20 +130,21 @@ DateTime endByDate = new DateTime(2020, 12, 31).Add(ts);
 **الخطوات التالية:** استكشف الميزات الأكثر تقدمًا في Aspose.Email، مثل مرفقات البريد الإلكتروني أو تكامل التقويم، لتوسيع مجموعة أدوات الأتمتة لديك.
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - قم بالتثبيت باستخدام .NET CLI أو Package Manager Console أو NuGet UI كما هو موضح في قسم الإعداد.
-   
-2. **هل يمكنني استخدام Aspose.Email بدون ترخيص؟**
-   - نعم، ولكن مع قيود. احصل على ترخيص مؤقت لاختبار كامل الوظائف.
 
-3. **كيف أقوم بتعديل المهام لمناطق زمنية مختلفة؟**
-   - يستخدم `TimeZone.CurrentTimeZone.GetUtcOffset` لتطبيق الإزاحات المحلية على تواريخ المهام الخاصة بك.
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+قم بالتثبيت باستخدام .NET CLI أو Package Manager Console أو NuGet UI كما هو موضح في قسم الإعداد.
 
-4. **ما هي فوائد استخدام MapiTask لإدارة المشاريع؟**
-   - يقوم بأتمتة الجداول المتكررة، مما يضمن تذكيرات ومواعيد نهائية ثابتة.
+**هل يمكنني استخدام Aspose.Email بدون ترخيص؟**  
+نعم، ولكن مع قيود. احصل على ترخيص مؤقت لاختبار كامل الوظائف.
 
-5. **هل Aspose.Email متوافق مع كافة إصدارات .NET؟**
-   - التحقق من التوافق على [صفحة التوثيق الرسمية](https://reference.aspose.com/email/net/).
+**كيف أقوم بتعديل المهام لمناطق زمنية مختلفة؟**  
+يستخدم `TimeZone.CurrentTimeZone.GetUtcOffset` لتطبيق الإزاحات المحلية على تواريخ المهام الخاصة بك.
+
+**ما هي فوائد استخدام MapiTask لإدارة المشاريع؟**  
+يقوم بأتمتة الجداول المتكررة، مما يضمن تذكيرات ومواعيد نهائية ثابتة.
+
+**هل Aspose.Email متوافق مع كافة إصدارات .NET؟**  
+التحقق من التوافق على [صفحة التوثيق الرسمية](https://reference.aspose.com/email/net/).
 
 ## موارد
 - **التوثيق:** استكشف الأدلة الشاملة في [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ DateTime endByDate = new DateTime(2020, 12, 31).Add(ts);
 - **يدعم:** اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 نأمل أن يساعدك هذا البرنامج التعليمي على إتقان Aspose.Email لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

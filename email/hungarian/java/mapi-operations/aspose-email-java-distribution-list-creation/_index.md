@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hozzon létre egy terjesztési listát az Aspose.Email segítségével Java-ban
 
 ## Bevezetés
@@ -139,16 +134,20 @@ Most már értenie kell, hogyan hozhat létre és menthet elosztási listákat a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Átfogó könyvtár Java alkalmazásokban végzett e-mail-feldolgozási feladatokhoz.
-2. **Hogyan telepíthetem az Aspose.Email-t Java-hoz Maven használatával?**
-   - Adja hozzá a függőséget a `pom.xml` ahogy fentebb látható.
-3. **Használhatom az Aspose.Emailt nagyméretű e-mail-kezeléshez?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a tömeges műveleteket.
-4. **Mit kell figyelembe vennem a teljesítmény optimalizálása érdekében?**
-   - Kezelje a memóriahasználatot, és tartsa ésszerű értéken a listaméreteket.
-5. **Hol találok további forrásokat az Aspose.Email Java-ban való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) és a részletes útmutatókért és frissítésekért látogasson el a letöltési oldalra.
+**Mi az Aspose.Email Java-hoz?**  
+Átfogó könyvtár Java alkalmazásokban végzett e-mail-feldolgozási feladatokhoz.
+
+**Hogyan telepíthetem az Aspose.Email-t Java-hoz Maven használatával?**  
+Adja hozzá a függőséget a `pom.xml` ahogy fentebb látható.
+
+**Használhatom az Aspose.Emailt nagyméretű e-mail-kezeléshez?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a tömeges műveleteket.
+
+**Mit kell figyelembe vennem a teljesítmény optimalizálása érdekében?**  
+Kezelje a memóriahasználatot, és tartsa ésszerű értéken a listaméreteket.
+
+**Hol találok további forrásokat az Aspose.Email Java-ban való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) és a részletes útmutatókért és frissítésekért látogasson el a letöltési oldalra.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose Email Java dokumentáció](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ Most már értenie kell, hogyan hozhat létre és menthet elosztási listákat a
 - **Vásárlás**: Kereskedelmi célú felhasználáshoz érdemes teljes licencet vásárolni a következő címen: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Próbáld ki egy ingyenes vagy ideiglenes licenccel, amely a megfelelő linkeken érhető el.
 - **Támogatás**: Csatlakozz a közösséghez és kapj támogatást a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

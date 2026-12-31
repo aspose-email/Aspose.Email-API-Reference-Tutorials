@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET kullanarak E-postalardaki Gömülü Mesajlar Nasıl Algılanır
 
 ## giriiş
@@ -148,16 +143,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bugün
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET'i .NET Framework'lerin eski sürümleriyle kullanabilir miyim?**
-   - Evet, ancak desteklenen çerçeveler için Aspose'un belgelerini kontrol ederek uyumluluğu sağlayın.
-2. **Bir e-postanın içine yerleştirilmiş birden fazla mesajı nasıl işlerim?**
-   - Ekler koleksiyonunda yineleme yapın ve algılama mantığını her bir eke uygulayın.
-3. **Aspose.Email ile işleyebileceğim e-posta sayısında bir sınırlama var mı?**
-   - Hayır, ancak performans sistem kaynaklarına ve e-postaların karmaşıklığına bağlı olarak değişebilir.
-4. **Gömülü mesaj kontrolü false döndürüyorsa ancak bir e-postanın iç içe yerleştirildiğinden şüpheleniyorsam ne yapmalıyım?**
-   - Ekteki içerik türünün, gömülü iletiler için beklenen standartlarla eşleştiğini doğrulayın.
-5. **Aspose.Email'i mesajları algılamanın dışında ekleri yönetmek için de kullanabilir miyim?**
-   - Kesinlikle! Aspose.Email, çeşitli ek türlerini ve e-posta işlevlerini yönetmek için geniş bir özellik yelpazesi sunar.
+**Aspose.Email for .NET'i .NET Framework'lerin eski sürümleriyle kullanabilir miyim?**  
+Evet, ancak desteklenen çerçeveler için Aspose'un belgelerini kontrol ederek uyumluluğu sağlayın.
+
+**Bir e-postanın içine yerleştirilmiş birden fazla mesajı nasıl işlerim?**  
+Ekler koleksiyonunda yineleme yapın ve algılama mantığını her bir eke uygulayın.
+
+**Aspose.Email ile işleyebileceğim e-posta sayısında bir sınırlama var mı?**  
+Hayır, ancak performans sistem kaynaklarına ve e-postaların karmaşıklığına bağlı olarak değişebilir.
+
+**Gömülü mesaj kontrolü false döndürüyorsa ancak bir e-postanın iç içe yerleştirildiğinden şüpheleniyorsam ne yapmalıyım?**  
+Ekteki içerik türünün, gömülü iletiler için beklenen standartlarla eşleştiğini doğrulayın.
+
+**Aspose.Email'i mesajları algılamanın dışında ekleri yönetmek için de kullanabilir miyim?**  
+Kesinlikle! Aspose.Email, çeşitli ek türlerini ve e-posta işlevlerini yönetmek için geniş bir özellik yelpazesi sunar.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bugün
 - **Ücretsiz Deneme**: [Ücretsiz denemeyle başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Burada talep edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Forumu ziyaret edin](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

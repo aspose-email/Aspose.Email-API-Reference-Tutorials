@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で IMAP クライアントを構成する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -146,20 +141,21 @@ Aspose.Email を使用して IMAP クライアントを構成する場合の使�
 このガイドでは、Aspose.Email for .NET を使用してIMAPクライアントを設定し、ページ設定を使って効率的にメールを一覧表示する方法を学習しました。これらのスキルは、堅牢なメール処理アプリケーションを開発する上で不可欠です。Aspose.Emailの機能をさらに詳しく知りたい場合は、豊富なドキュメントを詳しく読んだり、さまざまな設定を試してみることをおすすめします。
 
 ## FAQセクション（H2）
-**1. 接続タイムアウトをどのように処理しますか?**
-- サーバーのアドレスが正しいことを確認し、ネットワーク接続をチェックしてください。
 
-**2. 資格情報が間違っている場合はどうなりますか?**
-- ユーザー名とパスワードに誤字がないか再確認してください。
+**1. 接続タイムアウトをどのように処理しますか?**  
+サーバーのアドレスが正しいことを確認し、ネットワーク接続をチェックしてください。
 
-**3. 非標準ポート経由で IMAP を使用できますか?**
-- はい、ただしメールプロバイダーがサポートしていることを確認してください。
+**2. 資格情報が間違っている場合はどうなりますか?**  
+ユーザー名とパスワードに誤字がないか再確認してください。
 
-**4. メール取得でページ区切りを実装するにはどうすればよいですか?**
-- 使用 `PageSettings` ページごとに取得するメッセージの数を指定します。
+**3. 非標準ポート経由で IMAP を使用できますか?**  
+はい、ただしメールプロバイダーがサポートしていることを確認してください。
 
-**5. Aspose.Email ではどのような暗号化プロトコルがサポートされていますか?**
-- Aspose.Email は安全な通信のために TLS/SSL をサポートしています。
+**4. メール取得でページ区切りを実装するにはどうすればよいですか?**  
+使用 `PageSettings` ページごとに取得するメッセージの数を指定します。
+
+**5. Aspose.Email ではどのような暗号化プロトコルがサポートされていますか?**  
+Aspose.Email は安全な通信のために TLS/SSL をサポートしています。
 
 ## リソース
 - **ドキュメント**： [Aspose メール .NET](https://reference.aspose.com/email/net/)
@@ -168,11 +164,3 @@ Aspose.Email を使用して IMAP クライアントを構成する場合の使�
 - **無料トライアル**： [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [こちらからお申し込みください](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

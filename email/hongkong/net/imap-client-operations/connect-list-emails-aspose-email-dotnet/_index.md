@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 連線和列出電子郵件：綜合指南
 
 ## 介紹
@@ -133,16 +128,21 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 本指南涵蓋如何使用 Aspose.Email for .NET 連線 Microsoft Exchange Server 並列出收件匣訊息。我們逐步講解如何設定庫、連接伺服器以及如何以程式設計方式檢索電子郵件詳細資訊。您也可以探索 Aspose.Email 的其他功能，例如發送電子郵件或管理日曆事件，以加深您的理解。
 
 ## 常見問題部分
-1. **如何處理身份驗證錯誤？**
-   - 確保憑證正確且使用者俱有必要的權限。
-2. **如果我無法連線到 Exchange 伺服器怎麼辦？**
-   - 檢查您的網路連線並驗證伺服器 URL 是否可存取。
-3. **除了 Exchange 之外，Aspose.Email 還可以用於其他電子郵件服務嗎？**
-   - 是的，它支援 POP3、IMAP、SMTP 等。
-4. **我一次可以檢索的電子郵件數量有限制嗎？**
-   - 該庫以可管理的批次獲取訊息以避免效能問題。
-5. **如何調試 Aspose.Email 的連線問題？**
-   - 在您的應用程式中啟用詳細日誌記錄以捕獲錯誤詳細資訊以進行故障排除。
+
+**如何處理身份驗證錯誤？**  
+確保憑證正確且使用者俱有必要的權限。
+
+**如果我無法連線到 Exchange 伺服器怎麼辦？**  
+檢查您的網路連線並驗證伺服器 URL 是否可存取。
+
+**除了 Exchange 之外，Aspose.Email 還可以用於其他電子郵件服務嗎？**  
+是的，它支援 POP3、IMAP、SMTP 等。
+
+**我一次可以檢索的電子郵件數量有限制嗎？**  
+該庫以可管理的批次獲取訊息以避免效能問題。
+
+**如何調試 Aspose.Email 的連線問題？**  
+在您的應用程式中啟用詳細日誌記錄以捕獲錯誤詳細資訊以進行故障排除。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 立即利用強大的 Aspose.Email 庫，踏上在 .NET 應用程式中實現電子郵件管理自動化的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

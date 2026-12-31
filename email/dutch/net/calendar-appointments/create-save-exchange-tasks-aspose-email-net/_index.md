@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Exchange-taak maken en opslaan met Aspose.Email voor .NET
 
 ## Invoering
@@ -149,20 +144,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Exchange-taken kunt maken 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik de .NET CLI, Package Manager of NuGet UI om het aan uw project toe te voegen.
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de .NET CLI, Package Manager of NuGet UI om het aan uw project toe te voegen.
 
-2. **Wat is een tijdelijk rijbewijs?**
-   - Met een tijdelijke licentie krijgt u volledige toegang tot de functies zonder dat u iets hoeft te kopen. Ideaal voor evaluatie.
+**Wat is een tijdelijk rijbewijs?**  
+Met een tijdelijke licentie krijgt u volledige toegang tot de functies zonder dat u iets hoeft te kopen. Ideaal voor evaluatie.
 
-3. **Kan ik Aspose.Email gebruiken in commerciële projecten?**
-   - Ja, maar u moet dan wel de juiste licentie van Aspose aanschaffen.
+**Kan ik Aspose.Email gebruiken in commerciële projecten?**  
+Ja, maar u moet dan wel de juiste licentie van Aspose aanschaffen.
 
-4. **Hoe sla ik taken op als .msg-bestanden?**
-   - Gebruik de `Save` methode met een geldig bestandspad op uw systeem.
+**Hoe sla ik taken op als .msg-bestanden?**  
+Gebruik de `Save` methode met een geldig bestandspad op uw systeem.
 
-5. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Email?**
-   - Controleer of de licenties correct zijn, of er paden zijn voor het opslaan van bestanden en controleer de API-compatibiliteit.
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Email?**  
+Controleer of de licenties correct zijn, of er paden zijn voor het opslaan van bestanden en controleer de API-compatibiliteit.
 
 ## Bronnen
 
@@ -172,11 +167,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Exchange-taken kunt maken 
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

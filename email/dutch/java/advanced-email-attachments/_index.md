@@ -76,10 +76,6 @@ url: /nl/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe msg‑bijlagen te extraheren met Aspose.Email voor Java
 
 In moderne bedrijfsworkflows moet je vaak bestanden automatisch uit Outlook *.msg* e‑mails halen. **Hoe msg‑bijlagen te extraheren** met Aspose.Email voor Java laat je dit doen zonder een eigen MIME‑parser te schrijven, of de berichten nu op een lokale schijf, een Exchange‑server of in een PST‑archief staan. Deze gids leidt je door het volledige proces, legt uit waarom de bibliotheek de juiste keuze is, en toont hoe je gerelateerde formaten zoals EML en PST kunt behandelen.
@@ -164,12 +160,3 @@ A: Eén licentie dekt alle omgevingen (ontwikkeling, testen, productie) zolang j
 - [E‑mailbijlagen extraheren Java met Aspose.Email – Complete gids](/email/java/attachments-handling/)
 - [E‑mailbijlagen extraheren Pst Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Aspose Email Java Tnef‑bijlagen gids](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

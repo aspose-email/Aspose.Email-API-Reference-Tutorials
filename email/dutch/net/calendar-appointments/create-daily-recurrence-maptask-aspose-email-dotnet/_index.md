@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een dagelijks terugkerende MapiTask maakt met Aspose.Email voor .NET | Stapsgewijze handleiding
 
 ## Invoering
@@ -138,16 +133,21 @@ U weet nu hoe u een `MapiTask` met dagelijkse herhaling met Aspose.Email voor .N
 Klaar om je vaardigheden verder te ontwikkelen? Probeer deze concepten vandaag nog in een project te implementeren!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Email voor .NET gebruikt?**
-   - Het is een uitgebreide bibliotheek voor het programmatisch verwerken van e-mail-, agenda- en taakgerelateerde bewerkingen in .NET-toepassingen.
-2. **Kan ik naast dagelijks ook andere herhalingspatronen instellen?**
-   - Ja, u kunt wekelijkse, maandelijkse of aangepaste herhalingspatronen configureren met behulp van de `MapiCalendarRecurrencePatternType`.
-3. **Is het mogelijk om taken op te slaan in andere formaten dan .msg?**
-   - Aspose.Email ondersteunt verschillende formaten; zie [TaakOpslaanOpmaak](https://reference.aspose.com/email/net/) voor meer opties.
-4. **Hoe ga ik om met uitzonderingen bij het opslaan van taken?**
-   - Implementeer try-catch-blokken rondom uw taakopslaglogica om fouten op een elegante manier te beheren.
-5. **Waar kan ik een tijdelijke licentie voor Aspose.Email krijgen?**
-   - Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
+Het is een uitgebreide bibliotheek voor het programmatisch verwerken van e-mail-, agenda- en taakgerelateerde bewerkingen in .NET-toepassingen.
+
+**Kan ik naast dagelijks ook andere herhalingspatronen instellen?**  
+Ja, u kunt wekelijkse, maandelijkse of aangepaste herhalingspatronen configureren met behulp van de `MapiCalendarRecurrencePatternType`.
+
+**Is het mogelijk om taken op te slaan in andere formaten dan .msg?**  
+Aspose.Email ondersteunt verschillende formaten; zie [TaakOpslaanOpmaak](https://reference.aspose.com/email/net/) voor meer opties.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van taken?**  
+Implementeer try-catch-blokken rondom uw taakopslaglogica om fouten op een elegante manier te beheren.
+
+**Waar kan ik een tijdelijke licentie voor Aspose.Email krijgen?**  
+Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze concepten vandaag n
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة مجلدات Exchange Server باستخدام Aspose.Email لـ .NET
 
 تُعد إدارة المجلدات في صندوق بريد Exchange Server بفعالية أمرًا أساسيًا لتنظيم مراسلات البريد الإلكتروني وتحسين الإنتاجية. يوضح لك هذا الدليل الشامل كيفية استخدام مكتبة Aspose.Email لـ .NET لإنشاء المجلدات وإدارتها وحذفها على خادم Exchange، مستفيدًا من ميزاتها الفعّالة.
@@ -246,11 +241,3 @@ public class CheckAndDeleteFolders
 - **معالجة الدفعات:** قم بمعالجة عمليات المجلد على دفعات لتقليل حمل الخادم.
 - **معالجة الأخطاء:** تنفيذ معالجة قوية للأخطاء المتعلقة بمشاكل الشبكة والوصول غير المصرح به.
 - **إدارة الذاكرة:** تخلص من الكائنات غير المستخدمة على الفور لتحرير الموارد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

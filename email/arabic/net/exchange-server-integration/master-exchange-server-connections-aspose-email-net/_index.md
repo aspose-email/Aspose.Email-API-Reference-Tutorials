@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان اتصالات Exchange Server باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -137,20 +132,21 @@ client.DeleteUserConfiguration(userConfigName);
 هل أنت مستعد للتنفيذ؟ [تنزيل Aspose.Email](https://releases.aspose.com/email/net/) وابدأ بتحسين تطبيقاتك اليوم!
 
 ## قسم الأسئلة الشائعة
-1. **هل يمكنني استخدام Aspose.Email لـ .NET مع Exchange Online (Office 365)؟**
-   - نعم، فهو يدعم كل من خوادم Exchange المحلية وOffice 365.
 
-2. **ما هي بعض المشكلات الشائعة عند الاتصال بخادم Exchange؟**
-   - تأكد من أن بيانات الاعتماد الخاصة بك تحتوي على الأذونات الصحيحة؛ وتحقق من صحة عنوان URI الخاص بصندوق البريد.
+**هل يمكنني استخدام Aspose.Email لـ .NET مع Exchange Online (Office 365)؟**  
+نعم، فهو يدعم كل من خوادم Exchange المحلية وOffice 365.
 
-3. **هل هناك حد لعدد رسائل البريد الإلكتروني التي يمكنني معالجتها مرة واحدة باستخدام Aspose.Email لـ .NET؟**
-   - على الرغم من عدم وجود حد أقصى، فإن معالجة كميات كبيرة على دفعات تعمل على تحسين الأداء والموثوقية.
+**ما هي بعض المشكلات الشائعة عند الاتصال بخادم Exchange؟**  
+تأكد من أن بيانات الاعتماد الخاصة بك تحتوي على الأذونات الصحيحة؛ وتحقق من صحة عنوان URI الخاص بصندوق البريد.
 
-4. **كيف أتعامل مع الاستثناءات عند استخدام Aspose.Email؟**
-   - استخدم كتل try-catch لإدارة الأخطاء المحتملة أثناء العمليات مثل مهام الاتصال أو الحذف.
+**هل هناك حد لعدد رسائل البريد الإلكتروني التي يمكنني معالجتها مرة واحدة باستخدام Aspose.Email لـ .NET؟**  
+على الرغم من عدم وجود حد أقصى، فإن معالجة كميات كبيرة على دفعات تعمل على تحسين الأداء والموثوقية.
 
-5. **هل يمكنني تخصيص تنسيقات البريد الإلكتروني التي تتم معالجتها بواسطة Aspose.Email لـ .NET؟**
-   - نعم، فهو يدعم تنسيقات مختلفة بما في ذلك EML وMSG والمزيد، مما يسمح بالتخصيص حسب الحاجة.
+**كيف أتعامل مع الاستثناءات عند استخدام Aspose.Email؟**  
+استخدم كتل try-catch لإدارة الأخطاء المحتملة أثناء العمليات مثل مهام الاتصال أو الحذف.
+
+**هل يمكنني تخصيص تنسيقات البريد الإلكتروني التي تتم معالجتها بواسطة Aspose.Email لـ .NET؟**  
+نعم، فهو يدعم تنسيقات مختلفة بما في ذلك EML وMSG والمزيد، مما يسمح بالتخصيص حسب الحاجة.
 
 ## موارد
 - [التوثيق](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ client.DeleteUserConfiguration(userConfigName);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

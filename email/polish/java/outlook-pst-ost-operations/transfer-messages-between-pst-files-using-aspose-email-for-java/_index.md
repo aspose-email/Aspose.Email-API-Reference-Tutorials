@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak bezproblemowo przesyłać wiadomości między plikami Outlook PST przy użyciu Aspose.Email for Java. Ten przewodnik zawiera instrukcje krok po kroku, najlepsze praktyki i wskazówki dotyczące rozwiązywania problemów."
-"title": "Przesyłanie wiadomości między plikami PST za pomocą Aspose.Email dla Java&#58; Kompleksowy przewodnik"
+"title": "Przesyłanie wiadomości między plikami PST za pomocą Aspose.Email dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przesyłanie wiadomości między plikami PST za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -169,16 +164,21 @@ W tym samouczku dowiedziałeś się, jak przesyłać wiadomości między plikami
 Zachęcamy do wdrożenia tego rozwiązania w swoich projektach i zapoznania się z dalszymi możliwościami Aspose.Email dla Java!
 
 ## Sekcja FAQ
-1. **Czy mogę przenosić wiadomości między plikami PST na różnych komputerach?**
-   - Tak, pod warunkiem, że pliki PST są dostępne w środowisku Twojej aplikacji.
-2. **Co zrobić, jeśli nie uda się przesłać wiadomości?**
-   - Sprawdź, czy w kodzie nie ma błędów i upewnij się, że komunikat źródłowy nie jest uszkodzony.
-3. **Jak mogę wydajnie obsługiwać duże pliki PST?**
-   - Stosuj przetwarzanie wsadowe i uważnie monitoruj wykorzystanie pamięci, aby zapobiegać wyczerpaniu zasobów.
-4. **Czy można filtrować wiadomości przed ich przesłaniem?**
-   - Tak, zaimplementuj niestandardową logikę filtrowania wiadomości na podstawie kryteriów takich jak data lub nadawca.
-5. **Czy mogę używać Aspose.Email for Java w aplikacji komercyjnej?**
-   - Oczywiście, ale pamiętaj o uzyskaniu odpowiedniej licencji od Aspose.
+
+**Czy mogę przenosić wiadomości między plikami PST na różnych komputerach?**  
+Tak, pod warunkiem, że pliki PST są dostępne w środowisku Twojej aplikacji.
+
+**Co zrobić, jeśli nie uda się przesłać wiadomości?**  
+Sprawdź, czy w kodzie nie ma błędów i upewnij się, że komunikat źródłowy nie jest uszkodzony.
+
+**Jak mogę wydajnie obsługiwać duże pliki PST?**  
+Stosuj przetwarzanie wsadowe i uważnie monitoruj wykorzystanie pamięci, aby zapobiegać wyczerpaniu zasobów.
+
+**Czy można filtrować wiadomości przed ich przesłaniem?**  
+Tak, zaimplementuj niestandardową logikę filtrowania wiadomości na podstawie kryteriów takich jak data lub nadawca.
+
+**Czy mogę używać Aspose.Email for Java w aplikacji komercyjnej?**  
+Oczywiście, ale pamiętaj o uzyskaniu odpowiedniej licencji od Aspose.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)
@@ -187,11 +187,3 @@ Zachęcamy do wdrożenia tego rozwiązania w swoich projektach i zapoznania się
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بشكل آمن بخادم Exchange باستخدام Aspose.Email لـ .NET
 
 في عصرنا الرقمي، يُعدّ تأمين اتصالات البريد الإلكتروني أمرًا بالغ الأهمية، خاصةً عند الاتصال بخادم Exchange. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام مكتبة Aspose.Email في بيئة .NET لإنشاء اتصال آمن عبر تشفير SSL. في النهاية، ستتمكن من الوصول إلى رسائل البريد الإلكتروني وإدارتها بأمان.
@@ -59,11 +54,4 @@ using Aspose.Email.Clients.Imap;
 
 // تهيئة ImapClient باستخدام بيانات اعتماد الخادم
 ImapClient imapClient = new ImapClient("server\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

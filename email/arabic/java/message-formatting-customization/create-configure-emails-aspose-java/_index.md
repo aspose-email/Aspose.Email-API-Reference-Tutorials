@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء رسائل البريد الإلكتروني وتكوينها باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -174,11 +169,3 @@ message.save(dataDir + "UseMailMessageFeatures_out.eml");
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

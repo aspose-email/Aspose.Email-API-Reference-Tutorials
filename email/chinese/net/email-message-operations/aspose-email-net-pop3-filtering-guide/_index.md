@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件管理：使用 Aspose.Email for .NET 连接和过滤电子邮件
 ## 介绍
 在当今快节奏的数字世界中，高效地管理电子邮件对于个人生产力和业务运营都至关重要。无论您是处理源源不断的新闻通讯，还是整理重要的客户通讯，手动筛选收件箱都可能非常耗时。本指南将向您展示如何使用 Aspose.Email for .NET 自动化此过程，从而实现与 POP3 服务器的无缝连接以及先进的电子邮件过滤技术。
@@ -107,27 +102,25 @@ Pop3MessageInfoCollection messages = client.ListMessages(query);
 现在，您已经掌握了使用 .NET 中的 Aspose.Email 连接 POP3 服务器并过滤邮件所需的基本技能。通过运用这些技巧，您可以显著增强您的电子邮件管理流程。
 为了进一步探索 Aspose.Email 的功能，您可以尝试其他功能，例如电子邮件解析或与 IMAP 等不同协议的集成。欢迎在测试环境中试用！
 ## 常见问题解答部分
-1. **什么是 POP3？**
-   - POP3（邮局协议 3）是本地电子邮件客户端用来从远程服务器检索电子邮件的互联网标准协议。
-2. **我可以将 Aspose.Email 同时用于 .NET Framework 和 .NET Core 吗？**
-   - 是的，Aspose.Email 支持这两个平台，为您的开发环境提供了灵活性。
-3. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
-4. **可以按发件人过滤电子邮件吗？**
-   - 是的，你可以使用 `builder.From.Contains("sender@example.com")` 过滤来自特定发件人的消息。
-5. **使用 Aspose.Email 进行电子邮件管理有哪些好处？**
-   - Aspose.Email 提供强大的功能，如服务器连接、电子邮件过滤和解析功能，从而高效地简化您的电子邮件处理任务。
+
+**什么是 POP3？**  
+POP3（邮局协议 3）是本地电子邮件客户端用来从远程服务器检索电子邮件的互联网标准协议。
+
+**我可以将 Aspose.Email 同时用于 .NET Framework 和 .NET Core 吗？**  
+是的，Aspose.Email 支持这两个平台，为您的开发环境提供了灵活性。
+
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+
+**可以按发件人过滤电子邮件吗？**  
+是的，你可以使用 `builder.From.Contains("sender@example.com")` 过滤来自特定发件人的消息。
+
+**使用 Aspose.Email 进行电子邮件管理有哪些好处？**  
+Aspose.Email 提供强大的功能，如服务器连接、电子邮件过滤和解析功能，从而高效地简化您的电子邮件处理任务。
+
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
 - [下载最新版本](https://releases.aspose.com/email/net/)
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用和临时许可证](https://releases.aspose.com/email/net/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 建立和設定 MapiTasks
 
 ## 介紹
@@ -144,11 +139,3 @@ A5：使用 API 或資料匯出/匯入功能將任務管理與外部資料庫、
 - **支援論壇：** [加入 Aspose Email 社區](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 執行任務可以提升您的生產力解決方案。立即深入了解這款強大的工具，探索其全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

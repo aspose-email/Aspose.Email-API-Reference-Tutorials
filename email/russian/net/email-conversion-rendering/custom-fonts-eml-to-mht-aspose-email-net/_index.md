@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертация пользовательских шрифтов в EML в MHT с помощью Aspose.Email
 
 При конвертации писем из формата EML в формат MHT настройка шрифтов может улучшить презентацию и сохранить единообразие бренда. В этом руководстве показано, как применять пользовательские стили шрифтов с помощью Aspose.Email для .NET.
@@ -131,11 +126,3 @@ The `MhtmlSaveOptions` класс допускает дополнительны�
 - **Покупка и лицензирование**: [Aspose.Страница покупки](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Попробуйте Aspose бесплатно](https://releases.aspose.com/email/net/)
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

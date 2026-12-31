@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email と Exchange Web Services (EWS) を .NET で使用してメールを管理する方法を学びましょう。このガイドでは、Exchange への接続、メールメッセージの作成、追加、コピーについて説明します。"
-"title": "Aspose.Email EWS を使用して .NET でメールを管理する&#58; Exchange Server 統合の包括的なガイド"
+"title": "Aspose.Email EWS を使用して .NET でメールを管理する: Exchange Server 統合の包括的なガイド"
 "url": "/ja/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email EWS を使用して .NET でメールを管理する: Exchange Server 統合の包括的なガイド
 
 ## 導入
@@ -165,20 +160,20 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 
 ## FAQセクション
 
-1. **Exchange Web サービス (EWS) とは何ですか?**
-   - EWS は、Exchange Server 機能へのプログラムによるアクセスを提供し、電子メール、予定表、連絡先などとのやり取りを可能にします。
+**Exchange Web サービス (EWS) とは何ですか?**  
+EWS は、Exchange Server 機能へのプログラムによるアクセスを提供し、電子メール、予定表、連絡先などとのやり取りを可能にします。
 
-2. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) 提供された指示に従ってください。
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) 提供された指示に従ってください。
 
-3. **Aspose.Email をマルチスレッド環境で使用できますか?**
-   - はい。ただし、スレッド間の競合を避けるためにインスタンスを適切に管理してください。
+**Aspose.Email をマルチスレッド環境で使用できますか?**  
+はい。ただし、スレッド間の競合を避けるためにインスタンスを適切に管理してください。
 
-4. **Exchange Server に接続するときによくある問題は何ですか?**
-   - ネットワーク接続の問題、資格情報の誤り、またはサーバーのダウンタイムにより、接続が失敗する可能性があります。
+**Exchange Server に接続するときによくある問題は何ですか?**  
+ネットワーク接続の問題、資格情報の誤り、またはサーバーのダウンタイムにより、接続が失敗する可能性があります。
 
-5. **Aspose.Email で電子メール処理のパフォーマンスを最適化するにはどうすればよいですか?**
-   - 効率を高めるには、非同期操作と適切なリソース管理手法を使用します。
+**Aspose.Email で電子メール処理のパフォーマンスを最適化するにはどうすればよいですか?**  
+効率を高めるには、非同期操作と適切なリソース管理手法を使用します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -187,11 +182,3 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

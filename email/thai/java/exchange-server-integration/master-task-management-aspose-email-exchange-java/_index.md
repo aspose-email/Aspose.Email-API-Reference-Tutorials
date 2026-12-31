@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการงานใน Exchange Server ด้วย Aspose.Email สำหรับ Java
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการงานที่มีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการรักษาประสิทธิภาพการทำงานและการบรรลุเป้าหมาย การใช้ประโยชน์จากความสามารถในการโต้ตอบทางโปรแกรมกับเซิร์ฟเวอร์อีเมล เช่น Microsoft Exchange สามารถปรับปรุงความสามารถในการจัดการงานของคุณได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ไลบรารี Java ของ Aspose.Email ที่มีประสิทธิภาพเพื่อสร้างอินสแตนซ์ไคลเอนต์ Exchange กำหนดโซนเวลาสำหรับงาน เรียกค้นงานตามสถานะเฉพาะ และอื่นๆ อีกมากมาย ด้วยการใช้ประโยชน์จากฟังก์ชันเหล่านี้ คุณจะสามารถทำให้เวิร์กโฟลว์ของคุณทำงานอัตโนมัติได้อย่างราบรื่น
@@ -194,16 +189,8 @@ ExchangeMessageInfoCollection messageInfoCol = client.listMessages(client.getMai
 
 ## ส่วนคำถามที่พบบ่อย
 
-1. **Aspose.Email Java คืออะไร?**  
-   Aspose.Email สำหรับ Java เป็นไลบรารีที่ช่วยอำนวยความสะดวกในการสื่อสารทางอีเมลกับเซิร์ฟเวอร์ Microsoft Exchange โดยใช้ Java
+**Aspose.Email Java คืออะไร?**  
+Aspose.Email สำหรับ Java เป็นไลบรารีที่ช่วยอำนวยความสะดวกในการสื่อสารทางอีเมลกับเซิร์ฟเวอร์ Microsoft Exchange โดยใช้ Java
 
-2. **ฉันจะตั้งค่า Aspose.Email ในโครงการของฉันได้อย่างไร?**  
-   เพิ่มการอ้างอิง Maven ให้กับของคุณ `pom.xml` และกำหนดค่าสภาพแวดล้อมของคุณตามที่อธิบายไว้ข้างต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**ฉันจะตั้งค่า Aspose.Email ในโครงการของฉันได้อย่างไร?**  
+เพิ่มการอ้างอิง Maven ให้กับของคุณ `pom.xml` และกำหนดค่าสภาพแวดล้อมของคุณตามที่อธิบายไว้ข้างต้น

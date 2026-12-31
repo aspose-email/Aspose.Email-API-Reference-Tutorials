@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET による SMTP 自動化のマスター: 総合ガイド
 
 ## 導入
@@ -162,16 +157,20 @@ Aspose.Email .NET を使用した SMTP クライアントの設定、メッセ�
 
 ## FAQセクション
 
-1. **Aspose.Email .NET とは何ですか?**
-   - .NET アプリケーション内で電子メールの送受信などの電子メール操作を処理するための包括的なライブラリ。
-2. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose ウェブサイト](https://purchase.aspose.com/temporary-license/) 臨時免許を申請する。
-3. **Aspose.Email は大量の電子メールの送信に使用できますか?**
-   - はい、効率的な一括メール操作のためのキュー管理とバッチ処理をサポートしています。
-4. **Aspose.Email はどのような暗号化プロトコルをサポートしていますか?**
-   - 安全な電子メール送信のために TLS/SSL プロトコルをサポートしています。
-5. **Aspose.Email で失敗した電子メール送信をどのように処理しますか?**
-   - 次のようなイベントハンドラを使用する `FailedQueueSending` 障害を効果的に管理し、記録します。
+**Aspose.Email .NET とは何ですか?**  
+.NET アプリケーション内で電子メールの送受信などの電子メール操作を処理するための包括的なライブラリ。
+
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose ウェブサイト](https://purchase.aspose.com/temporary-license/) 臨時免許を申請する。
+
+**Aspose.Email は大量の電子メールの送信に使用できますか?**  
+はい、効率的な一括メール操作のためのキュー管理とバッチ処理をサポートしています。
+
+**Aspose.Email はどのような暗号化プロトコルをサポートしていますか?**  
+安全な電子メール送信のために TLS/SSL プロトコルをサポートしています。
+
+**Aspose.Email で失敗した電子メール送信をどのように処理しますか?**  
+次のようなイベントハンドラを使用する `FailedQueueSending` 障害を効果的に管理し、記録します。
 
 ## リソース
 
@@ -183,11 +182,3 @@ Aspose.Email .NET を使用した SMTP クライアントの設定、メッセ�
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドを読めば、Aspose.Email を使って .NET アプリケーションに効率的なメール自動化を実装する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

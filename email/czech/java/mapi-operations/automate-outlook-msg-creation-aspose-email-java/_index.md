@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte vytváření zpráv MSG v Outlooku pomocí Aspose.Email pro Javu
 ## Komplexní průvodce vytvářením a správou souborů zpráv Outlooku pomocí Aspose.Email pro Javu
 ### Zavedení
@@ -157,11 +152,3 @@ Jste připraveni jednat? Začněte uplatňovat to, co jste se dnes naučili!
 - **Stáhnout Aspose.Email:** [Aspose Releases](https://releases.aspose.com/email/java/)
 - **Licence k zakoupení:** [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Začněte svou bezplatnou zkušební verzi](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

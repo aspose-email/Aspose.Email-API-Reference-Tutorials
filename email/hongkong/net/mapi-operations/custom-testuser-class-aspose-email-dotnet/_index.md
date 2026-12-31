@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 .NET 中建立自訂 TestUser 類別進行 MAPI 操作
 
 ## 介紹
@@ -187,20 +182,20 @@ public override string ToString()
 
 ## 常見問題部分
 
-1. **C# 中的運算子重載是什麼？**
-   - 運算子重載允許自訂標準運算子的行為（例如， `==`) 用於您自己的課程。
+**C# 中的運算子重載是什麼？**  
+運算子重載允許自訂標準運算子的行為（例如， `==`) 用於您自己的課程。
 
-2. **如何使用 NuGet 安裝 Aspose.Email？**
-   - 開啟 NuGet 套件管理員 UI，搜尋“Aspose.Email”，然後按一下“安裝”。
+**如何使用 NuGet 安裝 Aspose.Email？**  
+開啟 NuGet 套件管理員 UI，搜尋“Aspose.Email”，然後按一下“安裝”。
 
-3. **我可以在商業項目中使用 Aspose.Email 嗎？**
-   - 是的，但免費試用期結束後您需要購買許可證。
+**我可以在商業項目中使用 Aspose.Email 嗎？**  
+是的，但免費試用期結束後您需要購買許可證。
 
-4. **C# 中的隱式轉換是什麼？**
-   - 隱式轉換允許將一種類型的物件用作另一種類型的對象，而無需明確轉換。
+**C# 中的隱式轉換是什麼？**  
+隱式轉換允許將一種類型的物件用作另一種類型的對象，而無需明確轉換。
 
-5. **如何處理使用者比較中的空值？**
-   - 確保您的 `Equals` 方法優雅地處理空檢查，如果任一操作數為空則傳回 false。
+**如何處理使用者比較中的空值？**  
+確保您的 `Equals` 方法優雅地處理空檢查，如果任一操作數為空則傳回 false。
 
 ## 資源
 - **文件**： [Aspose.Email for .NET 文檔](https://reference.aspose.com/email/net/)
@@ -211,11 +206,3 @@ public override string ToString()
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 透過實作這些步驟，您可以在.NET 中有效地建立和管理自訂使用者類，同時利用 Aspose.Email 的強大功能來增強電子郵件操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

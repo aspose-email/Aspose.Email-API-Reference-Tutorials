@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailautomatisering onder de knie krijgt met Aspose.Email voor Java. Deze uitgebreide handleiding behandelt het instellen en maken van e-mails, het configureren van SMTP-instellingen en het efficiënt verzenden van e-mails."
-"title": "Beheers e-mailautomatisering met Aspose.Email voor Java&#58; een uitgebreide handleiding voor SMTP-clients"
+"title": "Beheers e-mailautomatisering met Aspose.Email voor Java: een uitgebreide handleiding voor SMTP-clients"
 "url": "/nl/java/smtp-client-operations/aspose-email-java-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailautomatisering onder de knie krijgen met Aspose.Email voor Java: een uitgebreide tutorial over het verzenden van e-mails
 
 ## Invoering
@@ -187,11 +182,3 @@ Door u aan de best practices te houden, blijft uw applicatie responsief en effic
 
 ## Conclusie
 Je beheerst nu de basisprincipes van het versturen van e-mails met Aspose.Email voor Java. Met deze kennis kun je diverse taken automatiseren die te maken hebben met e-mailcommunicatie in je applicaties. Experimenteer verder door geavanceerde functies zoals bijlagen of integratie met andere services te verkennen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

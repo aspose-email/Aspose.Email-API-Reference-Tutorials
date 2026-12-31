@@ -1,23 +1,16 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно добавлять несколько вложений в электронные письма с помощью Aspose.Email для .NET. Это руководство предлагает пошаговые инструкции и лучшие практики."
-"title": "Как добавить несколько вложений в электронные письма с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как добавить несколько вложений в электронные письма с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить несколько вложений в электронное письмо с помощью Aspose.Email для .NET
 
 ## Введение
 
 В современном цифровом мире отправка писем с вложениями является обычной задачей — будь то обмен документами, изображениями или электронными таблицами. Однако ручное прикрепление каждого файла может быть обременительным и подверженным ошибкам. Это всеобъемлющее руководство покажет вам, как оптимизировать этот процесс с помощью Aspose.Email для .NET, мощной библиотеки, которая упрощает обработку электронной почты.
-
-**Ключевые слова:** Aspose.Email .NET, добавление нескольких вложений
 
 ### Что вы узнаете
 - Как настроить среду с помощью Aspose.Email для .NET.
@@ -167,11 +160,3 @@ client.Send(message);
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

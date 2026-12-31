@@ -47,10 +47,6 @@ tags:
 title: บันทึกอีเมลเป็นชุดด้วย Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกอีเมลเป็นชุดด้วย Aspose.Email สำหรับ Java
 
 ในคู่มือนี้คุณจะได้เรียนรู้วิธี **บันทึกอีเมลเป็นชุด** และแก้ไขเนื้อหาของมันโดยใช้ Aspose.Email สำหรับ Java ไม่ว่าคุณจะต้องการเก็บถาวรข้อความหลายพันฉบับ, เปลี่ยนชื่อหัวเรื่อง, หรือแปลงไฟล์ EML ของอีเมล ขั้นตอนต่อไปนี้ครอบคลุมทุกอย่าง—from การตั้งค่าไลเซนส์จนถึงการรวม Maven และการบันทึกในรูปแบบ MSG หรือ EML
@@ -166,20 +162,12 @@ message.save(dataDir + "ModifiedEmail_out.eml", SaveOptions.getDefaultEml());
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-22  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [How to Save Exchange Messages as EML and MSG Using Aspose.Email for Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)  
 - [How to Save MSG Emails with Aspose.Email for Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)  
 - [Convert EML to MSG with Aspose.Email for Java – Step‑by‑Step Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

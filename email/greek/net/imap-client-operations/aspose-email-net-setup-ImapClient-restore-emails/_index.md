@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email .NET: Ρύθμιση του ImapClient και Επαναφορά Μηνυμάτων από Αρχεία PST
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ imapClient.Restore(pst, settings);
 - **Δωρεάν δοκιμή**: [Ξεκινήστε μια δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Κάντε αίτηση τώρα](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

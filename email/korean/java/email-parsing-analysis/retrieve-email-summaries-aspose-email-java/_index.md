@@ -52,11 +52,6 @@ url: /ko/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Java 튜토리얼: 이메일 요약 가져오기
 
 ## 소개
@@ -209,12 +204,3 @@ A: 성능 지표를 모니터링하고, 연결 풀링을 활성화하며, 최신
 - [Aspose.Email Java로 이메일 검색 마스터: 시퀀스 번호와 고유 URI 사용](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [Aspose.Email 라이브러리를 사용한 Java POP3 클라이언트 설정 방법](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Aspose.Email for Java 이메일 메시지 작업 튜토리얼](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

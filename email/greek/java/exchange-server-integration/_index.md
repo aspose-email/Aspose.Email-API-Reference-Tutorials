@@ -39,12 +39,6 @@ url: /el/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγοί Ενσωμάτωσης Java για Exchange Web Services με το Aspose.Email
 
 Η ενσωμάτωση του **exchange web services java** στις εφαρμογές σας σας επιτρέπει να επικοινωνείτε απευθείας με τον Microsoft Exchange Server, παρέχοντάς σας προγραμματιστικό έλεγχο πάνω σε γραμματοκιβώτια, φακέλους, ραντεβού και επαφές. Σε αυτό το κέντρο θα βρείτε μια επιλεγμένη συλλογή από βήμα‑βήμα οδηγούς που δείχνουν πώς να χρησιμοποιήσετε το Aspose.Email for Java για να δημιουργήσετε ισχυρές, επιχειρησιακού επιπέδου λύσεις email. Είτε χρειάζεστε να μετακινήσετε email, να δημιουργήσετε αντίγραφα ασφαλείας φακέλων ή να αυτοματοποιήσετε γεγονότα ημερολογίου, αυτά τα εγχειρίδια καλύπτουν κάθε κοινό σενάριο με έτοιμο κώδικα Java.
@@ -125,14 +119,6 @@ Aspose.Email supports **50+** input and output formats and can process **multi�
 ### [Σελιδοποίηση Υποφακέλων Exchange Χρησιμοποιώντας Aspose.Email Java&#58; Αποτελεσματικός Οδηγός](./paginate-exchange-subfolders-aspose-email-java/)
 ### [Ανάκτηση Συνομιλιών Exchange Server Χρησιμοποιώντας Aspose.Email for Java](./aspose-email-java-retrieve-exchange-server-conversations/)
 ### [Αποστολή Emails μέσω Exchange Server Χρησιμοποιώντας Aspose.Email for Java&#58; Ένας Πλήρης Οδηγός](./send-emails-exchange-server-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Πρόσθετοι Πόροι
 

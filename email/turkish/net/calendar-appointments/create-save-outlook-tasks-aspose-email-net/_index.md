@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook Görevleri Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -152,16 +147,21 @@ Bu kılavuzda, Aspose.Email for .NET kullanarak Outlook görevlerinin nasıl olu
 **Harekete Geçme Çağrısı:** Çözümü bugün projenizde uygulamaya çalışın ve sorunsuz görev otomasyonunu deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'i kullanmaya nasıl başlarım?**
-   - Kütüphaneyi NuGet aracılığıyla yükleyin, projenizde başlatın ve keşfedin [belgeleme](https://reference.aspose.com/email/net/).
-2. **Aspose.Email için lisanslama seçenekleri nelerdir?**
-   - Seçenekler ücretsiz denemelerden geçici lisanslara ve aboneliklere kadar uzanır. Ziyaret edin [satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
-3. **Aspose.Email'i diğer sistemlerle entegre edebilir miyim?**
-   - Evet, çeşitli e-posta istemcileri ve sistemleriyle entegrasyon için kapsamlı destek sunuyor.
-4. **Görevleri kaydederken oluşan hataları nasıl düzeltebilirim?**
-   - Yolların doğru olduğundan emin olun ve dosya izinlerini kontrol edin. [destek forumu](https://forum.aspose.com/c/email/10) yardım için.
-5. **En iyi performansı elde etmek için nelere dikkat etmeliyim?**
-   - Kaynakları verimli bir şekilde yönetin, asenkron yöntemleri kullanın ve .NET bellek yönetimi uygulamalarını takip edin.
+
+**Aspose.Email for .NET'i kullanmaya nasıl başlarım?**  
+Kütüphaneyi NuGet aracılığıyla yükleyin, projenizde başlatın ve keşfedin [belgeleme](https://reference.aspose.com/email/net/).
+
+**Aspose.Email için lisanslama seçenekleri nelerdir?**  
+Seçenekler ücretsiz denemelerden geçici lisanslara ve aboneliklere kadar uzanır. Ziyaret edin [satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
+
+**Aspose.Email'i diğer sistemlerle entegre edebilir miyim?**  
+Evet, çeşitli e-posta istemcileri ve sistemleriyle entegrasyon için kapsamlı destek sunuyor.
+
+**Görevleri kaydederken oluşan hataları nasıl düzeltebilirim?**  
+Yolların doğru olduğundan emin olun ve dosya izinlerini kontrol edin. [destek forumu](https://forum.aspose.com/c/email/10) yardım için.
+
+**En iyi performansı elde etmek için nelere dikkat etmeliyim?**  
+Kaynakları verimli bir şekilde yönetin, asenkron yöntemleri kullanın ve .NET bellek yönetimi uygulamalarını takip edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net/)
@@ -172,11 +172,3 @@ Bu kılavuzda, Aspose.Email for .NET kullanarak Outlook görevlerinin nasıl olu
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Bu kaynaklarla, görev yönetimi iş akışlarınızda Aspose.Email for .NET'in gücünden yararlanmaya hazırsınız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

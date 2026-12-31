@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 設定帶有代理程式的 POP3 用戶端
 
 ## 介紹
@@ -157,11 +152,3 @@ A5：使用本機電子郵件伺服器設定（如 hMailServer 或 MailHog）來
 - [免費試用和臨時許可證](https://releases.aspose.com/email/net/)
 
 立即踏上 Aspose.Email 之旅，釋放 .NET 應用程式中電子郵件通訊的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

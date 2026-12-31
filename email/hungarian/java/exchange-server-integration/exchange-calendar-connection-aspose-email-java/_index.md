@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange naptár csatlakoztatása Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -213,11 +208,3 @@ A hatékony teljesítmény biztosítása érdekében nagy mennyiségű naptárad
 
 ## Következtetés
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet csatlakozni egy Exchange szerverhez és hogyan lehet kezelni a naptárelemeket az Aspose.Email for Java használatával. A következő lépéseket követve hatékonyan integrálhatja az Exchange naptár funkcióit a Java alkalmazásaiba, növelve a termelékenységet és az automatizálási lehetőségeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

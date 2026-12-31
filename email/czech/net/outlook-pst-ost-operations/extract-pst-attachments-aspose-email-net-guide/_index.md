@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat přílohy ze souborů PST aplikace Outlook pomocí Aspose.Email .NET: Podrobný návod
 
 ## Zavedení
@@ -173,11 +168,3 @@ Prozkoumejte [Dokumentace Aspose](https://reference.aspose.com/email/net/) a kom
 - **Podpora**Navštivte [Fórum Aspose](https://forum.aspose.com/c/email/10) pro podporu a diskuze v komunitě.
 
 S tímto komplexním průvodcem jste nyní vybaveni k efektivní extrakci příloh ze souborů PST pomocí Aspose.Email .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się z serwerem POP3 za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje tworzenie złożonych zapytań e-mail i praktycznych zastosowań."
-"title": "Opanuj pobieranie poczty elektronicznej za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik po integracji POP3"
+"title": "Opanuj pobieranie poczty elektronicznej za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik po integracji POP3"
 "url": "/pl/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj pobieranie poczty elektronicznej za pomocą Aspose.Email dla .NET: kompleksowy przewodnik po integracji POP3
 
 ## Wstęp
@@ -166,11 +161,3 @@ A5: Aspose.Email obsługuje również integrację z protokołem IMAP; zapoznaj s
 - **Pobierać**:Pobierz najnowszą wersję Aspose.Email dla .NET z [Strona wydań](https://releases.aspose.com/email/net/)
 - **Zakup**:Kup licencję lub skorzystaj z bezpłatnej wersji próbnej na [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: Pobierz i przetestuj Aspose.Email dla .NET za pomocą tego łącza: [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

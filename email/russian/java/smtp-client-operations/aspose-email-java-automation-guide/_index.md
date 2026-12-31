@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email для Java: полное руководство по автоматизации электронной почты и операциям SMTP-клиента
 
 ## Введение
@@ -180,11 +175,3 @@ A: Внедрите системы пакетной обработки или о
 - **Поддерживать:** Присоединяйтесь к сообществу и обращайтесь за помощью [Форум Aspose](https://forum.aspose.com/c/email/10).
 
 Готовы начать отправлять электронные письма с помощью Java? Попробуйте Aspose.Email сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

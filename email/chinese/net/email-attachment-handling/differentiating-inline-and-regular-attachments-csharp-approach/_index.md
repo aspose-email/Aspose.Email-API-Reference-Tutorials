@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 区分内联附件和常规附件 - C# 方法
-
 
 ## 区分内联附件和常规附件的介绍 - C# 方法
 
@@ -98,7 +91,7 @@ foreach (Attachment attachment in attachments)
 
 ### 如何安装 Aspose.Email for .NET 库？
 
-您可以使用 NuGet 包管理器安装 Aspose.Email for .NET 库。只需在包管理器控制台中运行以下命令： `Install-Package Aspose。Email`.
+您可以使用 NuGet 包管理器安装 Aspose.Email for .NET 库。只需在包管理器控制台中运行以下命令： `Install-Package Aspose.Email`.
 
 ### 我可以通过编程区分内联附件和常规附件吗？
 
@@ -115,11 +108,3 @@ foreach (Attachment attachment in attachments)
 ### 我可以将常规附件保存到磁盘上的特定位置吗？
 
 当然！您可以使用 `Save` 附件对象的方法并提供所需的文件路径。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

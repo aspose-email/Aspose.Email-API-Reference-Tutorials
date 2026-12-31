@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как управлять электронной почтой с помощью Aspose.Email и Exchange Web Services (EWS) в .NET. В этом руководстве рассматривается подключение к Exchange, создание, добавление и копирование сообщений электронной почты."
-"title": "Управление электронной почтой в .NET с помощью Aspose.Email EWS&#58; Полное руководство по интеграции Exchange Server"
+"title": "Управление электронной почтой в .NET с помощью Aspose.Email EWS: Полное руководство по интеграции Exchange Server"
 "url": "/ru/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление электронной почтой в .NET с помощью Aspose.Email EWS: полное руководство по интеграции с Exchange Server
 
 ## Введение
@@ -187,11 +182,3 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

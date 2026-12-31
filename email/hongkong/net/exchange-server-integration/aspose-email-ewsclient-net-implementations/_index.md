@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中實現 Aspose.Email 與 EWSClient 和 Impersonation 以實現 Exchange Server 集成
 
 ## 介紹
@@ -172,20 +167,20 @@ catch (Exception ex)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的電子郵件處理庫，支援 EWS、IMAP、POP3 等各種協定。
+**什麼是 Aspose.Email for .NET？**  
+一個強大的電子郵件處理庫，支援 EWS、IMAP、POP3 等各種協定。
 
-2. **我可以將臨時許可證用於長期專案嗎？**
-   - 臨時許可證僅供評估使用。對於長期項目，請考慮購買完整許可證。
+**我可以將臨時許可證用於長期專案嗎？**  
+臨時許可證僅供評估使用。對於長期項目，請考慮購買完整許可證。
 
-3. **Aspose.Email 是否與所有 .NET 版本相容？**
-   - 是的，它支援各種.NET框架，包括.NET Core和.NET Framework。
+**Aspose.Email 是否與所有 .NET 版本相容？**  
+是的，它支援各種.NET框架，包括.NET Core和.NET Framework。
 
-4. **如何處理 Aspose.Email 操作中的異常？**
-   - 在程式碼周圍使用 try-catch 區塊來有效地管理異常。
+**如何處理 Aspose.Email 操作中的異常？**  
+在程式碼周圍使用 try-catch 區塊來有效地管理異常。
 
-5. **附加訊息時我可以自訂電子郵件內容嗎？**
-   - 是的，您可以使用以下方式指定主題行、正文內容和其他屬性 `MailMessage`。
+**附加訊息時我可以自訂電子郵件內容嗎？**  
+是的，您可以使用以下方式指定主題行、正文內容和其他屬性 `MailMessage`。
 
 ## 資源
 
@@ -197,11 +192,3 @@ catch (Exception ex)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 有了本指南，您就能在專案中充分運用 Aspose.Email for .NET 了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

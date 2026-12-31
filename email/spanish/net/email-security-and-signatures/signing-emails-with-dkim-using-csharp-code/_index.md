@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firmar correos electrónicos con DKIM mediante código C#
-
 
 En el mundo digital actual, garantizar la autenticidad e integridad de las comunicaciones por correo electrónico es fundamental. Una forma de lograrlo es mediante firmas de correo identificado con claves de dominio (DKIM). En esta guía paso a paso, exploraremos cómo firmar correos electrónicos con DKIM usando C# y la potente biblioteca Aspose.Email para .NET.
 
@@ -131,11 +124,3 @@ Los encabezados comunes para incluir en la firma DKIM son "De", "Asunto" y cualq
 ### P5: ¿DKIM es el único método para la autenticación de correo electrónico?
 
 No, existen otros métodos como SPF y DMARC que se utilizan junto con DKIM para mejorar la seguridad del correo electrónico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

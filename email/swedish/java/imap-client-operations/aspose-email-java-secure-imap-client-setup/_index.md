@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du en säker IMAP-klient med Aspose.Email för Java
 
 ## Introduktion
@@ -171,25 +166,22 @@ Genom att följa den här guiden har du lärt dig hur du säkert initierar en IM
 Som nästa steg, överväg att utforska ytterligare funktioner i Aspose.Email-biblioteket eller integrera det med andra system som CRM eller ärendeplattformar. Om du är redo, varför inte dyka in i att implementera dessa lösningar i dina projekt?
 
 ## FAQ-sektion
-1. **Hur får jag en gratis testlicens för Aspose.Email?**
-   - Besök [Aspose-utgåvor](https://releases.aspose.com/email/java/) för att ladda ner biblioteket och börja med en gratis provperiod.
-2. **Vilka krypteringsprotokoll stöder Aspose.Email?**
-   - Den stöder bland annat TLS och SSLImplicit, vilket säkerställer säker e-postkommunikation.
-3. **Kan jag integrera Aspose.Email med andra Java-bibliotek eller ramverk?**
-   - Ja, det integreras sömlöst med populära Java-ramverk som Spring Boot för robust applikationsutveckling.
-4. **Hur kan jag felsöka anslutningsproblem med IMAP-klienten?**
-   - Kontrollera dina nätverksinställningar, verifiera serverinformationen och se till att SSL-konfigurationerna är korrekta.
-5. **Vilka är några vanliga användningsområden för att skapa flera e-postmeddelanden programmatiskt?**
-   - Massmeddelanden, marknadsföringskampanjer, automatisering av kundsupport och datadriven e-postanpassning.
+
+**Hur får jag en gratis testlicens för Aspose.Email?**  
+Besök [Aspose-utgåvor](https://releases.aspose.com/email/java/) för att ladda ner biblioteket och börja med en gratis provperiod.
+
+**Vilka krypteringsprotokoll stöder Aspose.Email?**  
+Den stöder bland annat TLS och SSLImplicit, vilket säkerställer säker e-postkommunikation.
+
+**Kan jag integrera Aspose.Email med andra Java-bibliotek eller ramverk?**  
+Ja, det integreras sömlöst med populära Java-ramverk som Spring Boot för robust applikationsutveckling.
+
+**Hur kan jag felsöka anslutningsproblem med IMAP-klienten?**  
+Kontrollera dina nätverksinställningar, verifiera serverinformationen och se till att SSL-konfigurationerna är korrekta.
+
+**Vilka är några vanliga användningsområden för att skapa flera e-postmeddelanden programmatiskt?**  
+Massmeddelanden, marknadsföringskampanjer, automatisering av kundsupport och datadriven e-postanpassning.
 
 ## Resurser
 För ytterligare hjälp och mer detaljerad information:
 - **Dokumentation**: [Aspose.Email Java-dokumentation](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني: الاتصال بخدمات Exchange Web Services باستخدام Aspose.Email لـ .NET
 
 هل ترغب في تبسيط إدارة البريد الإلكتروني في بيئة مؤسستك؟ سواء كنت مطورًا يسعى لأتمتة المهام أو متخصصًا في تكنولوجيا المعلومات يُحسّن سير عمل الاتصالات، فإن الاتصال بخدمات Exchange Web Services (EWS) باستخدام Aspose.Email لـ .NET أمرٌ أساسي. سيرشدك هذا البرنامج التعليمي خلال إعداد الاتصالات وإدارة قوائم التوزيع بكفاءة.
@@ -175,11 +170,3 @@ client.AddToDistributionList(client.ListDistributionLists()[listIndex], newMembe
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 بفضل هذه الموارد، ستكون جاهزًا لإدارة قوائم توزيع البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

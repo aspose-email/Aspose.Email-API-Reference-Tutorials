@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دمج عميل .NET Exchange مع Aspose.Email: دليل شامل للمطورين
 
 ## مقدمة
@@ -197,11 +192,3 @@ A5: تحقق من أذونات المجلد وتأكد من صحة عنوان UR
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/email/10)
 
 سيزودك هذا الدليل الشامل بالمعرفة اللازمة لدمج وإدارة رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

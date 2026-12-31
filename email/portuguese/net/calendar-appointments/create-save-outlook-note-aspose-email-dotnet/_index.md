@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar notas do Outlook usando Aspose.Email para .NET
 
 ## Introdução
@@ -132,16 +127,21 @@ Agora você aprendeu a criar e personalizar notas do Outlook usando o Aspose.Ema
 Sinta-se à vontade para explorar outros recursos da biblioteca Aspose.Email, como gerenciamento de e-mail ou integração de calendário, para liberar ainda mais potencial em seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é uma nota MAPI?**
-   Uma nota MAPI é um tipo de item no Outlook que permite fazer anotações rápidas com propriedades personalizáveis.
-2. **Posso alterar a cor da nota dinamicamente?**
-   Sim, você pode definir cores diferentes com base em condições ou requisitos específicos.
-3. **É possível salvar notas em outros formatos além do MSG?**
-   Atualmente, a poupança como `.msg` arquivo é simples com Aspose.Email para .NET.
-4. **Como lidar com erros ao salvar notas?**
-   Implementar blocos try-catch em torno do `Save` método para gerenciar possíveis exceções com elegância.
-5. **Essa abordagem pode ser usada em aplicações web?**
-   Sim, mas certifique-se de que seu ambiente de servidor suporte a versão e as dependências necessárias do .NET Framework.
+
+**O que é uma nota MAPI?**  
+Uma nota MAPI é um tipo de item no Outlook que permite fazer anotações rápidas com propriedades personalizáveis.
+
+**Posso alterar a cor da nota dinamicamente?**  
+Sim, você pode definir cores diferentes com base em condições ou requisitos específicos.
+
+**É possível salvar notas em outros formatos além do MSG?**  
+Atualmente, a poupança como `.msg` arquivo é simples com Aspose.Email para .NET.
+
+**Como lidar com erros ao salvar notas?**  
+Implementar blocos try-catch em torno do `Save` método para gerenciar possíveis exceções com elegância.
+
+**Essa abordagem pode ser usada em aplicações web?**  
+Sim, mas certifique-se de que seu ambiente de servidor suporte a versão e as dependências necessárias do .NET Framework.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -152,11 +152,3 @@ Sinta-se à vontade para explorar outros recursos da biblioteca Aspose.Email, co
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Agora, vá em frente e implemente esta solução no seu projeto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

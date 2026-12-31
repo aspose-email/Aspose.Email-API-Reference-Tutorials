@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターする: SSL 証明書の検証を実装し、Exchange Server からメッセージを再帰的にダウンロードする
 
 ## 導入
@@ -209,11 +204,3 @@ Aspose.Email を使用する際にパフォーマンスを最適化するには�
 
 ## 結論
 SSL証明書の検証処理を実装し、Exchange Serverからメッセージを再帰的にダウンロードすることで、.NETアプリケーションで安全な接続と効率的なメール管理を実現できます。これらの技術は、Microsoft Exchange Serverを活用する組織の運用を効率化し、データセキュリティを強化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

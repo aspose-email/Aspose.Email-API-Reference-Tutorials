@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email yang mudah diakses dengan teks alternatif menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, konfigurasi SMTP, dan aplikasi praktis."
-"title": "Cara Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET&#58; Panduan Pengembang"
+"title": "Cara Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET: Panduan Pengembang"
 "url": "/id/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -180,16 +175,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Kunjungi bagian sumber daya di baw
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**  
-   Ini adalah pustaka yang dirancang untuk membantu pengembang membuat, memanipulasi, dan mengirim email secara terprogram dalam aplikasi .NET.
-2. **Bagaimana cara memulai dengan Aspose.Email?**  
-   Mulailah dengan menginstal paket melalui NuGet dan atur konfigurasi SMTP Anda seperti yang ditunjukkan dalam panduan ini.
-3. **Dapatkah saya menggunakan Aspose.Email untuk proyek komersial?**  
-   Ya, setelah membeli lisensi atau menggunakan versi uji coba untuk mengevaluasi fitur-fiturnya.
-4. **Apa tampilan alternatif dalam email?**  
-   Mereka memperbolehkan Anda mengirim email versi HTML dan teks biasa, memastikan kompatibilitas dengan semua klien email.
-5. **Bagaimana cara menangani pengecualian saat mengirim email?**  
-   Terapkan blok try-catch di sekitar `SmtpClient.Send` pemanggilan metode seperti yang diperagakan dalam tutorial.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang dirancang untuk membantu pengembang membuat, memanipulasi, dan mengirim email secara terprogram dalam aplikasi .NET.
+
+**Bagaimana cara memulai dengan Aspose.Email?**  
+Mulailah dengan menginstal paket melalui NuGet dan atur konfigurasi SMTP Anda seperti yang ditunjukkan dalam panduan ini.
+
+**Dapatkah saya menggunakan Aspose.Email untuk proyek komersial?**  
+Ya, setelah membeli lisensi atau menggunakan versi uji coba untuk mengevaluasi fitur-fiturnya.
+
+**Apa tampilan alternatif dalam email?**  
+Mereka memperbolehkan Anda mengirim email versi HTML dan teks biasa, memastikan kompatibilitas dengan semua klien email.
+
+**Bagaimana cara menangani pengecualian saat mengirim email?**  
+Terapkan blok try-catch di sekitar `SmtpClient.Send` pemanggilan metode seperti yang diperagakan dalam tutorial.
 
 ## Sumber daya
 
@@ -201,11 +200,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Kunjungi bagian sumber daya di baw
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Sekarang setelah Anda dibekali dengan pengetahuan, mulailah bereksperimen dengan Aspose.Email for .NET untuk meningkatkan fungsionalitas email Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

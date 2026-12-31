@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 将 EML 加载到 MailMessage 中：分步指南
 
 ## 介绍
@@ -98,11 +93,4 @@ public class LoadEmailMessage
     {
         // 定义文档目录的路径
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

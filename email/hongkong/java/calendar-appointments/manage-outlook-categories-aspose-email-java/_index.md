@@ -11,11 +11,6 @@ url: /zh-hant/java/calendar-appointments/manage-outlook-categories-aspose-email-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 Outlook 類別
 
 ## 介紹
@@ -194,30 +189,20 @@ A4: 實作有效的記憶體管理與批次處理以獲得最佳效能。
 **Q5: 我可以在哪裡找到更多關於 Aspose.Email 功能的文件？**  
 A5: 請造訪 [Aspose Email Documentation](https://reference.aspose.com/email/java/) 取得詳細指南與 API 參考。
 
-## 其他常見問題
+**Q6: Aspose.Email 是否支援其他電子郵件格式，如 EML 或 PST？**  
+A6: 是的，該函式庫可讀寫 EML、MSG、PST 等常見格式。
 
-**Q: Aspose.Email 是否支援其他電子郵件格式，如 EML 或 PST？**  
-A: 是的，該函式庫可讀寫 EML、MSG、PST 等常見格式。
+**Q7: 我可以以程式方式為類別指定顏色嗎？**  
+A7: 類別顏色由 Outlook 管理；您可以設定類別名稱，Outlook 會在存在對應顏色時套用。
 
-**Q: 我可以以程式方式為類別指定顏色嗎？**  
-A: 類別顏色由 Outlook 管理；您可以設定類別名稱，Outlook 會在存在對應顏色時套用。
+**Q8: 在多執行緒環境中，我該如何使用類別？**  
+A8: 為每個執行緒建立獨立的 `MapiMessage` 實例，或對共享物件同步存取以避免併發問題。
 
-**Q: 在多執行緒環境中，我該如何使用類別？**  
-A: 為每個執行緒建立獨立的 `MapiMessage` 實例，或對共享物件同步存取以避免併發問題。
-
-**Q: 有辦法列出 Outlook 個人檔案中所有可用的類別嗎？**  
-A: 您可以透過 `FollowUpManager.getAllCategories()` 方法取得預設類別清單（較新版本可用）。
+**Q9: 有辦法列出 Outlook 個人檔案中所有可用的類別嗎？**  
+A9: 您可以透過 `FollowUpManager.getAllCategories()` 方法取得預設類別清單（較新版本可用）。
 
 ---
 
 **最後更新:** 2026-03-28  
 **測試環境:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a cargar y mostrar eficazmente el texto de correo electrónico y los cuerpos RTF en aplicaciones .NET con Aspose.Email. Este tutorial abarca la configuración, ejemplos de código y casos prácticos."
-"title": "Cargar y mostrar contenido de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cargar y mostrar contenido de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-message-operations/load-display-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cargar y mostrar contenido de correo electrónico con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -154,11 +149,3 @@ Sí, puedes buscar ayuda en los foros oficiales de Aspose o a través de sus can
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía, podrá implementar eficientemente funciones de carga y visualización de correo electrónico en sus aplicaciones .NET con Aspose.Email. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

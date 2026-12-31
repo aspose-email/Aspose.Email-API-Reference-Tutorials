@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการการหมดอายุของโทเค็น OAuth2 และการนำโทเค็นการรีเฟรชไปใช้โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "การนำการเข้าถึง Refresh Token ไปใช้งานใน .NET ด้วย Aspose.Email&#58; คู่มือฉบับสมบูรณ์"
+"title": "การนำการเข้าถึง Refresh Token ไปใช้งานใน .NET ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/security-authentication/net-oauth2-refresh-token-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำ Refresh Token Access ไปใช้งานใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -210,11 +205,3 @@ public static string GetAccessToken(string clientId, string clientSecret, string
 
 ### Aspose.Email สามารถใช้สำหรับการส่งและรับอีเมล์ได้หรือไม่?
 ใช่! รองรับโปรโตคอลหลากหลาย เช่น SMTP, IMAP และ POP3
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

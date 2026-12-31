@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء البريد الإلكتروني وتحويله باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -105,16 +100,22 @@ email.Save(Path.Combine(outputDirectory, "email.msg"), SaveOptions.DefaultMsgUni
 - حاول دمج هذا الحل في تطبيق .NET الحالي لديك.
 - استكشف الوظائف الإضافية التي يقدمها Aspose.Email لتحسين قدراتك في التعامل مع البريد الإلكتروني.
 ## قسم الأسئلة الشائعة
-1. **كيف أتعامل مع المرفقات الكبيرة؟**
-   - استخدم `Attachment` تصنيف وإدارة الموارد بحكمة.
-2. **هل يمكن لـ Aspose.Email العمل مع رسائل البريد الإلكتروني HTML؟**
-   - نعم، مجموعة `IsBodyHtml = true` على `MailMessage`.
-3. **ماذا عن مشاكل ترميز البريد الإلكتروني؟**
-   - حدد ترميزات الأحرف إذا واجهت مشكلات مع الأحرف غير القياسية.
-4. **كيف أقوم باستكشاف أخطاء التحويل وإصلاحها؟**
-   - التحقق من وجود أي تبعيات مفقودة أو مسارات ملفات غير صحيحة.
-5. **هل يمكن لـ Aspose.Email التعامل مع عمليات البريد الإلكتروني بالجملة؟**
-   - نعم، تم تحسينه للتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة.
+
+**كيف أتعامل مع المرفقات الكبيرة؟**  
+استخدم `Attachment` تصنيف وإدارة الموارد بحكمة.
+
+**هل يمكن لـ Aspose.Email العمل مع رسائل البريد الإلكتروني HTML؟**  
+نعم، مجموعة `IsBodyHtml = true` على `MailMessage`.
+
+**ماذا عن مشاكل ترميز البريد الإلكتروني؟**  
+حدد ترميزات الأحرف إذا واجهت مشكلات مع الأحرف غير القياسية.
+
+**كيف أقوم باستكشاف أخطاء التحويل وإصلاحها؟**  
+التحقق من وجود أي تبعيات مفقودة أو مسارات ملفات غير صحيحة.
+
+**هل يمكن لـ Aspose.Email التعامل مع عمليات البريد الإلكتروني بالجملة؟**  
+نعم، تم تحسينه للتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة.
+
 ## موارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
 - [تنزيل Aspose.Email](https://releases.aspose.com/email/net/)
@@ -124,11 +125,3 @@ email.Save(Path.Combine(outputDirectory, "email.msg"), SaveOptions.DefaultMsgUni
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 نأمل أن يكون هذا الدليل مفيدًا وأن تجد Aspose.Email لـ .NET أداةً لا غنى عنها في مجموعة أدوات التطوير لديك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

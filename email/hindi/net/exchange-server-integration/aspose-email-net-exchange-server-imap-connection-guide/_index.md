@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "ImapClient का उपयोग करके Exchange सर्वर से कनेक्ट करने, ईमेल विषयों को पुनः प्राप्त करने और अनुलग्नकों को कुशलतापूर्वक डाउनलोड करने के लिए Aspose.Email for .NET का उपयोग करना सीखें।"
-"title": "Aspose.Email .NET&#58; IMAP के माध्यम से Exchange सर्वर से कनेक्ट करें - एक संपूर्ण गाइड"
+"title": "Aspose.Email .NET: IMAP के माध्यम से Exchange सर्वर से कनेक्ट करें - एक संपूर्ण गाइड"
 "url": "/hi/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके Exchange सर्वर से कनेक्ट करना: व्यापक ImapClient गाइड
 
 ## परिचय
@@ -178,13 +173,6 @@ Exchange सर्वर से कनेक्ट करने के लिए
 उत्पादकता बढ़ाने और सुव्यवस्थित वर्कफ़्लो के लिए इन क्षमताओं को बड़ी परियोजनाओं में एकीकृत करने पर विचार करें। लागू करने के लिए तैयार हैं? यहाँ जाएँ [Aspose के आधिकारिक संसाधन](https://reference.aspose.com/email/net/) प्रारंभ करना!
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
-**1. Aspose.Email .NET क्या है, और मुझे इसका उपयोग क्यों करना चाहिए?**
-- *उत्तर*: Aspose.Email .NET .NET अनुप्रयोगों में ईमेल कार्यों को प्रोग्रामेटिक रूप से संभालने के लिए एक लाइब्रेरी है। यह एक्सचेंज सर्वर से कनेक्ट करने के लिए IMAP सहित विभिन्न प्रोटोकॉल का समर्थन करता है।
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**1. Aspose.Email .NET क्या है, और मुझे इसका उपयोग क्यों करना चाहिए?**  
+*उत्तर*: Aspose.Email .NET .NET अनुप्रयोगों में ईमेल कार्यों को प्रोग्रामेटिक रूप से संभालने के लिए एक लाइब्रेरी है। यह एक्सचेंज सर्वर से कनेक्ट करने के लिए IMAP सहित विभिन्न प्रोटोकॉल का समर्थन करता है।

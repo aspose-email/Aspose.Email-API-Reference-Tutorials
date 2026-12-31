@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 連線到 Exchange Server：逐步指南
 
 ## 介紹
@@ -151,20 +146,20 @@ ExchangeFolderInfoCollection folders = client.listMailFolders();
 
 ## 常見問題部分
 
-1. **Aspose.Email for Java 用於什麼？**
-   - 它透過 Exchange Web 服務 (EWS) 促進電子郵件管理、行事曆同步和聯絡人處理。
+**Aspose.Email for Java 用於什麼？**  
+它透過 Exchange Web 服務 (EWS) 促進電子郵件管理、行事曆同步和聯絡人處理。
 
-2. **如何解決 EWS 連線問題？**
-   - 驗證網路連線、正確的 URL 和驗證憑證。
+**如何解決 EWS 連線問題？**  
+驗證網路連線、正確的 URL 和驗證憑證。
 
-3. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，您可以開始免費試用或申請臨時許可證來探索功能而無需購買。
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，您可以開始免費試用或申請臨時許可證來探索功能而無需購買。
 
-4. **使用 Aspose.Email 管理 Java 記憶體的最佳實踐是什麼？**
-   - 及時處理物件並確保高效的資料處理以優化效能。
+**使用 Aspose.Email 管理 Java 記憶體的最佳實踐是什麼？**  
+及時處理物件並確保高效的資料處理以優化效能。
 
-5. **如何使用 EWS API 擴充功能？**
-   - 利用 `IEWSClient` 與各種 Exchange 資源進行互動。
+**如何使用 EWS API 擴充功能？**  
+利用 `IEWSClient` 與各種 Exchange 資源進行互動。
 
 ## 資源
 
@@ -174,11 +169,3 @@ ExchangeFolderInfoCollection folders = client.listMailFolders();
 - **免費試用：** [開始免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照：** [在此申請](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

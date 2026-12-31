@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Exchange 웹 서비스에서 메시지를 가져오는 방법
 
 ## 소개
@@ -176,20 +171,20 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **인증 오류를 어떻게 처리하나요?**  
-   자격 증명이 올바른지, 귀하의 계정이 EWS에 액세스할 수 있는지 확인하세요.
+**인증 오류를 어떻게 처리하나요?**  
+자격 증명이 올바른지, 귀하의 계정이 EWS에 액세스할 수 있는지 확인하세요.
 
-2. **하위 폴더에서 메시지를 가져올 수 있나요?**  
-   예, 폴더 URI를 지정하세요. `ListMessages` 방법.
+**하위 폴더에서 메시지를 가져올 수 있나요?**  
+예, 폴더 URI를 지정하세요. `ListMessages` 방법.
 
-3. **연결 시간이 초과되면 어떻게 되나요?**  
-   네트워크 연결을 확인하고 시간 초과 설정을 늘리는 것을 고려하세요.
+**연결 시간이 초과되면 어떻게 되나요?**  
+네트워크 연결을 확인하고 시간 초과 설정을 늘리는 것을 고려하세요.
 
-4. **날짜나 발신자별로 이메일을 필터링하려면 어떻게 해야 하나요?**  
-   메시지를 가져오기 전에 EWS 필터링 옵션을 사용하여 목록을 좁히세요.
+**날짜나 발신자별로 이메일을 필터링하려면 어떻게 해야 하나요?**  
+메시지를 가져오기 전에 EWS 필터링 옵션을 사용하여 목록을 좁히세요.
 
-5. **Aspose.Email은 모든 .NET 버전과 호환됩니까?**  
-   네, .NET Framework 2.0 이상 버전을 지원합니다.
+**Aspose.Email은 모든 .NET 버전과 호환됩니까?**  
+네, .NET Framework 2.0 이상 버전을 지원합니다.
 
 ## 자원
 
@@ -201,11 +196,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 이제 .NET에서 Aspose.Email을 사용하여 Exchange 서버에서 메시지를 가져오는 강력한 솔루션을 구현할 수 있게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

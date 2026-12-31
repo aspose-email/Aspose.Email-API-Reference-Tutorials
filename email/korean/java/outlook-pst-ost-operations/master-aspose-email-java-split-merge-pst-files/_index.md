@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 대용량 Outlook PST 파일을 효율적으로 분할하고 여러 파일을 병합하는 방법을 알아보고 이메일 관리 프로세스를 개선하세요."
-"title": "Aspose.Email Java&#58;를 마스터하여 Outlook 관리를 위한 PST 파일 분할 및 병합"
+"title": "Aspose.Email Java:를 마스터하여 Outlook 관리를 위한 PST 파일 분할 및 병합"
 "url": "/ko/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 마스터하기: 효율적인 이메일 관리를 위한 PST 파일 분할 및 병합
 
 ## 소개
@@ -225,11 +220,3 @@ Aspose.Email의 더욱 고급 기능을 살펴보고 포괄적인 데이터 솔�
 ## FAQ 섹션
 **질문 1: 병합된 PST가 손상되지 않았는지 어떻게 확인할 수 있나요?**
 A1: 병합하기 전에 항상 원본 PST 파일의 유효성을 검사하세요. Aspose.Email의 유효성 검사 도구를 사용하여 오류나 손상 여부를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

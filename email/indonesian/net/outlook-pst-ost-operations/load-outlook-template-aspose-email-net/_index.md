@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan pemuatan templat Outlook menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan pemecahan masalah."
-"title": "Cara Memuat Template Outlook dalam .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Cara Memuat Template Outlook dalam .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/load-outlook-template-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Cara Memuat File Template Outlook dalam .NET Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -127,16 +122,20 @@ Jelajahi fitur-fitur Aspose.Email for .NET lebih lanjut untuk memperluas kemampu
 
 ## Bagian FAQ
 
-1. **Apa itu berkas OFT?**
-   - Berkas Templat Outlook yang digunakan untuk membuat templat email standar.
-2. **Bisakah saya memodifikasi templat yang dimuat secara terprogram?**
-   - Ya, setelah dimuat ke dalam `MailMessage`, Anda dapat mengedit bidang dan properti sesuai kebutuhan.
-3. **Bagaimana cara menangani kesalahan saat memuat templat?**
-   - Gunakan blok try-catch untuk mengelola pengecualian yang terkait dengan akses file atau masalah format.
-4. **Apakah Aspose.Email untuk .NET kompatibel dengan semua versi Outlook?**
-   - Mendukung berbagai format email, tetapi kompatibilitasnya mungkin bervariasi berdasarkan fitur spesifik yang digunakan dalam file OFT Anda.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email?**
-   - Kunjungi mereka [halaman dokumentasi](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
+**Apa itu berkas OFT?**  
+Berkas Templat Outlook yang digunakan untuk membuat templat email standar.
+
+**Bisakah saya memodifikasi templat yang dimuat secara terprogram?**  
+Ya, setelah dimuat ke dalam `MailMessage`, Anda dapat mengedit bidang dan properti sesuai kebutuhan.
+
+**Bagaimana cara menangani kesalahan saat memuat templat?**  
+Gunakan blok try-catch untuk mengelola pengecualian yang terkait dengan akses file atau masalah format.
+
+**Apakah Aspose.Email untuk .NET kompatibel dengan semua versi Outlook?**  
+Mendukung berbagai format email, tetapi kompatibilitasnya mungkin bervariasi berdasarkan fitur spesifik yang digunakan dalam file OFT Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email?**  
+Kunjungi mereka [halaman dokumentasi](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 
@@ -148,11 +147,3 @@ Jelajahi fitur-fitur Aspose.Email for .NET lebih lanjut untuk memperluas kemampu
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan pengetahuan ini, Anda kini siap memuat dan mengelola templat Outlook secara efisien di aplikasi .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

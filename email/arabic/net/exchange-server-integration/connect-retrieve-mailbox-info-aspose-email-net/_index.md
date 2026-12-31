@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال واسترداد معلومات صندوق البريد باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -136,16 +131,21 @@ string draftsUri = mailboxInfo.DraftsUri;
 لمزيد من الاستكشاف، فكر في الغوص في الميزات الإضافية التي يقدمها Aspose.Email، مثل إرسال رسائل البريد الإلكتروني أو التفاعل مع عناصر التقويم.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Email لـ .NET؟**
-   - مكتبة لإدارة وظائف البريد الإلكتروني، بما في ذلك الاتصال بـ EWS في تطبيقات C#.
-2. **هل يمكنني استخدام هذا على Windows و Linux؟**
-   - نعم، يدعم Aspose.Email كلا المنصتين لأنه يعمل مع .NET.
-3. **ما هي متطلبات النظام لاستخدام Aspose.Email؟**
-   - يجب أن يكون لديك إصدار متوافق من .NET Framework أو Core بالإضافة إلى إمكانية الوصول إلى IDE مدعوم مثل Visual Studio.
-4. **هل هناك أي تكلفة لاستخدام Aspose.Email؟**
-   - ابدأ بإصدار تجريبي مجاني، ولكن شراء ترخيص ضروري للاستمرار في الاستخدام.
-5. **كيف أتعامل مع أخطاء المصادقة عند الاتصال بـ EWS؟**
-   - تأكد من صحة بيانات الاعتماد الخاصة بك ومن أن الحساب لديه أذونات كافية على خادم Exchange.
+
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة لإدارة وظائف البريد الإلكتروني، بما في ذلك الاتصال بـ EWS في تطبيقات C#.
+
+**هل يمكنني استخدام هذا على Windows و Linux؟**  
+نعم، يدعم Aspose.Email كلا المنصتين لأنه يعمل مع .NET.
+
+**ما هي متطلبات النظام لاستخدام Aspose.Email؟**  
+يجب أن يكون لديك إصدار متوافق من .NET Framework أو Core بالإضافة إلى إمكانية الوصول إلى IDE مدعوم مثل Visual Studio.
+
+**هل هناك أي تكلفة لاستخدام Aspose.Email؟**  
+ابدأ بإصدار تجريبي مجاني، ولكن شراء ترخيص ضروري للاستمرار في الاستخدام.
+
+**كيف أتعامل مع أخطاء المصادقة عند الاتصال بـ EWS؟**  
+تأكد من صحة بيانات الاعتماد الخاصة بك ومن أن الحساب لديه أذونات كافية على خادم Exchange.
 
 ## موارد
 - [التوثيق](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ string draftsUri = mailboxInfo.DraftsUri;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ في تنفيذ حلول إدارة البريد الإلكتروني الخاصة بك مع Aspose.Email .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

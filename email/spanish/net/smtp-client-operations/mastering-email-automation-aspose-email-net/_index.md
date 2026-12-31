@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar las tareas de correo electrónico con Aspose.Email para .NET. Esta guía abarca la configuración, las características principales y las aplicaciones prácticas."
-"title": "Domine la automatización del correo electrónico en .NET con Aspose.Email&#58; Guía completa para las operaciones del cliente SMTP"
+"title": "Domine la automatización del correo electrónico en .NET con Aspose.Email: Guía completa para las operaciones del cliente SMTP"
 "url": "/es/net/smtp-client-operations/mastering-email-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la automatización del correo electrónico: Implementando Aspose.Email .NET
 
 ## Introducción
@@ -145,16 +140,21 @@ Ya domina los fundamentos de la implementación de Aspose.Email para .NET. Sigui
 ¿Listo para llevar tu aplicación al siguiente nivel? ¡Prueba a implementar estas soluciones en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué plataformas admite Aspose.Email .NET?**
-   - Es compatible con todos los principales marcos .NET, incluidos .NET Core y .NET 5+.
-2. **¿Puedo utilizar Aspose.Email para operaciones de correo electrónico a gran escala?**
-   - Sí, está diseñado para gestionar el procesamiento de correo electrónico de gran volumen de manera eficiente.
-3. **¿Existe algún costo asociado con el uso de Aspose.Email?**
-   - Hay opciones de prueba gratuitas disponibles; sin embargo, las funciones completas requieren la compra de una licencia.
-4. **¿Cómo puedo solucionar problemas de conexión SMTP?**
-   - Asegúrese de que los datos y credenciales de su servidor sean correctos. Compruebe la configuración del firewall de la red.
-5. **¿Puedo analizar correos electrónicos de varias cuentas simultáneamente?**
-   - Sí, inicializando por separado `ImapClient` o `Pop3Client` instancias para cada cuenta.
+
+**¿Qué plataformas admite Aspose.Email .NET?**  
+Es compatible con todos los principales marcos .NET, incluidos .NET Core y .NET 5+.
+
+**¿Puedo utilizar Aspose.Email para operaciones de correo electrónico a gran escala?**  
+Sí, está diseñado para gestionar el procesamiento de correo electrónico de gran volumen de manera eficiente.
+
+**¿Existe algún costo asociado con el uso de Aspose.Email?**  
+Hay opciones de prueba gratuitas disponibles; sin embargo, las funciones completas requieren la compra de una licencia.
+
+**¿Cómo puedo solucionar problemas de conexión SMTP?**  
+Asegúrese de que los datos y credenciales de su servidor sean correctos. Compruebe la configuración del firewall de la red.
+
+**¿Puedo analizar correos electrónicos de varias cuentas simultáneamente?**  
+Sí, inicializando por separado `ImapClient` o `Pop3Client` instancias para cada cuenta.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Ya domina los fundamentos de la implementación de Aspose.Email para .NET. Sigui
 - [Descarga de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

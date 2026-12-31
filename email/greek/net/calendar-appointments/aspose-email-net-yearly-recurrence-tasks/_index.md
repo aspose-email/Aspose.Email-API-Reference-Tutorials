@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Δημιουργία ετήσιων επαναλαμβανόμενων εργασιών
 
 Καλώς ορίσατε στον ολοκληρωμένο οδηγό για τη δημιουργία ετήσιων επαναλαμβανόμενων εργασιών χρησιμοποιώντας το Aspose.Email για .NET. Αυτό το σεμινάριο έχει σχεδιαστεί τόσο για έμπειρους προγραμματιστές όσο και για αρχάριους, παρέχοντας σαφείς οδηγίες και παραδείγματα κώδικα που θα σας βοηθήσουν να εφαρμόσετε επαναλαμβανόμενες εργασίες στις εφαρμογές σας.
@@ -168,11 +163,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **Προσωρινή Άδεια**: Αίτημα εδώ [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Αγκαλιάστε τη δύναμη του Aspose.Email για .NET για να βελτιστοποιήσετε τις διαδικασίες διαχείρισης εργασιών σας και να βελτιώσετε την παραγωγικότητα στις εφαρμογές σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zarządzać wieloma kontami e-mail za pomocą Aspose.Email .NET w aplikacjach .NET. Ten przewodnik obejmuje konfigurację, dostęp do skrzynek pocztowych i rozwiązywanie problemów."
-"title": "Uzyskaj dostęp do innej skrzynki pocztowej za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Uzyskaj dostęp do innej skrzynki pocztowej za pomocą Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do innej skrzynki pocztowej za pomocą Aspose.Email .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Zainicjuj ExchangeClient z poświadczeniami
 ExchangeClient client = new ExchangeClient(
     "http://NazwaMaszyny/Exchange/NazwaUżytkownika\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

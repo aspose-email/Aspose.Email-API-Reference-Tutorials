@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien IMAP dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -144,20 +139,20 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur lanjutan Aspose.Email atau 
 
 ## Bagian FAQ
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Email?**
-   - Java Development Kit 16 atau yang lebih baru diperlukan untuk menjalankan Aspose.Email secara efisien.
+**Apa persyaratan sistem untuk menggunakan Aspose.Email?**  
+Java Development Kit 16 atau yang lebih baru diperlukan untuk menjalankan Aspose.Email secara efisien.
 
-2. **Bagaimana cara memecahkan masalah koneksi dengan server IMAP saya?**
-   - Periksa rincian host, kredensial Anda, dan pastikan bahwa port 993 terbuka di pengaturan firewall Anda.
+**Bagaimana cara memecahkan masalah koneksi dengan server IMAP saya?**  
+Periksa rincian host, kredensial Anda, dan pastikan bahwa port 993 terbuka di pengaturan firewall Anda.
 
-3. **Bisakah saya mengembalikan konten non-rekursif dari berkas PST?**
-   - Ya, sesuaikan `ImapRestoreSettings` untuk menonaktifkan pemulihan rekursif jika diperlukan.
+**Bisakah saya mengembalikan konten non-rekursif dari berkas PST?**  
+Ya, sesuaikan `ImapRestoreSettings` untuk menonaktifkan pemulihan rekursif jika diperlukan.
 
-4. **Apa manfaat menggunakan TLS untuk komunikasi IMAP?**
-   - Menggunakan TLS memastikan bahwa semua data yang dipertukarkan antara klien dan server Anda dienkripsi, meningkatkan keamanan.
+**Apa manfaat menggunakan TLS untuk komunikasi IMAP?**  
+Menggunakan TLS memastikan bahwa semua data yang dipertukarkan antara klien dan server Anda dienkripsi, meningkatkan keamanan.
 
-5. **Bagaimana cara memperoleh lisensi sementara untuk Aspose.Email?**
-   - Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukannya.
+**Bagaimana cara memperoleh lisensi sementara untuk Aspose.Email?**  
+Mengunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk mengajukannya.
 
 ## Sumber daya
 
@@ -167,11 +162,3 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur lanjutan Aspose.Email atau 
 - **Uji Coba Gratis**: [Dapatkan Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

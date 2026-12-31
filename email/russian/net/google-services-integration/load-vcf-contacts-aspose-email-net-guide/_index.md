@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно загружать и управлять контактами VCF с помощью Aspose.Email для .NET. Это руководство охватывает настройку, кодирование, интеграцию и оптимизацию производительности."
-"title": "Загрузка контактов VCF с помощью Aspose.Email для .NET&#58; Пошаговое руководство по интеграции служб Google"
+"title": "Загрузка контактов VCF с помощью Aspose.Email для .NET: Пошаговое руководство по интеграции служб Google"
 "url": "/ru/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить контакты VCF с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -152,11 +147,3 @@ Aspose.Email поддерживает различные кодировки, в�
 - **Бесплатная пробная версия**: Попробуйте функции с помощью бесплатной пробной версии [здесь](https://releases.aspose.com/email/net/).
 - **Временная лицензия**: Запросить временную лицензию для расширенного доступа [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу и обращайтесь за помощью по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

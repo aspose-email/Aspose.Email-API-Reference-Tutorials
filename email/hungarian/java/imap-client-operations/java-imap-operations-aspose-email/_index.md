@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP műveletek elsajátítása Java-ban az Aspose.Email használatával
 
 ## Bevezetés
@@ -203,13 +198,6 @@ Az Aspose.Email for Java ezen IMAP-funkcióinak elsajátításával hatékonyan 
 Próbálja ki ezeket a megoldásokat még ma, hogy javítsa alkalmazása e-mail-kezelési képességeit!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email?**
-   - Egy olyan könyvtár, amely átfogó e-mail-kezelési funkciókat kínál, beleértve az IMAP-műveleteket is.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Mi az Aspose.Email?**  
+Egy olyan könyvtár, amely átfogó e-mail-kezelési funkciókat kínál, beleértve az IMAP-műveleteket is.

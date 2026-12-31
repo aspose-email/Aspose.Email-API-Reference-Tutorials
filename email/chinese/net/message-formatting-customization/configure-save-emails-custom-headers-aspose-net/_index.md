@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 配置和保存带有自定义标头的电子邮件
 
 ## 介绍
@@ -148,11 +143,21 @@ msg.Save(dstEmail, SaveOptions.DefaultMsgUnicode);
 深入了解 Aspose.Email 的更多功能 [文档](https://reference.aspose.com/email/net/)。尝试实施不同的配置，看看它们如何影响电子邮件传递和处理。
 
 ## 常见问题解答部分
-1. **如何添加多个自定义标题？** 使用 `Headers.Add` 方法，确保名称唯一。
-2. **Aspose.Email 可以处理附件吗？** 是的，它支持通过其附件管理功能添加各种类型的附件。
-3. **使用 Aspose.Email 保存电子邮件时，其大小是否有限制？** 虽然 .msg 文件有固有的限制，通常在 20-25 MB 左右，但有效管理大型电子邮件可能需要拆分或压缩技术。
-4. **如何处理电子邮件处理中的异常？** 实施 try-catch 块以优雅地管理电子邮件创建和保存过程中的错误。
-5. **使用带有自定义标题的 Aspose.Email 有哪些最佳实践？** 确保标题符合适用的 RFC 标准，避免敏感数据泄露，并在不同的电子邮件客户端进行彻底测试。
+
+**如何添加多个自定义标题？**  
+使用 `Headers.Add` 方法，确保名称唯一。
+
+**Aspose.Email 可以处理附件吗？**  
+是的，它支持通过其附件管理功能添加各种类型的附件。
+
+**使用 Aspose.Email 保存电子邮件时，其大小是否有限制？**  
+虽然 .msg 文件有固有的限制，通常在 20-25 MB 左右，但有效管理大型电子邮件可能需要拆分或压缩技术。
+
+**如何处理电子邮件处理中的异常？**  
+实施 try-catch 块以优雅地管理电子邮件创建和保存过程中的错误。
+
+**使用带有自定义标题的 Aspose.Email 有哪些最佳实践？**  
+确保标题符合适用的 RFC 标准，避免敏感数据泄露，并在不同的电子邮件客户端进行彻底测试。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -161,11 +166,3 @@ msg.Save(dstEmail, SaveOptions.DefaultMsgUnicode);
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

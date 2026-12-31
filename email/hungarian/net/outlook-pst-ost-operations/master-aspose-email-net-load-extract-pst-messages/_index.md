@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan tölthet be és kinyerhet hatékonyan e-maileket, beleértve a naptárelemeket is, az Outlook PST fájlokból az Aspose.Email for .NET használatával."
-"title": "Az Aspose.Email .NET elsajátítása&#58; E-mailek betöltése és kinyerése PST fájlokból"
+"title": "Az Aspose.Email .NET elsajátítása: E-mailek betöltése és kinyerése PST fájlokból"
 "url": "/hu/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása: E-mailek betöltése és kinyerése PST fájlokból
 
 ## Bevezetés
@@ -152,11 +147,3 @@ A: Az Aspose.Email számos formátumot támogat, beleértve az MSG-t, az EML-t �
 - **Támogatás:** [Aspose Fórum Támogatás](https://forum.aspose.com/c/email/10)
 
 Kezdje el az e-mail-kezelés mesteri útját még ma az Aspose.Email for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

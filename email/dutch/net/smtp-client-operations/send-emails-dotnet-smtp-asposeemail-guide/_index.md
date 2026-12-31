@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding: E-mails programmatisch verzenden in .NET met Aspose.Email
 
 ## Invoering
@@ -163,11 +158,3 @@ A5: Absoluut! Aspose.Email is compatibel met .NET Frameworks die in verschillend
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Met deze gids bent u goed op weg om de e-mailfunctionaliteiten in .NET-applicaties met Aspose.Email onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

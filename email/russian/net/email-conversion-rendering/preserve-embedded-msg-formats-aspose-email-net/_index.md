@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить встроенные форматы сообщений при загрузке писем в .NET с помощью Aspose.Email
 
 ## Введение
@@ -145,11 +140,3 @@ MailMessage mail = MailMessage.Load(dataDir + "/tnefWithMsgInside.eml");
 - **Бесплатная пробная версия**: Протестируйте Aspose.Email с помощью бесплатной пробной версии, загрузив ее [здесь](https://releases.aspose.com/email/net/).
 - **Временная лицензия**: Запросите временную лицензию, чтобы изучить все функции [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**Если у вас есть вопросы или проблемы, посетите [форум поддержки](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Ulepsz swoje aplikacje .NET dzięki Aspose.Email. Naucz się ustawiać treści HTML, konwertować wiadomości e-mail na MHTML i bez wysiłku zarządzać właściwościami wiadomości e-mail."
-"title": "Aspose.Email dla .NET&#58; Opanuj manipulację właściwościami HTML, MHTML i wiadomości e-mail"
+"title": "Aspose.Email dla .NET: Opanuj manipulację właściwościami HTML, MHTML i wiadomości e-mail"
 "url": "/pl/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email dla .NET: Mistrz HTML, MHTML i manipulacja właściwościami poczty e-mail
 
 ## Wstęp
@@ -169,20 +164,20 @@ Teraz masz solidne zrozumienie, jak używać Aspose.Email dla .NET do zarządzan
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązywać problemy z formatowaniem wiadomości e-mail w formacie HTML?**
-   - Upewnij się, że kod HTML jest poprawnie sformatowany i przetestuj go w różnych klientach poczty e-mail, aby zweryfikować jego kompatybilność.
+**Jak rozwiązywać problemy z formatowaniem wiadomości e-mail w formacie HTML?**  
+Upewnij się, że kod HTML jest poprawnie sformatowany i przetestuj go w różnych klientach poczty e-mail, aby zweryfikować jego kompatybilność.
 
-2. **Czy mogę konwertować wiadomości e-mail z formatów innych niż EML za pomocą Aspose.Email?**
-   - Tak, Aspose.Email obsługuje różne formaty, takie jak MSG, MHTML itp.
+**Czy mogę konwertować wiadomości e-mail z formatów innych niż EML za pomocą Aspose.Email?**  
+Tak, Aspose.Email obsługuje różne formaty, takie jak MSG, MHTML itp.
 
-3. **Jakie są koszty licencji na Aspose.Email?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby sprawdzić aktualne ceny i opcje.
+**Jakie są koszty licencji na Aspose.Email?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby sprawdzić aktualne ceny i opcje.
 
-4. **Czy można używać Aspose.Email w aplikacji internetowej?**
-   - Oczywiście! Można go bezproblemowo zintegrować zarówno z aplikacjami desktopowymi, jak i internetowymi.
+**Czy można używać Aspose.Email w aplikacji internetowej?**  
+Oczywiście! Można go bezproblemowo zintegrować zarówno z aplikacjami desktopowymi, jak i internetowymi.
 
-5. **Jak obsługiwać duże załączniki e-mail za pomocą Aspose.Email?**
-   - Wykorzystuj możliwości przesyłania strumieniowego do efektywnego zarządzania pamięcią podczas pracy z dużymi plikami.
+**Jak obsługiwać duże załączniki e-mail za pomocą Aspose.Email?**  
+Wykorzystuj możliwości przesyłania strumieniowego do efektywnego zarządzania pamięcią podczas pracy z dużymi plikami.
 
 ## Zasoby
 
@@ -192,11 +187,3 @@ Teraz masz solidne zrozumienie, jak używać Aspose.Email dla .NET do zarządzan
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

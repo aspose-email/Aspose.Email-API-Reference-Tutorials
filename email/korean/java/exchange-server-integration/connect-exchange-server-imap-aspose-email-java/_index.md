@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange Server를 IMAP에 연결
 
 ## 소개
@@ -181,20 +176,20 @@ try {
 
 ## FAQ 섹션
 
-1. **Aspose.Email Java는 무엇에 사용되나요?**
-   - IMAP를 통해 서버에 연결하고 이메일을 처리하는 등의 이메일 관리 작업에 사용됩니다.
+**Aspose.Email Java는 무엇에 사용되나요?**  
+IMAP를 통해 서버에 연결하고 이메일을 처리하는 등의 이메일 관리 작업에 사용됩니다.
 
-2. **연결 중에 오류가 발생하면 어떻게 처리하나요?**
-   - 연결 코드 주변에 try-catch 블록을 사용하여 예외를 우아하게 관리하고 문제를 기록합니다.
+**연결 중에 오류가 발생하면 어떻게 처리하나요?**  
+연결 코드 주변에 try-catch 블록을 사용하여 예외를 우아하게 관리하고 문제를 기록합니다.
 
-3. **Aspose.Email Java를 IMAP 외의 다른 프로토콜과 함께 사용할 수 있나요?**
-   - 네, 다양한 이메일 관리 작업을 위해 POP3와 SMTP도 지원합니다.
+**Aspose.Email Java를 IMAP 외의 다른 프로토콜과 함께 사용할 수 있나요?**  
+네, 다양한 이메일 관리 작업을 위해 POP3와 SMTP도 지원합니다.
 
-4. **한 번에 가져올 수 있는 메시지 수에 제한이 있나요?**
-   - 확실한 제한은 없지만, 대량의 이메일을 가져올 때는 서버 성능과 부하를 고려하세요.
+**한 번에 가져올 수 있는 메시지 수에 제한이 있나요?**  
+확실한 제한은 없지만, 대량의 이메일을 가져올 때는 서버 성능과 부하를 고려하세요.
 
-5. **Aspose.Email Java에 대한 라이선스를 어떻게 관리하나요?**
-   - 무료 평가판을 받거나 웹사이트에서 라이센스를 구매하고 다음을 사용하여 적용하세요. `License` 애플리케이션의 클래스입니다.
+**Aspose.Email Java에 대한 라이선스를 어떻게 관리하나요?**  
+무료 평가판을 받거나 웹사이트에서 라이센스를 구매하고 다음을 사용하여 적용하세요. `License` 애플리케이션의 클래스입니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/java/)
@@ -203,11 +198,3 @@ try {
 - [무료 체험판 액세스](https://releases.aspose.com/email/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

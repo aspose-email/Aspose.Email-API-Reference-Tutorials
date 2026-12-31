@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพไฟล์แนบ MSG โดยการลบคุณสมบัติด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ A5: ข้อดี ได้แก่ การรองรับคุณส�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 ก้าวไปสู่ขั้นตอนถัดไปในการเรียนรู้การประมวลผลอีเมลด้วย Aspose.Email สำหรับ .NET และปรับปรุงไฟล์แนบของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

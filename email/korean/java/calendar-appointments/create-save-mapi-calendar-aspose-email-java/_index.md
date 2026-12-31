@@ -67,10 +67,6 @@ url: /ko/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email – Java를 사용하여 Outlook 캘린더 PST 내보내기
 
 ## 소개
@@ -290,11 +286,3 @@ license.setLicense("path_to_your_license.lic");
 - [Aspose.Email for Java를 사용하여 Outlook PST 파일 생성 및 관리 방법](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-pst-files/)
 - [Aspose.Email for Java로 PST 파일 생성 방법](/email/java/email-parsing-analysis/aspose-email-java-create-pst-guide/)
 - [Aspose.Email를 사용하여 Java 캘린더 항목 생성 방법](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

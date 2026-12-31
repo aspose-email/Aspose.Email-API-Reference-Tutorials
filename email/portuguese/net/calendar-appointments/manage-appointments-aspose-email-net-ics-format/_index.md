@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e gerenciar compromissos no formato ICS usando Aspose.Email para .NET
 
 ## Introdução
@@ -196,11 +191,3 @@ R5: Certifique-se de que o caminho do arquivo esteja correto, o formato do arqui
 - **Apoiar**: [Fórum Aspose - Seção de e-mail](https://forum.aspose.com/c/email/10)
 
 Com este guia completo, você estará bem equipado para implementar e gerenciar compromissos de ICS usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

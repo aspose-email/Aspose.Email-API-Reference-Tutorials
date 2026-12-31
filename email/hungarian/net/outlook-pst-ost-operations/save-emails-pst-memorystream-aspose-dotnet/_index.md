@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan menthetünk e-maileket PST fájlokból MemoryStreambe .NET-ben az Aspose.Email használatával
 ## Bevezetés
 A PST fájlokból e-mailek lemezre mentés nélküli kinyerése jelentősen leegyszerűsítheti az adatarchiválást és -feldolgozást. Ez az oktatóanyag bemutatja, hogyan lehet az Aspose.Email for .NET segítségével üzeneteket közvetlenül egy... `MemoryStream`, növelve mind a hatékonyságot, mind a rugalmasságot.
@@ -117,16 +112,21 @@ Megtanultad, hogyan menthetsz e-maileket PST fájlokból `MemoryStream` az Aspos
 - Fontolja meg ennek a funkciónak az integrálását a meglévő e-mail-kezelési megoldásaiba.
 
 ## GYIK szekció
-1. **Menthetek e-maileket a Beérkezett üzenetek mappán kívüli mappákból is?**
-   - Igen, módosítsa a mappa elérési útját a következőben: `GetSubFolder("Inbox")` bármely kívánt mappa nevére.
-2. **Mi történik, ha egy PST fájl jelszóval védett?**
-   - A tartalom elérése előtt meg kell adnia a hitelesítő adatokat, vagy el kell távolítania a védelmet.
-3. **Hogyan kezeljem a kivételeket az e-mailek kinyerése során?**
-   - Implementáljon try-catch blokkokat kritikus műveletek köré, mint például `FromFile` és `SaveMessageToStream`.
-4. **Lehetséges e-maileket lemezre menteni egy MemoryStream tárolóból?**
-   - Igen, azzal, hogy megírja `MemoryStream` tartalom fájlba másolásához szabványos .NET metódusokat használ.
-5. **Az Aspose.Email hatékonyan tudja kezelni a nagy PST fájlokat?**
-   - Igen, de érdemes lehet optimalizálni a kódot a teljesítmény és a memóriahasználat szempontjából, a korábban tárgyaltak szerint.
+
+**Menthetek e-maileket a Beérkezett üzenetek mappán kívüli mappákból is?**  
+Igen, módosítsa a mappa elérési útját a következőben: `GetSubFolder("Inbox")` bármely kívánt mappa nevére.
+
+**Mi történik, ha egy PST fájl jelszóval védett?**  
+A tartalom elérése előtt meg kell adnia a hitelesítő adatokat, vagy el kell távolítania a védelmet.
+
+**Hogyan kezeljem a kivételeket az e-mailek kinyerése során?**  
+Implementáljon try-catch blokkokat kritikus műveletek köré, mint például `FromFile` és `SaveMessageToStream`.
+
+**Lehetséges e-maileket lemezre menteni egy MemoryStream tárolóból?**  
+Igen, azzal, hogy megírja `MemoryStream` tartalom fájlba másolásához szabványos .NET metódusokat használ.
+
+**Az Aspose.Email hatékonyan tudja kezelni a nagy PST fájlokat?**  
+Igen, de érdemes lehet optimalizálni a kódot a teljesítmény és a memóriahasználat szempontjából, a korábban tárgyaltak szerint.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -135,11 +135,3 @@ Megtanultad, hogyan menthetsz e-maileket PST fájlokból `MemoryStream` az Aspos
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

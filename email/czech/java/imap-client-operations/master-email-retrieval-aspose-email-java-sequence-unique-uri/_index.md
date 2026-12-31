@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání hlavních e-mailů pomocí Aspose.Email v Javě: Použití pořadových čísel a jedinečných URI
 
 ## Zavedení
@@ -172,11 +167,3 @@ Implementace vyhledávání e-mailů pomocí Aspose.Email v Javě má několik p
 2. **Migrace dat**Přenášejte e-maily mezi servery nebo platformami se zachováním jejich struktury a metadat.
 3. **Systémy filtrování spamu**Předběžné zpracování e-mailů za účelem identifikace a filtrování nežádoucích zpráv dříve, než se dostanou k uživatelům.
 4. **Automatizace zákaznické podpory**Získejte potřebná data z e-mailů pro zefektivnění procesů zákaznické podpory.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

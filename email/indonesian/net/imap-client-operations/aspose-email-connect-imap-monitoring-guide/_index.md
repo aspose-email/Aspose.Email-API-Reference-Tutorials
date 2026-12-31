@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan memantau server IMAP menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan, memantau secara real-time, mengirim email dengan SMTP, dan banyak lagi."
-"title": "Aspose.Email untuk .NET&#58; Hubungkan & Pantau Server IMAP - Panduan Lengkap"
+"title": "Aspose.Email untuk .NET: Hubungkan & Pantau Server IMAP - Panduan Lengkap"
 "url": "/id/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email untuk .NET: Menghubungkan & Memantau Server IMAP - Panduan Lengkap
 
 ## Perkenalan
@@ -186,20 +181,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fitur tambah
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**
-- Pastikan alamat server dan kredensial Anda benar. Terapkan blok try-catch di sekitar logika koneksi untuk menangani pengecualian dengan baik.
+**Q1: Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**  
+Pastikan alamat server dan kredensial Anda benar. Terapkan blok try-catch di sekitar logika koneksi untuk menangani pengecualian dengan baik.
 
-**Q2: Dapatkah saya memantau beberapa folder IMAP secara bersamaan?**
-- Ya, Anda dapat mulai memantau folder yang berbeda dengan memanggil `StartMonitoring` untuk setiap folder.
+**Q2: Dapatkah saya memantau beberapa folder IMAP secara bersamaan?**  
+Ya, Anda dapat mulai memantau folder yang berbeda dengan memanggil `StartMonitoring` untuk setiap folder.
 
-**Q3: Bagaimana jika aplikasi saya tidak segera menerima pemberitahuan email?**
-- Periksa konektivitas jaringan dan pastikan server Anda mendukung protokol notifikasi waktu nyata seperti IDLE.
+**Q3: Bagaimana jika aplikasi saya tidak segera menerima pemberitahuan email?**  
+Periksa konektivitas jaringan dan pastikan server Anda mendukung protokol notifikasi waktu nyata seperti IDLE.
 
-**Q4: Bagaimana cara mengamankan koneksi SMTP dengan Aspose.Email?**
-- Gunakan pengaturan SSL/TLS yang tersedia di `SmtpClient` konfigurasi untuk mengamankan komunikasi.
+**Q4: Bagaimana cara mengamankan koneksi SMTP dengan Aspose.Email?**  
+Gunakan pengaturan SSL/TLS yang tersedia di `SmtpClient` konfigurasi untuk mengamankan komunikasi.
 
-**Q5: Apakah ada cara untuk menghentikan sementara pemantauan email?**
-- Meskipun tidak didukung secara langsung, Anda dapat menghentikan pemantauan dan memulai ulang sesuai kebutuhan menggunakan `StopMonitoring` Dan `StartMonitoring`.
+**Q5: Apakah ada cara untuk menghentikan sementara pemantauan email?**  
+Meskipun tidak didukung secara langsung, Anda dapat menghentikan pemantauan dan memulai ulang sesuai kebutuhan menggunakan `StopMonitoring` Dan `StartMonitoring`.
 
 ## Sumber daya
 
@@ -213,11 +208,3 @@ Untuk informasi dan sumber daya lebih lanjut tentang Aspose.Email untuk .NET:
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Ambil langkah berikutnya dan mulailah membangun solusi email yang kuat dengan Aspose.Email untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

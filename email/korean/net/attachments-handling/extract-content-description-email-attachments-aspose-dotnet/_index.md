@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 첨부 파일에서 'Content-Description'을 추출하는 방법
 
 ## 소개
@@ -113,16 +108,21 @@ string description = message.Attachments[0].Headers["Content-Description"];
 **다음 단계**Aspose.Email의 추가 기능이나 이메일에 포함된 이미지 처리와 같은 다른 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email이란 무엇인가요?**
-   - .NET 애플리케이션에서 이메일 처리를 위한 포괄적인 라이브러리입니다.
-2. **'Content-Description'이 없는 첨부 파일은 어떻게 처리합니까?**
-   - 로깅이나 수동 검토 플래그와 같은 대체 메커니즘을 구현합니다.
-3. **Aspose.Email을 사용하여 다른 헤더를 추출할 수 있나요?**
-   - 예, 헤더 이름을 지정하여 다양한 헤더에 액세스합니다. `Headers` 수집.
-4. **첨부 파일이 누락된 경우 어떻게 해야 합니까?**
-   - 첨부 파일이 없는 이메일을 원활하게 관리하기 위해 오류 처리 기능을 포함합니다.
-5. **Aspose.Email은 대규모 애플리케이션에 적합합니까?**
-   - 물론입니다. 하지만 성능 최적화와 리소스 관리 모범 사례를 고려해 보세요.
+
+**Aspose.Email이란 무엇인가요?**  
+.NET 애플리케이션에서 이메일 처리를 위한 포괄적인 라이브러리입니다.
+
+**'Content-Description'이 없는 첨부 파일은 어떻게 처리합니까?**  
+로깅이나 수동 검토 플래그와 같은 대체 메커니즘을 구현합니다.
+
+**Aspose.Email을 사용하여 다른 헤더를 추출할 수 있나요?**  
+예, 헤더 이름을 지정하여 다양한 헤더에 액세스합니다. `Headers` 수집.
+
+**첨부 파일이 누락된 경우 어떻게 해야 합니까?**  
+첨부 파일이 없는 이메일을 원활하게 관리하기 위해 오류 처리 기능을 포함합니다.
+
+**Aspose.Email은 대규모 애플리케이션에 적합합니까?**  
+물론입니다. 하지만 성능 최적화와 리소스 관리 모범 사례를 고려해 보세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email .NET 참조](https://reference.aspose.com/email/net/)
@@ -131,11 +131,3 @@ string description = message.Attachments[0].Headers["Content-Description"];
 - **무료 체험**: [Aspose.Email 무료 체험판을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

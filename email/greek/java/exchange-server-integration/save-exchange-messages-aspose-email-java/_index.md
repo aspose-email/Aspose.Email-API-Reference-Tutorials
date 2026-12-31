@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποθηκεύσετε μηνύματα Exchange ως EML και MSG χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -182,12 +177,3 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 - **Λήψη**: [Τελευταία κυκλοφορία](https://releases.aspose.com/email/java/)
 - **Αγορά**: [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

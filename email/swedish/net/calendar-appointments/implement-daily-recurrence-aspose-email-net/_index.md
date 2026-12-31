@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar dagliga återkommande mönster med Aspose.Email för .NET
 
 ## Introduktion
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **NuGet-pakethanterarens användargränssnitt:**
 - Öppna NuGet-pakethanteraren i Visual Studio, sök efter "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправлять электронные письма с помощью Aspose.Email для .NET через сервер Exchange
 
 ## Введение
@@ -155,11 +150,3 @@ msg.HtmlBody = "<h1>This is an HTML body.</h1>";  // В качестве аль�
    - Убедитесь, что настройки сети разрешают подключение к URL-адресу сервера. Проверьте правильность учетных данных аутентификации.
 3. **Могу ли я использовать Aspose.Email для .NET в коммерческом приложении?**
    - Да, но убедитесь, что у вас есть соответствующая лицензия от Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đính kèm tệp vào email bằng Aspose.Email
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Nếu bạn có bất kỳ câu hỏi nào khác hoặc cần hỗ trợ, vui l�
 
 ### Có giới hạn kích thước tệp đính kèm trong email không?
    Máy chủ và máy khách email có thể có giới hạn về kích thước tệp đính kèm. Đảm bảo rằng tệp đính kèm của bạn nằm trong giới hạn kích thước chấp nhận được để tránh sự cố khi gửi hoặc nhận email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

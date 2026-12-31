@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 中的电子邮件文件管理
 
 ## 介绍
@@ -177,16 +172,20 @@ foreach (LinkedResource lr in mailMsg.LinkedResources)
 
 ## 常见问题解答部分
 
-1. **Aspose.Email for .NET 可以处理哪些格式？**
-   - 它支持多种电子邮件格式，包括 EML、MSG、MHTML 等。
-2. **我可以从加密电子邮件中提取附件吗？**
-   - 是的，但是在使用 Aspose.Email 处理电子邮件之前，您需要先解密电子邮件。
-3. **保存附件之前可以修改电子邮件吗？**
-   - 当然！使用 `MailMessage` 根据需要编辑或更新电子邮件。
-4. **如何有效地处理大型电子邮件文件？**
-   - 分块处理文件并使用内存管理技术，例如使用后处理流。
-5. **Aspose.Email 可以用来发送电子邮件吗？**
-   - 是的，它支持各种协议，包括用于以编程方式发送电子邮件的 SMTP。
+**Aspose.Email for .NET 可以处理哪些格式？**  
+它支持多种电子邮件格式，包括 EML、MSG、MHTML 等。
+
+**我可以从加密电子邮件中提取附件吗？**  
+是的，但是在使用 Aspose.Email 处理电子邮件之前，您需要先解密电子邮件。
+
+**保存附件之前可以修改电子邮件吗？**  
+当然！使用 `MailMessage` 根据需要编辑或更新电子邮件。
+
+**如何有效地处理大型电子邮件文件？**  
+分块处理文件并使用内存管理技术，例如使用后处理流。
+
+**Aspose.Email 可以用来发送电子邮件吗？**  
+是的，它支持各种协议，包括用于以编程方式发送电子邮件的 SMTP。
 
 ## 资源
 
@@ -196,11 +195,3 @@ foreach (LinkedResource lr in mailMsg.LinkedResources)
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

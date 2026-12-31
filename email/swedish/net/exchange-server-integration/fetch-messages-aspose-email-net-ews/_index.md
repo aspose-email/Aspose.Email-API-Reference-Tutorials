@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar meddelanden från Exchange Web Service med hjälp av Aspose.Email .NET
 
 ## Introduktion
@@ -176,20 +171,20 @@ Genom att följa den här handledningen har du lärt dig hur du effektivt anslut
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag autentiseringsfel?**  
-   Se till att dina inloggningsuppgifter är korrekta och att ditt konto har åtkomst till EWS.
+**Hur hanterar jag autentiseringsfel?**  
+Se till att dina inloggningsuppgifter är korrekta och att ditt konto har åtkomst till EWS.
 
-2. **Kan jag hämta meddelanden från undermappar?**  
-   Ja, ange mappens URI i `ListMessages` metod.
+**Kan jag hämta meddelanden från undermappar?**  
+Ja, ange mappens URI i `ListMessages` metod.
 
-3. **Vad händer om min anslutning tar slut?**  
-   Kontrollera nätverksanslutningen och överväg att öka timeout-inställningarna.
+**Vad händer om min anslutning tar slut?**  
+Kontrollera nätverksanslutningen och överväg att öka timeout-inställningarna.
 
-4. **Hur filtrerar jag e-postmeddelanden efter datum eller avsändare?**  
-   Använd EWS-filtreringsalternativ för att begränsa listan innan du hämtar meddelanden.
+**Hur filtrerar jag e-postmeddelanden efter datum eller avsändare?**  
+Använd EWS-filtreringsalternativ för att begränsa listan innan du hämtar meddelanden.
 
-5. **Är Aspose.Email kompatibelt med alla .NET-versioner?**  
-   Ja, den stöder en rad olika .NET-ramverk från 2.0 och framåt.
+**Är Aspose.Email kompatibelt med alla .NET-versioner?**  
+Ja, den stöder en rad olika .NET-ramverk från 2.0 och framåt.
 
 ## Resurser
 
@@ -201,11 +196,3 @@ Genom att följa den här handledningen har du lärt dig hur du effektivt anslut
 - **Supportforum:** [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här guiden bör du nu vara rustad att implementera en robust lösning för att hämta meddelanden från en Exchange-server med hjälp av Aspose.Email i .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

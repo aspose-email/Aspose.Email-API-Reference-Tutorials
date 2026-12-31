@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการงานอีเมลอัตโนมัติใน .NET ด้วยไคลเอนต์ Aspose.Email EWS: คู่มือทีละขั้นตอนสำหรับการผสานรวม Exchange Server
 
 ## การแนะนำ
@@ -92,11 +87,4 @@ using System.Net;
 // สร้างอินสแตนซ์ของคลาส ExchangeClient โดยระบุข้อมูลประจำตัว
 IEWSClient client = EWSClient.GetEWSClient(
     "https://อีเมล: outlook.office365.com/ews/exchange.asmx
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

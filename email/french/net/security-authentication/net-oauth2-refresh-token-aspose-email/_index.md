@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de l'accès au jeton d'actualisation dans .NET avec Aspose.Email
 
 ## Introduction
@@ -210,11 +205,3 @@ Assurez-vous d'identifier les exceptions lors des requêtes HTTP. Implémentez u
 
 ### Aspose.Email peut-il être utilisé à la fois pour envoyer et recevoir des e-mails ?
 Oui ! Il prend en charge une large gamme de protocoles, notamment SMTP, IMAP et POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

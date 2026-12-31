@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ عميل .NET IMAP باستخدام Aspose.Email: دليل خطوة بخطوة للمطورين
 
 في ظلّ العصر الرقميّ الحالي، تُعدّ إدارة رسائل البريد الإلكتروني برمجيًا أمرًا بالغ الأهمية للشركات والمطوّرين. سواءً كنت تُنشئ عميل بريد إلكتروني أو تُدمج وظائف البريد الإلكتروني في تطبيقك، فإنّ مكتبة Aspose.Email تُبسّط هذه العملية بشكل كبير. سيُرشدك هذا الدليل الشامل خلال تهيئة عميل .NET IMAP وتكوينه باستخدام Aspose.Email، وعرض الرسائل بشكل متكرر من خادم IMAP.
@@ -196,11 +191,3 @@ public static void ListMessagesInFolder(ImapFolderInfo folderInfo, string rootFo
 - [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
 - [تنزيل Aspose.Email لـ .NET](https://releases.aspose.com/email/net/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

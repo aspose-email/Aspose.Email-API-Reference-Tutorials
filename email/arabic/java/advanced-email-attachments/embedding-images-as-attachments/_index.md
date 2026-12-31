@@ -56,10 +56,6 @@ url: /ar/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور في البريد الإلكتروني باستخدام Aspose.Email for Java
 
 تضمين الصور مباشرةً في بريد إلكتروني بصيغة HTML لا يجعل الرسالة تبدو أكثر احترافية فحسب، بل **يقلل حجم مرفق البريد الإلكتروني** لأن الصورة تصبح جزءًا من جسم MIME بدلاً من ملف منفصل. في هذا الدرس ستتعلم كيفية **إنشاء بريد إلكتروني مع صورة**، وتضمين الصورة باستخدام مرجع CID، وتطبيق نصائح الممارسات المثلى لـ **تحسين الصورة للبريد الإلكتروني** بحيث يبقى حجم الحمولة النهائي أقل بكثير من حدود الصناديق البريدية المعتادة.
@@ -187,10 +183,3 @@ client.send(message);
 - [إدارة حدود حجم مرفق البريد الإلكتروني باستخدام Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [إنشاء وإرسال مرفقات البريد باستخدام Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [كيفية استخراج المرفقات من ملفات msg باستخدام Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

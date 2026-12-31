@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odesílat zabezpečené e-maily v .NET pomocí Aspose.Email: Průvodce klientem SSL SMTP
 
 ## Zavedení
@@ -188,11 +183,3 @@ Jistě! Můžete nakonfigurovat a procházet seznam příjemců nebo zpráv pro 
 - **Fórum podpory:** [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na svou bezpečnou e-mailovou cestu s Aspose.Email pro .NET ještě dnes a zvyšte zabezpečení svých aplikací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

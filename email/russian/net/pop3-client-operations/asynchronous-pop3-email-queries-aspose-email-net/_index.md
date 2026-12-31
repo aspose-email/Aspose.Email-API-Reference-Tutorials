@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как реализовать асинхронные запросы электронной почты POP3 с помощью Aspose.Email для .NET. В этом руководстве рассматриваются настройка, конфигурация и передовые методы повышения производительности ваших почтовых приложений."
-"title": "Асинхронные запросы электронной почты POP3 с использованием Aspose.Email для .NET&#58; Полное руководство"
+"title": "Асинхронные запросы электронной почты POP3 с использованием Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/pop3-client-operations/asynchronous-pop3-email-queries-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация асинхронных запросов электронной почты POP3 с использованием Aspose.Email для .NET
 
 ## Введение
@@ -174,11 +169,3 @@ client.Password = "password";
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Email бесплатно](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

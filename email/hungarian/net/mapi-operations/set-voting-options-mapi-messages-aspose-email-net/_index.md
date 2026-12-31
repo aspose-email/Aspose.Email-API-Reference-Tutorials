@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szavazási beállítások beállítása MAPI üzenetekben az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -151,16 +146,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be szavazási beá
 **Következő lépések**Kísérletezzen különböző konfigurációkkal, és fedezze fel az Aspose.Email által kínált további funkciókat.
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, ingyenes próbaverzióval tesztelheti az alapvető funkciókat.
-2. **Hogyan javítják a szavazási lehetőségek a kommunikáció hatékonyságát?**
-   - Lehetővé teszik a gyors visszajelzésgyűjtést külön megbeszélések vagy űrlapok nélkül.
-3. **Mennyibe kerül a licencelés az Aspose.Emailhez?**
-   - A licencelési részletek és az árak eltérőek; az aktuális ajánlatokért tekintse meg az Aspose hivatalos weboldalát.
-4. **Az Aspose.Email kompatibilis az összes e-mail klienssel?**
-   - Számos MAPI-kompatibilis klienst támogat, bár a funkciók kissé eltérhetnek.
-5. **Hogyan oldhatom meg az üzenetküldéssel kapcsolatos problémákat?**
-   - Ellenőrizze a hálózati beállításokat, és gondoskodjon a kódban található megfelelő konfigurációkról a zökkenőmentes üzenetfeldolgozás érdekében.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, ingyenes próbaverzióval tesztelheti az alapvető funkciókat.
+
+**Hogyan javítják a szavazási lehetőségek a kommunikáció hatékonyságát?**  
+Lehetővé teszik a gyors visszajelzésgyűjtést külön megbeszélések vagy űrlapok nélkül.
+
+**Mennyibe kerül a licencelés az Aspose.Emailhez?**  
+A licencelési részletek és az árak eltérőek; az aktuális ajánlatokért tekintse meg az Aspose hivatalos weboldalát.
+
+**Az Aspose.Email kompatibilis az összes e-mail klienssel?**  
+Számos MAPI-kompatibilis klienst támogat, bár a funkciók kissé eltérhetnek.
+
+**Hogyan oldhatom meg az üzenetküldéssel kapcsolatos problémákat?**  
+Ellenőrizze a hálózati beállításokat, és gondoskodjon a kódban található megfelelő konfigurációkról a zökkenőmentes üzenetfeldolgozás érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be szavazási beá
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

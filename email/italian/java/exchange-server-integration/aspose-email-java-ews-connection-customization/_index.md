@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come connetterti, personalizzare le intestazioni ed elencare i messaggi in una casella di posta di Exchange utilizzando Aspose.Email per Java. Migliora le tue capacità di gestione della posta elettronica con questa guida completa."
-"title": "Padroneggiare Aspose.Email per Java&#58; connessione e personalizzazione delle richieste EWS"
+"title": "Padroneggiare Aspose.Email per Java: connessione e personalizzazione delle richieste EWS"
 "url": "/it/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email per Java: connessione e personalizzazione delle richieste EWS
 
 Nel frenetico mondo digitale odierno, gestire in modo efficiente le comunicazioni email è fondamentale sia per le aziende che per gli sviluppatori. Aspose.Email per Java offre una soluzione affidabile per semplificare le interazioni con Microsoft Exchange Web Services (EWS). Questo tutorial ti guiderà nella connessione a EWS utilizzando Aspose.Email per Java, nell'aggiunta di intestazioni personalizzate alle tue richieste e nell'elenco dei messaggi in arrivo: competenze essenziali per chiunque desideri migliorare le proprie capacità di gestione della posta elettronica.
@@ -151,11 +146,3 @@ Padroneggiando la connessione e la personalizzazione delle richieste EWS utilizz
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Email per Java e rivoluziona il modo in cui gestisci le operazioni di posta elettronica!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

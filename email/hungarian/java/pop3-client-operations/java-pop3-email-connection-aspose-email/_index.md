@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg Java POP3 e-mail kapcsolatot az Aspose.Email használatával?
 
 **Bevezetés**
@@ -143,20 +138,20 @@ Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Ez egy átfogó e-mail-manipulációs lehetőségeket kínáló könyvtár, beleértve a POP3-támogatást is.
+**Mi az Aspose.Email Java-hoz?**  
+Ez egy átfogó e-mail-manipulációs lehetőségeket kínáló könyvtár, beleértve a POP3-támogatást is.
 
-2. **Hogyan kezeljem a POP3-kiszolgálóhoz való csatlakozáskor fellépő hibákat?**
-   - Implementáljon hibakezelést try-catch blokkok használatával, és ellenőrizze a hálózati problémákhoz vagy hitelesítési hibákhoz kapcsolódó specifikus kivételeket.
+**Hogyan kezeljem a POP3-kiszolgálóhoz való csatlakozáskor fellépő hibákat?**  
+Implementáljon hibakezelést try-catch blokkok használatával, és ellenőrizze a hálózati problémákhoz vagy hitelesítési hibákhoz kapcsolódó specifikus kivételeket.
 
-3. **Az Aspose.Email IMAP szerverekkel is működik?**
-   - Igen, az Aspose.Email több protokollt is támogat, beleértve az IMAP-ot, az SMTP-t és az Exchange Web Services-t (EWS).
+**Az Aspose.Email IMAP szerverekkel is működik?**  
+Igen, az Aspose.Email több protokollt is támogat, beleértve az IMAP-ot, az SMTP-t és az Exchange Web Services-t (EWS).
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek a kiterjesztett teszteléshez, valamint a teljes körű vásárlási licencek éles használatra.
+**Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek a kiterjesztett teszteléshez, valamint a teljes körű vásárlási licencek éles használatra.
 
-5. **Hogyan optimalizálhatom az e-mail-lekérés teljesítményét az Aspose.Email segítségével?**
-   - Használja a kapcsolat-poolingot, korlátozza az üzenetek lekérésének méretét, és hatékonyan kezelje az erőforrásokat a teljesítmény javítása érdekében.
+**Hogyan optimalizálhatom az e-mail-lekérés teljesítményét az Aspose.Email segítségével?**  
+Használja a kapcsolat-poolingot, korlátozza az üzenetek lekérésének méretét, és hatékonyan kezelje az erőforrásokat a teljesítmény javítása érdekében.
 
 ## Erőforrás
 
@@ -166,11 +161,3 @@ Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbá
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

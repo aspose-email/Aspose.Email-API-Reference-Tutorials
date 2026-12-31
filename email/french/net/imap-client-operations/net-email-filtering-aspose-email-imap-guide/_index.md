@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à filtrer efficacement les e-mails dans les applications .NET grâce au guide IMAP d'Aspose.Email. Ce tutoriel complet couvre la configuration, la connexion et les requêtes complexes."
-"title": "Maîtrisez le filtrage des e-mails .NET avec Aspose.Email &#58; Guide IMAP complet pour les développeurs"
+"title": "Maîtrisez le filtrage des e-mails .NET avec Aspose.Email: Guide IMAP complet pour les développeurs"
 "url": "/fr/net/imap-client-operations/net-email-filtering-aspose-email-imap-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le filtrage des e-mails .NET avec Aspose.Email : un guide IMAP complet pour les développeurs
 
 ## Introduction
@@ -168,20 +163,15 @@ Pour explorer davantage les capacités d'Aspose.Email, pensez à vous plonger da
 Prêt à essayer ? Mettez en œuvre ces techniques dans votre prochain projet et optimisez vos processus de gestion des e-mails !
 
 ## Section FAQ
-1. **Qu'est-ce qu'IMAP et en quoi diffère-t-il de POP3 ?**
-   - Le protocole IMAP (Internet Message Access Protocol) vous permet d'accéder directement aux e-mails sur le serveur, prenant en charge plusieurs appareils accédant au même compte. Le protocole POP3 (Post Office Protocol 3), quant à lui, télécharge les messages pour les stocker localement et les supprime généralement du serveur.
-2. **Comment puis-je filtrer les e-mails en fonction de l'expéditeur à l'aide d'Aspose.Email ?**
-   - Utiliser `builder.From.Contains("sender@example.com")` dans votre `ImapQueryBuilder` pour filtrer les e-mails envoyés à partir d'une adresse spécifique.
-3. **Que dois-je faire si ma connexion IMAP échoue à plusieurs reprises ?**
-   - Vérifiez la connectivité réseau, vérifiez les détails et les informations d'identification du serveur et assurez-vous qu'aucune restriction de pare-feu ne bloque le port (généralement 143 pour IMAP).
-4. **Aspose.Email peut-il gérer efficacement de gros volumes d'e-mails ?**
-   - Oui, en utilisant des techniques efficaces de création de requêtes et de gestion des ressources.
 
+**Qu'est-ce qu'IMAP et en quoi diffère-t-il de POP3 ?**  
+Le protocole IMAP (Internet Message Access Protocol) vous permet d'accéder directement aux e-mails sur le serveur, prenant en charge plusieurs appareils accédant au même compte. Le protocole POP3 (Post Office Protocol 3), quant à lui, télécharge les messages pour les stocker localement et les supprime généralement du serveur.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Comment puis-je filtrer les e-mails en fonction de l'expéditeur à l'aide d'Aspose.Email ?**  
+Utiliser `builder.From.Contains("sender@example.com")` dans votre `ImapQueryBuilder` pour filtrer les e-mails envoyés à partir d'une adresse spécifique.
 
-{{< /blocks/products/pf/main-container >}}
+**Que dois-je faire si ma connexion IMAP échoue à plusieurs reprises ?**  
+Vérifiez la connectivité réseau, vérifiez les détails et les informations d'identification du serveur et assurez-vous qu'aucune restriction de pare-feu ne bloque le port (généralement 143 pour IMAP).
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email peut-il gérer efficacement de gros volumes d'e-mails ?**  
+Oui, en utilisant des techniques efficaces de création de requêtes et de gestion des ressources.

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo định dạng TNEF từ MSG bằng C#
-
 
 ##  Giới thiệu về Định dạng TNEF và Tệp MSG
 
@@ -110,11 +103,3 @@ Có, thử nghiệm và xác thực là các bước quan trọng để đảm b
 ### Tôi có thể tìm hiểu thêm về Aspose.Email cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu chi tiết và tài nguyên cho Aspose.Email cho .NET tại [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/). Tài liệu này sẽ hỗ trợ bạn khám phá các tính năng và khả năng của thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

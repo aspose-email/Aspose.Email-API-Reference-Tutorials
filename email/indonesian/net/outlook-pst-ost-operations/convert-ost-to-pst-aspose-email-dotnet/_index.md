@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonversi file OST Outlook ke format PST yang kompatibel secara universal menggunakan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah kami dan tingkatkan kemampuan pengelolaan data email Anda."
-"title": "Konversi OST ke PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Pengembang"
+"title": "Konversi OST ke PST Menggunakan Aspose.Email untuk .NET: Panduan Pengembang"
 "url": "/id/net/outlook-pst-ost-operations/convert-ost-to-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengonversi OST ke PST Menggunakan Aspose.Email untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -142,20 +137,20 @@ Siap untuk mencobanya? Terapkan solusi ini dan tingkatkan kemampuan pengelolaan 
 
 ## Bagian FAQ
 
-1. **Apa perbedaan antara file OST dan PST?**  
-   - File OST (Offline Storage Table) digunakan untuk akses offline di Microsoft Outlook, sedangkan file PST (Personal Storage Table) adalah format standar untuk menyimpan pesan email dan item lainnya.
+**Apa perbedaan antara file OST dan PST?**  
+File OST (Offline Storage Table) digunakan untuk akses offline di Microsoft Outlook, sedangkan file PST (Personal Storage Table) adalah format standar untuk menyimpan pesan email dan item lainnya.
 
-2. **Bisakah saya mengonversi file OST besar tanpa masalah kinerja?**  
-   - Ya, dengan manajemen memori yang tepat dan mungkin memproses file dalam beberapa segmen, Anda dapat menangani file OST yang lebih besar secara efisien.
+**Bisakah saya mengonversi file OST besar tanpa masalah kinerja?**  
+Ya, dengan manajemen memori yang tepat dan mungkin memproses file dalam beberapa segmen, Anda dapat menangani file OST yang lebih besar secara efisien.
 
-3. **Apakah saya memerlukan lisensi untuk menggunakan Aspose.Email?**  
-   - Uji coba gratis tersedia untuk fitur-fitur dasar; namun, untuk akses penuh, disarankan untuk membeli lisensi atau mendapatkan lisensi sementara.
+**Apakah saya memerlukan lisensi untuk menggunakan Aspose.Email?**  
+Uji coba gratis tersedia untuk fitur-fitur dasar; namun, untuk akses penuh, disarankan untuk membeli lisensi atau mendapatkan lisensi sementara.
 
-4. **Apa saja kesalahan umum selama konversi?**  
-   - Masalah umum meliputi kerusakan berkas dan kesalahan izin. Selalu periksa integritas berkas dan izin direktori.
+**Apa saja kesalahan umum selama konversi?**  
+Masalah umum meliputi kerusakan berkas dan kesalahan izin. Selalu periksa integritas berkas dan izin direktori.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email?**  
-   - Perbarui perpustakaan Anda, kelola sumber daya secara efektif, dan pertimbangkan untuk memproses file besar dalam beberapa bagian untuk meningkatkan kinerja.
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email?**  
+Perbarui perpustakaan Anda, kelola sumber daya secara efektif, dan pertimbangkan untuk memproses file besar dalam beberapa bagian untuk meningkatkan kinerja.
 
 ## Sumber daya
 
@@ -165,11 +160,3 @@ Siap untuk mencobanya? Terapkan solusi ini dan tingkatkan kemampuan pengelolaan 
 - [Uji Coba Aspose.Email Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

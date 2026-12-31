@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Postafiók-információk beállítása és lekérése az Aspose.Email .NET használatával IMAP-kliensekhez
 
 ## Bevezetés
@@ -151,19 +146,19 @@ Most már megtanultad, hogyan állítsd be az Aspose.Emailt .NET-hez, hogyan hoz
 
 ## GYIK szekció
 
-**1. kérdés: Mi a minimális .NET verzió, amire szüksége van az Aspose.Email használatához?**
-V1: Az Aspose.Email használatához legalább a .NET Framework 4.6.1 vagy a .NET Core 2.0 vagy újabb verzió szükséges.
+**Mi a minimális .NET verzió, amire szüksége van az Aspose.Email használatához?**  
+Az Aspose.Email használatához legalább a .NET Framework 4.6.1 vagy a .NET Core 2.0 vagy újabb verzió szükséges.
 
-**2. kérdés: Használhatom az Aspose.Emailt az Exchange Online-nal?**
-A2: Igen, az Aspose.Email támogatja az integrációt a Microsoft Exchange szerverek helyszíni és online verzióival egyaránt.
+**Használhatom az Aspose.Emailt az Exchange Online-nal?**  
+Igen, az Aspose.Email támogatja az integrációt a Microsoft Exchange szerverek helyszíni és online verzióival egyaránt.
 
-**3. kérdés: Hogyan kezeljem a hitelesítési hibákat az ExchangeClient használatakor?**
+**Hogyan kezeljem a hitelesítési hibákat az ExchangeClient használatakor?**  
 3. válasz: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver URL-címe elérhető a hálózatáról. Ellenőrizze az esetlegesen letiltott tűzfal- vagy proxybeállításokat.
 
-**4. kérdés: Van mód az e-mail válaszok automatizálására az Aspose.Email segítségével?**
+**Van mód az e-mail válaszok automatizálására az Aspose.Email segítségével?**  
 4. válasz: Igen, szabályokat és szkripteket hozhat létre az alkalmazáslogikáján belül, hogy automatizálja az e-mail-válaszokat adott kritériumok alapján.
 
-**5. kérdés: Hogyan frissíthetem az Aspose.Email csomagomat egy meglévő projektben?**
+**Hogyan frissíthetem az Aspose.Email csomagomat egy meglévő projektben?**  
 5. válasz: Használja a korábban bemutatott .NET CLI vagy Package Manager Console parancsokat. Frissítés előtt győződjön meg arról, hogy kompatibilis a jelenlegi kódbázissal.
 
 ## Erőforrás
@@ -174,11 +169,3 @@ A2: Igen, az Aspose.Email támogatja az integrációt a Microsoft Exchange szerv
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Email-t](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

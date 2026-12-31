@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Retrieval Using Aspose.Email .NET & POP3: Podręcznik programisty
 
 ## Wstęp
@@ -177,20 +172,20 @@ Gotowy do wdrożenia tego rozwiązania? Zacznij kodować już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami uwierzytelniania na serwerach POP3?**
-   - Sprawdź dwukrotnie swoją nazwę użytkownika, hasło i ustawienia serwera. Upewnij się, że Twoje konto zezwala na mniej bezpieczne aplikacje, jeśli używasz Gmaila.
+**Jak radzić sobie z błędami uwierzytelniania na serwerach POP3?**  
+Sprawdź dwukrotnie swoją nazwę użytkownika, hasło i ustawienia serwera. Upewnij się, że Twoje konto zezwala na mniej bezpieczne aplikacje, jeśli używasz Gmaila.
 
-2. **Czy mogę używać Aspose.Email dla .NET na dowolnej platformie?**
-   - Tak, obsługuje różne platformy, w tym Windows, Linux i macOS.
+**Czy mogę używać Aspose.Email dla .NET na dowolnej platformie?**  
+Tak, obsługuje różne platformy, w tym Windows, Linux i macOS.
 
-3. **Jakie są konsekwencje bezpieczeństwa stosowania protokołu POP3 zamiast IMAP?**
-   - Protokół POP3 zazwyczaj pobiera wiadomości e-mail na urządzenie lokalne, co może być mniej bezpieczne, jeśli nie będzie odpowiednio zarządzane w porównaniu z protokołem IMAP, który przechowuje wiadomości e-mail na serwerze.
+**Jakie są konsekwencje bezpieczeństwa stosowania protokołu POP3 zamiast IMAP?**  
+Protokół POP3 zazwyczaj pobiera wiadomości e-mail na urządzenie lokalne, co może być mniej bezpieczne, jeśli nie będzie odpowiednio zarządzane w porównaniu z protokołem IMAP, który przechowuje wiadomości e-mail na serwerze.
 
-4. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
 
-5. **Jakie są najczęstsze problemy występujące podczas konfiguracji Pop3Client?**
-   - Do typowych problemów zaliczają się nieprawidłowe ustawienia serwera, ograniczenia zapory sieciowej lub używanie nieaktualnych danych uwierzytelniających.
+**Jakie są najczęstsze problemy występujące podczas konfiguracji Pop3Client?**  
+Do typowych problemów zaliczają się nieprawidłowe ustawienia serwera, ograniczenia zapory sieciowej lub używanie nieaktualnych danych uwierzytelniających.
 
 ## Zasoby
 
@@ -200,11 +195,3 @@ Gotowy do wdrożenia tego rozwiązania? Zacznij kodować już dziś!
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

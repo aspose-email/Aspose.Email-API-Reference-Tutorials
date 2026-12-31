@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Quản lý email chuyên nghiệp trên Exchange Server với Aspose.Email cho .NET. Học cách tạo, xác minh và truy xuất email hiệu quả."
-"title": "Aspose.Email .NET&#58; Quản lý Email Hiệu quả trên Exchange Server"
+"title": "Aspose.Email .NET: Quản lý Email Hiệu quả trên Exchange Server"
 "url": "/vi/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email trên Exchange Server với Aspose.Email .NET
 
 ## Giới thiệu
@@ -151,20 +146,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các côn
 Khám phá thêm các tính năng của Aspose.Email như tích hợp lịch hoặc quản lý danh bạ để tận dụng tối đa tiềm năng của nó trong các ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Email?**
-   - Ghé thăm [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang và làm theo hướng dẫn được cung cấp.
 
-2. **Phiên bản .NET nào tương thích với Aspose.Email?**
-   - Aspose.Email hỗ trợ .NET Framework 4.0 trở lên và .NET Core.
+**Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Email?**  
+Ghé thăm [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang và làm theo hướng dẫn được cung cấp.
 
-3. **Tôi có thể sử dụng Aspose.Email để quản lý lịch trên Exchange Server không?**
-   - Có, Aspose.Email cung cấp hỗ trợ toàn diện cho việc quản lý sự kiện lịch.
+**Phiên bản .NET nào tương thích với Aspose.Email?**  
+Aspose.Email hỗ trợ .NET Framework 4.0 trở lên và .NET Core.
 
-4. **Tôi có thể xử lý lỗi trong quá trình xử lý email bằng Aspose.Email như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn và tham chiếu đến [tài liệu](https://reference.aspose.com/email/net/) để có kỹ thuật xử lý lỗi cụ thể.
+**Tôi có thể sử dụng Aspose.Email để quản lý lịch trên Exchange Server không?**  
+Có, Aspose.Email cung cấp hỗ trợ toàn diện cho việc quản lý sự kiện lịch.
 
-5. **Có thể tích hợp Aspose.Email vào ứng dụng web không?**
-   - Hoàn toàn có thể, Aspose.Email có thể được tích hợp liền mạch vào các ứng dụng ASP.NET.
+**Tôi có thể xử lý lỗi trong quá trình xử lý email bằng Aspose.Email như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn và tham chiếu đến [tài liệu](https://reference.aspose.com/email/net/) để có kỹ thuật xử lý lỗi cụ thể.
+
+**Có thể tích hợp Aspose.Email vào ứng dụng web không?**  
+Hoàn toàn có thể, Aspose.Email có thể được tích hợp liền mạch vào các ứng dụng ASP.NET.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/email/net/).
@@ -172,11 +168,3 @@ Khám phá thêm các tính năng của Aspose.Email như tích hợp lịch ho�
 - **Mua giấy phép:** Có được giấy phép vĩnh viễn thông qua [Trang mua hàng](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để đánh giá các tính năng tại [Dùng thử miễn phí](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời:** Yêu cầu cấp giấy phép tạm thời để có quyền truy cập đầy đủ trong quá trình đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

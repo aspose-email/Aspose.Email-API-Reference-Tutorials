@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Pesan Balasan Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
 
 Apakah Anda ingin menyederhanakan komunikasi email dengan mengotomatiskan pembuatan balasan? Dengan Aspose.Email untuk .NET, Anda dapat mengotomatiskan proses ini dengan mudah. Tutorial ini akan memandu Anda membuat dan menyimpan pesan balasan dari email MAPI yang ada menggunakan fitur-fitur lengkap Aspose.Email.
-
-**Kata kunci:** Aspose.Email untuk .NET, Otomatisasi Email, Pesan Balasan, MAPI
 
 ### Apa yang Akan Anda Pelajari:
 - Menyiapkan dan menggunakan Aspose.Email untuk .NET
@@ -182,11 +175,3 @@ A: Gunakan HTML/CSS yang valid untuk memformat konten balasan Anda di dalam `Res
 - **Uji Coba Gratis:** [Cobalah Sekarang](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

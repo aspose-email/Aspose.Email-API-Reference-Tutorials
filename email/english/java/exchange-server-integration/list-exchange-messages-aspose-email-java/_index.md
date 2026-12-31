@@ -1,5 +1,5 @@
 ---
-title: "How to List Exchange Messages using Aspose.Email for Java&#58; A Complete Guide"
+title: "How to List Exchange Messages using Aspose.Email for Java: A Complete Guide"
 description: "Learn how to efficiently list emails from an Exchange server using Aspose.Email for Java. This guide covers setup, listing messages in various folders, and practical applications."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to List Exchange Messages Using Aspose.Email for Java: A Complete Guide
 
 ## Introduction
@@ -204,11 +199,3 @@ Absolutely. Ensure your server URL is updated to reflect the appropriate Office 
 - **Support Forum**: [Aspose Email Support](https://forum.aspose.com/c/email/10)
 
 Begin your journey with Aspose.Email for Java to streamline email management.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и запросить Exchange Server с помощью Aspose.Email для .NET
 
 Добро пожаловать в наше полное руководство по подключению к Exchange Web Service (EWS) с помощью Aspose.Email для .NET. Это руководство идеально подходит для разработчиков, стремящихся автоматизировать задачи электронной почты, или системных администраторов, стремящихся улучшить возможности сервера.
@@ -184,11 +179,3 @@ MailQuery query = builder.GetQuery();
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Надеемся, это руководство было полезным. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

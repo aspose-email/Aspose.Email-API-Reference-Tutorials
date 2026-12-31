@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή συνημμένων από email - Αναλυτική περιγραφή C#
-
 
 ## Εισαγωγή στην εξαγωγή συνημμένων από email - C# Walkthrough χρησιμοποιώντας το Aspose.Email για .NET
 
@@ -122,11 +115,3 @@ foreach (Attachment attachment in message.Attachments)
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Email;
 
 Για λεπτομερή τεκμηρίωση και παραδείγματα, ανατρέξτε στο [Τεκμηρίωση Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekstrak Objek Tertanam dari Email dengan C#
-
 
 ## Pengenalan Objek Tertanam dalam Email
 
@@ -121,11 +114,3 @@ Ya, Anda dapat memanipulasi objek tertanam yang diekstrak sebelum menyimpannya. 
 ### Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email untuk .NET?
 
 Anda dapat menemukan lebih banyak contoh kode dan tutorial di [Referensi API](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

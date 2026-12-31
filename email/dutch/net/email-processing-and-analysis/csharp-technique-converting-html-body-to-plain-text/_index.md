@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-techniek - HTML-tekst omzetten naar platte tekst
-
 
 In het huidige digitale tijdperk speelt e-mailcommunicatie een cruciale rol in ons privé- en beroepsleven. Vaak bevatten e-mails HTML-inhoud voor een betere presentatie. Er zijn echter situaties waarin u de platte tekst uit de HTML-tekst van een e-mail moet halen. Dit artikel begeleidt u door het proces om deze taak efficiënt uit te voeren met C#, Aspose.Email en Aspose.Words voor .NET.
 
@@ -83,11 +76,3 @@ A4: Ja, Aspose.Email biedt uitgebreide mogelijkheden voor e-mail automatisering,
 A5: U kunt de API-documentatie en -bronnen op de Aspose-website bekijken op [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) En [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 Nu je de kunst van het omzetten van HTML-e-mailinhoud naar platte tekst onder de knie hebt, kun je je e-mailverwerkingsmogelijkheden in C# verder uitbreiden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

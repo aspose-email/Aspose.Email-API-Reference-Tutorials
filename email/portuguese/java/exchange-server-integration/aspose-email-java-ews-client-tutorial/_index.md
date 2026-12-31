@@ -66,11 +66,6 @@ url: /pt/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criar Cliente EWS Java – Automatizar Email com Aspose.Email
 
 ## Introdução
@@ -233,9 +228,9 @@ A: Amplie a condição do loop: `if (msg.getSubject().contains("Invoice") && msg
 **Q: O Aspose.Email suporta caixas de correio grandes sem degradação de desempenho?**  
 A: Sim. A biblioteca processa caixas com **200.000+ mensagens** usando paginação no servidor, mantendo o uso de memória do cliente abaixo de **50 MB**.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-07-17  
+**Testado com:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ```java
    import com.aspose.email.EWSClient;
@@ -276,15 +271,8 @@ A: Sim. A biblioteca processa caixas com **200.000+ mensagens** usando paginaç�
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Initialize Aspose.Email Java for Exchange Server: Retrieve Mailbox Info](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Efficiently Connect and List Exchange Messages Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [How to Connect to Exchange Server Using EWS with Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

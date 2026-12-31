@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à gérer efficacement vos e-mails avec Aspose.Email pour .NET. Ce guide explique comment connecter, supprimer et renommer des dossiers IMAP en toute sécurité."
-"title": "Maîtrisez les opérations client IMAP dans .NET avec Aspose.Email &#58; connectez, supprimez et renommez les dossiers"
+"title": "Maîtrisez les opérations client IMAP dans .NET avec Aspose.Email: connectez, supprimez et renommez les dossiers"
 "url": "/fr/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les opérations client IMAP dans .NET avec Aspose.Email
 
 ## Introduction
@@ -187,16 +182,20 @@ Vous savez maintenant comment connecter, supprimer et renommer des dossiers à l
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs d’authentification du serveur IMAP ?**
-   - Assurez-vous que les informations d’identification sont correctes et vérifiez les autorisations réseau.
-2. **Que dois-je faire si un dossier n'existe pas lorsque je le renomme ?**
-   - Confirmez que le nom du dossier existe avant de tenter de le renommer.
-3. **Aspose.Email peut-il être utilisé avec d'autres protocoles de messagerie ?**
-   - Oui, Aspose.Email prend également en charge POP3 et SMTP.
-4. **Comment puis-je optimiser les performances d’Aspose.Email dans les applications à grande échelle ?**
-   - Utilisez des paramètres de connexion efficaces et gérez correctement les ressources.
-5. **Quels sont les mots-clés à longue traîne liés à Aspose.Email .NET ?**
-   - « Opérations client IMAP Aspose.Email .NET », « Connexions IMAP sécurisées avec Aspose.Email »
+**Comment gérer les erreurs d’authentification du serveur IMAP ?**  
+Assurez-vous que les informations d’identification sont correctes et vérifiez les autorisations réseau.
+
+**Que dois-je faire si un dossier n'existe pas lorsque je le renomme ?**  
+Confirmez que le nom du dossier existe avant de tenter de le renommer.
+
+**Aspose.Email peut-il être utilisé avec d'autres protocoles de messagerie ?**  
+Oui, Aspose.Email prend également en charge POP3 et SMTP.
+
+**Comment puis-je optimiser les performances d’Aspose.Email dans les applications à grande échelle ?**  
+Utilisez des paramètres de connexion efficaces et gérez correctement les ressources.
+
+**Quels sont les mots-clés à longue traîne liés à Aspose.Email .NET ?**  
+« Opérations client IMAP Aspose.Email .NET », « Connexions IMAP sécurisées avec Aspose.Email »
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ Vous savez maintenant comment connecter, supprimer et renommer des dossiers à l
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous serez désormais équipé pour gérer les opérations client IMAP en toute confiance avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно классифицировать вложения электронной почты как встроенные или обычные с помощью Aspose.Email .NET. Улучшите свои навыки управления электронной почтой с помощью этого подробного руководства."
-"title": "Категоризация вложений электронной почты с помощью Aspose.Email .NET&#58; Определение встроенных и обычных вложений"
+"title": "Категоризация вложений электронной почты с помощью Aspose.Email .NET: Определение встроенных и обычных вложений"
 "url": "/ru/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Категоризация вложений электронной почты с помощью Aspose.Email .NET: определение встроенных и обычных вложений
 
 ## Введение
@@ -146,11 +141,3 @@ for (int i = 0; i < attachments.Count; i++)
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

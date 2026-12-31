@@ -18,12 +18,6 @@ url: /hu/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E‑mail metaadatok gazdagítása fejlécekkel az Aspose.Email segítségével
 
 ## Bevezetés az e‑mail metaadatok fejlécekkel történő gazdagításába az Aspose.Email segítségével
@@ -127,11 +121,3 @@ Az **egyéni fejléc hozzáadásának** megtanulásával az Aspose.Email for Jav
 **Utolsó frissítés:** 2026-04-02  
 **Tesztelve:** Aspose.Email for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

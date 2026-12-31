@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "學習如何使用 Aspose.Email for .NET 連接到 IMAP 伺服器並使用區分大小寫的搜尋過濾郵件。本逐步指南將協助您提升電子郵件管理技能。"
-"title": "掌握電子郵件管理&#58;使用 Aspose.Email for .NET 連線並篩選 IMAP 電子郵件"
+"title": "掌握電子郵件管理:使用 Aspose.Email for .NET 連線並篩選 IMAP 電子郵件"
 "url": "/zh-hant/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握電子郵件管理：連線與篩選 IMAP 電子郵件
 
 ## 介紹
@@ -113,11 +108,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

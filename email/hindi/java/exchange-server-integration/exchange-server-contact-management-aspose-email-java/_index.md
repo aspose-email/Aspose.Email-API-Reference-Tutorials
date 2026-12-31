@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके Exchange सर्वर संपर्क प्रबंधन को सुव्यवस्थित करना सीखें। संपर्कों को कुशलतापूर्वक कनेक्ट करें, पुनर्प्राप्त करें और हटाएं।"
-"title": "Aspose.Email for Java के साथ Exchange Server संपर्कों को प्रबंधित करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Email for Java के साथ Exchange Server संपर्कों को प्रबंधित करें: एक संपूर्ण गाइड"
 "url": "/hi/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ Exchange सर्वर संपर्क प्रबंधित करें
 
 क्या आप Java का उपयोग करके Exchange सर्वर पर संपर्कों को सहजता से कनेक्ट करके और प्रबंधित करके अपने ईमेल प्रबंधन को बेहतर बनाना चाहते हैं? यह व्यापक मार्गदर्शिका आपको इन कार्यों को प्रभावी ढंग से पूरा करने के लिए शक्तिशाली Aspose.Email लाइब्रेरी का लाभ उठाने में मदद करेगी।
@@ -29,7 +24,6 @@
 ### आवश्यक लाइब्रेरी और संस्करण
 - **जावा के लिए Aspose.Email** लाइब्रेरी संस्करण 25.4 (या बाद का संस्करण)।
   
-
 ### पर्यावरण सेटअप
 - सुनिश्चित करें कि जावा डेवलपमेंट किट (JDK) स्थापित है, अधिमानतः JDK16 जो हमारी निर्भरता कॉन्फ़िगरेशन से मेल खाए।
 - अपने पसंदीदा IDE में एक Maven प्रोजेक्ट स्थापित करें।
@@ -64,11 +58,4 @@ public class Main {
     public static void main(String[] args) {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

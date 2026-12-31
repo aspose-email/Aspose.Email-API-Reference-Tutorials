@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как реализовать SMTP и создавать встречи в Java с помощью мощной библиотеки Aspose.Email. В этом руководстве рассматривается инициализация клиента SMTP, создание почтовых сообщений, планирование встреч и отправка запросов по электронной почте."
-"title": "SMTP и автоматизация встреч в Java&#58; Учебное пособие по Aspose.Email"
+"title": "SMTP и автоматизация встреч в Java: Учебное пособие по Aspose.Email"
 "url": "/ru/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать SMTP и автоматизацию встреч в Java с помощью Aspose.Email
 
 ## Введение
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **Решения HR-программного обеспечения**: Улучшите инструменты управления персоналом с помощью автоматизированной настройки встреч для собеседований или аттестаций.
 
 Используя Aspose.Email для Java, вы можете оптимизировать общение по электронной почте и управление встречами в своих приложениях, что приведет к более эффективным рабочим процессам и повышению производительности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

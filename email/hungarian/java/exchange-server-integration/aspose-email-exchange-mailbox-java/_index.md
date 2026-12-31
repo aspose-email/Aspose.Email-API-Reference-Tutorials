@@ -58,11 +58,6 @@ url: /hu/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange postafiókok elérése Java-ban az Aspose.Email segítségével
 
 ## Bevezetés
@@ -281,12 +276,3 @@ Az útmutató követésével most már szilárd alapokkal rendelkezik az **asp e
 - [Hogyan hozzunk létre egy EWSClient példányt az Aspose.Email for Java használatával: Exchange Server integrációs útmutató](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Hogyan csatlakozzunk Exchange Serverhez az Aspose.Email Java‑ban: Lépésről‑lépésre útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hogyan érjünk el megosztott postafiókokat az Aspose.Email for Java használatával: Teljes útmutató](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

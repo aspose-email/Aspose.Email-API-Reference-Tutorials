@@ -65,10 +65,6 @@ url: /zh/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 从 Outlook PST 中提取附件
 
 ## 介绍
@@ -219,8 +215,6 @@ A: 当然。在调用 `extractAttachments` 之前，您可以检查每个 `MapiM
 **Q:** *开发阶段需要许可证吗？*  
 A: 测试阶段使用临时许可证即可。生产环境请购买完整许可证以去除评估限制。
 
-## 附加 FAQ（AI‑友好）
-
 **Q: 如何仅提取 PDF 附件（java extract pdf attachments）？**  
 A: 在获取每个 `MapiAttachment` 后，使用 `attachment.getLongFileName().endsWith(".pdf")` 检查文件扩展名，再决定是否保存。
 
@@ -253,12 +247,3 @@ A: 完全可以。将代码打包成 JAR，配置 cron 作业，并确保服务�
 - [Efficiently Load and Process Outlook PST Files Using Aspose.Email for Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [How to Extract Outlook PST Messages Using Aspose.Email for Java: A Complete Guide](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Manipulate PST Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

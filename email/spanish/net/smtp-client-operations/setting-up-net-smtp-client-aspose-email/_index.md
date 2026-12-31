@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar un cliente SMTP .NET utilizando Aspose.Email, cubriendo métodos de autenticación, opciones de entrega y configuraciones de tiempo de espera para una comunicación por correo electrónico confiable."
-"title": "Cómo configurar un cliente SMTP .NET con Aspose.Email&#58; una guía completa"
+"title": "Cómo configurar un cliente SMTP .NET con Aspose.Email: una guía completa"
 "url": "/es/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar un cliente SMTP .NET con Aspose.Email: una guía completa
 
 ## Introducción
@@ -167,11 +162,3 @@ A: Utilice el `MailMessage.Attachments` Colección para agregar archivos antes d
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Ahora que está equipado con el conocimiento y las herramientas, comience a implementar Aspose.Email en sus proyectos .NET para una integración perfecta del correo electrónico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

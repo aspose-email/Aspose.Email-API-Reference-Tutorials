@@ -1,20 +1,13 @@
 ---
 "description": "Aprenda a extraer valores de encabezado de correo electrónico decodificados en C# con Aspose.Email para .NET. Guía completa con ejemplos de código."
-"linktitle": "Enfoque de C#&#58; extracción de valores de encabezado decodificados"
+"linktitle": "Enfoque de C#: extracción de valores de encabezado decodificados"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Enfoque de C#&#58; extracción de valores de encabezado decodificados"
+"title": "Enfoque de C#: extracción de valores de encabezado decodificados"
 "url": "/es/net/email-processing-and-analysis/csharp-approach-extracting-decoded-header-values/"
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enfoque de C#: extracción de valores de encabezado decodificados
-
 
 En este tutorial, le guiaremos a través del proceso de uso de Aspose.Email para .NET para extraer valores de encabezado decodificados de mensajes de correo electrónico. Aspose.Email para .NET es una biblioteca robusta que permite a los desarrolladores trabajar con diversos aspectos de los mensajes de correo electrónico, incluyendo la lectura y manipulación de encabezados.
 
@@ -85,11 +78,3 @@ Aspose.Email para .NET es una biblioteca comercial. Puedes explorar sus caracter
 ## Conclusión
 
 En este tutorial, aprendiste a usar Aspose.Email para .NET para extraer valores de encabezado decodificados de mensajes de correo electrónico. Aspose.Email para .NET proporciona un conjunto completo de herramientas que permiten a los desarrolladores trabajar eficientemente con mensajes de correo electrónico, incluyendo la gestión de encabezados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

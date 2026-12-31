@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobierać wiadomości z usługi internetowej Exchange przy użyciu Aspose.Email .NET
 
 ## Wstęp
@@ -176,20 +171,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie łączyć się z serwe
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami uwierzytelniania?**  
-   Sprawdź, czy Twoje dane logowania są poprawne i czy Twoje konto ma dostęp do EWS.
+**Jak radzić sobie z błędami uwierzytelniania?**  
+Sprawdź, czy Twoje dane logowania są poprawne i czy Twoje konto ma dostęp do EWS.
 
-2. **Czy mogę pobierać wiadomości z podfolderów?**  
-   Tak, określ adres URI folderu w `ListMessages` metoda.
+**Czy mogę pobierać wiadomości z podfolderów?**  
+Tak, określ adres URI folderu w `ListMessages` metoda.
 
-3. **Co się stanie, jeśli nastąpi przerwa w połączeniu?**  
-   Sprawdź łączność sieciową i rozważ zwiększenie ustawień limitu czasu.
+**Co się stanie, jeśli nastąpi przerwa w połączeniu?**  
+Sprawdź łączność sieciową i rozważ zwiększenie ustawień limitu czasu.
 
-4. **Jak filtrować wiadomości e-mail według daty lub nadawcy?**  
-   Przed pobraniem wiadomości użyj opcji filtrowania EWS, aby zawęzić listę.
+**Jak filtrować wiadomości e-mail według daty lub nadawcy?**  
+Przed pobraniem wiadomości użyj opcji filtrowania EWS, aby zawęzić listę.
 
-5. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
-   Tak, obsługuje szereg środowisk .NET od wersji 2.0 wzwyż.
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje szereg środowisk .NET od wersji 2.0 wzwyż.
 
 ## Zasoby
 
@@ -201,11 +196,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie łączyć się z serwe
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz wyposażony w narzędzia do implementacji solidnego rozwiązania do pobierania wiadomości z serwera Exchange przy użyciu Aspose.Email w .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

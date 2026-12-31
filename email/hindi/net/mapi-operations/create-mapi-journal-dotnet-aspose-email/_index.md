@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET में MAPI जर्नल कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -170,11 +165,3 @@ MAPI जर्नल्स के निर्माण को समझना �
 - **सहयता मंच:** [प्रश्न पूछें](https://forum.aspose.com/c/email/10)
 
 इस गाइड का पालन करके, अब आप .NET अनुप्रयोगों के भीतर MAPI जर्नल को प्रभावी ढंग से प्रबंधित करने के लिए सुसज्जित हैं। आगे सीखने और अन्वेषण के लिए प्रदान किए गए संसाधनों में गोता लगाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

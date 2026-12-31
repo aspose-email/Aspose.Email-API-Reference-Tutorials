@@ -9,12 +9,6 @@ url: /nl/java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SMTP-fouten afhandelen en probleemoplossing met Aspose.Email
 
 ## Inleiding tot SMTP-fouten
@@ -148,11 +142,3 @@ A: Je kunt `message.getMimeContent();` aanroepen om de ruwe MIME‑string op te 
 **Laatst bijgewerkt:** 2026-03-31  
 **Getest met:** Aspose.Email for Java 23.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

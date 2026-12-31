@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Yearly Recurring Tasks Using Aspose.Email for .NET
 
 Automating yearly tasks can save time and prevent missed deadlines. In this tutorial, you'll learn how to set up a yearly recurring task using Aspose.Email for .NET.
@@ -150,20 +145,20 @@ Explore further functionalities of Aspose.Email or try integrating with other sy
 
 ## FAQ Section
 
-1. **Can I change the recurrence frequency?**
-   Yes, adjust the `Period` property in the recurrence pattern to set different frequencies.
+**Can I change the recurrence frequency?**  
+Yes, adjust the `Period` property in the recurrence pattern to set different frequencies.
 
-2. **What if my timezone changes?**
-   Update the `localZone` and recalculate the time span to reflect accurate datetime settings.
+**What if my timezone changes?**  
+Update the `localZone` and recalculate the time span to reflect accurate datetime settings.
 
-3. **How do I stop a recurring task?**
-   Modify the `EndType` property or delete the task from your storage system.
+**How do I stop a recurring task?**  
+Modify the `EndType` property or delete the task from your storage system.
 
-4. **Is Aspose.Email .NET free to use?**
-   It’s available for a free trial, but commercial use requires purchasing a license.
+**Is Aspose.Email .NET free to use?**  
+It’s available for a free trial, but commercial use requires purchasing a license.
 
-5. **Can this be integrated with other systems?**
-   Yes, it can be used alongside CRM and project management tools for comprehensive task scheduling.
+**Can this be integrated with other systems?**  
+Yes, it can be used alongside CRM and project management tools for comprehensive task scheduling.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -174,11 +169,3 @@ Explore further functionalities of Aspose.Email or try integrating with other sy
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 This comprehensive guide should help you set up a yearly recurring task with Aspose.Email for .NET efficiently. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

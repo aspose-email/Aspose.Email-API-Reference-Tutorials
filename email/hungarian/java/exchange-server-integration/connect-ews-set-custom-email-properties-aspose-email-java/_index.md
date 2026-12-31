@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan csatlakozhatunk az EWS-hez és hogyan állíthatunk be egyéni e-mail tulajdonságokat az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -172,25 +167,21 @@ Mostanra már alaposan ismernie kell az EWS-hez való csatlakozást és az egyé
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Email próbaverzióját Java-ban?**
-   - Igen, az összes funkcióhoz hozzáférhetsz az Aspose weboldalán elérhető ingyenes próbaverzió segítségével.
-2. **Melyek az egyéni e-mail-tulajdonságok legfontosabb előnyei?**
-   - Lehetővé teszik további metaadatok csatolását a jobb adatkezelés és integráció érdekében.
-3. **Lehetséges aszinkron módon e-maileket küldeni az Aspose.Email segítségével?**
-   - Bár a közvetlen aszinkron támogatás további kezelést igényelhet, a nem blokkoló szálakban is kezelhető az üzenetek feldolgozása.
-4. **Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizze a szerver URL-címét és hitelesítő adatait, és biztosítsa a hálózati kapcsolatot.
-5. **Mit kell figyelembe vennem a teljesítmény optimalizálásához?**
-   - Vegye figyelembe a kapcsolatok újrafelhasználását, a hatékony memóriakezelést és az aszinkron feldolgozási technikákat.
+**Használhatom az Aspose.Email próbaverzióját Java-ban?**  
+Igen, az összes funkcióhoz hozzáférhetsz az Aspose weboldalán elérhető ingyenes próbaverzió segítségével.
+
+**Melyek az egyéni e-mail-tulajdonságok legfontosabb előnyei?**  
+Lehetővé teszik további metaadatok csatolását a jobb adatkezelés és integráció érdekében.
+
+**Lehetséges aszinkron módon e-maileket küldeni az Aspose.Email segítségével?**  
+Bár a közvetlen aszinkron támogatás további kezelést igényelhet, a nem blokkoló szálakban is kezelhető az üzenetek feldolgozása.
+
+**Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizze a szerver URL-címét és hitelesítő adatait, és biztosítsa a hálózati kapcsolatot.
+
+**Mit kell figyelembe vennem a teljesítmény optimalizálásához?**  
+Vegye figyelembe a kapcsolatok újrafelhasználását, a hatékony memóriakezelést és az aszinkron feldolgozási technikákat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)
 - [Aspose.Email letöltése Java-hoz](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

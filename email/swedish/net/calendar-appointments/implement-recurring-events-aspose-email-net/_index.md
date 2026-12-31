@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar återkommande händelser i .NET med Aspose.Email: En steg-för-steg-guide
 
 ## Introduktion
@@ -147,11 +142,3 @@ För ytterligare information och support:
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Med den här handledningen är du väl rustad för att implementera återkommande händelser med hjälp av Aspose.Email-biblioteket i dina .NET-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

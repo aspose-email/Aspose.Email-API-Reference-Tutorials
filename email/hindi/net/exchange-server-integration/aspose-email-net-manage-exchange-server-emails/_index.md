@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ Exchange सर्वर पर ईमेल प्रबंधित करना
 
 ## परिचय
@@ -151,20 +146,21 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 अपने अनुप्रयोगों में इसकी क्षमता का पूर्ण लाभ उठाने के लिए कैलेंडर एकीकरण या संपर्क प्रबंधन जैसी Aspose.Email की अन्य विशेषताओं का अन्वेषण करें।
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
-1. **मैं Aspose.Email के लिए अस्थायी लाइसेंस कैसे स्थापित करूं?**
-   - दौरा करना [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) पेज पर जाएं और दिए गए निर्देशों का पालन करें।
 
-2. **.NET के कौन से संस्करण Aspose.Email के साथ संगत हैं?**
-   - Aspose.Email .NET Framework 4.0 या बाद के संस्करण और .NET Core का समर्थन करता है।
+**मैं Aspose.Email के लिए अस्थायी लाइसेंस कैसे स्थापित करूं?**  
+दौरा करना [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) पेज पर जाएं और दिए गए निर्देशों का पालन करें।
 
-3. **क्या मैं Exchange सर्वर पर कैलेंडर प्रबंधित करने के लिए Aspose.Email का उपयोग कर सकता हूँ?**
-   - हां, Aspose.Email कैलेंडर ईवेंट्स के प्रबंधन के लिए व्यापक समर्थन प्रदान करता है।
+**.NET के कौन से संस्करण Aspose.Email के साथ संगत हैं?**  
+Aspose.Email .NET Framework 4.0 या बाद के संस्करण और .NET Core का समर्थन करता है।
 
-4. **मैं Aspose.Email के साथ ईमेल संचालन के दौरान त्रुटियों को कैसे संभाल सकता हूँ?**
-   - अपने कोड के चारों ओर try-catch ब्लॉक लागू करें और संदर्भ लें [प्रलेखन](https://reference.aspose.com/email/net/) विशिष्ट त्रुटि प्रबंधन तकनीकों के लिए।
+**क्या मैं Exchange सर्वर पर कैलेंडर प्रबंधित करने के लिए Aspose.Email का उपयोग कर सकता हूँ?**  
+हां, Aspose.Email कैलेंडर ईवेंट्स के प्रबंधन के लिए व्यापक समर्थन प्रदान करता है।
 
-5. **क्या Aspose.Email को वेब अनुप्रयोग में एकीकृत करना संभव है?**
-   - बिल्कुल, Aspose.Email को ASP.NET अनुप्रयोगों में सहजता से एकीकृत किया जा सकता है।
+**मैं Aspose.Email के साथ ईमेल संचालन के दौरान त्रुटियों को कैसे संभाल सकता हूँ?**  
+अपने कोड के चारों ओर try-catch ब्लॉक लागू करें और संदर्भ लें [प्रलेखन](https://reference.aspose.com/email/net/) विशिष्ट त्रुटि प्रबंधन तकनीकों के लिए।
+
+**क्या Aspose.Email को वेब अनुप्रयोग में एकीकृत करना संभव है?**  
+बिल्कुल, Aspose.Email को ASP.NET अनुप्रयोगों में सहजता से एकीकृत किया जा सकता है।
 
 ## संसाधन
 - **दस्तावेज़ीकरण:** विस्तृत मार्गदर्शिकाएँ और API संदर्भ देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/email/net/).
@@ -172,11 +168,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **क्रय लाइसेंस:** के माध्यम से स्थायी लाइसेंस प्राप्त करें [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** सुविधाओं का मूल्यांकन करने के लिए निःशुल्क परीक्षण से शुरुआत करें [निःशुल्क परीक्षण](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस:** मूल्यांकन के दौरान पूर्ण पहुँच के लिए अस्थायी लाइसेंस का अनुरोध करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

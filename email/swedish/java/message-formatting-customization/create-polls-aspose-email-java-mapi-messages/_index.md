@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar interaktiva omröstningar i e-postmeddelanden med Aspose.Email Java och MAPI-meddelanden
 
 ## Introduktion
@@ -160,20 +155,20 @@ Redo att förbättra dina e-postmeddelanden? Börja implementera dessa kraftfull
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.Email i Java för omröstningar?**  
-   Med Aspose.Email kan du bädda in interaktiva omröstningar i MAPI-meddelanden, vilket förbättrar engagemang och beslutsprocesser.
+**Vad är den primära användningen av Aspose.Email i Java för omröstningar?**  
+Med Aspose.Email kan du bädda in interaktiva omröstningar i MAPI-meddelanden, vilket förbättrar engagemang och beslutsprocesser.
 
-2. **Kan jag anpassa omröstningsalternativ utöver grundläggande val?**  
-   Ja, du kan ange valfritt antal anpassade röstningsknappar genom att justera `setVotingButtons` parameter.
+**Kan jag anpassa omröstningsalternativ utöver grundläggande val?**  
+Ja, du kan ange valfritt antal anpassade röstningsknappar genom att justera `setVotingButtons` parameter.
 
-3. **Är det nödvändigt att ha en licens för Aspose.Email?**  
-   Även om du kan använda den kostnadsfria provperioden för utvärdering, tar en licens bort begränsningar och låser upp alla funktioner.
+**Är det nödvändigt att ha en licens för Aspose.Email?**  
+Även om du kan använda den kostnadsfria provperioden för utvärdering, tar en licens bort begränsningar och låser upp alla funktioner.
 
-4. **Hur felsöker jag problem med att spara MAPI-meddelanden?**  
-   Se till att din sökväg till utdatakatalogen är korrekt och att du har skrivbehörighet för den angivna platsen.
+**Hur felsöker jag problem med att spara MAPI-meddelanden?**  
+Se till att din sökväg till utdatakatalogen är korrekt och att du har skrivbehörighet för den angivna platsen.
 
-5. **Kan jag integrera polling med andra system som använder Aspose.Email?**  
-   Absolut! Resultat från omröstningar kan extraheras och integreras i CRM- eller analysplattformar för djupare insikter.
+**Kan jag integrera polling med andra system som använder Aspose.Email?**  
+Absolut! Resultat från omröstningar kan extraheras och integreras i CRM- eller analysplattformar för djupare insikter.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email Java-dokumentation](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Redo att förbättra dina e-postmeddelanden? Börja implementera dessa kraftfull
 - **Support- och communityforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Genom att använda Aspose.Email för Java kan du skapa interaktiva och engagerande e-postmeddelanden som ger resultat. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

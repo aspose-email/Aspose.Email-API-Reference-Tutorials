@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять и классифицировать ваши электронные письма в Outlook с помощью Aspose.Email для .NET. Следуйте этому руководству, чтобы улучшить организацию электронной почты и производительность."
-"title": "Освойте категории электронной почты Outlook с помощью Aspose.Email .NET&#58; Полное руководство"
+"title": "Освойте категории электронной почты Outlook с помощью Aspose.Email .NET: Полное руководство"
 "url": "/ru/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте категории электронной почты Outlook с помощью Aspose.Email .NET: подробное руководство
 
 ## Введение
@@ -167,11 +162,3 @@ FollowUpManager.ClearCategories(msg);
 - **Лицензия на покупку:** [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Попробуйте Aspose.Email бесплатно](https://releases.aspose.com/email/net/)
 - **Форум поддержки:** [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

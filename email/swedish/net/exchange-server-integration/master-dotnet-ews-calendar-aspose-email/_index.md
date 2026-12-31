@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra .NET EWS-kalenderhantering med Aspose.Email för Exchange Server-integration
 
 ## Introduktion
@@ -215,11 +210,3 @@ Den här koden avbokar den första listade bokade tiden i en kalendermapp. Det �
 ## Slutsats
 
 Genom att följa den här guiden har du nu verktygen och kunskapen för att effektivt hantera Exchange Web Services-kalendrar med Aspose.Email för .NET. Oavsett om det handlar om att skapa nya möten, uppdatera befintliga eller hantera kalendermappar, kommer dessa färdigheter att hjälpa till att effektivisera ditt arbetsflöde och förbättra produktiviteten i företagsmiljöer. För ytterligare utforskning kan du överväga att fördjupa dig i mer avancerade funktioner i Aspose.Email och EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

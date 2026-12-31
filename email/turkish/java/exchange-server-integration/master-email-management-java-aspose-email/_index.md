@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Güçlü Aspose.Email for Java kütüphanesini kullanarak EML ve MSG gibi e-posta formatlarını nasıl verimli bir şekilde yöneteceğinizi öğrenin. Uygulamalarınıza sorunsuz entegrasyon için teknikleri keşfedin."
-"title": "Java'da E-posta Yönetiminde Ustalaşın&#58; Aspose.Email Kütüphanesi ile EML'yi MSG'ye Dönüştürün"
+"title": "Java'da E-posta Yönetiminde Ustalaşın: Aspose.Email Kütüphanesi ile EML'yi MSG'ye Dönüştürün"
 "url": "/tr/java/exchange-server-integration/master-email-management-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kütüphanesi ile Java'da E-posta Yönetiminde Ustalaşma
 
 ## giriiş
@@ -224,13 +219,3 @@ public class SaveAsMHTM {
 
 ### Çözüm
 Bu kılavuzda, Aspose.Email for Java kullanarak EML ve MSG gibi e-posta formatlarını nasıl verimli bir şekilde yöneteceğinizi inceledik. Ekler ve orijinal sınırlar gibi kritik özellikleri korurken e-postaları yüklemeyi ve kaydetmeyi, formatlar arasında dönüştürmeyi ve hatta web görüntüleme için mesajları MHTML formatında işlemeyi ele aldık. Bu adımları izleyerek, gelişmiş e-posta yönetimi yeteneklerini Java uygulamalarınıza sorunsuz bir şekilde entegre edebilirsiniz.
-
-**Anahtar Kelime Önerileri**: "Aspose.Email for Java", "EML to MSG dönüşümü", "Java'da e-posta dosya yönetimi"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τις συνδέσεις του Exchange Server και τη διαχείριση φακέλων με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -211,11 +206,3 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 - **Λήψη**: [Εκδόσεις Aspose.Email](https://releases.aspose.com/email/net/)
 - **Αγορά**: [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

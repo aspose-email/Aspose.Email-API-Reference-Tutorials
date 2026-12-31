@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment intégrer l'authentification Google OAuth et gérer vos calendriers Gmail avec Aspose.Email pour .NET. Optimisez efficacement la gestion de vos calendriers et l'authentification de vos utilisateurs."
-"title": "Gestion du calendrier Google OAuth et Gmail avec Aspose.Email pour .NET &#58; un guide complet"
+"title": "Gestion du calendrier Google OAuth et Gmail avec Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'authentification Google OAuth et gérer les calendriers Gmail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -156,16 +151,21 @@ Vous devriez maintenant maîtriser l'authentification des utilisateurs avec Goog
 Et ensuite ? Explorez d'autres fonctionnalités dans [Documentation Aspose](https://reference.aspose.com/email/net/) ou envisagez d'intégrer des fonctionnalités plus avancées comme le partage de calendrier ou les notifications d'événements.
 
 ## Section FAQ
-1. **Comment gérer l’expiration du jeton OAuth ?**
-   - Utilisez le jeton d’actualisation pour obtenir un nouveau jeton d’accès sans intervention de l’utilisateur.
-2. **Puis-je mettre à jour plusieurs rendez-vous à la fois ?**
-   - Oui, vous pouvez parcourir les identifiants de rendez-vous et appliquer les mises à jour en conséquence, mais gardez à l'esprit les limites de débit de l'API.
-3. **Que faire si mon application doit gérer différents services de calendrier ?**
-   - Aspose.Email prend en charge divers clients de messagerie ; reportez-vous à la documentation pour les implémentations spécifiques.
-4. **Dans quelle mesure l’utilisation d’OAuth avec Aspose.Email est-elle sécurisée ?**
-   - Google OAuth offre une sécurité robuste et Aspose garantit une gestion sécurisée des données dans ses méthodes de bibliothèque.
-5. **Quels sont les problèmes courants lors de l’intégration des API Gmail ?**
-   - Les pièges courants incluent des définitions de portée incorrectes ou des autorisations manquantes ; assurez-vous que la configuration de votre API s'aligne sur les portées requises pour les opérations.
+
+**Comment gérer l’expiration du jeton OAuth ?**  
+Utilisez le jeton d’actualisation pour obtenir un nouveau jeton d’accès sans intervention de l’utilisateur.
+
+**Puis-je mettre à jour plusieurs rendez-vous à la fois ?**  
+Oui, vous pouvez parcourir les identifiants de rendez-vous et appliquer les mises à jour en conséquence, mais gardez à l'esprit les limites de débit de l'API.
+
+**Que faire si mon application doit gérer différents services de calendrier ?**  
+Aspose.Email prend en charge divers clients de messagerie ; reportez-vous à la documentation pour les implémentations spécifiques.
+
+**Dans quelle mesure l’utilisation d’OAuth avec Aspose.Email est-elle sécurisée ?**  
+Google OAuth offre une sécurité robuste et Aspose garantit une gestion sécurisée des données dans ses méthodes de bibliothèque.
+
+**Quels sont les problèmes courants lors de l’intégration des API Gmail ?**  
+Les pièges courants incluent des définitions de portée incorrectes ou des autorisations manquantes ; assurez-vous que la configuration de votre API s'aligne sur les portées requises pour les opérations.
 
 ## Ressources
 - **Documentation**: [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Et ensuite ? Explorez d'autres fonctionnalités dans [Documentation Aspose](htt
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à ces connaissances, vous êtes désormais équipé pour exploiter pleinement le potentiel d'Aspose.Email pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

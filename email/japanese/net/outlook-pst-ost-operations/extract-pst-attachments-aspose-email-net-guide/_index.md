@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して Outlook PST ファイルから添付ファイルを抽出する方法: ステップバイステップガイド
 
 ## 導入
@@ -173,11 +168,3 @@ Aspose.Email は堅牢ですが、試用制限なしで全機能を使用する�
 - **サポート**訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) サポートとコミュニティのディスカッションのため。
 
 この包括的なガイドを読めば、Aspose.Email .NET を使ってPSTファイルから添付ファイルを効率的に抽出できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail küldés automatizálása az Aspose.Email for .NET segítségével Exchange Web Services (EWS) használatával
 
 ## Bevezetés
@@ -149,20 +144,20 @@ Készen áll arra, hogy ezeket a megoldásokat megvalósítsa projektjében? Fed
 
 ## GYIK szekció
 
-**1. kérdés: Mi a .NET minimális verziója az Aspose.Email használatához?**
-- A1: Legalább .NET Framework 4.5 vagy .NET Core 2.0.
+**Mi a .NET minimális verziója az Aspose.Email használatához?**  
+Legalább .NET Framework 4.5 vagy .NET Core 2.0.
 
-**2. kérdés: Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**
-- A2: Ellenőrizze a hitelesítő adatok és a domain pontosságát, valamint a hálózati kapcsolatot.
+**Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**  
+Ellenőrizze a hitelesítő adatok és a domain pontosságát, valamint a hálózati kapcsolatot.
 
-**3. kérdés: Küldhetek melléklettel ellátott e-maileket az Aspose.Email for .NET használatával?**
-- V3: Igen, adjunk hozzá fájlokat a `Attachments` egy gyűjtemény `MailMessage`.
+**Küldhetek melléklettel ellátott e-maileket az Aspose.Email for .NET használatával?**  
+Igen, adjunk hozzá fájlokat a `Attachments` egy gyűjtemény `MailMessage`.
 
-**4. kérdés: Lehetséges ez a megoldás integrálni egy ASP.NET Core webes alkalmazásba?**
-- V4: Teljesen! Ez a beállítás bármilyen .NET környezetben működik, beleértve az ASP.NET Core-t is.
+**Lehetséges ez a megoldás integrálni egy ASP.NET Core webes alkalmazásba?**  
+Teljesen! Ez a beállítás bármilyen .NET környezetben működik, beleértve az ASP.NET Core-t is.
 
-**5. kérdés: Hogyan kezelhetem a több címzettet e-mailek küldésekor?**
-- A5: Használjon pontosvesszővel elválasztott karakterláncot, vagy adja hozzá az egyes címzetteket a következővel: `msg.To.Add()` módszer.
+**Hogyan kezelhetem a több címzettet e-mailek küldésekor?**  
+Használjon pontosvesszővel elválasztott karakterláncot, vagy adja hozzá az egyes címzetteket a következővel: `msg.To.Add()` módszer.
 
 ## Erőforrás
 
@@ -172,11 +167,3 @@ Készen áll arra, hogy ezeket a megoldásokat megvalósítsa projektjében? Fed
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

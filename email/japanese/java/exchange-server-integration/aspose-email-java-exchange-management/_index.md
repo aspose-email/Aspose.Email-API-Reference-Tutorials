@@ -56,16 +56,12 @@ url: /ja/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用した Java から Exchange サーバーへの接続
 
 ## はじめに
 Microsoft Exchange サーバーを利用する組織にとって、効率的なメール管理は極めて重要です。このチュートリアルでは、**connect exchange server java** を Aspose.Email と組み合わせて使用し、受信トレイのメッセージを一覧表示し、特定の条件に一致するメールを削除する方法を学びます。以下の手順は、基本的な Java の知識と Exchange メールボックスへのアクセス権があることを前提としています。
 
-## よくある質問
+## クイック回答
 - **必要なライブラリは何ですか？** Aspose.Email for Java（v25.4 以降）。  
 - **ライブラリはどう追加しますか？** 「Aspose.Email の Maven 依存関係」セクションに示された Maven 依存関係を含めます。  
 - **メッセージを削除できますか？** はい – `ExchangeClient.deleteMessage(messageId)` を使用します。  
@@ -145,14 +141,6 @@ A: ライブラリは 10 GB を超えるメールボックスでも動作し�
 **テスト環境:** Aspose.Email for Java 25.4（jdk16 classifier）  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -173,11 +161,3 @@ public class ExchangeServerSetup {
 - [Aspose.Email for Java を使用した Exchange メッセージの効率的な接続と一覧表示：包括的ガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java を使用して EWSClient インスタンスを作成する方法：Exchange Server 統合ガイド](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java を使用した Exchange Server フォルダーの接続と一覧表示方法](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

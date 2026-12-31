@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan manajemen email dengan menguasai kueri kompleks menggunakan operasi logika AND/OR di Aspose.Email untuk .NET. Hubungkan ke Exchange Web Service (EWS) dan optimalkan alur kerja Anda."
-"title": "Kuasai Kueri EWS dengan Logika AND/OR Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap tentang Otomatisasi Email"
+"title": "Kuasai Kueri EWS dengan Logika AND/OR Menggunakan Aspose.Email untuk .NET: Panduan Lengkap tentang Otomatisasi Email"
 "url": "/id/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Query EWS dengan Logika AND/OR Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -157,16 +152,21 @@ Anda kini telah menguasai cara menghubungkan ke EWS dan membuat kueri kompleks m
 - Integrasikan solusi Anda ke dalam aplikasi yang lebih besar.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan autentikasi?**
-   - Pastikan kredensial Anda benar dan Anda memiliki izin yang diperlukan untuk mengakses EWS.
-2. **Bisakah saya menggunakan ini untuk kotak surat besar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan kueri untuk meningkatkan kinerja.
-3. **Bagaimana jika pertanyaan saya tidak menghasilkan hasil apa pun?**
-   - Periksa kembali ketentuan Anda dan pastikan sesuai dengan email yang Anda cari.
-4. **Bagaimana cara mengelola batasan kecepatan API?**
-   - Terapkan logika percobaan ulang dan hormati semua pedoman batas kecepatan yang diberikan oleh Microsoft.
-5. **Dapatkah saya menggunakan Aspose.Email dengan penyedia email lain?**
-   - Ya, Aspose.Email mendukung beberapa protokol di luar EWS.
+
+**Bagaimana cara menangani kesalahan autentikasi?**  
+Pastikan kredensial Anda benar dan Anda memiliki izin yang diperlukan untuk mengakses EWS.
+
+**Bisakah saya menggunakan ini untuk kotak surat besar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan kueri untuk meningkatkan kinerja.
+
+**Bagaimana jika pertanyaan saya tidak menghasilkan hasil apa pun?**  
+Periksa kembali ketentuan Anda dan pastikan sesuai dengan email yang Anda cari.
+
+**Bagaimana cara mengelola batasan kecepatan API?**  
+Terapkan logika percobaan ulang dan hormati semua pedoman batas kecepatan yang diberikan oleh Microsoft.
+
+**Dapatkah saya menggunakan Aspose.Email dengan penyedia email lain?**  
+Ya, Aspose.Email mendukung beberapa protokol di luar EWS.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose Email untuk .NET](https://reference.aspose.com/email/net/)
@@ -177,11 +177,3 @@ Anda kini telah menguasai cara menghubungkan ke EWS dan membuat kueri kompleks m
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan kekuatan Aspose.Email untuk .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

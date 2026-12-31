@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mért licencelés megvalósítása az Aspose.Email .NET-hez: Átfogó útmutató
 
 ## Bevezetés
@@ -151,20 +146,20 @@ Ezután érdemes lehet olyan fejlettebb funkciókat is felfedezni, mint az e-mai
 
 ## GYIK szekció
 
-1. **Mi az a mért licenc?**
-   - A mért licenc lehetővé teszi az API-használat nyomon követését és szabályozását az alkalmazáson belül.
+**Mi az a mért licenc?**  
+A mért licenc lehetővé teszi az API-használat nyomon követését és szabályozását az alkalmazáson belül.
 
-2. **Hogyan kezdhetem el az Aspose.Email használatát .NET-hez?**
-   - Kezdje a NuGet-en keresztüli telepítéssel, licenc beszerzésével és a projekt inicializálásával.
+**Hogyan kezdhetem el az Aspose.Email használatát .NET-hez?**  
+Kezdje a NuGet-en keresztüli telepítéssel, licenc beszerzésével és a projekt inicializálásával.
 
-3. **Feldolgozhatok mellékleteket az Aspose.Email segítségével?**
-   - Igen, könnyen hozzáférhetsz és kezelheted az e-mail mellékleteket.
+**Feldolgozhatok mellékleteket az Aspose.Email segítségével?**  
+Igen, könnyen hozzáférhetsz és kezelheted az e-mail mellékleteket.
 
-4. **Mi történik, ha az API-használatom meghaladja a mért korlátot?**
-   - További licenceket kell beszereznie, vagy ennek megfelelően módosítania kell a használati korlátait.
+**Mi történik, ha az API-használatom meghaladja a mért korlátot?**  
+További licenceket kell beszereznie, vagy ennek megfelelően módosítania kell a használati korlátait.
 
-5. **Hol kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) szakértők és a közösség tagjainak segítségét kérni.
+**Hol kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) szakértők és a közösség tagjainak segítségét kérni.
 
 ## Erőforrás
 
@@ -174,11 +169,3 @@ Ezután érdemes lehet olyan fejlettebb funkciókat is felfedezni, mint az e-mai
 - **Ingyenes próbaverzió**: [Indítsa el az ingyenes próbaverziót](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

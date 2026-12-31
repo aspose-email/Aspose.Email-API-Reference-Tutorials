@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và gửi email bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ A5: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để 
 - **Mua giấy phép**Để có đầy đủ tính năng, hãy mua giấy phép tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Kiểm tra Aspose.Email với bản dùng thử miễn phí hoặc giấy phép tạm thời có sẵn tại [Tải xuống Aspose](https://releases.aspose.com/email/net/) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/), tương ứng.
 - **Ủng hộ**: Để được hỗ trợ thêm, hãy truy cập [Hỗ trợ Aspose](https://support.aspose.com) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

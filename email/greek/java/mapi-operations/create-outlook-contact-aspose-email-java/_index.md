@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να δημιουργείτε και να διαχειρίζεστε αποτελεσματικά επαφές του Outlook χρησιμοποιώντας το Aspose.Email για Java. Ακολουθήστε αυτόν τον οδηγό βήμα προς βήμα με παραδείγματα κώδικα και βέλτιστες πρακτικές."
-"title": "Πώς να δημιουργήσετε μια επαφή στο Outlook χρησιμοποιώντας το Aspose.Email για Java&#58; Οδηγός βήμα προς βήμα"
+"title": "Πώς να δημιουργήσετε μια επαφή στο Outlook χρησιμοποιώντας το Aspose.Email για Java: Οδηγός βήμα προς βήμα"
 "url": "/el/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε μια επαφή στο Outlook χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -160,11 +155,3 @@ A5: Χρησιμοποιήστε εξαρτήσεις Maven ή Gradle για ν�
 - **Αγορά**Για να αγοράσετε μια άδεια χρήσης, επισκεφθείτε τη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε λειτουργίες με περιορισμένη λειτουργικότητα μέσω του [Δωρεάν δοκιμή](https://releases.aspose.com/email/java/) ή να αποκτήσετε προσωρινή άδεια στο [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Για οποιαδήποτε απορία, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

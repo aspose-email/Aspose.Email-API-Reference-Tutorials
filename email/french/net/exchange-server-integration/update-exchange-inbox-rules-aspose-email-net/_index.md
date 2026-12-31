@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mettre à jour les règles de la boîte de réception Exchange avec Aspose.Email pour .NET
 
 ## Comment connecter et automatiser les mises à jour des règles de la boîte de réception Exchange avec Aspose.Email pour .NET
@@ -175,11 +170,3 @@ Explorez davantage en intégrant cette fonctionnalité à d’autres systèmes o
 - [Version d'essai gratuite](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

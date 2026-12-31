@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracción de objetos incrustados - Tutorial de C#
-
 
 ## Introducción a la extracción de objetos incrustados - Tutorial de C#
 
@@ -113,11 +106,3 @@ Sí, Aspose.Email admite el trabajo con archivos PST, lo que le permite cargar, 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Email?
 
 Puede encontrar documentación detallada y ejemplos de código para Aspose.Email en [Referencia de la API de Aspose.Email para .NET](https://reference.aspose.com/email/net/) página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

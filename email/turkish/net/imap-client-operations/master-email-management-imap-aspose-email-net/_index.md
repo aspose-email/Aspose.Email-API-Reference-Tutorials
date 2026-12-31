@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir IMAP sunucusuna bağlanmayı ve e-postaları büyük/küçük harfe duyarlı aramalarla filtrelemeyi öğrenin. Bu adım adım kılavuzla e-posta yönetimi becerilerinizi geliştirin."
-"title": "Master E-posta Yönetimi&#58; Aspose.Email for .NET Kullanarak IMAP E-postalarını Bağlayın ve Filtreleyin"
+"title": "Master E-posta Yönetimi: Aspose.Email for .NET Kullanarak IMAP E-postalarını Bağlayın ve Filtreleyin"
 "url": "/tr/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile E-posta Yönetiminde Ustalaşma: IMAP E-postalarını Bağlama ve Filtreleme
 
 ## giriiş
@@ -113,11 +108,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie tägliche Wiederholungsmuster mit Aspose.Email für .NET
 
 ## Einführung
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **NuGet-Paket-Manager-Benutzeroberfläche:**
 - Öffnen Sie den NuGet-Paket-Manager in Visual Studio und suchen Sie nach „Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

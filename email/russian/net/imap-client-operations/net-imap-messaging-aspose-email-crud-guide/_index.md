@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Освойте обмен сообщениями .NET IMAP с помощью Aspose.Email. В этом руководстве рассматривается проверка поддержки UID, добавление сообщений и многое другое для улучшения навыков управления электронной почтой."
-"title": "Обмен сообщениями .NET IMAP с помощью Aspose.Email&#58; Полное руководство по операциям CRUD для эффективного управления электронной почтой"
+"title": "Обмен сообщениями .NET IMAP с помощью Aspose.Email: Полное руководство по операциям CRUD для эффективного управления электронной почтой"
 "url": "/ru/net/imap-client-operations/net-imap-messaging-aspose-email-crud-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Обмен сообщениями .NET IMAP с помощью Aspose.Email: подробное руководство по операциям CRUD
 
 ## Введение
@@ -217,11 +212,3 @@ try {
 ## Заключение
 
 Следуя этому руководству, вы сможете эффективно реализовать операции CRUD с помощью Aspose.Email for .NET в своих приложениях на базе IMAP. Это не только расширяет функциональность, но и обеспечивает эффективное управление электронной почтой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

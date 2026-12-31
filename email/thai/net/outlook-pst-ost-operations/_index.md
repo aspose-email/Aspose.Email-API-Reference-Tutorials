@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการใช้งานไฟล์ Outlook PST และ OST สำหรับ Aspose.Email Java
 
 เรียนรู้การใช้งานไฟล์จัดเก็บข้อมูลของ Microsoft Outlook โดยใช้บทช่วยสอน Java Aspose.Email ของเราอย่างครอบคลุม คำแนะนำโดยละเอียดเหล่านี้จะแสดงวิธีการสร้าง โหลด และจัดการไฟล์ PST และ OST แยกและบันทึกข้อความ จัดการโฟลเดอร์และโฟลเดอร์ย่อย และดำเนินการขั้นสูงกับที่จัดเก็บข้อมูล Outlook ด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่ใช้งานได้สำหรับสถานการณ์ PST/OST ทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถประมวลผลและจัดการไฟล์จัดเก็บข้อมูลส่วนบุคคลของ Outlook ได้อย่างมีประสิทธิภาพ
@@ -165,11 +160,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

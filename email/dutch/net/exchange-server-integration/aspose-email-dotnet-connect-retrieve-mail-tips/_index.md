@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handleiding voor het verbinden en ophalen van e-mailtips in Aspose.Email .NET voor Exchange Server-integratie
 
 Efficiënt beheer van zakelijke e-mails is cruciaal voor bedrijven. Door Aspose.Email .NET te gebruiken om verbinding te maken met een Exchange-server en e-mailtips op te halen, kunt u de efficiëntie van uw e-mailsysteem aanzienlijk verbeteren. Deze tutorial begeleidt u door het proces en verbetert de manier waarop u e-mailmeldingen verwerkt.
@@ -191,11 +186,3 @@ Verbinding maken met een Exchange Server en e-mailtips ophalen met Aspose.Email 
 4. **Hoe kan ik mijn Aspose.Email voor .NET-pakket bijwerken?**
    - Gebruik NuGet Package Manager of CLI-opdrachten om de nieuwste versie van de bibliotheek op te halen.
 5. **Is er een manier om mailtips te gebruiken in n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

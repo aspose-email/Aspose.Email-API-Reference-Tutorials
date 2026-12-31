@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET और SMTP कॉन्फ़िगरेशन के साथ एसिंक्रोनस ईमेल भेजना कैसे लागू करें
 
 ## परिचय
@@ -202,11 +197,3 @@ static AsyncCallback Callback = delegate(IAsyncResult ar)
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 इस व्यापक गाइड का पालन करके, आप Aspose.Email का उपयोग करके अपने .NET अनुप्रयोगों में एसिंक्रोनस ईमेल भेजने को प्रभावी ढंग से लागू कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

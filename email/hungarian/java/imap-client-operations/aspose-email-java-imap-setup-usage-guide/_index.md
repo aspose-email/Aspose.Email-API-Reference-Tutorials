@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Sajátítsa el az Aspose.Email Javában való használatát egy biztonságos protokollokat használó IMAP kliens beállításával, lekérdezések létrehozásával és az írásvédett mód kihasználásával. Ideális e-mail feladatok automatizálásához Java alkalmazásokban."
-"title": "Aspose.Email Java IMAP beállítás&#58; Biztonságos konfigurációs és használati útmutató fejlesztőknek"
+"title": "Aspose.Email Java IMAP beállítás: Biztonságos konfigurációs és használati útmutató fejlesztőknek"
 "url": "/hu/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java IMAP beállítás: Biztonságos konfigurációs és használati útmutató fejlesztőknek
 
 **Bevezetés**
@@ -203,11 +198,3 @@ További felfedezéshez érdemes lehet további funkciókkal kísérletezni, pé
 **Erőforrás**
 - Dokumentáció: [Aspose.Email Java referencia](https://reference.aspose.com/email/java/)
 - Letöltés:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

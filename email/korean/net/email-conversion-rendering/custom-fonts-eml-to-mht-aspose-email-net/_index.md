@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 이용한 EML에서 MHT로 변환하는 사용자 정의 글꼴
 
 이메일을 EML에서 MHT 형식으로 변환할 때 글꼴을 사용자 지정하면 프레젠테이션을 향상시키고 브랜딩 일관성을 유지할 수 있습니다. 이 가이드에서는 Aspose.Email for .NET을 사용하여 사용자 지정 글꼴 스타일을 적용하는 방법을 보여줍니다.
@@ -131,11 +126,3 @@ Aspose.Email의 더 많은 기능을 알아보려면 여기를 방문하세요. 
 - **구매 및 라이센스**: [Aspose.구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose를 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

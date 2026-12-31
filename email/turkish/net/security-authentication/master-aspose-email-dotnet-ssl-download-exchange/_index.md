@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET'te Ustalaşma: SSL Sertifika Doğrulamasını Uygulama ve Exchange Server'dan İletileri Tekrarlı Olarak İndirme
 
 ## giriiş
@@ -209,11 +204,3 @@ Aspose.Email kullanırken performansı optimize etmek için aşağıdaki ipuçla
 
 ## Çözüm
 SSL sertifika doğrulama işlemeyi uygulayarak ve Exchange Server'dan mesajları yinelemeli olarak indirerek, .NET uygulamalarınızda güvenli bağlantılar ve etkili e-posta yönetimi sağlayabilirsiniz. Bu teknikler, Microsoft Exchange sunucularından yararlanan kuruluşlar için işlemleri kolaylaştırır ve veri güvenliğini artırır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

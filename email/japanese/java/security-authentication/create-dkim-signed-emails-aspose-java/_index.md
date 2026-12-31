@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して DKIM 署名付きメールを作成する方法: 包括的なガイド
 
 今日のデジタル時代において、メールの真正性を確保することは、個人的なコミュニケーションにおいてもビジネス上のコミュニケーションにおいても極めて重要です。メールの正当性を検証する効果的な方法の一つは、DomainKeys Identified Mail（DKIM）の実装です。この包括的なガイドでは、Aspose.Email for Javaを使用してDKIM署名付きメールを作成し、送信する方法を説明します。
@@ -84,11 +79,4 @@ DKIM 署名を作成するには、署名するヘッダーとともに、ドメ
 #### 新しいDKIMSignatureInfoオブジェクトを作成する
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

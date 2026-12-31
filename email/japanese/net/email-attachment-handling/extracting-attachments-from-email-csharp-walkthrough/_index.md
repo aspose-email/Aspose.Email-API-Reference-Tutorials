@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メールから添付ファイルを抽出する - C# チュートリアル
-
 
 ## メールから添付ファイルを抽出する方法の紹介 - Aspose.Email for .NET を使用した C# チュートリアル
 
@@ -122,11 +115,3 @@ Aspose.Email は .NET Framework と .NET Core をサポートしています。
 ### Aspose.Email の詳細情報はどこで入手できますか?
 
 詳細なドキュメントと例については、 [Aspose.Email ドキュメント](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

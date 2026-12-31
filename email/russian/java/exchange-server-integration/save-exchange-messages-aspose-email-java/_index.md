@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
-"description": "Узнайте, как сохранять сообщения Exchange Server в форматах EML, MSG или stream с помощью Aspose.Email для Java. Это руководство охватывает все&#58; от настройки до внедрения."
+"description": "Узнайте, как сохранять сообщения Exchange Server в форматах EML, MSG или stream с помощью Aspose.Email для Java. Это руководство охватывает все: от настройки до внедрения."
 "title": "Как сохранить сообщения Exchange в форматах EML и MSG с помощью Aspose.Email для Java"
 "url": "/ru/java/exchange-server-integration/save-exchange-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить сообщения Exchange в форматах EML и MSG с помощью Aspose.Email для Java
 
 ## Введение
@@ -182,12 +177,3 @@ A: Проверьте, что URI сообщений и каталоги сущ�
 - **Скачать**: [Последний релиз](https://releases.aspose.com/email/java/)
 - **Покупка**: [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

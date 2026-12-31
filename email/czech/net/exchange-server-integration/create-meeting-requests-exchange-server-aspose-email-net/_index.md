@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a odesílat žádosti o schůzku přes Exchange Server pomocí Aspose.Email pro .NET
 
 V dnešním rychle se měnícím obchodním prostředí je efektivní komunikace klíčová. Správa schůzek prostřednictvím serveru Exchange může výrazně zefektivnit váš pracovní postup. Tento tutoriál vás provede tím, jak se připojit k serveru Exchange pomocí protokolu WebDAV a vytvářet/odesílat žádosti o schůzku pomocí Aspose.Email pro .NET.
@@ -208,11 +203,3 @@ Doporučujeme vám vyzkoušet implementaci tohoto řešení ve vašich projektec
 - [Podpora](https://forum.aspose.com/c/email/10)
 
 S těmito zdroji můžete prozkoumat více a implementovat funkce Aspose.Email ve svých projektech. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

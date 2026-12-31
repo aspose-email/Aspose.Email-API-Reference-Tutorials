@@ -78,11 +78,6 @@ url: /nl/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # afbeeldingen insluiten in e-mail met Aspose.Email voor Java – Complete gids
 
 ## Inleiding
@@ -258,12 +253,3 @@ A: Zorg ervoor dat afbeeldingspaden correct zijn en dat bronnen zijn gekoppeld m
 - [Hoe EML‑bestanden te laden en op te slaan in Java met Aspose.Email: Complete gids](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [EML naar MSG converteren met Aspose.Email voor Java: Een uitgebreide gids](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Inline‑bijlagen extraheren Java – MSG‑bestanden met Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

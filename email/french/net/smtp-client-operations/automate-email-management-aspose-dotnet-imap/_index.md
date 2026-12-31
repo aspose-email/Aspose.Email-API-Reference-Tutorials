@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment automatiser la gestion des e-mails avec Aspose.Email pour .NET. Connectez-vous aux serveurs IMAP, exécutez des requêtes de recherche et optimisez votre boîte de réception par programmation."
-"title": "Automatisez la gestion des e-mails avec Aspose.Email .NET &#58; connectez et recherchez efficacement les serveurs IMAP"
+"title": "Automatisez la gestion des e-mails avec Aspose.Email .NET: connectez et recherchez efficacement les serveurs IMAP"
 "url": "/fr/net/smtp-client-operations/automate-email-management-aspose-dotnet-imap/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez la gestion des e-mails avec Aspose.Email .NET : connectez et recherchez efficacement les serveurs IMAP
 
 ## Introduction
@@ -134,15 +129,20 @@ En suivant ce tutoriel, vous avez appris à vous connecter à un serveur IMAP, �
 Prêt à aller plus loin ? Explorez l'intégration de ces fonctionnalités dans des applications plus vastes ou l'automatisation de tâches plus complexes grâce aux fonctionnalités supplémentaires d'Aspose.Email.
 
 ## Section FAQ
-1. **Quel est le numéro de port par défaut pour IMAP ?**
+
+**Quel est le numéro de port par défaut pour IMAP ?**  
 Le port par défaut est 143, mais les connexions sécurisées utilisent généralement le port 993.
-2. **Comment gérer SSL/TLS avec Aspose.Email ?**
+
+**Comment gérer SSL/TLS avec Aspose.Email ?**  
 Configurez votre `ImapClient` pour activer SSL selon les besoins : `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Puis-je rechercher des e-mails plus anciens qu'aujourd'hui ?**
+
+**Puis-je rechercher des e-mails plus anciens qu'aujourd'hui ?**  
 Oui, ajustez le `InternalDate.On` méthode ou utiliser des plages de dates dans `ImapQueryBuilder`.
-4. **Que faire si mon serveur IMAP nécessite une authentification via OAuth2 ?**
+
+**Que faire si mon serveur IMAP nécessite une authentification via OAuth2 ?**  
 Aspose.Email prend en charge OAuth2. Implémentez les étapes nécessaires pour vous authentifier à l'aide de jetons OAuth.
-5. **Comment gérer efficacement de gros volumes d’e-mails ?**
+
+**Comment gérer efficacement de gros volumes d’e-mails ?**  
 Utilisez le traitement par lots et optimisez vos requêtes pour traiter les e-mails en blocs gérables.
 
 ## Ressources
@@ -154,11 +154,3 @@ Utilisez le traitement par lots et optimisez vos requêtes pour traiter les e-ma
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Commencez à automatiser vos tâches de gestion de courrier électronique dès aujourd'hui avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

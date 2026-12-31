@@ -50,12 +50,6 @@ url: /tr/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email Kullanarak Java’da Ekli E-posta Gönderme
 
 Bu öğreticide, güçlü Aspose.Email for Java kütüphanesini kullanarak bir veya daha fazla belge ekiyle **java ile e-posta gönderme** yöntemini öğreneceksiniz. Otomatik bildirim sistemi, toplu posta aracı veya raporlama servisi oluşturuyor olun, ekleri yönetmek sık bir gereksinimdir ve Aspose.Email bunu basit ve güvenilir bir şekilde sağlar.
@@ -134,9 +128,9 @@ Bu rehberde **java ile e-posta gönderme** ve tek ya da birden fazla belge eki e
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-18  
+**Test Edilen Versiyon:** Aspose.Email for Java 24.12  
+**Yazar:** Aspose
 
 ```java
 import com.aspose.email.Attachment;
@@ -189,11 +183,3 @@ public class ExtractAttachments {
 - [Aspose.Email for Java Kullanarak Ekli E-posta Gönderme](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Aspose.Email for Java Kullanarak E-postadan Ekleri Çıkarma](/email/java/advanced-email-attachments/)
 - [Aspose.Email ile Java’da E-posta Yönetimini Ustalıkla Öğrenin: E-postaları Kolayca Oluşturma ve Kaydetme](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

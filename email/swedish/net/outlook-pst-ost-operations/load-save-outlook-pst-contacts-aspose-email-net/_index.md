@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och sparar Outlook PST-kontakter med Aspose.Email för .NET
 
 ## Introduktion
@@ -168,20 +163,20 @@ Redo att omsätta dina nyfunna färdigheter i praktiken? Experimentera med olika
 
 ## FAQ-sektion
 
-1. **Kan jag ladda PST-filer från molnlagring?**
-   - Ja, du behöver ytterligare steg för att ladda ner filen lokalt innan du laddar den.
+**Kan jag ladda PST-filer från molnlagring?**  
+Ja, du behöver ytterligare steg för att ladda ner filen lokalt innan du laddar den.
 
-2. **Vad händer om min PST-fil är krypterad?**
-   - Se till att du har rätt lösenord angett när du öppnar PST-filen med Aspose.Email.
+**Vad händer om min PST-fil är krypterad?**  
+Se till att du har rätt lösenord angett när du öppnar PST-filen med Aspose.Email.
 
-3. **Hur hanterar jag stora PST-filer utan att minnet tar slut?**
-   - Överväg att bearbeta kontaktlinser i mindre omgångar och kassera föremålen omedelbart.
+**Hur hanterar jag stora PST-filer utan att minnet tar slut?**  
+Överväg att bearbeta kontaktlinser i mindre omgångar och kassera föremålen omedelbart.
 
-4. **Kan den här metoden användas med äldre versioner av Outlook?**
-   - Ja, så länge PST-formatet stöds av dessa versioner.
+**Kan den här metoden användas med äldre versioner av Outlook?**  
+Ja, så länge PST-formatet stöds av dessa versioner.
 
-5. **Vilka är några vanliga fel jag kan stöta på?**
-   - Saknade mappar eller felaktiga sökvägar kan leda till undantag; se till att dina katalogstrukturer är korrekta.
+**Vilka är några vanliga fel jag kan stöta på?**  
+Saknade mappar eller felaktiga sökvägar kan leda till undantag; se till att dina katalogstrukturer är korrekta.
 
 ## Resurser
 
@@ -193,11 +188,3 @@ Redo att omsätta dina nyfunna färdigheter i praktiken? Experimentera med olika
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Den här handledningen fungerar som din inkörsport till effektiv hantering av e-postkontakter med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

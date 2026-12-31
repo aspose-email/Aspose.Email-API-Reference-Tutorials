@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp Google OAuth với Aspose.Email cho .NET để truy cập an toàn vào cài đặt Gmail. Làm theo hướng dẫn này để thiết lập, truy xuất mã thông báo và ứng dụng thực tế."
-"title": "Triển khai Google OAuth trong .NET&#58; Truy cập Cài đặt Gmail bằng Aspose.Email cho .NET"
+"title": "Triển khai Google OAuth trong .NET: Truy cập Cài đặt Gmail bằng Aspose.Email cho .NET"
 "url": "/vi/net/google-services-integration/google-oauth-aspose-email-net-access-gmail-settings/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Google OAuth trong .NET: Truy cập an toàn vào cài đặt Gmail bằng Aspose.Email
 
 ## Giới thiệu
@@ -172,19 +167,15 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách triển khai Google
 Lặn sâu hơn bằng cách truy cập [Tài liệu Aspose](https://reference.aspose.com/email/net/) để mở khóa nhiều công dụng tiềm năng và tính năng nâng cao hơn. Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện giúp đơn giản hóa việc quản lý email trong các ứng dụng .NET, cung cấp khả năng tích hợp liền mạch với nhiều giao thức và dịch vụ email khác nhau.
-2. **Tôi phải xử lý mã thông báo truy cập đã hết hạn như thế nào?**
-   - Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới mà không cần xác thực lại người dùng.
-3. **Thiết lập này có thể sử dụng cho các tài khoản không phải Gmail không?**
-   - Có, tuy nhiên bạn cần đảm bảo khả năng tương thích bằng cách cấu hình thông tin xác thực OAuth phù hợp với các nhà cung cấp email khác.
-4. **Những vấn đề thường gặp với Google OAuth trong .NET là gì?**
-   - Những thách thức thường gặp bao gồm cấu hình máy khách không chính xác và xử lý hết hạn mã thông báo.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện giúp đơn giản hóa việc quản lý email trong các ứng dụng .NET, cung cấp khả năng tích hợp liền mạch với nhiều giao thức và dịch vụ email khác nhau.
 
-{{< /blocks/products/pf/main-container >}}
+**Tôi phải xử lý mã thông báo truy cập đã hết hạn như thế nào?**  
+Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới mà không cần xác thực lại người dùng.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Thiết lập này có thể sử dụng cho các tài khoản không phải Gmail không?**  
+Có, tuy nhiên bạn cần đảm bảo khả năng tương thích bằng cách cấu hình thông tin xác thực OAuth phù hợp với các nhà cung cấp email khác.
 
-{{< blocks/products/products-backtop-button >}}
+**Những vấn đề thường gặp với Google OAuth trong .NET là gì?**  
+Những thách thức thường gặp bao gồm cấu hình máy khách không chính xác và xử lý hết hạn mã thông báo.

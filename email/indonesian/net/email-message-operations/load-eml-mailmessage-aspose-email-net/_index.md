@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memuat file EML secara efisien ke objek MailMessage menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis."
-"title": "Memuat EML ke MailMessage Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Memuat EML ke MailMessage Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/email-message-operations/load-eml-mailmessage-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat EML ke MailMessage Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -98,11 +93,4 @@ public class LoadEmailMessage
     {
         // Tentukan jalur untuk direktori dokumen Anda
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

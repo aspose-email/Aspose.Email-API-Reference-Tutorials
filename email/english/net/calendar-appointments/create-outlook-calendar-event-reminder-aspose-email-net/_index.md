@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save an Outlook Calendar Event with Reminder Using Aspose.Email for .NET
 
 ## Introduction
@@ -151,16 +146,21 @@ By now, you should have a solid understanding of creating Outlook Calendar Event
 Ready to take your calendar management skills to the next level? Try implementing this solution in your projects!
 
 ## FAQ Section
-1. **What are the system requirements for using Aspose.Email .NET?**
-   - You need a .NET environment (e.g., Visual Studio) and access to the Aspose.Email library.
-2. **How do I handle errors when setting reminders?**
-   - Ensure that your input data is valid, especially dates and times, to avoid common errors.
-3. **Can I create recurring events using this approach?**
-   - Yes, by modifying the `Appointment` object properties before converting it to a `MapiMessage`.
-4. **Is it possible to integrate this feature into an existing application?**
-   - Absolutely! Aspose.Email can be integrated with various .NET applications.
-5. **What if I encounter licensing issues?**
-   - Refer to the official Aspose site for guidance on obtaining and troubleshooting licenses.
+
+**What are the system requirements for using Aspose.Email .NET?**  
+You need a .NET environment (e.g., Visual Studio) and access to the Aspose.Email library.
+
+**How do I handle errors when setting reminders?**  
+Ensure that your input data is valid, especially dates and times, to avoid common errors.
+
+**Can I create recurring events using this approach?**  
+Yes, by modifying the `Appointment` object properties before converting it to a `MapiMessage`.
+
+**Is it possible to integrate this feature into an existing application?**  
+Absolutely! Aspose.Email can be integrated with various .NET applications.
+
+**What if I encounter licensing issues?**  
+Refer to the official Aspose site for guidance on obtaining and troubleshooting licenses.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -171,11 +171,3 @@ Ready to take your calendar management skills to the next level? Try implementin
 - [Support](https://forum.aspose.com/c/email/10)
 
 Embark on your journey to efficient calendar management today with Aspose.Email for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 變更 Outlook PST 資料夾的容器類
 
 ## 介紹
@@ -156,11 +151,3 @@ using Aspose.Email.Storage.Pst;
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for .NET 的旅程，並改變您處理 Outlook PST 檔案的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

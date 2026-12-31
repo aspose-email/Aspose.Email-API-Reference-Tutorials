@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak efektivně vyhledávat důležité zprávy v souborech PST pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -155,11 +150,3 @@ A: Zkontrolujte, zda se nevyskytly neošetřené výjimky, a ujistěte se, že v
 - **Podpora**Pro další pomoc se obraťte na komunitu na [Fórum podpory Aspose](https://forum.aspose.com/c/email/10). 
 
 Využitím Aspose.Email pro .NET můžete výrazně zlepšit svou schopnost efektivně spravovat a prohledávat soubory PST. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

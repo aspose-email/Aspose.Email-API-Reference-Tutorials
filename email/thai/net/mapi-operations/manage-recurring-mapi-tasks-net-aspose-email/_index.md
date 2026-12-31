@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้และจัดการงาน MAPI ที่เกิดขึ้นซ้ำใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. บันทึกงาน**
 ขั้นตอนต่อไป ให้บันทึกงานนี้ลงในไฟล์ในรูปแบบ MSG โดยใช้ `Save` วิธี:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### เพิ่มการเกิดซ้ำรายวันให้กับงาน MAPI
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. บันทึกงานด้วยการเกิดซ้ำ**
 บันทึกไว้เหมือนงานพื้นฐาน:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### เพิ่มการเกิดซ้ำรายสัปดาห์ให้กับงาน MAPI
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. บันทึกงาน**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### เพิ่มการเกิดซ้ำรายเดือนให้กับงาน MAPI
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. บันทึกงาน**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### เพิ่มการเกิดซ้ำรายปีให้กับงาน MAPI
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. บันทึกงาน**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## การประยุกต์ใช้งานจริง
@@ -218,11 +218,3 @@ task.Recurrence = yearlyRecurrence;
 ### ขั้นตอนต่อไป
 - ทดลองด้วยการกำหนดค่าการเกิดซ้ำที่แตกต่างกัน
 - สำรวจเอกสารประกอบที่ครอบคลุมของ Aspose.Email เพื่อดูคุณลักษณะขั้นสูงเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

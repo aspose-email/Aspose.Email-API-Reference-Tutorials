@@ -16,12 +16,6 @@ url: /sv/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera e‑postrubriker med Aspose.Email – Java‑handledning
 
 ## Introduktion till extrahering och analys av e‑postrubriker med Aspose.Email
@@ -150,11 +144,3 @@ Denna **e‑postrubrikanalyshandledning** har visat dig hur man **laddar e‑pos
 **Senast uppdaterad:** 2026-04-05  
 **Testat med:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

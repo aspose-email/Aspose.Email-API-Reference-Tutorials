@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 코드를 사용하여 캘린더 이벤트 렌더링
-
-
 
 오늘날의 디지털 시대에 캘린더 이벤트를 효율적으로 관리하는 것은 기업과 개인 모두에게 매우 중요합니다. Aspose.Email for .NET은 캘린더 이벤트를 처리하고 일정 관리 요구 사항을 최대한 활용할 수 있는 강력한 도구 세트를 제공합니다. 이 단계별 가이드에서는 Aspose.Email for .NET에서 C# 코드를 사용하여 캘린더 이벤트를 렌더링하는 과정을 안내합니다.
 
@@ -98,11 +90,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
    네, Aspose.Email은 이메일 보내기, 받기, 처리 등 이메일 관리를 위한 다양한 기능을 제공합니다.
 
 자유롭게 탐험해보세요 [Aspose.Email API 문서](https://reference.aspose.com/email/net/) 더 자세한 내용과 고급 사용 시나리오를 확인해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

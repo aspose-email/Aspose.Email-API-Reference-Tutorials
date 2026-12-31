@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 和 Aspose.Email 通过 Exchange Server 连接并发送电子邮件
 
 在当今互联互通的世界里，高效管理电子邮件工作流程对于各种规模的企业都至关重要。无论是发送新闻通讯、处理客户咨询还是内部沟通，电子邮件在组织沟通中都扮演着至关重要的角色。然而，建立一个与现有基础设施无缝集成的自动化电子邮件系统可能颇具挑战性。本教程将指导您使用 Aspose.Email for Java 连接 Exchange Server 并发送电子邮件。
@@ -169,26 +164,22 @@ client.send(msg);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for Java？**
-   - 一个全面的电子邮件管理库，支持使用不同的协议（包括 EWS）发送、接收和处理电子邮件。
-2. **如何获得 Aspose.Email 的试用许可证？**
-   - 访问 [Aspose 免费试用页面](https://releases.aspose.com/email/java/) 下载临时许可证。
-3. **我可以将此库与其他 Java 框架（如 Spring 或 Hibernate）一起使用吗？**
-   - 是的，您可以将 Aspose.Email 无缝集成到任何基于 Java 的应用程序框架中。
-4. **连接到 Exchange Server 时常见问题有哪些？**
-   - 不正确的服务器 URL、无效的凭据以及网络连接问题是遇到的典型问题。
-5. **如何解决电子邮件发送失败的问题？**
-   - 检查日志中的错误消息，验证服务器状态，并确保您的电子邮件内容符合标准格式。
+**什么是 Aspose.Email for Java？**  
+一个全面的电子邮件管理库，支持使用不同的协议（包括 EWS）发送、接收和处理电子邮件。
+
+**如何获得 Aspose.Email 的试用许可证？**  
+访问 [Aspose 免费试用页面](https://releases.aspose.com/email/java/) 下载临时许可证。
+
+**我可以将此库与其他 Java 框架（如 Spring 或 Hibernate）一起使用吗？**  
+是的，您可以将 Aspose.Email 无缝集成到任何基于 Java 的应用程序框架中。
+
+**连接到 Exchange Server 时常见问题有哪些？**  
+不正确的服务器 URL、无效的凭据以及网络连接问题是遇到的典型问题。
+
+**如何解决电子邮件发送失败的问题？**  
+检查日志中的错误消息，验证服务器状态，并确保您的电子邮件内容符合标准格式。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)
 - [下载 Aspose.Email](https://releases.aspose.com/email/java/)
 - [购买许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
-"description": "Узнайте, как легко подключаться и управлять контактами на сервере Microsoft Exchange с помощью Aspose.Email для Java. Это руководство охватывает все&#58; от настройки до расширенного управления контактами."
+"description": "Узнайте, как легко подключаться и управлять контактами на сервере Microsoft Exchange с помощью Aspose.Email для Java. Это руководство охватывает все: от настройки до расширенного управления контактами."
 "title": "Как управлять контактами Exchange с помощью Aspose.Email для Java? Подробное руководство"
 "url": "/ru/java/exchange-server-integration/manage-exchange-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и управлять контактами Exchange с помощью Aspose.Email для Java
 
 ## Введение
@@ -163,11 +158,3 @@ MapiContact[] myfolderContacts = client.listContacts(folderInfo.getUri());
 - **Поддерживать:** [Форумы Aspose](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы расширить свои знания и возможности с Aspose.Email для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

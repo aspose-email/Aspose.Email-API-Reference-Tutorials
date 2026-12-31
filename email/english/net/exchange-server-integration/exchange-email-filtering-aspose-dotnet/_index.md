@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Case-Sensitive Email Filtering in .NET with Aspose.Email for Exchange Servers
 
 ## Introduction
@@ -155,20 +150,20 @@ To further enhance your skills, explore additional features offered by Aspose.Em
 
 ## FAQ Section
 
-**1. How do I install Aspose.Email for .NET?**
-- Use the .NET CLI command `dotnet add package Aspose.Email`, or through Package Manager with `Install-Package Aspose.Email`.
+**1. How do I install Aspose.Email for .NET?**  
+Use the .NET CLI command `dotnet add package Aspose.Email`, or through Package Manager with `Install-Package Aspose.Email`.
 
-**2. What is case-sensitive email filtering?**
-- It refers to searching for emails where the exact capitalization in subjects or content matches the search criteria.
+**2. What is case-sensitive email filtering?**  
+It refers to searching for emails where the exact capitalization in subjects or content matches the search criteria.
 
-**3. Can I use Aspose.Email for free?**
-- Yes, you can start with a free trial. For extended evaluation, obtain a temporary license.
+**3. Can I use Aspose.Email for free?**  
+Yes, you can start with a free trial. For extended evaluation, obtain a temporary license.
 
-**4. What are some common issues when connecting to an Exchange server?**
-- Ensure your credentials and server URL are correct. Check network connectivity and firewall settings that may block the connection.
+**4. What are some common issues when connecting to an Exchange server?**  
+Ensure your credentials and server URL are correct. Check network connectivity and firewall settings that may block the connection.
 
-**5. How do I handle large volumes of email filtering?**
-- Optimize queries by using specific conditions and paginate results if necessary to manage memory usage effectively.
+**5. How do I handle large volumes of email filtering?**  
+Optimize queries by using specific conditions and paginate results if necessary to manage memory usage effectively.
 
 ## Resources
 
@@ -178,11 +173,3 @@ To further enhance your skills, explore additional features offered by Aspose.Em
 - **Free Trial**: [Try Aspose.Email](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

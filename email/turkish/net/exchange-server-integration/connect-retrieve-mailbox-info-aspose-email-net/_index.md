@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Posta Kutusu Bilgilerine Nasıl Bağlanılır ve Alınır
 
 ## giriiş
@@ -136,16 +131,21 @@ Aspose.Email for .NET kullanarak bir Exchange Web Hizmetine nasıl bağlanacağ�
 Daha fazla keşif için Aspose.Email tarafından sunulan e-posta gönderme veya takvim öğeleriyle etkileşim kurma gibi ek özellikleri incelemeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - C# uygulamalarında EWS'ye bağlanmayı da içeren e-posta işlevlerini yönetmek için bir kütüphane.
-2. **Bunu Windows ve Linux'ta kullanabilir miyim?**
-   - Evet, Aspose.Email .NET ile çalıştığı için her iki platformu da destekler.
-3. **Aspose.Email'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Visual Studio gibi desteklenen bir IDE'ye erişimin yanı sıra uyumlu bir .NET Framework veya Core sürümü gereklidir.
-4. **Aspose.Email'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz denemeyle başlayın, ancak sürekli kullanım için lisans satın almanız gerekir.
-5. **EWS'ye bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizin doğru olduğundan ve hesabın Exchange sunucusunda yeterli izinlere sahip olduğundan emin olun.
+
+**Aspose.Email for .NET nedir?**  
+C# uygulamalarında EWS'ye bağlanmayı da içeren e-posta işlevlerini yönetmek için bir kütüphane.
+
+**Bunu Windows ve Linux'ta kullanabilir miyim?**  
+Evet, Aspose.Email .NET ile çalıştığı için her iki platformu da destekler.
+
+**Aspose.Email'i kullanmak için sistem gereksinimleri nelerdir?**  
+Visual Studio gibi desteklenen bir IDE'ye erişimin yanı sıra uyumlu bir .NET Framework veya Core sürümü gereklidir.
+
+**Aspose.Email'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz denemeyle başlayın, ancak sürekli kullanım için lisans satın almanız gerekir.
+
+**EWS'ye bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin doğru olduğundan ve hesabın Exchange sunucusunda yeterli izinlere sahip olduğundan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Daha fazla keşif için Aspose.Email tarafından sunulan e-posta gönderme veya 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 E-posta yönetim çözümlerinizi Aspose.Email .NET ile uygulamaya hemen başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,12 +16,6 @@ url: /pt/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler Cabeçalhos e Criar Cabeçalhos Personalizados de Email com Aspose.Email
 
 ## Introdução aos Cabeçalhos de Email
@@ -113,11 +107,3 @@ A: Use `MailMessage.load` da Aspose.Email em um loop ou aproveite `MailMessageCo
 **Última atualização:** 2026-04-02  
 **Testado com:** Aspose.Email para Java 24.11 (2024‑2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u naadloos verbinding kunt maken met een Exchange-server met Aspose.Email voor .NET. Deze tutorial behandelt het maken van verbinding met en het beheren van e-mails in mappen zoals Verwijderde items, en praktische toepassingen."
-"title": "Exchange Server-integratie met Aspose.Email .NET&#58; eenvoudig e-mails verbinden en beheren"
+"title": "Exchange Server-integratie met Aspose.Email .NET: eenvoudig e-mails verbinden en beheren"
 "url": "/nl/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-integratie onder de knie krijgen met Aspose.Email .NET
 
 Moe van omslachtige processen bij het verbinden met Microsoft Exchange-servers? Ontdek hoe Aspose.Email voor .NET deze taken vereenvoudigt en naadloze integratie met Microsoft Exchange Web Services (EWS) mogelijk maakt. Deze tutorial begeleidt u bij het verbinden met een Exchange-server en het beheren van e-mails in de map Verwijderde items. Leer efficiënte technieken met de robuuste tools van Aspose.Email.
@@ -156,11 +151,3 @@ A5: Bezoek [Aspose Aankooppagina](https://purchase.aspose.com/buy) voor gedetail
 - **Steun**: Sluit je aan bij het communityforum voor vragen en ondersteuning op [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 Klaar om je Exchange-e-mails professioneel te beheren? Duik vandaag nog in Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

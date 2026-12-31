@@ -92,10 +92,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tệp .ics bằng Java sử dụng Aspose.Email cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách tạo tệp .ics java** với Aspose.Email, đính kèm lời mời vào email và tùy chọn ký hoặc mã hoá tin nhắn. Dù bạn đang xây dựng công cụ lập lịch nội bộ hay dịch vụ thông báo quy mô lớn, các bước dưới đây cung cấp giải pháp sẵn sàng cho sản xuất, chạy trên các môi trường Java của Windows, Linux và macOS.
@@ -273,10 +269,3 @@ Dưới đây là một số hướng dẫn phổ biến nhất của chúng tô
 - [Tạo và Gửi Lời mời Lịch Aspose Email Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Đọc Nhiều Sự kiện Ics Aspose Email Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Cách Tạo Mục Lịch Java Sử dụng Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

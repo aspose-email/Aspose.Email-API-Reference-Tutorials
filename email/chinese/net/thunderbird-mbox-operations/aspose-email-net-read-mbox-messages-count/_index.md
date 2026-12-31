@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 MBOX 文件读取全部邮件
 
 ## 介绍
@@ -123,11 +118,21 @@ Console.WriteLine("Total number of messages in Mbox file: " + totalItemsCount);
 - 将此解决方案集成到更大的电子邮件管理系统中。
 
 ## 常见问题解答部分
-1. **什么是 MBOX 文件？** MBOX 文件是将电子邮件消息存储在一个文件中的标准格式，被许多电子邮件客户端使用。
-2. **我可以使用 Aspose.Email for .NET 来解析单个电子邮件吗？** 是的，您可以扩展功能以单独读取和处理存档中的每条消息。
-3. **如何有效地处理非常大的 MBOX 文件？** 考虑批量处理消息或使用异步方法来有效地管理内存使用情况。
-4. **Aspose.Email for .NET 是否与所有版本的 .NET 兼容？** 是的，它支持各种环境，包括.NET Core 和.NET Framework。
-5. **在哪里可以找到有关 Aspose.Email 功能的更多资源？** 访问 [Aspose.Email文档](https://reference.aspose.com/email/net/) 以获得全面的指南和示例。
+
+**什么是 MBOX 文件？**  
+MBOX 文件是将电子邮件消息存储在一个文件中的标准格式，被许多电子邮件客户端使用。
+
+**我可以使用 Aspose.Email for .NET 来解析单个电子邮件吗？**  
+是的，您可以扩展功能以单独读取和处理存档中的每条消息。
+
+**如何有效地处理非常大的 MBOX 文件？**  
+考虑批量处理消息或使用异步方法来有效地管理内存使用情况。
+
+**Aspose.Email for .NET 是否与所有版本的 .NET 兼容？**  
+是的，它支持各种环境，包括.NET Core 和.NET Framework。
+
+**在哪里可以找到有关 Aspose.Email 功能的更多资源？**  
+访问 [Aspose.Email文档](https://reference.aspose.com/email/net/) 以获得全面的指南和示例。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -136,11 +141,3 @@ Console.WriteLine("Total number of messages in Mbox file: " + totalItemsCount);
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

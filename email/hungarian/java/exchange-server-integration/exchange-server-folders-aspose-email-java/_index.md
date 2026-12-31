@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server mappák kezelése az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -154,16 +149,20 @@ Fedezzen fel további funkciókat a következő helyen: [Aspose e-mail Java doku
 
 ## GYIK szekció
 
-1. **Mi az az EWS?**
-   - Az Exchange Web Services (EWS) egy olyan protokoll, amely lehetővé teszi a programozott interakciót a Microsoft Exchange szerverekkel.
-2. **Használhatom az Aspose.Emailt Java-ban licenc vásárlása nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
-3. **Hogyan kezeljem a hitelesítési hibákat?**
-   - Győződjön meg arról, hogy a szerver URL-címe és hitelesítő adatai helyesek. Ellenőrizze a hálózati kapcsolatot, ha a problémák továbbra is fennállnak.
-4. **Az EWS-en kívül más protokollok is támogatottak?**
-   - Az Aspose.Email az EWS mellett több protokollt is támogat, például az IMAP-ot, a POP3-at és az SMTP-t.
-5. **Integrálhatom az Aspose.Email-t más Java keretrendszerekkel?**
-   - Igen, zökkenőmentesen integrálható Spring Boot alkalmazásokba vagy bármilyen Java alapú projektbe.
+**Mi az az EWS?**  
+Az Exchange Web Services (EWS) egy olyan protokoll, amely lehetővé teszi a programozott interakciót a Microsoft Exchange szerverekkel.
+
+**Használhatom az Aspose.Emailt Java-ban licenc vásárlása nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
+
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a szerver URL-címe és hitelesítő adatai helyesek. Ellenőrizze a hálózati kapcsolatot, ha a problémák továbbra is fennállnak.
+
+**Az EWS-en kívül más protokollok is támogatottak?**  
+Az Aspose.Email az EWS mellett több protokollt is támogat, például az IMAP-ot, a POP3-at és az SMTP-t.
+
+**Integrálhatom az Aspose.Email-t más Java keretrendszerekkel?**  
+Igen, zökkenőmentesen integrálható Spring Boot alkalmazásokba vagy bármilyen Java alapú projektbe.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail Java dokumentációhoz](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ Fedezzen fel további funkciókat a következő helyen: [Aspose e-mail Java doku
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose Emailt ingyen](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum - E-mail szekció](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

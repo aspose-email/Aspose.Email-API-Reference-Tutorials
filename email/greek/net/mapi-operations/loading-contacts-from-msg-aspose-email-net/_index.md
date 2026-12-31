@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε επαφές από αρχεία MSG χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -141,11 +136,3 @@ MapiContact mapiContact = (MapiContact)msg.ToMapiMessageItem();
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να ενσωματώσετε το Aspose.Email για .NET στις εφαρμογές σας και να αξιοποιήσετε τις ισχυρές δυνατότητές του. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

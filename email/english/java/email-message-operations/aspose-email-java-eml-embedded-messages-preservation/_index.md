@@ -53,11 +53,6 @@ schemas:
       latest Aspose.Email version, which includes enhanced format‑recognition algorithms.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Preserve Embedded Messages in EML Files Using Aspose.Email for Java
 
 ## Introduction
@@ -216,12 +211,3 @@ A: Ensure the attachment’s content stream is accessible and update to the late
 - [How to Load and Save EML Files in Java with Aspose.Email&#58; Complete Guide](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Preserve TNEF Attachments in EML Files Using Aspose.Email for Java - A Comprehensive Guide](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Master Email Processing in Java&#58; Load EML Files with Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

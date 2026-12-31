@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 在 MHTML 中定義自訂資訊順序
-
 
 在電子郵件管理領域，自訂 MHTML 電子郵件中資訊順序是一項非常實用的功能。 Aspose.Email for .NET 提供了強大的解決方案來實現這一點。在本文中，我們將逐步引導您完成整個過程。
 
@@ -88,12 +81,3 @@ eml.Save(dataDir + "CustomOrderOfInformationInMHTML_3.mhtml", opt);
 ### 5. 在哪裡可以找到更多 Aspose.Email for .NET 的資源和支援？
 
 - 您可以存取大量文件、程式碼範例和支持 [Aspose.Email for .NET API 文檔](https://reference。aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraire les résultats des votes des messages MAPI à l'aide d'Aspose.Email pour .NET
 
 Vous souhaitez simplifier la lecture des résultats de vote directement depuis les e-mails ? Dans le paysage actuel de la communication numérique, gérer et analyser efficacement les réponses peut changer la donne. Ce guide complet vous explique comment utiliser Aspose.Email pour .NET pour extraire facilement les informations de vote des messages MAPI.
@@ -122,16 +117,21 @@ En suivant ce guide, vous maîtriserez désormais les compétences nécessaires 
 Dans une prochaine étape, envisagez d’explorer d’autres fonctionnalités d’Aspose.Email, telles que la création ou la modification d’e-mails par programmation.
 
 ## Section FAQ
-1. **Quel est le principal cas d’utilisation de l’extraction des résultats de vote à partir des messages MAPI ?**
-   - Il est idéal pour automatiser les processus d’enquête et de collecte de commentaires.
-2. **Puis-je lire les réponses des e-mails sans vote en utilisant cette méthode ?**
-   - Cette fonctionnalité spécifique cible les propriétés de vote dans les messages MAPI.
-3. **Comment gérer les erreurs lors du chargement des messages ?**
-   - Implémentez des blocs try-catch pour gérer avec élégance les exceptions telles que les fichiers introuvables ou les problèmes d'accès.
-4. **Existe-t-il une limite au nombre de réponses des destinataires qui peuvent être traitées ?**
-   - Aucune limite spécifique, mais les performances peuvent varier en fonction des ressources système et de la complexité des messages.
-5. **Comment garantir la confidentialité des données lors du traitement des réponses par courrier électronique ?**
-   - Respectez toujours les réglementations en matière de protection des données telles que le RGPD, en veillant à ce que les informations sensibles soient traitées de manière appropriée.
+
+**Quel est le principal cas d’utilisation de l’extraction des résultats de vote à partir des messages MAPI ?**  
+Il est idéal pour automatiser les processus d’enquête et de collecte de commentaires.
+
+**Puis-je lire les réponses des e-mails sans vote en utilisant cette méthode ?**  
+Cette fonctionnalité spécifique cible les propriétés de vote dans les messages MAPI.
+
+**Comment gérer les erreurs lors du chargement des messages ?**  
+Implémentez des blocs try-catch pour gérer avec élégance les exceptions telles que les fichiers introuvables ou les problèmes d'accès.
+
+**Existe-t-il une limite au nombre de réponses des destinataires qui peuvent être traitées ?**  
+Aucune limite spécifique, mais les performances peuvent varier en fonction des ressources système et de la complexité des messages.
+
+**Comment garantir la confidentialité des données lors du traitement des réponses par courrier électronique ?**  
+Respectez toujours les réglementations en matière de protection des données telles que le RGPD, en veillant à ce que les informations sensibles soient traitées de manière appropriée.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net/)
@@ -140,11 +140,3 @@ Dans une prochaine étape, envisagez d’explorer d’autres fonctionnalités d�
 - **Essai gratuit**: [Essai gratuit d'Aspose Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

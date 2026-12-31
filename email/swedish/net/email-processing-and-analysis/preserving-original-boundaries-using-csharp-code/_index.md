@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevara ursprungliga gränser med C#-kod
-
 
 ## Introduktion till att bevara ursprungliga gränser
 
@@ -115,11 +108,3 @@ Du kan använda Aspose.Email-biblioteket för att läsa in och manipulera bildbi
 ### Var kan jag hitta mer information om Aspose.Email för .NET?
 
 Du hittar omfattande dokumentation och exempel på [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/) sida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Membaca Konfigurasi dari Exchange Web Services Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -178,16 +173,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke Microsoft
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang dirancang untuk bekerja dengan protokol email seperti EWS, POP3, dan IMAP.
-2. **Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke EWS?**
-   - Periksa kembali kredensial Anda dan pastikan mereka memiliki izin yang diperlukan.
-3. **Bisakah Aspose.Email digunakan dengan server Exchange lokal?**
-   - Ya, tetapi pastikan server mendukung EWS dan Anda memberikan rincian URI yang benar.
-4. **Apa saja masalah kinerja umum saat menggunakan Aspose.Email?**
-   - Latensi jaringan, pembuangan sumber daya yang tidak tepat, dan penanganan data yang tidak efisien dapat memengaruhi kinerja.
-5. **Di mana saya dapat menemukan dukungan untuk Aspose.Email?**
-   - Kunjungi mereka [forum dukungan](https://forum.aspose.com/c/email/10) atau lihat dokumentasi resmi.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang dirancang untuk bekerja dengan protokol email seperti EWS, POP3, dan IMAP.
+
+**Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke EWS?**  
+Periksa kembali kredensial Anda dan pastikan mereka memiliki izin yang diperlukan.
+
+**Bisakah Aspose.Email digunakan dengan server Exchange lokal?**  
+Ya, tetapi pastikan server mendukung EWS dan Anda memberikan rincian URI yang benar.
+
+**Apa saja masalah kinerja umum saat menggunakan Aspose.Email?**  
+Latensi jaringan, pembuangan sumber daya yang tidak tepat, dan penanganan data yang tidak efisien dapat memengaruhi kinerja.
+
+**Di mana saya dapat menemukan dukungan untuk Aspose.Email?**  
+Kunjungi mereka [forum dukungan](https://forum.aspose.com/c/email/10) atau lihat dokumentasi resmi.
 
 ## Sumber daya
 
@@ -196,11 +195,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke Microsoft
 - **Pembelian**: Beli lisensi untuk fitur lengkap di mereka [halaman pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Mulailah bereksperimen dengan uji coba gratis yang tersedia di [Unduhan Aspose](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**Dapatkan satu untuk pengujian yang lebih luas dari situs web Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

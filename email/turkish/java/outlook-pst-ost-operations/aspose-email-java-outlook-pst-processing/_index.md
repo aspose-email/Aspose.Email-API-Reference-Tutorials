@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak Outlook PST Dosyalarını Verimli Şekilde Yükleyin ve İşleyin
 
 ## giriiş
@@ -230,11 +225,3 @@ C5: Bozuk dosyalar veya desteklenmeyen formatlar gibi sorunlar ortaya çıkabili
 - **Ücretsiz Deneme:** [Aspose E-posta Ücretsiz Denemeleri](https://releases.aspose.com/email/java/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

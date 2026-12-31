@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak automatyzować żądania spotkań za pomocą Aspose.Email dla .NET i EWS. Usprawnij planowanie, zdefiniuj wzorce powtarzania i zoptymalizuj wydajność."
-"title": "Wysyłaj żądania spotkań EWS za pomocą Aspose.Email .NET&#58; Kompletny przewodnik po integracji z serwerem Exchange"
+"title": "Wysyłaj żądania spotkań EWS za pomocą Aspose.Email .NET: Kompletny przewodnik po integracji z serwerem Exchange"
 "url": "/pl/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wysyłanie żądań spotkań EWS za pomocą Aspose.Email .NET: Podręcznik programisty
 
 ## Wstęp
@@ -74,11 +69,4 @@ Tworzenie i wysyłanie żądań spotkania za pośrednictwem EWS obejmuje utworze
 Zacznij od umówienia się na spotkanie:
 ```csharp
 // Zainicjuj klienta EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

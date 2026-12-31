@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "掌握 Aspose.Email for Java 的使用方法，包括设置 IMAP 客户端、构建查询以及使用只读模式。非常适合在 Java 应用程序中自动执行电子邮件任务。"
-"title": "Aspose.Email Java IMAP 设置&#58;开发人员安全配置和使用指南"
+"title": "Aspose.Email Java IMAP 设置:开发人员安全配置和使用指南"
 "url": "/zh/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java IMAP 设置：开发人员安全配置和使用指南
 
 **介绍**
@@ -203,11 +198,3 @@ Aspose.Email for Java 可用于各种场景：
 **资源**
 - 文档： [Aspose.Email Java 参考](https://reference.aspose.com/email/java/)
 - 下载：
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

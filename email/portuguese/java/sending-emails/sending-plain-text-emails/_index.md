@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enviando e-mails em texto simples com Aspose.Email
-
 
 ## Introdução
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Há alguma limitação ao enviar e-mails de texto simples com o Aspose.Email para Java?
    - As limitações podem depender do seu provedor de serviços de e-mail e do servidor SMTP. Certifique-se de estar em conformidade com todos os limites e políticas de envio de e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

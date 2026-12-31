@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET SMTP kliens beállítása az Aspose.Email segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -167,11 +162,3 @@ V: Használja a `MailMessage.Attachments` gyűjtemény fájlok hozzáadásához 
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Most, hogy felvértezve a szükséges tudással és eszközökkel, kezdje el az Aspose.Email implementálását a .NET projektjeiben a zökkenőmentes e-mail integráció érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

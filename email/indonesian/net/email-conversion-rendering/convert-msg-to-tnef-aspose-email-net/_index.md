@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi MSG ke Email Multipart TNEF Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -139,20 +134,20 @@ Siap untuk mulai menerapkan? Pelajari lebih dalam [Dokumentasi Aspose.Email](htt
 
 ## Bagian FAQ
 
-1. **Untuk apa format TNEF digunakan?**
-   - TNEF adalah format yang merangkum pesan email untuk mempertahankan properti di berbagai klien email, memastikan tampilan yang konsisten.
+**Untuk apa format TNEF digunakan?**  
+TNEF adalah format yang merangkum pesan email untuk mempertahankan properti di berbagai klien email, memastikan tampilan yang konsisten.
 
-2. **Bisakah Aspose.Email menangani sejumlah besar email secara efisien?**
-   - Ya, dengan manajemen memori yang tepat dan pemrosesan asinkron, ia dapat menangani volume besar secara efektif.
+**Bisakah Aspose.Email menangani sejumlah besar email secara efisien?**  
+Ya, dengan manajemen memori yang tepat dan pemrosesan asinkron, ia dapat menangani volume besar secara efektif.
 
-3. **Apakah versi uji coba gratis cukup untuk tujuan pengujian?**
-   - Tentu saja! Uji coba gratis menyediakan akses penuh ke berbagai fitur, sehingga ideal untuk evaluasi.
+**Apakah versi uji coba gratis cukup untuk tujuan pengujian?**  
+Tentu saja! Uji coba gratis menyediakan akses penuh ke berbagai fitur, sehingga ideal untuk evaluasi.
 
-4. **Bagaimana cara mengajukan lisensi sementara?**
-   - Ajukan lisensi sementara Anda dengan mengikuti petunjuk di [Dokumentasi Aspose](https://purchase.aspose.com/temporary-license/).
+**Bagaimana cara mengajukan lisensi sementara?**  
+Ajukan lisensi sementara Anda dengan mengikuti petunjuk di [Dokumentasi Aspose](https://purchase.aspose.com/temporary-license/).
 
-5. **Apa saja kendala umum selama konversi?**
-   - Pastikan jalur berkas sudah benar dan tangani pengecualian untuk menemukan masalah apa pun terkait akses berkas atau konten.
+**Apa saja kendala umum selama konversi?**  
+Pastikan jalur berkas sudah benar dan tangani pengecualian untuk menemukan masalah apa pun terkait akses berkas atau konten.
 
 ## Sumber daya
 
@@ -163,11 +158,3 @@ Siap untuk mulai menerapkan? Pelajari lebih dalam [Dokumentasi Aspose.Email](htt
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda untuk menguasai konversi email dan tingkatkan interoperabilitas sistem Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 创建每年重复的 MAPI 任务
 
 ## 介绍
@@ -127,21 +122,18 @@ task.Save(filePath, TaskSaveFormat.Msg);
 - 探索 Aspose.Email for .NET 在任务管理及其他方面提供的更多功能。
 **行动呼吁**：尝试在您的下一个项目中实施此解决方案以简化任务调度！
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 一个强大的库，允许在 .NET 应用程序内操作电子邮件消息、日历和任务。
-2. **如何处理 Aspose.Email 的许可证问题？**
-   - 从免费试用开始或获取临时许可证以在测试阶段使用全部功能。
-3. **我可以在非 Windows 环境中使用它吗？**
-   - 是的，Aspose.Email 是跨平台的，可以在 Linux 和 Windows 上运行。
-4. **如果我的重复模式没有按预期应用怎么办？**
-   - 仔细检查你的 `DayOfMonth` 和 `MonthOfYear` 设置以确保它们符合您的预定时间表。
-5. **在哪里可以找到有关 MapiTasks 的更多资源？**
-   - 访问 [Aspose.Email文档](https://reference.aspose.com/email/net/) 以获得全面的指南和 API 参考。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什么是 Aspose.Email for .NET？**  
+一个强大的库，允许在 .NET 应用程序内操作电子邮件消息、日历和任务。
 
-{{< /blocks/products/pf/main-container >}}
+**如何处理 Aspose.Email 的许可证问题？**  
+从免费试用开始或获取临时许可证以在测试阶段使用全部功能。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**我可以在非 Windows 环境中使用它吗？**  
+是的，Aspose.Email 是跨平台的，可以在 Linux 和 Windows 上运行。
 
-{{< blocks/products/products-backtop-button >}}
+**如果我的重复模式没有按预期应用怎么办？**  
+仔细检查你的 `DayOfMonth` 和 `MonthOfYear` 设置以确保它们符合您的预定时间表。
+
+**在哪里可以找到有关 MapiTasks 的更多资源？**  
+访问 [Aspose.Email文档](https://reference.aspose.com/email/net/) 以获得全面的指南和 API 参考。

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst a exportovat soubory TGZ pomocí Aspose.Email pro .NET
 
 Vítejte v komplexním průvodci extrakcí a exportem souborů TGZ pomocí výkonné knihovny Aspose.Email v .NET. Ať už spravujete e-mailové archivy nebo pracujete s komprimovanými formáty souborů, tento tutoriál vás vybaví dovednostmi potřebnými k efektivní práci se soubory TGZ.
@@ -179,11 +174,3 @@ Nyní jste se naučili, jak číst a exportovat soubory TGZ pomocí knihovny Asp
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/) 
 
 Využijte sílu Aspose.Email pro .NET a zefektivnite procesy manipulace s soubory a jejich extrakce ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

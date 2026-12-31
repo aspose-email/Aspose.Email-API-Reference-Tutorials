@@ -52,11 +52,6 @@ url: /zh/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中发送电子邮件
 
 ## 介绍
@@ -191,9 +186,9 @@ license.setLicense("path_to_your_license_file.lic");
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**最后更新：** 2026-06-18  
+**测试环境：** Aspose.Email for Java 25.4  
+**作者：** Aspose  
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)
@@ -208,12 +203,3 @@ license.setLicense("path_to_your_license_file.lic");
 - [精通 Aspose.Email for Java：电子邮件自动化和 SMTP 客户端操作的综合指南](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [使用 Aspose.Email for Java 通过 Exchange Server 发送电子邮件：综合指南](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [使用 Aspose.Email for Java 发送带投票选项的电子邮件：综合指南](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

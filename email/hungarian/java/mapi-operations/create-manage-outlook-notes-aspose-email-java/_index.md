@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-jegyzetek létrehozása és kezelése az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -170,20 +165,20 @@ Mostanra már alaposan ismernie kell az Outlook-jegyzetek létrehozásának és 
 
 ## GYIK szekció
 
-1. **Mi az a MAPI-jegyzet?**
-   - MAPI-jegyzet egy olyan üzenettípus, amelyet a Microsoft Outlookban használnak rich text formázású jegyzetek tárolására.
+**Mi az a MAPI-jegyzet?**  
+MAPI-jegyzet egy olyan üzenettípus, amelyet a Microsoft Outlookban használnak rich text formázású jegyzetek tárolására.
 
-2. **Hogyan kezeljem a kivételeket egy jegyzet mentésekor?**
-   - A fájlműveletek során fellépő lehetséges IOException kivételek kezelésére try-catch blokkokat használhat.
+**Hogyan kezeljem a kivételeket egy jegyzet mentésekor?**  
+A fájlműveletek során fellépő lehetséges IOException kivételek kezelésére try-catch blokkokat használhat.
 
-3. **Testreszabhatom a jegyzeteim megjelenését?**
-   - Igen, fedezze fel a következőben elérhető további tulajdonságokat és metódusokat: `MapiNote` a testreszabáshoz.
+**Testreszabhatom a jegyzeteim megjelenését?**  
+Igen, fedezze fel a következőben elérhető további tulajdonságokat és metódusokat: `MapiNote` a testreszabáshoz.
 
-4. **Milyen gyakori problémák vannak az Aspose.Email integrációval?**
-   - A futásidejű hibák elkerülése érdekében győződjön meg arról, hogy az összes függőség megfelelően van konfigurálva a build útvonalban.
+**Milyen gyakori problémák vannak az Aspose.Email integrációval?**  
+A futásidejű hibák elkerülése érdekében győződjön meg arról, hogy az összes függőség megfelelően van konfigurálva a build útvonalban.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy vegye fel a kapcsolatot az ügyfélszolgálatukkal.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy vegye fel a kapcsolatot az ügyfélszolgálatukkal.
 
 ## Erőforrás
 
@@ -193,11 +188,3 @@ Mostanra már alaposan ismernie kell az Outlook-jegyzetek létrehozásának és 
 - **Ingyenes próbaverzió**Töltse le és tesztelje a könyvtárat korlátozások nélkül innen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése [Aspose licencelési oldala](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

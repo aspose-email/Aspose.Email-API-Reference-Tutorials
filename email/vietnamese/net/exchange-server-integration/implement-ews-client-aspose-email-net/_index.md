@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai và cấu hình EWS Client với Aspose.Email .NET for Exchange Server Integration
 
 ## Giới thiệu
@@ -65,11 +60,4 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // Khởi tạo máy khách EWS với thông tin xác thực.\IEWSClient client = EWSClient.GetEWSClient(
     "https://triển vọng.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

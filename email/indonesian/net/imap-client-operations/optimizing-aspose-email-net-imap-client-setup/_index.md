@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Menyiapkan dan Mengoptimalkan Klien Aspose.Email .NET IMAP
 
 ## Perkenalan
@@ -139,23 +134,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonfigurasi dan men
 ### Langkah Berikutnya
 Terus jelajahi fungsionalitas tambahan dalam Aspose.Email untuk .NET dengan meninjau dokumentasinya yang luas dan bereksperimen dengan konfigurasi berbeda yang disesuaikan dengan kebutuhan Anda.
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**
-   - Anda dapat memulai dengan uji coba gratis atau membeli lisensi penuh dari [Situs web Aspose](https://purchase.aspose.com/buy).
-2. **Apa saja masalah umum saat menyiapkan klien IMAP?**
-   - Masalah umum meliputi rincian server yang salah, protokol enkripsi yang tidak didukung, dan pembatasan jaringan.
-3. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**
-   - Ya, tetapi Anda perlu membeli lisensi untuk lingkungan produksi.
-4. **Bagaimana mode multi-koneksi meningkatkan kinerja?**
-   - Fitur ini memungkinkan beberapa operasi email diproses secara bersamaan, sehingga mengurangi waktu yang dibutuhkan untuk mengerjakan tugas massal.
-5. **Apa yang harus saya lakukan jika koneksi IMAP saya gagal?**
-   - Periksa pengaturan jaringan Anda dan pastikan detail server sudah benar. Tinjau log untuk pesan kesalahan tertentu.
+
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**  
+Anda dapat memulai dengan uji coba gratis atau membeli lisensi penuh dari [Situs web Aspose](https://purchase.aspose.com/buy).
+
+**Apa saja masalah umum saat menyiapkan klien IMAP?**  
+Masalah umum meliputi rincian server yang salah, protokol enkripsi yang tidak didukung, dan pembatasan jaringan.
+
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**  
+Ya, tetapi Anda perlu membeli lisensi untuk lingkungan produksi.
+
+**Bagaimana mode multi-koneksi meningkatkan kinerja?**  
+Fitur ini memungkinkan beberapa operasi email diproses secara bersamaan, sehingga mengurangi waktu yang dibutuhkan untuk mengerjakan tugas massal.
+
+**Apa yang harus saya lakukan jika koneksi IMAP saya gagal?**  
+Periksa pengaturan jaringan Anda dan pastikan detail server sudah benar. Tinjau log untuk pesan kesalahan tertentu.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

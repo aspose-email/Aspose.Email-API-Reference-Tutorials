@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explorando el análisis de spam bayesiano en C#
-
 
 Combatir el spam es vital para la comunicación por correo electrónico. El análisis bayesiano de spam es una técnica eficaz para filtrar correos no deseados. Esta guía presenta un tutorial completo con código fuente sobre la implementación del análisis bayesiano de spam en C# con Aspose.Email para .NET.
 
@@ -160,11 +153,3 @@ El análisis de spam bayesiano de Aspose.Email considera tanto el contenido del 
 ### ¿Dónde puedo encontrar documentación completa de Aspose.Email para .NET?
 
 Para obtener documentación completa, ejemplos y recursos, visite el sitio [Referencia de la API de Aspose.Email para .NET](https://reference.aspose.com/email/net) página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

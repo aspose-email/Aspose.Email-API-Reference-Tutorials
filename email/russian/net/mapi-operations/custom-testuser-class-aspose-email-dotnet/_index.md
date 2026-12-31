@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание пользовательского класса TestUser в .NET с использованием Aspose.Email для операций MAPI
 
 ## Введение
@@ -211,11 +206,3 @@ public override string ToString()
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Реализовав эти шаги, вы сможете эффективно создавать и управлять пользовательскими классами в .NET, используя при этом мощные функции Aspose.Email для улучшения работы с электронной почтой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

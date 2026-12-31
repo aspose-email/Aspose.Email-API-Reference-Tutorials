@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wydajnie pobierać wiadomości e-mail z serwera Exchange przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, połączenie i pobieranie wiadomości."
-"title": "Jak pobierać wiadomości Exchange za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak pobierać wiadomości Exchange za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobierać wiadomości Exchange za pomocą Aspose.Email dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -175,11 +170,3 @@ Upewnij się, że struktura danych wiadomości e-mail i pola CRM są zgodne, i p
 - **Bezpłatna wersja próbna:** [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia e-mailowego Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

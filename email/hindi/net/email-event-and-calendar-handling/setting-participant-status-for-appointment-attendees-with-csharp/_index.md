@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ अपॉइंटमेंट अटेंडीज़ के लिए प्रतिभागी स्थिति सेट करना
-
 
 ## .NET के लिए Aspose.Email का परिचय
 
@@ -117,11 +110,3 @@ appointment.Attendees[1].ParticipantStatus = AppointmentParticipantStatus.Declin
 ### मैं अधिक दस्तावेज और संसाधन कहां पा सकता हूं?
 
 अधिक विस्तृत दस्तावेज़ीकरण और संसाधनों के लिए, .NET दस्तावेज़ीकरण के लिए Aspose.Email देखें: [.NET दस्तावेज़ीकरण के लिए Aspose.Email](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

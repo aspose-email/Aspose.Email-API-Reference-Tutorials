@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ενσωματωμένων συνημμένων από αρχεία MSG χρησιμοποιώντας C#
-
 
 ## Εισαγωγή στα ενσωματωμένα συνημμένα
 
@@ -111,11 +104,3 @@ foreach (var attachment in embeddedMsg.Attachments)
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 
 Μπορείτε να βρείτε λεπτομερή παραδείγματα και τεκμηρίωση σχετικά με τη χρήση του Aspose.Email για .NET στο [απόδειξη με έγγραφα](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать ваше приложение с веб-службой Microsoft Exchange с помощью Aspose.Email для .NET. Это руководство охватывает настройку, подключение и получение сообщений."
-"title": "Подключение к веб-службе Exchange с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Подключение к веб-службе Exchange с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение к веб-службе Exchange с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -194,11 +189,3 @@ Aspose.Email для .NET универсален. Вот несколько ре�
    - Используйте пакетную обработку и асинхронные операции.
 3. **Могу ли я подключиться к разным версиям Exchange Server?**
    - Да, Aspose.Email поддерживает различные версии сервера Exchange через EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e anexar e-mails com Aspose.Email para .NET
 
 ## Introdução
@@ -169,16 +164,21 @@ Neste tutorial, você aprendeu a se conectar a um servidor IMAP usando o Aspose.
 Para continuar explorando os recursos do Aspose.Email, considere explorar funcionalidades adicionais, como buscar e processar e-mails de servidores.
 
 ## Seção de perguntas frequentes
-1. **Quais são os pré-requisitos para usar o Aspose.Email?**
-   - Você precisa de um conhecimento básico de C# e um ambiente de desenvolvimento .NET.
-2. **Como obtenho uma licença para o Aspose.Email?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para comprar ou solicitar uma licença temporária.
-3. **Posso usar o Aspose.Email com outros protocolos de e-mail como POP3?**
-   - Sim, o Aspose.Email suporta vários protocolos, incluindo POP3 e SMTP.
-4. **O que devo fazer se tiver problemas de conexão?**
-   - Verifique suas configurações de rede e certifique-se de que o servidor IMAP esteja acessível na porta 993.
-5. **Como posso lidar com grandes volumes de e-mail com o Aspose.Email?**
-   - Considere o processamento em lote e o gerenciamento eficiente de recursos para um desempenho ideal.
+
+**Quais são os pré-requisitos para usar o Aspose.Email?**  
+Você precisa de um conhecimento básico de C# e um ambiente de desenvolvimento .NET.
+
+**Como obtenho uma licença para o Aspose.Email?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para comprar ou solicitar uma licença temporária.
+
+**Posso usar o Aspose.Email com outros protocolos de e-mail como POP3?**  
+Sim, o Aspose.Email suporta vários protocolos, incluindo POP3 e SMTP.
+
+**O que devo fazer se tiver problemas de conexão?**  
+Verifique suas configurações de rede e certifique-se de que o servidor IMAP esteja acessível na porta 993.
+
+**Como posso lidar com grandes volumes de e-mail com o Aspose.Email?**  
+Considere o processamento em lote e o gerenciamento eficiente de recursos para um desempenho ideal.
 
 ## Recursos
 - [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ Para continuar explorando os recursos do Aspose.Email, considere explorar funcio
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para aprofundar seu conhecimento e maximizar o potencial do Aspose.Email em seus aplicativos .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

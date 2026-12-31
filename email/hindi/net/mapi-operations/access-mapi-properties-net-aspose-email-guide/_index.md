@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ .NET में MAPI गुणों तक पहुँचना: एक व्यापक गाइड
 
 ## परिचय
@@ -195,11 +190,3 @@ NuGet पैकेज मैनेजर का उपयोग करके इ
 ## संसाधन
 - **प्रलेखन**: [.NET दस्तावेज़ीकरण के लिए Aspose.Email](https://reference.aspose.com/email/net/)
 - **डाउनलोड करना**: [Aspose.Email विज्ञप्तियाँ](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

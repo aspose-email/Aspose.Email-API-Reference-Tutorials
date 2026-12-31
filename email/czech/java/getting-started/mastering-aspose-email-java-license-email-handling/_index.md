@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email v Javě: Komplexní průvodce měřenými licencemi a zpracováním e-mailů
 
 Vítejte v tomto komplexním průvodci využitím Aspose.Email pro Javu. V dnešní digitální krajině je efektivní správa e-mailů klíčová pro firmy, které chtějí vylepšit své komunikační procesy. Tento tutoriál vám ukáže, jak používat měřenou licenci a jak zvládat různé e-mailové operace pomocí Aspose.Email pro Javu.
@@ -158,11 +153,3 @@ Jste připraveni posunout své dovednosti dále? Využijte to, co jste se dnes n
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Ponořte se do světa správy e-mailů s Aspose.Email pro Javu a odemkněte nové možnosti ve svých aplikacích ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

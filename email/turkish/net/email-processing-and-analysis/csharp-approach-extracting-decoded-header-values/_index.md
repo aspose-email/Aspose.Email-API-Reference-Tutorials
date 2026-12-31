@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Yaklaşımı - Kodlanmış Başlık Değerlerini Çıkarma
-
 
 Bu eğitimde, e-posta mesajlarından kodlanmış başlık değerlerini çıkarmak için Aspose.Email for .NET'i kullanma sürecinde size rehberlik edeceğiz. Aspose.Email for .NET, geliştiricilerin e-posta başlıklarını okuma ve düzenleme dahil olmak üzere e-posta mesajlarının çeşitli yönleriyle çalışmasını sağlayan sağlam bir kütüphanedir.
 
@@ -85,11 +78,3 @@ Aspose.Email for .NET ticari bir kütüphanedir. Özelliklerini şu şekilde ke�
 ## Çözüm
 
 Bu eğitimde, e-posta iletilerinden kodlanmış başlık değerlerini çıkarmak için Aspose.Email for .NET'i nasıl kullanacağınızı öğrendiniz. Aspose.Email for .NET, geliştiricilerin başlıkları işlemek de dahil olmak üzere e-posta iletileriyle verimli bir şekilde çalışmasını sağlayan kapsamlı bir araç seti sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

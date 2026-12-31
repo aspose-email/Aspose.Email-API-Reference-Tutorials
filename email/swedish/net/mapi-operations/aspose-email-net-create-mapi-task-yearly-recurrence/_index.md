@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa årliga återkommande MAPI-uppgifter med Aspose.Email för .NET
 
 ## Introduktion
@@ -127,21 +122,18 @@ Du har nu lärt dig hur du skapar och sparar MAPI-uppgifter med årlig återkomm
 - Utforska ytterligare funktioner som Aspose.Email erbjuder för .NET inom aktivitetshantering och mer därtill.
 **Uppmaning till handling**Försök att implementera den här lösningen i ditt nästa projekt för att förenkla schemaläggningen av uppgifter!
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek som möjliggör hantering av e-postmeddelanden, kalendrar och uppgifter i .NET-applikationer.
-2. **Hur hanterar jag licensproblem med Aspose.Email?**
-   - Börja med en gratis provperiod eller skaffa en tillfällig licens för full funktionalitet under testfaserna.
-3. **Kan jag använda detta i miljöer som inte är Windows?**
-   - Ja, Aspose.Email är plattformsoberoende och fungerar på både Linux och Windows.
-4. **Vad händer om mitt återkommande mönster inte gäller som förväntat?**
-   - Dubbelkolla din `DayOfMonth` och `MonthOfYear` inställningar för att säkerställa att de matchar ditt planerade schema.
-5. **Var kan jag hitta fler resurser om MapiTasks?**
-   - Besök [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och API-referenser.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek som möjliggör hantering av e-postmeddelanden, kalendrar och uppgifter i .NET-applikationer.
 
-{{< /blocks/products/pf/main-container >}}
+**Hur hanterar jag licensproblem med Aspose.Email?**  
+Börja med en gratis provperiod eller skaffa en tillfällig licens för full funktionalitet under testfaserna.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Kan jag använda detta i miljöer som inte är Windows?**  
+Ja, Aspose.Email är plattformsoberoende och fungerar på både Linux och Windows.
 
-{{< blocks/products/products-backtop-button >}}
+**Vad händer om mitt återkommande mönster inte gäller som förväntat?**  
+Dubbelkolla din `DayOfMonth` och `MonthOfYear` inställningar för att säkerställa att de matchar ditt planerade schema.
+
+**Var kan jag hitta fler resurser om MapiTasks?**  
+Besök [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och API-referenser.

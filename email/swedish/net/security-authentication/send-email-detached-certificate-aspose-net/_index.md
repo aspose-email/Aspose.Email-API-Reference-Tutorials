@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar e-postmeddelanden med fristående certifikat med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -154,11 +149,21 @@ I den här handledningen har du lärt dig hur du implementerar funktionen "skick
 Nästa steg kan innefatta att utforska ytterligare funktioner i Aspose.Email eller integrera dessa e-postfunktioner i större applikationer. Vi uppmuntrar dig att experimentera och utöka det du har lärt dig här.
 
 ## FAQ-sektion
-1. **Vad är ett fristående certifikat?** En fristående certifikatsignatur ger äkthet utan att den digitala signaturen bäddas in i e-postinnehållet.
-2. **Hur hanterar jag undantag när jag skickar e-post?** Använd try-catch-block för att fånga och logga eventuella fel under SMTP-operationen.
-3. **Kan jag använda Aspose.Email med andra programmeringsspråk?** Ja, Aspose.Email är tillgängligt för flera plattformar, inklusive Java och C++.
-4. **Vilka är några vanliga problem när man konfigurerar SMTP-inställningar?** Felaktiga inloggningsuppgifter eller portkonfigurationer leder ofta till anslutningsfel.
-5. **Hur får jag en tillfällig licens för Aspose.Email?** Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) och begär en kostnadsfri tillfällig licens.
+
+**Vad är ett fristående certifikat?**  
+En fristående certifikatsignatur ger äkthet utan att den digitala signaturen bäddas in i e-postinnehållet.
+
+**Hur hanterar jag undantag när jag skickar e-post?**  
+Använd try-catch-block för att fånga och logga eventuella fel under SMTP-operationen.
+
+**Kan jag använda Aspose.Email med andra programmeringsspråk?**  
+Ja, Aspose.Email är tillgängligt för flera plattformar, inklusive Java och C++.
+
+**Vilka är några vanliga problem när man konfigurerar SMTP-inställningar?**  
+Felaktiga inloggningsuppgifter eller portkonfigurationer leder ofta till anslutningsfel.
+
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) och begär en kostnadsfri tillfällig licens.
 
 ## Resurser
 - **Dokumentation:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ Nästa steg kan innefatta att utforska ytterligare funktioner i Aspose.Email ell
 - **Gratis provperiod:** https://releases.aspose.com/email/net/
 - **Tillfällig licens:** https://purchase.aspose.com/temporary-license/
 - **Supportforum:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

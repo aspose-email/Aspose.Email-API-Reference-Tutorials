@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte interaktivní zprávy MAPI s anketami pomocí Aspose.Email pro .NET
 
 Vytváření profesionálních e-mailů s interaktivními funkcemi, jako jsou ankety, může výrazně zlepšit komunikaci v organizaci. V této komplexní příručce se podíváme na to, jak vytvářet a ukládat zprávy MAPI s integrovanými možnostmi anket pomocí Aspose.Email pro .NET. Tato funkce zapojuje příjemce tím, že jim umožňuje hlasovat o konkrétních tématech přímo v e-mailu.
@@ -170,11 +165,3 @@ A5: Ano, zprávy MAPI lze integrovat do různých systémů, jako je CRM nebo n�
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Doufáme, že vám tento průvodce pomohl. Pokud máte jakékoli dotazy nebo potřebujete další pomoc, neváhejte se obrátit na fóra komunity Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

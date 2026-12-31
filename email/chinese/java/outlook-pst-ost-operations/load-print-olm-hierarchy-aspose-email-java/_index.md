@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握加载和打印 OLM 层次结构
 
 ## 介绍
@@ -136,17 +131,20 @@ for (OlmFolder folder : folders) {
 
 ## 常见问题解答部分
 
-1. **我可以将此方法用于多个 OLM 文件吗？**
-   - 是的，您可以循环遍历 OLM 文件路径集合并应用相同的逻辑。
-   
-2. **如果我的 OLM 文件损坏了怎么办？**
-   - 尝试加载文件前，请确保文件完好无损。如果文件无效，Aspose.Email 可能会抛出异常。
-3. **如何有效地处理大型 OLM 文件？**
-   - 考虑逐步处理文件夹并使用节省内存的技术。
-4. **此功能有什么限制吗？**
-   - 处理非常大的数据集时，请注意系统的资源限制。
-5. **这可以在 Web 应用程序中使用吗？**
-   - 当然，只要确保服务器环境能够访问必要的依赖项即可。
+**我可以将此方法用于多个 OLM 文件吗？**  
+是的，您可以循环遍历 OLM 文件路径集合并应用相同的逻辑。
+
+**如果我的 OLM 文件损坏了怎么办？**  
+尝试加载文件前，请确保文件完好无损。如果文件无效，Aspose.Email 可能会抛出异常。
+
+**如何有效地处理大型 OLM 文件？**  
+考虑逐步处理文件夹并使用节省内存的技术。
+
+**此功能有什么限制吗？**  
+处理非常大的数据集时，请注意系统的资源限制。
+
+**这可以在 Web 应用程序中使用吗？**  
+当然，只要确保服务器环境能够访问必要的依赖项即可。
 
 ## 资源
 
@@ -158,11 +156,3 @@ for (OlmFolder folder : folders) {
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 希望本教程能帮助您使用 Aspose.Email for Java 实现加载和打印 OLM 层次结构。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

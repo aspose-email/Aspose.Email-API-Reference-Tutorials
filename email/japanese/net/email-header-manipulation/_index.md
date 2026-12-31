@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メールヘッダーの操作
-
 
 ## 導入
 
@@ -41,11 +34,3 @@ C#とAspose.Email for .NETを使ってMHTMLの順序をカスタマイズする�
 Aspose.Email for .NET を使用して C# でメールヘッダーを抽出する方法を学びましょう。効率的なメール分析のためのソースコード付きのステップバイステップガイドです。 
 ### [C# でカスタム ヘッダーを指定する](./specifying-custom-headers-in-csharp/)
 Aspose.Email for .NET を使用してC#でカスタムヘッダーを指定し、メールコミュニケーションを強化する方法を学びましょう。このステップバイステップガイドでは、エンゲージメントを向上させるパーソナライズされたメールヘッダーの作成方法について解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

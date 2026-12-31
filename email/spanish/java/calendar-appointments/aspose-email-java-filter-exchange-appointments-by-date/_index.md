@@ -65,11 +65,6 @@ url: /es/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Construir consulta Exchange Java – Filtrar citas por fecha
 
 Una gestión eficaz de citas es crucial en el entorno empresarial actual, donde una programación eficiente mejora la productividad organizacional. Al **agregar la dependencia Aspose.Email Maven** y **construir una consulta exchange java** que filtre citas de un servidor Exchange según rangos de fechas específicos, puedes optimizar operaciones y mejorar la gestión del tiempo. Este tutorial te guía a través de todo el proceso, desde la configuración del entorno hasta la ejecución de la consulta, y muestra cómo **recuperar eventos del calendario Exchange** de forma fiable.
@@ -266,12 +261,3 @@ Filtrar citas del servidor Exchange por fecha usando Aspose.Email para Java simp
 - [Guía para conectar el calendario Exchange con Aspose.Email para Java | Integración de servidor Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Mejores prácticas de paginación en Java – Implementar citas paginadas usando Aspose.Email para servidores Exchange](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Gestionar citas Exchange con Aspose.Email para Java: Guía completa](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение вложений в электронное письмо — пример на C#
-
 
 ## Введение во включение вложений в электронные письма
 
@@ -119,11 +112,3 @@ class Program
 ### Где я могу найти более подробную информацию о возможностях Aspose.Email?
 
 Более подробную информацию о функциях, классах и методах Aspose.Email см. в [Справочник API Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

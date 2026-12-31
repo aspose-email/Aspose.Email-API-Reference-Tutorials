@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u IMAP-verbindingen en -query's efficiënt implementeert met Aspose.Email voor .NET. Deze handleiding behandelt installatie-, verbindings-, query- en optimalisatietechnieken."
-"title": "Beheers IMAP-verbindingen en -query's in .NET met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Beheers IMAP-verbindingen en -query's in .NET met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/implement-aspose-email-imap-connections-queries-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-verbindingen en -query's in .NET onder de knie krijgen met Aspose.Email
 
 ## Invoering
@@ -185,11 +180,3 @@ A: Controleer alle verbindingsparameters, inclusief hostadres en inloggegevens. 
 - **Steun:** [Aspose Forum Ondersteuning](https://forum.aspose.com/c/email/10)
 
 Door deze bronnen te verkennen, kunt u uw begrip verdiepen en uw toepassingen met Aspose.Email voor .NET verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

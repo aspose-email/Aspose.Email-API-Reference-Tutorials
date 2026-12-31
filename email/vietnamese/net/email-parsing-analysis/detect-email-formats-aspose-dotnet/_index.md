@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách phát hiện các định dạng email như .msg và .eml bằng Aspose.Email cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để cải thiện quy trình xử lý email của bạn."
-"title": "Phát hiện định dạng tệp email với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Phát hiện định dạng tệp email với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/email-parsing-analysis/detect-email-formats-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phát hiện định dạng tệp email với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ A5: Có, nó hỗ trợ .NET Core và các môi trường tương thích khác, 
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Email miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Truy cập Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

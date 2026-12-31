@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odesílání e-mailů pomocí Aspose.Email pro Javu
-
-
 
 ## Začínáme s Aspose.Email pro Javu
 
@@ -46,11 +38,3 @@ Naučte se, jak efektivně odesílat hromadné e-maily pomocí Aspose.Email pro 
 Naučte se, jak vylepšit své e-mailové zprávy přidáním vlastních záhlaví pomocí Aspose.Email pro Javu. Vylepšete metadata a organizaci e-mailů.
 ### [Odesílání e-mailových oznámení pomocí Aspose.Email](./sending-email-notifications/)
 Naučte se efektivně odesílat e-mailová oznámení s Aspose.Email pro Javu. Komplexní průvodce s příklady kódu a často kladenými dotazy pro bezproblémovou komunikaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

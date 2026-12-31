@@ -71,10 +71,6 @@ url: /it/java/email-parsing-analysis/java-email-extraction-nsf-aspose-email-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Estrarre File NSF Utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -267,17 +263,8 @@ Ora disponi di una roadmap completa e pronta per la produzione per **how to extr
 - [Prova Gratuita e Licenza Temporanea](https://releases.aspose.com/email/java/)
 - [Forum di Supporto](https://forum.aspose.com/c/email/10)
 
-
-
 ## Tutorial Correlati
 
 - [Come Estrarre Messaggi Outlook PST Utilizzando Aspose.Email per Java: Guida Completa](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Come Estrarre Email da Archivi Zimbra TGZ Utilizzando Aspose.Email per Java: Guida Completa](/email/java/email-parsing-analysis/extract-emails-zimbra-tgz-aspose-email-java/)
 - [Estrarre Allegati Email Java - Utilizzando Aspose.Email per File PST – Guida Passo‑Passo](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

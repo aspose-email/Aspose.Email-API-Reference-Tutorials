@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola pemulihan email secara efisien menggunakan Aspose.Email untuk .NET, yang menampilkan penanganan pengecualian khusus dan integrasi Exchange Web Services."
-"title": "Master Aspose.Email .NET&#58; Terapkan Pemulihan EWS dengan Pengecualian Kustom"
+"title": "Master Aspose.Email .NET: Terapkan Pemulihan EWS dengan Pengecualian Kustom"
 "url": "/id/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Terapkan Pemulihan EWS dengan Pengecualian Kustom
 
 ## Perkenalan
@@ -192,17 +187,12 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menerapkan pengecuali
 Siap untuk melangkah ke tahap berikutnya? Terapkan strategi ini dalam proyek Anda dan rasakan pengelolaan email yang lebih mudah!
 
 ## Bagian FAQ
-1. **Apa itu pengecualian khusus dalam .NET?**
-   - Mekanisme penanganan kesalahan yang ditentukan pengguna dan dirancang untuk skenario tertentu.
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan NuGet Package Manager atau .NET CLI untuk menambahkan paket ke proyek Anda.
-3. **Dapatkah saya menggunakan Aspose.Email dengan versi .NET Framework yang lebih lama?**
-   - Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi perpustakaan.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Apa itu pengecualian khusus dalam .NET?**  
+Mekanisme penanganan kesalahan yang ditentukan pengguna dan dirancang untuk skenario tertentu.
 
-{{< /blocks/products/pf/main-container >}}
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan NuGet Package Manager atau .NET CLI untuk menambahkan paket ke proyek Anda.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Dapatkah saya menggunakan Aspose.Email dengan versi .NET Framework yang lebih lama?**  
+Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi perpustakaan.

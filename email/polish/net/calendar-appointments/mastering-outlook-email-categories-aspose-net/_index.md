@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać i kategoryzować wiadomości e-mail w programie Outlook przy użyciu Aspose.Email dla .NET. Postępuj zgodnie z tym przewodnikiem, aby zwiększyć organizację i produktywność wiadomości e-mail."
-"title": "Opanuj kategorie wiadomości e-mail programu Outlook za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj kategorie wiadomości e-mail programu Outlook za pomocą Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj kategorie wiadomości e-mail w programie Outlook za pomocą Aspose.Email .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -148,17 +143,20 @@ Gotowy do wdrożenia? Zacznij eksperymentować z dostarczonymi fragmentami kodu 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Biblioteka przeznaczona do zarządzania operacjami poczty e-mail w aplikacjach .NET, w tym do manipulowania wiadomościami programu Outlook.
-   
-2. **Jak zainstalować Aspose.Email dla .NET?**
-   - Użyj menedżerów pakietów NuGet lub interfejsu wiersza poleceń .NET, jak opisano w sekcji dotyczącej konfiguracji.
-3. **Czy mogę skorzystać z bezpłatnej wersji próbnej Aspose.Email?**
-   - Tak, możesz pobrać tymczasową licencję, aby zapoznać się z jej funkcjami.
-4. **Jakie są najczęstsze problemy przy ustawianiu kategorii?**
-   - Nieprawidłowe ścieżki plików i niezgodne nazwy kategorii to typowe problemy. Aby uniknąć błędów, należy zadbać o dokładność.
-5. **Jak mogę zoptymalizować wydajność korzystając z Aspose.Email?**
-   - Skoncentruj się na efektywnym wykorzystaniu pamięci, zwłaszcza podczas przetwarzania dużych ilości wiadomości.
+**Czym jest Aspose.Email dla .NET?**  
+Biblioteka przeznaczona do zarządzania operacjami poczty e-mail w aplikacjach .NET, w tym do manipulowania wiadomościami programu Outlook.
+
+**Jak zainstalować Aspose.Email dla .NET?**  
+Użyj menedżerów pakietów NuGet lub interfejsu wiersza poleceń .NET, jak opisano w sekcji dotyczącej konfiguracji.
+
+**Czy mogę skorzystać z bezpłatnej wersji próbnej Aspose.Email?**  
+Tak, możesz pobrać tymczasową licencję, aby zapoznać się z jej funkcjami.
+
+**Jakie są najczęstsze problemy przy ustawianiu kategorii?**  
+Nieprawidłowe ścieżki plików i niezgodne nazwy kategorii to typowe problemy. Aby uniknąć błędów, należy zadbać o dokładność.
+
+**Jak mogę zoptymalizować wydajność korzystając z Aspose.Email?**  
+Skoncentruj się na efektywnym wykorzystaniu pamięci, zwłaszcza podczas przetwarzania dużych ilości wiadomości.
 
 ## Zasoby
 
@@ -167,11 +165,3 @@ Gotowy do wdrożenia? Zacznij eksperymentować z dostarczonymi fragmentami kodu 
 - **Kup licencję:** [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Email za darmo](https://releases.aspose.com/email/net/)
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

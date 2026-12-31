@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet csatlakozni és névjegyeket lekérni egy Exchange szerverről az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -126,16 +121,21 @@ Az Aspose.Email és az Exchange Server használatakor vegye figyelembe a követk
 Most már megtanulta, hogyan csatlakozhat egy Exchange Serverhez az Aspose.Email for .NET használatával, és hogyan kérhet le névjegyeket. Ez a funkció javíthatja az olyan alkalmazásokat, mint a CRM-rendszerek vagy az e-mail-kezelő eszközök. További információkért tekintse meg a következőt: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) további funkciókért.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi az e-mailek kezelését, beleértve az Exchange szerverekhez való csatlakozást is.
-2. **Hogyan kezeljem a hitelesítési hibákat?**
-   - Ellenőrizze hitelesítő adatait és domainbeállításait. Győződjön meg arról, hogy megadta a szükséges engedélyeket.
-3. **Lekérhetek névjegyeket több fiókból egyszerre?**
-   - Igen, külön inicializálás `ExchangeClient` példányok minden fiókhoz.
-4. **Milyen gyakori teljesítményproblémák vannak az Aspose.Email esetében?**
-   - Nem hatékony memóriahasználat nagy adatmennyiségek feldolgozásakor. Optimalizálás kötegelt műveletekkel és aszinkron metódusok használatával.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy a hibaelhárítási útmutatókért tekintse meg a hivatalos dokumentációt.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi az e-mailek kezelését, beleértve az Exchange szerverekhez való csatlakozást is.
+
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Ellenőrizze hitelesítő adatait és domainbeállításait. Győződjön meg arról, hogy megadta a szükséges engedélyeket.
+
+**Lekérhetek névjegyeket több fiókból egyszerre?**  
+Igen, külön inicializálás `ExchangeClient` példányok minden fiókhoz.
+
+**Milyen gyakori teljesítményproblémák vannak az Aspose.Email esetében?**  
+Nem hatékony memóriahasználat nagy adatmennyiségek feldolgozásakor. Optimalizálás kötegelt műveletekkel és aszinkron metódusok használatával.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy a hibaelhárítási útmutatókért tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Most már megtanulta, hogyan csatlakozhat egy Exchange Serverhez az Aspose.Email
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

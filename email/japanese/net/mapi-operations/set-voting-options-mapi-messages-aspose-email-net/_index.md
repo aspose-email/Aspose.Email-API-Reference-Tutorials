@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MAPI メッセージに投票オプションを設定する方法
 
 ## 導入
@@ -151,16 +146,21 @@ Aspose.Email を CRM プラットフォームなどの他のシステムと統�
 **次のステップ**さまざまな構成を試して、Aspose.Email が提供する追加機能を調べます。
 
 ## FAQセクション
-1. **Aspose.Email を無料で使用できますか?**
-   - はい、無料トライアルで基本機能をテストすることができます。
-2. **投票オプションはどのようにコミュニケーションの効率を高めるのでしょうか?**
-   - 個別の会議やフォームを必要とせずに、迅速なフィードバック収集が可能になります。
-3. **Aspose.Email のライセンス費用はいくらですか?**
-   - ライセンスの詳細と価格はさまざまです。現在のオファーについては、Aspose の公式 Web サイトを確認してください。
-4. **Aspose.Email はすべての電子メール クライアントと互換性がありますか?**
-   - 幅広い MAPI 互換クライアントをサポートしていますが、機能は若干異なる場合があります。
-5. **メッセージ配信に関する問題をトラブルシューティングするにはどうすればよいですか?**
-   - ネットワーク設定を確認し、シームレスなメッセージ処理のためにコード内の構成が正しいことを確認します。
+
+**Aspose.Email を無料で使用できますか?**  
+はい、無料トライアルで基本機能をテストすることができます。
+
+**投票オプションはどのようにコミュニケーションの効率を高めるのでしょうか?**  
+個別の会議やフォームを必要とせずに、迅速なフィードバック収集が可能になります。
+
+**Aspose.Email のライセンス費用はいくらですか?**  
+ライセンスの詳細と価格はさまざまです。現在のオファーについては、Aspose の公式 Web サイトを確認してください。
+
+**Aspose.Email はすべての電子メール クライアントと互換性がありますか?**  
+幅広い MAPI 互換クライアントをサポートしていますが、機能は若干異なる場合があります。
+
+**メッセージ配信に関する問題をトラブルシューティングするにはどうすればよいですか?**  
+ネットワーク設定を確認し、シームレスなメッセージ処理のためにコード内の構成が正しいことを確認します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Aspose.Email を CRM プラットフォームなどの他のシステムと統�
 - **無料トライアル**： [始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [こちらからお申し込みください](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [コミュニティフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google OAuth és Gmail-névjegyek integrálása Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -153,20 +148,20 @@ További kutatáshoz érdemes lehet mélyebben belemerülni az Aspose.Email doku
 
 ## GYIK szekció
 
-**1. kérdés: Mi az OAuth 2.0?**
-A1: Az OAuth 2.0 egy engedélyezési keretrendszer, amely lehetővé teszi harmadik féltől származó szolgáltatások számára, hogy a hitelesítő adatok felfedése nélkül hozzáférjenek a felhasználói adatokhoz.
+**Mi az OAuth 2.0?**  
+Az OAuth 2.0 egy engedélyezési keretrendszer, amely lehetővé teszi harmadik féltől származó szolgáltatások számára, hogy a hitelesítő adatok felfedése nélkül hozzáférjenek a felhasználói adatokhoz.
 
-**2. kérdés: Hogyan kezelhetem a tokenek lejáratát?**
-A2: A frissítési token használatával új hozzáférési tokent kaphat, amikor az lejár, így biztosítva az alkalmazás folyamatos működését.
+**Hogyan kezelhetem a tokenek lejáratát?**  
+A frissítési token használatával új hozzáférési tokent kaphat, amikor az lejár, így biztosítva az alkalmazás folyamatos működését.
 
-**3. kérdés: Frissíthetek egyszerre több névjegyet?**
-A3: Az Aspose.Email lehetővé teszi a kötegelt műveleteket; végighaladhat a kapcsolati tömbökön, és szükség szerint frissítéseket alkalmazhat.
+**Frissíthetek egyszerre több névjegyet?**  
+Az Aspose.Email lehetővé teszi a kötegelt műveleteket; végighaladhat a kapcsolati tömbökön, és szükség szerint frissítéseket alkalmazhat.
 
-**4. kérdés: Milyen gyakori problémák vannak a Google OAuth használatával a .NET-ben?**
+**Milyen gyakori problémák vannak a Google OAuth használatával a .NET-ben?**  
 4. válasz: Gyakori problémák közé tartoznak a helytelen kliens hitelesítő adatok és a nem megfelelő API-engedélyek.
 
-**5. kérdés: Hol találok további példákat az Aspose.Email .NET-hez való használatára?**
-A5: Fedezd fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Email .NET-hez való használatára?**  
+Fedezd fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)
@@ -177,11 +172,3 @@ A5: Fedezd fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/email/10)
 
 Ezt az útmutatót követve hatékonyan integrálhatod az OAuth token lekérését és a Gmail-névjegyek frissítéseit a .NET alkalmazásaidba az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

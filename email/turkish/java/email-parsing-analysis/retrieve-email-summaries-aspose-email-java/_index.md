@@ -52,11 +52,6 @@ url: /tr/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Java Eğitimi: E-posta Özetlerini Al
 
 ## Giriş
@@ -208,12 +203,3 @@ A: Performans metriklerini izleyin, bağlantı havuzlamayı etkinleştirin ve k�
 - [Aspose.Email Java ile E-posta Alımını Ustalaştırma: Sıra Numaraları ve Benzersiz URI'lar Kullanarak](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [Java'da Aspose.Email Kütüphanesiyle POP3 İstemcisi Nasıl Kurulur](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Aspose.Email for Java ile E-posta Mesaj İşlemleri Eğitimleri](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

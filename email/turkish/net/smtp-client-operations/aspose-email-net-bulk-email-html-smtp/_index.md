@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Toplu E-posta Oluşturmada Ustalaşma: HTML ve SMTP Entegrasyonu
 
 ## giriiş
@@ -163,16 +158,20 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET'i dinamik HTML içeriğiyle top
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - Geliştiricilerin e-postaları programlı bir şekilde oluşturmalarına, düzenlemelerine ve göndermelerine olanak tanıyan güçlü bir kütüphane.
-2. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, geçici bir lisansla başlayın [Aspose'un sitesi](https://purchase.aspose.com/temporary-license/).
-3. **Bir e-postanın HTML gövdesini nasıl özelleştirebilirim?**
-   - HTML içeriğinizde yer tutucular kullanın ve bunları Aspose.Email'in şablon motorunu kullanarak dinamik olarak birleştirin.
-4. **Yaygın SMTP hataları nelerdir ve bunları nasıl giderebilirim?**
-   - Sorunlar genellikle yanlış kimlik bilgilerini veya sunucu yapılandırmalarını içerir. Tüm ayarların doğru olduğundan emin olun ve danışın [SMTP sorun giderme kılavuzları](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **E-postaları asenkron olarak göndermek mümkün müdür?**
-   - Evet, toplu e-posta işlemleri sırasında daha iyi performans için eşzamansız desenleri uygulayın.
+**Aspose.Email for .NET nedir?**  
+Geliştiricilerin e-postaları programlı bir şekilde oluşturmalarına, düzenlemelerine ve göndermelerine olanak tanıyan güçlü bir kütüphane.
+
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, geçici bir lisansla başlayın [Aspose'un sitesi](https://purchase.aspose.com/temporary-license/).
+
+**Bir e-postanın HTML gövdesini nasıl özelleştirebilirim?**  
+HTML içeriğinizde yer tutucular kullanın ve bunları Aspose.Email'in şablon motorunu kullanarak dinamik olarak birleştirin.
+
+**Yaygın SMTP hataları nelerdir ve bunları nasıl giderebilirim?**  
+Sorunlar genellikle yanlış kimlik bilgilerini veya sunucu yapılandırmalarını içerir. Tüm ayarların doğru olduğundan emin olun ve danışın [SMTP sorun giderme kılavuzları](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**E-postaları asenkron olarak göndermek mümkün müdür?**  
+Evet, toplu e-posta işlemleri sırasında daha iyi performans için eşzamansız desenleri uygulayın.
 
 ## Kaynaklar
 
@@ -182,11 +181,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET'i dinamik HTML içeriğiyle top
 - **Ücretsiz Deneme**: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose E-posta Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

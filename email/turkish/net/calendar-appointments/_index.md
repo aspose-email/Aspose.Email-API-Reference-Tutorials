@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile E-posta Takvimi ve Randevu Eğitimleri
 
 Kapsamlı Aspose.Email Java eğitimlerimizle uygulamalarınızdaki takvim işlevselliğini nasıl yöneteceğinizi keşfedin. Bu adım adım kılavuzlar, takvim öğelerini nasıl oluşturacağınızı ve yöneteceğinizi, toplantı isteklerini nasıl oluşturacağınızı, randevu yanıtlarını nasıl işleyeceğinizi ve ICS takvim dosyalarıyla nasıl çalışacağınızı öğretir. Her eğitim, yaygın takvim işlemleri için pratik Java kod örnekleri sunarak, profesyonel sonuçlarla planlama ve randevu yönetimini idare edebilen daha verimli uygulamalar oluşturmanıza yardımcı olur.
@@ -144,11 +139,3 @@ Aspose.Email for .NET kullanarak sağlam bir haftalık görev zamanlayıcısı o
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

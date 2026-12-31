@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come salvare le email come MHTML con opzioni di rendering avanzate utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -144,20 +139,20 @@ Hai imparato a caricare e salvare i messaggi email come file MHT utilizzando Asp
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria completa per gestire e-mail, elementi del calendario e file di dati di Outlook nelle applicazioni .NET.
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria completa per gestire e-mail, elementi del calendario e file di dati di Outlook nelle applicazioni .NET.
 
-2. **Come posso salvare un'e-mail come PDF utilizzando Aspose.Email?**
-   - Utilizzare il `SaveOptions.SaveFormat.Pdf` opzione con il `MailMessage.Save()` metodo.
+**Come posso salvare un'e-mail come PDF utilizzando Aspose.Email?**  
+Utilizzare il `SaveOptions.SaveFormat.Pdf` opzione con il `MailMessage.Save()` metodo.
 
-3. **Posso personalizzare le parti dell'email da salvare?**
-   - Sì, tramite configurazione dettagliata in `MhtSaveOptions`.
+**Posso personalizzare le parti dell'email da salvare?**  
+Sì, tramite configurazione dettagliata in `MhtSaveOptions`.
 
-4. **Quali tipi di email possono essere caricati con Aspose.Email?**
-   - Supporta vari formati tra cui `.msg`, `.eml`e altro ancora.
+**Quali tipi di email possono essere caricati con Aspose.Email?**  
+Supporta vari formati tra cui `.msg`, `.eml`e altro ancora.
 
-5. **C'è un limite alla dimensione delle email che posso salvare?**
-   - Le prestazioni possono variare in base alle risorse del sistema, ma in genere sono supportate e-mail di dimensioni maggiori.
+**C'è un limite alla dimensione delle email che posso salvare?**  
+Le prestazioni possono variare in base alle risorse del sistema, ma in genere sono supportate e-mail di dimensioni maggiori.
 
 ## Risorse
 
@@ -167,11 +162,3 @@ Hai imparato a caricare e salvare i messaggi email come file MHT utilizzando Asp
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

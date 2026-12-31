@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar un proxy HTTP con Aspose.Email para aplicaciones .NET para garantizar una comunicación por correo electrónico fluida en redes restrictivas."
-"title": "Cómo configurar un proxy HTTP para SMTP en .NET usando Aspose.Email&#58; guía paso a paso"
+"title": "Cómo configurar un proxy HTTP para SMTP en .NET usando Aspose.Email: guía paso a paso"
 "url": "/es/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar un proxy HTTP para SMTP en .NET usando Aspose.Email
 ## Introducción
 El envío de correos electrónicos mediante programación es esencial para empresas y desarrolladores, especialmente cuando las restricciones de red requieren el uso de proxies. Esta guía le guiará en la configuración de un proxy HTTP con la biblioteca Aspose.Email en sus aplicaciones .NET, garantizando una comunicación fluida por correo electrónico incluso en redes restrictivas.
@@ -131,16 +126,22 @@ mailMessage.Dispose();
 Siguiendo esta guía, ha configurado correctamente un proxy HTTP para la comunicación SMTP mediante Aspose.Email en .NET. Esta configuración permite que sus aplicaciones envíen correos electrónicos de forma fiable incluso en redes con restricciones.
 Para mejorar aún más sus habilidades, considere explorar características adicionales de la biblioteca Aspose.Email e integrarlas en flujos de trabajo de correo electrónico más complejos.
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo la autenticación del proxy?**
-   - Si su proxy requiere autenticación, especifique las credenciales del usuario al crear el proxy. `HttpProxy` instancia.
-2. **¿Qué debo hacer si no se envían los correos electrónicos?**
-   - Verifique los detalles del servidor SMTP, verifique la conectividad de la red y asegúrese de que la configuración del proxy sea correcta.
-3. **¿Puede Aspose.Email gestionar archivos adjuntos en correos electrónicos?**
-   - Sí, puedes agregar archivos adjuntos a tu `MailMessage` instancias antes de enviarlas.
-4. **¿Hay alguna manera de enviar correos electrónicos masivos de manera eficiente?**
-   - Considere técnicas de procesamiento por lotes y monitoree el uso de la red para lograr un rendimiento óptimo.
-5. **¿Cuáles son las opciones de licencia disponibles con Aspose.Email?**
-   - Puede comenzar con una prueba gratuita, obtener una licencia temporal o comprar una licencia completa según sus necesidades.
+
+**¿Cómo manejo la autenticación del proxy?**  
+Si su proxy requiere autenticación, especifique las credenciales del usuario al crear el proxy. `HttpProxy` instancia.
+
+**¿Qué debo hacer si no se envían los correos electrónicos?**  
+Verifique los detalles del servidor SMTP, verifique la conectividad de la red y asegúrese de que la configuración del proxy sea correcta.
+
+**¿Puede Aspose.Email gestionar archivos adjuntos en correos electrónicos?**  
+Sí, puedes agregar archivos adjuntos a tu `MailMessage` instancias antes de enviarlas.
+
+**¿Hay alguna manera de enviar correos electrónicos masivos de manera eficiente?**  
+Considere técnicas de procesamiento por lotes y monitoree el uso de la red para lograr un rendimiento óptimo.
+
+**¿Cuáles son las opciones de licencia disponibles con Aspose.Email?**  
+Puede comenzar con una prueba gratuita, obtener una licencia temporal o comprar una licencia completa según sus necesidades.
+
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
 - [Descargar la última versión](https://releases.aspose.com/email/net/)
@@ -148,11 +149,3 @@ Para mejorar aún más sus habilidades, considere explorar características adic
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Apoyo comunitario](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

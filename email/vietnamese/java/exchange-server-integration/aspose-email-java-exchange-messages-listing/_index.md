@@ -68,10 +68,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách kết nối Exchange và liệt kê các thư mục công cộng trong Java
 
 ## Giới thiệu
@@ -289,11 +285,3 @@ Bạn hiện đã có một công thức hoàn chỉnh, sẵn sàng cho môi tr�
 - [Cách kết nối tới máy chủ Exchange bằng Aspose.Email trong Java: Hướng dẫn từng bước](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Cách kết nối và liệt kê các thư mục máy chủ Exchange bằng Aspose.Email cho Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Quản lý các thư mục máy chủ Exchange bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

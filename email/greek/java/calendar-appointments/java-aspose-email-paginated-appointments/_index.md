@@ -89,11 +89,6 @@ url: /el/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να σελιδοποιήσετε ραντεβού σε Java με Aspose.Email
 
 ## Εισαγωγή
@@ -268,9 +263,9 @@ while (page != null && page.getItems() != null) {
 **Ε: Το Aspose.Email διαχειρίζεται αυτόματα τις μετατροπές ζώνης ώρας;**  
 Α: Ναι, τα αντικείμενα `Appointment` εκθέτουν τις ώρες έναρξης και λήξης με πλήρη πληροφορία ζώνης ώρας, και το SDK μπορεί να τις μετατρέψει στη τοπική ζώνη ώρας όπως απαιτείται.
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-08-16  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Συγγραφέας:** Aspose
 
 ```xml
 <dependency>
@@ -354,11 +349,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Σελιδοποίηση υποφακέλων Exchange χρησιμοποιώντας Aspose.Email Java: Ένας αποδοτικός οδηγός](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Διαχείριση ραντεβού Exchange με Aspose.Email for Java: Ένας ολοκληρωμένος οδηγός](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Δημιουργία ημερολογίου Exchange Java με Aspose.Email – Ένας πλήρης οδηγός](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

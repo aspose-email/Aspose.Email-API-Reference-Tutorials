@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีโหลดไฟล์ Outlook PST ลงในแอปพลิเคชัน .NET อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ให้คำแนะนำทีละขั้นตอนและเคล็ดลับประสิทธิภาพการทำงาน"
-"title": "วิธีโหลดไฟล์ PST ใน .NET โดยใช้ Aspose.Email&#58; คู่มือสำหรับนักพัฒนา"
+"title": "วิธีโหลดไฟล์ PST ใน .NET โดยใช้ Aspose.Email: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/outlook-pst-ost-operations/load-pst-file-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลดไฟล์ PST ใน .NET โดยใช้ Aspose.Email: คู่มือสำหรับนักพัฒนาอย่างครอบคลุม
 
 ## การแนะนำ
@@ -125,31 +120,23 @@ PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "PersonalSt
 
 ## ส่วนคำถามที่พบบ่อย
 
-1. **Aspose.Email สำหรับ .NET คืออะไร และทำไมฉันจึงควรใช้มัน?**
-   - ช่วยลดความซับซ้อนของงานประมวลผลอีเมล เช่น การโหลดไฟล์ PST ช่วยให้นักพัฒนาสามารถรวมฟังก์ชันอีเมลขั้นสูงเข้ากับแอปพลิเคชันของตนได้
+**Aspose.Email สำหรับ .NET คืออะไร และทำไมฉันจึงควรใช้มัน?**  
+ช่วยลดความซับซ้อนของงานประมวลผลอีเมล เช่น การโหลดไฟล์ PST ช่วยให้นักพัฒนาสามารถรวมฟังก์ชันอีเมลขั้นสูงเข้ากับแอปพลิเคชันของตนได้
 
-2. **ฉันจะติดตั้ง Aspose.Email ในโครงการของฉันได้อย่างไร?**
-   - เพิ่มแพ็กเกจ Aspose.Email โดยใช้ตัวจัดการแพ็กเกจ NuGet หรือโดยการรัน `dotnet add package Aspose.Email` ผ่านทาง .NET CLI
+**ฉันจะติดตั้ง Aspose.Email ในโครงการของฉันได้อย่างไร?**  
+เพิ่มแพ็กเกจ Aspose.Email โดยใช้ตัวจัดการแพ็กเกจ NuGet หรือโดยการรัน `dotnet add package Aspose.Email` ผ่านทาง .NET CLI
 
-3. **ฉันสามารถโหลดไฟล์ PST ที่เข้ารหัสด้วย Aspose.Email ได้หรือไม่**
-   - ใช่ Aspose.Email รองรับการโหลดไฟล์ PST ที่เข้ารหัสหากคุณระบุข้อมูลประจำตัวที่จำเป็น
+**ฉันสามารถโหลดไฟล์ PST ที่เข้ารหัสด้วย Aspose.Email ได้หรือไม่**  
+ใช่ Aspose.Email รองรับการโหลดไฟล์ PST ที่เข้ารหัสหากคุณระบุข้อมูลประจำตัวที่จำเป็น
 
-4. **ปัญหาทั่วไปเมื่อโหลดไฟล์ PST มีอะไรบ้าง**
-   - ปัญหาทั่วไป ได้แก่ เส้นทางไฟล์ไม่ถูกต้องหรือขาดการอ้างอิง ตรวจสอบให้แน่ใจว่าการตั้งค่าของคุณตรงตามข้อกำหนดเบื้องต้นของคู่มือนี้
+**ปัญหาทั่วไปเมื่อโหลดไฟล์ PST มีอะไรบ้าง**  
+ปัญหาทั่วไป ได้แก่ เส้นทางไฟล์ไม่ถูกต้องหรือขาดการอ้างอิง ตรวจสอบให้แน่ใจว่าการตั้งค่าของคุณตรงตามข้อกำหนดเบื้องต้นของคู่มือนี้
 
-5. **ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับฟีเจอร์ของ Aspose.Email ได้จากที่ใด**
-   - เยี่ยม [เอกสารประกอบอย่างเป็นทางการของ Aspose](https://reference.aspose.com/email/net/) สำหรับคำแนะนำโดยละเอียดและเอกสารอ้างอิง API
+**ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับฟีเจอร์ของ Aspose.Email ได้จากที่ใด**  
+เยี่ยม [เอกสารประกอบอย่างเป็นทางการของ Aspose](https://reference.aspose.com/email/net/) สำหรับคำแนะนำโดยละเอียดและเอกสารอ้างอิง API
 
 ## ทรัพยากร
 - **เอกสารประกอบ**:สำรวจคำแนะนำที่ครอบคลุมได้ที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/email/net/).
 - **ดาวน์โหลด**:รับ Aspose.Email เวอร์ชันล่าสุดจาก [การเปิดตัว Aspose](https://releases-aspose.com/email/net/).
 - **การจัดซื้อและการออกใบอนุญาต**:รับใบอนุญาตหรือทดลองใช้งานผ่าน [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: หากมีข้อสงสัย โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเชื่อมต่อและแสดงรายการข้อความจาก Exchange Server โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวจาก [การขอใบอนุญาต](https://purchase.aspose.com/temporary-license/)
 
 คู่มือนี้จะช่วยบูรณาการ Aspose.Email เข้ากับแอปพลิเคชัน Java ของคุณ โดยใช้ประโยชน์จากคุณสมบัติอันทรงพลังในการจัดการและประมวลผลอีเมลบนเซิร์ฟเวอร์ Exchange ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

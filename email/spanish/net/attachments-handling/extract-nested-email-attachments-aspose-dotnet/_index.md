@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a extraer archivos adjuntos de correo electrónico anidados de forma eficiente con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo extraer archivos adjuntos de correo electrónico anidados con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo extraer archivos adjuntos de correo electrónico anidados con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/extract-nested-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos adjuntos de correo electrónico anidados con Aspose.Email para .NET
 
 ## Introducción
@@ -174,25 +169,17 @@ En este tutorial, aprendió a extraer archivos adjuntos anidados de archivos MSG
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una potente biblioteca para procesar correos electrónicos, compatible con varios formatos como MSG, EML, etc.
-   
-2. **¿Cómo puedo gestionar varios archivos adjuntos anidados?**
-   - Iterar a través de la `Attachments` recopilación y aplicar una lógica de extracción similar a cada archivo adjunto.
+**¿Qué es Aspose.Email para .NET?**  
+Es una potente biblioteca para procesar correos electrónicos, compatible con varios formatos como MSG, EML, etc.
 
-3. **¿Puede esta solución funcionar con otros clientes de correo electrónico además de Outlook?**
-   - Sí, Aspose.Email admite una amplia gama de formatos, lo que lo hace versátil para diferentes entornos.
+**¿Cómo puedo gestionar varios archivos adjuntos anidados?**  
+Iterar a través de la `Attachments` recopilación y aplicar una lógica de extracción similar a cada archivo adjunto.
 
-4. **¿Cuáles son algunos problemas comunes al extraer archivos adjuntos?**
-   - Los errores más comunes incluyen rutas de archivos incorrectas y formatos de archivos adjuntos no compatibles; asegúrese de la compatibilidad antes de procesar.
+**¿Puede esta solución funcionar con otros clientes de correo electrónico además de Outlook?**  
+Sí, Aspose.Email admite una amplia gama de formatos, lo que lo hace versátil para diferentes entornos.
 
-5. **¿Existe un límite en el tamaño de los correos electrónicos que puedo procesar con este método?**
-   - Si bien Aspose.Email es sólido, los correos electrónicos muy grandes pueden requerir estrategias de administración de memoria adicionales.
+**¿Cuáles son algunos problemas comunes al extraer archivos adjuntos?**  
+Los errores más comunes incluyen rutas de archivos incorrectas y formatos de archivos adjuntos no compatibles; asegúrese de la compatibilidad antes de procesar.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**¿Existe un límite en el tamaño de los correos electrónicos que puedo procesar con este método?**  
+Si bien Aspose.Email es sólido, los correos electrónicos muy grandes pueden requerir estrategias de administración de memoria adicionales.

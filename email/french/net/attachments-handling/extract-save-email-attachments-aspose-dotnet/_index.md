@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire et enregistrer les pièces jointes d'un e-mail avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -200,11 +195,3 @@ A5 : Visite [Page de licence d'Aspose](https://purchase.aspose.com/buy) pour des
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous pourrez exploiter la puissance d'Aspose.Email pour .NET pour gérer efficacement les pièces jointes de vos e-mails. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

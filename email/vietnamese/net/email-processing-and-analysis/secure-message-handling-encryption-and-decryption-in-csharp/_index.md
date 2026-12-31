@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tin nhắn an toàn - Mã hóa và giải mã trong C#
-
 
 Trong thời đại kỹ thuật số ngày nay, việc đảm bảo an toàn cho thông tin nhạy cảm trong quá trình giao tiếp là vô cùng quan trọng. Các mối đe dọa mạng liên tục phát triển, khiến việc triển khai các cơ chế mã hóa và giải mã mạnh mẽ để bảo vệ dữ liệu của chúng ta trở nên vô cùng quan trọng. Bài viết này sẽ hướng dẫn bạn quy trình xử lý tin nhắn an toàn bằng mã hóa và giải mã trong C# với sự trợ giúp của Aspose.Email cho .NET.
 
@@ -106,11 +99,3 @@ Bạn nên cập nhật các tiêu chuẩn mã hóa mới nhất và các biện
 ### Tôi có thể tìm thêm thông tin về việc sử dụng Aspose.Email cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện về việc sử dụng Aspose.Email cho .NET tại [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

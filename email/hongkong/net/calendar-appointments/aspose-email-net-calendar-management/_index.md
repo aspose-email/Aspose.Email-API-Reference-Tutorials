@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握行事曆管理：使用 EWS 連線、委託和共用行事曆
 
 ## 介紹
@@ -197,11 +192,3 @@ client.Send(mail);
 - **支援論壇**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email .NET 簡化日曆管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

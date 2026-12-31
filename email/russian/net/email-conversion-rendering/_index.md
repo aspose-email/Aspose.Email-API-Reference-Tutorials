@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по преобразованию и рендерингу электронной почты для Aspose.Email Java
 
 Освойте операции преобразования электронной почты с помощью наших подробных учебных пособий Aspose.Email для разработчиков Java. Эти практические руководства показывают, как преобразовывать форматы электронной почты (EML, MSG, MHTML, HTML), отображать сообщения с правильным форматированием, настраивать параметры преобразования и сохранять визуальную точность программным способом. Каждое учебное пособие содержит рабочие примеры кода Java для распространенных сценариев преобразования, помогая вам создавать приложения, преобразующие содержимое электронной почты, сохраняя форматирование, вложения и другие важные элементы сообщения.
@@ -60,11 +55,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

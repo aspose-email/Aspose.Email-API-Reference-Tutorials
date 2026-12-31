@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và quản lý email trên máy chủ Exchange bằng Aspose.Email .NET
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, việc quản lý email hiệu quả thông qua máy chủ Exchange là rất quan trọng để giao tiếp và năng suất được hợp lý hóa. Hướng dẫn này sẽ hướng dẫn bạn từng bước về cách kết nối với máy chủ Exchange bằng thư viện Aspose.Email .NET. Chúng tôi sẽ tập trung cụ thể vào việc di chuyển email trong hộp thư đến của bạn dựa trên các tiêu chí cụ thể.
@@ -194,11 +189,3 @@ Bạn đã học cách kết nối, liệt kê và di chuyển email trên máy 
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy áp dụng những khái niệm này và điều chỉnh chúng cho phù hợp với môi trường riêng của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

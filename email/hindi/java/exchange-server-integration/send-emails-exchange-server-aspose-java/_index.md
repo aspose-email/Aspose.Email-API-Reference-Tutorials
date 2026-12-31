@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके Microsoft के Exchange सर्वर के माध्यम से ईमेल भेजने का तरीका जानें। यह मार्गदर्शिका सेटअप, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर के माध्यम से ईमेल भेजें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर के माध्यम से ईमेल भेजें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # एक्सचेंज सर्वर के माध्यम से जावा के लिए Aspose.Email का उपयोग करके ईमेल कैसे भेजें
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Email for Java बहुमुखी है, कई अनुप्रय
 
 ## निष्कर्ष
 इस गाइड का पालन करके, आपने सीखा है कि किसी फ़ाइल को कैसे आरंभ किया जाए `ExchangeClient`, एक बनाने के `MailMessage`, और Aspose.Email for Java का उपयोग करके Microsoft के Exchange सर्वर के माध्यम से ईमेल भेजें। यह ज्ञान आपके Java अनुप्रयोगों के भीतर विश्वसनीय ईमेल स्वचालन को सक्षम बनाता है, जिससे विभिन्न उपयोग मामलों में संचार दक्षता में वृद्धि होती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como buscar e enumerar mensagens de um servidor Exchange usando Aspose.Email para Java
 
 ## Introdução
@@ -160,20 +155,20 @@ Os próximos passos incluem explorar outras funcionalidades do Aspose.Email ou i
 
 ## Seção de perguntas frequentes
 
-**T1: Como configuro várias conexões de caixa de correio?**
-- Use instâncias separadas de `IEWSClient` para cada caixa de correio, fornecendo credenciais exclusivas.
+**Como configuro várias conexões de caixa de correio?**  
+Use instâncias separadas de `IEWSClient` para cada caixa de correio, fornecendo credenciais exclusivas.
 
-**P2: O Aspose.Email pode lidar com anexos de forma diferente com base no tipo de arquivo?**
-- Sim, itere através do `msg.getAttachments()` coleta e aplica lógica com base em extensões de arquivo ou tipos MIME.
+**O Aspose.Email pode lidar com anexos de forma diferente com base no tipo de arquivo?**  
+Sim, itere através do `msg.getAttachments()` coleta e aplica lógica com base em extensões de arquivo ou tipos MIME.
 
-**T3: Como soluciono problemas de conexão com o EWS?**
-- Certifique-se de que a URL do seu servidor esteja correta. Verifique as credenciais e as configurações de rede.
+**Como soluciono problemas de conexão com o EWS?**  
+Certifique-se de que a URL do seu servidor esteja correta. Verifique as credenciais e as configurações de rede.
 
-**T4: Quais são algumas práticas recomendadas para lidar com grandes conjuntos de dados com paginação?**
-- Ajuste o `itemsPerPage` parâmetro para equilibrar entre desempenho e uso de memória.
+**Quais são algumas práticas recomendadas para lidar com grandes conjuntos de dados com paginação?**  
+Ajuste o `itemsPerPage` parâmetro para equilibrar entre desempenho e uso de memória.
 
-**P5: Há suporte para outros servidores de e-mail além do Exchange?**
-- O Aspose.Email também suporta os protocolos IMAP, POP3 e SMTP; consulte a documentação para mais detalhes.
+**Há suporte para outros servidores de e-mail além do Exchange?**  
+O Aspose.Email também suporta os protocolos IMAP, POP3 e SMTP; consulte a documentação para mais detalhes.
 
 ## Recursos
 
@@ -183,11 +178,3 @@ Os próximos passos incluem explorar outras funcionalidades do Aspose.Email ou i
 - **Teste gratuito:** [Comece com um teste gratuito](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Faça perguntas e compartilhe conhecimento](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

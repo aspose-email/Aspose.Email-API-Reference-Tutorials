@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola email dengan Aspose.Email dan Exchange Web Services (EWS) di .NET. Panduan ini mencakup cara menghubungkan ke Exchange, membuat, menambahkan, dan menyalin pesan email."
-"title": "Mengelola Email di .NET Menggunakan Aspose.Email EWS&#58; Panduan Lengkap untuk Integrasi Exchange Server"
+"title": "Mengelola Email di .NET Menggunakan Aspose.Email EWS: Panduan Lengkap untuk Integrasi Exchange Server"
 "url": "/id/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengelola Email di .NET Menggunakan Aspose.Email EWS: Panduan Lengkap untuk Integrasi Exchange Server
 
 ## Perkenalan
@@ -165,20 +160,20 @@ Tutorial ini memandu Anda untuk terhubung ke Exchange Server, membuat dan menamb
 
 ## Bagian FAQ
 
-1. **Apa itu Exchange Web Services (EWS)?**
-   - EWS menyediakan akses terprogram ke fungsionalitas Exchange Server, yang memungkinkan interaksi dengan email, kalender, kontak, dll.
+**Apa itu Exchange Web Services (EWS)?**  
+EWS menyediakan akses terprogram ke fungsionalitas Exchange Server, yang memungkinkan interaksi dengan email, kalender, kontak, dll.
 
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Kunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
 
-3. **Dapatkah saya menggunakan Aspose.Email dalam lingkungan multi-threaded?**
-   - Ya, tetapi kelola instansi dengan tepat untuk menghindari konflik antar-utas.
+**Dapatkah saya menggunakan Aspose.Email dalam lingkungan multi-threaded?**  
+Ya, tetapi kelola instansi dengan tepat untuk menghindari konflik antar-utas.
 
-4. **Apa masalah umum saat menghubungkan ke Exchange Server?**
-   - Masalah konektivitas jaringan, kredensial yang salah, atau waktu henti server dapat menyebabkan kegagalan koneksi.
+**Apa masalah umum saat menghubungkan ke Exchange Server?**  
+Masalah konektivitas jaringan, kredensial yang salah, atau waktu henti server dapat menyebabkan kegagalan koneksi.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja pemrosesan email dengan Aspose.Email?**
-   - Gunakan operasi asinkron dan teknik manajemen sumber daya yang tepat untuk meningkatkan efisiensi.
+**Bagaimana saya dapat mengoptimalkan kinerja pemrosesan email dengan Aspose.Email?**  
+Gunakan operasi asinkron dan teknik manajemen sumber daya yang tepat untuk meningkatkan efisiensi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -187,11 +182,3 @@ Tutorial ini memandu Anda untuk terhubung ke Exchange Server, membuat dan menamb
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

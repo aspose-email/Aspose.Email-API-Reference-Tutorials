@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se efektivně načítat a extrahovat e-maily, včetně položek kalendáře, ze souborů PST aplikace Outlook pomocí Aspose.Email pro .NET."
-"title": "Zvládnutí Aspose.Email .NET&#58; Načítání a extrahování e-mailů ze souborů PST"
+"title": "Zvládnutí Aspose.Email .NET: Načítání a extrahování e-mailů ze souborů PST"
 "url": "/cs/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET: Načítání a extrahování e-mailů ze souborů PST
 
 ## Zavedení
@@ -152,11 +147,3 @@ A: Aspose.Email podporuje různé formáty včetně MSG, EML a dalších.
 - **Podpora:** [Podpora fóra Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu k zvládnutí správy e-mailů s Aspose.Email pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

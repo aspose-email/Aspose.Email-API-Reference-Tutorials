@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać rozszerzone atrybuty w elementach kalendarza za pomocą Aspose.Email dla .NET | Przewodnik integracji EWS
 
 ## Wstęp
@@ -154,11 +149,3 @@ Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-lic
 - **Forum wsparcia:** https://forum.aspose.com/c/email/10
 
 Przeglądaj te zasoby, aby pogłębić zrozumienie Aspose.Email i jego możliwości. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konfigurovat a ukládat e-mailové zprávy s vlastními záhlavími pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -161,11 +156,3 @@ Prozkoumejte další funkce Aspose.Email ponořením se do jeho [dokumentace](ht
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

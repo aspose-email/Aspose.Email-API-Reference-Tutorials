@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc soạn thảo và tạo email với Aspose.Email cho .NET
-
 
 Hướng dẫn Aspose.Email cho .NET về "Soạn và Tạo Email" cung cấp cho các nhà phát triển những hiểu biết toàn diện về việc soạn thảo và tạo tin nhắn email theo chương trình. Các hướng dẫn này đóng vai trò là nguồn tài nguyên vô giá để thành thạo nghệ thuật tạo email tùy chỉnh với nội dung động, nâng cao quy trình giao tiếp. Bằng cách khai thác sức mạnh của Aspose.Email cho .NET, các nhà phát triển có thể tích hợp liền mạch các khả năng soạn và tạo email vào ứng dụng của họ, hợp lý hóa quy trình tạo nội dung email được cá nhân hóa và hấp dẫn. Với hướng dẫn từng bước rõ ràng và các ví dụ mã minh họa, các hướng dẫn này trao quyền cho các nhà phát triển tận dụng các tính năng soạn email nâng cao một cách hiệu quả.
 
@@ -47,11 +40,3 @@ Tìm hiểu cách nâng cao nội dung email bằng HTML trong Aspose.Email cho 
 Tìm hiểu cách chỉ định địa chỉ người nhận trong C# bằng Aspose.Email cho .NET. Tạo, cấu hình và gửi email hiệu quả.
 ### [Tải tin nhắn email với tùy chọn tải trong C#](./loading-email-messages-with-load-options-in-csharp/)
 Tìm hiểu cách tải thư email bằng Aspose.Email cho .NET bằng C#. Khám phá hướng dẫn từng bước và ví dụ về mã nguồn để xử lý email hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

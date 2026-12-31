@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Email .NET: โหลดและแยกอีเมลจากไฟล์ PST
 
 ## การแนะนำ
@@ -152,11 +147,3 @@ A: แน่นอนครับ! แก้ไขเส้นทางโฟล
 - **สนับสนุน:** [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการอีเมลด้วย Aspose.Email สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

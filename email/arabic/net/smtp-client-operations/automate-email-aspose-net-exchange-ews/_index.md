@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إرسال البريد الإلكتروني باستخدام Aspose.Email لـ .NET باستخدام خدمات Exchange Web Services (EWS)
 
 ## مقدمة
@@ -149,20 +144,20 @@ client.Send(msg);
 
 ## قسم الأسئلة الشائعة
 
-**س1: ما هو الحد الأدنى لإصدار .NET المطلوب لاستخدام Aspose.Email؟**
-- A1: على الأقل .NET Framework 4.5 أو .NET Core 2.0.
+**س1: ما هو الحد الأدنى لإصدار .NET المطلوب لاستخدام Aspose.Email؟**  
+على الأقل .NET Framework 4.5 أو .NET Core 2.0.
 
-**س2: كيف أتعامل مع فشل المصادقة عند الاتصال بخادم Exchange؟**
-- أ2: التحقق من بيانات الاعتماد ودقة المجال، والتحقق من اتصال الشبكة.
+**س2: كيف أتعامل مع فشل المصادقة عند الاتصال بخادم Exchange؟**  
+التحقق من بيانات الاعتماد ودقة المجال، والتحقق من اتصال الشبكة.
 
-**س3: هل يمكنني إرسال رسائل بريد إلكتروني تحتوي على مرفقات باستخدام Aspose.Email لـ .NET؟**
-- A3: نعم، أضف الملفات إلى `Attachments` مجموعة من `MailMessage`.
+**س3: هل يمكنني إرسال رسائل بريد إلكتروني تحتوي على مرفقات باستخدام Aspose.Email لـ .NET؟**  
+نعم، أضف الملفات إلى `Attachments` مجموعة من `MailMessage`.
 
-**س4: هل من الممكن دمج هذا الحل في تطبيق ويب ASP.NET Core؟**
-- ج٤: بالتأكيد! يعمل هذا الإعداد في أي بيئة .NET، بما في ذلك ASP.NET Core.
+**س4: هل من الممكن دمج هذا الحل في تطبيق ويب ASP.NET Core؟**  
+بالتأكيد! يعمل هذا الإعداد في أي بيئة .NET، بما في ذلك ASP.NET Core.
 
-**س5: كيف أتعامل مع عدة مستلمين عند إرسال رسائل البريد الإلكتروني؟**
-- A5: استخدم سلسلة مفصولة بفاصلة منقوطة أو أضف كل مستلم مع `msg.To.Add()` طريقة.
+**س5: كيف أتعامل مع عدة مستلمين عند إرسال رسائل البريد الإلكتروني؟**  
+استخدم سلسلة مفصولة بفاصلة منقوطة أو أضف كل مستلم مع `msg.To.Add()` طريقة.
 
 ## موارد
 
@@ -172,11 +167,3 @@ client.Send(msg);
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でプライベート配布リストを作成する
 
 ## 導入
@@ -131,16 +126,21 @@ client.CreateDistributionList(distributionList, members);
 今すぐこのソリューションをプロジェクトに実装し、電子メール管理機能を強化しましょう。
 
 ## FAQセクション
-1. **配布リストを作成する際の Aspose.Email の主な使用例は何ですか?**
-   - Microsoft Exchange での電子メール グループの作成と管理を自動化します。
-2. **プログラミングの知識がなくてもプライベート配信リストを作成できますか?**
-   - このチュートリアルでは C# コーディングが必要ですが、Aspose.Email などの事前に構築されたライブラリを使用すると、プロセスが大幅に簡素化されます。
-3. **EWS クライアント認証を設定するときによくある問題は何ですか?**
-   - 資格情報や URL 形式が正しくないと認証が失敗することが多いため、これらの設定を再確認してください。
-4. **Aspose.Email を使用して電子メール ソリューションを拡張するにはどうすればよいですか?**
-   - 一括操作の機能を活用し、大規模な自動化フレームワークに統合します。
-5. **作成できる配布リストの数に制限はありますか?**
-   - Exchange サーバーの構成によって制限が課される場合があります。必要に応じて管理者に問い合わせてください。
+
+**配布リストを作成する際の Aspose.Email の主な使用例は何ですか?**  
+Microsoft Exchange での電子メール グループの作成と管理を自動化します。
+
+**プログラミングの知識がなくてもプライベート配信リストを作成できますか?**  
+このチュートリアルでは C# コーディングが必要ですが、Aspose.Email などの事前に構築されたライブラリを使用すると、プロセスが大幅に簡素化されます。
+
+**EWS クライアント認証を設定するときによくある問題は何ですか?**  
+資格情報や URL 形式が正しくないと認証が失敗することが多いため、これらの設定を再確認してください。
+
+**Aspose.Email を使用して電子メール ソリューションを拡張するにはどうすればよいですか?**  
+一括操作の機能を活用し、大規模な自動化フレームワークに統合します。
+
+**作成できる配布リストの数に制限はありますか?**  
+Exchange サーバーの構成によって制限が課される場合があります。必要に応じて管理者に問い合わせてください。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -149,11 +149,3 @@ client.CreateDistributionList(distributionList, members);
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

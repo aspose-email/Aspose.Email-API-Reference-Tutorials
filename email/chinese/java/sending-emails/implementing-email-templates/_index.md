@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 实现电子邮件模板
-
 
 ## 介绍
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. 设计有效的电子邮件模板有没有什么最佳实践？
    - 是的，电子邮件模板设计有一些最佳实践，包括响应式设计、避免过多图片以及针对各种电子邮件客户端进行优化。创建模板时请考虑这些原则。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

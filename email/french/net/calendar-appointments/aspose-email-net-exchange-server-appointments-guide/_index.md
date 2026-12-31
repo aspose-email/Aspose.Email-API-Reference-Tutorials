@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment utiliser Aspose.Email pour .NET pour gérer efficacement les rendez-vous du serveur Exchange, avec des instructions étape par étape sur la création et la liste des événements avec prise en charge de la pagination."
-"title": "Maîtriser Aspose.Email .NET pour la gestion des rendez-vous Exchange Server &#58; un guide complet"
+"title": "Maîtriser Aspose.Email .NET pour la gestion des rendez-vous Exchange Server: un guide complet"
 "url": "/fr/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET pour la gestion des rendez-vous Exchange Server
 
 La gestion des rendez-vous sur un serveur Exchange peut s'avérer complexe, surtout lorsqu'il s'agit de traiter de gros volumes de données. Ce guide complet vous guidera dans son utilisation. **Aspose.Email pour .NET** pour vous connecter de manière transparente à un serveur Exchange, créer plusieurs rendez-vous, les répertorier avec prise en charge de la pagination et optimiser les performances.
@@ -195,11 +190,3 @@ R : La pagination est principalement utilisée pour lister les rendez-vous. D'a
 
 **Q : Comment gérer les licences lors du déploiement de mon application ?**
 R : Stockez le fichier de licence en toute sécurité et chargez-le au moment de l'exécution pour éviter d'exposer des informations sensibles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java로 보안 IMAP 클라이언트를 설정하는 방법을 알아보고, 향상된 보안과 성능을 위해 TLS 암호화와 다중 연결 모드를 구현합니다."
-"title": "Aspose.Email&#58; TLS 및 다중 연결 가이드를 사용하여 Java에서 보안 IMAP 클라이언트 설정"
+"title": "Aspose.Email: TLS 및 다중 연결 가이드를 사용하여 Java에서 보안 IMAP 클라이언트 설정"
 "url": "/ko/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용한 Java에서 보안 IMAP 클라이언트 구성
 
 ## 소개
@@ -138,20 +133,20 @@ TLS 암호화 및 다중 연결 모드를 지원하는 Aspose.Email for Java를 
 
 ## FAQ 섹션
 
-1. **내 서버가 TLS를 지원하는지 어떻게 확인할 수 있나요?**
-   - 지원되는 프로토콜과 포트에 대해서는 이메일 제공업체나 서버 설명서를 확인하세요.
+**내 서버가 TLS를 지원하는지 어떻게 확인할 수 있나요?**  
+지원되는 프로토콜과 포트에 대해서는 이메일 제공업체나 서버 설명서를 확인하세요.
 
-2. **인증 오류가 발생하면 어떻게 해야 하나요?**
-   - 자격 증명이 정확하고 Thunderbird나 Outlook과 같은 다른 IMAP 클라이언트에서 사용하는 자격 증명과 일치하는지 확인하세요.
+**인증 오류가 발생하면 어떻게 해야 하나요?**  
+자격 증명이 정확하고 Thunderbird나 Outlook과 같은 다른 IMAP 클라이언트에서 사용하는 자격 증명과 일치하는지 확인하세요.
 
-3. **보안 옵션을 더욱 세부적으로 사용자 지정할 수 있나요?**
-   - 네, 탐험해보세요 `SecurityOptions` 특정 서버 요구 사항에 따라 연결 설정을 미세하게 조정합니다.
+**보안 옵션을 더욱 세부적으로 사용자 지정할 수 있나요?**  
+네, 탐험해보세요 `SecurityOptions` 특정 서버 요구 사항에 따라 연결 설정을 미세하게 조정합니다.
 
-4. **다중 연결 모드가 성능에 중요한 이유는 무엇입니까?**
-   - 이 기능을 사용하면 여러 이메일을 동시에 가져올 수 있어 대기 시간이 줄어들고 대량의 이메일 데이터를 처리하는 애플리케이션의 처리량이 향상됩니다.
+**다중 연결 모드가 성능에 중요한 이유는 무엇입니까?**  
+이 기능을 사용하면 여러 이메일을 동시에 가져올 수 있어 대기 시간이 줄어들고 대량의 이메일 데이터를 처리하는 애플리케이션의 처리량이 향상됩니다.
 
-5. **다른 버전의 Aspose.Email이 필요하면 어떻게 해야 하나요?**
-   - 방문하세요 [Aspose 다운로드](https://releases.aspose.com/email/java/) 다른 버전을 찾거나 해당 버전에 대한 업데이트를 확인하려면 페이지를 방문하세요. [구매 페이지](https://purchase.aspose.com/buy).
+**다른 버전의 Aspose.Email이 필요하면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 다운로드](https://releases.aspose.com/email/java/) 다른 버전을 찾거나 해당 버전에 대한 업데이트를 확인하려면 페이지를 방문하세요. [구매 페이지](https://purchase.aspose.com/buy).
 
 ## 자원
 
@@ -161,11 +156,3 @@ TLS 암호화 및 다중 연결 모드를 지원하는 Aspose.Email for Java를 
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

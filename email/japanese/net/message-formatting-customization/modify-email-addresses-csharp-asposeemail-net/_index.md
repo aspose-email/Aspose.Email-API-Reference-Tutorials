@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して C# でメールアドレスを変更する方法
 
 ## 導入
@@ -143,20 +138,20 @@ Aspose.Email for .NET を使用して、C# でメールアドレスを変更し�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET を使用する主な利点は何ですか?**
-   - 強力な API により複雑な電子メール操作が簡素化され、アドレス変更などのタスクが簡単かつ効率的になります。
+**Aspose.Email for .NET を使用する主な利点は何ですか?**  
+強力な API により複雑な電子メール操作が簡素化され、アドレス変更などのタスクが簡単かつ効率的になります。
 
-2. **Aspose.Email for .NET を商用アプリケーションで使用できますか?**
-   - はい、商用利用のライセンスをご購入いただけます。 [購入ページ](https://purchase.aspose.com/buy) 詳細については。
+**Aspose.Email for .NET を商用アプリケーションで使用できますか?**  
+はい、商用利用のライセンスをご購入いただけます。 [購入ページ](https://purchase.aspose.com/buy) 詳細については。
 
-3. **電子メール アドレスを変更するときにエラーを処理するにはどうすればよいですか?**
-   - コード ブロックの周囲に例外処理を実装し、特定のエラー コードについては Aspose.Email のドキュメントを確認してください。
+**電子メール アドレスを変更するときにエラーを処理するにはどうすればよいですか?**  
+コード ブロックの周囲に例外処理を実装し、特定のエラー コードについては Aspose.Email のドキュメントを確認してください。
 
-4. **フレンドリー名では英語以外の文字はサポートされていますか?**
-   - はい、Aspose.Email は UTF-8 エンコードをサポートしており、電子メール ヘッダーで国際文字を使用できます。
+**フレンドリー名では英語以外の文字はサポートされていますか?**  
+はい、Aspose.Email は UTF-8 エンコードをサポートしており、電子メール ヘッダーで国際文字を使用できます。
 
-5. **Aspose.Email .NET の使用例をもっと知りたい場合は、どこに行けばよいですか?**
-   - チェックしてください [Aspose ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドとコード サンプルについては、こちらをご覧ください。
+**Aspose.Email .NET の使用例をもっと知りたい場合は、どこに行けばよいですか?**  
+チェックしてください [Aspose ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドとコード サンプルについては、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**詳細はこちら [Aspose ドキュメント](https://reference.aspose.com/email/net/)
@@ -166,11 +161,3 @@ Aspose.Email for .NET を使用して、C# でメールアドレスを変更し�
 - **サポート**ご質問は、 [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルが Aspose.Email for .NET の導入に役立つことを願っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

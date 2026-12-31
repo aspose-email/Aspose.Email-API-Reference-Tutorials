@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ एक्सचेंज कैलेंडर प्रबंधन: एक व्यापक गाइड
 
 व्यावसायिक सेटिंग में अपने कैलेंडर को कुशलतापूर्वक प्रबंधित करना महत्वपूर्ण है, खासकर जब Microsoft के Exchange Server जैसे टूल का लाभ उठाया जाता है। यह गाइड आपको Exchange सर्वर पर कैलेंडर अपॉइंटमेंट को सहजता से प्रबंधित करने के लिए Aspose.Email .NET लाइब्रेरी का उपयोग करने के बारे में बताता है।
@@ -157,11 +152,3 @@ Aspose.Email द्वारा प्रदान की गई अतिरि
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ कैलेंडर प्रबंधन की दुनिया में गोता लगाएँ, और आज ही अपनी व्यावसायिक प्रक्रियाओं को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

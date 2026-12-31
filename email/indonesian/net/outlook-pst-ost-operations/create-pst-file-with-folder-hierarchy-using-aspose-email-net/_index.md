@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat File PST dengan Hirarki Folder Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -132,20 +127,20 @@ Cobalah menerapkan teknik ini dalam proyek Anda dan bagikan pengalaman Anda!
 
 ## Bagian FAQ
 
-1. **Apa itu berkas PST?**
-   - File PST (Personal Storage Table) digunakan oleh Microsoft Outlook untuk menyimpan pesan email, acara kalender, dan item lainnya secara lokal di komputer pengguna.
+**Apa itu berkas PST?**  
+File PST (Personal Storage Table) digunakan oleh Microsoft Outlook untuk menyimpan pesan email, acara kalender, dan item lainnya secara lokal di komputer pengguna.
 
-2. **Bisakah saya membuat folder bersarang dalam berkas PST?**
-   - Ya, Anda dapat menentukan beberapa tingkat hierarki folder menggunakan notasi string seperti yang ditunjukkan dalam tutorial ini.
+**Bisakah saya membuat folder bersarang dalam berkas PST?**  
+Ya, Anda dapat menentukan beberapa tingkat hierarki folder menggunakan notasi string seperti yang ditunjukkan dalam tutorial ini.
 
-3. **Apakah Aspose.Email untuk .NET gratis?**
-   - Aspose.Email menawarkan uji coba gratis dengan fungsionalitas terbatas. Untuk akses penuh, Anda perlu membeli lisensi atau meminta lisensi sementara.
+**Apakah Aspose.Email untuk .NET gratis?**  
+Aspose.Email menawarkan uji coba gratis dengan fungsionalitas terbatas. Untuk akses penuh, Anda perlu membeli lisensi atau meminta lisensi sementara.
 
-4. **Bagaimana cara memastikan integritas data saat membuat file PST?**
-   - Selalu tangani pengecualian dengan benar dan validasi jalur Anda sebelum operasi. Buang sumber daya menggunakan `Dispose()` metode.
+**Bagaimana cara memastikan integritas data saat membuat file PST?**  
+Selalu tangani pengecualian dengan benar dan validasi jalur Anda sebelum operasi. Buang sumber daya menggunakan `Dispose()` metode.
 
-5. **Bisakah Aspose.Email digunakan dalam aplikasi web?**
-   - Ya, ia dirancang untuk bekerja lancar di berbagai lingkungan .NET termasuk aplikasi web.
+**Bisakah Aspose.Email digunakan dalam aplikasi web?**  
+Ya, ia dirancang untuk bekerja lancar di berbagai lingkungan .NET termasuk aplikasi web.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -154,11 +149,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda dan bagikan pengalaman Anda!
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Email Outlook dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -149,16 +144,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur-fitur tamba
 
 ## Bagian FAQ
 
-1. **Apa keuntungan utama menggunakan Aspose.Email untuk .NET?**
-   - Ini menyederhanakan proses pembuatan, konversi, dan manipulasi email.
-2. **Bisakah saya menyimpan email dalam format selain MSG?**
-   - Ya, Aspose.Email mendukung berbagai format seperti EML dan MBOX.
-3. **Apakah ada batasan jumlah email yang dapat saya proses sekaligus?**
-   - Batasannya bergantung pada sumber daya sistem Anda; selalu uji dengan volume data Anda.
-4. **Bagaimana cara memecahkan masalah jika konversi email saya gagal?**
-   - Periksa pengecualian dalam log, pastikan pengaturan properti yang benar, dan validasi jalur file.
-5. **Apa praktik terbaik untuk mengintegrasikan Aspose.Email ke dalam aplikasi yang lebih besar?**
-   - Gunakan kode modular, tangani pengecualian dengan baik, dan pantau metrik kinerja.
+**Apa keuntungan utama menggunakan Aspose.Email untuk .NET?**  
+Ini menyederhanakan proses pembuatan, konversi, dan manipulasi email.
+
+**Bisakah saya menyimpan email dalam format selain MSG?**  
+Ya, Aspose.Email mendukung berbagai format seperti EML dan MBOX.
+
+**Apakah ada batasan jumlah email yang dapat saya proses sekaligus?**  
+Batasannya bergantung pada sumber daya sistem Anda; selalu uji dengan volume data Anda.
+
+**Bagaimana cara memecahkan masalah jika konversi email saya gagal?**  
+Periksa pengecualian dalam log, pastikan pengaturan properti yang benar, dan validasi jalur file.
+
+**Apa praktik terbaik untuk mengintegrasikan Aspose.Email ke dalam aplikasi yang lebih besar?**  
+Gunakan kode modular, tangani pengecualian dengan baik, dan pantau metrik kinerja.
 
 ## Sumber daya
 
@@ -170,11 +169,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur-fitur tamba
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memperluas kemampuan Aspose.Email dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

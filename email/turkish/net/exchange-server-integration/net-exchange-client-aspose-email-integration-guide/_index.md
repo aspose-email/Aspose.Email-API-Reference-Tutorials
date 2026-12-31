@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kullanarak .NET uygulamalarınızı Microsoft Exchange Server ile entegre etme konusunda uzmanlaşın. Bu kılavuz kurulum, kimlik doğrulama ve e-posta yönetimini kapsar."
-"title": ".NET Exchange İstemcisini Aspose.Email ile Entegre Etme&#58; Geliştiriciler İçin Kapsamlı Bir Kılavuz"
+"title": ".NET Exchange İstemcisini Aspose.Email ile Entegre Etme: Geliştiriciler İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Exchange İstemcisini Aspose.Email ile Entegre Etme: Geliştiriciler İçin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -197,11 +192,3 @@ C5: Klasör izinlerini kontrol edin ve belirtilen URI'nin doğru olduğundan emi
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı rehber, Aspose.Email for .NET'i kullanarak e-postaları etkili bir şekilde entegre etmek ve yönetmek için gereken bilgiyle sizi donatmalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

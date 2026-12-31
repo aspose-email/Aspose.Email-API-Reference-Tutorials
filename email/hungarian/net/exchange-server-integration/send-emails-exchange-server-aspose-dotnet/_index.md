@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek küldése az Aspose.Email for .NET használatával Exchange szerveren keresztül
 
 ## Bevezetés
@@ -149,17 +144,12 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan küldhetünk e-maileket Exc
 - Fedezzen fel további funkciókat, például a naptárkezelést az Aspose.Email segítségével.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy robusztus könyvtár, amelyet e-mail műveletek kezelésére terveztek, beleértve a különféle protokollokon keresztüli küldést és fogadást.
-2. **Hogyan oldhatom meg az Exchange szerverrel kapcsolatos kapcsolódási problémákat?**
-   - Győződjön meg arról, hogy a hálózati beállítások engedélyezik a szerver URL-címéhez való kapcsolódást. Ellenőrizze, hogy a hitelesítési adatok helyesek-e.
-3. **Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásban?**
-   - Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy robusztus könyvtár, amelyet e-mail műveletek kezelésére terveztek, beleértve a különféle protokollokon keresztüli küldést és fogadást.
 
-{{< /blocks/products/pf/main-container >}}
+**Hogyan oldhatom meg az Exchange szerverrel kapcsolatos kapcsolódási problémákat?**  
+Győződjön meg arról, hogy a hálózati beállítások engedélyezik a szerver URL-címéhez való kapcsolódást. Ellenőrizze, hogy a hitelesítési adatok helyesek-e.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásban?**  
+Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.

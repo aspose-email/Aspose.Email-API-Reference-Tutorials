@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Exchange-serververbindingen kunt automatiseren en inboxregels kunt ophalen met Aspose.Email voor .NET. Volg deze stapsgewijze handleiding voor efficiënt e-mailbeheer."
-"title": "Exchange Server-automatisering met Aspose.Email voor .NET&#58; verbinding maken en regels ophalen"
+"title": "Exchange Server-automatisering met Aspose.Email voor .NET: verbinding maken en regels ophalen"
 "url": "/nl/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-automatisering met Aspose.Email voor .NET: regels verbinden en ophalen
 
 ## Invoering
@@ -154,16 +149,21 @@ In deze tutorial heb je geleerd hoe je verbinding kunt maken met een Exchange-se
 **Volgende stappen**: Ontdek andere functies van Aspose.Email, zoals het verzenden van e-mails of het beheren van agenda's, om de mogelijkheden van uw applicatie verder uit te breiden.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met authenticatiefouten met Aspose.Email?**
-   - Zorg ervoor dat de inloggegevens juist zijn en dat u de juiste machtigingen heeft.
-2. **Kan Aspose.Email gratis gebruikt worden in productieomgevingen?**
-   - Er is een gratis proefversie beschikbaar, maar voor volledig productiegebruik moet u een licentie aanschaffen.
-3. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email met .NET?**
-   - Vereist .NET 4.5 of hoger en een Exchange-server met EWS ingeschakeld.
-4. **Hoe beheer ik efficiënt grote sets inboxregels?**
-   - Gebruik batchverwerking en efficiënte querytechnieken om het resourceverbruik te minimaliseren.
-5. **Is het mogelijk om Aspose.Email te integreren met andere e-mailclients dan Exchange?**
-   - Ja, Aspose.Email ondersteunt meerdere protocollen, waaronder IMAP, POP3 en SMTP.
+
+**Hoe ga ik om met authenticatiefouten met Aspose.Email?**  
+Zorg ervoor dat de inloggegevens juist zijn en dat u de juiste machtigingen heeft.
+
+**Kan Aspose.Email gratis gebruikt worden in productieomgevingen?**  
+Er is een gratis proefversie beschikbaar, maar voor volledig productiegebruik moet u een licentie aanschaffen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email met .NET?**  
+Vereist .NET 4.5 of hoger en een Exchange-server met EWS ingeschakeld.
+
+**Hoe beheer ik efficiënt grote sets inboxregels?**  
+Gebruik batchverwerking en efficiënte querytechnieken om het resourceverbruik te minimaliseren.
+
+**Is het mogelijk om Aspose.Email te integreren met andere e-mailclients dan Exchange?**  
+Ja, Aspose.Email ondersteunt meerdere protocollen, waaronder IMAP, POP3 en SMTP.
 
 ## Bronnen
 - [Aspose Email .NET-documentatie](https://reference.aspose.com/email/net/)
@@ -174,11 +174,3 @@ In deze tutorial heb je geleerd hoe je verbinding kunt maken met een Exchange-se
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het stroomlijnen van e-mail automatisering en -beheer met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

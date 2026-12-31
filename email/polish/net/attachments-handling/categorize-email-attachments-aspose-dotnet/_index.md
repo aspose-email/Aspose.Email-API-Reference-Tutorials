@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie kategoryzować załączniki e-mail jako inline lub regularne, korzystając z Aspose.Email .NET. Udoskonal swoje umiejętności zarządzania pocztą e-mail dzięki temu szczegółowemu przewodnikowi."
-"title": "Kategoryzuj załączniki do wiadomości e-mail za pomocą Aspose.Email .NET&#58; Identyfikuj załączniki wbudowane i zwykłe"
+"title": "Kategoryzuj załączniki do wiadomości e-mail za pomocą Aspose.Email .NET: Identyfikuj załączniki wbudowane i zwykłe"
 "url": "/pl/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kategoryzacja załączników e-mail za pomocą Aspose.Email .NET: Identyfikacja załączników wbudowanych i zwykłych
 
 ## Wstęp
@@ -133,11 +128,21 @@ Gratulacje! Udało Ci się nauczyć, jak identyfikować i kategoryzować załąc
 Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z innymi funkcjami oferowanymi przez Aspose.Email lub zapoznaj się z dodatkowymi możliwościami integracji z innymi systemami, aby w pełni wykorzystać jego możliwości.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica pomiędzy załącznikami inline i standardowymi?**  Załączniki wbudowane są osadzane w treści wiadomości e-mail (np. obrazy w wiadomościach HTML), natomiast zwykłe załączniki to osobne pliki dołączane do wiadomości e-mail.
-2. **Jak wydajnie obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email?** Rozważ przetwarzanie wiadomości e-mail w partiach i w miarę możliwości wykorzystuj operacje asynchroniczne.
-3. **Czy Aspose.Email obsługuje inne formaty wiadomości e-mail niż MSG?** Tak, Aspose.Email obsługuje różne formaty wiadomości e-mail, w tym EML, MBOX i inne.
-4. **Co zrobić, jeśli podczas ładowania wiadomości wystąpi błąd?** Sprawdź, czy ścieżki do plików są poprawne i czy masz odpowiednie uprawnienia dostępu do plików.
-5. **Jak mogę zoptymalizować wykorzystanie pamięci podczas pracy z dużymi załącznikami?** Odpowiednio pozbuj się obiektów i wykorzystuj techniki strumieniowe do obsługi dużych ilości danych.
+
+**Jaka jest różnica pomiędzy załącznikami inline i standardowymi?**  
+Załączniki wbudowane są osadzane w treści wiadomości e-mail (np. obrazy w wiadomościach HTML), natomiast zwykłe załączniki to osobne pliki dołączane do wiadomości e-mail.
+
+**Jak wydajnie obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email?**  
+Rozważ przetwarzanie wiadomości e-mail w partiach i w miarę możliwości wykorzystuj operacje asynchroniczne.
+
+**Czy Aspose.Email obsługuje inne formaty wiadomości e-mail niż MSG?**  
+Tak, Aspose.Email obsługuje różne formaty wiadomości e-mail, w tym EML, MBOX i inne.
+
+**Co zrobić, jeśli podczas ładowania wiadomości wystąpi błąd?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy masz odpowiednie uprawnienia dostępu do plików.
+
+**Jak mogę zoptymalizować wykorzystanie pamięci podczas pracy z dużymi załącznikami?**  
+Odpowiednio pozbuj się obiektów i wykorzystuj techniki strumieniowe do obsługi dużych ilości danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

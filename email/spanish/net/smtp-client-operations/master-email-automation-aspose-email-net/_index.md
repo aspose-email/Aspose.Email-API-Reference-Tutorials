@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar las operaciones de correo electrónico con Aspose.Email para .NET. Domine la conexión a EWS, la ampliación de listas de distribución y la gestión eficiente de correos electrónicos."
-"title": "Automatización del correo electrónico&#58; conectar y administrar listas de Exchange con Aspose.Email para .NET"
+"title": "Automatización del correo electrónico: conectar y administrar listas de Exchange con Aspose.Email para .NET"
 "url": "/es/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatización del correo electrónico: conectar y administrar listas de Exchange con Aspose.Email para .NET
 
 ## Introducción
@@ -124,20 +119,21 @@ Siguiendo esta guía, ha aprendido a conectarse a EWS y a ampliar las listas de 
 ¿Listo para llevar tus habilidades de integración al siguiente nivel? ¡Implementa esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar problemas de conexión con EWS usando Aspose.Email?**
-   - Asegúrese de que las credenciales y los URI sean precisos y verifique la conectividad de la red.
 
-2. **¿Puedo ampliar también las listas de distribución privadas?**
-   - Sí, usar `ExpandDistributionList` para listas públicas y privadas si tiene los permisos necesarios.
+**¿Cómo puedo solucionar problemas de conexión con EWS usando Aspose.Email?**  
+Asegúrese de que las credenciales y los URI sean precisos y verifique la conectividad de la red.
 
-3. **¿Cuáles son algunos errores comunes al expandir una lista?**
-   - Los problemas comunes incluyen credenciales incorrectas o permisos insuficientes para acceder a la lista.
+**¿Puedo ampliar también las listas de distribución privadas?**  
+Sí, usar `ExpandDistributionList` para listas públicas y privadas si tiene los permisos necesarios.
 
-4. **¿Cómo puedo optimizar el rendimiento al tratar con grandes listas de distribución?**
-   - Utilice estructuras de datos eficientes, procese solicitudes por lotes y descarte objetos rápidamente para administrar los recursos de manera eficaz.
+**¿Cuáles son algunos errores comunes al expandir una lista?**  
+Los problemas comunes incluyen credenciales incorrectas o permisos insuficientes para acceder a la lista.
 
-5. **¿Aspose.Email para .NET es compatible con otros servidores de correo electrónico además de Exchange?**
-   - Aunque fue diseñado principalmente para EWS, Aspose.Email admite varios protocolos como IMAP y POP3 para una compatibilidad más amplia.
+**¿Cómo puedo optimizar el rendimiento al tratar con grandes listas de distribución?**  
+Utilice estructuras de datos eficientes, procese solicitudes por lotes y descarte objetos rápidamente para administrar los recursos de manera eficaz.
+
+**¿Aspose.Email para .NET es compatible con otros servidores de correo electrónico además de Exchange?**  
+Aunque fue diseñado principalmente para EWS, Aspose.Email admite varios protocolos como IMAP y POP3 para una compatibilidad más amplia.
 
 ## Recursos
 - [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)
@@ -148,11 +144,3 @@ Siguiendo esta guía, ha aprendido a conectarse a EWS y a ampliar las listas de 
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Sumérjase en el mundo de la automatización del correo electrónico con Aspose.Email para .NET y mejore las capacidades de su aplicación hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

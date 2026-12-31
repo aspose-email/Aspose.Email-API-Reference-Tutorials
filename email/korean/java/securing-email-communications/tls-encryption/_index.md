@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용한 TLS 암호화
-
 
 이 포괄적인 가이드에서는 다재다능한 Aspose.Email for Java API를 사용하여 TLS(전송 계층 보안) 암호화를 구현하는 과정을 안내합니다. TLS 암호화는 안전하고 개인적인 이메일 통신을 보장하여 민감한 정보를 보호합니다.
 
@@ -87,11 +80,3 @@ TLS(전송 계층 보안) 암호화는 이메일 서버와 클라이언트 간�
 ---
 
 소스 코드 조각과 FAQ가 포함된 이 단계별 가이드는 Aspose.Email for Java를 사용하여 TLS 암호화를 손쉽게 구현하는 데 도움을 드립니다. TLS 암호화가 제공하는 강력한 보안으로 이메일 통신을 보호하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

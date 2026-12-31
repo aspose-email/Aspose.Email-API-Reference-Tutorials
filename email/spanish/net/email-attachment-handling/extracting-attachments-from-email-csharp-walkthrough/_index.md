@@ -1,20 +1,13 @@
 ---
 "description": "Aprenda a extraer archivos adjuntos de correo electrónico paso a paso con Aspose.Email para .NET. Administre varios formatos y guarde archivos fácilmente."
-"linktitle": "Cómo extraer archivos adjuntos de un correo electrónico&#58; tutorial de C#"
+"linktitle": "Cómo extraer archivos adjuntos de un correo electrónico: tutorial de C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Cómo extraer archivos adjuntos de un correo electrónico&#58; tutorial de C#"
+"title": "Cómo extraer archivos adjuntos de un correo electrónico: tutorial de C#"
 "url": "/es/net/email-attachment-handling/extracting-attachments-from-email-csharp-walkthrough/"
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer archivos adjuntos de un correo electrónico: tutorial de C#
-
 
 ## Introducción a la extracción de archivos adjuntos del correo electrónico: tutorial de C# con Aspose.Email para .NET
 
@@ -122,11 +115,3 @@ Aspose.Email es compatible con .NET Framework y .NET Core.
 ### ¿Dónde puedo encontrar más información sobre Aspose.Email?
 
 Para obtener documentación detallada y ejemplos, consulte la [Documentación de Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

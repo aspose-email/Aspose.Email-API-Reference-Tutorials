@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt verbinding kunt maken met en back-ups kunt maken van Exchange Server-mappen met Aspose.Email voor Java. Ideaal voor IT-professionals, ontwikkelaars en bedrijfseigenaren."
-"title": "Maak eenvoudig een back-up van Exchange-mappen met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Maak eenvoudig een back-up van Exchange-mappen met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken en een back-up maken van Exchange Server-mappen met Aspose.Email voor Java
 
 ## Invoering
@@ -201,11 +196,3 @@ Klaar om deze oplossingen in uw projecten te implementeren? Duik in onze bronnen
 - **Koop een licentie:** [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Gratis proefperiode starten](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

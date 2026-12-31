@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση του Aspose.Email με EWSClient & Impersonation σε .NET για ενοποίηση με Exchange Server
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ catch (Exception ex)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Με αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε να αξιοποιείτε το Aspose.Email για .NET στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Aspose.Email for Java का उपयोग करके Outlook PST संदेशों को कुशलतापूर्वक कैसे अपडेट किया जाए। यह मार्गदर्शिका विषयों, महत्व स्तरों और कस्टम गुणों को अपडेट करने के बारे में बताती है।"
-"title": "Aspose.Email के साथ Java के लिए PST संदेशों को बल्क अपडेट करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email के साथ Java के लिए PST संदेशों को बल्क अपडेट करें: एक व्यापक गाइड"
 "url": "/hi/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ PST संदेशों को बल्क अपडेट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -119,11 +114,4 @@ newProperties.add(MapiPropertyTag.PR_ORG_EMAIL_ADDR_W,
 
 long itemIdTag = generateNamedPropertyTag((long) 0, (int) MapiPropertyType.PT_LONG);
 MapiProperty namedProperty1 = new MapiNamedProperty(itemIdTag, "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

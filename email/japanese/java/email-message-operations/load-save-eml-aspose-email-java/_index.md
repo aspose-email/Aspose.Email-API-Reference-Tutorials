@@ -73,10 +73,6 @@ url: /ja/java/email-message-operations/load-save-eml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Emailを使用してemlファイルを保存する方法
 
 ## はじめに
@@ -268,11 +264,3 @@ A: 使用可能ですが、各スレッドが独自の `MailMessage` インス�
 - [Java 用 Aspose.Email で EML をロードする方法: ベストプラクティス](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Java 用 Aspose.Email で EML を MSG に変換するステップバイステップガイド](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Java 用 Aspose.Email で EML ファイルに埋め込まれたメッセージを保持する方法](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

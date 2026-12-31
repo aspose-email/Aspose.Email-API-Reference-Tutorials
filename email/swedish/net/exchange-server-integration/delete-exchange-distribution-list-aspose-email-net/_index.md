@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ta bort Exchange-distributionslistor med Aspose.Email för .NET
 
 ## Introduktion
@@ -142,16 +137,21 @@ Du har nu lärt dig hur du tar bort en Exchange-distributionslista med Aspose.Em
 Redo att implementera den här lösningen? Testa den idag och effektivisera dina Exchange-hanteringsuppgifter!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email .NET?**
-   - Ett kraftfullt bibliotek som möjliggör sömlös interaktion med e-postservrar, inklusive Microsoft Exchange.
-2. **Hur hanterar jag undantag när jag tar bort en lista?**
-   - Använd try-catch-block för att hantera potentiella fel under borttagningsprocessen.
-3. **Kan den här metoden användas för andra typer av listor?**
-   - Även om de fokuserar på distributionslistor finns liknande metoder för kontaktgrupper och resurslistor.
-4. **Vilka är vanliga fallgropar med att använda Aspose.Email .NET?**
-   - Vanliga problem inkluderar felaktiga inloggningsuppgifter och problem med nätverksanslutningen.
-5. **Finns det något sätt att lista alla distributionslistor innan de raderas?**
-   - Ja, du kan använda `client.ListDistributionLists()` för att hämta alla tillgängliga listor för granskning.
+
+**Vad är Aspose.Email .NET?**  
+Ett kraftfullt bibliotek som möjliggör sömlös interaktion med e-postservrar, inklusive Microsoft Exchange.
+
+**Hur hanterar jag undantag när jag tar bort en lista?**  
+Använd try-catch-block för att hantera potentiella fel under borttagningsprocessen.
+
+**Kan den här metoden användas för andra typer av listor?**  
+Även om de fokuserar på distributionslistor finns liknande metoder för kontaktgrupper och resurslistor.
+
+**Vilka är vanliga fallgropar med att använda Aspose.Email .NET?**  
+Vanliga problem inkluderar felaktiga inloggningsuppgifter och problem med nätverksanslutningen.
+
+**Finns det något sätt att lista alla distributionslistor innan de raderas?**  
+Ja, du kan använda `client.ListDistributionLists()` för att hämta alla tillgängliga listor för granskning.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Redo att implementera den här lösningen? Testa den idag och effektivisera dina
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för mer detaljerad information och support om hur du använder **Aspose.Email .NET** effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

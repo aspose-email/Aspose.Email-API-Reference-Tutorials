@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Configure Email Messages Using Aspose.Email for .NET
 
 ## Introduction
@@ -191,20 +186,20 @@ In this tutorial, you've learned how to create and configure email messages usin
 
 ## FAQ Section
 
-1. **How do I install Aspose.Email for .NET?**
-   - Use NuGet Package Manager in Visual Studio, or the .NET CLI command `dotnet add package Aspose.Email`.
+**How do I install Aspose.Email for .NET?**  
+Use NuGet Package Manager in Visual Studio, or the .NET CLI command `dotnet add package Aspose.Email`.
 
-2. **Can I save emails in formats other than EML?**
-   - Yes, Aspose.Email supports MSG and MHTML among others.
+**Can I save emails in formats other than EML?**  
+Yes, Aspose.Email supports MSG and MHTML among others.
 
-3. **What is an EML file format?**
-   - EML is a format for storing email messages, readable by most email clients.
+**What is an EML file format?**  
+EML is a format for storing email messages, readable by most email clients.
 
-4. **How do I handle large volumes of emails efficiently?**
-   - Consider batch processing and efficient memory management practices.
+**How do I handle large volumes of emails efficiently?**  
+Consider batch processing and efficient memory management practices.
 
-5. **Are there licensing fees for Aspose.Email?**
-   - A free trial version is available; purchase options are also provided for full functionality.
+**Are there licensing fees for Aspose.Email?**  
+A free trial version is available; purchase options are also provided for full functionality.
 
 ## Resources
 
@@ -214,11 +209,3 @@ In this tutorial, you've learned how to create and configure email messages usin
 - [Free Trial Download](https://releases.aspose.com/email/net/)
 - [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

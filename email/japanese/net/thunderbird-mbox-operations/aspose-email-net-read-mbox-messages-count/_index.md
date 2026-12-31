@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MBOX ファイルから合計メッセージ数を読み取る方法
 
 ## 導入
@@ -123,11 +118,21 @@ Console.WriteLine("Total number of messages in Mbox file: " + totalItemsCount);
 - このソリューションをより大規模な電子メール管理システムに統合します。
 
 ## FAQセクション
-1. **MBOX ファイルとは何ですか?** MBOX ファイルは、多くの電子メール クライアントで使用される、電子メール メッセージを 1 つのファイルに保存するための標準形式です。
-2. **Aspose.Email for .NET を使用して個々の電子メールを解析できますか?** はい、アーカイブ内の各メッセージを個別に読み取って処理する機能を拡張できます。
-3. **非常に大きな MBOX ファイルを効率的に処理するにはどうすればよいですか?** メモリ使用量を効率的に管理するには、メッセージをバッチで処理するか、非同期メソッドを使用することを検討してください。
-4. **Aspose.Email for .NET は、すべてのバージョンの .NET と互換性がありますか?** はい、.NET Core や .NET Framework など、さまざまな環境をサポートしています。
-5. **Aspose.Email の機能に関する詳細なリソースはどこで入手できますか?** 訪問 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと例については、こちらをご覧ください。
+
+**MBOX ファイルとは何ですか?**  
+MBOX ファイルは、多くの電子メール クライアントで使用される、電子メール メッセージを 1 つのファイルに保存するための標準形式です。
+
+**Aspose.Email for .NET を使用して個々の電子メールを解析できますか?**  
+はい、アーカイブ内の各メッセージを個別に読み取って処理する機能を拡張できます。
+
+**非常に大きな MBOX ファイルを効率的に処理するにはどうすればよいですか?**  
+メモリ使用量を効率的に管理するには、メッセージをバッチで処理するか、非同期メソッドを使用することを検討してください。
+
+**Aspose.Email for .NET は、すべてのバージョンの .NET と互換性がありますか?**  
+はい、.NET Core や .NET Framework など、さまざまな環境をサポートしています。
+
+**Aspose.Email の機能に関する詳細なリソースはどこで入手できますか?**  
+訪問 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -136,11 +141,3 @@ Console.WriteLine("Total number of messages in Mbox file: " + totalItemsCount);
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

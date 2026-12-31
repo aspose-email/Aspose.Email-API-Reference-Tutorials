@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：使用自訂例外狀況實現 EWS 恢復
 
 ## 介紹
@@ -192,17 +187,12 @@ catch (CustomAbortRestoreException)
 準備好踏出下一步了嗎？在您的專案中實施這些策略，體驗精簡的電子郵件管理！
 
 ## 常見問題部分
-1. **.NET 中的自訂異常是什麼？**
-   - 針對特定場景自訂的使用者定義錯誤處理機制。
-2. **如何安裝 Aspose.Email for .NET？**
-   - 使用 NuGet 套件管理器或 .NET CLI 將套件新增至您的專案。
-3. **我可以將 Aspose.Email 與舊版的 .NET Framework 一起使用嗎？**
-   - 是的，但請檢查庫的文檔以確保相容性。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**.NET 中的自訂異常是什麼？**  
+針對特定場景自訂的使用者定義錯誤處理機制。
 
-{{< /blocks/products/pf/main-container >}}
+**如何安裝 Aspose.Email for .NET？**  
+使用 NuGet 套件管理器或 .NET CLI 將套件新增至您的專案。
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**我可以將 Aspose.Email 與舊版的 .NET Framework 一起使用嗎？**  
+是的，但請檢查庫的文檔以確保相容性。

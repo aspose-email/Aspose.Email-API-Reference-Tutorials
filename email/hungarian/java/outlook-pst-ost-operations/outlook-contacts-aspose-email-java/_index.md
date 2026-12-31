@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-névjegyek létrehozása és kezelése az Aspose.Email for Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -157,19 +152,15 @@ Most már megtanultad, hogyan hozhatsz létre és kezelhetsz Outlook-névjegyeke
 Készen állsz az indulásra? Próbáld ki ezeket a megoldásokat a projektjeidben, és nézd meg, hogyan tudják egyszerűsíteni a kapcsolattartási folyamataidat!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Email-t Java-hoz Maven használatával?**
-   - Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml` fájlt, és futtasson egy Maven frissítést.
-2. **Létrehozhatok VCard 4.0 névjegyeket ezzel a könyvtárral?**
-   - Igen, állítsa be a `VCardSaveOptions.setVersion()` használati módszer `VCardVersion.V40`.
-3. **Mi van, ha a jogosítványomat nem ismerik fel?**
-   - Objektumok létrehozása előtt győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy alkalmazva van.
-4. **Hogyan kezeljem a kivételeket a névjegyek mentésekor?**
-   - A mentési műveletet egy try-catch blokkba kell csomagolni a kezelés érdekében. `IOException` vagy más kapcsolódó kivételek.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Hogyan telepíthetem az Aspose.Email-t Java-hoz Maven használatával?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml` fájlt, és futtasson egy Maven frissítést.
 
-{{< /blocks/products/pf/main-container >}}
+**Létrehozhatok VCard 4.0 névjegyeket ezzel a könyvtárral?**  
+Igen, állítsa be a `VCardSaveOptions.setVersion()` használati módszer `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Mi van, ha a jogosítványomat nem ismerik fel?**  
+Objektumok létrehozása előtt győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy alkalmazva van.
 
-{{< blocks/products/products-backtop-button >}}
+**Hogyan kezeljem a kivételeket a névjegyek mentésekor?**  
+A mentési műveletet egy try-catch blokkba kell csomagolni a kezelés érdekében. `IOException` vagy más kapcsolódó kivételek.

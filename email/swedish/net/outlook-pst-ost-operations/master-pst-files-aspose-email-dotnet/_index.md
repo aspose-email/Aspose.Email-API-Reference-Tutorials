@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PST-filhantering med Aspose.Email för .NET
 ## Hur man laddar och bearbetar PST-filer med Aspose.Email för .NET
 ### Introduktion
@@ -156,19 +151,15 @@ Genom att följa dessa bästa metoder kan du upprätthålla effektiv resursanvä
 I den här handledningen utforskade vi hur man laddar, navigerar och bearbetar PST-filer med Aspose.Email för .NET. Genom att behärska dessa tekniker kan du hantera Outlook-data programmatiskt på ett robust sätt, vilket öppnar upp nya möjligheter för e-posthantering och -bearbetning.
 För att utöka din expertis kan du överväga att utforska mer avancerade funktioner i Aspose.Email eller integrera det med andra affärsverktyg.
 ## FAQ-sektion
-1. **Vad är Aspose.Email?**
-   - Ett .NET-bibliotek som tillhandahåller ett API för att hantera e-postmeddelanden och PST-filer utan att Microsoft Outlook behöver installeras.
-2. **Kan jag bearbeta stora PST-filer effektivt?**
-   - Ja, genom att bara ladda nödvändiga delar av filen och hantera resurser noggrant.
-3. **Hur hanterar jag fel när jag öppnar en mapp som inte finns i en PST-fil?**
-   - Använd undantagshantering för att fånga `FolderNotFoundException` och hantera det elegant i din applikation.
-4. **Är Aspose.Email gratis att använda?**
-   - Det erbjuder en gratis provperiod, men köp av licens krävs för långvarig eller kommersiell användning.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Vad är Aspose.Email?**  
+Ett .NET-bibliotek som tillhandahåller ett API för att hantera e-postmeddelanden och PST-filer utan att Microsoft Outlook behöver installeras.
 
-{{< /blocks/products/pf/main-container >}}
+**Kan jag bearbeta stora PST-filer effektivt?**  
+Ja, genom att bara ladda nödvändiga delar av filen och hantera resurser noggrant.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Hur hanterar jag fel när jag öppnar en mapp som inte finns i en PST-fil?**  
+Använd undantagshantering för att fånga `FolderNotFoundException` och hantera det elegant i din applikation.
 
-{{< blocks/products/products-backtop-button >}}
+**Är Aspose.Email gratis att använda?**  
+Det erbjuder en gratis provperiod, men köp av licens krävs för långvarig eller kommersiell användning.

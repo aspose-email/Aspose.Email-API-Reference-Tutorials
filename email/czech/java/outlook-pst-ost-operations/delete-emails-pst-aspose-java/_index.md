@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat Aspose.Email pro Javu k odstranění e-mailů ze souborů PST aplikace Outlook
 
 ## Zavedení
@@ -156,11 +151,3 @@ A: Navštivte webové stránky Aspose a zakupte si licenci nebo požádejte o do
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze e-mailů Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange सर्वर एकीकरण के लिए Aspose.Email .NET के साथ EWS क्लाइंट को कैसे कार्यान्वित और कॉन्फ़िगर करें
 
 ## परिचय
@@ -65,11 +60,4 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // क्रेडेंशियल के साथ EWS क्लाइंट प्रारंभ करें.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Implementera SSL-certifikatvalidering och ladda ner meddelanden rekursivt från Exchange Server
 
 ## Introduktion
@@ -209,11 +204,3 @@ För att optimera prestandan när du använder Aspose.Email, överväg följande
 
 ## Slutsats
 Genom att implementera hantering av SSL-certifikatvalidering och rekursivt ladda ner meddelanden från Exchange Server kan du säkerställa säkra anslutningar och effektiv e-posthantering i dina .NET-applikationer. Dessa tekniker effektiviserar driften och förbättrar datasäkerheten för organisationer som använder Microsoft Exchange-servrar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

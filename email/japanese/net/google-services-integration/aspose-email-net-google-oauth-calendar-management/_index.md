@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して Google カレンダーをシームレスに管理する方法を学びましょう。このガイドでは、OAuth 認証とカレンダー操作を効率的に説明します。"
-"title": "Aspose.Email for .NET&#58; OAuth 統合による Google カレンダー管理のマスター"
+"title": "Aspose.Email for .NET: OAuth 統合による Google カレンダー管理のマスター"
 "url": "/ja/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET の実装に関する包括的なガイド: OAuth を使用した Google カレンダーの管理
 
 ## 導入
@@ -162,20 +157,20 @@ Aspose.Email を使用して既存の Google カレンダーを取得し、そ�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - OAuth 認証や Google カレンダー管理などの電子メール処理機能を提供するライブラリ。
+**Aspose.Email for .NET とは何ですか?**  
+OAuth 認証や Google カレンダー管理などの電子メール処理機能を提供するライブラリ。
 
-2. **リフレッシュトークンを取得するにはどうすればよいですか?**
-   - 使用 `GoogleOAuthHelper.GetAccessToken` アクセス トークンとリフレッシュ トークンの両方を取得する方法。
+**リフレッシュトークンを取得するにはどうすればよいですか?**  
+使用 `GoogleOAuthHelper.GetAccessToken` アクセス トークンとリフレッシュ トークンの両方を取得する方法。
 
-3. **複数のカレンダーを一度に更新できますか?**
-   - Aspose.Email は操作ごとに 1 つのカレンダーを処理しますが、カレンダー ID をループしてバッチ更新を行うことができます。
+**複数のカレンダーを一度に更新できますか?**  
+Aspose.Email は操作ごとに 1 つのカレンダーを処理しますが、カレンダー ID をループしてバッチ更新を行うことができます。
 
-4. **アクセス トークンの有効期限が切れた場合はどうすればよいですか?**
-   - リフレッシュトークンを使用して、新しいアクセストークンを取得するには、 `GoogleOAuthHelper.GetAccessToken` また。
+**アクセス トークンの有効期限が切れた場合はどうすればよいですか?**  
+リフレッシュトークンを使用して、新しいアクセストークンを取得するには、 `GoogleOAuthHelper.GetAccessToken` また。
 
-5. **Aspose.Email 機能のその他の例はどこで参照できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドとコード サンプルについては、こちらをご覧ください。
+**Aspose.Email 機能のその他の例はどこで参照できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドとコード サンプルについては、こちらをご覧ください。
 
 ## リソース
 
@@ -185,11 +180,3 @@ Aspose.Email を使用して既存の Google カレンダーを取得し、そ�
 - **無料トライアル**無料トライアルから始めましょう [ここ](https://releases。aspose.com/email/net/).
 - **一時ライセンス**一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**サポートについてはAsposeフォーラムをご覧ください [このリンク](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

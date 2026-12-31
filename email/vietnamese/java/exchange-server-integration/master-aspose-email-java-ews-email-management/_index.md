@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java: Quản lý email hiệu quả với EWS
 
 ## Giới thiệu
@@ -162,20 +157,20 @@ Trong hướng dẫn này, bạn đã học cách kết nối với Microsoft Ex
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [Trang cấp phép của Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký giấy phép dùng thử miễn phí.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [Trang cấp phép của Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký giấy phép dùng thử miễn phí.
 
-2. **Tôi có thể sử dụng Aspose.Email với các máy chủ email khác ngoài Exchange không?**
-   - Có, Aspose.Email hỗ trợ nhiều giao thức khác nhau bao gồm IMAP, POP3 và SMTP ngoài EWS.
+**Tôi có thể sử dụng Aspose.Email với các máy chủ email khác ngoài Exchange không?**  
+Có, Aspose.Email hỗ trợ nhiều giao thức khác nhau bao gồm IMAP, POP3 và SMTP ngoài EWS.
 
-3. **Tôi phải làm gì nếu gặp sự cố kết nối?**
-   - Xác minh cài đặt mạng, đảm bảo sử dụng thông tin đăng nhập chính xác và kiểm tra cấu hình tường lửa có thể chặn quyền truy cập vào URL máy chủ.
+**Tôi phải làm gì nếu gặp sự cố kết nối?**  
+Xác minh cài đặt mạng, đảm bảo sử dụng thông tin đăng nhập chính xác và kiểm tra cấu hình tường lửa có thể chặn quyền truy cập vào URL máy chủ.
 
-4. **Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật phân trang hoặc xử lý hàng loạt do Aspose.Email cung cấp để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật phân trang hoặc xử lý hàng loạt do Aspose.Email cung cấp để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Email cho Java ở đâu?**
-   - Khám phá toàn diện [tài liệu](https://reference.aspose.com/email/java/) và diễn đàn cộng đồng để được hướng dẫn thêm.
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Email cho Java ở đâu?**  
+Khám phá toàn diện [tài liệu](https://reference.aspose.com/email/java/) và diễn đàn cộng đồng để được hướng dẫn thêm.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java Email Aspose](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Trong hướng dẫn này, bạn đã học cách kết nối với Microsoft Ex
 - Dùng thử miễn phí: [Giấy phép tạm thời và thử nghiệm](https://releases.aspose.com/email/java/)
 - Giấy phép tạm thời: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

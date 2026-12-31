@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer et enregistrer des messages électroniques avec des en-têtes personnalisés à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -148,11 +143,21 @@ Tout au long de ce tutoriel, vous avez appris à initialiser un e-mail avec Aspo
 Découvrez davantage de fonctionnalités d'Aspose.Email en plongeant dans son [documentation](https://reference.aspose.com/email/net/)Essayez d’implémenter différentes configurations pour voir comment elles affectent la livraison et le traitement des e-mails.
 
 ## Section FAQ
-1. **Comment ajouter plusieurs en-têtes personnalisés ?** Utilisez le `Headers.Add` méthode pour chaque en-tête que vous souhaitez inclure, garantissant des noms uniques.
-2. **Aspose.Email peut-il gérer les pièces jointes ?** Oui, il prend en charge l’ajout de différents types de pièces jointes grâce à ses fonctionnalités de gestion des pièces jointes.
-3. **Existe-t-il une limite de taille des e-mails lors de l'enregistrement avec Aspose.Email ?** Bien que les fichiers .msg aient des limites inhérentes, généralement autour de 20 à 25 Mo, la gestion efficace des e-mails volumineux peut nécessiter des techniques de fractionnement ou de compression.
-4. **Comment gérer les exceptions dans le traitement des e-mails ?** Implémentez des blocs try-catch pour gérer avec élégance les erreurs lors des processus de création et d'enregistrement des e-mails.
-5. **Quelles sont les meilleures pratiques pour utiliser Aspose.Email avec des en-têtes personnalisés ?** Assurez-vous que les en-têtes sont conformes aux normes RFC le cas échéant, évitez l'exposition de données sensibles et effectuez des tests approfondis sur différents clients de messagerie.
+
+**Comment ajouter plusieurs en-têtes personnalisés ?**  
+Utilisez le `Headers.Add` méthode pour chaque en-tête que vous souhaitez inclure, garantissant des noms uniques.
+
+**Aspose.Email peut-il gérer les pièces jointes ?**  
+Oui, il prend en charge l’ajout de différents types de pièces jointes grâce à ses fonctionnalités de gestion des pièces jointes.
+
+**Existe-t-il une limite de taille des e-mails lors de l'enregistrement avec Aspose.Email ?**  
+Bien que les fichiers .msg aient des limites inhérentes, généralement autour de 20 à 25 Mo, la gestion efficace des e-mails volumineux peut nécessiter des techniques de fractionnement ou de compression.
+
+**Comment gérer les exceptions dans le traitement des e-mails ?**  
+Implémentez des blocs try-catch pour gérer avec élégance les erreurs lors des processus de création et d'enregistrement des e-mails.
+
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Email avec des en-têtes personnalisés ?**  
+Assurez-vous que les en-têtes sont conformes aux normes RFC le cas échéant, évitez l'exposition de données sensibles et effectuez des tests approfondis sur différents clients de messagerie.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -161,11 +166,3 @@ Découvrez davantage de fonctionnalités d'Aspose.Email en plongeant dans son [d
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как оптимизировать операции с электронной почтой в Microsoft Exchange с помощью Aspose.Email для .NET. Это руководство охватывает инициализацию, загрузку сообщений и отправку писем."
-"title": "Освоение управления электронной почтой Exchange с помощью Aspose.Email .NET&#58; Полное руководство"
+"title": "Освоение управления электронной почтой Exchange с помощью Aspose.Email .NET: Полное руководство"
 "url": "/ru/net/email-message-operations/aspose-email-dotnet-exchange-management-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой Exchange с помощью Aspose.Email .NET
 
 ## Введение
@@ -151,11 +146,3 @@ Aspose.Email можно интегрировать в различные реа�
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/email/net/)
 
 Имея эти ресурсы под рукой, вы полностью готовы использовать весь потенциал Aspose.Email для .NET в управлении электронной почтой на серверах Exchange. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

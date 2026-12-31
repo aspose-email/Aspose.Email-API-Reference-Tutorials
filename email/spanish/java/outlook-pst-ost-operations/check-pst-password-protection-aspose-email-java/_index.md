@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a verificar y validar programáticamente la protección de contraseña de archivos PST usando Aspose.Email en Java, garantizando así la gestión segura de datos de correo electrónico."
-"title": "Cómo comprobar la protección de contraseñas PST con Aspose.Email para Java&#58; una guía completa"
+"title": "Cómo comprobar la protección de contraseñas PST con Aspose.Email para Java: una guía completa"
 "url": "/es/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa para comprobar la protección de contraseñas PST con Aspose.Email Java
 
 ## Introducción
@@ -171,16 +166,20 @@ Considere explorar otras funciones que ofrece Aspose.Email, como crear o modific
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de comprobar si un archivo PST está protegido con contraseña?**
-   - Para garantizar la seguridad de los datos y verificar las medidas de control de acceso a los archivos de correo electrónico.
-2. **¿Cómo manejo varios archivos PST en un directorio?**
-   - Utilice las capacidades de manejo de archivos de Java para iterar a través de los archivos y aplicar la misma lógica para cada uno.
-3. **¿Puede Aspose.Email funcionar con correos electrónicos cifrados dentro de archivos PST?**
-   - Sí, puede administrar varios aspectos del almacenamiento y cifrado del correo electrónico.
-4. **¿Qué debo hacer si? `isPasswordValid()` devuelve falso?**
-   - Verifique la contraseña ingresada o verifique si el archivo PST está protegido por un mecanismo diferente.
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Email para Java?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/email/java/) para guías detalladas y referencias API.
+**¿Cuál es el propósito de comprobar si un archivo PST está protegido con contraseña?**  
+Para garantizar la seguridad de los datos y verificar las medidas de control de acceso a los archivos de correo electrónico.
+
+**¿Cómo manejo varios archivos PST en un directorio?**  
+Utilice las capacidades de manejo de archivos de Java para iterar a través de los archivos y aplicar la misma lógica para cada uno.
+
+**¿Puede Aspose.Email funcionar con correos electrónicos cifrados dentro de archivos PST?**  
+Sí, puede administrar varios aspectos del almacenamiento y cifrado del correo electrónico.
+
+**¿Qué debo hacer si? `isPasswordValid()` devuelve falso?**  
+Verifique la contraseña ingresada o verifique si el archivo PST está protegido por un mecanismo diferente.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Email para Java?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/email/java/) para guías detalladas y referencias API.
 
 ## Recursos
 
@@ -190,11 +189,3 @@ Considere explorar otras funciones que ofrece Aspose.Email, como crear o modific
 - **Prueba gratuita**:Comience con una prueba gratuita para explorar las capacidades sin limitaciones [aquí](https://releases.aspose.com/email/java/).
 - **Licencia temporal**:Solicite un período de evaluación extendido a través de este [enlace](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Para obtener ayuda, únase a la [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

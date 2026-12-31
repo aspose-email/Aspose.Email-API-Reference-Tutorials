@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET : connectez et gérez facilement les tâches Exchange
 
 ## Introduction
@@ -227,11 +222,3 @@ L'optimisation des performances est cruciale lorsque l'on traite de gros volumes
 - Surveillez la latence du réseau et la charge du serveur pour optimiser les temps de réponse.
 
 Mettez en œuvre ces pratiques pour améliorer l’évolutivité et la fiabilité de vos solutions de gestion des tâches.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

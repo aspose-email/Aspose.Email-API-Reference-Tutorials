@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में Aspose.Email के साथ दैनिक आवर्ती MapiTasks को क्रियान्वित करें और सहेजें
 
 ## परिचय
@@ -213,11 +208,3 @@ A4: बिल्कुल। आप अपडेट कर सकते है�
 
 **प्रश्न 5: मैं विभिन्न .NET वातावरणों में संगतता कैसे सुनिश्चित करूं?**
 A5: प्रत्येक लक्ष्य वातावरण में अपने कार्यान्वयन का परीक्षण करें और यदि आवश्यक हो तो सशर्त संकलन का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

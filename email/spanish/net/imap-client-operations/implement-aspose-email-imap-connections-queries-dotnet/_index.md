@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar conexiones y consultas IMAP de forma eficiente con Aspose.Email para .NET. Esta guía abarca las técnicas de configuración, conexión, consultas y optimización."
-"title": "Domine las conexiones y consultas IMAP en .NET con Aspose.Email&#58; una guía completa"
+"title": "Domine las conexiones y consultas IMAP en .NET con Aspose.Email: una guía completa"
 "url": "/es/net/imap-client-operations/implement-aspose-email-imap-connections-queries-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando las conexiones y consultas IMAP en .NET con Aspose.Email
 
 ## Introducción
@@ -185,11 +180,3 @@ A: Verifique todos los parámetros de conexión, incluyendo la dirección del ho
 - **Apoyo:** [Soporte del foro de Aspose](https://forum.aspose.com/c/email/10)
 
 Al explorar estos recursos, podrá profundizar su comprensión y optimizar sus aplicaciones con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

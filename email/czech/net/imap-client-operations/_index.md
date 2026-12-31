@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro e-mailového klienta IMAP pro Aspose.Email v Javě
 
 Naše tutoriály pro klienty IMAP ukazují, jak pracovat s e-mailovými servery pomocí protokolu IMAP v Aspose.Email pro Javu. Tyto praktické průvodce vás provedou připojením k serverům IMAP, procházením složek, načítáním zpráv, správou položek poštovní schránky a implementací pokročilého vyhledávání a filtrování. Každý tutoriál obsahuje podrobné příklady kódu Java pro běžné scénáře IMAP, které vám pomohou vytvářet aplikace s výkonnými funkcemi e-mailových klientů, které efektivně interagují s e-mailovými servery IMAP.
@@ -171,11 +166,3 @@ Naučte se, jak nastavit a spravovat klienty IMAP pomocí Aspose.Email pro .NET.
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

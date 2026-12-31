@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare un'e-mail in testo normale utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -149,20 +144,20 @@ Sentiti libero di provare a implementare questi passaggi nei tuoi progetti e sco
 
 ## Sezione FAQ
 
-1. **Come gestisco gli errori di autenticazione SMTP?**
-   - Assicurati che nome utente, password e host siano corretti. Verifica se il tuo provider SMTP ha requisiti specifici.
+**Come gestisco gli errori di autenticazione SMTP?**  
+Assicurati che nome utente, password e host siano corretti. Verifica se il tuo provider SMTP ha requisiti specifici.
 
-2. **Posso inviare email in modo asincrono utilizzando Aspose.Email per .NET?**
-   - Sì, esplora i metodi asincroni forniti dalla libreria per migliorare le prestazioni nelle applicazioni scalabili.
+**Posso inviare email in modo asincrono utilizzando Aspose.Email per .NET?**  
+Sì, esplora i metodi asincroni forniti dalla libreria per migliorare le prestazioni nelle applicazioni scalabili.
 
-3. **È possibile integrarlo con altri provider di posta elettronica come Gmail o Outlook?**
-   - Assolutamente. Configura il `SmtpClient` istanza con impostazioni specifiche richieste dal provider scelto.
+**È possibile integrarlo con altri provider di posta elettronica come Gmail o Outlook?**  
+Assolutamente. Configura il `SmtpClient` istanza con impostazioni specifiche richieste dal provider scelto.
 
-4. **Cosa succede se ho bisogno di aggiungere allegati alle mie email?**
-   - Utilizzare il `Attachments` raccolta in `MailMessage` per includere file nella tua email.
+**Cosa succede se ho bisogno di aggiungere allegati alle mie email?**  
+Utilizzare il `Attachments` raccolta in `MailMessage` per includere file nella tua email.
 
-5. **Come posso risolvere i problemi quando le email non vengono inviate?**
-   - Controllare i registri per le eccezioni rilevate durante l'operazione di invio e verificare la connettività di rete e le impostazioni SMTP.
+**Come posso risolvere i problemi quando le email non vengono inviate?**  
+Controllare i registri per le eccezioni rilevate durante l'operazione di invio e verificare la connettività di rete e le impostazioni SMTP.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Sentiti libero di provare a implementare questi passaggi nei tuoi progetti e sco
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

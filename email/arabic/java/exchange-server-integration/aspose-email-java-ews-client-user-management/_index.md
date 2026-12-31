@@ -69,11 +69,6 @@ url: /ar/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني: Aspose.Email Java لعميل EWS المستخدم والتمثيل
 
 ## المقدمة
@@ -254,12 +249,3 @@ ExchangeMessageInfoCollection messInfoColl3 = client1.listMessages(folder);
 - [كيفية إنشاء نسخة EWSClient باستخدام Aspose.Email لـ Java: دليل دمج خادم Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [كيفية الاتصال بخادم Microsoft Exchange باستخدام Aspose.Email لـ Java وEWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [أتمتة إدارة البريد الإلكتروني باستخدام Aspose.Email وعميل Java EWS: دليل شامل](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

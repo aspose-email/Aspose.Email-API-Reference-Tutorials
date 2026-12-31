@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come inviare email a livello di codice utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione dell'ambiente, dei client SMTP e altro ancora."
-"title": "Come inviare email con Aspose.Email per .NET tramite SMTP&#58; una guida completa"
+"title": "Come inviare email con Aspose.Email per .NET tramite SMTP: una guida completa"
 "url": "/it/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare e-mail con Aspose.Email per .NET utilizzando SMTP
 
 ## Introduzione
@@ -186,11 +181,3 @@ A: Sì, usa il `Attachments.Add()` metodo su un `MailMessage` oggetto per includ
 - **Prova gratuita**: [Prova Aspose Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

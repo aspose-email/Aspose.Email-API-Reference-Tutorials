@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit POP3 klienta v Javě pomocí knihovny Aspose.Email
 
 ## Zavedení
@@ -160,11 +155,3 @@ Vyzkoušejte implementaci řešení ve svých projektech ještě dnes a prozkoum
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 S těmito zdroji jste dobře vybaveni k zahájení integrace a optimalizace zpracování e-mailů ve vašich aplikacích Java pomocí Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

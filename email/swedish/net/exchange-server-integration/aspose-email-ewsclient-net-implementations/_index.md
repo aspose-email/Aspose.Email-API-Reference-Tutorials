@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera Aspose.Email med EWSClient och personifiering i .NET för Exchange Server-integration
 
 ## Introduktion
@@ -172,20 +167,20 @@ Nästa steg inkluderar att utforska avancerade funktioner i Aspose.Email-bibliot
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek för att arbeta med e-post, med stöd för olika protokoll som EWS, IMAP och POP3.
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek för att arbeta med e-post, med stöd för olika protokoll som EWS, IMAP och POP3.
 
-2. **Kan jag använda en tillfällig licens för långsiktiga projekt?**
-   - Tillfälliga licenser är avsedda för utvärdering. För långsiktiga projekt kan du överväga att köpa en fullständig licens.
+**Kan jag använda en tillfällig licens för långsiktiga projekt?**  
+Tillfälliga licenser är avsedda för utvärdering. För långsiktiga projekt kan du överväga att köpa en fullständig licens.
 
-3. **Är Aspose.Email kompatibelt med alla .NET-versioner?**
-   - Ja, den stöder olika .NET-ramverk inklusive .NET Core och .NET Framework.
+**Är Aspose.Email kompatibelt med alla .NET-versioner?**  
+Ja, den stöder olika .NET-ramverk inklusive .NET Core och .NET Framework.
 
-4. **Hur hanterar jag undantag i Aspose.Email-operationer?**
-   - Använd try-catch-block runt din kod för att hantera undantag effektivt.
+**Hur hanterar jag undantag i Aspose.Email-operationer?**  
+Använd try-catch-block runt din kod för att hantera undantag effektivt.
 
-5. **Kan jag anpassa e-postinnehållet när jag lägger till meddelanden?**
-   - Ja, du kan ange ämnesrader, brödtextinnehåll och andra egenskaper med hjälp av `MailMessage`.
+**Kan jag anpassa e-postinnehållet när jag lägger till meddelanden?**  
+Ja, du kan ange ämnesrader, brödtextinnehåll och andra egenskaper med hjälp av `MailMessage`.
 
 ## Resurser
 
@@ -197,11 +192,3 @@ Nästa steg inkluderar att utforska avancerade funktioner i Aspose.Email-bibliot
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Med den här guiden är du väl rustad att börja använda Aspose.Email för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

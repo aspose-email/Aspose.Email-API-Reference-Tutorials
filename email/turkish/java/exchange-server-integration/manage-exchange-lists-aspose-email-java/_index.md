@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Exchange Özel Dağıtım Listelerini Verimli Şekilde Yönetin
 
 Günümüzün hızlı tempolu iş dünyasında, iletişimi etkin bir şekilde yönetmek üretkenliği ve iş birliğini artırmanın anahtarıdır. Kuruluşlar genellikle Microsoft Exchange sunucularında e-posta dağıtım listelerini yönetmede zorluklarla karşılaşırlar. Aspose.Email for Java ile özel dağıtım listelerini oluşturma, alma, değiştirme ve silme sürecini kolaylaştırabilir ve böylece kuruluşunuzun iş akışını iyileştirebilirsiniz.
@@ -181,11 +176,3 @@ A: Yaygın zorluklar arasında bağımlılık çatışmaları ve lisanslama kuru
 - **Kütüphaneyi İndir**: Java için Aspose.Email'i kullanmaya başlayın [Burada](https://releases.aspose.com/email/java/)
 - **Lisans Satın Al**: Tam özellikler için bir lisans satın almayı düşünün [Burada](https://purchase.aspose.com/buy)
 - **Destek Forumu**Topluluğa katılın ve sorularınızı şu adreste sorun: [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

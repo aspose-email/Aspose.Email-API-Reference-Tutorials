@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come convertire le email in file MHT utilizzando Aspose.Email per .NET con impostazioni personalizzabili, tra cui l'esclusione facoltativa delle immagini in linea."
-"title": "Convertire le email in file MHT utilizzando Aspose.Email .NET&#58; una guida completa"
+"title": "Convertire le email in file MHT utilizzando Aspose.Email .NET: una guida completa"
 "url": "/it/net/email-conversion-rendering/convert-emails-to-mht-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire le email in file MHT utilizzando Aspose.Email .NET: una guida completa
 
 CATEGORIA TUTORIAL: Conversione e rendering delle email
@@ -205,11 +200,3 @@ A: Regolare `MhtFormatOptions` per escludere le intestazioni secondo necessità.
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Sperimenta queste funzionalità e scopri come possono semplificare i tuoi processi di gestione delle email. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de envio de e-mail SMTP com Aspose.Email Java
 
 Nossos tutoriais sobre clientes SMTP mostram como enviar e-mails programaticamente usando o Aspose.Email em Java. Esses guias passo a passo abordam o envio de mensagens simples e complexas, a configuração de servidores SMTP, a implementação de conexões seguras, o tratamento de notificações de entrega e a criação de operações de e-mail em massa. Cada tutorial inclui exemplos práticos de código Java para cenários comuns de envio de e-mails, ajudando você a criar aplicativos que podem entregar mensagens de e-mail de forma confiável, com recursos profissionais e configuração de servidor adequada.
@@ -81,11 +76,3 @@ Aprenda a enviar e-mails com opções de votação de forma eficiente em Java us
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat klienta .NET IMAP s Aspose.Email pro zobrazení ID zpráv MIME
 
 ## Zavedení
@@ -184,11 +179,3 @@ Vyzkoušejte implementovat toto řešení ještě dnes a zefektivnit tak své pr
 - [Bezplatný zkušební přístup](https://releases.aspose.com/email/net/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

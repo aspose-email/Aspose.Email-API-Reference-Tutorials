@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Aman di .NET Menggunakan Aspose.Email: Panduan Klien SMTP SSL
 
 ## Perkenalan
@@ -188,11 +183,3 @@ Tentu saja! Anda dapat mengonfigurasi dan mengulang daftar penerima atau pesan u
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan email aman Anda dengan Aspose.Email untuk .NET hari ini dan tingkatkan keamanan aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

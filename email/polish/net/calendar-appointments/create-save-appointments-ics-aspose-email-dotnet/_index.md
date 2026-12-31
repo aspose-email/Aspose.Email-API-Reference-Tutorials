@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i zapisywanie spotkań w formacie ICS za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -145,16 +140,20 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoim projekcie już d
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać strefy czasowe podczas tworzenia spotkań?**
-   Ustaw `TimeZone` nieruchomość korzystająca `TimeZoneInfo`.
-2. **Czy mogę dodać wielu uczestników jednocześnie?**
-   Tak, użyj pętli lub kolekcji, aby dodać wiele `MailAddress` obiekty.
-3. **Co zrobić, jeśli ścieżka do pliku jest nieprawidłowa podczas zapisywania pliku ICS?**
-   Przed zapisaniem sprawdź, czy Twoja aplikacja ma niezbędne uprawnienia i czy katalog istnieje.
-4. **Jak zapewnić kompatybilność z różnymi aplikacjami kalendarza?**
-   Ściśle przestrzegaj standardów ICS, w miarę możliwości przeprowadzając testy na wielu platformach.
-5. **Czy Aspose.Email obsługuje powtarzające się spotkania?**
-   Tak, eksploruj `RecurrencePattern` do konfigurowania powtarzających się wydarzeń.
+**Jak obsługiwać strefy czasowe podczas tworzenia spotkań?**  
+Ustaw `TimeZone` nieruchomość korzystająca `TimeZoneInfo`.
+
+**Czy mogę dodać wielu uczestników jednocześnie?**  
+Tak, użyj pętli lub kolekcji, aby dodać wiele `MailAddress` obiekty.
+
+**Co zrobić, jeśli ścieżka do pliku jest nieprawidłowa podczas zapisywania pliku ICS?**  
+Przed zapisaniem sprawdź, czy Twoja aplikacja ma niezbędne uprawnienia i czy katalog istnieje.
+
+**Jak zapewnić kompatybilność z różnymi aplikacjami kalendarza?**  
+Ściśle przestrzegaj standardów ICS, w miarę możliwości przeprowadzając testy na wielu platformach.
+
+**Czy Aspose.Email obsługuje powtarzające się spotkania?**  
+Tak, eksploruj `RecurrencePattern` do konfigurowania powtarzających się wydarzeń.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoim projekcie już d
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

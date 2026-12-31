@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握.NET EWS 日曆管理與 Aspose.Email for Exchange Server 集成
 
 ## 介紹
@@ -215,11 +210,3 @@ public static void CancelAppointment(IEWSClient client, string newCalendarFolder
 ## 結論
 
 透過遵循本指南，您現在掌握了使用 Aspose.Email for .NET 高效管理 Exchange Web 服務行事曆所需的工具和知識。無論是建立新約會、更新現有約會還是管理日曆資料夾，這些技能都將有助於簡化您的工作流程並提高企業環境中的生產力。如需進一步探索，請考慮深入了解 Aspose.Email 和 EWS 的更多進階功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

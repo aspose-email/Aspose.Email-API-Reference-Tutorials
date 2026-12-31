@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan menthetjük el az elérhetőségi adatokat MSG fájlként az Aspose.Email for Java használatával (MAPI műveletek)
 
 ## Bevezetés
@@ -135,20 +130,20 @@ Készen állsz, hogy a következő szintre emeld a projektedet? Próbáld ki eze
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Emailt Java-ban?**
-   - Ez egy hatékony könyvtár e-mail formátumok és elérhetőségi adatok kezelésére Java alkalmazásokban.
+**Mire használják az Aspose.Emailt Java-ban?**  
+Ez egy hatékony könyvtár e-mail formátumok és elérhetőségi adatok kezelésére Java alkalmazásokban.
 
-2. **Használhatom az Aspose.Emailt más programozási nyelvekkel?**
-   - Igen, az Aspose hasonló könyvtárakat biztosít .NET-hez, C++-hoz és egyebekhez.
+**Használhatom az Aspose.Emailt más programozási nyelvekkel?**  
+Igen, az Aspose hasonló könyvtárakat biztosít .NET-hez, C++-hoz és egyebekhez.
 
-3. **Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**
-   - Használja az aszinkron feldolgozást és optimalizálja a memóriakezelést a teljesítmény fenntartása érdekében.
+**Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**  
+Használja az aszinkron feldolgozást és optimalizálja a memóriakezelést a teljesítmény fenntartása érdekében.
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**
-   - Ingyenes próbaverziók, ideiglenes licencek kiértékeléshez és teljes körű vásárlási lehetőségek állnak rendelkezésre.
+**Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**  
+Ingyenes próbaverziók, ideiglenes licencek kiértékeléshez és teljes körű vásárlási lehetőségek állnak rendelkezésre.
 
-5. **Hol találok további információt az MSG formátumok kezeléséről?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/email/java/) részletes útmutatókért és példákért.
+**Hol találok további információt az MSG formátumok kezeléséről?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/email/java/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 
@@ -158,11 +153,3 @@ Készen állsz, hogy a következő szintre emeld a projektedet? Próbáld ki eze
 - **Ingyenes próbaverzió**: [Indítsa el az ingyenes próbaverziót](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Ideiglenes hozzáférés beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

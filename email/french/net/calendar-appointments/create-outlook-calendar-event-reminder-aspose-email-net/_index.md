@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer un événement de calendrier Outlook avec rappel à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -146,16 +141,21 @@ Vous devriez maintenant maîtriser la création d'événements de calendrier Out
 Prêt à améliorer vos compétences en gestion de calendrier ? Essayez d'intégrer cette solution à vos projets !
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour utiliser Aspose.Email .NET ?**
-   - Vous avez besoin d’un environnement .NET (par exemple, Visual Studio) et d’un accès à la bibliothèque Aspose.Email.
-2. **Comment gérer les erreurs lors de la définition de rappels ?**
-   - Assurez-vous que vos données d’entrée sont valides, en particulier les dates et les heures, pour éviter les erreurs courantes.
-3. **Puis-je créer des événements récurrents en utilisant cette approche ?**
-   - Oui, en modifiant le `Appointment` propriétés de l'objet avant de le convertir en un `MapiMessage`.
-4. **Est-il possible d'intégrer cette fonctionnalité dans une application existante ?**
-   - Absolument ! Aspose.Email peut être intégré à diverses applications .NET.
-5. **Que faire si je rencontre des problèmes de licence ?**
-   - Consultez le site officiel d'Aspose pour obtenir des conseils sur l'obtention et le dépannage des licences.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Email .NET ?**  
+Vous avez besoin d’un environnement .NET (par exemple, Visual Studio) et d’un accès à la bibliothèque Aspose.Email.
+
+**Comment gérer les erreurs lors de la définition de rappels ?**  
+Assurez-vous que vos données d’entrée sont valides, en particulier les dates et les heures, pour éviter les erreurs courantes.
+
+**Puis-je créer des événements récurrents en utilisant cette approche ?**  
+Oui, en modifiant le `Appointment` propriétés de l'objet avant de le convertir en un `MapiMessage`.
+
+**Est-il possible d'intégrer cette fonctionnalité dans une application existante ?**  
+Absolument ! Aspose.Email peut être intégré à diverses applications .NET.
+
+**Que faire si je rencontre des problèmes de licence ?**  
+Consultez le site officiel d'Aspose pour obtenir des conseils sur l'obtention et le dépannage des licences.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -166,11 +166,3 @@ Prêt à améliorer vos compétences en gestion de calendrier ? Essayez d'inté
 - [Soutien](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers une gestion efficace du calendrier avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

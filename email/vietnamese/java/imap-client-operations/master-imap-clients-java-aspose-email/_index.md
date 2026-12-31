@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách cấu hình và sử dụng máy khách IMAP trong Java với Aspose.Email. Khám phá hướng dẫn từng bước để thiết lập và quản lý giao thức email hiệu quả."
-"title": "Làm chủ IMAP Client trong Java&#58; Hướng dẫn toàn diện sử dụng Aspose.Email"
+"title": "Làm chủ IMAP Client trong Java: Hướng dẫn toàn diện sử dụng Aspose.Email"
 "url": "/vi/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ IMAP Client trong Java với Aspose.Email
 
 ## Giới thiệu
@@ -198,19 +193,11 @@ Bạn đã sẵn sàng đưa tự động hóa email Java của mình lên một
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Email trong một dự án không phải Maven?**
-   Bạn có thể tải xuống thủ công các tệp JAR từ trang web Aspose và thêm chúng vào đường dẫn xây dựng của dự án.
+**Làm thế nào để thiết lập Aspose.Email trong một dự án không phải Maven?**  
+Bạn có thể tải xuống thủ công các tệp JAR từ trang web Aspose và thêm chúng vào đường dẫn xây dựng của dự án.
 
-2. **Nếu máy chủ IMAP của tôi sử dụng cổng khác với cổng 993 thì sao?**
-   Sửa đổi `setPort` phương pháp với số cổng thích hợp do nhà cung cấp dịch vụ email của bạn cung cấp.
+**Nếu máy chủ IMAP của tôi sử dụng cổng khác với cổng 993 thì sao?**  
+Sửa đổi `setPort` phương pháp với số cổng thích hợp do nhà cung cấp dịch vụ email của bạn cung cấp.
 
-3. **Tôi có thể sử dụng thiết lập này cho tài khoản Gmail không?**
-   Có, nhưng hãy đảm bảo rằng bạn bật tùy chọn "Cho phép ứng dụng kém an toàn" trong cài đặt tài khoản Google hoặc sử dụng xác thực OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Tôi có thể sử dụng thiết lập này cho tài khoản Gmail không?**  
+Có, nhưng hãy đảm bảo rằng bạn bật tùy chọn "Cho phép ứng dụng kém an toàn" trong cài đặt tài khoản Google hoặc sử dụng xác thực OAuth 2.0.

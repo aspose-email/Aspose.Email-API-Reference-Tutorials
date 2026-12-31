@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "通过本综合指南了解如何使用 Aspose.Email for .NET 添加自定义电子邮件标题和配置 SMTP 客户端。"
-"title": "掌握 Aspose.Email .NET&#58; 添加自定义标头并配置 SMTP 客户端"
+"title": "掌握 Aspose.Email .NET: 添加自定义标头并配置 SMTP 客户端"
 "url": "/zh/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：自定义电子邮件标头和 SMTP 配置的综合指南
 
 ## 介绍
@@ -185,11 +180,3 @@ client.Port = 25;
 - **免费试用**： [使用免费许可证开始](https://releases.aspose.com/email/net/)
 - **临时执照**： [申请临时访问权限](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

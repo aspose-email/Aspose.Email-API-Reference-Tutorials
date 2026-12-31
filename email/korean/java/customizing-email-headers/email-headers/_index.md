@@ -15,12 +15,6 @@ url: /ko/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤더 읽기 및 Aspose.Email을 사용한 이메일 사용자 정의 헤더 만들기
 
 ## 이메일 헤더 소개
@@ -112,11 +106,3 @@ A: 루프에서 Aspose.Email의 `MailMessage.load`를 사용하거나 `MailMessa
 **마지막 업데이트:** 2026-04-02  
 **테스트 환경:** Aspose.Email for Java 24.11 (2024‑2026)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

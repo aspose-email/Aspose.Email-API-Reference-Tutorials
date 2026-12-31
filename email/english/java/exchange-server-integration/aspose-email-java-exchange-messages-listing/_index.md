@@ -70,10 +70,6 @@ url: /java/exchange-server-integration/aspose-email-java-exchange-messages-listi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to connect exchange and list public folders in Java
 
 ## Introduction
@@ -279,11 +275,3 @@ You now have a complete, production‑ready recipe for **how to connect exchange
 - [How to Connect to Exchange Server using Aspose.Email in Java: Step-by-Step Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [How to Connect and List Exchange Server Folders Using Aspose.Email for Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Manage Exchange Server Folders Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

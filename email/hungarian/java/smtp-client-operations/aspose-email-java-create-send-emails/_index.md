@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató e-mailek létrehozásához és küldéséhez az Aspose.Email for Java használatával
 ## Bevezetés
 Az e-mailek programozott küldése Java alkalmazásból kulcsfontosságú számos feladathoz, például a marketingkampányok kezeléséhez vagy az ügyfélkommunikáció automatizálásához. Ez az oktatóanyag a következők használatát ismerteti: **Aspose.Email Java-hoz** SMTP-n keresztül e-mail üzenetek létrehozásához és küldéséhez, lehetővé téve a környezet beállítását, az üzenettulajdonságok konfigurálását és a küldési műveletek hatékony kezelését.
@@ -152,16 +147,21 @@ Ebben az útmutatóban megtanultad, hogyan hozhatsz létre és küldhetsz e-mail
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani ezeket a lépéseket a projektedben, hogy kihasználd a Java és az Aspose.Email segítségével programozottan küldött e-mailek erejét!
 
 ## GYIK szekció
-1. **Küldhetek tömeges e-maileket az Aspose.Email segítségével?**
-   - Igen, a címzettek listájának iterációjával és az SMTP-kliens nagy mennyiségű küldeményhez való konfigurálásával.
-2. **Mi van, ha hitelesítési hibákat tapasztalok az SMTP-kiszolgálómmal?**
-   - Ellenőrizze a felhasználónév és jelszó beállításait, és győződjön meg arról, hogy az SMTP-kiszolgáló úgy van konfigurálva, hogy fogadja az alkalmazás IP-címéről érkező kapcsolatokat.
-3. **Hogyan kezeljem az e-mailekben található mellékleteket?**
-   - Használat `message.getAttachments().add()` fájlok csatolása az e-mail elküldése előtt.
-4. **Lehetséges HTML formátumú üzeneteket küldeni?**
-   - Természetesen! Az üzenet törzsét a következővel állíthatod be: `setHtmlBody()` és szükség szerint HTML-címkéket is beilleszthet.
-5. **Hol találok támogatást, ha problémáim vannak?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy útmutatásért tekintse meg a hivatalos dokumentációt.
+
+**Küldhetek tömeges e-maileket az Aspose.Email segítségével?**  
+Igen, a címzettek listájának iterációjával és az SMTP-kliens nagy mennyiségű küldeményhez való konfigurálásával.
+
+**Mi van, ha hitelesítési hibákat tapasztalok az SMTP-kiszolgálómmal?**  
+Ellenőrizze a felhasználónév és jelszó beállításait, és győződjön meg arról, hogy az SMTP-kiszolgáló úgy van konfigurálva, hogy fogadja az alkalmazás IP-címéről érkező kapcsolatokat.
+
+**Hogyan kezeljem az e-mailekben található mellékleteket?**  
+Használat `message.getAttachments().add()` fájlok csatolása az e-mail elküldése előtt.
+
+**Lehetséges HTML formátumú üzeneteket küldeni?**  
+Természetesen! Az üzenet törzsét a következővel állíthatod be: `setHtmlBody()` és szükség szerint HTML-címkéket is beilleszthet.
+
+**Hol találok támogatást, ha problémáim vannak?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy útmutatásért tekintse meg a hivatalos dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció:** [Hivatalos dokumentáció](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Ebben az útmutatóban megtanultad, hogyan hozhatsz létre és küldhetsz e-mail
 - **Ingyenes próbaverzió:** [Ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

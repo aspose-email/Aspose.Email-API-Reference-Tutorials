@@ -58,10 +58,6 @@ url: /ru/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать изображения в электронную почту с помощью Aspose.Email для Java
 
 Встраивание изображений непосредственно в HTML‑письмо не только делает сообщение более аккуратным, но и **уменьшает размер вложения**, поскольку изображение становится частью тела MIME, а не отдельным файлом. В этом руководстве вы узнаете, как **создать письмо с изображением**, встроить изображение с помощью ссылки CID и применить рекомендации лучших практик для **оптимизации изображения для электронной почты**, чтобы итоговый размер оставался значительно ниже типичных ограничений почтовых ящиков.
@@ -188,10 +184,3 @@ A: Хотя строгих ограничений SMTP нет, большинс�
 - [Управление ограничением размера вложений в письме с Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Создание и отправка вложений в письмах Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Как извлечь вложения из файлов msg с помощью Aspose.Email для Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,11 +41,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Aspose.Email for Java
-    question: "Parse ics file java** by reading multiple calendar events from an ICS
-      file using the `CalendarReader` class  \n- Store and manipulate the extracted
-      event data  \n- Apply common configurations, licensing tips, and troubleshooting
-      tricks  \n\nReady to boost your calendar‑handling capabilities? Let’s dive in.\n\n##
-      Quick Answers\n- **What library handles multiple calendar events?"
+    question: What library handles multiple calendar events?
   - answer: '`com.aspose:aspose-email:25.4` with `jdk16` classifier'
     question: Which Maven coordinates do I need?
   - answer: Yes, a license unlocks full functionality (see **aspose email license
@@ -66,10 +62,6 @@ title: 使用 aspose email java ics 从 ics 文件读取多个日历事件
 url: /zh/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/
 weight: 1
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 从ics文件读取多个日历事件（使用Aspose Email for Java）
 
@@ -255,10 +247,3 @@ while (reader.nextEvent()) {
 - [生成 .ics 文件 Java – 使用 Aspose.Email for Java 创建日历邀请 – 完整教程](/email/java/)  
 - [精通 Aspose Email Java 日历事件](/email/java/calendar-appointments/master-aspose-email-java-calendar-events/)  
 - [Aspose Email Java 设置参与者状态并写入 Ics](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

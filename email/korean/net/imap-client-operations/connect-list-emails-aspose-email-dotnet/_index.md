@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange Web Services에 연결하는 방법을 알아보세요. 이 가이드에서는 설정, 받은 편지함의 이메일 목록, 그리고 일반적인 문제 해결 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 이메일 연결 및 목록 작성하기&#58; IMAP 클라이언트 작업에 대한 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 연결 및 목록 작성하기: IMAP 클라이언트 작업에 대한 포괄적인 가이드"
 "url": "/ko/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 연결 및 나열: 포괄적인 가이드
 
 ## 소개
@@ -133,16 +128,21 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 이 가이드에서는 Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에 연결하고 받은 편지함 메시지를 나열하는 방법을 다루었습니다. 라이브러리 설정, 서버 연결, 그리고 프로그래밍 방식으로 이메일 정보를 가져오는 방법도 살펴보았습니다. Aspose.Email을 사용하여 이메일 전송이나 캘린더 일정 관리와 같은 추가 기능을 살펴보고 이해를 심화하세요.
 
 ## FAQ 섹션
-1. **인증 오류를 어떻게 처리하나요?**
-   - 자격 증명이 정확하고 사용자에게 필요한 권한이 있는지 확인하세요.
-2. **Exchange 서버에 연결할 수 없는 경우 어떻게 해야 하나요?**
-   - 네트워크 연결을 확인하고 서버 URL에 접근할 수 있는지 확인하세요.
-3. **Aspose.Email을 Exchange 외의 다른 이메일 서비스에도 사용할 수 있나요?**
-   - 네, POP3, IMAP, SMTP 등을 지원합니다.
-4. **한 번에 검색할 수 있는 이메일 수에 제한이 있나요?**
-   - 라이브러리는 성능 문제를 방지하기 위해 관리 가능한 배치로 메시지를 가져옵니다.
-5. **Aspose.Email에서 연결 문제를 디버깅하려면 어떻게 해야 하나요?**
-   - 문제 해결을 위해 오류 세부 정보를 캡처하려면 애플리케이션 내에서 자세한 로깅을 활성화하세요.
+
+**인증 오류를 어떻게 처리하나요?**  
+자격 증명이 정확하고 사용자에게 필요한 권한이 있는지 확인하세요.
+
+**Exchange 서버에 연결할 수 없는 경우 어떻게 해야 하나요?**  
+네트워크 연결을 확인하고 서버 URL에 접근할 수 있는지 확인하세요.
+
+**Aspose.Email을 Exchange 외의 다른 이메일 서비스에도 사용할 수 있나요?**  
+네, POP3, IMAP, SMTP 등을 지원합니다.
+
+**한 번에 검색할 수 있는 이메일 수에 제한이 있나요?**  
+라이브러리는 성능 문제를 방지하기 위해 관리 가능한 배치로 메시지를 가져옵니다.
+
+**Aspose.Email에서 연결 문제를 디버깅하려면 어떻게 해야 하나요?**  
+문제 해결을 위해 오류 세부 정보를 캡처하려면 애플리케이션 내에서 자세한 로깅을 활성화하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 오늘부터 강력한 Aspose.Email 라이브러리를 활용하여 .NET 애플리케이션에서 이메일 관리를 자동화하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

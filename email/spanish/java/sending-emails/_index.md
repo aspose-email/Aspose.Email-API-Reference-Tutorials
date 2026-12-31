@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Envío de correos electrónicos con Aspose.Email para Java
-
-
 
 ## Introducción a Aspose.Email para Java
 
@@ -46,11 +38,3 @@ Aprenda a enviar correos electrónicos masivos de forma eficiente con Aspose.Ema
 Aprenda a mejorar sus mensajes de correo electrónico añadiendo encabezados personalizados con Aspose.Email para Java. Mejore la organización y los metadatos del correo electrónico.
 ### [Envío de notificaciones por correo electrónico con Aspose.Email](./sending-email-notifications/)
 Aprenda a enviar notificaciones por correo electrónico eficazmente con Aspose.Email para Java. Una guía completa con ejemplos de código y preguntas frecuentes para una comunicación fluida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

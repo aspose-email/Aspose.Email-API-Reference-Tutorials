@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektiv lagring och hämtning av e-postfiler
-
 
 ## Introduktion
 
@@ -35,11 +28,3 @@ Lär dig hur du läser Zimbra TGZ-lagringsmeddelanden med hjälp av C# och Aspos
 Lär dig hur du läser NSF-lagringsmeddelanden med hjälp av C# och Aspose.Email för .NET. En steg-för-steg-guide med kodexempel.
 ### [Spara meddelanden från Zimbra TGZ-lagring med C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Lär dig hur du extraherar Zimbra TGZ-e-postmeddelanden med Aspose.Email för .NET. Steg-för-steg-guide med källkod för effektiv e-posthantering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

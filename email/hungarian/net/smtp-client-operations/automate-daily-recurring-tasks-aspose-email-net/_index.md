@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizálja a napi ismétlődő feladatokat az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -194,22 +189,14 @@ Készen állsz a gyakorlatba ültetni? Próbálj meg egy napi ismétlődő felad
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Email for .NET-et?** 
-   Programozott módon használják e-mailek és feladatok létrehozására, küldésére és kezelésére különböző platformokon.
+**Mire használják az Aspose.Email for .NET-et?**  
+Programozott módon használják e-mailek és feladatok létrehozására, küldésére és kezelésére különböző platformokon.
 
-2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   Telepítse a NuGet segítségével a megadott parancsokkal, vagy a Visual Studio csomagkezelő felhasználói felületén keresztül.
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Telepítse a NuGet segítségével a megadott parancsokkal, vagy a Visual Studio csomagkezelő felhasználói felületén keresztül.
 
-3. **Beállíthatok egy feladatot úgy, hogy hetente ismétlődjön a napi helyett?**
-   Igen, szükség szerint módosíthatja az ismétlődési minta típusát és intervallumát.
+**Beállíthatok egy feladatot úgy, hogy hetente ismétlődjön a napi helyett?**  
+Igen, szükség szerint módosíthatja az ismétlődési minta típusát és intervallumát.
 
-4. **Mit tegyek, ha a feladataim nem mentődnek el megfelelően az Outlookban?**
-   Győződjön meg arról, hogy az Outlook kliens támogatja a MAPI feladatokat, és mentéskor ellenőrizze, hogy a fájl elérési útja helyes-e.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Mit tegyek, ha a feladataim nem mentődnek el megfelelően az Outlookban?**  
+Győződjön meg arról, hogy az Outlook kliens támogatja a MAPI feladatokat, és mentéskor ellenőrizze, hogy a fájl elérési útja helyes-e.

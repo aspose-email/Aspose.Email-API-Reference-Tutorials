@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a actualizar contactos en un servidor Exchange con Aspose.Email para Java. Esta guía explica cómo conectar, recuperar y modificar fácilmente los datos de contacto."
-"title": "Domine Aspose.Email para Java&#58; actualice los contactos de Exchange Server de forma eficiente"
+"title": "Domine Aspose.Email para Java: actualice los contactos de Exchange Server de forma eficiente"
 "url": "/es/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine Aspose.Email para Java: Actualice los contactos de Exchange Server de forma eficiente
 
 ¿Desea administrar los contactos del servidor Exchange de su organización de forma más eficiente? Descubra cómo Aspose.Email para Java simplifica las interacciones con Microsoft Exchange Web Services (EWS). Esta guía completa le guiará en la conexión a un servidor Exchange, recuperando y actualizando la información de contacto sin problemas. Al finalizar este tutorial, dominará la gestión de contactos de Exchange con Aspose.Email en sus aplicaciones Java.
@@ -151,11 +146,3 @@ A5: Tenga en cuenta los límites de velocidad impuestos por el servidor Exchange
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje para dominar la gestión de contactos con Aspose.Email para Java y revolucione el modo en que su organización maneja las interacciones del servidor Exchange!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

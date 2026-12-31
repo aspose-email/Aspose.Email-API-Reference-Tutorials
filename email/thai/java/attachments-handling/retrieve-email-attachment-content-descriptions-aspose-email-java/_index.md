@@ -49,10 +49,6 @@ url: /th/java/attachments-handling/retrieve-email-attachment-content-description
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม aspose email maven และรับคำอธิบายใน Java
 
 ## บทนำ
@@ -169,12 +165,3 @@ A: เยี่ยมชมฟอรั่มของ Aspose, ศึกษา�
 - [Aspose Email Java โหลดตรวจสอบไฟล์แนบ](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [วิธีเพิ่ม Header – เพิ่มเมตาดาต้าอีเมลด้วย Aspose.Email](/email/java/customizing-email-headers/enriching-email-metadata-through-headers/)
 - [Maven Aspose Email: รักษาไฟล์แนบ TNEF ใน EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

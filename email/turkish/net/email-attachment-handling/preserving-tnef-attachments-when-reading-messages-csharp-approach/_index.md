@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesajları Okurken TNEF Eklerini Koruma - C# Yaklaşımı
-
 
 ## TNEF Eklerine Giriş
 
@@ -140,11 +133,3 @@ Kesinlikle! Aspose.Email, küçük projelerden kurumsal düzeydeki çözümlere 
 ### Aspose.Email düzenli olarak güncelleniyor mu?
 
 Evet, Aspose en son teknolojiler ve platformlarla uyumluluğu garanti altına almak için düzenli güncellemeler sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

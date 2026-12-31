@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar eficientemente notas digitales creándolas y guardándolas en un archivo PST con C# y Aspose.Email. Siga este tutorial paso a paso."
-"title": "Cree y guarde notas MAPI en archivos PST con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cree y guarde notas MAPI en archivos PST con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/mapi-operations/create-save-mapi-notes-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear y guardar notas MAPI en archivos PST con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -148,20 +143,21 @@ Ya domina la creación y el guardado de notas MAPI en un archivo PST con Aspose.
 ¿Listo para llevar tus habilidades al siguiente nivel? ¡Implementa esta solución en un proyecto pequeño y descubre los beneficios en tiempo real!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo usar Aspose.Email para .NET en Linux?**
-- Sí, Aspose.Email es compatible con entornos multiplataforma como .NET Core.
 
-**P2: ¿Es posible cambiar los colores de las notas de forma dinámica según el contenido?**
-- ¡Por supuesto! Puedes implementar lógica para configurar el color de las notas según su contenido u otros criterios.
+**P1: ¿Puedo usar Aspose.Email para .NET en Linux?**  
+Sí, Aspose.Email es compatible con entornos multiplataforma como .NET Core.
 
-**P3: ¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-- Considere dividir las operaciones en fragmentos y utilizar técnicas de transmisión para administrar el uso de la memoria de manera efectiva.
+**P2: ¿Es posible cambiar los colores de las notas de forma dinámica según el contenido?**  
+¡Por supuesto! Puedes implementar lógica para configurar el color de las notas según su contenido u otros criterios.
 
-**P4: ¿Puede Aspose.Email crear varios archivos PST simultáneamente?**
-- Sí, pero se recomienda utilizar subprocesos o procesos separados para cada archivo para evitar la contención de recursos.
+**P3: ¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Considere dividir las operaciones en fragmentos y utilizar técnicas de transmisión para administrar el uso de la memoria de manera efectiva.
 
-**P5: ¿Dónde puedo encontrar recursos adicionales en Aspose.Email?**
-- Explora el [Documentación de Aspose](https://reference.aspose.com/email/net/) y [Foro de la comunidad](https://forum.aspose.com/c/email/10) para obtener guías detalladas y soporte.
+**P4: ¿Puede Aspose.Email crear varios archivos PST simultáneamente?**  
+Sí, pero se recomienda utilizar subprocesos o procesos separados para cada archivo para evitar la contención de recursos.
+
+**P5: ¿Dónde puedo encontrar recursos adicionales en Aspose.Email?**  
+Explora el [Documentación de Aspose](https://reference.aspose.com/email/net/) y [Foro de la comunidad](https://forum.aspose.com/c/email/10) para obtener guías detalladas y soporte.
 
 ## Recursos
 - **Documentación**: [Visita aquí](https://reference.aspose.com/email/net/)
@@ -172,11 +168,3 @@ Ya domina la creación y el guardado de notas MAPI en un archivo PST con Aspose.
 - **Foro de soporte**: [Únase a la discusión](https://forum.aspose.com/c/email/10)
 
 Ahora ya tienes los conocimientos necesarios para usar Aspose.Email para .NET y gestionar notas MAPI en archivos PST. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

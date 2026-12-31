@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملفات PST مع تسلسلات هرمية للمجلدات المتداخلة باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -133,16 +128,20 @@ personalStorage.getRootFolder().addSubFolder("Inbox\\Folder1\\Folder2");
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو الحد الأدنى لإصدار Java المطلوب لـ Aspose.Email؟**
-   - يوصى باستخدام JDK 16 أو أعلى لضمان التوافق مع ميزات Aspose.Email.
-2. **كيف يمكنني الحصول على ترخيص تجريبي مجاني؟**
-   - يزور [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/email/java/) لتنزيل المكتبة واختبارها.
-3. **ما هي بعض المشكلات الشائعة عند إنشاء ملفات PST؟**
-   - يمكن أن تؤدي مسارات الدليل غير الصحيحة أو الاستخدام غير المرخص إلى حدوث أخطاء أثناء إنشاء الملف.
-4. **هل يمكنني إنشاء مجلدات متداخلة يتجاوز عمقها ثلاثة مستويات؟**
-   - نعم، يدعم Aspose.Email هياكل المجلدات المتداخلة بشكل عميق حسب حاجة تطبيقك.
-5. **كيف يمكنني دمج هذا مع الأنظمة الأخرى؟**
-   - يوفر Aspose.Email إمكانيات التكامل مع مختلف عملاء البريد الإلكتروني والمنصات، مما يسمح بتبادل البيانات بسلاسة.
+**ما هو الحد الأدنى لإصدار Java المطلوب لـ Aspose.Email؟**  
+يوصى باستخدام JDK 16 أو أعلى لضمان التوافق مع ميزات Aspose.Email.
+
+**كيف يمكنني الحصول على ترخيص تجريبي مجاني؟**  
+يزور [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/email/java/) لتنزيل المكتبة واختبارها.
+
+**ما هي بعض المشكلات الشائعة عند إنشاء ملفات PST؟**  
+يمكن أن تؤدي مسارات الدليل غير الصحيحة أو الاستخدام غير المرخص إلى حدوث أخطاء أثناء إنشاء الملف.
+
+**هل يمكنني إنشاء مجلدات متداخلة يتجاوز عمقها ثلاثة مستويات؟**  
+نعم، يدعم Aspose.Email هياكل المجلدات المتداخلة بشكل عميق حسب حاجة تطبيقك.
+
+**كيف يمكنني دمج هذا مع الأنظمة الأخرى؟**  
+يوفر Aspose.Email إمكانيات التكامل مع مختلف عملاء البريد الإلكتروني والمنصات، مما يسمح بتبادل البيانات بسلاسة.
 
 ## موارد
 
@@ -152,11 +151,3 @@ personalStorage.getRootFolder().addSubFolder("Inbox\\Folder1\\Folder2");
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/email/java/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

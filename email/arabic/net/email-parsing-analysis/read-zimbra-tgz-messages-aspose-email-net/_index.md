@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قراءة رسائل البريد الإلكتروني Zimbra TGZ بكفاءة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -150,16 +145,21 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 ## قسم الأسئلة الشائعة
 
 ### الأسئلة الشائعة:
-1. **ما هو تنسيق Zimbra TGZ؟**
-   - تنسيق أرشيف خاص يستخدمه خوادم Zimbra لتخزين رسائل البريد الإلكتروني.
-2. **كيف أتعامل مع ملفات TGZ الكبيرة بكفاءة؟**
-   - معالجة الرسائل على دفعات أو استخدام أساليب غير متزامنة.
-3. **هل يمكن لـ Aspose.Email قراءة تنسيقات البريد الإلكتروني الأخرى بالإضافة إلى Zimbra TGZ؟**
-   - نعم، فهو يدعم مجموعة واسعة من التنسيقات بما في ذلك PST وOST وMSG.
-4. **ماذا لو واجهت أخطاء أثناء قراءة الأرشيف؟**
-   - التحقق من دقة مسار الملف، والتحقق من أذونات الوصول، ومراجعة رسائل الاستثناء للحصول على رؤى.
-5. **هل هناك دعم متاح لمستخدمي Aspose.Email؟**
-   - نعم، المساعدة متاحة على [منتدى Aspose](https://forum.aspose.com/c/email/10).
+
+**ما هو تنسيق Zimbra TGZ؟**  
+تنسيق أرشيف خاص يستخدمه خوادم Zimbra لتخزين رسائل البريد الإلكتروني.
+
+**كيف أتعامل مع ملفات TGZ الكبيرة بكفاءة؟**  
+معالجة الرسائل على دفعات أو استخدام أساليب غير متزامنة.
+
+**هل يمكن لـ Aspose.Email قراءة تنسيقات البريد الإلكتروني الأخرى بالإضافة إلى Zimbra TGZ؟**  
+نعم، فهو يدعم مجموعة واسعة من التنسيقات بما في ذلك PST وOST وMSG.
+
+**ماذا لو واجهت أخطاء أثناء قراءة الأرشيف؟**  
+التحقق من دقة مسار الملف، والتحقق من أذونات الوصول، ومراجعة رسائل الاستثناء للحصول على رؤى.
+
+**هل هناك دعم متاح لمستخدمي Aspose.Email؟**  
+نعم، المساعدة متاحة على [منتدى Aspose](https://forum.aspose.com/c/email/10).
 
 ## موارد
 
@@ -169,11 +169,3 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 - **نسخة تجريبية مجانية وترخيص مؤقت**:يمكنك الوصول إلى الإصدارات التجريبية على [إصدارات Aspose](https://releases.aspose.com/email/net/)
 
 انغمس في عالم إدارة البريد الإلكتروني باستخدام Aspose.Email لـ .NET، وقم بتحويل قدرات التعامل مع البيانات لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

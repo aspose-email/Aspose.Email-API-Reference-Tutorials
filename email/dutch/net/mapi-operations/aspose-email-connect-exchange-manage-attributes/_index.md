@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding kunt maken met en uitgebreide e-mailkenmerken kunt beheren op Exchange-servers met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Aspose.Email onder de knie krijgen&#58; aangepaste e-mailkenmerken beheren in Exchange Server met .NET"
+"title": "Aspose.Email onder de knie krijgen: aangepaste e-mailkenmerken beheren in Exchange Server met .NET"
 "url": "/nl/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen: verbinding maken met Exchange Server en aangepaste e-mailkenmerken beheren
 
 ## Invoering
@@ -182,11 +177,3 @@ Controleer uw netwerkconfiguratie en optimaliseer code door onnodige API-aanroep
 - **Gratis proefperiode:** [Start een gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

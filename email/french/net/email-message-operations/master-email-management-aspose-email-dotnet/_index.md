@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment importer efficacement des fichiers EML dans des objets MailMessage et configurer des clients SMTP à l'aide d'Aspose.Email pour .NET, simplifiant ainsi les tâches de gestion des e-mails."
-"title": "Maîtriser la gestion des e-mails dans .NET &#58; Importer des fichiers EML et configurer SMTP avec Aspose.Email"
+"title": "Maîtriser la gestion des e-mails dans .NET: Importer des fichiers EML et configurer SMTP avec Aspose.Email"
 "url": "/fr/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e-mails dans .NET : importer des fichiers EML et configurer SMTP avec Aspose.Email
 
 ## Introduction
@@ -161,11 +156,3 @@ A5 : Absolument. Le `MailMessage` la classe fournit des méthodes pour modifier 
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Ce guide fournit tous les outils et informations nécessaires pour gérer les fichiers e-mail et configurer les clients SMTP avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -61,11 +53,6 @@ url: /cs/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přesunout složky pst a zprávy pomocí Aspose.Email Java
 
 Efektivní správa e‑mailů je zásadní, když potřebujete reorganizovat velké soubory Outlook PST. V tomto tutoriálu se naučíte **jak přesunout pst** složky a zprávy programově pomocí Aspose.Email pro Java, což umožňuje automatizované čištění, migraci a archivaci bez spouštění Outlooku. Pro úplné podrobnosti o API viz [Aspose Email Java Reference](https://reference.aspose.com/email/java/).
@@ -131,7 +118,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### Krok 1: Načtení souboru PST
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### Krok 2: Přístup k předdefinovaným složkám
 - **Složka Doručená pošta**:  
@@ -139,7 +126,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
     ```  
 - **Složka Odstraněné položky**:  
-  ```java
+```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
 FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
 ```  
@@ -199,21 +186,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Krok 2: Přesun všech podadresářů
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Přesun veškerého obsahu podadresáře do jiné složky v PST
 `moveAllContents` (vlastní smyčka používající `moveItem`) může přesunout každou zprávu uvnitř podadresáře.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Krok 1: Přístup ke zdrojové a cílové složce
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Krok 2: Získání konkrétního podadresáře ze složky Doručená pošta
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Krok 3: Přesun veškerého obsahu podadresáře
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Praktické aplikace
 Přesun pst složek a zpráv je užitečný pro:
@@ -268,17 +249,8 @@ A: Po volání `moveItem` nebo `moveSubfolders` dotazujte cílovou složku pomoc
 **Testováno s:** Aspose.Email for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Hromadná aktualizace zpráv PST pomocí Aspose.Email pro Java: Kompletní průvodce](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [Jak extrahovat zprávy Outlook PST pomocí Aspose.Email pro Java: Kompletní průvodce](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Přenos zpráv mezi soubory PST pomocí Aspose.Email pro Java: Kompletní průvodce](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

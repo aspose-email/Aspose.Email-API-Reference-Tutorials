@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط صناديق بريد Exchange وإدارتها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -195,11 +190,3 @@ foreach (ExchangeMessageInfo msgInfo in msgInfoColl)
 - **تحميل**: [أحدث إصدار على GitHub](https://releases.aspose.com/email/net/)
 - **شراء**: [شراء الترخيص](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [جرب Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /vi/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gửi Email Java: Chọn Máy Chủ SMTP Phù Hợp với Aspose.Email
 
 ## Giới thiệu
@@ -160,11 +154,3 @@ Chọn máy chủ SMTP phù hợp là nền tảng cho một triển khai **send
 **Cập nhật lần cuối:** 2026-03-31  
 **Kiểm tra với:** Aspose.Email for Java 24.11 (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

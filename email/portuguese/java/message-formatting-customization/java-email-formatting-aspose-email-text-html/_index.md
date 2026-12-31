@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a formatação de e-mail Java com Aspose.Email: opções personalizadas de texto e HTML
 
 ## Introdução
@@ -150,16 +145,21 @@ Agora que você aprendeu a formatar compromissos por e-mail usando o Aspose.Emai
 Pronto para ir mais longe? Explore os recursos abaixo para obter mais informações e suporte!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com diferentes fusos horários nos compromissos?**
-   - Usar `Appointment` métodos como `setTimeZone()` para gerenciar diferenças de fuso horário de forma eficaz.
-2. **Posso formatar compromissos recorrentes?**
-   - Sim, o Aspose.Email suporta a formatação de detalhes de cada ocorrência dentro de uma série.
-3. **E se minha formatação não for exibida corretamente nos e-mails?**
-   - Certifique-se de que o cliente de e-mail suporta HTML e teste com diferentes clientes para verificar a compatibilidade.
-4. **Há suporte para outros idiomas ou conjuntos de caracteres?**
-   - Sim, lide com a internacionalização definindo localidades apropriadas em suas opções de formatação.
-5. **Como posso solucionar problemas com o Aspose.Email?**
-   - Consulte os fóruns ou a documentação do Aspose ou entre em contato com a equipe de suporte para obter orientações específicas.
+
+**Como lidar com diferentes fusos horários nos compromissos?**  
+Usar `Appointment` métodos como `setTimeZone()` para gerenciar diferenças de fuso horário de forma eficaz.
+
+**Posso formatar compromissos recorrentes?**  
+Sim, o Aspose.Email suporta a formatação de detalhes de cada ocorrência dentro de uma série.
+
+**E se minha formatação não for exibida corretamente nos e-mails?**  
+Certifique-se de que o cliente de e-mail suporta HTML e teste com diferentes clientes para verificar a compatibilidade.
+
+**Há suporte para outros idiomas ou conjuntos de caracteres?**  
+Sim, lide com a internacionalização definindo localidades apropriadas em suas opções de formatação.
+
+**Como posso solucionar problemas com o Aspose.Email?**  
+Consulte os fóruns ou a documentação do Aspose ou entre em contato com a equipe de suporte para obter orientações específicas.
 
 ## Recursos
 - [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Pronto para ir mais longe? Explore os recursos abaixo para obter mais informaç�
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Com este guia abrangente, você está pronto para aproveitar o poder do Aspose.Email para Java para formatar seus compromissos por e-mail como um profissional!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

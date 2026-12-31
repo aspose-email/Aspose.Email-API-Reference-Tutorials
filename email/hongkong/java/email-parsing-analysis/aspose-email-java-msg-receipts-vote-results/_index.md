@@ -64,11 +64,6 @@ url: /zh-hant/java/email-parsing-analysis/aspose-email-java-msg-receipts-vote-re
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 讀取 MSG 檔案
 
 ## 介紹
@@ -254,11 +249,3 @@ A: 可透過官方 Aspose Email 論壇尋求社群協助，或以有效授權開
 - [如何使用 Aspose.Email for Java 載入與解析 Outlook MSG 檔案：完整指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [將 MSG 轉換為 EML 並使用 Aspose.Email for Java 管理附件](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 - [在 Java 中擷取內嵌附件 – MSG 檔案使用 Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

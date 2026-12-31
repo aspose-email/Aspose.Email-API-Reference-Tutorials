@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách trích xuất hiệu quả các thuộc tính MAPI có tên từ email và tệp đính kèm bằng Aspose.Email for Java. Hướng dẫn từng bước này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Đọc Thuộc tính MAPI có tên trong Java với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Đọc Thuộc tính MAPI có tên trong Java với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đọc các thuộc tính MAPI được đặt tên bằng Aspose.Email trong Java
 
 ## Giới thiệu
@@ -195,17 +190,11 @@ Tại sao không thử? Việc triển khai giải pháp này có thể cải th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý email lớn một cách hiệu quả bằng Aspose.Email?**
-   - Sử dụng API phát trực tuyến để xử lý tệp đính kèm mà không cần tải toàn bộ tệp vào bộ nhớ.
-2. **Tôi có thể đọc thuộc tính từ nhiều tệp đính kèm cùng lúc không?**
-   - Có, lặp lại bộ sưu tập tệp đính kèm và áp dụng logic trích xuất thuộc tính tương tự cho từng mục.
-3. **Nếu ứng dụng của tôi cần xử lý email ở định dạng khác ngoài MSG hoặc EML thì sao?**
-   - Aspose.Email hỗ trợ nhiều định dạng email khác nhau; tham khảo [Tài liệu của Aspose](https://docs.aspose.com/email/java/) để biết thêm chi tiết.
+**Làm thế nào để xử lý email lớn một cách hiệu quả bằng Aspose.Email?**  
+Sử dụng API phát trực tuyến để xử lý tệp đính kèm mà không cần tải toàn bộ tệp vào bộ nhớ.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Tôi có thể đọc thuộc tính từ nhiều tệp đính kèm cùng lúc không?**  
+Có, lặp lại bộ sưu tập tệp đính kèm và áp dụng logic trích xuất thuộc tính tương tự cho từng mục.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Nếu ứng dụng của tôi cần xử lý email ở định dạng khác ngoài MSG hoặc EML thì sao?**  
+Aspose.Email hỗ trợ nhiều định dạng email khác nhau; tham khảo [Tài liệu của Aspose](https://docs.aspose.com/email/java/) để biết thêm chi tiết.

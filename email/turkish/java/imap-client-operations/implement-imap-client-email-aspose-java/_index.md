@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP İstemcisini Uygulayın ve Aspose.Email for Java Kullanarak E-postalar Oluşturun
 
 ## giriiş
@@ -175,11 +170,3 @@ Daha fazla bilgi için aşağıdaki kaynaklara göz atın:
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Java uygulamalarınızın e-posta işlevlerini geliştirmek için bu araçları ve teknikleri bugün deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

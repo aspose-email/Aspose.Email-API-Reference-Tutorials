@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à gérer efficacement vos calendriers avec Aspose.Email .NET. Ce guide explique comment se connecter à EWS, déléguer les autorisations d'accès et envoyer des invitations au partage de calendrier."
-"title": "Maîtrisez la gestion des calendriers avec Aspose.Email .NET &#58; connectez, déléguez et partagez des calendriers à l'aide d'EWS"
+"title": "Maîtrisez la gestion des calendriers avec Aspose.Email .NET: connectez, déléguez et partagez des calendriers à l'aide d'EWS"
 "url": "/fr/net/calendar-appointments/aspose-email-net-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la gestion des calendriers avec Aspose.Email .NET : connectez, déléguez et partagez des calendriers avec EWS
 
 ## Introduction
@@ -178,7 +173,7 @@ R : EWS est une API Web qui vous permet d’interagir par programmation avec le
 R : Assurez-vous que vos identifiants sont corrects et que vous disposez des autorisations nécessaires. Vérifiez également la connectivité réseau et les paramètres du pare-feu.
 
 **Q : Puis-je déléguer l’accès au calendrier à plusieurs utilisateurs à la fois ?**
-: Oui, vous pouvez parcourir une liste d’utilisateurs et appliquer le processus de délégation à chacun d’eux à tour de rôle.
+Oui, vous pouvez parcourir une liste d’utilisateurs et appliquer le processus de délégation à chacun d’eux à tour de rôle.
 
 **Q : Quels formats Aspose.Email prend-il en charge pour les messages électroniques ?**
 R : Il prend en charge différents formats, notamment EML, MSG et PST. Pour les invitations de calendrier, les formats MAPI et TNEF sont couramment utilisés.
@@ -197,11 +192,3 @@ Pour plus d'informations et d'assistance :
 - **Forum d'assistance**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour rationaliser la gestion du calendrier avec Aspose.Email .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,11 +12,6 @@ url: /tr/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST'yi ICS'ye Dönüştürme Aspose.Email for Java Kullanarak
 
 ## Giriş: PST'yi ICS'ye Dönüştürme
@@ -199,11 +194,3 @@ Umarız bu öğretici, Aspose.Email for Java gücünü kullanarak Outlook takvim
 **Son Güncelleme:** 2026-03-23  
 **Test Edilen Sürüm:** Aspose.Email for Java 25.4 (jdk16)  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

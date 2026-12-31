@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าไคลเอนต์ SMTP และส่งอีเมลใน C# โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ catch (Exception ex)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะนำโซลูชันอีเมลที่มีประสิทธิภาพไปใช้กับแอปพลิเคชัน .NET ของคุณด้วย Aspose.Email แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

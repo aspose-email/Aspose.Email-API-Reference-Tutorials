@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando mensagens MAPI com Aspose.Email para .NET
 
 Na era digital atual, o gerenciamento eficaz de e-mails é crucial para uma comunicação fluida tanto em empresas quanto em tarefas pessoais. Você já precisou criar e-mails programaticamente com opções específicas de acompanhamento ou botões de votação? Este tutorial o guiará pelo uso do poderoso **Aspose.Email** biblioteca em .NET para conseguir exatamente isso.
@@ -172,16 +167,21 @@ Agora você explorou como criar e gerenciar mensagens MAPI com **Aspose.Email** 
 Dê o próximo passo integrando essas soluções aos seus projetos ou explorando recursos mais avançados disponíveis no Aspose.Email!
 
 ## Seção de perguntas frequentes
-1. **O que é uma MapiMessage?**
-   - Uma mensagem MAPI é um objeto que representa um e-mail, que permite definir várias propriedades, como sinalizadores e opções de votação.
-2. **Posso usar o Aspose.Email sem comprar uma licença imediatamente?**
-   - Sim, comece com uma avaliação gratuita ou uma licença temporária para explorar seus recursos primeiro.
-3. **Como faço para remover botões de votação específicos de uma mensagem?**
-   - Usar `FollowUpManager.RemoveVotingButton()` método, passando o objeto de mensagem e o texto do botão.
-4. **É possível criar rascunhos de e-mails usando esta biblioteca?**
-   - Sim, alternando o `MSGFLAG_UNSENT` sinalizar apropriadamente.
-5. **Quais são algumas considerações de desempenho ao usar o Aspose.Email?**
-   - O gerenciamento eficiente de memória é crucial; descarte objetos que não são mais necessários e considere operações assíncronas para melhor capacidade de resposta do aplicativo.
+
+**O que é uma MapiMessage?**  
+Uma mensagem MAPI é um objeto que representa um e-mail, que permite definir várias propriedades, como sinalizadores e opções de votação.
+
+**Posso usar o Aspose.Email sem comprar uma licença imediatamente?**  
+Sim, comece com uma avaliação gratuita ou uma licença temporária para explorar seus recursos primeiro.
+
+**Como faço para remover botões de votação específicos de uma mensagem?**  
+Usar `FollowUpManager.RemoveVotingButton()` método, passando o objeto de mensagem e o texto do botão.
+
+**É possível criar rascunhos de e-mails usando esta biblioteca?**  
+Sim, alternando o `MSGFLAG_UNSENT` sinalizar apropriadamente.
+
+**Quais são algumas considerações de desempenho ao usar o Aspose.Email?**  
+O gerenciamento eficiente de memória é crucial; descarte objetos que não são mais necessários e considere operações assíncronas para melhor capacidade de resposta do aplicativo.
 
 ## Recursos
 - [Documentação de e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -192,11 +192,3 @@ Dê o próximo passo integrando essas soluções aos seus projetos ou explorando
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Potencialize suas capacidades de gerenciamento de e-mail com o Aspose.Email para .NET hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

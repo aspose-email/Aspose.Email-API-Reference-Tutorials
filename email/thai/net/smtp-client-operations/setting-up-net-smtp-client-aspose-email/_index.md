@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการตั้งค่าไคลเอนต์ .NET SMTP ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ A: ปัญหาทั่วไป ได้แก่ รายละเอี
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 ตอนนี้ที่คุณได้รับความรู้และเครื่องมือต่างๆ แล้ว เริ่มนำ Aspose.Email ไปใช้ในโครงการ .NET ของคุณเพื่อการบูรณาการอีเมลที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

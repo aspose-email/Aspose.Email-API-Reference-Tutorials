@@ -55,10 +55,6 @@ url: /cs/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření kalendářové schůzky Aspose.Email pro .NET a Java
 
 V tomto tutoriálu **vytvoříte kalendářovou schůzku Aspose.Email** pomocí SDK pro .NET i Java. Ať už potřebujete přidávat pozvánky na schůzky do podnikového workflow, udržovat kalendáře Outlook a Exchange synchronizované, nebo jednoduše generovat soubory iCalendar (ICS) pro downstream systémy, tento průvodce vám ukáže každý krok – od vytvoření objektu schůzky až po jeho odeslání přes SMTP nebo uložení do souboru.
@@ -118,9 +114,8 @@ Metoda `Save` na `MailMessage` zapíše zprávu do souboru ve zvoleném formátu
 
 ### Aspose.Email pro .NET: komplexní tutoriály API pro zpracování e‑mailů
 
-{{% alert color="primary" %}}
-Objevte sílu **Aspose.Email for .NET** s našimi podrobnými tutoriály. Tyto průvodce poskytují krok‑za‑krokem instrukce a praktické příklady kódu v C# pro vývoj robustních řešení pro správu e‑mailů. Naučte se vytvářet, odesílat, přijímat, konvertovat, parsovat a zabezpečovat e‑maily, integrovat s Exchange Server a pracovat s různými formáty e‑mailů jako PST, MSG a EML, čímž vylepšíte své .NET aplikace a zefektivníte úkoly zaměřené na e‑mail.
-{{% /alert %}}
+> [!NOTE]
+> Objevte sílu **Aspose.Email for .NET** s našimi podrobnými tutoriály. Tyto průvodce poskytují krok‑za‑krokem instrukce a praktické příklady kódu v C# pro vývoj robustních řešení pro správu e‑mailů. Naučte se vytvářet, odesílat, přijímat, konvertovat, parsovat a zabezpečovat e‑maily, integrovat s Exchange Server a pracovat s různými formáty e‑mailů jako PST, MSG a EML, čímž vylepšíte své .NET aplikace a zefektivníte úkoly zaměřené na e‑mail.
 
 Explore our Aspose.Email for .NET tutorials:
 - [Začínáme s Aspose.Email pro .NET](./net/getting-started/)
@@ -147,9 +142,8 @@ Explore our Aspose.Email for .NET tutorials:
 
 ### Aspose.Email pro Java: výkonné tutoriály API pro správu e‑mailů
 
-{{% alert color="primary" %}}
-Odemkněte plný potenciál **Aspose.Email for Java** s naší komplexní knihovnou tutoriálů. Tyto průvodce nabízejí praktické příklady kódu v Java a jasná vysvětlení pro tvorbu výkonných aplikací pro správu e‑mailů. Prozkoumejte témata jako odesílání a přijímání e‑mailů, konfigurace SMTP serverů, zpracování příloh, zabezpečení komunikace a integrace s e‑mailovými službami, což posílí vaše Java vývojové projekty robustní e‑mailovou funkcionalitou.
-{{% /alert %}}
+> [!NOTE]
+> Odemkněte plný potenciál **Aspose.Email for Java** s naší komplexní knihovnou tutoriálů. Tyto průvodce nabízejí praktické příklady kódu v Java a jasná vysvětlení pro tvorbu výkonných aplikací pro správu e‑mailů. Prozkoumejte témata jako odesílání a přijímání e‑mailů, konfigurace SMTP serverů, zpracování příloh, zabezpečení komunikace a integrace s e‑mailovými službami, což posílí vaše Java vývojové projekty robustní e‑mailovou funkcionalitou.
 
 Explore our Aspose.Email for Java tutorials:
 - [Začínáme s Aspose.Email pro Java](./java/getting-started/)
@@ -205,10 +199,3 @@ A: Rozhodně. Použijte `MailMessage.Save("output.pdf", SaveOptions.CreateSaveOp
 **Poslední aktualizace:** 2026-12-12  
 **Testováno s:** Aspose.Email 24.11 for .NET & Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

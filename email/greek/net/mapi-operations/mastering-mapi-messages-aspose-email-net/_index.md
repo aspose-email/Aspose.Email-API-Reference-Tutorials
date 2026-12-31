@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύριος έλεγχος μηνυμάτων MAPI με το Aspose.Email για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ public static void Run()
 
 - **Απόδειξη με έγγραφα:** [Aspose.Email για την τεκμηρίωση .NET](https://reference.aspose.com/email/net/)
 - **Λήψη:** [Εκδόσεις Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

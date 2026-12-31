@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将电子邮件转换为带时区的 MHT
-
 
 ## 电子邮件转换简介 使用时区将电子邮件转换为 MHT
 
@@ -113,11 +106,3 @@ Aspose.Email for .NET 简化了复杂的电子邮件相关任务，使开发人�
 ### 如何下载最新版本的 Aspose.Email for .NET？
 
 您可以从发布页面下载最新版本： [下载 Aspose.Email for .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

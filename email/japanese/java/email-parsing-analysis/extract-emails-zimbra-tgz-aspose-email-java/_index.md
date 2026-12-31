@@ -49,11 +49,6 @@ url: /ja/java/email-parsing-analysis/extract-emails-zimbra-tgz-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java の使用方法: Zimbra TGZ アーカイブからメールを抽出する
 
 ## はじめに
@@ -234,23 +229,15 @@ A: `SaveOptions` を使用して各 `MailMessage` を EML、JSON、または XML
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**最終更新日:** 2026-06-18  
+**テスト環境:** Aspose.Email for Java 25.4  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Email Parsing and Analysis Tutorials for Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Extract attachments from email using Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [Load and Display EML Emails Efficiently with Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

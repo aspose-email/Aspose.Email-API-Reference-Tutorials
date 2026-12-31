@@ -87,10 +87,6 @@ url: /th/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เก็บถาวรอีเมล Outlook ด้วย TNEF ใน EML โดยใช้ Aspose.Email
 
 ## บทนำ
@@ -336,22 +332,20 @@ TNEF (Transport Neutral Encapsulation Format) เป็นคอนเทนเ�
 **ฉันจะแก้ไขปัญหาที่พบบ่อยกับการจัดการไฟล์ EML อย่างไร?**  
 ตรวจสอบเส้นทางไฟล์, ยืนยันว่าคุณใช้เวอร์ชันไลบรารีที่ถูกต้อง, และตรวจสอบว่า `FileCompatibilityMode` ตั้งค่าให้คง TNEF.
 
-## คำถามที่พบบ่อย
+**ฉันจะตรวจสอบโปรแกรมว่าไฟล์ EML มีข้อมูล TNEF หรือไม่อย่างโปรแกรมมิ่ง?**  
+ตรวจสอบคอลเลกชัน `MailMessage.getAttachments()` เพื่อหาไฟล์แนบที่มี content type เท่ากับ `application/ms‑tnef`; การมีไฟล์แนบเช่นนี้บ่งชี้ว่ามีข้อมูลเฉพาะของ Outlook ฝังอยู่.
 
-**Q: ฉันจะตรวจสอบโปรแกรมว่าไฟล์ EML มีข้อมูล TNEF หรือไม่อย่างโปรแกรมมิ่ง?**  
-A: ตรวจสอบคอลเลกชัน `MailMessage.getAttachments()` เพื่อหาไฟล์แนบที่มี content type เท่ากับ `application/ms‑tnef`; การมีไฟล์แนบเช่นนี้บ่งชี้ว่ามีข้อมูลเฉพาะของ Outlook ฝังอยู่.
+**สามารถแปลง EML ที่มี TNEF เป็น EML แบบข้อความธรรมดาโดยคงไฟล์แนบเดิมได้หรือไม่?**  
+ได้—ตั้งค่า `FileCompatibilityMode.RemoveTnefAttachments` เมื่อบันทึกเพื่อเอา TNEF ออกแต่คงไฟล์แนบปกติไว้.
 
-**Q: สามารถแปลง EML ที่มี TNEF เป็น EML แบบข้อความธรรมดาโดยคงไฟล์แนบเดิมได้หรือไม่?**  
-A: ได้—ตั้งค่า `FileCompatibilityMode.RemoveTnefAttachments` เมื่อบันทึกเพื่อเอา TNEF ออกแต่คงไฟล์แนบปกติไว้.
+**Aspose.Email รองรับการทำงานแบบ async สำหรับการโหลดและบันทึกอีเมลขนาดใหญ่หรือไม่?**  
+ไลบรารีให้ API แบบ synchronous; คุณสามารถห่อเรียกใช้ใน `CompletableFuture` หรือใช้ thread pool ของคุณเองเพื่อทำงานแบบ asynchronous.
 
-**Q: Aspose.Email รองรับการทำงานแบบ async สำหรับการโหลดและบันทึกอีเมลขนาดใหญ่หรือไม่?**  
-A: ไลบรารีให้ API แบบ synchronous; คุณสามารถห่อเรียกใช้ใน `CompletableFuture` หรือใช้ thread pool ของคุณเองเพื่อทำงานแบบ asynchronous.
+**ฉันสามารถอัปเดตภาพที่ฝังอยู่โดยไม่เปลี่ยนขอบเขต MIME ดั้งเดิมได้หรือไม่?**  
+การอัปเดต `ContentStream` ของ `LinkedResource` จะคงหัว MIME และขอบเขตเดิมไว้.
 
-**Q: ฉันสามารถอัปเดตภาพที่ฝังอยู่โดยไม่เปลี่ยนขอบเขต MIME ดั้งเดิมได้หรือไม่?**  
-A: การอัปเดต `ContentStream` ของ `LinkedResource` จะคงหัว MIME และขอบเขตเดิมไว้.
-
-**Q: ไฟล์ EML ที่บันทึกจะอ่านได้โดยไคลเอนต์อีเมลมาตรฐานเช่น Thunderbird หรือไม่?**  
-A: ได้—เมื่อบันทึกด้วย `PreserveTnefAttachments`, Outlook จะอ่านส่วน TNEF, ส่วนไคลเอนต์อื่น ๆ จะแสดงส่วนมาตรฐานอย่างถูกต้อง.
+**ไฟล์ EML ที่บันทึกจะอ่านได้โดยไคลเอนต์อีเมลมาตรฐานเช่น Thunderbird หรือไม่?**  
+ได้—เมื่อบันทึกด้วย `PreserveTnefAttachments`, Outlook จะอ่านส่วน TNEF, ส่วนไคลเอนต์อื่น ๆ จะแสดงส่วนมาตรฐานอย่างถูกต้อง.
 
 ## แหล่งข้อมูล
 - [เอกสาร Aspose.Email](https://reference.aspose.com/email/java/)
@@ -362,19 +356,12 @@ A: ได้—เมื่อบันทึกด้วย `PreserveTnefAttach
 
 ---
 
-**Last updated:** 2026-10-28  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-28  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [รักษาไฟล์แนบ TNEF ในไฟล์ EML ด้วย Aspose.Email for Java – คู่มือฉบับสมบูรณ์](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [แปลง msg เป็น eml java – คู่มือไฟล์แนบ TNEF ของ Aspose.Email](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [อ่านไฟล์ eml ด้วย java และตรวจสอบไฟล์แนบด้วย Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

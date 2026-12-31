@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten objecten uit e-mail extraheren met C#
-
 
 ## Inleiding tot ingebedde objecten in e-mails
 
@@ -121,11 +114,3 @@ Ja, u kunt de geëxtraheerde ingesloten objecten bewerken voordat u ze opslaat. 
 ### Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email voor .NET?
 
 Meer codevoorbeelden en tutorials vindt u in de [API-referentie](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

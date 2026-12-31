@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email'e Özel Başlıklar Ekleme
-
 
 ## giriiş
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 Bu kılavuzda, Aspose.Email for Java kullanarak bir e-postaya özel başlıkların nasıl ekleneceğini öğrendiniz. E-posta mesajlarınızı, özel gereksinimlerinizi karşılamak için çeşitli başlıklarla özelleştirebilirsiniz.
 
-
 ## SSS (Sıkça Sorulan Sorular)
 
 ### E-posta mesajlarındaki özel başlıklar nelerdir?
@@ -140,11 +132,3 @@ Bu kılavuzda, Aspose.Email for Java kullanarak bir e-postaya özel başlıklar�
 
 ### Alınan e-postalardan özel başlıkları nasıl çıkarabilirim?
    Kullanabilirsiniz `getHeaders` alınan e-postalardaki yöntem `MailMessage` özel başlıkları almak ve işlemek için nesne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

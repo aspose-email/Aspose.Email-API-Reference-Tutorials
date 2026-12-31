@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защита вложений TNEF — метод C#
-
 
 ## Введение в обеспечение безопасности вложений TNEF
 
@@ -103,11 +96,3 @@ Aspose часто выпускает обновления и улучшения 
 ### Могу ли я использовать Aspose.Email в коммерческих проектах?
 
 Да, вы можете использовать Aspose.Email в коммерческих проектах. Однако обязательно ознакомьтесь с условиями лицензирования Aspose, чтобы обеспечить соответствие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

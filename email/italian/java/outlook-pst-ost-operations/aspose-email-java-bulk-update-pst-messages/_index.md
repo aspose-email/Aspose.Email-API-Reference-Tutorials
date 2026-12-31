@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come aggiornare in modo efficiente e in blocco i messaggi PST di Outlook utilizzando Aspose.Email per Java. Questa guida illustra l'aggiornamento di oggetti, livelli di importanza e proprietà personalizzate."
-"title": "Aggiorna in blocco i messaggi PST con Aspose.Email per Java&#58; una guida completa"
+"title": "Aggiorna in blocco i messaggi PST con Aspose.Email per Java: una guida completa"
 "url": "/it/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiornare in blocco i messaggi PST con Aspose.Email per Java: una guida completa
 
 ## Introduzione
@@ -119,11 +114,4 @@ newProperties.add(MapiPropertyTag.PR_ORG_EMAIL_ADDR_W,
 
 long itemIdTag = generateNamedPropertyTag((long) 0, (int) MapiPropertyType.PT_LONG);
 MapiProperty namedProperty1 = new MapiNamedProperty(itemIdTag, "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

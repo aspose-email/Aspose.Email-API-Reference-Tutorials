@@ -37,12 +37,6 @@ url: /pl/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić nagłówki priorytetu i ważności przy użyciu Aspose.Email
 
 W tym kompleksowym samouczku **dowiesz się, jak ustawić priorytet** i nagłówki ważności w swoich wiadomościach e‑mail w Javie przy użyciu Aspose.Email. Niezależnie od tego, czy musisz **wysłać e‑mail o wysokim priorytecie** dla krytycznych czasowo propozycji biznesowych, czy po prostu chcesz oznaczyć wiadomość jako ważną, poniższe kroki przeprowadzą Cię przez cały proces — od konfiguracji projektu po wysłanie ostatecznej wiadomości.
@@ -149,21 +143,12 @@ O: Użyj `mailMessage.getAttachments().add(new Attachment("filePath"))`. Bibliot
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-18  
+**Testowano z:** Aspose.Email for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Mistrzowskie dostosowywanie nagłówków e‑mail w Javie z Aspose.Email: Kompletny przewodnik](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Mistrzostwo Aspose.Email Java: Ustaw niestandardowe nagłówki e‑mail i wysyłaj e‑maile przy użyciu SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email dla Javy: Kompleksowy przewodnik tworzenia i wysyłania e‑maili przez SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

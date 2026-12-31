@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email per Java: aggiorna in modo efficiente i contatti di Exchange Server
 
 Desideri gestire i contatti del server Exchange della tua organizzazione in modo più efficiente? Scopri come Aspose.Email per Java semplifica le interazioni con Microsoft Exchange Web Services (EWS). Questa guida completa ti guiderà passo dopo passo nella connessione a un server Exchange, nel recupero e nell'aggiornamento dei dati dei contatti. Al termine di questo tutorial, sarai in grado di gestire i contatti di Exchange utilizzando Aspose.Email nelle tue applicazioni Java.
@@ -151,11 +146,3 @@ A5: Siate consapevoli dei limiti di velocità imposti dal server Exchange e gest
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo percorso per padroneggiare la gestione dei contatti con Aspose.Email per Java e rivoluziona il modo in cui la tua organizzazione gestisce le interazioni con il server Exchange!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

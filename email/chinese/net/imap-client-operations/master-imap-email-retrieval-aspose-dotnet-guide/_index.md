@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 IMAP 电子邮件检索：分步指南
 
 ## 介绍
@@ -171,11 +166,3 @@ A5：仅获取必要的数据，使用过滤器缩小结果范围，并考虑异
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10) 
 
 有了这些资源，您就可以开始在 .NET 项目中使用 Aspose.Email 了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

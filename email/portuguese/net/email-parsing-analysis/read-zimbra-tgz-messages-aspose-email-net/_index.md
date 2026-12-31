@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Leitura eficiente de e-mails Zimbra TGZ com Aspose.Email para .NET
 
 ## Introdução
@@ -150,16 +145,21 @@ Pronto para implementar? Comece a aprimorar suas soluções de gerenciamento de 
 ## Seção de perguntas frequentes
 
 ### Perguntas frequentes:
-1. **O que é o formato Zimbra TGZ?**
-   - Um formato de arquivo proprietário usado pelos servidores Zimbra para armazenar e-mails.
-2. **Como lidar com arquivos TGZ grandes de forma eficiente?**
-   - Processe mensagens em lotes ou use métodos assíncronos.
-3. **O Aspose.Email pode ler outros formatos de e-mail além do Zimbra TGZ?**
-   - Sim, ele suporta uma ampla variedade de formatos, incluindo PST, OST e MSG.
-4. **E se eu encontrar erros ao ler o arquivo?**
-   - Verifique a precisão do caminho do arquivo, verifique as permissões de acesso e revise as mensagens de exceção para obter insights.
-5. **Há suporte disponível para usuários do Aspose.Email?**
-   - Sim, há ajuda disponível em [Fórum do Aspose](https://forum.aspose.com/c/email/10).
+
+**O que é o formato Zimbra TGZ?**  
+Um formato de arquivo proprietário usado pelos servidores Zimbra para armazenar e-mails.
+
+**Como lidar com arquivos TGZ grandes de forma eficiente?**  
+Processe mensagens em lotes ou use métodos assíncronos.
+
+**O Aspose.Email pode ler outros formatos de e-mail além do Zimbra TGZ?**  
+Sim, ele suporta uma ampla variedade de formatos, incluindo PST, OST e MSG.
+
+**E se eu encontrar erros ao ler o arquivo?**  
+Verifique a precisão do caminho do arquivo, verifique as permissões de acesso e revise as mensagens de exceção para obter insights.
+
+**Há suporte disponível para usuários do Aspose.Email?**  
+Sim, há ajuda disponível em [Fórum do Aspose](https://forum.aspose.com/c/email/10).
 
 ## Recursos
 
@@ -169,11 +169,3 @@ Pronto para implementar? Comece a aprimorar suas soluções de gerenciamento de 
 - **Teste gratuito e licença temporária**: Acesse versões de teste em [Lançamentos Aspose](https://releases.aspose.com/email/net/)
 
 Mergulhe no mundo do gerenciamento de e-mail com o Aspose.Email para .NET e transforme suas capacidades de tratamento de dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

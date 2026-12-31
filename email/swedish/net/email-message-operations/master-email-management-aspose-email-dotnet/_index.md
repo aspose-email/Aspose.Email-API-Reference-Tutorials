@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra e-posthantering i .NET: Importera EML-filer och konfigurera SMTP med Aspose.Email
 
 ## Introduktion
@@ -161,11 +156,3 @@ A5: Absolut. Den `MailMessage` Klassen tillhandahåller metoder för att rediger
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Den här guiden innehåller alla verktyg och all information som behövs för att börja hantera e-postfiler och konfigurera SMTP-klienter med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

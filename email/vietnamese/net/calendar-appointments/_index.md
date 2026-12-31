@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về Lịch Email và Cuộc hẹn với Aspose.Email cho Java
 
 Khám phá cách quản lý chức năng lịch trong ứng dụng của bạn với hướng dẫn Java Aspose.Email toàn diện của chúng tôi. Các hướng dẫn từng bước này hướng dẫn bạn cách tạo và thao tác các mục lịch, tạo yêu cầu họp, xử lý phản hồi cuộc hẹn và làm việc với các tệp lịch ICS. Mỗi hướng dẫn cung cấp các ví dụ mã Java thực tế cho các hoạt động lịch phổ biến, giúp bạn xây dựng các ứng dụng hiệu quả hơn có thể xử lý việc lập lịch và quản lý cuộc hẹn với kết quả chuyên nghiệp.
@@ -144,11 +139,3 @@ Tìm hiểu cách tạo một trình lập lịch tác vụ hàng tuần mạnh 
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で毎日繰り返し実行される MapiTask を作成する方法 | ステップバイステップガイド
 
 ## 導入
@@ -138,16 +133,21 @@ Aspose.Email for .NET を使用する場合:
 スキルをさらに向上させたいですか？今すぐこれらのコンセプトをプロジェクトに実装してみましょう。
 
 ## FAQセクション
-1. **Aspose.Email for .NET は何に使用されますか?**
-   - これは、.NET アプリケーションで電子メール、カレンダー、タスク関連の操作をプログラムで処理するための包括的なライブラリです。
-2. **毎日以外の繰り返しパターンを設定できますか?**
-   - はい、週ごと、月ごと、またはカスタムの繰り返しパターンを設定できます。 `MapiCalendarRecurrencePatternType`。
-3. **タスクを .msg 以外の形式で保存することは可能ですか?**
-   - Aspose.Emailはさまざまな形式をサポートしています。 [タスク保存形式](https://reference.aspose.com/email/net/) その他のオプションについては、こちらをご覧ください。
-4. **タスクの保存中に例外を処理するにはどうすればよいですか?**
-   - タスク保存ロジックの周囲に try-catch ブロックを実装して、エラーを適切に管理します。
-5. **Aspose.Email の一時ライセンスはどこで入手できますか?**
-   - 訪問 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストします。
+
+**Aspose.Email for .NET は何に使用されますか?**  
+これは、.NET アプリケーションで電子メール、カレンダー、タスク関連の操作をプログラムで処理するための包括的なライブラリです。
+
+**毎日以外の繰り返しパターンを設定できますか?**  
+はい、週ごと、月ごと、またはカスタムの繰り返しパターンを設定できます。 `MapiCalendarRecurrencePatternType`。
+
+**タスクを .msg 以外の形式で保存することは可能ですか?**  
+Aspose.Emailはさまざまな形式をサポートしています。 [タスク保存形式](https://reference.aspose.com/email/net/) その他のオプションについては、こちらをご覧ください。
+
+**タスクの保存中に例外を処理するにはどうすればよいですか?**  
+タスク保存ロジックの周囲に try-catch ブロックを実装して、エラーを適切に管理します。
+
+**Aspose.Email の一時ライセンスはどこで入手できますか?**  
+訪問 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストします。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Aspose.Email for .NET を使用する場合:
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать управление электронной почтой, освоив сложные запросы с использованием логических операций И/ИЛИ в Aspose.Email для .NET. Подключитесь к Exchange Web Service (EWS) и оптимизируйте свой рабочий процесс."
-"title": "Мастер запросов EWS с логикой И/ИЛИ с помощью Aspose.Email для .NET&#58; Полное руководство по автоматизации электронной почты"
+"title": "Мастер запросов EWS с логикой И/ИЛИ с помощью Aspose.Email для .NET: Полное руководство по автоматизации электронной почты"
 "url": "/ru/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение запросов EWS с логикой И/ИЛИ с использованием Aspose.Email для .NET
 
 ## Введение
@@ -177,11 +172,3 @@ var messages = client.ListMessages(client.MailboxInfo.InboxUri, query);
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию возможностей Aspose.Email для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

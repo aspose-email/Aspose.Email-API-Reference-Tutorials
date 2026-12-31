@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توقيع رسائل البريد الإلكتروني باستخدام DKIM باستخدام كود C#
-
 
 في عالمنا الرقمي اليوم، يُعدّ ضمان صحة وسلامة رسائل البريد الإلكتروني أمرًا بالغ الأهمية. ومن طرق تحقيق ذلك استخدام توقيعات البريد المُعرَّف بمفاتيح النطاق (DKIM). في هذا الدليل المُفصَّل، سنستكشف كيفية توقيع رسائل البريد الإلكتروني باستخدام DKIM باستخدام لغة C# ومكتبة Aspose.Email القوية لـ .NET.
 
@@ -131,11 +124,3 @@ DKIM تعني DomainKeys Identified Mail، وهو مهم لأمان البريد
 ### س5: هل DKIM هي الطريقة الوحيدة لمصادقة البريد الإلكتروني؟
 
 لا، هناك طرق أخرى مثل SPF وDMARC التي يتم استخدامها بالاشتراك مع DKIM لتحسين أمان البريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /hi/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Outlook PST से अटैचमेंट निकालना कैसे करें
 
 ## परिचय
@@ -201,17 +197,16 @@ A: बिल्कुल। `extractAttachments` कॉल करने से �
 **Q:** *क्या विकास के लिए लाइसेंस की आवश्यकता है?*  
 A: परीक्षण के लिए एक अस्थायी लाइसेंस पर्याप्त है। उत्पादन के लिए, मूल्यांकन सीमाओं को हटाने हेतु पूर्ण लाइसेंस खरीदें।
 
-## अतिरिक्त FAQ (AI‑friendly)
-**Q:** *मैं केवल PDF अटैचमेंट कैसे निकाल सकता हूँ (java extract pdf attachments)?*  
+**Q: *मैं केवल PDF अटैचमेंट कैसे निकाल सकता हूँ (java extract pdf attachments)?***  
 A: प्रत्येक `MapiAttachment` प्राप्त करने के बाद, सहेजने से पहले `attachment.getLongFileName().endsWith(".pdf")` के साथ फ़ाइल एक्सटेंशन जांचें।
 
-**Q:** *aspose email java tutorial के लिए अधिक विस्तृत कोड उदाहरण कहाँ मिल सकते हैं?*  
+**Q: *aspose email java tutorial के लिए अधिक विस्तृत कोड उदाहरण कहाँ मिल सकते हैं?***  
 A: आधिकारिक दस्तावेज़ और सैंपल रिपॉज़िटरी विस्तृत उदाहरण प्रदान करते हैं—नीचे लिंक देखें।
 
-**Q:** *क्या लाइब्रेरी नए Java संस्करणों (जैसे, JDK 21) के साथ संगत है?*  
+**Q: *क्या लाइब्रेरी नए Java संस्करणों (जैसे, JDK 21) के साथ संगत है?***  
 A: हाँ, Aspose.Email for Java फॉरवर्ड‑कम्पैटिबल है; जब उपलब्ध हो तो उचित क्लासिफायर (जैसे, `jdk21`) का उपयोग सुनिश्चित करें।
 
-**Q:** *क्या मैं इस एक्सट्रैक्शन को Linux सर्वर पर शेड्यूल्ड जॉब के रूप में चला सकता हूँ?*  
+**Q: *क्या मैं इस एक्सट्रैक्शन को Linux सर्वर पर शेड्यूल्ड जॉब के रूप में चला सकता हूँ?***  
 A: बिल्कुल। कोड को JAR में पैकेज करें, एक क्रोन जॉब कॉन्फ़िगर करें, और सुनिश्चित करें कि सर्वर में आवश्यक JDK और Maven रनटाइम मौजूद हों।
 
 ## संसाधन
@@ -231,11 +226,3 @@ Aspose.Email for Java की शक्ति को अपनाएँ और �
 - [Aspose.Email for Java का उपयोग करके Outlook PST फ़ाइलों को कुशलतापूर्वक लोड और प्रोसेस करना](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Aspose.Email for Java का उपयोग करके Outlook PST संदेश निकालना: एक पूर्ण गाइड](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके PST फ़ाइलों को मैनीपुलेट करना: एक व्यापक गाइड](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

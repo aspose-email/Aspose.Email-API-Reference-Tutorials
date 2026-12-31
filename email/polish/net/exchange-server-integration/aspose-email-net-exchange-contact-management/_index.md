@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zarządzać kontaktami i rozwiązywać je na serwerze Exchange przy użyciu Aspose.Email dla .NET. Usprawnij zarządzanie kontaktami dzięki płynnej integracji."
-"title": "Aspose.Email dla .NET&#58; Efektywne zarządzanie kontaktami i rozwiązywanie problemów w ramach Exchange"
+"title": "Aspose.Email dla .NET: Efektywne zarządzanie kontaktami i rozwiązywanie problemów w ramach Exchange"
 "url": "/pl/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczek: Efektywne zarządzanie kontaktami Exchange za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -177,20 +172,20 @@ Gotowy do wdrożenia? Zanurz się w poniższych zasobach i zacznij budować już
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email dla .NET?**
-   - Jest to potężna biblioteka przeznaczona do programowego zarządzania klientami poczty e-mail, w tym serwerami Microsoft Exchange.
+**Do czego służy Aspose.Email dla .NET?**  
+Jest to potężna biblioteka przeznaczona do programowego zarządzania klientami poczty e-mail, w tym serwerami Microsoft Exchange.
 
-2. **Jak radzić sobie z błędami połączenia w IEWSClient?**
-   - Sprawdź adres URL i dane uwierzytelniające serwera, zapewnij łączność sieciową i sprawdź uprawnienia użytkowników na serwerze Exchange.
+**Jak radzić sobie z błędami połączenia w IEWSClient?**  
+Sprawdź adres URL i dane uwierzytelniające serwera, zapewnij łączność sieciową i sprawdź uprawnienia użytkowników na serwerze Exchange.
 
-3. **Czy Aspose.Email można używać do innych usług poczty e-mail poza Exchange?**
-   - Tak, obsługuje wiele protokołów, w tym IMAP, POP3 i SMTP.
+**Czy Aspose.Email można używać do innych usług poczty e-mail poza Exchange?**  
+Tak, obsługuje wiele protokołów, w tym IMAP, POP3 i SMTP.
 
-4. **Jakie są najlepsze praktyki korzystania z Aspose.Email w aplikacji .NET?**
-   - Zarządzaj zasobami efektywnie, prawidłowo rozporządzając obiektami; w miarę możliwości buforuj dane, aby ograniczyć liczbę żądań do serwera.
+**Jakie są najlepsze praktyki korzystania z Aspose.Email w aplikacji .NET?**  
+Zarządzaj zasobami efektywnie, prawidłowo rozporządzając obiektami; w miarę możliwości buforuj dane, aby ograniczyć liczbę żądań do serwera.
 
-5. **Jak mogę rozpocząć korzystanie z Aspose.Email, jeśli dopiero zaczynam zarządzać klientami poczty e-mail?**
-   - Zacznij od bezpłatnego okresu próbnego, zapoznaj się z dokumentacją i eksperymentuj z podstawowymi przykładami, takimi jak ten samouczek.
+**Jak mogę rozpocząć korzystanie z Aspose.Email, jeśli dopiero zaczynam zarządzać klientami poczty e-mail?**  
+Zacznij od bezpłatnego okresu próbnego, zapoznaj się z dokumentacją i eksperymentuj z podstawowymi przykładami, takimi jak ten samouczek.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -199,11 +194,3 @@ Gotowy do wdrożenia? Zanurz się w poniższych zasobach i zacznij budować już
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

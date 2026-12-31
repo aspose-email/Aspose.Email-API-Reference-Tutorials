@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email secara terprogram dengan Aspose.Email untuk .NET. Panduan ini mencakup pembuatan pesan email, konfigurasi klien SMTP, dan penanganan pengecualian secara efektif."
-"title": "Kirim Email Secara Terprogram dalam .NET menggunakan Aspose.Email&#58; Panduan Lengkap"
+"title": "Kirim Email Secara Terprogram dalam .NET menggunakan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/smtp-client-operations/send-email-aspose-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Secara Terprogram Menggunakan Aspose.Email di .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // Inisialisasi dengan detail server SMTP Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

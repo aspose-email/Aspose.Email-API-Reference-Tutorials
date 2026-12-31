@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение расширенной фильтрации электронной почты EWS с помощью Aspose.Email .NET
 
 ## Введение
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## Заключение
 В этом руководстве рассматриваются расширенные методы фильтрации электронной почты с использованием Aspose.Email для .NET с EWS. Освоив эти навыки, вы сможете эффективно управлять своим почтовым ящиком, повышая производительность при обработке больших объемов электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ وصول رمز التحديث في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -210,11 +205,3 @@ public static string GetAccessToken(string clientId, string clientSecret, string
 
 ### هل يمكن استخدام Aspose.Email لإرسال واستقبال رسائل البريد الإلكتروني؟
 نعم! يدعم مجموعة واسعة من البروتوكولات، بما في ذلك SMTP وIMAP وPOP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

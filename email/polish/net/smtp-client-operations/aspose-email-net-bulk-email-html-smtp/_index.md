@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak programowo tworzyć i wysyłać spersonalizowane wiadomości e-mail za pomocą Aspose.Email dla .NET. Usprawnij swoje kampanie e-mailowe dzięki integracji z HTML i SMTP."
-"title": "Opanuj tworzenie i wysyłanie masowych wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Integracja HTML i SMTP"
+"title": "Opanuj tworzenie i wysyłanie masowych wiadomości e-mail za pomocą Aspose.Email dla .NET: Integracja HTML i SMTP"
 "url": "/pl/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia masowych wiadomości e-mail za pomocą Aspose.Email dla .NET: integracja HTML i SMTP
 
 ## Wstęp
@@ -163,16 +158,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak efektywnie używać Aspose.Emai
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i wysyłanie wiadomości e-mail.
-2. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, zacznij od tymczasowej licencji od [Strona Aspose'a](https://purchase.aspose.com/temporary-license/).
-3. **Jak dostosować treść wiadomości e-mail w formacie HTML?**
-   - Użyj symboli zastępczych w treści HTML i scal je dynamicznie za pomocą silnika szablonów Aspose.Email.
-4. **Jakie są najczęstsze błędy SMTP i jak mogę je rozwiązać?**
-   - Problemy często obejmują nieprawidłowe poświadczenia lub konfiguracje serwera. Upewnij się, że wszystkie ustawienia są prawidłowe i skonsultuj się z [Przewodniki rozwiązywania problemów SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Czy możliwe jest asynchroniczne wysyłanie wiadomości e-mail?**
-   - Tak, wprowadź wzorce asynchroniczne w celu uzyskania lepszej wydajności podczas operacji masowego wysyłania wiadomości e-mail.
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i wysyłanie wiadomości e-mail.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, zacznij od tymczasowej licencji od [Strona Aspose'a](https://purchase.aspose.com/temporary-license/).
+
+**Jak dostosować treść wiadomości e-mail w formacie HTML?**  
+Użyj symboli zastępczych w treści HTML i scal je dynamicznie za pomocą silnika szablonów Aspose.Email.
+
+**Jakie są najczęstsze błędy SMTP i jak mogę je rozwiązać?**  
+Problemy często obejmują nieprawidłowe poświadczenia lub konfiguracje serwera. Upewnij się, że wszystkie ustawienia są prawidłowe i skonsultuj się z [Przewodniki rozwiązywania problemów SMTP](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Czy możliwe jest asynchroniczne wysyłanie wiadomości e-mail?**  
+Tak, wprowadź wzorce asynchroniczne w celu uzyskania lepszej wydajności podczas operacji masowego wysyłania wiadomości e-mail.
 
 ## Zasoby
 
@@ -182,11 +181,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak efektywnie używać Aspose.Emai
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia e-mailowego Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления PST-файлами с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -171,11 +166,3 @@ inbox.ChangeMessages(changeList, updatedProperties);
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы на пути к освоению управления файлами PST с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: جلب رسائل البريد الإلكتروني غير المقروءة بكفاءة عبر IMAP
 
 ## مقدمة
@@ -194,22 +189,14 @@ imapClient.SecurityOptions = SecurityOptions.SSLImplicit;
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو الفرق بين TLS و SSL؟**
-   - كلاهما عبارة عن بروتوكولات تشفير، ومع ذلك، فإن TLS هو إصدار أكثر أمانًا من SSL.
+**ما هو الفرق بين TLS و SSL؟**  
+كلاهما عبارة عن بروتوكولات تشفير، ومع ذلك، فإن TLS هو إصدار أكثر أمانًا من SSL.
 
-2. **هل يمكنني استخدام Aspose.Email لـ .NET مع بروتوكولات البريد الإلكتروني الأخرى مثل POP3؟**
-   - نعم، يدعم Aspose.Email بروتوكولات مختلفة بما في ذلك POP3، وSMTP، وخدمات Exchange Web Services (EWS).
+**هل يمكنني استخدام Aspose.Email لـ .NET مع بروتوكولات البريد الإلكتروني الأخرى مثل POP3؟**  
+نعم، يدعم Aspose.Email بروتوكولات مختلفة بما في ذلك POP3، وSMTP، وخدمات Exchange Web Services (EWS).
 
-3. **كيف أتعامل مع الأخطاء عند الاتصال بخادم IMAP؟**
-   - استخدم كتل try-catch لإدارة الاستثناءات وتنفيذ منطق إعادة المحاولة للمشكلات المتعلقة بالشبكة.
+**كيف أتعامل مع الأخطاء عند الاتصال بخادم IMAP؟**  
+استخدم كتل try-catch لإدارة الاستثناءات وتنفيذ منطق إعادة المحاولة للمشكلات المتعلقة بالشبكة.
 
-4. **هل من الممكن تنزيل المرفقات باستخدام Aspose.Email .NET؟**
-   - بالتأكيد! يمكنك جلب مرفقات البريد الإلكتروني وحفظها باستخدام واجهة برمجة تطبيقات Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**هل من الممكن تنزيل المرفقات باستخدام Aspose.Email .NET؟**  
+بالتأكيد! يمكنك جلب مرفقات البريد الإلكتروني وحفظها باستخدام واجهة برمجة تطبيقات Aspose.Email.

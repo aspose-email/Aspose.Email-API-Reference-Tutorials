@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý và truy xuất thông tin thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET, tập trung vào hỗ trợ phân trang."
-"title": "Truy xuất thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Truy xuất thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy xuất thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET
 ## Giới thiệu
 Bạn có muốn quản lý và truy xuất thông tin thư mục hiệu quả từ Exchange Server bằng .NET không? Cho dù bạn là nhà phát triển duy trì các giải pháp email cấp doanh nghiệp hay chỉ đơn giản là muốn tối ưu hóa hiệu suất hệ thống của mình, việc truy xuất thư mục có hỗ trợ phân trang có thể hợp lý hóa quy trình làm việc của bạn. Trong hướng dẫn này, chúng tôi sẽ đi sâu vào cách Aspose.Email for .NET tạo điều kiện cho tương tác liền mạch với Microsoft Exchange Server, tập trung vào việc truy xuất thông tin thư mục hiệu quả.
@@ -109,16 +104,22 @@ Khi làm việc với Aspose.Email, điều quan trọng là phải cân nhắc 
 Trong hướng dẫn này, bạn đã học cách lấy thông tin thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET có hỗ trợ phân trang. Bạn đã khám phá cách thiết lập môi trường, kết nối với máy chủ và triển khai phân trang để có hiệu suất tối ưu. 
 **Các bước tiếp theo:** Hãy thử nghiệm thêm bằng cách tích hợp các tính năng này vào các ứng dụng lớn hơn hoặc khám phá các chức năng bổ sung trong thư viện Aspose.Email.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email xử lý các tập dữ liệu lớn như thế nào?**
-   - Bằng cách sử dụng hỗ trợ phân trang, nó quản lý hiệu quả các danh sách thư mục lớn để tránh tình trạng quá tải bộ nhớ.
-2. **Tôi có thể sử dụng Aspose.Email cho .NET trong ứng dụng web không?**
-   - Có, nó đủ linh hoạt cho cả ứng dụng máy tính để bàn và web.
-3. **Yêu cầu hệ thống để sử dụng Aspose.Email là gì?**
-   - Yêu cầu .NET Framework 4.6 trở lên hoặc .NET Core/5+.
-4. **Có cách nào để dùng thử Aspose.Email mà không cần mua không?**
-   - Giấy phép tạm thời cho phép bạn đánh giá các tính năng trước khi quyết định mua.
-5. **Làm thế nào để tôi có thể khắc phục sự cố kết nối với Exchange Server?**
-   - Đảm bảo sử dụng đúng URL máy chủ, thông tin đăng nhập và cấu hình mạng.
+
+**Aspose.Email xử lý các tập dữ liệu lớn như thế nào?**  
+Bằng cách sử dụng hỗ trợ phân trang, nó quản lý hiệu quả các danh sách thư mục lớn để tránh tình trạng quá tải bộ nhớ.
+
+**Tôi có thể sử dụng Aspose.Email cho .NET trong ứng dụng web không?**  
+Có, nó đủ linh hoạt cho cả ứng dụng máy tính để bàn và web.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Email là gì?**  
+Yêu cầu .NET Framework 4.6 trở lên hoặc .NET Core/5+.
+
+**Có cách nào để dùng thử Aspose.Email mà không cần mua không?**  
+Giấy phép tạm thời cho phép bạn đánh giá các tính năng trước khi quyết định mua.
+
+**Làm thế nào để tôi có thể khắc phục sự cố kết nối với Exchange Server?**  
+Đảm bảo sử dụng đúng URL máy chủ, thông tin đăng nhập và cấu hình mạng.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
 - [Tải xuống Aspose.Email cho .NET](https://releases.aspose.com/email/net/)
@@ -126,11 +127,3 @@ Trong hướng dẫn này, bạn đã học cách lấy thông tin thư mục hi
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

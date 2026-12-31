@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email σε Java: Ένας πλήρης οδηγός για άδειες χρήσης με ογκοχρέωση και διαχείριση email
 
 Καλώς ορίσατε στον οριστικό οδηγό για την αξιοποίηση του Aspose.Email για Java. Στο σημερινό ψηφιακό τοπίο, η αποτελεσματική διαχείριση email είναι το κλειδί για τις επιχειρήσεις που στοχεύουν στη βελτίωση των διαδικασιών επικοινωνίας τους. Αυτό το σεμινάριο θα δείξει πώς να εφαρμόσετε μια άδεια χρήσης με ογκοχρέωση και να χειριστείτε διάφορες λειτουργίες email χρησιμοποιώντας το Aspose.Email για Java.
@@ -158,11 +153,3 @@ public class RetrieveEmailSubject {
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Βυθιστείτε στον κόσμο της διαχείρισης email με το Aspose.Email για Java και ξεκλειδώστε νέες δυνατότητες στις εφαρμογές σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

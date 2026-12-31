@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wysyłać wiadomości e-mail przez serwer Microsoft Exchange przy użyciu Aspose.Email dla Java. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania."
-"title": "Wysyłaj wiadomości e-mail za pośrednictwem serwera Exchange przy użyciu Aspose.Email dla Java&#58; Kompleksowy przewodnik"
+"title": "Wysyłaj wiadomości e-mail za pośrednictwem serwera Exchange przy użyciu Aspose.Email dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wysyłać wiadomości e-mail za pomocą Aspose.Email dla Java przez serwer Exchange
 
 ## Wstęp
@@ -190,11 +185,3 @@ Aby uzyskać optymalną wydajność:
 
 ## Wniosek
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zainicjować `ExchangeClient`, utwórz `MailMessage`i wysyłaj wiadomości e-mail przez serwer Microsoft Exchange przy użyciu Aspose.Email for Java. Ta wiedza umożliwia niezawodną automatyzację wiadomości e-mail w aplikacjach Java, zwiększając efektywność komunikacji w różnych przypadkach użycia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisywać wiadomości e-mail w formacie MHTML z zaawansowanymi opcjami renderowania przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -144,20 +139,20 @@ Nauczyłeś się, jak ładować i zapisywać wiadomości e-mail jako pliki MHT p
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Kompleksowa biblioteka do obsługi wiadomości e-mail, elementów kalendarza i plików danych programu Outlook w aplikacjach .NET.
+**Czym jest Aspose.Email dla .NET?**  
+Kompleksowa biblioteka do obsługi wiadomości e-mail, elementów kalendarza i plików danych programu Outlook w aplikacjach .NET.
 
-2. **Jak zapisać wiadomość e-mail w formacie PDF za pomocą Aspose.Email?**
-   - Użyj `SaveOptions.SaveFormat.Pdf` opcja z `MailMessage.Save()` metoda.
+**Jak zapisać wiadomość e-mail w formacie PDF za pomocą Aspose.Email?**  
+Użyj `SaveOptions.SaveFormat.Pdf` opcja z `MailMessage.Save()` metoda.
 
-3. **Czy mogę określić, które części wiadomości e-mail mają zostać zapisane?**
-   - Tak, poprzez szczegółową konfigurację w `MhtSaveOptions`.
+**Czy mogę określić, które części wiadomości e-mail mają zostać zapisane?**  
+Tak, poprzez szczegółową konfigurację w `MhtSaveOptions`.
 
-4. **Jakie typy wiadomości e-mail można ładować za pomocą Aspose.Email?**
-   - Obsługuje różne formaty, w tym: `.msg`, `.eml`i wiele więcej.
+**Jakie typy wiadomości e-mail można ładować za pomocą Aspose.Email?**  
+Obsługuje różne formaty, w tym: `.msg`, `.eml`i wiele więcej.
 
-5. **Czy istnieje limit rozmiaru wiadomości e-mail, które mogę zapisać?**
-   - Wydajność może się różnić w zależności od zasobów systemowych, ale większe wiadomości e-mail są na ogół obsługiwane.
+**Czy istnieje limit rozmiaru wiadomości e-mail, które mogę zapisać?**  
+Wydajność może się różnić w zależności od zasobów systemowych, ale większe wiadomości e-mail są na ogół obsługiwane.
 
 ## Zasoby
 
@@ -167,11 +162,3 @@ Nauczyłeś się, jak ładować i zapisywać wiadomości e-mail jako pliki MHT p
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

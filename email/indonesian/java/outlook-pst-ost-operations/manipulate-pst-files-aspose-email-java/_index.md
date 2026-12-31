@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memanipulasi File PST Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -157,16 +152,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanipulasi struktur 
 Siap untuk menyelami lebih dalam? Coba terapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
-**Q1: Apa itu Aspose.Email untuk Java?**
-A: Ini adalah pustaka yang menyediakan alat untuk manipulasi email, termasuk menangani file PST.
-**Q2: Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**
-A: Anda bisa mendapatkan uji coba gratis atau membeli lisensi penuh dari [Situs web Aspose](https://purchase.aspose.com/buy).
-**Q3: Dapatkah saya menggunakan Aspose.Email dengan IDE Java lain selain IntelliJ IDEA?**
-A: Ya, kompatibel dengan IDE Java apa pun yang mendukung dependensi Maven.
-**Q4: Apa tujuan mengubah kelas wadah folder?**
-A: Ini membantu dalam mengatur dan mengelola data email lebih efektif dalam file PST.
-**Q5: Bagaimana cara menangani file PST berukuran besar secara efisien?**
-A: Memprosesnya dalam kelompok yang lebih kecil dan memastikan manajemen sumber daya yang tepat untuk mengoptimalkan kinerja.
+
+**Q1: Apa itu Aspose.Email untuk Java?**  
+A1: Ini adalah pustaka yang menyediakan alat untuk manipulasi email, termasuk menangani file PST.
+
+**Q2: Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**  
+A2: Anda bisa mendapatkan uji coba gratis atau membeli lisensi penuh dari [Situs web Aspose](https://purchase.aspose.com/buy).
+
+**Q3: Dapatkah saya menggunakan Aspose.Email dengan IDE Java lain selain IntelliJ IDEA?**  
+A3: Ya, kompatibel dengan IDE Java apa pun yang mendukung dependensi Maven.
+
+**Q4: Apa tujuan mengubah kelas wadah folder?**  
+A4: Ini membantu dalam mengatur dan mengelola data email lebih efektif dalam file PST.
+
+**Q5: Bagaimana cara menangani file PST berukuran besar secara efisien?**  
+A5: Memprosesnya dalam kelompok yang lebih kecil dan memastikan manajemen sumber daya yang tepat untuk mengoptimalkan kinerja.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Email untuk Java](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ A: Memprosesnya dalam kelompok yang lebih kecil dan memastikan manajemen sumber 
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan memanfaatkan pustaka Aspose.Email, Anda dapat mengelola berkas PST di Java secara efisien. Mulailah bereksperimen dan integrasikan fitur-fitur hebat ini ke dalam aplikasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

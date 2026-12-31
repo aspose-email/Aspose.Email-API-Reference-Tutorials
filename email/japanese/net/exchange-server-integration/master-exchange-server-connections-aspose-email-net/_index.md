@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した Exchange Server 接続の習得: ステップバイステップ ガイド
 
 ## 導入
@@ -137,20 +132,21 @@ Aspose.Email for .NET を使用して Exchange サーバーに接続し、ユー
 実装の準備はできましたか? [Aspose.Email をダウンロード](https://releases.aspose.com/email/net/) 今すぐアプリケーションの強化を始めましょう!
 
 ## FAQセクション
-1. **Aspose.Email for .NET を Exchange Online (Office 365) で使用できますか?**
-   - はい、オンプレミスの Exchange サーバーと Office 365 の両方をサポートしています。
 
-2. **Exchange サーバーに接続するときによく発生する問題は何ですか?**
-   - 資格情報に正しい権限があることを確認し、メールボックスの URI が正確であることを確認します。
+**Aspose.Email for .NET を Exchange Online (Office 365) で使用できますか?**  
+はい、オンプレミスの Exchange サーバーと Office 365 の両方をサポートしています。
 
-3. **Aspose.Email for .NET で一度に処理できる電子メールの数に制限はありますか?**
-   - 厳密な制限はありませんが、大量のデータをバッチ処理すると、パフォーマンスと信頼性が向上します。
+**Exchange サーバーに接続するときによく発生する問題は何ですか?**  
+資格情報に正しい権限があることを確認し、メールボックスの URI が正確であることを確認します。
 
-4. **Aspose.Email を使用するときに例外を処理するにはどうすればよいですか?**
-   - 接続や削除タスクなどの操作中に発生する可能性のあるエラーを管理するには、try-catch ブロックを使用します。
+**Aspose.Email for .NET で一度に処理できる電子メールの数に制限はありますか?**  
+厳密な制限はありませんが、大量のデータをバッチ処理すると、パフォーマンスと信頼性が向上します。
 
-5. **Aspose.Email for .NET で処理される電子メール形式をカスタマイズできますか?**
-   - はい、EML、MSG などさまざまな形式をサポートしており、必要に応じてカスタマイズできます。
+**Aspose.Email を使用するときに例外を処理するにはどうすればよいですか?**  
+接続や削除タスクなどの操作中に発生する可能性のあるエラーを管理するには、try-catch ブロックを使用します。
+
+**Aspose.Email for .NET で処理される電子メール形式をカスタマイズできますか?**  
+はい、EML、MSG などさまざまな形式をサポートしており、必要に応じてカスタマイズできます。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ Aspose.Email for .NET を使用して Exchange サーバーに接続し、ユー
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrakcja obiektów osadzonych — samouczek C#
-
 
 ## Wprowadzenie do wyodrębniania obiektów osadzonych — samouczek C#
 
@@ -113,11 +106,3 @@ Oczywiście! Aspose.Email dla .NET jest kompatybilny z aplikacjami internetowymi
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Email?
 
 Szczegółową dokumentację i przykłady kodu dla Aspose.Email można znaleźć na stronie [Aspose.Email dla .NET API Reference](https://reference.aspose.com/email/net/) strona.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

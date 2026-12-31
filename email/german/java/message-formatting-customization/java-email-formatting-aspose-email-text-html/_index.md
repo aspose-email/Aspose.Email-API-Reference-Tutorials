@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-E-Mail-Formatierung mit Aspose.Email meistern: Benutzerdefinierte Text- und HTML-Optionen
 
 ## Einführung
@@ -150,16 +145,21 @@ Nachdem Sie gelernt haben, wie Sie E-Mail-Termine mit Aspose.Email für Java for
 Bereit für den nächsten Schritt? In den folgenden Ressourcen finden Sie weitere Informationen und Unterstützung!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit unterschiedlichen Zeitzonen bei Terminen um?**
-   - Verwenden `Appointment` Methoden wie `setTimeZone()` um Zeitzonenunterschiede effektiv zu verwalten.
-2. **Kann ich wiederkehrende Termine formatieren?**
-   - Ja, Aspose.Email unterstützt die Formatierung von Details jedes Vorkommens innerhalb einer Serie.
-3. **Was ist, wenn meine Formatierung in E-Mails nicht richtig angezeigt wird?**
-   - Stellen Sie sicher, dass der E-Mail-Client HTML unterstützt, und testen Sie die Kompatibilität mit verschiedenen Clients.
-4. **Gibt es Unterstützung für andere Sprachen oder Zeichensätze?**
-   - Ja, handhaben Sie die Internationalisierung, indem Sie in Ihren Formatierungsoptionen entsprechende Gebietsschemas festlegen.
-5. **Wie behebe ich Probleme mit Aspose.Email?**
-   - Konsultieren Sie die Foren oder die Dokumentation von Aspose oder wenden Sie sich an das Supportteam, um spezifische Anleitungen zu erhalten.
+
+**Wie gehe ich mit unterschiedlichen Zeitzonen bei Terminen um?**  
+Verwenden `Appointment` Methoden wie `setTimeZone()` um Zeitzonenunterschiede effektiv zu verwalten.
+
+**Kann ich wiederkehrende Termine formatieren?**  
+Ja, Aspose.Email unterstützt die Formatierung von Details jedes Vorkommens innerhalb einer Serie.
+
+**Was ist, wenn meine Formatierung in E-Mails nicht richtig angezeigt wird?**  
+Stellen Sie sicher, dass der E-Mail-Client HTML unterstützt, und testen Sie die Kompatibilität mit verschiedenen Clients.
+
+**Gibt es Unterstützung für andere Sprachen oder Zeichensätze?**  
+Ja, handhaben Sie die Internationalisierung, indem Sie in Ihren Formatierungsoptionen entsprechende Gebietsschemas festlegen.
+
+**Wie behebe ich Probleme mit Aspose.Email?**  
+Konsultieren Sie die Foren oder die Dokumentation von Aspose oder wenden Sie sich an das Supportteam, um spezifische Anleitungen zu erhalten.
 
 ## Ressourcen
 - [Aspose.Email Java-Dokumentation](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Bereit für den nächsten Schritt? In den folgenden Ressourcen finden Sie weiter
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit diesem umfassenden Leitfaden sind Sie bereit, die Leistungsfähigkeit von Aspose.Email für Java zu nutzen, um Ihre E-Mail-Termine wie ein Profi zu formatieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,11 +68,6 @@ url: /ja/java/calendar-appointments/create-customize-outlook-notes-aspose-email-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OutlookノートをJavaで作成する方法 (Aspose.Email for Java)
 
 ## はじめに
@@ -272,12 +267,3 @@ A: try‑catch ブロックで操作を囲み、詳細なエラーログを記�
 - [Automate Outlook MSG Creation in Java with Aspose.Email: A Complete Guide](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [How to Create an Outlook Contact Using Aspose.Email for Java: A Step-by-Step Guide](/email/java/mapi-operations/create-outlook-contact-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

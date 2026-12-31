@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear de manera eficiente tareas recurrentes anuales utilizando Aspose.Email para .NET con esta guía paso a paso, completa con ejemplos de código y aplicaciones prácticas."
-"title": "Cree tareas recurrentes anuales con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cree tareas recurrentes anuales con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email .NET: Creación de tareas recurrentes anuales
 
 Bienvenido a la guía completa sobre cómo crear tareas recurrentes anuales con Aspose.Email para .NET. Este tutorial está diseñado tanto para desarrolladores experimentados como para principiantes, y ofrece instrucciones claras y ejemplos de código para ayudarte a implementar tareas recurrentes en tus aplicaciones.
@@ -149,16 +144,21 @@ Ya domina la creación de tareas recurrentes anuales con Aspose.Email para .NET.
 ¿Listo para implementar esta solución? ¡Pruébala en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo diferentes zonas horarias para tareas recurrentes?**
-   - Ajustar las fechas de inicio de las tareas con `TimeZone` métodos para garantizar que se alineen correctamente en todas las regiones.
-2. **¿Puedo crear patrones de recurrencia mensual usando Aspose.Email?**
-   - Sí, usar `MapiCalendarMonthlyRecurrencePattern` para programaciones mensuales personalizadas.
-3. **¿Cuáles son los errores más comunes al establecer tareas anuales?**
-   - Manejo incorrecto de zonas horarias y configuración inadecuada de fechas de finalización o intervalos.
-4. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Presenta tu solicitud a través del sitio web de Aspose para evaluar todas sus capacidades sin limitaciones.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Email para .NET?**
-   - Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/email/net/) y [Foro de soporte](https://forum.aspose.com/c/email/10) para guías detalladas y ayuda de la comunidad.
+
+**¿Cómo manejo diferentes zonas horarias para tareas recurrentes?**  
+Ajustar las fechas de inicio de las tareas con `TimeZone` métodos para garantizar que se alineen correctamente en todas las regiones.
+
+**¿Puedo crear patrones de recurrencia mensual usando Aspose.Email?**  
+Sí, usar `MapiCalendarMonthlyRecurrencePattern` para programaciones mensuales personalizadas.
+
+**¿Cuáles son los errores más comunes al establecer tareas anuales?**  
+Manejo incorrecto de zonas horarias y configuración inadecuada de fechas de finalización o intervalos.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Presenta tu solicitud a través del sitio web de Aspose para evaluar todas sus capacidades sin limitaciones.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Email para .NET?**  
+Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/email/net/) y [Foro de soporte](https://forum.aspose.com/c/email/10) para guías detalladas y ayuda de la comunidad.
 
 ## Recursos
 - **Documentación**:Explorar en [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ Ya domina la creación de tareas recurrentes anuales con Aspose.Email para .NET.
 - **Licencia temporal**:Solicitar aquí [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Aproveche el poder de Aspose.Email para .NET para optimizar sus procesos de gestión de tareas y mejorar la productividad de sus aplicaciones. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập và quản lý máy khách IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, thêm tin nhắn và liệt kê email có hỗ trợ phân trang."
-"title": "Hướng dẫn cuối cùng&#58; Thiết lập máy khách IMAP với Aspose.Email cho .NET"
+"title": "Hướng dẫn cuối cùng: Thiết lập máy khách IMAP với Aspose.Email cho .NET"
 "url": "/vi/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn đầy đủ: Thiết lập máy khách IMAP với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -198,11 +193,3 @@ A5: Có, nó hỗ trợ nhiều giao thức khác nhau có thể tương tác v�
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn triển khai và quản lý email hiệu quả bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

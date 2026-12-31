@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý hiệu quả danh sách phân phối riêng tư Exchange với Aspose.Email cho Java
 
 Trong thế giới kinh doanh phát triển nhanh như hiện nay, quản lý giao tiếp hiệu quả là chìa khóa để tăng năng suất và sự cộng tác. Các tổ chức thường gặp phải những thách thức trong việc xử lý danh sách phân phối email trên máy chủ Microsoft Exchange. Với Aspose.Email for Java, bạn có thể hợp lý hóa quy trình tạo, tìm nạp, sửa đổi và xóa danh sách phân phối riêng tư, do đó nâng cao quy trình làm việc của tổ chức bạn.
@@ -181,11 +176,3 @@ A: Những thách thức phổ biến bao gồm xung đột phụ thuộc và th
 - **Tải xuống Thư viện**: Bắt đầu với Aspose.Email cho Java từ [đây](https://releases.aspose.com/email/java/)
 - **Mua giấy phép**: Hãy cân nhắc mua giấy phép để có đầy đủ tính năng [đây](https://purchase.aspose.com/buy)
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng và đặt câu hỏi tại [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

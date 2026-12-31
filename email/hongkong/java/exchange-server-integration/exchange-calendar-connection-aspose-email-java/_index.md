@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 連線 Exchange 行事曆
 
 ## 介紹
@@ -213,11 +208,3 @@ for (MapiCalendar cal : mapiCalendarList) {
 
 ## 結論
 在本教學中，我們探索如何使用 Aspose.Email for Java 連接到 Exchange 伺服器並管理行事曆專案。請依照下列步驟操作，您可以有效地將 Exchange 行事曆功能整合到您的 Java 應用程式中，從而提高生產力和自動化能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

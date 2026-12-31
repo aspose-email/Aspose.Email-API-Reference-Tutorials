@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar tarefas MAPI em PST com Aspose.Email para Java
 
 Gerenciar tarefas MAPI do Microsoft Outlook com eficiência é crucial tanto para a produtividade pessoal quanto para o sucesso de projetos corporativos. Este guia completo orientará você na criação e no gerenciamento de tarefas MAPI usando a poderosa biblioteca Aspose.Email para Java.
@@ -156,20 +151,21 @@ Seguindo este guia, você aprendeu a criar e gerenciar tarefas MAPI em um arquiv
 - Compartilhe esse conhecimento com colegas para aumentar a eficiência da equipe.
 
 ## Seção de perguntas frequentes
-1. **O que é uma tarefa MAPI?**
-   Uma tarefa MAPI é um item no Microsoft Outlook usado para rastrear atividades e prazos.
 
-2. **Como gerenciar arquivos PST grandes com eficiência?**
-   Arquive regularmente tarefas antigas, otimize estruturas de pastas e monitore o uso de memória.
+**O que é uma tarefa MAPI?**  
+Uma tarefa MAPI é um item no Microsoft Outlook usado para rastrear atividades e prazos.
 
-3. **O Aspose.Email pode lidar com vários formatos de arquivo?**
-   Sim, ele suporta vários formatos de e-mail e armazenamento, incluindo EML, MSG e PST.
+**Como gerenciar arquivos PST grandes com eficiência?**  
+Arquive regularmente tarefas antigas, otimize estruturas de pastas e monitore o uso de memória.
 
-4. **Existe um limite para o número de tarefas em um PST?**
-   Os limites dependem dos recursos do seu sistema; gerenciar grandes volumes de dados com eficiência é fundamental.
+**O Aspose.Email pode lidar com vários formatos de arquivo?**  
+Sim, ele suporta vários formatos de e-mail e armazenamento, incluindo EML, MSG e PST.
 
-5. **Quais são os erros comuns ao definir propriedades de tarefas?**
-   Problemas comuns incluem formatos de data incorretos ou valores nulos para campos obrigatórios.
+**Existe um limite para o número de tarefas em um PST?**  
+Os limites dependem dos recursos do seu sistema; gerenciar grandes volumes de dados com eficiência é fundamental.
+
+**Quais são os erros comuns ao definir propriedades de tarefas?**  
+Problemas comuns incluem formatos de data incorretos ou valores nulos para campos obrigatórios.
 
 ## Recursos
 - [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)
@@ -178,11 +174,3 @@ Seguindo este guia, você aprendeu a criar e gerenciar tarefas MAPI em um arquiv
 - [Teste grátis](https://releases.aspose.com/email/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

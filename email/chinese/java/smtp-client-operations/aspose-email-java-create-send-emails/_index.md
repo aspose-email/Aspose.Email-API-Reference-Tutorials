@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 创建和发送电子邮件的综合指南
 ## 介绍
 以编程方式从 Java 应用程序发送电子邮件对于管理营销活动或自动化客户沟通等各种任务至关重要。本教程介绍如何使用 **Aspose.Email for Java** 通过 SMTP 创建和发送电子邮件消息，允许您设置环境、配置消息属性并有效地处理发送操作。
@@ -152,16 +147,21 @@ try {
 **号召性用语：** 尝试在您的项目中实施这些步骤，以利用 Java 和 Aspose.Email 以编程方式发送电子邮件的功能！
 
 ## 常见问题解答部分
-1. **我可以使用 Aspose.Email 发送批量电子邮件吗？**
-   - 是的，通过遍历收件人列表并配置您的 SMTP 客户端以进行大容量调度。
-2. **如果我的 SMTP 服务器遇到身份验证错误怎么办？**
-   - 仔细检查您的用户名和密码设置，并确保您的 SMTP 服务器配置为接受来自应用程序 IP 地址的连接。
-3. **如何处理电子邮件中的附件？**
-   - 使用 `message.getAttachments().add()` 在发送电子邮件之前附加文件。
-4. **可以发送 HTML 格式的消息吗？**
-   - 当然！使用以下方式设置邮件正文 `setHtmlBody()` 并根据需要包含 HTML 标签。
-5. **如果我遇到问题，可以在哪里找到支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 寻求社区帮助或查阅官方文档以获取指导。
+
+**我可以使用 Aspose.Email 发送批量电子邮件吗？**  
+是的，通过遍历收件人列表并配置您的 SMTP 客户端以进行大容量调度。
+
+**如果我的 SMTP 服务器遇到身份验证错误怎么办？**  
+仔细检查您的用户名和密码设置，并确保您的 SMTP 服务器配置为接受来自应用程序 IP 地址的连接。
+
+**如何处理电子邮件中的附件？**  
+使用 `message.getAttachments().add()` 在发送电子邮件之前附加文件。
+
+**可以发送 HTML 格式的消息吗？**  
+当然！使用以下方式设置邮件正文 `setHtmlBody()` 并根据需要包含 HTML 标签。
+
+**如果我遇到问题，可以在哪里找到支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 寻求社区帮助或查阅官方文档以获取指导。
 
 ## 资源
 - **文档：** [官方文档](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ try {
 - **免费试用：** [免费试用](https://releases.aspose.com/email/java/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

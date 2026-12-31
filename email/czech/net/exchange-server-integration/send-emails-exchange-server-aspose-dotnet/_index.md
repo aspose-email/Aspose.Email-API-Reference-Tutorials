@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odesílat e-maily pomocí Aspose.Email pro .NET přes Exchange Server
 
 ## Zavedení
@@ -155,11 +150,3 @@ V tomto tutoriálu jsme prozkoumali, jak odesílat e-maily přes Exchange server
    - Ujistěte se, že nastavení sítě povoluje připojení k URL serveru. Ověřte správnost ověřovacích údajů.
 3. **Mohu použít Aspose.Email pro .NET v komerční aplikaci?**
    - Ano, ale ujistěte se, že máte příslušnou licenci od společnosti Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

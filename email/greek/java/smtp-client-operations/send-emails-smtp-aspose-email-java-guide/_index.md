@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να στέλνετε email χρησιμοποιώντας SMTP με το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τη διαμόρφωση και την ασφαλή αποστολή email."
-"title": "Πώς να στείλετε email μέσω SMTP χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να στείλετε email μέσω SMTP χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να στείλετε email μέσω SMTP χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ public class EmailSetup {
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/email/java/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

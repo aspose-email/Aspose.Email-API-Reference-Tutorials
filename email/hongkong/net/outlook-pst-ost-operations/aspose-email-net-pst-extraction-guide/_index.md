@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET 的 PST 郵件擷取：開發人員指南
 
 ## 介紹
@@ -212,11 +207,3 @@ A5：是的，如果您有必要的憑證，Aspose.Email 支援開啟加密的 P
 - **支持：** 如需進一步協助，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始探索並實施這些功能，以簡化您的電子郵件管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

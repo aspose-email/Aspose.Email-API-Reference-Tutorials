@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola beberapa akun email dengan Aspose.Email .NET di aplikasi .NET Anda. Panduan ini mencakup penyiapan, akses ke kotak surat, dan pemecahan masalah."
-"title": "Mengakses Kotak Surat Lain Menggunakan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Mengakses Kotak Surat Lain Menggunakan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Kotak Surat Lain Menggunakan Aspose.Email .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Inisialisasi ExchangeClient dengan kredensial
 ExchangeClient client = new ExchangeClient(
     "http://NamaMesin/pertukaran/NamaPengguna\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

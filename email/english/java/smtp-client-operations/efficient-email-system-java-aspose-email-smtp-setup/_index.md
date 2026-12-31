@@ -1,5 +1,5 @@
 ---
-title: "Efficient Email System in Java Using Aspose.Email&#58; SMTP Client Setup Guide"
+title: "Efficient Email System in Java Using Aspose.Email: SMTP Client Setup Guide"
 description: "Learn how to set up an efficient email system in Java with Aspose.Email. This guide covers SMTP client configuration, batch processing, and multi-connection mode for enhanced performance."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficient Email System in Java Using Aspose.Email
 ## SMTP Client Operations
 **Current SEO URL:** efficient-email-system-java-aspose-email-smtp-setup
@@ -166,11 +161,3 @@ A: Besides TLS, you can configure the client for SSL or custom encryption settin
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Now that you're equipped with knowledge and tools, start optimizing your Java email sending processes today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

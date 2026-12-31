@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek programozott továbbítása .NET-ben az Aspose.Email SmtpClient használatával
 
 ## Bevezetés
@@ -144,16 +139,21 @@ Most már elsajátítottad az SMTP e-mail továbbítás megvalósítását az As
 Készen állsz arra, hogy e-mail automatizálási készségeidet a következő szintre emeld? Próbáld ki ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy átfogó könyvtár, amely különféle e-mailekkel kapcsolatos műveleteket tesz lehetővé, beleértve az SMTP-továbbítást is.
-2. **Hogyan tudom beállítani az Aspose.Emailt .NET-hez?**
-   - Telepítse a NuGet csomagkezelőn keresztül, vagy használja a telepítési részben megadott parancssori felület (CLI) parancsokat.
-3. **Továbbíthatok e-maileket aszinkron módon?**
-   - Igen, érdemes lehet aszinkron módszereket is kipróbálni az alkalmazások teljesítményének javítása érdekében.
-4. **Mit tegyek, ha az SMTP-kapcsolatom megszakad?**
-   - Ellenőrizd a szervered adatait, a hálózati beállításokat, és győződj meg róla, hogy nincs tűzfal, ami blokkolná a kapcsolatot.
-5. **Vannak-e korlátozások az e-mailek méretére vonatkozóan az Aspose.Email-lel történő továbbításkor?**
-   - Tartsd szem előtt az SMTP-szervered méretkorlátozásait; a nagy e-maileket esetleg másképp kell kezelni.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy átfogó könyvtár, amely különféle e-mailekkel kapcsolatos műveleteket tesz lehetővé, beleértve az SMTP-továbbítást is.
+
+**Hogyan tudom beállítani az Aspose.Emailt .NET-hez?**  
+Telepítse a NuGet csomagkezelőn keresztül, vagy használja a telepítési részben megadott parancssori felület (CLI) parancsokat.
+
+**Továbbíthatok e-maileket aszinkron módon?**  
+Igen, érdemes lehet aszinkron módszereket is kipróbálni az alkalmazások teljesítményének javítása érdekében.
+
+**Mit tegyek, ha az SMTP-kapcsolatom megszakad?**  
+Ellenőrizd a szervered adatait, a hálózati beállításokat, és győződj meg róla, hogy nincs tűzfal, ami blokkolná a kapcsolatot.
+
+**Vannak-e korlátozások az e-mailek méretére vonatkozóan az Aspose.Email-lel történő továbbításkor?**  
+Tartsd szem előtt az SMTP-szervered méretkorlátozásait; a nagy e-maileket esetleg másképp kell kezelni.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Készen állsz arra, hogy e-mail automatizálási készségeidet a következő s
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió indítása](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

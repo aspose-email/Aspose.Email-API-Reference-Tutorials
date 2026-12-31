@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här hämtar du SMTP-serverfunktioner med Aspose.Email för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -171,27 +166,23 @@ Redo att förbättra din applikation? Testa att implementera den här lösningen
 
 ## FAQ-sektion
 
-1. **Vad händer om jag stöter på ett timeout-fel när jag ansluter till SMTP-servern?**
-   - Se till att nätverksinställningarna tillåter utgående anslutningar på den angivna porten och att det inte finns några brandväggsbegränsningar.
-2. **Kan Aspose.Email för .NET användas i kommersiella applikationer?**
-   - Ja, men du måste köpa en licens för produktionsanvändning efter att ha utvärderat med en gratis provperiod.
-3. **Hur hanterar jag valideringsfel för SSL-certifikat vid anslutning?**
-   - Se till att systemets datum och tid är korrekta och överväg att implementera anpassad certifikatvalideringslogik om det behövs.
-4. **Vilka versioner av .NET Framework eller Core stöder Aspose.Email?**
-   - Aspose.Email för .NET stöder ett brett utbud av .NET-versioner; se [dokumentation](https://reference.aspose.com/email/net/) för detaljer.
-5. **Finns det support tillgänglig om jag stöter på problem med Aspose.Email för .NET?**
-   - Ja, du kan söka hjälp hos dem. [supportforum](https://forum.aspose.com/c/email/10).
+**Vad händer om jag stöter på ett timeout-fel när jag ansluter till SMTP-servern?**  
+Se till att nätverksinställningarna tillåter utgående anslutningar på den angivna porten och att det inte finns några brandväggsbegränsningar.
+
+**Kan Aspose.Email för .NET användas i kommersiella applikationer?**  
+Ja, men du måste köpa en licens för produktionsanvändning efter att ha utvärderat med en gratis provperiod.
+
+**Hur hanterar jag valideringsfel för SSL-certifikat vid anslutning?**  
+Se till att systemets datum och tid är korrekta och överväg att implementera anpassad certifikatvalideringslogik om det behövs.
+
+**Vilka versioner av .NET Framework eller Core stöder Aspose.Email?**  
+Aspose.Email för .NET stöder ett brett utbud av .NET-versioner; se [dokumentation](https://reference.aspose.com/email/net/) för detaljer.
+
+**Finns det support tillgänglig om jag stöter på problem med Aspose.Email för .NET?**  
+Ja, du kan söka hjälp hos dem. [supportforum](https://forum.aspose.com/c/email/10).
 
 ## Resurser
 
 - **Dokumentation**Utforska omfattande guider och API-referenser på [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/).
 - **Ladda ner Aspose.Email för .NET**Få åtkomst till den senaste versionen från [Sida med utgåvor](https://releases.aspose.com/email/net/).
 - **Köp en licens**Skaffa din licens genom [Aspose köpportal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

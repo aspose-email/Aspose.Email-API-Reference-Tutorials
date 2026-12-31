@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zautomatyzować komunikację e-mailową za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurowanie powiadomień o dostarczeniu i bezpieczne operacje klienta SMTP."
-"title": "Opanuj automatyzację poczty e-mail z Aspose.Email dla .NET&nbsp; Wysyłanie wiadomości e-mail z powiadomieniami o dostarczeniu"
+"title": "Opanuj automatyzację poczty e-mail z Aspose.Email dla .NET  Wysyłanie wiadomości e-mail z powiadomieniami o dostarczeniu"
 "url": "/pl/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji poczty e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -139,20 +134,20 @@ Opanowałeś już tworzenie i wysyłanie wiadomości e-mail z powiadomieniami o 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie i zarządzanie wiadomościami e-mail w aplikacjach .NET.
+**Czym jest Aspose.Email dla .NET?**  
+Potężna biblioteka umożliwiająca programowe tworzenie i zarządzanie wiadomościami e-mail w aplikacjach .NET.
 
-2. **Jak postępować w przypadku niedostarczenia wiadomości e-mail?**
-   - Skorzystaj z opcji powiadomień o dostawie ustawionych w Twoim urządzeniu `MailMessage` aby Cię powiadomić o awariach.
+**Jak postępować w przypadku niedostarczenia wiadomości e-mail?**  
+Skorzystaj z opcji powiadomień o dostawie ustawionych w Twoim urządzeniu `MailMessage` aby Cię powiadomić o awariach.
 
-3. **Czy mogę wysyłać masowe wiadomości e-mail za pomocą Aspose.Email?**
-   - Tak, skonfiguruj swojego klienta SMTP do wysyłania wsadowego i wydajnie zarządzaj zasobami.
+**Czy mogę wysyłać masowe wiadomości e-mail za pomocą Aspose.Email?**  
+Tak, skonfiguruj swojego klienta SMTP do wysyłania wsadowego i wydajnie zarządzaj zasobami.
 
-4. **Do czego służą nagłówki MIME?**
-   - Zawierają dodatkowe informacje o wiadomości e-mail, takie jak powiadomienia o dostarczeniu lub niestandardowe metadane.
+**Do czego służą nagłówki MIME?**  
+Zawierają dodatkowe informacje o wiadomości e-mail, takie jak powiadomienia o dostarczeniu lub niestandardowe metadane.
 
-5. **Jak mogę otrzymać bezpłatną wersję próbną Aspose.Email?**
-   - Odwiedź ich stronę internetową, aby poprosić o tymczasową licencję w celach ewaluacyjnych.
+**Jak mogę otrzymać bezpłatną wersję próbną Aspose.Email?**  
+Odwiedź ich stronę internetową, aby poprosić o tymczasową licencję w celach ewaluacyjnych.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ Opanowałeś już tworzenie i wysyłanie wiadomości e-mail z powiadomieniami o 
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność e-mailowa Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

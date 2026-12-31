@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak EML Dosyaları Nasıl Yüklenir ve Gönderilir
 
 ## giriiş
@@ -165,20 +160,20 @@ Bu bilgiyi eyleme geçirmeye hazır mısınız? E-postaları yükleyip gönderen
 
 ## SSS Bölümü
 
-1. **EML dosyalarını yüklerken ekleri nasıl işlerim?**
-   - Kullanın `MailMessage.Attachments` dosya eklerini yönetme özelliği.
+**EML dosyalarını yüklerken ekleri nasıl işlerim?**  
+Kullanın `MailMessage.Attachments` dosya eklerini yönetme özelliği.
 
-2. **Aspose.Email, EML dışında diğer e-posta formatlarını da destekleyebilir mi?**
-   - Evet, MSG ve MHT dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Email, EML dışında diğer e-posta formatlarını da destekleyebilir mi?**  
+Evet, MSG ve MHT dahil olmak üzere çeşitli formatları destekler.
 
-3. **SMTP sunucum SSL/TLS gerektiriyorsa ne olur?**
-   - Yapılandırın `SmtpClient` uygun güvenlik ayarlarını kullanarak `client.SecurityOptions`.
+**SMTP sunucum SSL/TLS gerektiriyorsa ne olur?**  
+Yapılandırın `SmtpClient` uygun güvenlik ayarlarını kullanarak `client.SecurityOptions`.
 
-4. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
-5. **E-posta gönderirken yapılan yaygın hatalar nelerdir ve bunları nasıl düzeltebilirim?**
-   - Yaygın sorunlar arasında yanlış kimlik bilgileri veya sunucu ayarları bulunur. Tüm yapılandırmaların SMTP sağlayıcınızın gereksinimleriyle eşleştiğinden emin olun.
+**E-posta gönderirken yapılan yaygın hatalar nelerdir ve bunları nasıl düzeltebilirim?**  
+Yaygın sorunlar arasında yanlış kimlik bilgileri veya sunucu ayarları bulunur. Tüm yapılandırmaların SMTP sağlayıcınızın gereksinimleriyle eşleştiğinden emin olun.
 
 ## Kaynaklar
 
@@ -191,11 +186,3 @@ Daha fazla öğrenme ve destek için şu kaynakları inceleyin:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı rehberle, projelerinizde Aspose.Email for .NET'i kullanmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

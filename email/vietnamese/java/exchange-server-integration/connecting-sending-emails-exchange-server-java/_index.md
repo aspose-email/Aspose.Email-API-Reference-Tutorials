@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và gửi email qua Exchange Server bằng Java với Aspose.Email
 
 Trong thế giới kết nối ngày nay, việc quản lý hiệu quả các luồng công việc email là rất quan trọng đối với các doanh nghiệp ở mọi quy mô. Cho dù đó là gửi bản tin, xử lý các yêu cầu của khách hàng hay giao tiếp nội bộ, email đóng vai trò then chốt trong giao tiếp của tổ chức. Tuy nhiên, việc thiết lập một hệ thống email tự động tích hợp liền mạch với cơ sở hạ tầng hiện có của bạn có thể là một thách thức. Hướng dẫn này sẽ hướng dẫn bạn quy trình kết nối và gửi email qua Exchange Server bằng Aspose.Email for Java.
@@ -169,26 +164,22 @@ Khám phá thêm các chức năng do Aspose.Email cung cấp, chẳng hạn nh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Một thư viện toàn diện để quản lý email, hỗ trợ gửi, nhận và xử lý email bằng nhiều giao thức khác nhau, bao gồm cả EWS.
-2. **Làm thế nào tôi có thể nhận được giấy phép dùng thử Aspose.Email?**
-   - Ghé thăm [Trang dùng thử miễn phí Aspose](https://releases.aspose.com/email/java/) để tải xuống giấy phép tạm thời.
-3. **Tôi có thể sử dụng thư viện này với các framework Java khác như Spring hoặc Hibernate không?**
-   - Có, bạn có thể tích hợp Aspose.Email vào bất kỳ khuôn khổ ứng dụng dựa trên Java nào một cách liền mạch.
-4. **Những vấn đề thường gặp khi kết nối với Exchange Server là gì?**
-   - URL máy chủ không chính xác, thông tin đăng nhập không hợp lệ và sự cố kết nối mạng là những sự cố thường gặp.
-5. **Làm thế nào để khắc phục sự cố gửi email không thành công?**
-   - Kiểm tra nhật ký để tìm thông báo lỗi, xác minh trạng thái máy chủ và đảm bảo nội dung email của bạn tuân thủ theo định dạng chuẩn.
+**Aspose.Email cho Java là gì?**  
+Một thư viện toàn diện để quản lý email, hỗ trợ gửi, nhận và xử lý email bằng nhiều giao thức khác nhau, bao gồm cả EWS.
+
+**Làm thế nào tôi có thể nhận được giấy phép dùng thử Aspose.Email?**  
+Ghé thăm [Trang dùng thử miễn phí Aspose](https://releases.aspose.com/email/java/) để tải xuống giấy phép tạm thời.
+
+**Tôi có thể sử dụng thư viện này với các framework Java khác như Spring hoặc Hibernate không?**  
+Có, bạn có thể tích hợp Aspose.Email vào bất kỳ khuôn khổ ứng dụng dựa trên Java nào một cách liền mạch.
+
+**Những vấn đề thường gặp khi kết nối với Exchange Server là gì?**  
+URL máy chủ không chính xác, thông tin đăng nhập không hợp lệ và sự cố kết nối mạng là những sự cố thường gặp.
+
+**Làm thế nào để khắc phục sự cố gửi email không thành công?**  
+Kiểm tra nhật ký để tìm thông báo lỗi, xác minh trạng thái máy chủ và đảm bảo nội dung email của bạn tuân thủ theo định dạng chuẩn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)
 - [Tải xuống Aspose.Email](https://releases.aspose.com/email/java/)
 - [Mua giấy phép](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

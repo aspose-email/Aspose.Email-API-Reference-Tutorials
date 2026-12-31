@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Mengelola Kontak MAPI dengan Aspose.Email untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -204,20 +199,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fungsionalitas yang
 
 ## Bagian FAQ
 
-1. **Apa itu MAPI?**
-   - MAPI (Messaging Application Programming Interface) adalah protokol yang memungkinkan aplikasi mengirim dan menerima email serta mengelola kontak.
-   
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam proyek komersial?**
-   - Ya, tetapi Anda harus memperoleh lisensi dari Aspose.
+**Apa itu MAPI?**  
+MAPI (Messaging Application Programming Interface) adalah protokol yang memungkinkan aplikasi mengirim dan menerima email serta mengelola kontak.
 
-3. **Bagaimana cara menangani data kontak dalam jumlah besar?**
-   - Gunakan teknik manajemen memori yang efisien dan pertimbangkan operasi asinkron.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam proyek komersial?**  
+Ya, tetapi Anda harus memperoleh lisensi dari Aspose.
 
-4. **Apakah ada dukungan yang tersedia untuk memecahkan masalah dengan Aspose.Email?**
-   - Ya, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan.
+**Bagaimana cara menangani data kontak dalam jumlah besar?**  
+Gunakan teknik manajemen memori yang efisien dan pertimbangkan operasi asinkron.
 
-5. **Dapatkah saya menyesuaikan bidang yang ditentukan pengguna dalam kontak MAPI?**
-   - Tentu saja! Anda dapat menambahkan bidang khusus sesuai kebutuhan menggunakan `OtherFields`.
+**Apakah ada dukungan yang tersedia untuk memecahkan masalah dengan Aspose.Email?**  
+Ya, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan.
+
+**Dapatkah saya menyesuaikan bidang yang ditentukan pengguna dalam kontak MAPI?**  
+Tentu saja! Anda dapat menambahkan bidang khusus sesuai kebutuhan menggunakan `OtherFields`.
 
 ## Sumber daya
 
@@ -227,11 +222,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fungsionalitas yang
 - **Uji Coba Gratis & Lisensi Sementara**:Coba fitur-fitur secara gratis atau minta lisensi sementara di [Unduhan Aspose](https://releases.aspose.com/email/net/). 
 
 Ambil langkah pertama hari ini,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

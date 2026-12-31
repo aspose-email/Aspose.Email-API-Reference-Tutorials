@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ติดตามความคืบหน้าการแปลงเอกสารอีเมลด้วยรหัส C#
-
 
 ในยุคดิจิทัลทุกวันนี้ การสื่อสารทางอีเมลมีบทบาทสำคัญในทั้งด้านส่วนตัวและด้านอาชีพ ในฐานะโปรแกรมเมอร์ คุณอาจเคยพบเจอกับความจำเป็นในการจัดการและปรับเปลี่ยนข้อความอีเมลด้วยโปรแกรม งานทั่วไปอย่างหนึ่งคือการติดตามความคืบหน้าของการแปลงเอกสารอีเมล และในบทความนี้ เราจะแนะนำคุณตลอดกระบวนการทีละขั้นตอนโดยใช้ C# และ Aspose.Email สำหรับ .NET
 
@@ -90,7 +83,6 @@ msg.Save(ms, opt);
 
 สำหรับข้อมูลเพิ่มเติมและเอกสารรายละเอียด โปรดไปที่ [เอกสารอ้างอิง API ของ Aspose.Email สำหรับ .NET](https://reference-aspose.com/email/net/).
 
-
 ## คำถามที่พบบ่อย
 
 ### Aspose.Email สำหรับ .NET คืออะไร?
@@ -109,11 +101,3 @@ Aspose.Email สำหรับ .NET เป็นไลบรารีอัน�
 คุณสามารถสำรวจได้ [เอกสารอ้างอิง API ของ Aspose.Email สำหรับ .NET](https://reference.aspose.com/email/net/) สำหรับบทช่วยสอน ตัวอย่าง และเอกสารโดยละเอียด
 
 ตอนนี้ คุณพร้อมที่จะจัดการกับความคืบหน้าในการแปลงเอกสารอีเมลในแอปพลิเคชัน C# ของคุณอย่างมั่นใจแล้ว สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

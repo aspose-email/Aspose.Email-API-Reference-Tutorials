@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java'da IMAP4 Kimliği ve Genişletilmiş Liste Özelliklerinde Uzmanlaşma
 
 ## giriiş
@@ -150,16 +145,21 @@ Bu eğitim boyunca, Aspose.Email for Java'nın IMAP4 ID ve Genişletilmiş Liste
 Daha derine dalmaya hazır mısınız? Bu kavramları bir projede uygulamaya çalışın veya keşfedin [Aspose.E-posta belgeleri](https://reference.aspose.com/email/java/) Daha fazla bilgi için.
 
 ## SSS Bölümü
-1. **IMAP4 ID uzantısı nedir?**
-   - İstemcilerin yeteneklerini ve kimliklerini sunucuya iletmek için kullanılır.
-2. **Aspose.Email'de bağlantı hatalarını nasıl hallederim?**
-   - Ağ çağrıları etrafında try-catch bloklarını uygulayın ve belirli istisnaları kontrol edin.
-3. **Aspose.Email'i farklı e-posta sağlayıcılarıyla kullanabilir miyim?**
-   - Evet, Gmail, Yahoo ve diğerleri de dahil olmak üzere geniş bir yelpazedeki IMAP sunucularını destekler.
-4. **IMAP'ta genişletilmiş liste komutlarını kullanmanın faydaları nelerdir?**
-   - Sadece isimlerin ötesinde ayrıntılı klasör niteliklerini almanıza olanak tanırlar.
-5. **Aspose.Email Java kurumsal uygulamalar için uygun mudur?**
-   - Kesinlikle, sahip olduğu güçlü özellik seti onu kurumsal düzeydeki e-posta çözümleri için ideal hale getiriyor.
+
+**IMAP4 ID uzantısı nedir?**  
+İstemcilerin yeteneklerini ve kimliklerini sunucuya iletmek için kullanılır.
+
+**Aspose.Email'de bağlantı hatalarını nasıl hallederim?**  
+Ağ çağrıları etrafında try-catch bloklarını uygulayın ve belirli istisnaları kontrol edin.
+
+**Aspose.Email'i farklı e-posta sağlayıcılarıyla kullanabilir miyim?**  
+Evet, Gmail, Yahoo ve diğerleri de dahil olmak üzere geniş bir yelpazedeki IMAP sunucularını destekler.
+
+**IMAP'ta genişletilmiş liste komutlarını kullanmanın faydaları nelerdir?**  
+Sadece isimlerin ötesinde ayrıntılı klasör niteliklerini almanıza olanak tanırlar.
+
+**Aspose.Email Java kurumsal uygulamalar için uygun mudur?**  
+Kesinlikle, sahip olduğu güçlü özellik seti onu kurumsal düzeydeki e-posta çözümleri için ideal hale getiriyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Daha derine dalmaya hazır mısınız? Bu kavramları bir projede uygulamaya ça
 - [Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,12 +50,6 @@ url: /id/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengirim Email Java dengan Lampiran menggunakan Aspose.Email
 
 Dalam tutorial ini Anda akan belajar **cara mengirim email java** dengan satu atau lebih lampiran dokumen menggunakan pustaka Aspose.Email untuk Java yang kuat. Baik Anda sedang membangun sistem notifikasi otomatis, alat pengiriman massal, atau layanan pelaporan, menangani lampiran adalah kebutuhan yang sering, dan Aspose.Email membuatnya sederhana dan dapat diandalkan.
@@ -181,11 +175,3 @@ public class ExtractAttachments {
 - [Cara Mengirim Email dengan Lampiran Menggunakan Aspose.Email untuk Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Ekstrak lampiran dari email menggunakan Aspose.Email untuk Java](/email/java/advanced-email-attachments/)
 - [Menguasai Manajemen Email di Java dengan Aspose.Email: Membuat dan Menyimpan Email dengan Mudah](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment diviser de gros fichiers PST avec Aspose.Email pour .NET
 
 ## Introduction
@@ -143,16 +138,21 @@ Nous vous encourageons à essayer de mettre en œuvre cette solution et à voir 
 ## Section FAQ
 
 ### Questions courantes
-1. **Comment gérer les exceptions pendant le processus de division ?**
-   - Utilisez les blocs try-catch pour gérer les erreurs inattendues avec élégance.
-2. **Puis-je personnaliser la taille du bloc de manière dynamique en fonction du contenu du fichier ?**
-   - Oui, ajustez le `SplitInto` paramètre de méthode selon vos besoins spécifiques.
-3. **Est-il possible de suivre la progression lors du fractionnement d'un fichier PST ?**
-   - Abonnez-vous à des événements comme `StorageProcessed` et `ItemMoved` pour suivre les progrès.
-4. **Que dois-je faire si mon application manque de mémoire pendant le fractionnement ?**
-   - Optimisez votre code pour une meilleure utilisation de la mémoire, potentiellement en traitant des parties plus petites de manière incrémentielle.
-5. **Comment puis-je garantir l’intégrité des données après avoir divisé un fichier PST ?**
-   - Validez chaque bloc pour confirmer que tous les e-mails et pièces jointes sont correctement transférés.
+
+**Comment gérer les exceptions pendant le processus de division ?**  
+Utilisez les blocs try-catch pour gérer les erreurs inattendues avec élégance.
+
+**Puis-je personnaliser la taille du bloc de manière dynamique en fonction du contenu du fichier ?**  
+Oui, ajustez le `SplitInto` paramètre de méthode selon vos besoins spécifiques.
+
+**Est-il possible de suivre la progression lors du fractionnement d'un fichier PST ?**  
+Abonnez-vous à des événements comme `StorageProcessed` et `ItemMoved` pour suivre les progrès.
+
+**Que dois-je faire si mon application manque de mémoire pendant le fractionnement ?**  
+Optimisez votre code pour une meilleure utilisation de la mémoire, potentiellement en traitant des parties plus petites de manière incrémentielle.
+
+**Comment puis-je garantir l’intégrité des données après avoir divisé un fichier PST ?**  
+Validez chaque bloc pour confirmer que tous les e-mails et pièces jointes sont correctement transférés.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ Nous vous encourageons à essayer de mettre en œuvre cette solution et à voir 
 - **Essai gratuit**: [Essayez Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

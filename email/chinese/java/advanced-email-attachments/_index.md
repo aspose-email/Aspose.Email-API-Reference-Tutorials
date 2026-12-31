@@ -73,10 +73,6 @@ url: /zh/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email for Java 提取 msg 附件
 
 在现代业务工作流中，您经常需要自动从 Outlook *.msg* 邮件中提取文件。使用 Aspose.Email for Java **如何提取 msg** 附件可以让您无需编写自定义 MIME 解析器，无论邮件位于本地磁盘、Exchange 服务器还是 PST 存档中。本指南将带您完整了解整个过程，解释为何该库是最佳选择，并展示如何处理诸如 EML 和 PST 等相关格式。
@@ -159,12 +155,3 @@ A: 单一许可证覆盖所有环境（开发、测试、生产），只要遵�
 - [使用 Aspose.Email 提取 Java 邮件附件 – 完整指南](/email/java/attachments-handling/)
 - [提取 PST 邮件附件 Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Aspose Email Java Tnef 附件指南](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση email IMAP με το Aspose.Email .NET: Σύνδεση και ανάκτηση πληροφοριών γραμματοκιβωτίου
 
 ## Εισαγωγή
@@ -166,11 +161,3 @@ string trashUri = mailboxInfo.Trash;
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Εξερευνώντας αυτούς τους πόρους, μπορείτε να εμβαθύνετε στις δυνατότητες του Aspose.Email και να αξιοποιήσετε πλήρως τις δυνατότητές του στις λύσεις διαχείρισης email σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

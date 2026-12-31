@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى خصائص MAPI في .NET باستخدام Aspose.Email: دليل شامل
 
 ## مقدمة
@@ -195,11 +190,3 @@ namespace EmailFeatures
 ## موارد
 - **التوثيق**: [توثيق Aspose.Email لـ .NET](https://reference.aspose.com/email/net/)
 - **تحميل**: [إصدارات Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

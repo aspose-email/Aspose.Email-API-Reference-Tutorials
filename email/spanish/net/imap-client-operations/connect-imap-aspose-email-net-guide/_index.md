@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a usar Aspose.Email para .NET para conectar, administrar y listar correos electrónicos desde un servidor IMAP con C#. Ideal para desarrolladores que buscan una integración eficiente del correo electrónico."
-"title": "Conectarse al servidor IMAP mediante Aspose.Email para .NET&#58; Guía para desarrolladores"
+"title": "Conectarse al servidor IMAP mediante Aspose.Email para .NET: Guía para desarrolladores"
 "url": "/es/net/imap-client-operations/connect-imap-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conectarse al servidor IMAP mediante Aspose.Email para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -143,16 +138,20 @@ Los próximos pasos incluyen explorar otras funciones que ofrece Aspose.Email, c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email?**
-   Una biblioteca que proporciona una amplia gama de funcionalidades para el procesamiento y la integración de correo electrónico en aplicaciones .NET.
-2. **¿Cómo manejo los errores de conexión con los servidores IMAP?**
-   Verifique los detalles del servidor, la conectividad de la red y las credenciales de autenticación.
-3. **¿Puedo usar esto también para enviar correos electrónicos?**
-   Sí, Aspose.Email también admite el envío de correos electrónicos a través de SMTP.
-4. **¿Qué debo hacer si la lista de mensajes está vacía?**
-   Verifique que haya seleccionado la carpeta correcta y que contenga mensajes.
-5. **¿Hay soporte para otros protocolos de correo electrónico?**
-   Además de IMAP, Aspose.Email también admite POP3 y SMTP.
+**¿Qué es Aspose.Email?**  
+Una biblioteca que proporciona una amplia gama de funcionalidades para el procesamiento y la integración de correo electrónico en aplicaciones .NET.
+
+**¿Cómo manejo los errores de conexión con los servidores IMAP?**  
+Verifique los detalles del servidor, la conectividad de la red y las credenciales de autenticación.
+
+**¿Puedo usar esto también para enviar correos electrónicos?**  
+Sí, Aspose.Email también admite el envío de correos electrónicos a través de SMTP.
+
+**¿Qué debo hacer si la lista de mensajes está vacía?**  
+Verifique que haya seleccionado la carpeta correcta y que contenga mensajes.
+
+**¿Hay soporte para otros protocolos de correo electrónico?**  
+Además de IMAP, Aspose.Email también admite POP3 y SMTP.
 
 ## Recursos
 
@@ -163,11 +162,3 @@ Los próximos pasos incluyen explorar otras funciones que ofrece Aspose.Email, c
 - **Foro de soporte:** [Haga preguntas en el foro de Aspose](https://forum.aspose.com/c/email/10)
 
 Con esta guía completa, estará listo para aprovechar el potencial de Aspose.Email para .NET en sus aplicaciones. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

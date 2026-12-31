@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ SMTP स्वचालन में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -162,16 +157,20 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
-1. **Aspose.Email .NET क्या है?**
-   - .NET अनुप्रयोगों के भीतर ईमेल भेजने और प्राप्त करने सहित ईमेल संचालन को संभालने के लिए एक व्यापक लाइब्रेरी।
-2. **मैं Aspose.Email के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?**
-   - दौरा करना [Aspose वेबसाइट](https://purchase.aspose.com/temporary-license/) अस्थायी लाइसेंस के लिए आवेदन करें।
-3. **क्या Aspose.Email का उपयोग बल्क ईमेल भेजने के लिए किया जा सकता है?**
-   - हां, यह कुशल बल्क ईमेल संचालन के लिए कतार प्रबंधन और बैच प्रोसेसिंग का समर्थन करता है।
-4. **Aspose.Email कौन से एन्क्रिप्शन प्रोटोकॉल का समर्थन करता है?**
-   - यह सुरक्षित ईमेल संचरण के लिए TLS/SSL प्रोटोकॉल का समर्थन करता है।
-5. **मैं Aspose.Email के साथ असफल ईमेल प्रेषण को कैसे संभालूँ?**
-   - जैसे इवेंट हैंडलर्स का उपयोग करें `FailedQueueSending` विफलताओं को प्रभावी ढंग से प्रबंधित करने और लॉग करने के लिए।
+**Aspose.Email .NET क्या है?**  
+.NET अनुप्रयोगों के भीतर ईमेल भेजने और प्राप्त करने सहित ईमेल संचालन को संभालने के लिए एक व्यापक लाइब्रेरी।
+
+**मैं Aspose.Email के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?**  
+दौरा करना [Aspose वेबसाइट](https://purchase.aspose.com/temporary-license/) अस्थायी लाइसेंस के लिए आवेदन करें।
+
+**क्या Aspose.Email का उपयोग बल्क ईमेल भेजने के लिए किया जा सकता है?**  
+हां, यह कुशल बल्क ईमेल संचालन के लिए कतार प्रबंधन और बैच प्रोसेसिंग का समर्थन करता है।
+
+**Aspose.Email कौन से एन्क्रिप्शन प्रोटोकॉल का समर्थन करता है?**  
+यह सुरक्षित ईमेल संचरण के लिए TLS/SSL प्रोटोकॉल का समर्थन करता है।
+
+**मैं Aspose.Email के साथ असफल ईमेल प्रेषण को कैसे संभालूँ?**  
+जैसे इवेंट हैंडलर्स का उपयोग करें `FailedQueueSending` विफलताओं को प्रभावी ढंग से प्रबंधित करने और लॉग करने के लिए।
 
 ## संसाधन
 
@@ -183,11 +182,3 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 इस गाइड के साथ, आप Aspose.Email का उपयोग करके अपने .NET अनुप्रयोगों में कुशल ईमेल स्वचालन को लागू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

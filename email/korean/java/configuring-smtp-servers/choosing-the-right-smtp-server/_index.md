@@ -9,12 +9,6 @@ url: /ko/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 이메일 전송: Aspose.Email으로 올바른 SMTP 서버 선택
 
 ## 소개
@@ -156,14 +150,6 @@ A: 가능합니다. 다만 제공업체의 전송 제한을 확인하고, 제한
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.11 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-03-31  
+**테스트 환경:** Aspose.Email for Java 24.11 (latest)  
+**작성자:** Aspose  

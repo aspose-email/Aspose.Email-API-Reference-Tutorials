@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer un client IMAP avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -150,16 +145,21 @@ Optimisez les performances de votre application en :
 Dans ce guide, nous avons expliqué comment configurer un client IMAP et récupérer les en-têtes ListUnsubscribe avec Aspose.Email pour .NET. En suivant ces étapes, vous pouvez améliorer la gestion des e-mails de votre application de manière efficace et sécurisée. Nous vous encourageons à explorer les fonctionnalités supplémentaires d'Aspose.Email pour exploiter pleinement son potentiel dans vos projets.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, un essai gratuit est disponible. Pour un accès prolongé, envisagez d'obtenir une licence temporaire ou complète.
-2. **Quels protocoles de cryptage Aspose.Email prend-il en charge ?**
-   - Il prend en charge les protocoles de cryptage TLS et SSL pour garantir une communication par courrier électronique sécurisée.
-3. **Est-il possible de gérer plusieurs boîtes mail avec Aspose.Email ?**
-   - Oui, vous pouvez gérer plusieurs boîtes aux lettres en initialisant des boîtes distinctes. `ImapClient` instances pour chaque boîte aux lettres.
-4. **Comment résoudre les erreurs de connexion ?**
-   - Vérifiez les détails de votre serveur et vos paramètres réseau. Consultez la documentation ou les forums d'assistance si les problèmes persistent.
-5. **Quelles sont les meilleures pratiques pour utiliser Aspose.Email dans les environnements de production ?**
-   - Mettez en œuvre la gestion des erreurs, optimisez l’utilisation des ressources et respectez les consignes de sécurité.
+
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, un essai gratuit est disponible. Pour un accès prolongé, envisagez d'obtenir une licence temporaire ou complète.
+
+**Quels protocoles de cryptage Aspose.Email prend-il en charge ?**  
+Il prend en charge les protocoles de cryptage TLS et SSL pour garantir une communication par courrier électronique sécurisée.
+
+**Est-il possible de gérer plusieurs boîtes mail avec Aspose.Email ?**  
+Oui, vous pouvez gérer plusieurs boîtes aux lettres en initialisant des boîtes distinctes. `ImapClient` instances pour chaque boîte aux lettres.
+
+**Comment résoudre les erreurs de connexion ?**  
+Vérifiez les détails de votre serveur et vos paramètres réseau. Consultez la documentation ou les forums d'assistance si les problèmes persistent.
+
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Email dans les environnements de production ?**  
+Mettez en œuvre la gestion des erreurs, optimisez l’utilisation des ressources et respectez les consignes de sécurité.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -170,11 +170,3 @@ Dans ce guide, nous avons expliqué comment configurer un client IMAP et récup�
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Mettez en œuvre ces stratégies pour exploiter pleinement les fonctionnalités de messagerie de vos applications .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

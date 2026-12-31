@@ -65,11 +65,6 @@ url: /de/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-Abfrage in Java erstellen – Termine nach Datum filtern
 
 Effektives Terminmanagement ist in der heutigen Geschäftswelt entscheidend, da eine effiziente Planung die Produktivität einer Organisation steigert. Durch **Hinzufügen der Aspose.Email Maven-Abhängigkeit** und **Erstellen einer Exchange-Abfrage in Java**, die Termine von einem Exchange-Server basierend auf bestimmten Datumsbereichen filtert, können Sie Abläufe optimieren und das Zeitmanagement verbessern. Dieses Tutorial führt Sie durch den gesamten Prozess, von der Einrichtung der Umgebung bis zur Ausführung der Abfrage, und zeigt Ihnen, wie Sie **Exchange-Kalenderereignisse** zuverlässig **abrufen** können.
@@ -268,12 +263,3 @@ Das Filtern von Exchange-Server-Terminen nach Datum mit Aspose.Email für Java v
 - [Guide to Connecting Exchange Calendar with Aspose.Email for Java | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Java Pagination Best Practices – Implement Paginated Appointments Using Aspose.Email for Exchange Servers](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Manage Exchange Appointments with Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการปฏิทิน .NET EWS ด้วย Aspose.Email สำหรับการบูรณาการ Exchange Server
 
 ## การแนะนำ
@@ -215,11 +210,3 @@ public static void CancelAppointment(IEWSClient client, string newCalendarFolder
 ## บทสรุป
 
 เมื่อปฏิบัติตามคู่มือนี้แล้ว คุณจะมีเครื่องมือและความรู้ในการจัดการปฏิทิน Exchange Web Services อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ไม่ว่าจะเป็นการสร้างการนัดหมายใหม่ การอัปเดตการนัดหมายที่มีอยู่ หรือการจัดการโฟลเดอร์ปฏิทิน ทักษะเหล่านี้จะช่วยปรับปรุงเวิร์กโฟลว์ของคุณและเพิ่มประสิทธิผลในการทำงานในสภาพแวดล้อมขององค์กร หากต้องการศึกษาเพิ่มเติม โปรดพิจารณาเจาะลึกคุณลักษณะขั้นสูงของ Aspose.Email และ EWS
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

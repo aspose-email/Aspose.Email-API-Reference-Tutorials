@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SOCKS 및 HTTP 프록시를 통해 Aspose.Email Java를 사용하여 이메일을 보내는 방법
 
 ## 소개
@@ -160,20 +155,20 @@ Aspose.Email이 제공하는 더 많은 기능을 살펴보거나 다른 시스�
 
 ## FAQ 섹션
 
-1. **SOCKS 프록시란 무엇인가요?**
-   - SOCKS 프록시는 HTTP, FTP 등 다양한 프로토콜을 지원하여 전송 계층에서 트래픽을 라우팅하는 유형의 네트워크 프록시입니다.
+**SOCKS 프록시란 무엇인가요?**  
+SOCKS 프록시는 HTTP, FTP 등 다양한 프로토콜을 지원하여 전송 계층에서 트래픽을 라우팅하는 유형의 네트워크 프록시입니다.
 
-2. **Aspose.Email에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 방문하다 [이 링크](https://purchase.aspose.com/temporary-license/) 무료 임시 면허를 신청하세요.
+**Aspose.Email에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?**  
+방문하다 [이 링크](https://purchase.aspose.com/temporary-license/) 무료 임시 면허를 신청하세요.
 
-3. **프록시가 이메일 배달 시간에 영향을 미칠 수 있나요?**
-   - 네, 프록시를 사용하면 추가적인 라우팅 단계로 인해 지연이 발생할 수 있습니다.
+**프록시가 이메일 배달 시간에 영향을 미칠 수 있나요?**  
+네, 프록시를 사용하면 추가적인 라우팅 단계로 인해 지연이 발생할 수 있습니다.
 
-4. **이메일을 보낼 때 SOCKS5가 HTTP보다 더 나은가요?**
-   - 사용 사례에 따라 다릅니다. SOCKS5는 HTTP보다 더 많은 프로토콜과 인증 방법을 지원합니다.
+**이메일을 보낼 때 SOCKS5가 HTTP보다 더 나은가요?**  
+사용 사례에 따라 다릅니다. SOCKS5는 HTTP보다 더 많은 프로토콜과 인증 방법을 지원합니다.
 
-5. **프록시 연결 문제는 어떻게 해결하나요?**
-   - 올바른 프록시 설정을 확인하고, 네트워크 연결을 검증하고, 오류가 있는지 로그를 확인하세요.
+**프록시 연결 문제는 어떻게 해결하나요?**  
+올바른 프록시 설정을 확인하고, 네트워크 연결을 검증하고, 오류가 있는지 로그를 확인하세요.
 
 ## 자원
 
@@ -183,11 +178,3 @@ Aspose.Email이 제공하는 더 많은 기능을 살펴보거나 다른 시스�
 - [무료 체험판](https://releases.aspose.com/email/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

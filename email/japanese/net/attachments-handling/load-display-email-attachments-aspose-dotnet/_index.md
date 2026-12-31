@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメールの添付ファイルを読み込み、表示する方法
 
 ## 導入
@@ -116,16 +111,21 @@ foreach (Attachment attachment in message.Attachments)
 Aspose.Email の機能をさらにご活用いただくには、添付ファイル付きメールの送信や複雑な MIME タイプの解析といった、より高度な機能の活用をご検討ください。このソリューションを今すぐ導入して、メール処理プロセスを効率化しましょう。
 
 ## FAQセクション
-1. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - .NET CLI、パッケージ マネージャー、または NuGet UI を使用して、ライブラリをプロジェクトに追加します。
-2. **フルライセンスがなくても Aspose.Email を使用できますか?**
-   - はい、無料トライアルから始めるか、評価目的で一時ライセンスをリクエストしてください。
-3. **Aspose.Email はどのようなファイル形式を処理できますか?**
-   - EML、MSG、MHTML などのさまざまな電子メール形式をサポートしています。
-4. **添付ファイルが見つからない場合のトラブルシューティング方法を教えてください。**
-   - 処理する前に、ソース メールに添付ファイルが含まれていることを確認します。
-5. **Aspose.Email はすべての .NET バージョンと互換性がありますか?**
-   - はい、.NET Framework および .NET Core/5+ と互換性があります。
+
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+.NET CLI、パッケージ マネージャー、または NuGet UI を使用して、ライブラリをプロジェクトに追加します。
+
+**フルライセンスがなくても Aspose.Email を使用できますか?**  
+はい、無料トライアルから始めるか、評価目的で一時ライセンスをリクエストしてください。
+
+**Aspose.Email はどのようなファイル形式を処理できますか?**  
+EML、MSG、MHTML などのさまざまな電子メール形式をサポートしています。
+
+**添付ファイルが見つからない場合のトラブルシューティング方法を教えてください。**  
+処理する前に、ソース メールに添付ファイルが含まれていることを確認します。
+
+**Aspose.Email はすべての .NET バージョンと互換性がありますか?**  
+はい、.NET Framework および .NET Core/5+ と互換性があります。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ Aspose.Email の機能をさらにご活用いただくには、添付ファイ�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email for .NET に関する知識と能力をさらに深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

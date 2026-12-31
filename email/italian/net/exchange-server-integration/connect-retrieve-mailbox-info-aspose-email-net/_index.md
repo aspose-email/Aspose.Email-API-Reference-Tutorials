@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come connettersi e recuperare le informazioni della casella di posta utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -136,16 +131,21 @@ Hai imparato come connetterti a un servizio Web di Exchange utilizzando Aspose.E
 Per approfondire ulteriormente, prendi in considerazione l'idea di approfondire le funzionalità aggiuntive offerte da Aspose.Email, come l'invio di e-mail o l'interazione con gli elementi del calendario.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria per la gestione delle funzionalità di posta elettronica, inclusa la connessione a EWS nelle applicazioni C#.
-2. **Posso usarlo su Windows e Linux?**
-   - Sì, Aspose.Email supporta entrambe le piattaforme poiché funziona con .NET.
-3. **Quali sono i requisiti di sistema per utilizzare Aspose.Email?**
-   - È richiesta una versione compatibile di .NET Framework o Core, oltre all'accesso a un IDE supportato come Visual Studio.
-4. **L'utilizzo di Aspose.Email comporta dei costi?**
-   - Inizia con una prova gratuita, ma per continuare a utilizzare il servizio è necessario acquistare una licenza.
-5. **Come gestire gli errori di autenticazione durante la connessione a EWS?**
-   - Assicurati che le tue credenziali siano corrette e che l'account disponga di autorizzazioni sufficienti sul server Exchange.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria per la gestione delle funzionalità di posta elettronica, inclusa la connessione a EWS nelle applicazioni C#.
+
+**Posso usarlo su Windows e Linux?**  
+Sì, Aspose.Email supporta entrambe le piattaforme poiché funziona con .NET.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Email?**  
+È richiesta una versione compatibile di .NET Framework o Core, oltre all'accesso a un IDE supportato come Visual Studio.
+
+**L'utilizzo di Aspose.Email comporta dei costi?**  
+Inizia con una prova gratuita, ma per continuare a utilizzare il servizio è necessario acquistare una licenza.
+
+**Come gestire gli errori di autenticazione durante la connessione a EWS?**  
+Assicurati che le tue credenziali siano corrette e che l'account disponga di autorizzazioni sufficienti sul server Exchange.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Per approfondire ulteriormente, prendi in considerazione l'idea di approfondire 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia subito a implementare le tue soluzioni di gestione della posta elettronica con Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

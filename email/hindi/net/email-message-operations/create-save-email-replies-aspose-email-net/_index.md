@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके उत्तर संदेश कैसे बनाएं और सहेजें
 
 ## परिचय
 
 क्या आप उत्तरों के निर्माण को स्वचालित करके अपने ईमेल संचार को सुव्यवस्थित करना चाहते हैं? .NET के लिए Aspose.Email के साथ, आप इस प्रक्रिया को आसानी से स्वचालित कर सकते हैं। यह ट्यूटोरियल आपको Aspose.Email की व्यापक सुविधाओं का उपयोग करके मौजूदा MAPI ईमेल से उत्तर संदेश बनाने और सहेजने के बारे में मार्गदर्शन करेगा।
-
-**कीवर्ड:** .NET के लिए Aspose.Email, ईमेल स्वचालन, उत्तर संदेश, MAPI
 
 ### आप क्या सीखेंगे:
 - .NET के लिए Aspose.Email सेट अप करना और उसका उपयोग करना
@@ -182,11 +175,3 @@ replyMsg.Save(outputDir + "/reply_out.msg");
 - **मुफ्त परीक्षण:** [अब इसे आजमाओ](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

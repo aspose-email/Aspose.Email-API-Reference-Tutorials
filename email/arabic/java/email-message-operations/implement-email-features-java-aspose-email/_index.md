@@ -53,11 +53,6 @@ url: /ar/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال البريد الإلكتروني في جافا باستخدام Aspose.Email
 
 ## مقدمة
@@ -191,9 +186,9 @@ license.setLicense("path_to_your_license_file.lic");
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**آخر تحديث:** 2026-06-18  
+**تم الاختبار مع:** Aspose.Email for Java 25.4  
+**المؤلف:** Aspose  
 
 ## الموارد
 - [التوثيق](https://reference.aspose.com/email/java/)
@@ -208,12 +203,3 @@ license.setLicense("path_to_your_license_file.lic");
 - [إتقان Aspose.Email لجافا: دليل شامل لأتمتة البريد الإلكتروني وعمليات عميل SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [إرسال رسائل عبر خادم Exchange باستخدام Aspose.Email لجافا: دليل شامل](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [إرسال رسائل مع خيارات تصويت باستخدام Aspose.Email لجافا: دليل شامل](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo consultar y mostrar carpetas creadas por el usuario en Outlook PST con Aspose.Email para Java
 
 ## Introducción
@@ -159,17 +154,20 @@ Para explorar más a fondo las capacidades de Aspose.Email, considere consultar 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Una biblioteca completa para gestionar formatos de correo electrónico, incluidos archivos PST.
-   
-2. **¿Cómo configuro Aspose.Email usando Maven?**
-   - Agregue el fragmento de dependencia proporcionado anteriormente a su `pom.xml`.
-3. **¿Se puede utilizar esta solución con otros clientes de correo electrónico?**
-   - Sí, pero necesitarás ajustar las rutas de archivos y potencialmente usar métodos diferentes para formatos que no sean de Outlook.
-4. **¿Qué pasa si encuentro un error al cargar mi archivo PST?**
-   - Verifique que la ruta sea correcta y asegúrese de que su biblioteca Aspose.Email esté configurada correctamente.
-5. **¿Cómo puedo obtener ayuda con problemas con Aspose.Email?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para obtener ayuda.
+**¿Qué es Aspose.Email para Java?**  
+Una biblioteca completa para gestionar formatos de correo electrónico, incluidos archivos PST.
+
+**¿Cómo configuro Aspose.Email usando Maven?**  
+Agregue el fragmento de dependencia proporcionado anteriormente a su `pom.xml`.
+
+**¿Se puede utilizar esta solución con otros clientes de correo electrónico?**  
+Sí, pero necesitarás ajustar las rutas de archivos y potencialmente usar métodos diferentes para formatos que no sean de Outlook.
+
+**¿Qué pasa si encuentro un error al cargar mi archivo PST?**  
+Verifique que la ruta sea correcta y asegúrese de que su biblioteca Aspose.Email esté configurada correctamente.
+
+**¿Cómo puedo obtener ayuda con problemas con Aspose.Email?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para obtener ayuda.
 
 ## Recursos
 
@@ -179,11 +177,3 @@ Para explorar más a fondo las capacidades de Aspose.Email, considere consultar 
 - Prueba gratuita: [Descargar versión de prueba](https://releases.aspose.com/email/java/)
 
 ¡Si sigue esta guía, podrá aprovechar el poder de Aspose.Email para Java para administrar sus archivos PST de Outlook de manera más efectiva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

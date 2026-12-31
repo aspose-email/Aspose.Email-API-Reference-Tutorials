@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách xử lý hiệu quả các tệp EML trong .NET với Aspose.Email. Hướng dẫn này bao gồm tải, lưu và theo dõi tiến trình để quản lý dữ liệu email liền mạch."
-"title": "Làm chủ việc xử lý tệp EML trong .NET bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Làm chủ việc xử lý tệp EML trong .NET bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/email-message-operations/master-eml-handling-net-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý tệp EML trong .NET: Hướng dẫn toàn diện về cách sử dụng Aspose.Email
 
 ## Giới thiệu
@@ -203,11 +198,3 @@ A5: Có nhiều tùy chọn cấp phép khác nhau, bao gồm bản dùng thử 
 - **Ủng hộ:** Tham gia diễn đàn cộng đồng để được hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường thành thạo cách xử lý tệp EML trong .NET với Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

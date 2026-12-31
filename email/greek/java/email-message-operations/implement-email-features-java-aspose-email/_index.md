@@ -55,11 +55,6 @@ url: /el/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Στείλετε Email σε Java Χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -193,9 +188,9 @@ license.setLicense("path_to_your_license_file.lic");
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-06-18  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4  
+**Συγγραφέας:** Aspose  
 
 ## Πόροι
 - [Τεκμηρίωση](https://reference.aspose.com/email/java/)
@@ -210,12 +205,3 @@ license.setLicense("path_to_your_license_file.lic");
 - [Αριστοτεχνική Χρήση Aspose.Email για Java: Πλήρης Οδηγός για Αυτοματοποίηση Email και Λειτουργίες SMTP Client](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Αποστολή Emails μέσω Exchange Server Χρησιμοποιώντας Aspose.Email για Java: Πλήρης Οδηγός](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Αποστολή Emails με Επιλογές Ψηφοφορίας χρησιμοποιώντας Aspose.Email για Java: Πλήρης Οδηγός](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

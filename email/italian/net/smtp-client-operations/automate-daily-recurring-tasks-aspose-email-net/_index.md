@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza le attività ricorrenti quotidiane con Aspose.Email per .NET
 
 ## Introduzione
@@ -194,22 +189,14 @@ Pronti a metterlo in pratica? Provate a implementare un'attività ricorrente gio
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Email per .NET?** 
-   Viene utilizzato per creare, inviare e gestire programmaticamente e-mail e attività su diverse piattaforme.
+**A cosa serve Aspose.Email per .NET?**  
+Viene utilizzato per creare, inviare e gestire programmaticamente e-mail e attività su diverse piattaforme.
 
-2. **Come faccio a installare Aspose.Email per .NET?**
-   Installarlo tramite NuGet utilizzando i comandi forniti o tramite l'interfaccia utente di Gestione pacchetti di Visual Studio.
+**Come faccio a installare Aspose.Email per .NET?**  
+Installarlo tramite NuGet utilizzando i comandi forniti o tramite l'interfaccia utente di Gestione pacchetti di Visual Studio.
 
-3. **Posso impostare un'attività in modo che si ripeta settimanalmente anziché quotidianamente?**
-   Sì, puoi modificare il tipo di schema di ricorrenza e l'intervallo in base alle tue esigenze.
+**Posso impostare un'attività in modo che si ripeta settimanalmente anziché quotidianamente?**  
+Sì, puoi modificare il tipo di schema di ricorrenza e l'intervallo in base alle tue esigenze.
 
-4. **Cosa devo fare se le mie attività non vengono salvate correttamente in Outlook?**
-   Assicurati che il tuo client Outlook supporti le attività MAPI e verifica che il percorso del file sia corretto al momento del salvataggio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cosa devo fare se le mie attività non vengono salvate correttamente in Outlook?**  
+Assicurati che il tuo client Outlook supporti le attività MAPI e verifica che il percorso del file sia corretto al momento del salvataggio.

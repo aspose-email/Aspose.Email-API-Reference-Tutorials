@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí filtrování schůzek ve webové službě Exchange (EWS) pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -178,11 +173,3 @@ Nyní jste se naučili, jak se připojit k EWS pomocí Aspose.Email pro .NET, fi
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 S těmito zdroji a znalostmi jste dobře vybaveni k implementaci efektivních řešení filtrování schůzek pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

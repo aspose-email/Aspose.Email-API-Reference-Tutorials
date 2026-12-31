@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recupere e-mails com segurança com o cliente .NET IMAP usando Aspose.Email
 
 ## Introdução
@@ -146,20 +141,20 @@ Próximos passos: experimente integrar a configuração do cliente IMAP aos seus
 
 ## Seção de perguntas frequentes
 
-1. **Como soluciono falhas de autenticação?**
-   - Certifique-se de que as credenciais estejam corretas e que o servidor suporte SSL/TLS na porta 993.
-   
-2. **Posso usar este código para outros servidores IMAP?**
-   - Sim, substitua `"imap.gmail.com"` com o endereço do seu servidor e ajuste as configurações adequadamente.
+**Como soluciono falhas de autenticação?**  
+Certifique-se de que as credenciais estejam corretas e que o servidor suporte SSL/TLS na porta 993.
 
-3. **O que faz `SecurityOptions.Auto` fazer?**
-   - Ele negocia automaticamente o melhor protocolo de segurança disponível (SSL/TLS).
-   
-4. **Como posso salvar mensagens em formatos diferentes de EML?**
-   - Use os métodos de conversão do Aspose.Email para transformar e-mails salvos em diferentes formatos, como MSG ou PDF.
+**Posso usar este código para outros servidores IMAP?**  
+Sim, substitua `"imap.gmail.com"` com o endereço do seu servidor e ajuste as configurações adequadamente.
 
-5. **O que devo fazer se `client.ListMessages()` retorna uma coleção vazia?**
-   - Verifique se você tem direitos de acesso à caixa de entrada e verifique se há problemas de rede.
+**O que faz `SecurityOptions.Auto` fazer?**  
+Ele negocia automaticamente o melhor protocolo de segurança disponível (SSL/TLS).
+
+**Como posso salvar mensagens em formatos diferentes de EML?**  
+Use os métodos de conversão do Aspose.Email para transformar e-mails salvos em diferentes formatos, como MSG ou PDF.
+
+**O que devo fazer se `client.ListMessages()` retorna uma coleção vazia?**  
+Verifique se você tem direitos de acesso à caixa de entrada e verifique se há problemas de rede.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -170,11 +165,3 @@ Próximos passos: experimente integrar a configuração do cliente IMAP aos seus
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Aproveite o poder do Aspose.Email para .NET e revolucione a maneira como você lida com comunicações por e-mail em seus aplicativos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

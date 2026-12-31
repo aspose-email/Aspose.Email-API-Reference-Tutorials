@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange 공용 폴더에서 메시지를 프로그래밍 방식으로 다운로드하는 방법을 알아보세요. 이 가이드에서는 이메일을 효율적으로 인증, 나열 및 다운로드하는 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 공용 폴더에서 메시지를 다운로드하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 공용 폴더에서 메시지를 다운로드하는 방법: 종합 가이드"
 "url": "/ko/net/exchange-server-integration/download-messages-exchange-public-folders-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 공용 폴더에서 메시지를 다운로드하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -155,16 +150,22 @@ if (publicFolder.ChildFolderCount > 0)
 이제 Aspose.Email for .NET을 사용하여 Exchange 공용 폴더에서 메시지를 다운로드하는 방법을 알아보았습니다. 이 기능을 사용하면 이메일 관리 전략을 크게 개선하여 효율성과 자동화를 높일 수 있습니다. 
 다음 단계로 Aspose.Email이 제공하는 다른 기능을 살펴보거나 이 솔루션을 더 큰 워크플로에 통합하는 것을 고려하세요.
 ## FAQ 섹션
-1. **EWS와 IMAP/POP3의 차이점은 무엇인가요?**
-   - EWS는 IMAP 및 POP3에 비해 Exchange 전용 기능과 더욱 긴밀하게 통합됩니다.
-2. **대용량 공용 폴더를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리와 페이지 분할을 활용해 메모리 사용량을 효과적으로 관리합니다.
-3. **Aspose.Email .NET은 모든 버전의 Exchange Server와 호환됩니까?**
-   - 네, 다양한 Exchange 서버 버전을 지원합니다. 그러나 특정 기능에 대한 호환성을 확인하세요.
-4. **인증에 실패하면 어떻게 해야 하나요?**
-   - Exchange 서버에 대한 자격 증명과 네트워크 액세스를 확인하세요.
-5. **이 솔루션을 다른 이메일 서비스에도 적용할 수 있나요?**
-   - Aspose.Email은 주로 Microsoft 서비스를 대상으로 하지만 일부 사용자 지정 기능을 통해 다양한 플랫폼을 지원합니다.
+
+**EWS와 IMAP/POP3의 차이점은 무엇인가요?**  
+EWS는 IMAP 및 POP3에 비해 Exchange 전용 기능과 더욱 긴밀하게 통합됩니다.
+
+**대용량 공용 폴더를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리와 페이지 분할을 활용해 메모리 사용량을 효과적으로 관리합니다.
+
+**Aspose.Email .NET은 모든 버전의 Exchange Server와 호환됩니까?**  
+네, 다양한 Exchange 서버 버전을 지원합니다. 그러나 특정 기능에 대한 호환성을 확인하세요.
+
+**인증에 실패하면 어떻게 해야 하나요?**  
+Exchange 서버에 대한 자격 증명과 네트워크 액세스를 확인하세요.
+
+**이 솔루션을 다른 이메일 서비스에도 적용할 수 있나요?**  
+Aspose.Email은 주로 Microsoft 서비스를 대상으로 하지만 일부 사용자 지정 기능을 통해 다양한 플랫폼을 지원합니다.
+
 ## 자원
 - **선적 서류 비치**: [Aspose Email .NET 문서](https://reference.aspose.com/email/net/)
 - **다운로드**: [Aspose 이메일 릴리스](https://releases.aspose.com/email/net/)
@@ -173,11 +174,3 @@ if (publicFolder.ChildFolderCount > 0)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼 지원](https://forum.aspose.com/c/email/10)
 이 포괄적인 가이드를 따라 하면 Aspose.Email for .NET을 사용하여 Exchange 공용 폴더에서 메시지를 다운로드하는 기능을 구현하고 확장할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

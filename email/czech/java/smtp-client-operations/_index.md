@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro odesílání e-mailů přes SMTP s Aspose.Email v Javě
 
 Naše tutoriály pro SMTP klienty vám ukážou, jak programově odesílat e-maily pomocí Aspose.Email v Javě. Tyto podrobné návody zahrnují odesílání jednoduchých i složitých zpráv, konfiguraci SMTP serverů, implementaci zabezpečených připojení, zpracování oznámení o doručení a vytváření hromadných e-mailových operací. Každý tutoriál obsahuje praktické příklady kódu v Javě pro běžné scénáře odesílání e-mailů, které vám pomohou vytvářet aplikace, které dokáží spolehlivě doručovat e-mailové zprávy s profesionálními funkcemi a správnou konfigurací serveru.
@@ -81,11 +76,3 @@ Naučte se, jak efektivně odesílat e-maily s možnostmi hlasování v Javě po
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

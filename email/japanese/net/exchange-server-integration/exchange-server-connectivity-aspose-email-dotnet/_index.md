@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET による Exchange Server 接続の習得: 総合ガイド
 
 ## 導入
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // 資格情報とURIを使用してExchangeClientのインスタンスを作成する
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/管理者\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

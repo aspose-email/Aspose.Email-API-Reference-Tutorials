@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับไคลเอนต์อีเมล IMAP สำหรับ Aspose.Email Java
 
 บทช่วยสอนไคลเอนต์ IMAP ของเราสาธิตวิธีการทำงานกับเซิร์ฟเวอร์อีเมลโดยใช้โปรโตคอล IMAP ใน Aspose.Email สำหรับ Java คำแนะนำที่เป็นประโยชน์เหล่านี้จะแนะนำการเชื่อมต่อกับเซิร์ฟเวอร์ IMAP การเรียกดูโฟลเดอร์ การดึงข้อความ การจัดการรายการกล่องจดหมาย และการใช้งานการค้นหาขั้นสูงและการกรอง บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java โดยละเอียดสำหรับสถานการณ์ IMAP ทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีความสามารถของไคลเอนต์อีเมลที่มีประสิทธิภาพซึ่งโต้ตอบกับเซิร์ฟเวอร์อีเมล IMAP ได้อย่างมีประสิทธิภาพ
@@ -96,11 +91,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

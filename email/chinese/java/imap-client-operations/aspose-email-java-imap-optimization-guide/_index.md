@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email Java 优化 IMAP 连接：综合指南
 
 在当今快节奏的数字环境中，高效管理电子邮件运营对于各种规模的企业都至关重要。无论是快速获取电子邮件还是确保安全连接，开发人员在优化电子邮件交互方面经常面临挑战。本教程将指导您使用 Aspose.Email 库在多连接模式下有效地连接并优化 IMAP 服务器通信。
@@ -29,7 +24,6 @@
 #### 所需的库和依赖项：
 - **Aspose.Email for Java**：建议使用 25.4 或更高版本。
   
-
 #### 环境设置要求：
 - 确保您的机器上安装了 JDK 16 或更新版本。
 
@@ -196,11 +190,3 @@
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 凭借这些见解和资源，您现在可以使用 Aspose.Email for Java 增强您的电子邮件管理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

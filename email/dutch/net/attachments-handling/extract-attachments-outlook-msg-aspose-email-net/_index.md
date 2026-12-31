@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt bijlagen uit Outlook MSG-bestanden kunt extraheren en opslaan met Aspose.Email voor .NET in C#. Volg deze stapsgewijze handleiding voor naadloze integratie."
-"title": "Bijlagen uit Outlook MSG-bestanden extraheren met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Bijlagen uit Outlook MSG-bestanden extraheren met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/attachments-handling/extract-attachments-outlook-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bijlagen uit Outlook MSG-bestanden extraheren met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -146,11 +141,3 @@ A: Bekijk de [Aspose-documentatie](https://reference.aspose.com/email/net/) en c
 - **Ondersteuningsforum**: [Aspose E-mail Community](https://forum.aspose.com/c/email/10)
 
 Zet de volgende stap en pas toe wat je vandaag hebt geleerd!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

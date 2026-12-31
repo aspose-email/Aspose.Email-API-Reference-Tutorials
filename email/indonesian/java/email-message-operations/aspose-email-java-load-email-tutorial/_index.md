@@ -68,11 +68,6 @@ url: /id/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Pesan Email dengan Aspose.Email untuk Java – cara memuat email
 
 ## Pengantar
@@ -219,9 +214,9 @@ Anda kini tahu **how to load email** menggunakan Aspose.Email untuk Java, mulai 
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-03  
+**Diuji Dengan:** Aspose.Email for Java 24.12  
+**Penulis:** Aspose  
 
 **Resources**
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)
@@ -236,12 +231,3 @@ Anda kini tahu **how to load email** menggunakan Aspose.Email untuk Java, mulai 
 - [Cara Memuat dan Menyimpan File EML di Java dengan Aspose.Email: Panduan Lengkap](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Baca file eml java dan periksa lampiran dengan Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Konversi EML ke MSG Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

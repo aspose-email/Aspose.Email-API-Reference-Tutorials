@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải xuống email từ Exchange Server bằng Aspose.Email Java
 
 ## Giới thiệu
@@ -157,16 +152,21 @@ Bây giờ bạn đã thành thạo cách tải xuống tin nhắn từ các th�
 Để biết thêm thông tin chi tiết và hỗ trợ, hãy tham khảo các tài nguyên bên dưới.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý khối lượng email lớn như thế nào?**
-   - Hãy cân nhắc việc phân trang yêu cầu hoặc sử dụng bộ lọc để quản lý dữ liệu hiệu quả.
-2. **Tập lệnh này có thể chạy theo lịch trình được không?**
-   - Có, hãy tích hợp nó với các trình lập lịch tác vụ như công việc cron để thực hiện thường xuyên.
-3. **Nếu máy chủ Exchange của tôi nằm sau VPN thì sao?**
-   - Đảm bảo cấu hình mạng của bạn cho phép kết nối thông qua VPN.
-4. **Làm thế nào để tùy chỉnh định dạng lưu tin nhắn?**
-   - Sửa đổi `save` tham số phương pháp để phù hợp với các yêu cầu định dạng tệp khác nhau.
-5. **Aspose.Email Java có miễn phí sử dụng cho mục đích thương mại không?**
-   - Cần phải có giấy phép; tuy nhiên, bạn có thể bắt đầu bằng bản dùng thử và mua giấy phép đầy đủ nếu cần.
+
+**Tôi phải xử lý khối lượng email lớn như thế nào?**  
+Hãy cân nhắc việc phân trang yêu cầu hoặc sử dụng bộ lọc để quản lý dữ liệu hiệu quả.
+
+**Tập lệnh này có thể chạy theo lịch trình được không?**  
+Có, hãy tích hợp nó với các trình lập lịch tác vụ như công việc cron để thực hiện thường xuyên.
+
+**Nếu máy chủ Exchange của tôi nằm sau VPN thì sao?**  
+Đảm bảo cấu hình mạng của bạn cho phép kết nối thông qua VPN.
+
+**Làm thế nào để tùy chỉnh định dạng lưu tin nhắn?**  
+Sửa đổi `save` tham số phương pháp để phù hợp với các yêu cầu định dạng tệp khác nhau.
+
+**Aspose.Email Java có miễn phí sử dụng cho mục đích thương mại không?**  
+Cần phải có giấy phép; tuy nhiên, bạn có thể bắt đầu bằng bản dùng thử và mua giấy phép đầy đủ nếu cần.
 
 ## Tài nguyên
 - [Tài liệu Email Aspose](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ Bây giờ bạn đã thành thạo cách tải xuống tin nhắn từ các th�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Triển khai giải pháp này ngay hôm nay và đơn giản hóa quy trình quản lý email của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

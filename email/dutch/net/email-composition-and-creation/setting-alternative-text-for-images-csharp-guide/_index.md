@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternatieve tekst voor afbeeldingen instellen - C#-handleiding
-
 
 Deze handleiding begeleidt u bij het instellen van alternatieve tekst voor afbeeldingen in e-mails met Aspose.Email voor .NET. Alternatieve tekst, ook wel "alt-tekst" genoemd, wordt gebruikt om een tekstuele beschrijving van een afbeelding te geven als de afbeelding niet kan worden weergegeven. Aspose.Email voor .NET is een krachtige bibliotheek waarmee u met e-mails en bijlagen in verschillende formaten kunt werken. In deze handleiding richten we ons op het instellen van alternatieve tekst voor afbeeldingen in e-mailberichten met behulp van C#.
 
@@ -89,11 +82,3 @@ Om afbeeldingen als gekoppelde bronnen in een e-mail toe te voegen, kunt u de `L
 ### Waar kan ik meer documentatie vinden over Aspose.Email voor .NET?
 
 Meer gedetailleerde documentatie, tutorials en voorbeelden over het werken met Aspose.Email voor .NET vindt u in de [API-referentie](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beágyazott MSG-mellékletek cseréje az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -144,20 +139,20 @@ Készen állsz a megoldás megvalósítására? Látogass el az erőforrások r�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?** 
-   - Egy átfogó könyvtár, amely megkönnyíti az e-mail üzenetek kezelését .NET alkalmazásokon belül.
+**Mi az Aspose.Email .NET-hez?**  
+Egy átfogó könyvtár, amely megkönnyíti az e-mail üzenetek kezelését .NET alkalmazásokon belül.
 
-2. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Kezdj egy ingyenes próbaverzióval, és szerezz be egy ideiglenes licencet a teljes funkcióinak felfedezéséhez.
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Kezdj egy ingyenes próbaverzióval, és szerezz be egy ideiglenes licencet a teljes funkcióinak felfedezéséhez.
 
-3. **Lehetséges különböző fájlformátumokat kezelni az Aspose.Email használatával?**
-   - Igen, a könyvtár különféle e-mail formátumokat támogat, beleértve az EML-t, MSG-t, MHTML-t stb.
+**Lehetséges különböző fájlformátumokat kezelni az Aspose.Email használatával?**  
+Igen, a könyvtár különféle e-mail formátumokat támogat, beleértve az EML-t, MSG-t, MHTML-t stb.
 
-4. **Hogyan kezelhetem az e-mail üzenetek mellékleteit?**
-   - Használd a `MapiMessage.Attachments` gyűjtemény mellékletek hozzáadásához, eltávolításához vagy cseréjéhez egy üzeneten belül.
+**Hogyan kezelhetem az e-mail üzenetek mellékleteit?**  
+Használd a `MapiMessage.Attachments` gyűjtemény mellékletek hozzáadásához, eltávolításához vagy cseréjéhez egy üzeneten belül.
 
-5. **Milyen bevált gyakorlatok vannak az Aspose.Email .NET-tel való használatára?**
-   - A megfelelő erőforrás-kezelés biztosítása a streamek és memóriaobjektumok megfelelő eltávolításával.
+**Milyen bevált gyakorlatok vannak az Aspose.Email .NET-tel való használatára?**  
+A megfelelő erőforrás-kezelés biztosítása a streamek és memóriaobjektumok megfelelő eltávolításával.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -168,11 +163,3 @@ Készen állsz a megoldás megvalósítására? Látogass el az erőforrások r�
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el az e-mail-feldolgozás elsajátítását .NET-ben az Aspose.Email segítségével, és emelje alkalmazásfejlesztési készségeit a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

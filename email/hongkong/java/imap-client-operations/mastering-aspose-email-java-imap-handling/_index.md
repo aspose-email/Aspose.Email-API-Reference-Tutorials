@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java 以實現高效的 IMAP 訊息處理
 
 ## 介紹
@@ -187,11 +182,3 @@ ImapMessageInfoCollection coll = client.listMessages(5);
 
 ## 結論
 本教學將協助您掌握如何利用 Aspose.Email Java 有效率地處理 IMAP 訊息操作。掌握這些技巧後，您可以自動化並簡化電子郵件管理流程，從而提高生產力和整合能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

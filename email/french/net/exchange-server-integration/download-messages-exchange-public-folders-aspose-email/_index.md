@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment télécharger des messages depuis des dossiers publics Exchange avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -155,16 +150,22 @@ Suivre les meilleures pratiques contribuera à maintenir un fonctionnement fluid
 Vous savez maintenant comment télécharger des messages depuis les dossiers publics Exchange avec Aspose.Email pour .NET. Cette fonctionnalité peut considérablement améliorer votre stratégie de gestion des e-mails, la rendant plus efficace et automatisée. 
 Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités fournies par Aspose.Email ou d’intégrer cette solution dans un flux de travail plus large.
 ## Section FAQ
-1. **Quelle est la différence entre EWS et IMAP/POP3 ?**
-   - EWS offre une intégration plus approfondie avec les fonctionnalités spécifiques à Exchange par rapport à IMAP et POP3.
-2. **Comment puis-je gérer efficacement les dossiers publics volumineux ?**
-   - Utilisez le traitement par lots et la pagination pour gérer efficacement l’utilisation de la mémoire.
-3. **Aspose.Email .NET est-il compatible avec toutes les versions d'Exchange Server ?**
-   - Oui, il prend en charge une large gamme de versions de serveur Exchange ; cependant, vérifiez la compatibilité pour des fonctionnalités spécifiques.
-4. **Que dois-je faire si l’authentification échoue ?**
-   - Vérifiez vos informations d’identification et votre accès réseau au serveur Exchange.
-5. **Cette solution peut-elle être adaptée à d’autres services de messagerie ?**
-   - Bien qu'Aspose.Email cible principalement les services Microsoft, il offre un support pour diverses plates-formes avec une certaine personnalisation.
+
+**Quelle est la différence entre EWS et IMAP/POP3 ?**  
+EWS offre une intégration plus approfondie avec les fonctionnalités spécifiques à Exchange par rapport à IMAP et POP3.
+
+**Comment puis-je gérer efficacement les dossiers publics volumineux ?**  
+Utilisez le traitement par lots et la pagination pour gérer efficacement l’utilisation de la mémoire.
+
+**Aspose.Email .NET est-il compatible avec toutes les versions d'Exchange Server ?**  
+Oui, il prend en charge une large gamme de versions de serveur Exchange ; cependant, vérifiez la compatibilité pour des fonctionnalités spécifiques.
+
+**Que dois-je faire si l’authentification échoue ?**  
+Vérifiez vos informations d’identification et votre accès réseau au serveur Exchange.
+
+**Cette solution peut-elle être adaptée à d’autres services de messagerie ?**  
+Bien qu'Aspose.Email cible principalement les services Microsoft, il offre un support pour diverses plates-formes avec une certaine personnalisation.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Télécharger**: [Communiqués de presse d'Aspose](https://releases.aspose.com/email/net/)
@@ -173,11 +174,3 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Assistance du forum Aspose](https://forum.aspose.com/c/email/10)
 En suivant ce guide complet, vous serez parfaitement équipé pour implémenter et développer les fonctionnalités de téléchargement de messages depuis les dossiers publics Exchange avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

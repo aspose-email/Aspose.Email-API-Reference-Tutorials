@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일 통신을 자동화하는 방법을 알아보세요. 이 가이드에서는 전송 알림 설정 및 안전한 SMTP 클라이언트 작업을 다룹니다."
-"title": "Aspose.Email for .NET을 사용한 이메일 자동화 마스터하기&#58; 배달 알림이 포함된 이메일 전송"
+"title": "Aspose.Email for .NET을 사용한 이메일 자동화 마스터하기: 배달 알림이 포함된 이메일 전송"
 "url": "/ko/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 이메일 자동화 마스터링
 
 ## 소개
@@ -139,20 +134,20 @@ client.Send(msg);
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 이메일 생성 및 관리를 프로그래밍 방식으로 처리하기 위한 강력한 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 이메일 생성 및 관리를 프로그래밍 방식으로 처리하기 위한 강력한 라이브러리입니다.
 
-2. **이메일 전송에 실패하면 어떻게 처리하나요?**
-   - 귀하의 설정에 설정된 배달 알림 옵션을 사용하세요. `MailMessage` 실패에 대해 경고합니다.
+**이메일 전송에 실패하면 어떻게 처리하나요?**  
+귀하의 설정에 설정된 배달 알림 옵션을 사용하세요. `MailMessage` 실패에 대해 경고합니다.
 
-3. **Aspose.Email을 사용하여 대량 이메일을 보낼 수 있나요?**
-   - 네, 일괄 전송을 위해 SMTP 클라이언트를 구성하고 리소스를 효율적으로 관리하세요.
+**Aspose.Email을 사용하여 대량 이메일을 보낼 수 있나요?**  
+네, 일괄 전송을 위해 SMTP 클라이언트를 구성하고 리소스를 효율적으로 관리하세요.
 
-4. **MIME 헤더는 무엇에 사용되나요?**
-   - 이러한 메시지는 배달 알림이나 사용자 정의 메타데이터 등 이메일에 대한 추가 정보를 제공합니다.
+**MIME 헤더는 무엇에 사용되나요?**  
+이러한 메시지는 배달 알림이나 사용자 정의 메타데이터 등 이메일에 대한 추가 정보를 제공합니다.
 
-5. **Aspose.Email 무료 체험판을 받으려면 어떻게 해야 하나요?**
-   - 평가 목적으로 임시 라이센스를 요청하려면 해당 웹사이트를 방문하세요.
+**Aspose.Email 무료 체험판을 받으려면 어떻게 해야 하나요?**  
+평가 목적으로 임시 라이센스를 요청하려면 해당 웹사이트를 방문하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Email .NET 문서](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ client.Send(msg);
 - **무료 체험**: [Aspose.Email을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 커뮤니티](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

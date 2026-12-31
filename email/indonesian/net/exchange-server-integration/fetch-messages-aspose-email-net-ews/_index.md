@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Pesan dari Layanan Web Exchange Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -176,20 +171,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara terhubung secara efek
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi?**  
-   Pastikan kredensial Anda benar dan akun Anda memiliki akses ke EWS.
+**Bagaimana cara menangani kesalahan autentikasi?**  
+Pastikan kredensial Anda benar dan akun Anda memiliki akses ke EWS.
 
-2. **Bisakah saya mengambil pesan dari subfolder?**  
-   Ya, tentukan URI folder di `ListMessages` metode.
+**Bisakah saya mengambil pesan dari subfolder?**  
+Ya, tentukan URI folder di `ListMessages` metode.
 
-3. **Bagaimana jika koneksi saya terputus?**  
-   Periksa konektivitas jaringan dan pertimbangkan untuk menambah pengaturan batas waktu.
+**Bagaimana jika koneksi saya terputus?**  
+Periksa konektivitas jaringan dan pertimbangkan untuk menambah pengaturan batas waktu.
 
-4. **Bagaimana cara memfilter email berdasarkan tanggal atau pengirim?**  
-   Gunakan opsi penyaringan EWS untuk mempersempit daftar sebelum mengambil pesan.
+**Bagaimana cara memfilter email berdasarkan tanggal atau pengirim?**  
+Gunakan opsi penyaringan EWS untuk mempersempit daftar sebelum mengambil pesan.
 
-5. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
-   Ya, ini mendukung berbagai kerangka kerja .NET mulai dari 2.0 dan seterusnya.
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Ya, ini mendukung berbagai kerangka kerja .NET mulai dari 2.0 dan seterusnya.
 
 ## Sumber daya
 
@@ -201,11 +196,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara terhubung secara efek
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda sekarang akan siap menerapkan solusi yang kuat untuk mengambil pesan dari server Exchange menggunakan Aspose.Email dalam .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

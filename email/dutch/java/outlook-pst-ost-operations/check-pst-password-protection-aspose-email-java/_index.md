@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u met Aspose.Email in Java programmatisch de wachtwoordbeveiliging van PST-bestanden kunt controleren en valideren, zodat u uw e-mailgegevens veilig kunt beheren."
-"title": "Controleer PST-wachtwoordbeveiliging met Aspose.Email voor Java&#58; een complete handleiding"
+"title": "Controleer PST-wachtwoordbeveiliging met Aspose.Email voor Java: een complete handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor het controleren van PST-wachtwoordbeveiliging met Aspose.Email Java
 
 ## Invoering
@@ -171,16 +166,20 @@ Klaar om deze oplossing te implementeren? Probeer het uit en ontdek hoe Aspose.E
 
 ## FAQ-sectie
 
-1. **Waarom wordt er gecontroleerd of een PST-bestand met een wachtwoord is beveiligd?**
-   - Om de beveiliging van gegevens te garanderen en toegangscontrolemaatregelen voor e-mailarchieven te verifiëren.
-2. **Hoe ga ik om met meerdere PST-bestanden in een map?**
-   - Gebruik de bestandsverwerkingsmogelijkheden van Java om door bestanden te itereren en dezelfde logica op elk bestand toe te passen.
-3. **Kan Aspose.Email werken met versleutelde e-mails in PST-bestanden?**
-   - Ja, het kan verschillende aspecten van e-mailopslag en -versleuteling beheren.
-4. **Wat moet ik doen als `isPasswordValid()` geeft false terug?**
-   - Controleer het ingevoerde wachtwoord of controleer of het PST-bestand door een ander mechanisme wordt beveiligd.
-5. **Waar kan ik meer documentatie vinden over Aspose.Email voor Java?**
-   - Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en API-referenties.
+**Waarom wordt er gecontroleerd of een PST-bestand met een wachtwoord is beveiligd?**  
+Om de beveiliging van gegevens te garanderen en toegangscontrolemaatregelen voor e-mailarchieven te verifiëren.
+
+**Hoe ga ik om met meerdere PST-bestanden in een map?**  
+Gebruik de bestandsverwerkingsmogelijkheden van Java om door bestanden te itereren en dezelfde logica op elk bestand toe te passen.
+
+**Kan Aspose.Email werken met versleutelde e-mails in PST-bestanden?**  
+Ja, het kan verschillende aspecten van e-mailopslag en -versleuteling beheren.
+
+**Wat moet ik doen als `isPasswordValid()` geeft false terug?**  
+Controleer het ingevoerde wachtwoord of controleer of het PST-bestand door een ander mechanisme wordt beveiligd.
+
+**Waar kan ik meer documentatie vinden over Aspose.Email voor Java?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 
@@ -190,11 +189,3 @@ Klaar om deze oplossing te implementeren? Probeer het uit en ontdek hoe Aspose.E
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de mogelijkheden zonder beperkingen te verkennen [hier](https://releases.aspose.com/email/java/).
 - **Tijdelijke licentie**: Vraag via deze link een verlengde evaluatieperiode aan [link](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor hulp kunt u zich bij de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat File Email HTML menggunakan C# - Simpan sebagai HTML
-
 
 ## Pengantar Pembuatan File Email HTML
 
@@ -121,11 +114,3 @@ Ya, Aspose.Email mendukung .NET Core, memungkinkan Anda membangun aplikasi linta
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 
 Anda dapat menjelajahi contoh komprehensif dan dokumentasi terperinci di [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net) halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

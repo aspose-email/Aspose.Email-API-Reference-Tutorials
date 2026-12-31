@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách trích xuất và lưu tệp đính kèm hiệu quả từ tệp MSG của Outlook bằng Aspose.Email cho .NET trong C#. Làm theo hướng dẫn từng bước này để tích hợp liền mạch."
-"title": "Cách trích xuất tệp đính kèm từ tệp MSG của Outlook bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách trích xuất tệp đính kèm từ tệp MSG của Outlook bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-handling/extract-attachments-outlook-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất tệp đính kèm từ tệp MSG của Outlook bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -146,11 +141,3 @@ A: Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/email/net/) và 
 - **Diễn đàn hỗ trợ**: [Cộng đồng Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy thực hiện bước tiếp theo và áp dụng những gì bạn đã học được ngày hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

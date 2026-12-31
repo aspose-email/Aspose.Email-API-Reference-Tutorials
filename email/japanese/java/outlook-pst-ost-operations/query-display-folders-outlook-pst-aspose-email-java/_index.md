@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Outlook PST 内のユーザー作成フォルダーを照会および表示する方法
 
 ## 導入
@@ -159,17 +154,20 @@ Aspose.Email の機能をさらに詳しく知りたい方は、豊富なドキ�
 
 ## FAQセクション
 
-1. **Aspose.Email for Java とは何ですか?**
-   - PST ファイルを含む電子メール形式を処理するための包括的なライブラリ。
-   
-2. **Maven を使用して Aspose.Email を設定するにはどうすればよいですか?**
-   - 上記の依存関係スニペットを `pom。xml`.
-3. **このソリューションは他の電子メールクライアントでも使用できますか?**
-   - はい。ただし、ファイル パスを調整し、Outlook 以外の形式では異なる方法を使用する必要がある可能性があります。
-4. **PST ファイルの読み込み中にエラーが発生した場合はどうなりますか?**
-   - パスが正しいことを確認し、Aspose.Email ライブラリが正しく構成されていることを確認します。
-5. **Aspose.Email の問題に関するサポートを受けるにはどうすればよいですか?**
-   - 訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10) 援助をお願いします。
+**Aspose.Email for Java とは何ですか?**  
+PST ファイルを含む電子メール形式を処理するための包括的なライブラリ。
+
+**Maven を使用して Aspose.Email を設定するにはどうすればよいですか?**  
+上記の依存関係スニペットを `pom。xml`.
+
+**このソリューションは他の電子メールクライアントでも使用できますか?**  
+はい。ただし、ファイル パスを調整し、Outlook 以外の形式では異なる方法を使用する必要がある可能性があります。
+
+**PST ファイルの読み込み中にエラーが発生した場合はどうなりますか?**  
+パスが正しいことを確認し、Aspose.Email ライブラリが正しく構成されていることを確認します。
+
+**Aspose.Email の問題に関するサポートを受けるにはどうすればよいですか?**  
+訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10) 援助をお願いします。
 
 ## リソース
 
@@ -179,11 +177,3 @@ Aspose.Email の機能をさらに詳しく知りたい方は、豊富なドキ�
 - 無料トライアル: [試用版をダウンロード](https://releases.aspose.com/email/java/)
 
 このガイドに従うことで、Aspose.Email for Java の機能を活用して Outlook PST ファイルをより効率的に管理できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

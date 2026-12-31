@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email के साथ बल्क ईमेल भेजना
-
 
 ## परिचय
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 इस गाइड में, आपने सीखा है कि Aspose.Email for Java का उपयोग करके बल्क ईमेल कैसे भेजें। आप अपने ईमेल संदेशों को कस्टमाइज़ कर सकते हैं, प्राप्तकर्ताओं को जोड़ सकते हैं, और उन्हें कई प्राप्तकर्ताओं को कुशलतापूर्वक भेज सकते हैं, जिससे यह ईमेल मार्केटिंग और संचार के लिए एक मूल्यवान उपकरण बन जाता है।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न (FAQs)
 
 ### क्या मैं Java के लिए Aspose.Email का उपयोग करके बड़ी संख्या में प्राप्तकर्ताओं को ईमेल भेज सकता हूँ?
@@ -140,11 +132,3 @@ public class BulkEmailSender {
 
 ### मैं थोक में भेजे गए ईमेल बाउंस या असफल ईमेल को कैसे संभाल सकता हूँ?
    Aspose.Email डिलीवरी स्टेटस नोटिफिकेशन (DSN) को संभालने और ईमेल डिलीवरी स्टेटस को ट्रैक करने के लिए सुविधाएँ प्रदान करता है। आप आवश्यकतानुसार बाउंस या विफल ईमेल को संसाधित करने के लिए तर्क लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

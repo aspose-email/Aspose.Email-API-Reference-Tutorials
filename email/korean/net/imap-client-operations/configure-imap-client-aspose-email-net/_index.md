@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 IMAP 클라이언트를 구성하는 방법: 단계별 가이드
 
 ## 소개
@@ -146,20 +141,21 @@ foreach (ImapMessageInfo message in messages)
 이 가이드에서는 Aspose.Email for .NET을 사용하여 IMAP 클라이언트를 구성하고 페이지 설정을 통해 이메일을 효율적으로 나열하는 방법을 알아보았습니다. 이러한 기술은 강력한 이메일 처리 애플리케이션을 개발하는 데 필수적입니다. Aspose.Email의 기능을 더 자세히 알아보려면 광범위한 설명서를 살펴보거나 다양한 구성을 실험해 보세요.
 
 ## FAQ 섹션(H2)
-**1. 연결 시간 초과는 어떻게 처리하나요?**
-- 서버 주소가 올바른지 확인하고 네트워크 연결을 확인하세요.
 
-**2. 내 신원 정보가 올바르지 않으면 어떻게 되나요?**
-- 사용자 이름과 비밀번호에 오타가 없는지 다시 한번 확인하세요.
+**1. 연결 시간 초과는 어떻게 처리하나요?**  
+서버 주소가 올바른지 확인하고 네트워크 연결을 확인하세요.
 
-**3. 비표준 포트에서 IMAP을 사용할 수 있나요?**
-- 네, 하지만 이메일 제공자가 지원하는지 확인하세요.
+**2. 내 신원 정보가 올바르지 않으면 어떻게 되나요?**  
+사용자 이름과 비밀번호에 오타가 없는지 다시 한번 확인하세요.
 
-**4. 이메일 검색에서 페이지 나누기를 어떻게 구현합니까?**
-- 사용 `PageSettings` 페이지당 가져올 메시지 수를 지정합니다.
+**3. 비표준 포트에서 IMAP을 사용할 수 있나요?**  
+네, 하지만 이메일 제공자가 지원하는지 확인하세요.
 
-**5. Aspose.Email은 어떤 암호화 프로토콜을 지원하나요?**
-- Aspose.Email은 안전한 통신을 위해 TLS/SSL을 지원합니다.
+**4. 이메일 검색에서 페이지 나누기를 어떻게 구현합니까?**  
+사용 `PageSettings` 페이지당 가져올 메시지 수를 지정합니다.
+
+**5. Aspose.Email은 어떤 암호화 프로토콜을 지원하나요?**  
+Aspose.Email은 안전한 통신을 위해 TLS/SSL을 지원합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -168,11 +164,3 @@ foreach (ImapMessageInfo message in messages)
 - **무료 체험**: [Aspose.Email을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 시간대를 사용하여 이메일을 MHT로 변환하기
-
 
 ## 시간대를 사용하여 이메일을 MHT로 변환하는 방법 소개
 
@@ -113,11 +106,3 @@ Aspose.Email for .NET은 복잡한 이메일 관련 작업을 간소화하여 �
 ### .NET용 Aspose.Email의 최신 버전을 어떻게 다운로드할 수 있나요?
 
 최신 버전은 릴리스 페이지에서 다운로드할 수 있습니다. [Aspose.Email for .NET 다운로드](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 웹 서비스(EWS)에서 약속 필터링 마스터하기
 
 ## 소개
@@ -153,20 +148,20 @@ Aspose.Email의 기능을 최대한 활용하려면 무료 체험판을 이용�
 
 ## FAQ 섹션
 
-1. **약속을 필터링할 때 다른 시간대를 어떻게 관리하나요?**
-   다음을 확인하십시오. `DateTime` 쿼리에 사용된 객체는 UTC 형식을 사용하거나 현지 시간을 적절히 변환하여 시간대 차이를 고려합니다.
+**약속을 필터링할 때 다른 시간대를 어떻게 관리하나요?**  
+다음을 확인하십시오. `DateTime` 쿼리에 사용된 객체는 UTC 형식을 사용하거나 현지 시간을 적절히 변환하여 시간대 차이를 고려합니다.
 
-2. **EWS에서 인증 오류가 발생하면 어떻게 해야 하나요?**
-   자격 증명을 다시 한번 확인하고 사서함 및 일정 데이터에 액세스하는 데 필요한 권한이 있는지 확인하세요.
+**EWS에서 인증 오류가 발생하면 어떻게 해야 하나요?**  
+자격 증명을 다시 한번 확인하고 사서함 및 일정 데이터에 액세스하는 데 필요한 권한이 있는지 확인하세요.
 
-3. **Aspose.Email을 Exchange 외의 다른 이메일 서비스와 함께 사용할 수 있나요?**
-   주로 EWS용으로 설계되었지만 확인하십시오. [Aspose 문서](https://reference.aspose.com/email/net/) 다른 서비스에 대한 지원.
+**Aspose.Email을 Exchange 외의 다른 이메일 서비스와 함께 사용할 수 있나요?**  
+주로 EWS용으로 설계되었지만 확인하십시오. [Aspose 문서](https://reference.aspose.com/email/net/) 다른 서비스에 대한 지원.
 
-4. **대량의 약속 데이터를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   리소스를 관리하고 성능을 개선하기 위해 페이지 분할이나 일괄 처리 기술을 구현합니다.
+**대량의 약속 데이터를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+리소스를 관리하고 성능을 개선하기 위해 페이지 분할이나 일괄 처리 기술을 구현합니다.
 
-5. **라이브 데이터에 영향을 주지 않고 필터링을 테스트할 방법이 있나요?**
-   테스트 목적으로 샘플 약속이 있는 개발 사서함을 사용하는 것을 고려하세요.
+**라이브 데이터에 영향을 주지 않고 필터링을 테스트할 방법이 있나요?**  
+테스트 목적으로 샘플 약속이 있는 개발 사서함을 사용하는 것을 고려하세요.
 
 ## 자원
 
@@ -178,11 +173,3 @@ Aspose.Email의 기능을 최대한 활용하려면 무료 체험판을 이용�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스와 지식을 활용하면 Aspose.Email for .NET을 사용하여 효율적인 약속 필터링 솔루션을 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

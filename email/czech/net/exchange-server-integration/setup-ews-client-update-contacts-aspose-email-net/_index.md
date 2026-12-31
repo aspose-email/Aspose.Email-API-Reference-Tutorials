@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit klienta EWS a aktualizovat kontakty pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -204,11 +199,3 @@ A5: Používejte zabezpečená připojení (HTTPS) a dodržujte osvědčené pos
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Email](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Fórum podpory e-mailů Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -83,10 +83,6 @@ url: /tr/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-posta içinde e-posta gömme – MSG'yi Aspose.Email for Java ile EML'ye dönüştürme
 
 ## Giriş
@@ -257,18 +253,6 @@ Bir mesajı **ek olarak gömülü** çıkarmayı ve işlemeyi öğrenin; bu, e-p
 - **Problem:** MSG'yi EML'ye dönüştürürken biçimlendirme kayboluyor.  
   **Çözüm:** En son Aspose.Email sürümünü kullanın ve `save` çağırmadan önce mesaj nesnesini değiştirmekten kaçının.
 
-## SSS bölümü
-1. **Aspose.Email for Java nedir?**  
-   - MSG ve EML gibi e-posta formatlarıyla Java uygulamalarında çalışmanıza olanak tanıyan bir kütüphane.  
-2. **Aspose.Email'ı Maven ile nasıl kurarım?**  
-   - Belirtilen bağımlılığı `pom.xml` dosyanıza ekleyin.  
-3. **Ekleri yerel olarak kaydetmeden ayrıştırabilir miyim?**  
-   - Evet, ekleri doğrudan bellek içinde işleyebilirsiniz.  
-4. **Bir e-postada birden fazla mesaj gömebilir miyim?**  
-   - Kesinlikle! İhtiyacınız kadar gömülü mesaj ekleyebilirsiniz.  
-5. **Gömülü mesajım doğru görüntülenmiyorsa ne yapmalıyım?**  
-   - Ek'in doğru eklendiğinden ve biçimlendirme sorunları olmadığından emin olun.
-
 ## Sıkça sorulan sorular
 
 **S: Aspose.Email for Java ile bir MSG dosyasını nasıl yüklerim?**  
@@ -285,6 +269,21 @@ C: Üretim kullanımı için geçerli bir lisans gereklidir; ücretsiz deneme sa
 
 **S: Gömülü mesajları okurken yaygın tuzaklar var mı?**  
 C: Doğru ek indeksine referans verdiğinizden ve gömülü içeriğin geçerli bir MSG dosyası olduğundan emin olun.
+
+**S: Aspose.Email for Java nedir?**  
+C: MSG ve EML gibi e-posta formatlarıyla Java uygulamalarında çalışmanıza olanak tanıyan bir kütüphane.  
+
+**S: Aspose.Email'ı Maven ile nasıl kurarım?**  
+C: Belirtilen bağımlılığı `pom.xml` dosyanıza ekleyin.  
+
+**S: Ekleri yerel olarak kaydetmeden ayrıştırabilir miyim?**  
+C: Evet, ekleri doğrudan bellek içinde işleyebilirsiniz.  
+
+**S: Bir e-postada birden fazla mesaj gömebilir miyim?**  
+C: Kesinlikle! İhtiyacınız kadar gömülü mesaj ekleyebilirsiniz.  
+
+**S: Gömülü mesajım doğru görüntülenmiyorsa ne yapmalıyım?**  
+C: Ek'in doğru eklendiğinden ve biçimlendirme sorunları olmadığından emin olun.
 
 ## Kaynaklar
 - [Aspose.Email Dokümantasyonu](https://reference.aspose.com/email/java/)
@@ -316,10 +315,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

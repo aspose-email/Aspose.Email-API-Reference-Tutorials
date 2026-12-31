@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí IMAP připojení a dotazů v .NET s Aspose.Email
 
 ## Zavedení
@@ -185,11 +180,3 @@ A: Zkontrolujte všechny parametry připojení, včetně adresy hostitele a při
 - **Podpora:** [Podpora fóra Aspose](https://forum.aspose.com/c/email/10)
 
 Prozkoumáním těchto zdrojů si můžete prohloubit znalosti a vylepšit své aplikace s Aspose.Email pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

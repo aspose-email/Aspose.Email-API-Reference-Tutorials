@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola tugas di server Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, pemfilteran tugas, dan penghapusan."
-"title": "Cara Mengelola Tugas Exchange dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengelola Tugas Exchange dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Mengelola Tugas Exchange dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -145,16 +140,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola tugas Exchan
 Pertimbangkan untuk menjelajahi fitur-fitur lebih canggih yang ditawarkan oleh Aspose.Email atau mengintegrasikannya dengan solusi perusahaan lain untuk lebih meningkatkan kemampuan Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Instal melalui NuGet menggunakan perintah yang disediakan sebelumnya.
-2. **Dapatkah saya menggunakan Aspose.Email dengan layanan email lainnya?**
-   - Ya, ia mendukung banyak protokol termasuk IMAP, POP3, dan SMTP.
-3. **Apa saja masalah umum dengan penghapusan tugas?**
-   - Pastikan Anda memiliki izin yang sesuai; periksa konektivitas server.
-4. **Apakah ada cara untuk memfilter tugas berdasarkan rentang tanggal?**
-   - Gunakan kondisi penyaringan tambahan di `FilterAndDeleteTasks` metode untuk kriteria tanggal.
-5. **Bagaimana saya dapat menangani sejumlah besar tugas secara efisien?**
-   - Optimalkan kode Anda untuk pemrosesan batch dan pertimbangkan pagination untuk pengambilan tugas.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Instal melalui NuGet menggunakan perintah yang disediakan sebelumnya.
+
+**Dapatkah saya menggunakan Aspose.Email dengan layanan email lainnya?**  
+Ya, ia mendukung banyak protokol termasuk IMAP, POP3, dan SMTP.
+
+**Apa saja masalah umum dengan penghapusan tugas?**  
+Pastikan Anda memiliki izin yang sesuai; periksa konektivitas server.
+
+**Apakah ada cara untuk memfilter tugas berdasarkan rentang tanggal?**  
+Gunakan kondisi penyaringan tambahan di `FilterAndDeleteTasks` metode untuk kriteria tanggal.
+
+**Bagaimana saya dapat menangani sejumlah besar tugas secara efisien?**  
+Optimalkan kode Anda untuk pemrosesan batch dan pertimbangkan pagination untuk pengambilan tugas.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Pertimbangkan untuk menjelajahi fitur-fitur lebih canggih yang ditawarkan oleh A
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menguasai manajemen tugas Exchange dengan Aspose.Email untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

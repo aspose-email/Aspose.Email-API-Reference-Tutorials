@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط وإدارة محادثات Outlook باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -159,17 +154,21 @@ foreach (var messageInfo in messages)
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هي فوائد استخدام Aspose.Email لـ .NET؟**
-   - توفر إمكانيات قوية لإدارة البريد الإلكتروني.
-   - يتكامل بسلاسة مع EWS، مما يوفر تحكمًا شاملاً في صناديق بريد Exchange.
-2. **هل يمكنني استخدام هذه المكتبة لـ Outlook 365؟**
-   - نعم، يدعم Aspose.Email الاتصال بإصدارات مختلفة من Outlook، بما في ذلك Outlook 365.
-3. **ما هي متطلبات النظام لـ Aspose.Email .NET؟**
-   - متوافق مع أي بيئة تدعم .NET Framework أو .NET Core.
-4. **كيف أتعامل مع أخطاء المصادقة عند إعداد اتصالات عميل EWS؟**
-   - تأكد من تكوين بيانات الاعتماد والنطاق بشكل صحيح، وتحقق من وصول الشبكة إلى خادم Exchange الخاص بك.
-5. **هل هناك دعم لمعالجة البريد الإلكتروني متعدد الخيوط؟**
-   - نعم، يدعم Aspose.Email العمليات غير المتزامنة، مما يسمح بالتعامل بكفاءة مع مهام البريد الإلكتروني المتعددة في وقت واحد.
+**ما هي فوائد استخدام Aspose.Email لـ .NET؟**  
+توفر إمكانيات قوية لإدارة البريد الإلكتروني.
+- يتكامل بسلاسة مع EWS، مما يوفر تحكمًا شاملاً في صناديق بريد Exchange.
+
+**هل يمكنني استخدام هذه المكتبة لـ Outlook 365؟**  
+نعم، يدعم Aspose.Email الاتصال بإصدارات مختلفة من Outlook، بما في ذلك Outlook 365.
+
+**ما هي متطلبات النظام لـ Aspose.Email .NET؟**  
+متوافق مع أي بيئة تدعم .NET Framework أو .NET Core.
+
+**كيف أتعامل مع أخطاء المصادقة عند إعداد اتصالات عميل EWS؟**  
+تأكد من تكوين بيانات الاعتماد والنطاق بشكل صحيح، وتحقق من وصول الشبكة إلى خادم Exchange الخاص بك.
+
+**هل هناك دعم لمعالجة البريد الإلكتروني متعدد الخيوط؟**  
+نعم، يدعم Aspose.Email العمليات غير المتزامنة، مما يسمح بالتعامل بكفاءة مع مهام البريد الإلكتروني المتعددة في وقت واحد.
 
 ## موارد
 - **التوثيق:** [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/net/)
@@ -178,11 +177,3 @@ foreach (var messageInfo in messages)
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

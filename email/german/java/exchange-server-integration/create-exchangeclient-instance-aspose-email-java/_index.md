@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie eine ExchangeClient-Instanz mit Aspose.Email für Java: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -142,20 +137,20 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie aus und überz
 
 ## FAQ-Bereich (H2)
 
-1. **Was ist Aspose.Email für Java?**
-   - Es handelt sich um eine Bibliothek, die Java-Anwendungen die Interaktion mit verschiedenen E-Mail-Servern, einschließlich Microsoft Exchange, ermöglicht.
+**Was ist Aspose.Email für Java?**  
+Es handelt sich um eine Bibliothek, die Java-Anwendungen die Interaktion mit verschiedenen E-Mail-Servern, einschließlich Microsoft Exchange, ermöglicht.
 
-2. **Wie gehe ich mit Authentifizierungsfehlern um, wenn ich eine `ExchangeClient` Beispiel?**
-   - Überprüfen Sie Ihre Anmeldeinformationen und stellen Sie sicher, dass die Server-URL korrekt ist.
+**Wie gehe ich mit Authentifizierungsfehlern um, wenn ich eine `ExchangeClient` Beispiel?**  
+Überprüfen Sie Ihre Anmeldeinformationen und stellen Sie sicher, dass die Server-URL korrekt ist.
 
-3. **Kann ich Aspose.Email für Java in kommerziellen Projekten verwenden?**
-   - Ja, Sie benötigen jedoch eine gültige Lizenz. Sie können mit einer kostenlosen Testversion beginnen oder eine Lizenz erwerben.
+**Kann ich Aspose.Email für Java in kommerziellen Projekten verwenden?**  
+Ja, Sie benötigen jedoch eine gültige Lizenz. Sie können mit einer kostenlosen Testversion beginnen oder eine Lizenz erwerben.
 
-4. **Welche Leistungsprobleme treten häufig bei der Verwendung von Aspose.Email auf?**
-   - Netzwerklatenz und ineffiziente Speichernutzung sind typische Probleme. Optimieren Sie Ihre Prozesse durch Batchverarbeitung und effektives Ressourcenmanagement.
+**Welche Leistungsprobleme treten häufig bei der Verwendung von Aspose.Email auf?**  
+Netzwerklatenz und ineffiziente Speichernutzung sind typische Probleme. Optimieren Sie Ihre Prozesse durch Batchverarbeitung und effektives Ressourcenmanagement.
 
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für Community-Support oder wenden Sie sich direkt an Aspose.
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für Community-Support oder wenden Sie sich direkt an Aspose.
 
 ## Ressourcen (H2)
 
@@ -165,11 +160,3 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie aus und überz
 - **Kostenlose Testversion:** [Testen Sie Aspose.Email für Java](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz:** [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

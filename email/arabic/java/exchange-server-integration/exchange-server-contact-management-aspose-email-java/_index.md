@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة جهات اتصال Exchange Server باستخدام Aspose.Email لـ Java
 
 هل ترغب في تحسين إدارة بريدك الإلكتروني من خلال الاتصال بسلاسة بخادم Exchange وإدارة جهات الاتصال عليه باستخدام Java؟ سيرشدك هذا الدليل الشامل إلى كيفية الاستفادة من مكتبة Aspose.Email القوية لإنجاز هذه المهام بفعالية.
@@ -29,7 +24,6 @@
 ### المكتبات والإصدارات المطلوبة
 - **Aspose.Email لـ Java** إصدار المكتبة 25.4 (أو أحدث).
   
-
 ### إعداد البيئة
 - تأكد من تثبيت Java Development Kit (JDK)، ويفضل JDK16 لتتوافق مع تكوين التبعيات لدينا.
 - قم بإعداد مشروع Maven في IDE المفضل لديك.
@@ -64,11 +58,4 @@ public class Main {
     public static void main(String[] args) {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak programově odesílat e-maily pomocí Aspose.Email v .NET: Kompletní průvodce
 
 ## Zavedení
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // Inicializovat s údaji o SMTP serveru Gmailu
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

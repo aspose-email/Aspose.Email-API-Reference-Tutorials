@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการจัดการและดึงข้อมูลโฟลเดอร์จาก Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET โดยเน้นที่การรองรับการแบ่งหน้า"
-"title": "การดึงโฟลเดอร์จาก Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การดึงโฟลเดอร์จาก Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/mastering-folder-retrieval-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การดึงโฟลเดอร์จาก Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET
 ## การแนะนำ
 คุณกำลังมองหาวิธีจัดการและเรียกค้นข้อมูลโฟลเดอร์จาก Exchange Server โดยใช้ .NET อย่างมีประสิทธิภาพหรือไม่ ไม่ว่าคุณจะเป็นนักพัฒนาที่ดูแลโซลูชันอีเมลระดับองค์กรหรือเพียงต้องการเพิ่มประสิทธิภาพระบบของคุณ การเรียกค้นโฟลเดอร์ด้วยการสนับสนุนการแบ่งหน้าสามารถเพิ่มประสิทธิภาพเวิร์กโฟลว์ของคุณได้ ในคู่มือนี้ เราจะเจาะลึกว่า Aspose.Email สำหรับ .NET ช่วยให้โต้ตอบกับ Microsoft Exchange Server ได้อย่างราบรื่นอย่างไร โดยเน้นที่การเรียกค้นข้อมูลโฟลเดอร์อย่างมีประสิทธิภาพ
@@ -126,11 +121,3 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

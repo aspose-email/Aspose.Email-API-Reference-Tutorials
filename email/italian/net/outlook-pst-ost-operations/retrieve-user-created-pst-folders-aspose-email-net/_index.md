@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare le cartelle PST create dall'utente utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -142,16 +137,21 @@ In questo tutorial, hai imparato come utilizzare efficacemente Aspose.Email per 
 Per approfondire ulteriormente, valuta la possibilità di approfondire le funzionalità più avanzate di Aspose.Email o di integrarlo con altri sistemi, come i database, per soluzioni complete di gestione dei dati.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Email?**
-   - Utilizzare NuGet Package Manager in Visual Studio per aggiungere la libreria.
-2. **Posso usare Aspose.Email su Windows e Linux?**
-   - Sì, supporta più piattaforme compatibili con .NET Core.
-3. **Qual è il modo migliore per gestire la memoria quando si utilizza Aspose.Email?**
-   - Smaltire sempre correttamente gli oggetti dopo l'uso per liberare risorse.
-4. **È richiesta una licenza per l'uso in produzione?**
-   - Oltre il periodo di prova è necessaria una licenza acquistata o temporanea.
-5. **Come posso filtrare le cartelle in base ad altri criteri?**
-   - Modificare `PersonalStorageQueryBuilder` condizioni in base alle tue esigenze.
+
+**Come faccio a installare Aspose.Email?**  
+Utilizzare NuGet Package Manager in Visual Studio per aggiungere la libreria.
+
+**Posso usare Aspose.Email su Windows e Linux?**  
+Sì, supporta più piattaforme compatibili con .NET Core.
+
+**Qual è il modo migliore per gestire la memoria quando si utilizza Aspose.Email?**  
+Smaltire sempre correttamente gli oggetti dopo l'uso per liberare risorse.
+
+**È richiesta una licenza per l'uso in produzione?**  
+Oltre il periodo di prova è necessaria una licenza acquistata o temporanea.
+
+**Come posso filtrare le cartelle in base ad altri criteri?**  
+Modificare `PersonalStorageQueryBuilder` condizioni in base alle tue esigenze.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Per approfondire ulteriormente, valuta la possibilità di approfondire le funzio
 - **Prova gratuita**: [Prova Aspose.Email gratuitamente](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Comunità di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

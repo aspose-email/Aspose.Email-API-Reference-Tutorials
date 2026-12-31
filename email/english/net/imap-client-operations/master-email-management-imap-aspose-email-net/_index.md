@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management&#58; Connect and Filter IMAP Emails Using Aspose.Email for .NET"
+title: "Master Email Management: Connect and Filter IMAP Emails Using Aspose.Email for .NET"
 description: "Learn to connect to an IMAP server and filter emails with case-sensitive searches using Aspose.Email for .NET. Enhance your email management skills with this step-by-step guide."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Email Management with Aspose.Email .NET: Connecting and Filtering IMAP Emails
 
 ## Introduction
@@ -118,11 +113,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

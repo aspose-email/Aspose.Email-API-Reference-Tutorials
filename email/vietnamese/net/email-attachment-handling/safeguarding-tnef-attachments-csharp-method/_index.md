@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ các tệp đính kèm TNEF - Phương pháp C#
-
 
 ## Giới thiệu về Bảo vệ Tệp đính kèm TNEF
 
@@ -103,11 +96,3 @@ Aspose thường xuyên phát hành các bản cập nhật và cải tiến cho
 ### Tôi có thể sử dụng Aspose.Email trong các dự án thương mại không?
 
 Có, bạn có thể sử dụng Aspose.Email trong các dự án thương mại. Tuy nhiên, hãy đảm bảo xem xét các điều khoản cấp phép của Aspose để đảm bảo tuân thủ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

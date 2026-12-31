@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Email से ईमेल प्राप्त करना
-
 
 ## आसानी से ईमेल प्राप्त करें
 
@@ -37,11 +30,3 @@ Aspose.Email for Java ईमेल को संभालने के लिए
 अपने ईमेल संचार को कुशलतापूर्वक प्रबंधित करने के लिए Aspose.Email for Java में IMAP प्रोटोकॉल के साथ काम करना सीखें।
 ### [Aspose.Email में ईमेल अनुलग्नकों को संभालना](./handling-email-attachments/)
 Java के लिए Aspose.Email में ईमेल अनुलग्नकों को संभालना सीखें। कुशल ईमेल अनुलग्नक प्रबंधन के लिए स्रोत कोड और FAQ के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

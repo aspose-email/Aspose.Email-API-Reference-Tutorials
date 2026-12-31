@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook 오프라인 저장소 파일(OLM)을 간편하게 관리하는 방법을 알아보세요. 이 가이드에서는 폴더 계층 구조 로드, 검색 및 모범 사례를 다룹니다."
-"title": "Aspose.Email for Java를 활용한 OLM 파일 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 활용한 OLM 파일 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/outlook-pst-ost-operations/mastering-olm-file-management-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 활용한 OLM 파일 관리 마스터하기: 종합 가이드
 
 Java 애플리케이션에서 이메일을 관리하는 강력한 도구인 Aspose.Email for Java를 사용하여 Outlook의 오프라인 저장소 파일(OLM)을 관리하는 원활한 프로세스를 알아보세요.
@@ -170,20 +165,20 @@ Aspose.Email Java를 사용하여 OLM 저장소에서 폴더 계층 구조를 �
 
 ## FAQ 섹션
 
-1. **Outlook의 OLM 저장소란 무엇인가요?**
-   - OLM 파일은 Microsoft Outlook에서 이메일 데이터를 보관하는 데 사용되는 오프라인 저장 파일입니다.
+**Outlook의 OLM 저장소란 무엇인가요?**  
+OLM 파일은 Microsoft Outlook에서 이메일 데이터를 보관하는 데 사용되는 오프라인 저장 파일입니다.
 
-2. **Aspose.Email Java를 다른 파일 형식과 함께 사용할 수 있나요?**
-   - 네, Aspose.Email은 OLM 외에도 다양한 이메일 및 일정 형식을 지원합니다.
+**Aspose.Email Java를 다른 파일 형식과 함께 사용할 수 있나요?**  
+네, Aspose.Email은 OLM 외에도 다양한 이메일 및 일정 형식을 지원합니다.
 
-3. **대용량 OLM 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 메모리 사용량을 효과적으로 관리하려면 이메일을 일괄적으로 처리하는 것을 고려하세요.
+**대용량 OLM 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메모리 사용량을 효과적으로 관리하려면 이메일을 일괄적으로 처리하는 것을 고려하세요.
 
-4. **Aspose.Email Java에서 멀티스레드 액세스를 지원합니까?**
-   - Aspose.Email 자체는 스레드로부터 안전하지만 공유 리소스에 대한 동시 액세스를 적절히 관리해야 합니다.
+**Aspose.Email Java에서 멀티스레드 액세스를 지원합니까?**  
+Aspose.Email 자체는 스레드로부터 안전하지만 공유 리소스에 대한 동시 액세스를 적절히 관리해야 합니다.
 
-5. **폴더 계층 검색 프로세스를 사용자 정의할 수 있나요?**
-   - 예, 확장하고 수정합니다. `OlmFolder` 특정 요구 사항에 맞게 필요한 수업을 제공합니다.
+**폴더 계층 검색 프로세스를 사용자 정의할 수 있나요?**  
+예, 확장하고 수정합니다. `OlmFolder` 특정 요구 사항에 맞게 필요한 수업을 제공합니다.
 
 ## 자원
 
@@ -193,11 +188,3 @@ Aspose.Email Java를 사용하여 OLM 저장소에서 폴더 계층 구조를 �
 - [무료 체험판](https://releases.aspose.com/email/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

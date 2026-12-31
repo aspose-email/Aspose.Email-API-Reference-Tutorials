@@ -80,10 +80,6 @@ url: /th/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการอีเมลหลักด้วย Aspose.Email สำหรับ Java บน Exchange Server
 
 ในสภาพแวดล้อมองค์กรสมัยใหม่, **exchange web services java** เป็นโครงสร้างหลักสำหรับการเข้าถึง Microsoft Exchange แบบโปรแกรมเมติก การใช้ Aspose.Email สำหรับ Java ช่วยให้คุณข้ามการเรียก SOAP ดิบได้, ให้คุณมี API ที่สะอาดและปลอดภัยต่อประเภทเพื่ออัตโนมัติกระบวนการกล่องจดหมาย เช่น การสร้าง, การเพิ่ม, และการดึงข้อความ
@@ -253,9 +249,9 @@ A: ตรวจสอบข้อมูลประจำตัวอีกค�
 
 โดยการทำตามคู่มือนี้, คุณจะรู้ **how to use exchange web services java** กับ Aspose.Email สำหรับ Java เพื่อเชื่อมต่อ, สร้าง, เพิ่ม, และดึงอีเมลบน Exchange Server. นำรูปแบบเหล่านี้ไปใช้เพื่ออัตโนมัติกระบวนการอีเมลของคุณและเพิ่มประสิทธิภาพการทำงาน.
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-17  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**ผู้เขียน:** Aspose
 
 ```xml
     <dependency>
@@ -264,17 +260,10 @@ A: ตรวจสอบข้อมูลประจำตัวอีกค�
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีเชื่อมต่อกับ Exchange Server ด้วย Aspose.Email ใน Java: คู่มือขั้นตอนโดยละเอียด](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [เชื่อมต่อและแสดงรายการข้อความ Exchange อย่างมีประสิทธิภาพด้วย Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [วิธีดาวน์โหลดอีเมลจาก Exchange Server ด้วย Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

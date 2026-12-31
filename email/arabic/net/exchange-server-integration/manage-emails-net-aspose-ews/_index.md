@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة رسائل البريد الإلكتروني في .NET باستخدام Aspose.Email EWS: دليل شامل لتكامل Exchange Server
 
 ## مقدمة
@@ -165,20 +160,20 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هي خدمات Exchange Web Services (EWS)؟**
-   - توفر خدمة EWS إمكانية الوصول البرمجي إلى وظائف Exchange Server، مما يتيح التفاعل مع رسائل البريد الإلكتروني والتقويمات وجهات الاتصال وما إلى ذلك.
+**ما هي خدمات Exchange Web Services (EWS)؟**  
+توفر خدمة EWS إمكانية الوصول البرمجي إلى وظائف Exchange Server، مما يتيح التفاعل مع رسائل البريد الإلكتروني والتقويمات وجهات الاتصال وما إلى ذلك.
 
-2. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   - قم بزيارة [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/) واتبع التعليمات المقدمة.
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+قم بزيارة [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/) واتبع التعليمات المقدمة.
 
-3. **هل يمكنني استخدام Aspose.Email في بيئة متعددة الخيوط؟**
-   - نعم، ولكن قم بإدارة الحالات بشكل صحيح لتجنب التعارضات بين الخيوط.
+**هل يمكنني استخدام Aspose.Email في بيئة متعددة الخيوط؟**  
+نعم، ولكن قم بإدارة الحالات بشكل صحيح لتجنب التعارضات بين الخيوط.
 
-4. **ما هي المشكلات الشائعة عند الاتصال بخادم Exchange Server؟**
-   - قد تتسبب مشكلات الاتصال بالشبكة أو بيانات الاعتماد غير الصحيحة أو تعطل الخادم في حدوث فشل في الاتصال.
+**ما هي المشكلات الشائعة عند الاتصال بخادم Exchange Server؟**  
+قد تتسبب مشكلات الاتصال بالشبكة أو بيانات الاعتماد غير الصحيحة أو تعطل الخادم في حدوث فشل في الاتصال.
 
-5. **كيف يمكنني تحسين أداء معالجة البريد الإلكتروني باستخدام Aspose.Email؟**
-   - استخدم العمليات غير المتزامنة وتقنيات إدارة الموارد المناسبة لتحسين الكفاءة.
+**كيف يمكنني تحسين أداء معالجة البريد الإلكتروني باستخدام Aspose.Email؟**  
+استخدم العمليات غير المتزامنة وتقنيات إدارة الموارد المناسبة لتحسين الكفاءة.
 
 ## موارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
@@ -187,11 +182,3 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

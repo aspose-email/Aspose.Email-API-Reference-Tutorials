@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как управлять разрешениями для папок на сервере Microsoft Exchange с помощью Aspose.Email для Java. Это пошаговое руководство охватывает настройку, перечисление папок и управление разрешениями."
-"title": "Управление разрешениями для папок Exchange с помощью Aspose.Email для Java&#58; Пошаговое руководство"
+"title": "Управление разрешениями для папок Exchange с помощью Aspose.Email для Java: Пошаговое руководство"
 "url": "/ru/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по управлению разрешениями для папок Exchange с помощью Aspose.Email для Java
 
 ## Введение
@@ -67,11 +62,4 @@ import com.aspose.email.IEWSClient;
 
 IEWSClient client = EWSClient.getEWSClient(
     "https://outlook.office365.com/exchangeews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

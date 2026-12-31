@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδεθείτε και να ενημερώσετε τη ρύθμιση παραμέτρων του Exchange Server με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -72,11 +67,4 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Αρχικοποίηση διαπιστευτηρίων δικτύου\Διαπιστευτήρια NetworkCredential = νέο NetworkCredential("όνομα χρήστη@domain.com\"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

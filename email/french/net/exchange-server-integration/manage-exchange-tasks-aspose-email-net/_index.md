@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet de gestion des tâches Exchange avec Aspose.Email pour .NET
 
 ## Introduction
@@ -145,16 +140,21 @@ En suivant ce guide, vous avez appris à gérer efficacement les tâches Exchang
 Envisagez d’explorer des fonctionnalités plus avancées offertes par Aspose.Email ou de l’intégrer à d’autres solutions d’entreprise pour améliorer encore vos capacités.
 
 ## Section FAQ
-1. **Comment installer Aspose.Email pour .NET ?**
-   - Installez via NuGet à l’aide des commandes fournies précédemment.
-2. **Puis-je utiliser Aspose.Email avec d'autres services de messagerie ?**
-   - Oui, il prend en charge plusieurs protocoles, notamment IMAP, POP3 et SMTP.
-3. **Quels sont les problèmes courants liés à la suppression de tâches ?**
-   - Assurez-vous de disposer des autorisations appropriées ; vérifiez la connectivité du serveur.
-4. **Existe-t-il un moyen de filtrer les tâches par plage de dates ?**
-   - Utiliser des conditions de filtrage supplémentaires dans le `FilterAndDeleteTasks` méthode pour les critères de date.
-5. **Comment puis-je gérer efficacement de gros volumes de tâches ?**
-   - Optimisez votre code pour le traitement par lots et envisagez la pagination pour la récupération des tâches.
+
+**Comment installer Aspose.Email pour .NET ?**  
+Installez via NuGet à l’aide des commandes fournies précédemment.
+
+**Puis-je utiliser Aspose.Email avec d'autres services de messagerie ?**  
+Oui, il prend en charge plusieurs protocoles, notamment IMAP, POP3 et SMTP.
+
+**Quels sont les problèmes courants liés à la suppression de tâches ?**  
+Assurez-vous de disposer des autorisations appropriées ; vérifiez la connectivité du serveur.
+
+**Existe-t-il un moyen de filtrer les tâches par plage de dates ?**  
+Utiliser des conditions de filtrage supplémentaires dans le `FilterAndDeleteTasks` méthode pour les critères de date.
+
+**Comment puis-je gérer efficacement de gros volumes de tâches ?**  
+Optimisez votre code pour le traitement par lots et envisagez la pagination pour la récupération des tâches.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Envisagez d’explorer des fonctionnalités plus avancées offertes par Aspose.E
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise de la gestion des tâches Exchange avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a spravovat soubory PST aplikace Outlook pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -183,11 +178,3 @@ Dodržováním tohoto návodu nyní získáte nástroje pro vytváření, úprav
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 S tímto komplexním průvodcem jste dobře vybaveni k zahájení vytváření a správy souborů PST pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

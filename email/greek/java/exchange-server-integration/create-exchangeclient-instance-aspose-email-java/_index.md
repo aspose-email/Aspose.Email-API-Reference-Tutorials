@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να δημιουργείτε και να ρυθμίζετε μια παρουσία ExchangeClient με το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τις τεχνικές ενσωμάτωσης και συμβουλές βελτιστοποίησης απόδοσης."
-"title": "Πώς να δημιουργήσετε μια παρουσία ExchangeClient χρησιμοποιώντας το Aspose.Email για Java&#58; Οδηγός βήμα προς βήμα"
+"title": "Πώς να δημιουργήσετε μια παρουσία ExchangeClient χρησιμοποιώντας το Aspose.Email για Java: Οδηγός βήμα προς βήμα"
 "url": "/el/java/exchange-server-integration/create-exchangeclient-instance-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε μια παρουσία ExchangeClient χρησιμοποιώντας το Aspose.Email για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ ExchangeClient client = new ExchangeClient(mailboxUri, username, password);
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose.Email για Java](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια:** [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

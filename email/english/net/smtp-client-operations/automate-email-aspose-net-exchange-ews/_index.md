@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Email Sending with Aspose.Email for .NET Using Exchange Web Services (EWS)
 
 ## Introduction
@@ -154,20 +149,20 @@ Ready to implement these solutions in your project? Explore the capabilities of 
 
 ## FAQ Section
 
-**Q1: What is the minimum version of .NET required to use Aspose.Email?**
-- A1: At least .NET Framework 4.5 or .NET Core 2.0.
+**Q1: What is the minimum version of .NET required to use Aspose.Email?**  
+At least .NET Framework 4.5 or .NET Core 2.0.
 
-**Q2: How do I handle authentication failures when connecting to an Exchange server?**
-- A2: Verify credentials and domain accuracy, and check network connectivity.
+**Q2: How do I handle authentication failures when connecting to an Exchange server?**  
+Verify credentials and domain accuracy, and check network connectivity.
 
-**Q3: Can I send emails with attachments using Aspose.Email for .NET?**
-- A3: Yes, add files to the `Attachments` collection of a `MailMessage`.
+**Q3: Can I send emails with attachments using Aspose.Email for .NET?**  
+Yes, add files to the `Attachments` collection of a `MailMessage`.
 
-**Q4: Is it possible to integrate this solution into an ASP.NET Core web application?**
-- A4: Absolutely! This setup works in any .NET environment, including ASP.NET Core.
+**Q4: Is it possible to integrate this solution into an ASP.NET Core web application?**  
+Absolutely! This setup works in any .NET environment, including ASP.NET Core.
 
-**Q5: How do I handle multiple recipients when sending emails?**
-- A5: Use a semicolon-separated string or add each recipient with `msg.To.Add()` method.
+**Q5: How do I handle multiple recipients when sending emails?**  
+Use a semicolon-separated string or add each recipient with `msg.To.Add()` method.
 
 ## Resources
 
@@ -177,11 +172,3 @@ Ready to implement these solutions in your project? Explore the capabilities of 
 - [Free Trial Download](https://releases.aspose.com/email/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

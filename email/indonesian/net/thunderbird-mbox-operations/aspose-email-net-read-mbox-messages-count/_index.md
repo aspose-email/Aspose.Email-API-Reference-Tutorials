@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Total Pesan dari File MBOX Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -123,11 +118,21 @@ Anda telah mempelajari cara menggunakan Aspose.Email untuk .NET untuk menghitung
 - Integrasikan solusi ini ke dalam sistem manajemen email yang lebih besar.
 
 ## Bagian FAQ
-1. **Apa itu berkas MBOX?** File MBOX adalah format standar untuk menyimpan pesan email dalam satu file, yang digunakan oleh banyak klien email.
-2. **Dapatkah saya menggunakan Aspose.Email untuk .NET untuk mengurai email individual?** Ya, Anda dapat memperluas fungsionalitas untuk membaca dan memproses setiap pesan satu per satu dalam arsip.
-3. **Bagaimana cara menangani file MBOX yang sangat besar secara efisien?** Pertimbangkan untuk memproses pesan secara batch atau menggunakan metode asinkron untuk mengelola penggunaan memori secara efektif.
-4. **Apakah Aspose.Email untuk .NET kompatibel dengan semua versi .NET?** Ya, ini mendukung berbagai lingkungan, termasuk .NET Core dan .NET Framework.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang fitur Aspose.Email?** Kunjungi [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) untuk panduan dan contoh yang lengkap.
+
+**Apa itu berkas MBOX?**  
+File MBOX adalah format standar untuk menyimpan pesan email dalam satu file, yang digunakan oleh banyak klien email.
+
+**Dapatkah saya menggunakan Aspose.Email untuk .NET untuk mengurai email individual?**  
+Ya, Anda dapat memperluas fungsionalitas untuk membaca dan memproses setiap pesan satu per satu dalam arsip.
+
+**Bagaimana cara menangani file MBOX yang sangat besar secara efisien?**  
+Pertimbangkan untuk memproses pesan secara batch atau menggunakan metode asinkron untuk mengelola penggunaan memori secara efektif.
+
+**Apakah Aspose.Email untuk .NET kompatibel dengan semua versi .NET?**  
+Ya, ini mendukung berbagai lingkungan, termasuk .NET Core dan .NET Framework.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang fitur Aspose.Email?**  
+Kunjungi [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) untuk panduan dan contoh yang lengkap.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -136,11 +141,3 @@ Anda telah mempelajari cara menggunakan Aspose.Email untuk .NET untuk menghitung
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

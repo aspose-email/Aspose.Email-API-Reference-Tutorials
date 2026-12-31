@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và quản lý danh bạ từ các tệp MSG bằng Aspose.Email cho .NET. Thực hiện theo hướng dẫn từng bước này để tích hợp trích xuất danh bạ vào các ứng dụng .NET của bạn."
-"title": "Tải danh bạ từ tệp MSG bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tải danh bạ từ tệp MSG bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải danh bạ từ tệp MSG bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -121,16 +116,21 @@ Bây giờ, bạn đã hiểu rõ cách tải danh bạ từ tệp MSG bằng As
 Sẵn sàng nâng cao khả năng của ứng dụng của bạn? Hãy thử triển khai giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email for .NET được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý tin nhắn email và các mục liên quan trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng, nhưng bạn sẽ cần giấy phép để sử dụng lâu dài.
-3. **Làm thế nào để xử lý các tệp MSG lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và hoạt động không đồng bộ để quản lý hiệu suất hiệu quả.
-4. **Những vấn đề thường gặp khi tải tệp MSG là gì?**
-   - Đảm bảo đường dẫn tệp là chính xác và Aspose.Email cho .NET được cấu hình đúng với giấy phép hợp lệ.
-5. **Tôi có thể chuyển đổi các loại tệp email khác bằng Aspose.Email không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau như EML, PST, v.v.
+
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý tin nhắn email và các mục liên quan trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng, nhưng bạn sẽ cần giấy phép để sử dụng lâu dài.
+
+**Làm thế nào để xử lý các tệp MSG lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và hoạt động không đồng bộ để quản lý hiệu suất hiệu quả.
+
+**Những vấn đề thường gặp khi tải tệp MSG là gì?**  
+Đảm bảo đường dẫn tệp là chính xác và Aspose.Email cho .NET được cấu hình đúng với giấy phép hợp lệ.
+
+**Tôi có thể chuyển đổi các loại tệp email khác bằng Aspose.Email không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng khác nhau như EML, PST, v.v.
 
 ## Tài nguyên
 - [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)
@@ -141,11 +141,3 @@ Sẵn sàng nâng cao khả năng của ứng dụng của bạn? Hãy thử tri
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để tích hợp Aspose.Email cho .NET vào các ứng dụng của mình và tận dụng các tính năng mạnh mẽ của nó. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

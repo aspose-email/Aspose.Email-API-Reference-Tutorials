@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DKIM-aláírt e-mailek létrehozása az Aspose.Email for Java használatával: Átfogó útmutató
 
 A mai digitális korban az e-mailek hitelességének biztosítása kulcsfontosságú mind a személyes, mind a szakmai kommunikációhoz. Az e-mailek hitelességének ellenőrzésének egyik hatékony módszere a DomainKeys Identified Mail (DKIM) bevezetése. Ez az átfogó útmutató bemutatja, hogyan hozhat létre és küldhet DKIM-aláírt e-maileket az Aspose.Email for Java használatával.
@@ -84,11 +79,4 @@ Egy DKIM aláírás létrehozása magában foglalja a domain és a szelektor meg
 #### Új DKIMSignatureInfo objektum létrehozása
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

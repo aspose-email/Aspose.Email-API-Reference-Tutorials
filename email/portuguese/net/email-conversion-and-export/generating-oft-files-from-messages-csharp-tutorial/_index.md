@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerando arquivos OFT a partir de mensagens - Tutorial C#
-
 
 ## Introdução à geração de arquivos OFT
 
@@ -122,11 +115,3 @@ Com certeza! Você pode definir seus próprios marcadores de posição no modelo
 ### Como posso garantir que meus e-mails gerados não acabem na pasta de spam do destinatário?
 
 Para evitar que seus e-mails sejam sinalizados como spam, certifique-se de seguir as práticas recomendadas de entrega. Use práticas de envio legítimas, evite o excesso de links e inclua informações corretas do remetente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

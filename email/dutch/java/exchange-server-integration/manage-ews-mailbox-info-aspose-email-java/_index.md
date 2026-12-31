@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u verbinding kunt maken met en mailboxinformatie kunt ophalen uit Exchange Web Services met Aspose.Email voor Java. Beheers de automatisering van het ophalen van mailboxgroottes en URI-beheer."
-"title": "Beheer EWS-mailboxinformatie met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Beheer EWS-mailboxinformatie met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer EWS-mailboxinformatie met Aspose.Email voor Java
 
 ## Invoering
@@ -131,16 +126,20 @@ Als u de mogelijkheden van Aspose.Email verder wilt verkennen, kunt u extra func
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email voor Java?**
-   - Een compatibele JDK (bij voorkeur 16 of later) en Maven voor afhankelijkheidsbeheer.
-2. **Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**
-   - Controleer uw referenties en zorg ervoor dat ze de benodigde machtigingen op de Exchange-server hebben.
-3. **Kan ik meerdere mailboxen tegelijkertijd beheren?**
-   - Ja, door aparte `EWSClient` instanties voor elke mailbox.
-4. **Wat moet ik doen als mijn applicatie traag presteert?**
-   - Optimaliseer netwerkaanroepen en controleer uw Java-geheugenbeheerpraktijken.
-5. **Hoe blijf ik op de hoogte van updates voor Aspose.Email voor Java?**
-   - Controleer regelmatig de officiële documentatie en download nieuwe releases van hun site.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email voor Java?**  
+Een compatibele JDK (bij voorkeur 16 of later) en Maven voor afhankelijkheidsbeheer.
+
+**Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**  
+Controleer uw referenties en zorg ervoor dat ze de benodigde machtigingen op de Exchange-server hebben.
+
+**Kan ik meerdere mailboxen tegelijkertijd beheren?**  
+Ja, door aparte `EWSClient` instanties voor elke mailbox.
+
+**Wat moet ik doen als mijn applicatie traag presteert?**  
+Optimaliseer netwerkaanroepen en controleer uw Java-geheugenbeheerpraktijken.
+
+**Hoe blijf ik op de hoogte van updates voor Aspose.Email voor Java?**  
+Controleer regelmatig de officiële documentatie en download nieuwe releases van hun site.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Als u de mogelijkheden van Aspose.Email verder wilt verkennen, kunt u extra func
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u goed toegerust om de kracht van Aspose.Email voor Java te benutten bij het efficiënt beheren en automatiseren van uw e-mailworkflows. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

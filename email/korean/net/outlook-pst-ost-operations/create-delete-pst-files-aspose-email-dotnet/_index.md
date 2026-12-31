@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일 생성 및 삭제를 자동화하는 방법을 알아보세요. 이 가이드에서는 필수 단계, 코드 예제, 그리고 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 PST 파일을 만들고 삭제하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 PST 파일을 만들고 삭제하는 방법: 완벽한 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/create-delete-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 PST 파일을 만들고 삭제하는 방법: 완전한 가이드
 
 ## 소개
@@ -193,11 +188,3 @@ A: Aspose.Email은 기본적으로 .NET 라이브러리이지만 Java, C++, Pyth
 - **무료 체험**: Aspose.Email을 무료로 체험해 보세요. [여기](https://releases.aspose.com/email/net/).
 - **임시 면허**: 임시면허 신청 [이 링크](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼**: 질문이나 문제가 있는 경우 다음을 방문하세요. [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

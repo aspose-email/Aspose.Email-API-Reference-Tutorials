@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 提升電子郵件擷取速度：Aspose.Email .NET 的 POP3 多重連線模式
 
 ## 介紹
@@ -149,16 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 下一步包括深入了解 Aspose.Email 的高級功能或自訂 POP3 用戶端設定以滿足專案的特定需求。
 
 ## 常見問題部分
-1. **Aspose.Email for .NET 中的多重連線模式是什麼？**
-   - 多連接模式允許多個使用者同時連接到POP3伺服器，提高資料檢索速度和效率。
-   
-2. **如何安裝 Aspose.Email for .NET？**
-   - 透過 .NET CLI 或套件管理器使用提供的安裝指令將 Aspose.Email 新增至您的專案中。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email for .NET 中的多重連線模式是什麼？**  
+多連接模式允許多個使用者同時連接到POP3伺服器，提高資料檢索速度和效率。
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**如何安裝 Aspose.Email for .NET？**  
+透過 .NET CLI 或套件管理器使用提供的安裝指令將 Aspose.Email 新增至您的專案中。

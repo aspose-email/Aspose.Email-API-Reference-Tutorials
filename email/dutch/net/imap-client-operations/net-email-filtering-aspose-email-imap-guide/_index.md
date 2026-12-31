@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails efficiënt kunt filteren in .NET-applicaties met behulp van de IMAP-handleiding van Aspose.Email. Deze uitgebreide tutorial behandelt de installatie, verbinding en complexe query's."
-"title": "Leer .NET-e-mailfiltering met Aspose.Email&#58; Uitgebreide IMAP-handleiding voor ontwikkelaars"
+"title": "Leer .NET-e-mailfiltering met Aspose.Email: Uitgebreide IMAP-handleiding voor ontwikkelaars"
 "url": "/nl/net/imap-client-operations/net-email-filtering-aspose-email-imap-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET-e-mailfiltering onder de knie krijgen met Aspose.Email: een uitgebreide IMAP-handleiding voor ontwikkelaars
 
 ## Invoering
@@ -168,20 +163,15 @@ Als u de mogelijkheden van Aspose.Email verder wilt verkennen, kunt u de uitgebr
 Klaar om het uit te proberen? Implementeer deze technieken in uw volgende project en stroomlijn uw e-mailbeheerprocessen!
 
 ## FAQ-sectie
-1. **Wat is IMAP en hoe verschilt het van POP3?**
-   - Met IMAP (Internet Message Access Protocol) hebt u rechtstreeks toegang tot uw e-mail op de server en kunnen meerdere apparaten toegang krijgen tot hetzelfde account. POP3 (Post Office Protocol 3) daarentegen downloadt berichten voor lokale opslag en verwijdert ze doorgaans van de server.
-2. **Hoe kan ik e-mails filteren op afzender met Aspose.Email?**
-   - Gebruik maken `builder.From.Contains("sender@example.com")` in jouw `ImapQueryBuilder` om e-mails te filteren die van een specifiek adres zijn verzonden.
-3. **Wat moet ik doen als mijn IMAP-verbinding herhaaldelijk mislukt?**
-   - Controleer de netwerkconnectiviteit, controleer de servergegevens en -inloggegevens en zorg ervoor dat er geen firewallbeperkingen de poort blokkeren (meestal 143 voor IMAP).
-4. **Kan Aspose.Email grote hoeveelheden e-mails efficiënt verwerken?**
-   - Ja, door gebruik te maken van efficiënte queryopbouw- en resourcebeheertechnieken.
 
+**Wat is IMAP en hoe verschilt het van POP3?**  
+Met IMAP (Internet Message Access Protocol) hebt u rechtstreeks toegang tot uw e-mail op de server en kunnen meerdere apparaten toegang krijgen tot hetzelfde account. POP3 (Post Office Protocol 3) daarentegen downloadt berichten voor lokale opslag en verwijdert ze doorgaans van de server.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Hoe kan ik e-mails filteren op afzender met Aspose.Email?**  
+Gebruik maken `builder.From.Contains("sender@example.com")` in jouw `ImapQueryBuilder` om e-mails te filteren die van een specifiek adres zijn verzonden.
 
-{{< /blocks/products/pf/main-container >}}
+**Wat moet ik doen als mijn IMAP-verbinding herhaaldelijk mislukt?**  
+Controleer de netwerkconnectiviteit, controleer de servergegevens en -inloggegevens en zorg ervoor dat er geen firewallbeperkingen de poort blokkeren (meestal 143 voor IMAP).
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kan Aspose.Email grote hoeveelheden e-mails efficiënt verwerken?**  
+Ja, door gebruik te maken van efficiënte queryopbouw- en resourcebeheertechnieken.

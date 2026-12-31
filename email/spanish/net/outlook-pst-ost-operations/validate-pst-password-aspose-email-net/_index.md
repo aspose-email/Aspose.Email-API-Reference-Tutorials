@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a verificar y validar contraseñas en archivos PST protegidos con contraseña utilizando Aspose.Email para .NET, garantizando una gestión segura del correo electrónico."
-"title": "Cómo validar contraseñas PST con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo validar contraseñas PST con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo validar contraseñas PST con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -141,16 +136,20 @@ Para explorar más a fondo, considere profundizar en la documentación de Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si la ruta del archivo PST es incorrecta?**
-   - Asegurar `dataDir` señala el directorio correcto donde se almacenan sus archivos PST.
-2. **¿Cómo puedo solucionar errores de validación de contraseña?**
-   - Verifique nuevamente la contraseña proporcionada y asegúrese de que coincida con la configurada en el archivo PST.
-3. **¿Puede este método manejar archivos PST grandes de manera eficiente?**
-   - Sí, Aspose.Email está optimizado para manejar archivos grandes; sin embargo, monitoree el uso de memoria en aplicaciones de rendimiento crítico.
-4. **¿Existe una versión gratuita de Aspose.Email disponible?**
-   - Hay una versión de prueba disponible para probar las capacidades de la biblioteca antes de comprarla.
-5. **¿Dónde puedo encontrar más información sobre la gestión de correo electrónico .NET con Aspose?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos.
+**¿Qué pasa si la ruta del archivo PST es incorrecta?**  
+Asegurar `dataDir` señala el directorio correcto donde se almacenan sus archivos PST.
+
+**¿Cómo puedo solucionar errores de validación de contraseña?**  
+Verifique nuevamente la contraseña proporcionada y asegúrese de que coincida con la configurada en el archivo PST.
+
+**¿Puede este método manejar archivos PST grandes de manera eficiente?**  
+Sí, Aspose.Email está optimizado para manejar archivos grandes; sin embargo, monitoree el uso de memoria en aplicaciones de rendimiento crítico.
+
+**¿Existe una versión gratuita de Aspose.Email disponible?**  
+Hay una versión de prueba disponible para probar las capacidades de la biblioteca antes de comprarla.
+
+**¿Dónde puedo encontrar más información sobre la gestión de correo electrónico .NET con Aspose?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos.
 
 ## Recursos
 
@@ -160,11 +159,3 @@ Para explorar más a fondo, considere profundizar en la documentación de Aspose
 - **Prueba gratuita:** [Pruebe Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

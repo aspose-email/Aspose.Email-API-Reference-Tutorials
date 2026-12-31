@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 OST를 PST로 변환: 개발자 가이드
 
 ## 소개
@@ -142,20 +137,20 @@ Aspose.Email을 사용할 때 성능을 최적화하는 것은 매우 중요합�
 
 ## FAQ 섹션
 
-1. **OST와 PST 파일의 차이점은 무엇인가요?**  
-   - OST(Offline Storage Table) 파일은 Microsoft Outlook에서 오프라인으로 액세스하는 데 사용되는 반면, PST(Personal Storage Table) 파일은 이메일 메시지와 기타 항목을 저장하는 표준 형식입니다.
+**OST와 PST 파일의 차이점은 무엇인가요?**  
+OST(Offline Storage Table) 파일은 Microsoft Outlook에서 오프라인으로 액세스하는 데 사용되는 반면, PST(Personal Storage Table) 파일은 이메일 메시지와 기타 항목을 저장하는 표준 형식입니다.
 
-2. **성능 문제 없이 대용량 OST 파일을 변환할 수 있나요?**  
-   - 네, 적절한 메모리 관리와 파일을 세그먼트 단위로 처리하면 더 큰 OST 파일을 효율적으로 처리할 수 있습니다.
+**성능 문제 없이 대용량 OST 파일을 변환할 수 있나요?**  
+네, 적절한 메모리 관리와 파일을 세그먼트 단위로 처리하면 더 큰 OST 파일을 효율적으로 처리할 수 있습니다.
 
-3. **Aspose.Email을 사용하려면 라이센스가 필요합니까?**  
-   - 기본 기능은 무료 체험판으로 사용할 수 있지만, 모든 기능을 사용하려면 라이선스를 구매하거나 임시 라이선스를 받는 것이 좋습니다.
+**Aspose.Email을 사용하려면 라이센스가 필요합니까?**  
+기본 기능은 무료 체험판으로 사용할 수 있지만, 모든 기능을 사용하려면 라이선스를 구매하거나 임시 라이선스를 받는 것이 좋습니다.
 
-4. **변환하는 동안 흔히 발생하는 오류는 무엇입니까?**  
-   - 일반적인 문제로는 파일 손상 및 권한 오류가 있습니다. 항상 파일의 무결성과 디렉터리 권한을 확인하세요.
+**변환하는 동안 흔히 발생하는 오류는 무엇입니까?**  
+일반적인 문제로는 파일 손상 및 권한 오류가 있습니다. 항상 파일의 무결성과 디렉터리 권한을 확인하세요.
 
-5. **Aspose.Email을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**  
-   - 라이브러리를 최신 상태로 유지하고, 리소스를 효과적으로 관리하고, 큰 파일을 여러 부분으로 나누어 처리하여 성능을 향상시키세요.
+**Aspose.Email을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**  
+라이브러리를 최신 상태로 유지하고, 리소스를 효과적으로 관리하고, 큰 파일을 여러 부분으로 나누어 처리하여 성능을 향상시키세요.
 
 ## 자원
 
@@ -165,11 +160,3 @@ Aspose.Email을 사용할 때 성능을 최적화하는 것은 매우 중요합�
 - [Aspose.Email 무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

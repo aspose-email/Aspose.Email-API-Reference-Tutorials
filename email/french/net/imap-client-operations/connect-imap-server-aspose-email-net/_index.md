@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connexion à un serveur IMAP avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -137,20 +132,20 @@ Ensuite, essayez d’implémenter ces concepts dans un projet et explorez les re
 
 ## Section FAQ
 
-1. **Qu'est-ce que IMAP ?**
-   - Le protocole IMAP (Internet Message Access Protocol) permet aux clients de messagerie d'accéder aux messages stockés sur un serveur de messagerie.
+**Qu'est-ce que IMAP ?**  
+Le protocole IMAP (Internet Message Access Protocol) permet aux clients de messagerie d'accéder aux messages stockés sur un serveur de messagerie.
 
-2. **Puis-je utiliser Aspose.Email pour d’autres protocoles de messagerie ?**
-   - Oui, Aspose.Email prend également en charge POP3 et SMTP.
+**Puis-je utiliser Aspose.Email pour d’autres protocoles de messagerie ?**  
+Oui, Aspose.Email prend également en charge POP3 et SMTP.
 
-3. **Comment gérer les erreurs lors de la connexion au serveur IMAP ?**
-   - Implémentez des blocs try-catch autour de votre logique de connexion pour intercepter des exceptions telles que `ImapException`.
+**Comment gérer les erreurs lors de la connexion au serveur IMAP ?**  
+Implémentez des blocs try-catch autour de votre logique de connexion pour intercepter des exceptions telles que `ImapException`.
 
-4. **Est-il nécessaire d’utiliser SSL/TLS pour des connexions sécurisées ?**
-   - Il est fortement recommandé d'utiliser SSL/TLS pour garantir la sécurité des données lors de la transmission.
+**Est-il nécessaire d’utiliser SSL/TLS pour des connexions sécurisées ?**  
+Il est fortement recommandé d'utiliser SSL/TLS pour garantir la sécurité des données lors de la transmission.
 
-5. **Puis-je traiter efficacement de gros volumes d’e-mails ?**
-   - Oui, envisagez d’utiliser des opérations par lots et d’optimiser les appels réseau comme indiqué dans la section Considérations sur les performances.
+**Puis-je traiter efficacement de gros volumes d’e-mails ?**  
+Oui, envisagez d’utiliser des opérations par lots et d’optimiser les appels réseau comme indiqué dans la section Considérations sur les performances.
 
 ## Ressources
 
@@ -162,11 +157,3 @@ Ensuite, essayez d’implémenter ces concepts dans un projet et explorez les re
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 En utilisant ces ressources, vous pouvez améliorer davantage votre compréhension et vos capacités avec Aspose.Email pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

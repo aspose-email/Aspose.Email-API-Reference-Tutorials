@@ -66,11 +66,6 @@ url: /cs/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte EWS klienta v Javě – Automatizujte e‑mail pomocí Aspose.Email
 
 ## Úvod
@@ -276,15 +271,8 @@ A: Ano. Knihovna zpracovává poštovní schránky s **200 000+ zprávami** po
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Inicializujte Aspose.Email Java pro Exchange Server: Získání informací o poštovní schránce](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Efektivní připojení a výpis zpráv Exchange pomocí Aspose.Email pro Javu: Kompletní průvodce](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Jak se připojit k Exchange Serveru pomocí EWS s Aspose.Email pro Javu: Kompletní průvodce](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

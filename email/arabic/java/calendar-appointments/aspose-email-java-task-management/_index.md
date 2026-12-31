@@ -87,10 +87,6 @@ url: /ar/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية سرد المهام باستخدام Aspose.Email للـ Java
 
 ## مقدمة
@@ -282,11 +278,3 @@ for (int i = 0; i < iTasksCount; i++) {
 - [إنشاء مهام في Microsoft Exchange باستخدام Aspose.Email للـ Java: دليل كامل](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [كيفية الاتصال بخادم Exchange باستخدام Aspose.Email في Java: دليل خطوة بخطوة](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [إدارة مواعيد Exchange باستخدام Aspose.Email للـ Java: دليل شامل](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

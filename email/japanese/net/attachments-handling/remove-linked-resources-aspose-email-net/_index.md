@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用してメール本文からリンクされたリソースを削除する方法
 
 ## 導入
@@ -34,7 +29,6 @@
 ### 必要なライブラリとバージョン
 - **Aspose.Email for .NET**: バージョン21.11以降を推奨します。
   
-
 ### 環境設定要件
 - .NET がインストールされた開発環境 (Visual Studio など)。
 - C# プログラミングの基礎知識。
@@ -126,16 +120,21 @@ foreach (var attachment in mailMessage.Attachments)
 - 探索する [Aspose ドキュメント](https://reference.aspose.com/email/net/) より高度な使用例向け。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - 開発者が .NET アプリケーションで電子メール形式を処理および操作できるようにする強力なライブラリです。
-2. **特定の種類の添付ファイルだけを削除できますか?**
-   - はい、添付ファイルを削除する前に種類別にフィルタリングできます。
-3. **リンクされたリソースのない電子メールをどのように処理すればよいですか?**
-   - コードは問題なく実行されますが、削除するリソースが見つからないだけです。
-4. **Aspose.Email は商用目的で無料で使用できますか?**
-   - 試用版は利用可能ですが、商用利用にはライセンスを購入する必要があります。
-5. **.NET で Aspose.Email を使用するためのシステム要件は何ですか?**
-   - NuGet パッケージをサポートする任意の .NET 環境で Aspose.Email を使用できます。
+
+**Aspose.Email for .NET とは何ですか?**  
+開発者が .NET アプリケーションで電子メール形式を処理および操作できるようにする強力なライブラリです。
+
+**特定の種類の添付ファイルだけを削除できますか?**  
+はい、添付ファイルを削除する前に種類別にフィルタリングできます。
+
+**リンクされたリソースのない電子メールをどのように処理すればよいですか?**  
+コードは問題なく実行されますが、削除するリソースが見つからないだけです。
+
+**Aspose.Email は商用目的で無料で使用できますか?**  
+試用版は利用可能ですが、商用利用にはライセンスを購入する必要があります。
+
+**.NET で Aspose.Email を使用するためのシステム要件は何ですか?**  
+NuGet パッケージをサポートする任意の .NET 環境で Aspose.Email を使用できます。
 
 ## リソース
 - [Aspose ドキュメント](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルがお役に立てば幸いです。Aspose.Email を .NET で使用するためのより詳しい情報については、リソースやドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zabezpečené připojení IMAP pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -170,11 +165,3 @@ Jste připraveni implementovat? Začněte zabezpečovat svou e-mailovou komunika
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Podpora](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

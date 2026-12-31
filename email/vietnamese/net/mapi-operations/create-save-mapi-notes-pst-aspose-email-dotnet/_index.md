@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý ghi chú kỹ thuật số hiệu quả bằng cách tạo và lưu chúng vào tệp PST bằng C# với Aspose.Email. Làm theo hướng dẫn từng bước này."
-"title": "Tạo và lưu ghi chú MAPI vào tệp PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và lưu ghi chú MAPI vào tệp PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/create-save-mapi-notes-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và lưu ghi chú MAPI vào tệp PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -148,20 +143,21 @@ Bây giờ bạn đã thành thạo cách tạo và lưu ghi chú MAPI vào tệ
 Sẵn sàng nâng cao kỹ năng của bạn? Triển khai giải pháp này trong một dự án nhỏ và xem lợi ích trong thời gian thực!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Email cho .NET trên Linux không?**
-- Có, Aspose.Email tương thích với các môi trường đa nền tảng như .NET Core.
 
-**Câu hỏi 2: Có thể thay đổi màu ghi chú một cách linh hoạt dựa trên nội dung không?**
-- Hoàn toàn có thể! Bạn có thể áp dụng logic để thiết lập thuộc tính màu của ghi chú dựa trên nội dung hoặc các tiêu chí khác.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Email cho .NET trên Linux không?**  
+Có, Aspose.Email tương thích với các môi trường đa nền tảng như .NET Core.
 
-**Câu hỏi 3: Làm thế nào để xử lý các tệp PST lớn một cách hiệu quả?**
-- Hãy cân nhắc các hoạt động phân đoạn và sử dụng các kỹ thuật phát trực tuyến để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+**Câu hỏi 2: Có thể thay đổi màu ghi chú một cách linh hoạt dựa trên nội dung không?**  
+Hoàn toàn có thể! Bạn có thể áp dụng logic để thiết lập thuộc tính màu của ghi chú dựa trên nội dung hoặc các tiêu chí khác.
 
-**Câu hỏi 4: Aspose.Email có thể tạo nhiều tệp PST cùng lúc không?**
-- Có, nhưng nên sử dụng các luồng hoặc quy trình riêng biệt cho mỗi tệp để tránh xung đột tài nguyên.
+**Câu hỏi 3: Làm thế nào để xử lý các tệp PST lớn một cách hiệu quả?**  
+Hãy cân nhắc các hoạt động phân đoạn và sử dụng các kỹ thuật phát trực tuyến để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
 
-**Câu hỏi 5: Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**
-- Khám phá [Tài liệu Aspose](https://reference.aspose.com/email/net/) Và [Diễn đàn cộng đồng](https://forum.aspose.com/c/email/10) để được hướng dẫn và hỗ trợ chi tiết.
+**Câu hỏi 4: Aspose.Email có thể tạo nhiều tệp PST cùng lúc không?**  
+Có, nhưng nên sử dụng các luồng hoặc quy trình riêng biệt cho mỗi tệp để tránh xung đột tài nguyên.
+
+**Câu hỏi 5: Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**  
+Khám phá [Tài liệu Aspose](https://reference.aspose.com/email/net/) Và [Diễn đàn cộng đồng](https://forum.aspose.com/c/email/10) để được hướng dẫn và hỗ trợ chi tiết.
 
 ## Tài nguyên
 - **Tài liệu**: [Ghé thăm tại đây](https://reference.aspose.com/email/net/)
@@ -172,11 +168,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Triển khai giải pháp này tro
 - **Diễn đàn hỗ trợ**: [Tham gia thảo luận](https://forum.aspose.com/c/email/10)
 
 Bây giờ, bạn đã được trang bị kiến thức để tận dụng Aspose.Email cho .NET để quản lý ghi chú MAPI trong tệp PST. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ tags:
 title: Μαζική αποθήκευση email με Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μαζική αποθήκευση email με Aspose.Email για Java
 
 Σε αυτόν τον οδηγό θα ανακαλύψετε πώς να **batch save emails** και να τροποποιήσετε το περιεχόμενό τους χρησιμοποιώντας το Aspose.Email για Java. Είτε χρειάζεται να αρχειοθετήσετε χιλιάδες μηνύματα, να μετονομάσετε θέματα, είτε να μετατρέψετε αρχεία email EML, τα παρακάτω βήματα καλύπτουν τα πάντα — από την άδεια χρήσης μέχρι την ενσωμάτωση Maven και την αποθήκευση σε μορφές MSG ή EML.
@@ -176,11 +172,3 @@ A: Κάντε βρόχο σε μια λίστα διαδρομών αρχείω�
 - [Πώς να αποθηκεύσετε μηνύματα Exchange ως EML και MSG χρησιμοποιώντας Aspose.Email για Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Πώς να αποθηκεύσετε email MSG με Aspose.Email για Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Μετατροπή EML σε MSG με Aspose.Email για Java – Οδηγός βήμα‑βήμα](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

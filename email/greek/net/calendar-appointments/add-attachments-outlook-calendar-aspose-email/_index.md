@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε συνημμένα σε συμβάντα ημερολογίου του Outlook χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ foreach (var file in Directory.GetFiles(dataDir))
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Εξερευνήστε αυτούς τους πόρους για πρόσθετη υποστήριξη και πληροφορίες καθώς εφαρμόζετε αυτήν τη λύση στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

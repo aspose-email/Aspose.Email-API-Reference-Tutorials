@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء المواعيد وإدارتها بتنسيق ICS باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -196,11 +191,3 @@ A5: تأكد من أن مسار الملف صحيح، وأن تنسيق المل
 - **يدعم**: [منتدى Aspose - قسم البريد الإلكتروني](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل الشامل، ستكون جاهزًا تمامًا لتنفيذ وإدارة مواعيد ICS باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectar y recuperar información del buzón desde los servicios web de Exchange con Aspose.Email para Java. Domine la automatización de la recuperación del tamaño del buzón y la gestión de URI."
-"title": "Administrar la información del buzón de EWS con Aspose.Email para Java&#58; una guía completa"
+"title": "Administrar la información del buzón de EWS con Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administrar la información del buzón de EWS con Aspose.Email para Java
 
 ## Introducción
@@ -131,16 +126,20 @@ Para explorar más a fondo las capacidades de Aspose.Email, considere profundiza
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Email para Java?**
-   - Un JDK compatible (preferiblemente 16 o posterior) y Maven para la gestión de dependencias.
-2. **¿Cómo manejo los errores de autenticación al conectarme a EWS?**
-   - Verifique sus credenciales y asegúrese de que tengan los permisos necesarios en el servidor Exchange.
-3. **¿Puedo administrar varios buzones de correo simultáneamente?**
-   - Sí, creando áreas separadas `EWSClient` instancias para cada buzón.
-4. **¿Qué debo hacer si mi aplicación experimenta un rendimiento lento?**
-   - Optimice las llamadas de red y revise sus prácticas de administración de memoria Java.
-5. **¿Cómo puedo mantenerme al día con las actualizaciones de Aspose.Email para Java?**
-   - Revise periódicamente la documentación oficial y descargue nuevas versiones desde su sitio.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Email para Java?**  
+Un JDK compatible (preferiblemente 16 o posterior) y Maven para la gestión de dependencias.
+
+**¿Cómo manejo los errores de autenticación al conectarme a EWS?**  
+Verifique sus credenciales y asegúrese de que tengan los permisos necesarios en el servidor Exchange.
+
+**¿Puedo administrar varios buzones de correo simultáneamente?**  
+Sí, creando áreas separadas `EWSClient` instancias para cada buzón.
+
+**¿Qué debo hacer si mi aplicación experimenta un rendimiento lento?**  
+Optimice las llamadas de red y revise sus prácticas de administración de memoria Java.
+
+**¿Cómo puedo mantenerme al día con las actualizaciones de Aspose.Email para Java?**  
+Revise periódicamente la documentación oficial y descargue nuevas versiones desde su sitio.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Para explorar más a fondo las capacidades de Aspose.Email, considere profundiza
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía, estará bien preparado para aprovechar al máximo el potencial de Aspose.Email para Java y gestionar y automatizar sus flujos de trabajo de correo electrónico de forma eficiente. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

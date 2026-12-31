@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizzare la gestione della posta elettronica in .NET: Guida all'integrazione di Aspose.Email per Exchange Server
 
 ## Introduzione
@@ -167,11 +162,3 @@ A5: La versione gratuita potrebbe avere dei limiti di utilizzo; per informazioni
 - **Forum di supporto:** [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Con queste risorse e le tue nuove competenze, sarai pronto a sfruttare al meglio la potenza di Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

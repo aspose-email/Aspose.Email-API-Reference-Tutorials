@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 Java 中實現 SMTP 和預約自動化
 
 ## 介紹
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **人力資源軟體解決方案**：透過自動預約設定面試或績效評估來增強人力資源工具。
 
 透過利用 Aspose.Email for Java，您可以簡化應用程式中的電子郵件通訊和預約管理，從而實現更有效率的工作流程並提高生產力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

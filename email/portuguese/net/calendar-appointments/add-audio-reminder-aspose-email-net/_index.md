@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar lembretes de áudio a eventos de calendário usando Aspose.Email .NET
 
 Você está perdendo reuniões ou prazos importantes porque calendários digitais não são eficazes o suficiente? Com a ascensão do trabalho remoto e da agenda digital, é fácil deixar passar eventos cruciais sem lembretes adequados. Este tutorial mostrará como aprimorar seus eventos de calendário com lembretes de áudio usando o Aspose.Email para .NET.
@@ -166,11 +161,3 @@ R: Comece com um teste gratuito. Para uso prolongado, considere comprar ou obter
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você adquiriu o conhecimento necessário para implementar lembretes de áudio em seus eventos de calendário usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email .NET&#58; Loading and Extracting Emails from PST Files"
+title: "Mastering Aspose.Email .NET: Loading and Extracting Emails from PST Files"
 description: "Learn to efficiently load and extract emails, including calendar items, from Outlook PST files using Aspose.Email for .NET."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Load and Extract Emails from PST Files
 
 ## Introduction
@@ -157,11 +152,3 @@ A: Aspose.Email supports a variety of formats including MSG, EML, and more.
 - **Support:** [Aspose Forum Support](https://forum.aspose.com/c/email/10)
 
 Embark on your journey to master email management with Aspose.Email for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Havi ismétlődési minták beállítása az Outlook Feladatokban az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -173,16 +168,21 @@ A megvalósítás optimalizálásához:
 Fedezze fel az Aspose.Email további funkcióit, vagy kísérletezzen különböző ismétlődési szabályokkal, hogy a megoldást még jobban az igényeihez igazítsa.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy átfogó függvénytár, amelyet .NET alkalmazásokban használt e-mail-feldolgozáshoz használnak.
-2. **Hogyan állíthatom be az Aspose.Email próbaverzióját?**
-   - Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/email/net/) hogy korlátozások nélkül elkezdhesse tesztelni a teljes funkciókat.
-3. **Testreszabhatom az ismétlődési mintákat a havi intervallumokon túl is?**
-   - Igen, az Aspose.Email különféle ismétlődési szabályokat támogat, beleértve a napi, heti és éves mintákat.
-4. **Mi van, ha a feladataim módosításra szorulnak az ismétlődés beállítása után?**
-   - A feladat részleteit közvetlenül az Outlookban módosíthatja, vagy a kódlogikát is beállíthatja az ütemezés változásainak megfelelően.
-5. **Hogyan kezeli az Aspose.Email a különböző időzónákat?**
-   - Lehetővé teszi a helyi időzóna-eltolódások megadását, biztosítva, hogy a feladatok összhangban legyenek a regionális beállításokkal.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy átfogó függvénytár, amelyet .NET alkalmazásokban használt e-mail-feldolgozáshoz használnak.
+
+**Hogyan állíthatom be az Aspose.Email próbaverzióját?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/email/net/) hogy korlátozások nélkül elkezdhesse tesztelni a teljes funkciókat.
+
+**Testreszabhatom az ismétlődési mintákat a havi intervallumokon túl is?**  
+Igen, az Aspose.Email különféle ismétlődési szabályokat támogat, beleértve a napi, heti és éves mintákat.
+
+**Mi van, ha a feladataim módosításra szorulnak az ismétlődés beállítása után?**  
+A feladat részleteit közvetlenül az Outlookban módosíthatja, vagy a kódlogikát is beállíthatja az ütemezés változásainak megfelelően.
+
+**Hogyan kezeli az Aspose.Email a különböző időzónákat?**  
+Lehetővé teszi a helyi időzóna-eltolódások megadását, biztosítva, hogy a feladatok összhangban legyenek a regionális beállításokkal.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ Fedezze fel az Aspose.Email további funkcióit, vagy kísérletezzen különbö
 - **Támogatási fórum:** [Csatlakozz a közösséghez segítségért és tippekért](https://forum.aspose.com/c/email/10)
 
 Ez az oktatóanyag szilárd alapot nyújt a havi ismétlődési minták Outlook-feladatokban való megvalósításához az Aspose.Email .NET használatával. Merüljön el mélyebben a dokumentációban, hogy további funkciókat fedezzen fel, és fejlessze alkalmazása ütemezési képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

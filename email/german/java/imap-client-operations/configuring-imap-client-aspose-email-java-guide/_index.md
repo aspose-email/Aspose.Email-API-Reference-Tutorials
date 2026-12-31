@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konfigurieren des IMAP-Clients mit Aspose.Email für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -126,16 +121,21 @@ Sie haben nun die Einrichtung eines IMAP-Clients mit Aspose.Email für Java geme
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Konfigurationen und erkunden Sie die erweiterten Funktionen von Aspose.Email für Java.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für Java?**
-   - Es handelt sich um eine umfassende Bibliothek zur Verwaltung von E-Mails in Java-Anwendungen, die verschiedene Protokolle, einschließlich IMAP, unterstützt.
-2. **Wie gehe ich mit Verbindungsfehlern in meinem IMAP-Client um?**
-   - Stellen Sie sicher, dass Ihre Serverdetails korrekt sind, und überprüfen Sie die Netzwerkkonnektivität.
-3. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Ja, für erste Tests steht eine kostenlose Testversion zur Verfügung.
-4. **Welche Verschlüsselungsprotokolle unterstützt Aspose.Email?**
-   - Es unterstützt TLS und andere sichere Kommunikationsprotokolle.
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Email?**
-   - Besuchen Sie die offizielle Dokumentation und die Foren für detaillierte Anleitungen und Community-Support.
+
+**Was ist Aspose.Email für Java?**  
+Es handelt sich um eine umfassende Bibliothek zur Verwaltung von E-Mails in Java-Anwendungen, die verschiedene Protokolle, einschließlich IMAP, unterstützt.
+
+**Wie gehe ich mit Verbindungsfehlern in meinem IMAP-Client um?**  
+Stellen Sie sicher, dass Ihre Serverdetails korrekt sind, und überprüfen Sie die Netzwerkkonnektivität.
+
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, für erste Tests steht eine kostenlose Testversion zur Verfügung.
+
+**Welche Verschlüsselungsprotokolle unterstützt Aspose.Email?**  
+Es unterstützt TLS und andere sichere Kommunikationsprotokolle.
+
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Email?**  
+Besuchen Sie die offizielle Dokumentation und die Foren für detaillierte Anleitungen und Community-Support.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)
@@ -146,11 +146,3 @@ Sie haben nun die Einrichtung eines IMAP-Clients mit Aspose.Email für Java geme
 - [Unterstützung](https://forum.aspose.com/c/email/10)
 
 Dieses Handbuch bietet eine umfassende Anleitung zur Konfiguration eines IMAP-Clients mit Aspose.Email in Java und stellt sicher, dass Sie E-Mail-Integrationsaufgaben sicher und effizient bewältigen können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

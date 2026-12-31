@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Integrasi Google OAuth dan Kalender Gmail dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -157,20 +152,21 @@ Anda telah mempelajari cara menerapkan autentikasi Google OAuth dan menjalankan 
 **Langkah Berikutnya**: Jelajahi lebih jauh fungsionalitas Aspose.Email atau integrasikan dengan sistem seperti Microsoft Outlook atau solusi CRM khusus.
 
 ## Bagian FAQ
-1. **Apa perbedaan antara token akses dan token penyegaran dalam OAuth?**
-   - Token akses digunakan untuk permintaan API, sementara token penyegaran memperbarui token akses yang kedaluwarsa tanpa campur tangan pengguna.
 
-2. **Dapatkah saya menggunakan Aspose.Email untuk mengelola email selain Gmail?**
-   - Ya, ia mendukung berbagai layanan email seperti Outlook, Yahoo Mail, dan banyak lagi.
+**Apa perbedaan antara token akses dan token penyegaran dalam OAuth?**  
+Token akses digunakan untuk permintaan API, sementara token penyegaran memperbarui token akses yang kedaluwarsa tanpa campur tangan pengguna.
 
-3. **Bagaimana cara menangani kesalahan OAuth dengan Google API?**
-   - Pastikan kredensial Anda valid dan izin yang diperlukan diaktifkan di Google Developer Console.
+**Dapatkah saya menggunakan Aspose.Email untuk mengelola email selain Gmail?**  
+Ya, ia mendukung berbagai layanan email seperti Outlook, Yahoo Mail, dan banyak lagi.
 
-4. **Apa yang harus saya lakukan jika saya mengalami masalah kinerja dengan Aspose.Email?**
-   - Optimalkan penggunaan API dan kelola sumber daya secara efisien seperti yang dibahas di bagian Pertimbangan Kinerja.
+**Bagaimana cara menangani kesalahan OAuth dengan Google API?**  
+Pastikan kredensial Anda valid dan izin yang diperlukan diaktifkan di Google Developer Console.
 
-5. **Apakah mungkin untuk menjadwalkan janji temu berulang menggunakan Aspose.Email?**
-   - Ya, tentukan aturan pengulangan saat membuat objek janji temu.
+**Apa yang harus saya lakukan jika saya mengalami masalah kinerja dengan Aspose.Email?**  
+Optimalkan penggunaan API dan kelola sumber daya secara efisien seperti yang dibahas di bagian Pertimbangan Kinerja.
+
+**Apakah mungkin untuk menjadwalkan janji temu berulang menggunakan Aspose.Email?**  
+Ya, tentukan aturan pengulangan saat membuat objek janji temu.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -181,11 +177,3 @@ Anda telah mempelajari cara menerapkan autentikasi Google OAuth dan menjalankan 
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda dengan Aspose.Email untuk .NET hari ini untuk menyederhanakan operasi email dan kalender Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menambahkan header email khusus dan mengonfigurasi klien SMTP menggunakan Aspose.Email untuk .NET dengan panduan lengkap ini."
-"title": "Master Aspose.Email .NET&#58; Tambahkan Header Kustom & Konfigurasikan Klien SMTP"
+"title": "Master Aspose.Email .NET: Tambahkan Header Kustom & Konfigurasikan Klien SMTP"
 "url": "/id/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Panduan Lengkap untuk Header Email Kustom dan Konfigurasi SMTP
 
 ## Perkenalan
@@ -185,11 +180,3 @@ A: Gunakan blok try-catch di sekitar metode pengiriman klien SMTP Anda untuk men
 - **Uji Coba Gratis**: [Memulai dengan Lisensi Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Ajukan Akses Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

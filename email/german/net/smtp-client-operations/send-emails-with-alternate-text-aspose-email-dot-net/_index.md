@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Senden von E-Mails mit Alternativtext mit Aspose.Email für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -180,16 +175,20 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Weitere Inf
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**  
-   Es handelt sich um eine Bibliothek, die Entwicklern dabei helfen soll, E-Mails programmgesteuert in .NET-Anwendungen zu erstellen, zu bearbeiten und zu senden.
-2. **Wie fange ich mit Aspose.Email an?**  
-   Beginnen Sie mit der Installation des Pakets über NuGet und richten Sie Ihre SMTP-Konfiguration wie in diesem Handbuch gezeigt ein.
-3. **Kann ich Aspose.Email für kommerzielle Projekte verwenden?**  
-   Ja, nachdem Sie eine Lizenz erworben oder eine Testversion verwendet haben, um die Funktionen zu testen.
-4. **Was sind alternative Ansichten in E-Mails?**  
-   Sie ermöglichen Ihnen das Senden sowohl von HTML- als auch Nur-Text-Versionen einer E-Mail und gewährleisten so die Kompatibilität mit allen E-Mail-Clients.
-5. **Wie gehe ich mit Ausnahmen beim Senden von E-Mails um?**  
-   Implementieren Sie Try-Catch-Blöcke um Ihre `SmtpClient.Send` Methodenaufrufe wie im Tutorial gezeigt.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine Bibliothek, die Entwicklern dabei helfen soll, E-Mails programmgesteuert in .NET-Anwendungen zu erstellen, zu bearbeiten und zu senden.
+
+**Wie fange ich mit Aspose.Email an?**  
+Beginnen Sie mit der Installation des Pakets über NuGet und richten Sie Ihre SMTP-Konfiguration wie in diesem Handbuch gezeigt ein.
+
+**Kann ich Aspose.Email für kommerzielle Projekte verwenden?**  
+Ja, nachdem Sie eine Lizenz erworben oder eine Testversion verwendet haben, um die Funktionen zu testen.
+
+**Was sind alternative Ansichten in E-Mails?**  
+Sie ermöglichen Ihnen das Senden sowohl von HTML- als auch Nur-Text-Versionen einer E-Mail und gewährleisten so die Kompatibilität mit allen E-Mail-Clients.
+
+**Wie gehe ich mit Ausnahmen beim Senden von E-Mails um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihre `SmtpClient.Send` Methodenaufrufe wie im Tutorial gezeigt.
 
 ## Ressourcen
 
@@ -201,11 +200,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Weitere Inf
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Nachdem Sie nun über das nötige Wissen verfügen, können Sie mit Aspose.Email für .NET experimentieren, um Ihre E-Mail-Funktionen zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

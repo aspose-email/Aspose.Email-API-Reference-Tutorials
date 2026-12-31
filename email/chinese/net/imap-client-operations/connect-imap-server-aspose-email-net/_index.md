@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 连接 IMAP 服务器：综合指南
 
 ## 介绍
@@ -137,20 +132,20 @@ client.SecurityOptions = SecurityOptions.Auto;
 
 ## 常见问题解答部分
 
-1. **什么是 IMAP？**
-   - 互联网消息访问协议 (IMAP) 允许电子邮件客户端访问存储在邮件服务器上的消息。
+**什么是 IMAP？**  
+互联网消息访问协议 (IMAP) 允许电子邮件客户端访问存储在邮件服务器上的消息。
 
-2. **我可以将 Aspose.Email 用于其他电子邮件协议吗？**
-   - 是的，Aspose.Email 也支持 POP3 和 SMTP。
+**我可以将 Aspose.Email 用于其他电子邮件协议吗？**  
+是的，Aspose.Email 也支持 POP3 和 SMTP。
 
-3. **如何处理连接到 IMAP 服务器时出现的错误？**
-   - 围绕连接逻辑实现 try-catch 块来捕获以下异常 `ImapException`。
+**如何处理连接到 IMAP 服务器时出现的错误？**  
+围绕连接逻辑实现 try-catch 块来捕获以下异常 `ImapException`。
 
-4. **是否有必要使用 SSL/TLS 进行安全连接？**
-   - 强烈建议使用SSL/TLS来确保传输过程中的数据安全。
+**是否有必要使用 SSL/TLS 进行安全连接？**  
+强烈建议使用SSL/TLS来确保传输过程中的数据安全。
 
-5. **我可以有效地处理大量电子邮件吗？**
-   - 是的，请考虑使用批量操作并优化网络调用，如性能考虑部分所述。
+**我可以有效地处理大量电子邮件吗？**  
+是的，请考虑使用批量操作并优化网络调用，如性能考虑部分所述。
 
 ## 资源
 
@@ -162,11 +157,3 @@ client.SecurityOptions = SecurityOptions.Auto;
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 通过利用这些资源，您可以进一步增强对 Aspose.Email for .NET 的理解和能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

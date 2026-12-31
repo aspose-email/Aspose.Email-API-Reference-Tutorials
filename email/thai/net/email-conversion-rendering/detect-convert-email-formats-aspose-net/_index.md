@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การตรวจจับและการแปลงรูปแบบอีเมลอย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การสื่อสารทางอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการโต้ตอบทั้งส่วนตัวและในที่ทำงาน การจัดการรูปแบบอีเมลที่แตกต่างกันอาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับรูปแบบเฉพาะ เช่น Transport Neutral Encapsulation Format (TNEF) คู่มือที่ครอบคลุมนี้สาธิตวิธีการตรวจจับว่าข้อความอีเมลอยู่ในรูปแบบ TNEF หรือไม่ และแปลงเป็นรูปแบบอื่นโดยใช้ Aspose.Email สำหรับ .NET
@@ -172,11 +167,3 @@ Aspose.Email ได้รับการออกแบบมาโดยเฉ�
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/email/10)
 
 มีความสุขกับการเขียนโค้ด และสำรวจโลกของการประมวลผลอีเมลด้วย Aspose.Email สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

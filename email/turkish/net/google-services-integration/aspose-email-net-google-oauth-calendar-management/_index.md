@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Google Takvimlerini sorunsuz bir şekilde nasıl yöneteceğinizi öğrenin. Bu kılavuz, OAuth kimlik doğrulamasını ve takvim işlemlerini verimli bir şekilde ele alır."
-"title": "Aspose.Email for .NET&#58; OAuth Entegrasyonu ile Google Takvim Yönetiminde Ustalaşın"
+"title": "Aspose.Email for .NET: OAuth Entegrasyonu ile Google Takvim Yönetiminde Ustalaşın"
 "url": "/tr/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email'i Uygulamaya Yönelik Kapsamlı Kılavuz: Google Takvimlerini OAuth ile Yönetme
 
 ## giriiş
@@ -162,20 +157,20 @@ Daha sonra, Aspose.Email'in ek özelliklerini keşfetmeyi veya uygulamanızın y
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - OAuth kimlik doğrulaması ve Google Takvim yönetimi de dahil olmak üzere e-posta işleme işlevleri sağlayan bir kütüphane.
+**Aspose.Email for .NET nedir?**  
+OAuth kimlik doğrulaması ve Google Takvim yönetimi de dahil olmak üzere e-posta işleme işlevleri sağlayan bir kütüphane.
 
-2. **Yenileme jetonunu nasıl alabilirim?**
-   - Kullanın `GoogleOAuthHelper.GetAccessToken` hem erişim hem de yenileme belirteçlerini almak için bir yöntem.
+**Yenileme jetonunu nasıl alabilirim?**  
+Kullanın `GoogleOAuthHelper.GetAccessToken` hem erişim hem de yenileme belirteçlerini almak için bir yöntem.
 
-3. **Birden fazla takvimi aynı anda güncelleyebilir miyim?**
-   - Aspose.Email işlem başına bir takvim işlerken, toplu güncellemeler için takvim kimlikleri arasında geçiş yapabilirsiniz.
+**Birden fazla takvimi aynı anda güncelleyebilir miyim?**  
+Aspose.Email işlem başına bir takvim işlerken, toplu güncellemeler için takvim kimlikleri arasında geçiş yapabilirsiniz.
 
-4. **Erişim belirtecimin süresi dolarsa ne yapmalıyım?**
-   - Yeni bir erişim belirteci almak için yenileme belirtecini kullanın ve şunu çağırın: `GoogleOAuthHelper.GetAccessToken` Tekrar.
+**Erişim belirtecimin süresi dolarsa ne yapmalıyım?**  
+Yeni bir erişim belirteci almak için yenileme belirtecini kullanın ve şunu çağırın: `GoogleOAuthHelper.GetAccessToken` Tekrar.
 
-5. **Aspose.Email özelliklerinin daha fazla örneğini nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Aspose.Email özelliklerinin daha fazla örneğini nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 
@@ -185,11 +180,3 @@ Daha sonra, Aspose.Email'in ek özelliklerini keşfetmeyi veya uygulamanızın y
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Burada](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Destek için Aspose forumunu ziyaret edin [bu bağlantı](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

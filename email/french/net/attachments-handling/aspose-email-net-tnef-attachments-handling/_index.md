@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment gérer efficacement les pièces jointes TNEF dans les applications .NET avec Aspose.Email. Ce guide explique comment charger, mettre à jour et enregistrer des e-mails tout en préservant les pièces jointes complexes."
-"title": "Gestion des pièces jointes TNEF dans .NET &#58; un guide complet sur l'utilisation d'Aspose.Email"
+"title": "Gestion des pièces jointes TNEF dans .NET: un guide complet sur l'utilisation d'Aspose.Email"
 "url": "/fr/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion des pièces jointes TNEF dans .NET : guide complet avec Aspose.Email
 
 ## Introduction
@@ -188,11 +183,3 @@ A5 : L'implémentation actuelle se concentre sur les mises à jour d'images. Vo
 - **Documentation**: [Aspose Email pour .NET](https://reference.aspose.com/email/net/)
 - **Télécharger la bibliothèque**: [Sorties d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence d'achat**: [Achat Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak EWS İsteklerine Özel Başlıklar Nasıl Eklenir
 
 ## giriiş
@@ -156,20 +151,20 @@ Bunu uygulamaya koymaya hazır mısınız? Bugün projenizde özel bir başlık 
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET'i kullanmak için ön koşullar nelerdir?**
-   - Temel C# bilgisi ve Exchange Web Services (EWS) konusunda bilgi sahibi olmak.
+**Aspose.Email for .NET'i kullanmak için ön koşullar nelerdir?**  
+Temel C# bilgisi ve Exchange Web Services (EWS) konusunda bilgi sahibi olmak.
 
-2. **Aspose.Email'i projeme nasıl kurarım?**
-   - Yukarıda gösterildiği gibi NuGet, .NET CLI veya Paket Yöneticisi Konsolunu kullanın.
+**Aspose.Email'i projeme nasıl kurarım?**  
+Yukarıda gösterildiği gibi NuGet, .NET CLI veya Paket Yöneticisi Konsolunu kullanın.
 
-3. **Tek bir isteğe birden fazla özel başlık ekleyebilir miyim?**
-   - Evet, isteği göndermeden önce her başlığı koleksiyonunuza eklemeniz yeterlidir.
+**Tek bir isteğe birden fazla özel başlık ekleyebilir miyim?**  
+Evet, isteği göndermeden önce her başlığı koleksiyonunuza eklemeniz yeterlidir.
 
-4. **Kimlik doğrulama sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Kimlik bilgilerinizin doğru olduğunu ve EWS sunucusuna erişim için uygun izinlere sahip olduğunuzu doğrulayın.
+**Kimlik doğrulama sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Kimlik bilgilerinizin doğru olduğunu ve EWS sunucusuna erişim için uygun izinlere sahip olduğunuzu doğrulayın.
 
-5. **Aspose.Email kullanırken performansı nasıl optimize edebilirim?**
-   - Asenkron yöntemleri kullanın, belleği verimli bir şekilde yönetin ve gereksiz istekleri sınırlayın.
+**Aspose.Email kullanırken performansı nasıl optimize edebilirim?**  
+Asenkron yöntemleri kullanın, belleği verimli bir şekilde yönetin ve gereksiz istekleri sınırlayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ Bunu uygulamaya koymaya hazır mısınız? Bugün projenizde özel bir başlık 
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

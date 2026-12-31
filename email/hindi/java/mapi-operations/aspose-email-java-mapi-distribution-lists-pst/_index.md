@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के साथ PST फ़ाइलों में MAPI वितरण सूचियाँ प्रबंधित करें
 ईमेल वितरण सूचियों का प्रबंधन उन व्यवसायों के लिए महत्वपूर्ण है जो संचार प्रक्रियाओं को सुव्यवस्थित करना चाहते हैं, खासकर जब व्यापक संपर्क मात्रा या गतिशील टीमों को संभालना हो। यह ट्यूटोरियल आपको जावा में शक्तिशाली Aspose.Email लाइब्रेरी का उपयोग करके PST (पर्सनल स्टोरेज टेबल) फ़ाइल में MAPI (मैसेजिंग एप्लिकेशन प्रोग्रामिंग इंटरफ़ेस) वितरण सूचियाँ बनाने और जोड़ने के बारे में मार्गदर्शन करेगा।
 
@@ -164,11 +159,3 @@ PST फ़ाइल के भीतर MAPI वितरण सूचियो�
 
 **प्रश्न: क्या मौजूदा संपर्कों को नए PST में आयात करना संभव है?**
 उत्तर: बिल्कुल। आप विभिन्न स्रोतों से संपर्क पढ़ सकते हैं और उन्हें प्रोग्रामेटिक रूप से जोड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

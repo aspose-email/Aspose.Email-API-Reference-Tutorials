@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijlage of ingesloten bericht detecteren - C#-handleiding
-
 
 ## Inleiding tot het detecteren van bijlagen of ingesloten berichten - C#-handleiding
 
@@ -114,11 +107,3 @@ U moet geschikte mechanismen voor foutverwerking implementeren met behulp van tr
 ### Kan ik de verwerking van bijlagen en ingesloten berichten aanpassen?
 
 Absoluut, u kunt de verwerking van bijlagen en ingesloten berichten aanpassen aan de specifieke behoeften van uw applicatie. Aspose.Email biedt hiervoor flexibele API's.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

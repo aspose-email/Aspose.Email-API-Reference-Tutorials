@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Google OAuth di .NET: Mengakses Pengaturan Gmail dengan Aman Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -172,19 +167,15 @@ Dalam tutorial ini, kami telah mempelajari cara menerapkan Google OAuth di .NET 
 Pelajari lebih dalam dengan mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk membuka lebih banyak potensi penggunaan dan fitur-fitur canggih. Cobalah menerapkan solusi-solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang menyederhanakan manajemen email dalam aplikasi .NET, menawarkan integrasi yang mulus dengan berbagai protokol dan layanan email.
-2. **Bagaimana cara menangani token akses yang kedaluwarsa?**
-   - Gunakan token penyegaran untuk mendapatkan token akses baru tanpa memerlukan autentikasi ulang pengguna.
-3. **Bisakah pengaturan ini digunakan untuk akun non-Gmail?**
-   - Ya, meskipun Anda perlu memastikan kompatibilitas dengan mengonfigurasi kredensial OAuth dengan tepat untuk penyedia email lainnya.
-4. **Apa masalah umum dengan Google OAuth di .NET?**
-   - Tantangan umum meliputi konfigurasi klien yang salah dan penanganan kedaluwarsa token.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang menyederhanakan manajemen email dalam aplikasi .NET, menawarkan integrasi yang mulus dengan berbagai protokol dan layanan email.
 
-{{< /blocks/products/pf/main-container >}}
+**Bagaimana cara menangani token akses yang kedaluwarsa?**  
+Gunakan token penyegaran untuk mendapatkan token akses baru tanpa memerlukan autentikasi ulang pengguna.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Bisakah pengaturan ini digunakan untuk akun non-Gmail?**  
+Ya, meskipun Anda perlu memastikan kompatibilitas dengan mengonfigurasi kredensial OAuth dengan tepat untuk penyedia email lainnya.
 
-{{< blocks/products/products-backtop-button >}}
+**Apa masalah umum dengan Google OAuth di .NET?**  
+Tantangan umum meliputi konfigurasi klien yang salah dan penanganan kedaluwarsa token.

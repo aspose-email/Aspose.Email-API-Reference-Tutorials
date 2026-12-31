@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή EML σε MSG με HTML Body χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -137,11 +132,3 @@ mapiMessage.Save(dataDir + "TestAppointment_out.msg");
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι μετατροπής email με το Aspose.Email για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

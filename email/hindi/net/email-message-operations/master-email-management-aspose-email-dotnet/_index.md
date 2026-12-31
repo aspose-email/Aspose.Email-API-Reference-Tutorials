@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में ईमेल प्रबंधन में महारत हासिल करें: EML फ़ाइलें आयात करें और Aspose.Email के साथ SMTP कॉन्फ़िगर करें
 
 ## परिचय
@@ -161,11 +156,3 @@ A5: बिल्कुल. `MailMessage` क्लास विषय पंक�
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 यह गाइड .NET के लिए Aspose.Email का उपयोग करके ईमेल फ़ाइलों का प्रबंधन और SMTP क्लाइंट को कॉन्फ़िगर करने के लिए आवश्यक सभी उपकरण और जानकारी प्रदान करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

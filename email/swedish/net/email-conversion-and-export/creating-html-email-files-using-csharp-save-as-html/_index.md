@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML-e-postfiler med C# - Spara som HTML
-
 
 ## Introduktion till att skapa HTML-e-postfiler
 
@@ -121,11 +114,3 @@ Ja, Aspose.Email stöder .NET Core, vilket gör att du kan bygga plattformsobero
 ### Var kan jag hitta fler exempel och dokumentation?
 
 Du kan utforska omfattande exempel och detaljerad dokumentation om [Aspose.Email-dokumentation](https://reference.aspose.com/email/net) sida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

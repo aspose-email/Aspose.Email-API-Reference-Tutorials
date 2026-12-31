@@ -86,11 +86,6 @@ url: /vi/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đặt Cờ Outlook Java bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -314,17 +309,8 @@ A: Lặp qua bộ sưu tập tin nhắn của bạn và gọi `FollowUpManager.c
 **Đã kiểm tra với:** Aspose.Email for Java 25.4 (JDK 16)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn Liên quan
 
 - [Quản lý Danh mục Outlook với Aspose.Email cho Java - Hướng dẫn Toàn diện](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Tạo ghi chú Outlook java với Aspose.Email – Hướng dẫn đầy đủ](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Tạo Nhiệm vụ trong Microsoft Exchange bằng Aspose.Email cho Java: Hướng dẫn đầy đủ](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

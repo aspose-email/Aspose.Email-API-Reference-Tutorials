@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tệp đính kèm khỏi email - Triển khai C#
-
 
 ## Giới thiệu về việc xóa tệp đính kèm khỏi email
 
@@ -105,11 +98,3 @@ Hoàn toàn đúng. Aspose.Email được thiết kế để có khả năng m�
 ### Tôi có thể kiểm tra thư viện Aspose.Email trước khi tích hợp vào dự án của mình không?
 
 Có, Aspose cung cấp phiên bản dùng thử của các thư viện mà bạn có thể tải xuống và dùng thử trước khi quyết định mua. Truy cập trang web của họ để biết thêm thông tin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

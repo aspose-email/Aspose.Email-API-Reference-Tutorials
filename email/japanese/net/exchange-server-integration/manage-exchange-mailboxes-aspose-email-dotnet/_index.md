@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange メールボックスに接続および管理する方法
 
 ## 導入
@@ -195,11 +190,3 @@ A5: 無料トライアルでは機能が制限されています。すべての�
 - **ダウンロード**： [GitHubの最新バージョン](https://releases.aspose.com/email/net/)
 - **購入**： [ライセンスを購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [Aspose.Email を試す](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

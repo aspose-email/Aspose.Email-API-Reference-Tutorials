@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az SMTP kliens konfigurálásához és az e-mailek továbbításához az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -147,16 +142,21 @@ Most már elsajátítottad az SMTP kliens konfigurálását és az e-mailek tov�
 Készen állsz a megoldások megvalósítására? Kezdd a környezeted beállításával, és merülj el az Aspose.Email lehetőségeiben!
 
 ## GYIK szekció
-1. **Mire használják az SMTP-t az e-mail konfigurációkban?**
-   - Az SMTP (Simple Mail Transfer Protocol) protokoll e-mailek hálózatokon keresztüli küldésére szolgál, biztosítva a biztonságos kézbesítést a feladótól a címzetthez.
-2. **Hogyan oldhatom meg az Aspose.Email hitelesítési problémáit?**
-   - Ellenőrizd a felhasználónév és a jelszó pontosságát. Ellenőrizd, hogy a szerver igényel-e speciális biztonsági beállításokat vagy portokat.
-3. **Az Aspose.Email képes kezelni a továbbított üzenetek mellékleteit?**
-   - Igen, az Aspose.Email támogatja az e-mail mellékletek zökkenőmentes kezelését a továbbítási műveletek során.
-4. **Mi a SecurityOptions.SSLExplicit szerepe az SMTP konfigurációjában?**
-   - Meghatározza, hogy az SSL titkosítást a kliensnek explicit módon kell kezdeményeznie, biztosítva a szerverrel való biztonságos kommunikációt.
-5. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) ideiglenes licencet kérni a kiértékelési korlátozások nélküli kiterjesztett hozzáféréshez.
+
+**Mire használják az SMTP-t az e-mail konfigurációkban?**  
+Az SMTP (Simple Mail Transfer Protocol) protokoll e-mailek hálózatokon keresztüli küldésére szolgál, biztosítva a biztonságos kézbesítést a feladótól a címzetthez.
+
+**Hogyan oldhatom meg az Aspose.Email hitelesítési problémáit?**  
+Ellenőrizd a felhasználónév és a jelszó pontosságát. Ellenőrizd, hogy a szerver igényel-e speciális biztonsági beállításokat vagy portokat.
+
+**Az Aspose.Email képes kezelni a továbbított üzenetek mellékleteit?**  
+Igen, az Aspose.Email támogatja az e-mail mellékletek zökkenőmentes kezelését a továbbítási műveletek során.
+
+**Mi a SecurityOptions.SSLExplicit szerepe az SMTP konfigurációjában?**  
+Meghatározza, hogy az SSL titkosítást a kliensnek explicit módon kell kezdeményeznie, biztosítva a szerverrel való biztonságos kommunikációt.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) ideiglenes licencet kérni a kiértékelési korlátozások nélküli kiterjesztett hozzáféréshez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email Java referencia](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ Készen állsz a megoldások megvalósítására? Kezdd a környezeted beállít
 - **Ingyenes próbaverzió**: [30 napos ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

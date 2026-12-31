@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u agenda's efficiënt kunt beheren met Aspose.Email .NET. Deze handleiding behandelt het verbinden met EWS, het delegeren van toegangsrechten en het versturen van uitnodigingen voor het delen van agenda's."
-"title": "Beheer uw agenda optimaal met Aspose.Email .NET&#58; verbind, delegeer en deel agenda's met behulp van EWS"
+"title": "Beheer uw agenda optimaal met Aspose.Email .NET: verbind, delegeer en deel agenda's met behulp van EWS"
 "url": "/nl/net/calendar-appointments/aspose-email-net-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer uw agenda optimaal met Aspose.Email .NET: agenda's verbinden, delegeren en delen met behulp van EWS
 
 ## Invoering
@@ -197,11 +192,3 @@ Voor meer informatie en ondersteuning:
 - **Ondersteuningsforum**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het stroomlijnen van uw agendabeheer met Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

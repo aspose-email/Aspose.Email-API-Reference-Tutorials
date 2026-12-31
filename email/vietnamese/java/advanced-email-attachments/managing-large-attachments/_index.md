@@ -50,10 +50,6 @@ url: /vi/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách gửi tệp đính kèm email lớn bằng Aspose.Email
 
 Trong hướng dẫn này, bạn sẽ học cách **gửi tệp đính kèm email lớn** bằng Aspose.Email cho Java trong khi vẫn tuân thủ các giới hạn kích thước tệp đính kèm thông thường. Bạn sẽ thấy cách tạo các đối tượng đính kèm, truyền luồng các tệp khổng lồ mà không làm cạn kiệt bộ nhớ, và tải xuống các tệp đính kèm đã nhận một cách an toàn. Khi kết thúc, bạn sẽ có thể xử lý các tệp lên tới **2 GB**, nén chúng **lên tới 70 %**, và giữ cho ứng dụng của bạn phản hồi nhanh.
@@ -226,10 +222,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно фильтровать встречи с помощью Aspose.Email для .NET и Exchange Web Service (EWS), следуя этому пошаговому руководству."
-"title": "Фильтрация назначений мастера в EWS с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Фильтрация назначений мастера в EWS с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/calendar-appointments/master-appointment-filtering-aspose-email-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение фильтрации встреч в веб-службе Exchange (EWS) с использованием Aspose.Email для .NET
 
 ## Введение
@@ -178,11 +173,3 @@ Install-Package Aspose.Email
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 С этими ресурсами и знаниями вы хорошо подготовлены к внедрению эффективных решений фильтрации встреч с использованием Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

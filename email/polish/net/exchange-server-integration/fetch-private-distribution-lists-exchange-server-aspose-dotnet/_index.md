@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak efektywnie pobierać prywatne listy dystrybucyjne i ich członków z serwera Exchange przy użyciu Aspose.Email dla platformy .NET. Usprawnij zarządzanie pocztą e-mail w swoich aplikacjach dzięki temu przewodnikowi krok po kroku."
-"title": "Jak pobrać prywatne listy dystrybucyjne z serwera Exchange przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak pobrać prywatne listy dystrybucyjne z serwera Exchange przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobierać prywatne listy dystrybucyjne z serwera Exchange przy użyciu Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -68,11 +63,4 @@ Najpierw utwórz instancję `IEWSClient` podając adres URL serwera i dane uwier
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

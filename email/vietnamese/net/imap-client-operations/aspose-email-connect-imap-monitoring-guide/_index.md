@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và giám sát máy chủ IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, giám sát thời gian thực, gửi email bằng SMTP và nhiều hơn nữa."
-"title": "Aspose.Email cho .NET&#58; Kết nối & Giám sát Máy chủ IMAP - Hướng dẫn toàn diện"
+"title": "Aspose.Email cho .NET: Kết nối & Giám sát Máy chủ IMAP - Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email cho .NET: Kết nối & Giám sát Máy chủ IMAP - Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -186,20 +181,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi phải xử lý lỗi kết nối với Aspose.Email như thế nào?**
-- Đảm bảo rằng địa chỉ máy chủ và thông tin đăng nhập của bạn là chính xác. Triển khai các khối try-catch xung quanh logic kết nối để xử lý các ngoại lệ một cách nhẹ nhàng.
+**Câu hỏi 1: Tôi phải xử lý lỗi kết nối với Aspose.Email như thế nào?**  
+Đảm bảo rằng địa chỉ máy chủ và thông tin đăng nhập của bạn là chính xác. Triển khai các khối try-catch xung quanh logic kết nối để xử lý các ngoại lệ một cách nhẹ nhàng.
 
-**Câu hỏi 2: Tôi có thể theo dõi nhiều thư mục IMAP cùng lúc không?**
-- Có, bạn có thể bắt đầu theo dõi các thư mục khác nhau bằng cách gọi `StartMonitoring` cho mỗi thư mục.
+**Câu hỏi 2: Tôi có thể theo dõi nhiều thư mục IMAP cùng lúc không?**  
+Có, bạn có thể bắt đầu theo dõi các thư mục khác nhau bằng cách gọi `StartMonitoring` cho mỗi thư mục.
 
-**Câu hỏi 3: Tôi phải làm sao nếu đơn đăng ký của tôi không nhận được thông báo qua email ngay lập tức?**
-- Kiểm tra kết nối mạng và đảm bảo máy chủ của bạn hỗ trợ các giao thức thông báo thời gian thực như IDLE.
+**Câu hỏi 3: Tôi phải làm sao nếu đơn đăng ký của tôi không nhận được thông báo qua email ngay lập tức?**  
+Kiểm tra kết nối mạng và đảm bảo máy chủ của bạn hỗ trợ các giao thức thông báo thời gian thực như IDLE.
 
-**Câu hỏi 4: Làm thế nào để bảo mật kết nối SMTP với Aspose.Email?**
-- Sử dụng cài đặt SSL/TLS có sẵn trong `SmtpClient` cấu hình để bảo mật thông tin liên lạc.
+**Câu hỏi 4: Làm thế nào để bảo mật kết nối SMTP với Aspose.Email?**  
+Sử dụng cài đặt SSL/TLS có sẵn trong `SmtpClient` cấu hình để bảo mật thông tin liên lạc.
 
-**Câu hỏi 5: Có cách nào để tạm dừng việc theo dõi email không?**
-- Mặc dù không được hỗ trợ trực tiếp, bạn có thể dừng giám sát và khởi động lại khi cần bằng cách sử dụng `StopMonitoring` Và `StartMonitoring`.
+**Câu hỏi 5: Có cách nào để tạm dừng việc theo dõi email không?**  
+Mặc dù không được hỗ trợ trực tiếp, bạn có thể dừng giám sát và khởi động lại khi cần bằng cách sử dụng `StopMonitoring` Và `StartMonitoring`.
 
 ## Tài nguyên
 
@@ -213,11 +208,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy thực hiện bước tiếp theo và bắt đầu xây dựng các giải pháp email mạnh mẽ với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

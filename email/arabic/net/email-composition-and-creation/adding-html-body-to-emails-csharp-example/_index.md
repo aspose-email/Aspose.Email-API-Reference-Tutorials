@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة نص HTML إلى رسائل البريد الإلكتروني - مثال C#
-
 
 أصبح التواصل عبر البريد الإلكتروني جزءًا لا يتجزأ من التفاعلات التجارية والشخصية الحديثة. وبينما تُؤدي رسائل البريد الإلكتروني النصية العادية الغرض منها، فإن دمج محتوى HTML فيها يُحسّن بشكل كبير من جاذبيتها البصرية ووظائفها. في هذه المقالة، سنقدم لك دليلًا شاملًا خطوة بخطوة، مُرفقًا بأمثلة من أكواد المصدر بلغة C#، حول كيفية إضافة نص HTML إلى رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET.
 
@@ -88,11 +81,3 @@ client.Send(message);
 
 ### أين يمكنني العثور على وثائق شاملة لـ Aspose.Email لـ .NET؟
    يمكنك زيارة وثائق Aspose على [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

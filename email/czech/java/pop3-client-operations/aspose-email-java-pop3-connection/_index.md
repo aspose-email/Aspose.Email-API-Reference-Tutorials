@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se bezpečně připojit k POP3 serveru v Javě pomocí Aspose.Email
 ## Zavedení
 Máte potíže s připojením k POP3 serveru pomocí Javy? Tato příručka vám pomůže bezpečně se připojit k POP3 serverům pomocí Aspose.Email pro Javu, ať už vyžadují SSL nebo potřebují přístup přes HTTP proxy. Po dokončení tohoto tutoriálu budete vybaveni pro snadné nastavení zabezpečených e-mailových připojení.
@@ -120,11 +115,3 @@ Nyní víte, jak se připojit k POP3 serverům pomocí různých konfigurací s 
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 Tato příručka vám poskytne znalosti pro sebevědomou implementaci a správu připojení k serveru POP3 pomocí Aspose.Email pro Javu a vylepší vaše možnosti správy e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

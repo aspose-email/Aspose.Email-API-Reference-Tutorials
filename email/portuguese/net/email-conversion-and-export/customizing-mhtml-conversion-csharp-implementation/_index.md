@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizando a conversão MHTML - Implementação em C#
-
 
 ## Introdução à personalização da conversão MHTML
 
@@ -75,11 +68,3 @@ Com certeza! O Aspose.Email para .NET suporta uma variedade de formatos de saíd
 ### O Aspose.Email for .NET é adequado para projetos de pequena e grande escala?
 
 Sim, o Aspose.Email para .NET foi projetado para ser escalável, tornando-o adequado para projetos de diversos tamanhos. É amplamente utilizado tanto em pequenas aplicações quanto em grandes soluções corporativas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

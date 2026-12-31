@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z serwerem Exchange za pomocą EWS i Aspose.Email dla .NET
 
 ## Wstęp
@@ -154,20 +149,20 @@ Ten samouczek przeprowadził Cię przez proces łączenia się z serwerem Exchan
 
 ## Sekcja FAQ
 
-1. **Czym jest EWS w Exchange?**
-   - Exchange Web Services (EWS) to interfejs API umożliwiający dostęp do poczty e-mail, kalendarza i informacji kontaktowych na serwerach Microsoft Exchange.
+**Czym jest EWS w Exchange?**  
+Exchange Web Services (EWS) to interfejs API umożliwiający dostęp do poczty e-mail, kalendarza i informacji kontaktowych na serwerach Microsoft Exchange.
 
-2. **Jak radzić sobie z błędami uwierzytelniania w Aspose.Email dla .NET?**
-   - Zweryfikuj swoje dane uwierzytelniające i adres URL serwera. Upewnij się, że masz niezbędne uprawnienia do wykonywania operacji EWS.
+**Jak radzić sobie z błędami uwierzytelniania w Aspose.Email dla .NET?**  
+Zweryfikuj swoje dane uwierzytelniające i adres URL serwera. Upewnij się, że masz niezbędne uprawnienia do wykonywania operacji EWS.
 
-3. **Czy mogę używać Aspose.Email w aplikacji internetowej?**
-   - Tak, Aspose.Email można zintegrować z aplikacjami ASP.NET.
+**Czy mogę używać Aspose.Email w aplikacji internetowej?**  
+Tak, Aspose.Email można zintegrować z aplikacjami ASP.NET.
 
-4. **Jak efektywnie zarządzać dużą liczbą wiadomości e-mail?**
-   - Wprowadź paginację i przetwarzanie wsadowe, aby obsługiwać duże zbiory danych bez obciążania zasobów systemowych.
+**Jak efektywnie zarządzać dużą liczbą wiadomości e-mail?**  
+Wprowadź paginację i przetwarzanie wsadowe, aby obsługiwać duże zbiory danych bez obciążania zasobów systemowych.
 
-5. **Czym jest archiwum na miejscu?**
-   - Archiwum na miejscu umożliwia przechowywanie starszych wiadomości bez konieczności usuwania ich ze skrzynki pocztowej, co pomaga w zachowaniu porządku i zgodności z przepisami.
+**Czym jest archiwum na miejscu?**  
+Archiwum na miejscu umożliwia przechowywanie starszych wiadomości bez konieczności usuwania ich ze skrzynki pocztowej, co pomaga w zachowaniu porządku i zgodności z przepisami.
 
 ## Zasoby
 
@@ -179,11 +174,3 @@ Ten samouczek przeprowadził Cię przez proces łączenia się z serwerem Exchan
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby wykorzystać moc Aspose.Email dla .NET w zarządzaniu komunikacją serwera Exchange. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

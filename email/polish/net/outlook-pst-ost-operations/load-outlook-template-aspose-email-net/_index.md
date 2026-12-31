@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczek: Jak załadować plik szablonu programu Outlook do .NET przy użyciu Aspose.Email
 
 ## Wstęp
@@ -127,16 +122,20 @@ Poznaj więcej funkcji Aspose.Email dla .NET, aby rozszerzyć możliwości swoje
 
 ## Sekcja FAQ
 
-1. **Czym jest plik OFT?**
-   - Plik szablonu programu Outlook służący do tworzenia standardowych szablonów wiadomości e-mail.
-2. **Czy mogę programowo zmodyfikować załadowany szablon?**
-   - Tak, po załadowaniu do `MailMessage`, możesz edytować pola i właściwości według potrzeb.
-3. **Jak radzić sobie z błędami podczas ładowania szablonów?**
-   - Użyj bloków try-catch do zarządzania wyjątkami związanymi z dostępem do plików lub problemami z formatem.
-4. **Czy Aspose.Email dla .NET jest kompatybilny ze wszystkimi wersjami programu Outlook?**
-   - Obsługuje różne formaty wiadomości e-mail, ale kompatybilność może się różnić w zależności od konkretnych funkcji użytych w plikach OFT.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Email?**
-   - Odwiedź ich [strona dokumentacji](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Czym jest plik OFT?**  
+Plik szablonu programu Outlook służący do tworzenia standardowych szablonów wiadomości e-mail.
+
+**Czy mogę programowo zmodyfikować załadowany szablon?**  
+Tak, po załadowaniu do `MailMessage`, możesz edytować pola i właściwości według potrzeb.
+
+**Jak radzić sobie z błędami podczas ładowania szablonów?**  
+Użyj bloków try-catch do zarządzania wyjątkami związanymi z dostępem do plików lub problemami z formatem.
+
+**Czy Aspose.Email dla .NET jest kompatybilny ze wszystkimi wersjami programu Outlook?**  
+Obsługuje różne formaty wiadomości e-mail, ale kompatybilność może się różnić w zależności od konkretnych funkcji użytych w plikach OFT.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Email?**  
+Odwiedź ich [strona dokumentacji](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 
@@ -148,11 +147,3 @@ Poznaj więcej funkcji Aspose.Email dla .NET, aby rozszerzyć możliwości swoje
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki tej wiedzy jesteś teraz wyposażony, aby sprawnie ładować i zarządzać szablonami Outlook w swoich aplikacjach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

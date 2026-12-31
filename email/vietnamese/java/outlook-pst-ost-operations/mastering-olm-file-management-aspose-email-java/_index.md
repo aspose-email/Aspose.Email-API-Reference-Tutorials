@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý Tệp lưu trữ ngoại tuyến Outlook (OLM) dễ dàng bằng Aspose.Email cho Java. Hướng dẫn này bao gồm tải, truy xuất phân cấp thư mục và các biện pháp thực hành tốt nhất."
-"title": "Làm chủ quản lý tệp OLM với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý tệp OLM với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/mastering-olm-file-management-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Tệp OLM với Aspose.Email cho Java: Hướng dẫn Toàn diện
 
 Khám phá quy trình quản lý Tệp lưu trữ ngoại tuyến (OLM) của Outlook một cách liền mạch bằng Aspose.Email cho Java—một công cụ mạnh mẽ để quản lý email trong các ứng dụng Java.
@@ -170,20 +165,20 @@ Sẵn sàng đưa kỹ năng của bạn vào thực tế? Hãy khám phá sâu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lưu trữ OLM trong Outlook là gì?**
-   - Tệp OLM là tệp lưu trữ ngoại tuyến được Microsoft Outlook sử dụng để lưu trữ dữ liệu email.
+**Lưu trữ OLM trong Outlook là gì?**  
+Tệp OLM là tệp lưu trữ ngoại tuyến được Microsoft Outlook sử dụng để lưu trữ dữ liệu email.
 
-2. **Tôi có thể sử dụng Aspose.Email Java với các định dạng tệp khác không?**
-   - Có, Aspose.Email hỗ trợ nhiều định dạng email và lịch khác nhau ngoài OLM.
+**Tôi có thể sử dụng Aspose.Email Java với các định dạng tệp khác không?**  
+Có, Aspose.Email hỗ trợ nhiều định dạng email và lịch khác nhau ngoài OLM.
 
-3. **Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**
-   - Hãy cân nhắc xử lý email theo từng đợt để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tệp OLM lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý email theo từng đợt để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-4. **Có hỗ trợ truy cập đa luồng với Aspose.Email Java không?**
-   - Mặc dù Aspose.Email có tính an toàn theo luồng, bạn vẫn nên quản lý quyền truy cập đồng thời vào các tài nguyên được chia sẻ một cách phù hợp.
+**Có hỗ trợ truy cập đa luồng với Aspose.Email Java không?**  
+Mặc dù Aspose.Email có tính an toàn theo luồng, bạn vẫn nên quản lý quyền truy cập đồng thời vào các tài nguyên được chia sẻ một cách phù hợp.
 
-5. **Tôi có thể tùy chỉnh quy trình truy xuất phân cấp thư mục không?**
-   - Có, mở rộng và sửa đổi `OlmFolder` lớp học khi cần thiết để phù hợp với yêu cầu cụ thể.
+**Tôi có thể tùy chỉnh quy trình truy xuất phân cấp thư mục không?**  
+Có, mở rộng và sửa đổi `OlmFolder` lớp học khi cần thiết để phù hợp với yêu cầu cụ thể.
 
 ## Tài nguyên
 
@@ -193,11 +188,3 @@ Sẵn sàng đưa kỹ năng của bạn vào thực tế? Hãy khám phá sâu 
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar la gestión del correo electrónico creando y actualizando reglas de la bandeja de entrada de Exchange con Aspose.Email para Java. Mejore la productividad de su flujo de trabajo digital."
-"title": "Domine la automatización del correo electrónico&#58; cree y administre reglas de la bandeja de entrada de Exchange con Aspose.Email para Java"
+"title": "Domine la automatización del correo electrónico: cree y administre reglas de la bandeja de entrada de Exchange con Aspose.Email para Java"
 "url": "/es/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar la automatización del correo electrónico: crear y administrar reglas de la bandeja de entrada de Exchange con Aspose.Email para Java
 
 En el acelerado entorno digital actual, gestionar eficazmente el correo electrónico es esencial para mantener la productividad. Automatizar la clasificación de los mensajes entrantes según criterios específicos puede ahorrar tiempo y reducir el riesgo de perder comunicaciones importantes. Este tutorial le guiará en el uso de Aspose.Email para Java para conectarse a un servidor Exchange y administrar las reglas de la bandeja de entrada eficazmente.
@@ -201,12 +196,3 @@ A5: Utilice bloques try-catch en llamadas y operaciones de red que puedan fallar
 - **Compra:** Obtenga más información sobre cómo obtener una licencia en [página de compra](https://purchase.aspose.com/buy).
 - **Prueba gratuita:** Pruebe las funciones con una versión de prueba gratuita disponible en [Página de lanzamientos de Aspose](https://releases.aspose.com/email/java/).
 - **Licencia temporal:** Adquiera una licencia temporal para tener acceso a todas las funciones de Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

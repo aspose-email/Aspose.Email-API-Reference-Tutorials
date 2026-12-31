@@ -55,11 +55,6 @@ url: /nl/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe ingesloten berichten in EML‑bestanden behouden met Aspose.Email voor Java
 
 ## Introductie
@@ -209,21 +204,12 @@ A: Zorg ervoor dat de inhoudsstroom van de bijlage toegankelijk is en werk bij n
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-28  
+**Getest met:** Aspose.Email for Java 24.9  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Hoe EML‑bestanden te laden en op te slaan in Java met Aspose.Email: Complete gids](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [TNEF‑bijlagen behouden in EML‑bestanden met Aspose.Email voor Java – Een uitgebreide gids](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [E‑mailverwerking beheersen in Java: EML‑bestanden laden met Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

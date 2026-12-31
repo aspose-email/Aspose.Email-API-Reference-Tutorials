@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk e-maileket az Aspose.Email Java használatával SOCKS és HTTP proxykon keresztül
 
 ## Bevezetés
@@ -160,20 +155,20 @@ Mostanra már biztosan alapos ismeretekkel kell rendelkezned az e-mailek SOCKS �
 
 ## GYIK szekció
 
-1. **Mi az a SOCKS proxy?**
-   - A SOCKS proxy egy olyan hálózati proxy, amely a szállítási rétegen irányítja a forgalmat, és különféle protokollokat támogat, például a HTTP-t és az FTP-t.
+**Mi az a SOCKS proxy?**  
+A SOCKS proxy egy olyan hálózati proxy, amely a szállítási rétegen irányítja a forgalmat, és különféle protokollokat támogat, például a HTTP-t és az FTP-t.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogatás [ezt a linket](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes jogosítványért folyamodni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogatás [ezt a linket](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes jogosítványért folyamodni.
 
-3. **Befolyásolhatják a proxyk az e-mailek kézbesítési idejét?**
-   - Igen, a proxy használata késleltetést okozhat a további útválasztási lépés miatt.
+**Befolyásolhatják a proxyk az e-mailek kézbesítési idejét?**  
+Igen, a proxy használata késleltetést okozhat a további útválasztási lépés miatt.
 
-4. **Jobb-e a SOCKS5 e-mailek küldéséhez, mint a HTTP?**
-   - A felhasználási esettől függ. A SOCKS5 több protokollt és hitelesítési módszert támogat, mint a HTTP.
+**Jobb-e a SOCKS5 e-mailek küldéséhez, mint a HTTP?**  
+A felhasználási esettől függ. A SOCKS5 több protokollt és hitelesítési módszert támogat, mint a HTTP.
 
-5. **Hogyan oldhatom meg a proxykkal kapcsolatos kapcsolódási problémákat?**
-   - Győződjön meg a proxybeállítások helyességéről, ellenőrizze a hálózati kapcsolatot, és ellenőrizze a naplókat az esetleges hibákért.
+**Hogyan oldhatom meg a proxykkal kapcsolatos kapcsolódási problémákat?**  
+Győződjön meg a proxybeállítások helyességéről, ellenőrizze a hálózati kapcsolatot, és ellenőrizze a naplókat az esetleges hibákért.
 
 ## Erőforrás
 
@@ -183,11 +178,3 @@ Mostanra már biztosan alapos ismeretekkel kell rendelkezned az e-mailek SOCKS �
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

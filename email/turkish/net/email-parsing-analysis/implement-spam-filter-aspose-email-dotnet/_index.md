@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET ile Bayes spam filtresini nasıl kuracağınızı ve eğiteceğinizi öğrenin. Spam'i etkili bir şekilde filtreleyerek e-posta yönetiminizi geliştirin."
-"title": "Aspose.Email .NET&#58;i Kullanarak Bayes Spam Filtresi Uygulama Adım Adım Kılavuz"
+"title": "Aspose.Email .NET:i Kullanarak Bayes Spam Filtresi Uygulama Adım Adım Kılavuz"
 "url": "/tr/net/email-parsing-analysis/implement-spam-filter-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Bayes Spam Filtresi Uygulama: Adım Adım Kılavuz
 
 ## giriiş
@@ -221,11 +216,3 @@ Zamanla model doğruluğunu artırmak için veri kümenizi daha çeşitli örnek
 
 **S5: Spam filtresi veritabanımı ne sıklıkla güncellemeliyim?**
 Düzenli güncellemeler, filtrenin yeni spam türlerine uyum sağlamasını ve zaman içinde etkinliğini korumasını sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

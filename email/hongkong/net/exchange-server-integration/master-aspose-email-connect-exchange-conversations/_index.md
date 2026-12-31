@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：連線與管理 Exchange Server 對話
 
 ## 介紹
@@ -140,16 +135,20 @@ foreach (ExchangeConversation conversation in conversations)
 
 ## 常見問題部分
 
-1. **如何處理身份驗證錯誤？**
-   - 確保您的憑證正確並檢查是否有任何網路問題。
-2. **此方法可以用來連接Office 365嗎？**
-   - 是的，同樣的方法也適用於連接 Microsoft 的 Office 365 Exchange Online。
-3. **可以按日期過濾對話嗎？**
-   - 使用 Aspose.Email 的 API 方法實作附加過濾器。
-4. **免費試用授權有哪些限制？**
-   - 免費試用通常具有功能限制，並且可能會在一定期限後過期。
-5. **如何有效率地處理大量電子郵件？**
-   - 使用分頁和批次來有效管理資源使用。
+**如何處理身份驗證錯誤？**  
+確保您的憑證正確並檢查是否有任何網路問題。
+
+**此方法可以用來連接Office 365嗎？**  
+是的，同樣的方法也適用於連接 Microsoft 的 Office 365 Exchange Online。
+
+**可以按日期過濾對話嗎？**  
+使用 Aspose.Email 的 API 方法實作附加過濾器。
+
+**免費試用授權有哪些限制？**  
+免費試用通常具有功能限制，並且可能會在一定期限後過期。
+
+**如何有效率地處理大量電子郵件？**  
+使用分頁和批次來有效管理資源使用。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -160,11 +159,3 @@ foreach (ExchangeConversation conversation in conversations)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 透過本教學課程，您現在可以使用 Aspose.Email for .NET 來增強您的電子郵件管理流程。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

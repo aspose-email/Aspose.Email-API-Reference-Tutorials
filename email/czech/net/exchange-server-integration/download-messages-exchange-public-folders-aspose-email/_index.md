@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak stahovat zprávy z veřejných složek Exchange pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -173,11 +168,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí poskytovaných služb
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Podpora fóra Aspose](https://forum.aspose.com/c/email/10)
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k implementaci a rozšíření funkcí stahování zpráv z veřejných složek Exchange pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

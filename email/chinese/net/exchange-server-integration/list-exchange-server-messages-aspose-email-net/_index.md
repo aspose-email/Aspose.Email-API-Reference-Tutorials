@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 列出 Exchange Server 消息
 
 ## 介绍
@@ -168,20 +163,20 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## 常见问题解答部分
 
-1. **Aspose.Email 所需的最低 .NET 版本是多少？**
-   - Aspose.Email 支持 .NET Framework 4.6.1 及更高版本，包括 .NET Core 和 .NET Standard。
+**Aspose.Email 所需的最低 .NET 版本是多少？**  
+Aspose.Email 支持 .NET Framework 4.6.1 及更高版本，包括 .NET Core 和 .NET Standard。
 
-2. **连接到 Exchange 时如何处理身份验证错误？**
-   - 确保您的凭据正确并且可以从您的网络访问服务器 URI。
+**连接到 Exchange 时如何处理身份验证错误？**  
+确保您的凭据正确并且可以从您的网络访问服务器 URI。
 
-3. **我可以列出收件箱以外的邮箱中的邮件吗？**
-   - 是的，修改 `MailboxInfo` 使用所需文件夹的 URI。
+**我可以列出收件箱以外的邮箱中的邮件吗？**  
+是的，修改 `MailboxInfo` 使用所需文件夹的 URI。
 
-4. **如果我的应用程序在处理电子邮件时内存不足，我该怎么办？**
-   - 考虑以较小的批次处理电子邮件或优化代码以有效处理大型数据集。
+**如果我的应用程序在处理电子邮件时内存不足，我该怎么办？**  
+考虑以较小的批次处理电子邮件或优化代码以有效处理大型数据集。
 
-5. **如何将 Aspose.Email 与其他 Microsoft 服务（如 Azure Active Directory）集成？**
-   - 使用 Aspose.Email 提供的适当连接器和身份验证机制与其他 Microsoft 生态系统集成。
+**如何将 Aspose.Email 与其他 Microsoft 服务（如 Azure Active Directory）集成？**  
+使用 Aspose.Email 提供的适当连接器和身份验证机制与其他 Microsoft 生态系统集成。
 
 ## 资源
 
@@ -191,11 +186,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

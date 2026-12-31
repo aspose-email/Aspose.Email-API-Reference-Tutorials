@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Supprimer les listes de distribution Exchange avec Aspose.Email pour .NET
 
 ## Introduction
@@ -142,16 +137,21 @@ Vous savez maintenant comment supprimer une liste de distribution Exchange avec 
 Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui et simplifiez vos tâches de gestion Exchange !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email .NET ?**
-   - Une bibliothèque puissante permettant une interaction transparente avec les serveurs de messagerie, y compris Microsoft Exchange.
-2. **Comment gérer les exceptions lors de la suppression d'une liste ?**
-   - Utilisez des blocs try-catch pour gérer les erreurs potentielles pendant le processus de suppression.
-3. **Cette méthode peut-elle être utilisée pour d’autres types de listes ?**
-   - Bien que axées sur les listes de distribution, des méthodes similaires existent pour les groupes de contacts et les listes de ressources.
-4. **Quels sont les pièges courants lors de l’utilisation d’Aspose.Email .NET ?**
-   - Les problèmes courants incluent des informations d’identification incorrectes et des problèmes de connectivité réseau.
-5. **Existe-t-il un moyen de répertorier toutes les listes de distribution avant la suppression ?**
-   - Oui, vous pouvez utiliser `client.ListDistributionLists()` pour récupérer toutes les listes disponibles pour examen.
+
+**Qu'est-ce qu'Aspose.Email .NET ?**  
+Une bibliothèque puissante permettant une interaction transparente avec les serveurs de messagerie, y compris Microsoft Exchange.
+
+**Comment gérer les exceptions lors de la suppression d'une liste ?**  
+Utilisez des blocs try-catch pour gérer les erreurs potentielles pendant le processus de suppression.
+
+**Cette méthode peut-elle être utilisée pour d’autres types de listes ?**  
+Bien que axées sur les listes de distribution, des méthodes similaires existent pour les groupes de contacts et les listes de ressources.
+
+**Quels sont les pièges courants lors de l’utilisation d’Aspose.Email .NET ?**  
+Les problèmes courants incluent des informations d’identification incorrectes et des problèmes de connectivité réseau.
+
+**Existe-t-il un moyen de répertorier toutes les listes de distribution avant la suppression ?**  
+Oui, vous pouvez utiliser `client.ListDistributionLists()` pour récupérer toutes les listes disponibles pour examen.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui et simpl
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour obtenir des informations plus détaillées et une assistance sur l'utilisation **Aspose.Email .NET** efficacement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie mit Aspose.Email einen HTTP-Proxy für SMTP in .NET ein
 ## Einführung
 Der programmgesteuerte E-Mail-Versand ist für Unternehmen und Entwickler unerlässlich, insbesondere wenn Netzwerkeinschränkungen den Einsatz von Proxys erfordern. Diese Anleitung führt Sie durch die Einrichtung eines HTTP-Proxys mit der Aspose.Email-Bibliothek in Ihren .NET-Anwendungen und gewährleistet so eine reibungslose E-Mail-Kommunikation auch in restriktiven Netzwerken.
@@ -131,16 +126,22 @@ mailMessage.Dispose();
 Mit dieser Anleitung haben Sie erfolgreich einen HTTP-Proxy für die SMTP-Kommunikation mit Aspose.Email in .NET konfiguriert. Mit dieser Konfiguration können Ihre Anwendungen auch über restriktive Netzwerke zuverlässig E-Mails versenden.
 Um Ihre Fähigkeiten weiter zu verbessern, sollten Sie zusätzliche Funktionen der Aspose.Email-Bibliothek erkunden und diese in komplexere E-Mail-Workflows integrieren.
 ## FAQ-Bereich (H2)
-1. **Wie handhabe ich die Proxy-Authentifizierung?**
-   - Wenn Ihr Proxy eine Authentifizierung erfordert, geben Sie beim Erstellen des `HttpProxy` Beispiel.
-2. **Was soll ich tun, wenn E-Mails nicht gesendet werden?**
-   - Überprüfen Sie die SMTP-Serverdetails, prüfen Sie die Netzwerkkonnektivität und stellen Sie sicher, dass die Proxy-Einstellungen korrekt sind.
-3. **Kann Aspose.Email Anhänge in E-Mails verarbeiten?**
-   - Ja, Sie können Anhänge zu Ihrem `MailMessage` Instanzen, bevor Sie sie senden.
-4. **Gibt es eine Möglichkeit, Massen-E-Mails effizient zu versenden?**
-   - Erwägen Sie Stapelverarbeitungstechniken und überwachen Sie die Netzwerknutzung für optimale Leistung.
-5. **Welche Lizenzierungsoptionen sind bei Aspose.Email verfügbar?**
-   - Sie können mit einer kostenlosen Testversion beginnen, eine temporäre Lizenz erwerben oder je nach Bedarf eine Volllizenz kaufen.
+
+**Wie handhabe ich die Proxy-Authentifizierung?**  
+Wenn Ihr Proxy eine Authentifizierung erfordert, geben Sie beim Erstellen des `HttpProxy` Beispiel.
+
+**Was soll ich tun, wenn E-Mails nicht gesendet werden?**  
+Überprüfen Sie die SMTP-Serverdetails, prüfen Sie die Netzwerkkonnektivität und stellen Sie sicher, dass die Proxy-Einstellungen korrekt sind.
+
+**Kann Aspose.Email Anhänge in E-Mails verarbeiten?**  
+Ja, Sie können Anhänge zu Ihrem `MailMessage` Instanzen, bevor Sie sie senden.
+
+**Gibt es eine Möglichkeit, Massen-E-Mails effizient zu versenden?**  
+Erwägen Sie Stapelverarbeitungstechniken und überwachen Sie die Netzwerknutzung für optimale Leistung.
+
+**Welche Lizenzierungsoptionen sind bei Aspose.Email verfügbar?**  
+Sie können mit einer kostenlosen Testversion beginnen, eine temporäre Lizenz erwerben oder je nach Bedarf eine Volllizenz kaufen.
+
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
 - [Lade die neueste Version herunter](https://releases.aspose.com/email/net/)
@@ -148,11 +149,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, sollten Sie zusätzliche Funktionen d
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Community-Unterstützung](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

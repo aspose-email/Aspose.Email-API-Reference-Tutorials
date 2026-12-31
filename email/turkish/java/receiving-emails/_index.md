@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Email ile E-posta Alma
-
 
 ## E-postaları Zahmetsizce Alın
 
@@ -37,11 +30,3 @@ Aspose.Email for Java Eğitimleri ile Java'da e-posta alma sanatında ustalaşma
 E-posta iletişiminizi etkin bir şekilde yönetmek için Aspose.Email for Java'da IMAP protokolünü nasıl kullanacağınızı öğrenin.
 ### [Aspose.Email'de E-posta Eklerini Yönetme](./handling-email-attachments/)
 Java için Aspose.Email'de e-posta eklerini yönetmeyi öğrenin. Verimli e-posta eki yönetimi için kaynak kodu ve SSS içeren adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

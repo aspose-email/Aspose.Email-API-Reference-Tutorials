@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailsjablonen efficiënt kunt opslaan met Aspose.Email voor Java. Deze handleiding biedt stapsgewijze instructies, praktische toepassingen en prestatietips."
-"title": "E-mail opslaan als sjabloon in Java met Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "E-mail opslaan als sjabloon in Java met Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail opslaan als sjabloon in Java met Aspose.Email
 
 ## Invoering
@@ -154,11 +149,3 @@ Aspose.Email biedt uitgebreide functionaliteiten, waaronder het lezen, schrijven
 - **Gratis proefperiode:** [Aspose.E-mail gratis downloads](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So senden Sie E-Mails mit Aspose.Email für .NET über einen Exchange-Server
 
 ## Einführung
@@ -149,17 +144,12 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Email für .NET E-Mails
 - Entdecken Sie zusätzliche Funktionen wie die Kalenderverwaltung mit Aspose.Email.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine robuste Bibliothek, die für die Verarbeitung von E-Mail-Vorgängen, einschließlich des Sendens und Empfangens über verschiedene Protokolle, entwickelt wurde.
-2. **Wie behebe ich Verbindungsprobleme mit dem Exchange-Server?**
-   - Stellen Sie sicher, dass Ihre Netzwerkeinstellungen Verbindungen zur Server-URL zulassen. Überprüfen Sie, ob die Authentifizierungsdaten korrekt sind.
-3. **Kann ich Aspose.Email für .NET in einer kommerziellen Anwendung verwenden?**
-   - Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz von Aspose verfügen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine robuste Bibliothek, die für die Verarbeitung von E-Mail-Vorgängen, einschließlich des Sendens und Empfangens über verschiedene Protokolle, entwickelt wurde.
 
-{{< /blocks/products/pf/main-container >}}
+**Wie behebe ich Verbindungsprobleme mit dem Exchange-Server?**  
+Stellen Sie sicher, dass Ihre Netzwerkeinstellungen Verbindungen zur Server-URL zulassen. Überprüfen Sie, ob die Authentifizierungsdaten korrekt sind.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kann ich Aspose.Email für .NET in einer kommerziellen Anwendung verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz von Aspose verfügen.

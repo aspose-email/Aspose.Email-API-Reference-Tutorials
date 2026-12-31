@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Időpont-szűrés elsajátítása az Exchange webszolgáltatásban (EWS) az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -153,20 +148,20 @@ Most már megtanulta, hogyan csatlakozhat az EWS-hez az Aspose.Email for .NET ha
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a különböző időzónákat az időpontok szűrésekor?**
-   Győződjön meg arról, hogy a `DateTime` A lekérdezésekben használt objektumok az időzóna-különbségeket UTC formátumok használatával vagy a helyi idők megfelelő átszámításával veszik figyelembe.
+**Hogyan kezelhetem a különböző időzónákat az időpontok szűrésekor?**  
+Győződjön meg arról, hogy a `DateTime` A lekérdezésekben használt objektumok az időzóna-különbségeket UTC formátumok használatával vagy a helyi idők megfelelő átszámításával veszik figyelembe.
 
-2. **Mit tegyek, ha hitelesítési hibákat tapasztalok az EWS-ben?**
-   Ellenőrizze hitelesítő adatait, és győződjön meg arról, hogy rendelkeznek a postaláda és a naptáradatok eléréséhez szükséges engedélyekkel.
+**Mit tegyek, ha hitelesítési hibákat tapasztalok az EWS-ben?**  
+Ellenőrizze hitelesítő adatait, és győződjön meg arról, hogy rendelkeznek a postaláda és a naptáradatok eléréséhez szükséges engedélyekkel.
 
-3. **Használható az Aspose.Email az Exchange-en kívül más e-mail szolgáltatásokkal is?**
-   Bár elsősorban EWS-hez tervezték, ellenőrizze [Aspose dokumentáció](https://reference.aspose.com/email/net/) más szolgáltatások támogatására.
+**Használható az Aspose.Email az Exchange-en kívül más e-mail szolgáltatásokkal is?**  
+Bár elsősorban EWS-hez tervezték, ellenőrizze [Aspose dokumentáció](https://reference.aspose.com/email/net/) más szolgáltatások támogatására.
 
-4. **Hogyan kezelhetem hatékonyan a nagy mennyiségű időpont-adatot?**
-   Lapozási vagy kötegelt feldolgozási technikák alkalmazása az erőforrások kezelése és a teljesítmény javítása érdekében.
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű időpont-adatot?**  
+Lapozási vagy kötegelt feldolgozási technikák alkalmazása az erőforrások kezelése és a teljesítmény javítása érdekében.
 
-5. **Van mód a szűrés tesztelésére az élő adatok befolyásolása nélkül?**
-   Tesztelési célokra érdemes lehet egy fejlesztői postafiókot használni minta-időpontokkal.
+**Van mód a szűrés tesztelésére az élő adatok befolyásolása nélkül?**  
+Tesztelési célokra érdemes lehet egy fejlesztői postafiókot használni minta-időpontokkal.
 
 ## Erőforrás
 
@@ -178,11 +173,3 @@ Most már megtanulta, hogyan csatlakozhat az EWS-hez az Aspose.Email for .NET ha
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezekkel az erőforrásokkal és tudással felkészült leszel arra, hogy hatékony időpont-szűrési megoldásokat valósíts meg az Aspose.Email for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

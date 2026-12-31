@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งอีเมลโดยใช้ Aspose.Email ใน Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -71,11 +66,4 @@ Aspose.Email นำเสนอฟีเจอร์อันทรงพลั�
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://แลกเปลี่ยน.aspose.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

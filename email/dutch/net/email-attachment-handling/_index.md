@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheers de verwerking van e-mailbijlagen met Aspose.Email voor .NET
 
 ## Invoering
@@ -54,12 +48,3 @@ Leer hoe u ingesloten bijlagen uit MSG-bestanden kunt extraheren met C# en Aspos
 Leer hoe u de ingesloten MSG-indeling kunt behouden met Aspose.Email voor .NET. Stapsgewijze handleiding met broncode.
 ### [TNEF-bijlagen behouden bij het lezen van berichten - C#-aanpak](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Leer hoe u TNEF-bijlagen kunt bewaren met Aspose.Email voor .NET in deze stapsgewijze handleiding met broncode.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

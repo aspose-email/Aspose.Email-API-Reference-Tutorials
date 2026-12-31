@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: Exchange Server 대화 연결 및 관리
 
 ## 소개
@@ -140,16 +135,20 @@ Exchange 대화를 연결하고 관리하는 것이 유용한 실제 시나리�
 
 ## FAQ 섹션
 
-1. **인증 오류를 어떻게 처리하나요?**
-   - 자격 증명이 올바른지 확인하고 네트워크 문제가 있는지 확인하세요.
-2. **이 방법을 사용해서 Office 365에 연결할 수 있나요?**
-   - 네, Microsoft Office 365 Exchange Online에 연결하는 데도 동일한 방법이 적용됩니다.
-3. **대화를 날짜별로 필터링할 수 있나요?**
-   - Aspose.Email의 API 메서드를 사용하여 추가 필터를 구현합니다.
-4. **무료 평가판 라이센스의 제한 사항은 무엇입니까?**
-   - 무료 체험판에는 일반적으로 기능 제한이 있으며 특정 기간이 지나면 만료될 수 있습니다.
-5. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 페이지 분할과 일괄 처리를 활용해 리소스 사용량을 효과적으로 관리하세요.
+**인증 오류를 어떻게 처리하나요?**  
+자격 증명이 올바른지 확인하고 네트워크 문제가 있는지 확인하세요.
+
+**이 방법을 사용해서 Office 365에 연결할 수 있나요?**  
+네, Microsoft Office 365 Exchange Online에 연결하는 데도 동일한 방법이 적용됩니다.
+
+**대화를 날짜별로 필터링할 수 있나요?**  
+Aspose.Email의 API 메서드를 사용하여 추가 필터를 구현합니다.
+
+**무료 평가판 라이센스의 제한 사항은 무엇입니까?**  
+무료 체험판에는 일반적으로 기능 제한이 있으며 특정 기간이 지나면 만료될 수 있습니다.
+
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+페이지 분할과 일괄 처리를 활용해 리소스 사용량을 효과적으로 관리하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -160,11 +159,3 @@ Exchange 대화를 연결하고 관리하는 것이 유용한 실제 시나리�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼을 통해 Aspose.Email for .NET을 사용하여 이메일 관리 프로세스를 개선할 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

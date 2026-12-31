@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a cargar y enviar fácilmente archivos EML con Aspose.Email para .NET. Siga nuestra guía paso a paso para integrar las funciones de correo electrónico en sus aplicaciones .NET."
-"title": "Cómo cargar y enviar archivos EML con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo cargar y enviar archivos EML con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y enviar archivos EML usando Aspose.Email para .NET
 
 ## Introducción
@@ -165,20 +160,20 @@ Ya aprendió a cargar y enviar archivos EML con Aspose.Email para .NET. Con esta
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los archivos adjuntos al cargar archivos EML?**
-   - Utilice el `MailMessage.Attachments` Propiedad para administrar archivos adjuntos.
+**¿Cómo manejo los archivos adjuntos al cargar archivos EML?**  
+Utilice el `MailMessage.Attachments` Propiedad para administrar archivos adjuntos.
 
-2. **¿Puede Aspose.Email admitir otros formatos de correo electrónico además de EML?**
-   - Sí, admite varios formatos, incluidos MSG y MHT.
+**¿Puede Aspose.Email admitir otros formatos de correo electrónico además de EML?**  
+Sí, admite varios formatos, incluidos MSG y MHT.
 
-3. **¿Qué pasa si mi servidor SMTP requiere SSL/TLS?**
-   - Configura tu `SmtpClient` con la configuración de seguridad adecuada utilizando `client.SecurityOptions`.
+**¿Qué pasa si mi servidor SMTP requiere SSL/TLS?**  
+Configura tu `SmtpClient` con la configuración de seguridad adecuada utilizando `client.SecurityOptions`.
 
-4. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
-5. **¿Cuáles son algunos errores comunes al enviar correos electrónicos y cómo puedo solucionarlos?**
-   - Los problemas comunes incluyen credenciales o configuraciones del servidor incorrectas. Asegúrese de que todas las configuraciones coincidan con los requisitos de su proveedor SMTP.
+**¿Cuáles son algunos errores comunes al enviar correos electrónicos y cómo puedo solucionarlos?**  
+Los problemas comunes incluyen credenciales o configuraciones del servidor incorrectas. Asegúrese de que todas las configuraciones coincidan con los requisitos de su proveedor SMTP.
 
 ## Recursos
 
@@ -191,11 +186,3 @@ Para obtener más aprendizaje y apoyo, considere estos recursos:
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Con esta guía completa, estarás bien preparado para empezar a usar Aspose.Email para .NET en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

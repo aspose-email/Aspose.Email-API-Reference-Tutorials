@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 轻松将 EML 转换为 MSG：分步指南
 
 ## 介绍
@@ -146,20 +141,20 @@ eml.Save(outputPath, SaveOptions.DefaultMsgUnicode);
 
 ## 常见问题解答部分
 
-1. **我可以一次转换多个 EML 文件吗？**
-   - 是的，您可以循环遍历 EML 文件目录并应用相同的加载和保存逻辑。
+**我可以一次转换多个 EML 文件吗？**  
+是的，您可以循环遍历 EML 文件目录并应用相同的加载和保存逻辑。
 
-2. **转换过程中可以保留附件吗？**
-   - 当然，Aspose.Email 在转换过程中无缝处理附件。
+**转换过程中可以保留附件吗？**  
+当然，Aspose.Email 在转换过程中无缝处理附件。
 
-3. **如何处理电子邮件转换中的异常？**
-   - 使用 try-catch 块来管理潜在错误，例如找不到文件或拒绝访问的情况。
+**如何处理电子邮件转换中的异常？**  
+使用 try-catch 块来管理潜在错误，例如找不到文件或拒绝访问的情况。
 
-4. **此方法可以用于批量处理电子邮件吗？**
-   - 是的，使用对大量 EML 文件进行迭代的脚本来自动化该过程。
+**此方法可以用于批量处理电子邮件吗？**  
+是的，使用对大量 EML 文件进行迭代的脚本来自动化该过程。
 
-5. **运行 Aspose.Email 的系统要求是什么？**
-   - 确保您拥有兼容的 .NET 框架和读/写文件的必要权限。
+**运行 Aspose.Email 的系统要求是什么？**  
+确保您拥有兼容的 .NET 框架和读/写文件的必要权限。
 
 ## 资源
 
@@ -171,11 +166,3 @@ eml.Save(outputPath, SaveOptions.DefaultMsgUnicode);
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 有了本指南，您将能够使用 Aspose.Email for .NET 高效地管理和转换电子邮件文件。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

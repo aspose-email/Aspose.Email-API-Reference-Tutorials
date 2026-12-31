@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Tugas Berulang Mingguan Menggunakan Aspose.Email .NET untuk Kalender & Janji Temu
 
 ## Perkenalan
@@ -196,11 +191,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengotomatiskan tugas 
 - Bereksperimenlah dengan pola pengulangan yang berbeda-beda.
 - Jelajahi fitur Aspose.Email lainnya untuk fungsionalitas tambahan.
 - Bagikan solusi ini dalam tim atau organisasi Anda untuk meningkatkan dampaknya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

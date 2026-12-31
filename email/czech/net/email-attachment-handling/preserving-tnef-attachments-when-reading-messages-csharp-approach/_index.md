@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachování příloh TNEF při čtení zpráv - přístup v C#
-
 
 ## Úvod do příloh TNEF
 
@@ -140,11 +133,3 @@ Rozhodně! Aspose.Email je navržen tak, aby vyhovoval široké škále aplikac�
 ### Je Aspose.Email pravidelně aktualizován?
 
 Ano, Aspose pravidelně aktualizuje, aby byla zajištěna kompatibilita s nejnovějšími technologiemi a platformami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

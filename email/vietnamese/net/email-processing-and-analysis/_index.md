@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý và phân tích email hiệu quả với Aspose.Email cho .NET
-
 
 ## Giới thiệu
 
@@ -51,11 +44,3 @@ Tìm hiểu cách lấy Thông báo trạng thái gửi email bằng C# và Aspo
 Học cách chuyển đổi nội dung email HTML sang văn bản thuần túy một cách dễ dàng bằng Aspose.Email cho .NET. Hướng dẫn chi tiết và mã. Khám phá ngay!
 ### [Bảo tồn ranh giới ban đầu bằng cách sử dụng mã C#](./preserving-original-boundaries-using-csharp-code/)
 Tìm hiểu cách bảo toàn ranh giới gốc của tệp đính kèm email bằng C# và Aspose.Email cho .NET. Hướng dẫn từng bước có mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

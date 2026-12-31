@@ -58,11 +58,6 @@ url: /cs/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k poštovním schránkám Exchange v Javě pomocí Aspose.Email
 
 ## Úvod
@@ -270,21 +265,12 @@ Postupováním podle tohoto průvodce získáte pevný základ pro **asp email e
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-03  
+**Testováno s:** Aspose.Email for Java 24.9  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Jak vytvořit instanci EWSClient pomocí Aspose.Email pro Javu: Průvodce integrací Exchange Serveru](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Jak se připojit k Exchange Serveru pomocí Aspose.Email v Javě: Krok za krokem](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Jak přistupovat ke sdíleným poštovním schránkám pomocí Aspose.Email pro Javu: Kompletní průvodce](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,23 +1,15 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать и управлять файлами Outlook PST с помощью Aspose.Email для .NET, включая добавление подпапок, таких как «Входящие» или «Отправленные». Оптимизируйте свои задачи по управлению электронной почтой программным способом."
-"title": "Создание и управление PST-файлами с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Создание и управление PST-файлами с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и управление PST-файлами с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
 Эффективное управление данными электронной почты имеет решающее значение в современном цифровом мире, особенно при работе с большими объемами писем, хранящихся в файлах Outlook PST. Но что, если бы вы могли оптимизировать этот процесс программно? Это руководство проведет вас через создание нового файла PST и добавление подпапок с помощью API Aspose.Email для .NET, что сделает ваши задачи по управлению электронной почтой бесшовными и автоматизированными.
-
-**Основное ключевое слово:** Aspose.Email .NET
-**Вторичные ключевые слова:** Создание PST, добавление подпапок, управление Outlook
 
 ### Что вы узнаете:
 - Как создать новый PST-файл в формате Unicode
@@ -185,11 +177,3 @@ personalStorage.RootFolder.AddSubFolder("SentItems");
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Это руководство должно послужить вам всеобъемлющим введением в управление файлами PST с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

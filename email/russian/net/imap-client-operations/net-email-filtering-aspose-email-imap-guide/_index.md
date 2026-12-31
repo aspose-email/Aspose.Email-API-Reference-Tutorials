@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение фильтрации электронной почты .NET с помощью Aspose.Email: полное руководство по IMAP для разработчиков
 
 ## Введение
@@ -176,12 +171,3 @@ client.Dispose();
    - Проверьте сетевое подключение, проверьте сведения о сервере и учетные данные, а также убедитесь, что порт не блокируется ограничениями брандмауэра (обычно 143 для IMAP).
 4. **Может ли Aspose.Email эффективно обрабатывать большие объемы электронных писем?**
    - Да, используя эффективные методы построения запросов и управления ресурсами.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь кнопки голосования из MapiMessage с помощью Aspose.Email для .NET
 
 ## Введение
@@ -197,11 +192,3 @@ A: Убедитесь, что приложение имеет соответст
 - **Поддерживать**: [Форум поддержки электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Используя эти ресурсы, вы получите все необходимое для освоения Aspose.Email для .NET и улучшения рабочих процессов обработки электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

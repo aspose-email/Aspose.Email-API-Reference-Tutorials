@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して会議出席依頼を作成し送信する方法: ステップバイステップガイド
 
 ## 導入
@@ -206,11 +201,3 @@ Aspose.Email for .NET を使用して会議出席依頼を作成し、送信す�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10) 
 
 今すぐ Aspose.Email を試して、アプリケーションでの会議やコミュニケーションの管理方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

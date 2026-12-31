@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình máy khách IMAP với proxy HTTP bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Cách cấu hình máy khách IMAP với Proxy HTTP bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách cấu hình máy khách IMAP với Proxy HTTP bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình máy khách IMAP với Proxy HTTP bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -133,16 +128,21 @@ Hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Email, chẳ
 Sẵn sàng áp dụng kiến thức này? Triển khai các giải pháp này vào dự án của bạn và trải nghiệm quản lý email liền mạch!
 
 ## Phần Câu hỏi thường gặp
-1. **Proxy HTTP là gì và tại sao tôi cần nó để truy cập IMAP?**
-   - Proxy HTTP hoạt động như một trung gian giữa máy khách và máy chủ, cung cấp khả năng kiểm soát mạng và bảo mật bổ sung.
-2. **Aspose.Email có thể xử lý các giao thức email khác ngoài IMAP không?**
-   - Có, nó hỗ trợ POP3, SMTP, v.v., cho phép tạo ra các giải pháp quản lý email đa năng.
-3. **Làm thế nào để khắc phục sự cố kết nối với proxy đã cấu hình?**
-   - Kiểm tra xem cài đặt proxy của bạn có khớp với cài đặt do quản trị viên mạng cung cấp không và đảm bảo không có hạn chế nào của tường lửa.
-4. **Tôi phải làm gì nếu ứng dụng của tôi chiếm quá nhiều bộ nhớ?**
-   - Xem xét mức sử dụng tài nguyên, đặc biệt là khi xử lý hộp thư lớn và tối ưu hóa mã để xử lý tài nguyên hiệu quả.
-5. **Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Email cho .NET ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Proxy HTTP là gì và tại sao tôi cần nó để truy cập IMAP?**  
+Proxy HTTP hoạt động như một trung gian giữa máy khách và máy chủ, cung cấp khả năng kiểm soát mạng và bảo mật bổ sung.
+
+**Aspose.Email có thể xử lý các giao thức email khác ngoài IMAP không?**  
+Có, nó hỗ trợ POP3, SMTP, v.v., cho phép tạo ra các giải pháp quản lý email đa năng.
+
+**Làm thế nào để khắc phục sự cố kết nối với proxy đã cấu hình?**  
+Kiểm tra xem cài đặt proxy của bạn có khớp với cài đặt do quản trị viên mạng cung cấp không và đảm bảo không có hạn chế nào của tường lửa.
+
+**Tôi phải làm gì nếu ứng dụng của tôi chiếm quá nhiều bộ nhớ?**  
+Xem xét mức sử dụng tài nguyên, đặc biệt là khi xử lý hộp thư lớn và tối ưu hóa mã để xử lý tài nguyên hiệu quả.
+
+**Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Email cho .NET ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Sẵn sàng áp dụng kiến thức này? Triển khai các giải pháp này v
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Tự tin tham gia vào các dự án email của bạn, tận dụng Aspose.Email cho .NET để hợp lý hóa quy trình làm việc và tăng cường bảo mật. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

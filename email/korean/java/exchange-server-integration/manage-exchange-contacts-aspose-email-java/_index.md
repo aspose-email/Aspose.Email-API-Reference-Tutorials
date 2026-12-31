@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Microsoft Exchange Server에서 연락처를 원활하게 연결하고 관리하는 방법을 알아보세요. 이 가이드에서는 설정부터 고급 연락처 관리까지 모든 것을 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange 연락처를 관리하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange 연락처를 관리하는 방법: 포괄적인 가이드"
 "url": "/ko/java/exchange-server-integration/manage-exchange-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Exchange 연락처를 연결하고 관리하는 방법
 
 ## 소개
@@ -143,16 +138,21 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 **다음 단계:** Aspose.Email을 사용하여 이메일 보내기, 일정 이벤트 관리 등의 추가 기능을 실험해 보고 생산성을 높여 보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Email이란 무엇인가요?**
-   - 이는 개발자가 Exchange Server를 포함한 이메일 프로토콜 및 형식과 상호 작용할 수 있도록 하는 라이브러리입니다.
-2. **Aspose.Email 라이선스를 어떻게 얻을 수 있나요?**
-   - 공식 웹사이트를 통해 임시 무료 체험판을 이용하거나 전체 라이센스를 구매할 수 있습니다.
-3. **Aspose.Email을 사용하여 다른 이메일 서비스를 관리할 수 있나요?**
-   - 네, Microsoft Exchange 외에도 다양한 프로토콜과 형식을 지원합니다.
-4. **연락처에서 하위 폴더를 사용하면 어떤 이점이 있나요?**
-   - 하위 폴더를 사용하면 부서나 프로젝트 등의 범주별로 연락처를 정리하여 접근성과 관리 효율성을 높일 수 있습니다.
-5. **Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 서버 URL, 자격 증명, 네트워크 설정을 확인하세요. 일반적인 오류에 대해서는 Aspose.Email 문서를 확인하세요.
+
+**Java용 Aspose.Email이란 무엇인가요?**  
+이는 개발자가 Exchange Server를 포함한 이메일 프로토콜 및 형식과 상호 작용할 수 있도록 하는 라이브러리입니다.
+
+**Aspose.Email 라이선스를 어떻게 얻을 수 있나요?**  
+공식 웹사이트를 통해 임시 무료 체험판을 이용하거나 전체 라이센스를 구매할 수 있습니다.
+
+**Aspose.Email을 사용하여 다른 이메일 서비스를 관리할 수 있나요?**  
+네, Microsoft Exchange 외에도 다양한 프로토콜과 형식을 지원합니다.
+
+**연락처에서 하위 폴더를 사용하면 어떤 이점이 있나요?**  
+하위 폴더를 사용하면 부서나 프로젝트 등의 범주별로 연락처를 정리하여 접근성과 관리 효율성을 높일 수 있습니다.
+
+**Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+서버 URL, 자격 증명, 네트워크 설정을 확인하세요. 일반적인 오류에 대해서는 Aspose.Email 문서를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose 이메일 Java 참조](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java에 대한 이해와 역량을 넓혀줄 다음 자료들을 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

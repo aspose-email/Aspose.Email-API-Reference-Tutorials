@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadný export e-mailů do EML pomocí C#
-
 
 tomto tutoriálu se podíváme na to, jak exportovat e-mailové zprávy do formátu EML pomocí C# s Aspose.Email pro .NET. Soubory EML se široce používají pro ukládání a archivaci e-mailových zpráv, takže je tento proces nezbytný pro různé aplikace.
 
@@ -99,11 +92,3 @@ Export e-mailových zpráv do formátu EML pomocí C# s Aspose.Email pro .NET je
 
 ### 5. Kde mohu získat podporu pro Aspose.Email?
    Pro podporu a pomoc komunity navštivte [Fórum Aspose.Email](https://forum.aspose.com/c/email/12).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

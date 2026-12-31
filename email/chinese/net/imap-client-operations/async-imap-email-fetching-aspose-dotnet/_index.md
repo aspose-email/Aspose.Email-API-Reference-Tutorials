@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 进行异步 IMAP 电子邮件获取：综合指南
 
 ## 介绍
@@ -206,11 +201,3 @@ ThreadPool.QueueUserWorkItem(delegate(object o)
 - **下载**： [Aspose Email 发布](https://releases.aspose.com/email/net/)
 - **购买许可证**： [Aspose 购买页面](https://purchase.aspose.com/buy)
 - **免费试用**： [Aspose 免费试用](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

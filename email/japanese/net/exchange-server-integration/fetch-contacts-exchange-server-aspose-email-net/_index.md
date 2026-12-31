@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server から連絡先を取得する方法: 包括的なガイド
 
 ## 導入
@@ -138,20 +133,20 @@ Aspose.Email for .NET の使用中に最適なパフォーマンスを確保す�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET の主な用途は何ですか?**
-   - Exchange サーバー上の電子メール、予定表、連絡先をプログラムで管理します。
+**Aspose.Email for .NET の主な用途は何ですか?**  
+Exchange サーバー上の電子メール、予定表、連絡先をプログラムで管理します。
 
-2. **Aspose.Email を使用して一度に複数の連絡先を取得できますか?**
-   - はい、連絡先のリストを取得し、反復処理して一括操作を実行できます。
+**Aspose.Email を使用して一度に複数の連絡先を取得できますか?**  
+はい、連絡先のリストを取得し、反復処理して一括操作を実行できます。
 
-3. **取得中に連絡先をフィルタリングすることは可能ですか?**
-   - 基本 API 呼び出しでは直接フィルタリングはサポートされていませんが、すべての連絡先を取得した後、アプリケーションにロジックを実装できます。
+**取得中に連絡先をフィルタリングすることは可能ですか?**  
+基本 API 呼び出しでは直接フィルタリングはサポートされていませんが、すべての連絡先を取得した後、アプリケーションにロジックを実装できます。
 
-4. **Aspose.Email for .NET の使用時にエラーを処理するにはどうすればよいですか?**
-   - try-catch ブロックを使用して例外処理を実装し、トラブルシューティングのためにエラーの詳細をログに記録します。
+**Aspose.Email for .NET の使用時にエラーを処理するにはどうすればよいですか?**  
+try-catch ブロックを使用して例外処理を実装し、トラブルシューティングのためにエラーの詳細をログに記録します。
 
-5. **Aspose.Email でよくあるパフォーマンスの問題は何ですか?**
-   - 一般的な問題としては、過剰な API 呼び出し、不適切なリソース管理、非効率的なデータ処理方法などが挙げられます。
+**Aspose.Email でよくあるパフォーマンスの問題は何ですか?**  
+一般的な問題としては、過剰な API 呼び出し、不適切なリソース管理、非効率的なデータ処理方法などが挙げられます。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Aspose.Email for .NET の使用中に最適なパフォーマンスを確保す�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET で次のステップに進み、電子メール管理の新たな可能性を今すぐ手に入れましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

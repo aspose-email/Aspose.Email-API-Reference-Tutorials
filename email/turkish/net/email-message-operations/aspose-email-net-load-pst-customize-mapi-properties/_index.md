@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "PST dosyalarını yükleyerek ve MAPI özelliklerini özelleştirerek Aspose.Email for .NET kullanarak e-posta verilerini etkili bir şekilde nasıl yöneteceğinizi öğrenin. .NET uygulamalarınızı bugün geliştirin."
-"title": "Master E-posta Yönetimi&#58; PST Dosyalarını Yükleyin ve Aspose.Email .NET ile MAPI Özelliklerini Özelleştirin"
+"title": "Master E-posta Yönetimi: PST Dosyalarını Yükleyin ve Aspose.Email .NET ile MAPI Özelliklerini Özelleştirin"
 "url": "/tr/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ana E-posta Yönetimi: PST Dosyalarını Yükleyin ve MAPI Özelliklerini Aspose.Email .NET ile Özelleştirin
 
 ## giriiş
@@ -132,11 +127,4 @@ class Program
 
         // Özel adlandırılmış özellikler oluşturun ve ekleyin
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αρχικοποιήσετε και να ανακτήσετε τη ρύθμιση παραμέτρων ενοποιημένων μηνυμάτων χρησιμοποιώντας το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ catch (Exception ex)
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις λειτουργίες σήμερα και αξιοποιήστε πλήρως τις δυνατότητες της ενσωμάτωσης email στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

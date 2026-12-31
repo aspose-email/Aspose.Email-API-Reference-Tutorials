@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gmail-kapcsolatkezelés az Aspose.Email for .NET segítségével: OAuth hitelesítés és IGmailClient integráció
 
 ## Bevezetés
@@ -171,16 +166,20 @@ Készen állsz arra, hogy egy lépéssel tovább menj? Próbáld ki ezeket a meg
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a token lejáratát?**
-   - A frissítési token segítségével szükség szerint új hozzáférési tokeneket szerezhet be.
-2. **Létrehozhatok névjegyeket egyéni mezőkkel?**
-   - Igen, az Aspose.Email a kapcsolattartási attribútumok széles skáláját támogatja.
-3. **Mi van, ha az API-hívásaim időszakosan meghiúsulnak?**
-   - Implementáljon újrapróbálkozási logikát, és biztosítsa a hálózat stabilitását a kérések végrehajtása előtt.
-4. **Van támogatás a többnyelvű környezetekhez?**
-   - Az Aspose.Emailt úgy tervezték, hogy sokoldalúan használható legyen a különböző fejlesztői platformokon.
-5. **Hogyan tudom biztonságossá tenni az ügyfél hitelesítő adatait?**
-   - Tárolja őket biztonságosan környezeti változók vagy biztonságos trezorrendszer használatával.
+**Hogyan kezeljem a token lejáratát?**  
+A frissítési token segítségével szükség szerint új hozzáférési tokeneket szerezhet be.
+
+**Létrehozhatok névjegyeket egyéni mezőkkel?**  
+Igen, az Aspose.Email a kapcsolattartási attribútumok széles skáláját támogatja.
+
+**Mi van, ha az API-hívásaim időszakosan meghiúsulnak?**  
+Implementáljon újrapróbálkozási logikát, és biztosítsa a hálózat stabilitását a kérések végrehajtása előtt.
+
+**Van támogatás a többnyelvű környezetekhez?**  
+Az Aspose.Emailt úgy tervezték, hogy sokoldalúan használható legyen a különböző fejlesztői platformokon.
+
+**Hogyan tudom biztonságossá tenni az ügyfél hitelesítő adatait?**  
+Tárolja őket biztonságosan környezeti változók vagy biztonságos trezorrendszer használatával.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ Készen állsz arra, hogy egy lépéssel tovább menj? Próbáld ki ezeket a meg
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange メッセージを一覧表示する方法: 完全ガイド
 
 ## 導入
@@ -199,11 +194,3 @@ Exchange メッセージを一覧表示すると便利な実際のシナリオ�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java を使って電子メール管理を効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

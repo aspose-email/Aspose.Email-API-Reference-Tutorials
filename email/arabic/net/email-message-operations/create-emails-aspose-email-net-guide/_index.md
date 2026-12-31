@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء بريد إلكتروني باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -148,20 +143,20 @@ message.Save(outputDir + "/CreateNewEmail_out.mhtml", Aspose.Email.SaveOptions.D
 
 ## قسم الأسئلة الشائعة
 
-1. **هل يمكنني استخدام Aspose.Email لـ .NET في التطبيقات التجارية؟**
-   - نعم، طالما أنك تمتلك الترخيص المناسب من Aspose.
+**هل يمكنني استخدام Aspose.Email لـ .NET في التطبيقات التجارية؟**  
+نعم، طالما أنك تمتلك الترخيص المناسب من Aspose.
 
-2. **ما هي تنسيقات الملفات التي يمكن لـ Aspose.Email التعامل معها؟**
-   - إنه يدعم تنسيقات متعددة بما في ذلك EML وMSG وMHTML وغيرها.
+**ما هي تنسيقات الملفات التي يمكن لـ Aspose.Email التعامل معها؟**  
+إنه يدعم تنسيقات متعددة بما في ذلك EML وMSG وMHTML وغيرها.
 
-3. **هل Aspose.Email متوافق مع كافة إصدارات .NET؟**
-   - نعم، إنه متوافق مع أحدث أطر عمل .NET.
+**هل Aspose.Email متوافق مع كافة إصدارات .NET؟**  
+نعم، إنه متوافق مع أحدث أطر عمل .NET.
 
-4. **كيف يمكنني إدارة كميات كبيرة من رسائل البريد الإلكتروني؟**
-   - استخدم ممارسات إدارة الذاكرة الفعالة والمعالجة الدفعية حيثما أمكن ذلك.
+**كيف يمكنني إدارة كميات كبيرة من رسائل البريد الإلكتروني؟**  
+استخدم ممارسات إدارة الذاكرة الفعالة والمعالجة الدفعية حيثما أمكن ذلك.
 
-5. **ماذا لو واجهت خطأ عند حفظ رسائل البريد الإلكتروني؟**
-   - تأكد من صحة المسارات وتعيين أذونات الملفات بشكل مناسب.
+**ماذا لو واجهت خطأ عند حفظ رسائل البريد الإلكتروني؟**  
+تأكد من صحة المسارات وتعيين أذونات الملفات بشكل مناسب.
 
 ## موارد
 
@@ -174,11 +169,3 @@ message.Save(outputDir + "/CreateNewEmail_out.mhtml", Aspose.Email.SaveOptions.D
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ في إنشاء حلول إدارة البريد الإلكتروني الخاصة بك اليوم مع Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails met alternatieve tekst kunt verzenden met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en SMTP-configuratie voor verbeterde e-mailcompatibiliteit."
-"title": "E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/smtp-client-operations/send-emails-alternate-text-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -158,20 +153,20 @@ Klaar om deze oplossing in uw project te implementeren? Probeer het vandaag nog!
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een licentie voor Aspose.Email?**
-   - U kunt een Aspose-licentie aanschaffen, een tijdelijke proefversie aanvragen of een gratis tijdelijke licentie aanvragen via de Aspose-website.
+**Hoe verkrijg ik een licentie voor Aspose.Email?**  
+U kunt een Aspose-licentie aanschaffen, een tijdelijke proefversie aanvragen of een gratis tijdelijke licentie aanvragen via de Aspose-website.
 
-2. **Kan ik HTML-e-mails versturen met Aspose.Email?**
-   - Ja, door een `AlternateView` met HTML-inhoud en deze aan uw e-mailbericht toevoegen.
+**Kan ik HTML-e-mails versturen met Aspose.Email?**  
+Ja, door een `AlternateView` met HTML-inhoud en deze aan uw e-mailbericht toevoegen.
 
-3. **Wat zijn veelvoorkomende problemen bij het configureren van SmtpClient?**
-   - Onjuiste servergegevens of verificatiegegevens leiden vaak tot verbindingsproblemen.
+**Wat zijn veelvoorkomende problemen bij het configureren van SmtpClient?**  
+Onjuiste servergegevens of verificatiegegevens leiden vaak tot verbindingsproblemen.
 
-4. **Is Aspose.Email geschikt voor het versturen van grote hoeveelheden e-mails?**
-   - Ja, met de juiste configuratie en optimalisatie kan het grote volumes efficiënt verwerken.
+**Is Aspose.Email geschikt voor het versturen van grote hoeveelheden e-mails?**  
+Ja, met de juiste configuratie en optimalisatie kan het grote volumes efficiënt verwerken.
 
-5. **Hoe kan ik mislukte e-mailverzendingen opsporen?**
-   - Controleer de uitzonderingslogboeken en zorg ervoor dat uw SMTP-instellingen correct zijn. Pas de configuratie indien nodig aan.
+**Hoe kan ik mislukte e-mailverzendingen opsporen?**  
+Controleer de uitzonderingslogboeken en zorg ervoor dat uw SMTP-instellingen correct zijn. Pas de configuratie indien nodig aan.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ Klaar om deze oplossing in uw project te implementeren? Probeer het vandaag nog!
 - [Gratis proefversie](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

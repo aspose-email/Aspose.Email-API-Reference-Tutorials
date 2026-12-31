@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och hantera Outlook-anteckningar med Aspose.Email för Java
 
 ## Introduktion
@@ -170,20 +165,20 @@ Vid det här laget bör du ha en gedigen förståelse för hur man skapar och l�
 
 ## FAQ-sektion
 
-1. **Vad är en MAPI-anteckning?**
-   - En MAPI-anteckning är en typ av meddelande som används i Microsoft Outlook för att lagra anteckningar med RTF-formatering.
+**Vad är en MAPI-anteckning?**  
+En MAPI-anteckning är en typ av meddelande som används i Microsoft Outlook för att lagra anteckningar med RTF-formatering.
 
-2. **Hur hanterar jag undantag när jag sparar en anteckning?**
-   - Använd try-catch-block för att hantera potentiella IOExceptions under filoperationer.
+**Hur hanterar jag undantag när jag sparar en anteckning?**  
+Använd try-catch-block för att hantera potentiella IOExceptions under filoperationer.
 
-3. **Kan jag anpassa utseendet på mina anteckningar ytterligare?**
-   - Ja, utforska ytterligare egenskaper och metoder som finns tillgängliga i `MapiNote` för anpassning.
+**Kan jag anpassa utseendet på mina anteckningar ytterligare?**  
+Ja, utforska ytterligare egenskaper och metoder som finns tillgängliga i `MapiNote` för anpassning.
 
-4. **Vilka är några vanliga problem med Aspose.Email-integrationen?**
-   - Se till att alla beroenden är korrekt konfigurerade i din byggsökväg för att undvika körtidsfel.
+**Vilka är några vanliga problem med Aspose.Email-integrationen?**  
+Se till att alla beroenden är korrekt konfigurerade i din byggsökväg för att undvika körtidsfel.
 
-5. **Hur kan jag få support om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för communitysupport eller kontakta deras kundtjänst.
+**Hur kan jag få support om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för communitysupport eller kontakta deras kundtjänst.
 
 ## Resurser
 
@@ -193,11 +188,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man skapar och l�
 - **Gratis provperiod**Ladda ner och testa biblioteket utan begränsningar från [Aspose Gratis Testperioder](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**Ansök om ett tillfälligt körkort den [Asposes licenssida](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussioner eller sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

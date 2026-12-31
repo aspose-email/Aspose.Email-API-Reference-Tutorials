@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# गाइड - ईमेल को MHTML फ़ाइल के रूप में सहेजना
-
 
 ## ईमेल को MHTML फ़ाइल के रूप में सहेजने का परिचय
 
@@ -113,11 +106,3 @@ MHTML फ़ाइलें ईमेल मेटाडेटा को भी 
 ### क्या .NET के लिए Aspose.Email का उपयोग करने पर कोई लाइसेंसिंग शुल्क लागू है?
 
 हां, Aspose.Email एक वाणिज्यिक लाइब्रेरी है। आप लाइसेंसिंग और मूल्य निर्धारण के बारे में विस्तृत जानकारी यहाँ पा सकते हैं। [Aspose.Email वेबसाइट](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

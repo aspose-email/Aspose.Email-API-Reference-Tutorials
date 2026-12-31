@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een IMAP-client instelt met Aspose.Email voor .NET om ongelezen e-mails efficiënt te beheren met deze uitgebreide handleiding."
-"title": "Master Aspose.Email .NET&#58; Haal ongelezen e-mails efficiënt op via IMAP"
+"title": "Master Aspose.Email .NET: Haal ongelezen e-mails efficiënt op via IMAP"
 "url": "/nl/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen: ongelezen e-mails efficiënt ophalen via IMAP
 
 ## Invoering
@@ -194,22 +189,14 @@ Om uw vaardigheden verder te verbeteren, kunt u de extra functies van Aspose.Ema
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen TLS en SSL?**
-   - Beide zijn encryptieprotocollen; TLS is echter een veiligere versie van SSL.
+**Wat is het verschil tussen TLS en SSL?**  
+Beide zijn encryptieprotocollen; TLS is echter een veiligere versie van SSL.
 
-2. **Kan ik Aspose.Email voor .NET gebruiken met andere e-mailprotocollen, zoals POP3?**
-   - Ja, Aspose.Email ondersteunt verschillende protocollen, waaronder POP3, SMTP en Exchange Web Services (EWS).
+**Kan ik Aspose.Email voor .NET gebruiken met andere e-mailprotocollen, zoals POP3?**  
+Ja, Aspose.Email ondersteunt verschillende protocollen, waaronder POP3, SMTP en Exchange Web Services (EWS).
 
-3. **Hoe ga ik om met fouten bij het verbinden met een IMAP-server?**
-   - Gebruik try-catch-blokken om uitzonderingen te beheren en herhaallogica te implementeren voor netwerkgerelateerde problemen.
+**Hoe ga ik om met fouten bij het verbinden met een IMAP-server?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren en herhaallogica te implementeren voor netwerkgerelateerde problemen.
 
-4. **Is het mogelijk om bijlagen te downloaden met Aspose.Email .NET?**
-   - Absoluut! Je kunt e-mailbijlagen ophalen en opslaan met de API van Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Is het mogelijk om bijlagen te downloaden met Aspose.Email .NET?**  
+Absoluut! Je kunt e-mailbijlagen ophalen en opslaan met de API van Aspose.Email.

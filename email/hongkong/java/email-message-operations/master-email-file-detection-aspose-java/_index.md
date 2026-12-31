@@ -62,10 +62,6 @@ url: /zh-hant/java/email-message-operations/master-email-file-detection-aspose-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Email for Java 的電郵檔案偵測
 
 在現代企業環境中，**在 Java 中讀取 EML 檔案** 並確認該檔案與您的處理流程相容，是可靠的電郵歸檔、遷移和分析的前提。本指南將向您展示如何使用 Aspose.Email for Java 來 **read eml file java**，自動偵測底層格式，並將偵測步驟整合到自動化工作流程中。
@@ -210,11 +206,3 @@ A: 請參考下方的官方文件連結。
 - [使用 Aspose.Email for Java 讀取 EML 檔案並顯示](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Java 解析 EML 檔案 – 使用 Aspose.Email 抽取附件](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
 - [使用 Aspose.Email for Java 將 EML 轉換為 MSG – 步驟指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

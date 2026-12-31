@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Pengelolaan Kontak Outlook dengan Aspose.Email untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -157,19 +152,15 @@ Anda kini telah mempelajari cara membuat dan mengelola kontak Outlook menggunaka
 Siap untuk memulai? Cobalah menerapkan solusi ini dalam proyek Anda dan lihat bagaimana solusi ini dapat menyederhanakan proses manajemen kontak Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Email untuk Java menggunakan Maven?**
-   - Tambahkan cuplikan dependensi yang disediakan di atas ke dalam `pom.xml` file dan jalankan pembaruan Maven.
-2. **Bisakah saya membuat kontak VCard 4.0 dengan perpustakaan ini?**
-   - Ya, sesuaikan `VCardSaveOptions.setVersion()` metode penggunaan `VCardVersion.V40`.
-3. **Bagaimana jika lisensi saya tidak diakui?**
-   - Pastikan jalur berkas lisensi Anda benar dan telah diterapkan sebelum membuat objek apa pun.
-4. **Bagaimana cara menangani pengecualian saat menyimpan kontak?**
-   - Bungkus operasi penyimpanan Anda dalam blok coba-tangkap untuk mengelola `IOException` atau pengecualian terkait lainnya.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Bagaimana cara menginstal Aspose.Email untuk Java menggunakan Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke dalam `pom.xml` file dan jalankan pembaruan Maven.
 
-{{< /blocks/products/pf/main-container >}}
+**Bisakah saya membuat kontak VCard 4.0 dengan perpustakaan ini?**  
+Ya, sesuaikan `VCardSaveOptions.setVersion()` metode penggunaan `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Bagaimana jika lisensi saya tidak diakui?**  
+Pastikan jalur berkas lisensi Anda benar dan telah diterapkan sebelum membuat objek apa pun.
 
-{{< blocks/products/products-backtop-button >}}
+**Bagaimana cara menangani pengecualian saat menyimpan kontak?**  
+Bungkus operasi penyimpanan Anda dalam blok coba-tangkap untuk mengelola `IOException` atau pengecualian terkait lainnya.

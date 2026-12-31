@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối máy chủ Exchange của bạn bằng Aspose.Email cho .NET. Tối ưu hóa việc quản lý email và tự động hóa các quy trình với hướng dẫn chi tiết này."
-"title": "Cách kết nối Exchange Server với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách kết nối Exchange Server với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/exchange-server-connection-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối máy chủ Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -159,20 +154,20 @@ Hãy thử triển khai kết nối này vào dự án của bạn ngay hôm nay
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện hỗ trợ tự động hóa email trên máy chủ Exchange bằng .NET.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện hỗ trợ tự động hóa email trên máy chủ Exchange bằng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Email với các phiên bản .NET khác nhau không?**
-   - Có, nó hỗ trợ .NET Framework và .NET Core/5+/6+.
+**Tôi có thể sử dụng Aspose.Email với các phiên bản .NET khác nhau không?**  
+Có, nó hỗ trợ .NET Framework và .NET Core/5+/6+.
 
-3. **Tôi có cần kết nối Internet để kết nối với máy chủ Exchange cục bộ của mình không?**
-   - Bạn chỉ cần kết nối Internet nếu máy chủ của bạn yêu cầu xác thực qua web.
+**Tôi có cần kết nối Internet để kết nối với máy chủ Exchange cục bộ của mình không?**  
+Bạn chỉ cần kết nối Internet nếu máy chủ của bạn yêu cầu xác thực qua web.
 
-4. **Tôi phải xử lý thế nào khi giấy phép Aspose.Email hết hạn?**
-   - Gia hạn giấy phép của bạn thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy) trước khi hết hạn.
+**Tôi phải xử lý thế nào khi giấy phép Aspose.Email hết hạn?**  
+Gia hạn giấy phép của bạn thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy) trước khi hết hạn.
 
-5. **Một số vấn đề thường gặp khi kết nối với Exchange Server là gì?**
-   - Các vấn đề thường gặp bao gồm URL máy chủ không chính xác, thông tin đăng nhập không hợp lệ và sự cố kết nối mạng.
+**Một số vấn đề thường gặp khi kết nối với Exchange Server là gì?**  
+Các vấn đề thường gặp bao gồm URL máy chủ không chính xác, thông tin đăng nhập không hợp lệ và sự cố kết nối mạng.
 
 ## Tài nguyên
 
@@ -184,11 +179,3 @@ Hãy thử triển khai kết nối này vào dự án của bạn ngay hôm nay
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này được thiết kế để giúp bạn bắt đầu hiệu quả, nhưng hãy luôn tham khảo tài liệu chính thức để biết hướng dẫn và cập nhật chi tiết hơn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

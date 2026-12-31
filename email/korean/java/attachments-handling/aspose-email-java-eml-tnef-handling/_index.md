@@ -85,10 +85,6 @@ url: /ko/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용하여 EML에서 TNEF가 포함된 Outlook 이메일 보관
 
 ## 소개
@@ -334,22 +330,20 @@ TNEF(Transport Neutral Encapsulation Format)는 Microsoft Outlook 전용 컨테�
 **EML 파일 처리 시 흔히 발생하는 문제는 어떻게 해결하나요?**  
 파일 경로를 확인하고 올바른 라이브러리 버전을 사용했는지 검증하며, `FileCompatibilityMode`가 TNEF 보존으로 설정되어 있는지 확인하십시오.
 
-## 자주 묻는 질문
+**프로그래밍 방식으로 EML 파일에 TNEF 데이터가 포함되어 있는지 어떻게 확인할 수 있나요?**  
+`MailMessage.getAttachments()` 컬렉션을 검사하여 `application/ms‑tnef` 콘텐츠 타입을 가진 첨부 파일이 있는지 확인하면 Outlook‑specific 정보가 포함되었음을 알 수 있습니다.
 
-**Q: 프로그래밍 방식으로 EML 파일에 TNEF 데이터가 포함되어 있는지 어떻게 확인할 수 있나요?**  
-A: `MailMessage.getAttachments()` 컬렉션을 검사하여 `application/ms‑tnef` 콘텐츠 타입을 가진 첨부 파일이 있는지 확인하면 Outlook‑specific 정보가 포함되었음을 알 수 있습니다.
+**원본 첨부 파일을 유지하면서 TNEF‑rich EML을 일반 텍스트 EML로 변환할 수 있나요?**  
+예, 저장 시 `FileCompatibilityMode.RemoveTnefAttachments`를 설정하면 TNEF를 제거하면서 일반 첨부 파일은 그대로 유지됩니다.
 
-**Q: 원본 첨부 파일을 유지하면서 TNEF‑rich EML을 일반 텍스트 EML로 변환할 수 있나요?**  
-A: 예, 저장 시 `FileCompatibilityMode.RemoveTnefAttachments`를 설정하면 TNEF를 제거하면서 일반 첨부 파일은 그대로 유지됩니다.
+**대용량 이메일 로드 및 저장을 위한 비동기 작업을 지원하나요?**  
+라이브러리는 동기 API만 제공하지만, `CompletableFuture`로 호출을 래핑하거나 자체 스레드 풀을 사용해 비동기 동작을 구현할 수 있습니다.
 
-**Q: 대용량 이메일 로드 및 저장을 위한 비동기 작업을 지원하나요?**  
-A: 라이브러리는 동기 API만 제공하지만, `CompletableFuture`로 호출을 래핑하거나 자체 스레드 풀을 사용해 비동기 동작을 구현할 수 있습니다.
+**원본 MIME 경계를 변경하지 않고 내장 이미지를 업데이트할 수 있나요?**  
+`LinkedResource`의 `ContentStream`을 업데이트하면 원본 MIME 헤더와 경계가 유지됩니다.
 
-**Q: 원본 MIME 경계를 변경하지 않고 내장 이미지를 업데이트할 수 있나요?**  
-A: `LinkedResource`의 `ContentStream`을 업데이트하면 원본 MIME 헤더와 경계가 유지됩니다.
-
-**Q: 저장된 EML 파일이 Thunderbird와 같은 표준 이메일 클라이언트에서 읽히나요?**  
-A: 예, `PreserveTnefAttachments`로 저장하면 Outlook은 TNEF 부분을 읽을 수 있고, 다른 클라이언트는 표준 파트를 정상적으로 표시합니다.
+**저장된 EML 파일이 Thunderbird와 같은 표준 이메일 클라이언트에서 읽히나요?**  
+예, `PreserveTnefAttachments`로 저장하면 Outlook은 TNEF 부분을 읽을 수 있고, 다른 클라이언트는 표준 파트를 정상적으로 표시합니다.
 
 ## 리소스
 - [Aspose.Email 문서](https://reference.aspose.com/email/java/)
@@ -367,10 +361,3 @@ A: 예, `PreserveTnefAttachments`로 저장하면 Outlook은 TNEF 부분을 읽�
 - [Aspose.Email for Java를 사용한 EML 파일에서 TNEF 첨부 파일 보존 – 종합 가이드](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [msg를 eml로 변환 java – Aspose.Email TNEF 첨부 파일 가이드](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [eml 파일 java 읽기 및 Aspose.Email으로 첨부 파일 검사](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

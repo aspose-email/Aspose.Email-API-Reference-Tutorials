@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens implementálása és e-mailek létrehozása Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -175,11 +170,3 @@ További információkért tekintse meg a következő forrásokat:
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Kísérletezz ezekkel az eszközökkel és technikákkal, hogy még ma fejleszd Java alkalmazásaid e-mail funkcióit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

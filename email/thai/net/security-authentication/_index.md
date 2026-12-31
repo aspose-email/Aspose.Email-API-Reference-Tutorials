@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการรักษาความปลอดภัยอีเมลและการรับรองความถูกต้องสำหรับ Aspose.Email Java
 
 บทช่วยสอนด้านความปลอดภัยและการรับรองความถูกต้องของเราจะแสดงวิธีการปกป้องการสื่อสารทางอีเมลโดยใช้ Aspose.Email สำหรับ Java คำแนะนำที่เป็นประโยชน์เหล่านี้ครอบคลุมถึงการนำการเข้ารหัสอีเมลไปใช้ การเพิ่มลายเซ็นดิจิทัล การกำหนดค่าการลงนาม DKIM การตั้งค่าการรับรองความถูกต้องที่ปลอดภัย และการจัดการการเชื่อมต่อ SSL/TLS ด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java โดยละเอียดสำหรับสถานการณ์ความปลอดภัยทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่รักษาความลับและความสมบูรณ์ของอีเมลในขณะที่รับรองการรับรองความถูกต้องของผู้ส่งอย่างถูกต้อง
@@ -51,11 +46,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

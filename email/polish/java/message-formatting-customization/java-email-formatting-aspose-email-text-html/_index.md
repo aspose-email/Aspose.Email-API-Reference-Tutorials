@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak formatować wiadomości e-mail w Javie za pomocą Aspose.Email, aby uzyskać konfigurowalny tekst i wyniki HTML. Ten przewodnik obejmuje instrukcje krok po kroku, najlepsze praktyki i praktyczne zastosowania."
-"title": "Formatowanie wiadomości e-mail w języku Java za pomocą Aspose.Email&#58; Przewodnik dostosowywania tekstu i kodu HTML"
+"title": "Formatowanie wiadomości e-mail w języku Java za pomocą Aspose.Email: Przewodnik dostosowywania tekstu i kodu HTML"
 "url": "/pl/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie formatowania wiadomości e-mail w języku Java za pomocą Aspose.Email: niestandardowe opcje tekstu i HTML
 
 ## Wstęp
@@ -150,16 +145,21 @@ Teraz, gdy nauczyłeś się formatować spotkania e-mailowe za pomocą Aspose.Em
 Gotowy, aby pójść dalej? Zanurz się w poniższych zasobach, aby uzyskać więcej informacji i wsparcia!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z różnymi strefami czasowymi w przypadku spotkań?**
-   - Używać `Appointment` metody takie jak `setTimeZone()` aby skutecznie zarządzać różnicami stref czasowych.
-2. **Czy mogę formatować powtarzające się spotkania?**
-   - Tak, Aspose.Email obsługuje formatowanie szczegółów każdego wystąpienia w serii.
-3. **Co zrobić, jeśli formatowanie nie jest prawidłowo wyświetlane w wiadomościach e-mail?**
-   - Upewnij się, że klient poczty elektronicznej obsługuje HTML i przetestuj go pod kątem zgodności z różnymi klientami.
-4. **Czy istnieją rozwiązania wspierające inne języki lub zestawy znaków?**
-   - Tak, możesz zarządzać internacjonalizacją, ustawiając odpowiednie ustawienia regionalne w opcjach formatowania.
-5. **Jak rozwiązywać problemy z Aspose.Email?**
-   - Aby uzyskać szczegółowe wskazówki, zapoznaj się z treścią forów lub dokumentacji Aspose, ewentualnie skontaktuj się z ich zespołem wsparcia.
+
+**Jak radzić sobie z różnymi strefami czasowymi w przypadku spotkań?**  
+Używać `Appointment` metody takie jak `setTimeZone()` aby skutecznie zarządzać różnicami stref czasowych.
+
+**Czy mogę formatować powtarzające się spotkania?**  
+Tak, Aspose.Email obsługuje formatowanie szczegółów każdego wystąpienia w serii.
+
+**Co zrobić, jeśli formatowanie nie jest prawidłowo wyświetlane w wiadomościach e-mail?**  
+Upewnij się, że klient poczty elektronicznej obsługuje HTML i przetestuj go pod kątem zgodności z różnymi klientami.
+
+**Czy istnieją rozwiązania wspierające inne języki lub zestawy znaków?**  
+Tak, możesz zarządzać internacjonalizacją, ustawiając odpowiednie ustawienia regionalne w opcjach formatowania.
+
+**Jak rozwiązywać problemy z Aspose.Email?**  
+Aby uzyskać szczegółowe wskazówki, zapoznaj się z treścią forów lub dokumentacji Aspose, ewentualnie skontaktuj się z ich zespołem wsparcia.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email Java](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Gotowy, aby pójść dalej? Zanurz się w poniższych zasobach, aby uzyskać wi�
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz gotowy wykorzystać potencjał pakietu Aspose.Email for Java, aby formatować spotkania e-mailowe jak profesjonalista!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

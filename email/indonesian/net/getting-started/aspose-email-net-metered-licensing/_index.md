@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menerapkan lisensi terukur dan memuat email dengan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah ini untuk mengelola fungsionalitas email secara efisien."
-"title": "Menerapkan Lisensi Terukur di Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menerapkan Lisensi Terukur di Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Lisensi Terukur di Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -151,20 +146,20 @@ Selanjutnya, pertimbangkan untuk menjelajahi fitur yang lebih canggih seperti ko
 
 ## Bagian FAQ
 
-1. **Apa itu lisensi terukur?**
-   - Lisensi terukur memungkinkan Anda melacak dan mengontrol penggunaan API dalam aplikasi Anda.
+**Apa itu lisensi terukur?**  
+Lisensi terukur memungkinkan Anda melacak dan mengontrol penggunaan API dalam aplikasi Anda.
 
-2. **Bagaimana cara memulai dengan Aspose.Email untuk .NET?**
-   - Mulailah dengan menginstalnya melalui NuGet, memperoleh lisensi, dan melakukan inisialisasi dalam proyek Anda.
+**Bagaimana cara memulai dengan Aspose.Email untuk .NET?**  
+Mulailah dengan menginstalnya melalui NuGet, memperoleh lisensi, dan melakukan inisialisasi dalam proyek Anda.
 
-3. **Bisakah saya memproses lampiran menggunakan Aspose.Email?**
-   - Ya, Anda dapat mengakses dan memanipulasi lampiran email dengan mudah.
+**Bisakah saya memproses lampiran menggunakan Aspose.Email?**  
+Ya, Anda dapat mengakses dan memanipulasi lampiran email dengan mudah.
 
-4. **Apa yang terjadi jika penggunaan API saya melampaui batas terukur?**
-   - Anda perlu memperoleh lisensi tambahan atau menyesuaikan batas penggunaan sebagaimana mestinya.
+**Apa yang terjadi jika penggunaan API saya melampaui batas terukur?**  
+Anda perlu memperoleh lisensi tambahan atau menyesuaikan batas penggunaan sebagaimana mestinya.
 
-5. **Di mana saya mendapatkan dukungan untuk masalah Aspose.Email?**
-   - Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan dari para ahli dan anggota masyarakat.
+**Di mana saya mendapatkan dukungan untuk masalah Aspose.Email?**  
+Mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan dari para ahli dan anggota masyarakat.
 
 ## Sumber daya
 
@@ -174,11 +169,3 @@ Selanjutnya, pertimbangkan untuk menjelajahi fitur yang lebih canggih seperti ko
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis Anda](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

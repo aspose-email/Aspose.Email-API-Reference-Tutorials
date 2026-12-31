@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for .NET：设置用于 Exchange Server 集成的 EWS 客户端
 
 ## 介绍
@@ -186,16 +181,20 @@ IEWSClient client = EWSClient.GetEWSClient("https://您的 Exchange 服务器/ew
 
 ## 常见问题解答部分
 
-1. **我可以在没有许可证的情况下使用 Aspose.Email for .NET 吗？** 
-   是的，您可以开始免费试用，但 30 天后会遇到限制。
-2. **安装 Aspose.Email 的主要方法是什么？**
-   使用 .NET CLI 或包管理器控制台将其添加到您的项目中。
-3. **如何设置我的 EWS 客户端的时区？**
-   分配有效的 `TimezoneId` 字符串 `client.TimezoneId` 财产。
-4. **如果连接失败我该怎么办？**
-   验证您的网络凭证、服务器 URL 和互联网连接。
-5. **使用 Aspose.Email 时如何优化性能？**
-   批量操作，高效管理资源，有效过滤查询。
+**我可以在没有许可证的情况下使用 Aspose.Email for .NET 吗？**  
+是的，您可以开始免费试用，但 30 天后会遇到限制。
+
+**安装 Aspose.Email 的主要方法是什么？**  
+使用 .NET CLI 或包管理器控制台将其添加到您的项目中。
+
+**如何设置我的 EWS 客户端的时区？**  
+分配有效的 `TimezoneId` 字符串 `client.TimezoneId` 财产。
+
+**如果连接失败我该怎么办？**  
+验证您的网络凭证、服务器 URL 和互联网连接。
+
+**使用 Aspose.Email 时如何优化性能？**  
+批量操作，高效管理资源，有效过滤查询。
 
 ## 资源
 
@@ -205,11 +204,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://您的 Exchange 服务器/ew
 - [免费试用版下载](https://releases.aspose.com/email/net/)
 - [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

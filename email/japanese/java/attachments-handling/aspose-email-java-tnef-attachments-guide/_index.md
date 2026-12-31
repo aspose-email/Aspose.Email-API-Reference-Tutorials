@@ -75,10 +75,6 @@ url: /ja/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # eml に添付ファイルを追加し、Aspose.Email Java で msg を eml に変換するマスターガイド：TNEF とメール添付の処理  
 
 ## クイック回答
@@ -236,29 +232,27 @@ A2: はい、無料トライアルで開始できます。ただし、トライ�
 A3: Aspose.Email は EML、MSG、MHTML などの主要フォーマット間の変換をサポートしていますが、特定の形式サポートは [ドキュメント](https://reference.aspose.com/email/java/) で確認してください。
 
 **Q4: Aspose.Email でファイルが見つからないエラーをトラブルシュートするには？**  
-A5: API に渡すファイルパスが正しいか、ファイルが存在するか、実行プロセスにそのディレクトリへの読み書き権限があるかを再確認してください。
+A4: API に渡すファイルパスが正しいか、ファイルが存在するか、実行プロセスにそのディレクトリへの読み書き権限があるかを再確認してください。
 
 **Q5: 大容量添付ファイルを Aspose.Email で扱う最適な方法は？**  
 A5: 添付ファイルを小さなストリームまたはチャンクで処理し、常にストリームを速やかに閉じます。これによりメモリ圧迫が軽減され、`OutOfMemoryError` を防止できます。
 
-## 追加のよくある質問
+**Q6: Aspose.Email は EML へ変換する際に自動的に TNEF を除去しますか？**  
+A6: いいえ。デフォルトでは TNEF データは保持されます。`MailConversionOptions.setConvertAsTnef` で動作を制御できます。
 
-**Q: Aspose.Email は EML へ変換する際に自動的に TNEF を除去しますか？**  
-A: いいえ。デフォルトでは TNEF データは保持されます。`MailConversionOptions.setConvertAsTnef` で動作を制御できます。
+**Q7: 読み込んだメッセージのすべての添付ファイルをプログラムで列挙できますか？**  
+A7: はい、`mail.getAttachments()` を使用すればコレクションが返り、イテレート可能です。
 
-**Q: 読み込んだメッセージのすべての添付ファイルをプログラムで列挙できますか？**  
-A: はい、`mail.getAttachments()` を使用すればコレクションが返り、イテレート可能です。
-
-**Q: 1 回の実行で msg ファイルを eml にバッチ変換する方法はありますか？**  
-A: もちろんです。ファイルをループし、上記の変換手順を適用して各結果を保存します。
+**Q8: 1 回の実行で msg ファイルを eml にバッチ変換する方法はありますか？**  
+A8: もちろんです。ファイルをループし、上記の変換手順を適用して各結果を保存します。
 
 **関連リソース:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Aspose.Email Java リリースページから一時ライセンスをダウンロード: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**最終更新日:** 2026-11-03  
+**テスト環境:** Aspose.Email for Java 25.4 (JDK 16)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 
@@ -274,10 +268,3 @@ A: もちろんです。ファイルをループし、上記の変換手順を�
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

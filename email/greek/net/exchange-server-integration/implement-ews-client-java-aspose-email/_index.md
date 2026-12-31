@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση προγράμματος-πελάτη Exchange Web Services (EWS) σε Java χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -226,11 +221,3 @@ A5: Επίσκεψη [Σελίδα Προσωρινής Άδειας Χρήση�
 - **Απόδειξη με έγγραφα:** [Τεκμηρίωση Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Λήψη:** [Εκδόσεις Aspose.Email](https://releases.aspose.com/email/net/)
 - **Αγορά:** [Αγοράστε το Aspose Email για άδεια χρήσης .NET](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

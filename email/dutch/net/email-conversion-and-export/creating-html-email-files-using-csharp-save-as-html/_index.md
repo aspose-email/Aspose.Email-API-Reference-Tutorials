@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-e-mailbestanden maken met C# - Opslaan als HTML
-
 
 ## Inleiding tot het maken van HTML-e-mailbestanden
 
@@ -121,11 +114,3 @@ Ja, Aspose.Email ondersteunt .NET Core, waardoor u platformonafhankelijke applic
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 
 U kunt uitgebreide voorbeelden en gedetailleerde documentatie bekijken op de [Aspose.Email-documentatie](https://reference.aspose.com/email/net) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

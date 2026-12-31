@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email 마스터하기: 이메일 자동화 및 SMTP 클라이언트 작업에 대한 포괄적인 가이드
 
 ## 소개
@@ -180,11 +175,3 @@ A: 사용 `message.getAttachments().addItem()` 이메일을 보내기 전에 파
 - **지원하다:** 커뮤니티에 가입하여 도움을 요청하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10).
 
 Java로 이메일을 보낼 준비가 되셨나요? 지금 바로 Aspose.Email을 사용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

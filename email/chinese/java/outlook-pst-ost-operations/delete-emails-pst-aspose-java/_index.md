@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何利用 Aspose.Email for Java 从 Outlook PST 文件中删除电子邮件
 
 ## 介绍
@@ -139,16 +134,22 @@ inbox.deleteChildItems(deleteList);
 通过本指南，您已经学习了如何使用 Aspose.Email for Java 从 PST 文件中逐个或批量删除项目。您可以尝试不同的条件和查询，以定制适合您需求的解决方案。您还可以进一步探索如何将这些功能集成到更大型的电子邮件管理系统中。
 准备好将您的电子邮件管理技能提升到新的水平了吗？立即尝试实施此解决方案！
 ## 常见问题解答部分
-**问：什么是 Aspose.Email for Java？**
-答：它是一个允许开发人员操作和处理各种格式的电子邮件（包括 PST 文件）的库。
-**问：如何设置使用 Aspose.Email 的环境？**
-答：安装 JDK 16 或更高版本，添加 Aspose.Email 作为 Maven 依赖项，并配置您的 IDE。
-**问：除了电子邮件主题之外，我还可以根据其他标准删除项目吗？**
-答：是的，您可以修改查询以按发件人、日期或其他属性进行过滤。
-**问：从 PST 文件中删除电子邮件时有哪些常见问题？**
-答：确保路径定义正确，并处理文件访问错误异常。
-**问：如何获得 Aspose.Email 的许可证？**
-答：访问 Aspose 网站购买许可证或申请临时许可证以进行评估。
+
+**问: 什么是 Aspose.Email for Java？**  
+答: 它是一个允许开发人员操作和处理各种格式的电子邮件（包括 PST 文件）的库。
+
+**问: 如何设置使用 Aspose.Email 的环境？**  
+答: 安装 JDK 16 或更高版本，添加 Aspose.Email 作为 Maven 依赖项，并配置您的 IDE。
+
+**问: 除了电子邮件主题之外，我还可以根据其他标准删除项目吗？**  
+答: 是的，您可以修改查询以按发件人、日期或其他属性进行过滤。
+
+**问: 从 PST 文件中删除电子邮件时有哪些常见问题？**  
+答: 确保路径定义正确，并处理文件访问错误异常。
+
+**问: 如何获得 Aspose.Email 的许可证？**  
+答: 访问 Aspose 网站购买许可证或申请临时许可证以进行评估。
+
 ## 资源
 - **文档：** [Aspose Email Java 文档](https://reference.aspose.com/email/java/)
 - **下载：** [Aspose Email Java 版本](https://releases.aspose.com/email/java/)
@@ -156,11 +157,3 @@ inbox.deleteChildItems(deleteList);
 - **免费试用：** [Aspose Email 免费试用](https://releases.aspose.com/email/java/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

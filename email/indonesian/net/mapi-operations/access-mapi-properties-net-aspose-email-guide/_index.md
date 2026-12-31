@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengakses dan mengambil properti MAPI bernama dari lampiran email menggunakan Aspose.Email untuk .NET. Panduan ini menyederhanakan proses, sehingga dapat diakses oleh pengembang di semua tingkatan."
-"title": "Mengakses Properti MAPI di .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Mengakses Properti MAPI di .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Properti MAPI di .NET dengan Aspose.Email: Panduan Lengkap
 
 ## Perkenalan
@@ -195,11 +190,3 @@ Ya, kelola operasi file secara efisien dan gunakan teknik manajemen memori yang 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)
 - **Unduh**: [Rilis Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

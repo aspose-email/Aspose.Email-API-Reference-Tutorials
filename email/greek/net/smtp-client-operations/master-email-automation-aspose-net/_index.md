@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την αυτοματοποίηση email με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ Console.WriteLine(result.ChangedItems.Count);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Με αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να βελτιώσετε τις διαδικασίες αυτοματοποίησης email σας χρησιμοποιώντας το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

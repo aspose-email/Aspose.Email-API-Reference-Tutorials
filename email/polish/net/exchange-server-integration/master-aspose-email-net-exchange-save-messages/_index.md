@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET do zapisywania wiadomości e-mail z Microsoft Exchange Server jako plików MSG. Ten przewodnik obejmuje konfigurację, listę wiadomości i zapisywanie z praktycznymi przykładami."
-"title": "Jak zapisywać wiadomości e-mail programu Exchange jako MSG za pomocą Aspose.Email .NET&#58; Kompletny przewodnik"
+"title": "Jak zapisywać wiadomości e-mail programu Exchange jako MSG za pomocą Aspose.Email .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisywać wiadomości e-mail programu Exchange jako MSG za pomocą Aspose.Email .NET: kompletny przewodnik
 
 ## Wstęp
@@ -150,16 +145,21 @@ W tym samouczku przyjrzeliśmy się, jak skonfigurować klienta Exchange przy u�
 Gotowy, aby przenieść swoje umiejętności automatyzacji poczty e-mail na wyższy poziom? Spróbuj wdrożyć te funkcje w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Email dla .NET?**
-   - Jest to biblioteka zaprojektowana w celu ułatwienia obsługi i przetwarzania poczty elektronicznej w aplikacjach .NET.
-2. **Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**
-   - Upewnij się, że dane uwierzytelniające są prawidłowe; sprawdź łączność z serwerem i ustawienia zapory sieciowej.
-3. **Czy mogę używać Aspose.Email w przypadku wdrożeń na dużą skalę?**
-   - Tak, jest skalowalne, ale upewnij się, że Twoja infrastruktura jest w stanie obsłużyć obciążenie.
-4. **W jakich formatach można zapisywać wiadomości e-mail za pomocą Aspose.Email?**
-   - Głównie pliki MSG, z możliwością konwersji do innych formatów, takich jak EML lub PST.
-5. **Jak uzyskać tymczasową licencję na rozszerzone testy?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) Aby uzyskać szczegółowe informacje na temat uzyskania tymczasowej licencji.
+
+**Do czego służy Aspose.Email dla .NET?**  
+Jest to biblioteka zaprojektowana w celu ułatwienia obsługi i przetwarzania poczty elektronicznej w aplikacjach .NET.
+
+**Jak radzić sobie z błędami uwierzytelniania w Aspose.Email?**  
+Upewnij się, że dane uwierzytelniające są prawidłowe; sprawdź łączność z serwerem i ustawienia zapory sieciowej.
+
+**Czy mogę używać Aspose.Email w przypadku wdrożeń na dużą skalę?**  
+Tak, jest skalowalne, ale upewnij się, że Twoja infrastruktura jest w stanie obsłużyć obciążenie.
+
+**W jakich formatach można zapisywać wiadomości e-mail za pomocą Aspose.Email?**  
+Głównie pliki MSG, z możliwością konwersji do innych formatów, takich jak EML lub PST.
+
+**Jak uzyskać tymczasową licencję na rozszerzone testy?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) Aby uzyskać szczegółowe informacje na temat uzyskania tymczasowej licencji.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ Gotowy, aby przenieść swoje umiejętności automatyzacji poczty e-mail na wyż
 - **Zakup**:Kup licencje bezpośrednio przez [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/net/)
 - **Wsparcie**:Szukaj pomocy i dziel się spostrzeżeniami na temat [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

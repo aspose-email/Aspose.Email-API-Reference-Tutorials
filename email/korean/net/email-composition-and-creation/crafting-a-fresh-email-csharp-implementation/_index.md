@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새로운 이메일 작성 - C# 구현
 
-
 현대 커뮤니케이션 세계에서 이메일은 여전히 중요한 통신 수단입니다. 프로그래밍 방식으로 이메일을 작성하고 발송하면 거래 알림, 마케팅 캠페인 등 다양한 비즈니스 프로세스를 크게 간소화할 수 있습니다. 이 글에서는 Aspose.Email for .NET 라이브러리를 활용하여 C#으로 새로운 이메일을 만드는 방법을 살펴보겠습니다. 환경 설정부터 이메일 발송까지 모든 과정을 소스 코드 예제와 함께 단계별로 설명합니다.
-
 
 ## 필수 조건
 
@@ -114,11 +106,3 @@ C#과 Aspose.Email for .NET 라이브러리를 사용하여 새로운 이메일�
 ### Aspose.Email을 사용하여 HTML 형식의 이메일을 보낼 수 있나요?
 
 물론입니다! 다음을 사용하여 HTML 형식의 이메일을 만들고 보낼 수 있습니다. `HtmlBody` 의 재산 `MailMessage` 클래스를 사용하면 이메일에 풍부한 콘텐츠와 스타일을 포함할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation d'Aspose.Email avec EWSClient et emprunt d'identité dans .NET pour l'intégration avec Exchange Server
 
 ## Introduction
@@ -172,20 +167,20 @@ Les prochaines étapes incluent l’exploration des fonctionnalités avancées d
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque puissante pour travailler avec les e-mails, prenant en charge divers protocoles tels que EWS, IMAP, POP3.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante pour travailler avec les e-mails, prenant en charge divers protocoles tels que EWS, IMAP, POP3.
 
-2. **Puis-je utiliser une licence temporaire pour des projets à long terme ?**
-   - Les licences temporaires sont destinées à l'évaluation. Pour les projets à long terme, envisagez l'achat d'une licence complète.
+**Puis-je utiliser une licence temporaire pour des projets à long terme ?**  
+Les licences temporaires sont destinées à l'évaluation. Pour les projets à long terme, envisagez l'achat d'une licence complète.
 
-3. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge divers frameworks .NET, notamment .NET Core et .NET Framework.
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge divers frameworks .NET, notamment .NET Core et .NET Framework.
 
-4. **Comment gérer les exceptions dans les opérations Aspose.Email ?**
-   - Utilisez des blocs try-catch autour de votre code pour gérer efficacement les exceptions.
+**Comment gérer les exceptions dans les opérations Aspose.Email ?**  
+Utilisez des blocs try-catch autour de votre code pour gérer efficacement les exceptions.
 
-5. **Puis-je personnaliser le contenu des e-mails lors de l'ajout de messages ?**
-   - Oui, vous pouvez spécifier des lignes d'objet, le contenu du corps et d'autres propriétés à l'aide de `MailMessage`.
+**Puis-je personnaliser le contenu des e-mails lors de l'ajout de messages ?**  
+Oui, vous pouvez spécifier des lignes d'objet, le contenu du corps et d'autres propriétés à l'aide de `MailMessage`.
 
 ## Ressources
 
@@ -197,11 +192,3 @@ Les prochaines étapes incluent l’exploration des fonctionnalités avancées d
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide, vous serez prêt à exploiter pleinement Aspose.Email pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

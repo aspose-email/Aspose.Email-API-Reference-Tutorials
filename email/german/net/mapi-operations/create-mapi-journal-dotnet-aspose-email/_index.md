@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie ein MAPI-Journal in .NET mit Aspose.Email: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -170,11 +165,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET MAPI-Jo
 - **Support-Forum:** [Fragen stellen](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung sind Sie nun in der Lage, MAPI-Journale in .NET-Anwendungen effektiv zu verwalten. Nutzen Sie die bereitgestellten Ressourcen für weiteres Lernen und Entdecken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

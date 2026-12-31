@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai danh sách email IMAP không đồng bộ bằng Aspose.Email cho .NET. Tăng hiệu suất ứng dụng của bạn và nâng cao trải nghiệm người dùng."
-"title": "Danh sách Email IMAP không đồng bộ trong .NET với Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Danh sách Email IMAP không đồng bộ trong .NET với Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai danh sách email IMAP không đồng bộ với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -141,16 +136,21 @@ Bây giờ, bạn đã hiểu rõ cách triển khai danh sách email IMAP khôn
 Khám phá thêm các khả năng do Aspose.Email cung cấp và cân nhắc tích hợp nó vào các quy trình làm việc hoặc hệ thống phức tạp hơn. Hãy thử triển khai giải pháp này vào các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi trong quá trình hoạt động không đồng bộ như thế nào?**
-   - Sử dụng khối try-catch để phát hiện ngoại lệ và ghi lại thông báo lỗi để khắc phục sự cố.
-2. **Tôi có thể sử dụng dịch vụ này với các nhà cung cấp email khác ngoài Gmail không?**
-   - Vâng, điều chỉnh `Host`, `Username`, `Password`, Và `Port` cài đặt cho phù hợp.
-3. **Tôi phải làm gì nếu kết nối của tôi hết thời gian chờ?**
-   - Kiểm tra tính ổn định của mạng và cân nhắc triển khai logic thử lại trong mã của bạn.
-4. **Aspose.Email .NET có tương thích với tất cả các phiên bản .NET Core/5+ không?**
-   - Có, nó hỗ trợ nhiều phiên bản và nền tảng .NET khác nhau.
-5. **Làm thế nào tôi có thể lọc email theo ngày thay vì theo chủ đề?**
-   - Sử dụng `builder.Date` thuộc tính để chỉ định phạm vi ngày trong truy vấn của bạn.
+
+**Tôi phải xử lý lỗi trong quá trình hoạt động không đồng bộ như thế nào?**  
+Sử dụng khối try-catch để phát hiện ngoại lệ và ghi lại thông báo lỗi để khắc phục sự cố.
+
+**Tôi có thể sử dụng dịch vụ này với các nhà cung cấp email khác ngoài Gmail không?**  
+Vâng, điều chỉnh `Host`, `Username`, `Password`, Và `Port` cài đặt cho phù hợp.
+
+**Tôi phải làm gì nếu kết nối của tôi hết thời gian chờ?**  
+Kiểm tra tính ổn định của mạng và cân nhắc triển khai logic thử lại trong mã của bạn.
+
+**Aspose.Email .NET có tương thích với tất cả các phiên bản .NET Core/5+ không?**  
+Có, nó hỗ trợ nhiều phiên bản và nền tảng .NET khác nhau.
+
+**Làm thế nào tôi có thể lọc email theo ngày thay vì theo chủ đề?**  
+Sử dụng `builder.Date` thuộc tính để chỉ định phạm vi ngày trong truy vấn của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ Khám phá thêm các khả năng do Aspose.Email cung cấp và cân nhắc tí
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

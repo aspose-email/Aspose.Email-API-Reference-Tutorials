@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du en POP3-klient i Java med hjälp av Aspose.Email Library
 
 ## Introduktion
@@ -141,16 +136,21 @@ Experimentera med andra funktioner i Aspose.Email för att ytterligare förbätt
 Försök att implementera lösningen i dina projekt idag och utforska Aspose.Emails fulla potential för Java!
 
 ## FAQ-sektion
-1. **Hur felsöker jag anslutningsproblem?**
-   - Kontrollera att serveradress, användarnamn och lösenord är korrekta.
-2. **Kan jag använda Aspose.Email utan licens?**
-   - En gratis provperiod finns tillgänglig för utvärderingsändamål.
-3. **Vilka är fördelarna med att hämta serverfunktioner?**
-   - Det låter dig förstå och använda tillgängliga funktioner effektivt.
-4. **Är Aspose.Email kompatibelt med alla Java-versioner?**
-   - Ja, den stöder olika JDK-versioner; säkerställ kompatibilitet enligt din miljö.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd från samhället och myndigheterna.
+
+**Hur felsöker jag anslutningsproblem?**  
+Kontrollera att serveradress, användarnamn och lösenord är korrekta.
+
+**Kan jag använda Aspose.Email utan licens?**  
+En gratis provperiod finns tillgänglig för utvärderingsändamål.
+
+**Vilka är fördelarna med att hämta serverfunktioner?**  
+Det låter dig förstå och använda tillgängliga funktioner effektivt.
+
+**Är Aspose.Email kompatibelt med alla Java-versioner?**  
+Ja, den stöder olika JDK-versioner; säkerställ kompatibilitet enligt din miljö.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd från samhället och myndigheterna.
 
 ## Resurser
 - **Dokumentation**: [Aspose e-postdokumentation](https://reference.aspose.com/email/java/)
@@ -160,11 +160,3 @@ Försök att implementera lösningen i dina projekt idag och utforska Aspose.Ema
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Med dessa resurser är du väl rustad för att börja integrera och optimera e-posthanteringen i dina Java-applikationer med Aspose.Email. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

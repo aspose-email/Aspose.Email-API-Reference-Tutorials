@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat přílohy TNEF k e-mailům pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -144,11 +139,3 @@ Pro další zkoumání zvažte tyto zdroje:
 - [Bezplatná zkušební verze a dočasné licence](https://releases.aspose.com/email/net/)
 
 Zapojte se do komunity nebo vyhledejte podporu na [Fórum Aspose](https://forum.aspose.com/c/email/10) pro jakékoli dotazy. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

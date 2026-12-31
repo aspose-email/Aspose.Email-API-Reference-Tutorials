@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -61,11 +53,6 @@ url: /ar/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية نقل مجلدات PST والرسائل باستخدام Aspose.Email Java
 
 إدارة البريد الإلكتروني الفعّالة أمر حيوي عندما تحتاج إلى إعادة تنظيم ملفات PST الكبيرة في Outlook. في هذا الدرس ستتعلم **كيفية نقل pst** المجلدات والرسائل برمجيًا باستخدام Aspose.Email for Java، مما يتيح تنظيفًا تلقائيًا، وترحيلًا، وأرشفةً دون تشغيل Outlook. للحصول على تفاصيل كاملة عن API، راجع [Aspose Email Java Reference](https://reference.aspose.com/email/java/).
@@ -129,13 +116,13 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### الخطوة 1: تحميل ملف PST
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### الخطوة 2: الوصول إلى المجلدات المعرفة مسبقًا
 - **مجلد الوارد**:  
 ```java
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
-    ```  
+```
 - **مجلد العناصر المحذوفة**:  
 ```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
@@ -197,21 +184,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### الخطوة 2: نقل جميع المجلدات الفرعية
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### نقل جميع محتويات مجلد فرعي إلى مجلد آخر في PST
 `moveAllContents` (حلقة مخصصة تستخدم `moveItem`) يمكنها نقل كل رسالة داخل مجلد فرعي.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### الخطوة 1: الوصول إلى المجلدات المصدر والوجهة
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### الخطوة 2: الحصول على مجلد فرعي محدد من مجلد الوارد
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### الخطوة 3: نقل جميع محتويات المجلد الفرعي
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## التطبيقات العملية
 نقل مجلدات pst والرسائل مفيد لـ:
@@ -265,17 +246,8 @@ CODE_BLOCK_PLACEHOLDER_19_END
 **تم الاختبار مع:** Aspose.Email for Java 25.4 (JDK 16)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحديث جماعي لرسائل PST باستخدام Aspose.Email for Java: دليل شامل](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [كيفية استخراج رسائل Outlook PST باستخدام Aspose.Email for Java: دليل كامل](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [نقل الرسائل بين ملفات PST باستخدام Aspose.Email for Java: دليل شامل](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

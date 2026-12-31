@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的草稿消息处理 - 将电子邮件保存为草稿
-
 
 ## 介绍
 
@@ -111,11 +104,3 @@ loadedDraft.Save("updated_draft.eml", SaveOptions.DefaultEml);
 ### Aspose.Email 库是否支持其他与电子邮件相关的功能？
 
 是的，Aspose.Email 库提供了丰富的电子邮件处理功能，包括发送、接收和操作电子邮件及附件。您可以参考文档了解更多详细信息： [这里](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

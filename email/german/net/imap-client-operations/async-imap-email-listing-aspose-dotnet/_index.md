@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren einer asynchronen IMAP-E-Mail-Auflistung mit Aspose.Email für .NET
 
 ## Einführung
@@ -141,16 +136,21 @@ Sie sollten nun ein solides Verständnis für die Implementierung asynchroner IM
 Entdecken Sie die weiteren Funktionen von Aspose.Email und integrieren Sie es in komplexere Workflows oder Systeme. Setzen Sie diese Lösung noch heute in Ihren Projekten ein!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Fehlern während des asynchronen Vorgangs um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen abzufangen und Fehlermeldungen zur Fehlerbehebung zu protokollieren.
-2. **Kann ich dies mit anderen E-Mail-Anbietern außer Gmail verwenden?**
-   - Ja, passen Sie die `Host`, `Username`, `Password`, Und `Port` Einstellungen entsprechend.
-3. **Was soll ich tun, wenn meine Verbindung abbricht?**
-   - Überprüfen Sie die Netzwerkstabilität und erwägen Sie die Implementierung einer Wiederholungslogik in Ihrem Code.
-4. **Ist Aspose.Email .NET mit allen Versionen von .NET Core/5+ kompatibel?**
-   - Ja, es unterstützt eine große Bandbreite an .NET-Frameworks und -Versionen.
-5. **Wie kann ich E-Mails nach Datum statt nach Betreff filtern?**
-   - Verwenden Sie die `builder.Date` -Eigenschaft, um Datumsbereiche in Ihrer Abfrage anzugeben.
+
+**Wie gehe ich mit Fehlern während des asynchronen Vorgangs um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen abzufangen und Fehlermeldungen zur Fehlerbehebung zu protokollieren.
+
+**Kann ich dies mit anderen E-Mail-Anbietern außer Gmail verwenden?**  
+Ja, passen Sie die `Host`, `Username`, `Password`, Und `Port` Einstellungen entsprechend.
+
+**Was soll ich tun, wenn meine Verbindung abbricht?**  
+Überprüfen Sie die Netzwerkstabilität und erwägen Sie die Implementierung einer Wiederholungslogik in Ihrem Code.
+
+**Ist Aspose.Email .NET mit allen Versionen von .NET Core/5+ kompatibel?**  
+Ja, es unterstützt eine große Bandbreite an .NET-Frameworks und -Versionen.
+
+**Wie kann ich E-Mails nach Datum statt nach Betreff filtern?**  
+Verwenden Sie die `builder.Date` -Eigenschaft, um Datumsbereiche in Ihrer Abfrage anzugeben.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ Entdecken Sie die weiteren Funktionen von Aspose.Email und integrieren Sie es in
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

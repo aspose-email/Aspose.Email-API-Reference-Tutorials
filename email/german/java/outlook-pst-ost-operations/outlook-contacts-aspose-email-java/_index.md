@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Verwalten von Outlook-Kontakten mit Aspose.Email für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -157,19 +152,15 @@ Sie haben nun gelernt, wie Sie Outlook-Kontakte mit Aspose.Email für Java erste
 Bereit zum Einstieg? Setzen Sie diese Lösungen in Ihren Projekten ein und überzeugen Sie sich selbst, wie sie Ihre Kontaktmanagementprozesse optimieren!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Email für Java mit Maven?**
-   - Fügen Sie den oben angegebenen Abhängigkeitsausschnitt in Ihre `pom.xml` Datei und führen Sie ein Maven-Update aus.
-2. **Kann ich mit dieser Bibliothek VCard 4.0-Kontakte erstellen?**
-   - Ja, passen Sie die `VCardSaveOptions.setVersion()` zu verwendende Methode `VCardVersion.V40`.
-3. **Was passiert, wenn mein Führerschein nicht anerkannt wird?**
-   - Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und dass er angewendet wurde, bevor Sie Objekte erstellen.
-4. **Wie gehe ich mit Ausnahmen beim Speichern von Kontakten um?**
-   - Umschließen Sie Ihren Speichervorgang mit einem Try-Catch-Block, um `IOException` oder andere damit verbundene Ausnahmen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Wie installiere ich Aspose.Email für Java mit Maven?**  
+Fügen Sie den oben angegebenen Abhängigkeitsausschnitt in Ihre `pom.xml` Datei und führen Sie ein Maven-Update aus.
 
-{{< /blocks/products/pf/main-container >}}
+**Kann ich mit dieser Bibliothek VCard 4.0-Kontakte erstellen?**  
+Ja, passen Sie die `VCardSaveOptions.setVersion()` zu verwendende Methode `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Was passiert, wenn mein Führerschein nicht anerkannt wird?**  
+Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und dass er angewendet wurde, bevor Sie Objekte erstellen.
 
-{{< blocks/products/products-backtop-button >}}
+**Wie gehe ich mit Ausnahmen beim Speichern von Kontakten um?**  
+Umschließen Sie Ihren Speichervorgang mit einem Try-Catch-Block, um `IOException` oder andere damit verbundene Ausnahmen.

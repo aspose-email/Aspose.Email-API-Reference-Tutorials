@@ -83,10 +83,6 @@ tags:
 title: كيفية استخراج مرفقات البريد الإلكتروني Java باستخدام Aspose.Email – دليل كامل
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج مرفقات البريد الإلكتروني java باستخدام Aspose.Email – دليل كامل
 
 في هذا الدرس ستتعلم **extract email attachments java** من البداية إلى النهاية باستخدام Aspose.Email للـ Java. سواء كنت تبني خدمة معالجة بريد، أو أرشفة بيانات Outlook، أو تحتاج إلى استخراج ملفات من رسائل MSG أو EML أو PST، فإن الخطوات أدناه توضح لك كيفية القيام بذلك بسرعة، وبشكل موثوق، ومع الحد الأدنى من استهلاك الذاكرة.
@@ -169,46 +165,39 @@ title: كيفية استخراج مرفقات البريد الإلكتروني 
 
 ## موارد إضافية
 
-- [توثيق Aspose.Email للـ Java]({{< relref "/java/" >}})
-- [مرجع API لـ Aspose.Email للـ Java]({{< relref "/java/" >}})
-- [تحميل Aspose.Email للـ Java]({{< relref "/java/" >}})
+- [توثيق Aspose.Email للـ Java](../)
+- [مرجع API لـ Aspose.Email للـ Java](../)
+- [تحميل Aspose.Email للـ Java](../)
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 ### الدروس المتاحة
 
-- [Aspose.Email للـ Java: تحليل وإدارة مرفقات MSG بكفاءة]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
-- [Aspose.Email للـ Java: كيفية تحليل وحفظ مرفقات البريد الإلكتروني بكفاءة]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
-- [استخراج مرفقات البريد الإلكتروني من ملفات PST باستخدام Aspose.Email للـ Java: دليل خطوة بخطوة]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
-- [استخراج المرفقات المضمنة من ملفات MSG باستخدام Aspose.Email في Java]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
-- [كيفية إنشاء وإرسال رسائل بريد مع مرفقات باستخدام Aspose.Email للـ Java]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
-- [كيفية تحميل وفحص مرفقات البريد باستخدام Aspose.Email للـ Java: دليل المطور]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
-- [كيفية إدارة مرفقات EML باستخدام Aspose.Email للـ Java: دليل كامل]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [كيفية استرجاع أوصاف محتوى مرفقات البريد باستخدام Aspose.Email للـ Java]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
-- [إدراج واستبدال مرفقات MSG باستخدام Aspose.Email Java: دليل شامل]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
-- [إتقان Aspose.Email Java: معالجة مرفقات TNEF وتقنيات التحويل]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
-- [إتقان معالجة ملفات EML مع مرفقات TNEF باستخدام Aspose.Email للـ Java]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
-- [الحفاظ على مرفقات TNEF في ملفات EML باستخدام Aspose.Email للـ Java: دليل شامل]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
+- [Aspose.Email للـ Java: تحليل وإدارة مرفقات MSG بكفاءة](aspose-email-java-master-msg-attachments-parsing/)
+- [Aspose.Email للـ Java: كيفية تحليل وحفظ مرفقات البريد الإلكتروني بكفاءة](aspose-email-java-parse-save-attachments/)
+- [استخراج مرفقات البريد الإلكتروني من ملفات PST باستخدام Aspose.Email للـ Java: دليل خطوة بخطوة](extract-email-attachments-pst-aspose-java/)
+- [استخراج المرفقات المضمنة من ملفات MSG باستخدام Aspose.Email في Java](extract-inline-attachments-msg-files-java-aspose-email/)
+- [كيفية إنشاء وإرسال رسائل بريد مع مرفقات باستخدام Aspose.Email للـ Java](build-send-emails-attachments-aspose-email-java/)
+- [كيفية تحميل وفحص مرفقات البريد باستخدام Aspose.Email للـ Java: دليل المطور](aspose-email-java-load-inspect-attachments/)
+- [كيفية إدارة مرفقات EML باستخدام Aspose.Email للـ Java: دليل كامل](manage-eml-attachments-aspose-email-java/)
+- [كيفية استرجاع أوصاف محتوى مرفقات البريد باستخدام Aspose.Email للـ Java](retrieve-email-attachment-content-descriptions-aspose-email-java/)
+- [إدراج واستبدال مرفقات MSG باستخدام Aspose.Email Java: دليل شامل](mastering-attachment-manipulation-aspose-email-java/)
+- [إتقان Aspose.Email Java: معالجة مرفقات TNEF وتقنيات التحويل](aspose-email-java-tnef-attachments-guide/)
+- [إتقان معالجة ملفات EML مع مرفقات TNEF باستخدام Aspose.Email للـ Java](aspose-email-java-eml-tnef-handling/)
+- [الحفاظ على مرفقات TNEF في ملفات EML باستخدام Aspose.Email للـ Java: دليل شامل](preserve-tnef-attachments-eml-aspose-email-java/)
 
 ### دروس ذات صلة
 
-- [كيفية تحميل وحفظ ملفات EML في Java باستخدام Aspose.Email: دليل كامل]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
-- [كيفية استخراج مرفقات البريد الإلكتروني من ملفات EML باستخدام Aspose.Email للـ Java - دليل كامل]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [استخراج مرفقات البريد الإلكتروني Java - باستخدام Aspose.Email لملفات PST – دليل خطوة بخطوة]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [كيفية تحميل وحفظ ملفات EML في Java باستخدام Aspose.Email: دليل كامل](../email-message-operations/load-save-eml-aspose-email-java/)
+- [كيفية استخراج مرفقات البريد الإلكتروني من ملفات EML باستخدام Aspose.Email للـ Java - دليل كامل](manage-eml-attachments-aspose-email-java/)
+- [استخراج مرفقات البريد الإلكتروني Java - باستخدام Aspose.Email لملفات PST – دليل خطوة بخطوة](extract-email-attachments-pst-aspose-java/)
 
 ---
 
 **آخر تحديث:** 2026-12-17  
 **تم الاختبار مع:** Aspose.Email for Java 24.9  
 **المؤلف:** Aspose
-
-
-
-
-
-
-
 
 ```java
 // Example: Extract attachments from a PST file
@@ -221,10 +210,3 @@ for (MessageInfo msgInfo : inbox.getContents()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 SMTP를 사용하여 이메일을 보내는 방법을 알아보세요. 이 가이드에서는 설정, 구성 및 안전한 이메일 전송 방법을 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 SMTP를 통해 이메일을 보내는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for Java를 사용하여 SMTP를 통해 이메일을 보내는 방법: 포괄적인 가이드"
 "url": "/ko/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 SMTP를 통해 이메일을 보내는 방법
 
 ## 소개
@@ -155,16 +150,20 @@ Java용 Aspose.Email 설정, SMTP 클라이언트 구성, 이메일 발송 방�
 
 ## FAQ 섹션
 
-1. **Aspose.Email을 사용하여 이메일의 첨부 파일을 어떻게 처리합니까?**
-   - 사용 `MailMessage`'에스 `addAttachment()` 이메일에 파일을 포함하는 방법.
-2. **비밀번호 대신 OAuth 2.0을 사용하여 인증을 수행할 수 있나요?**
-   - 네, Gmail의 가이드라인에 따라 OAuth 자격 증명으로 SMTP 클라이언트를 구성하세요.
-3. **Aspose.Email을 통해 이메일을 보낼 때 흔히 발생하는 오류는 무엇인가요?**
-   - 일반적인 문제로는 잘못된 서버 설정, 네트워크 연결 문제 등이 있습니다.
-4. **HTML 형식의 이메일을 보낼 수 있나요?**
-   - 세트 `message.isBodyHtml(true);` 이메일 본문에 HTML 콘텐츠를 활성화합니다.
-5. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 대기열 시스템을 구현하고 이메일을 비동기적으로 보내는 것을 고려해보세요.
+**Aspose.Email을 사용하여 이메일의 첨부 파일을 어떻게 처리합니까?**  
+사용 `MailMessage`'에스 `addAttachment()` 이메일에 파일을 포함하는 방법.
+
+**비밀번호 대신 OAuth 2.0을 사용하여 인증을 수행할 수 있나요?**  
+네, Gmail의 가이드라인에 따라 OAuth 자격 증명으로 SMTP 클라이언트를 구성하세요.
+
+**Aspose.Email을 통해 이메일을 보낼 때 흔히 발생하는 오류는 무엇인가요?**  
+일반적인 문제로는 잘못된 서버 설정, 네트워크 연결 문제 등이 있습니다.
+
+**HTML 형식의 이메일을 보낼 수 있나요?**  
+세트 `message.isBodyHtml(true);` 이메일 본문에 HTML 콘텐츠를 활성화합니다.
+
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+대기열 시스템을 구현하고 이메일을 비동기적으로 보내는 것을 고려해보세요.
 
 ## 자원
 
@@ -174,11 +173,3 @@ Java용 Aspose.Email 설정, SMTP 클라이언트 구성, 이메일 발송 방�
 - [무료 체험판 다운로드](https://releases.aspose.com/email/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

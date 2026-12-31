@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir EML en MSG avec corps HTML à l'aide d'Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -113,20 +108,21 @@ Dans ce guide, vous avez appris à convertir des fichiers EML au format MSG avec
 Pour une exploration plus approfondie, envisagez de vous plonger dans d'autres fonctionnalités d'Aspose.Email ou de l'intégrer à vos systèmes existants.
 
 ## Section FAQ
-**Q1 : Quelle est la différence entre les formats EML et MSG ?**
-- **UN:** Les fichiers EML sont généralement utilisés pour les messages électroniques individuels, tandis que le format MSG est spécifique à Microsoft Outlook et inclut des métadonnées supplémentaires.
 
-**Q2 : Comment puis-je garantir que le formatage HTML est préservé pendant la conversion ?**
-- **UN:** Ensemble `ForcedRtfBodyForAppointment` à faux dans votre `MapiConversionOptions`.
+**Q1: Quelle est la différence entre les formats EML et MSG ?**  
+Les fichiers EML sont généralement utilisés pour les messages électroniques individuels, tandis que le format MSG est spécifique à Microsoft Outlook et inclut des métadonnées supplémentaires.
 
-**Q3 : Aspose.Email peut-il gérer les pièces jointes lors de la conversion EML en MSG ?**
-- **UN:** Oui, il prend en charge la conversion transparente des pièces jointes des e-mails.
+**Q2: Comment puis-je garantir que le formatage HTML est préservé pendant la conversion ?**  
+Ensemble `ForcedRtfBodyForAppointment` à faux dans votre `MapiConversionOptions`.
 
-**Q4 : Que se passe-t-il si mes e-mails convertis semblent corrompus ?**
-- **UN:** Vérifiez que vous utilisez les chemins de fichiers corrects et que vous avez correctement configuré vos options.
+**Q3: Aspose.Email peut-il gérer les pièces jointes lors de la conversion EML en MSG ?**  
+Oui, il prend en charge la conversion transparente des pièces jointes des e-mails.
 
-**Q5 : Comment puis-je obtenir une licence temporaire pour Aspose.Email ?**
-- **UN:** Visitez le [Licence temporaire](https://purchase.aspose.com/temporary-license/) page pour en demander une.
+**Q4: Que se passe-t-il si mes e-mails convertis semblent corrompus ?**  
+Vérifiez que vous utilisez les chemins de fichiers corrects et que vous avez correctement configuré vos options.
+
+**Q5: Comment puis-je obtenir une licence temporaire pour Aspose.Email ?**  
+Visitez le [Licence temporaire](https://purchase.aspose.com/temporary-license/) page pour en demander une.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -137,11 +133,3 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans d'autres f
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre parcours de conversion par e-mail avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

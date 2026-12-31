@@ -11,12 +11,6 @@ url: /zh/java/email-message-operations/master-email-file-handling-java-aspose-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Java 中的邮件文件处理（使用 Aspose.Email）
 
 ## 介绍
@@ -30,7 +24,7 @@ weight: 1
 
 让我们一起逐步完成以下步骤。
 
-## 常见问题快速解答
+## 快速答案
 - **哪个库可以在 Java 中处理 EML 文件？** Aspose.Email for Java  
 - **可以将 EML 转换为 MapiMessage 吗？** 可以，只需一次 API 调用  
 - **是否支持 Unicode 格式？** 完全支持——使用 `MapiConversionOptions.getUnicodeFormat()`  
@@ -186,11 +180,3 @@ A: 检查异常信息，确认文件完整性，并确保引用了正确版本�
 **最后更新：** 2026-03-07  
 **测试环境：** Aspose.Email 25.4 (JDK 16)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

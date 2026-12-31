@@ -49,10 +49,6 @@ tags:
 title: Lưu hàng loạt email bằng Aspose.Email cho Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu hàng loạt email với Aspose.Email cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá cách **lưu hàng loạt email** và chỉnh sửa nội dung của chúng bằng Aspose.Email cho Java. Cho dù bạn cần lưu trữ hàng ngàn tin nhắn, đổi tên tiêu đề, hoặc chuyển đổi các tệp EML, các bước dưới đây bao phủ mọi thứ — từ cấp phép đến tích hợp Maven và lưu dưới định dạng MSG hoặc EML.
@@ -175,10 +171,3 @@ A: Lặp qua danh sách các đường dẫn tệp, tải mỗi tin nhắn, áp 
 - [Cách lưu tin nhắn Exchange dưới dạng EML và MSG bằng Aspose.Email cho Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Cách lưu email MSG với Aspose.Email cho Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Chuyển đổi EML sang MSG với Aspose.Email cho Java – Hướng dẫn từng bước](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

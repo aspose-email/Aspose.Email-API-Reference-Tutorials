@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příjem e-mailů pomocí Aspose.Email pro Javu
-
 
 ## Bez námahy přijímejte e-maily
 
@@ -37,11 +30,3 @@ Začněte zvládat umění přijímání e-mailů v Javě s tutoriály Aspose.Em
 Naučte se, jak pracovat s protokolem IMAP v Aspose.Email pro Javu a efektivně spravovat svou e-mailovou komunikaci.
 ### [Zpracování e-mailových příloh v Aspose.Email](./handling-email-attachments/)
 Naučte se pracovat s e-mailovými přílohami v Aspose.Email pro Javu. Podrobný návod se zdrojovým kódem a nejčastějšími dotazy pro efektivní správu e-mailových příloh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

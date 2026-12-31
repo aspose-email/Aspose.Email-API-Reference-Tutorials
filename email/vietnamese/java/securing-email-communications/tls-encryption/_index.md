@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa TLS với Aspose.Email
-
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình triển khai mã hóa TLS (Bảo mật lớp truyền tải) bằng cách sử dụng API Aspose.Email for Java đa năng. Mã hóa TLS đảm bảo liên lạc qua email an toàn và riêng tư, bảo vệ thông tin nhạy cảm của bạn.
 
@@ -87,11 +80,3 @@ Có, hãy luôn cập nhật thư viện email và máy chủ của bạn để 
 ---
 
 Hướng dẫn từng bước này, hoàn chỉnh với các đoạn mã nguồn và Câu hỏi thường gặp, sẽ giúp bạn triển khai mã hóa TLS với Aspose.Email for Java một cách dễ dàng. Bảo vệ thông tin liên lạc qua email của bạn bằng tính năng bảo mật mạnh mẽ do mã hóa TLS cung cấp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

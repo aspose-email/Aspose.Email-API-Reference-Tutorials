@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschillende bestandsindelingen detecteren met C#-code
-
 
 Als ontwikkelaar is het identificeren van de bestandsindeling cruciaal voor verwerking en manipulatie. Met Aspose.Email voor .NET kunt u bestandsindelingen nauwkeurig detecteren. Deze handleiding biedt een stapsgewijze handleiding, compleet met broncode, over het detecteren van verschillende bestandsindelingen met C# en Aspose.Email voor .NET.
 
@@ -127,11 +120,3 @@ Absoluut, Aspose.Email kan naadloos worden geïntegreerd in webapplicaties om be
 ### Waar kan ik gedetailleerde documentatie vinden voor Aspose.Email voor .NET?
 
 Voor uitgebreide documentatie, codevoorbeelden en bronnen, bezoek de [Aspose.Email voor .NET API-referentie](https://reference.aspose.com/email/net) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter à Exchange Server avec EWS et Aspose.Email pour .NET
 
 ## Introduction
@@ -154,20 +149,20 @@ Ce tutoriel vous a expliqué comment vous connecter à un serveur Exchange avec 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'EWS dans Exchange ?**
-   - Exchange Web Services (EWS) est une API qui permet d’accéder aux informations de messagerie, de calendrier et de contact sur les serveurs Microsoft Exchange.
+**Qu'est-ce qu'EWS dans Exchange ?**  
+Exchange Web Services (EWS) est une API qui permet d’accéder aux informations de messagerie, de calendrier et de contact sur les serveurs Microsoft Exchange.
 
-2. **Comment gérer les erreurs d’authentification avec Aspose.Email pour .NET ?**
-   - Vérifiez vos identifiants et l'URL du serveur. Assurez-vous de disposer des autorisations nécessaires pour effectuer des opérations EWS.
+**Comment gérer les erreurs d’authentification avec Aspose.Email pour .NET ?**  
+Vérifiez vos identifiants et l'URL du serveur. Assurez-vous de disposer des autorisations nécessaires pour effectuer des opérations EWS.
 
-3. **Puis-je utiliser Aspose.Email dans une application Web ?**
-   - Oui, Aspose.Email peut être intégré aux applications ASP.NET.
+**Puis-je utiliser Aspose.Email dans une application Web ?**  
+Oui, Aspose.Email peut être intégré aux applications ASP.NET.
 
-4. **Comment gérer efficacement de gros volumes d’e-mails ?**
-   - Implémentez la pagination ou le traitement par lots pour gérer de grands ensembles de données sans surcharger les ressources système.
+**Comment gérer efficacement de gros volumes d’e-mails ?**  
+Implémentez la pagination ou le traitement par lots pour gérer de grands ensembles de données sans surcharger les ressources système.
 
-5. **Qu'est-ce qu'une archive sur place ?**
-   - Une archive sur place vous permet de stocker les messages plus anciens sans les supprimer de la boîte aux lettres, ce qui contribue à l'organisation et à la conformité.
+**Qu'est-ce qu'une archive sur place ?**  
+Une archive sur place vous permet de stocker les messages plus anciens sans les supprimer de la boîte aux lettres, ce qui contribue à l'organisation et à la conformité.
 
 ## Ressources
 
@@ -179,11 +174,3 @@ Ce tutoriel vous a expliqué comment vous connecter à un serveur Exchange avec 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide complet, vous serez désormais équipé pour exploiter la puissance d'Aspose.Email pour .NET dans la gestion des communications Exchange Server. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

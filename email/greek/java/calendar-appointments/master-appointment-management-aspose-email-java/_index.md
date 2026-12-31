@@ -71,11 +71,6 @@ url: /el/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική Διαχείριση Ραντεβού με Aspose.Email Java: Ένας Πλήρης Οδηγός για την Ενσωμάτωση του EWS API
 
 ## Εισαγωγή
@@ -248,12 +243,3 @@ A: Απόλυτα – έχει σχεδιαστεί για επιχειρησι�
 - [Create Exchange Calendar Java with Aspose.Email – A Complete Guide](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [Master Creating and Saving Calendar Items with Aspose.Email for Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Create Calendar Sharing Invitation with Aspose.Email for Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

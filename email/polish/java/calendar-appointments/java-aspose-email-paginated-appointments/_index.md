@@ -89,11 +89,6 @@ url: /pl/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak paginować spotkania w Javie przy użyciu Aspose.Email
 
 ## Wprowadzenie
@@ -273,9 +268,9 @@ A: Tak, obiekty `Appointment` udostępniają czasy rozpoczęcia i zakończenia z
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-16  
+**Testowano z:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ```xml
 <dependency>
@@ -359,11 +354,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Paginacja podfolderów Exchange przy użyciu Aspose.Email Java: Efektywny przewodnik](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Zarządzanie spotkaniami Exchange przy użyciu Aspose.Email for Java: Kompletny przewodnik](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Tworzenie kalendarza Exchange w Javie z Aspose.Email – Kompletny przewodnik](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

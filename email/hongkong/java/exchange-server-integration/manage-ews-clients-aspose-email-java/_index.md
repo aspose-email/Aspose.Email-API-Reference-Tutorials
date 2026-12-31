@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 管理 EWS 用戶端
 
 ## 介紹
@@ -164,11 +159,3 @@ Aspose.Email 支援 JDK 6 及更高版本。請確保您的開發環境符合這
 ## 資源
 - **文件**： [Aspose.Email Java 文檔](https://reference.aspose.com/email/java/)
 - **下載**： [Aspose.Email for Java 最新版本](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

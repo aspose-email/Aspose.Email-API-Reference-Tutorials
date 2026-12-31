@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ कैलेंडर प्रबंधन में महारत हासिल करें: EWS का उपयोग करके कैलेंडर कनेक्ट करें, प्रतिनिधि नियुक्त करें और साझा करें
 
 ## परिचय
@@ -197,11 +192,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - **सहयता मंच**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 आज ही Aspose.Email .NET के साथ कैलेंडर प्रबंधन को सुव्यवस्थित करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

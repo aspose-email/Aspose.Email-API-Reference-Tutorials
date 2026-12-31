@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledningar för att skicka SMTP-e-post med Aspose.Email Java
 
 Våra handledningar för SMTP-klienter visar hur du skickar e-post programmatiskt med Aspose.Email i Java. Dessa steg-för-steg-guider täcker hur man skickar enkla och komplexa meddelanden, konfigurerar SMTP-servrar, implementerar säkra anslutningar, hanterar leveransmeddelanden och skapar massutskick av e-post. Varje handledning innehåller praktiska Java-kodexempel för vanliga scenarier för e-postsändning, vilket hjälper dig att bygga applikationer som pålitligt kan leverera e-postmeddelanden med professionella funktioner och korrekt serverkonfiguration.
@@ -81,11 +76,3 @@ Lär dig hur du effektivt skickar e-postmeddelanden med röstningsalternativ i J
 - [Aspose.E-postforum](https://forum.aspose.com/c/email)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

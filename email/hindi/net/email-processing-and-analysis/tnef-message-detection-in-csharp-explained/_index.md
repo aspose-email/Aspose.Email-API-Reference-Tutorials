@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में TNEF संदेश पहचान - विस्तृत विवरण
-
 
 यह गाइड आपको Aspose.Email for .NET लाइब्रेरी का उपयोग करके TNEF (ट्रांसपोर्ट न्यूट्रल एनकैप्सुलेशन फ़ॉर्मेट) संदेशों का पता लगाने के तरीके के बारे में विस्तृत चरण-दर-चरण विवरण प्रदान करेगा। TNEF एक ऐसा फ़ॉर्मेट है जिसका उपयोग Microsoft Outlook द्वारा ईमेल संदेशों के भीतर रिच टेक्स्ट और अटैचमेंट को एनकैप्सुलेट करने के लिए किया जाता है। Aspose.Email for .NET TNEF संदेशों सहित ईमेल और अटैचमेंट के साथ काम करने के लिए API का एक शक्तिशाली सेट प्रदान करता है।
 
@@ -123,14 +116,3 @@ foreach (var attachment in message.Attachments)
 ## निष्कर्ष
 
 इस गाइड में, आपने सीखा है कि Aspose.Email for .NET लाइब्रेरी का उपयोग करके TNEF (ट्रांसपोर्ट न्यूट्रल एनकैप्सुलेशन फ़ॉर्मेट) संदेशों का पता कैसे लगाया जाए। TNEF संदेश, जो अक्सर Microsoft Outlook द्वारा उपयोग किए जाते हैं, ईमेल के भीतर रिच टेक्स्ट और अनुलग्नकों को समाहित करते हैं। इस गाइड में बताए गए चरणों का पालन करके, आप TNEF संदेशों को कुशलतापूर्वक पहचान सकते हैं और आगे की प्रक्रिया के लिए उनके अनुलग्नकों को निकाल सकते हैं।
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

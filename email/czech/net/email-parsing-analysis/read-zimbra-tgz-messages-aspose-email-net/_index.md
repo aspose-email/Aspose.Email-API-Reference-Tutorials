@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní čtení e-mailů Zimbra TGZ s Aspose.Email pro .NET
 
 ## Zavedení
@@ -169,11 +164,3 @@ Jste připraveni implementovat? Začněte vylepšovat svá řešení pro správu
 - **Bezplatná zkušební verze a dočasná licence**Zkušební verze naleznete na adrese [Aspose Releases](https://releases.aspose.com/email/net/)
 
 Ponořte se do světa správy e-mailů s Aspose.Email pro .NET a transformujte své možnosti práce s daty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

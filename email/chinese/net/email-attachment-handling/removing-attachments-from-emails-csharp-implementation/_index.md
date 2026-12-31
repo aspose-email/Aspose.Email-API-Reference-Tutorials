@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从电子邮件中删除附件 - C# 实现
-
 
 ## 从电子邮件中删除附件的简介
 
@@ -105,11 +98,3 @@ message.Save("path/to/save/modified/email.eml");
 ### 我可以在将 Aspose.Email 库集成到我的项目之前对其进行测试吗？
 
 是的，Aspose 提供其库的试用版，您可以在购买前下载并测试。访问他们的网站了解更多信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

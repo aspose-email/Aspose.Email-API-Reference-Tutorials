@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 中的 IMAP 服务器连接
 
 ## 介绍
@@ -114,16 +109,21 @@ client.Connect(true); // 使用 SSL 进行安全连接。
 尝试在您的下一个项目中实施此解决方案，并体验以编程方式处理电子邮件的便利！
 
 ## 常见问题解答部分
-1. **什么是 IMAP 服务器？**
-   - IMAP（互联网消息访问协议）服务器将电子邮件存储在中央服务器上，允许客户端远程查看和管理他们的邮箱。
-2. **如何解决 Aspose.Email 的连接问题？**
-   - 确保使用了正确的服务器地址、用户名和密码。检查是否存在可能阻止连接的网络问题或防火墙限制。
-3. **我可以将 Aspose.Email 用于商业应用吗？**
-   - 是的，但试用期结束后，您需要购买许可证才能进行商业使用。
-4. **连接到 IMAP 服务器时 Aspose.Email 支持哪些安全功能？**
-   - 它支持 SSL/TLS 加密以保护与服务器的通信。
-5. **如何高效地处理大量电子邮件？**
-   - 利用Aspose.Email提供的批处理和异步方法有效地管理资源。
+
+**什么是 IMAP 服务器？**  
+IMAP（互联网消息访问协议）服务器将电子邮件存储在中央服务器上，允许客户端远程查看和管理他们的邮箱。
+
+**如何解决 Aspose.Email 的连接问题？**  
+确保使用了正确的服务器地址、用户名和密码。检查是否存在可能阻止连接的网络问题或防火墙限制。
+
+**我可以将 Aspose.Email 用于商业应用吗？**  
+是的，但试用期结束后，您需要购买许可证才能进行商业使用。
+
+**连接到 IMAP 服务器时 Aspose.Email 支持哪些安全功能？**  
+它支持 SSL/TLS 加密以保护与服务器的通信。
+
+**如何高效地处理大量电子邮件？**  
+利用Aspose.Email提供的批处理和异步方法有效地管理资源。
 
 ## 资源
 - [Aspose.Email for .NET 文档](https://reference.aspose.com/email/net/)
@@ -132,11 +132,3 @@ client.Connect(true); // 使用 SSL 进行安全连接。
 - [免费试用和临时许可证](https://releases.aspose.com/email/net/)
 
 按照本指南操作，您将能够顺利掌握使用 Aspose.Email 在 .NET 中连接 IMAP 服务器的方法。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

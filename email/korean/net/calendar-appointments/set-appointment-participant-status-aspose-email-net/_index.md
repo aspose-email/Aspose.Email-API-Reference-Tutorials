@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 약속 참가자 상태 설정
 ## Aspose.Email for .NET을 사용하여 약속에서 참가자 상태를 관리하는 방법
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서는 회의를 효율적으로 구성하고 관리하는 것이 매우 중요합니다. "수락" 또는 "거절"과 같은 참가자 상태를 설정하면 약속 예약 프로세스를 크게 간소화할 수 있습니다. 이 가이드에서는 Aspose.Email for .NET을 사용하여 이 기능을 구현하는 방법을 안내합니다.
@@ -160,11 +155,3 @@ A: 네, Aspose.Email은 Java와 Python을 포함한 여러 플랫폼을 지원�
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이러한 솔루션을 여러분의 프로젝트에 구현해보고 Aspose.Email for .NET의 간소화된 기능을 경험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

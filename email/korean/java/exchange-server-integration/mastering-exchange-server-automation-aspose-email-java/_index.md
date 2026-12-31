@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange 서버에서 이메일 관리를 자동화하는 방법을 알아보세요. 이 가이드에서는 이메일 연결, 검색 및 보관에 대해 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange Server 자동화 마스터하기&#58; 효율적으로 이메일을 연결하고 보관하기"
+"title": "Aspose.Email for Java를 사용하여 Exchange Server 자동화 마스터하기: 효율적으로 이메일을 연결하고 보관하기"
 "url": "/ko/java/exchange-server-integration/mastering-exchange-server-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 활용한 Exchange Server 자동화 마스터링: 효율적인 이메일 연결 및 보관
 
 ## 소개
@@ -206,11 +201,3 @@ A5: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 지역�
 
 - **선적 서류 비치**: 자세한 가이드와 API 참조를 살펴보세요. [Aspose 이메일 문서](https://reference.aspose.com/email/java/).
 - **다운로드**: [릴리스](https://releases.aspose.com/email/java/에서 Aspose.Email의 최신 버전을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

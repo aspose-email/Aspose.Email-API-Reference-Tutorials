@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать список рассылки .NET PST с помощью Aspose.Email: пошаговое руководство
 
 ## Введение
@@ -150,11 +145,3 @@ A: Убедитесь, что ваша система соответствует
 - **Поддерживать**: Посетите [Форум Aspose](https://forum.aspose.com/c/email/10) для получения дополнительной помощи.
 
 С этим руководством вы будете хорошо подготовлены к реализации списков рассылки PST с использованием Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

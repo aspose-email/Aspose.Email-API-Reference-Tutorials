@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Zimbra TGZ ストレージからメッセージを保存する
-
 
 現代のテクノロジーの世界では、データの保存と管理は極めて重要です。企業は様々な目的でメールによるコミュニケーションに大きく依存しており、開発者としてZimbra TGZストレージからメッセージを抽出する必要がある場面に遭遇することもあるでしょう。この記事では、Aspose.Email for .NET APIを用いてこれを実現する方法をステップバイステップで解説します。Zimbra TGZストレージからメッセージを簡単に保存する手順を解説します。
 
@@ -86,11 +79,3 @@ Aspose.Email for .NETは.NETアプリケーション向けに特別に設計さ�
 ### 5. Aspose.Email for .NET に関する追加のリソースとサポートはどこで入手できますか?
 
 包括的なドキュメントを閲覧したり、サポートにアクセスしたりできます。 [Aspose.Email for .NET API リファレンス](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně spravovat e-maily pomocí Aspose.Email pro .NET. Tato příručka popisuje vytváření, přidávání a správu vlastních příznaků v poštovních schránkách IMAP s praktickými příklady v C#."
-"title": "Zvládněte správu e-mailů s Aspose.Email .NET&#58; Vytvářejte, přidávejte a spravujte vlastní příznaky v poštovních schránkách IMAP"
+"title": "Zvládněte správu e-mailů s Aspose.Email .NET: Vytvářejte, přidávejte a spravujte vlastní příznaky v poštovních schránkách IMAP"
 "url": "/cs/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa e-mailů pomocí Aspose.Email .NET: Vytváření, přidávání a správa vlastních příznaků v poštovních schránkách IMAP
 
 dnešním rychle se měnícím digitálním světě je efektivní správa e-mailů prostřednictvím serveru IMAP klíčová jak pro jednotlivce, tak pro firmy. Tento tutoriál vás provede využitím možností Aspose.Email pro .NET k vytváření, přidávání a správě vlastních příznaků v e-mailových zprávách v rámci poštovní schránky IMAP. Ať už automatizujete svůj e-mailový pracovní postup nebo zajišťujete bezproblémovou komunikaci, tento průvodce poskytuje komplexní kroky s praktickými příklady.
@@ -206,11 +201,3 @@ A5: Navštivte [Dokumentace k Aspose.Email .NET](https://reference.aspose.com/em
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu k zvládnutí správy e-mailů s Aspose.Email pro .NET a transformujte způsob, jakým nakládáte s e-maily ve vaší organizaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

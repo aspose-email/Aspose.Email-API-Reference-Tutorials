@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和刪除 PST 檔案：完整指南
 
 ## 介紹
@@ -193,11 +188,3 @@ folder.AddFile(Path.Combine(dataDir, "attachment_1.doc"), null);
 - **免費試用**：免費試用 Aspose.Email，試用版來自 [這裡](https://releases。aspose.com/email/net/).
 - **臨時執照**：申請臨時駕照 [此連結](https://purchase。aspose.com/temporary-license/).
 - **支援論壇**：如有疑問或問題，請訪問 [Aspose 電子郵件支援論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

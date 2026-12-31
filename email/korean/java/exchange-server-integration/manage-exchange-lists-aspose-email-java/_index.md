@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Exchange 개인 메일링 목록을 효율적으로 관리하세요
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서 효율적인 커뮤니케이션 관리는 생산성과 협업을 향상시키는 데 매우 중요합니다. 기업들은 Microsoft Exchange 서버에서 이메일 배포 목록을 관리하는 데 어려움을 겪는 경우가 많습니다. Aspose.Email for Java를 사용하면 개인 배포 목록을 생성, 가져오기, 수정 및 삭제하는 과정을 간소화하여 조직의 워크플로우를 향상시킬 수 있습니다.
@@ -181,11 +176,3 @@ A: 일반적인 문제로는 종속성 충돌 및 라이선스 설정이 있습�
 - **라이브러리 다운로드**: Java용 Aspose.Email을 시작하세요 [여기](https://releases.aspose.com/email/java/)
 - **라이센스 구매**: 모든 기능을 사용하려면 라이선스 구매를 고려하세요. [여기](https://purchase.aspose.com/buy)
 - **지원 포럼**커뮤니티에 가입하여 질문을 올려보세요. [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wdrażaj i zapisuj codzienne powtarzające się zadania MapiTasks za pomocą Aspose.Email w środowisku .NET
 
 ## Wstęp
@@ -213,11 +208,3 @@ A4: Oczywiście. Możesz zaktualizować `Recurrence` Właściwość istniejąceg
 
 **P5: Jak zapewnić kompatybilność między różnymi środowiskami .NET?**
 A5: Przetestuj swoją implementację w każdym środowisku docelowym i w razie potrzeby użyj kompilacji warunkowej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

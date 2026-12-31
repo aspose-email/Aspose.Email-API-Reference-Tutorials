@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มการเตือนด้วยเสียงลงในกิจกรรมปฏิทินโดยใช้ Aspose.Email .NET
 
 คุณกำลังพลาดการประชุมสำคัญหรือกำหนดเส้นตายเพราะปฏิทินดิจิทัลไม่มีประสิทธิภาพเพียงพอหรือไม่ ด้วยการทำงานจากระยะไกลและการจัดตารางเวลาแบบดิจิทัลที่เพิ่มขึ้น ทำให้มองข้ามเหตุการณ์สำคัญได้ง่ายหากไม่มีการแจ้งเตือนที่เหมาะสม บทช่วยสอนนี้จะแสดงวิธีปรับปรุงกิจกรรมในปฏิทินของคุณด้วยการแจ้งเตือนด้วยเสียงโดยใช้ Aspose.Email สำหรับ .NET
@@ -166,11 +161,3 @@ A: เริ่มต้นด้วยการทดลองใช้ฟร�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 เมื่อทำตามคำแนะนำนี้ คุณก็มีความรู้ในการใช้การแจ้งเตือนด้วยเสียงในกิจกรรมปฏิทินโดยใช้ Aspose.Email สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

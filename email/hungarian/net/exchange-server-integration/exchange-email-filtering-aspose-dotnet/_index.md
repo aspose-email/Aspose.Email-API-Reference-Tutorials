@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kis- és nagybetűérzékeny e-mail-szűrés elsajátítása .NET-ben az Aspose.Email for Exchange Servers segítségével
 
 ## Bevezetés
@@ -150,20 +145,20 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Email által kínál
 
 ## GYIK szekció
 
-**1. Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-- Használja a .NET CLI parancsot `dotnet add package Aspose.Email`, vagy a Csomagkezelőn keresztül a következővel: `Install-Package Aspose.Email`.
+**1. Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Használja a .NET CLI parancsot `dotnet add package Aspose.Email`, vagy a Csomagkezelőn keresztül a következővel: `Install-Package Aspose.Email`.
 
-**2. Mi a kis- és nagybetűérzékeny e-mail szűrés?**
-- Ez olyan e-mailek keresésére utal, amelyek tárgyában vagy tartalmában a nagybetűs írásmód pontosan megegyezik a keresési feltételekkel.
+**2. Mi a kis- és nagybetűérzékeny e-mail szűrés?**  
+Ez olyan e-mailek keresésére utal, amelyek tárgyában vagy tartalmában a nagybetűs írásmód pontosan megegyezik a keresési feltételekkel.
 
-**3. Ingyenesen használhatom az Aspose.Emailt?**
-- Igen, ingyenes próbaverzióval kezdheti. Hosszabbított kiértékeléshez szerezzen be ideiglenes licencet.
+**3. Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, ingyenes próbaverzióval kezdheti. Hosszabbított kiértékeléshez szerezzen be ideiglenes licencet.
 
-**4. Milyen gyakori problémák merülhetnek fel Exchange szerverhez való csatlakozáskor?**
-- Győződjön meg arról, hogy a hitelesítő adatai és a szerver URL-címe helyes. Ellenőrizze a hálózati kapcsolatot és a tűzfal beállításait, amelyek blokkolhatják a kapcsolatot.
+**4. Milyen gyakori problémák merülhetnek fel Exchange szerverhez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatai és a szerver URL-címe helyes. Ellenőrizze a hálózati kapcsolatot és a tűzfal beállításait, amelyek blokkolhatják a kapcsolatot.
 
-**5. Hogyan kezeljem a nagy mennyiségű e-mail szűrést?**
-- Optimalizálja a lekérdezéseket adott feltételek használatával, és szükség esetén oldalszámozással rendezze az eredményeket a memóriahasználat hatékony kezelése érdekében.
+**5. Hogyan kezeljem a nagy mennyiségű e-mail szűrést?**  
+Optimalizálja a lekérdezéseket adott feltételek használatával, és szükség esetén oldalszámozással rendezze az eredményeket a memóriahasználat hatékony kezelése érdekében.
 
 ## Erőforrás
 
@@ -173,11 +168,3 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Email által kínál
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Email-t](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

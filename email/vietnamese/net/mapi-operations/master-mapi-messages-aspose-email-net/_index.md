@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, cấu hình và quản lý tin nhắn MAPI bằng Aspose.Email cho .NET. Khám phá các kỹ thuật để thêm nút bỏ phiếu và tối ưu hóa quy trình làm việc email trong các ứng dụng C# của bạn."
-"title": "Làm chủ tin nhắn MAPI với Aspose.Email cho .NET&#58; Tạo và quản lý email theo chương trình"
+"title": "Làm chủ tin nhắn MAPI với Aspose.Email cho .NET: Tạo và quản lý email theo chương trình"
 "url": "/vi/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tin nhắn MAPI với Aspose.Email cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, quản lý email hiệu quả là rất quan trọng để giao tiếp liền mạch trong các doanh nghiệp và các nhiệm vụ cá nhân. Bạn đã bao giờ cần tạo email theo chương trình bao gồm các tùy chọn theo dõi cụ thể hoặc nút bỏ phiếu chưa? Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng công cụ mạnh mẽ **Aspose.Email** thư viện trong .NET để đạt được mục đích đó.
@@ -172,16 +167,21 @@ Bây giờ bạn đã khám phá cách tạo và quản lý tin nhắn MAPI bằ
 Hãy thực hiện bước tiếp theo bằng cách tích hợp các giải pháp này vào dự án của bạn hoặc khám phá các tính năng nâng cao hơn có sẵn trong Aspose.Email!
 
 ## Phần Câu hỏi thường gặp
-1. **MapiMessage là gì?**
-   - Tin nhắn MAPI là một đối tượng đại diện cho email, cho phép thiết lập nhiều thuộc tính khác nhau như cờ và tùy chọn bỏ phiếu.
-2. **Tôi có thể sử dụng Aspose.Email mà không cần mua giấy phép ngay lập tức không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá các tính năng trước.
-3. **Làm thế nào để xóa các nút bỏ phiếu cụ thể khỏi tin nhắn?**
-   - Sử dụng `FollowUpManager.RemoveVotingButton()` phương pháp, truyền đối tượng tin nhắn và văn bản nút.
-4. **Có thể tạo email nháp bằng thư viện này không?**
-   - Có, bằng cách chuyển đổi `MSGFLAG_UNSENT` đánh dấu một cách thích hợp.
-5. **Một số cân nhắc về hiệu suất khi sử dụng Aspose.Email là gì?**
-   - Quản lý bộ nhớ hiệu quả là rất quan trọng; loại bỏ các đối tượng không còn cần thiết và cân nhắc các hoạt động không đồng bộ để ứng dụng phản hồi tốt hơn.
+
+**MapiMessage là gì?**  
+Tin nhắn MAPI là một đối tượng đại diện cho email, cho phép thiết lập nhiều thuộc tính khác nhau như cờ và tùy chọn bỏ phiếu.
+
+**Tôi có thể sử dụng Aspose.Email mà không cần mua giấy phép ngay lập tức không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để khám phá các tính năng trước.
+
+**Làm thế nào để xóa các nút bỏ phiếu cụ thể khỏi tin nhắn?**  
+Sử dụng `FollowUpManager.RemoveVotingButton()` phương pháp, truyền đối tượng tin nhắn và văn bản nút.
+
+**Có thể tạo email nháp bằng thư viện này không?**  
+Có, bằng cách chuyển đổi `MSGFLAG_UNSENT` đánh dấu một cách thích hợp.
+
+**Một số cân nhắc về hiệu suất khi sử dụng Aspose.Email là gì?**  
+Quản lý bộ nhớ hiệu quả là rất quan trọng; loại bỏ các đối tượng không còn cần thiết và cân nhắc các hoạt động không đồng bộ để ứng dụng phản hồi tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)
@@ -192,11 +192,3 @@ Hãy thực hiện bước tiếp theo bằng cách tích hợp các giải phá
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Nâng cao khả năng xử lý email của bạn với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

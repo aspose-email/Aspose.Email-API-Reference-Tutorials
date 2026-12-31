@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 连接到 IMAP 服务器：开发人员指南
 
 ## 介绍
@@ -143,16 +138,20 @@ client.Password = "password"; // 您的电子邮件密码
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email？**
-   一个为 .NET 应用程序中的电子邮件处理和集成提供广泛功能的库。
-2. **如何处理 IMAP 服务器的连接错误？**
-   检查服务器详细信息、网络连接和身份验证凭据。
-3. **我也可以用它来发送电子邮件吗？**
-   是的，Aspose.Email 也支持通过 SMTP 发送电子邮件。
-4. **消息列表为空怎么办？**
-   验证您是否选择了正确的文件夹并且其中包含消息。
-5. **是否支持其他电子邮件协议？**
-   除了IMAP，Aspose.Email还支持POP3和SMTP。
+**什么是 Aspose.Email？**  
+一个为 .NET 应用程序中的电子邮件处理和集成提供广泛功能的库。
+
+**如何处理 IMAP 服务器的连接错误？**  
+检查服务器详细信息、网络连接和身份验证凭据。
+
+**我也可以用它来发送电子邮件吗？**  
+是的，Aspose.Email 也支持通过 SMTP 发送电子邮件。
+
+**消息列表为空怎么办？**  
+验证您是否选择了正确的文件夹并且其中包含消息。
+
+**是否支持其他电子邮件协议？**  
+除了IMAP，Aspose.Email还支持POP3和SMTP。
 
 ## 资源
 
@@ -163,11 +162,3 @@ client.Password = "password"; // 您的电子邮件密码
 - **支持论坛：** [在 Aspose 论坛上提问](https://forum.aspose.com/c/email/10)
 
 有了这份全面的指南，您就能在应用程序中充分发挥 Aspose.Email for .NET 的强大功能了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

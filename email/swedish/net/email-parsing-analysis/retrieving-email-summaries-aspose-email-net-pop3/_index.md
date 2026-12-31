@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv hämtning av e-postsammanfattningar med Aspose.Email för .NET och POP3
 
 ## Introduktion
@@ -137,16 +132,21 @@ Du har lärt dig hur du hämtar e-postsammanfattningar med Aspose.Emails POP3-kl
 - Implementera lösningen i ditt projekt för att omvandla e-posthanteringsfunktionerna!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?** 
-   Ett kraftfullt bibliotek som förenklar e-posthantering i .NET-applikationer, med stöd för POP3-, IMAP- och SMTP-protokoll.
-2. **Hur får jag en tillfällig licens för Aspose.Email?**
-   Ansök via [Asposes webbplats](https://purchase.aspose.com/temporary-license/) för mer åtkomst under testning.
-3. **Kan jag hämta e-postbilagor med den här metoden?**
-   Nej, den hämtar bara sammanfattningsinformation som ämne och datum.
-4. **Vad ska jag göra om min POP3-anslutning misslyckas?**
-   Verifiera serveruppgifter och säkerställ serveråtkomst från ditt nätverk.
-5. **Är det möjligt att integrera Aspose.Email med andra e-postprotokoll?**
-   Ja, Aspose.Email stöder IMAP och SMTP för mångsidiga e-posthanteringslösningar.
+
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek som förenklar e-posthantering i .NET-applikationer, med stöd för POP3-, IMAP- och SMTP-protokoll.
+
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Ansök via [Asposes webbplats](https://purchase.aspose.com/temporary-license/) för mer åtkomst under testning.
+
+**Kan jag hämta e-postbilagor med den här metoden?**  
+Nej, den hämtar bara sammanfattningsinformation som ämne och datum.
+
+**Vad ska jag göra om min POP3-anslutning misslyckas?**  
+Verifiera serveruppgifter och säkerställ serveråtkomst från ditt nätverk.
+
+**Är det möjligt att integrera Aspose.Email med andra e-postprotokoll?**  
+Ja, Aspose.Email stöder IMAP och SMTP för mångsidiga e-posthanteringslösningar.
 
 ## Resurser
 - [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)
@@ -155,11 +155,3 @@ Du har lärt dig hur du hämtar e-postsammanfattningar med Aspose.Emails POP3-kl
 - [Få en gratis provperiod](https://releases.aspose.com/email/net/)
 - [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

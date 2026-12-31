@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как реализовать и отправлять подписанные DKIM письма с помощью Aspose.Email для Java. Повысьте безопасность электронной почты с помощью этого пошагового руководства."
-"title": "Как создавать электронные письма с подписью DKIM с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Как создавать электронные письма с подписью DKIM с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/security-authentication/create-dkim-signed-emails-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать электронные письма с подписью DKIM с помощью Aspose.Email для Java: подробное руководство
 
 В сегодняшнюю цифровую эпоху обеспечение подлинности электронной почты имеет решающее значение как для личного, так и для профессионального общения. Одним из эффективных методов проверки легитимности электронной почты является внедрение DomainKeys Identified Mail (DKIM). Это подробное руководство покажет вам, как создавать и отправлять подписанные DKIM электронные письма с помощью Aspose.Email для Java.
@@ -84,11 +79,4 @@ RSACryptoServiceProvider rsa = PemReader.getPrivateKey(privateKeyFile);
 #### Создайте новый объект DKIMSignatureInfo
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

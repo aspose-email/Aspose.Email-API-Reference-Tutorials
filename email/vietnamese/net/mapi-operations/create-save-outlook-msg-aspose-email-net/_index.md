@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và lưu tệp MSG Outlook bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, mã hóa và ứng dụng thực tế."
-"title": "Tạo và lưu tệp MSG Outlook bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và lưu tệp MSG Outlook bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/create-save-outlook-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu tệp MSG Outlook bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ A: Đảm bảo môi trường .NET của bạn được thiết lập đúng. K
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy thử nghiệm mã và khám phá sâu hơn để tận dụng tất cả những gì Aspose.Email for .NET mang lại!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

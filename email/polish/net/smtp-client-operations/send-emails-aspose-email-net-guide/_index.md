@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wysłać e-mail za pomocą Aspose.Email .NET: Kompletny przewodnik
 
 ## Wstęp
@@ -151,20 +146,20 @@ Następnym krokiem może być rozważenie zapoznania się z bardziej zaawansowan
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między poleceniem Send i Submit w Aspose.Email?**
-   - *Wysłać* natychmiast wysyła wiadomość e-mail przez serwer; *Składać* umieszcza je w kolejce lokalnej przed wysłaniem.
-   
-2. **Jak radzić sobie z błędami uwierzytelniania podczas korzystania z EWSClient?**
-   - Sprawdź poprawność danych logowania i łączność sieciową z serwerem Exchange.
+**Jaka jest różnica między poleceniem Send i Submit w Aspose.Email?**  
+*Wysłać* natychmiast wysyła wiadomość e-mail przez serwer; *Składać* umieszcza je w kolejce lokalnej przed wysłaniem.
 
-3. **Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?**
-   - Tak, możesz zbudować `MailMessage` obiekty zawierające zawartość HTML w treści.
+**Jak radzić sobie z błędami uwierzytelniania podczas korzystania z EWSClient?**  
+Sprawdź poprawność danych logowania i łączność sieciową z serwerem Exchange.
 
-4. **Jak rozwiązywać problemy z obsługą zdarzeń?**
-   - Sprawdź kod rejestracji zdarzeń pod kątem błędów i upewnij się, że procedury obsługi zdarzeń są poprawnie zdefiniowane.
+**Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?**  
+Tak, możesz zbudować `MailMessage` obiekty zawierające zawartość HTML w treści.
 
-5. **Czy liczba wiadomości e-mail, które mogę wysłać za pomocą Aspose.Email, jest ograniczona?**
-   - Limity wykorzystania zależą od konfiguracji serwera. W razie potrzeby skonsultuj się z dostawcą.
+**Jak rozwiązywać problemy z obsługą zdarzeń?**  
+Sprawdź kod rejestracji zdarzeń pod kątem błędów i upewnij się, że procedury obsługi zdarzeń są poprawnie zdefiniowane.
+
+**Czy liczba wiadomości e-mail, które mogę wysłać za pomocą Aspose.Email, jest ograniczona?**  
+Limity wykorzystania zależą od konfiguracji serwera. W razie potrzeby skonsultuj się z dostawcą.
 
 ## Zasoby
 
@@ -174,11 +169,3 @@ Następnym krokiem może być rozważenie zapoznania się z bardziej zaawansowan
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose Email .NET](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengirim email secara efisien menggunakan klien SMTP Aspose.Email .NET. Panduan ini membahas pembuatan, konfigurasi, dan pemecahan masalah email untuk meningkatkan produktivitas."
-"title": "Klien SMTP Aspose.Email .NET&#58; Membuat dan Mengirim Email dengan Aspose.Email dalam C#"
+"title": "Klien SMTP Aspose.Email .NET: Membuat dan Mengirim Email dengan Aspose.Email dalam C#"
 "url": "/id/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengirim Email Menggunakan Aspose.Email .NET: Panduan Klien SMTP yang Komprehensif
 
 Di dunia digital saat ini, mengotomatiskan komunikasi email sangat penting bagi bisnis dan pengembang. Penanganan email yang efisien dapat menghemat waktu dan meningkatkan produktivitas. Tutorial ini memandu Anda dalam membuat dan mengirim email menggunakan kemampuan Aspose.Email .NET yang canggih dengan pengaturan klien SMTP.
@@ -165,11 +160,3 @@ Tentu saja. Gunakan `message.To.Add()` untuk setiap alamat penerima.
 - **Forum Dukungan**: [Dukungan Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Pelajari Aspose.Email untuk .NET hari ini dan sederhanakan proses komunikasi email Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

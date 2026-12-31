@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET beherrschen: E-Mail-Anhänge hinzufügen und entfernen
 
 ## Einführung
@@ -184,11 +179,3 @@ A5: Ja, es kann auf jeder Plattform bereitgestellt werden, die .NET-Anwendungen 
 - **Kostenlose Testversion:** [Beginnen Sie mit der kostenlosen Testversion](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

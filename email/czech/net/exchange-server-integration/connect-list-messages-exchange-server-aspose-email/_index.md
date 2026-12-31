@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a zobrazit zprávy ze serveru Exchange pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -157,11 +152,3 @@ Zkuste tato řešení implementovat ve svém dalším projektu!
 - **Dočasná licence:** Získejte dočasnou licenci od [Získání licence](https://purchase.aspose.com/temporary-license/)
 
 Tato příručka vám pomůže integrovat Aspose.Email do vašich Java aplikací a využít jeho výkonné funkce pro správu a zpracování e-mailů na serverech Exchange. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

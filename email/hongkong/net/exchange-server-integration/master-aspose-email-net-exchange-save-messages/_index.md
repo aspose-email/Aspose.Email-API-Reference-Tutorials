@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 將 Exchange 郵件儲存為 MSG：完整指南
 
 ## 介紹
@@ -150,16 +145,21 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 準備好將您的電子郵件自動化技能提升到新的水平了嗎？立即嘗試在您的專案中實現這些功能！
 
 ## 常見問題部分
-1. **Aspose.Email for .NET 用於什麼？**
-   - 它是一個旨在促進 .NET 應用程式內電子郵件處理和處理的程式庫。
-2. **如何使用 Aspose.Email 處理身份驗證錯誤？**
-   - 確保憑證正確；檢查伺服器連接和防火牆設定。
-3. **我可以使用 Aspose.Email 進行大規模部署嗎？**
-   - 是的，它是可擴展的，但請確保您的基礎架構能夠支援負載。
-4. **使用 Aspose.Email 可以將電子郵件儲存為哪些格式？**
-   - 主要為 MSG 文件，可選擇轉換為其他格式，如 EML 或 PST。
-5. **如何獲得延長測試的臨時許可證？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 有關取得臨時許可證的詳細資訊。
+
+**Aspose.Email for .NET 用於什麼？**  
+它是一個旨在促進 .NET 應用程式內電子郵件處理和處理的程式庫。
+
+**如何使用 Aspose.Email 處理身份驗證錯誤？**  
+確保憑證正確；檢查伺服器連接和防火牆設定。
+
+**我可以使用 Aspose.Email 進行大規模部署嗎？**  
+是的，它是可擴展的，但請確保您的基礎架構能夠支援負載。
+
+**使用 Aspose.Email 可以將電子郵件儲存為哪些格式？**  
+主要為 MSG 文件，可選擇轉換為其他格式，如 EML 或 PST。
+
+**如何獲得延長測試的臨時許可證？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 有關取得臨時許可證的詳細資訊。
 
 ## 資源
 - **文件**：探索綜合指南 [Aspose 文檔](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **購買**：直接透過以下方式購買許可證 [Aspose 購買頁面](https://purchase.aspose.com/buy)
 - **免費試用**：立即開始免費試用 [Aspose 免費試用](https://releases.aspose.com/email/net/)
 - **支援**：尋求協助並分享見解 [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

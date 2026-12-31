@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące kalendarza e-mail i spotkań z Aspose.Email dla Java
 
 Dowiedz się, jak zarządzać funkcjonalnością kalendarza w swoich aplikacjach dzięki naszym kompleksowym samouczkom Aspose.Email Java. Te przewodniki krok po kroku nauczą Cię, jak tworzyć i manipulować elementami kalendarza, generować żądania spotkań, przetwarzać odpowiedzi na spotkania i pracować z plikami kalendarza ICS. Każdy samouczek zawiera praktyczne przykłady kodu Java dla typowych operacji kalendarza, pomagając Ci budować wydajniejsze aplikacje, które mogą obsługiwać planowanie i zarządzanie spotkaniami z profesjonalnymi wynikami.
@@ -144,11 +139,3 @@ Dowiedz się, jak utworzyć solidny tygodniowy harmonogram zadań przy użyciu A
 - [Forum e-mailowe Aspose](https://forum.aspose.com/c/email)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

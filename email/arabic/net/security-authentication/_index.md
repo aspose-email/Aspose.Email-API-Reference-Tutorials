@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول أمان البريد الإلكتروني والمصادقة عليه في Aspose.Email Java
 
 توضح دروسنا التعليمية حول الأمان والمصادقة كيفية حماية مراسلات البريد الإلكتروني باستخدام Aspose.Email لـ Java. تغطي هذه الأدلة العملية تطبيق تشفير البريد الإلكتروني، وإضافة التوقيعات الرقمية، وتكوين توقيع DKIM، وإعداد مصادقة آمنة، وإدارة اتصالات SSL/TLS برمجيًا. يتضمن كل درس أمثلة مفصلة على أكواد Java لحالات أمنية شائعة، مما يساعدك على بناء تطبيقات تحافظ على سرية البريد الإلكتروني وسلامته مع ضمان مصادقة المُرسِل بشكل صحيح.
@@ -51,11 +46,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

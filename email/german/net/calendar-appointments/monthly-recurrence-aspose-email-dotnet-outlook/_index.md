@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie monatliche Wiederholungsmuster in Outlook-Aufgaben mit Aspose.Email .NET ein
 
 ## Einführung
@@ -173,16 +168,21 @@ Wir haben erläutert, wie Sie mit Aspose.Email .NET monatliche Wiederholungsmust
 Entdecken Sie zusätzliche Funktionen von Aspose.Email oder experimentieren Sie mit verschiedenen Wiederholungsregeln, um die Lösung weiter an Ihre Anforderungen anzupassen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine umfassende Bibliothek zur E-Mail-Verarbeitung in .NET-Anwendungen.
-2. **Wie richte ich eine Testversion von Aspose.Email ein?**
-   - Besuchen [Kostenlose Testseite von Aspose](https://releases.aspose.com/email/net/) um alle Funktionen ohne Einschränkungen zu testen.
-3. **Kann ich Wiederholungsmuster über monatliche Intervalle hinaus anpassen?**
-   - Ja, Aspose.Email unterstützt verschiedene Wiederholungsregeln, einschließlich täglicher, wöchentlicher und jährlicher Muster.
-4. **Was ist, wenn meine Aufgaben nach dem Einrichten einer Wiederholung angepasst werden müssen?**
-   - Sie können Aufgabendetails direkt in Outlook ändern oder die Codelogik anpassen, um Änderungen in Ihrer Planung widerzuspiegeln.
-5. **Wie geht Aspose.Email mit unterschiedlichen Zeitzonen um?**
-   - Sie können lokale Zeitzonen-Offsets angeben und so sicherstellen, dass Ihre Aufgaben mit den regionalen Einstellungen übereinstimmen.
+
+**Was ist Aspose.Email für .NET?**  
+Eine umfassende Bibliothek zur E-Mail-Verarbeitung in .NET-Anwendungen.
+
+**Wie richte ich eine Testversion von Aspose.Email ein?**  
+Besuchen [Kostenlose Testseite von Aspose](https://releases.aspose.com/email/net/) um alle Funktionen ohne Einschränkungen zu testen.
+
+**Kann ich Wiederholungsmuster über monatliche Intervalle hinaus anpassen?**  
+Ja, Aspose.Email unterstützt verschiedene Wiederholungsregeln, einschließlich täglicher, wöchentlicher und jährlicher Muster.
+
+**Was ist, wenn meine Aufgaben nach dem Einrichten einer Wiederholung angepasst werden müssen?**  
+Sie können Aufgabendetails direkt in Outlook ändern oder die Codelogik anpassen, um Änderungen in Ihrer Planung widerzuspiegeln.
+
+**Wie geht Aspose.Email mit unterschiedlichen Zeitzonen um?**  
+Sie können lokale Zeitzonen-Offsets angeben und so sicherstellen, dass Ihre Aufgaben mit den regionalen Einstellungen übereinstimmen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Email .NET Dokumentation](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Email oder experimentieren Sie 
 - **Support-Forum:** [Treten Sie der Community bei, um Hilfe und Tipps zu erhalten](https://forum.aspose.com/c/email/10)
 
 Dieses Tutorial bietet eine solide Grundlage für die Implementierung monatlicher Wiederholungsmuster in Outlook-Aufgaben mit Aspose.Email .NET. Tauchen Sie tiefer in die Dokumentation ein, um weitere Funktionen zu entdecken und die Planungsfunktionen Ihrer Anwendung zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

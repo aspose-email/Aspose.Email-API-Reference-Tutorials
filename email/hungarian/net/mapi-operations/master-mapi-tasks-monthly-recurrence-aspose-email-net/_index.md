@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI feladatok elsajátítása havi ismétlődéssel az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -141,20 +136,21 @@ Most már rendelkezik az eszközökkel a MAPI-feladatok havi ismétlődésű lé
 Az Aspose.Email funkcióinak további megismeréséhez érdemes áttekinteni az átfogó… [dokumentáció](https://reference.aspose.com/email/net/).
 
 ## GYIK szekció
-**1. kérdés: Használhatom ezt a könyvtárat Linux környezetben?**
-V1: Igen, az Aspose.Email for .NET kompatibilis a .NET Core-ral, így futtatható Linuxon.
 
-**2. kérdés: Mi van, ha a feladat ismétlődési igényeim összetettebbek, mint a havi?**
-A2: Az Aspose.Email számos más ismétlődési mintát is támogat, például napi, heti és éves ismétlődést. A részletes konfigurációért tekintse meg a dokumentációt.
+**Használhatom ezt a könyvtárat Linux környezetben?**  
+Igen, az Aspose.Email for .NET kompatibilis a .NET Core-ral, így futtatható Linuxon.
 
-**3. kérdés: Hogyan kezeljem a kivételeket a feladatok mentésekor?**
-A3: A mentési műveletek köré try-catch blokkokat kell implementálni az esetlegesen előforduló hibák szabályos kezelése érdekében.
+**Mi van, ha a feladat ismétlődési igényeim összetettebbek, mint a havi?**  
+Az Aspose.Email számos más ismétlődési mintát is támogat, például napi, heti és éves ismétlődést. A részletes konfigurációért tekintse meg a dokumentációt.
 
-**4. kérdés: Lehetséges ezt integrálni egy adatbázissal a feladatok tárolására?**
-A4: Igen, a feladatokat az adatbázisban az MSG fájlok szerializálásával vagy az Aspose.Email objektummodelljeinek közvetlen használatával tárolhatja.
+**Hogyan kezeljem a kivételeket a feladatok mentésekor?**  
+A mentési műveletek köré try-catch blokkokat kell implementálni az esetlegesen előforduló hibák szabályos kezelése érdekében.
 
-**5. kérdés: Milyen támogatás érhető el, ha problémákba ütközöm?**
-A5: Közösségi fórumokhoz és szakmai támogatáshoz férhet hozzá a következőn keresztül: [Az Aspose támogatási oldala](https://forum.aspose.com/c/email/10).
+**Lehetséges ezt integrálni egy adatbázissal a feladatok tárolására?**  
+Igen, a feladatokat az adatbázisban az MSG fájlok szerializálásával vagy az Aspose.Email objektummodelljeinek közvetlen használatával tárolhatja.
+
+**Milyen támogatás érhető el, ha problémákba ütközöm?**  
+Közösségi fórumokhoz és szakmai támogatáshoz férhet hozzá a következőn keresztül: [Az Aspose támogatási oldala](https://forum.aspose.com/c/email/10).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)
@@ -162,11 +158,3 @@ A5: Közösségi fórumokhoz és szakmai támogatáshoz férhet hozzá a követk
 - **Vásárlás:** [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Email-t](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

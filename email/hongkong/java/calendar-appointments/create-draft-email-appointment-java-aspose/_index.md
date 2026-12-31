@@ -30,7 +30,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -59,17 +59,10 @@ url: /zh-hant/java/calendar-appointments/create-draft-email-appointment-java-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose 產生 Java ics 檔案及草稿會議邀請
 
 ## 介紹
 如果您需要 **generate ics file java** 並自動化 Outlook 會議草稿，您來對地方了。本教學將帶您一步步建立符合標準的 ICS 檔案、將其附加至草稿 .msg，並使用 Aspose.Email for Java 儲存。完成後，您將擁有完整的端對端流程——從 Maven 依賴安裝到可直接發送的草稿會議請求。
-
-**Keywords:** Aspose.Email Java, Draft Email Appointment, Java Programming
 
 在本指南中，我們將說明：
 - 使用 Aspose.Email 設定開發環境（包含 Maven dependency aspose email）
@@ -201,7 +194,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### 步驟 4：儲存草稿請求
 將訊息與附件轉換為 `MapiMessage`，並儲存。`MapiMessage` 為 Outlook .msg 格式的表示，可將電子郵件項目持久化為 .msg 檔案。
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **Why?** 以 `.msg` 格式儲存可輕鬆與支援此格式的 Microsoft Outlook 或其他郵件客戶端整合，實現 **save draft outlook msg**。
 
 ## 疑難排解技巧
@@ -255,12 +247,3 @@ CODE_BLOCK_PLACEHOLDER_6_END
 - [How to Read Multiple Calendar Events from an ICS File Using Aspose.Email in Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Create Calendar Sharing Invitation with Aspose.Email for Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [How to Extract Outlook Calendar Items to ICS Using Aspose.Email for Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

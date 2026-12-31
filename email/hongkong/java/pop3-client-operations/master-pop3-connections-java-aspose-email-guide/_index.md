@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 中的 POP3 連線：綜合指南
 
 ## 介紹
@@ -144,20 +139,21 @@ long nOccupiedSize = mailBoxInfo.getOccupiedSize();
 如果您喜歡本指南，請隨時與可能從中受益的同行分享！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for Java？**
-   - Java 應用程式中電子郵件管理的綜合庫，支援 POP3、IMAP 和 SMTP 等各種協定。
 
-2. **如何使用 Aspose.Email 處理身份驗證錯誤？**
-   - 確保提供的憑證正確並且您的帳戶有權存取伺服器。
+**什麼是 Aspose.Email for Java？**  
+Java 應用程式中電子郵件管理的綜合庫，支援 POP3、IMAP 和 SMTP 等各種協定。
 
-3. **我可以在沒有許可證的情況下使用 Aspose.Email 嗎？**
-   - 是的，您可以從免費試用許可證開始評估其功能。
+**如何使用 Aspose.Email 處理身份驗證錯誤？**  
+確保提供的憑證正確並且您的帳戶有權存取伺服器。
 
-4. **Aspose.Email 是否支援其他電子郵件協議？**
-   - 當然！除了 POP3，它還支援 IMAP 和 SMTP。
+**我可以在沒有許可證的情況下使用 Aspose.Email 嗎？**  
+是的，您可以從免費試用許可證開始評估其功能。
 
-5. **在哪裡可以找到更多在 Java 中使用 Aspose.Email 的範例？**
-   - 探索 [Aspose 範例頁面](https://reference.aspose.com/email/java/) 適用於各種用例和程式碼片段。
+**Aspose.Email 是否支援其他電子郵件協議？**  
+當然！除了 POP3，它還支援 IMAP 和 SMTP。
+
+**在哪裡可以找到更多在 Java 中使用 Aspose.Email 的範例？**  
+探索 [Aspose 範例頁面](https://reference.aspose.com/email/java/) 適用於各種用例和程式碼片段。
 
 ## 資源
 - **文件:** [Aspose 電子郵件文檔](https://reference.aspose.com/email/java/)
@@ -166,11 +162,3 @@ long nOccupiedSize = mailBoxInfo.getOccupiedSize();
 - **免費試用和臨時許可證：** [取得免費試用版](https://releases.aspose.com/email/java/) | [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 
 本指南旨在為使用 Aspose.Email 在 Java 中操作電子郵件伺服器奠定堅實的基礎。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

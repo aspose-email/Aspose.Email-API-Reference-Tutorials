@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Nachrichten vom Exchange-Webdienst mit Aspose.Email .NET ab
 
 ## Einführung
@@ -176,20 +171,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET effekti
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Authentifizierungsfehlern um?**  
-   Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass Ihr Konto Zugriff auf EWS hat.
+**Wie gehe ich mit Authentifizierungsfehlern um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass Ihr Konto Zugriff auf EWS hat.
 
-2. **Kann ich Nachrichten aus Unterordnern abrufen?**  
-   Ja, geben Sie die Ordner-URI in `ListMessages` Verfahren.
+**Kann ich Nachrichten aus Unterordnern abrufen?**  
+Ja, geben Sie die Ordner-URI in `ListMessages` Verfahren.
 
-3. **Was passiert, wenn meine Verbindung abläuft?**  
-   Überprüfen Sie die Netzwerkkonnektivität und erwägen Sie eine Erhöhung der Timeout-Einstellungen.
+**Was passiert, wenn meine Verbindung abläuft?**  
+Überprüfen Sie die Netzwerkkonnektivität und erwägen Sie eine Erhöhung der Timeout-Einstellungen.
 
-4. **Wie filtere ich E-Mails nach Datum oder Absender?**  
-   Verwenden Sie die EWS-Filteroptionen, um die Liste einzugrenzen, bevor Sie Nachrichten abrufen.
+**Wie filtere ich E-Mails nach Datum oder Absender?**  
+Verwenden Sie die EWS-Filteroptionen, um die Liste einzugrenzen, bevor Sie Nachrichten abrufen.
 
-5. **Ist Aspose.Email mit allen .NET-Versionen kompatibel?**  
-   Ja, es unterstützt eine Reihe von .NET-Frameworks ab 2.0.
+**Ist Aspose.Email mit allen .NET-Versionen kompatibel?**  
+Ja, es unterstützt eine Reihe von .NET-Frameworks ab 2.0.
 
 ## Ressourcen
 
@@ -201,11 +196,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET effekti
 - **Support-Forum:** [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung sind Sie nun in der Lage, eine robuste Lösung zum Abrufen von Nachrichten von einem Exchange-Server mit Aspose.Email in .NET zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

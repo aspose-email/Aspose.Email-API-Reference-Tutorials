@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera IMAP-klient och skapa e-postmeddelanden med Aspose.Email för Java
 
 ## Introduktion
@@ -175,11 +170,3 @@ För mer information, se följande resurser:
 - **Supportforum:** [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Experimentera med dessa verktyg och tekniker för att förbättra dina Java-programs e-postfunktioner idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

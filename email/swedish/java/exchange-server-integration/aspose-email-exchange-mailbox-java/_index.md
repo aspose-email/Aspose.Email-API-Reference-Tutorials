@@ -58,11 +58,6 @@ url: /sv/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till Exchange-inkorgar i Java med Aspose.Email
 
 ## Introduktion
@@ -281,12 +276,3 @@ Genom att följa den här guiden har du nu en solid grund för **asp email excha
 - [Hur man skapar en EWSClient‑instans med Aspose.Email för Java: Exchange Server‑integrationsguide](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Hur man ansluter till Exchange Server med Aspose.Email i Java: Steg‑för‑steg‑guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hur man får åtkomst till delade brevlådor med Aspose.Email för Java: En komplett guide](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

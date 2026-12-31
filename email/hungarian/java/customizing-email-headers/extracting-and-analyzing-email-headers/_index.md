@@ -16,12 +16,6 @@ url: /hu/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E‑mail fejlécek kinyerése az Aspose.Email‑el – Java útmutató
 
 ## Bevezetés az e‑mail fejlécek kinyerésébe és elemzésébe az Aspose.Email‑el
@@ -147,11 +141,3 @@ Ez a **e‑mail fejlécek elemzését bemutató útmutató** megmutatta, hogyan 
 **Utoljára frissítve:** 2026-04-05  
 **Tesztelve a következővel:** Aspose.Email for Java 23.12 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

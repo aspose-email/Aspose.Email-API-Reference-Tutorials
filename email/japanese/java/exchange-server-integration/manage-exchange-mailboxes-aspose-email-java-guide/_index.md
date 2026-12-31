@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange メールボックスを効率的に管理する: 包括的なガイド
 
 ## 導入
@@ -201,11 +196,3 @@ A5: Aspose.Email を依存関係としてインポートし、ライセンスを
 - **購入：** [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [Aspose Email 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

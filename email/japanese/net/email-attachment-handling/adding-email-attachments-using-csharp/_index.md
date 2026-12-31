@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して電子メール添付ファイルを追加する
-
 
 ## 電子メールの添付ファイルと Aspose.Email for .NET の概要
 
@@ -100,11 +93,3 @@ Aspose.Email for .NET ライブラリは Aspose.Releases からダウンロー�
 ### Aspose.Email for .NET の無料試用版はありますか?
 
 はい、購入前に Aspose.Email for .NET の無料試用版をダウンロードして機能を試すことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

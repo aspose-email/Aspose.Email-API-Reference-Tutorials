@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で Exchange Server に接続し、会話を検索する: ステップバイステップガイド
 
 ## 導入
@@ -155,16 +150,20 @@ Aspose.Email for .NET は、電子メール管理タスク用のさまざまな�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?** 
-   これは、.NET 環境内で電子メールを処理および管理するための強力なライブラリです。
-2. **プロジェクトに Aspose.Email をインストールするにはどうすればよいですか?**
-   前述のように、NuGet パッケージ マネージャーまたは CLI コマンドを使用します。
-3. **Aspose.Email はどのバージョンの Exchange Server でも使用できますか?**
-   はい、さまざまなバージョンをサポートしていますが、特定の機能については必ず互換性を確認してください。
-4. **サーバーへの接続中に認証エラーが発生した場合はどうなりますか?**
-   資格情報を確認し、ユーザー アカウントに十分な権限があることを確認します。
-5. **大量の電子メールを効率的に管理するにはどうすればよいでしょうか?**
-   バッチ処理、非同期操作、効果的なメモリ管理手法を検討してください。
+**Aspose.Email for .NET とは何ですか?**  
+これは、.NET 環境内で電子メールを処理および管理するための強力なライブラリです。
+
+**プロジェクトに Aspose.Email をインストールするにはどうすればよいですか?**  
+前述のように、NuGet パッケージ マネージャーまたは CLI コマンドを使用します。
+
+**Aspose.Email はどのバージョンの Exchange Server でも使用できますか?**  
+はい、さまざまなバージョンをサポートしていますが、特定の機能については必ず互換性を確認してください。
+
+**サーバーへの接続中に認証エラーが発生した場合はどうなりますか?**  
+資格情報を確認し、ユーザー アカウントに十分な権限があることを確認します。
+
+**大量の電子メールを効率的に管理するにはどうすればよいでしょうか?**  
+バッチ処理、非同期操作、効果的なメモリ管理手法を検討してください。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ Aspose.Email for .NET は、電子メール管理タスク用のさまざまな�
 - [無料トライアルダウンロード](https://releases.aspose.com/email/net/)
 - [一時ライセンスの取得](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

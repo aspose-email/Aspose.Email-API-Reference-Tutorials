@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการกิจกรรมอีเมลและปฏิทินอย่างมีประสิทธิภาพ
-
 
 ## การแนะนำ
 
@@ -40,11 +33,3 @@
 เรียนรู้วิธีใช้ Aspose.Email สำหรับ .NET เพื่อสร้างอีเมลคำขอการนัดหมายฉบับร่างใน C# ปรับปรุงการสื่อสารและประสิทธิภาพทางธุรกิจ
 ### [การเปลี่ยนแปลง ProdID ในไฟล์ ICS ด้วย C#](./altering-prodid-in-ics-files-with-csharp/)
 เรียนรู้การแก้ไข ProdID ในไฟล์ ICS โดยใช้ C# และ Aspose.Email สำหรับ .NET คำแนะนำและโค้ดแบบทีละขั้นตอน รับรองความสมบูรณ์และความเข้ากันได้ของข้อมูล 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

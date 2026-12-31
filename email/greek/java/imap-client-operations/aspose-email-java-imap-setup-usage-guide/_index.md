@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ρύθμιση IMAP Java Aspose.Email: Οδηγός ασφαλούς διαμόρφωσης και χρήσης για προγραμματιστές
 
 **Εισαγωγή**
@@ -203,11 +198,3 @@ if (messageInfoCol.size() > 0) {
 **Πόροι**
 - Απόδειξη με έγγραφα: [Αναφορά Java για το Aspose.Email](https://reference.aspose.com/email/java/)
 - Λήψη:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

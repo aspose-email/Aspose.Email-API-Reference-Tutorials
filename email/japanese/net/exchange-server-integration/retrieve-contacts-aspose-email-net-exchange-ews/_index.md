@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET で Aspose.Email と EWS を使用して連絡先を取得する: 包括的なガイド
 
 ## 導入
@@ -133,16 +128,20 @@ Aspose.Email for .NET を使用して Exchange サーバーに接続し、連絡
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - これは、EWS を含むさまざまなプロトコルを介して Exchange などの電子メール サーバーとのやり取りを容易にするライブラリです。
-2. **Exchange サーバーに接続するときに認証エラーを処理するにはどうすればよいですか?**
-   - 資格情報を再確認し、サーバーの URL が正しいことを確認してください。
-3. **Aspose.Email はオフラインで動作しますか?**
-   - 主にオンライン サービスとやり取りしますが、PST や MSG 形式などのローカル ファイルをオフラインで操作することもできます。
-4. **一度に取得できる連絡先の数に制限はありますか?**
-   - 連絡先の制限は Exchange サーバーの構成によって異なります。必要に応じてシステム管理者に問い合わせてください。
-5. **Aspose.Email を使用して連絡先の情報を更新するにはどうすればよいですか?**
-   - 活用する `UpdateContact` プロパティを変更した後のメソッド `MapiContact`。
+**Aspose.Email for .NET とは何ですか?**  
+これは、EWS を含むさまざまなプロトコルを介して Exchange などの電子メール サーバーとのやり取りを容易にするライブラリです。
+
+**Exchange サーバーに接続するときに認証エラーを処理するにはどうすればよいですか?**  
+資格情報を再確認し、サーバーの URL が正しいことを確認してください。
+
+**Aspose.Email はオフラインで動作しますか?**  
+主にオンライン サービスとやり取りしますが、PST や MSG 形式などのローカル ファイルをオフラインで操作することもできます。
+
+**一度に取得できる連絡先の数に制限はありますか?**  
+連絡先の制限は Exchange サーバーの構成によって異なります。必要に応じてシステム管理者に問い合わせてください。
+
+**Aspose.Email を使用して連絡先の情報を更新するにはどうすればよいですか?**  
+活用する `UpdateContact` プロパティを変更した後のメソッド `MapiContact`。
 
 ## リソース
 
@@ -152,11 +151,3 @@ Aspose.Email for .NET を使用して Exchange サーバーに接続し、連絡
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

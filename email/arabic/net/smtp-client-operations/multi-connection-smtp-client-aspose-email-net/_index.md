@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تكوين عميل SMTP لإرسال البريد الإلكتروني عبر اتصالات متعددة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -185,15 +180,8 @@ smtpClient.Send(messages); // إرسال جميع رسائل البريد الإ
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هي فائدة استخدام اتصالات SMTP متعددة؟**
-   - يمكن أن تؤدي الاتصالات المتعددة إلى تقليل الوقت اللازم لإرسال كميات كبيرة من رسائل البريد الإلكتروني من خلال السماح بالإرسال المتزامن.
-2. **هل يمكنني استخدام Aspose.Email للتطبيقات التي تتجاوز .NET؟**
-   - نعم، تقدم Aspose مكتبات لـ Java وC++ ومنصات أخرى، ولكل منها ميزات مماثلة.
+**ما هي فائدة استخدام اتصالات SMTP متعددة؟**  
+يمكن أن تؤدي الاتصالات المتعددة إلى تقليل الوقت اللازم لإرسال كميات كبيرة من رسائل البريد الإلكتروني من خلال السماح بالإرسال المتزامن.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**هل يمكنني استخدام Aspose.Email للتطبيقات التي تتجاوز .NET؟**  
+نعم، تقدم Aspose مكتبات لـ Java وC++ ومنصات أخرى، ولكل منها ميزات مماثلة.

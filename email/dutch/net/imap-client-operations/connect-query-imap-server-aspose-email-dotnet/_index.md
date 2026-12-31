@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding kunt maken met een IMAP-server en hoe u deze kunt raadplegen met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, verbinding, querytechnieken en aanbevolen procedures."
-"title": "Verbinding maken en query's uitvoeren op een IMAP-server met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Verbinding maken en query's uitvoeren op een IMAP-server met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken en query's uitvoeren op een IMAP-server met Aspose.Email voor .NET
 
 ## Invoering
@@ -213,20 +208,20 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren en event
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met IMAP-servertime-outs?**
-   - Zorg ervoor dat de netwerkinstellingen stabiele verbindingen mogelijk maken. Pas indien nodig de time-outwaarden aan.
+**Hoe ga ik om met IMAP-servertime-outs?**  
+Zorg ervoor dat de netwerkinstellingen stabiele verbindingen mogelijk maken. Pas indien nodig de time-outwaarden aan.
 
-2. **Kan Aspose.Email gebruikt worden met niet-standaard IMAP-servers?**
-   - Ja, zolang ze standaard IMAP-protocollen ondersteunen.
+**Kan Aspose.Email gebruikt worden met niet-standaard IMAP-servers?**  
+Ja, zolang ze standaard IMAP-protocollen ondersteunen.
 
-3. **Wat zijn de voordelen van Aspose.Email ten opzichte van native .NET-bibliotheken?**
-   - Het biedt een uitgebreider scala aan functies en is eenvoudiger te integreren voor complexe taken zoals query's.
+**Wat zijn de voordelen van Aspose.Email ten opzichte van native .NET-bibliotheken?**  
+Het biedt een uitgebreider scala aan functies en is eenvoudiger te integreren voor complexe taken zoals query's.
 
-4. **Wordt SSL/TLS-verbindingen ondersteund?**
-   - Ja, u kunt configureren `ImapClient` om beveiligde verbindingen te gebruiken.
+**Wordt SSL/TLS-verbindingen ondersteund?**  
+Ja, u kunt configureren `ImapClient` om beveiligde verbindingen te gebruiken.
 
-5. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
-   - Gebruik paginering en beperk het aantal berichten dat per query wordt verwerkt.
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
+Gebruik paginering en beperk het aantal berichten dat per query wordt verwerkt.
 
 ## Bronnen
 
@@ -238,11 +233,3 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren en event
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Na het volgen van deze tutorial bent u goed toegerust om IMAP-functionaliteiten te integreren in uw .NET-applicaties met behulp van Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

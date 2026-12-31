@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에서 효율적인 폴더 검색
 ## 소개
 .NET을 사용하여 Exchange Server에서 폴더 정보를 효율적으로 관리하고 검색하고 싶으신가요? 엔터프라이즈급 이메일 솔루션을 관리하는 개발자이든, 단순히 시스템 성능을 최적화하려는 개발자이든, 페이징 기능을 지원하는 폴더를 검색하면 워크플로를 간소화할 수 있습니다. 이 가이드에서는 Aspose.Email for .NET을 사용하여 폴더 정보를 효율적으로 검색하는 방법을 중점적으로 살펴보겠습니다.
@@ -109,16 +104,22 @@ Aspose.Email을 사용할 때는 성능 최적화를 고려하는 것이 중요�
 이 튜토리얼에서는 페이징 기능을 지원하는 Aspose.Email for .NET을 사용하여 Exchange Server에서 폴더 정보를 효율적으로 검색하는 방법을 알아보았습니다. 최적의 성능을 위해 환경 설정, 서버 연결, 페이징 구현 방법도 살펴보았습니다. 
 **다음 단계:** 이러한 기능을 더 큰 규모의 애플리케이션에 통합하거나 Aspose.Email 라이브러리 내에서 추가 기능을 탐색하여 더욱 실험해 보세요.
 ## FAQ 섹션
-1. **Aspose.Email은 대용량 데이터 세트를 어떻게 처리하나요?**
-   - 페이지 지원을 활용함으로써 대용량 폴더 목록을 효율적으로 관리하여 메모리 과부하를 방지합니다.
-2. **웹 애플리케이션에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, 데스크톱과 웹 애플리케이션 모두에 충분히 다재다능합니다.
-3. **Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - .NET Framework 4.6 이상 또는 .NET Core/5+가 필요합니다.
-4. **구매하지 않고도 Aspose.Email을 테스트할 수 있는 방법이 있나요?**
-   - 임시 라이선스를 이용하면 구매를 결정하기 전에 기능을 평가해 볼 수 있습니다.
-5. **Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 올바른 서버 URL, 자격 증명 및 네트워크 구성을 사용하세요.
+
+**Aspose.Email은 대용량 데이터 세트를 어떻게 처리하나요?**  
+페이지 지원을 활용함으로써 대용량 폴더 목록을 효율적으로 관리하여 메모리 과부하를 방지합니다.
+
+**웹 애플리케이션에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 데스크톱과 웹 애플리케이션 모두에 충분히 다재다능합니다.
+
+**Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+.NET Framework 4.6 이상 또는 .NET Core/5+가 필요합니다.
+
+**구매하지 않고도 Aspose.Email을 테스트할 수 있는 방법이 있나요?**  
+임시 라이선스를 이용하면 구매를 결정하기 전에 기능을 평가해 볼 수 있습니다.
+
+**Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+올바른 서버 URL, 자격 증명 및 네트워크 구성을 사용하세요.
+
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
 - [Aspose.Email for .NET 다운로드](https://releases.aspose.com/email/net/)
@@ -126,11 +127,3 @@ Aspose.Email을 사용할 때는 성능 최적화를 고려하는 것이 중요�
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

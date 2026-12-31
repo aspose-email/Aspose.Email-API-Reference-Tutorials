@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectar y administrar contactos en un servidor Exchange con Aspose.Email para Java. Esta guía explica cómo crear, actualizar y sincronizar contactos con información detallada."
-"title": "Administrar contactos de Exchange Server con Aspose.Email para Java&#58; una guía completa"
+"title": "Administrar contactos de Exchange Server con Aspose.Email para Java: una guía completa"
 "url": "/es/java/exchange-server-integration/manage-exchange-server-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administrar contactos de Exchange Server con Aspose.Email para Java: una guía completa
 
 En el mundo interconectado actual, la gestión eficiente de contactos es esencial tanto para empresas como para particulares. La comunicación basada en correo electrónico requiere una gestión de contactos fluida en un servidor Exchange. Esta guía le guiará en el uso de Aspose.Email para Java para conectarse a un servidor Exchange, crear nuevos contactos y completarlos con información completa, como números de teléfono, personas asociadas, URL y correos electrónicos.
@@ -237,16 +232,20 @@ A continuación, considere explorar funciones más avanzadas de Aspose.Email o i
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar problemas de conexión con el servidor Exchange?**
-   - Asegúrese de que sus credenciales y la URI del servidor sean correctas.
-2. **¿Puedo usar Aspose.Email para Java con cualquier versión de Exchange Server?**
-   - Sí, pero es mejor probar la compatibilidad ya que las características pueden variar.
-3. **¿Qué pasa si encuentro pérdidas de memoria al usar Aspose.Email?**
-   - Supervise el uso de memoria de su aplicación y optimice las prácticas de manejo de datos.
-4. **¿Cómo puedo automatizar las actualizaciones de contactos en el servidor?**
-   - Programe scripts regulares que utilicen los métodos de actualización de Aspose.Email.
-5. **¿Hay alguna forma de validar direcciones de correo electrónico antes de agregarlas?**
-   - Implemente una lógica de validación personalizada o utilice bibliotecas de terceros para la validación previa.
+**¿Cómo puedo solucionar problemas de conexión con el servidor Exchange?**  
+Asegúrese de que sus credenciales y la URI del servidor sean correctas.
+
+**¿Puedo usar Aspose.Email para Java con cualquier versión de Exchange Server?**  
+Sí, pero es mejor probar la compatibilidad ya que las características pueden variar.
+
+**¿Qué pasa si encuentro pérdidas de memoria al usar Aspose.Email?**  
+Supervise el uso de memoria de su aplicación y optimice las prácticas de manejo de datos.
+
+**¿Cómo puedo automatizar las actualizaciones de contactos en el servidor?**  
+Programe scripts regulares que utilicen los métodos de actualización de Aspose.Email.
+
+**¿Hay alguna forma de validar direcciones de correo electrónico antes de agregarlas?**  
+Implemente una lógica de validación personalizada o utilice bibliotecas de terceros para la validación previa.
 
 ## Recursos
 
@@ -256,17 +255,3 @@ A continuación, considere explorar funciones más avanzadas de Aspose.Email o i
 - [Versión de prueba gratuita](https://releases.aspose.com/email/java/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email) 
-
-## Recomendaciones de palabras clave
-
-- Administrar contactos de Exchange Server
-- Biblioteca Java Aspose.Email
-- Integración con Exchange Server
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

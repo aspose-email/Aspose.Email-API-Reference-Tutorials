@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Task Management .NET-ben: MapiTask létrehozása havi ismétlődéssel az Aspose.Email használatával
 
 ## Bevezetés
@@ -167,16 +162,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod az Aspose.Email for .
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy olyan könyvtár, amely e-mailhez kapcsolódó funkciókat biztosít, beleértve a feladatok létrehozását és ütemezését .NET alkalmazásokban.
-2. **Hogyan kezeljem az időzóna-különbségeket feladatok létrehozásakor?**
-   - Használat `TimeZone.CurrentTimeZone.GetUtcOffset` a dátumok helyi rendszerbeállítások alapján történő módosításához.
-3. **Beállíthatok különböző ismétlődési mintákat az Aspose.Email segítségével?**
-   - Igen, a havi ismétlődések mellett napi vagy éves mintákat is beállíthat.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**
-   - Kezdje ingyenes próbaidőszakkal, igényeljen ideiglenes licencet, vagy vásároljon előfizetést hosszú távú használatra.
-5. **Hogyan oldhatom meg a feladatlétrehozással kapcsolatos gyakori problémákat?**
-   - Ellenőrizze az időzóna-beállításokat és az ismétlődési paramétereket, hogy a feladatok a várt módon működjenek.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely e-mailhez kapcsolódó funkciókat biztosít, beleértve a feladatok létrehozását és ütemezését .NET alkalmazásokban.
+
+**Hogyan kezeljem az időzóna-különbségeket feladatok létrehozásakor?**  
+Használat `TimeZone.CurrentTimeZone.GetUtcOffset` a dátumok helyi rendszerbeállítások alapján történő módosításához.
+
+**Beállíthatok különböző ismétlődési mintákat az Aspose.Email segítségével?**  
+Igen, a havi ismétlődések mellett napi vagy éves mintákat is beállíthat.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**  
+Kezdje ingyenes próbaidőszakkal, igényeljen ideiglenes licencet, vagy vásároljon előfizetést hosszú távú használatra.
+
+**Hogyan oldhatom meg a feladatlétrehozással kapcsolatos gyakori problémákat?**  
+Ellenőrizze az időzóna-beállításokat és az ismétlődési paramétereket, hogy a feladatok a várt módon működjenek.
 
 ## Erőforrás
 
@@ -187,11 +186,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod az Aspose.Email for .
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email for .NET integrálásával hatékonyan korszerűsítheti a feladatkezelési folyamatokat. Próbálja ki még ma a funkciók bevezetését, és tapasztalja meg az előnyöket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

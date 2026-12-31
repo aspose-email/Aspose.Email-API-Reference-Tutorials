@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter des boutons de vote aux e-mails Outlook à l'aide d'Aspose.Email .NET
 
 ## Introduction
@@ -144,16 +139,21 @@ En suivant ce guide, vous avez appris à ajouter des boutons de vote aux message
 Prêt à mettre en œuvre cette fonctionnalité dans vos projets ? Essayez-la et constatez le gain de productivité !
 
 ## Section FAQ
-1. **Comment gérer les pièces jointes volumineuses lors de l'ajout de boutons de vote ?** 
-   Assurez-vous d’optimiser la gestion des fichiers et envisagez de diviser les tâches en opérations plus petites.
-2. **Puis-je personnaliser l’apparence du bouton de vote ?** 
-   Les options de personnalisation sont limitées au texte ; assurez-vous que votre client de messagerie prend en charge ces fonctionnalités.
-3. **Est-il possible d'ajouter plusieurs boutons de vote ?**
-   Oui, appelez `AddVotingButton` pour chaque option que vous souhaitez inclure dans votre message.
-4. **Que faire si le message ne parvient pas à être enregistré après modification ?**
-   Vérifiez les autorisations des fichiers et l'espace disque. Assurez-vous qu'aucune opération d'écriture simultanée n'est en cours.
-5. **Comment puis-je résoudre les problèmes de performances ?**
-   Surveillez l’utilisation des ressources et optimisez les chemins de code ; pensez à profiler votre application pour détecter les goulots d’étranglement.
+
+**Comment gérer les pièces jointes volumineuses lors de l'ajout de boutons de vote ?**  
+Assurez-vous d’optimiser la gestion des fichiers et envisagez de diviser les tâches en opérations plus petites.
+
+**Puis-je personnaliser l’apparence du bouton de vote ?**  
+Les options de personnalisation sont limitées au texte ; assurez-vous que votre client de messagerie prend en charge ces fonctionnalités.
+
+**Est-il possible d'ajouter plusieurs boutons de vote ?**  
+Oui, appelez `AddVotingButton` pour chaque option que vous souhaitez inclure dans votre message.
+
+**Que faire si le message ne parvient pas à être enregistré après modification ?**  
+Vérifiez les autorisations des fichiers et l'espace disque. Assurez-vous qu'aucune opération d'écriture simultanée n'est en cours.
+
+**Comment puis-je résoudre les problèmes de performances ?**  
+Surveillez l’utilisation des ressources et optimisez les chemins de code ; pensez à profiler votre application pour détecter les goulots d’étranglement.
 
 ## Ressources
 Pour plus de lectures et d'outils, visitez :
@@ -165,11 +165,3 @@ Pour plus de lectures et d'outils, visitez :
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Grâce à ces ressources et à vos nouvelles compétences, vous êtes prêt à améliorer vos communications par e-mail avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

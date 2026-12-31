@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مثيل EWSClient باستخدام Aspose.Email لـ Java
 ## مقدمة
 قد يكون التنقل في عالم أتمتة البريد الإلكتروني أمرًا صعبًا، خاصةً عند التعامل مع خدمات Exchange Web Services (EWS). سواء كنت تدير بريدًا إلكترونيًا لمؤسسة كبيرة أو تُدمج خدمات خارجية، فإن إنشاء اتصال قوي أمر بالغ الأهمية. سيرشدك هذا البرنامج التعليمي خلال إعداد مثيل EWSClient باستخدام Aspose.Email لـ Java، مما يتيح تكاملًا سلسًا ووظائف مُحسّنة.
@@ -88,16 +83,22 @@ IEWSClient client = EWSClient.getEWSClient(
 **الخطوات التالية:**
 استكشف وظائف إضافية ضمن مكتبة Aspose.Email، مثل إدارة أحداث التقويم أو التعامل مع المرفقات. فكّر في دمج هذه الميزات في مشاريعك لتوسيع إمكانيات تطبيقك بشكل أكبر.
 ## قسم الأسئلة الشائعة
-1. **ما هو EWS؟**
-   - تتيح خدمات Exchange Web Services (EWS) الوصول البرمجي إلى صناديق بريد Microsoft Exchange والخدمات ذات الصلة.
-2. **هل يمكنني استخدام Aspose.Email لـ Java في مشروع تجاري؟**
-   - نعم، ولكنك ستحتاج إلى الحصول على الترخيص المناسب.
-3. **ما هي المشكلات الشائعة عند الاتصال بـ EWS؟**
-   - تعتبر بيانات الاعتماد غير الصحيحة أو عناوين URL الخاصة بالخادم من الأسباب الشائعة.
-4. **كيف أتعامل مع الاستثناءات في الكود الخاص بي؟**
-   - استخدم كتل try-catch حول عمليات الشبكة الخاصة بك لإدارة الاستثناءات بسلاسة.
-5. **هل Aspose.Email متوافق مع كافة إصدارات Java؟**
-   - من المستحسن استخدام JDK 16 أو إصدار أعلى للتوافق مع أحدث ميزات المكتبة.
+
+**ما هو EWS؟**  
+تتيح خدمات Exchange Web Services (EWS) الوصول البرمجي إلى صناديق بريد Microsoft Exchange والخدمات ذات الصلة.
+
+**هل يمكنني استخدام Aspose.Email لـ Java في مشروع تجاري؟**  
+نعم، ولكنك ستحتاج إلى الحصول على الترخيص المناسب.
+
+**ما هي المشكلات الشائعة عند الاتصال بـ EWS؟**  
+تعتبر بيانات الاعتماد غير الصحيحة أو عناوين URL الخاصة بالخادم من الأسباب الشائعة.
+
+**كيف أتعامل مع الاستثناءات في الكود الخاص بي؟**  
+استخدم كتل try-catch حول عمليات الشبكة الخاصة بك لإدارة الاستثناءات بسلاسة.
+
+**هل Aspose.Email متوافق مع كافة إصدارات Java؟**  
+من المستحسن استخدام JDK 16 أو إصدار أعلى للتوافق مع أحدث ميزات المكتبة.
+
 ## موارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/java/)
 - [تنزيل Aspose.Email لـ Java](https://releases.aspose.com/email/java/)
@@ -105,11 +106,3 @@ IEWSClient client = EWSClient.getEWSClient(
 - [عرض تجريبي مجاني](https://releases.aspose.com/email/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [دعم مجتمع Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

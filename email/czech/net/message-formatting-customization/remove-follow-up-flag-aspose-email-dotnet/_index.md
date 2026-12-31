@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit příznak následné komunikace v e-mailech aplikace Outlook pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ Jako další krok integrujte tyto dovednosti do svých projektů nebo automatizu
 - **Bezplatná zkušební verze**Začněte se zkušební verzí na adrese [Bezplatné zkušební verze Aspose](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Žádost zde: [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí na téma [Fórum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

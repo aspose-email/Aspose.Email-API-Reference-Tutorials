@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Domine la integración de sus aplicaciones .NET con Microsoft Exchange Server mediante Aspose.Email. Esta guía abarca la configuración, la autenticación y la gestión del correo electrónico."
-"title": "Integración del cliente .NET Exchange con Aspose.Email&#58; una guía completa para desarrolladores"
+"title": "Integración del cliente .NET Exchange con Aspose.Email: una guía completa para desarrolladores"
 "url": "/es/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integración del cliente .NET Exchange con Aspose.Email: una guía completa para desarrolladores
 
 ## Introducción
@@ -197,11 +192,3 @@ A5: Verifique los permisos de la carpeta y asegúrese de que el URI especificado
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Esta guía completa te proporcionará los conocimientos necesarios para integrar y gestionar correos electrónicos con Aspose.Email para .NET de forma eficaz. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

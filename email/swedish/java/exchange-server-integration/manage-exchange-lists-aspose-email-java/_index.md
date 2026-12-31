@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera privata distributionslistor i Exchange effektivt med Aspose.Email för Java
 
 dagens snabba affärsvärld är effektiv kommunikation nyckeln till att öka produktivitet och samarbete. Organisationer möter ofta utmaningar med att hantera e-postdistributionslistor på Microsoft Exchange-servrar. Med Aspose.Email för Java kan du effektivisera processen att skapa, hämta, ändra och ta bort privata distributionslistor och därigenom förbättra din organisations arbetsflöde.
@@ -181,11 +176,3 @@ A: Vanliga utmaningar inkluderar beroendekonflikter och licenskonfiguration. Se 
 - **Ladda ner biblioteket**Kom igång med Aspose.Email för Java från [här](https://releases.aspose.com/email/java/)
 - **Köplicens**Överväg att köpa en licens för alla funktioner [här](https://purchase.aspose.com/buy)
 - **Supportforum**Gå med i gemenskapen och ställ frågor på [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

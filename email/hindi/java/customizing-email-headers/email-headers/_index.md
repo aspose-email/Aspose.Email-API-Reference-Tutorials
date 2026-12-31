@@ -15,12 +15,6 @@ url: /hi/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर कैसे पढ़ें और Aspose.Email के साथ ईमेल कस्टम हेडर बनाएं
 
 ## ईमेल हेडर का परिचय
@@ -112,11 +106,3 @@ String sender = message.getHeaders().get("From");
 **अंतिम अपडेट:** 2026-04-02  
 **परीक्षित संस्करण:** Aspose.Email for Java 24.11 (2024‑2026)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

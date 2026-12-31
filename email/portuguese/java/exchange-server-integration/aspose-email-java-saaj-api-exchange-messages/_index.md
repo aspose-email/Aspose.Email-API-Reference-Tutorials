@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar mensagens do Exchange usando Aspose.Email Java
 
 ## Como usar o Aspose.Email Java com a API SAAJ para integração com o Exchange Server
@@ -220,11 +215,3 @@ Ao trabalhar com Aspose.Email e Java, considere estas dicas para um desempenho i
 Seguindo este guia, você aprendeu a usar o Aspose.Email com a API SAAJ para se conectar a um servidor Exchange e gerenciar mensagens com eficiência. Experimente ainda mais integrando essas técnicas aos seus aplicativos ou explorando outros recursos oferecidos pelo Aspose.Email.
 
 **Próximos passos**: Tente estender a funcionalidade da sua integração para fluxos de trabalho e automações mais complexos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

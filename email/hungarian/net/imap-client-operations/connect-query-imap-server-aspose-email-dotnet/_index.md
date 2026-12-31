@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-kiszolgáló csatlakoztatása és lekérdezése az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -213,20 +208,20 @@ Arra biztatunk mindenkit, hogy próbálja meg megvalósítani ezeket a megoldás
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az IMAP szerver időtúllépéseit?**
-   - Győződjön meg arról, hogy a hálózati beállítások lehetővé teszik a stabil kapcsolatot; szükség esetén állítsa be az időtúllépési értékeket.
+**Hogyan kezeljem az IMAP szerver időtúllépéseit?**  
+Győződjön meg arról, hogy a hálózati beállítások lehetővé teszik a stabil kapcsolatot; szükség esetén állítsa be az időtúllépési értékeket.
 
-2. **Használható az Aspose.Email nem szabványos IMAP szerverekkel?**
-   - Igen, amennyiben támogatják a szabványos IMAP protokollokat.
+**Használható az Aspose.Email nem szabványos IMAP szerverekkel?**  
+Igen, amennyiben támogatják a szabványos IMAP protokollokat.
 
-3. **Milyen előnyei vannak az Aspose.Email használatának a natív .NET könyvtárakkal szemben?**
-   - Átfogóbb funkciókat kínál, és könnyebben integrálható összetett feladatokhoz, például lekérdezésekhez.
+**Milyen előnyei vannak az Aspose.Email használatának a natív .NET könyvtárakkal szemben?**  
+Átfogóbb funkciókat kínál, és könnyebben integrálható összetett feladatokhoz, például lekérdezésekhez.
 
-4. **Van támogatás az SSL/TLS kapcsolatokhoz?**
-   - Igen, beállíthatja `ImapClient` biztonságos kapcsolatok használatára.
+**Van támogatás az SSL/TLS kapcsolatokhoz?**  
+Igen, beállíthatja `ImapClient` biztonságos kapcsolatok használatára.
 
-5. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Használjon lapozást, és korlátozza a lekérdezésenként feldolgozott üzenetek számát.
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Használjon lapozást, és korlátozza a lekérdezésenként feldolgozott üzenetek számát.
 
 ## Erőforrás
 
@@ -238,11 +233,3 @@ Arra biztatunk mindenkit, hogy próbálja meg megvalósítani ezeket a megoldás
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Az oktatóanyag követésével felkészült leszel arra, hogy az Aspose.Email segítségével integráld az IMAP funkciókat .NET alkalmazásaidba. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

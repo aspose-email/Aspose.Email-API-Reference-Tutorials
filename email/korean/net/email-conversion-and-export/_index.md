@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이메일 변환 및 내보내기 탐색
-
 
 ## 소개
 
@@ -47,11 +40,3 @@ Aspose.Email for .NET을 사용하여 C#에서 이메일 초안 처리를 구현
 C#과 Aspose.Email for .NET을 사용하여 HTML 이메일 파일을 만드는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드를 통해 이메일을 원활하게 사용자 지정할 수 있습니다.
 ### [메시지에서 OFT 파일 생성 - C# 튜토리얼](./generating-oft-files-from-messages-csharp-tutorial/)
 Aspose.Email for .NET을 사용하여 메시지에서 OFT 파일을 만드는 방법을 알아보세요. 효율적인 이메일 템플릿 생성을 위한 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

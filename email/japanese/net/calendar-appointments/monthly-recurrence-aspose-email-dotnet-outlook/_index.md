@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して Outlook タスクに月単位の定期的なパターンを設定する方法
 
 ## 導入
@@ -173,16 +168,21 @@ Aspose.Email .NET を使用して Outlook タスクの月次繰り返しパタ�
 Aspose.Email の追加機能を調べたり、さまざまな繰り返しルールを試して、ソリューションをさらに要件に合わせてカスタマイズしてください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - .NET アプリケーションでの電子メール処理に使用される包括的なライブラリ。
-2. **Aspose.Email の試用版をセットアップするにはどうすればよいですか?**
-   - 訪問 [Asposeの無料トライアルページ](https://releases.aspose.com/email/net/) 制限なしで全機能をテストし始めます。
-3. **月単位の間隔を超えて繰り返しパターンをカスタマイズできますか?**
-   - はい、Aspose.Email は、毎日、毎週、毎年のパターンを含むさまざまな繰り返しルールをサポートしています。
-4. **繰り返しを設定した後にタスクを調整する必要がある場合はどうすればよいですか?**
-   - Outlook でタスクの詳細を直接変更したり、コード ロジックを調整してスケジュールの変更を反映したりできます。
-5. **Aspose.Email は異なるタイムゾーンをどのように処理しますか?**
-   - ローカルタイムゾーンのオフセットを指定できるため、タスクが地域設定と一致することが保証されます。
+
+**Aspose.Email for .NET とは何ですか?**  
+.NET アプリケーションでの電子メール処理に使用される包括的なライブラリ。
+
+**Aspose.Email の試用版をセットアップするにはどうすればよいですか?**  
+訪問 [Asposeの無料トライアルページ](https://releases.aspose.com/email/net/) 制限なしで全機能をテストし始めます。
+
+**月単位の間隔を超えて繰り返しパターンをカスタマイズできますか?**  
+はい、Aspose.Email は、毎日、毎週、毎年のパターンを含むさまざまな繰り返しルールをサポートしています。
+
+**繰り返しを設定した後にタスクを調整する必要がある場合はどうすればよいですか?**  
+Outlook でタスクの詳細を直接変更したり、コード ロジックを調整してスケジュールの変更を反映したりできます。
+
+**Aspose.Email は異なるタイムゾーンをどのように処理しますか?**  
+ローカルタイムゾーンのオフセットを指定できるため、タスクが地域設定と一致することが保証されます。
 
 ## リソース
 - **ドキュメント:** [Aspose Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ Aspose.Email の追加機能を調べたり、さまざまな繰り返しルー�
 - **サポートフォーラム:** [コミュニティに参加してヘルプやヒントを入手しましょう](https://forum.aspose.com/c/email/10)
 
 このチュートリアルでは、Aspose.Email .NET を使用して Outlook タスクに月単位の定期的なパターンを実装するための基礎知識を習得できます。ドキュメントを詳しく読んで、さらに多くの機能を確認し、アプリケーションのスケジュール機能を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

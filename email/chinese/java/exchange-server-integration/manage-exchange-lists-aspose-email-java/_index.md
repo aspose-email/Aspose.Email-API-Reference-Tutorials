@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 高效管理 Exchange 私人通讯组列表
 
 在当今快节奏的商业世界中，高效地管理沟通是提高生产力和协作的关键。企业在处理 Microsoft Exchange 服务器上的电子邮件分发列表时经常面临挑战。使用 Aspose.Email for Java，您可以简化创建、获取、修改和删除私人分发列表的流程，从而增强组织的工作流程。
@@ -181,11 +176,3 @@ Aspose.Email for Java 提供了多种实用应用程序，包括：
 - **下载库**：从 Aspose.Email for Java 开始 [这里](https://releases.aspose.com/email/java/)
 - **购买许可证**：考虑购买完整功能的许可证 [这里](https://purchase.aspose.com/buy)
 - **支持论坛**：加入社区并提问 [Aspose 论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

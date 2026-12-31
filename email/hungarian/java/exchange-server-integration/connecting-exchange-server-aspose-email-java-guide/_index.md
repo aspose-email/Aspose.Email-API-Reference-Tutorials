@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Serverhez való csatlakozás az Aspose.Email for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -151,20 +146,20 @@ Készen áll a megoldás megvalósítására? Kezdje a környezet beállításá
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Emailt Java-ban?**
-   - Leegyszerűsíti az e-mailek kezelését, a naptár szinkronizálását és a névjegyek kezelését az Exchange Web Services (EWS) segítségével.
+**Mire használják az Aspose.Emailt Java-ban?**  
+Leegyszerűsíti az e-mailek kezelését, a naptár szinkronizálását és a névjegyek kezelését az Exchange Web Services (EWS) segítségével.
 
-2. **Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizze a hálózati kapcsolatot, a helyes URL-címet és a hitelesítési adatokat.
+**Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizze a hálózati kapcsolatot, a helyes URL-címet és a hitelesítési adatokat.
 
-3. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, ingyenes próbaverzióval kezdheti, vagy kérhet ideiglenes licencet a funkciók vásárlás nélküli felfedezéséhez.
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, ingyenes próbaverzióval kezdheti, vagy kérhet ideiglenes licencet a funkciók vásárlás nélküli felfedezéséhez.
 
-4. **Melyek a Java memória Aspose.Email segítségével történő kezelésének legjobb gyakorlatai?**
-   - A tárgyakat haladéktalanul selejtezze, és biztosítsa a hatékony adatkezelést a teljesítmény optimalizálása érdekében.
+**Melyek a Java memória Aspose.Email segítségével történő kezelésének legjobb gyakorlatai?**  
+A tárgyakat haladéktalanul selejtezze, és biztosítsa a hatékony adatkezelést a teljesítmény optimalizálása érdekében.
 
-5. **Hogyan bővíthetem a funkciókat az EWS API használatával?**
-   - Használja ki a kínált széleskörű módszereket `IEWSClient` hogy különféle Exchange-erőforrásokkal kommunikálhasson.
+**Hogyan bővíthetem a funkciókat az EWS API használatával?**  
+Használja ki a kínált széleskörű módszereket `IEWSClient` hogy különféle Exchange-erőforrásokkal kommunikálhasson.
 
 ## Erőforrás
 
@@ -174,11 +169,3 @@ Készen áll a megoldás megvalósítására? Kezdje a környezet beállításá
 - **Ingyenes próbaverzió:** [Indítsa el az ingyenes próbaverziót](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

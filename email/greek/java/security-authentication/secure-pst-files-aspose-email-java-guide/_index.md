@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να ασφαλίζετε αρχεία PST με το Aspose.Email για Java, συμπεριλαμβανομένης της προστασίας και της διαχείρισης κωδικών πρόσβασης. Αυτός ο οδηγός καλύπτει τον έλεγχο κωδικών πρόσβασης, τον ορισμό νέων και πολλά άλλα."
-"title": "Ασφαλίστε αρχεία PST χρησιμοποιώντας το Aspose.Email για Java&#58; Οδηγός για προγραμματιστές για ασφάλεια και έλεγχο ταυτότητας"
+"title": "Ασφαλίστε αρχεία PST χρησιμοποιώντας το Aspose.Email για Java: Οδηγός για προγραμματιστές για ασφάλεια και έλεγχο ταυτότητας"
 "url": "/el/java/security-authentication/secure-pst-files-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ασφαλή αρχεία PST χρησιμοποιώντας το Aspose.Email για Java: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -214,11 +209,3 @@ public class SetPSTPassword {
 3. **Απόρρητο χρήστη**Η δυνατότητα στους χρήστες να ορίζουν κωδικούς πρόσβασης στα προσωπικά τους αρχεία PST ενισχύει το απόρρητο και την ασφάλεια έναντι μη εξουσιοδοτημένης πρόσβασης.
 
 Αυτός ο οδηγός σας εξοπλίζει με τα απαραίτητα εργαλεία για να διαχειριστείτε αποτελεσματικά την ασφάλεια των αρχείων PST χρησιμοποιώντας το Aspose.Email για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

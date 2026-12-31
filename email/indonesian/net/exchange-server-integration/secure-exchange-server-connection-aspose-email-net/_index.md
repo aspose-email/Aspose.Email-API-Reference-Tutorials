@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Terhubung dengan Aman ke Exchange Server Menggunakan Aspose.Email untuk .NET
 
 Di era digital saat ini, mengamankan komunikasi email sangatlah penting, terutama saat terhubung ke server Exchange. Tutorial ini memandu Anda menggunakan pustaka Aspose.Email di lingkungan .NET untuk membuat koneksi aman melalui enkripsi SSL. Pada akhirnya, Anda akan dapat mengakses dan mengelola email dengan aman.
@@ -59,11 +54,4 @@ using Aspose.Email.Clients.Imap;
 
 // Inisialisasi ImapClient dengan kredensial server
 ImapClient imapClient = new ImapClient("server\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

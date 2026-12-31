@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo modificar direcciones de correo electrónico en C# usando Aspose.Email para .NET
 
 ## Introducción
@@ -143,20 +138,20 @@ Para profundizar en esto, explore las funciones adicionales de Aspose.Email, com
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Email para .NET?**
-   - Simplifica operaciones de correo electrónico complejas con su sólida API, haciendo que tareas como la modificación de direcciones sean sencillas y eficientes.
+**¿Cuál es la principal ventaja de utilizar Aspose.Email para .NET?**  
+Simplifica operaciones de correo electrónico complejas con su sólida API, haciendo que tareas como la modificación de direcciones sean sencillas y eficientes.
 
-2. **¿Puedo utilizar Aspose.Email para .NET en una aplicación comercial?**
-   - Sí, puedes comprar una licencia para usarlo comercialmente. Visita el sitio web. [página de compra](https://purchase.aspose.com/buy) Para más detalles.
+**¿Puedo utilizar Aspose.Email para .NET en una aplicación comercial?**  
+Sí, puedes comprar una licencia para usarlo comercialmente. Visita el sitio web. [página de compra](https://purchase.aspose.com/buy) Para más detalles.
 
-3. **¿Cómo manejo los errores al modificar direcciones de correo electrónico?**
-   - Implemente el manejo de excepciones en sus bloques de código y consulte la documentación de Aspose.Email para conocer códigos de error específicos.
+**¿Cómo manejo los errores al modificar direcciones de correo electrónico?**  
+Implemente el manejo de excepciones en sus bloques de código y consulte la documentación de Aspose.Email para conocer códigos de error específicos.
 
-4. **¿Hay soporte para caracteres no ingleses en nombres descriptivos?**
-   - Sí, Aspose.Email admite la codificación UTF-8, lo que permite el uso de caracteres internacionales en los encabezados de correo electrónico.
+**¿Hay soporte para caracteres no ingleses en nombres descriptivos?**  
+Sí, Aspose.Email admite la codificación UTF-8, lo que permite el uso de caracteres internacionales en los encabezados de correo electrónico.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email .NET?**
-   - Echa un vistazo a la [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email .NET?**  
+Echa un vistazo a la [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos de código.
 
 ## Recursos
 - **Documentación**:Obtenga más información en [Documentación de Aspose](https://reference.aspose.com/email/net/)
@@ -166,11 +161,3 @@ Para profundizar en esto, explore las funciones adicionales de Aspose.Email, com
 - **Apoyo**:Para preguntas, visite el [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 Esperamos que este tutorial te haya ayudado a empezar a usar Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

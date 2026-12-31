@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for .NET 透過 ImapClient 連接到 Exchange Server、檢索電子郵件主題以及高效下載附件。"
-"title": "Aspose.Email .NET&#58; 透過 IMAP 連接到 Exchange 伺服器 - 完整指南"
+"title": "Aspose.Email .NET: 透過 IMAP 連接到 Exchange 伺服器 - 完整指南"
 "url": "/zh-hant/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 連線到 Exchange Server：綜合 ImapClient 指南
 
 ## 介紹
@@ -178,13 +173,6 @@ imapClient.Dispose(); // 釋放資源。
 考慮將這些功能整合到更大的專案中，以提高生產力並簡化工作流程。準備好實施了嗎？前往 [Aspose 的官方資源](https://reference.aspose.com/email/net/) 開始吧！
 
 ## 常見問題部分
-**1. 什麼是 Aspose.Email .NET，為什麼要使用它？**
-- *回答*：Aspose.Email .NET 是一個用於在 .NET 應用程式中以程式設計方式處理電子郵件任務的程式庫。它支援各種協議，包括用於連接到 Exchange 伺服器的 IMAP。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**1. 什麼是 Aspose.Email .NET，為什麼要使用它？**  
+*回答*：Aspose.Email .NET 是一個用於在 .NET 應用程式中以程式設計方式處理電子郵件任務的程式庫。它支援各種協議，包括用於連接到 Exchange 伺服器的 IMAP。

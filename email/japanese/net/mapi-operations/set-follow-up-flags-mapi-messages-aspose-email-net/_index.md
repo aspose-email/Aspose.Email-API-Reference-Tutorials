@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MAPI メッセージにフォローアップ フラグを設定する方法
 
 ## 導入
@@ -172,11 +167,3 @@ A5: 電子メールの添付、HTML コンテンツのサポート、他の API 
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、Aspose.Email for .NET を活用した強力なフォローアップ機能でメールアプリケーションを強化できます。次のプロジェクトでこれらの手順を実装し、そのメリットを実際に体験してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

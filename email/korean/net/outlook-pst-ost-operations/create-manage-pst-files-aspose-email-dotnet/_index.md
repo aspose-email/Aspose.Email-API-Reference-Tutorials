@@ -6,18 +6,10 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 PST 파일 만들기 및 관리: 포괄적인 가이드
 
 ## 소개
 오늘날 디지털 세상에서 이메일 데이터를 효율적으로 관리하는 것은 매우 중요합니다. 특히 Outlook PST 파일에 저장된 대용량 이메일을 처리할 때는 더욱 그렇습니다. 하지만 이 과정을 프로그래밍 방식으로 간소화할 수 있다면 어떨까요? 이 튜토리얼에서는 Aspose.Email for .NET API를 사용하여 새 PST 파일을 만들고 하위 폴더를 추가하는 방법을 안내합니다. 이를 통해 이메일 관리 작업을 원활하고 자동화할 수 있습니다.
-
-**기본 키워드:** Aspose.Email .NET
-**보조 키워드:** PST 생성, 하위 폴더 추가, Outlook 관리
 
 ### 배울 내용:
 - 유니코드 형식으로 새 PST 파일을 만드는 방법
@@ -161,20 +153,20 @@ PST 파일을 프로그래밍 방식으로 관리하는 것이 유익한 실제 
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET을 사용하여 대용량 PST 파일을 효율적으로 처리하려면 어떻게 해야 합니까?**
-   - 작업을 작고 관리하기 쉬운 단위로 나누고 일괄 처리 기술을 사용하는 것을 고려하세요.
+**Aspose.Email for .NET을 사용하여 대용량 PST 파일을 효율적으로 처리하려면 어떻게 해야 합니까?**  
+작업을 작고 관리하기 쉬운 단위로 나누고 일괄 처리 기술을 사용하는 것을 고려하세요.
 
-2. **PST 파일 내에 중첩된 하위 폴더를 만들 수 있나요?**
-   - 네, 이메일을 더욱 체계적으로 정리하기 위해 하위 폴더를 재귀적으로 추가할 수 있습니다.
+**PST 파일 내에 중첩된 하위 폴더를 만들 수 있나요?**  
+네, 이메일을 더욱 체계적으로 정리하기 위해 하위 폴더를 재귀적으로 추가할 수 있습니다.
 
-3. **Aspose.Email for .NET을 사용하여 PST 파일을 만드는 데에는 어떤 제한이 있습니까?**
-   - 강력하지만 Unicode 또는 ANSI 형식을 사용할 때 Outlook의 형식 사양을 준수해야 합니다.
+**Aspose.Email for .NET을 사용하여 PST 파일을 만드는 데에는 어떤 제한이 있습니까?**  
+강력하지만 Unicode 또는 ANSI 형식을 사용할 때 Outlook의 형식 사양을 준수해야 합니다.
 
-4. **PST 생성 중에 파일 경로 문제를 해결하려면 어떻게 해야 하나요?**
-   - 애플리케이션에서 접근할 수 있는지 확인하려면 디렉토리 권한과 경로를 다시 확인하세요.
+**PST 생성 중에 파일 경로 문제를 해결하려면 어떻게 해야 하나요?**  
+애플리케이션에서 접근할 수 있는지 확인하려면 디렉토리 권한과 경로를 다시 확인하세요.
 
-5. **Aspose.Email을 멀티스레드 환경에서 사용하여 여러 PST 파일을 동시에 처리할 수 있나요?**
-   - 네, 하지만 공유 리소스에 접근할 때 충돌을 피하기 위해 스레드 안전을 신중하게 관리하세요.
+**Aspose.Email을 멀티스레드 환경에서 사용하여 여러 PST 파일을 동시에 처리할 수 있나요?**  
+네, 하지만 공유 리소스에 접근할 때 충돌을 피하기 위해 스레드 안전을 신중하게 관리하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -185,11 +177,3 @@ PST 파일을 프로그래밍 방식으로 관리하는 것이 유익한 실제 
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드는 Aspose.Email for .NET을 사용하여 PST 파일을 관리하는 방법을 포괄적으로 소개합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать частные списки рассылки и их участников с сервера Exchange с помощью Aspose.Email для .NET. Оптимизируйте управление электронной почтой в своих приложениях с помощью этого пошагового руководства."
-"title": "Как получить частные списки рассылки с сервера Exchange с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как получить частные списки рассылки с сервера Exchange с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить частные списки рассылки с сервера Exchange с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -68,11 +63,4 @@ Install-Package Aspose.Email
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

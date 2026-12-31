@@ -50,12 +50,6 @@ url: /nl/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe e‑mail Java met bijlagen te verzenden met Aspose.Email
 
 In deze tutorial leer je **hoe e‑mail Java te verzenden** met één of meer documentbijlagen door gebruik te maken van de krachtige Aspose.Email for Java bibliotheek. Of je nu een geautomatiseerd notificatiesysteem, een bulk‑mailtool, of een rapportageservice bouwt, het verwerken van bijlagen is een veelvoorkomende eis, en Aspose.Email maakt het eenvoudig en betrouwbaar.
@@ -189,11 +183,3 @@ public class ExtractAttachments {
 - [Hoe e‑mail met bijlagen verzenden met Aspose.Email voor Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Bijlagen uit e‑mail extraheren met Aspose.Email voor Java](/email/java/advanced-email-attachments/)
 - [Beheer e‑mail in Java met Aspose.Email: e‑mails maken en opslaan zonder moeite](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

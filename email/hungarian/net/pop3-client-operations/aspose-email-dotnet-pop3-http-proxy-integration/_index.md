@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 postafiókok elérése HTTP proxyn keresztül az Aspose.Email for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -144,16 +139,21 @@ Az útmutató követésével szilárd alapot szerezhet a POP3 postaládák elér
 További kutatáshoz érdemes lehet mélyebben belemerülni az Aspose.Email dokumentációjába, és további funkciókkal, például SMTP vagy IMAP integrációval kísérletezni.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy nagy teljesítményű függvénytár, amelyet .NET alkalmazásokban az e-mail protokollok kezelésére terveztek.
-2. **Hogyan állíthatok be ideiglenes licencet az Aspose.Emailhez?**
-   - Ideiglenes engedély igénylése a következő címen: [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
-3. **Használhatom ezt a beállítást különböző e-mail szerverekkel?**
-   - Igen, ügyeljen arra, hogy ennek megfelelően frissítse a szerver adatait és a hitelesítő adatokat.
-4. **Mit tegyek, ha az alkalmazásom nem tud csatlakozni proxyn keresztül?**
-   - Ellenőrizd a proxybeállításaidat és a hálózati engedélyeidet; a részletes hibaüzenetekért tekintsd meg a naplókat.
-5. **Hogyan javíthatom az e-mailek lekérésének teljesítményét?**
-   - Használjon aszinkron metódusokat, ahol lehetséges, és optimalizálja a proxy konfigurációját.
+
+**Mi az Aspose.Email .NET-hez?**  
+Egy nagy teljesítményű függvénytár, amelyet .NET alkalmazásokban az e-mail protokollok kezelésére terveztek.
+
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Emailhez?**  
+Ideiglenes engedély igénylése a következő címen: [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
+
+**Használhatom ezt a beállítást különböző e-mail szerverekkel?**  
+Igen, ügyeljen arra, hogy ennek megfelelően frissítse a szerver adatait és a hitelesítő adatokat.
+
+**Mit tegyek, ha az alkalmazásom nem tud csatlakozni proxyn keresztül?**  
+Ellenőrizd a proxybeállításaidat és a hálózati engedélyeidet; a részletes hibaüzenetekért tekintsd meg a naplókat.
+
+**Hogyan javíthatom az e-mailek lekérésének teljesítményét?**  
+Használjon aszinkron metódusokat, ahol lehetséges, és optimalizálja a proxy konfigurációját.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ További kutatáshoz érdemes lehet mélyebben belemerülni az Aspose.Email doku
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Az útmutatóban található információk és kódrészletek integrálásával hatékonyan megvalósíthatja a POP3 hozzáférést HTTP Proxyn keresztül .NET alkalmazásaiban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

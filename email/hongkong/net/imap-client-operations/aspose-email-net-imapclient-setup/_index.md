@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 設定 ImapClient：逐步指南
 
 ## 介紹
@@ -160,20 +155,20 @@ imapClient.AppendMessages(messages);
 
 ## 常見問題部分
 
-1. **如何在我的專案中安裝 Aspose.Email？**
-   - 使用前面詳述的 .NET CLI、套件管理器或 NuGet UI。
+**如何在我的專案中安裝 Aspose.Email？**  
+使用前面詳述的 .NET CLI、套件管理器或 NuGet UI。
 
-2. **我可以將此設定與任何電子郵件伺服器一起使用嗎？**
-   - 是的，但請確保您的伺服器在連接埠 993 上支援 SSL 以實現安全連線。
+**我可以將此設定與任何電子郵件伺服器一起使用嗎？**  
+是的，但請確保您的伺服器在連接埠 993 上支援 SSL 以實現安全連線。
 
-3. **什麼是多連接模式？**
-   - 允許多個同時的 IMAP 連線的配置，可增強批次操作期間的效能。
+**什麼是多連接模式？**  
+允許多個同時的 IMAP 連線的配置，可增強批次操作期間的效能。
 
-4. **如何處理連線錯誤？**
-   - 實作 try-catch 區塊並記錄詳細的錯誤訊息以有效地解決問題。
+**如何處理連線錯誤？**  
+實作 try-catch 區塊並記錄詳細的錯誤訊息以有效地解決問題。
 
-5. **Aspose.Email 適合商業應用嗎？**
-   - 是的，但請確保您擁有適合長期使用的許可證。
+**Aspose.Email 適合商業應用嗎？**  
+是的，但請確保您擁有適合長期使用的許可證。
 
 探索更多 [Aspose 的免費試用版](https://releases.aspose.com/email/net/) 或得到 [臨時執照](https://purchase.aspose.com/temporary-license/)。如果您有任何疑問，請訪問他們的 [支援論壇](https://forum。aspose.com/c/email/10).
 
@@ -185,11 +180,3 @@ imapClient.AppendMessages(messages);
 - **免費試用**：開始您的免費試用之旅 [Aspose 免費試用](https://releases.aspose.com/email/net/)
 
 完成這些步驟將為您在.NET應用程式中使用Aspose.Email管理電子郵件奠定堅實的基礎。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

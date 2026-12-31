@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemformatan Email Java dengan Aspose.Email: Teks Kustom dan Opsi HTML
 
 ## Perkenalan
@@ -150,16 +145,21 @@ Setelah mempelajari cara memformat janji temu melalui email menggunakan Aspose.E
 Siap untuk melangkah lebih jauh? Pelajari sumber daya di bawah ini untuk informasi dan dukungan lebih lanjut!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani zona waktu yang berbeda saat membuat janji temu?**
-   - Menggunakan `Appointment` metode seperti `setTimeZone()` untuk mengelola perbedaan zona waktu secara efektif.
-2. **Bisakah saya memformat janji temu berulang?**
-   - Ya, Aspose.Email mendukung pemformatan detail setiap kemunculan dalam suatu rangkaian.
-3. **Bagaimana jika format saya tidak ditampilkan dengan benar dalam email?**
-   - Pastikan klien email mendukung HTML dan uji dengan klien yang berbeda untuk kompatibilitas.
-4. **Apakah ada dukungan untuk bahasa atau set karakter lain?**
-   - Ya, tangani internasionalisasi dengan menetapkan lokal yang sesuai dalam opsi pemformatan Anda.
-5. **Bagaimana cara memecahkan masalah dengan Aspose.Email?**
-   - Konsultasikan forum atau dokumentasi Aspose, atau hubungi tim dukungan mereka untuk panduan khusus.
+
+**Bagaimana cara menangani zona waktu yang berbeda saat membuat janji temu?**  
+Menggunakan `Appointment` metode seperti `setTimeZone()` untuk mengelola perbedaan zona waktu secara efektif.
+
+**Bisakah saya memformat janji temu berulang?**  
+Ya, Aspose.Email mendukung pemformatan detail setiap kemunculan dalam suatu rangkaian.
+
+**Bagaimana jika format saya tidak ditampilkan dengan benar dalam email?**  
+Pastikan klien email mendukung HTML dan uji dengan klien yang berbeda untuk kompatibilitas.
+
+**Apakah ada dukungan untuk bahasa atau set karakter lain?**  
+Ya, tangani internasionalisasi dengan menetapkan lokal yang sesuai dalam opsi pemformatan Anda.
+
+**Bagaimana cara memecahkan masalah dengan Aspose.Email?**  
+Konsultasikan forum atau dokumentasi Aspose, atau hubungi tim dukungan mereka untuk panduan khusus.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.Email](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Siap untuk melangkah lebih jauh? Pelajari sumber daya di bawah ini untuk informa
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan panduan komprehensif ini, Anda siap memanfaatkan kekuatan Aspose.Email untuk Java untuk memformat janji temu email Anda seperti seorang profesional!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

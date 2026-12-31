@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konvertieren Sie MSG in TNEF-Multipart-E-Mails mit Aspose.Email .NET
 
 ## Einführung
@@ -139,20 +134,20 @@ Bereit für die Umsetzung? Tauchen Sie tiefer ein in die [Aspose.Email-Dokumenta
 
 ## FAQ-Bereich
 
-1. **Wofür wird das TNEF-Format verwendet?**
-   - TNEF ist ein Format, das E-Mail-Nachrichten kapselt, um die Eigenschaften über verschiedene E-Mail-Clients hinweg beizubehalten und so ein einheitliches Erscheinungsbild sicherzustellen.
+**Wofür wird das TNEF-Format verwendet?**  
+TNEF ist ein Format, das E-Mail-Nachrichten kapselt, um die Eigenschaften über verschiedene E-Mail-Clients hinweg beizubehalten und so ein einheitliches Erscheinungsbild sicherzustellen.
 
-2. **Kann Aspose.Email große E-Mail-Stapel effizient verarbeiten?**
-   - Ja, mit der richtigen Speicherverwaltung und asynchroner Verarbeitung können große Mengen effektiv verarbeitet werden.
+**Kann Aspose.Email große E-Mail-Stapel effizient verarbeiten?**  
+Ja, mit der richtigen Speicherverwaltung und asynchroner Verarbeitung können große Mengen effektiv verarbeitet werden.
 
-3. **Reicht die kostenlose Testversion zum Testen aus?**
-   - Absolut! Die kostenlose Testversion bietet vollen Zugriff auf alle Funktionen und ist somit ideal für die Evaluierung.
+**Reicht die kostenlose Testversion zum Testen aus?**  
+Absolut! Die kostenlose Testversion bietet vollen Zugriff auf alle Funktionen und ist somit ideal für die Evaluierung.
 
-4. **Wie beantrage ich eine vorläufige Lizenz?**
-   - Beantragen Sie Ihre vorläufige Lizenz, indem Sie den Anweisungen in der [Aspose-Dokumentation](https://purchase.aspose.com/temporary-license/).
+**Wie beantrage ich eine vorläufige Lizenz?**  
+Beantragen Sie Ihre vorläufige Lizenz, indem Sie den Anweisungen in der [Aspose-Dokumentation](https://purchase.aspose.com/temporary-license/).
 
-5. **Welche Fallstricke gibt es häufig bei der Konvertierung?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, und behandeln Sie Ausnahmen, um etwaige Probleme mit dem Dateizugriff oder -inhalt zu erkennen.
+**Welche Fallstricke gibt es häufig bei der Konvertierung?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, und behandeln Sie Ausnahmen, um etwaige Probleme mit dem Dateizugriff oder -inhalt zu erkennen.
 
 ## Ressourcen
 
@@ -163,11 +158,3 @@ Bereit für die Umsetzung? Tauchen Sie tiefer ein in die [Aspose.Email-Dokumenta
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf die Reise zur Meisterung der E-Mail-Konvertierung und verbessern Sie die Interoperabilität Ihres Systems!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

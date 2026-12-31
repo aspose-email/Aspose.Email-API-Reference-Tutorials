@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verbinden und hängen Sie E-Mails mit Aspose.Email für .NET an
 
 ## Einführung
@@ -169,16 +164,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET eine Ve
 Um die Funktionen von Aspose.Email weiter zu erkunden, sollten Sie sich mit zusätzlichen Funktionen wie dem Abrufen und Verarbeiten von E-Mails von Servern befassen.
 
 ## FAQ-Bereich
-1. **Was sind die Voraussetzungen für die Nutzung von Aspose.Email?**
-   - Sie benötigen grundlegende Kenntnisse in C# und einer .NET-Entwicklungsumgebung.
-2. **Wie erhalte ich eine Lizenz für Aspose.Email?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um eine temporäre Lizenz zu kaufen oder anzufordern.
-3. **Kann ich Aspose.Email mit anderen E-Mail-Protokollen wie POP3 verwenden?**
-   - Ja, Aspose.Email unterstützt verschiedene Protokolle, darunter POP3 und SMTP.
-4. **Was soll ich tun, wenn Verbindungsprobleme auftreten?**
-   - Überprüfen Sie Ihre Netzwerkeinstellungen und stellen Sie sicher, dass der IMAP-Server über Port 993 erreichbar ist.
-5. **Wie kann ich mit Aspose.Email große E-Mail-Mengen verarbeiten?**
-   - Berücksichtigen Sie Stapelverarbeitung und effizientes Ressourcenmanagement für optimale Leistung.
+
+**Was sind die Voraussetzungen für die Nutzung von Aspose.Email?**  
+Sie benötigen grundlegende Kenntnisse in C# und einer .NET-Entwicklungsumgebung.
+
+**Wie erhalte ich eine Lizenz für Aspose.Email?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um eine temporäre Lizenz zu kaufen oder anzufordern.
+
+**Kann ich Aspose.Email mit anderen E-Mail-Protokollen wie POP3 verwenden?**  
+Ja, Aspose.Email unterstützt verschiedene Protokolle, darunter POP3 und SMTP.
+
+**Was soll ich tun, wenn Verbindungsprobleme auftreten?**  
+Überprüfen Sie Ihre Netzwerkeinstellungen und stellen Sie sicher, dass der IMAP-Server über Port 993 erreichbar ist.
+
+**Wie kann ich mit Aspose.Email große E-Mail-Mengen verarbeiten?**  
+Berücksichtigen Sie Stapelverarbeitung und effizientes Ressourcenmanagement für optimale Leistung.
 
 ## Ressourcen
 - [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ Um die Funktionen von Aspose.Email weiter zu erkunden, sollten Sie sich mit zus�
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und das Potenzial von Aspose.Email in Ihren .NET-Anwendungen zu maximieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

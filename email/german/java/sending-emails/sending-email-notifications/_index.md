@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Senden von E-Mail-Benachrichtigungen mit Aspose.Email
-
 
 ## Einführung
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Wie kann ich den Zustellungsstatus und die Sendungsverfolgung von E-Mail-Benachrichtigungen handhaben?
    - Sie können eine Logik implementieren, um Benachrichtigungen über den Zustellungsstatus von E-Mails (DSNs) zu verarbeiten und das Öffnen und Anklicken von E-Mails mithilfe zusätzlicher Tools oder Dienste zu verfolgen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /cs/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odeslat e‑mail v Javě s nastavením SMTP serveru Aspose.Email
 
 Odesílání e‑mailu z Java aplikace dříve vyžadovalo nízkoúrovňové socketové operace, vlastní kód pro autentizaci a spoustu pokusů a omylů. **Aspose.Email for Java** odstraňuje tuto překážku. V tomto tutoriálu se naučíte **jak odeslat e‑mail v Javě** konfigurací SMTP serveru, povolením TLS/STARTTLS a uplatněním osvědčených postupů pro hromadné e‑maily. Ať už vytváříte transakční upozornění, newsletterové kampaně nebo notifikace systémového monitorování, solidní konfigurace SMTP je základem spolehlivého doručení.
@@ -179,17 +175,8 @@ A: Knihovna neklade žádné inherentní omezení velikosti; musíte respektovat
 **Testováno s:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
 
-
 ## Související tutoriály
 
 - [Odeslat e‑mail v Javě – Vybrat správný SMTP server s Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Jak nastavit SMTP klienta s Aspose.Email pro Java: Krok za krokem průvodce](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Mistrovství v Aspose.Email Java: Nastavit vlastní e‑mailové hlavičky a odesílat e‑maily pomocí SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

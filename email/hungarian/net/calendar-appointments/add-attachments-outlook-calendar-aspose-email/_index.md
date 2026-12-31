@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk mellékleteket az Outlook naptár eseményeihez az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -144,19 +139,19 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes kipróbálni 
 
 ## GYIK szekció
 
-**1. kérdés: Hozzáadhatok több mellékletet egyetlen eseményhez?**
+**Hozzáadhatok több mellékletet egyetlen eseményhez?**  
 Igen, a megvalósítási útmutatóban látható módon végigpörgetheti a fájlokat, és egyenként csatolhatja azokat.
 
-**2. kérdés: Milyen fájltípusok támogatottak a mellékletek esetén?**
+**Milyen fájltípusok támogatottak a mellékletek esetén?**  
 Az Outlook által támogatott összes elterjedt fájlformátum, például a PDF, DOCX, PPTX stb., használható mellékletként.
 
-**3. kérdés: Vannak-e korlátozások a mellékletek méretére vonatkozóan?**
+**Vannak-e korlátozások a mellékletek méretére vonatkozóan?**  
 Az Outlooknak saját korlátozásai vannak a naptáresemények és mellékletek maximális méretét illetően. Győződjön meg arról, hogy a fájljai megfelelnek ezeknek a korlátozásoknak.
 
-**4. kérdés: Hogyan kezeljem a kivételeket, ha a mellékletek hozzáadása sikertelen?**
+**Hogyan kezeljem a kivételeket, ha a mellékletek hozzáadása sikertelen?**  
 Implementáljon try-catch blokkokat a fájlműveletek köré, hogy szabályosan kezelje a hibákat, például a hiányzó fájlokat vagy az engedélyezési problémákat.
 
-**5. kérdés: Használható ez a funkció az Outlookon kívül más levelezőprogramokkal is?**
+**Használható ez a funkció az Outlookon kívül más levelezőprogramokkal is?**  
 Az Aspose.Email számos e-mail klienst támogat, de az egyes funkciók eltérőek lehetnek. A kliensspecifikus funkciókért tekintse meg a dokumentációt.
 
 ## Erőforrás
@@ -168,11 +163,3 @@ Az Aspose.Email számos e-mail klienst támogat, de az egyes funkciók eltérőe
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 További támogatásért és információkért tekintse meg ezeket az erőforrásokat, miközben ezt a megoldást alkalmazza alkalmazásaiban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

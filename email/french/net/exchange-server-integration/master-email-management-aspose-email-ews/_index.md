@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e-mails : se connecter aux services Web Exchange avec Aspose.Email pour .NET
 
 Vous souhaitez optimiser la gestion des e-mails au sein de votre entreprise ? Que vous soyez un développeur souhaitant automatiser des tâches ou un professionnel de l'informatique souhaitant améliorer ses flux de communication, se connecter aux services Web Exchange (EWS) avec Aspose.Email pour .NET est essentiel. Ce tutoriel vous guidera dans la configuration des connexions et la gestion efficace des listes de distribution.
@@ -175,11 +170,3 @@ R : L'équipe Aspose offre un support solide via ses forums, sa documentation et
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à ces ressources, vous serez parfaitement équipé pour gérer efficacement vos listes de diffusion d'e-mails avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

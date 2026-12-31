@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์กิจกรรมปฏิทินโดยใช้โค้ด C#
-
-
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการกิจกรรมปฏิทินอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและบุคคล Aspose.Email สำหรับ .NET มอบชุดเครื่องมืออันทรงพลังสำหรับทำงานกับกิจกรรมปฏิทินและใช้ประโยชน์จากความต้องการในการจัดตารางเวลาของคุณอย่างเต็มที่ ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการเรนเดอร์กิจกรรมปฏิทินโดยใช้โค้ด C# กับ Aspose.Email สำหรับ .NET
 
@@ -98,11 +90,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
    ใช่ Aspose.Email นำเสนอฟีเจอร์ต่างๆ มากมายสำหรับการจัดการอีเมล รวมถึงการส่ง รับ และประมวลผลอีเมล
 
 รู้สึกอิสระที่จะสำรวจ [เอกสารประกอบ API ของ Aspose.Email](https://reference.aspose.com/email/net/) สำหรับรายละเอียดเพิ่มเติมและสถานการณ์การใช้งานขั้นสูง ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

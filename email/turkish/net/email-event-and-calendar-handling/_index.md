@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verimli E-posta Etkinliği ve Takvim İşleme
-
 
 ## giriiş
 
@@ -40,11 +33,3 @@ C# ve Aspose.Email for .NET kullanarak randevu katılımcılarının durumların
 Aspose.Email for .NET'i kullanarak C# dilinde taslak randevu talebi e-postaları oluşturmayı öğrenin. İş iletişimini ve verimliliğini artırın.
 ### [C# ile ICS Dosyalarındaki ProdID'yi Değiştirme](./altering-prodid-in-ics-files-with-csharp/)
 C# ve Aspose.Email for .NET kullanarak ICS dosyalarındaki ProdID'yi değiştirmeyi öğrenin. Adım adım kılavuz ve kod. Veri bütünlüğünü ve uyumluluğunu sağlayın. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

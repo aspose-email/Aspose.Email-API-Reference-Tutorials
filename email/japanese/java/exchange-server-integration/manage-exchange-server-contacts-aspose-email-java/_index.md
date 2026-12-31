@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange Server の連絡先を管理する: 完全ガイド
 
 今日の相互接続された世界では、企業と個人の両方にとって、連絡先の効率的な管理が不可欠です。メール中心のコミュニケーションには、Exchangeサーバー上でのシームレスな連絡先管理が不可欠です。このガイドでは、Aspose.Email for Javaを使用してExchangeサーバーに接続し、新しい連絡先を作成し、電話番号、関係者、URL、メールアドレスなどの包括的な詳細情報を入力する手順を説明します。
@@ -237,16 +232,20 @@ Aspose.Email for Java を Exchange サーバーで使用すると、さまざま
 
 ## FAQセクション
 
-1. **Exchange サーバーとの接続の問題をトラブルシューティングするにはどうすればよいですか?**
-   - 資格情報とサーバー URI が正しいことを確認してください。
-2. **Aspose.Email for Java はどのバージョンの Exchange Server でも使用できますか?**
-   - はい、ただし機能が異なる場合があるため、互換性をテストすることをお勧めします。
-3. **Aspose.Email の使用中にメモリ リークが発生した場合はどうなりますか?**
-   - アプリケーションのメモリ使用量を監視し、データ処理方法を最適化します。
-4. **サーバー上の連絡先の更新を自動化するにはどうすればよいですか?**
-   - Aspose.Email の更新メソッドを利用する定期的なスクリプトをスケジュールします。
-5. **メールアドレスを追加する前に検証する方法はありますか?**
-   - カスタム検証ロジックを実装するか、事前検証にサードパーティのライブラリを使用します。
+**Exchange サーバーとの接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+資格情報とサーバー URI が正しいことを確認してください。
+
+**Aspose.Email for Java はどのバージョンの Exchange Server でも使用できますか?**  
+はい、ただし機能が異なる場合があるため、互換性をテストすることをお勧めします。
+
+**Aspose.Email の使用中にメモリ リークが発生した場合はどうなりますか?**  
+アプリケーションのメモリ使用量を監視し、データ処理方法を最適化します。
+
+**サーバー上の連絡先の更新を自動化するにはどうすればよいですか?**  
+Aspose.Email の更新メソッドを利用する定期的なスクリプトをスケジュールします。
+
+**メールアドレスを追加する前に検証する方法はありますか?**  
+カスタム検証ロジックを実装するか、事前検証にサードパーティのライブラリを使用します。
 
 ## リソース
 
@@ -256,17 +255,3 @@ Aspose.Email for Java を Exchange サーバーで使用すると、さまざま
 - [無料試用版](https://releases.aspose.com/email/java/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email) 
-
-## キーワードの推奨事項
-
-- 「Exchange Server の連絡先の管理」
-- 「Aspose.Email Java ライブラリ」
-- 「Exchange Server統合」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

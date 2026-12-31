@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explorando a conversão e exportação de e-mail
-
 
 ## Introdução
 
@@ -47,11 +40,3 @@ Aprenda a implementar o tratamento de rascunhos de e-mail em C# usando o Aspose.
 Aprenda a criar arquivos de e-mail em HTML usando C# e Aspose.Email para .NET. Guia passo a passo com código-fonte para personalização de e-mails sem complicações.
 ### [Gerando arquivos OFT a partir de mensagens - Tutorial C#](./generating-oft-files-from-messages-csharp-tutorial/)
 Aprenda a criar arquivos OFT a partir de mensagens usando o Aspose.Email para .NET. Guia passo a passo com código-fonte para geração eficiente de modelos de e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

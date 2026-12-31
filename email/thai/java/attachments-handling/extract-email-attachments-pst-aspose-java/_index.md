@@ -66,10 +66,6 @@ url: /th/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงไฟล์แนบจาก Outlook PST ด้วย Java
 
 ## บทนำ
@@ -253,11 +249,3 @@ A: แน่นอน แพคเกจโค้ดเป็น JAR, ตั้�
 - [โหลดและประมวลผลไฟล์ Outlook PST อย่างมีประสิทธิภาพด้วย Aspose.Email for Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [วิธีดึงข้อความ Outlook PST ด้วย Aspose.Email for Java: คู่มือฉบับสมบูรณ์](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [จัดการไฟล์ PST ด้วย Aspose.Email for Java: คู่มือเชิงลึก](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

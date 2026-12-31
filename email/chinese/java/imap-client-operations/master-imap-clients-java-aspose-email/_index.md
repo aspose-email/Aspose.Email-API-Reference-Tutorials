@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 中的 IMAP 客户端
 
 ## 介绍
@@ -190,7 +185,7 @@ String trashFolder = mailboxInfo.getTrash();
 
 **后续步骤：**
 
-- 尝试更高级的功能 `Aspose。Email`.
+- 尝试更高级的功能 `Aspose.Email`.
 - 探索库支持的其他协议，如 POP3 或 SMTP。
 - 查看所提供的其他资源以加深您的理解。
 
@@ -198,19 +193,11 @@ String trashFolder = mailboxInfo.getTrash();
 
 ## 常见问题解答部分
 
-1. **如何在非 Maven 项目中设置 Aspose.Email？**
-   您可以从 Aspose 网站手动下载 JAR 文件并将其添加到项目的构建路径中。
+**如何在非 Maven 项目中设置 Aspose.Email？**  
+您可以从 Aspose 网站手动下载 JAR 文件并将其添加到项目的构建路径中。
 
-2. **如果我的 IMAP 服务器使用 993 以外的其他端口怎么办？**
-   修改 `setPort` 方法并使用您的电子邮件服务提供商提供的适当端口号。
+**如果我的 IMAP 服务器使用 993 以外的其他端口怎么办？**  
+修改 `setPort` 方法并使用您的电子邮件服务提供商提供的适当端口号。
 
-3. **我可以将此设置用于 Gmail 帐户吗？**
-   是的，但请确保您在 Google 帐户设置中启用“允许安全性较低的应用程序”或使用 OAuth 2.0 身份验证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**我可以将此设置用于 Gmail 帐户吗？**  
+是的，但请确保您在 Google 帐户设置中启用“允许安全性较低的应用程序”或使用 OAuth 2.0 身份验证。

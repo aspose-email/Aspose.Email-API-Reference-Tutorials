@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Улучшите коммуникацию с помощью уведомлений по электронной почте и отслеживания
-
 
 ## Введение
 
@@ -35,11 +28,3 @@
 Узнайте, как использовать код C# для запроса уведомлений о прочтении электронных писем с помощью Aspose.Email для .NET, что улучшает отслеживание коммуникаций.
 ### [Отслеживание процесса преобразования документа электронной почты с помощью кода C#](./tracking-email-document-conversion-progress-with-csharp-code/)
 Узнайте, как реализовать уведомление по электронной почте и отслеживание с помощью Aspose.Email для .NET. Пошаговое руководство с примерами кода. Улучшите свою коммуникацию по электронной почте сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

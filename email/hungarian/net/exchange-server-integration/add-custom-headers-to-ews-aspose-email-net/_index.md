@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni fejlécek hozzáadása EWS-kérésekhez az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -156,20 +151,20 @@ Készen állsz a megvalósításra? Próbálj ki egy egyéni fejlécmegoldást a
 
 ## GYIK szekció
 
-1. **Milyen előfeltételei vannak az Aspose.Email .NET-hez való használatának?**
-   - C# alapismeretek és az Exchange Web Services (EWS) ismerete.
+**Milyen előfeltételei vannak az Aspose.Email .NET-hez való használatának?**  
+C# alapismeretek és az Exchange Web Services (EWS) ismerete.
 
-2. **Hogyan telepíthetem az Aspose.Email-t a projektembe?**
-   - Használja a NuGetet, a .NET CLI-t vagy a Package Manager Console-t a fent bemutatott módon.
+**Hogyan telepíthetem az Aspose.Email-t a projektembe?**  
+Használja a NuGetet, a .NET CLI-t vagy a Package Manager Console-t a fent bemutatott módon.
 
-3. **Hozzáadhatok több egyéni fejlécet egyetlen kéréshez?**
-   - Igen, egyszerűen add hozzá az egyes fejléceket a gyűjteményedhez a kérés elküldése előtt.
+**Hozzáadhatok több egyéni fejlécet egyetlen kéréshez?**  
+Igen, egyszerűen add hozzá az egyes fejléceket a gyűjteményedhez a kérés elküldése előtt.
 
-4. **Mit tegyek, ha hitelesítési problémákba ütközöm?**
-   - Ellenőrizze, hogy a hitelesítő adatai helyesek-e, és rendelkezik-e a megfelelő engedélyekkel az EWS-kiszolgáló eléréséhez.
+**Mit tegyek, ha hitelesítési problémákba ütközöm?**  
+Ellenőrizze, hogy a hitelesítő adatai helyesek-e, és rendelkezik-e a megfelelő engedélyekkel az EWS-kiszolgáló eléréséhez.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Email használatakor?**
-   - Használjon aszinkron metódusokat, kezelje hatékonyan a memóriát, és korlátozza a felesleges kéréseket.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Email használatakor?**  
+Használjon aszinkron metódusokat, kezelje hatékonyan a memóriát, és korlátozza a felesleges kéréseket.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ Készen állsz a megvalósításra? Próbálj ki egy egyéni fejlécmegoldást a
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

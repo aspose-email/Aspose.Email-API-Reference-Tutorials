@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อความที่ปลอดภัย - การเข้ารหัสและถอดรหัสใน C#
-
 
 ในยุคดิจิทัลทุกวันนี้ การรับรองความปลอดภัยของข้อมูลที่ละเอียดอ่อนระหว่างการสื่อสารถือเป็นสิ่งสำคัญยิ่ง ภัยคุกคามทางไซเบอร์มีการพัฒนาอย่างต่อเนื่อง ทำให้การใช้กลไกการเข้ารหัสและถอดรหัสที่แข็งแกร่งเพื่อปกป้องข้อมูลของเราเป็นสิ่งสำคัญ บทความนี้จะแนะนำคุณตลอดกระบวนการจัดการข้อความอย่างปลอดภัยโดยใช้การเข้ารหัสและถอดรหัสใน C# ด้วยความช่วยเหลือของ Aspose.Email สำหรับ .NET
 
@@ -106,11 +99,3 @@ Aspose.Email สำหรับ .NET ได้รับการออกแบ�
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับการใช้ Aspose.Email สำหรับ .NET ได้จากที่ใด
 
 คุณสามารถค้นหาเอกสารและตัวอย่างที่ครอบคลุมเกี่ยวกับการใช้ Aspose.Email สำหรับ .NET ได้ที่ [https://reference.aspose.com/อีเมล/เน็ต/](https://reference-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

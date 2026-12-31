@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "이 포괄적인 개발자 가이드에서 Aspose.Email for .NET을 사용하여 Outlook OST 파일을 읽고 관리하는 방법을 알아보세요. 이메일 데이터 운영을 효과적으로 간소화하세요."
-"title": "Aspose.Email for .NET을 사용하여 OST 파일을 읽는 방법&#58; 개발자 가이드"
+"title": "Aspose.Email for .NET을 사용하여 OST 파일을 읽는 방법: 개발자 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/read-ost-files-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 OST 파일을 읽는 방법: 포괄적인 개발자 가이드
 
 ## 소개
@@ -140,20 +135,20 @@ Aspose.Email을 사용하여 OST 파일을 읽는 것이 유익한 실제 사용
 
 ## FAQ 섹션
 
-1. **내 프로젝트에 Aspose.Email for .NET을 어떻게 설치합니까?**
-   - 이전에 설명한 대로 .NET CLI나 패키지 관리자를 사용하여 프로젝트에 추가합니다.
+**내 프로젝트에 Aspose.Email for .NET을 어떻게 설치합니까?**  
+이전에 설명한 대로 .NET CLI나 패키지 관리자를 사용하여 프로젝트에 추가합니다.
 
-2. **OST 외의 다른 파일 형식에도 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, Aspose.Email은 PST, MSG를 포함한 다양한 이메일 및 데이터 저장 형식을 지원합니다.
+**OST 외의 다른 파일 형식에도 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, Aspose.Email은 PST, MSG를 포함한 다양한 이메일 및 데이터 저장 형식을 지원합니다.
 
-3. **대용량 OST 파일을 읽는 동안 애플리케이션이 충돌하면 어떻게 해야 하나요?**
-   - 객체를 올바르게 폐기하고 더 작은 청크로 처리하는 것을 고려하여 적절한 메모리 관리를 보장하세요.
+**대용량 OST 파일을 읽는 동안 애플리케이션이 충돌하면 어떻게 해야 하나요?**  
+객체를 올바르게 폐기하고 더 작은 청크로 처리하는 것을 고려하여 적절한 메모리 관리를 보장하세요.
 
-4. **Aspose.Email에서 비동기 작업을 지원하나요?**
-   - 네, Aspose.Email은 성능 향상을 위해 비동기 방식을 제공합니다.
+**Aspose.Email에서 비동기 작업을 지원하나요?**  
+네, Aspose.Email은 성능 향상을 위해 비동기 방식을 제공합니다.
 
-5. **Aspose.Email 관련 문제 해결에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티와 공식적인 지원을 위해.
+**Aspose.Email 관련 문제 해결에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티와 공식적인 지원을 위해.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Email .NET API 참조](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ Aspose.Email을 사용하여 OST 파일을 읽는 것이 유익한 실제 사용
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 통해 Aspose.Email for .NET을 사용하여 OST 파일 작업을 시작하는 데 필요한 지식을 얻을 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření a konfigurace e-mailové zprávy pomocí Aspose.Email pro .NET
 
 Vítejte v tomto komplexním průvodci pro vytváření a konfiguraci `MailMessage` pomocí výkonné knihovny Aspose.Email pro .NET. Ať už programově spravujete e-mailovou komunikaci nebo integrujete e-mailové funkce do svých aplikací, zvládnutí efektivní konfigurace e-mailů je klíčové. Tento tutoriál vás provede nastavením e-mailové zprávy s příjemci, kopiemi a skrytými kopiemi a zajistí tak plynulý a organizovaný tok komunikace.
@@ -182,11 +177,3 @@ Pro další zkoumání:
 - **Fórum podpory**: [Podpora Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Pokud máte další otázky, neváhejte se obrátit na podporu nebo se zapojte do diskusí komunity Aspose. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /cs/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst soubory EML v Javě a kontrolovat přílohy
 
 ## Úvod
@@ -195,17 +190,8 @@ Pro další učení navštivte [Aspose Documentation](https://reference.aspose.c
 **Testováno s:** Aspose.Email 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak načíst e‑mailové zprávy pomocí Aspose.Email pro Java: Průvodce krok za krokem](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Jak zachovat vložené zprávy v souborech EML pomocí Aspose.Email pro Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Analyzovat soubor EML v Javě – Extrahovat přílohy pomocí Aspose.Email](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

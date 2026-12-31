@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e recuperar informações de caixa de correio usando Aspose.Email .NET
 
 ## Introdução
@@ -136,16 +131,21 @@ Você aprendeu a se conectar a um Web Service do Exchange usando o Aspose.Email 
 Para explorar mais, considere explorar recursos adicionais oferecidos pelo Aspose.Email, como enviar e-mails ou interagir com itens do calendário.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca para gerenciar funcionalidades de e-mail, incluindo conexão com EWS em aplicativos C#.
-2. **Posso usar isso no Windows e no Linux?**
-   - Sim, o Aspose.Email suporta ambas as plataformas, pois funciona com .NET.
-3. **Quais são os requisitos de sistema para usar o Aspose.Email?**
-   - É necessária uma versão compatível do .NET Framework ou Core, juntamente com acesso a um IDE compatível, como o Visual Studio.
-4. **Existe algum custo envolvido no uso do Aspose.Email?**
-   - Comece com um teste gratuito, mas é necessário comprar uma licença para uso contínuo.
-5. **Como lidar com erros de autenticação ao conectar ao EWS?**
-   - Verifique se suas credenciais estão corretas e se a conta tem permissões suficientes no servidor Exchange.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca para gerenciar funcionalidades de e-mail, incluindo conexão com EWS em aplicativos C#.
+
+**Posso usar isso no Windows e no Linux?**  
+Sim, o Aspose.Email suporta ambas as plataformas, pois funciona com .NET.
+
+**Quais são os requisitos de sistema para usar o Aspose.Email?**  
+É necessária uma versão compatível do .NET Framework ou Core, juntamente com acesso a um IDE compatível, como o Visual Studio.
+
+**Existe algum custo envolvido no uso do Aspose.Email?**  
+Comece com um teste gratuito, mas é necessário comprar uma licença para uso contínuo.
+
+**Como lidar com erros de autenticação ao conectar ao EWS?**  
+Verifique se suas credenciais estão corretas e se a conta tem permissões suficientes no servidor Exchange.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Para explorar mais, considere explorar recursos adicionais oferecidos pelo Aspos
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Comece a implementar suas soluções de gerenciamento de e-mail com o Aspose.Email .NET hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

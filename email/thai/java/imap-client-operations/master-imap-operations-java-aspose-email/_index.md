@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้งาน IMAP ใน Java โดยใช้ไลบรารี Aspose.Email
 
 ## การแนะนำ
@@ -240,16 +235,3 @@ public class DeleteFolder {
 - ตรวจสอบให้แน่ใจว่าการเชื่อมต่อเครือข่ายของคุณมีเสถียรภาพเพื่อการสื่อสาร IMAP ที่สม่ำเสมอ
 - จำกัดจำนวนการดำเนินการพร้อมกันเพื่อป้องกันการโอเวอร์โหลดของเซิร์ฟเวอร์และปรับปรุงเวลาในการตอบสนอง
 - แคชข้อมูลที่เข้าถึงบ่อยครั้งเมื่อเหมาะสม ลดการร้องขอซ้ำๆ ของเซิร์ฟเวอร์
-
-### คำแนะนำคีย์เวิร์ด
-- “การดำเนินการ IMAP ใน Java”
-- "Aspose.อีเมลสำหรับ Java"
-- "การจัดการอีเมล์ภาษา Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

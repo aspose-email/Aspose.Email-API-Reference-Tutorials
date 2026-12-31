@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer un élément de calendrier sous forme de fichier MSG avec Aspose.Email pour .NET
 
 ## Introduction
@@ -142,16 +137,21 @@ En suivant ce guide, vous avez appris à enregistrer un élément de calendrier 
 Prêt à mettre en œuvre cette fonctionnalité dans vos projets ? Expérimentez et découvrez comment elle peut optimiser votre flux de travail !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque permettant aux développeurs de travailler avec des messages électroniques, des éléments de calendrier et bien plus encore de manière transparente.
-2. **Comment gérer les autorisations de fichiers lors de l'enregistrement de fichiers MSG ?**
-   - Assurez-vous que le répertoire dispose des autorisations d'écriture ; ajustez les droits d'accès si nécessaire.
-3. **Puis-je modifier un fichier MSG existant avec Aspose.Email ?**
-   - Oui, utilisez `MapiMessage` méthodes de classe pour charger et mettre à jour les fichiers MSG.
-4. **Quels sont les problèmes courants lors de l’enregistrement d’éléments de calendrier au format MSG ?**
-   - Les problèmes incluent des chemins incorrects ou des licences non appliquées limitant les fonctionnalités.
-5. **Existe-t-il un moyen d’automatiser les exportations MSG en masse ?**
-   - Oui, itérer sur `MapiCalendar` collections d'objets et enregistrez chacune d'elles en utilisant une logique de code similaire.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque permettant aux développeurs de travailler avec des messages électroniques, des éléments de calendrier et bien plus encore de manière transparente.
+
+**Comment gérer les autorisations de fichiers lors de l'enregistrement de fichiers MSG ?**  
+Assurez-vous que le répertoire dispose des autorisations d'écriture ; ajustez les droits d'accès si nécessaire.
+
+**Puis-je modifier un fichier MSG existant avec Aspose.Email ?**  
+Oui, utilisez `MapiMessage` méthodes de classe pour charger et mettre à jour les fichiers MSG.
+
+**Quels sont les problèmes courants lors de l’enregistrement d’éléments de calendrier au format MSG ?**  
+Les problèmes incluent des chemins incorrects ou des licences non appliquées limitant les fonctionnalités.
+
+**Existe-t-il un moyen d’automatiser les exportations MSG en masse ?**  
+Oui, itérer sur `MapiCalendar` collections d'objets et enregistrez chacune d'elles en utilisant une logique de code similaire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Prêt à mettre en œuvre cette fonctionnalité dans vos projets ? Expérimente
 - [Accès d'essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

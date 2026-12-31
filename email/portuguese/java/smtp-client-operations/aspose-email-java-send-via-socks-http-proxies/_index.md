@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails usando Aspose.Email Java através de proxies SOCKS e HTTP
 
 ## Introdução
@@ -160,20 +155,20 @@ Considere explorar mais recursos oferecidos pelo Aspose.Email ou integrá-lo a o
 
 ## Seção de perguntas frequentes
 
-1. **O que é um proxy SOCKS?**
-   - Um proxy SOCKS é um tipo de proxy de rede que roteia o tráfego na camada de transporte, suportando vários protocolos como HTTP e FTP.
+**O que é um proxy SOCKS?**  
+Um proxy SOCKS é um tipo de proxy de rede que roteia o tráfego na camada de transporte, suportando vários protocolos como HTTP e FTP.
 
-2. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visita [este link](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária gratuita.
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visita [este link](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária gratuita.
 
-3. **Os proxies podem afetar o tempo de entrega de e-mails?**
-   - Sim, usar um proxy pode introduzir latência devido à etapa de roteamento adicional.
+**Os proxies podem afetar o tempo de entrega de e-mails?**  
+Sim, usar um proxy pode introduzir latência devido à etapa de roteamento adicional.
 
-4. **O SOCKS5 é melhor que o HTTP para enviar e-mails?**
-   - Depende do seu caso de uso. O SOCKS5 suporta mais protocolos e métodos de autenticação em comparação ao HTTP.
+**O SOCKS5 é melhor que o HTTP para enviar e-mails?**  
+Depende do seu caso de uso. O SOCKS5 suporta mais protocolos e métodos de autenticação em comparação ao HTTP.
 
-5. **Como soluciono problemas de conexão com proxies?**
-   - Certifique-se de que as configurações de proxy estejam corretas, verifique a conectividade de rede e verifique os logs em busca de erros.
+**Como soluciono problemas de conexão com proxies?**  
+Certifique-se de que as configurações de proxy estejam corretas, verifique a conectividade de rede e verifique os logs em busca de erros.
 
 ## Recursos
 
@@ -183,11 +178,3 @@ Considere explorar mais recursos oferecidos pelo Aspose.Email ou integrá-lo a o
 - [Versão de teste gratuita](https://releases.aspose.com/email/java/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

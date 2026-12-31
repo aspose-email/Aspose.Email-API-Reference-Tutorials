@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Σύνδεση σε διακομιστή IMAP χρησιμοποιώντας Aspose.Email για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ client.Password = "password"; // Ο κωδικός πρόσβασης ηλεκτ
 - **Φόρουμ υποστήριξης:** [Κάντε ερωτήσεις στο φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε έτοιμοι να αξιοποιήσετε τη δύναμη του Aspose.Email για .NET στις εφαρμογές σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

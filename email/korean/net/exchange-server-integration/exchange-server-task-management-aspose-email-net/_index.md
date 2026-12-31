@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에서 마스터 작업 관리
 
 모든 비즈니스 환경에서 효과적인 작업 관리는 필수적이며, 특히 방대한 이메일 커뮤니케이션과 일정 관리를 처리할 때 더욱 그렇습니다. 이 종합 가이드에서는 Aspose.Email for .NET을 사용하여 Exchange 서버에서 작업 관리를 간소화하는 방법을 보여줍니다.
@@ -158,16 +153,21 @@ Exchange 서버에서 작업 목록을 검색하면 효율적으로 보고 관�
 이러한 솔루션을 구현할 준비가 되셨나요? [Aspose의 문서](https://reference.aspose.com/email/net/) 자세히 알아보고 오늘 여행을 시작하세요!
 
 ## FAQ 섹션
-1. **.NET용 Aspose.Email의 주요 목적은 무엇입니까?**
-   - Exchange 서버에서의 작업 처리를 포함하여 이메일 관리가 용이해집니다.
-2. **Exchange 서버에 연결할 때 인증 문제를 어떻게 처리합니까?**
-   - 올바른 자격 증명을 사용하고 서버에 대한 네트워크 연결을 확인하세요.
-3. **이 방법을 Microsoft Exchange 외의 다른 이메일 서비스에도 사용할 수 있나요?**
-   - 원래는 Exchange용으로 설계되었지만 Aspose.Email은 다양한 서비스와 호환될 수 있는 다양한 프로토콜을 지원합니다.
-4. **작업이 제대로 업데이트되지 않으면 어떻게 해야 하나요?**
-   - 네트워크 연결을 확인하고 작업 URI가 올바른지 확인하세요.
-5. **Aspose.Email을 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하다 [Aspose의 예제 페이지](https://reference.aspose.com/email/net/) 포괄적인 튜토리얼을 보려면 클릭하세요.
+
+**.NET용 Aspose.Email의 주요 목적은 무엇입니까?**  
+Exchange 서버에서의 작업 처리를 포함하여 이메일 관리가 용이해집니다.
+
+**Exchange 서버에 연결할 때 인증 문제를 어떻게 처리합니까?**  
+올바른 자격 증명을 사용하고 서버에 대한 네트워크 연결을 확인하세요.
+
+**이 방법을 Microsoft Exchange 외의 다른 이메일 서비스에도 사용할 수 있나요?**  
+원래는 Exchange용으로 설계되었지만 Aspose.Email은 다양한 서비스와 호환될 수 있는 다양한 프로토콜을 지원합니다.
+
+**작업이 제대로 업데이트되지 않으면 어떻게 해야 하나요?**  
+네트워크 연결을 확인하고 작업 URI가 올바른지 확인하세요.
+
+**Aspose.Email을 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하다 [Aspose의 예제 페이지](https://reference.aspose.com/email/net/) 포괄적인 튜토리얼을 보려면 클릭하세요.
 
 ## 자원
 - **선적 서류 비치**: 기능을 더 자세히 살펴보세요 [Aspose의 이메일 문서](https://reference.aspose.com/email/net/).
@@ -176,11 +176,3 @@ Exchange 서버에서 작업 목록을 검색하면 효율적으로 보고 관�
 - **무료 체험**무료 체험판을 통해 기능을 평가해보세요. [이 링크](https://releases.aspose.com/email/net/).
 - **임시 면허**: 장기 테스트를 위한 임시 라이센스를 얻으십시오. [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움이 필요하신가요? Aspose 커뮤니티 포럼에 가입하시거나 지원팀에 직접 문의하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

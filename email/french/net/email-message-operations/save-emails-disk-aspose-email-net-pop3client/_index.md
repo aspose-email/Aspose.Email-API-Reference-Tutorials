@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer des e-mails sur disque sans les analyser avec Aspose.Email .NET et Pop3Client
 
 ## Introduction
@@ -144,16 +139,21 @@ Dans ce tutoriel, vous avez appris à enregistrer des e-mails directement sur le
 - Découvrez d’autres fonctionnalités offertes par Aspose.Email pour .NET, telles que l’analyse et la manipulation des e-mails.
 
 ## Section FAQ
-1. **Quel est l’avantage de sauvegarder les e-mails sans les analyser ?**
-   - Il préserve la structure complète et les métadonnées de l'e-mail.
-2. **Puis-je enregistrer plusieurs e-mails à la fois en utilisant cette méthode ?**
-   - Oui, en parcourant les numéros de séquence de messages.
-3. **Comment gérer les exceptions lors de l'enregistrement des e-mails ?**
-   - Implémentez des blocs try-catch pour gérer efficacement les erreurs.
-4. **Que faire si mon serveur POP nécessite des méthodes d’authentification différentes ?**
-   - Ajuster le `SecurityOptions` propriété en conséquence.
-5. **Est-il possible d'enregistrer des e-mails dans des formats autres que .eml ?**
-   - Bien que ce tutoriel se concentre sur l'enregistrement sous `.eml`Aspose.Email prend en charge divers formats d'e-mail pour l'exportation et la conversion.
+
+**Quel est l’avantage de sauvegarder les e-mails sans les analyser ?**  
+Il préserve la structure complète et les métadonnées de l'e-mail.
+
+**Puis-je enregistrer plusieurs e-mails à la fois en utilisant cette méthode ?**  
+Oui, en parcourant les numéros de séquence de messages.
+
+**Comment gérer les exceptions lors de l'enregistrement des e-mails ?**  
+Implémentez des blocs try-catch pour gérer efficacement les erreurs.
+
+**Que faire si mon serveur POP nécessite des méthodes d’authentification différentes ?**  
+Ajuster le `SecurityOptions` propriété en conséquence.
+
+**Est-il possible d'enregistrer des e-mails dans des formats autres que .eml ?**  
+Bien que ce tutoriel se concentre sur l'enregistrement sous `.eml`Aspose.Email prend en charge divers formats d'e-mail pour l'exportation et la conversion.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Dans ce tutoriel, vous avez appris à enregistrer des e-mails directement sur le
 - [Version d'essai gratuite](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

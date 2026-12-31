@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak eşzamansız IMAP e-posta listelemeyi nasıl uygulayacağınızı öğrenin. Uygulamanızın performansını artırın ve kullanıcı deneyimini geliştirin."
-"title": "Aspose.Email ile .NET'te Async IMAP E-posta Listeleme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email ile .NET'te Async IMAP E-posta Listeleme: Adım Adım Kılavuz"
 "url": "/tr/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Eşzamansız IMAP E-posta Listelemeyi Uygulama
 
 ## giriiş
@@ -141,16 +136,21 @@ Artık, Aspose.Email for .NET kullanarak asenkron IMAP e-posta listelemenin nas�
 Aspose.Email tarafından sunulan diğer yetenekleri keşfedin ve daha karmaşık iş akışlarına veya sistemlere entegre etmeyi düşünün. Bu çözümü bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Asenkron işlem sırasında oluşan hataları nasıl çözerim?**
-   - Sorun giderme için istisnaları yakalamak ve hata mesajlarını günlüğe kaydetmek için try-catch bloklarını kullanın.
-2. **Bunu Gmail dışında başka e-posta sağlayıcılarıyla da kullanabilir miyim?**
-   - Evet, ayarlayın `Host`, `Username`, `Password`, Ve `Port` ayarlarını buna göre yapın.
-3. **Bağlantım zaman aşımına uğrarsa ne yapmalıyım?**
-   - Ağ kararlılığını kontrol edin ve kodunuzda yeniden deneme mantığını uygulamayı düşünün.
-4. **Aspose.Email .NET, .NET Core/5+'ın tüm sürümleriyle uyumlu mudur?**
-   - Evet, geniş yelpazede .NET framework ve sürümlerini destekler.
-5. **E-postaları konuya göre değil de tarihe göre nasıl filtreleyebilirim?**
-   - Kullanın `builder.Date` Sorgunuzda tarih aralıklarını belirtmek için özellik.
+
+**Asenkron işlem sırasında oluşan hataları nasıl çözerim?**  
+Sorun giderme için istisnaları yakalamak ve hata mesajlarını günlüğe kaydetmek için try-catch bloklarını kullanın.
+
+**Bunu Gmail dışında başka e-posta sağlayıcılarıyla da kullanabilir miyim?**  
+Evet, ayarlayın `Host`, `Username`, `Password`, Ve `Port` ayarlarını buna göre yapın.
+
+**Bağlantım zaman aşımına uğrarsa ne yapmalıyım?**  
+Ağ kararlılığını kontrol edin ve kodunuzda yeniden deneme mantığını uygulamayı düşünün.
+
+**Aspose.Email .NET, .NET Core/5+'ın tüm sürümleriyle uyumlu mudur?**  
+Evet, geniş yelpazede .NET framework ve sürümlerini destekler.
+
+**E-postaları konuya göre değil de tarihe göre nasıl filtreleyebilirim?**  
+Kullanın `builder.Date` Sorgunuzda tarih aralıklarını belirtmek için özellik.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ Aspose.Email tarafından sunulan diğer yetenekleri keşfedin ve daha karmaşık
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

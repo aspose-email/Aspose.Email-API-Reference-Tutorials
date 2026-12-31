@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí funkcí IMAP4 ID a rozšířeného seznamu v Aspose.Email pro Javu
 
 ## Zavedení
@@ -168,11 +163,3 @@ Jste připraveni ponořit se hlouběji? Zkuste tyto koncepty aplikovat v projekt
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

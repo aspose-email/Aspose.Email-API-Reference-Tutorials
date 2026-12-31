@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak HTTP Proxy Üzerinden POP3 Posta Kutularına Erişim: Adım Adım Kılavuz
 
 ## giriiş
@@ -144,16 +139,21 @@ Bu kılavuzu takip ederek, artık Aspose.Email for .NET kullanarak HTTP Proxy ü
 Daha detaylı araştırma için Aspose.Email belgelerini daha derinlemesine incelemeyi ve SMTP veya IMAP entegrasyonu gibi ek işlevleri denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında e-posta protokollerini yönetmek için tasarlanmış güçlü bir kütüphane.
-2. **Aspose.Email için geçici lisans nasıl ayarlarım?**
-   - Geçici bir lisans talebinde bulunun [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/).
-3. **Bu kurulumu farklı e-posta sunucularında kullanabilir miyim?**
-   - Evet, sunucu ayrıntılarını ve kimlik bilgilerini buna göre güncellediğinizden emin olun.
-4. **Uygulamam proxy üzerinden bağlanamazsa ne yapmalıyım?**
-   - Proxy ayarlarınızı ve ağ izinlerinizi iki kez kontrol edin; ayrıntılı hata mesajları için günlüklere bakın.
-5. **E-posta alma performansını nasıl artırabilirim?**
-   - Mümkün olduğunca asenkron yöntemleri kullanın ve proxy yapılandırmanızı optimize edin.
+
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında e-posta protokollerini yönetmek için tasarlanmış güçlü bir kütüphane.
+
+**Aspose.Email için geçici lisans nasıl ayarlarım?**  
+Geçici bir lisans talebinde bulunun [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/).
+
+**Bu kurulumu farklı e-posta sunucularında kullanabilir miyim?**  
+Evet, sunucu ayrıntılarını ve kimlik bilgilerini buna göre güncellediğinizden emin olun.
+
+**Uygulamam proxy üzerinden bağlanamazsa ne yapmalıyım?**  
+Proxy ayarlarınızı ve ağ izinlerinizi iki kez kontrol edin; ayrıntılı hata mesajları için günlüklere bakın.
+
+**E-posta alma performansını nasıl artırabilirim?**  
+Mümkün olduğunca asenkron yöntemleri kullanın ve proxy yapılandırmanızı optimize edin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Daha detaylı araştırma için Aspose.Email belgelerini daha derinlemesine ince
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzdaki içgörüleri ve kod parçacıklarını entegre ederek, .NET uygulamalarınızda HTTP Proxy üzerinden POP3 erişimini etkili bir şekilde uygulayabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

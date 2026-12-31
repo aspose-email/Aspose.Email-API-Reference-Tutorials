@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Java'da IMAP Bekleme İzlemeyi Ustalaştırma
 
 ## giriiş
@@ -186,11 +181,3 @@ Artık Aspose.Email for Java kullanarak IMAP Bekleme İzleme ve E-posta Senkroni
 - Diğer sistemler veya hizmetlerle entegrasyon olanaklarını keşfedin.
 
 Java uygulamalarınızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün uygulayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

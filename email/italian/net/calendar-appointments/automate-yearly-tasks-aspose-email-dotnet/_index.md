@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza le attività ricorrenti annuali utilizzando Aspose.Email per .NET
 
 L'automazione delle attività annuali può far risparmiare tempo ed evitare di perdere scadenze. In questo tutorial, imparerai come impostare un'attività ricorrente annuale utilizzando Aspose.Email per .NET.
@@ -145,20 +140,20 @@ Esplora ulteriori funzionalità di Aspose.Email o prova l'integrazione con altri
 
 ## Sezione FAQ
 
-1. **Posso modificare la frequenza di ricorrenza?**
-   Sì, regola il `Period` proprietà nel modello di ricorrenza per impostare frequenze diverse.
+**Posso modificare la frequenza di ricorrenza?**  
+Sì, regola il `Period` proprietà nel modello di ricorrenza per impostare frequenze diverse.
 
-2. **Cosa succede se cambia il mio fuso orario?**
-   Aggiornare il `localZone` e ricalcolare l'intervallo di tempo in modo che rifletta le impostazioni di data e ora precise.
+**Cosa succede se cambia il mio fuso orario?**  
+Aggiornare il `localZone` e ricalcolare l'intervallo di tempo in modo che rifletta le impostazioni di data e ora precise.
 
-3. **Come posso interrompere un'attività ricorrente?**
-   Modificare il `EndType` proprietà o eliminare l'attività dal sistema di archiviazione.
+**Come posso interrompere un'attività ricorrente?**  
+Modificare il `EndType` proprietà o eliminare l'attività dal sistema di archiviazione.
 
-4. **Aspose.Email .NET è gratuito?**
-   È disponibile per una prova gratuita, ma per l'uso commerciale è necessario acquistare una licenza.
+**Aspose.Email .NET è gratuito?**  
+È disponibile per una prova gratuita, ma per l'uso commerciale è necessario acquistare una licenza.
 
-5. **È possibile integrarlo con altri sistemi?**
-   Sì, può essere utilizzato insieme a CRM e strumenti di gestione dei progetti per una pianificazione completa delle attività.
+**È possibile integrarlo con altri sistemi?**  
+Sì, può essere utilizzato insieme a CRM e strumenti di gestione dei progetti per una pianificazione completa delle attività.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ Esplora ulteriori funzionalità di Aspose.Email o prova l'integrazione con altri
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Questa guida completa ti aiuterà a impostare in modo efficiente un'attività ricorrente annuale con Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

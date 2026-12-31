@@ -12,11 +12,6 @@ url: /hi/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook श्रेणियों का प्रबंधन Aspose.Email for Java के साथ
 
 ## परिचय
@@ -195,29 +190,20 @@ A4: उत्कृष्ट प्रदर्शन के लिए कुश
 **Q5: Aspose.Email सुविधाओं पर अधिक दस्तावेज़ीकरण कहाँ मिल सकता है?**  
 A5: विस्तृत गाइड और API रेफ़रेंसेज़ के लिए [Aspose Email Documentation](https://reference.aspose.com/email/java/) देखें।
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
-**Q: क्या Aspose.Email अन्य ईमेल फ़ॉर्मेट जैसे EML या PST का समर्थन करता है?**  
-A: हाँ, लाइब्रेरी EML, MSG, PST और अन्य सामान्य फ़ॉर्मेट पढ़ और लिख सकती है।
+**Q6: क्या Aspose.Email अन्य ईमेल फ़ॉर्मेट जैसे EML या PST का समर्थन करता है?**  
+A6: हाँ, लाइब्रेरी EML, MSG, PST और अन्य सामान्य फ़ॉर्मेट पढ़ और लिख सकती है।
 
-**Q: क्या मैं श्रेणियों को प्रोग्रामेटिक रूप से रंग असाइन कर सकता हूँ?**  
-A: श्रेणी रंग Outlook द्वारा प्रबंधित होते हैं; आप श्रेणी नाम सेट कर सकते हैं, और यदि मौजूद हो तो Outlook संबंधित रंग लागू करेगा।
+**Q7: क्या मैं श्रेणियों को प्रोग्रामेटिक रूप से रंग असाइन कर सकता हूँ?**  
+A7: श्रेणी रंग Outlook द्वारा प्रबंधित होते हैं; आप श्रेणी नाम सेट कर सकते हैं, और यदि मौजूद हो तो Outlook संबंधित रंग लागू करेगा।
 
-**Q: मल्टी‑थ्रेडेड वातावरण में श्रेणियों के साथ कैसे काम करूँ?**  
-A: प्रति थ्रेड अलग `MapiMessage` इंस्टेंस बनाएं या साझा वस्तुओं तक पहुंच को सिंक्रनाइज़ करें ताकि समकालिकता समस्याओं से बचा जा सके।
+**Q8: मल्टी‑थ्रेडेड वातावरण में श्रेणियों के साथ कैसे काम करूँ?**  
+A8: प्रति थ्रेड अलग `MapiMessage` इंस्टेंस बनाएं या साझा वस्तुओं तक पहुंच को सिंक्रनाइज़ करें ताकि समकालिकता समस्याओं से बचा जा सके।
 
-**Q: Outlook प्रोफ़ाइल में सभी उपलब्ध श्रेणियों की सूची बनाने का कोई तरीका है?**  
-A: आप `FollowUpManager.getAllCategories()` मेथड के माध्यम से डिफ़ॉल्ट श्रेणी सूची प्राप्त कर सकते हैं (नए संस्करणों में उपलब्ध)।
+**Q9: Outlook प्रोफ़ाइल में सभी उपलब्ध श्रेणियों की सूची बनाने का कोई तरीका है?**  
+A9: आप `FollowUpManager.getAllCategories()` मेथड के माध्यम से डिफ़ॉल्ट श्रेणी सूची प्राप्त कर सकते हैं (नए संस्करणों में उपलब्ध)।
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-03-28  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**लेखक:** Aspose

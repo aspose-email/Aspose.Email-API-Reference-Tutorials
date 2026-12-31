@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة البريد الإلكتروني: إنشاء قواعد البريد الوارد في Exchange وإدارتها باستخدام Aspose.Email لـ Java
 
 في بيئة اليوم الرقمية سريعة التطور، تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة أمرًا أساسيًا للحفاظ على الإنتاجية. أتمتة فرز الرسائل الواردة بناءً على معايير محددة تُوفّر الوقت وتُقلّل من خطر فقدان الرسائل المهمة. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Email لـ Java للاتصال بخادم Exchange وإدارة قواعد البريد الوارد بفعالية.
@@ -201,12 +196,3 @@ A5: استخدم كتل try-catch حول مكالمات الشبكة والعم�
 - **شراء:** تعرف على المزيد حول الحصول على ترخيص على [صفحة الشراء](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** اختبار الميزات مع نسخة تجريبية مجانية متاحة على [صفحة إصدارات Aspose](https://releases.aspose.com/email/java/).
 - **رخصة مؤقتة:** احصل على ترخيص مؤقت للوصول إلى الميزات الكاملة من Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して SSL 対応 POP3 サーバーに接続する方法
 
 ## 導入
@@ -155,16 +150,20 @@ Aspose.Email for .NET を使用して SSL 対応の POP3 サーバーに接続�
 
 ## FAQセクション
 
-1. **POP3 SSL とは何ですか? また、なぜ使用するのですか?**
-   - 暗号化を使用してサーバーから電子メールを安全に取得します。
-2. **Aspose.Email での接続エラーをどのように処理すればよいですか?**
-   - ネットワーク設定を確認し、資格情報が正しいことを確認します。
-3. **Aspose.Email を無料で使用できますか?**
-   - はい、試用版は利用可能ですが、ライセンスがないと一部の機能が制限される場合があります。
-4. **電子メール アプリケーションに .NET を使用する利点は何ですか?**
-   - 効率的な開発のために Aspose.Email などの強力なライブラリを提供します。
-5. **メールを一括で取得するときにパフォーマンスを最適化するにはどうすればよいですか?**
-   - バッチ処理を使用してメモリを効率的に管理します。
+**POP3 SSL とは何ですか? また、なぜ使用するのですか?**  
+暗号化を使用してサーバーから電子メールを安全に取得します。
+
+**Aspose.Email での接続エラーをどのように処理すればよいですか?**  
+ネットワーク設定を確認し、資格情報が正しいことを確認します。
+
+**Aspose.Email を無料で使用できますか?**  
+はい、試用版は利用可能ですが、ライセンスがないと一部の機能が制限される場合があります。
+
+**電子メール アプリケーションに .NET を使用する利点は何ですか?**  
+効率的な開発のために Aspose.Email などの強力なライブラリを提供します。
+
+**メールを一括で取得するときにパフォーマンスを最適化するにはどうすればよいですか?**  
+バッチ処理を使用してメモリを効率的に管理します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ Aspose.Email for .NET を使用して SSL 対応の POP3 サーバーに接続�
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス情報](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ansluta till Exchange Web Service med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -188,17 +183,12 @@ Du har nu lärt dig hur du ansluter till Exchange Web Service med Aspose.Email f
 Redo att implementera dessa koncept? Testa det och se hur Aspose.Email kan förbättra din applikation!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek som tillhandahåller funktioner för att interagera med e-postprotokoll som EWS, IMAP, SMTP, etc.
-2. **Hur hanterar jag stora mängder e-postmeddelanden effektivt?**
-   - Använd batchbehandling och asynkrona operationer.
-3. **Kan jag ansluta till olika versioner av Exchange Server?**
-   - Ja, Aspose.Email stöder olika Exchange Server-versioner via EWS.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek som tillhandahåller funktioner för att interagera med e-postprotokoll som EWS, IMAP, SMTP, etc.
 
-{{< /blocks/products/pf/main-container >}}
+**Hur hanterar jag stora mängder e-postmeddelanden effektivt?**  
+Använd batchbehandling och asynkrona operationer.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kan jag ansluta till olika versioner av Exchange Server?**  
+Ja, Aspose.Email stöder olika Exchange Server-versioner via EWS.

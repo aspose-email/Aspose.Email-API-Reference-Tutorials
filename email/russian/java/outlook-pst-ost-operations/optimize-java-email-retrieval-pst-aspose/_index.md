@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно извлекать электронные письма из файлов PST с помощью Aspose.Email для Java. Фильтруйте по важности, размеру и т. д. с помощью этого всеобъемлющего руководства."
-"title": "Извлечение электронной почты Java из файлов PST&#58; Оптимизация с помощью Aspose.Email для Java"
+"title": "Извлечение электронной почты Java из файлов PST: Оптимизация с помощью Aspose.Email для Java"
 "url": "/ru/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение электронной почты Java из файлов PST: оптимизация с помощью Aspose.Email
 
 ## Введение
@@ -179,11 +174,3 @@ FolderInfoCollection foldersWithSubFolders = inboxFolder.getSubFolders(builder.g
 - Используйте фильтры с умом, чтобы сократить количество обрабатываемых писем.
 - Управляйте памятью, закрывая потоки и объекты после использования.
 - Регулярно обновляйте Aspose.Email для Java, чтобы воспользоваться улучшениями и исправлениями ошибок.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

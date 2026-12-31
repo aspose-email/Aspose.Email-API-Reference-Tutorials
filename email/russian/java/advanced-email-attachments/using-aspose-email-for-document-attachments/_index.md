@@ -51,12 +51,6 @@ url: /ru/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отправить электронную почту Java с вложениями с помощью Aspose.Email
 
 В этом руководстве вы узнаете **how to send email java** с одним или несколькими вложениями документов, используя мощную библиотеку Aspose.Email for Java. Независимо от того, создаёте ли вы автоматизированную систему уведомлений, инструмент массовой рассылки или сервис отчетности, работа с вложениями часто требуется, и Aspose.Email делает это простым и надёжным.
@@ -135,9 +129,9 @@ A: Да — библиотека включает API для подписи и �
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-18  
+**Тестировано с:** Aspose.Email for Java 24.12  
+**Автор:** Aspose
 
 ```java
 import com.aspose.email.Attachment;
@@ -190,11 +184,3 @@ public class ExtractAttachments {
 - [Как отправить email с вложениями, используя Aspose.Email для Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Извлечение вложений из email с помощью Aspose.Email для Java](/email/java/advanced-email-attachments/)
 - [Мастерство управления email в Java с Aspose.Email: создание и сохранение писем без усилий](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

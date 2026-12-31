@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 IMAP 클라이언트를 효율적으로 초기화하고 구성하는 방법을 알아보세요. 최적의 이메일 처리를 위한 페이지 매김 기법도 살펴보세요."
-"title": "Aspose.Email을 사용한 Java에서의 IMAP 클라이언트 초기화 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email을 사용한 Java에서의 IMAP 클라이언트 초기화 마스터하기: 종합 가이드"
 "url": "/ko/java/imap-client-operations/imap-client-initialization-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 IMAP 클라이언트 초기화 및 구성 마스터하기
 
 ## 소개
@@ -63,11 +58,4 @@ import com.aspose.email.SecurityOptions;
 ```java
 // IMAP 서버에 연결 설정
 ImapClient client = new ImapClient("server.domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

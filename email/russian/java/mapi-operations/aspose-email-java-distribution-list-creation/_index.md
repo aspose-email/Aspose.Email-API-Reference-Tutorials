@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать и управлять списками рассылки с помощью Aspose.Email для Java. Оптимизируйте общение по электронной почте с помощью этого пошагового руководства."
-"title": "Создание списка рассылки с помощью Aspose.Email для Java&#58; Руководство по эксплуатации MAPI"
+"title": "Создание списка рассылки с помощью Aspose.Email для Java: Руководство по эксплуатации MAPI"
 "url": "/ru/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создайте список рассылки с помощью Aspose.Email для Java
 
 ## Введение
@@ -156,11 +151,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **Покупка**: Рассмотрите возможность приобретения полной лицензии для коммерческого использования на сайте [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Попробуйте бесплатную или временную лицензию, доступную по соответствующим ссылкам.
 - **Поддерживать**: Присоединяйтесь к сообществу и получите поддержку на [Форум Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

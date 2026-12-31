@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair anexos de arquivos PST do Outlook usando o Aspose.Email .NET: um guia passo a passo
 
 ## Introdução
@@ -173,11 +168,3 @@ Explorar o [Documentação Aspose](https://reference.aspose.com/email/net/) e f�
 - **Apoiar**: Visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para suporte e discussões na comunidade.
 
 Com este guia completo, você agora está preparado para extrair anexos de arquivos PST usando o Aspose.Email .NET com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

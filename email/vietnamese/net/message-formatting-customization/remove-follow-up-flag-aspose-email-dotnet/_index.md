@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa cờ theo dõi trong email Outlook bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -154,16 +149,20 @@ Bước tiếp theo, hãy tích hợp những kỹ năng này vào các dự án
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện toàn diện để xử lý email theo chương trình trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Email với các ngôn ngữ lập trình khác không?**
-   - Có, nó có sẵn trên nhiều nền tảng bao gồm Java và C++.
-3. **Tôi có cần giấy phép để sử dụng Aspose.Email không?**
-   - Cần có giấy phép đầy đủ tính năng; hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
-4. **Làm thế nào để khắc phục những sự cố thường gặp trong Aspose.Email?**
-   - Tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) và tài liệu hỗ trợ.
-5. **Aspose.Email còn cung cấp những tính năng email nào khác?**
-   - Hỗ trợ tạo, đọc, gửi email, v.v.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện toàn diện để xử lý email theo chương trình trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Email với các ngôn ngữ lập trình khác không?**  
+Có, nó có sẵn trên nhiều nền tảng bao gồm Java và C++.
+
+**Tôi có cần giấy phép để sử dụng Aspose.Email không?**  
+Cần có giấy phép đầy đủ tính năng; hãy bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
+
+**Làm thế nào để khắc phục những sự cố thường gặp trong Aspose.Email?**  
+Tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) và tài liệu hỗ trợ.
+
+**Aspose.Email còn cung cấp những tính năng email nào khác?**  
+Hỗ trợ tạo, đọc, gửi email, v.v.
 
 ## Tài nguyên
 - **Tài liệu**: Tìm hiểu thêm tại [Tài liệu Email Aspose](https://reference.aspose.com/email/net/).
@@ -172,11 +171,3 @@ Bước tiếp theo, hãy tích hợp những kỹ năng này vào các dự án
 - **Dùng thử miễn phí**: Bắt đầu bằng một thử nghiệm tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Yêu cầu tại đây: [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia thảo luận về [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

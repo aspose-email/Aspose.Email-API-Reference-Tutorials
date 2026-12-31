@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met EWS en aangepaste e-maileigenschappen instellen met Aspose.Email voor Java
 
 ## Invoering
@@ -172,25 +167,21 @@ U zou nu een gedegen begrip moeten hebben van het verbinden met EWS en het beher
 
 ## FAQ-sectie
 
-1. **Kan ik een proefversie van Aspose.Email voor Java gebruiken?**
-   - Ja, u kunt alle functies gebruiken met een gratis proefversie die u op de website van Aspose kunt downloaden.
-2. **Wat zijn de belangrijkste voordelen van aangepaste e-maileigenschappen?**
-   - U kunt er extra metagegevens aan toevoegen voor beter beheer en integratie van gegevens.
-3. **Is het mogelijk om met Aspose.Email asynchroon e-mails te versturen?**
-   - Hoewel directe asynchrone ondersteuning mogelijk extra verwerking vereist, kunt u de berichtverwerking beheren in niet-blokkerende threads.
-4. **Hoe los ik verbindingsproblemen met EWS op?**
-   - Controleer de URL van uw server, uw inloggegevens en zorg voor netwerkconnectiviteit.
-5. **Waar moet ik rekening mee houden bij prestatie-optimalisatie?**
-   - Denk aan hergebruik van verbindingen, efficiënt geheugenbeheer en asynchrone verwerkingstechnieken.
+**Kan ik een proefversie van Aspose.Email voor Java gebruiken?**  
+Ja, u kunt alle functies gebruiken met een gratis proefversie die u op de website van Aspose kunt downloaden.
+
+**Wat zijn de belangrijkste voordelen van aangepaste e-maileigenschappen?**  
+U kunt er extra metagegevens aan toevoegen voor beter beheer en integratie van gegevens.
+
+**Is het mogelijk om met Aspose.Email asynchroon e-mails te versturen?**  
+Hoewel directe asynchrone ondersteuning mogelijk extra verwerking vereist, kunt u de berichtverwerking beheren in niet-blokkerende threads.
+
+**Hoe los ik verbindingsproblemen met EWS op?**  
+Controleer de URL van uw server, uw inloggegevens en zorg voor netwerkconnectiviteit.
+
+**Waar moet ik rekening mee houden bij prestatie-optimalisatie?**  
+Denk aan hergebruik van verbindingen, efficiënt geheugenbeheer en asynchrone verwerkingstechnieken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)
 - [Download Aspose.Email voor Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

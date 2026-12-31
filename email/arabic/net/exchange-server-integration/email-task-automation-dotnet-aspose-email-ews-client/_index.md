@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة مهام البريد الإلكتروني في .NET باستخدام عميل Aspose.Email EWS: دليل خطوة بخطوة لتكامل Exchange Server
 
 ## مقدمة
@@ -92,11 +87,4 @@ using System.Net;
 // إنشاء مثيل لفئة ExchangeClient من خلال توفير بيانات الاعتماد
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляции с заголовками электронных писем
-
 
 ## Введение
 
@@ -41,11 +34,3 @@
 Узнайте, как извлекать заголовки электронной почты в C# с помощью Aspose.Email для .NET. Пошаговое руководство с исходным кодом для эффективного анализа электронной почты. 
 ### [Указание пользовательских заголовков в C#](./specifying-custom-headers-in-csharp/)
 Узнайте, как указать пользовательские заголовки в C# с помощью Aspose.Email для .NET для улучшения коммуникации по электронной почте. Это пошаговое руководство дает представление о создании персонализированных заголовков электронной почты для улучшения взаимодействия.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

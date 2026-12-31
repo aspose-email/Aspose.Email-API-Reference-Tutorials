@@ -16,12 +16,6 @@ url: /vi/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tiêu đề email với Aspose.Email – Hướng dẫn Java
 
 ## Giới thiệu về việc trích xuất và phân tích tiêu đề email với Aspose.Email
@@ -148,11 +142,3 @@ Hướng dẫn **phân tích tiêu đề email** này đã chỉ cho bạn cách
 **Cập nhật lần cuối:** 2026-04-05  
 **Đã kiểm tra với:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

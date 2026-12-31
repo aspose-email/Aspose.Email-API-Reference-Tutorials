@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wysyłać dostępne wiadomości e-mail z tekstem alternatywnym za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, konfigurację SMTP i praktyczne zastosowania."
-"title": "Jak wysyłać wiadomości e-mail z alternatywnym tekstem za pomocą Aspose.Email dla .NET&#58; Podręcznik programisty"
+"title": "Jak wysyłać wiadomości e-mail z alternatywnym tekstem za pomocą Aspose.Email dla .NET: Podręcznik programisty"
 "url": "/pl/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wysyłanie wiadomości e-mail z tekstem alternatywnym przy użyciu Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -180,16 +175,20 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Przejdź do sekcji z
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**  
-   Jest to biblioteka zaprojektowana, aby pomóc programistom tworzyć, edytować i wysyłać wiadomości e-mail programowo w aplikacjach .NET.
-2. **Jak rozpocząć korzystanie z Aspose.Email?**  
-   Zacznij od zainstalowania pakietu za pośrednictwem NuGet i skonfigurowania SMTP zgodnie z instrukcjami w tym przewodniku.
-3. **Czy mogę używać Aspose.Email w projektach komercyjnych?**  
-   Tak, po zakupieniu licencji lub skorzystaniu z wersji próbnej w celu sprawdzenia jej funkcji.
-4. **Czym są alternatywne widoki w wiadomościach e-mail?**  
-   Umożliwiają wysyłanie wiadomości e-mail zarówno w formacie HTML, jak i w zwykłym tekście, zapewniając kompatybilność ze wszystkimi klientami poczty e-mail.
-5. **Jak radzić sobie z wyjątkami podczas wysyłania wiadomości e-mail?**  
-   Wdrażaj bloki try-catch w swoim otoczeniu `SmtpClient.Send` wywołania metod, jak pokazano w samouczku.
+**Czym jest Aspose.Email dla .NET?**  
+Jest to biblioteka zaprojektowana, aby pomóc programistom tworzyć, edytować i wysyłać wiadomości e-mail programowo w aplikacjach .NET.
+
+**Jak rozpocząć korzystanie z Aspose.Email?**  
+Zacznij od zainstalowania pakietu za pośrednictwem NuGet i skonfigurowania SMTP zgodnie z instrukcjami w tym przewodniku.
+
+**Czy mogę używać Aspose.Email w projektach komercyjnych?**  
+Tak, po zakupieniu licencji lub skorzystaniu z wersji próbnej w celu sprawdzenia jej funkcji.
+
+**Czym są alternatywne widoki w wiadomościach e-mail?**  
+Umożliwiają wysyłanie wiadomości e-mail zarówno w formacie HTML, jak i w zwykłym tekście, zapewniając kompatybilność ze wszystkimi klientami poczty e-mail.
+
+**Jak radzić sobie z wyjątkami podczas wysyłania wiadomości e-mail?**  
+Wdrażaj bloki try-catch w swoim otoczeniu `SmtpClient.Send` wywołania metod, jak pokazano w samouczku.
 
 ## Zasoby
 
@@ -201,11 +200,3 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Przejdź do sekcji z
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Teraz, gdy jesteś wyposażony w wiedzę, zacznij eksperymentować z Aspose.Email dla .NET, aby ulepszyć funkcjonalności poczty e-mail. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

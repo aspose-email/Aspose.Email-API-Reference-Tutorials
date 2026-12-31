@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε ασύγχρονη αποστολή email με Aspose.Email .NET και διαμόρφωση SMTP
 
 ## Εισαγωγή
@@ -202,11 +197,3 @@ static AsyncCallback Callback = delegate(IAsyncResult ar)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, μπορείτε να εφαρμόσετε αποτελεσματικά την ασύγχρονη αποστολή email στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

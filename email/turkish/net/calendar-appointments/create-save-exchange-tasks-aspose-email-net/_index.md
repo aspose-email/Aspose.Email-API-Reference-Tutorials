@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Bir Exchange Görevi Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -149,20 +144,20 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak Exchange görevlerin
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Bunu projenize eklemek için .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Bunu projenize eklemek için .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
 
-2. **Geçici lisans nedir?**
-   - Geçici lisans, satın alma işlemine gerek kalmadan özelliklere tam erişim sağlar ve değerlendirme için idealdir.
+**Geçici lisans nedir?**  
+Geçici lisans, satın alma işlemine gerek kalmadan özelliklere tam erişim sağlar ve değerlendirme için idealdir.
 
-3. **Aspose.Email'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak Aspose'dan uygun bir lisans almanız gerekir.
+**Aspose.Email'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak Aspose'dan uygun bir lisans almanız gerekir.
 
-4. **Görevleri .msg dosyası olarak nasıl kaydedebilirim?**
-   - Kullanın `Save` sisteminizde geçerli bir dosya yoluna sahip yöntem.
+**Görevleri .msg dosyası olarak nasıl kaydedebilirim?**  
+Kullanın `Save` sisteminizde geçerli bir dosya yoluna sahip yöntem.
 
-5. **Aspose.Email kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru lisanslamayı kontrol edin, dosyaları kaydetmek için yolların mevcut olduğundan emin olun ve API uyumluluğunu doğrulayın.
+**Aspose.Email kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru lisanslamayı kontrol edin, dosyaları kaydetmek için yolların mevcut olduğundan emin olun ve API uyumluluğunu doğrulayın.
 
 ## Kaynaklar
 
@@ -172,11 +167,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak Exchange görevlerin
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

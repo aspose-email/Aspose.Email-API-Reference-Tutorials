@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 自动化 Exchange 服务器连接并检索收件箱规则。按照本分步指南，高效管理电子邮件。"
-"title": "使用 Aspose.Email for .NET 实现 Exchange Server 自动化&#58; 连接和检索规则"
+"title": "使用 Aspose.Email for .NET 实现 Exchange Server 自动化: 连接和检索规则"
 "url": "/zh/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 实现 Exchange Server 自动化：连接和检索规则
 
 ## 介绍
@@ -154,16 +149,21 @@ foreach (InboxRule inboxRule in inboxRules)
 **后续步骤**：探索 Aspose.Email 提供的其他功能，例如发送电子邮件或管理日历，以进一步增强应用程序的功能。
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Email 处理身份验证错误？**
-   - 确保凭证正确并具有必要的权限。
-2. **Aspose.Email 可以在生产环境中免费使用吗？**
-   - 可以免费试用，但必须购买许可证才能用于完整的生产用途。
-3. **使用 Aspose.Email 与 .NET 的系统要求是什么？**
-   - 需要 .NET 4.5 或更高版本以及启用 EWS 的 Exchange 服务器。
-4. **如何有效地管理大量收件箱规则？**
-   - 使用批处理和高效查询技术来最大限度地减少资源消耗。
-5. **是否可以将 Aspose.Email 与 Exchange 以外的其他电子邮件客户端集成？**
-   - 是的，Aspose.Email 支持多种协议，包括 IMAP、POP3 和 SMTP。
+
+**如何使用 Aspose.Email 处理身份验证错误？**  
+确保凭证正确并具有必要的权限。
+
+**Aspose.Email 可以在生产环境中免费使用吗？**  
+可以免费试用，但必须购买许可证才能用于完整的生产用途。
+
+**使用 Aspose.Email 与 .NET 的系统要求是什么？**  
+需要 .NET 4.5 或更高版本以及启用 EWS 的 Exchange 服务器。
+
+**如何有效地管理大量收件箱规则？**  
+使用批处理和高效查询技术来最大限度地减少资源消耗。
+
+**是否可以将 Aspose.Email 与 Exchange 以外的其他电子邮件客户端集成？**  
+是的，Aspose.Email 支持多种协议，包括 IMAP、POP3 和 SMTP。
 
 ## 资源
 - [Aspose Email .NET 文档](https://reference.aspose.com/email/net/)
@@ -174,11 +174,3 @@ foreach (InboxRule inboxRule in inboxRules)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for .NET 简化电子邮件自动化和管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

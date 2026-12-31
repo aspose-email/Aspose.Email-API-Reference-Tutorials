@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как использовать Aspose.Email для Java для создания, настройки и отправки писем с легкостью. Откройте для себя лучшие практики форматирования и настройки сообщений."
-"title": "Как создавать и настраивать электронные письма с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Как создавать и настраивать электронные письма с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/message-formatting-customization/create-configure-emails-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать сообщения электронной почты с помощью Aspose.Email для Java
 
 ## Введение
@@ -174,11 +169,3 @@ message.save(dataDir + "UseMailMessageFeatures_out.eml");
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Надеемся, этот урок был полезен. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

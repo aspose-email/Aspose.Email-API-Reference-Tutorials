@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger un fichier PST dans .NET avec Aspose.Email : Guide complet du développeur
 
 ## Introduction
@@ -125,31 +120,23 @@ Prêt à les essayer ? Commencez à implémenter ces solutions dans vos projets
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET et pourquoi devrais-je l'utiliser ?**
-   - Il simplifie les tâches de traitement des e-mails telles que le chargement de fichiers PST, permettant aux développeurs d'intégrer des fonctionnalités de messagerie avancées dans leurs applications.
+**Qu'est-ce qu'Aspose.Email pour .NET et pourquoi devrais-je l'utiliser ?**  
+Il simplifie les tâches de traitement des e-mails telles que le chargement de fichiers PST, permettant aux développeurs d'intégrer des fonctionnalités de messagerie avancées dans leurs applications.
 
-2. **Comment installer Aspose.Email dans mon projet ?**
-   - Ajoutez le package Aspose.Email à l'aide du gestionnaire de packages NuGet ou en exécutant `dotnet add package Aspose.Email` via .NET CLI.
+**Comment installer Aspose.Email dans mon projet ?**  
+Ajoutez le package Aspose.Email à l'aide du gestionnaire de packages NuGet ou en exécutant `dotnet add package Aspose.Email` via .NET CLI.
 
-3. **Puis-je charger des fichiers PST cryptés avec Aspose.Email ?**
-   - Oui, Aspose.Email prend en charge le chargement de fichiers PST cryptés si vous fournissez les informations d'identification nécessaires.
+**Puis-je charger des fichiers PST cryptés avec Aspose.Email ?**  
+Oui, Aspose.Email prend en charge le chargement de fichiers PST cryptés si vous fournissez les informations d'identification nécessaires.
 
-4. **Quels sont les problèmes courants lors du chargement d’un fichier PST ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des dépendances manquantes. Assurez-vous que votre configuration correspond aux prérequis de ce guide.
+**Quels sont les problèmes courants lors du chargement d’un fichier PST ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des dépendances manquantes. Assurez-vous que votre configuration correspond aux prérequis de ce guide.
 
-5. **Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Email ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/email/net/) pour des guides détaillés et des références API.
+**Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Email ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/email/net/) pour des guides détaillés et des références API.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Aspose](https://reference.aspose.com/email/net/).
 - **Télécharger**: Obtenez la dernière version d'Aspose.E-mail de [Sorties d'Aspose](https://releases.aspose.com/email/net/).
 - **Achat et licence**: Acquérir une licence ou un essai via [Achat Aspose](https://purchase.aspose.com/buy) et [Licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Pour toute question, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

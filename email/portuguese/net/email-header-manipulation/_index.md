@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de cabeçalho de e-mail
-
 
 ## Introdução
 
@@ -41,11 +34,3 @@ Aprenda a personalizar a ordem MHTML usando C# e Aspose.Email para .NET. Guia pa
 Aprenda a extrair cabeçalhos de e-mail em C# usando o Aspose.Email para .NET. Guia passo a passo com código-fonte para uma análise eficiente de e-mails. 
 ### [Especificando Cabeçalhos Personalizados em C#](./specifying-custom-headers-in-csharp/)
 Aprenda a especificar cabeçalhos personalizados em C# usando o Aspose.Email para .NET para aprimorar a comunicação por e-mail. Este guia passo a passo fornece insights sobre como criar cabeçalhos de e-mail personalizados para melhorar o engajamento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

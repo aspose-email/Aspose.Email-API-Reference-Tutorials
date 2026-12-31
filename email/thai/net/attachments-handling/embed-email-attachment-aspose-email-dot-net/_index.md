@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการฝังอีเมลเป็นไฟล์แนบโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ mainMessage.Attachments.Add(embedMessage);
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจของคุณและรับประโยชน์สูงสุดจาก **Aspose.Email สำหรับ .NET**. หากคุณมีคำถามเพิ่มเติม โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10) เพื่อขอความช่วยเหลือ
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณก็พร้อมที่จะนำฟีเจอร์การฝังอีเมลไปใช้ในแอปพลิเคชันของคุณได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

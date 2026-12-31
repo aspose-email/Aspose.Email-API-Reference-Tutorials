@@ -50,10 +50,6 @@ url: /ru/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отправлять большие вложения к письмам с Aspose.Email
 
 В этом руководстве вы узнаете, как **отправлять большие вложения к письмам** с помощью Aspose.Email для Java, оставаясь в пределах типичных ограничений размеров вложений. Вы увидите, как создавать объекты вложений, передавать огромные файлы потоково без исчерпания памяти, и безопасно загружать полученные вложения. К концу вы сможете работать с файлами размером до **2 ГБ**, сжимать их **до 70 %** и сохранять отзывчивость ваших приложений.
@@ -226,10 +222,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

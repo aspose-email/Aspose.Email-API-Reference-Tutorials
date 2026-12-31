@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm khởi tạo máy khách Exchange, truy xuất thông tin hộp thư, lọc email và di chuyển thư một cách liền mạch."
-"title": "Tự động hóa quản lý email trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện về tích hợp Exchange Server"
+"title": "Tự động hóa quản lý email trong .NET với Aspose.Email: Hướng dẫn toàn diện về tích hợp Exchange Server"
 "url": "/vi/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa quản lý email trong .NET với Aspose.Email: Hướng dẫn toàn diện về tích hợp Exchange Server
 
 ## Giới thiệu
@@ -173,20 +168,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khởi tạo 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi phải xác thực như thế nào nếu thông tin đăng nhập của tôi không chính xác?**
-- Đảm bảo bạn có tên người dùng và mật khẩu đúng. Sử dụng phương pháp an toàn để lưu trữ và truy xuất thông tin đăng nhập.
+**Câu hỏi 1: Tôi phải xác thực như thế nào nếu thông tin đăng nhập của tôi không chính xác?**  
+Đảm bảo bạn có tên người dùng và mật khẩu đúng. Sử dụng phương pháp an toàn để lưu trữ và truy xuất thông tin đăng nhập.
 
-**Câu hỏi 2: Tôi nên làm gì nếu `MoveMessageToFolder` thất bại?**
-- Xác minh rằng cả URI nguồn và đích đều hợp lệ và kiểm tra xem có đủ quyền hay không.
+**Câu hỏi 2: Tôi nên làm gì nếu `MoveMessageToFolder` thất bại?**  
+Xác minh rằng cả URI nguồn và đích đều hợp lệ và kiểm tra xem có đủ quyền hay không.
 
-**Câu hỏi 3: Tôi có thể lọc email theo ngày bằng Aspose.Email không?**
-- Có, sử dụng các thuộc tính như `ReceivedTime` để lọc tin nhắn dựa trên ngày nhận.
+**Câu hỏi 3: Tôi có thể lọc email theo ngày bằng Aspose.Email không?**  
+Có, sử dụng các thuộc tính như `ReceivedTime` để lọc tin nhắn dựa trên ngày nhận.
 
-**Câu hỏi 4: Có giới hạn số lượng email tôi có thể xử lý cùng một lúc không?**
-- Mặc dù không có giới hạn cứng, việc tối ưu hóa kích thước lô sẽ giúp quản lý hiệu suất hiệu quả.
+**Câu hỏi 4: Có giới hạn số lượng email tôi có thể xử lý cùng một lúc không?**  
+Mặc dù không có giới hạn cứng, việc tối ưu hóa kích thước lô sẽ giúp quản lý hiệu suất hiệu quả.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về khả năng của Aspose.Email ở đâu?**
-- Thăm nom [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và mẫu mã.
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về khả năng của Aspose.Email ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 Để tìm hiểu sâu hơn về các chức năng của Aspose.Email, hãy khám phá các tài nguyên sau:
@@ -194,11 +189,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khởi tạo 
 - **Tải về**: Nhận phiên bản mới nhất từ [Tải xuống Aspose](https://releases.aspose.com/email/net/)
 - **Mua**: Hãy cân nhắc mua giấy phép tại [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí qua [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

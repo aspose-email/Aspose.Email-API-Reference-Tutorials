@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.EmailとEWSを.NETで使用して、メール配信リストを効率的に管理する方法を学びましょう。ステップバイステップガイドで始めましょう。"
-"title": "電子メール管理をマスターする&#58; Aspose.Email for .NET で Exchange Web サービスに接続する"
+"title": "電子メール管理をマスターする: Aspose.Email for .NET で Exchange Web サービスに接続する"
 "url": "/ja/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 電子メール管理をマスターする: Aspose.Email for .NET で Exchange Web サービスに接続する
 
 企業環境におけるメール管理の効率化をお考えですか？タスクの自動化を目指す開発者の方でも、コミュニケーションワークフローの強化を目指すITプロフェッショナルの方でも、Aspose.Email for .NETを使用したExchange Web Services（EWS）への接続は不可欠です。このチュートリアルでは、接続の設定と配布リストの効率的な管理方法を解説します。
@@ -175,11 +170,3 @@ A: Aspose チームは、フォーラム、ドキュメント、購入したラ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用することで、Aspose.Email for .NET を使用してメール配信リストを効率的に管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

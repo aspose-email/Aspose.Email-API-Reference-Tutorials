@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java でメールを送信する
-
-
 
 ## Aspose.Email for Java を使い始める
 
@@ -46,11 +38,3 @@ Aspose.Email for Javaを使って、効率的に一括メールを送信する�
 Aspose.Email for Java を使用してカスタムヘッダーを追加し、メールメッセージを強化する方法を学びましょう。メールのメタデータと構成を改善します。
 ### [Aspose.Email でメール通知を送信する](./sending-email-notifications/)
 Aspose.Email for Javaを使って、メール通知を効果的に送信する方法を学びましょう。スムーズなコミュニケーションを実現する、コードサンプルとFAQを網羅した包括的なガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách bỏ qua chứng chỉ SSL không hợp lệ trong .NET với Aspose.Email
 
 ## Giới thiệu
@@ -140,20 +135,20 @@ Sẵn sàng áp dụng điều này vào thực tế chưa? Hãy chuyển đến
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chứng chỉ SSL là gì?**
-   - Chứng chỉ SSL đảm bảo giao tiếp an toàn giữa máy khách và máy chủ bằng cách mã hóa dữ liệu.
+**Chứng chỉ SSL là gì?**  
+Chứng chỉ SSL đảm bảo giao tiếp an toàn giữa máy khách và máy chủ bằng cách mã hóa dữ liệu.
 
-2. **Khi nào tôi nên bỏ qua chứng chỉ SSL?**
-   - Chỉ nên bỏ qua chúng trong các môi trường không phải môi trường sản xuất cho mục đích thử nghiệm hoặc phát triển.
+**Khi nào tôi nên bỏ qua chứng chỉ SSL?**  
+Chỉ nên bỏ qua chúng trong các môi trường không phải môi trường sản xuất cho mục đích thử nghiệm hoặc phát triển.
 
-3. **Có an toàn khi bỏ qua xác thực SSL trong quá trình sản xuất không?**
-   - Không, hãy luôn áp dụng xác thực SSL nghiêm ngặt trong các ứng dụng trực tiếp để duy trì tính bảo mật.
+**Có an toàn khi bỏ qua xác thực SSL trong quá trình sản xuất không?**  
+Không, hãy luôn áp dụng xác thực SSL nghiêm ngặt trong các ứng dụng trực tiếp để duy trì tính bảo mật.
 
-4. **Làm thế nào tôi có thể có được giấy phép Aspose.Email?**
-   - Truy cập trang web chính thức của Aspose để khám phá các tùy chọn dùng thử và mua hàng.
+**Làm thế nào tôi có thể có được giấy phép Aspose.Email?**  
+Truy cập trang web chính thức của Aspose để khám phá các tùy chọn dùng thử và mua hàng.
 
-5. **Tôi phải làm sao nếu gặp phải các vấn đề mạng khác?**
-   - Xác minh cấu hình mạng của bạn và tham khảo bộ phận hỗ trợ của Aspose để được trợ giúp thêm.
+**Tôi phải làm sao nếu gặp phải các vấn đề mạng khác?**  
+Xác minh cấu hình mạng của bạn và tham khảo bộ phận hỗ trợ của Aspose để được trợ giúp thêm.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ Sẵn sàng áp dụng điều này vào thực tế chưa? Hãy chuyển đến
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Việc triển khai giải pháp này với Aspose.Email cho .NET có thể cải thiện đáng kể quy trình phát triển của bạn, cho phép bạn tập trung vào việc xây dựng các ứng dụng mạnh mẽ mà không bị gián đoạn bởi chứng chỉ SSL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как удалить список рассылки Exchange с помощью Aspose.Email для .NET, не перечисляя участников, обеспечивая конфиденциальность и эффективность."
-"title": "Удаление списка рассылки Exchange с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Удаление списка рассылки Exchange с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Удаление списков рассылки Exchange с помощью Aspose.Email для .NET
 
 ## Введение
@@ -162,11 +157,3 @@ client.Dispose();
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы для получения более подробной информации и поддержки по использованию **Aspose.Email .NET** эффективно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Festlegen mehrerer MAPI-Eigenschaften in Java mit Aspose.Email: Ein umfassender Leitfaden
 
 ## Einführung
@@ -294,11 +289,3 @@ In diesem Abschnitt wird das Festlegen und Validieren mehrerer Eigenschaften in 
 ## Abschluss
 
 Dieser Leitfaden bietet einen umfassenden Ansatz zur Verwaltung mehrerer Eigenschaften in MAPI-Nachrichten mit Aspose.Email für Java. Mit diesen Schritten können Sie verschiedene Datentypen effizient in Ihren Anwendungen speichern und verwalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

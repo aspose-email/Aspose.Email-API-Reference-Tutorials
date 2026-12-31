@@ -1,5 +1,5 @@
 ---
-title: "Count Messages in MBOX File Using Aspose.Email Java&#58; A Comprehensive Guide for Thunderbird & MBOX Operations"
+title: "Count Messages in MBOX File Using Aspose.Email Java: A Comprehensive Guide for Thunderbird & MBOX Operations"
 description: "Learn how to efficiently count messages in an MBOX file using the Aspose.Email library in Java. This guide covers setup, implementation, and practical applications."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Count Messages in MBOX File Using Aspose.Email Java: A Comprehensive Guide
 
 ## Introduction
@@ -150,11 +145,3 @@ A5: Explore additional methods provided by `MboxrdStorageReader` to extract and 
 - **Free Trial**: [Aspose Email Free Trial](https://releases.aspose.com/email/java/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

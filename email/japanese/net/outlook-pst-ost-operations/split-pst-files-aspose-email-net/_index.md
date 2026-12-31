@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で大きな PST ファイルを分割する方法
 
 ## 導入
@@ -143,16 +138,21 @@ Aspose.Email for .NET を使用してPSTファイルを小さなチャンクに�
 ## FAQセクション
 
 ### よくある質問
-1. **分割プロセス中に例外を処理するにはどうすればよいですか?**
-   - 予期しないエラーを適切に管理するには、try-catch ブロックを使用します。
-2. **ファイルの内容に基づいてチャンク サイズを動的にカスタマイズできますか?**
-   - はい、調整してください `SplitInto` 特定の要件に応じてメソッド パラメータを設定します。
-3. **PST ファイルを分割しながら進行状況を追跡することは可能ですか?**
-   - 次のようなイベントを購読する `StorageProcessed` そして `ItemMoved` 進捗状況を監視する。
-4. **分割中にアプリケーションのメモリが不足した場合はどうすればよいですか?**
-   - 小さな部分を段階的に処理することで、メモリの使用効率が向上するようにコードを最適化します。
-5. **PST ファイルを分割した後、データの整合性を確保するにはどうすればよいですか?**
-   - 各チャンクを検証して、すべての電子メールと添付ファイルが正しく転送されていることを確認します。
+
+**分割プロセス中に例外を処理するにはどうすればよいですか?**  
+予期しないエラーを適切に管理するには、try-catch ブロックを使用します。
+
+**ファイルの内容に基づいてチャンク サイズを動的にカスタマイズできますか?**  
+はい、調整してください `SplitInto` 特定の要件に応じてメソッド パラメータを設定します。
+
+**PST ファイルを分割しながら進行状況を追跡することは可能ですか?**  
+次のようなイベントを購読する `StorageProcessed` そして `ItemMoved` 進捗状況を監視する。
+
+**分割中にアプリケーションのメモリが不足した場合はどうすればよいですか?**  
+小さな部分を段階的に処理することで、メモリの使用効率が向上するようにコードを最適化します。
+
+**PST ファイルを分割した後、データの整合性を確保するにはどうすればよいですか?**  
+各チャンクを検証して、すべての電子メールと添付ファイルが正しく転送されていることを確認します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ Aspose.Email for .NET を使用してPSTファイルを小さなチャンクに�
 - **無料トライアル**： [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

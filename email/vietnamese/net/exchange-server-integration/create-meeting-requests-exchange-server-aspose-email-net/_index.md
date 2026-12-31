@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và gửi yêu cầu họp qua Exchange Server bằng Aspose.Email cho .NET
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, giao tiếp hiệu quả là rất quan trọng. Quản lý các cuộc họp thông qua máy chủ Exchange có thể hợp lý hóa quy trình làm việc của bạn đáng kể. Hướng dẫn này sẽ hướng dẫn bạn cách kết nối với máy chủ Exchange bằng giao thức WebDAV và tạo/gửi yêu cầu họp bằng Aspose.Email cho .NET.
@@ -183,20 +178,20 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào các
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, có phiên bản dùng thử để bạn khám phá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, có phiên bản dùng thử để bạn khám phá các tính năng của nó.
 
-2. **Làm thế nào để xử lý lỗi xác thực khi kết nối với Exchange Server?**
-   - Đảm bảo thông tin đăng nhập của bạn là chính xác và máy chủ cho phép kết nối từ mạng của bạn.
+**Làm thế nào để xử lý lỗi xác thực khi kết nối với Exchange Server?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và máy chủ cho phép kết nối từ mạng của bạn.
 
-3. **Tôi phải làm gì nếu cuộc hẹn của tôi không hiển thị trong lịch của người nhận?**
-   - Xác minh rằng email của bạn bao gồm lời mời lịch hợp lệ dưới dạng chế độ xem thay thế.
+**Tôi phải làm gì nếu cuộc hẹn của tôi không hiển thị trong lịch của người nhận?**  
+Xác minh rằng email của bạn bao gồm lời mời lịch hợp lệ dưới dạng chế độ xem thay thế.
 
-4. **Phương pháp này có thể sử dụng cho nhiều loại máy chủ khác nhau không?**
-   - Hướng dẫn này tập trung vào Exchange Server, nhưng Aspose.Email hỗ trợ nhiều giao thức khác nhau.
+**Phương pháp này có thể sử dụng cho nhiều loại máy chủ khác nhau không?**  
+Hướng dẫn này tập trung vào Exchange Server, nhưng Aspose.Email hỗ trợ nhiều giao thức khác nhau.
 
-5. **Tôi có thể quản lý việc hủy cuộc họp thông qua mã như thế nào?**
-   - Sửa đổi thông tin chi tiết về cuộc hẹn và gửi lại thông tin cập nhật để thông báo cho người tham dự.
+**Tôi có thể quản lý việc hủy cuộc họp thông qua mã như thế nào?**  
+Sửa đổi thông tin chi tiết về cuộc hẹn và gửi lại thông tin cập nhật để thông báo cho người tham dự.
 
 ## Tài nguyên
 
@@ -208,11 +203,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào các
 - [Ủng hộ](https://forum.aspose.com/c/email/10)
 
 Với các tài nguyên này, bạn có thể khám phá thêm và triển khai các khả năng của Aspose.Email vào các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

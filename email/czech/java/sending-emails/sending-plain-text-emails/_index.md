@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odesílání e-mailů v prostém textu pomocí Aspose.Email
-
 
 ## Zavedení
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Existují nějaká omezení při odesílání e-mailů v prostém textu pomocí Aspose.Email pro Javu?
    - Omezení mohou záviset na vašem poskytovateli e-mailových služeb a serveru SMTP. Ujistěte se, že dodržujete veškerá omezení pro odesílání a zásady pro odesílání e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

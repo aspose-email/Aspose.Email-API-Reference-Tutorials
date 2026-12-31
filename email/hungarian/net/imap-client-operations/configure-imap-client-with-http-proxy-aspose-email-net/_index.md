@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens konfigurálása HTTP proxyval az Aspose.Email for .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -133,16 +128,21 @@ Most már alaposan átlátja az IMAP kliens konfigurálását HTTP proxyval az A
 Készen állsz a tudás alkalmazására? Alkalmazd ezeket a megoldásokat a projektjeidben, és tapasztald meg a zökkenőmentes e-mail-kezelést!
 
 ## GYIK szekció
-1. **Mi az a HTTP proxy, és miért van rá szükségem az IMAP hozzáféréshez?**
-   - Egy HTTP proxy közvetítőként működik a kliens és a szerver között, további biztonságot és hálózati vezérlést biztosítva.
-2. **Az Aspose.Email az IMAP-on kívül más e-mail protokollokat is tud kezelni?**
-   - Igen, támogatja a POP3, SMTP és egyebeket, így sokoldalú e-mail-kezelési megoldásokat kínál.
-3. **Hogyan oldhatom meg a konfigurált proxyval kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizze, hogy a proxybeállításai megegyeznek-e a hálózati rendszergazda által megadottakkal, és győződjön meg arról, hogy nincsenek tűzfalkorlátozások.
-4. **Mit tegyek, ha az alkalmazásom túl sok memóriát fogyaszt?**
-   - Tekintse át az erőforrás-felhasználást, különösen nagy postaládák feldolgozásakor, és optimalizálja a kódot az erőforrások hatékony kezelése érdekében.
-5. **Hol találok részletesebb dokumentációt az Aspose.Email for .NET-ről?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
+
+**Mi az a HTTP proxy, és miért van rá szükségem az IMAP hozzáféréshez?**  
+Egy HTTP proxy közvetítőként működik a kliens és a szerver között, további biztonságot és hálózati vezérlést biztosítva.
+
+**Az Aspose.Email az IMAP-on kívül más e-mail protokollokat is tud kezelni?**  
+Igen, támogatja a POP3, SMTP és egyebeket, így sokoldalú e-mail-kezelési megoldásokat kínál.
+
+**Hogyan oldhatom meg a konfigurált proxyval kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizze, hogy a proxybeállításai megegyeznek-e a hálózati rendszergazda által megadottakkal, és győződjön meg arról, hogy nincsenek tűzfalkorlátozások.
+
+**Mit tegyek, ha az alkalmazásom túl sok memóriát fogyaszt?**  
+Tekintse át az erőforrás-felhasználást, különösen nagy postaládák feldolgozásakor, és optimalizálja a kódot az erőforrások hatékony kezelése érdekében.
+
+**Hol találok részletesebb dokumentációt az Aspose.Email for .NET-ről?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Készen állsz a tudás alkalmazására? Alkalmazd ezeket a megoldásokat a proj
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Merülj el magabiztosan e-mail projektjeidben az Aspose.Email for .NET segítségével, amivel egyszerűsítheted a munkafolyamatokat és fokozhatod a biztonságot. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

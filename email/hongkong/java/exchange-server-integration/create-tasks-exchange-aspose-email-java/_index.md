@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 在 Microsoft Exchange 中建立新任務
 
 ## 介紹
@@ -144,16 +139,21 @@ client.createTask("Tasks", task);
 準備好進一步推進您的專案了嗎？立即實施這些理念，親眼見證效率的提升！
 
 ## 常見問題部分
-1. **Aspose.Email for Java 用於什麼？**
-   - 它是一個功能強大的程式庫，旨在透過 EWS 與 Microsoft Exchange 等電子郵件用戶端進行互動。
-2. **我可以不立即購買就使用 Aspose.Email 嗎？**
-   - 是的，您可以先免費試用，或獲得臨時許可證。
-3. **連接到 Exchange 時有哪些常見錯誤？**
-   - 不正確的憑證、無效的伺服器 URL 和網路問題是常見的罪魁禍首。
-4. **如何解決 Aspose.Email 的效能問題？**
-   - 確保高效的記憶體管理，並考慮透過批次請求來優化任務創建過程。
-5. **Aspose.Email 可以與其他 Java 應用程式整合嗎？**
-   - 當然！它功能強大，可以輕鬆整合到各種基於 Java 的系統中。
+
+**Aspose.Email for Java 用於什麼？**  
+它是一個功能強大的程式庫，旨在透過 EWS 與 Microsoft Exchange 等電子郵件用戶端進行互動。
+
+**我可以不立即購買就使用 Aspose.Email 嗎？**  
+是的，您可以先免費試用，或獲得臨時許可證。
+
+**連接到 Exchange 時有哪些常見錯誤？**  
+不正確的憑證、無效的伺服器 URL 和網路問題是常見的罪魁禍首。
+
+**如何解決 Aspose.Email 的效能問題？**  
+確保高效的記憶體管理，並考慮透過批次請求來優化任務創建過程。
+
+**Aspose.Email 可以與其他 Java 應用程式整合嗎？**  
+當然！它功能強大，可以輕鬆整合到各種基於 Java 的系統中。
 
 ## 資源
 - [Aspose.Email for Java 文檔](https://reference.aspose.com/email/java/)
@@ -162,11 +162,3 @@ client.createTask("Tasks", task);
 - [免費試用版](https://releases.aspose.com/email/java/)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

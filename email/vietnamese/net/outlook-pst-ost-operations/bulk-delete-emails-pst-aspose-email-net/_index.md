@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách xóa hàng loạt email hiệu quả khỏi tệp Outlook PST bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách xóa hàng loạt email khỏi tệp PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa hàng loạt email khỏi tệp PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thực hiện xóa hàng loạt email khỏi tệp PST bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -136,16 +131,21 @@ Việc triển khai xóa email hàng loạt bằng Aspose.Email cho .NET có th�
 Khám phá thêm nhiều tính năng của Aspose.Email, như chuyển đổi email hoặc chức năng tìm kiếm nâng cao để nâng cao hơn nữa các giải pháp quản lý email của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xóa email khỏi các thư mục khác ngoài Hộp thư đến không?**
-   - Có, chỉ cần thay thế "Hộp thư đến" bằng bất kỳ tên thư mục hợp lệ nào trong `GetSubFolder`.
-2. **Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**
-   - Xử lý xóa theo từng phần nhỏ hơn và theo dõi tài nguyên hệ thống.
-3. **Email đã xóa sẽ như thế nào? Chúng có thể phục hồi được không?**
-   - Không thể khôi phục được email đã xóa trừ khi được sao lưu trước.
-4. **Aspose.Email có tương thích với tất cả các phiên bản .NET Framework không?**
-   - Tương thích với hầu hết các phiên bản .NET Framework hiện đại; hãy kiểm tra khả năng tương thích cho các trường hợp sử dụng cụ thể.
-5. **Tôi phải xử lý lỗi như thế nào trong quá trình xóa?**
-   - Triển khai các khối try-catch để quản lý các ngoại lệ và ghi lại mọi sự cố gặp phải.
+
+**Tôi có thể xóa email khỏi các thư mục khác ngoài Hộp thư đến không?**  
+Có, chỉ cần thay thế "Hộp thư đến" bằng bất kỳ tên thư mục hợp lệ nào trong `GetSubFolder`.
+
+**Làm thế nào để xử lý các tập tin PST lớn một cách hiệu quả?**  
+Xử lý xóa theo từng phần nhỏ hơn và theo dõi tài nguyên hệ thống.
+
+**Email đã xóa sẽ như thế nào? Chúng có thể phục hồi được không?**  
+Không thể khôi phục được email đã xóa trừ khi được sao lưu trước.
+
+**Aspose.Email có tương thích với tất cả các phiên bản .NET Framework không?**  
+Tương thích với hầu hết các phiên bản .NET Framework hiện đại; hãy kiểm tra khả năng tương thích cho các trường hợp sử dụng cụ thể.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình xóa?**  
+Triển khai các khối try-catch để quản lý các ngoại lệ và ghi lại mọi sự cố gặp phải.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Khám phá thêm nhiều tính năng của Aspose.Email, như chuyển đổi em
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

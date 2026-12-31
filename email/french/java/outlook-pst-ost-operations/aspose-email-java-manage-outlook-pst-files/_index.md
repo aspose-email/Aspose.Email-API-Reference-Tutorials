@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des fichiers PST d'Outlook avec Aspose.Email pour Java
 
 ## Introduction
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Explication**:Cet exemple parcourt les messages dans un dossier spécifique, en imprimant l'objet de chaque message et les informations du dossier parent.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

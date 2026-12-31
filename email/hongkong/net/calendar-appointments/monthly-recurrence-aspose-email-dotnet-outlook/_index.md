@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 在 Outlook 任務中設定每月重複模式
 
 ## 介紹
@@ -173,16 +168,21 @@ public static uint CalculateOccurrences(DateTime start, DateTime endBy, string r
 探索 Aspose.Email 的其他功能或嘗試不同的重複規則，以進一步根據您的要求自訂解決方案。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 用於 .NET 應用程式中電子郵件處理的綜合庫。
-2. **如何設定 Aspose.Email 的試用版？**
-   - 訪問 [Aspose 的免費試用頁面](https://releases.aspose.com/email/net/) 開始無限制測試全部功能。
-3. **我可以自訂每月間隔以外的重複模式嗎？**
-   - 是的，Aspose.Email 支援各種重複規則，包括每日、每週和每年模式。
-4. **如果我的任務在設定重複後需要調整怎麼辦？**
-   - 您可以直接在 Outlook 中修改任務詳細資訊或調整程式碼邏輯以反映您的計畫變更。
-5. **Aspose.Email 如何處理不同的時區？**
-   - 它允許您指定本地時區偏移量，確保您的任務與區域設定一致。
+
+**什麼是 Aspose.Email for .NET？**  
+用於 .NET 應用程式中電子郵件處理的綜合庫。
+
+**如何設定 Aspose.Email 的試用版？**  
+訪問 [Aspose 的免費試用頁面](https://releases.aspose.com/email/net/) 開始無限制測試全部功能。
+
+**我可以自訂每月間隔以外的重複模式嗎？**  
+是的，Aspose.Email 支援各種重複規則，包括每日、每週和每年模式。
+
+**如果我的任務在設定重複後需要調整怎麼辦？**  
+您可以直接在 Outlook 中修改任務詳細資訊或調整程式碼邏輯以反映您的計畫變更。
+
+**Aspose.Email 如何處理不同的時區？**  
+它允許您指定本地時區偏移量，確保您的任務與區域設定一致。
 
 ## 資源
 - **文件:** [Aspose Email .NET 文檔](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ public static uint CalculateOccurrences(DateTime start, DateTime endBy, string r
 - **支援論壇：** [加入社群獲取協助和提示](https://forum.aspose.com/c/email/10)
 
 本教學為使用 Aspose.Email .NET 在 Outlook 任務中實現每月重複模式奠定了堅實的基礎。深入了解文檔，探索更多功能，增強應用程式的調度能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

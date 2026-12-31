@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailbeheer kunt automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt het initialiseren van een Exchange-client, het ophalen van mailboxgegevens, het filteren van e-mails en het naadloos verplaatsen van berichten."
-"title": "Automatiseer e-mailbeheer in .NET met Aspose.Email&#58; een uitgebreide handleiding voor Exchange Server-integratie"
+"title": "Automatiseer e-mailbeheer in .NET met Aspose.Email: een uitgebreide handleiding voor Exchange Server-integratie"
 "url": "/nl/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer e-mailbeheer in .NET met Aspose.Email: een uitgebreide handleiding voor Exchange Server-integratie
 
 ## Invoering
@@ -173,20 +168,20 @@ Voor verdere verkenning kunt u overwegen deze functionaliteiten te integreren me
 
 ## FAQ-sectie
 
-**V1: Hoe kan ik mij verifiëren als mijn inloggegevens onjuist zijn?**
-- Zorg ervoor dat u de juiste gebruikersnaam en het juiste wachtwoord gebruikt. Gebruik een veilige methode om uw inloggegevens op te slaan en op te halen.
+**Hoe kan ik mij verifiëren als mijn inloggegevens onjuist zijn?**  
+Zorg ervoor dat u de juiste gebruikersnaam en het juiste wachtwoord gebruikt. Gebruik een veilige methode om uw inloggegevens op te slaan en op te halen.
 
-**Vraag 2: Wat moet ik doen als `MoveMessageToFolder` mislukt?**
-- Controleer of zowel de bron- als de doel-URI geldig zijn en of de machtigingen voldoende zijn.
+**Wat moet ik doen als `MoveMessageToFolder` mislukt?**  
+Controleer of zowel de bron- als de doel-URI geldig zijn en of de machtigingen voldoende zijn.
 
-**V3: Kan ik e-mails filteren op datum met Aspose.Email?**
-- Ja, gebruik eigenschappen zoals `ReceivedTime` om berichten te filteren op basis van de ontvangstdatum.
+**Kan ik e-mails filteren op datum met Aspose.Email?**  
+Ja, gebruik eigenschappen zoals `ReceivedTime` om berichten te filteren op basis van de ontvangstdatum.
 
-**V4: Is er een limiet aan het aantal e-mails dat ik tegelijkertijd kan verwerken?**
-- Hoewel er geen vaste limiet is, kunt u de prestaties effectiever beheren door de batchgroottes te optimaliseren.
+**Is er een limiet aan het aantal e-mails dat ik tegelijkertijd kan verwerken?**  
+Hoewel er geen vaste limiet is, kunt u de prestaties effectiever beheren door de batchgroottes te optimaliseren.
 
-**V5: Waar kan ik meer voorbeelden vinden van de mogelijkheden van Aspose.Email?**
-- Bezoek [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van de mogelijkheden van Aspose.Email?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 Voor meer informatie over de functionaliteiten van Aspose.Email kunt u de volgende bronnen raadplegen:
@@ -194,11 +189,3 @@ Voor meer informatie over de functionaliteiten van Aspose.Email kunt u de volgen
 - **Download**: Download de nieuwste versie van [Aspose-downloads](https://releases.aspose.com/email/net/)
 - **Aankoop**: Overweeg een licentie aan te schaffen bij [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met een gratis proefperiode via [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

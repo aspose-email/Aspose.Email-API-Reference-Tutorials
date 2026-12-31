@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Bemästra Gmail-kontakthantering med Aspose.Email för .NET. Lär dig hur du automatiserar OAuth-autentisering och hanterar kontakter effektivt."
-"title": "Gmail-kontakthantering med Aspose.Email för .NET &#5; OAuth-autentisering och IGmailClient-integration"
+"title": "Gmail-kontakthantering med Aspose.Email för .NET: OAuth-autentisering och IGmailClient-integration"
 "url": "/sv/net/google-services-integration/mastering-gmail-contact-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gmail-kontakthantering med Aspose.Email för .NET: OAuth-autentisering och IGmailClient-integration
 
 ## Introduktion
@@ -171,16 +166,20 @@ Redo att ta detta ett steg längre? Försök att implementera dessa lösningar i
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag tokenutgång?**
-   - Använd uppdateringstoken för att hämta nya åtkomsttokens efter behov.
-2. **Kan jag skapa kontakter med anpassade fält?**
-   - Ja, Aspose.Email stöder ett brett utbud av kontaktattribut.
-3. **Vad händer om mina API-anrop misslyckas intermittent?**
-   - Implementera logik för återförsök och säkerställ nätverksstabilitet innan begäranden körs.
-4. **Finns det stöd för flerspråkiga miljöer?**
-   - Aspose.Email är utformat för att vara mångsidigt över olika utvecklingsplattformar.
-5. **Hur kan jag säkra klientuppgifter?**
-   - Lagra dem säkert med hjälp av miljövariabler eller ett säkert valvsystem.
+**Hur hanterar jag tokenutgång?**  
+Använd uppdateringstoken för att hämta nya åtkomsttokens efter behov.
+
+**Kan jag skapa kontakter med anpassade fält?**  
+Ja, Aspose.Email stöder ett brett utbud av kontaktattribut.
+
+**Vad händer om mina API-anrop misslyckas intermittent?**  
+Implementera logik för återförsök och säkerställ nätverksstabilitet innan begäranden körs.
+
+**Finns det stöd för flerspråkiga miljöer?**  
+Aspose.Email är utformat för att vara mångsidigt över olika utvecklingsplattformar.
+
+**Hur kan jag säkra klientuppgifter?**  
+Lagra dem säkert med hjälp av miljövariabler eller ett säkert valvsystem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ Redo att ta detta ett steg längre? Försök att implementera dessa lösningar i
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

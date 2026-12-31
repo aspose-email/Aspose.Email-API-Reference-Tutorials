@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan File EML - Operasi Pemuatan dan Penyimpanan dalam C#
-
 
 ## Pengantar File EML
 
@@ -158,11 +151,3 @@ Ya, Aspose.Email memungkinkan Anda memuat beberapa file EML secara massal, sehin
 ### Apakah Aspose.Email cocok untuk proyek komersial?
 
 Ya, Aspose.Email adalah pustaka serbaguna yang cocok untuk proyek pribadi dan komersial, menawarkan fitur-fitur hebat untuk manipulasi email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

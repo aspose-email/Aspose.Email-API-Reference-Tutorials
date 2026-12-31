@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zautomatyzować tworzenie spersonalizowanych wiadomości e-mail za pomocą Aspose.Email for Java. Ten kompleksowy przewodnik obejmuje szablony korespondencji seryjnej, przygotowywanie danych i efektywną integrację."
-"title": "Master Mail Merge w Java&#58; Spersonalizowane wiadomości e-mail z Aspose.Email"
+"title": "Master Mail Merge w Java: Spersonalizowane wiadomości e-mail z Aspose.Email"
 "url": "/pl/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie funkcji korespondencji seryjnej w Javie: tworzenie spersonalizowanych wiadomości e-mail za pomocą Aspose.Email
 
 ## Wstęp
@@ -205,16 +200,20 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak skonfigurować Asp
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla Java?**
-   - Potężna biblioteka do obsługi wiadomości e-mail w aplikacjach Java.
-2. **Jak obsługiwać duże zbiory danych w korespondencji seryjnej?**
-   - Rozważ użycie interfejsów API przesyłania strumieniowego i zoptymalizowanie struktury danych.
-3. **Czy w szablonie mogę używać innych symboli zastępczych niż tekst?**
-   - Tak, możesz używać niestandardowych procedur do generowania dynamicznej zawartości.
-4. **Jakie są najczęstsze problemy podczas konfigurowania funkcji korespondencji seryjnej?**
-   - Sprawdź, czy nazwy symboli zastępczych są nieprawidłowe lub czy kolumny źródeł danych nie są niezgodne.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź fora Aspose lub ich oficjalne kanały wsparcia.
+**Czym jest Aspose.Email dla Java?**  
+Potężna biblioteka do obsługi wiadomości e-mail w aplikacjach Java.
+
+**Jak obsługiwać duże zbiory danych w korespondencji seryjnej?**  
+Rozważ użycie interfejsów API przesyłania strumieniowego i zoptymalizowanie struktury danych.
+
+**Czy w szablonie mogę używać innych symboli zastępczych niż tekst?**  
+Tak, możesz używać niestandardowych procedur do generowania dynamicznej zawartości.
+
+**Jakie są najczęstsze problemy podczas konfigurowania funkcji korespondencji seryjnej?**  
+Sprawdź, czy nazwy symboli zastępczych są nieprawidłowe lub czy kolumny źródeł danych nie są niezgodne.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź fora Aspose lub ich oficjalne kanały wsparcia.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/java/)
@@ -225,11 +224,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak skonfigurować Asp
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Zrób kolejny krok i zacznij wdrażać spersonalizowane rozwiązania poczty e-mail dzięki Aspose.Email for Java już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

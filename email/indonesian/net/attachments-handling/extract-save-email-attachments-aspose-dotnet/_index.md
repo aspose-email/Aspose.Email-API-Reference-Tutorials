@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak dan Menyimpan Lampiran Email Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -200,11 +195,3 @@ A5: Kunjungi [Halaman lisensi Aspose](https://purchase.aspose.com/buy) untuk inf
 - **Mendukung:** [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda dapat memanfaatkan kekuatan Aspose.Email for .NET untuk mengelola lampiran email secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

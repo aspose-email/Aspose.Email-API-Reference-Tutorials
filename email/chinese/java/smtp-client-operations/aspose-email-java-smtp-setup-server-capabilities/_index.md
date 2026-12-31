@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "通过本指南了解如何设置 SMTP 客户端并获取服务器功能，掌握 Aspose.Email for Java 的使用方法。增强您应用程序中电子邮件通信的安全性。"
-"title": "Aspose.Email Java&#58; SMTP 客户端设置和服务器功能检索综合指南"
+"title": "Aspose.Email Java: SMTP 客户端设置和服务器功能检索综合指南"
 "url": "/zh/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java：设置 SMTP 客户端和检索服务器功能
 
 ## 介绍
@@ -133,20 +128,20 @@ for (String str : caps) {
 
 ## 常见问题解答部分
 
-1. **Aspose.Email for Java 用于什么？**
-   - 它是一个功能强大的电子邮件处理库，具有 SMTP 客户端设置和服务器功能检索等功能。
+**Aspose.Email for Java 用于什么？**  
+它是一个功能强大的电子邮件处理库，具有 SMTP 客户端设置和服务器功能检索等功能。
 
-2. **如何确保使用 Aspose.Email 安全传输电子邮件？**
-   - 使用 `SecurityOptions.Auto` 自动选择最佳可用的安全协议。
+**如何确保使用 Aspose.Email 安全传输电子邮件？**  
+使用 `SecurityOptions.Auto` 自动选择最佳可用的安全协议。
 
-3. **我可以从任何 SMTP 服务器检索服务器功能吗？**
-   - 是的，只要您的 SMTP 客户端配置正确并连接正确。
+**我可以从任何 SMTP 服务器检索服务器功能吗？**  
+是的，只要您的 SMTP 客户端配置正确并连接正确。
 
-4. **如果我的 SMTP 客户端连接失败，我该怎么办？**
-   - 检查网络设置，确保凭据正确，并验证端口可访问性。
+**如果我的 SMTP 客户端连接失败，我该怎么办？**  
+检查网络设置，确保凭据正确，并验证端口可访问性。
 
-5. **使用 Aspose.Email for Java 时如何优化性能？**
-   - 遵循资源管理最佳实践并有效配置您的 SMTP 客户端。
+**使用 Aspose.Email for Java 时如何优化性能？**  
+遵循资源管理最佳实践并有效配置您的 SMTP 客户端。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)
@@ -155,11 +150,3 @@ for (String str : caps) {
 - [免费试用](https://releases.aspose.com/email/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

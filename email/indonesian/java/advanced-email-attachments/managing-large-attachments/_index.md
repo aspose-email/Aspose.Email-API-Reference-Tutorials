@@ -49,10 +49,6 @@ url: /id/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengirim lampiran email besar dengan Aspose.Email
 
 Dalam tutorial ini Anda akan belajar cara **mengirim lampiran email besar** menggunakan Aspose.Email untuk Java sambil tetap berada dalam batas ukuran lampiran email yang umum. Anda akan melihat cara membuat objek lampiran, men‑stream file besar tanpa menghabiskan memori, dan mengunduh lampiran yang diterima dengan aman. Pada akhir tutorial Anda akan dapat menangani file hingga **2 GB**, mengompresnya hingga **70 %**, dan menjaga aplikasi Anda tetap responsif.
@@ -225,10 +221,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

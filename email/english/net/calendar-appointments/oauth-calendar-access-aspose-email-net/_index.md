@@ -1,5 +1,5 @@
 ---
-title: "OAuth Authentication and Calendar Access Management with Aspose.Email for .NET&#58; A Complete Guide"
+title: "OAuth Authentication and Calendar Access Management with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to implement OAuth authentication and manage Google Calendar access using Aspose.Email for .NET. This comprehensive guide covers setup, code examples, and best practices."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering OAuth Authentication and Calendar Access Management with Aspose.Email for .NET
 
 ## Introduction
@@ -183,11 +178,3 @@ A5: Define rules using `AccessControlRule` with specific scopes targeting the ev
 - **Support:** [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 By following this guide, you should now be well-equipped to implement OAuth authentication and manage calendar access rules using Aspose.Email for .NET in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a automação de e-mail: conectando e gerenciando mensagens com Aspose.Email .NET
 
 ## Introdução
@@ -143,16 +138,21 @@ Neste tutorial, você aprendeu a se conectar a um servidor IMAP usando o Aspose.
 Os próximos passos podem incluir explorar recursos adicionais oferecidos pelo Aspose.Email, como lidar com anexos ou enviar e-mails via SMTP.
 
 ## Seção de perguntas frequentes (H2)
-1. **Qual é o objetivo principal de usar o Aspose.Email para .NET?**
-   - Ele é usado para gerenciar operações de e-mail programaticamente em aplicativos .NET.
-2. **Como lidar com vários servidores IMAP com o Aspose.Email?**
-   - Você pode instanciar separadamente `ImapClient` objetos para cada conexão de servidor.
-3. **Posso usar o Aspose.Email para enviar e-mails também?**
-   - Sim, o Aspose.Email também suporta SMTP para envio de e-mails.
-4. **que devo fazer se minha conexão IMAP falhar?**
-   - Verifique suas credenciais e configurações de rede; consulte o [Fórum Aspose](https://forum.aspose.com/c/email/10) para suporte.
-5. **Como posso estender este tutorial para lidar com anexos de e-mail?**
-   - Explore os recursos de tratamento de anexos do Aspose.Email em sua documentação.
+
+**Qual é o objetivo principal de usar o Aspose.Email para .NET?**  
+Ele é usado para gerenciar operações de e-mail programaticamente em aplicativos .NET.
+
+**Como lidar com vários servidores IMAP com o Aspose.Email?**  
+Você pode instanciar separadamente `ImapClient` objetos para cada conexão de servidor.
+
+**Posso usar o Aspose.Email para enviar e-mails também?**  
+Sim, o Aspose.Email também suporta SMTP para envio de e-mails.
+
+**que devo fazer se minha conexão IMAP falhar?**  
+Verifique suas credenciais e configurações de rede; consulte o [Fórum Aspose](https://forum.aspose.com/c/email/10) para suporte.
+
+**Como posso estender este tutorial para lidar com anexos de e-mail?**  
+Explore os recursos de tratamento de anexos do Aspose.Email em sua documentação.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Os próximos passos podem incluir explorar recursos adicionais oferecidos pelo A
 - **Fórum de Suporte**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Aproveite esses recursos para aprofundar seu conhecimento e habilidades com o Aspose.Email para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

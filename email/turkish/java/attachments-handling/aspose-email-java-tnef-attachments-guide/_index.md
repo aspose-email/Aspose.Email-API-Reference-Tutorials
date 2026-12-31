@@ -79,10 +79,6 @@ url: /tr/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email Java ile eml'ye ek ekleme ve msg'yi eml'ye dönüştürmeyi ustalaşma: TNEF ve e-posta eklerini yönetme  
 
 Modern e-posta odaklı uygulamalarda sık sık **add attachment to eml**, **convert msg to eml java** yapmanız ve TNEF gibi özel formatları korumanız gerekir. Arşivleme hizmeti, göç aracı veya istemci tarafı posta görüntüleyici oluşturuyor olsanız da, Aspose.Email for Java bunu temiz, programatik bir şekilde yapmanızı sağlar. Bu öğreticide tam olarak **add attachment to eml**, **convert msg to eml java** nasıl yapılır, toplu msg‑den eml senaryoları nasıl çalışır ve Aspose.Email Java kütüphanesiyle TNEF verileri nasıl işlenir göreceksiniz.
@@ -240,21 +236,19 @@ C2: Evet, ücretsiz bir deneme ile başlayabilirsiniz. Ancak, deneme sürümü t
 C3: Aspose.Email, EML, MSG ve MHTML dahil olmak üzere en popüler formatlar arasında dönüşümü destekler; ancak belirli format desteğini [documentation](https://reference.aspose.com/email/java/) içinde doğrulayın.
 
 **S4: Aspose.Email ile dosya‑bulunamadı hatalarını nasıl gideririm?**  
-C5: API'ye gönderdiğiniz dosya yollarının doğru, dosyaların mevcut ve çalışan sürecin bu dizinlere okuma/yazma izinlerinin olduğundan emin olun.
+C4: API'ye gönderdiğiniz dosya yollarının doğru, dosyaların mevcut ve çalışan sürecin bu dizinlere okuma/yazma izinlerinin olduğundan emin olun.
 
 **S5: Aspose.Email ile büyük ekleri yönetmenin en iyi yolu nedir?**  
 C5: Ekleri daha küçük akışlar veya parçalar halinde işleyin ve her zaman akışları hızlı bir şekilde kapatın. Bu, bellek baskısını azaltır ve `OutOfMemoryError` oluşmasını önler.
 
-## Sıkça sorulan sorular (ek)
+**S6: Aspose.Email EML'ye dönüştürürken TNEF'i otomatik olarak kaldırır mı?**  
+C6: Hayır. Varsayılan olarak TNEF verileri korunur. Bu davranışı `MailConversionOptions.setConvertAsTnef` ile kontrol edebilirsiniz.
 
-**S: Aspose.Email EML'ye dönüştürürken TNEF'i otomatik olarak kaldırır mı?**  
-C: Hayır. Varsayılan olarak TNEF verileri korunur. Bu davranışı `MailConversionOptions.setConvertAsTnef` ile kontrol edebilirsiniz.
+**S7: Yüklenmiş bir mesajdaki tüm ekleri programlı olarak listeleyebilir miyim?**  
+C7: Evet—`mail.getAttachments()` kullanın; bu, üzerinde döngü kurabileceğiniz bir koleksiyon döndürür.
 
-**S: Yüklenmiş bir mesajdaki tüm ekleri programlı olarak listeleyebilir miyim?**  
-C: Evet—`mail.getAttachments()` kullanın; bu, üzerinde döngü kurabileceğiniz bir koleksiyon döndürür.
-
-**S: Tek bir çalıştırmada msg dosyalarını eml'ye toplu olarak dönüştürmenin bir yolu var mı?**  
-C: Kesinlikle. Dosyalar arasında döngü yapın, yukarıda gösterilen dönüşüm adımlarını uygulayın ve her sonucu kaydedin.
+**S8: Tek bir çalıştırmada msg dosyalarını eml'ye toplu olarak dönüştürmenin bir yolu var mı?**  
+C8: Kesinlikle. Dosyalar arasında döngü yapın, yukarıda gösterilen dönüşüm adımlarını uygulayın ve her sonucu kaydedin.
 
 **İlgili kaynaklar:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Aspose.Email Java sürüm sayfasından geçici bir lisans indirin: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 
@@ -278,10 +272,3 @@ C: Kesinlikle. Dosyalar arasında döngü yapın, yukarıda gösterilen dönüş
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

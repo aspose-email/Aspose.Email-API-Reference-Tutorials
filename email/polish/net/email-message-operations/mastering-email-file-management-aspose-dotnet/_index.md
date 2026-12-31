@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie zarządzać plikami e-mail, wyodrębniać załączniki i obrazy w tekście przy użyciu Aspose.Email dla .NET. Usprawnij swój przepływ pracy programistycznej już dziś!"
-"title": "Opanuj zarządzanie plikami poczty e-mail w .NET z Aspose.Email&#58; Przewodnik po wyodrębnianiu załączników i obrazów w tekście"
+"title": "Opanuj zarządzanie plikami poczty e-mail w .NET z Aspose.Email: Przewodnik po wyodrębnianiu załączników i obrazów w tekście"
 "url": "/pl/net/email-message-operations/mastering-email-file-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania plikami e-mail w .NET z Aspose.Email
 
 ## Wstęp
@@ -177,16 +172,20 @@ Wdróż te rozwiązania w swoich projektach i zobacz, jaką różnicę zrobią!
 
 ## Sekcja FAQ
 
-1. **Jakie formaty obsługuje Aspose.Email dla .NET?**
-   - Obsługuje szeroką gamę formatów wiadomości e-mail, w tym EML, MSG, MHTML i inne.
-2. **Czy mogę wyodrębnić załączniki z zaszyfrowanych wiadomości e-mail?**
-   - Tak, ale najpierw będziesz musiał odszyfrować wiadomości e-mail przed ich przetworzeniem w Aspose.Email.
-3. **Czy można zmodyfikować wiadomość e-mail przed zapisaniem załączników?**
-   - Oczywiście! Użyj `MailMessage` sprzeciwić się edytowaniu lub aktualizowaniu wiadomości e-mail w razie potrzeby.
-4. **Jak wydajnie obsługiwać duże pliki e-mail?**
-   - Przetwarzaj pliki partiami i stosuj techniki zarządzania pamięcią, takie jak usuwanie strumieni po wykorzystaniu.
-5. **Czy Aspose.Email można używać do wysyłania wiadomości e-mail?**
-   - Tak, obsługuje różne protokoły, w tym SMTP, do programowego wysyłania wiadomości e-mail.
+**Jakie formaty obsługuje Aspose.Email dla .NET?**  
+Obsługuje szeroką gamę formatów wiadomości e-mail, w tym EML, MSG, MHTML i inne.
+
+**Czy mogę wyodrębnić załączniki z zaszyfrowanych wiadomości e-mail?**  
+Tak, ale najpierw będziesz musiał odszyfrować wiadomości e-mail przed ich przetworzeniem w Aspose.Email.
+
+**Czy można zmodyfikować wiadomość e-mail przed zapisaniem załączników?**  
+Oczywiście! Użyj `MailMessage` sprzeciwić się edytowaniu lub aktualizowaniu wiadomości e-mail w razie potrzeby.
+
+**Jak wydajnie obsługiwać duże pliki e-mail?**  
+Przetwarzaj pliki partiami i stosuj techniki zarządzania pamięcią, takie jak usuwanie strumieni po wykorzystaniu.
+
+**Czy Aspose.Email można używać do wysyłania wiadomości e-mail?**  
+Tak, obsługuje różne protokoły, w tym SMTP, do programowego wysyłania wiadomości e-mail.
 
 ## Zasoby
 
@@ -196,11 +195,3 @@ Wdróż te rozwiązania w swoich projektach i zobacz, jaką różnicę zrobią!
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrazione del testo HTML dalle e-mail utilizzando Aspose.Email per Java
 
 Nell'era digitale odierna, estrarre in modo efficiente informazioni dalle email è fondamentale per le aziende che desiderano sfruttare dati preziosi. Questo tutorial vi guiderà nell'utilizzo di Aspose.Email per Java, una potente libreria, per estrarre il testo HTML dalle email, con o senza URL. Che si tratti di ripulire il contenuto delle email per l'analisi o di filtrare i link non necessari, questa competenza può migliorare significativamente i flussi di lavoro di elaborazione delle email.
@@ -138,20 +133,20 @@ Pronti a implementare questa soluzione nei vostri progetti? Consultate le risors
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente grandi volumi di posta elettronica?**
-   - Utilizzare tecniche di elaborazione batch e ottimizzare le impostazioni di memoria Java.
+**Come posso gestire in modo efficiente grandi volumi di posta elettronica?**  
+Utilizzare tecniche di elaborazione batch e ottimizzare le impostazioni di memoria Java.
 
-2. **Aspose.Email può estrarre anche corpi di testo normale?**
-   - Sì, usa `getHtmlBodyText(false)` per convertire l'HTML in testo normale senza link.
+**Aspose.Email può estrarre anche corpi di testo normale?**  
+Sì, usa `getHtmlBodyText(false)` per convertire l'HTML in testo normale senza link.
 
-3. **Cosa succede se il contenuto estratto contiene codice HTML non valido?**
-   - Per un'ulteriore sanificazione dell'HTML, si consiglia di utilizzare librerie aggiuntive come Jsoup.
+**Cosa succede se il contenuto estratto contiene codice HTML non valido?**  
+Per un'ulteriore sanificazione dell'HTML, si consiglia di utilizzare librerie aggiuntive come Jsoup.
 
-4. **È possibile personalizzare il comportamento di estrazione degli URL?**
-   - Attualmente, Aspose.Email fornisce l'inclusione/esclusione di base tramite parametri booleani; la personalizzazione avanzata potrebbe richiedere una post-elaborazione.
+**È possibile personalizzare il comportamento di estrazione degli URL?**  
+Attualmente, Aspose.Email fornisce l'inclusione/esclusione di base tramite parametri booleani; la personalizzazione avanzata potrebbe richiedere una post-elaborazione.
 
-5. **Come posso risolvere i problemi di licenza con Aspose.Email?**
-   - Assicurati che il file di licenza sia posizionato e caricato correttamente nel contesto dell'applicazione.
+**Come posso risolvere i problemi di licenza con Aspose.Email?**  
+Assicurati che il file di licenza sia posizionato e caricato correttamente nel contesto dell'applicazione.
 
 ## Risorse
 
@@ -163,11 +158,3 @@ Pronti a implementare questa soluzione nei vostri progetti? Consultate le risors
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi il tuo viaggio nell'elaborazione delle email con Aspose.Email per Java e scopri nuove possibilità nell'estrazione e nell'analisi dei dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

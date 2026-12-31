@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan ke Server IMAP Menggunakan Aspose.Email untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -143,16 +138,21 @@ Kami telah mempelajari cara terhubung ke server IMAP menggunakan Aspose.Email un
 Ambil langkah berikutnya dengan menerapkan solusi ini dalam skenario dunia nyata atau jelajahi fitur-fitur lebih canggih yang ditawarkan oleh Aspose.Email untuk Java!
 
 ## Bagian FAQ
-1. **Bagaimana cara saya terhubung ke server IMAP menggunakan Aspose.Email?**
-   - Siapkan Anda `ImapClient` dengan host, port, nama pengguna, dan kata sandi.
-2. **Apa saja pilihan keamanan yang tersedia di Aspose.Email?**
-   - Gunakan protokol enkripsi TLS dan keamanan implisit SSL untuk koneksi yang aman.
-3. **Bisakah saya mengambil email dari beberapa folder menggunakan pengaturan ini?**
-   - Ya, gunakan metode seperti `selectFolder` untuk beralih antar folder sebelum mengambil pesan.
-4. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Ambil secara berkelompok dan kelola penggunaan memori dengan membuang sumber daya setelah pemrosesan.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Email untuk Java?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk panduan dan contoh terperinci.
+
+**Bagaimana cara saya terhubung ke server IMAP menggunakan Aspose.Email?**  
+Siapkan Anda `ImapClient` dengan host, port, nama pengguna, dan kata sandi.
+
+**Apa saja pilihan keamanan yang tersedia di Aspose.Email?**  
+Gunakan protokol enkripsi TLS dan keamanan implisit SSL untuk koneksi yang aman.
+
+**Bisakah saya mengambil email dari beberapa folder menggunakan pengaturan ini?**  
+Ya, gunakan metode seperti `selectFolder` untuk beralih antar folder sebelum mengambil pesan.
+
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Ambil secara berkelompok dan kelola penggunaan memori dengan membuang sumber daya setelah pemrosesan.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Email untuk Java?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk panduan dan contoh terperinci.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Email Aspose](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Ambil langkah berikutnya dengan menerapkan solusi ini dalam skenario dunia nyata
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Tingkatkan keterampilan otomatisasi email Anda ke tingkat berikutnya dengan memanfaatkan Aspose.Email untuk Java, dan jangan ragu untuk menghubungi kami jika Anda memiliki pertanyaan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

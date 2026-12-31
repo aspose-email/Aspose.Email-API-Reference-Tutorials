@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các yêu cầu họp với Aspose.Email cho .NET và EWS. Hợp lý hóa lịch trình, xác định các mẫu lặp lại và tối ưu hóa hiệu suất."
-"title": "Gửi yêu cầu họp EWS bằng Aspose.Email .NET&#58; Hướng dẫn đầy đủ về tích hợp Exchange Server"
+"title": "Gửi yêu cầu họp EWS bằng Aspose.Email .NET: Hướng dẫn đầy đủ về tích hợp Exchange Server"
 "url": "/vi/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gửi yêu cầu họp EWS bằng Aspose.Email .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -74,11 +69,4 @@ Việc tạo và gửi yêu cầu họp qua EWS bao gồm việc tạo cuộc h�
 Bắt đầu bằng cách thiết lập cuộc hẹn của bạn:
 ```csharp
 // Khởi tạo máy khách EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

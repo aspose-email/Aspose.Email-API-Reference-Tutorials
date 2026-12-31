@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 初始化 ExchangeClient：完整指南
 
 ## 介紹
@@ -156,20 +151,20 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## 常見問題部分
 
-1. **使用 Aspose.Email .NET 的先決條件是什麼？**
-   - 您需要一個相容的 .NET 環境和存取 Exchange 伺服器的憑證。
+**使用 Aspose.Email .NET 的先決條件是什麼？**  
+您需要一個相容的 .NET 環境和存取 Exchange 伺服器的憑證。
 
-2. **如何處理 ExchangeClient 的身份驗證問題？**
-   - 確保您輸入了正確的憑證，並檢查是否有任何網路限制阻止存取。
+**如何處理 ExchangeClient 的身份驗證問題？**  
+確保您輸入了正確的憑證，並檢查是否有任何網路限制阻止存取。
 
-3. **Aspose.Email 可以管理不同版本 Exchange 伺服器的電子郵件嗎？**
-   - 是的，Aspose.Email 支援多種 Microsoft Exchange 伺服器版本。
+**Aspose.Email 可以管理不同版本 Exchange 伺服器的電子郵件嗎？**  
+是的，Aspose.Email 支援多種 Microsoft Exchange 伺服器版本。
 
-4. **是否可以根據 ID 以外的標準來過濾訊息？**
-   - 雖然本教學重點介紹訊息 ID，但 Aspose.Email 提供了按日期、寄件者等進行過濾的其他方法。
+**是否可以根據 ID 以外的標準來過濾訊息？**  
+雖然本教學重點介紹訊息 ID，但 Aspose.Email 提供了按日期、寄件者等進行過濾的其他方法。
 
-5. **如果 ListMessagesById 方法沒有回傳結果，該怎麼辦？**
-   - 驗證訊息 ID 是否正確並檢查收件匣 URI 的有效性。
+**如果 ListMessagesById 方法沒有回傳結果，該怎麼辦？**  
+驗證訊息 ID 是否正確並檢查收件匣 URI 的有效性。
 
 ## 資源
 
@@ -178,11 +173,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **購買**：考慮購買許可證，以便透過以下方式存取全部功能 [購買](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：測試功能 [免費試用](https://releases.aspose.com/email/net/) 或取得臨時執照。
 - **支援**：需要幫助？請訪問 [Aspose 論壇](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

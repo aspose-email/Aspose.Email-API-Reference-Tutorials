@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة ارتدادات البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -172,11 +167,3 @@ string originalMessageToAddress1 = result.OriginalMessage.To[0].Address;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا لك. ابدأ بتطبيق Aspose.Email لـ .NET اليوم وتحكم في عملية إدارة بريدك الإلكتروني!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET での MAPI メッセージ プロパティの習得: ステップバイステップ ガイド
 
 ## 導入
@@ -173,16 +168,21 @@ Aspose.Email for .NET を使って MapiMessages のプロパティを作成お�
 **行動喚起:** 今すぐこれらのテクニックをプロジェクトに実装してみてください。
 
 ## FAQセクション
-1. **複数の受信者を処理するにはどうすればよいですか?**
-   - 各受信者を追加するには `mapiMsg.Recipients.Add()` 異なる `MapiRecipientType` 価値観。
-2. **カスタム プロパティは後で変更できますか?**
-   - はい、使います `mapiMsg.SetProperty()` 新しいプロパティを更新または追加します。
-3. **メモリの問題が発生した場合はどうすればよいですか?**
-   - オブジェクトが適切に破棄されていることを確認し、リソース管理を改善するために非同期メソッドの使用を検討してください。
-4. **Aspose.Email は大量の電子メール処理に適していますか?**
-   - そうです！効率性を重視して設計されていますが、実稼働環境では常にパフォーマンスを監視してください。
-5. **他のシステムとの統合のトラブルシューティングを行うにはどうすればいいですか?**
-   - 統合中に問題が発生した場合は、詳細なログを参照し、利用可能なサポート リソースを活用してください。
+
+**複数の受信者を処理するにはどうすればよいですか?**  
+各受信者を追加するには `mapiMsg.Recipients.Add()` 異なる `MapiRecipientType` 価値観。
+
+**カスタム プロパティは後で変更できますか?**  
+はい、使います `mapiMsg.SetProperty()` 新しいプロパティを更新または追加します。
+
+**メモリの問題が発生した場合はどうすればよいですか?**  
+オブジェクトが適切に破棄されていることを確認し、リソース管理を改善するために非同期メソッドの使用を検討してください。
+
+**Aspose.Email は大量の電子メール処理に適していますか?**  
+そうです！効率性を重視して設計されていますが、実稼働環境では常にパフォーマンスを監視してください。
+
+**他のシステムとの統合のトラブルシューティングを行うにはどうすればいいですか?**  
+統合中に問題が発生した場合は、詳細なログを参照し、利用可能なサポート リソースを活用してください。
 
 ## リソース
 - **ドキュメント:** [Aspose.Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -191,11 +191,3 @@ Aspose.Email for .NET を使って MapiMessages のプロパティを作成お�
 - **無料トライアル:** [無料トライアルを始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

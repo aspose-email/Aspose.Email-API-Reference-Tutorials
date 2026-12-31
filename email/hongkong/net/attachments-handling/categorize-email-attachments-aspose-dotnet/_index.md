@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 對電子郵件附件進行分類：識別內嵌和常規附件
 
 ## 介紹
@@ -133,11 +128,21 @@ for (int i = 0; i < attachments.Count; i++)
 為了進一步探索，請考慮深入了解 Aspose.Email 提供的其他功能或探索與其他系統的其他整合可能性，以充分利用其功能。
 
 ## 常見問題部分
-1. **內嵌附件和常規附件之間有什麼區別？**  內嵌附件嵌入在電子郵件正文中（例如，HTML 電子郵件中的圖像），而常規附件是附加到電子郵件的單獨檔案。
-2. **如何使用 Aspose.Email 有效處理大量電子郵件？** 考慮批量處理電子郵件並儘可能利用非同步操作。
-3. **Aspose.Email 能否支援 MSG 以外的電子郵件格式？** 是的，Aspose.Email 支援各種電子郵件格式，包括 EML、MBOX 等。
-4. **如果我在載入訊息時遇到錯誤怎麼辦？** 確保檔案路徑正確並且您具有存取檔案的適當權限。
-5. **處理大型配件時如何優化記憶體使用？** 適當地處理物件並使用串流技術來處理大數據。
+
+**內嵌附件和常規附件之間有什麼區別？**  
+內嵌附件嵌入在電子郵件正文中（例如，HTML 電子郵件中的圖像），而常規附件是附加到電子郵件的單獨檔案。
+
+**如何使用 Aspose.Email 有效處理大量電子郵件？**  
+考慮批量處理電子郵件並儘可能利用非同步操作。
+
+**Aspose.Email 能否支援 MSG 以外的電子郵件格式？**  
+是的，Aspose.Email 支援各種電子郵件格式，包括 EML、MBOX 等。
+
+**如果我在載入訊息時遇到錯誤怎麼辦？**  
+確保檔案路徑正確並且您具有存取檔案的適當權限。
+
+**處理大型配件時如何優化記憶體使用？**  
+適當地處理物件並使用串流技術來處理大數據。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ for (int i = 0; i < attachments.Count; i++)
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

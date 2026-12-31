@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u PST-bestanden efficiënt kunt beheren door submappen en berichten te verplaatsen met Aspose.Email voor .NET. Stroomlijn uw e-mailorganisatie met praktische codevoorbeelden."
-"title": "Master PST Management&#58; verplaats Outlook-submappen en berichten met Aspose.Email voor .NET"
+"title": "Master PST Management: verplaats Outlook-submappen en berichten met Aspose.Email voor .NET"
 "url": "/nl/net/outlook-pst-ost-operations/master-pst-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-beheer onder de knie krijgen: Outlook-submappen en berichten verplaatsen met Aspose.Email voor .NET
 
 ## Invoering
@@ -217,11 +212,3 @@ Het onder de knie krijgen van het verplaatsen van submappen en berichten binnen 
 
 **V1: Wat is het belangrijkste voordeel van het gebruik van Aspose.Email voor .NET?**
 A1: Het biedt robuuste functionaliteit voor het programmatisch beheren van e-mailgegevens en biedt flexibiliteit en efficiëntie bij het verwerken van Outlook PST-bestanden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

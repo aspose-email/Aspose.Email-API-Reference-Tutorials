@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập máy khách IMAP với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -144,20 +139,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao của A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Email là gì?**
-   - Cần có Java Development Kit 16 trở lên để chạy Aspose.Email hiệu quả.
+**Yêu cầu hệ thống để sử dụng Aspose.Email là gì?**  
+Cần có Java Development Kit 16 trở lên để chạy Aspose.Email hiệu quả.
 
-2. **Làm thế nào để tôi có thể khắc phục sự cố kết nối với máy chủ IMAP?**
-   - Kiểm tra thông tin chi tiết về máy chủ, thông tin đăng nhập và đảm bảo rằng cổng 993 đang mở trong cài đặt tường lửa của bạn.
+**Làm thế nào để tôi có thể khắc phục sự cố kết nối với máy chủ IMAP?**  
+Kiểm tra thông tin chi tiết về máy chủ, thông tin đăng nhập và đảm bảo rằng cổng 993 đang mở trong cài đặt tường lửa của bạn.
 
-3. **Tôi có thể khôi phục nội dung không đệ quy từ tệp PST không?**
-   - Vâng, điều chỉnh `ImapRestoreSettings` để vô hiệu hóa khôi phục đệ quy nếu cần.
+**Tôi có thể khôi phục nội dung không đệ quy từ tệp PST không?**  
+Vâng, điều chỉnh `ImapRestoreSettings` để vô hiệu hóa khôi phục đệ quy nếu cần.
 
-4. **Lợi ích của việc sử dụng TLS cho giao tiếp IMAP là gì?**
-   - Sử dụng TLS đảm bảo mọi dữ liệu trao đổi giữa máy khách và máy chủ của bạn đều được mã hóa, giúp tăng cường bảo mật.
+**Lợi ích của việc sử dụng TLS cho giao tiếp IMAP là gì?**  
+Sử dụng TLS đảm bảo mọi dữ liệu trao đổi giữa máy khách và máy chủ của bạn đều được mã hóa, giúp tăng cường bảo mật.
 
-5. **Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký một suất.
+**Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký một suất.
 
 ## Tài nguyên
 
@@ -167,11 +162,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao của A
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

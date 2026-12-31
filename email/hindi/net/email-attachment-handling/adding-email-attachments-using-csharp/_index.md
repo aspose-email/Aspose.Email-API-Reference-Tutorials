@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके ईमेल अनुलग्नक जोड़ना
-
 
 ## .NET के लिए ईमेल अनुलग्नकों और Aspose.Email का परिचय
 
@@ -100,11 +93,3 @@ client.Send(message);
 ### क्या .NET के लिए Aspose.Email का निःशुल्क परीक्षण संस्करण उपलब्ध है?
 
 हां, आप खरीदारी करने से पहले इसकी सुविधाओं का पता लगाने के लिए .NET के लिए Aspose.Email का निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

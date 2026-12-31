@@ -66,11 +66,6 @@ url: /ar/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء عنصر تقويم Java باستخدام Aspose.Email
 
 ## إجابات سريعة
@@ -214,12 +209,3 @@ weight: 1
 - [إدارة مشاركة التقويم - دليل Aspose.Email لـ Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [كيفية استخراج عناصر تقويم Outlook إلى ملف ICS باستخدام Aspose.Email لـ Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [كيفية قراءة أحداث تقويم متعددة من ملف ICS باستخدام Aspose.Email في Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

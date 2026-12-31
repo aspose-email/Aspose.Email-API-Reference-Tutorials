@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst kontakty ze souborů MSG pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -141,11 +136,3 @@ Jste připraveni posunout možnosti vaší aplikace dále? Zkuste toto řešení
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k integraci Aspose.Email pro .NET do vašich aplikací a k využití jeho robustních funkcí. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

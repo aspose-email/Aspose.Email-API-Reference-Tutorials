@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefiniertes Hyperlink-Rendering in Java-E-Mails mit Aspose.Email
 
 ## Einführung
@@ -161,16 +156,21 @@ Die Beherrschung der benutzerdefinierten Hyperlink-Darstellung in Java-E-Mails m
 Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Entdecken Sie die zusätzlichen Funktionen von Aspose.Email und integrieren Sie diese in Ihre Projekte, um noch leistungsfähigere E-Mail-Verarbeitungsfunktionen zu erhalten.
 
 ## FAQ-Bereich
-1. **Wie richte ich eine temporäre Lizenz für Aspose.Email ein?**
-   - Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) um eine kostenlose temporäre Lizenz zu beantragen.
-2. **Kann ich mit Aspose.Email Hyperlinks in per SMTP gesendeten E-Mails rendern?**
-   - Ja, Sie können E-Mail-Inhalte verarbeiten und anpassen, bevor Sie sie mit Aspose.Email über einen SMTP-Server senden.
-3. **Welche Vorteile bietet der Ausschluss `href` Attribute in E-Mails?**
-   - Ausschließlich `href` Attribute erhöhen die Sicherheit, indem sie Benutzer daran hindern, ohne ausdrückliche Absicht auf potenziell schädliche Links zu klicken.
-4. **Wie verarbeite ich große Mengen an E-Mails effizient mit Aspose.Email?**
-   - Implementieren Sie effiziente Datenstrukturen und nutzen Sie die integrierten Leistungsoptimierungsfunktionen von Aspose, um die Ressourcennutzung effektiv zu verwalten.
-5. **Wo finde ich weitere Beispiele und Dokumentation für Aspose.Email?**
-   - Entdecken Sie die [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/) für umfassende Anleitungen und Codebeispiele.
+
+**Wie richte ich eine temporäre Lizenz für Aspose.Email ein?**  
+Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) um eine kostenlose temporäre Lizenz zu beantragen.
+
+**Kann ich mit Aspose.Email Hyperlinks in per SMTP gesendeten E-Mails rendern?**  
+Ja, Sie können E-Mail-Inhalte verarbeiten und anpassen, bevor Sie sie mit Aspose.Email über einen SMTP-Server senden.
+
+**Welche Vorteile bietet der Ausschluss `href` Attribute in E-Mails?**  
+Ausschließlich `href` Attribute erhöhen die Sicherheit, indem sie Benutzer daran hindern, ohne ausdrückliche Absicht auf potenziell schädliche Links zu klicken.
+
+**Wie verarbeite ich große Mengen an E-Mails effizient mit Aspose.Email?**  
+Implementieren Sie effiziente Datenstrukturen und nutzen Sie die integrierten Leistungsoptimierungsfunktionen von Aspose, um die Ressourcennutzung effektiv zu verwalten.
+
+**Wo finde ich weitere Beispiele und Dokumentation für Aspose.Email?**  
+Entdecken Sie die [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Email Java-Referenz](https://reference.aspose.com/email/java/)
@@ -179,11 +179,3 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Entdecken Sie die zusätzlichen
 - **Kostenlose Testversion**: [Kostenlose Testversionen von Aspose Email](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose E-Mail-Community](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

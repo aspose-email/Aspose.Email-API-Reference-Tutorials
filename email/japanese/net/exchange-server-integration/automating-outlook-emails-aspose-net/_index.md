@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Outlook メールを自動化
 
 ## 導入
@@ -149,16 +144,20 @@ Aspose.Email for .NET を使用して Outlook メッセージの作成と保存�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET を使用する主な利点は何ですか?**
-   - 電子メールの作成、変換、および操作のプロセスを簡素化します。
-2. **MSG以外の形式でメールを保存できますか?**
-   - はい、Aspose.Email は EML や MBOX などの複数の形式をサポートしています。
-3. **一度に処理できるメールの数に制限はありますか?**
-   - 制限はシステム リソースによって異なります。必ずデータ ボリュームでテストしてください。
-4. **メールの変換に失敗した場合、どうすればトラブルシューティングできますか?**
-   - ログ内の例外をチェックし、プロパティ設定が正しいことを確認し、ファイル パスを検証します。
-5. **Aspose.Email を大規模なアプリケーションに統合するためのベスト プラクティスは何ですか?**
-   - モジュールコードを使用し、例外を適切に処理し、パフォーマンス メトリックを監視します。
+**Aspose.Email for .NET を使用する主な利点は何ですか?**  
+電子メールの作成、変換、および操作のプロセスを簡素化します。
+
+**MSG以外の形式でメールを保存できますか?**  
+はい、Aspose.Email は EML や MBOX などの複数の形式をサポートしています。
+
+**一度に処理できるメールの数に制限はありますか?**  
+制限はシステム リソースによって異なります。必ずデータ ボリュームでテストしてください。
+
+**メールの変換に失敗した場合、どうすればトラブルシューティングできますか?**  
+ログ内の例外をチェックし、プロパティ設定が正しいことを確認し、ファイル パスを検証します。
+
+**Aspose.Email を大規模なアプリケーションに統合するためのベスト プラクティスは何ですか?**  
+モジュールコードを使用し、例外を適切に処理し、パフォーマンス メトリックを監視します。
 
 ## リソース
 
@@ -170,11 +169,3 @@ Aspose.Email for .NET を使用して Outlook メッセージの作成と保存�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email の理解を深め、プロジェクトでその機能を拡張しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

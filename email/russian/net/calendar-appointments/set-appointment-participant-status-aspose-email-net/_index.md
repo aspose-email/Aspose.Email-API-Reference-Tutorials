@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Установка статуса участника встречи с помощью Aspose.Email для .NET
 ## Как управлять статусом участника в назначениях с помощью Aspose.Email для .NET
 В сегодняшней быстро меняющейся деловой среде эффективная организация и управление встречами имеют решающее значение. Установка статусов участников, таких как «Принято» или «Отклонено», может значительно упростить процесс планирования встреч. Это руководство проведет вас через реализацию этой функции с помощью Aspose.Email для .NET.
@@ -160,11 +155,3 @@ A: Да, Aspose.Email поддерживает несколько платфор
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Попробуйте реализовать эти решения в своих проектах и ощутите всю мощь Aspose.Email для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

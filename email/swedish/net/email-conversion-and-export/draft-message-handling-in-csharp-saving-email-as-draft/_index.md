@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantering av utkastmeddelanden i C# - Spara e-post som utkast
-
 
 ## Introduktion
 
@@ -111,11 +104,3 @@ Absolut, genom att följa stegen i den här guiden kan du sömlöst integrera ha
 ### Stöder Aspose.Email-biblioteket andra e-postrelaterade funktioner?
 
 Ja, Aspose.Email-biblioteket erbjuder ett brett utbud av funktioner för att arbeta med e-postmeddelanden, inklusive att skicka, ta emot och manipulera e-postmeddelanden och bilagor. Du kan läsa dokumentationen för mer information: [här](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

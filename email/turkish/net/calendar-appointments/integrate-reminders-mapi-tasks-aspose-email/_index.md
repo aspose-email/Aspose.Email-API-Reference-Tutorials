@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile MAPI Görev Hatırlatıcılarında Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -114,20 +109,21 @@ Bu eğitimde, .NET için Aspose.Email kullanarak MAPI görevlerine hatırlatıc�
 Aspose.Email for .NET'in diğer özelliklerini keşfedin ve kapsamlı e-posta otomasyon çözümleri için diğer sistemlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü
-**S1: Belirli bir zamana hatırlatıcı nasıl ayarlarım?**
-- Ayarla `ReminderTime` İstediğiniz bildirim zamanına özelliğinizi ayarlayın.
 
-**S2: Hatırlatıcıları ayarladıktan sonra devre dışı bırakabilir miyim?**
-- Evet, basitçe ayarlayın `ReminderSet` yanlışa.
+**S1: Belirli bir zamana hatırlatıcı nasıl ayarlarım?**  
+Ayarla `ReminderTime` İstediğiniz bildirim zamanına özelliğinizi ayarlayın.
 
-**S3: Aspose.Email kullanırken yapılan yaygın hatalar nelerdir?**
-- Yaygın sorunlar arasında yanlış dizin yolları ve uyumsuz kitaplık sürümleri yer alır.
+**S2: Hatırlatıcıları ayarladıktan sonra devre dışı bırakabilir miyim?**  
+Evet, basitçe ayarlayın `ReminderSet` yanlışa.
 
-**S4: Bunu diğer sistemlerle nasıl entegre edebilirim?**
-- Çeşitli e-posta istemcileri ve servislerine bağlanmak için Aspose.Email'in API'sini kullanın.
+**S3: Aspose.Email kullanırken yapılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış dizin yolları ve uyumsuz kitaplık sürümleri yer alır.
 
-**S5: Hatırlatıcı sayısında herhangi bir sınırlama var mı?**
-- Belirli bir sınırlama yoktur, ancak verimli bellek yönetimini sağlayın.
+**S4: Bunu diğer sistemlerle nasıl entegre edebilirim?**  
+Çeşitli e-posta istemcileri ve servislerine bağlanmak için Aspose.Email'in API'sini kullanın.
+
+**S5: Hatırlatıcı sayısında herhangi bir sınırlama var mı?**  
+Belirli bir sınırlama yoktur, ancak verimli bellek yönetimini sağlayın.
 
 ## Kaynaklar
 Daha fazla bilgi ve kaynak için şu adresi ziyaret edin:
@@ -139,11 +135,3 @@ Daha fazla bilgi ve kaynak için şu adresi ziyaret edin:
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile görev yönetiminizi geliştirme yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

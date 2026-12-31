@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar tareas eficientemente con Aspose.Email para .NET. Este tutorial explica cómo crear MapiTasks, ajustar fechas en diferentes zonas horarias y configurar recurrencias mensuales ilimitadas."
-"title": "Administración de tareas maestras en .NET&#58; Crear MapiTask con recurrencia mensual mediante Aspose.Email"
+"title": "Administración de tareas maestras en .NET: Crear MapiTask con recurrencia mensual mediante Aspose.Email"
 "url": "/es/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión de tareas maestras en .NET: Crear MapiTask con periodicidad mensual mediante Aspose.Email
 
 ## Introducción
@@ -167,16 +162,20 @@ Siguiendo este tutorial, aprendió a aprovechar Aspose.Email para .NET para crea
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una biblioteca que proporciona funcionalidades relacionadas con el correo electrónico, incluida la creación y programación de tareas en aplicaciones .NET.
-2. **¿Cómo manejo las diferencias de zona horaria al crear tareas?**
-   - Usar `TimeZone.CurrentTimeZone.GetUtcOffset` para ajustar las fechas según la configuración del sistema local.
-3. **¿Puedo configurar diferentes patrones de recurrencia con Aspose.Email?**
-   - Sí, además de las recurrencias mensuales, también puedes configurar patrones diarios o anuales.
-4. **¿Cuáles son las opciones de licencia para Aspose.Email?**
-   - Comience con una prueba gratuita, solicite una licencia temporal o compre una suscripción para uso a largo plazo.
-5. **¿Cómo puedo solucionar problemas comunes con la creación de tareas?**
-   - Verifique la configuración de la zona horaria y los parámetros de recurrencia para garantizar que las tareas se comporten como se espera.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca que proporciona funcionalidades relacionadas con el correo electrónico, incluida la creación y programación de tareas en aplicaciones .NET.
+
+**¿Cómo manejo las diferencias de zona horaria al crear tareas?**  
+Usar `TimeZone.CurrentTimeZone.GetUtcOffset` para ajustar las fechas según la configuración del sistema local.
+
+**¿Puedo configurar diferentes patrones de recurrencia con Aspose.Email?**  
+Sí, además de las recurrencias mensuales, también puedes configurar patrones diarios o anuales.
+
+**¿Cuáles son las opciones de licencia para Aspose.Email?**  
+Comience con una prueba gratuita, solicite una licencia temporal o compre una suscripción para uso a largo plazo.
+
+**¿Cómo puedo solucionar problemas comunes con la creación de tareas?**  
+Verifique la configuración de la zona horaria y los parámetros de recurrencia para garantizar que las tareas se comporten como se espera.
 
 ## Recursos
 
@@ -187,11 +186,3 @@ Siguiendo este tutorial, aprendió a aprovechar Aspose.Email para .NET para crea
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Al integrar Aspose.Email para .NET en su proyecto, podrá optimizar la gestión de tareas. ¡Pruebe estas funciones hoy mismo y compruebe los beneficios de primera mano!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

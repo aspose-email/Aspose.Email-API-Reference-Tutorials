@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI Feladatkezelés Elsajátítása Java-ban az Aspose.Email segítségével
 
 hatékony feladatkezelés elengedhetetlen a termelékenységhez és a szervezettséghez. A megfelelő eszközökkel zökkenőmentesen leegyszerűsítheti ezt a folyamatot. Ebben az átfogó útmutatóban megvizsgáljuk, hogyan hozhat létre, menthet, olvashat és kezelhet Microsoft Outlook-stílusú MAPI-feladatokat az Aspose.Email for Java használatával. Az Aspose.Email kihasználásával könnyedén automatizálhatja a feladatkezelést az alkalmazásaiban. Akár tapasztalt fejlesztő, akár most kezdi, ez az útmutató felvértezi Önt a MAPI-feladatkezelés elsajátításához szükséges készségekkel.
@@ -113,7 +108,7 @@ task.setBilling("Számlázási információk tesztelése");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +148,7 @@ Ez a szakasz az ICS fájlok MAPI-feladattá való olvasását és konvertálás�
 
 2. **Feladat konvertálása és mentése:**
 
-   ```java
+```java
 task.save(A_KIMENETI_KÖNYVTÁRAD + "Teszt_kimenet.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +159,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +171,7 @@ Date date = calendar.getTime();
 
 2. **Feladat létrehozása emlékeztetővel:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(date);
@@ -185,7 +180,7 @@ testTask.setReminderFileParameter(A_DOKUMENTUM_KÖNYVTÁRA + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +210,7 @@ Bővítse feladatait mellékletekkel, amelyek további kontextust és informáci
 
 3. **Feladat mentése melléklettel:**
 
-   ```java
+```java
 task.save(A_KIMENETI_KÖNYVTÁRAD + "MapiTask_csatolmányával.msg", TaskSaveFormat.Msg);
 ```
 
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

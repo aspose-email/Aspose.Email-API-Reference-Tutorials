@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tömeges e-mail létrehozásának elsajátítása az Aspose.Email for .NET segítségével: HTML és SMTP integráció
 
 ## Bevezetés
@@ -163,16 +158,20 @@ Az útmutató követésével megtanultad, hogyan használhatod hatékonyan az As
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszszenek és küldjenek e-maileket.
-2. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, kezdje egy ideiglenes jogosítvánnyal [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
-3. **Hogyan szabhatom testre egy e-mail HTML törzsét?**
-   - Használj helyőrzőket a HTML tartalmaidban, és egyesítsd őket dinamikusan az Aspose.Email sablonmotorjával.
-4. **Mik a gyakori SMTP-hibák, és hogyan oldhatom meg őket?**
-   - A problémák gyakran helytelen hitelesítő adatokat vagy szerverkonfigurációkat tartalmaznak. Győződjön meg arról, hogy minden beállítás pontos, és konzultáljon [SMTP hibaelhárítási útmutatók](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Lehetséges aszinkron módon e-maileket küldeni?**
-   - Igen, aszinkron mintákat kell megvalósítani a tömeges e-mail-műveletek jobb teljesítménye érdekében.
+**Mi az Aspose.Email .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszszenek és küldjenek e-maileket.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, kezdje egy ideiglenes jogosítvánnyal [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
+
+**Hogyan szabhatom testre egy e-mail HTML törzsét?**  
+Használj helyőrzőket a HTML tartalmaidban, és egyesítsd őket dinamikusan az Aspose.Email sablonmotorjával.
+
+**Mik a gyakori SMTP-hibák, és hogyan oldhatom meg őket?**  
+A problémák gyakran helytelen hitelesítő adatokat vagy szerverkonfigurációkat tartalmaznak. Győződjön meg arról, hogy minden beállítás pontos, és konzultáljon [SMTP hibaelhárítási útmutatók](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Lehetséges aszinkron módon e-maileket küldeni?**  
+Igen, aszinkron mintákat kell megvalósítani a tömeges e-mail-műveletek jobb teljesítménye érdekében.
 
 ## Erőforrás
 
@@ -182,11 +181,3 @@ Az útmutató követésével megtanultad, hogyan használhatod hatékonyan az As
 - **Ingyenes próbaverzió**: [Kezdje ingyenes próbaverzióval](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java로 투표 옵션이 포함된 이메일을 효율적으로 보내는 방법을 배우고, 의사 결정과 커뮤니케이션 전략을 개선하세요."
-"title": "Aspose.Email for Java를 사용하여 투표 옵션이 포함된 이메일 보내기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 사용하여 투표 옵션이 포함된 이메일 보내기: 종합 가이드"
 "url": "/ko/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email 구현 방법: 투표 옵션이 포함된 이메일 보내기
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 효율적인 소통은 매우 중요합니다. 특히 여러 이해관계자가 의사 결정 과정에 참여하는 경우 더욱 그렇습니다. 이메일 투표는 피드백을 신속하게 수집하여 프로젝트 관리를 간소화할 수 있습니다. 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 투표 옵션을 포함한 이메일을 발송하고 소통 전략을 크게 향상시키는 방법을 안내합니다.
@@ -195,11 +190,3 @@ A5: 네, 다양한 Java 프레임워크 및 애플리케이션과 통합하여 �
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

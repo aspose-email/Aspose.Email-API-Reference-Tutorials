@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in språkinställningar och skapar en PST-fil med Aspose.Email för Java
 
 ## Introduktion
@@ -135,16 +130,21 @@ I den här handledningen har du lärt dig hur du ställer in en språkinställni
 Redo att implementera dessa lösningar? Testa stegen som beskrivs ovan och integrera dem i dina projekt!
 
 ## FAQ-sektion
-1. **Hur ställer jag in en specifik språkinställning för mitt Java-program med hjälp av Aspose.Email?**
-   - Använda `CurrentThreadSettings.setLocale()` med önskad språksträng, som "en-US".
-2. **Kan jag använda Aspose.Email för batchbehandling av e-postmeddelanden?**
-   - Ja, den är utformad för att hantera bulkoperationer effektivt.
-3. **Vad händer om min PST-fil skapas misslyckas på grund av otillräckliga behörigheter?**
-   - Se till att din applikation har skrivåtkomst till den angivna katalogsökvägen.
-4. **Hur kan jag få en tillfällig licens för Aspose.Email Java?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
-5. **Var kan jag hitta mer detaljerad dokumentation om Aspose.Emails funktioner?**
-   - Kolla in den omfattande [Aspose e-postdokumentation](https://reference.aspose.com/email/java/).
+
+**Hur ställer jag in en specifik språkinställning för mitt Java-program med hjälp av Aspose.Email?**  
+Använda `CurrentThreadSettings.setLocale()` med önskad språksträng, som "en-US".
+
+**Kan jag använda Aspose.Email för batchbehandling av e-postmeddelanden?**  
+Ja, den är utformad för att hantera bulkoperationer effektivt.
+
+**Vad händer om min PST-fil skapas misslyckas på grund av otillräckliga behörigheter?**  
+Se till att din applikation har skrivåtkomst till den angivna katalogsökvägen.
+
+**Hur kan jag få en tillfällig licens för Aspose.Email Java?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+
+**Var kan jag hitta mer detaljerad dokumentation om Aspose.Emails funktioner?**  
+Kolla in den omfattande [Aspose e-postdokumentation](https://reference.aspose.com/email/java/).
 
 ## Resurser
 - **Dokumentation**Utforska alla funktioner [här](https://reference.aspose.com/email/java/).
@@ -153,11 +153,3 @@ Redo att implementera dessa lösningar? Testa stegen som beskrivs ovan och integ
 - **Gratis provperiod**Börja med en gratis provperiod från [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/email/java/).
 - **Tillfällig licens**: Skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen eller ställ frågor om [Aspose-forumet](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

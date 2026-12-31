@@ -71,11 +71,6 @@ url: /tr/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ile Randevu Yönetimini Ustalıkla: EWS API Entegrasyonu İçin Kapsamlı Rehber
 
 ## Giriş
@@ -270,12 +265,3 @@ client.cancelAppointment(app);
 - [Aspose.Email ile Exchange Takvim Java Oluşturma – Tam Kılavuz](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [Aspose.Email for Java ile Takvim Öğeleri Oluşturma ve Kaydetme Ustalığı](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose.Email for Java ile Takvim Paylaşım Daveti Oluşturma](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

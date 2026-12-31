@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji poczty e-mail: Tworzenie i zarządzanie regułami skrzynki odbiorczej programu Exchange za pomocą Aspose.Email dla języka Java
 
 dzisiejszym szybko zmieniającym się cyfrowym środowisku efektywne zarządzanie wiadomościami e-mail jest niezbędne do utrzymania produktywności. Automatyzacja sortowania wiadomości przychodzących na podstawie określonych kryteriów może zaoszczędzić czas i zmniejszyć ryzyko pominięcia ważnych komunikatów. Ten samouczek przeprowadzi Cię przez proces korzystania z Aspose.Email for Java w celu połączenia się z serwerem Exchange i efektywnego zarządzania regułami skrzynki odbiorczej.
@@ -201,12 +196,3 @@ A5: Stosuj bloki try-catch w przypadku wywołań sieciowych i operacji, które m
 - **Zakup:** Dowiedz się więcej o uzyskaniu licencji na stronie [strona zakupu](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Przetestuj funkcje za pomocą bezpłatnej wersji próbnej dostępnej pod adresem [Strona wydań Aspose](https://releases.aspose.com/email/java/).
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję zapewniającą pełny dostęp do funkcji od Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

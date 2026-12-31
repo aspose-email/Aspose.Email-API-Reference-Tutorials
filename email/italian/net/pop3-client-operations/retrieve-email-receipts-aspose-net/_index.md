@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recupera le ricevute e-mail con Aspose.Email per .NET: una guida completa alle operazioni client POP3
 
 ## Introduzione
@@ -173,11 +168,3 @@ Sì, ma Aspose.Email è rinomato per il suo set completo di funzionalità e la f
 - **Prova gratuita**: [Prova gratuita di Aspose](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

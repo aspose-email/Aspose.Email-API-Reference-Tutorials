@@ -61,11 +61,6 @@ url: /ar/java/email-message-operations/aspose-email-java-create-save-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة البريد الإلكتروني المتقدمة في جافا مع Aspose.Email: إنشاء وحفظ الرسائل بسهولة
 
 ## مقدمة
@@ -269,12 +264,3 @@ Aspose.Email لجافا يبرز في المشاريع الواقعية:
 - [إنشاء وتكوين رسائل البريد الإلكتروني باستخدام Aspose.Email لجافا: دليل شامل](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [كيفية تحميل وحفظ ملفات EML في جافا باستخدام Aspose.Email: دليل كامل](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [تحويل EML إلى MSG باستخدام Aspose.Email لجافا: دليل شامل](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

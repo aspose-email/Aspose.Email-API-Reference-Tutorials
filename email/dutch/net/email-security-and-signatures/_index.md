@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailbeveiliging en handtekeningen
-
 
 ## Invoering
 
@@ -28,16 +21,7 @@ De tutorials over e-mailbeveiliging gaan dieper in op de complexiteit van het im
 
 De tutorials over e-mailhandtekeningen zijn gericht op het helpen van ontwikkelaars bij het maken en beheren van gepersonaliseerde e-mailhandtekeningen met Aspose.Email voor .NET. Ontwikkelaars kunnen technieken verkennen om merkelementen, contactgegevens en disclaimers in e-mailhandtekeningen te integreren. Deze tutorials bieden stapsgewijze instructies voor het instellen van sjablonen voor e-mailhandtekeningen, het insluiten van afbeeldingen en links en het automatiseren van het invoegen van handtekeningen. Aspose.Email voor .NET vereenvoudigt het beheer van e-mailhandtekeningen, waardoor ontwikkelaars hun applicaties kunnen verbeteren met professionele en consistente e-mailbranding.
 
-
 ## Tutorials over e-mailbeveiliging en handtekeningen
 
 ### [E-mails ondertekenen met DKIM met behulp van C#-code](./signing-emails-with-dkim-using-csharp-code/)
 Leer e-mails beveiligen met DKIM met C# en Aspose.Email voor .NET. Stapsgewijze handleiding met broncode. Verbeter het vertrouwen en de authenticiteit van e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

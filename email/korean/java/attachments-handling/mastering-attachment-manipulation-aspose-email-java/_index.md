@@ -48,10 +48,6 @@ url: /ko/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email Java를 사용한 MSG 첨부 파일 삽입 및 교체: 포괄적인 가이드
 
 Outlook *.MSG* 파일에 의존하는 이메일 워크플로는 종종 포함된 첨부 파일에 대한 프로그래밍 제어가 필요합니다. 자동 아카이브 서비스나 규정 준수 기반 메시지 생성기를 구축하든, **첨부 파일 삽입 방법**과 **첨부 파일 교체 방법**은 필수 기술입니다. 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 새 첨부 파일을 추가하고 기존 파일을 교체하는 방법을 단계별로 보여주며 실제 시나리오, 성능 팁 및 일반적인 함정을 강조합니다.
@@ -288,10 +284,3 @@ A: 커뮤니티와 Aspose 직원의 도움을 받으려면 [Aspose Support Forum
 - [Aspose.Email for Java를 사용하여 MSG 파일에서 첨부 파일을 추출하는 방법](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Aspose.Email와 함께 Java에서 Outlook MSG 생성 자동화: 완전 가이드](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Aspose.Email for Java를 사용하여 Outlook MSG 파일 로드 및 구문 분석하는 방법: 포괄적인 가이드](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

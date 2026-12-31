@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้งานการส่งอีเมลแบบอะซิงโครนัสด้วย Aspose.Email .NET และการกำหนดค่า SMTP
 
 ## การแนะนำ
@@ -202,11 +197,3 @@ A: Aspose.Email ได้รับการออกแบบมาให้เ�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณจะสามารถใช้การส่งอีเมลแบบอะซิงโครนัสในแอปพลิเคชัน .NET ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Email ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

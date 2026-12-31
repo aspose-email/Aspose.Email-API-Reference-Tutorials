@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일과 첨부 파일에서 명명된 MAPI 속성을 효율적으로 추출하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 코드 예제 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email을 사용하여 Java에서 명명된 MAPI 속성 읽기&#58; 포괄적인 가이드"
+"title": "Aspose.Email을 사용하여 Java에서 명명된 MAPI 속성 읽기: 포괄적인 가이드"
 "url": "/ko/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Email을 사용하여 명명된 MAPI 속성을 읽는 방법
 
 ## 소개
@@ -195,17 +190,11 @@ Java에서 Aspose.Email을 사용할 때 다음 사항을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Aspose.Email을 사용하여 대용량 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 전체 파일을 메모리에 로드하지 않고도 스트리밍 API를 활용하여 첨부 파일을 처리합니다.
-2. **여러 첨부 파일의 속성을 동시에 읽을 수 있나요?**
-   - 네, 첨부 파일 컬렉션을 반복하고 각 항목에 대해 비슷한 속성 추출 논리를 적용합니다.
-3. **내 애플리케이션에서 MSG나 EML이 아닌 다른 형식의 이메일을 처리해야 하는 경우는 어떻게 되나요?**
-   - Aspose.Email은 다양한 이메일 형식을 지원합니다. [Aspose의 문서](https://docs.aspose.com/email/java/) 자세한 내용은.
+**Aspose.Email을 사용하여 대용량 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+전체 파일을 메모리에 로드하지 않고도 스트리밍 API를 활용하여 첨부 파일을 처리합니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**여러 첨부 파일의 속성을 동시에 읽을 수 있나요?**  
+네, 첨부 파일 컬렉션을 반복하고 각 항목에 대해 비슷한 속성 추출 논리를 적용합니다.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**내 애플리케이션에서 MSG나 EML이 아닌 다른 형식의 이메일을 처리해야 하는 경우는 어떻게 되나요?**  
+Aspose.Email은 다양한 이메일 형식을 지원합니다. [Aspose의 문서](https://docs.aspose.com/email/java/) 자세한 내용은.

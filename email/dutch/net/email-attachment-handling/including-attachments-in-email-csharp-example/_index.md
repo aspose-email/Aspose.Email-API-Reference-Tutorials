@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijlagen toevoegen aan e-mail - C#-voorbeeld
-
 
 ## Inleiding tot het toevoegen van bijlagen aan e-mail
 
@@ -119,11 +112,3 @@ Ja, u kunt Aspose.Email configureren om e-mails te verzenden via beveiligde verb
 ### Waar kan ik meer informatie vinden over de mogelijkheden van Aspose.Email?
 
 Raadpleeg de website voor meer gedetailleerde informatie over de functies, klassen en methoden van Aspose.Email. [Aspose.Email API-referentie](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

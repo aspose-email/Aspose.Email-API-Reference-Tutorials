@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập Aspose.Email cho máy khách IMAP của .NET, quản lý thư mục email hiệu quả và tối ưu hóa các ứng dụng .NET của bạn với hướng dẫn toàn diện này."
-"title": "Aspose.Email .NET&#58; Hướng dẫn từng bước để thiết lập máy khách IMAP và quản lý thư mục"
+"title": "Aspose.Email .NET: Hướng dẫn từng bước để thiết lập máy khách IMAP và quản lý thư mục"
 "url": "/vi/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về việc triển khai Aspose.Email .NET: Thiết lập máy khách IMAP và quản lý thư mục email
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ A: Những thách thức phổ biến bao gồm cấu hình máy chủ không ch
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Email miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

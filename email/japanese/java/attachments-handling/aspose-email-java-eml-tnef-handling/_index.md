@@ -85,10 +85,6 @@ url: /ja/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用した TNEF を含む EML の Outlook メールのアーカイブ
 
 ## はじめに
@@ -336,22 +332,20 @@ TNEF (Transport Neutral Encapsulation Format) は Microsoft Outlook の独自コ
 **EML ファイル処理で一般的な問題をトラブルシュートするには？**  
 ファイルパスを確認し、正しいライブラリバージョンを使用していることを確認し、`FileCompatibilityMode` が TNEF を保持するように設定されているか検証してください。
 
-## よくある質問
+**プログラムで EML ファイルに TNEF データが含まれているかどうかを判定するには？**  
+`MailMessage.getAttachments()` コレクションを調べ、コンテンツタイプが `application/ms‑tnef` の添付ファイルがあるか確認します。そのような添付が存在すれば、Outlook 固有の情報が埋め込まれていることを示します。
 
-**Q: プログラムで EML ファイルに TNEF データが含まれているかどうかを判定するには？**  
-A: `MailMessage.getAttachments()` コレクションを調べ、コンテンツタイプが `application/ms‑tnef` の添付ファイルがあるか確認します。そのような添付が存在すれば、Outlook 固有の情報が埋め込まれていることを示します。
+**TNEF が豊富な EML をプレーンテキストの EML に変換し、元の添付ファイルは保持できますか？**  
+はい—保存時に `FileCompatibilityMode.RemoveTnefAttachments` を設定すれば、TNEF を除去しつつ通常の添付ファイルは保持できます。
 
-**Q: TNEF が豊富な EML をプレーンテキストの EML に変換し、元の添付ファイルは保持できますか？**  
-A: はい—保存時に `FileCompatibilityMode.RemoveTnefAttachments` を設定すれば、TNEF を除去しつつ通常の添付ファイルは保持できます。
+**大容量メールのロードや保存に非同期操作はサポートされていますか？**  
+ライブラリは同期 API を提供していますが、呼び出しを `CompletableFuture` でラップしたり、独自のスレッドプールを使用して非同期的に実行できます。
 
-**Q: 大容量メールのロードや保存に非同期操作はサポートされていますか？**  
-A: ライブラリは同期 API を提供していますが、呼び出しを `CompletableFuture` でラップしたり、独自のスレッドプールを使用して非同期的に実行できます。
+**元の MIME 境界を変更せずに埋め込み画像を更新できますか？**  
+`LinkedResource` の `ContentStream` を更新すれば、元の MIME ヘッダーと境界は保持されます。
 
-**Q: 元の MIME 境界を変更せずに埋め込み画像を更新できますか？**  
-A: `LinkedResource` の `ContentStream` を更新すれば、元の MIME ヘッダーと境界は保持されます。
-
-**Q: 保存した EML ファイルは Thunderbird などの標準メールクライアントで読めますか？**  
-A: はい—`PreserveTnefAttachments` で保存すれば、Outlook は TNEF 部分を読み取り、他のクライアントは標準パーツを正しく表示します。
+**保存した EML ファイルは Thunderbird などの標準メールクライアントで読めますか？**  
+はい—`PreserveTnefAttachments` で保存すれば、Outlook は TNEF 部分を読み取り、他のクライアントは標準パーツを正しく表示します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/java/)
@@ -371,10 +365,3 @@ A: はい—`PreserveTnefAttachments` で保存すれば、Outlook は TNEF 部�
 - [Aspose.Email for Java を使用した EML ファイルで TNEF 添付を保持する – 包括的ガイド](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [msg を eml に変換 Java – Aspose.Email TNEF 添付ガイド](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Java で eml ファイルを読み取り Aspose.Email で添付を検査](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

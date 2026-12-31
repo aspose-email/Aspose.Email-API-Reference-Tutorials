@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Menggunakan Aspose.Email untuk .NET melalui Exchange Server
 
 ## Perkenalan
@@ -149,17 +144,12 @@ Dalam tutorial ini, kami telah mempelajari cara mengirim email melalui server Ex
 - Jelajahi fungsionalitas tambahan seperti manajemen kalender menggunakan Aspose.Email.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka tangguh yang dirancang untuk menangani operasi email, termasuk mengirim dan menerima melalui berbagai protokol.
-2. **Bagaimana cara memecahkan masalah koneksi dengan server Exchange?**
-   - Pastikan pengaturan jaringan Anda mengizinkan koneksi ke URL server. Verifikasi kredensial autentikasi sudah benar.
-3. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka tangguh yang dirancang untuk menangani operasi email, termasuk mengirim dan menerima melalui berbagai protokol.
 
-{{< /blocks/products/pf/main-container >}}
+**Bagaimana cara memecahkan masalah koneksi dengan server Exchange?**  
+Pastikan pengaturan jaringan Anda mengizinkan koneksi ke URL server. Verifikasi kredensial autentikasi sudah benar.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.

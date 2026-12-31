@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이메일에서 첨부 파일 추출 - C# 연습
-
 
 ## 이메일에서 첨부 파일 추출 소개 - .NET용 Aspose.Email을 사용한 C# 연습
 
@@ -122,11 +115,3 @@ Aspose.Email은 .NET Framework와 .NET Core를 지원합니다.
 ### Aspose.Email에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 자세한 설명서와 예제는 다음을 참조하세요. [Aspose.Email 문서](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

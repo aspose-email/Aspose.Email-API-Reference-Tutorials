@@ -12,11 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creating a Custom TestUser Class in .NET Using Aspose.Email for MAPI Operations
 
 ## Introduction
@@ -193,20 +188,20 @@ By following this tutorial, you've learned how to design a custom `TestUser` cla
 
 ## FAQ Section
 
-1. **What is operator overloading in C#?**
-   - Operator overloading allows customizing the behavior of standard operators (e.g., `==`) for your own classes.
+**What is operator overloading in C#?**  
+Operator overloading allows customizing the behavior of standard operators (e.g., `==`) for your own classes.
 
-2. **How do I install Aspose.Email using NuGet?**
-   - Open the NuGet Package Manager UI, search for "Aspose.Email," and click Install.
+**How do I install Aspose.Email using NuGet?**  
+Open the NuGet Package Manager UI, search for "Aspose.Email," and click Install.
 
-3. **Can I use Aspose.Email in a commercial project?**
-   - Yes, but you need to purchase a license after your free trial period ends.
+**Can I use Aspose.Email in a commercial project?**  
+Yes, but you need to purchase a license after your free trial period ends.
 
-4. **What is implicit conversion in C#?**
-   - Implicit conversion allows an object of one type to be used as another without explicit casting.
+**What is implicit conversion in C#?**  
+Implicit conversion allows an object of one type to be used as another without explicit casting.
 
-5. **How do I handle null values in user comparisons?**
-   - Ensure your `Equals` method handles null checks gracefully, returning false if either operand is null.
+**How do I handle null values in user comparisons?**  
+Ensure your `Equals` method handles null checks gracefully, returning false if either operand is null.
 
 ## Resources
 - **Documentation**: [Aspose.Email for .NET Documentation](https://reference.aspose.com/email/net/)
@@ -217,11 +212,3 @@ By following this tutorial, you've learned how to design a custom `TestUser` cla
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 By implementing these steps, you can effectively create and manage custom user classes in .NET while leveraging the powerful features of Aspose.Email for enhanced email operations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

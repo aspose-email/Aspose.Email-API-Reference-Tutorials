@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengakses kotak surat POP3 melalui proxy HTTP dengan Aspose.Email untuk .NET. Panduan lengkap ini mencakup penyiapan, contoh kode, dan kiat pemecahan masalah."
-"title": "Mengakses Kotak Surat POP3 melalui Proxy HTTP Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengakses Kotak Surat POP3 melalui Proxy HTTP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Kotak Surat POP3 melalui Proxy HTTP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -144,16 +139,21 @@ Dengan mengikuti panduan ini, Anda kini memiliki dasar yang kuat untuk mengakses
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami dokumentasi Aspose.Email dan bereksperimen dengan fungsionalitas tambahan seperti integrasi SMTP atau IMAP.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka canggih yang dirancang untuk menangani protokol email dalam aplikasi .NET.
-2. **Bagaimana cara mengatur lisensi sementara untuk Aspose.Email?**
-   - Minta lisensi sementara melalui [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Dapatkah saya menggunakan pengaturan ini dengan server email yang berbeda?**
-   - Ya, pastikan Anda memperbarui rincian dan kredensial server sebagaimana mestinya.
-4. **Apa yang harus saya lakukan jika aplikasi saya gagal terhubung melalui proxy?**
-   - Periksa kembali pengaturan proksi dan izin jaringan Anda; periksa log untuk pesan kesalahan terperinci.
-5. **Bagaimana cara meningkatkan kinerja pengambilan email?**
-   - Gunakan metode asinkron jika memungkinkan dan optimalkan konfigurasi proksi Anda.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka canggih yang dirancang untuk menangani protokol email dalam aplikasi .NET.
+
+**Bagaimana cara mengatur lisensi sementara untuk Aspose.Email?**  
+Minta lisensi sementara melalui [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Dapatkah saya menggunakan pengaturan ini dengan server email yang berbeda?**  
+Ya, pastikan Anda memperbarui rincian dan kredensial server sebagaimana mestinya.
+
+**Apa yang harus saya lakukan jika aplikasi saya gagal terhubung melalui proxy?**  
+Periksa kembali pengaturan proksi dan izin jaringan Anda; periksa log untuk pesan kesalahan terperinci.
+
+**Bagaimana cara meningkatkan kinerja pengambilan email?**  
+Gunakan metode asinkron jika memungkinkan dan optimalkan konfigurasi proksi Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami dokumentasi Aspose.
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan mengintegrasikan wawasan dan cuplikan kode dari panduan ini, Anda dapat menerapkan akses POP3 melalui HTTP Proxy secara efektif di aplikasi .NET Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapcsolódás az Exchange webszolgáltatáshoz az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -188,17 +183,12 @@ Most már megtanultad, hogyan csatlakozhatsz az Exchange webszolgáltatáshoz az
 Készen állsz a megvalósításra? Próbáld ki, és nézd meg, hogyan fejlesztheti az Aspose.Email az alkalmazásodat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy olyan könyvtár, amely funkciókat biztosít az olyan e-mail protokollokkal való interakcióhoz, mint az EWS, IMAP, SMTP stb.
-2. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Használja a kötegelt feldolgozást és az aszinkron műveleteket.
-3. **Csatlakozhatok az Exchange Server különböző verzióihoz?**
-   - Igen, az Aspose.Email az EWS-en keresztül támogatja az Exchange szerver különböző verzióit.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Mi az Aspose.Email .NET-hez?**  
+Egy olyan könyvtár, amely funkciókat biztosít az olyan e-mail protokollokkal való interakcióhoz, mint az EWS, IMAP, SMTP stb.
 
-{{< /blocks/products/pf/main-container >}}
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Használja a kötegelt feldolgozást és az aszinkron műveleteket.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Csatlakozhatok az Exchange Server különböző verzióihoz?**  
+Igen, az Aspose.Email az EWS-en keresztül támogatja az Exchange szerver különböző verzióit.

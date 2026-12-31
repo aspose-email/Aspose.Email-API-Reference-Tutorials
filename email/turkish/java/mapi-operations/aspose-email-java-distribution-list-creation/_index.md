@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak dağıtım listelerinin nasıl oluşturulacağını ve yönetileceğini öğrenin. Bu adım adım kılavuzla e-posta iletişimini kolaylaştırın."
-"title": "Java için Aspose.Email ile Dağıtım Listesi Oluşturun&#58; MAPI İşlemleri Kılavuzu"
+"title": "Java için Aspose.Email ile Dağıtım Listesi Oluşturun: MAPI İşlemleri Kılavuzu"
 "url": "/tr/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Dağıtım Listesi Oluşturun
 
 ## giriiş
@@ -139,16 +134,20 @@ Artık Aspose.Email for Java kullanarak bir dağıtım listesinin nasıl oluştu
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Email nedir?**
-   - Java uygulamalarında e-posta işleme görevleri için kapsamlı bir kütüphane.
-2. **Maven kullanarak Java için Aspose.Email'i nasıl yüklerim?**
-   - Bağımlılığınızı ekleyin `pom.xml` Yukarıda gösterildiği gibi.
-3. **Büyük ölçekli e-posta yönetimi için Aspose.Email'i kullanabilir miyim?**
-   - Evet, toplu operasyonları etkin bir şekilde yönetecek şekilde tasarlanmıştır.
-4. **Performansı optimize etmek için nelere dikkat etmeliyim?**
-   - Bellek kullanımını yönetin ve liste boyutlarını makul tutun.
-5. **Aspose.Email for Java kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) ve detaylı rehberler ve güncellemeler için indirme sayfasını ziyaret edin.
+**Java için Aspose.Email nedir?**  
+Java uygulamalarında e-posta işleme görevleri için kapsamlı bir kütüphane.
+
+**Maven kullanarak Java için Aspose.Email'i nasıl yüklerim?**  
+Bağımlılığınızı ekleyin `pom.xml` Yukarıda gösterildiği gibi.
+
+**Büyük ölçekli e-posta yönetimi için Aspose.Email'i kullanabilir miyim?**  
+Evet, toplu operasyonları etkin bir şekilde yönetecek şekilde tasarlanmıştır.
+
+**Performansı optimize etmek için nelere dikkat etmeliyim?**  
+Bellek kullanımını yönetin ve liste boyutlarını makul tutun.
+
+**Aspose.Email for Java kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) ve detaylı rehberler ve güncellemeler için indirme sayfasını ziyaret edin.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose E-posta Java Belgeleri](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ Artık Aspose.Email for Java kullanarak bir dağıtım listesinin nasıl oluştu
 - **Satın almak**: Ticari kullanım için tam lisans satın almayı düşünün [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**:İlgili bağlantılardan edinebileceğiniz ücretsiz veya geçici lisansla deneyin.
 - **Destek**: Topluluğa katılın ve destek alın [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

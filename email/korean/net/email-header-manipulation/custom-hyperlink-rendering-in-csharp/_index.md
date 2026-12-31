@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 정의 하이퍼링크 렌더링
-
 
 이메일 커뮤니케이션 분야에서 하이퍼링크를 눈에 띄고 매력적으로 만드는 것은 독자의 관심을 사로잡는 데 매우 중요합니다. 숙련된 SEO 전문가로서, Aspose.Email for .NET을 사용하여 C#에서 사용자 지정 하이퍼링크 렌더링 과정을 안내해 드리겠습니다. 이메일 메시지에서 하이퍼링크의 모양을 개선하여 수신자의 관심을 더욱 끌 수 있는 방법을 살펴보겠습니다.
 
@@ -126,11 +119,3 @@ Aspose.Email for .NET을 사용하여 하이퍼링크를 사용자 지정하여 
 ---
 
 이 종합 가이드에서는 Aspose.Email for .NET을 사용하여 C#에서 사용자 지정 하이퍼링크 렌더링을 살펴보고, 아름다운 스타일의 하이퍼링크로 매력적인 이메일 메시지를 만들 수 있도록 도와드립니다. 이메일 커뮤니케이션을 향상시키고 메시지를 돋보이게 할 기회를 놓치지 마세요. 제공된 링크를 통해 더욱 매력적인 이메일을 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

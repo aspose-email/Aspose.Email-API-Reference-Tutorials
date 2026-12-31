@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý tác vụ trong Exchange Server với Aspose.Email cho Java
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, quản lý tác vụ hiệu quả là rất quan trọng để duy trì năng suất và đạt được mục tiêu. Tận dụng khả năng tương tác theo chương trình với các máy chủ email như Microsoft Exchange có thể cải thiện đáng kể khả năng quản lý tác vụ của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng thư viện Java Aspose.Email mạnh mẽ để tạo phiên bản máy khách Exchange, đặt múi giờ cho tác vụ, truy xuất tác vụ dựa trên trạng thái cụ thể, v.v. Bằng cách tận dụng các chức năng này, bạn sẽ có thể tự động hóa quy trình làm việc của mình một cách liền mạch.
@@ -194,16 +189,8 @@ Trong hướng dẫn này, bạn đã học cách khai thác sức mạnh của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email Java là gì?**  
-   Aspose.Email for Java là một thư viện hỗ trợ giao tiếp email với máy chủ Microsoft Exchange bằng Java.
+**Aspose.Email Java là gì?**  
+Aspose.Email for Java là một thư viện hỗ trợ giao tiếp email với máy chủ Microsoft Exchange bằng Java.
 
-2. **Làm thế nào để thiết lập Aspose.Email trong dự án của tôi?**  
-   Thêm phụ thuộc Maven vào `pom.xml` và cấu hình môi trường của bạn như mô tả ở trên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Làm thế nào để thiết lập Aspose.Email trong dự án của tôi?**  
+Thêm phụ thuộc Maven vào `pom.xml` và cấu hình môi trường của bạn như mô tả ở trên.

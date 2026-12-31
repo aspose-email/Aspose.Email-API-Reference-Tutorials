@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email .NET elsajátítása: Az ImapClient beállítása és e-mailek visszaállítása PST fájlokból
 
 ## Bevezetés
@@ -145,16 +140,21 @@ Mostanra már jól fel kell készülnöd egy `ImapClient` és az Aspose.Email fo
 Készen állsz arra, hogy e-mail automatizálási készségeidet a következő szintre emeld? Vezesd be ezeket a megoldásokat még ma!
 
 ## GYIK szekció
-1. **Hogyan módosíthatom az IMAP szerver beállításait az Aspose.Email for .NET programban?**
-   - Frissítés `Host`, `Username`, `Password`, és `Port` a tulajdonságai `ImapClient`.
-2. **Visszaállíthatok e-maileket egyszerre több PST fájlból?**
-   - Igen, minden PST fájlon végig kell menni egy ciklus segítségével, és alkalmazni kell a visszaállítási metódust.
-3. **Mit tegyek, ha megszakad a kapcsolatom az IMAP szerverrel?**
-   - Ellenőrizze a hálózati kapcsolatot, ellenőrizze a hitelesítő adatokat, és gondoskodjon a szerverbeállítások helyességéről.
-4. **Lehetséges az Aspose.Email használata .NET-hez többszálú környezetben?**
-   - Igen, de ügyeljen a szálak biztonságára a megosztott erőforrások elérésekor.
-5. **Hogyan kezelhetek nagy mennyiségű e-mailt hatékonyan az Aspose.Email segítségével?**
-   - Használjon aszinkron módszereket és kötegelt feldolgozást, ahol lehetséges, a memóriafelhasználás hatékony kezelése érdekében.
+
+**Hogyan módosíthatom az IMAP szerver beállításait az Aspose.Email for .NET programban?**  
+Frissítés `Host`, `Username`, `Password`, és `Port` a tulajdonságai `ImapClient`.
+
+**Visszaállíthatok e-maileket egyszerre több PST fájlból?**  
+Igen, minden PST fájlon végig kell menni egy ciklus segítségével, és alkalmazni kell a visszaállítási metódust.
+
+**Mit tegyek, ha megszakad a kapcsolatom az IMAP szerverrel?**  
+Ellenőrizze a hálózati kapcsolatot, ellenőrizze a hitelesítő adatokat, és gondoskodjon a szerverbeállítások helyességéről.
+
+**Lehetséges az Aspose.Email használata .NET-hez többszálú környezetben?**  
+Igen, de ügyeljen a szálak biztonságára a megosztott erőforrások elérésekor.
+
+**Hogyan kezelhetek nagy mennyiségű e-mailt hatékonyan az Aspose.Email segítségével?**  
+Használjon aszinkron módszereket és kötegelt feldolgozást, ahol lehetséges, a memóriafelhasználás hatékony kezelése érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET-hez](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Készen állsz arra, hogy e-mail automatizálási készségeidet a következő s
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Kérjen most](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

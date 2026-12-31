@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come elencare e gestire i messaggi su un server Exchange utilizzando Aspose.Email per .NET. Questa guida fornisce istruzioni dettagliate per un'integrazione perfetta."
-"title": "Come elencare i messaggi di Exchange Server utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come elencare i messaggi di Exchange Server utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come elencare i messaggi di Exchange Server con Aspose.Email per .NET
 
 ## Introduzione
@@ -168,20 +163,20 @@ Per ampliare ulteriormente le tue competenze:
 
 ## Sezione FAQ
 
-1. **Qual è la versione minima di .NET richiesta per Aspose.Email?**
-   - Aspose.Email supporta .NET Framework 4.6.1 e versioni successive, inclusi .NET Core e .NET Standard.
+**Qual è la versione minima di .NET richiesta per Aspose.Email?**  
+Aspose.Email supporta .NET Framework 4.6.1 e versioni successive, inclusi .NET Core e .NET Standard.
 
-2. **Come gestire gli errori di autenticazione durante la connessione a Exchange?**
-   - Assicurati che le tue credenziali siano corrette e che l'URI del server sia accessibile dalla tua rete.
+**Come gestire gli errori di autenticazione durante la connessione a Exchange?**  
+Assicurati che le tue credenziali siano corrette e che l'URI del server sia accessibile dalla tua rete.
 
-3. **Posso elencare i messaggi provenienti da caselle di posta diverse dalla Posta in arrivo?**
-   - Sì, modifica `MailboxInfo` con l'URI della cartella desiderata.
+**Posso elencare i messaggi provenienti da caselle di posta diverse dalla Posta in arrivo?**  
+Sì, modifica `MailboxInfo` con l'URI della cartella desiderata.
 
-4. **Cosa devo fare se la mia applicazione esaurisce la memoria durante l'elaborazione delle email?**
-   - Prendi in considerazione l'elaborazione delle email in batch più piccoli oppure ottimizza il tuo codice per gestire in modo efficiente grandi set di dati.
+**Cosa devo fare se la mia applicazione esaurisce la memoria durante l'elaborazione delle email?**  
+Prendi in considerazione l'elaborazione delle email in batch più piccoli oppure ottimizza il tuo codice per gestire in modo efficiente grandi set di dati.
 
-5. **Come posso integrare Aspose.Email con altri servizi Microsoft come Azure Active Directory?**
-   - Utilizzare i connettori e i meccanismi di autenticazione appropriati forniti da Aspose.Email per l'integrazione con altri ecosistemi Microsoft.
+**Come posso integrare Aspose.Email con altri servizi Microsoft come Azure Active Directory?**  
+Utilizzare i connettori e i meccanismi di autenticazione appropriati forniti da Aspose.Email per l'integrazione con altri ecosistemi Microsoft.
 
 ## Risorse
 
@@ -191,11 +186,3 @@ Per ampliare ulteriormente le tue competenze:
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

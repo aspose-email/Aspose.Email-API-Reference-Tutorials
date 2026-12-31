@@ -67,10 +67,6 @@ url: /nl/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bijlagen uit Outlook PST te extraheren met Java
 
 ## Inleiding
@@ -221,18 +217,16 @@ A: Absoluut. Voordat je `extractAttachments` aanroept, kun je elke `MapiMessage`
 **Q:** *Heb ik een licentie nodig voor ontwikkeling?*  
 A: Een tijdelijke licentie is voldoende voor testen. Voor productie, koop een volledige licentie om evaluatiebeperkingen te verwijderen.
 
-## Aanvullende FAQ (AI‑vriendelijk)
-
-**Q:** *Hoe kan ik alleen PDF‑bijlagen extraheren (java extract pdf attachments)?*  
+**Q: *Hoe kan ik alleen PDF‑bijlagen extraheren (java extract pdf attachments)?***  
 A: Nadat je elke `MapiAttachment` hebt opgehaald, controleer je de bestandsextensie met `attachment.getLongFileName().endsWith(".pdf")` vóór het opslaan.
 
-**Q:** *Waar kan ik meer gedetailleerde code‑voorbeelden vinden voor de aspose email java tutorial?*  
+**Q: *Waar kan ik meer gedetailleerde code‑voorbeelden vinden voor de aspose email java tutorial?***  
 A: De officiële documentatie en voorbeeld‑repository bieden uitgebreide voorbeelden—zie de links hieronder.
 
-**Q:** *Is de bibliotheek compatibel met nieuwere Java‑versies (bijv. JDK 21)?*  
+**Q: *Is de bibliotheek compatibel met nieuwere Java‑versies (bijv. JDK 21)?***  
 A: Ja, Aspose.Email voor Java is forward‑compatible; zorg er alleen voor dat je de juiste classifier gebruikt (bijv. `jdk21`) wanneer deze beschikbaar is.
 
-**Q:** *Kan ik deze extractie als een geplande taak op een Linux‑server uitvoeren?*  
+**Q: *Kan ik deze extractie als een geplande taak op een Linux‑server uitvoeren?***  
 A: Absoluut. Pak de code in een JAR, configureer een cron‑taak en zorg ervoor dat de server de vereiste JDK‑ en Maven‑runtime heeft.
 
 ## Bronnen
@@ -255,12 +249,3 @@ Omarm de kracht van Aspose.Email voor Java en revolutioneer hoe je e‑mailbijla
 - [Efficiënt Outlook PST‑bestanden laden en verwerken met Aspose.Email voor Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Hoe Outlook PST‑berichten te extraheren met Aspose.Email voor Java: Een volledige gids](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [PST‑bestanden manipuleren met Aspose.Email voor Java: Een uitgebreide gids](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java のメールのフォーマットとカスタマイズのチュートリアル
 
 Aspose.Email Javaチュートリアルで、メールコンテンツの書式設定をマスターしましょう。これらのステップバイステップガイドでは、リッチフォーマットのHTMLメールの作成方法、代替テキストの設定方法、メールヘッダーの操作方法、メッセージの外観のカスタマイズ方法などを解説します。各チュートリアルには、実用的なJavaコード例、実装に関する注意事項、そしてベストプラクティスが含まれており、適切な書式設定とカスタマイズによって、プロフェッショナルなメールメッセージを生成するアプリケーションの構築に役立ちます。
@@ -69,11 +64,3 @@ Aspose.Email を使用して、.NET でメールのテキストエンコーデ�
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

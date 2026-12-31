@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 Exchange Server 연결 및 폴더 관리 마스터하기
 
 ## 소개
@@ -190,20 +185,20 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - EWS 등 다양한 프로토콜을 통해 이메일 관리를 용이하게 해주는 라이브러리입니다.
-   
-2. **Aspose.Email 라이선스를 어떻게 얻을 수 있나요?**
-   - 무료 체험판으로 시작하거나, 임시 라이선스를 신청하거나, 정식 라이선스를 구매할 수 있습니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+EWS 등 다양한 프로토콜을 통해 이메일 관리를 용이하게 해주는 라이브러리입니다.
 
-3. **Exchange 서버 없이 Aspose.Email을 사용할 수 있나요?**
-   - 네, Exchange 서버뿐만 아니라 다양한 이메일 프로토콜과 서비스를 지원합니다.
+**Aspose.Email 라이선스를 어떻게 얻을 수 있나요?**  
+무료 체험판으로 시작하거나, 임시 라이선스를 신청하거나, 정식 라이선스를 구매할 수 있습니다.
 
-4. **Aspose.Email과 함께 EWS를 사용하면 어떤 이점이 있나요?**
-   - Exchange 사서함 데이터에 대한 자세한 액세스를 제공하여 고급 관리 기능을 활성화합니다.
+**Exchange 서버 없이 Aspose.Email을 사용할 수 있나요?**  
+네, Exchange 서버뿐만 아니라 다양한 이메일 프로토콜과 서비스를 지원합니다.
 
-5. **Exchange 서버에서 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 네트워크 자격 증명을 확인하고, 서버 가용성을 확인하고, 설정에 맞는 올바른 URI를 사용하고 있는지 확인하세요.
+**Aspose.Email과 함께 EWS를 사용하면 어떤 이점이 있나요?**  
+Exchange 사서함 데이터에 대한 자세한 액세스를 제공하여 고급 관리 기능을 활성화합니다.
+
+**Exchange 서버에서 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+네트워크 자격 증명을 확인하고, 서버 가용성을 확인하고, 설정에 맞는 올바른 URI를 사용하고 있는지 확인하세요.
 
 ## 자원
 
@@ -211,11 +206,3 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 - **다운로드**: [Aspose.Email 릴리스](https://releases.aspose.com/email/net/)
 - **구입**: [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Email 무료 체험판](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

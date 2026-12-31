@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectarse eficientemente a un servidor de Servicios Web de Exchange (EWS) con Aspose.Email para .NET. Este tutorial abarca la configuración de la conexión, el listado y la eliminación de listas de distribución."
-"title": "Domine la gestión de EWS con Aspose.Email para .NET&#58; Conecte y administre listas de distribución"
+"title": "Domine la gestión de EWS con Aspose.Email para .NET: Conecte y administre listas de distribución"
 "url": "/es/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión de EWS con Aspose.Email para .NET: Conecte y administre listas de distribución
 
 **Introducción**
@@ -178,16 +173,20 @@ Los próximos pasos incluyen explorar funciones más avanzadas de Aspose.Email o
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito principal de conectarse a un servidor EWS utilizando Aspose.Email?**
-   - Administrar correos electrónicos y listas de distribución mediante programación.
-2. **¿Puedo enumerar todas las carpetas de correo electrónico, no sólo las listas de distribución?**
-   - Sí, existen métodos similares para enumerar diferentes tipos de datos de correo electrónico.
-3. **¿Es posible eliminar miembros individuales de una lista de distribución?**
-   - Si bien este tutorial cubre la eliminación de listas completas, Aspose.Email también admite operaciones de administración de miembros.
-4. **¿Qué debo hacer si falla la conexión al servidor EWS?**
-   - Verifique sus credenciales, la conectividad de red y cualquier regla de firewall que pueda interferir con el acceso.
-5. **¿Existen impactos en el rendimiento al gestionar grandes listas de distribución?**
-   - El rendimiento se puede optimizar mediante el uso de procesamiento por lotes y métodos asincrónicos.
+**¿Cuál es el propósito principal de conectarse a un servidor EWS utilizando Aspose.Email?**  
+Administrar correos electrónicos y listas de distribución mediante programación.
+
+**¿Puedo enumerar todas las carpetas de correo electrónico, no sólo las listas de distribución?**  
+Sí, existen métodos similares para enumerar diferentes tipos de datos de correo electrónico.
+
+**¿Es posible eliminar miembros individuales de una lista de distribución?**  
+Si bien este tutorial cubre la eliminación de listas completas, Aspose.Email también admite operaciones de administración de miembros.
+
+**¿Qué debo hacer si falla la conexión al servidor EWS?**  
+Verifique sus credenciales, la conectividad de red y cualquier regla de firewall que pueda interferir con el acceso.
+
+**¿Existen impactos en el rendimiento al gestionar grandes listas de distribución?**  
+El rendimiento se puede optimizar mediante el uso de procesamiento por lotes y métodos asincrónicos.
 
 ## Recursos
 
@@ -197,11 +196,3 @@ Los próximos pasos incluyen explorar funciones más avanzadas de Aspose.Email o
 - [Descarga de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

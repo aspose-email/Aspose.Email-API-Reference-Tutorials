@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načtení e-mailových potvrzení pomocí Aspose.Email pro .NET: Komplexní průvodce operacemi s klienty POP3
 
 ## Zavedení
@@ -173,11 +168,3 @@ Ano, ale Aspose.Email je známý svou komplexní sadou funkcí a snadným použi
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

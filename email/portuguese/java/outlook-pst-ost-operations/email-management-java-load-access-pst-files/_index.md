@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carregar e acessar arquivos PST do Outlook usando Java com Aspose.Email
 
 ## Introdução
@@ -141,17 +136,12 @@ Neste tutorial, você aprendeu a carregar e acessar arquivos PST do Outlook usan
 **Próximos passos**Implemente esta solução em seus próprios projetos ou explore funcionalidades avançadas oferecidas pelo Aspose.Email para Java.
 
 ## Seção de perguntas frequentes
-1. **O que é um arquivo PST?**
-   - Um arquivo PST (Tabela de Armazenamento Pessoal) é um formato de dados usado pelo Microsoft Outlook para armazenar e-mails, anexos e outros itens localmente no seu computador.
-2. **Posso processar vários arquivos PST simultaneamente usando o Aspose.Email para Java?**
-   - Sim, gerencie vários arquivos PST criando arquivos separados `PersonalStorage` instâncias para cada arquivo e processá-las de forma independente.
-3. **Como posso lidar com arquivos PST grandes sem ficar sem memória?**
-   - Implemente estratégias de carregamento lento e otimize seu código para processar dados em pedaços menores em vez de carregar tudo na memória de uma vez.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**O que é um arquivo PST?**  
+Um arquivo PST (Tabela de Armazenamento Pessoal) é um formato de dados usado pelo Microsoft Outlook para armazenar e-mails, anexos e outros itens localmente no seu computador.
 
-{{< /blocks/products/pf/main-container >}}
+**Posso processar vários arquivos PST simultaneamente usando o Aspose.Email para Java?**  
+Sim, gerencie vários arquivos PST criando arquivos separados `PersonalStorage` instâncias para cada arquivo e processá-las de forma independente.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Como posso lidar com arquivos PST grandes sem ficar sem memória?**  
+Implemente estratégias de carregamento lento e otimize seu código para processar dados em pedaços menores em vez de carregar tudo na memória de uma vez.

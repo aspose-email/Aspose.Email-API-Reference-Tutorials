@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta E-posta Başlıklarını Yapılandırma
-
 
 E-posta iletişimi modern iş ve kişisel etkileşimlerin ayrılmaz bir parçası haline geldi. Bir e-postanın içeriği önemli olsa da, e-postaya eşlik eden başlıklar da aynı derecede önemlidir. E-posta başlıkları, mesaj, gönderen, alıcı ve daha fazlası hakkında değerli bilgiler sağlar. Aspose.Email for .NET kullanarak C# dilinde e-posta başlıklarını yapılandırmak, e-posta mesajlarına gömülü bilgileri özelleştirmek ve kontrol etmek için güçlü bir yol sunar. Bu makalede, Aspose.Email for .NET kitaplığını kullanarak e-posta başlıklarını adım adım nasıl yapılandıracağınızı inceleyeceğiz.
 
@@ -141,11 +134,3 @@ Aspose.Email, e-posta başlıklarının doğru biçimde biçimlendirildiğinden 
 ### E-posta başlıkları büyük/küçük harfe duyarlı mıdır?
 
 Evet, e-posta başlıkları büyük/küçük harfe duyarlı değildir. Ancak, daha iyi uyumluluk için tutarlı büyük harf kullanımını sürdürmek iyi bir uygulamadır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

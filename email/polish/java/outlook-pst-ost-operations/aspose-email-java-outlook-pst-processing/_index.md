@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne ładowanie i przetwarzanie plików PST programu Outlook przy użyciu Aspose.Email dla języka Java
 
 ## Wstęp
@@ -230,11 +225,3 @@ A5: Mogą wystąpić problemy z uszkodzonymi plikami lub nieobsługiwanymi forma
 - **Bezpłatna wersja próbna:** [Bezpłatne wersje próbne poczty e-mail Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

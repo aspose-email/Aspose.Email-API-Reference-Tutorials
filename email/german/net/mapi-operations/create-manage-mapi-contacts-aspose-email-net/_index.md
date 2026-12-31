@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und verwalten Sie MAPI-Kontakte mit Aspose.Email für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -143,20 +138,20 @@ Erkunden Sie die Lösungen gerne weiter und implementieren Sie sie in Ihre Proje
 
 ## FAQ-Bereich
 
-1. **Was ist MAPI?**
-   - MAPI steht für Messaging Application Programming Interface und erleichtert die Integration von Messaging-Anwendungen mit anderen Diensten.
+**Was ist MAPI?**  
+MAPI steht für Messaging Application Programming Interface und erleichtert die Integration von Messaging-Anwendungen mit anderen Diensten.
 
-2. **Wie gehe ich mit großen Kontaktdatensätzen um?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und optimieren Sie E/A-Vorgänge, um große Datensätze effektiv zu verwalten.
+**Wie gehe ich mit großen Kontaktdatensätzen um?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und optimieren Sie E/A-Vorgänge, um große Datensätze effektiv zu verwalten.
 
-3. **Kann ich Aspose.Email-Kontakte in Outlook integrieren?**
-   - Ja, Aspose.Email unterstützt den Export von Kontakten in mit Microsoft Outlook kompatiblen Formaten und ermöglicht so eine nahtlose Integration.
+**Kann ich Aspose.Email-Kontakte in Outlook integrieren?**  
+Ja, Aspose.Email unterstützt den Export von Kontakten in mit Microsoft Outlook kompatiblen Formaten und ermöglicht so eine nahtlose Integration.
 
-4. **Welche häufigen Probleme treten beim Erstellen von MAPI-Kontakten auf?**
-   - Falsche Pfade und fehlende Bibliotheksverweise sind häufige Probleme. Stellen Sie sicher, dass Ihre Umgebung richtig eingerichtet ist.
+**Welche häufigen Probleme treten beim Erstellen von MAPI-Kontakten auf?**  
+Falsche Pfade und fehlende Bibliotheksverweise sind häufige Probleme. Stellen Sie sicher, dass Ihre Umgebung richtig eingerichtet ist.
 
-5. **Gibt es Unterstützung für Kontaktaktualisierungen?**
-   - Ja, Sie können vorhandene Kontakte ändern, indem Sie sie in ein `MapiContact` Objekt und Aktualisieren ihrer Eigenschaften vor dem Speichern.
+**Gibt es Unterstützung für Kontaktaktualisierungen?**  
+Ja, Sie können vorhandene Kontakte ändern, indem Sie sie in ein `MapiContact` Objekt und Aktualisieren ihrer Eigenschaften vor dem Speichern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -167,11 +162,3 @@ Erkunden Sie die Lösungen gerne weiter und implementieren Sie sie in Ihre Proje
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Nutzen Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Implementierung von Aspose.Email für .NET bei der Verwaltung von MAPI-Kontakten zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

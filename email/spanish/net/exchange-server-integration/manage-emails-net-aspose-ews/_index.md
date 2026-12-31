@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar correos electrónicos con Aspose.Email y Exchange Web Services (EWS) en .NET. Esta guía explica cómo conectarse a Exchange, crear, adjuntar y copiar mensajes de correo electrónico."
-"title": "Administrar correos electrónicos en .NET con Aspose.Email EWS&#58; una guía completa para la integración de Exchange Server"
+"title": "Administrar correos electrónicos en .NET con Aspose.Email EWS: una guía completa para la integración de Exchange Server"
 "url": "/es/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administrar correos electrónicos en .NET con Aspose.Email EWS: una guía completa para la integración de Exchange Server
 
 ## Introducción
@@ -165,20 +160,20 @@ Este tutorial le guiará en la conexión a un servidor Exchange, la creación y 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Exchange Web Services (EWS)?**
-   - EWS proporciona acceso programático a las funcionalidades de Exchange Server, lo que permite la interacción con correos electrónicos, calendarios, contactos, etc.
+**¿Qué es Exchange Web Services (EWS)?**  
+EWS proporciona acceso programático a las funcionalidades de Exchange Server, lo que permite la interacción con correos electrónicos, calendarios, contactos, etc.
 
-2. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Visita el [página de licencia temporal](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita el [página de licencia temporal](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
 
-3. **¿Puedo utilizar Aspose.Email en un entorno multiproceso?**
-   - Sí, pero administre las instancias adecuadamente para evitar conflictos entre subprocesos.
+**¿Puedo utilizar Aspose.Email en un entorno multiproceso?**  
+Sí, pero administre las instancias adecuadamente para evitar conflictos entre subprocesos.
 
-4. **¿Cuáles son los problemas comunes al conectarse a Exchange Server?**
-   - Problemas de conectividad de red, credenciales incorrectas o tiempo de inactividad del servidor pueden provocar fallas de conexión.
+**¿Cuáles son los problemas comunes al conectarse a Exchange Server?**  
+Problemas de conectividad de red, credenciales incorrectas o tiempo de inactividad del servidor pueden provocar fallas de conexión.
 
-5. **¿Cómo puedo optimizar el rendimiento del procesamiento del correo electrónico con Aspose.Email?**
-   - Utilice operaciones asincrónicas y técnicas adecuadas de gestión de recursos para mejorar la eficiencia.
+**¿Cómo puedo optimizar el rendimiento del procesamiento del correo electrónico con Aspose.Email?**  
+Utilice operaciones asincrónicas y técnicas adecuadas de gestión de recursos para mejorar la eficiencia.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -187,11 +182,3 @@ Este tutorial le guiará en la conexión a un servidor Exchange, la creación y 
 - [Versión de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

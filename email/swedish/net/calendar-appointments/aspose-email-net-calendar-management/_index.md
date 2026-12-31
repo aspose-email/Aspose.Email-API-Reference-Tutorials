@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hanterar kalendrar med Aspose.Email.NET. Den här guiden beskriver hur du ansluter till EWS, delegerar åtkomstbehörigheter och skickar inbjudningar till kalenderdelning."
-"title": "Bemästra kalenderhantering med Aspose.Email .NET&#50; Anslut, delegera och dela kalendrar med EWS"
+"title": "Bemästra kalenderhantering med Aspose.Email .NET: Anslut, delegera och dela kalendrar med EWS"
 "url": "/sv/net/calendar-appointments/aspose-email-net-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra kalenderhantering med Aspose.Email .NET: Anslut, delegera och dela kalendrar med hjälp av EWS
 
 ## Introduktion
@@ -197,11 +192,3 @@ För ytterligare information och support:
 - **Supportforum**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa för att effektivisera kalenderhanteringen med Aspose.Email .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

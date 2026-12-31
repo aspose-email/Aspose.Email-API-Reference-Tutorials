@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как обойти недействительные SSL-сертификаты в .NET с помощью Aspose.Email
 
 ## Введение
@@ -164,11 +159,3 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Внедрение этого решения с помощью Aspose.Email для .NET может значительно улучшить процесс разработки, позволяя сосредоточиться на создании надежных приложений без прерываний работы SSL-сертификатов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

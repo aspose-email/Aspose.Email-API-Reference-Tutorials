@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET による Gmail 連絡先管理: OAuth 認証と IGmailClient 統合
 
 ## 導入
@@ -171,16 +166,20 @@ Aspose.Email を使用する際にパフォーマンスを最適化するには�
 
 ## FAQセクション
 
-1. **トークンの有効期限をどう処理すればいいですか?**
-   - 必要に応じて、リフレッシュ トークンを使用して新しいアクセス トークンを取得します。
-2. **カスタムフィールドを使用して連絡先を作成できますか?**
-   - はい、Aspose.Email は幅広い連絡先属性をサポートしています。
-3. **API 呼び出しが断続的に失敗する場合はどうなりますか?**
-   - リクエストを実行する前に再試行ロジックを実装し、ネットワークの安定性を確保します。
-4. **多言語環境はサポートされていますか?**
-   - Aspose.Email は、さまざまな開発プラットフォームで多用途に使用できるように設計されています。
-5. **クライアントの資格情報を保護するにはどうすればよいですか?**
-   - 環境変数または安全なボールト システムを使用して安全に保存します。
+**トークンの有効期限をどう処理すればいいですか?**  
+必要に応じて、リフレッシュ トークンを使用して新しいアクセス トークンを取得します。
+
+**カスタムフィールドを使用して連絡先を作成できますか?**  
+はい、Aspose.Email は幅広い連絡先属性をサポートしています。
+
+**API 呼び出しが断続的に失敗する場合はどうなりますか?**  
+リクエストを実行する前に再試行ロジックを実装し、ネットワークの安定性を確保します。
+
+**多言語環境はサポートされていますか?**  
+Aspose.Email は、さまざまな開発プラットフォームで多用途に使用できるように設計されています。
+
+**クライアントの資格情報を保護するにはどうすればよいですか?**  
+環境変数または安全なボールト システムを使用して安全に保存します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ Aspose.Email を使用する際にパフォーマンスを最適化するには�
 - [無料トライアルアクセス](https://releases.aspose.com/email/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

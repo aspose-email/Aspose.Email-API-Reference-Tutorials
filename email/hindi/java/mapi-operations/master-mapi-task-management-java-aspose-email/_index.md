@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email के साथ Java में MAPI कार्यों को प्रबंधित करना सीखें। Outlook-शैली के कार्यों को कुशलतापूर्वक बनाएँ, पढ़ें और बढ़ाएँ।"
-"title": "Aspose.Email का उपयोग करके Java में MAPI कार्य प्रबंधन में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email का उपयोग करके Java में MAPI कार्य प्रबंधन में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ जावा में MAPI कार्य प्रबंधन में निपुणता प्राप्त करें
 
 उत्पादकता और संगठन के लिए कुशल कार्य प्रबंधन आवश्यक है। सही उपकरणों के साथ, आप इस प्रक्रिया को सहजता से सुव्यवस्थित कर सकते हैं। इस व्यापक गाइड में, हम जावा के लिए Aspose.Email का उपयोग करके Microsoft Outlook-शैली MAPI कार्यों को बनाने, सहेजने, पढ़ने और हेरफेर करने का तरीका जानेंगे। Aspose.Email का लाभ उठाकर, आप अपने अनुप्रयोगों में कार्य प्रबंधन को आसानी से स्वचालित कर सकते हैं। चाहे आप एक अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों, यह गाइड आपको MAPI कार्य प्रबंधन में महारत हासिल करने के लिए आवश्यक कौशल से लैस करेगी।
@@ -113,7 +108,7 @@ task.setBilling("बिलिंग जानकारी का परीक्
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +148,7 @@ MSG फ़ाइल से मौजूदा MAPI कार्य को पढ
 
 2. **कार्य को परिवर्तित करें और सहेजें:**
 
-   ```java
+```java
 कार्य.save(YOUR_OUTPUT_DIRECTORY + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +159,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +171,7 @@ Date date = calendar.getTime();
 
 2. **अनुस्मारक के साथ कार्य बनाएँ:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(सही);
 testTask.setReminderTime(दिनांक);
@@ -185,7 +180,7 @@ testTask.setReminderFileParameter(YOUR_DOCUMENT_DIRECTORY + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +210,7 @@ testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 
 3. **कार्य को अनुलग्नक के साथ सहेजें:**
 
-   ```java
+```java
 कार्य.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_with_Attachment.msg", TaskSaveFormat.Msg);
 ```
 
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Abrufen der E-Mail-Anzahl mit Aspose.Email .NET unter Verwendung von POP3: Ein umfassender Leitfaden
 
 ## Einführung
@@ -77,11 +72,4 @@ Durch die Verbindung mit einem E-Mail-Server und das Abrufen der E-Mail-Zählung
 Erstellen Sie eine Instanz von `Pop3Client` mit Ihren POP3-Serverdetails:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

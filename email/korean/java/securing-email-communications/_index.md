@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Email을 사용한 이메일 통신 보안
-
 
 이메일 커뮤니케이션이 개인 및 업무 영역 모두에서 중추적인 역할을 하는 시대에, 이메일을 통해 공유되는 민감한 정보의 보안을 확보하는 것이 무엇보다 중요해졌습니다. Aspose.Email for Java는 개발자가 강력한 암호화, 디지털 서명 및 기타 보안 기능을 제공하여 이메일 커뮤니케이션을 강화할 수 있도록 지원합니다. 이 포괄적인 튜토리얼에서는 Aspose.Email for Java를 사용하여 이메일 커뮤니케이션을 보호하는 다양한 측면을 자세히 살펴봅니다.
 
@@ -32,11 +25,3 @@
 ## Aspose.Email for Java 튜토리얼을 사용한 이메일 통신 보안
 ### [Aspose.Email을 사용한 TLS 암호화](./tls-encryption/)
 Aspose.Email for Java를 사용하여 TLS 암호화를 구현하는 방법을 알아보세요. 소스 코드와 FAQ가 포함된 단계별 가이드를 통해 안전한 이메일 통신을 위한 정보를 얻으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

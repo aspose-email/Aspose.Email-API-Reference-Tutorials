@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor het configureren van een SMTP-client en het doorsturen van e-mails met Aspose.Email voor Java
 
 ## Invoering
@@ -147,16 +142,21 @@ Je beheerst nu het configureren van een SMTP-client en het doorsturen van e-mail
 Klaar om deze oplossingen te implementeren? Begin met het opzetten van uw omgeving en ontdek de mogelijkheden van Aspose.Email!
 
 ## FAQ-sectie
-1. **Waarvoor wordt SMTP gebruikt in e-mailconfiguraties?**
-   - SMTP (Simple Mail Transfer Protocol) wordt gebruikt voor het versturen van e-mails via netwerken en zorgt voor een veilige levering van e-mails van verzender naar ontvanger.
-2. **Hoe los ik authenticatieproblemen met Aspose.Email op?**
-   - Controleer de juistheid van uw gebruikersnaam en wachtwoord. Controleer of de server specifieke beveiligingsopties of poorten vereist.
-3. **Kan Aspose.Email bijlagen in doorgestuurde berichten verwerken?**
-   - Ja, Aspose.Email ondersteunt het naadloos beheren van e-mailbijlagen tijdens doorstuurbewerkingen.
-4. **Wat is de rol van SecurityOptions.SSLExplicit in SMTP-configuratie?**
-   - Hiermee wordt aangegeven dat SSL-encryptie expliciet door de client moet worden geïnitieerd, waardoor veilige communicatie met de server wordt gegarandeerd.
-5. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie voor uitgebreide toegang zonder evaluatiebeperkingen aan te vragen.
+
+**Waarvoor wordt SMTP gebruikt in e-mailconfiguraties?**  
+SMTP (Simple Mail Transfer Protocol) wordt gebruikt voor het versturen van e-mails via netwerken en zorgt voor een veilige levering van e-mails van verzender naar ontvanger.
+
+**Hoe los ik authenticatieproblemen met Aspose.Email op?**  
+Controleer de juistheid van uw gebruikersnaam en wachtwoord. Controleer of de server specifieke beveiligingsopties of poorten vereist.
+
+**Kan Aspose.Email bijlagen in doorgestuurde berichten verwerken?**  
+Ja, Aspose.Email ondersteunt het naadloos beheren van e-mailbijlagen tijdens doorstuurbewerkingen.
+
+**Wat is de rol van SecurityOptions.SSLExplicit in SMTP-configuratie?**  
+Hiermee wordt aangegeven dat SSL-encryptie expliciet door de client moet worden geïnitieerd, waardoor veilige communicatie met de server wordt gegarandeerd.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie voor uitgebreide toegang zonder evaluatiebeperkingen aan te vragen.
 
 ## Bronnen
 - **Documentatie**: [Aspose Email Java Referentie](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ Klaar om deze oplossingen te implementeren? Begin met het opzetten van uw omgevi
 - **Gratis proefperiode**: [30 dagen gratis proefperiode](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

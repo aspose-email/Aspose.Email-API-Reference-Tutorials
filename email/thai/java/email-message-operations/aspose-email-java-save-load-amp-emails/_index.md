@@ -65,11 +65,6 @@ url: /th/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างอีเมล amp แบบโต้ตอบ: การจัดการอีเมลหลัก – บันทึกและโหลดอีเมลด้วย amp โดยใช้ Aspose.Email สำหรับ Java
 
 ## บทนำ
@@ -212,12 +207,3 @@ A: เปลี่ยนหมายเลขเวอร์ชันในร�
 - [การจัดการอีเมลหลักใน Java ด้วย Aspose.Email: สร้างและบันทึกอีเมลอย่างง่ายดาย](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [วิธีโหลดข้อความอีเมลด้วย Aspose.Email for Java: คู่มือขั้นตอนที่ละเอียด](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [วิธีสร้างโพลโต้ตอบในอีเมลโดยใช้ Aspose.Email Java และ MAPI Messages](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

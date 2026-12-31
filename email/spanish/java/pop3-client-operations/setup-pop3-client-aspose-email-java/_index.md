@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar un cliente POP3 en Java usando la biblioteca Aspose.Email
 
 ## Introducción
@@ -141,16 +136,21 @@ Experimente con otras funciones proporcionadas por Aspose.Email para mejorar aú
 ¡Pruebe implementar la solución en sus proyectos hoy y explore todo el potencial de Aspose.Email para Java!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar problemas de conexión?**
-   - Verifique que la dirección del servidor, el nombre de usuario y la contraseña sean correctos.
-2. **¿Puedo utilizar Aspose.Email sin una licencia?**
-   - Hay una prueba gratuita disponible para fines de evaluación.
-3. **¿Cuáles son los beneficios de recuperar las capacidades del servidor?**
-   - Le permite comprender y utilizar las funciones disponibles de manera eficiente.
-4. **¿Aspose.Email es compatible con todas las versiones de Java?**
-   - Sí, es compatible con varias versiones de JDK; asegúrese de la compatibilidad según su entorno.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) para apoyo comunitario y oficial.
+
+**¿Cómo puedo solucionar problemas de conexión?**  
+Verifique que la dirección del servidor, el nombre de usuario y la contraseña sean correctos.
+
+**¿Puedo utilizar Aspose.Email sin una licencia?**  
+Hay una prueba gratuita disponible para fines de evaluación.
+
+**¿Cuáles son los beneficios de recuperar las capacidades del servidor?**  
+Le permite comprender y utilizar las funciones disponibles de manera eficiente.
+
+**¿Aspose.Email es compatible con todas las versiones de Java?**  
+Sí, es compatible con varias versiones de JDK; asegúrese de la compatibilidad según su entorno.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) para apoyo comunitario y oficial.
 
 ## Recursos
 - **Documentación**: [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/)
@@ -160,11 +160,3 @@ Experimente con otras funciones proporcionadas por Aspose.Email para mejorar aú
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Con estos recursos, estarás bien preparado para empezar a integrar y optimizar la gestión del correo electrónico en tus aplicaciones Java con Aspose.Email. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

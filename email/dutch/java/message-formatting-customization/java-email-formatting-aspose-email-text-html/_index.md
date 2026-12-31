@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-e-mailopmaak onder de knie krijgen met Aspose.Email: aangepaste tekst- en HTML-opties
 
 ## Invoering
@@ -150,16 +145,21 @@ Nu je hebt geleerd hoe je e-mailafspraken kunt opmaken met Aspose.Email voor Jav
 Klaar om verder te gaan? Duik in de onderstaande bronnen voor meer informatie en ondersteuning!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met verschillende tijdzones bij afspraken?**
-   - Gebruik `Appointment` methoden zoals `setTimeZone()` om tijdsverschillen effectief te beheren.
-2. **Kan ik terugkerende afspraken formatteren?**
-   - Ja, Aspose.Email ondersteunt het opmaken van details van elke gebeurtenis binnen een reeks.
-3. **Wat moet ik doen als mijn opmaak niet correct wordt weergegeven in e-mails?**
-   - Zorg ervoor dat de e-mailclient HTML ondersteunt en test de compatibiliteit met verschillende clients.
-4. **Is er ondersteuning voor andere talen of tekensets?**
-   - Ja, u kunt internationalisatie regelen door de juiste landinstellingen in te stellen in uw opmaakopties.
-5. **Hoe los ik problemen met Aspose.Email op?**
-   - Raadpleeg de Aspose-forums of documentatie, of neem contact op met het ondersteuningsteam voor specifieke begeleiding.
+
+**Hoe ga ik om met verschillende tijdzones bij afspraken?**  
+Gebruik `Appointment` methoden zoals `setTimeZone()` om tijdsverschillen effectief te beheren.
+
+**Kan ik terugkerende afspraken formatteren?**  
+Ja, Aspose.Email ondersteunt het opmaken van details van elke gebeurtenis binnen een reeks.
+
+**Wat moet ik doen als mijn opmaak niet correct wordt weergegeven in e-mails?**  
+Zorg ervoor dat de e-mailclient HTML ondersteunt en test de compatibiliteit met verschillende clients.
+
+**Is er ondersteuning voor andere talen of tekensets?**  
+Ja, u kunt internationalisatie regelen door de juiste landinstellingen in te stellen in uw opmaakopties.
+
+**Hoe los ik problemen met Aspose.Email op?**  
+Raadpleeg de Aspose-forums of documentatie, of neem contact op met het ondersteuningsteam voor specifieke begeleiding.
 
 ## Bronnen
 - [Aspose.Email Java-documentatie](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Klaar om verder te gaan? Duik in de onderstaande bronnen voor meer informatie en
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Met deze uitgebreide handleiding bent u klaar om de kracht van Aspose.Email voor Java te benutten en uw e-mailafspraken als een pro op te maken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

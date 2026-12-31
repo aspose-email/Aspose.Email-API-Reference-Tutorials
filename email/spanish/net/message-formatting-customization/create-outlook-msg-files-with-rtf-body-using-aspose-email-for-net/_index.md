@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear archivos MSG de Outlook con cuerpo RTF usando Aspose.Email para .NET
 ## Introducción
 Crear archivos de mensajes de Outlook (MSG) a partir de correos electrónicos HTML puede ser una tarea compleja sin las herramientas adecuadas. Con Aspose.Email para .NET, este proceso se simplifica, permitiéndole convertir sus correos electrónicos HTML a formato MSG compatible con Outlook de forma eficiente.
@@ -114,16 +109,22 @@ En este tutorial, aprendió a crear archivos MSG de Outlook con cuerpo RTF usand
 Como próximos pasos, explore características adicionales de Aspose.Email, como leer y modificar archivos MSG existentes o integrarse con otros sistemas como SharePoint o bases de datos.
 ¡Pruebe implementar esta solución en sus proyectos para agilizar los procesos de manejo de correo electrónico!
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, puedes descargar una licencia temporal para explorar todas sus funciones sin limitaciones.
-2. **¿Cómo manejo los archivos adjuntos al crear archivos MSG?**
-   - Utilice el `Attachments` propiedad de `MailMessage` para agregar los archivos adjuntos necesarios antes de convertirlo a `MapiMessage`.
-3. **¿Aspose.Email es compatible con .NET Core y .NET 5/6?**
-   - Sí, Aspose.Email es totalmente compatible con las versiones modernas de .NET.
-4. **¿Cuáles son las limitaciones de tamaño de archivo para los archivos MSG?**
-   - Los archivos MSG pueden ser bastante grandes, pero los límites prácticos dependen del contenido del correo electrónico y de los archivos adjuntos.
-5. **¿Puedo convertir archivos MSG nuevamente a HTML?**
-   - Sí, puedes usar los métodos de Aspose.Email para leer archivos MSG y extraer su contenido HTML.
+
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, puedes descargar una licencia temporal para explorar todas sus funciones sin limitaciones.
+
+**¿Cómo manejo los archivos adjuntos al crear archivos MSG?**  
+Utilice el `Attachments` propiedad de `MailMessage` para agregar los archivos adjuntos necesarios antes de convertirlo a `MapiMessage`.
+
+**¿Aspose.Email es compatible con .NET Core y .NET 5/6?**  
+Sí, Aspose.Email es totalmente compatible con las versiones modernas de .NET.
+
+**¿Cuáles son las limitaciones de tamaño de archivo para los archivos MSG?**  
+Los archivos MSG pueden ser bastante grandes, pero los límites prácticos dependen del contenido del correo electrónico y de los archivos adjuntos.
+
+**¿Puedo convertir archivos MSG nuevamente a HTML?**  
+Sí, puedes usar los métodos de Aspose.Email para leer archivos MSG y extraer su contenido HTML.
+
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
 - [Descargar Aspose.Email para .NET](https://releases.aspose.com/email/net/)
@@ -132,11 +133,3 @@ Como próximos pasos, explore características adicionales de Aspose.Email, como
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 ¡Explore estos recursos para profundizar su comprensión de las capacidades de Aspose.Email y comience a crear poderosas soluciones de correo electrónico hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

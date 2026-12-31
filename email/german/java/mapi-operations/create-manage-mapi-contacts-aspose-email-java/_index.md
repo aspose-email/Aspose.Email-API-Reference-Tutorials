@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-Kontakte meistern mit Aspose.Email für Java
 
 ## Einführung
@@ -223,11 +218,3 @@ Werden Sie jetzt aktiv, indem Sie die bereitgestellten Beispiele ausprobieren un
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen auf der offiziellen Dokumentationsseite von Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

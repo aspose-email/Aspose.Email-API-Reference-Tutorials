@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF mellékletek megőrzése az Aspose.Email használatával .NET-hez: Teljes körű útmutató
 
 Kihívásokkal néz szembe a TNEF formátumú mellékletek integritásának megőrzése az e-mail konvertálás során? Sok fejlesztő küzd sérült vagy hiányos fájlokkal az elveszett eredeti határok miatt. Ez az útmutató bemutatja, hogyan használhatja az Aspose.Email for .NET-et ezen kulcsfontosságú melléklethatárok zökkenőmentes megőrzéséhez.
@@ -127,16 +122,21 @@ Az útmutató követésével megtanultad, hogyan őrizheted meg a TNEF mellékle
 Készen állsz a gyakorlatba ültetni? Próbáld ki ezeket a megoldásokat, és nézd meg, hogyan javítják az e-mail-kezelési folyamataidat!
 
 ## GYIK szekció
-1. **Mi a TNEF, és miért kell megőrizni?**
-   *TNEF a Transport Neutral Encapsulation Format (szállítássemleges beágyazási formátum) rövidítése, amelyet elsősorban a Microsoft Outlook használ. Megőrzése biztosítja, hogy a mellékletekben található gazdag tartalom érintetlen maradjon.*
-2. **Használhatom az Aspose.Emailt .NET Core-ral vagy .NET 5/6+-szal?**
-   *Igen, az Aspose.Email támogatja a .NET legújabb verzióit.*
-3. **Hogyan oldhatom meg a TNEF mellékletmegőrzéssel kapcsolatos problémákat?**
-   *Biztosítsa `PreserveTnefAttachments` értékre van állítva, és ellenőrizze, hogy a fájlelérési utak helyesek-e.*
-4. **Mit tegyek, ha az EML fájljaim a konvertálás után is sérültek?**
-   *Ellenőrizze az Aspose.Email frissítéseit, mivel az újabb verziók javításokat tartalmazhatnak. Fontolja meg a betöltési és mentési beállítások módosítását is.*
-5. **Van mód automatizálni ezt a folyamatot tömeges e-mailek esetén?**
-   *Igen, a kötegelt feldolgozást az alkalmazáslogikán belüli e-mail fájlok iterálásával is megvalósíthatja.*
+
+**Mi a TNEF, és miért kell megőrizni?**  
+*TNEF a Transport Neutral Encapsulation Format (szállítássemleges beágyazási formátum) rövidítése, amelyet elsősorban a Microsoft Outlook használ. Megőrzése biztosítja, hogy a mellékletekben található gazdag tartalom érintetlen maradjon.*
+
+**Használhatom az Aspose.Emailt .NET Core-ral vagy .NET 5/6+-szal?**  
+*Igen, az Aspose.Email támogatja a .NET legújabb verzióit.*
+
+**Hogyan oldhatom meg a TNEF mellékletmegőrzéssel kapcsolatos problémákat?**  
+*Biztosítsa `PreserveTnefAttachments` értékre van állítva, és ellenőrizze, hogy a fájlelérési utak helyesek-e.*
+
+**Mit tegyek, ha az EML fájljaim a konvertálás után is sérültek?**  
+*Ellenőrizze az Aspose.Email frissítéseit, mivel az újabb verziók javításokat tartalmazhatnak. Fontolja meg a betöltési és mentési beállítások módosítását is.*
+
+**Van mód automatizálni ezt a folyamatot tömeges e-mailek esetén?**  
+*Igen, a kötegelt feldolgozást az alkalmazáslogikán belüli e-mail fájlok iterálásával is megvalósíthatja.*
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -147,11 +147,3 @@ Készen állsz a gyakorlatba ültetni? Próbáld ki ezeket a megoldásokat, és 
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató segít hatékonyan kezelni a TNEF mellékleteket a .NET projektjeidben az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

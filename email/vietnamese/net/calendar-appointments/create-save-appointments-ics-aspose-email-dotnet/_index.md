@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và lưu cuộc hẹn theo định dạng ICS với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -145,16 +140,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý múi giờ như thế nào khi tạo cuộc hẹn?**
-   Đặt `TimeZone` tài sản sử dụng `TimeZoneInfo`.
-2. **Tôi có thể thêm nhiều người tham dự cùng lúc không?**
-   Có, sử dụng vòng lặp hoặc bộ sưu tập để thêm nhiều `MailAddress` đồ vật.
-3. **Tôi phải làm sao nếu đường dẫn tệp của tôi không đúng khi lưu tệp ICS?**
-   Đảm bảo ứng dụng của bạn có đủ các quyền cần thiết và xác minh thư mục tồn tại trước khi lưu.
-4. **Làm thế nào để đảm bảo khả năng tương thích với các ứng dụng lịch khác nhau?**
-   Tuân thủ chặt chẽ các tiêu chuẩn ICS, thử nghiệm trên nhiều nền tảng nếu có thể.
-5. **Aspose.Email có thể xử lý các cuộc hẹn định kỳ không?**
-   Vâng, khám phá `RecurrencePattern` để thiết lập các sự kiện lặp lại.
+**Tôi phải xử lý múi giờ như thế nào khi tạo cuộc hẹn?**  
+Đặt `TimeZone` tài sản sử dụng `TimeZoneInfo`.
+
+**Tôi có thể thêm nhiều người tham dự cùng lúc không?**  
+Có, sử dụng vòng lặp hoặc bộ sưu tập để thêm nhiều `MailAddress` đồ vật.
+
+**Tôi phải làm sao nếu đường dẫn tệp của tôi không đúng khi lưu tệp ICS?**  
+Đảm bảo ứng dụng của bạn có đủ các quyền cần thiết và xác minh thư mục tồn tại trước khi lưu.
+
+**Làm thế nào để đảm bảo khả năng tương thích với các ứng dụng lịch khác nhau?**  
+Tuân thủ chặt chẽ các tiêu chuẩn ICS, thử nghiệm trên nhiều nền tảng nếu có thể.
+
+**Aspose.Email có thể xử lý các cuộc hẹn định kỳ không?**  
+Vâng, khám phá `RecurrencePattern` để thiết lập các sự kiện lặp lại.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào d�
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

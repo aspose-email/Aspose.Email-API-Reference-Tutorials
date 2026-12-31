@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 사용한 SMTP 이메일 전송 튜토리얼
 
 SMTP 클라이언트 튜토리얼은 Java에서 Aspose.Email을 사용하여 프로그래밍 방식으로 이메일을 보내는 방법을 보여줍니다. 이 단계별 가이드는 간단한 메시지부터 복잡한 메시지까지, SMTP 서버 구성, 보안 연결 구현, 전송 알림 처리, 대량 이메일 작업 생성까지 다룹니다. 각 튜토리얼에는 일반적인 이메일 전송 시나리오에 대한 실용적인 Java 코드 예제가 포함되어 있어, 전문적인 기능과 적절한 서버 구성을 통해 이메일 메시지를 안정적으로 전송할 수 있는 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -81,11 +76,3 @@ Aspose.Email을 사용하여 Java로 투표 옵션이 포함된 이메일을 효
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

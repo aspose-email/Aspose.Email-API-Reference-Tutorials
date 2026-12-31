@@ -83,10 +83,6 @@ title: Aspose.Email का उपयोग करके java में ईमे
   गाइड
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Email के साथ ईमेल अटैचमेंट निकालें – पूर्ण गाइड
 
 इस ट्यूटोरियल में आप **extract email attachments java** को अंत‑से‑अंत तक Aspose.Email for Java का उपयोग करके सीखेंगे। चाहे आप एक मेल‑प्रोसेसिंग सेवा बना रहे हों, Outlook डेटा को आर्काइव कर रहे हों, या MSG, EML, या PST संदेशों से फ़ाइलें निकालनी हों, नीचे दिए गए चरण आपको इसे तेज़, भरोसेमंद और न्यूनतम मेमोरी ओवरहेड के साथ करने का तरीका दिखाते हैं।
@@ -172,44 +168,37 @@ API `isInline()` फ़्लैग के माध्यम से इनल�
 
 ## अतिरिक्त संसाधन
 
-- [Aspose.Email for Java दस्तावेज़ीकरण]({{< relref "/java/" >}})
-- [Aspose.Email for Java API रेफ़रेंस]({{< relref "/java/" >}})
-- [Aspose.Email for Java डाउनलोड]({{< relref "/java/" >}})
+- [Aspose.Email for Java दस्तावेज़ीकरण](../)
+- [Aspose.Email for Java API रेफ़रेंस](../)
+- [Aspose.Email for Java डाउनलोड](../)
 - [Aspose.Email फ़ोरम](https://forum.aspose.com/c/email)
 - [फ़्री सपोर्ट](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 ### उपलब्ध ट्यूटोरियल
 
-- [Aspose.Email for Java: MSG अटैचमेंट को प्रभावी ढंग से पार्स और मैनेज करें]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
-- [Aspose.Email for Java: ईमेल अटैचमेंट को प्रभावी ढंग से पार्स और सहेजें]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
-- [Aspose.Email for Java का उपयोग करके PST फ़ाइलों से ईमेल अटैचमेंट निकालें: चरण‑दर‑चरण गाइड]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
-- [Aspose.Email in Java का उपयोग करके MSG फ़ाइलों से इनलाइन अटैचमेंट निकालें]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
-- [Aspose.Email for Java का उपयोग करके अटैचमेंट के साथ ईमेल बनाएं और भेजें]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
-- [Aspose.Email for Java का उपयोग करके ईमेल अटैचमेंट लोड और निरीक्षण करें: डेवलपर गाइड]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
-- [Aspose.Email for Java का उपयोग करके EML अटैचमेंट को मैनेज करें: पूर्ण गाइड]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Aspose.Email for Java का उपयोग करके ईमेल अटैचमेंट कंटेंट डिस्क्रिप्शन प्राप्त करें]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
-- [Aspose.Email Java के साथ MSG अटैचमेंट इन्सर्ट और रिप्लेस करें: व्यापक गाइड]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
-- [Aspose.Email Java: TNEF अटैचमेंट और कन्वर्ज़न तकनीकें]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
-- [Aspose.Email for Java के साथ TNEF अटैचमेंट के साथ EML फ़ाइल हैंडलिंग]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
-- [Aspose.Email for Java का उपयोग करके EML फ़ाइलों में TNEF अटैचमेंट को संरक्षित रखें: व्यापक गाइड]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
+- [Aspose.Email for Java: MSG अटैचमेंट को प्रभावी ढंग से पार्स और मैनेज करें](aspose-email-java-master-msg-attachments-parsing/)
+- [Aspose.Email for Java: ईमेल अटैचमेंट को प्रभावी ढंग से पार्स और सहेजें](aspose-email-java-parse-save-attachments/)
+- [Aspose.Email for Java का उपयोग करके PST फ़ाइलों से ईमेल अटैचमेंट निकालें: चरण‑दर‑चरण गाइड](extract-email-attachments-pst-aspose-java/)
+- [Aspose.Email in Java का उपयोग करके MSG फ़ाइलों से इनलाइन अटैचमेंट निकालें](extract-inline-attachments-msg-files-java-aspose-email/)
+- [Aspose.Email for Java का उपयोग करके अटैचमेंट के साथ ईमेल बनाएं और भेजें](build-send-emails-attachments-aspose-email-java/)
+- [Aspose.Email for Java का उपयोग करके ईमेल अटैचमेंट लोड और निरीक्षण करें: डेवलपर गाइड](aspose-email-java-load-inspect-attachments/)
+- [Aspose.Email for Java का उपयोग करके EML अटैचमेंट को मैनेज करें: पूर्ण गाइड](manage-eml-attachments-aspose-email-java/)
+- [Aspose.Email for Java का उपयोग करके ईमेल अटैचमेंट कंटेंट डिस्क्रिप्शन प्राप्त करें](retrieve-email-attachment-content-descriptions-aspose-email-java/)
+- [Aspose.Email Java के साथ MSG अटैचमेंट इन्सर्ट और रिप्लेस करें: व्यापक गाइड](mastering-attachment-manipulation-aspose-email-java/)
+- [Aspose.Email Java: TNEF अटैचमेंट और कन्वर्ज़न तकनीकें](aspose-email-java-tnef-attachments-guide/)
+- [Aspose.Email for Java के साथ TNEF अटैचमेंट के साथ EML फ़ाइल हैंडलिंग](aspose-email-java-eml-tnef-handling/)
+- [Aspose.Email for Java का उपयोग करके EML फ़ाइलों में TNEF अटैचमेंट को संरक्षित रखें: व्यापक गाइड](preserve-tnef-attachments-eml-aspose-email-java/)
 
 ### संबंधित ट्यूटोरियल
 
-- [Aspose.Email के साथ जावा में EML फ़ाइल लोड और सहेजें: पूर्ण गाइड]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
-- [Aspose.Email for Java का उपयोग करके EML फ़ाइलों से ईमेल अटैचमेंट निकालें: पूर्ण गाइड]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Aspose.Email for PST फ़ाइलों के साथ जावा में ईमेल अटैचमेंट निकालें – चरण‑दर‑चरण गाइड]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [Aspose.Email के साथ जावा में EML फ़ाइल लोड और सहेजें: पूर्ण गाइड](../email-message-operations/load-save-eml-aspose-email-java/)
+- [Aspose.Email for Java का उपयोग करके EML फ़ाइलों से ईमेल अटैचमेंट निकालें: पूर्ण गाइड](manage-eml-attachments-aspose-email-java/)
+- [Aspose.Email for PST फ़ाइलों के साथ जावा में ईमेल अटैचमेंट निकालें – चरण‑दर‑चरण गाइड](extract-email-attachments-pst-aspose-java/)
 
 **अंतिम अपडेट:** 2026-12-17  
 **परीक्षण किया गया:** Aspose.Email for Java 24.9  
 **लेखक:** Aspose
-
-
-
-
-
-
-
 
 ```java
 // Example: Extract attachments from a PST file
@@ -222,10 +211,3 @@ for (MessageInfo msgInfo : inbox.getContents()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

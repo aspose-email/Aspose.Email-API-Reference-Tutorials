@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 EML 파일을 로드하고 원본 타임스탬프를 유지하면서 MSG로 저장하는 방법을 알아보세요. 지금 바로 이메일 관리 역량을 향상시켜 보세요."
-"title": "Aspose.Email .NET을 사용하여 이메일 처리 마스터하기&#58; 이메일 로드 및 저장"
+"title": "Aspose.Email .NET을 사용하여 이메일 처리 마스터하기: 이메일 로드 및 저장"
 "url": "/ko/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 처리 마스터하기: Aspose.Email .NET을 사용하여 이메일 로드 및 저장
 
 ## 소개
@@ -180,11 +175,3 @@ A5: 패키지 버전을 확인하고, 프로젝트 참조가 올바른지 확인
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드가 Aspose.Email for .NET을 사용하여 이메일 처리를 완벽하게 익히는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET による非同期 IMAP メール取得: 総合ガイド
 
 ## 導入
@@ -206,11 +201,3 @@ A: 厳密な制限はありませんが、サーバーの機能とワークロ�
 - **ダウンロード**： [Aspose 電子メールリリース](https://releases.aspose.com/email/net/)
 - **ライセンスを購入**： [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアル**： [Aspose 無料トライアル](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

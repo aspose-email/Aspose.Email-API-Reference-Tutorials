@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение встроенных объектов из электронной почты с помощью C#
-
 
 ## Введение во встроенные объекты в электронных письмах
 
@@ -121,11 +114,3 @@ Aspose.Email для .NET — это коммерческая библиотек�
 ### Где можно найти больше примеров использования Aspose.Email для .NET?
 
 Больше примеров кода и учебных пособий вы найдете в [Ссылка на API](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

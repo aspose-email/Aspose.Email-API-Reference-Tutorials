@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как настроить и создать экземпляр EWSClient с помощью Aspose.Email для Java, обеспечивающий бесшовную интеграцию с сервером Exchange и улучшенную автоматизацию электронной почты."
-"title": "Как создать экземпляр EWSClient с помощью Aspose.Email для Java&#58; Руководство по интеграции Exchange Server"
+"title": "Как создать экземпляр EWSClient с помощью Aspose.Email для Java: Руководство по интеграции Exchange Server"
 "url": "/ru/java/exchange-server-integration/ewsclient-instance-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать экземпляр EWSClient с помощью Aspose.Email для Java
 ## Введение
 Навигация в мире автоматизации электронной почты может быть сложной, особенно при работе с Exchange Web Services (EWS). Независимо от того, управляете ли вы электронной почтой крупного предприятия или интегрируете сторонние службы, создание надежного соединения имеет решающее значение. Это руководство проведет вас через настройку экземпляра EWSClient с помощью Aspose.Email для Java, что позволит бесшовно интегрировать и расширить функциональность.
@@ -105,11 +100,3 @@ IEWSClient client = EWSClient.getEWSClient(
 - [Предложение бесплатной пробной версии](https://releases.aspose.com/email/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Поддержка сообщества Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skonfigurować klientów SMTP z Aspose.Email dla Java i sprawnie przekazywać wiadomości e-mail. Idealne dla programistów w aplikacjach korporacyjnych."
-"title": "Przekierowywanie poczty SMTP przy użyciu Aspose.Email dla Java&#58; Kompleksowy przewodnik"
+"title": "Przekierowywanie poczty SMTP przy użyciu Aspose.Email dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/smtp-client-operations/smtp-email-forwarding-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przekierowanie poczty SMTP przy użyciu Aspose.Email dla Java: kompleksowy przewodnik
 
 erze cyfrowej programowe zarządzanie wiadomościami e-mail jest niezbędne dla programistów pracujących nad systemami komunikacji korporacyjnej lub klienckiej. Ten przewodnik zawiera szczegółowy opis konfiguracji klienta SMTP z Aspose.Email dla Java w celu wydajnego przekazywania wiadomości e-mail bez użycia `MailMessage`. Przyjrzyjmy się bliżej, w jaki sposób to potężne narzędzie może spełnić Twoje potrzeby w zakresie automatyzacji poczty e-mail.
@@ -127,11 +122,4 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Przekaż wiadomość e-mail za pomocą instancji SmtpClient i kolekcji odbiorców.
     client.forward("Sender@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

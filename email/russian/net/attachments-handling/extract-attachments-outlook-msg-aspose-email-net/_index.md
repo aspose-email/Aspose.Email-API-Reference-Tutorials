@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать и сохранять вложения из файлов Outlook MSG с помощью Aspose.Email для .NET в C#. Следуйте этому пошаговому руководству для бесшовной интеграции."
-"title": "Как извлечь вложения из файлов Outlook MSG с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как извлечь вложения из файлов Outlook MSG с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/attachments-handling/extract-attachments-outlook-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлекать вложения из файлов Outlook MSG с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -146,11 +141,3 @@ A: Доступна пробная версия. Для расширенных �
 - **Форум поддержки**: [Сообщество Aspose Email](https://forum.aspose.com/c/email/10)
 
 Сделайте следующий шаг и примените на практике то, чему вы научились сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

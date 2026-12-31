@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Domine la creación y gestión de correos electrónicos mediante programación con Aspose.Email para .NET. Aprenda paso a paso a optimizar las funciones de correo electrónico de su aplicación."
-"title": "Cómo crear correos electrónicos con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo crear correos electrónicos con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un correo electrónico con Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -148,20 +143,20 @@ Aprendió a crear y configurar mensajes de correo electrónico con Aspose.Email 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Email para .NET en aplicaciones comerciales?**
-   - Sí, siempre que tenga la licencia correspondiente de Aspose.
+**¿Puedo utilizar Aspose.Email para .NET en aplicaciones comerciales?**  
+Sí, siempre que tenga la licencia correspondiente de Aspose.
 
-2. **¿Qué formatos de archivos puede manejar Aspose.Email?**
-   - Admite múltiples formatos, incluidos EML, MSG y MHTML, entre otros.
+**¿Qué formatos de archivos puede manejar Aspose.Email?**  
+Admite múltiples formatos, incluidos EML, MSG y MHTML, entre otros.
 
-3. **¿Aspose.Email es compatible con todas las versiones de .NET?**
-   - Sí, es compatible con la mayoría de los frameworks .NET más recientes.
+**¿Aspose.Email es compatible con todas las versiones de .NET?**  
+Sí, es compatible con la mayoría de los frameworks .NET más recientes.
 
-4. **¿Cómo gestiono grandes volúmenes de correo electrónico?**
-   - Utilice prácticas eficientes de gestión de memoria y procesamiento por lotes siempre que sea posible.
+**¿Cómo gestiono grandes volúmenes de correo electrónico?**  
+Utilice prácticas eficientes de gestión de memoria y procesamiento por lotes siempre que sea posible.
 
-5. **¿Qué pasa si encuentro un error al guardar correos electrónicos?**
-   - Asegúrese de que las rutas sean correctas y que los permisos de archivo estén configurados adecuadamente.
+**¿Qué pasa si encuentro un error al guardar correos electrónicos?**  
+Asegúrese de que las rutas sean correctas y que los permisos de archivo estén configurados adecuadamente.
 
 ## Recursos
 
@@ -174,11 +169,3 @@ Para obtener más ayuda e información detallada, visite estos recursos:
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Comience a crear sus soluciones de gestión de correo electrónico hoy mismo con Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

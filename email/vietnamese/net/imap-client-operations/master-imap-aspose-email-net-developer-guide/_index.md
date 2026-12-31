@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và quản lý email IMAP bằng Aspose.Email cho .NET. Nâng cao ứng dụng .NET của bạn với khả năng quản lý email hiệu quả."
-"title": "Làm chủ hoạt động của IMAP Client với Aspose.Email cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Làm chủ hoạt động của IMAP Client với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/imap-client-operations/master-imap-aspose-email-net-developer-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các hoạt động của máy khách IMAP với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -234,11 +229,3 @@ Sau đây là một số tình huống thực tế có thể áp dụng các tí
 1. **Lưu trữ Email tự động**: Lưu trữ cục bộ các email quan trọng như một phần của chiến lược sao lưu.
 2. **Hệ thống quản lý email**: Phát triển các công cụ để quản lý khối lượng email lớn một cách hiệu quả.
 3. **Phân tích và báo cáo dữ liệu**Trích xuất và phân tích dữ liệu email cho mục đích kinh doanh thông minh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

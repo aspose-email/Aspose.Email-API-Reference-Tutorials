@@ -61,11 +61,6 @@ url: /zh-hant/java/email-message-operations/aspose-email-java-create-save-emails
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的 Aspose.Email 電子郵件管理：輕鬆建立與儲存電子郵件
 
 ## 簡介
@@ -269,11 +264,3 @@ A: Aspose.Email for Java 支援 JDK 8 至 JDK 21；建議使用 JDK 16 以
 - [使用 Aspose.Email for Java 建立與設定電子郵件訊息：完整指南](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [如何在 Java 中使用 Aspose.Email 載入與保存 EML 檔案：完整指南](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [使用 Aspose.Email for Java 將 EML 轉換為 MSG：完整指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile MSG'den TNEF EML Oluşturma
-
 
 ## giriiş
 
@@ -105,11 +98,3 @@ Aspose.Email for .NET, .NET Framework'ün yanı sıra .NET Core ve .NET 5/6'yı 
 
 ### 5. Daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı API belgelerini Aspose.Email for .NET'te bulabilirsiniz [Burada](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak inicializovat a načíst konfiguraci Unified Messaging pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -169,11 +164,3 @@ Pro více informací a zdrojů:
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Začněte implementovat tyto funkce ještě dnes a odemkněte plný potenciál integrace e-mailů ve vašich aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

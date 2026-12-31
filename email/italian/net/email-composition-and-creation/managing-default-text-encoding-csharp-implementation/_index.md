@@ -7,17 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione della codifica di testo predefinita - Implementazione C#
 
-
 Nell'ambito dello sviluppo software, la gestione della codifica del testo è un aspetto cruciale per garantire l'integrità dei dati e una corretta comunicazione tra i vari sistemi. Quando si lavora con C# e Aspose.Email per .NET, la gestione della codifica del testo predefinita diventa un'attività fondamentale. Questo articolo vi guiderà passo dopo passo attraverso la gestione della codifica del testo predefinita in un'implementazione C# utilizzando la libreria Aspose.Email.
-
 
 ## Introduzione alla codifica del testo nello sviluppo software
 
@@ -144,11 +136,3 @@ UTF-8 è una codifica versatile che supporta un'ampia gamma di caratteri. Tuttav
 ### Come posso gestire la codifica del testo quando ricevo email?
 
 Quando si ricevono email, è necessario controllare la codifica utilizzata nelle intestazioni. Quindi, decodificare il corpo dell'email utilizzando la codifica corrispondente per garantirne la corretta visualizzazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

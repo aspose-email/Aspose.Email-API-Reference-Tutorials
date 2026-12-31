@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengelola dan Menghapus Kata Sandi dari File PST Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -149,20 +144,20 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, mulailah dengan uji coba gratis 30 hari dan minta lisensi sementara untuk evaluasi lanjutan.
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, mulailah dengan uji coba gratis 30 hari dan minta lisensi sementara untuk evaluasi lanjutan.
 
-2. **Bagaimana cara menangani file PST berukuran besar secara efisien?**
-   - Memanfaatkan metode asinkron dan pemrosesan batch untuk mengoptimalkan kinerja.
+**Bagaimana cara menangani file PST berukuran besar secara efisien?**  
+Memanfaatkan metode asinkron dan pemrosesan batch untuk mengoptimalkan kinerja.
 
-3. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Mendukung .NET Core dan .NET Framework secara penuh. Periksa kompatibilitas dengan versi yang lebih baru di situs resmi.
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Mendukung .NET Core dan .NET Framework secara penuh. Periksa kompatibilitas dengan versi yang lebih baru di situs resmi.
 
-4. **Bagaimana jika saya menemukan kesalahan perizinan?**
-   - Pastikan berkas lisensi Anda ditempatkan dengan benar di direktori proyek Anda dan diberi referensi yang benar.
+**Bagaimana jika saya menemukan kesalahan perizinan?**  
+Pastikan berkas lisensi Anda ditempatkan dengan benar di direktori proyek Anda dan diberi referensi yang benar.
 
-5. **Bisakah saya menghapus kata sandi dari file PST tanpa Aspose.Email?**
-   - Meskipun dimungkinkan menggunakan alat pihak ketiga, Aspose.Email menawarkan pendekatan terprogram yang dirancang khusus untuk aplikasi .NET.
+**Bisakah saya menghapus kata sandi dari file PST tanpa Aspose.Email?**  
+Meskipun dimungkinkan menggunakan alat pihak ketiga, Aspose.Email menawarkan pendekatan terprogram yang dirancang khusus untuk aplikasi .NET.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

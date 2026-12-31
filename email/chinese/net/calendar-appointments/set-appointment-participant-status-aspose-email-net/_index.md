@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 设置预约参与者状态
 ## 如何使用 Aspose.Email for .NET 管理预约中的参与者状态
 在当今快节奏的商业环境中，高效地组织和管理会议至关重要。设置参与者状态（例如“已接受”或“已拒绝”）可以显著简化预约安排流程。本指南将指导您使用 Aspose.Email for .NET 实现此功能。
@@ -160,11 +155,3 @@ if (!Directory.Exists(outputDirectory))
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 尝试在您的项目中实施这些解决方案并体验 Aspose.Email for .NET 的强大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

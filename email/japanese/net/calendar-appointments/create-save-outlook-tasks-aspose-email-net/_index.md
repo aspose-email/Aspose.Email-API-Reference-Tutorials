@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook タスクを作成し保存する方法
 
 ## 導入
@@ -152,16 +147,21 @@ Aspose.Email を使用する場合は、次のヒントを考慮してくださ�
 **行動喚起:** 今すぐプロジェクトにソリューションを実装して、合理化されたタスク自動化を体験してください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET を使い始めるにはどうすればよいですか?**
-   - NuGet経由でライブラリをインストールし、プロジェクトで初期化して、 [ドキュメント](https://reference。aspose.com/email/net/).
-2. **Aspose.Email のライセンス オプションは何ですか?**
-   - 無料トライアルから一時ライセンスやサブスクリプションまで、幅広いオプションをご用意しています。 [購入ページ](https://purchase.aspose.com/buy) 詳細については。
-3. **Aspose.Email を他のシステムと統合できますか?**
-   - はい、さまざまな電子メールクライアントやシステムとの統合を幅広くサポートしています。
-4. **タスクを保存するときにエラーを処理するにはどうすればよいですか?**
-   - パスが正しいこと、ファイルの権限を確認してください。 [サポートフォーラム](https://forum.aspose.com/c/email/10) 援助をお願いします。
-5. **最適なパフォーマンスを得るために何を考慮すべきでしょうか?**
-   - リソースを効率的に管理し、非同期メソッドを使用し、.NET メモリ管理のプラクティスに従います。
+
+**Aspose.Email for .NET を使い始めるにはどうすればよいですか?**  
+NuGet経由でライブラリをインストールし、プロジェクトで初期化して、 [ドキュメント](https://reference。aspose.com/email/net/).
+
+**Aspose.Email のライセンス オプションは何ですか?**  
+無料トライアルから一時ライセンスやサブスクリプションまで、幅広いオプションをご用意しています。 [購入ページ](https://purchase.aspose.com/buy) 詳細については。
+
+**Aspose.Email を他のシステムと統合できますか?**  
+はい、さまざまな電子メールクライアントやシステムとの統合を幅広くサポートしています。
+
+**タスクを保存するときにエラーを処理するにはどうすればよいですか?**  
+パスが正しいこと、ファイルの権限を確認してください。 [サポートフォーラム](https://forum.aspose.com/c/email/10) 援助をお願いします。
+
+**最適なパフォーマンスを得るために何を考慮すべきでしょうか?**  
+リソースを効率的に管理し、非同期メソッドを使用し、.NET メモリ管理のプラクティスに従います。
 
 ## リソース
 - **ドキュメント:** [Aspose.Email for .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -172,11 +172,3 @@ Aspose.Email を使用する場合は、次のヒントを考慮してくださ�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを使用すると、タスク管理ワークフローで Aspose.Email for .NET のパワーを活用する準備が整います。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

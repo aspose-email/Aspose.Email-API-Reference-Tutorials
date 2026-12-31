@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérez efficacement les retours d'e-mails avec Aspose.Email pour .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ R : Oui, vous pouvez automatiser le processus en intégrant Aspose.Email dans vo
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Nous espérons que ce tutoriel vous a été utile. Commencez dès aujourd'hui à implémenter Aspose.Email pour .NET et prenez le contrôle de votre gestion des e-mails !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

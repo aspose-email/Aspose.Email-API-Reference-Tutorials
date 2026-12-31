@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for .NET 建立和設定電子郵件。本指南涵蓋設定電子郵件、設定屬性以及以多種格式儲存電子郵件。"
-"title": "Aspose.Email for .NET&#58; 如何有效率地建立和設定電子郵件"
+"title": "Aspose.Email for .NET: 如何有效率地建立和設定電子郵件"
 "url": "/zh-hant/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和設定電子郵件：開發人員指南
 
 ## 介紹
@@ -165,11 +160,3 @@ A5：透過正確處理物件來優化記憶體使用情況，考慮對大量電
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 本綜合指南提供了有效利用 Aspose.Email for .NET 所需的所有工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

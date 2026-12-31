@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email Java: Menyiapkan Klien SMTP & Mengambil Kemampuan Server
 
 ## Perkenalan
@@ -133,20 +128,20 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Terapkan langkah-langkah 
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk menangani email dengan fitur-fitur seperti pengaturan klien SMTP dan pengambilan kemampuan server.
+**Untuk apa Aspose.Email for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk menangani email dengan fitur-fitur seperti pengaturan klien SMTP dan pengambilan kemampuan server.
 
-2. **Bagaimana cara memastikan transmisi email aman dengan Aspose.Email?**
-   - Menggunakan `SecurityOptions.Auto` untuk secara otomatis memilih protokol keamanan terbaik yang tersedia.
+**Bagaimana cara memastikan transmisi email aman dengan Aspose.Email?**  
+Menggunakan `SecurityOptions.Auto` untuk secara otomatis memilih protokol keamanan terbaik yang tersedia.
 
-3. **Bisakah saya mengambil kemampuan server dari server SMTP mana pun?**
-   - Ya, selama klien SMTP Anda dikonfigurasi dan terhubung dengan benar.
+**Bisakah saya mengambil kemampuan server dari server SMTP mana pun?**  
+Ya, selama klien SMTP Anda dikonfigurasi dan terhubung dengan benar.
 
-4. **Apa yang harus saya lakukan jika klien SMTP saya gagal terhubung?**
-   - Periksa pengaturan jaringan, pastikan kredensial yang benar, dan verifikasi aksesibilitas port.
+**Apa yang harus saya lakukan jika klien SMTP saya gagal terhubung?**  
+Periksa pengaturan jaringan, pastikan kredensial yang benar, dan verifikasi aksesibilitas port.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email untuk Java?**
-   - Ikuti praktik terbaik manajemen sumber daya dan konfigurasikan klien SMTP Anda secara efektif.
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email untuk Java?**  
+Ikuti praktik terbaik manajemen sumber daya dan konfigurasikan klien SMTP Anda secara efektif.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)
@@ -155,11 +150,3 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Terapkan langkah-langkah 
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

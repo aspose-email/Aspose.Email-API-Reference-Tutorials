@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du automatiserar e-postuppgifter effektivt i dina .NET-applikationer med hjälp av Aspose.Email EWS-klienten. Den här guiden beskriver hur du ansluter till en Exchange-server, skickar uppgifter programmatiskt och optimerar prestanda."
-"title": "Bemästra automatisering av e-postuppgifter i .NET med Aspose.Email EWS-klienten &#50; En steg-för-steg-guide för Exchange Server-integration"
+"title": "Bemästra automatisering av e-postuppgifter i .NET med Aspose.Email EWS-klienten: En steg-för-steg-guide för Exchange Server-integration"
 "url": "/sv/net/exchange-server-integration/email-task-automation-dotnet-aspose-email-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra automatisering av e-postuppgifter i .NET med Aspose.Email EWS-klient: En steg-för-steg-guide för Exchange Server-integration
 
 ## Introduktion
@@ -92,11 +87,4 @@ using System.Net;
 // Skapa instans av ExchangeClient-klassen genom att ange autentiseringsuppgifter
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

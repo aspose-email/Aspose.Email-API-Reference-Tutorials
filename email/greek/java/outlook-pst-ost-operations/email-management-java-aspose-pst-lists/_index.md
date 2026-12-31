@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση email σε Java: Δημιουργία αρχείων PST και διαχείριση λιστών διανομής με το Aspose.Email
 
 Η διαχείριση email μέσω προγραμματισμού μπορεί να αλλάξει τα δεδομένα για τις επιχειρήσεις και τους προγραμματιστές, ειδικά όταν χειρίζονται μεγάλους όγκους δεδομένων ή αυτοματοποιούν εργασίες όπως η δημιουργία προσωπικών πινάκων αποθήκευσης (PST) και λιστών διανομής. **Aspose.Email για Java**, είστε εξοπλισμένοι για να αντιμετωπίσετε αποτελεσματικά αυτές τις προκλήσεις. Αυτό το ολοκληρωμένο σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Email για Java για τη δημιουργία αρχείων PST και τη διαχείριση επαφών μέσα σε αυτά.
@@ -74,11 +69,4 @@
        public static void main(String[] args) throws Exception {
            // Δημιουργήστε ένα νέο αρχείο PST σε μορφή Unicode
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

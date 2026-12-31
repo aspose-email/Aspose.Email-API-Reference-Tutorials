@@ -72,11 +72,6 @@ url: /zh-hant/java/attachments-handling/build-send-emails-attachments-aspose-ema
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 於 Java 發送含附件的 HTML 電子郵件
 
 ## 介紹
@@ -252,8 +247,6 @@ A: 將程式碼包在 try‑catch 區塊，記錄例外堆疊資訊，並透過 
 **Q: 應遵循哪些安全最佳實踐？**  
 A: 驗證所有電子郵件地址、清理檔案路徑，且絕不要直接將使用者提供的資料未經轉義就寫入郵件內容。
 
-## 其他 FAQ
-
 **Q: 可以在沒有 SMTP 伺服器的情況下使用此方法嗎？**  
 A: 可以——Aspose.Email 允許您建立並儲存訊息（如 MSG、EML），而不必透過 SMTP 發送。
 
@@ -286,12 +279,3 @@ A: 實際上限受記憶體與收件伺服器政策限制，函式庫本身並�
 - [使用 Aspose.Email 在 Java 中發送電子郵件：SMTP 客戶端操作完整指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [精通 Aspose.Email Java：設定自訂郵件標頭並使用 SMTP 發送](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [使用 Aspose.Email for Java 從電子郵件訊息中擷取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

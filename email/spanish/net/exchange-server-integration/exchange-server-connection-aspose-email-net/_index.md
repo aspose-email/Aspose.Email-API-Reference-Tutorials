@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectar su servidor Exchange con Aspose.Email para .NET. Optimice la gestión del correo electrónico y automatice los procesos con este tutorial detallado."
-"title": "Cómo conectar Exchange Server con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo conectar Exchange Server con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/exchange-server-connection-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectar un servidor Exchange mediante Aspose.Email para .NET
 
 ## Introducción
@@ -159,20 +154,20 @@ Explora el [Documentación de Aspose](https://reference.aspose.com/email/net/) P
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una biblioteca que facilita la automatización del correo electrónico en servidores Exchange utilizando .NET.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca que facilita la automatización del correo electrónico en servidores Exchange utilizando .NET.
 
-2. **¿Puedo utilizar Aspose.Email con diferentes versiones de .NET?**
-   - Sí, es compatible con .NET Framework y .NET Core/5+/6+.
+**¿Puedo utilizar Aspose.Email con diferentes versiones de .NET?**  
+Sí, es compatible con .NET Framework y .NET Core/5+/6+.
 
-3. **¿Necesito una conexión a Internet para conectarme a mi servidor Exchange local?**
-   - Una conexión a Internet sólo es necesaria si su servidor requiere autenticación a través de la web.
+**¿Necesito una conexión a Internet para conectarme a mi servidor Exchange local?**  
+Una conexión a Internet sólo es necesaria si su servidor requiere autenticación a través de la web.
 
-4. **¿Cómo manejo la expiración de la licencia de Aspose.Email?**
-   - Renueva tu licencia a través de [Página de compra de Aspose](https://purchase.aspose.com/buy) antes de que expire.
+**¿Cómo manejo la expiración de la licencia de Aspose.Email?**  
+Renueva tu licencia a través de [Página de compra de Aspose](https://purchase.aspose.com/buy) antes de que expire.
 
-5. **¿Cuáles son algunos problemas comunes al conectarse a Exchange Server?**
-   - Los problemas comunes incluyen URL de servidor incorrectas, credenciales no válidas y problemas de conectividad de red.
+**¿Cuáles son algunos problemas comunes al conectarse a Exchange Server?**  
+Los problemas comunes incluyen URL de servidor incorrectas, credenciales no válidas y problemas de conectividad de red.
 
 ## Recursos
 
@@ -184,11 +179,3 @@ Explora el [Documentación de Aspose](https://reference.aspose.com/email/net/) P
 - **Apoyo:** [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Este tutorial está diseñado para ayudarte a empezar de forma eficiente, pero consulta siempre la documentación oficial para obtener instrucciones más detalladas y actualizaciones. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

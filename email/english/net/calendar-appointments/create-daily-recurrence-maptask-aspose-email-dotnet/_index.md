@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create a Daily Recurring MapiTask with Aspose.Email for .NET | Step-by-Step Guide
 
 ## Introduction
@@ -143,16 +138,21 @@ You now know how to create and configure a `MapiTask` with daily recurrence usin
 Ready to take your skills further? Try implementing these concepts in a project today!
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET used for?**
-   - It's a comprehensive library for handling email, calendar, and task-related operations programmatically in .NET applications.
-2. **Can I set other recurrence patterns besides daily?**
-   - Yes, you can configure weekly, monthly, or custom recurrence patterns using the `MapiCalendarRecurrencePatternType`.
-3. **Is it possible to save tasks in formats other than .msg?**
-   - Aspose.Email supports various formats; refer to [TaskSaveFormat](https://reference.aspose.com/email/net/) for more options.
-4. **How do I handle exceptions while saving tasks?**
-   - Implement try-catch blocks around your task-saving logic to gracefully manage any errors.
-5. **Where can I get a temporary license for Aspose.Email?**
-   - Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
+
+**What is Aspose.Email for .NET used for?**  
+It's a comprehensive library for handling email, calendar, and task-related operations programmatically in .NET applications.
+
+**Can I set other recurrence patterns besides daily?**  
+Yes, you can configure weekly, monthly, or custom recurrence patterns using the `MapiCalendarRecurrencePatternType`.
+
+**Is it possible to save tasks in formats other than .msg?**  
+Aspose.Email supports various formats; refer to [TaskSaveFormat](https://reference.aspose.com/email/net/) for more options.
+
+**How do I handle exceptions while saving tasks?**  
+Implement try-catch blocks around your task-saving logic to gracefully manage any errors.
+
+**Where can I get a temporary license for Aspose.Email?**  
+Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ Ready to take your skills further? Try implementing these concepts in a project 
 - [Free Trial](https://releases.aspose.com/email/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

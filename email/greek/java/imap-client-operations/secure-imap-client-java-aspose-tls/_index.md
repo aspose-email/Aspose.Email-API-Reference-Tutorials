@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ασφαλής διαμόρφωση προγράμματος-πελάτη IMAP σε Java χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ imapClient.setUseMultiConnection(MultiConnectionMode.Enable);
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ υποστήριξης ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

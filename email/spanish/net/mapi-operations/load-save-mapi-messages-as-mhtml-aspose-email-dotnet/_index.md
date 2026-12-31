@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y guardar mensajes MAPI como MHTML usando Aspose.Email para .NET
 
 ## Introducción
@@ -164,19 +159,15 @@ En este tutorial, aprendiste a cargar mensajes MAPI desde archivos y guardarlos 
 - Explore las funcionalidades adicionales proporcionadas por Aspose.Email para .NET.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, puedes comenzar con una licencia de prueba gratuita de 30 días para probar las capacidades completas sin limitaciones.
-2. **¿Qué formatos admite Aspose.Email además de MAPI y MHTML?**
-   - Admite varios formatos de correo electrónico, incluidos EML, MSG, PST y más.
-3. **¿Cómo manejo archivos grandes en Aspose.Email?**
-   - Utilice técnicas que hagan un uso eficiente de la memoria, como la transmisión por secuencias, para leer o escribir archivos grandes.
-4. **¿Puedo integrar esta función en una aplicación web?**
-   - ¡Por supuesto! Esta función es ideal para aplicaciones web que requieren funciones de gestión de correo electrónico.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, puedes comenzar con una licencia de prueba gratuita de 30 días para probar las capacidades completas sin limitaciones.
 
-{{< /blocks/products/pf/main-container >}}
+**¿Qué formatos admite Aspose.Email además de MAPI y MHTML?**  
+Admite varios formatos de correo electrónico, incluidos EML, MSG, PST y más.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**¿Cómo manejo archivos grandes en Aspose.Email?**  
+Utilice técnicas que hagan un uso eficiente de la memoria, como la transmisión por secuencias, para leer o escribir archivos grandes.
 
-{{< blocks/products/products-backtop-button >}}
+**¿Puedo integrar esta función en una aplicación web?**  
+¡Por supuesto! Esta función es ideal para aplicaciones web que requieren funciones de gestión de correo electrónico.

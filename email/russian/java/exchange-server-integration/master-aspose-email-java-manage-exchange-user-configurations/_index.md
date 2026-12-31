@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Научитесь управлять пользовательскими конфигурациями Microsoft Exchange с помощью Aspose.Email для Java. Упростите чтение, создание, обновление и удаление настроек для эффективного управления электронной почтой."
-"title": "Освоение Aspose.Email Java&#58; Управление конфигурациями пользователей Exchange для эффективного управления электронной почтой"
+"title": "Освоение Aspose.Email Java: Управление конфигурациями пользователей Exchange для эффективного управления электронной почтой"
 "url": "/ru/java/exchange-server-integration/master-aspose-email-java-manage-exchange-user-configurations/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email Java: управление конфигурациями пользователей в Exchange
 
 Управление пользовательскими конфигурациями на Microsoft Exchange может быть сложным, но Aspose.Email for Java значительно упрощает этот процесс. Это руководство проведет вас через управление пользовательскими конфигурациями на сервере Exchange с помощью Aspose.Email for Java, охватывая чтение, создание, обновление и удаление конфигураций.
@@ -183,11 +178,3 @@ A: Для повышения эффективности используйте �
 - **Покупка**: Посещать [Страница покупки Aspose](https://purchase.aspose.com/buy) для лицензирования.
 - **Бесплатная пробная версия**: Тестовые функции без обязательств [страница загрузки пробной версии](https://releases.aspose.com/email/java/).
 - **Временная лицензия**: Получите временную лицензию через [эта ссылка](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

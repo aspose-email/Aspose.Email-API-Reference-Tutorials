@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail fájlkezelés elsajátítása .NET-ben az Aspose.Email segítségével
 
 ## Bevezetés
@@ -177,16 +172,20 @@ Alkalmazd ezeket a megoldásokat a projektjeidben, és nézd meg a különbsége
 
 ## GYIK szekció
 
-1. **Milyen formátumokat tud kezelni az Aspose.Email for .NET?**
-   - Számos e-mail formátumot támogat, beleértve az EML-t, MSG-t, MHTML-t és egyebeket.
-2. **Ki tudom nyerni a mellékleteket titkosított e-mailekből?**
-   - Igen, de először vissza kell dekódolnia az e-maileket, mielőtt feldolgozná őket az Aspose.Email segítségével.
-3. **Lehetséges módosítani egy e-mailt a mellékletek mentése előtt?**
-   - Feltétlenül! Használd a `MailMessage` tiltakozhat az e-mailek szükség szerinti szerkesztése vagy frissítése ellen.
-4. **Hogyan kezelhetem hatékonyan a nagyméretű e-mail fájlokat?**
-   - A fájlokat darabokban dolgozza fel, és memóriakezelési technikákat használjon, például a streamek használat utáni megsemmisítését.
-5. **Használható az Aspose.Email e-mailek küldésére?**
-   - Igen, támogatja a különféle protokolokat, beleértve az SMTP-t is, amely lehetővé teszi az e-mailek programozott küldését.
+**Milyen formátumokat tud kezelni az Aspose.Email for .NET?**  
+Számos e-mail formátumot támogat, beleértve az EML-t, MSG-t, MHTML-t és egyebeket.
+
+**Ki tudom nyerni a mellékleteket titkosított e-mailekből?**  
+Igen, de először vissza kell dekódolnia az e-maileket, mielőtt feldolgozná őket az Aspose.Email segítségével.
+
+**Lehetséges módosítani egy e-mailt a mellékletek mentése előtt?**  
+Feltétlenül! Használd a `MailMessage` tiltakozhat az e-mailek szükség szerinti szerkesztése vagy frissítése ellen.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű e-mail fájlokat?**  
+A fájlokat darabokban dolgozza fel, és memóriakezelési technikákat használjon, például a streamek használat utáni megsemmisítését.
+
+**Használható az Aspose.Email e-mailek küldésére?**  
+Igen, támogatja a különféle protokolokat, beleértve az SMTP-t is, amely lehetővé teszi az e-mailek programozott küldését.
 
 ## Erőforrás
 
@@ -196,11 +195,3 @@ Alkalmazd ezeket a megoldásokat a projektjeidben, és nézd meg a különbsége
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

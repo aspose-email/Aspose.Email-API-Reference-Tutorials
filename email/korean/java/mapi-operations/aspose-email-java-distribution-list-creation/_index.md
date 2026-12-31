@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 배포 목록을 만들고 관리하는 방법을 알아보세요. 이 단계별 가이드를 통해 이메일 커뮤니케이션을 간소화하세요."
-"title": "Aspose.Email for Java&#58; MAPI 운영 가이드를 사용하여 배포 목록 만들기"
+"title": "Aspose.Email for Java: MAPI 운영 가이드를 사용하여 배포 목록 만들기"
 "url": "/ko/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 배포 목록 만들기
 
 ## 소개
@@ -139,16 +134,20 @@ dlist.save(outputDir + "/distlist_out.msg");
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Email이란 무엇인가요?**
-   - Java 애플리케이션에서 이메일 처리 작업을 위한 포괄적인 라이브러리입니다.
-2. **Maven을 사용하여 Java용 Aspose.Email을 어떻게 설치합니까?**
-   - 종속성을 추가하세요 `pom.xml` 위에 표시된 대로.
-3. **Aspose.Email을 사용하여 대규모 이메일을 관리할 수 있나요?**
-   - 네, 대량 작업을 효율적으로 처리하도록 설계되었습니다.
-4. **성능을 최적화하기 위해 무엇을 고려해야 합니까?**
-   - 메모리 사용량을 관리하고 목록 크기를 적절하게 유지합니다.
-5. **Java에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 업데이트는 다운로드 페이지에서 확인하세요.
+**Java용 Aspose.Email이란 무엇인가요?**  
+Java 애플리케이션에서 이메일 처리 작업을 위한 포괄적인 라이브러리입니다.
+
+**Maven을 사용하여 Java용 Aspose.Email을 어떻게 설치합니까?**  
+종속성을 추가하세요 `pom.xml` 위에 표시된 대로.
+
+**Aspose.Email을 사용하여 대규모 이메일을 관리할 수 있나요?**  
+네, 대량 작업을 효율적으로 처리하도록 설계되었습니다.
+
+**성능을 최적화하기 위해 무엇을 고려해야 합니까?**  
+메모리 사용량을 관리하고 목록 크기를 적절하게 유지합니다.
+
+**Java에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 업데이트는 다운로드 페이지에서 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드를 탐색하세요 [Aspose 이메일 Java 문서](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **구입**: 상업적 사용을 위해 전체 라이센스를 구매하는 것을 고려하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 각 링크에서 제공되는 무료 또는 임시 라이센스로 사용해 보세요.
 - **지원하다**: 커뮤니티에 가입하여 지원을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

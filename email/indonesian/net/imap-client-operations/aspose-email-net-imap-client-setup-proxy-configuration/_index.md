@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan klien IMAP dengan Aspose.Email untuk .NET, mengonfigurasi proksi SOCKS, dan mengelola folder email dengan aman."
-"title": "Aspose.Email untuk .NET&#58; Menyiapkan Klien IMAP dan Mengonfigurasi Proxy"
+"title": "Aspose.Email untuk .NET: Menyiapkan Klien IMAP dan Mengonfigurasi Proxy"
 "url": "/id/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mengonfigurasi Klien IMAP Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -159,30 +154,23 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke server IM
 - Jelajahi kemampuan Aspose.Email untuk pemrosesan dan otomatisasi email.
 
 ## Bagian FAQ
-1. **Apa manfaat utama menggunakan proxy SOCKS dengan Aspose.Email?**  
-   Proksi SOCKS memungkinkan akses tidak langsung yang aman ke server email, meningkatkan privasi dan keamanan di berbagai jaringan.
 
-2. **Bagaimana cara menangani pengecualian saat mengakses folder melalui proxy?**  
-   Gunakan blok try-catch untuk mengelola kesalahan seperti masalah jaringan atau kegagalan autentikasi dengan baik.
+**Apa manfaat utama menggunakan proxy SOCKS dengan Aspose.Email?**  
+Proksi SOCKS memungkinkan akses tidak langsung yang aman ke server email, meningkatkan privasi dan keamanan di berbagai jaringan.
 
-3. **Bisakah Aspose.Email digunakan untuk tugas otomatisasi email?**  
-   Ya, sangat cocok untuk mengotomatisasi tugas-tugas seperti mengirim email, mengelola lampiran, dan mengatur konten kotak masuk.
+**Bagaimana cara menangani pengecualian saat mengakses folder melalui proxy?**  
+Gunakan blok try-catch untuk mengelola kesalahan seperti masalah jaringan atau kegagalan autentikasi dengan baik.
 
-4. **Apa prasyarat untuk menggunakan Aspose.Email dengan .NET?**  
-   Anda memerlukan pemahaman dasar tentang C# dan .NET, beserta akses ke server IMAP dan lingkungan pengembangan.
+**Bisakah Aspose.Email digunakan untuk tugas otomatisasi email?**  
+Ya, sangat cocok untuk mengotomatisasi tugas-tugas seperti mengirim email, mengelola lampiran, dan mengatur konten kotak masuk.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email?**  
-   Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
+**Apa prasyarat untuk menggunakan Aspose.Email dengan .NET?**  
+Anda memerlukan pemahaman dasar tentang C# dan .NET, beserta akses ke server IMAP dan lingkungan pengembangan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Email?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - Dokumentasi: [Dokumentasi Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Unduh: [Unduhan Rilis Terbaru](https://releases.aspose.com/email/net/)
 - Pembelian: [Beli Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

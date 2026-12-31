@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come implementare l'elenco email IMAP asincrono utilizzando Aspose.Email per .NET. Aumenta le prestazioni della tua applicazione e migliora l'esperienza utente."
-"title": "Elenco email IMAP asincrono in .NET con Aspose.Email&#58; una guida passo passo"
+"title": "Elenco email IMAP asincrono in .NET con Aspose.Email: una guida passo passo"
 "url": "/it/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementazione dell'elenco di posta elettronica IMAP asincrono con Aspose.Email per .NET
 
 ## Introduzione
@@ -141,16 +136,21 @@ A questo punto, dovresti avere una solida conoscenza di come implementare l'elen
 Esplora le ulteriori funzionalità offerte da Aspose.Email e valuta la possibilità di integrarlo in flussi di lavoro o sistemi più complessi. Prova a implementare questa soluzione nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come gestisco gli errori durante l'operazione asincrona?**
-   - Utilizzare blocchi try-catch per catturare eccezioni e registrare messaggi di errore per la risoluzione dei problemi.
-2. **Posso utilizzarlo con altri provider di posta elettronica oltre a Gmail?**
-   - Sì, regola il `Host`, `Username`, `Password`, E `Port` impostazioni di conseguenza.
-3. **Cosa devo fare se la mia connessione si interrompe?**
-   - Controlla la stabilità della rete e valuta la possibilità di implementare la logica di ripetizione dei tentativi nel tuo codice.
-4. **Aspose.Email .NET è compatibile con tutte le versioni di .NET Core/5+?**
-   - Sì, supporta un'ampia gamma di framework e versioni .NET.
-5. **Come posso filtrare le email in base alla data anziché all'oggetto?**
-   - Utilizzare il `builder.Date` proprietà per specificare intervalli di date nella query.
+
+**Come gestisco gli errori durante l'operazione asincrona?**  
+Utilizzare blocchi try-catch per catturare eccezioni e registrare messaggi di errore per la risoluzione dei problemi.
+
+**Posso utilizzarlo con altri provider di posta elettronica oltre a Gmail?**  
+Sì, regola il `Host`, `Username`, `Password`, E `Port` impostazioni di conseguenza.
+
+**Cosa devo fare se la mia connessione si interrompe?**  
+Controlla la stabilità della rete e valuta la possibilità di implementare la logica di ripetizione dei tentativi nel tuo codice.
+
+**Aspose.Email .NET è compatibile con tutte le versioni di .NET Core/5+?**  
+Sì, supporta un'ampia gamma di framework e versioni .NET.
+
+**Come posso filtrare le email in base alla data anziché all'oggetto?**  
+Utilizzare il `builder.Date` proprietà per specificare intervalli di date nella query.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ Esplora le ulteriori funzionalità offerte da Aspose.Email e valuta la possibili
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

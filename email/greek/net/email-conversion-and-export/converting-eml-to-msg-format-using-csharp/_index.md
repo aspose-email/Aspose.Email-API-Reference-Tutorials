@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή EML σε μορφή MSG χρησιμοποιώντας C#
-
 
 ## Εισαγωγή
 
@@ -92,11 +85,3 @@ class Program
 ### Μπορώ να προσαρμόσω τη μορφή εξόδου MSG χρησιμοποιώντας το Aspose.Email;
 
 Βεβαίως, το Aspose.Email για .NET παρέχει διάφορες επιλογές για την προσαρμογή της μορφής MSG εξόδου με βάση τις απαιτήσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

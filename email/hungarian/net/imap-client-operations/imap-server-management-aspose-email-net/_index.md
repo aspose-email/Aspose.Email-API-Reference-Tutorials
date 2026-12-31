@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Teljes útmutató az IMAP-kiszolgáló kezeléséhez az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -70,11 +65,4 @@ using Aspose.Email.Clients.Imap;
 
 // Hozz létre egy ImapClient-et a szervered adataival.
 ImapClient client = new ImapClient("your.imapserver.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

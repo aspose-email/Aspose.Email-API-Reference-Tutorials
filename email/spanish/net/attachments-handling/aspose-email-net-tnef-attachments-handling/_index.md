@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a gestionar eficazmente los archivos adjuntos TNEF en aplicaciones .NET con Aspose.Email. Esta guía explica cómo cargar, actualizar y guardar mensajes de correo electrónico, conservando los archivos adjuntos complejos."
-"title": "Manejo de archivos adjuntos TNEF en .NET&#58; una guía completa con Aspose.Email"
+"title": "Manejo de archivos adjuntos TNEF en .NET: una guía completa con Aspose.Email"
 "url": "/es/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manejo de archivos adjuntos TNEF en .NET: una guía completa con Aspose.Email
 
 ## Introducción
@@ -188,11 +183,3 @@ A5: La implementación actual se centra en la actualización de imágenes. Puede
 - **Documentación**: [Correo electrónico de Aspose para .NET](https://reference.aspose.com/email/net/)
 - **Descargar biblioteca**: [Lanzamientos de Aspose](https://releases.aspose.com/email/net/)
 - **Licencia de compra**: [Compra de Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

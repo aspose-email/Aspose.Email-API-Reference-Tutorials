@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera ett Bayesianskt skräppostfilter med Aspose.Email .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -221,11 +216,3 @@ Ja, Aspose.Email är mycket mångsidigt och kan enkelt integreras med olika .NET
 
 **F5: Hur ofta bör jag uppdatera min spamfilterdatabas?**
 Regelbundna uppdateringar säkerställer att filtret anpassar sig till nya typer av skräppost och bibehåller sin effektivitet över tid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

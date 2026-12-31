@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني في .NET: استيراد ملفات EML وتكوين SMTP باستخدام Aspose.Email
 
 ## مقدمة
@@ -161,11 +156,3 @@ A4: تحقق من إعدادات الخادم وبيانات الاعتماد و
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 يوفر هذا الدليل جميع الأدوات والمعلومات اللازمة لبدء إدارة ملفات البريد الإلكتروني وتكوين عملاء SMTP باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

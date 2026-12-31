@@ -87,10 +87,6 @@ url: /sv/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man listar uppgifter med Aspose.Email för Java
 
 ## Introduktion
@@ -293,11 +289,3 @@ Utnyttja kraften i Aspose.Email för Java och effektivisera din Exchange‑uppgi
 - [Skapa uppgifter i Microsoft Exchange med Aspose.Email för Java: En komplett guide](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Hur man ansluter till Exchange‑server med Aspose.Email i Java: Steg‑för‑steg‑guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hantera Exchange‑möten med Aspose.Email för Java: En omfattande guide](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email بلغة جافا: كيفية قراءة ملفات OST وتحويلها
 
 ## مقدمة
@@ -210,11 +205,3 @@ A2: تأكد من تثبيت JDK 16 أو أعلى مع IDE متوافق مثل I
 
 **س3: كيف أتعامل مع ملفات OST الكبيرة بكفاءة؟**
 أ3: المعالجة على دفعات، وإدارة استخدام الذاكرة بعناية، والنظر في العمليات غير المتزامنة حيثما كان ذلك ممكنا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

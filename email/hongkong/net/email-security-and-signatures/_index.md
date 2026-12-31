@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 電子郵件安全和簽名
-
 
 ## 介紹
 
@@ -28,16 +21,7 @@ Aspose.Email for .NET 教學課程「電子郵件安全與簽署」為開發人�
 
 電子郵件簽名教學重點在於如何使用 Aspose.Email for .NET 建立和管理個人化電子郵件簽章。開發人員可以探索在電子郵件簽名中融入品牌元素、聯絡資訊和免責聲明的技巧。這些教程提供了設定電子郵件簽名範本、嵌入圖像和連結以及自動插入簽名的逐步說明。 Aspose.Email for .NET 簡化了電子郵件簽章管理，使開發人員能夠透過專業且一致的電子郵件品牌化來增強其應用程式。
 
-
 ## 電子郵件安全和簽名教程
 
 ### [使用 C# 程式碼透過 DKIM 簽署電子郵件](./signing-emails-with-dkim-using-csharp-code/)
 學習使用 C# 和 Aspose.Email for .NET 的 DKIM 加密電子郵件。包含原始碼的分步指南。增強電子郵件的信任度和真實性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

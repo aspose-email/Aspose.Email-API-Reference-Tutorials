@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić nazwane właściwości MAPI z załączników e-mail przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -178,11 +173,3 @@ A: Często wykorzystuje się je do tworzenia niestandardowych metadanych w zał�
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i w pełni wykorzystać potencjał Aspose.Email dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

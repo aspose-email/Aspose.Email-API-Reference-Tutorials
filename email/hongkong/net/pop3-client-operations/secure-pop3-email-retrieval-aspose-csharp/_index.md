@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 在 C# 中實現安全的 POP3 電子郵件檢索
 
 ## 介紹
@@ -144,20 +139,20 @@ for (int i = 0; i < messageList.Count; i++)
 
 ## 常見問題部分
 
-1. **什麼是 POP3 伺服器？**
-   - 郵局協定 3 (POP3) 伺服器管理從電子郵件服務供應商檢索電子郵件。
+**什麼是 POP3 伺服器？**  
+郵局協定 3 (POP3) 伺服器管理從電子郵件服務供應商檢索電子郵件。
 
-2. **如何在 Aspose.Email for .NET 中處理 SSL 連線？**
-   - 使用 `SecurityOptions.Auto` 允許自動選擇安全協議，或指定 `SecurityOptions。SSLExplicit`.
+**如何在 Aspose.Email for .NET 中處理 SSL 連線？**  
+使用 `SecurityOptions.Auto` 允許自動選擇安全協議，或指定 `SecurityOptions。SSLExplicit`.
 
-3. **我可以隨電子郵件下載附件嗎？**
-   - 是的，使用 `SaveMessage` 方法並從電子郵件項目中提取附件。
+**我可以隨電子郵件下載附件嗎？**  
+是的，使用 `SaveMessage` 方法並從電子郵件項目中提取附件。
 
-4. **如果我的連線因為憑證不正確而失敗怎麼辦？**
-   - 確保您的使用者名稱和密碼正確且與您的電子郵件服務提供者提供的使用者名稱和密碼一致。
+**如果我的連線因為憑證不正確而失敗怎麼辦？**  
+確保您的使用者名稱和密碼正確且與您的電子郵件服務提供者提供的使用者名稱和密碼一致。
 
-5. **如何有效率地處理大量電子郵件？**
-   - 檢索訊息時實施分頁或批次技術。
+**如何有效率地處理大量電子郵件？**  
+檢索訊息時實施分頁或批次技術。
 
 ## 資源
 
@@ -169,11 +164,3 @@ for (int i = 0; i < messageList.Count; i++)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 有了這份全面的指南，您現在就可以使用 Aspose.Email for .NET 實作和最佳化 POP3 用戶端連線了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

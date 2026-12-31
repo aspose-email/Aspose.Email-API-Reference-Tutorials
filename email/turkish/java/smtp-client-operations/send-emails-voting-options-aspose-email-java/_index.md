@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Nasıl Uygulanır: Oylama Seçenekleriyle E-posta Gönderme
 
 Günümüzün hızlı dijital dünyasında, etkili iletişim hayati önem taşır; özellikle karar alma süreçlerinde birden fazla paydaş yer aldığında. E-postayla oylama, geri bildirimleri hızla toplayarak proje yönetimini kolaylaştırabilir. Bu eğitim, oylama seçenekleriyle e-postalar göndermek için Aspose.Email for Java'yı kullanarak iletişim stratejinizi önemli ölçüde geliştirmenize yardımcı olacaktır.
@@ -195,11 +190,3 @@ C5: Evet, işlevselliğini artırmak için çeşitli Java çerçeveleri ve uygul
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

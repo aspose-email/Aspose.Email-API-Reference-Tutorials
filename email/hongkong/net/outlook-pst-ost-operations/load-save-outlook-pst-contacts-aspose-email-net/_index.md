@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 載入並儲存 Outlook PST 聯絡人
 
 ## 介紹
@@ -168,20 +163,20 @@ foreach (MessageInfo messageInfo in messageInfoCollection)
 
 ## 常見問題部分
 
-1. **我可以從雲端儲存載入 PST 檔案嗎？**
-   - 是的，您需要執行額外的步驟將文件下載到本機，然後再載入它。
+**我可以從雲端儲存載入 PST 檔案嗎？**  
+是的，您需要執行額外的步驟將文件下載到本機，然後再載入它。
 
-2. **如果我的 PST 檔案被加密了怎麼辦？**
-   - 確保使用 Aspose.Email 存取 PST 檔案時設定了正確的密碼。
+**如果我的 PST 檔案被加密了怎麼辦？**  
+確保使用 Aspose.Email 存取 PST 檔案時設定了正確的密碼。
 
-3. **如何處理大型 PST 檔案而不耗盡記憶體？**
-   - 考慮以較小的批次處理聯絡人並及時處置物品。
+**如何處理大型 PST 檔案而不耗盡記憶體？**  
+考慮以較小的批次處理聯絡人並及時處置物品。
 
-4. **此方法可以用於舊版的 Outlook 嗎？**
-   - 是的，只要這些版本支援 PST 格式。
+**此方法可以用於舊版的 Outlook 嗎？**  
+是的，只要這些版本支援 PST 格式。
 
-5. **我可能會遇到哪些常見錯誤？**
-   - 缺少資料夾或不正確的檔案路徑可能會導致異常；請確保您的目錄結構準確無誤。
+**我可能會遇到哪些常見錯誤？**  
+缺少資料夾或不正確的檔案路徑可能會導致異常；請確保您的目錄結構準確無誤。
 
 ## 資源
 
@@ -193,11 +188,3 @@ foreach (MessageInfo messageInfo in messageInfoCollection)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 本教學將協助您使用 Aspose.Email for .NET 高效管理電子郵件聯絡人。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

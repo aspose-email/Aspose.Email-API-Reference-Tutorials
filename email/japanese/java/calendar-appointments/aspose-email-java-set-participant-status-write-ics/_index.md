@@ -71,10 +71,6 @@ url: /ja/java/calendar-appointments/aspose-email-java-set-participant-status-wri
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでiCalendarファイルを作成する方法 – Aspose.EmailでICSをエクスポート
 
 タイムゾーンを跨いだ会議スケジュールの管理は頭痛の種です。特に数十人の参加者に招待状を共有する必要がある場合はなおさらです。このチュートリアルでは、Aspose.Email for Java を使用して **JavaでiCalendarファイルを作成する方法** を学び、参加者のステータスを設定し、複数のカレンダーイベントを単一の `.ics` ファイルに書き込む方法を紹介します。ステップバイステップのコードスニペットはそのままプロジェクトにコピーでき、各コードがなぜ重要かを説明しています。
@@ -298,10 +294,3 @@ A: 一時ライセンスで評価制限は解除されますが、本番環境�
 - [Javaで.icsファイルを生成 – Aspose.Email for Javaでカレンダー招待を作成 – 完全チュートリアル](/email/java/)
 - [ics ファイルを Java で解析 – Aspose.Email でカレンダーイベントを読み取る](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Aspose.Email for Java でカレンダー共有招待を作成](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

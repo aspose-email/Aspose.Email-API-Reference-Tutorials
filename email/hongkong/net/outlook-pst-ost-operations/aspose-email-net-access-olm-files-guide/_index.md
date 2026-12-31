@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 存取和讀取 OLM 檔案：開發人員完整指南
 
 ## 介紹
@@ -161,11 +156,3 @@ A5：在 IDE 中使用 NuGet 套件管理器或執行 `dotnet add package Aspose
 - **免費試用**： [免費試用 Aspose Email](https://releases.aspose.com/email/net/)
 - **臨時許可證申請**： [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

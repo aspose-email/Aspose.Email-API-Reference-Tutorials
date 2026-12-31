@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 添加多个电子邮件附件
 
 ## 介绍
 
 在当今的数字世界中，发送带有附件的电子邮件是一项常见的任务——无论是共享文档、图片还是电子表格。然而，手动附加每个文件既繁琐又容易出错。本指南将向您展示如何使用 Aspose.Email for .NET（一个功能强大的简化电子邮件处理的库）来简化此过程。
-
-**关键词：** Aspose.Email .NET，添加多个附件
 
 ### 您将学到什么
 - 如何使用 Aspose.Email for .NET 设置您的环境。
@@ -149,16 +142,21 @@ client.Send(message);
 **号召性用语：** 尝试在您的下一个项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Email 处理大型附件？**
-   - 考虑使用流式 API 并在附加之前压缩文件。
-2. **Aspose.Email 可以处理不同的文件格式吗？**
-   - 是的，它支持各种文件格式的多种 MIME 类型。
-3. **Aspose.Email 常见的 SMTP 错误有哪些？**
-   - 常见问题包括身份验证失败和服务器配置不正确。
-4. **我可以添加的附件数量有限制吗？**
-   - 该限制取决于您的电子邮件提供商，但通常建议将其保持在 20 以下。
-5. **如何解决附件错误？**
-   - 确保文件路径正确，检查是否有足够的权限，并验证 SMTP 设置。
+
+**如何使用 Aspose.Email 处理大型附件？**  
+考虑使用流式 API 并在附加之前压缩文件。
+
+**Aspose.Email 可以处理不同的文件格式吗？**  
+是的，它支持各种文件格式的多种 MIME 类型。
+
+**Aspose.Email 常见的 SMTP 错误有哪些？**  
+常见问题包括身份验证失败和服务器配置不正确。
+
+**我可以添加的附件数量有限制吗？**  
+该限制取决于您的电子邮件提供商，但通常建议将其保持在 20 以下。
+
+**如何解决附件错误？**  
+确保文件路径正确，检查是否有足够的权限，并验证 SMTP 设置。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -167,11 +165,3 @@ client.Send(message);
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

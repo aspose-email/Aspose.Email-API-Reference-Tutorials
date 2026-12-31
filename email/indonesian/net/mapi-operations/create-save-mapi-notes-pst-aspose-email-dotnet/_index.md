@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola catatan digital secara efisien dengan membuat dan menyimpannya ke dalam file PST menggunakan C# dengan Aspose.Email. Ikuti tutorial langkah demi langkah ini."
-"title": "Membuat dan Menyimpan Catatan MAPI ke File PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Menyimpan Catatan MAPI ke File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/create-save-mapi-notes-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyimpan Catatan MAPI ke File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -148,20 +143,21 @@ Anda kini telah menguasai cara membuat dan menyimpan catatan MAPI ke dalam file 
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan solusi ini dalam proyek kecil dan lihat manfaatnya secara langsung!
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menggunakan Aspose.Email untuk .NET di Linux?**
-- Ya, Aspose.Email kompatibel dengan lingkungan lintas-platform seperti .NET Core.
 
-**Q2: Apakah mungkin untuk mengubah warna catatan secara dinamis berdasarkan konten?**
-- Tentu saja! Anda dapat menerapkan logika untuk mengatur properti warna catatan berdasarkan konten atau kriteria lainnya.
+**Q1: Dapatkah saya menggunakan Aspose.Email untuk .NET di Linux?**  
+Ya, Aspose.Email kompatibel dengan lingkungan lintas-platform seperti .NET Core.
 
-**Q3: Bagaimana cara menangani file PST berukuran besar secara efisien?**
-- Pertimbangkan operasi chunking dan gunakan teknik streaming untuk mengelola penggunaan memori secara efektif.
+**Q2: Apakah mungkin untuk mengubah warna catatan secara dinamis berdasarkan konten?**  
+Tentu saja! Anda dapat menerapkan logika untuk mengatur properti warna catatan berdasarkan konten atau kriteria lainnya.
 
-**Q4: Bisakah Aspose.Email membuat beberapa file PST secara bersamaan?**
-- Ya, tetapi direkomendasikan untuk menggunakan thread atau proses terpisah untuk setiap file guna mencegah perebutan sumber daya.
+**Q3: Bagaimana cara menangani file PST berukuran besar secara efisien?**  
+Pertimbangkan operasi chunking dan gunakan teknik streaming untuk mengelola penggunaan memori secara efektif.
 
-**Q5: Di mana saya dapat menemukan sumber daya tambahan di Aspose.Email?**
-- Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) Dan [Forum Komunitas](https://forum.aspose.com/c/email/10) untuk panduan dan dukungan yang luas.
+**Q4: Bisakah Aspose.Email membuat beberapa file PST secara bersamaan?**  
+Ya, tetapi direkomendasikan untuk menggunakan thread atau proses terpisah untuk setiap file guna mencegah perebutan sumber daya.
+
+**Q5: Di mana saya dapat menemukan sumber daya tambahan di Aspose.Email?**  
+Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) Dan [Forum Komunitas](https://forum.aspose.com/c/email/10) untuk panduan dan dukungan yang luas.
 
 ## Sumber daya
 - **Dokumentasi**: [Kunjungi Disini](https://reference.aspose.com/email/net/)
@@ -172,11 +168,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan solusi ini dalam
 - **Forum Dukungan**: [Bergabunglah dalam Diskusi](https://forum.aspose.com/c/email/10)
 
 Sekarang, Anda telah dibekali dengan pengetahuan untuk memanfaatkan Aspose.Email for .NET guna mengelola catatan MAPI dalam file PST. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

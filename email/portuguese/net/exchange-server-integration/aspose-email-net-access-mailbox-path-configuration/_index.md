@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acessando e configurando caminhos de caixa de correio com Aspose.Email para .NET
 
 ## Introdução
@@ -144,16 +139,21 @@ Agora você aprendeu a acessar outra caixa de correio usando o EWS e a configura
 **Chamada para ação:** Experimente implementar essas soluções em seu próximo projeto .NET e veja como elas podem aprimorar os recursos do seu aplicativo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca abrangente para gerenciamento de e-mail que suporta vários protocolos, incluindo EWS.
-2. **Posso acessar caixas de correio de outras pessoas que não sejam as minhas?**
-   - Sim, usando o `EWSClient` com credenciais e permissões apropriadas.
-3. **Como lidar com diferentes ambientes com caminhos de arquivo?**
-   - Use espaços reservados no seu código para diretórios para alternar facilmente entre ambientes.
-4. **Há limitações para acessar a caixa de correio de outro usuário?**
-   - O acesso está sujeito às configurações do servidor Exchange e às configurações de permissão.
-5. **Onde posso encontrar mais recursos sobre o Aspose.Email?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/email/net/) para guias e exemplos abrangentes.
+
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca abrangente para gerenciamento de e-mail que suporta vários protocolos, incluindo EWS.
+
+**Posso acessar caixas de correio de outras pessoas que não sejam as minhas?**  
+Sim, usando o `EWSClient` com credenciais e permissões apropriadas.
+
+**Como lidar com diferentes ambientes com caminhos de arquivo?**  
+Use espaços reservados no seu código para diretórios para alternar facilmente entre ambientes.
+
+**Há limitações para acessar a caixa de correio de outro usuário?**  
+O acesso está sujeito às configurações do servidor Exchange e às configurações de permissão.
+
+**Onde posso encontrar mais recursos sobre o Aspose.Email?**  
+Visita [Documentação Aspose](https://reference.aspose.com/email/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Agora você aprendeu a acessar outra caixa de correio usando o EWS e a configura
 - **Fórum de suporte:** [Comunidade Aspose](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para aprofundar seu conhecimento e implementação do Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

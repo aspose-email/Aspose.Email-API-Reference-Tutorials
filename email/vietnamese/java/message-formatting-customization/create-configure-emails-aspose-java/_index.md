@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Email for Java để tạo, cấu hình và gửi email dễ dàng. Khám phá các phương pháp hay nhất để định dạng và tùy chỉnh tin nhắn."
-"title": "Cách tạo và cấu hình email bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và cấu hình email bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/message-formatting-customization/create-configure-emails-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và cấu hình tin nhắn email bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Khám phá thêm với các liên kết sau:
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak analizować pliki OST i pobierać nazwy folderów za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -178,16 +173,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak analizować plik
 Gotowy do wdrożenia tego rozwiązania w swoich projektach? Wypróbuj je już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest plik OST?**
-   - Plik OST (Offline Storage Table) przechowuje kopię wiadomości e-mail programu Exchange lokalnie na Twoim urządzeniu.
-2. **Czy mogę przetwarzać zagnieżdżone foldery w pliku OST?**
-   - Tak, metoda rekurencyjna `WalkFolders` efektywnie obsługuje zagnieżdżone struktury folderów.
-3. **Jak wydajnie obsługiwać duże pliki OST?**
-   - Stosuj wydajne techniki analizy składniowej i monitoruj wykorzystanie zasobów w celu optymalizacji wydajności.
-4. **Czy Aspose.Email wymaga licencji?**
-   - Na początku wystarczy bezpłatna wersja próbna lub tymczasowa licencja, ale warto rozważyć zakup licencji na dłuższy okres użytkowania.
-5. **Jakie typowe problemy występują podczas pracy z Aspose.Email?**
-   - Do typowych problemów zaliczają się błędy ścieżek plików i wycieki pamięci. Należy zadbać o właściwą obsługę wyjątków i zarządzanie zasobami.
+
+**Czym jest plik OST?**  
+Plik OST (Offline Storage Table) przechowuje kopię wiadomości e-mail programu Exchange lokalnie na Twoim urządzeniu.
+
+**Czy mogę przetwarzać zagnieżdżone foldery w pliku OST?**  
+Tak, metoda rekurencyjna `WalkFolders` efektywnie obsługuje zagnieżdżone struktury folderów.
+
+**Jak wydajnie obsługiwać duże pliki OST?**  
+Stosuj wydajne techniki analizy składniowej i monitoruj wykorzystanie zasobów w celu optymalizacji wydajności.
+
+**Czy Aspose.Email wymaga licencji?**  
+Na początku wystarczy bezpłatna wersja próbna lub tymczasowa licencja, ale warto rozważyć zakup licencji na dłuższy okres użytkowania.
+
+**Jakie typowe problemy występują podczas pracy z Aspose.Email?**  
+Do typowych problemów zaliczają się błędy ścieżek plików i wycieki pamięci. Należy zadbać o właściwą obsługę wyjątków i zarządzanie zasobami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -196,11 +196,3 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Wypróbuj je już dz
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

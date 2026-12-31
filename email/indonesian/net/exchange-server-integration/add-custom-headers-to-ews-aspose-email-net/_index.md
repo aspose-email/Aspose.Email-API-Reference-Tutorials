@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Header Kustom ke Permintaan EWS Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -156,20 +151,20 @@ Siap untuk menerapkannya? Cobalah menerapkan solusi header khusus di proyek Anda
 
 ## Bagian FAQ
 
-1. **Apa saja prasyarat untuk menggunakan Aspose.Email untuk .NET?**
-   - Pengetahuan dasar tentang C# dan keakraban dengan Exchange Web Services (EWS).
+**Apa saja prasyarat untuk menggunakan Aspose.Email untuk .NET?**  
+Pengetahuan dasar tentang C# dan keakraban dengan Exchange Web Services (EWS).
 
-2. **Bagaimana cara memasang Aspose.Email di proyek saya?**
-   - Gunakan NuGet, .NET CLI, atau Konsol Manajer Paket seperti yang ditunjukkan di atas.
+**Bagaimana cara memasang Aspose.Email di proyek saya?**  
+Gunakan NuGet, .NET CLI, atau Konsol Manajer Paket seperti yang ditunjukkan di atas.
 
-3. **Bisakah saya menambahkan beberapa header khusus ke satu permintaan?**
-   - Ya, cukup tambahkan setiap header ke koleksi Anda sebelum mengirim permintaan.
+**Bisakah saya menambahkan beberapa header khusus ke satu permintaan?**  
+Ya, cukup tambahkan setiap header ke koleksi Anda sebelum mengirim permintaan.
 
-4. **Apa yang harus saya lakukan jika saya mengalami masalah autentikasi?**
-   - Verifikasi bahwa kredensial Anda benar dan memiliki izin yang sesuai untuk mengakses server EWS.
+**Apa yang harus saya lakukan jika saya mengalami masalah autentikasi?**  
+Verifikasi bahwa kredensial Anda benar dan memiliki izin yang sesuai untuk mengakses server EWS.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email?**
-   - Gunakan metode asinkron, kelola memori secara efisien, dan batasi permintaan yang tidak perlu.
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email?**  
+Gunakan metode asinkron, kelola memori secara efisien, dan batasi permintaan yang tidak perlu.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ Siap untuk menerapkannya? Cobalah menerapkan solusi header khusus di proyek Anda
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre hetente ismétlődő MapiTask feladatokat .NET-ben az Aspose.Email használatával
 
 ## Bevezetés
@@ -190,11 +185,3 @@ A: A MapiTask egy Outlook-feladatot jelöl, amelynek tulajdonságai olyanok, min
 
 **K: Testreszabhatom-e tovább az ismétlődési mintákat?**
 V: Igen, használhat különböző ismétlődési típusokat, például napi vagy havi, a `PatternType` tulajdona `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

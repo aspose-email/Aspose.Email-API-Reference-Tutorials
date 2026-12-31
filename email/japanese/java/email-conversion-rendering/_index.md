@@ -13,11 +13,6 @@ url: /ja/java/email-conversion-rendering/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 用のメール変換とレンダリングチュートリアル
 
 もし **convert EML to MSG** を迅速に行い、すべての添付ファイル、書式設定の詳細、メタデータを保持したい場合は、ここが最適です。このガイドでは **Aspose.Email** の最も一般的な変換シナリオを解説し、開発者がこのライブラリを選ぶ理由を説明し、必要に応じてメールを HTML または MHTML にレンダリングする方法を示します。最後まで読むと、任意の Java アプリケーションに信頼性の高いメール変換を組み込むことができます。
@@ -104,12 +99,16 @@ vCard（VCF）ファイルを MHTML 形式に効率的に変換する方法を�
 
 **Q: Can I convert a batch of EML files to MSG in one go?**  
 A: Yes. Loop through a directory, load each file with `MailMessage`, and call `save` for each output MSG.  
+
 **Q: What happens to embedded images during conversion?**  
 A: They are preserved as inline attachments and appear correctly in the resulting MSG or rendered HTML.  
+
 **Q: Is it possible to skip certain headers when converting?**  
 A: Use `MailMessageSaveOptions` to exclude specific headers or metadata if you need a lighter output.  
+
 **Q: Does the library support encrypted or password‑protected EML files?**  
 A: Decryption must be performed before loading; Aspose.Email can read the message once you provide the correct password.  
+
 **Q: How does “convert email attachments” work under the hood?**  
 A: The API copies each attachment stream into the target format’s attachment collection, ensuring no data loss.
 
@@ -118,11 +117,3 @@ A: The API copies each attachment stream into the target format’s attachment c
 **最終更新日:** 2026-04-11  
 **テスト対象:** Aspose.Email for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

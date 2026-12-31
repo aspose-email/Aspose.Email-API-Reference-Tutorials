@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak používat Aspose.Email pro .NET k připojení, správě a zobrazení e-mailů ze serveru IMAP pomocí C#. Ideální pro vývojáře, kteří hledají efektivní integraci e-mailů."
-"title": "Připojení k serveru IMAP pomocí Aspose.Email pro .NET&#58; Průvodce vývojáře"
+"title": "Připojení k serveru IMAP pomocí Aspose.Email pro .NET: Průvodce vývojáře"
 "url": "/cs/net/imap-client-operations/connect-imap-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Připojení k serveru IMAP pomocí Aspose.Email pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -163,11 +158,3 @@ Dalšími kroky jsou prozkoumání dalších funkcí, které Aspose.Email nabíz
 - **Fórum podpory:** [Ptejte se na fóru Aspose](https://forum.aspose.com/c/email/10)
 
 S tímto komplexním průvodcem jste připraveni využít sílu Aspose.Email pro .NET ve svých aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

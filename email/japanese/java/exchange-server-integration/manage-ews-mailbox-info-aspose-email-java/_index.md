@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で EWS メールボックス情報を管理
 
 ## 導入
@@ -131,16 +126,20 @@ Aspose.Email の機能をさらに詳しく調べるには、追加の機能を�
 
 ## FAQセクション
 
-1. **Aspose.Email for Java を使用するためのシステム要件は何ですか?**
-   - 依存関係管理用の互換性のある JDK (16 以降が望ましい) と Maven。
-2. **EWS に接続するときに認証エラーを処理するにはどうすればよいですか?**
-   - 資格情報を確認し、Exchange サーバー上で必要な権限があることを確認します。
-3. **複数のメールボックスを同時に管理できますか?**
-   - はい、別々に作成することで `EWSClient` 各メールボックスのインスタンス。
-4. **アプリケーションのパフォーマンスが低下した場合はどうすればよいでしょうか?**
-   - ネットワーク呼び出しを最適化し、Java メモリ管理の実践を見直します。
-5. **Aspose.Email for Java のアップデートを入手するにはどうすればよいですか?**
-   - 定期的に公式ドキュメントを確認し、そのサイトから新しいリリースをダウンロードしてください。
+**Aspose.Email for Java を使用するためのシステム要件は何ですか?**  
+依存関係管理用の互換性のある JDK (16 以降が望ましい) と Maven。
+
+**EWS に接続するときに認証エラーを処理するにはどうすればよいですか?**  
+資格情報を確認し、Exchange サーバー上で必要な権限があることを確認します。
+
+**複数のメールボックスを同時に管理できますか?**  
+はい、別々に作成することで `EWSClient` 各メールボックスのインスタンス。
+
+**アプリケーションのパフォーマンスが低下した場合はどうすればよいでしょうか?**  
+ネットワーク呼び出しを最適化し、Java メモリ管理の実践を見直します。
+
+**Aspose.Email for Java のアップデートを入手するにはどうすればよいですか?**  
+定期的に公式ドキュメントを確認し、そのサイトから新しいリリースをダウンロードしてください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Aspose.Email の機能をさらに詳しく調べるには、追加の機能を�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、Aspose.Email for Java のパワーを最大限に活用し、メールワークフローを効率的に管理・自動化できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

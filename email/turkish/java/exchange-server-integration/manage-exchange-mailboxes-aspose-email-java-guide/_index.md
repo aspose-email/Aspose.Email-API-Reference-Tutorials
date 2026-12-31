@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email'i Kullanarak Exchange Posta Kutularını Verimli Şekilde Yönetin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -201,11 +196,3 @@ C5: Aspose.Email'i bir bağımlılık olarak içe aktarın, lisansınızla yapı
 - **Satın almak:** [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Aspose E-posta Ücretsiz Denemeleri](https://releases.aspose.com/email/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

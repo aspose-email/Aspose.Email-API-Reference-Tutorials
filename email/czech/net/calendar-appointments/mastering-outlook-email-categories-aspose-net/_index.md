@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí kategorií e-mailů v Outlooku pomocí Aspose.Email .NET: Komplexní průvodce
 
 ## Zavedení
@@ -167,11 +162,3 @@ Připraveni k implementaci? Začněte experimentovat s poskytnutými úryvky kó
 - **Licence k zakoupení:** [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Email zdarma](https://releases.aspose.com/email/net/)
 - **Fórum podpory:** [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

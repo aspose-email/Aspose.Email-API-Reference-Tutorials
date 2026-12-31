@@ -54,10 +54,6 @@ url: /ko/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java를 사용하여 이메일에 이미지 삽입하기
 
 이미지를 HTML 이메일에 직접 삽입하면 메시지가 깔끔해질 뿐만 아니라 **이메일 첨부 파일 크기를 줄여줍니다**. 이는 이미지가 별도의 파일이 아니라 MIME 본문의 일부가 되기 때문입니다. 이 튜토리얼에서는 **이미지가 포함된 이메일 만들기**, CID 참조를 사용해 이미지를 삽입하는 방법, 그리고 **이메일용 이미지 최적화**를 위한 모범 사례 팁을 적용하여 최종 페이로드가 일반적인 메일함 제한보다 훨씬 작게 유지되는 방법을 배웁니다.
@@ -189,10 +185,3 @@ A: 엄격한 SMTP 제한은 없지만 대부분의 메일 제공업체는 전체
 - [Aspose.Email를 사용한 이메일 첨부 파일 크기 제한 관리](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Aspose Email Java로 이메일 첨부 파일 전송 구축](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Aspose.Email for Java를 사용해 msg 파일에서 첨부 파일 추출 방법](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

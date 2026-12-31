@@ -67,11 +67,6 @@ url: /cs/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit kalendářovou položku v Javě pomocí Aspose.Email
 
 V moderních podnikových aplikacích automatizace pozvánek na schůzky a kalendářových záznamů šetří nespočet hodin. Tento tutoriál ukazuje **how to create calendar item java** s Aspose.Email, pokrývá vše od inicializace objektu po uložení schůzky jako souboru *.ics*, přidání vizuálních a zvukových připomenutí a extrakci stavů příjemců z MAPI zpráv. Na konci budete schopni vložit plně vybavenou kalendářovou funkčnost přímo do vašich Java služeb.
@@ -219,12 +214,3 @@ A: Až **2 GB** na soubor bez zhoršení výkonu, díky streamingovým API.
 - [Správa sdílení kalendáře – průvodce Aspose.Email pro Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Jak extrahovat položky kalendáře Outlook do formátu ICS pomocí Aspose.Email pro Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [Jak číst více kalendářových událostí ze souboru ICS pomocí Aspose.Email v Javě](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

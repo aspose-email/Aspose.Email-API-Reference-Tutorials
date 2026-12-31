@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email – Első lépések – Oktatóanyagok Java fejlesztőknek
 
 Kezdje el ismerkedését ezekkel a nélkülözhetetlen Aspose.Email oktatóanyagokkal, amelyek végigvezetik Önt a telepítésen, a licencelési konfiguráción és az első Java nyelvű e-mail alkalmazásai létrehozásán. Kezdőknek szóló útmutatóink bemutatják, hogyan állíthatja be fejlesztői környezetét, hogyan inicializálhatja az Aspose.Email könyvtárat, és hogyan hajthatja végre az alapvető e-mail műveleteket. Kövesse ezeket az oktatóanyagokat, hogy gyorsan elsajátítsa az alapokat, és felkészüljön a haladóbb e-mail-kezelési feladatokra Java alkalmazásaiban.
@@ -30,11 +25,3 @@ Tanuld meg a mért licencek alkalmazását és az e-mail műveletek kezelését 
 - [Aspose.Email fórum](https://forum.aspose.com/c/email)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

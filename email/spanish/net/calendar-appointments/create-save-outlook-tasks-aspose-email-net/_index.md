@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a optimizar la gestión de tareas en Microsoft Outlook con Aspose.Email para .NET. Esta guía completa abarca todo, desde la configuración hasta el guardado de tareas mediante programación."
-"title": "Cómo crear y guardar tareas de Outlook con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo crear y guardar tareas de Outlook con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar tareas de Outlook con Aspose.Email para .NET
 
 ## Introducción
@@ -152,16 +147,21 @@ En esta guía, hemos explorado cómo crear y guardar tareas de Outlook con Aspos
 **Llamada a la acción:** ¡Pruebe implementar la solución en su proyecto hoy y experimente una automatización optimizada de tareas!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.Email para .NET?**
-   - Instale la biblioteca a través de NuGet, inicialícela en su proyecto y explore sus [documentación](https://reference.aspose.com/email/net/).
-2. **¿Cuáles son las opciones de licencia para Aspose.Email?**
-   - Las opciones varían desde pruebas gratuitas hasta licencias temporales y suscripciones. Visite el [página de compra](https://purchase.aspose.com/buy) Para más detalles.
-3. **¿Puedo integrar Aspose.Email con otros sistemas?**
-   - Sí, ofrece un amplio soporte para la integración con varios clientes y sistemas de correo electrónico.
-4. **¿Cómo manejo los errores al guardar tareas?**
-   - Asegúrese de que las rutas sean correctas y verifique los permisos de los archivos. Consulte [foro de soporte](https://forum.aspose.com/c/email/10) para obtener ayuda.
-5. **¿Qué debo tener en cuenta para un rendimiento óptimo?**
-   - Administre recursos de manera eficiente, utilice métodos asincrónicos y siga las prácticas de administración de memoria .NET.
+
+**¿Cómo puedo empezar a utilizar Aspose.Email para .NET?**  
+Instale la biblioteca a través de NuGet, inicialícela en su proyecto y explore sus [documentación](https://reference.aspose.com/email/net/).
+
+**¿Cuáles son las opciones de licencia para Aspose.Email?**  
+Las opciones varían desde pruebas gratuitas hasta licencias temporales y suscripciones. Visite el [página de compra](https://purchase.aspose.com/buy) Para más detalles.
+
+**¿Puedo integrar Aspose.Email con otros sistemas?**  
+Sí, ofrece un amplio soporte para la integración con varios clientes y sistemas de correo electrónico.
+
+**¿Cómo manejo los errores al guardar tareas?**  
+Asegúrese de que las rutas sean correctas y verifique los permisos de los archivos. Consulte [foro de soporte](https://forum.aspose.com/c/email/10) para obtener ayuda.
+
+**¿Qué debo tener en cuenta para un rendimiento óptimo?**  
+Administre recursos de manera eficiente, utilice métodos asincrónicos y siga las prácticas de administración de memoria .NET.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Email para .NET](https://reference.aspose.com/email/net/)
@@ -172,11 +172,3 @@ En esta guía, hemos explorado cómo crear y guardar tareas de Outlook con Aspos
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Con estos recursos ya está todo listo para aprovechar el poder de Aspose.Email para .NET en sus flujos de trabajo de gestión de tareas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

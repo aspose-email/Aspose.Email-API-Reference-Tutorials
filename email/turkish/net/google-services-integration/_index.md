@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için Google E-posta Hizmeti Entegrasyon Eğitimleri
 
 Java için Aspose.Email eğitimlerimizi kullanarak Google e-posta hizmetleriyle bütünleşmeyi öğrenin. Bu kapsamlı kılavuzlar, Gmail, Google Takvim, Google Contacts ve diğer Google hizmetlerine bağlanma, OAuth kimlik doğrulamasını uygulama, özel API özelliklerine erişme ve hizmete özgü gereksinimleri programatik olarak ele alma konusunda size yol gösterir. Her eğitim, uygun kimlik doğrulamasını ve API uyumluluğunu korurken Google platformlarıyla sorunsuz bir şekilde bağlanan uygulamalar oluşturmanıza yardımcı olan hizmet bütünleştirme senaryoları için çalışan Java kod örnekleri içerir.
@@ -72,11 +67,3 @@ Aspose.Email for .NET kullanarak Gmail kişilerini etkili bir şekilde nasıl y�
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

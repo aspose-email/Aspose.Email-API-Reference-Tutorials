@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách lặp lại hiệu quả các thông điệp MAPI trong Java bằng Aspose.Email. Hướng dẫn này bao gồm thiết lập, triển khai và các ứng dụng thực tế cho tự động hóa email."
-"title": "Lặp lại tin nhắn Java MAPI với Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Lặp lại tin nhắn Java MAPI với Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lặp lại tin nhắn Java MAPI với Aspose.Email: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### Phần kết luận
 
 Hướng dẫn này cung cấp hướng dẫn toàn diện về cách thiết lập Aspose.Email cho Java và triển khai bộ sưu tập tin nhắn MAPI có thể lặp lại. Bằng cách làm theo các bước này, bạn có thể cải thiện quy trình tự động hóa email của mình một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

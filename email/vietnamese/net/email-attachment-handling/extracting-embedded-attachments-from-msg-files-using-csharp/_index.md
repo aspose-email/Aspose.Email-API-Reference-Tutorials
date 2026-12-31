@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất các tệp đính kèm được nhúng từ các tệp MSG bằng C#
-
 
 ## Giới thiệu về các tệp đính kèm nhúng
 
@@ -111,11 +104,3 @@ Vâng, Aspose.Email là một thư viện thương mại. Bạn có thể tìm t
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 
 Bạn có thể tìm thấy các ví dụ chi tiết và tài liệu về việc sử dụng Aspose.Email cho .NET trong [tài liệu](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

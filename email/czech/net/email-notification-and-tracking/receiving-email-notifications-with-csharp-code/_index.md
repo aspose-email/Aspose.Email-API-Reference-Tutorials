@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příjem e-mailových oznámení pomocí kódu C#
-
-
 
 V digitálním věku je komunikace nezbytná a e-mail zůstává jedním z nejoblíbenějších prostředků výměny informací. Jako vývojář se můžete ocitnout v situaci, kdy budete potřebovat odesílat a přijímat e-mailová oznámení ve svých aplikacích. V tomto podrobném tutoriálu se podíváme na to, jak přijímat e-mailová oznámení v C# pomocí Aspose.Email pro .NET.
 
@@ -96,11 +88,3 @@ Dodržením těchto kroků můžete bezproblémově integrovat e-mailová oznám
    Aspose.Email nestanovuje přísná omezení počtu e-mailů, které můžete odeslat nebo přijmout, ale může podléhat omezením vašeho e-mailového serveru.
 
 Tímto končí náš tutoriál o přijímání e-mailových oznámení v C# s využitím Aspose.Email pro .NET. Doufáme, že vám tento návod pomohl s implementací e-mailových oznámení ve vašich aplikacích. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

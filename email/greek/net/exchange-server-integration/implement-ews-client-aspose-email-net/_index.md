@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υλοποιήσετε και να ρυθμίσετε το πρόγραμμα-πελάτη EWS με το Aspose.Email .NET για ενοποίηση με Exchange Server
 
 ## Εισαγωγή
@@ -65,11 +60,4 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // Αρχικοποίηση προγράμματος-πελάτη EWS με διαπιστευτήρια.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

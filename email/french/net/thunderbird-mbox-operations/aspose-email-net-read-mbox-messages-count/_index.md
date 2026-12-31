@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lire le nombre total de messages d'un fichier MBOX avec Aspose.Email pour .NET
 
 ## Introduction
@@ -123,11 +118,21 @@ Vous avez appris à utiliser Aspose.Email pour .NET pour compter les messages da
 - Intégrez cette solution dans des systèmes de gestion de messagerie plus vastes.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier MBOX ?** Un fichier MBOX est un format standard permettant de stocker des messages électroniques dans un seul fichier, utilisé par de nombreux clients de messagerie.
-2. **Puis-je utiliser Aspose.Email pour .NET pour analyser des e-mails individuels ?** Oui, vous pouvez étendre les fonctionnalités pour lire et traiter chaque message individuellement dans l'archive.
-3. **Comment gérer efficacement des fichiers MBOX très volumineux ?** Envisagez de traiter les messages par lots ou d’utiliser des méthodes asynchrones pour gérer efficacement l’utilisation de la mémoire.
-4. **Aspose.Email pour .NET est-il compatible avec toutes les versions de .NET ?** Oui, il prend en charge divers environnements, notamment .NET Core et .NET Framework.
-5. **Où puis-je trouver plus de ressources sur les fonctionnalités d'Aspose.Email ?** Visitez le [Documentation Aspose.Email](https://reference.aspose.com/email/net/) pour des guides et des exemples complets.
+
+**Qu'est-ce qu'un fichier MBOX ?**  
+Un fichier MBOX est un format standard permettant de stocker des messages électroniques dans un seul fichier, utilisé par de nombreux clients de messagerie.
+
+**Puis-je utiliser Aspose.Email pour .NET pour analyser des e-mails individuels ?**  
+Oui, vous pouvez étendre les fonctionnalités pour lire et traiter chaque message individuellement dans l'archive.
+
+**Comment gérer efficacement des fichiers MBOX très volumineux ?**  
+Envisagez de traiter les messages par lots ou d’utiliser des méthodes asynchrones pour gérer efficacement l’utilisation de la mémoire.
+
+**Aspose.Email pour .NET est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge divers environnements, notamment .NET Core et .NET Framework.
+
+**Où puis-je trouver plus de ressources sur les fonctionnalités d'Aspose.Email ?**  
+Visitez le [Documentation Aspose.Email](https://reference.aspose.com/email/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -136,11 +141,3 @@ Vous avez appris à utiliser Aspose.Email pour .NET pour compter les messages da
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

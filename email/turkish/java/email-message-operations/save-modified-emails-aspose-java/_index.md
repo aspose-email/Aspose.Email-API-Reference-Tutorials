@@ -49,10 +49,6 @@ tags:
 title: Aspose.Email for Java ile toplu e-posta kaydetme
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java ile toplu e-posta kaydetme
 
 Bu rehberde, Aspose.Email for Java kullanarak **toplu e-posta kaydetme** ve içeriklerini değiştirmeyi öğreneceksiniz. Binlerce mesajı arşivlemeniz, konu başlıklarını yeniden adlandırmanız veya e-posta EML dosyalarını dönüştürmeniz gerekse, aşağıdaki adımlar lisanslamadan Maven entegrasyonuna ve MSG ya da EML formatlarında kaydetmeye kadar her şeyi kapsar.
@@ -174,11 +170,3 @@ C: Dosya yolu listesini döngüye alın, her mesajı yükleyin, değişiklikleri
 - [Aspose.Email for Java Kullanarak Exchange Mesajlarını EML ve MSG Olarak Kaydetme](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Aspose.Email for Java ile MSG E-postalarını Kaydetme](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Aspose.Email for Java ile EML'yi MSG'ye Dönüştürme – Adım Adım Kılavuz](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

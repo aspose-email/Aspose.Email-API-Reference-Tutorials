@@ -1,5 +1,5 @@
 ---
-title: "Load and Manage MAPI Messages with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Load and Manage MAPI Messages with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to load and manage MAPI messages using Aspose.Email for .NET. This comprehensive guide covers loading MAPI messages, creating notes, and managing PST files."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Load and Manage MAPI Messages with Aspose.Email for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -141,11 +136,4 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // Create a 'Notes' folder to store your notes.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

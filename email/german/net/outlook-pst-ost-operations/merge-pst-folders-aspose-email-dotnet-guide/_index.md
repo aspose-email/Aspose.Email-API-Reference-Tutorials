@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So führen Sie PST-Ordner mit Aspose.Email für .NET zusammen: Eine umfassende Anleitung
 
 ## Einführung
@@ -166,11 +161,3 @@ Während sich dieses Tutorial auf .NET konzentriert, ist Aspose.Email auch für 
 - **Support-Forum**: [Aspose Gemeinschaft](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, Ihre PST-Dateien mit Aspose.Email für .NET effizient zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

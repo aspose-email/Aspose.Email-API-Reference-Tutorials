@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 电子邮件附件处理教程
 
 我们的附件处理教程提供了使用 Java 处理电子邮件附件的详细指南。遵循这些实用指南，您将学习如何添加、提取、移除和保存各种邮件格式的附件，处理内联和常规附件，处理嵌入对象以及实现高级附件操作。这些教程包含常见附件场景的完整 Java 代码示例，可帮助您构建能够有效管理电子邮件附件的应用程序。
@@ -93,11 +88,3 @@
 - [Aspose.Email论坛](https://forum.aspose.com/c/email)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

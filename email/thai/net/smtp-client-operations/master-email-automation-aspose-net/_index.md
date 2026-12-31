@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการอัตโนมัติของอีเมลด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -188,11 +183,3 @@ Console.WriteLine(result.ChangedItems.Count);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 ด้วยคู่มือนี้ คุณจะพร้อมปรับปรุงกระบวนการจัดการอีเมลอัตโนมัติด้วย Aspose.Email สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

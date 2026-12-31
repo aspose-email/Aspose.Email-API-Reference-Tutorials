@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять большими наборами данных электронной почты, разбивая сообщения из почтового ящика Exchange Web Services (EWS) с помощью Aspose.Email для .NET."
-"title": "Эффективное управление электронной почтой&#58; перечисление сообщений с разбиением на страницы в EWS с помощью Aspose.Email для .NET"
+"title": "Эффективное управление электронной почтой: перечисление сообщений с разбиением на страницы в EWS с помощью Aspose.Email для .NET"
 "url": "/ru/net/exchange-server-integration/enumerate-messages-paging-ews-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление электронной почтой: перечисление сообщений с разбиением на страницы в EWS с помощью Aspose.Email для .NET
 
 ## Введение
@@ -147,11 +142,3 @@ while (!pagedMessageInfoCol.LastPage)
 - **Поддерживать**: Посетите [Форум Aspose для электронной почты](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к освоению управления электронной почтой с помощью Aspose.Email для .NET и измените способ обработки больших наборов данных в своих приложениях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,5 +1,5 @@
 ---
-"description": "Bemästra hantering av e-postdata med hjälp av Aspose.Email för .NET&#58;s handledningar. Konvertera, exportera e-postmeddelanden, bibehåll integritet, hantera bilagor. Lyft med exempel."
+"description": "Bemästra hantering av e-postdata med hjälp av Aspose.Email för .NET:s handledningar. Konvertera, exportera e-postmeddelanden, bibehåll integritet, hantera bilagor. Lyft med exempel."
 "linktitle": "E-postkonvertering och export"
 "second_title": "Aspose.Email .NET e-postbehandlings-API"
 "title": "Utforska e-postkonvertering och export"
@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utforska e-postkonvertering och export
-
 
 ## Introduktion
 
@@ -47,11 +40,3 @@ Lär dig hur du implementerar hantering av utkast till e-post i C# med Aspose.Em
 Lär dig hur du skapar HTML-e-postfiler med C# och Aspose.Email för .NET. Steg-för-steg-guide med källkod för sömlös e-postanpassning.
 ### [Generera OFT-filer från meddelanden - C# handledning](./generating-oft-files-from-messages-csharp-tutorial/)
 Lär dig hur du skapar OFT-filer från meddelanden med Aspose.Email för .NET. Steg-för-steg-guide med källkod för effektiv generering av e-postmallar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как безопасно инициализировать и настроить клиент .NET IMAP с помощью Aspose.Email для автоматического получения электронной почты. Идеально подходит для разработчиков, желающих оптимизировать рабочие процессы связи."
-"title": "Безопасное извлечение электронной почты с помощью клиента .NET IMAP с помощью Aspose.Email&#58; Полное руководство"
+"title": "Безопасное извлечение электронной почты с помощью клиента .NET IMAP с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Безопасное извлечение электронной почты с помощью клиента .NET IMAP с использованием Aspose.Email
 
 ## Введение
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Воспользуйтесь возможностями Aspose.Email для .NET и измените подход к обработке электронной почты в своих приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

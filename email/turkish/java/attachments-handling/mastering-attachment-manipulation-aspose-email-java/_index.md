@@ -50,10 +50,6 @@ url: /tr/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MSG eklerini ekleme ve değiştirme: Aspose.Email Java ile kapsamlı bir rehber
 
 Outlook *.MSG* dosyalarına dayanan e‑posta iş akışları genellikle gömülü ekler üzerinde programatik kontrol gerektirir. Otomatik arşivleme hizmeti ya da uyumluluk‑odaklı mesaj üreticisi oluşturuyor olun, **ek ekleme nasıl yapılır** ve **ek değiştirme nasıl yapılır** temel becerilerdir. Bu öğretici, Aspose.Email for Java kullanarak yeni bir ek ekleme ve mevcut bir ekle değiştirmenin adım adım nasıl yapılacağını, gerçek dünya senaryolarını, performans ipuçlarını ve yaygın tuzakları vurgulayarak gösterir.
@@ -289,10 +285,3 @@ Anlayışınızı derinleştirmek için farklı e‑posta formatlarını eklemey
 - [Aspose.Email for Java kullanarak msg dosyalarından ekleri çıkarma](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Aspose.Email ile Java’da Outlook MSG Oluşturmayı Otomatikleştirme: Tam Rehber](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Aspose.Email for Java kullanarak Outlook MSG Dosyalarını Yükleme ve Ayrıştırma: Kapsamlı Rehber](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

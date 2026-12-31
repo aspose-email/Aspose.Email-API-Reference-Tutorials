@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare i processi di posta elettronica utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, l'invio di email tramite EWSClient e la sincronizzazione efficiente dei messaggi."
-"title": "Padroneggia l'automazione delle e-mail con Aspose.Email per Java&#58; guida completa alle operazioni del client SMTP"
+"title": "Padroneggia l'automazione delle e-mail con Aspose.Email per Java: guida completa alle operazioni del client SMTP"
 "url": "/it/java/smtp-client-operations/aspose-email-java-automation-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'automazione delle email con Aspose.Email per Java: invio e sincronizzazione dei messaggi
 
 ## Introduzione
@@ -163,11 +158,3 @@ Pronti a portare le vostre competenze di automazione delle email Java al livello
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/email/java/)
 
 Seguendo questa guida, potrai sfruttare appieno il potenziale di Aspose.Email Java per automatizzare in modo efficiente i tuoi processi di email marketing. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

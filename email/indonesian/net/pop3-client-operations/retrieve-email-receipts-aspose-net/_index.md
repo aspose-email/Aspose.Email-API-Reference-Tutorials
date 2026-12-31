@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil tanda terima email yang telah dibaca dan terkirim secara efisien menggunakan Aspose.Email untuk .NET. Tingkatkan strategi komunikasi email Anda dengan panduan terperinci ini."
-"title": "Ambil Tanda Terima Email dengan Aspose.Email untuk .NET&#58; Panduan Lengkap untuk Operasi Klien POP3"
+"title": "Ambil Tanda Terima Email dengan Aspose.Email untuk .NET: Panduan Lengkap untuk Operasi Klien POP3"
 "url": "/id/net/pop3-client-operations/retrieve-email-receipts-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ambil Tanda Terima Email dengan Aspose.Email untuk .NET: Panduan Lengkap untuk Operasi Klien POP3
 
 ## Perkenalan
@@ -173,11 +168,3 @@ Ya, tetapi Aspose.Email terkenal karena rangkaian fiturnya yang komprehensif dan
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

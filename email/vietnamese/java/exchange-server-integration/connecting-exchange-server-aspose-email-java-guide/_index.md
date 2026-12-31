@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối với Exchange Server bằng Aspose.Email cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -151,20 +146,20 @@ Sẵn sàng triển khai giải pháp này? Hãy bắt đầu bằng cách thi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for Java được sử dụng để làm gì?**
-   - Nó hỗ trợ quản lý email, đồng bộ hóa lịch và xử lý danh bạ thông qua Dịch vụ web Exchange (EWS).
+**Aspose.Email for Java được sử dụng để làm gì?**  
+Nó hỗ trợ quản lý email, đồng bộ hóa lịch và xử lý danh bạ thông qua Dịch vụ web Exchange (EWS).
 
-2. **Làm thế nào để khắc phục sự cố kết nối với EWS?**
-   - Xác minh kết nối mạng, URL chính xác và thông tin xác thực.
+**Làm thế nào để khắc phục sự cố kết nối với EWS?**  
+Xác minh kết nối mạng, URL chính xác và thông tin xác thực.
 
-3. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để khám phá các tính năng mà không cần mua.
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời để khám phá các tính năng mà không cần mua.
 
-4. **Thực hành tốt nhất để quản lý bộ nhớ Java bằng Aspose.Email là gì?**
-   - Loại bỏ các đối tượng kịp thời và đảm bảo xử lý dữ liệu hiệu quả để tối ưu hóa hiệu suất.
+**Thực hành tốt nhất để quản lý bộ nhớ Java bằng Aspose.Email là gì?**  
+Loại bỏ các đối tượng kịp thời và đảm bảo xử lý dữ liệu hiệu quả để tối ưu hóa hiệu suất.
 
-5. **Làm thế nào để mở rộng chức năng bằng EWS API?**
-   - Sử dụng các phương pháp mở rộng được cung cấp bởi `IEWSClient` để tương tác với nhiều tài nguyên Exchange khác nhau.
+**Làm thế nào để mở rộng chức năng bằng EWS API?**  
+Sử dụng các phương pháp mở rộng được cung cấp bởi `IEWSClient` để tương tác với nhiều tài nguyên Exchange khác nhau.
 
 ## Tài nguyên
 
@@ -174,11 +169,3 @@ Sẵn sàng triển khai giải pháp này? Hãy bắt đầu bằng cách thi�
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

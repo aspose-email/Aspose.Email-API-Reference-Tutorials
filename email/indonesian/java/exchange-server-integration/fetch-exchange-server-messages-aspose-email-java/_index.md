@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil dan Menghitung Pesan dari Exchange Server Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -160,20 +155,20 @@ Langkah selanjutnya termasuk mengeksplorasi fungsi lain dalam Aspose.Email atau 
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara mengonfigurasi beberapa koneksi kotak surat?**
-- Gunakan contoh terpisah dari `IEWSClient` untuk setiap kotak surat, menyediakan kredensial yang unik.
+**Q1: Bagaimana cara mengonfigurasi beberapa koneksi kotak surat?**  
+Gunakan contoh terpisah dari `IEWSClient` untuk setiap kotak surat, menyediakan kredensial yang unik.
 
-**Q2: Dapatkah Aspose.Email menangani lampiran secara berbeda berdasarkan jenis file?**
-- Ya, ulangi melalui `msg.getAttachments()` koleksi dan terapkan logika berdasarkan ekstensi file atau tipe MIME.
+**Q2: Dapatkah Aspose.Email menangani lampiran secara berbeda berdasarkan jenis file?**  
+Ya, ulangi melalui `msg.getAttachments()` koleksi dan terapkan logika berdasarkan ekstensi file atau tipe MIME.
 
-**Q3: Bagaimana cara memecahkan masalah koneksi dengan EWS?**
-- Pastikan URL server Anda benar. Verifikasi kredensial dan pengaturan jaringan.
+**Q3: Bagaimana cara memecahkan masalah koneksi dengan EWS?**  
+Pastikan URL server Anda benar. Verifikasi kredensial dan pengaturan jaringan.
 
-**Q4: Apa saja praktik terbaik untuk menangani himpunan data besar dengan paging?**
-- Sesuaikan `itemsPerPage` parameter untuk menyeimbangkan antara kinerja dan penggunaan memori.
+**Q4: Apa saja praktik terbaik untuk menangani himpunan data besar dengan paging?**  
+Sesuaikan `itemsPerPage` parameter untuk menyeimbangkan antara kinerja dan penggunaan memori.
 
-**Q5: Apakah ada dukungan untuk server email lain selain Exchange?**
-- Aspose.Email juga mendukung protokol IMAP, POP3, dan SMTP; lihat dokumentasinya untuk detail lebih lanjut.
+**Q5: Apakah ada dukungan untuk server email lain selain Exchange?**  
+Aspose.Email juga mendukung protokol IMAP, POP3, dan SMTP; lihat dokumentasinya untuk detail lebih lanjut.
 
 ## Sumber daya
 
@@ -183,11 +178,3 @@ Langkah selanjutnya termasuk mengeksplorasi fungsi lain dalam Aspose.Email atau 
 - **Uji Coba Gratis:** [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Ajukan Pertanyaan dan Bagikan Pengetahuan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

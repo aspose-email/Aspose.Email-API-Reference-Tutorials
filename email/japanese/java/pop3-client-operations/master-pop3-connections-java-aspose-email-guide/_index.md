@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java での POP3 接続の習得: 総合ガイド
 
 ## 導入
@@ -144,20 +139,21 @@ Java 経由で POP3 サーバーに接続すると非常に便利になる実際
 このガイドを気に入っていただけた場合は、このガイドが役立ちそうな同僚と自由に共有してください。
 
 ## FAQセクション
-1. **Aspose.Email for Java とは何ですか?**
-   - POP3、IMAP、SMTP などのさまざまなプロトコルをサポートする、Java アプリケーションでの電子メール管理用の包括的なライブラリです。
 
-2. **Aspose.Email で認証エラーを処理するにはどうすればよいですか?**
-   - 提供された資格情報が正しいこと、およびアカウントにサーバーにアクセスする権限があることを確認してください。
+**Aspose.Email for Java とは何ですか?**  
+POP3、IMAP、SMTP などのさまざまなプロトコルをサポートする、Java アプリケーションでの電子メール管理用の包括的なライブラリです。
 
-3. **ライセンスなしで Aspose.Email を使用できますか?**
-   - はい、無料試用ライセンスから始めて機能を評価できます。
+**Aspose.Email で認証エラーを処理するにはどうすればよいですか?**  
+提供された資格情報が正しいこと、およびアカウントにサーバーにアクセスする権限があることを確認してください。
 
-4. **Aspose.Email では他の電子メール プロトコルはサポートされていますか?**
-   - はい！POP3に加えて、IMAPとSMTPもサポートしています。
+**ライセンスなしで Aspose.Email を使用できますか?**  
+はい、無料試用ライセンスから始めて機能を評価できます。
 
-5. **Java で Aspose.Email を使用する他の例はどこで見つかりますか?**
-   - 探索する [Aspose の例ページ](https://reference.aspose.com/email/java/) さまざまなユースケースとコード スニペット向け。
+**Aspose.Email では他の電子メール プロトコルはサポートされていますか?**  
+はい！POP3に加えて、IMAPとSMTPもサポートしています。
+
+**Java で Aspose.Email を使用する他の例はどこで見つかりますか?**  
+探索する [Aspose の例ページ](https://reference.aspose.com/email/java/) さまざまなユースケースとコード スニペット向け。
 
 ## リソース
 - **ドキュメント:** [Aspose Email ドキュメント](https://reference.aspose.com/email/java/)
@@ -166,11 +162,3 @@ Java 経由で POP3 サーバーに接続すると非常に便利になる実際
 - **無料トライアルと一時ライセンス:** [無料トライアルをお試しください](https://releases.aspose.com/email/java/) | [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 
 このガイドは、Aspose.Email を使用して Java でメールサーバーを操作するための強固な基礎を提供することを目的としています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

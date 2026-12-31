@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit deník MAPI v .NET pomocí Aspose.Email: Podrobný návod
 
 ## Zavedení
@@ -170,11 +165,3 @@ tomto tutoriálu jste se naučili, jak vytvářet a přidávat deníky MAPI do s
 - **Fórum podpory:** [Ptejte se](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto průvodce budete nyní vybaveni k efektivní správě žurnálů MAPI v aplikacích .NET. Ponořte se do poskytnutých zdrojů pro další vzdělávání a objevování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

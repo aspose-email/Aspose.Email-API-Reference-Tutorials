@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonfigurasi klien SMTP .NET menggunakan Aspose.Email, yang mencakup metode autentikasi, opsi pengiriman, dan pengaturan batas waktu untuk komunikasi email yang andal."
-"title": "Cara Menyiapkan Klien SMTP .NET dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Cara Menyiapkan Klien SMTP .NET dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien SMTP .NET dengan Aspose.Email: Panduan Lengkap
 
 ## Perkenalan
@@ -167,11 +162,3 @@ A: Gunakan `MailMessage.Attachments` koleksi untuk menambahkan file sebelum meng
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Sekarang Anda telah dilengkapi dengan pengetahuan dan alat, mulailah menerapkan Aspose.Email dalam proyek .NET Anda untuk integrasi email yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

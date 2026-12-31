@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصدير رسائل البريد الإلكتروني إلى MHTML مع مناطق زمنية مخصصة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -163,11 +158,3 @@ A5: تحقق من مسارات الملفات، وتأكد من صحة تنسي�
 - **نسخة تجريبية مجانية:** [البدء](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [تقدم هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

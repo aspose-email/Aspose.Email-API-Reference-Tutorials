@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar Outlook-anteckningar med Aspose.Email för .NET
 
 ## Introduktion
@@ -132,16 +127,21 @@ Du har nu lärt dig hur du skapar och anpassar Outlook-anteckningar med Aspose.E
 Utforska gärna ytterligare funktioner i Aspose.Email-biblioteket, som e-posthantering eller kalenderintegration, för att frigöra ännu mer potential i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är en MAPI-anteckning?**
-   En MAPI-anteckning är en typ av objekt i Outlook som möjliggör snabb anteckningshantering med anpassningsbara egenskaper.
-2. **Kan jag ändra notfärgen dynamiskt?**
-   Ja, du kan ställa in olika färger baserat på specifika villkor eller krav.
-3. **Är det möjligt att spara anteckningar i andra format än MSG?**
-   Sparar för närvarande som en `.msg` filen är enkel med Aspose.Email för .NET.
-4. **Hur hanterar jag fel när jag sparar anteckningar?**
-   Implementera try-catch-block runt `Save` metod för att hantera potentiella undantag på ett smidigt sätt.
-5. **Kan den här metoden användas i webbapplikationer?**
-   Ja, men se till att din servermiljö stöder nödvändig .NET Framework-version och beroenden.
+
+**Vad är en MAPI-anteckning?**  
+En MAPI-anteckning är en typ av objekt i Outlook som möjliggör snabb anteckningshantering med anpassningsbara egenskaper.
+
+**Kan jag ändra notfärgen dynamiskt?**  
+Ja, du kan ställa in olika färger baserat på specifika villkor eller krav.
+
+**Är det möjligt att spara anteckningar i andra format än MSG?**  
+Sparar för närvarande som en `.msg` filen är enkel med Aspose.Email för .NET.
+
+**Hur hanterar jag fel när jag sparar anteckningar?**  
+Implementera try-catch-block runt `Save` metod för att hantera potentiella undantag på ett smidigt sätt.
+
+**Kan den här metoden användas i webbapplikationer?**  
+Ja, men se till att din servermiljö stöder nödvändig .NET Framework-version och beroenden.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -152,11 +152,3 @@ Utforska gärna ytterligare funktioner i Aspose.Email-biblioteket, som e-posthan
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Nu, sätt igång och implementera den här lösningen i ditt projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

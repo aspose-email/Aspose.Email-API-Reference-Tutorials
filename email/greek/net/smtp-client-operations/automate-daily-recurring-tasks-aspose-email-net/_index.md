@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε καθημερινές επαναλαμβανόμενες εργασίες με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -205,11 +200,3 @@ task.Save(@"YOUR_OUTPUT_DIRECTORY\SetRecurrenceEveryDayInterval_out.msg", TaskSa
 
 4. **Τι πρέπει να κάνω εάν οι εργασίες μου δεν αποθηκεύονται σωστά στο Outlook;**
    Βεβαιωθείτε ότι το πρόγραμμα-πελάτης Outlook υποστηρίζει εργασίες MAPI και επαληθεύστε ότι η διαδρομή αρχείου είναι σωστή κατά την αποθήκευση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

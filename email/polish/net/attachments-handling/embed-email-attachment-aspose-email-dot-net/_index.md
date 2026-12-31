@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak bezproblemowo osadzać wiadomości e-mail jako załączniki za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Osadź wiadomość e-mail jako załącznik za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Osadź wiadomość e-mail jako załącznik za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzić wiadomość e-mail jako załącznik przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -147,16 +142,20 @@ Zainspirowałeś się? Spróbuj wdrożyć te rozwiązania w swoich projektach ju
 
 ## Sekcja FAQ
 
-1. **Czy mogę osadzić wiele wiadomości e-mail jako załączniki?**
-   - Tak, możesz dodać wiele `MapiMessage` obiekty jako załączniki do pojedynczej, głównej wiadomości.
-2. **Czy Aspose.Email dla .NET jest kompatybilny ze wszystkimi formatami wiadomości e-mail?**
-   - Obsługuje wiele popularnych formatów wiadomości e-mail, w tym MSG, EML i MHTML.
-3. **Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**
-   - Skorzystaj z bezpłatnej wersji próbnej lub uzyskaj tymczasową licencję od Aspose, aby dokładnie przetestować aplikację.
-4. **Jakie są najczęstsze pułapki przy osadzaniu wiadomości e-mail?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieprawidłowe usuwanie obiektów po użyciu.
-5. **Czy tę funkcjonalność można zintegrować z innymi systemami?**
-   - Tak, można ją zintegrować z systemami CRM lub niestandardowymi aplikacjami w celu usprawnienia zarządzania pocztą e-mail.
+**Czy mogę osadzić wiele wiadomości e-mail jako załączniki?**  
+Tak, możesz dodać wiele `MapiMessage` obiekty jako załączniki do pojedynczej, głównej wiadomości.
+
+**Czy Aspose.Email dla .NET jest kompatybilny ze wszystkimi formatami wiadomości e-mail?**  
+Obsługuje wiele popularnych formatów wiadomości e-mail, w tym MSG, EML i MHTML.
+
+**Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**  
+Skorzystaj z bezpłatnej wersji próbnej lub uzyskaj tymczasową licencję od Aspose, aby dokładnie przetestować aplikację.
+
+**Jakie są najczęstsze pułapki przy osadzaniu wiadomości e-mail?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i nieprawidłowe usuwanie obiektów po użyciu.
+
+**Czy tę funkcjonalność można zintegrować z innymi systemami?**  
+Tak, można ją zintegrować z systemami CRM lub niestandardowymi aplikacjami w celu usprawnienia zarządzania pocztą e-mail.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -167,11 +166,3 @@ Zainspirowałeś się? Spróbuj wdrożyć te rozwiązania w swoich projektach ju
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę i w pełni wykorzystać **Aspose.Email dla .NET**. Jeśli masz dalsze pytania, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) po pomoc.
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony, aby skutecznie wdrożyć funkcje osadzania wiadomości e-mail w swoich aplikacjach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

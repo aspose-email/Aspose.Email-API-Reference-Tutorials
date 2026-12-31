@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment transférer des e-mails par programmation dans .NET avec Aspose.Email SmtpClient
 
 ## Introduction
@@ -144,16 +139,21 @@ Vous maîtrisez désormais la mise en œuvre du transfert d'e-mails SMTP avec As
 Prêt à améliorer vos compétences en automatisation des e-mails ? Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète qui facilite diverses opérations liées au courrier électronique, y compris le transfert SMTP.
-2. **Comment configurer Aspose.Email pour .NET ?**
-   - Installez via NuGet Package Manager ou utilisez les commandes CLI fournies dans la section de configuration.
-3. **Puis-je transférer des e-mails de manière asynchrone ?**
-   - Oui, envisagez d’explorer des méthodes asynchrones pour améliorer les performances des applications.
-4. **Que dois-je faire si ma connexion SMTP échoue ?**
-   - Vérifiez les détails de votre serveur, les paramètres réseau et assurez-vous qu'aucun pare-feu ne bloque la connexion.
-5. **Existe-t-il des limitations sur la taille des e-mails lors du transfert avec Aspose.Email ?**
-   - Soyez attentif aux restrictions de taille de votre serveur SMTP ; les e-mails volumineux peuvent devoir être traités différemment.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète qui facilite diverses opérations liées au courrier électronique, y compris le transfert SMTP.
+
+**Comment configurer Aspose.Email pour .NET ?**  
+Installez via NuGet Package Manager ou utilisez les commandes CLI fournies dans la section de configuration.
+
+**Puis-je transférer des e-mails de manière asynchrone ?**  
+Oui, envisagez d’explorer des méthodes asynchrones pour améliorer les performances des applications.
+
+**Que dois-je faire si ma connexion SMTP échoue ?**  
+Vérifiez les détails de votre serveur, les paramètres réseau et assurez-vous qu'aucun pare-feu ne bloque la connexion.
+
+**Existe-t-il des limitations sur la taille des e-mails lors du transfert avec Aspose.Email ?**  
+Soyez attentif aux restrictions de taille de votre serveur SMTP ; les e-mails volumineux peuvent devoir être traités différemment.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Prêt à améliorer vos compétences en automatisation des e-mails ? Essayez ce
 - **Essai gratuit :** [Démarrer l'essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

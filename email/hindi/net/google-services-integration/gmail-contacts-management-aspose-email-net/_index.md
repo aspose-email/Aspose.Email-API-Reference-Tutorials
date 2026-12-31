@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Gmail संपर्क प्रबंधन में महारत हासिल करें
 
 आज के डिजिटल परिदृश्य में, कुशल ईमेल संपर्क प्रबंधन आवश्यक है, चाहे व्यक्तिगत उपयोग के लिए हो या व्यावसायिक संचार के लिए। यह व्यापक गाइड आपको अपने Gmail संपर्कों को सहजता से प्रबंधित करने के लिए Aspose.Email for .NET का उपयोग करने में मार्गदर्शन करेगी। इस ट्यूटोरियल के अंत तक, आप Google OAuth हेल्पर्स को आरंभ करने, अपने सभी Gmail संपर्कों को पुनः प्राप्त करने और विशिष्ट संपर्कों को हटाने में कुशल हो जाएँगे—ये सब .NET परिवेश में।
@@ -190,11 +185,3 @@ A3: बिल्कुल। `UpdateContact` विधि में `IGmailClien
 
 **प्रश्न 4: OAuth टोकन संग्रहीत करने के सुरक्षा निहितार्थ क्या हैं?**
 A4: अनधिकृत पहुंच को रोकने के लिए पहुंच और रिफ्रेश टोकन को सुरक्षित रूप से संग्रहीत करें, अधिमानतः एन्क्रिप्टेड।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

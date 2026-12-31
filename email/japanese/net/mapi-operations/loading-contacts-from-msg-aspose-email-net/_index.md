@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MSG ファイルから連絡先を読み込む方法
 
 ## 導入
@@ -121,16 +116,21 @@ MSG ファイルから連絡先を読み込む方法を理解すると、さま�
 アプリケーションの機能をさらに強化する準備はできましたか? 今すぐこのソリューションを実装してみませんか。
 
 ## FAQセクション
-1. **Aspose.Email for .NET は何に使用されますか?**
-   - これは、.NET アプリケーションで電子メール メッセージと関連アイテムを管理するための強力なライブラリです。
-2. **Aspose.Email を無料で使用できますか?**
-   - 無料トライアルで機能をテストすることはできますが、継続して使用するにはライセンスが必要になります。
-3. **大きな MSG ファイルを効率的に処理するにはどうすればよいですか?**
-   - バッチ処理と非同期操作を使用してパフォーマンスを効果的に管理します。
-4. **MSG ファイルを読み込むときによくある問題は何ですか?**
-   - ファイル パスが正しいこと、および Aspose.Email for .NET が有効なライセンスで適切に構成されていることを確認します。
-5. **Aspose.Email を使用して他の種類の電子メール ファイルを変換できますか?**
-   - はい、Aspose.Email は EML、PST などのさまざまな形式をサポートしています。
+
+**Aspose.Email for .NET は何に使用されますか?**  
+これは、.NET アプリケーションで電子メール メッセージと関連アイテムを管理するための強力なライブラリです。
+
+**Aspose.Email を無料で使用できますか?**  
+無料トライアルで機能をテストすることはできますが、継続して使用するにはライセンスが必要になります。
+
+**大きな MSG ファイルを効率的に処理するにはどうすればよいですか?**  
+バッチ処理と非同期操作を使用してパフォーマンスを効果的に管理します。
+
+**MSG ファイルを読み込むときによくある問題は何ですか?**  
+ファイル パスが正しいこと、および Aspose.Email for .NET が有効なライセンスで適切に構成されていることを確認します。
+
+**Aspose.Email を使用して他の種類の電子メール ファイルを変換できますか?**  
+はい、Aspose.Email は EML、PST などのさまざまな形式をサポートしています。
 
 ## リソース
 - [Aspose Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -141,11 +141,3 @@ MSG ファイルから連絡先を読み込む方法を理解すると、さま�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドに従うことで、Aspose.Email for .NET をアプリケーションに統合し、その強力な機能を最大限に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

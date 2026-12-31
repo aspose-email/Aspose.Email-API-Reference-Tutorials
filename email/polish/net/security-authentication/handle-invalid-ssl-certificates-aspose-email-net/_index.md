@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ominąć nieprawidłowe certyfikaty SSL w .NET za pomocą Aspose.Email
 
 ## Wstęp
@@ -140,20 +135,20 @@ Gotowy, aby to wdrożyć? Przejdź do sekcji zasobów poniżej i zacznij wdraża
 
 ## Sekcja FAQ
 
-1. **Czym jest certyfikat SSL?**
-   - Certyfikat SSL zapewnia bezpieczną komunikację pomiędzy klientem a serwerem poprzez szyfrowanie danych.
+**Czym jest certyfikat SSL?**  
+Certyfikat SSL zapewnia bezpieczną komunikację pomiędzy klientem a serwerem poprzez szyfrowanie danych.
 
-2. **Kiedy należy ignorować certyfikaty SSL?**
-   - Rozważ zignorowanie ich wyłącznie w środowiskach nieprodukcyjnych, w celach testowych lub rozwojowych.
+**Kiedy należy ignorować certyfikaty SSL?**  
+Rozważ zignorowanie ich wyłącznie w środowiskach nieprodukcyjnych, w celach testowych lub rozwojowych.
 
-3. **Czy ominięcie weryfikacji SSL w środowisku produkcyjnym jest bezpieczne?**
-   - Nie, w celu zachowania bezpieczeństwa należy zawsze egzekwować rygorystyczną walidację SSL w aplikacjach na żywo.
+**Czy ominięcie weryfikacji SSL w środowisku produkcyjnym jest bezpieczne?**  
+Nie, w celu zachowania bezpieczeństwa należy zawsze egzekwować rygorystyczną walidację SSL w aplikacjach na żywo.
 
-4. **Jak mogę nabyć licencję Aspose.Email?**
-   - Odwiedź oficjalną stronę Aspose, aby zapoznać się z opcjami wersji próbnej i zakupu.
+**Jak mogę nabyć licencję Aspose.Email?**  
+Odwiedź oficjalną stronę Aspose, aby zapoznać się z opcjami wersji próbnej i zakupu.
 
-5. **Co zrobić, jeśli wystąpią inne problemy z siecią?**
-   - Sprawdź konfigurację sieci i skontaktuj się z działem wsparcia Aspose, aby uzyskać dalszą pomoc.
+**Co zrobić, jeśli wystąpią inne problemy z siecią?**  
+Sprawdź konfigurację sieci i skontaktuj się z działem wsparcia Aspose, aby uzyskać dalszą pomoc.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ Gotowy, aby to wdrożyć? Przejdź do sekcji zasobów poniżej i zacznij wdraża
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Wdrożenie tego rozwiązania wraz z Aspose.Email dla .NET może znacznie usprawnić proces tworzenia oprogramowania, umożliwiając skupienie się na tworzeniu niezawodnych aplikacji bez przerw w dostępie do certyfikatu SSL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

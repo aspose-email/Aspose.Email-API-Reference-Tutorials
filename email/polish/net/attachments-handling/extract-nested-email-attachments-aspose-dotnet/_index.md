@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wydajnie wyodrębniać zagnieżdżone załączniki e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak wyodrębnić zagnieżdżone załączniki e-mail za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak wyodrębnić zagnieżdżone załączniki e-mail za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/attachments-handling/extract-nested-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić zagnieżdżone załączniki e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -174,25 +169,17 @@ Podejmij działania już dziś i zacznij wdrażać te rozwiązania w swoich apli
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - To potężna biblioteka do przetwarzania wiadomości e-mail, obsługująca różne formaty, takie jak MSG, EML itp.
-   
-2. **Jak obsługiwać wiele zagnieżdżonych załączników?**
-   - Iteruj przez `Attachments` kolekcję i zastosować podobną logikę ekstrakcji do każdego załącznika.
+**Czym jest Aspose.Email dla .NET?**  
+To potężna biblioteka do przetwarzania wiadomości e-mail, obsługująca różne formaty, takie jak MSG, EML itp.
 
-3. **Czy to rozwiązanie będzie działać z innymi klientami poczty e-mail poza Outlookiem?**
-   - Tak, Aspose.Email obsługuje szeroką gamę formatów, co czyni go uniwersalnym rozwiązaniem dla różnych środowisk.
+**Jak obsługiwać wiele zagnieżdżonych załączników?**  
+Iteruj przez `Attachments` kolekcję i zastosować podobną logikę ekstrakcji do każdego załącznika.
 
-4. **Jakie są najczęstsze problemy występujące podczas wyodrębniania załączników?**
-   - Do typowych pułapek zaliczają się nieprawidłowe ścieżki plików i nieobsługiwane formaty załączników. Przed przetworzeniem należy sprawdzić zgodność.
+**Czy to rozwiązanie będzie działać z innymi klientami poczty e-mail poza Outlookiem?**  
+Tak, Aspose.Email obsługuje szeroką gamę formatów, co czyni go uniwersalnym rozwiązaniem dla różnych środowisk.
 
-5. **Czy istnieje ograniczenie rozmiaru wiadomości e-mail, które mogę przetworzyć tą metodą?**
-   - Chociaż Aspose.Email jest rozwiązaniem rozbudowanym, obsługa bardzo dużych wiadomości e-mail może wymagać dodatkowych strategii zarządzania pamięcią.
+**Jakie są najczęstsze problemy występujące podczas wyodrębniania załączników?**  
+Do typowych pułapek zaliczają się nieprawidłowe ścieżki plików i nieobsługiwane formaty załączników. Przed przetworzeniem należy sprawdzić zgodność.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Czy istnieje ograniczenie rozmiaru wiadomości e-mail, które mogę przetworzyć tą metodą?**  
+Chociaż Aspose.Email jest rozwiązaniem rozbudowanym, obsługa bardzo dużych wiadomości e-mail może wymagać dodatkowych strategii zarządzania pamięcią.

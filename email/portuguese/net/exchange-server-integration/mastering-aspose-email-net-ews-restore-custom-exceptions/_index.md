@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o Aspose.Email .NET: Implemente a restauração EWS com exceções personalizadas
 
 ## Introdução
@@ -192,17 +187,12 @@ Ao seguir este tutorial, você aprendeu a implementar exceções personalizadas 
 Pronto para dar o próximo passo? Implemente essas estratégias em seus projetos e tenha um gerenciamento de e-mails otimizado!
 
 ## Seção de perguntas frequentes
-1. **O que é uma exceção personalizada no .NET?**
-   - Um mecanismo de tratamento de erros definido pelo usuário, adaptado para cenários específicos.
-2. **Como instalo o Aspose.Email para .NET?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI para adicionar o pacote ao seu projeto.
-3. **Posso usar o Aspose.Email com versões mais antigas do .NET Framework?**
-   - Sim, mas garanta a compatibilidade verificando a documentação da biblioteca.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**O que é uma exceção personalizada no .NET?**  
+Um mecanismo de tratamento de erros definido pelo usuário, adaptado para cenários específicos.
 
-{{< /blocks/products/pf/main-container >}}
+**Como instalo o Aspose.Email para .NET?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI para adicionar o pacote ao seu projeto.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Posso usar o Aspose.Email com versões mais antigas do .NET Framework?**  
+Sim, mas garanta a compatibilidade verificando a documentação da biblioteca.

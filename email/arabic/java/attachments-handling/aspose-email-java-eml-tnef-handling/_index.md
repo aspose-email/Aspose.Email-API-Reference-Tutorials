@@ -87,10 +87,6 @@ url: /ar/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أرشفة بريد Outlook مع TNEF في EML باستخدام Aspose.Email
 
 ## المقدمة
@@ -336,22 +332,20 @@ TNEF (Transport Neutral Encapsulation Format) هو حاوية مملوكة لـ 
 **كيف أقوم باستكشاف الأخطاء الشائعة في معالجة ملفات EML؟**  
 تحقق من مسارات الملفات، تأكد من أنك تستخدم الإصدار الصحيح للمكتبة، وتأكد من ضبط `FileCompatibilityMode` للحفاظ على TNEF.
 
-## الأسئلة المتكررة
+**كيف يمكنني برمجيًا تحديد ما إذا كان ملف EML يحتوي على بيانات TNEF؟**  
+افحص مجموعة `MailMessage.getAttachments()` للبحث عن مرفق يكون نوع محتواه `application/ms‑tnef`؛ وجود مثل هذا المرفق يشير إلى أن معلومات Outlook الخاصة مدمجة.
 
-**س: كيف يمكنني برمجيًا تحديد ما إذا كان ملف EML يحتوي على بيانات TNEF؟**  
-ج: افحص مجموعة `MailMessage.getAttachments()` للبحث عن مرفق يكون نوع محتواه `application/ms‑tnef`؛ وجود مثل هذا المرفق يشير إلى أن معلومات Outlook الخاصة مدمجة.
+**هل يمكن تحويل EML غني بـ TNEF إلى EML نصي مع الحفاظ على المرفقات الأصلية؟**  
+نعم—اضبط `FileCompatibilityMode.RemoveTnefAttachments` عند الحفظ لإزالة TNEF مع الاحتفاظ بالمرفقات العادية.
 
-**س: هل يمكن تحويل EML غني بـ TNEF إلى EML نصي مع الحفاظ على المرفقات الأصلية؟**  
-ج: نعم—اضبط `FileCompatibilityMode.RemoveTnefAttachments` عند الحفظ لإزالة TNEF مع الاحتفاظ بالمرفقات العادية.
+**هل يدعم Aspose.Email عمليات غير متزامنة لتحميل وحفظ رسائل البريد الكبيرة؟**  
+المكتبة توفر واجهات برمجة تطبيقات متزامنة؛ يمكنك تغليف الاستدعاءات في `CompletableFuture` أو استخدام مجموعة خيوط خاصة بك للسلوك غير المتزامن.
 
-**س: هل يدعم Aspose.Email عمليات غير متزامنة لتحميل وحفظ رسائل البريد الكبيرة؟**  
-ج: المكتبة توفر واجهات برمجة تطبيقات متزامنة؛ يمكنك تغليف الاستدعاءات في `CompletableFuture` أو استخدام مجموعة خيوط خاصة بك للسلوك غير المتزامن.
+**هل يمكنني تحديث صورة مدمجة دون تعديل حدود MIME الأصلية؟**  
+تحديث `ContentStream` لـ `LinkedResource` يحافظ على رؤوس MIME الأصلية والحدود.
 
-**س: هل يمكنني تحديث صورة مدمجة دون تعديل حدود MIME الأصلية؟**  
-ج: تحديث `ContentStream` لـ `LinkedResource` يحافظ على رؤوس MIME الأصلية والحدود.
-
-**س: هل سيكون ملف EML المحفوظ قابلًا للقراءة بواسطة عملاء البريد القياسيين مثل Thunderbird؟**  
-ج: نعم—عند الحفظ باستخدام `PreserveTnefAttachments`، يمكن لـ Outlook قراءة جزء TNEF، وستعرض العملاء الآخرون الأجزاء القياسية بشكل صحيح.
+**هل سيكون ملف EML المحفوظ قابلًا للقراءة بواسطة عملاء البريد القياسيين مثل Thunderbird؟**  
+نعم—عند الحفظ باستخدام `PreserveTnefAttachments`، يمكن لـ Outlook قراءة جزء TNEF، وستعرض العملاء الآخرون الأجزاء القياسية بشكل صحيح.
 
 ## الموارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/java/)
@@ -371,10 +365,3 @@ TNEF (Transport Neutral Encapsulation Format) هو حاوية مملوكة لـ 
 - [حفظ مرفقات TNEF في ملفات EML باستخدام Aspose.Email للـ Java – دليل شامل](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [تحويل msg إلى eml java – دليل مرفقات TNEF من Aspose.Email](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [قراءة ملف eml java وفحص المرفقات باستخدام Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

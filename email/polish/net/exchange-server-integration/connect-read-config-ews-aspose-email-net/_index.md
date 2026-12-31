@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i odczytać konfiguracje z usług sieciowych Exchange przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -178,16 +173,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak połączyć się
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Jest to biblioteka zaprojektowana do pracy z protokołami pocztowymi, takimi jak EWS, POP3 i IMAP.
-2. **Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z EWS?**
-   - Sprawdź dokładnie swoje dane uwierzytelniające i upewnij się, że mają one wymagane uprawnienia.
-3. **Czy Aspose.Email można używać z lokalnymi serwerami Exchange?**
-   - Tak, ale upewnij się, że serwer obsługuje EWS i że podałeś prawidłowe dane URI.
-4. **Jakie są najczęstsze problemy z wydajnością podczas korzystania z Aspose.Email?**
-   - Opóźnienia w sieci, niewłaściwe wykorzystanie zasobów i nieefektywne przetwarzanie danych mogą mieć wpływ na wydajność.
-5. **Gdzie mogę znaleźć pomoc dotyczącą Aspose.Email?**
-   - Odwiedź ich [forum wsparcia](https://forum.aspose.com/c/email/10) lub zapoznaj się z oficjalną dokumentacją.
+**Czym jest Aspose.Email dla .NET?**  
+Jest to biblioteka zaprojektowana do pracy z protokołami pocztowymi, takimi jak EWS, POP3 i IMAP.
+
+**Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z EWS?**  
+Sprawdź dokładnie swoje dane uwierzytelniające i upewnij się, że mają one wymagane uprawnienia.
+
+**Czy Aspose.Email można używać z lokalnymi serwerami Exchange?**  
+Tak, ale upewnij się, że serwer obsługuje EWS i że podałeś prawidłowe dane URI.
+
+**Jakie są najczęstsze problemy z wydajnością podczas korzystania z Aspose.Email?**  
+Opóźnienia w sieci, niewłaściwe wykorzystanie zasobów i nieefektywne przetwarzanie danych mogą mieć wpływ na wydajność.
+
+**Gdzie mogę znaleźć pomoc dotyczącą Aspose.Email?**  
+Odwiedź ich [forum wsparcia](https://forum.aspose.com/c/email/10) lub zapoznaj się z oficjalną dokumentacją.
 
 ## Zasoby
 
@@ -196,11 +195,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak połączyć się
 - **Zakup**:Kup licencję na wszystkie funkcje na ich stronie [strona zakupu](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Zacznij eksperymentować z bezpłatną wersją próbną dostępną pod adresem [Pobieranie Aspose](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**:Uzyskaj jeden do bardziej szczegółowych testów ze strony internetowej Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

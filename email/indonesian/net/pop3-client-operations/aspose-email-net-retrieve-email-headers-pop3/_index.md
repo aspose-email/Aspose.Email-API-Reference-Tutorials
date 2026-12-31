@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Kuasai pengambilan header email dengan Aspose.Email menggunakan protokol POP3 di .NET. Panduan ini menyediakan tutorial langkah demi langkah untuk pengembang."
-"title": "Cara Mengambil Header Email Menggunakan Aspose.Email dan POP3 di .NET&#58; Panduan Lengkap"
+"title": "Cara Mengambil Header Email Menggunakan Aspose.Email dan POP3 di .NET: Panduan Lengkap"
 "url": "/id/net/pop3-client-operations/aspose-email-net-retrieve-email-headers-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Header Email Menggunakan Aspose.Email dan POP3 di .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Inisialisasi instance Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как легко подключаться и перечислять сообщения с сервера Exchange с помощью Aspose.Email для .NET EWS. Следуйте этому подробному руководству для эффективного управления электронной почтой в ваших приложениях .NET."
-"title": "Интеграция Exchange Server с Aspose.Email .NET EWS&#58; Пошаговое руководство"
+"title": "Интеграция Exchange Server с Aspose.Email .NET EWS: Пошаговое руководство"
 "url": "/ru/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Интеграция Exchange Server с Aspose.Email .NET EWS: пошаговое руководство
 
 ## Введение
@@ -163,11 +158,3 @@ A: Популярными вариантами использования явл
 - **Скачать:** Получите последнюю версию Aspose.Email от [эта ссылка](https://releases.aspose.com/email/net/).
 - **Покупка и лицензирование:** Изучите варианты покупки или получите временную лицензию [здесь](https://purchase.aspose.com/buy) и [здесь](https://purchase.aspose.com/temporary-license/), соответственно.
 - **Поддерживать:** Если у вас возникнут какие-либо проблемы, обратитесь на форум поддержки по адресу [Поддержка Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

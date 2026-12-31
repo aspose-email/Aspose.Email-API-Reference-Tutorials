@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat, mengelola, dan mencari file PST secara efisien menggunakan Aspose.Email untuk .NET. Otomatiskan alur kerja email Anda dengan lancar."
-"title": "Kuasai Manajemen File .NET PST dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Kuasai Manajemen File .NET PST dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Manajemen File .NET PST dengan Aspose.Email
 
 ## Perkenalan
@@ -90,11 +85,4 @@ Gunakan pustaka Aspose.Email untuk membuat file PST baru dengan folder Kotak Mas
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tập tin email HTML bằng C# - Lưu dưới dạng HTML
-
 
 ## Giới thiệu về việc tạo tệp email HTML
 
@@ -121,11 +114,3 @@ Có, Aspose.Email hỗ trợ .NET Core, cho phép bạn xây dựng các ứng d
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 
 Bạn có thể khám phá các ví dụ toàn diện và tài liệu chi tiết về [Tài liệu Aspose.Email](https://reference.aspose.com/email/net) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java をマスターする: カスタムメールヘッダーの設定と SMTP 経由のメール送信
 
 ## 導入
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // カスタムヘッダーを追加する
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

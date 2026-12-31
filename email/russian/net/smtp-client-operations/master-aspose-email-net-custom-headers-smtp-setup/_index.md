@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как добавлять пользовательские заголовки электронной почты и настраивать SMTP-клиент с помощью Aspose.Email для .NET с помощью этого подробного руководства."
-"title": "Мастер Aspose.Email .NET&#58; Добавление пользовательских заголовков и настройка SMTP-клиента"
+"title": "Мастер Aspose.Email .NET: Добавление пользовательских заголовков и настройка SMTP-клиента"
 "url": "/ru/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: подробное руководство по пользовательским заголовкам электронной почты и настройке SMTP
 
 ## Введение
@@ -185,11 +180,3 @@ A: Используйте блоки try-catch вокруг метода отп�
 - **Бесплатная пробная версия**: [Начните с бесплатной лицензии](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Подать заявку на временный доступ](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

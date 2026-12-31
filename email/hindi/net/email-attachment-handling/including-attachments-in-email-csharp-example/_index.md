@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ईमेल में अनुलग्नक शामिल करना - C# उदाहरण
-
 
 ## ईमेल में अनुलग्नक शामिल करने का परिचय
 
@@ -119,11 +112,3 @@ class Program
 ### मैं Aspose.Email की क्षमताओं के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 Aspose.Email की सुविधाओं, वर्गों और विधियों के बारे में अधिक विस्तृत जानकारी के लिए, देखें [Aspose.Email API संदर्भ](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

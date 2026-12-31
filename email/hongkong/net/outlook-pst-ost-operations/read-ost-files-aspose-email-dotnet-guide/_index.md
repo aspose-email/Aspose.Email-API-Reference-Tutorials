@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 讀取 OST 檔案：全面的開發人員指南
 
 ## 介紹
@@ -140,20 +135,20 @@ task<PersonalStorage> personalStorage = PersonalStorage.FromFileAsync(dataDir + 
 
 ## 常見問題部分
 
-1. **如何在我的專案中安裝 Aspose.Email for .NET？**
-   - 使用前面描述的 .NET CLI 或套件管理器將其新增至您的專案。
+**如何在我的專案中安裝 Aspose.Email for .NET？**  
+使用前面描述的 .NET CLI 或套件管理器將其新增至您的專案。
 
-2. **除了 OST 之外，我還可以將 Aspose.Email for .NET 用於其他檔案格式嗎？**
-   - 是的，Aspose.Email 支援多種電子郵件和資料儲存格式，包括 PST 和 MSG。
+**除了 OST 之外，我還可以將 Aspose.Email for .NET 用於其他檔案格式嗎？**  
+是的，Aspose.Email 支援多種電子郵件和資料儲存格式，包括 PST 和 MSG。
 
-3. **如果我的應用程式在讀取大型 OST 檔案時崩潰，我該怎麼辦？**
-   - 透過正確處置物件來確保適當的記憶體管理，並考慮以較小的區塊進行處理。
+**如果我的應用程式在讀取大型 OST 檔案時崩潰，我該怎麼辦？**  
+透過正確處置物件來確保適當的記憶體管理，並考慮以較小的區塊進行處理。
 
-4. **Aspose.Email 是否支援非同步操作？**
-   - 是的，Aspose.Email 提供非同步方法來提高效能。
+**Aspose.Email 是否支援非同步操作？**  
+是的，Aspose.Email 提供非同步方法來提高效能。
 
-5. **在哪裡可以找到有關 Aspose.Email 故障排除的更多資訊？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 獲得社區和官方支持。
+**在哪裡可以找到有關 Aspose.Email 故障排除的更多資訊？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 獲得社區和官方支持。
 
 ## 資源
 - **文件:** [Aspose Email .NET API 參考](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ task<PersonalStorage> personalStorage = PersonalStorage.FromFileAsync(dataDir + 
 - **支持：** [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 本指南將協助您掌握使用 Aspose.Email for .NET 處理 OST 檔案所需的知識。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

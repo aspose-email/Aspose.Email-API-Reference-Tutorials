@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일 자동화를 마스터하는 방법을 알아보세요. 이 종합 가이드에서는 설정, 이메일 생성, SMTP 설정 구성 및 효율적인 이메일 전송 방법을 다룹니다."
-"title": "Aspose.Email for Java를 활용한 이메일 자동화 마스터하기&#58; 포괄적인 SMTP 클라이언트 가이드"
+"title": "Aspose.Email for Java를 활용한 이메일 자동화 마스터하기: 포괄적인 SMTP 클라이언트 가이드"
 "url": "/ko/java/smtp-client-operations/aspose-email-java-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 활용한 이메일 자동화 마스터링: 포괄적인 이메일 전송 튜토리얼
 
 ## 소개
@@ -187,11 +182,3 @@ try {
 
 ## 결론
 이제 Aspose.Email for Java를 사용하여 이메일을 보내는 기본 방법을 익혔습니다. 이 지식을 바탕으로 애플리케이션에서 이메일 통신과 관련된 다양한 작업을 자동화할 수 있습니다. 첨부 파일이나 다른 서비스와의 통합과 같은 고급 기능을 살펴보며 더욱 발전된 기능을 시험해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

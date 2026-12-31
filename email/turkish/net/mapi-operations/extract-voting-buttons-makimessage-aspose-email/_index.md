@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MapiMessage'dan Oylama Düğmeleri Nasıl Çıkarılır
 
 ## giriiş
@@ -197,11 +192,3 @@ C: Evet, forumları aracılığıyla desteğe ulaşabilir veya doğrudan web sit
 - **Destek**: [Aspose E-posta Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kaynaklardan yararlanarak, Aspose.Email for .NET'te ustalaşmak ve e-posta işleme iş akışlarınızı geliştirmek için ihtiyacınız olan her şeye sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

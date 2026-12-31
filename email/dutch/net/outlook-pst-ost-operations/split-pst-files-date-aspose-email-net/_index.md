@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handleiding voor het splitsen van PST-bestanden op datum met Aspose.Email voor .NET
 
 ## Invoering
@@ -171,16 +166,20 @@ Voor verdere verkenning kunt u experimenteren met aanvullende querycriteria of d
 
 ## FAQ-sectie
 
-1. **Kan ik PST-bestanden op andere criteria dan datum splitsen?**
-   - Ja, Aspose.Email ondersteunt verschillende filteropties die verder gaan dan datums, zoals afzender en onderwerp.
-2. **Hoe ga ik om met overlappende datumbereiken in mijn query's?**
-   - Zorg ervoor dat uw datumbereiken elkaar uitsluiten, tenzij er voor specifieke gebruiksgevallen opzettelijke overlapping nodig is.
-3. **Wat moet ik doen als het pad naar de uitvoermap onjuist is?**
-   - Controleer de padsyntaxis nogmaals en zorg ervoor dat deze bestaat of maak deze aan voordat u de splitsingsbewerking uitvoert.
-4. **Bestaat er een limiet aan het aantal PST-bestanden dat kan worden gegenereerd vanuit één splitsing?**
-   - Het aantal resulterende bestanden is afhankelijk van uw criteria; zorg er echter voor dat de systeembronnen voldoende zijn om meerdere uitvoerstromen te verwerken.
-5. **Kan ik deze methode toepassen op PST-bestanden die groter zijn dan 2 GB?**
-   - Ja, Aspose.Email kan grote PST-bestanden efficiënt verwerken, maar overweeg om ze in kleinere segmenten te splitsen als er prestatieproblemen optreden.
+**Kan ik PST-bestanden op andere criteria dan datum splitsen?**  
+Ja, Aspose.Email ondersteunt verschillende filteropties die verder gaan dan datums, zoals afzender en onderwerp.
+
+**Hoe ga ik om met overlappende datumbereiken in mijn query's?**  
+Zorg ervoor dat uw datumbereiken elkaar uitsluiten, tenzij er voor specifieke gebruiksgevallen opzettelijke overlapping nodig is.
+
+**Wat moet ik doen als het pad naar de uitvoermap onjuist is?**  
+Controleer de padsyntaxis nogmaals en zorg ervoor dat deze bestaat of maak deze aan voordat u de splitsingsbewerking uitvoert.
+
+**Bestaat er een limiet aan het aantal PST-bestanden dat kan worden gegenereerd vanuit één splitsing?**  
+Het aantal resulterende bestanden is afhankelijk van uw criteria; zorg er echter voor dat de systeembronnen voldoende zijn om meerdere uitvoerstromen te verwerken.
+
+**Kan ik deze methode toepassen op PST-bestanden die groter zijn dan 2 GB?**  
+Ja, Aspose.Email kan grote PST-bestanden efficiënt verwerken, maar overweeg om ze in kleinere segmenten te splitsen als er prestatieproblemen optreden.
 
 ## Bronnen
 
@@ -192,11 +191,3 @@ Voor verdere verkenning kunt u experimenteren met aanvullende querycriteria of d
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog aan uw reis naar efficiënt e-mailbeheer met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

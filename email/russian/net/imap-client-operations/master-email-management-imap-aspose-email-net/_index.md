@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Научитесь подключаться к серверу IMAP и фильтровать письма с учетом регистра, используя Aspose.Email для .NET. Улучшите свои навыки управления электронной почтой с помощью этого пошагового руководства."
-"title": "Master Email Management&#58; подключение и фильтрация писем IMAP с помощью Aspose.Email для .NET"
+"title": "Master Email Management: подключение и фильтрация писем IMAP с помощью Aspose.Email для .NET"
 "url": "/ru/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой с помощью Aspose.Email .NET: подключение и фильтрация писем IMAP
 
 ## Введение
@@ -113,11 +108,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

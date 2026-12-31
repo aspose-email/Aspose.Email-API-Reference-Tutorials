@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email EWS क्लाइंट के साथ .NET में ईमेल कार्य स्वचालन में महारत हासिल करें: Exchange सर्वर एकीकरण के लिए चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -92,11 +87,4 @@ using System.Net;
 // क्रेडेंशियल प्रदान करके ExchangeClient क्लास का उदाहरण बनाएँ
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

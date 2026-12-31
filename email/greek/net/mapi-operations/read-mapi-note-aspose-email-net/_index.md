@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαβάσετε μια σημείωση MAPI χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ MapiNote note2 = (MapiNote)note.ToMapiMessageItem();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Αυτός ο οδηγός θα σας δώσει τη δυνατότητα να εφαρμόσετε και να επεκτείνετε αποτελεσματικά τη λειτουργικότητα της ανάγνωσης σημειώσεων MAPI με το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

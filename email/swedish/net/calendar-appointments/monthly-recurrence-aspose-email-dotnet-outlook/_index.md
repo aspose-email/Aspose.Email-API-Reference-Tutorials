@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du månatliga återkommande mönster i Outlook-uppgifter med hjälp av Aspose.Email .NET
 
 ## Introduktion
@@ -173,16 +168,21 @@ Vi har gått igenom hur man konfigurerar månatliga återkommande mönster för 
 Utforska ytterligare funktioner i Aspose.Email eller experimentera med olika återkommande regler för att skräddarsy lösningen ytterligare efter dina behov.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett omfattande bibliotek som används för e-postbehandling i .NET-applikationer.
-2. **Hur konfigurerar jag en testversion av Aspose.Email?**
-   - Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/email/net/) för att börja testa alla funktioner utan begränsningar.
-3. **Kan jag anpassa återkommande mönster utöver månatliga intervall?**
-   - Ja, Aspose.Email stöder olika återkommande regler, inklusive dagliga, veckovisa och årliga mönster.
-4. **Vad händer om mina uppgifter behöver justeras efter att jag har konfigurerat en upprepning?**
-   - Du kan ändra uppgiftsdetaljer direkt i Outlook eller justera kodlogiken för att återspegla ändringar i din schemaläggning.
-5. **Hur hanterar Aspose.Email olika tidszoner?**
-   - Det låter dig ange lokala tidszonsförskjutningar, vilket säkerställer att dina uppgifter överensstämmer med regionala inställningar.
+
+**Vad är Aspose.Email för .NET?**  
+Ett omfattande bibliotek som används för e-postbehandling i .NET-applikationer.
+
+**Hur konfigurerar jag en testversion av Aspose.Email?**  
+Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/email/net/) för att börja testa alla funktioner utan begränsningar.
+
+**Kan jag anpassa återkommande mönster utöver månatliga intervall?**  
+Ja, Aspose.Email stöder olika återkommande regler, inklusive dagliga, veckovisa och årliga mönster.
+
+**Vad händer om mina uppgifter behöver justeras efter att jag har konfigurerat en upprepning?**  
+Du kan ändra uppgiftsdetaljer direkt i Outlook eller justera kodlogiken för att återspegla ändringar i din schemaläggning.
+
+**Hur hanterar Aspose.Email olika tidszoner?**  
+Det låter dig ange lokala tidszonsförskjutningar, vilket säkerställer att dina uppgifter överensstämmer med regionala inställningar.
 
 ## Resurser
 - **Dokumentation:** [Aspose Email .NET-dokumentation](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ Utforska ytterligare funktioner i Aspose.Email eller experimentera med olika åt
 - **Supportforum:** [Gå med i gemenskapen för hjälp och tips](https://forum.aspose.com/c/email/10)
 
 Den här handledningen ger en solid grund för att implementera månatliga återkommande mönster i Outlook-uppgifter med Aspose.Email .NET. Fördjupa dig i dokumentationen för att utforska fler funktioner och förbättra din applikations schemaläggningsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

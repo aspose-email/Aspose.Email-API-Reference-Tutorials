@@ -14,12 +14,6 @@ url: /zh-hant/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何讀取標頭並使用 Aspose.Email 建立電子郵件自訂標頭
 
 ## 電子郵件標頭簡介
@@ -109,11 +103,3 @@ String sender = message.getHeaders().get("From");
 **最後更新：** 2026-04-02  
 **測試環境：** Aspose.Email for Java 24.11 (2024‑2026)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

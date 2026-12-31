@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails met bezorgingsmeldingen verzenden met Aspose.Email .NET
 
 ## Invoering
@@ -192,11 +187,3 @@ A5: Er is geen inherente limiet binnen de bibliotheek, maar houd rekening met de
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 We hopen dat je deze tutorial leerzaam vond. Veel plezier met coderen en aarzel niet om de verdere functionaliteiten van Aspose.Email .NET te verkennen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

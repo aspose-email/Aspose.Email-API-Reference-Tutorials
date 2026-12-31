@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ler o total de mensagens de um arquivo MBOX usando Aspose.Email para .NET
 
 ## Introdução
@@ -123,11 +118,21 @@ Você aprendeu a usar o Aspose.Email for .NET para contar mensagens em um arquiv
 - Integre esta solução em sistemas maiores de gerenciamento de e-mail.
 
 ## Seção de perguntas frequentes
-1. **O que é um arquivo MBOX?** Um arquivo MBOX é um formato padrão para armazenar mensagens de e-mail em um arquivo, usado por muitos clientes de e-mail.
-2. **Posso usar o Aspose.Email for .NET para analisar e-mails individuais?** Sim, você pode estender a funcionalidade para ler e processar cada mensagem individualmente dentro do arquivo.
-3. **Como posso lidar com arquivos MBOX muito grandes de forma eficiente?** Considere processar mensagens em lotes ou usar métodos assíncronos para gerenciar o uso de memória de forma eficaz.
-4. **O Aspose.Email para .NET é compatível com todas as versões do .NET?** Sim, ele suporta vários ambientes, incluindo .NET Core e .NET Framework.
-5. **Onde posso encontrar mais recursos sobre os recursos do Aspose.Email?** Visite o [Documentação do Aspose.Email](https://reference.aspose.com/email/net/) para guias e exemplos abrangentes.
+
+**O que é um arquivo MBOX?**  
+Um arquivo MBOX é um formato padrão para armazenar mensagens de e-mail em um arquivo, usado por muitos clientes de e-mail.
+
+**Posso usar o Aspose.Email for .NET para analisar e-mails individuais?**  
+Sim, você pode estender a funcionalidade para ler e processar cada mensagem individualmente dentro do arquivo.
+
+**Como posso lidar com arquivos MBOX muito grandes de forma eficiente?**  
+Considere processar mensagens em lotes ou usar métodos assíncronos para gerenciar o uso de memória de forma eficaz.
+
+**O Aspose.Email para .NET é compatível com todas as versões do .NET?**  
+Sim, ele suporta vários ambientes, incluindo .NET Core e .NET Framework.
+
+**Onde posso encontrar mais recursos sobre os recursos do Aspose.Email?**  
+Visite o [Documentação do Aspose.Email](https://reference.aspose.com/email/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -136,11 +141,3 @@ Você aprendeu a usar o Aspose.Email for .NET para contar mensagens em um arquiv
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

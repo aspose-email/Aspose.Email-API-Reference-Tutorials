@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail lekérés mesterfokon az Aspose.Email .NET és a POP3 használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -177,20 +172,20 @@ Készen állsz a megoldás megvalósítására? Kezdj el programozni még ma!
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a POP3 szerverek hitelesítési hibáit?**
-   - Ellenőrizd a felhasználónevedet, jelszavadat és a szerverbeállításaidat. Győződj meg róla, hogy a fiókod engedélyezi a kevésbé biztonságos alkalmazásokat, ha Gmailt használsz.
+**Hogyan kezeljem a POP3 szerverek hitelesítési hibáit?**  
+Ellenőrizd a felhasználónevedet, jelszavadat és a szerverbeállításaidat. Győződj meg róla, hogy a fiókod engedélyezi a kevésbé biztonságos alkalmazásokat, ha Gmailt használsz.
 
-2. **Használhatom az Aspose.Email for .NET-et bármilyen platformon?**
-   - Igen, számos platformot támogat, beleértve a Windows, Linux és macOS rendszereket.
+**Használhatom az Aspose.Email for .NET-et bármilyen platformon?**  
+Igen, számos platformot támogat, beleértve a Windows, Linux és macOS rendszereket.
 
-3. **Milyen biztonsági következményei vannak a POP3 IMAP-on keresztüli használatának?**
-   - POP3 protokoll jellemzően egy helyi eszközre tölti le az e-maileket, ami kevésbé biztonságos lehet, ha nem megfelelően kezelik, mint az IMAP, amely az e-maileket a szerveren tárolja.
+**Milyen biztonsági következményei vannak a POP3 IMAP-on keresztüli használatának?**  
+POP3 protokoll jellemzően egy helyi eszközre tölti le az e-maileket, ami kevésbé biztonságos lehet, ha nem megfelelően kezelik, mint az IMAP, amely az e-maileket a szerveren tárolja.
 
-4. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-5. **Milyen gyakori problémák merülhetnek fel a Pop3Client konfigurálásakor?**
-   - Gyakori problémák lehetnek a helytelen szerverbeállítások, a tűzfalkorlátozások vagy az elavult hitelesítő adatok használata.
+**Milyen gyakori problémák merülhetnek fel a Pop3Client konfigurálásakor?**  
+Gyakori problémák lehetnek a helytelen szerverbeállítások, a tűzfalkorlátozások vagy az elavult hitelesítő adatok használata.
 
 ## Erőforrás
 
@@ -200,11 +195,3 @@ Készen állsz a megoldás megvalósítására? Kezdj el programozni még ma!
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Email-t](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

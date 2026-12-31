@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail titkosítás és visszafejtés az Aspose.Email segítségével
-
 
 ## Bevezetés
 
@@ -103,11 +96,3 @@ Igen, skálázhatóságra tervezték, így alkalmas mind kis, mind nagyméretű 
 Látogassa meg az API dokumentációját [itt](https://reference.aspose.com/email/java/) részletes információkért és példákért.
 
 Most már átfogó ismeretekkel rendelkezel az Aspose.Email for Java használatával működő e-mail titkosításról és visszafejtésről. Kezdd el e-mailjeid védelmét még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

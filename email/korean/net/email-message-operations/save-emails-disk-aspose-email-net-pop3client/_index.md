@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 및 Pop3Client를 사용하여 구문 분석 없이 디스크에 이메일을 저장하는 방법
 
 ## 소개
@@ -144,16 +139,21 @@ client.SecurityOptions = SecurityOptions.Auto;
 - Aspose.Email for .NET이 제공하는 이메일 구문 분석 및 조작과 같은 다른 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **구문 분석하지 않고 이메일을 저장하는 것에는 어떤 이점이 있나요?**
-   - 이메일의 전체 구조와 메타데이터가 보존됩니다.
-2. **이 방법을 사용하면 여러 개의 이메일을 동시에 저장할 수 있나요?**
-   - 네, 메시지 시퀀스 번호를 반복하면 됩니다.
-3. **이메일을 저장하는 동안 예외가 발생하면 어떻게 처리합니까?**
-   - 오류를 효과적으로 관리하려면 try-catch 블록을 구현합니다.
-4. **POP 서버에서 다른 인증 방법이 필요한 경우는 어떻게 되나요?**
-   - 조정하다 `SecurityOptions` 이에 따라 재산을 소유합니다.
-5. **.eml 외의 다른 형식으로 이메일을 저장할 수 있나요?**
-   - 이 튜토리얼은 저장에 초점을 맞춥니다. `.eml`Aspose.Email은 다양한 이메일 형식을 내보내고 변환할 수 있도록 지원합니다.
+
+**구문 분석하지 않고 이메일을 저장하는 것에는 어떤 이점이 있나요?**  
+이메일의 전체 구조와 메타데이터가 보존됩니다.
+
+**이 방법을 사용하면 여러 개의 이메일을 동시에 저장할 수 있나요?**  
+네, 메시지 시퀀스 번호를 반복하면 됩니다.
+
+**이메일을 저장하는 동안 예외가 발생하면 어떻게 처리합니까?**  
+오류를 효과적으로 관리하려면 try-catch 블록을 구현합니다.
+
+**POP 서버에서 다른 인증 방법이 필요한 경우는 어떻게 되나요?**  
+조정하다 `SecurityOptions` 이에 따라 재산을 소유합니다.
+
+**.eml 외의 다른 형식으로 이메일을 저장할 수 있나요?**  
+이 튜토리얼은 저장에 초점을 맞춥니다. `.eml`Aspose.Email은 다양한 이메일 형식을 내보내고 변환할 수 있도록 지원합니다.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ client.SecurityOptions = SecurityOptions.Auto;
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

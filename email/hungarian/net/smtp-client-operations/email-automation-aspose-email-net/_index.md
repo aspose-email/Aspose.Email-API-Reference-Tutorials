@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az e-mail automatizálás elsajátítása: Üzenetek összekapcsolása és kezelése az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -143,16 +138,21 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz egy IMAP-kiszolgál�
 A következő lépések magukban foglalhatják az Aspose.Email által kínált további funkciók feltárását, például a mellékletek kezelését vagy az e-mailek SMTP-n keresztüli küldését.
 
 ## GYIK szekció (H2)
-1. **Mi az Aspose.Email .NET-hez való használatának fő célja?**
-   - .NET alkalmazásokon belüli e-mail műveletek programozott kezelésére szolgál.
-2. **Hogyan kezelhetek több IMAP szervert az Aspose.Email segítségével?**
-   - Külön példányosíthatod `ImapClient` objektumok minden szerverkapcsolathoz.
-3. **Használhatom az Aspose.Emailt e-mailek küldésére is?**
-   - Igen, az Aspose.Email támogatja az SMTP-t is e-mailek küldéséhez.
-4. **Mit tegyek, ha az IMAP-kapcsolatom megszakad?**
-   - Ellenőrizze hitelesítő adatait és hálózati beállításait; tekintse meg a [Aspose fórum](https://forum.aspose.com/c/email/10) támogatásért.
-5. **Hogyan bővíthetem ki ezt az oktatóanyagot az e-mail mellékletek kezelésére?**
-   - Ismerd meg az Aspose.Email mellékletkezelési funkcióit a dokumentációjukban.
+
+**Mi az Aspose.Email .NET-hez való használatának fő célja?**  
+.NET alkalmazásokon belüli e-mail műveletek programozott kezelésére szolgál.
+
+**Hogyan kezelhetek több IMAP szervert az Aspose.Email segítségével?**  
+Külön példányosíthatod `ImapClient` objektumok minden szerverkapcsolathoz.
+
+**Használhatom az Aspose.Emailt e-mailek küldésére is?**  
+Igen, az Aspose.Email támogatja az SMTP-t is e-mailek küldéséhez.
+
+**Mit tegyek, ha az IMAP-kapcsolatom megszakad?**  
+Ellenőrizze hitelesítő adatait és hálózati beállításait; tekintse meg a [Aspose fórum](https://forum.aspose.com/c/email/10) támogatásért.
+
+**Hogyan bővíthetem ki ezt az oktatóanyagot az e-mail mellékletek kezelésére?**  
+Ismerd meg az Aspose.Email mellékletkezelési funkcióit a dokumentációjukban.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ A következő lépések magukban foglalhatják az Aspose.Email által kínált t
 - **Támogatási fórum**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Használd ki ezeket az erőforrásokat, hogy elmélyítsd az Aspose.Email for .NET ismereteidet és készségeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول عميل البريد الإلكتروني IMAP لـ Aspose.Email Java
 
 توضح دروسنا التعليمية لعميل IMAP كيفية العمل مع خوادم البريد الإلكتروني باستخدام بروتوكول IMAP في Aspose.Email لجافا. تشرح هذه الأدلة العملية كيفية الاتصال بخوادم IMAP، وتصفح المجلدات، وجلب الرسائل، وإدارة عناصر صندوق البريد، وتنفيذ عمليات بحث وتصفية متقدمة. يتضمن كل درس أمثلة مفصلة لأكواد جافا لحالات IMAP الشائعة، مما يساعدك على بناء تطبيقات ذات إمكانيات قوية لعميل بريد إلكتروني تتفاعل بكفاءة مع خوادم IMAP.
@@ -96,11 +91,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

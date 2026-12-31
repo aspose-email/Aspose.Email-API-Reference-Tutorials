@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Làm chủ việc lấy tiêu đề email với Aspose.Email bằng giao thức POP3 trong .NET. Hướng dẫn này cung cấp hướng dẫn từng bước cho các nhà phát triển."
-"title": "Cách lấy lại tiêu đề email bằng Aspose.Email và POP3 trong .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách lấy lại tiêu đề email bằng Aspose.Email và POP3 trong .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/pop3-client-operations/aspose-email-net-retrieve-email-headers-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy lại tiêu đề email bằng Aspose.Email và POP3 trong .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Khởi tạo phiên bản Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

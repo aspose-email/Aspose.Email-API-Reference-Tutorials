@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "تعرّف على كيفية تطبيق تسجيل الدخول عبر البريد المُعرَّف بمفاتيح النطاق (DKIM) في .NET باستخدام Aspose.Email لضمان أمان اتصالات البريد الإلكتروني. يغطي هذا الدليل الشامل تحميل المفاتيح الخاصة، وتكوين توقيعات DKIM، وإرسال رسائل البريد الإلكتروني المُوقَّعة عبر SMTP."
-"title": "تنفيذ توقيع .NET DKIM باستخدام Aspose.Email&#58; دليل خطوة بخطوة"
+"title": "تنفيذ توقيع .NET DKIM باستخدام Aspose.Email: دليل خطوة بخطوة"
 "url": "/ar/net/security-authentication/implement-net-dkim-email-signing-asposeemail/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ توقيع .NET DKIM باستخدام Aspose.Email: دليل خطوة بخطوة
 
 ## مقدمة
@@ -213,11 +208,3 @@ DKIM (البريد المحدد بمفاتيح المجال) هي طريقة م�
 
 **س5: كيف يمكنني حل مشكلات تسجيل الدخول DKIM في .NET؟**
 تحقق من تنسيق المفتاح الخاص بك، وتأكد من تكوينات SMTP الصحيحة، وتأكد من إضافة الرؤوس التي ترغب في توقيعها بشكل صحيح إلى `DKIMSignatureInfo`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

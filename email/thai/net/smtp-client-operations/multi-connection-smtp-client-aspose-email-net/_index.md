@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการกำหนดค่าไคลเอนต์ SMTP สำหรับการส่งอีเมลแบบหลายการเชื่อมต่อด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -189,11 +184,3 @@ smtpClient.Send(messages); // ส่งข้อความอีเมล์�
    - การเชื่อมต่อหลายรายการสามารถลดเวลาที่จำเป็นในการส่งอีเมลปริมาณมากได้ด้วยการอนุญาตให้จัดส่งพร้อมกัน
 2. **ฉันสามารถใช้ Aspose.Email สำหรับแอปพลิเคชันนอกเหนือจาก .NET ได้หรือไม่**
    - ใช่ Aspose นำเสนอไลบรารีสำหรับ Java, C++ และแพลตฟอร์มอื่นๆ ซึ่งแต่ละแพลตฟอร์มก็มีคุณลักษณะที่คล้ายคลึงกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

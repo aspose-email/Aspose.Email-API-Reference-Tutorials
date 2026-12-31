@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de cliente de e-mail IMAP para Aspose.Email Java
 
 Nossos tutoriais sobre clientes IMAP demonstram como trabalhar com servidores de e-mail usando o protocolo IMAP no Aspose.Email para Java. Estes guias práticos explicam como se conectar a servidores IMAP, navegar por pastas, buscar mensagens, gerenciar itens da caixa de correio e implementar operações avançadas de busca e filtragem. Cada tutorial inclui exemplos detalhados de código Java para cenários IMAP comuns, ajudando você a criar aplicativos com recursos avançados de cliente de e-mail que interagem eficientemente com servidores de e-mail IMAP.
@@ -171,11 +166,3 @@ Aprenda a configurar e gerenciar clientes IMAP usando o Aspose.Email para .NET. 
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

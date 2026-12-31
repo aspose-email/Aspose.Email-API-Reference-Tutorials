@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保護 TNEF 附件 - C# 方法
-
 
 ## TNEF 附件保護簡介
 
@@ -103,11 +96,3 @@ Aspose 經常發布其庫的更新和改進。建議查看 Aspose.Releases： [A
 ### 我可以在商業項目中使用 Aspose.Email 嗎？
 
 是的，您可以在商業項目中使用 Aspose.Email。但是，請務必查看 Aspose 的許可條款，以確保合規。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

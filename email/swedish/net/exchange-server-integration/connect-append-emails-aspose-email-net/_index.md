@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man kopplar och lägger till e-postmeddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -169,16 +164,21 @@ I den här handledningen har du lärt dig hur du ansluter till en IMAP-server me
 För att fortsätta utforska Aspose.Emails funktioner, överväg att fördjupa dig i ytterligare funktioner som att hämta och bearbeta e-postmeddelanden från servrar.
 
 ## FAQ-sektion
-1. **Vilka är förutsättningarna för att använda Aspose.Email?**
-   - Du behöver grundläggande förståelse för C# och en .NET-utvecklingsmiljö.
-2. **Hur får jag en licens för Aspose.Email?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) att köpa eller begära en tillfällig licens.
-3. **Kan jag använda Aspose.Email med andra e-postprotokoll som POP3?**
-   - Ja, Aspose.Email stöder olika protokoll inklusive POP3 och SMTP.
-4. **Vad ska jag göra om jag stöter på anslutningsproblem?**
-   - Kontrollera dina nätverksinställningar och se till att IMAP-servern är tillgänglig på port 993.
-5. **Hur kan jag hantera stora volymer e-post med Aspose.Email?**
-   - Överväg batchbearbetning och effektiv resurshantering för optimal prestanda.
+
+**Vilka är förutsättningarna för att använda Aspose.Email?**  
+Du behöver grundläggande förståelse för C# och en .NET-utvecklingsmiljö.
+
+**Hur får jag en licens för Aspose.Email?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) att köpa eller begära en tillfällig licens.
+
+**Kan jag använda Aspose.Email med andra e-postprotokoll som POP3?**  
+Ja, Aspose.Email stöder olika protokoll inklusive POP3 och SMTP.
+
+**Vad ska jag göra om jag stöter på anslutningsproblem?**  
+Kontrollera dina nätverksinställningar och se till att IMAP-servern är tillgänglig på port 993.
+
+**Hur kan jag hantera stora volymer e-post med Aspose.Email?**  
+Överväg batchbearbetning och effektiv resurshantering för optimal prestanda.
 
 ## Resurser
 - [Aspose e-postdokumentation](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ För att fortsätta utforska Aspose.Emails funktioner, överväg att fördjupa d
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för att fördjupa din förståelse och maximera potentialen hos Aspose.Email i dina .NET-applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

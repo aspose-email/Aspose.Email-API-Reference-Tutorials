@@ -60,10 +60,6 @@ url: /hi/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email के साथ एक्सचेंज सर्वर जावा कनेक्ट करें
 
 ## परिचय
@@ -144,17 +140,9 @@ A: लाइब्रेरी 10 GB से बड़े मेलबॉक्
 
 ---
 
-**Last updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
-
-
-
-
-
-
-
-
+**अंतिम अपडेट:** 2026-09-27  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**लेखक:** Aspose  
 
 ```java
 // Import Aspose.Email classes
@@ -176,11 +164,3 @@ public class ExchangeServerSetup {
 - [Aspose.Email for Java का उपयोग करके एक्सचेंज संदेशों को कुशलतापूर्वक कनेक्ट और सूचीबद्ध करना: एक व्यापक गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java का उपयोग करके EWSClient इंस्टेंस बनाना: एक्सचेंज सर्वर इंटीग्रेशन गाइड](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके एक्सचेंज सर्वर फ़ोल्डर को कनेक्ट और सूचीबद्ध करना](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

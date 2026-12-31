@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u visueel aantrekkelijke e-mails met HTML-inhoud kunt versturen met Aspose.Email voor .NET. Deze uitgebreide handleiding behandelt het instellen en configureren van SMTP en het afhandelen van uitzonderingen."
-"title": "HTML-body instellen in e-mail met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "HTML-body instellen in e-mail met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-body instellen in een e-mail met Aspose.Email voor .NET
 
 ## Invoering
@@ -168,11 +163,3 @@ A: Ja, met de juiste configuratie kunt u grote hoeveelheden bewerkingen efficië
 - **Gratis proefperiode**: [Probeer gratis Aspose-e-mail](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 'Inhoudsbeschrijving' uit e-mailbijlagen extraheren met Aspose.Email voor .NET
 
 ## Invoering
@@ -113,16 +108,21 @@ Deze tutorial heeft je geholpen bij het extraheren van de 'Content-Description'-
 **Volgende stappen**Ontdek de extra functies van Aspose.Email of andere functionaliteiten zoals het verwerken van ingesloten afbeeldingen in e-mails.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email?**
-   - Een uitgebreide bibliotheek voor e-mailverwerking in .NET-toepassingen.
-2. **Hoe ga ik om met bijlagen zonder 'Inhoudsbeschrijving'?**
-   - Implementeer fallback-mechanismen, zoals logging of handmatige beoordelingsvlaggen.
-3. **Kan ik andere headers extraheren met Aspose.Email?**
-   - Ja, u kunt toegang krijgen tot verschillende headers door hun namen op te geven in de `Headers` verzameling.
-4. **Wat moet ik doen als een bijlage ontbreekt?**
-   - Gebruik foutverwerking om e-mails zonder bijlagen op een elegante manier te beheren.
-5. **Is Aspose.Email geschikt voor grootschalige toepassingen?**
-   - Absoluut, maar houd rekening met prestatie-optimalisatie en best practices voor resourcebeheer.
+
+**Wat is Aspose.Email?**  
+Een uitgebreide bibliotheek voor e-mailverwerking in .NET-toepassingen.
+
+**Hoe ga ik om met bijlagen zonder 'Inhoudsbeschrijving'?**  
+Implementeer fallback-mechanismen, zoals logging of handmatige beoordelingsvlaggen.
+
+**Kan ik andere headers extraheren met Aspose.Email?**  
+Ja, u kunt toegang krijgen tot verschillende headers door hun namen op te geven in de `Headers` verzameling.
+
+**Wat moet ik doen als een bijlage ontbreekt?**  
+Gebruik foutverwerking om e-mails zonder bijlagen op een elegante manier te beheren.
+
+**Is Aspose.Email geschikt voor grootschalige toepassingen?**  
+Absoluut, maar houd rekening met prestatie-optimalisatie en best practices voor resourcebeheer.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-referentie](https://reference.aspose.com/email/net/)
@@ -131,11 +131,3 @@ Deze tutorial heeft je geholpen bij het extraheren van de 'Content-Description'-
 - **Gratis proefperiode**: [Probeer Aspose.Email gratis uit](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

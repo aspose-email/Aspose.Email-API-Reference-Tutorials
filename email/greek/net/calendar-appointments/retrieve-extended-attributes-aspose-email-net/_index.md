@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε εκτεταμένα χαρακτηριστικά σε στοιχεία ημερολογίου χρησιμοποιώντας το Aspose.Email για .NET | Οδηγός ενοποίησης EWS
 
 ## Εισαγωγή
@@ -154,11 +149,3 @@ foreach (MapiCalendar cal in mapiCalendarList)
 - **Φόρουμ υποστήριξης:** https://forum.aspose.com/c/email/10
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας για το Aspose.Email και τις δυνατότητές του. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

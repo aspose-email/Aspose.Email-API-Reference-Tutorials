@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มไฟล์แนบอีเมลหลายรายการโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
 
 ในโลกดิจิทัลทุกวันนี้ การส่งอีเมลพร้อมไฟล์แนบถือเป็นงานทั่วไป ไม่ว่าจะเป็นการแชร์เอกสาร รูปภาพ หรือสเปรดชีต อย่างไรก็ตาม การแนบไฟล์แต่ละไฟล์ด้วยตนเองอาจยุ่งยากและเกิดข้อผิดพลาดได้ คู่มือฉบับสมบูรณ์นี้จะแสดงให้คุณเห็นถึงวิธีการปรับกระบวนการนี้ให้มีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนในการจัดการอีเมล
-
-**คำสำคัญ:** Aspose.Email .NET เพิ่มไฟล์แนบหลายรายการ
 
 ### สิ่งที่คุณจะได้เรียนรู้
 - วิธีตั้งค่าสภาพแวดล้อมของคุณด้วย Aspose.Email สำหรับ .NET
@@ -167,11 +160,3 @@ client.Send(message);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

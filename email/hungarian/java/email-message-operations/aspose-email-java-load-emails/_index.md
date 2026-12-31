@@ -45,11 +45,6 @@ url: /hu/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML betöltése és e‑mail fejlécek kinyerése az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -260,21 +255,12 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-08-16  
+**Tesztelve:** Aspose.Email for Java 25.4 (JDK 16)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 
 - [Load and Display EML Emails Efficiently with Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Master Email Processing in Java: Load EML Files with Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [Convert EML to MSG Using Aspose.Email for Java – A Comprehensive Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

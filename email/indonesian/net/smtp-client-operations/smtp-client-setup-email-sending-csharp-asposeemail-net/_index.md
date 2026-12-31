@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien SMTP dan Mengirim Email di C# Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Bereksperimenlah dengan fitur tambahan Aspose.Email seperti lampiran, konten HTM
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk menerapkan solusi email yang efisien dalam aplikasi .NET Anda dengan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

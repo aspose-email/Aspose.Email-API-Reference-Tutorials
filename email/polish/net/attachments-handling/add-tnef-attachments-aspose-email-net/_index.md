@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać załączniki TNEF do wiadomości e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -124,16 +119,20 @@ Dowiedz się więcej o Aspose.Email, konsultując się z jego [kompleksowa dokum
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać tej biblioteki do innych formatów wiadomości e-mail?**
-   - Tak, Aspose.Email obsługuje formaty MSG, MHT itp.
-2. **Jakie są najczęstsze problemy występujące przy zapisywaniu wiadomości e-mail z załącznikami?**
-   - Upewnij się, że ścieżki do plików i uprawnienia są poprawne, aby uniknąć błędów dostępu.
-3. **Jak wydajnie obsługiwać duże załączniki?**
-   - Przesyłaj załączniki bezpośrednio strumieniowo, aby zaoszczędzić pamięć, zamiast ładować je w całości do pamięci.
-4. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje szeroką gamę struktur .NET; sprawdź najnowsze informacje o zgodności na ich temat [strona wydania](https://releases.aspose.com/email/net/).
-5. **Co powinienem zrobić, jeśli moje załączniki TNEF nie zostały zachowane?**
-   - Sprawdź dokładnie swoje `EmlSaveOptions` konfiguracja, aby upewnić się, że ustawiłeś `FileCompatibilityMode` prawidłowo.
+**Czy mogę używać tej biblioteki do innych formatów wiadomości e-mail?**  
+Tak, Aspose.Email obsługuje formaty MSG, MHT itp.
+
+**Jakie są najczęstsze problemy występujące przy zapisywaniu wiadomości e-mail z załącznikami?**  
+Upewnij się, że ścieżki do plików i uprawnienia są poprawne, aby uniknąć błędów dostępu.
+
+**Jak wydajnie obsługiwać duże załączniki?**  
+Przesyłaj załączniki bezpośrednio strumieniowo, aby zaoszczędzić pamięć, zamiast ładować je w całości do pamięci.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje szeroką gamę struktur .NET; sprawdź najnowsze informacje o zgodności na ich temat [strona wydania](https://releases.aspose.com/email/net/).
+
+**Co powinienem zrobić, jeśli moje załączniki TNEF nie zostały zachowane?**  
+Sprawdź dokładnie swoje `EmlSaveOptions` konfiguracja, aby upewnić się, że ustawiłeś `FileCompatibilityMode` prawidłowo.
 
 ## Zasoby
 
@@ -144,11 +143,3 @@ W celu dalszych badań zapoznaj się z poniższymi źródłami:
 - [Bezpłatna wersja próbna i licencje tymczasowe](https://releases.aspose.com/email/net/)
 
 Zaangażuj się w społeczność lub poszukaj wsparcia na [Forum Aspose](https://forum.aspose.com/c/email/10) razie pytań. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

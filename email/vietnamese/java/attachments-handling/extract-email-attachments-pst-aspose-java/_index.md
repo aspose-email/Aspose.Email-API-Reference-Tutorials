@@ -67,10 +67,6 @@ url: /vi/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất tệp đính kèm từ Outlook PST bằng Java
 
 ## Giới thiệu
@@ -221,18 +217,16 @@ Nếu gặp vấn đề khi trích xuất tệp đính kèm PST, hãy xem các g
 **H:** *Tôi có cần giấy phép cho việc phát triển không?*  
 **Đ:** Giấy phép tạm thời đủ cho việc thử nghiệm. Đối với môi trường sản xuất, mua giấy phép đầy đủ để loại bỏ các hạn chế đánh giá.
 
-## FAQ bổ sung (thân thiện với AI)
-
-**H:** *Làm sao chỉ trích xuất các tệp PDF (java extract pdf attachments)?*  
+**H: *Làm sao chỉ trích xuất các tệp PDF (java extract pdf attachments)?***  
 **Đ:** Sau khi lấy mỗi `MapiAttachment`, kiểm tra phần mở rộng tệp bằng `attachment.getLongFileName().endsWith(".pdf")` trước khi lưu.
 
-**H:** *Tôi có thể tìm các ví dụ mã chi tiết hơn cho hướng dẫn Aspose Email Java ở đâu?*  
+**H: *Tôi có thể tìm các ví dụ mã chi tiết hơn cho hướng dẫn Aspose Email Java ở đâu?***  
 **Đ:** Tài liệu chính thức và kho mẫu cung cấp nhiều ví dụ—xem các liên kết bên dưới.
 
-**H:** *Thư viện có tương thích với các phiên bản Java mới hơn (ví dụ: JDK 21) không?*  
+**H: *Thư viện có tương thích với các phiên bản Java mới hơn (ví dụ: JDK 21) không?***  
 **Đ:** Có, Aspose.Email cho Java tương thích ngược; chỉ cần sử dụng classifier phù hợp (ví dụ: `jdk21`) khi nó có sẵn.
 
-**H:** *Tôi có thể chạy việc trích xuất này như một công việc định kỳ trên máy chủ Linux không?*  
+**H: *Tôi có thể chạy việc trích xuất này như một công việc định kỳ trên máy chủ Linux không?***  
 **Đ:** Chắc chắn. Đóng gói mã thành JAR, cấu hình cron job và đảm bảo máy chủ có JDK và Maven cần thiết.
 
 ## Tài nguyên
@@ -255,12 +249,3 @@ Hãy tận dụng sức mạnh của Aspose.Email cho Java và cách mạng hoá
 - [Tải và xử lý hiệu quả các tệp Outlook PST bằng Aspose.Email cho Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Cách trích xuất tin nhắn Outlook PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Thao tác với tệp PST bằng Aspose.Email cho Java: Hướng dẫn chi tiết](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

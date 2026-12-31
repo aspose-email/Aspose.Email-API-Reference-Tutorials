@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メール自動化をマスターする: Aspose.Email for Java を使用した Exchange 受信トレイ ルールの作成と管理
 
 今日の急速に変化するデジタル環境において、メールを効率的に管理することは生産性を維持するために不可欠です。特定の基準に基づいて受信メッセージを自動仕分けすることで、時間を節約し、重要な連絡を見逃すリスクを軽減できます。このチュートリアルでは、Aspose.Email for Java を使用して Exchange サーバーに接続し、受信トレイルールを効果的に管理する方法を説明します。
@@ -201,12 +196,3 @@ A5: 失敗する可能性のあるネットワーク呼び出しや操作の周�
 - **購入：** ライセンスの取得について詳しくは、 [購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル:** 無料トライアルで機能をテストできます [Aspose のリリースページ](https://releases。aspose.com/email/java/).
 - **一時ライセンス:** Aspose から全機能にアクセスするための一時ライセンスを取得します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

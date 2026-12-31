@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a guardar correos electrónicos de manera eficiente como archivos MHT usando Aspose.Email para .NET con opciones de representación personalizables."
-"title": "Cómo guardar correos electrónicos como MHTML en .NET con Aspose.Email&#58; guía paso a paso"
+"title": "Cómo guardar correos electrónicos como MHTML en .NET con Aspose.Email: guía paso a paso"
 "url": "/es/net/email-message-operations/save-emails-mhtml-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo guardar correos electrónicos como MHTML con opciones de renderizado avanzadas usando Aspose.Email para .NET
 
 ## Introducción
@@ -144,20 +139,20 @@ Ha aprendido a cargar y guardar mensajes de correo electrónico como archivos MH
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca completa para gestionar correos electrónicos, elementos de calendario y archivos de datos de Outlook en aplicaciones .NET.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca completa para gestionar correos electrónicos, elementos de calendario y archivos de datos de Outlook en aplicaciones .NET.
 
-2. **¿Cómo puedo guardar un correo electrónico como PDF usando Aspose.Email?**
-   - Utilice el `SaveOptions.SaveFormat.Pdf` opción con el `MailMessage.Save()` método.
+**¿Cómo puedo guardar un correo electrónico como PDF usando Aspose.Email?**  
+Utilice el `SaveOptions.SaveFormat.Pdf` opción con el `MailMessage.Save()` método.
 
-3. **¿Puedo personalizar qué partes del correo electrónico se guardan?**
-   - Sí, a través de la configuración detallada en `MhtSaveOptions`.
+**¿Puedo personalizar qué partes del correo electrónico se guardan?**  
+Sí, a través de la configuración detallada en `MhtSaveOptions`.
 
-4. **¿Qué tipos de correos electrónicos se pueden cargar con Aspose.Email?**
-   - Admite varios formatos, incluidos `.msg`, `.eml`, y mucho más.
+**¿Qué tipos de correos electrónicos se pueden cargar con Aspose.Email?**  
+Admite varios formatos, incluidos `.msg`, `.eml`, y mucho más.
 
-5. **¿Existe un límite en el tamaño de los correos electrónicos que puedo guardar?**
-   - El rendimiento puede variar según los recursos del sistema, pero generalmente se admiten correos electrónicos de mayor tamaño.
+**¿Existe un límite en el tamaño de los correos electrónicos que puedo guardar?**  
+El rendimiento puede variar según los recursos del sistema, pero generalmente se admiten correos electrónicos de mayor tamaño.
 
 ## Recursos
 
@@ -167,11 +162,3 @@ Ha aprendido a cargar y guardar mensajes de correo electrónico como archivos MH
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

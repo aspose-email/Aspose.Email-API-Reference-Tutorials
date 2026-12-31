@@ -69,15 +69,6 @@ url: /cs/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Jak zkontrolovat stav odrazu pomocí Aspose.Email pro Java
 
 ## Úvod
@@ -166,22 +157,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Krok za krokem:**
 1. **Importovat požadované třídy** – přineste potřebné jmenné prostory Aspose.Email do rozsahu.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Načíst soubor e‑mailové zprávy** – zadejte cestu k souboru a zavolejte `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Zkontrolovat stav odrazu** – zavolejte `mailMessage.checkBounced()`; pokud výsledek není `null`, e‑mail odrazil.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Přistupovat k vlastnostem odrazu** – přečtěte `isBounced`, `action` a `recipient` z vráceného objektu.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -290,21 +281,12 @@ Připraveno k implementaci? Začněte s Maven závislostí, načtěte ukázkový
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
-
-
+**Poslední aktualizace:** 2026-06-13  
+**Testováno s:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 
 - [Jak načíst e‑mailové zprávy pomocí Aspose.Email pro Java: průvodce krok za krokem](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Tutoriály pro analýzu a parsování e‑mailů pro Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Nastavení Aspose.Email Java IMAP: bezpečná konfigurace a průvodce používáním pro vývojáře](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

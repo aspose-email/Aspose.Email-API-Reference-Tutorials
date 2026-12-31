@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Email ve POP3 Kullanarak E-posta Başlıklarını Nasıl Alırsınız: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Pop3Client örneğini başlat
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

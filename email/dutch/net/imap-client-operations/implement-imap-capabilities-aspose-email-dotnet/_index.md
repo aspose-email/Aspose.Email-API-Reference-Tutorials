@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om verbinding te maken met een IMAP-server en de functionaliteit ervan te benutten. Volg deze uitgebreide handleiding voor naadloos e-mailbeheer."
-"title": "IMAP-mogelijkheden ophalen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "IMAP-mogelijkheden ophalen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-mogelijkheden ophalen met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -121,16 +116,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Email voor .NET ins
 Klaar om te beginnen? Probeer deze stappen eens in je volgende project!
 
 ## FAQ-sectie
-1. **Wat is een IMAP-servermogelijkheid?**
-   - Hiermee worden specifieke functies en opdrachten bedoeld die door een e-mailserver worden ondersteund en die kunnen worden gebruikt voor optimaal e-mailbeheer.
-2. **Hoe ga ik om met verbindingsfouten met Aspose.Email?**
-   - Controleer de netwerkinstellingen, controleer de inloggegevens en zorg dat het serveradres correct is.
-3. **Kan ik Aspose.Email gebruiken voor commerciële projecten?**
-   - Ja, maar voor langdurig gebruik moet u een licentie aanschaffen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het ophalen van IMAP-functionaliteit?**
-   - Onjuiste inloggegevens of netwerkproblemen kunnen ervoor zorgen dat de capaciteit niet kan worden opgehaald.
-5. **Is Aspose.Email compatibel met alle .NET-versies?**
-   - Het is ontworpen om te werken met zowel .NET Core als .NET Framework, maar controleer altijd de meest recente documentatie voor compatibiliteitsupdates.
+
+**Wat is een IMAP-servermogelijkheid?**  
+Hiermee worden specifieke functies en opdrachten bedoeld die door een e-mailserver worden ondersteund en die kunnen worden gebruikt voor optimaal e-mailbeheer.
+
+**Hoe ga ik om met verbindingsfouten met Aspose.Email?**  
+Controleer de netwerkinstellingen, controleer de inloggegevens en zorg dat het serveradres correct is.
+
+**Kan ik Aspose.Email gebruiken voor commerciële projecten?**  
+Ja, maar voor langdurig gebruik moet u een licentie aanschaffen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het ophalen van IMAP-functionaliteit?**  
+Onjuiste inloggegevens of netwerkproblemen kunnen ervoor zorgen dat de capaciteit niet kan worden opgehaald.
+
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Het is ontworpen om te werken met zowel .NET Core als .NET Framework, maar controleer altijd de meest recente documentatie voor compatibiliteitsupdates.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -139,11 +139,3 @@ Klaar om te beginnen? Probeer deze stappen eens in je volgende project!
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/email/net/)
 
 Voor verdere hulp kunt u contact opnemen met het Aspose-ondersteuningsforum op [Aspose Forum](https://forum.aspose.com/c/email/10)Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

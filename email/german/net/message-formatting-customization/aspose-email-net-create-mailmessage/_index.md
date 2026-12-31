@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Konfigurieren einer MailMessage mit Aspose.Email für .NET
 
 Willkommen zu diesem umfassenden Leitfaden zum Erstellen und Konfigurieren eines `MailMessage` Mit der leistungsstarken Aspose.Email für .NET-Bibliothek. Egal, ob Sie Ihre E-Mail-Kommunikation programmgesteuert verwalten oder E-Mail-Funktionen in Ihre Anwendungen integrieren, die effiziente Konfiguration von E-Mails ist entscheidend. Dieses Tutorial führt Sie durch die Einrichtung einer E-Mail-Nachricht mit Empfängern, CCs und BCCs und sorgt so für einen reibungslosen und organisierten Kommunikationsfluss.
@@ -156,20 +151,20 @@ Zu den nächsten Schritten könnte die Erkundung erweiterter E-Mail-Nachrichtenk
 
 ## FAQ-Bereich
 
-**F1: Wie gehe ich mit Ausnahmen bei der Konfiguration von MailMessage um?**
-- Verwenden Sie Try-Catch-Blöcke um kritische Vorgänge und protokollieren Sie Fehler zur Analyse.
+**F1: Wie gehe ich mit Ausnahmen bei der Konfiguration von MailMessage um?**  
+Verwenden Sie Try-Catch-Blöcke um kritische Vorgänge und protokollieren Sie Fehler zur Analyse.
 
-**F2: Kann Aspose.Email in einer Multithread-Umgebung verwendet werden?**
-- Ja, gewährleisten Sie die Thread-Sicherheit, indem Sie gemeinsam genutzte Ressourcen ordnungsgemäß verwalten.
+**F2: Kann Aspose.Email in einer Multithread-Umgebung verwendet werden?**  
+Ja, gewährleisten Sie die Thread-Sicherheit, indem Sie gemeinsam genutzte Ressourcen ordnungsgemäß verwalten.
 
-**F3: Was ist, wenn meine E-Mail-Adressen dynamisch generiert werden?**
-- Validieren Sie dynamisch abgerufene Adressen, bevor Sie sie zu den MailMessage-Eigenschaften hinzufügen.
+**F3: Was ist, wenn meine E-Mail-Adressen dynamisch generiert werden?**  
+Validieren Sie dynamisch abgerufene Adressen, bevor Sie sie zu den MailMessage-Eigenschaften hinzufügen.
 
-**F4: Wie passe ich die Betreffzeile oder den Text einer E-Mail an?**
-- Verwenden `message.Subject` Und `message.Body` Eigenschaften zum Festlegen benutzerdefinierter Inhalte.
+**F4: Wie passe ich die Betreffzeile oder den Text einer E-Mail an?**  
+Verwenden `message.Subject` Und `message.Body` Eigenschaften zum Festlegen benutzerdefinierter Inhalte.
 
-**F5: Gibt es eine Begrenzung für die Anzahl der Empfänger in den Feldern „An“, „CC“ oder „BCC“?**
-- Obwohl Aspose.Email keine festen Grenzen setzt, sollten Sie beim Versenden von Massen-E-Mails Serverbeschränkungen berücksichtigen.
+**F5: Gibt es eine Begrenzung für die Anzahl der Empfänger in den Feldern „An“, „CC“ oder „BCC“?**  
+Obwohl Aspose.Email keine festen Grenzen setzt, sollten Sie beim Versenden von Massen-E-Mails Serverbeschränkungen berücksichtigen.
 
 ## Ressourcen
 
@@ -182,11 +177,3 @@ Zur weiteren Erkundung:
 - **Support-Forum**: [Aspose.E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Bei weiteren Fragen können Sie sich gerne an den Support wenden oder an den Diskussionen der Aspose-Community teilnehmen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ IMAP कनेक्शन और क्वेरीज़ को मास्टर करें
 
 ## परिचय
@@ -233,11 +228,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - **लाइब्रेरी डाउनलोड करें**: [Aspose ईमेल विज्ञप्तियाँ](https://releases.aspose.com/email/net/)
 - **खरीद लाइसेंस**: [Aspose.Email खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंसिंग**: [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

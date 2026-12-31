@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit k Exchange Serveru pomocí EWS s Aspose.Email pro Javu
 
 ## Zavedení
@@ -177,11 +172,3 @@ A5: Aspose.Email nabízí širokou škálu funkcí včetně správy kalendáře 
 - [Připojte se k komunitnímu fóru a získejte podporu](https://forum.aspose.com/c/email/10)
 
 Pusťte se do implementace připojení k Exchange serveru s jistotou a pokud máte další otázky, zvažte připojení k komunitnímu fóru Aspose. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

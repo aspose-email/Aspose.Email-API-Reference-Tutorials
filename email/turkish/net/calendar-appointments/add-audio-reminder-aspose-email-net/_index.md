@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Takvim Etkinliklerine Sesli Hatırlatıcılar Nasıl Eklenir
 
 Dijital takvimler yeterince etkili olmadığı için önemli toplantıları veya son tarihleri mi kaçırıyorsunuz? Uzaktan çalışma ve dijital planlamanın yükselişiyle, uygun hatırlatıcılar olmadan önemli etkinlikleri gözden kaçırmak kolaydır. Bu eğitim, Aspose.Email for .NET kullanarak takvim etkinliklerinizi sesli hatırlatıcılarla nasıl geliştireceğinizi gösterecektir.
@@ -166,11 +161,3 @@ A: Ücretsiz denemeyle başlayın. Uzun süreli kullanım için Aspose'un sitesi
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak takvim etkinliklerinizde sesli hatırlatıcıları uygulamak için gereken bilgiyle kendinizi donatmış olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

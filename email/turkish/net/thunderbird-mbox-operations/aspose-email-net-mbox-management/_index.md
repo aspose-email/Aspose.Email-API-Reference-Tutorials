@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak MBOX dosyalarını verimli bir şekilde yönetmeyi öğrenin. Bu kılavuz, MBOX arşivlerini okuma ve yazma, performansı optimize etme ve uygulamalarınıza entegre etme konularını kapsar."
-"title": "Aspose.Email ile .NET'te MBOX Dosya Yönetiminde Ustalaşın&#58; Thunderbird Kullanıcıları İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile .NET'te MBOX Dosya Yönetiminde Ustalaşın: Thunderbird Kullanıcıları İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile MBOX Dosya Yönetiminde Ustalaşma
 
 ## giriiş
@@ -192,11 +187,3 @@ A5: Kontrol edin [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) Sor
 - **Ücretsiz Deneme**: Ücretsiz denemeyle özellikleri test edin [Burada](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: Kapsamlı test için geçici bir lisans edinin [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

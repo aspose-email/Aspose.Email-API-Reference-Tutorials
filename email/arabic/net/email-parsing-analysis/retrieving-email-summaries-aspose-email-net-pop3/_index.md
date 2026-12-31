@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرجاع ملخص البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET وPOP3
 
 ## مقدمة
@@ -137,16 +132,21 @@ if (messageInfo != null)
 - قم بتنفيذ الحل في مشروعك لتحويل قدرات التعامل مع البريد الإلكتروني!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Email لـ .NET؟** 
-   مكتبة قوية تعمل على تبسيط إدارة البريد الإلكتروني داخل تطبيقات .NET، وتدعم بروتوكولات POP3 وIMAP وSMTP.
-2. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   تقدم من خلال [موقع Aspose](https://purchase.aspose.com/temporary-license/) لمزيد من الوصول أثناء الاختبار.
-3. **هل يمكنني استرجاع مرفقات البريد الإلكتروني باستخدام هذه الطريقة؟**
-   لا، فهو يستعيد فقط معلومات موجزة مثل الموضوع والتاريخ.
-4. **ماذا يجب أن أفعل إذا فشل اتصال POP3 الخاص بي؟**
-   تحقق من بيانات اعتماد الخادم وتأكد من إمكانية الوصول إلى الخادم من شبكتك.
-5. **هل من الممكن دمج Aspose.Email مع بروتوكولات البريد الإلكتروني الأخرى؟**
-   نعم، يدعم Aspose.Email بروتوكولي IMAP وSMTP للحصول على حلول إدارة البريد الإلكتروني المتنوعة.
+
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة قوية تعمل على تبسيط إدارة البريد الإلكتروني داخل تطبيقات .NET، وتدعم بروتوكولات POP3 وIMAP وSMTP.
+
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+تقدم من خلال [موقع Aspose](https://purchase.aspose.com/temporary-license/) لمزيد من الوصول أثناء الاختبار.
+
+**هل يمكنني استرجاع مرفقات البريد الإلكتروني باستخدام هذه الطريقة؟**  
+لا، فهو يستعيد فقط معلومات موجزة مثل الموضوع والتاريخ.
+
+**ماذا يجب أن أفعل إذا فشل اتصال POP3 الخاص بي؟**  
+تحقق من بيانات اعتماد الخادم وتأكد من إمكانية الوصول إلى الخادم من شبكتك.
+
+**هل من الممكن دمج Aspose.Email مع بروتوكولات البريد الإلكتروني الأخرى؟**  
+نعم، يدعم Aspose.Email بروتوكولي IMAP وSMTP للحصول على حلول إدارة البريد الإلكتروني المتنوعة.
 
 ## موارد
 - [توثيق Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -155,11 +155,3 @@ if (messageInfo != null)
 - [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

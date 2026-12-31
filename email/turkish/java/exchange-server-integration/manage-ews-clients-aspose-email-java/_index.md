@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile EWS İstemcileri Nasıl Yönetilir
 
 ## giriiş
@@ -164,11 +159,3 @@ Nesne yaşam döngülerini etkili bir şekilde yöneterek ve verimli veri yapıl
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email Java Belgeleri](https://reference.aspose.com/email/java/)
 - **İndirmek**: [Java için Aspose.Email'in Son Sürümleri](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

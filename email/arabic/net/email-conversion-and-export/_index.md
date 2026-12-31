@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استكشاف تحويل البريد الإلكتروني وتصديره
-
 
 ## مقدمة
 
@@ -47,11 +40,3 @@
 تعرّف على كيفية إنشاء ملفات بريد إلكتروني HTML باستخدام C# وAspose.Email لـ .NET. دليل خطوة بخطوة مع الكود المصدري لتخصيص بريدك الإلكتروني بسلاسة.
 ### [إنشاء ملفات OFT من الرسائل - برنامج تعليمي C#](./generating-oft-files-from-messages-csharp-tutorial/)
 تعرّف على كيفية إنشاء ملفات OFT من الرسائل باستخدام Aspose.Email لـ .NET. دليل خطوة بخطوة مع الكود المصدري لإنشاء قالب بريد إلكتروني فعّال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

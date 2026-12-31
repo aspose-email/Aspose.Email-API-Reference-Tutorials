@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando arquivos PST com hierarquias de pastas aninhadas usando Aspose.Email para Java
 
 ## Introdução
@@ -133,16 +128,20 @@ Para uma exploração mais aprofundada, considere integrar funcionalidades adici
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a versão mínima do Java necessária para o Aspose.Email?**
-   - O JDK 16 ou superior é recomendado para garantir a compatibilidade com os recursos do Aspose.Email.
-2. **Como posso obter uma licença de teste gratuita?**
-   - Visita [Página de teste gratuito do Aspose](https://releases.aspose.com/email/java/) para baixar e testar a biblioteca.
-3. **Quais são alguns problemas comuns ao criar arquivos PST?**
-   - Caminhos de diretório incorretos ou uso sem licença podem levar a erros durante a criação do arquivo.
-4. **Posso criar pastas aninhadas com mais de três níveis de profundidade?**
-   - Sim, o Aspose.Email suporta estruturas de pastas profundamente aninhadas, conforme necessário para seu aplicativo.
-5. **Como faço para integrar isso com outros sistemas?**
-   - O Aspose.Email oferece recursos de integração com vários clientes e plataformas de e-mail, permitindo uma troca de dados perfeita.
+**Qual é a versão mínima do Java necessária para o Aspose.Email?**  
+O JDK 16 ou superior é recomendado para garantir a compatibilidade com os recursos do Aspose.Email.
+
+**Como posso obter uma licença de teste gratuita?**  
+Visita [Página de teste gratuito do Aspose](https://releases.aspose.com/email/java/) para baixar e testar a biblioteca.
+
+**Quais são alguns problemas comuns ao criar arquivos PST?**  
+Caminhos de diretório incorretos ou uso sem licença podem levar a erros durante a criação do arquivo.
+
+**Posso criar pastas aninhadas com mais de três níveis de profundidade?**  
+Sim, o Aspose.Email suporta estruturas de pastas profundamente aninhadas, conforme necessário para seu aplicativo.
+
+**Como faço para integrar isso com outros sistemas?**  
+O Aspose.Email oferece recursos de integração com vários clientes e plataformas de e-mail, permitindo uma troca de dados perfeita.
 
 ## Recursos
 
@@ -152,11 +151,3 @@ Para uma exploração mais aprofundada, considere integrar funcionalidades adici
 - [Acesso de teste gratuito](https://releases.aspose.com/email/java/)
 - [Aquisição de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

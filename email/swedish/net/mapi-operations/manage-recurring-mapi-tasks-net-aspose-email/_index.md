@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar och hanterar återkommande MAPI-uppgifter i .NET med Aspose.Email
 
 ## Introduktion
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Spara uppgiften**
 Spara sedan den här uppgiften till en fil i MSG-format med hjälp av `Save` metod:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Lägg till daglig upprepning till en MAPI-uppgift
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. Spara uppgiften med återkommande**
 Spara det precis som en grundläggande uppgift:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Lägg till veckovis återkommande händelse i en MAPI-uppgift
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Spara uppgiften**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Lägg till månatlig återkommande händelse i en MAPI-uppgift
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Spara uppgiften**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Lägg till årlig upprepning till en MAPI-uppgift
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Spara uppgiften**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Praktiska tillämpningar
@@ -218,11 +218,3 @@ Du har nu bemästrat skapandet av MAPI-uppgifter med olika återkommande mönste
 ### Nästa steg
 - Experimentera med olika återkommande konfigurationer.
 - Utforska Aspose.Emails omfattande dokumentation för mer avancerade funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

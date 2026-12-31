@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Email pro .NET: Snadná konfigurace vlastností e-mailu
 
 ## Zavedení
@@ -213,11 +208,3 @@ Prioritu e-mailu můžete nastavit jeho přiřazením `MailPriority.High`, `Mail
 
 ### Mohu si nakonfigurovat oznámení o doručení e-mailů?
 Ano, můžete povolit možnosti oznámení o doručení, jako například `OnSuccess` a `OnError` pomocí `DeliveryNotificationOptions` vlastnictví.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

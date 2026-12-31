@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectando anexos ou mensagens incorporadas - Guia C#
-
 
 ## Introdução à detecção de anexos ou mensagens incorporadas - Guia C#
 
@@ -114,11 +107,3 @@ Você deve implementar mecanismos adequados de tratamento de erros usando blocos
 ### Posso personalizar o processamento de anexos e mensagens incorporadas?
 
 Com certeza, você pode personalizar o processamento de anexos e mensagens incorporadas para atender às necessidades específicas do seu aplicativo. O Aspose.Email fornece APIs flexíveis para essa finalidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

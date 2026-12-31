@@ -58,10 +58,6 @@ url: /cs/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Připojení Exchange serveru Java k Aspose.Email
 
 ## Úvod
@@ -146,14 +142,6 @@ A: Knihovna může pracovat s poštovními schránkami přesahujícími 10 GB,
 **Testováno s:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -174,11 +162,3 @@ public class ExchangeServerSetup {
 - [Efektivní připojení a výpis zpráv Exchange pomocí Aspose.Email pro Javu: komplexní průvodce](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Jak vytvořit instanci EWSClient pomocí Aspose.Email pro Javu: průvodce integrací Exchange serveru](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Jak připojit a vypsat složky Exchange serveru pomocí Aspose.Email pro Javu](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

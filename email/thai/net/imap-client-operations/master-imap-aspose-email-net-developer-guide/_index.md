@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเชื่อมต่อและจัดการอีเมล IMAP โดยใช้ Aspose.Email สำหรับ .NET ปรับปรุงแอปพลิเคชัน .NET ของคุณด้วยความสามารถในการจัดการอีเมลที่มีประสิทธิภาพ"
-"title": "เรียนรู้การใช้งานไคลเอนต์ IMAP อย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET&#58; คู่มือสำหรับนักพัฒนา"
+"title": "เรียนรู้การใช้งานไคลเอนต์ IMAP อย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/imap-client-operations/master-imap-aspose-email-net-developer-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การใช้งานไคลเอนต์ IMAP อย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -234,11 +229,3 @@ public class SaveIMAPMessageLocally
 1. **การเก็บถาวรอีเมล์อัตโนมัติ**:บันทึกอีเมลที่สำคัญไว้ในเครื่องเป็นส่วนหนึ่งของกลยุทธ์การสำรองข้อมูล
 2. **ระบบการจัดการอีเมล์**:พัฒนาเครื่องมือสำหรับจัดการปริมาณอีเมลจำนวนมากอย่างมีประสิทธิภาพ
 3. **การวิเคราะห์ข้อมูลและการรายงาน**:แยกและวิเคราะห์ข้อมูลอีเมลเพื่อวัตถุประสงค์ด้านปัญญาทางธุรกิจ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 위한 IMAP 이메일 클라이언트 튜토리얼
 
 IMAP 클라이언트 튜토리얼은 Aspose.Email for Java에서 IMAP 프로토콜을 사용하여 이메일 서버를 사용하는 방법을 보여줍니다. 이 실용적인 가이드는 IMAP 서버 연결, 폴더 탐색, 메시지 가져오기, 사서함 항목 관리, 고급 검색 및 필터링 작업 구현 방법을 안내합니다. 각 튜토리얼에는 일반적인 IMAP 시나리오에 대한 자세한 Java 코드 예제가 포함되어 있어 IMAP 이메일 서버와 효율적으로 상호 작용하는 강력한 이메일 클라이언트 기능을 갖춘 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -96,11 +91,3 @@ Aspose.Email을 사용하여 Java로 보안 IMAP 클라이언트를 설정하는
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

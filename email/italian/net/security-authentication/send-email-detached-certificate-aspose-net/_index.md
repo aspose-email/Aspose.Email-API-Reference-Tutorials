@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come migliorare la sicurezza della posta elettronica inviando email con certificati separati utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come inviare e-mail con certificati scollegati utilizzando Aspose.Email per .NET&#58; un approccio sicuro"
+"title": "Come inviare e-mail con certificati scollegati utilizzando Aspose.Email per .NET: un approccio sicuro"
 "url": "/it/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare e-mail con certificati scollegati utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -154,11 +149,21 @@ In questo tutorial, hai imparato come implementare la funzionalità di invio di 
 I prossimi passi potrebbero includere l'esplorazione di funzionalità aggiuntive di Aspose.Email o l'integrazione di queste funzionalità di posta elettronica in applicazioni più ampie. Ti invitiamo a sperimentare e ad approfondire quanto appreso qui.
 
 ## Sezione FAQ
-1. **Che cosa è un certificato staccato?** Una firma con certificato separato garantisce l'autenticità senza incorporare la firma digitale nel contenuto dell'e-mail.
-2. **Come gestisco le eccezioni quando invio email?** Utilizzare blocchi try-catch per catturare e registrare eventuali errori durante l'operazione SMTP.
-3. **Posso usare Aspose.Email con altri linguaggi di programmazione?** Sì, Aspose.Email è disponibile per più piattaforme, tra cui Java e C++.
-4. **Quali sono alcuni problemi comuni durante la configurazione delle impostazioni SMTP?** Credenziali o configurazioni delle porte errate causano spesso errori di connessione.
-5. **Come posso ottenere una licenza temporanea per Aspose.Email?** Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) e richiedi una licenza temporanea gratuita.
+
+**Che cosa è un certificato staccato?**  
+Una firma con certificato separato garantisce l'autenticità senza incorporare la firma digitale nel contenuto dell'e-mail.
+
+**Come gestisco le eccezioni quando invio email?**  
+Utilizzare blocchi try-catch per catturare e registrare eventuali errori durante l'operazione SMTP.
+
+**Posso usare Aspose.Email con altri linguaggi di programmazione?**  
+Sì, Aspose.Email è disponibile per più piattaforme, tra cui Java e C++.
+
+**Quali sono alcuni problemi comuni durante la configurazione delle impostazioni SMTP?**  
+Credenziali o configurazioni delle porte errate causano spesso errori di connessione.
+
+**Come posso ottenere una licenza temporanea per Aspose.Email?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) e richiedi una licenza temporanea gratuita.
 
 ## Risorse
 - **Documentazione:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità aggiuntive
 - **Prova gratuita:** https://releases.aspose.com/email/net/
 - **Licenza temporanea:** https://purchase.aspose.com/licenza-temporanea/
 - **Forum di supporto:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

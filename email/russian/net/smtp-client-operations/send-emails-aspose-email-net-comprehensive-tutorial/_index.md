@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Освойте отправку писем с помощью Aspose.Email в .NET, используя это всеобъемлющее руководство. Изучите настройку, конфигурацию и реализацию."
-"title": "Как отправлять электронные письма с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как отправлять электронные письма с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправлять электронные письма с помощью Aspose.Email для .NET: полное руководство
 
 ## Введение
@@ -178,11 +173,3 @@ A5: Да, посетите [Форум Aspose](https://forum.aspose.com/c/email/
 - **Бесплатная пробная версия:** [Попробуйте Aspose Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

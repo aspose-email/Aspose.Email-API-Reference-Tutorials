@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Exchange のプライベート配布リストを効率的に管理
 
 今日のめまぐるしく変化するビジネスの世界では、コミュニケーションを効率的に管理することが、生産性とコラボレーションの向上の鍵となります。組織は、Microsoft Exchange サーバー上のメール配布リストの管理に課題を抱えることがよくあります。Aspose.Email for Java を使用すると、プライベート配布リストの作成、取得、変更、削除のプロセスを効率化し、組織のワークフローを強化できます。
@@ -181,11 +176,3 @@ A: よくある課題としては、依存関係の競合やライセンス設�
 - **ライブラリをダウンロード**Aspose.Email for Java を使い始める [ここ](https://releases.aspose.com/email/java/)
 - **ライセンスを購入**フル機能のライセンス購入を検討してください [ここ](https://purchase.aspose.com/buy)
 - **サポートフォーラム**コミュニティに参加して質問する [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Microsoft Exchange で新しいタスクを作成する方法
 
 ## 導入
@@ -144,16 +139,21 @@ Aspose.Email for Javaをワークフローに統合することで、生産性�
 プロジェクトをさらに進めませんか？今すぐこれらのコンセプトを実装して、効率性の向上を直接体験してください。
 
 ## FAQセクション
-1. **Aspose.Email for Java は何に使用されますか?**
-   - これは、EWS を介して Microsoft Exchange などの電子メール クライアントと対話するように設計された強力なライブラリです。
-2. **Aspose.Email をすぐに購入せずに使用できますか?**
-   - はい、無料トライアルから始めることも、一時ライセンスを取得することもできます。
-3. **Exchange に接続するときによくあるエラーにはどのようなものがありますか?**
-   - 不正な資格情報、無効なサーバー URL、ネットワークの問題などが、よくある原因です。
-4. **Aspose.Email のパフォーマンスの問題をトラブルシューティングするにはどうすればよいですか?**
-   - 効率的なメモリ管理を確保し、リクエストをバッチ処理してタスク作成プロセスを最適化することを検討します。
-5. **Aspose.Email を他の Java アプリケーションと統合できますか?**
-   - まさにその通りです！汎用性が高く、さまざまな Java ベースのシステムに簡単に統合できます。
+
+**Aspose.Email for Java は何に使用されますか?**  
+これは、EWS を介して Microsoft Exchange などの電子メール クライアントと対話するように設計された強力なライブラリです。
+
+**Aspose.Email をすぐに購入せずに使用できますか?**  
+はい、無料トライアルから始めることも、一時ライセンスを取得することもできます。
+
+**Exchange に接続するときによくあるエラーにはどのようなものがありますか?**  
+不正な資格情報、無効なサーバー URL、ネットワークの問題などが、よくある原因です。
+
+**Aspose.Email のパフォーマンスの問題をトラブルシューティングするにはどうすればよいですか?**  
+効率的なメモリ管理を確保し、リクエストをバッチ処理してタスク作成プロセスを最適化することを検討します。
+
+**Aspose.Email を他の Java アプリケーションと統合できますか?**  
+まさにその通りです！汎用性が高く、さまざまな Java ベースのシステムに簡単に統合できます。
 
 ## リソース
 - [Aspose.Email for Java ドキュメント](https://reference.aspose.com/email/java/)
@@ -162,11 +162,3 @@ Aspose.Email for Javaをワークフローに統合することで、生産性�
 - [無料試用版](https://releases.aspose.com/email/java/)
 - [一時ライセンス情報](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

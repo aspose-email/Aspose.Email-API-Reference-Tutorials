@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как загружать и управлять контактами из файлов MSG с помощью Aspose.Email для .NET. Следуйте этому пошаговому руководству, чтобы интегрировать извлечение контактов в ваши приложения .NET."
-"title": "Загрузка контактов из файлов MSG с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Загрузка контактов из файлов MSG с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить контакты из файлов MSG с помощью Aspose.Email для .NET
 
 ## Введение
@@ -141,11 +136,3 @@ MapiContact mapiContact = (MapiContact)msg.ToMapiMessageItem();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому всеобъемлющему руководству, вы будете хорошо подготовлены к интеграции Aspose.Email для .NET в свои приложения и использованию его надежных функций. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

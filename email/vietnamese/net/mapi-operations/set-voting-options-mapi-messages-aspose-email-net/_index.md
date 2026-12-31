@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập tùy chọn bỏ phiếu trong tin nhắn MAPI bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -151,16 +146,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thiết lậ
 **Các bước tiếp theo**:Thử nghiệm các cấu hình khác nhau và khám phá các chức năng bổ sung do Aspose.Email cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng cơ bản.
-2. **Các lựa chọn bỏ phiếu nâng cao hiệu quả truyền thông như thế nào?**
-   - Chúng cho phép thu thập phản hồi nhanh chóng mà không cần phải họp riêng hay lập biểu mẫu riêng.
-3. **Chi phí cấp phép cho Aspose.Email là bao nhiêu?**
-   - Chi tiết cấp phép và giá cả có thể khác nhau; hãy kiểm tra trang web chính thức của Aspose để biết các ưu đãi hiện tại.
-4. **Aspose.Email có tương thích với tất cả các ứng dụng email không?**
-   - Nó hỗ trợ nhiều loại máy khách tương thích với MAPI, mặc dù các tính năng có thể thay đổi đôi chút.
-5. **Làm thế nào để khắc phục sự cố liên quan đến việc gửi tin nhắn?**
-   - Kiểm tra cài đặt mạng và đảm bảo cấu hình chính xác trong mã của bạn để xử lý tin nhắn liền mạch.
+
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra các tính năng cơ bản.
+
+**Các lựa chọn bỏ phiếu nâng cao hiệu quả truyền thông như thế nào?**  
+Chúng cho phép thu thập phản hồi nhanh chóng mà không cần phải họp riêng hay lập biểu mẫu riêng.
+
+**Chi phí cấp phép cho Aspose.Email là bao nhiêu?**  
+Chi tiết cấp phép và giá cả có thể khác nhau; hãy kiểm tra trang web chính thức của Aspose để biết các ưu đãi hiện tại.
+
+**Aspose.Email có tương thích với tất cả các ứng dụng email không?**  
+Nó hỗ trợ nhiều loại máy khách tương thích với MAPI, mặc dù các tính năng có thể thay đổi đôi chút.
+
+**Làm thế nào để khắc phục sự cố liên quan đến việc gửi tin nhắn?**  
+Kiểm tra cài đặt mạng và đảm bảo cấu hình chính xác trong mã của bạn để xử lý tin nhắn liền mạch.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thiết lậ
 - **Dùng thử miễn phí**: [Bắt đầu](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

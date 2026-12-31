@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u MAPI-berichten efficiënt kunt laden, opslaan en beheren met Aspose.Email voor .NET. Verbeter uw e-mailverwerkingsworkflows met deze uitgebreide handleiding."
-"title": "MAPI-berichten onder de knie krijgen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "MAPI-berichten onder de knie krijgen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/mapi-operations/mastering-mapi-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-berichten beheren met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -208,11 +203,3 @@ De volgende stappen zijn het experimenteren met verschillende functionaliteiten 
 
 - **Documentatie:** [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net/)
 - **Downloaden:** [Aspose.E-mailberichten](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

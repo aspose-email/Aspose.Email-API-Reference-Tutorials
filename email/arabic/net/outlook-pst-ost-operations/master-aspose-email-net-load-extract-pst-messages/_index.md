@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: تحميل واستخراج رسائل البريد الإلكتروني من ملفات PST
 
 ## مقدمة
@@ -152,11 +147,3 @@ foreach (var calendar in /* مجموعة التقويمات من الخطوة ا
 - **يدعم:** [دعم منتدى Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك لإتقان إدارة البريد الإلكتروني باستخدام Aspose.Email لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for .NET でメール添付ファイルの扱いをマスターする
 
 ## 導入
@@ -54,12 +48,3 @@ C#とAspose.Email for .NETを使用して、MSGファイルから埋め込み添
 Aspose.Email for .NET を使用して埋め込まれたMSG形式を保存する方法を学びます。ソースコード付きのステップバイステップガイドです。
 ### [メッセージを読むときにTNEF添付ファイルを保持する - C#アプローチ](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 このソース コード付きのステップ バイ ステップ ガイドでは、Aspose.Email for .NET を使用して TNEF 添付ファイルを保持する方法を説明します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

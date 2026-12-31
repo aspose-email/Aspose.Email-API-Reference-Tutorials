@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stemknoppen uit MapiMessage extraheren met Aspose.Email voor .NET
 
 ## Invoering
@@ -197,11 +192,3 @@ A: Ja, u kunt via hun forums ondersteuning krijgen of rechtstreeks contact opnem
 - **Steun**: [Aspose E-mail Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door gebruik te maken van deze bronnen, beschikt u over alles wat u nodig hebt om Aspose.Email voor .NET onder de knie te krijgen en uw workflows voor e-mailverwerking te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

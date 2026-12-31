@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # عرض معلومات ملف Outlook PST باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -143,20 +138,20 @@ foreach (FolderInfo folderInfo in folderInfoCollection)
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو ملف PST؟** 
-   يتم استخدام ملف PST (جدول التخزين الشخصي) بواسطة Microsoft Outlook لتخزين رسائل البريد الإلكتروني وجهات الاتصال والعناصر الأخرى محليًا على جهاز الكمبيوتر الخاص بك.
+**ما هو ملف PST؟**  
+يتم استخدام ملف PST (جدول التخزين الشخصي) بواسطة Microsoft Outlook لتخزين رسائل البريد الإلكتروني وجهات الاتصال والعناصر الأخرى محليًا على جهاز الكمبيوتر الخاص بك.
 
-2. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   استخدم .NET CLI أو Package Manager كما هو موضح سابقًا في هذا الدليل.
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم .NET CLI أو Package Manager كما هو موضح سابقًا في هذا الدليل.
 
-3. **هل يمكنني الوصول إلى المجلدات الفرعية داخل ملف PST باستخدام Aspose.Email؟**
-   نعم، يمكنك استرداد جميع المجلدات الفرعية داخل ملف PST والتفاعل معها باستخدام `GetSubFolders()` طريقة.
+**هل يمكنني الوصول إلى المجلدات الفرعية داخل ملف PST باستخدام Aspose.Email؟**  
+نعم، يمكنك استرداد جميع المجلدات الفرعية داخل ملف PST والتفاعل معها باستخدام `GetSubFolders()` طريقة.
 
-4. **ما نوع المعلومات التي يمكن استخراجها من مجلد PST؟**
-   يمكنك استخراج تفاصيل مثل اسم المجلد، وإجمالي عدد العناصر، وعدد العناصر غير المقروءة.
+**ما نوع المعلومات التي يمكن استخراجها من مجلد PST؟**  
+يمكنك استخراج تفاصيل مثل اسم المجلد، وإجمالي عدد العناصر، وعدد العناصر غير المقروءة.
 
-5. **هل هناك أي قيود عند الوصول إلى ملفات PST كبيرة الحجم؟**
-   قد تتطلب ملفات PST الكبيرة إدارة ذاكرة فعالة لمنع حدوث مشكلات في الأداء.
+**هل هناك أي قيود عند الوصول إلى ملفات PST كبيرة الحجم؟**  
+قد تتطلب ملفات PST الكبيرة إدارة ذاكرة فعالة لمنع حدوث مشكلات في الأداء.
 
 ## موارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ foreach (FolderInfo folderInfo in folderInfoCollection)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

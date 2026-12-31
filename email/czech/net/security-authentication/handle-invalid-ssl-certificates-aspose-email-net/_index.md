@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak obejít neplatné SSL certifikáty v .NET pomocí Aspose.Email
 
 ## Zavedení
@@ -164,11 +159,3 @@ Jste připraveni to uvést do praxe? Přejděte do sekce zdrojů níže a začn�
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Implementace tohoto řešení s Aspose.Email pro .NET může výrazně zlepšit váš vývojový proces a umožní vám soustředit se na vytváření robustních aplikací bez přerušení SSL certifikátu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

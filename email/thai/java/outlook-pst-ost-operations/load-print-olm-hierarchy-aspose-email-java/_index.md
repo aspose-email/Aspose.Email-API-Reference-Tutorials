@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โหลดหลักและพิมพ์ลำดับชั้น OLM โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ for (OlmFolder folder : folders) {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยคุณในการนำลำดับชั้นการโหลดและการพิมพ์ OLM ไปใช้กับ Aspose.Email สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

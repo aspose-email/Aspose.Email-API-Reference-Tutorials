@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar tareas recurrentes mensuales en sus aplicaciones .NET con Aspose.Email. Esta guía proporciona instrucciones paso a paso y recomendaciones."
-"title": "Domine las tareas de recurrencia mensual con Aspose.Email para .NET&#58; una guía completa"
+"title": "Domine las tareas de recurrencia mensual con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email .NET: Implementando tareas de recurrencia mensual
 
 ## Introducción
@@ -160,11 +155,3 @@ A5: Revise los registros y asegúrese de que los cálculos de fechas sean precis
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 Esta guía completa proporciona a sus aplicaciones capacidades de programación avanzadas mediante Aspose.Email para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

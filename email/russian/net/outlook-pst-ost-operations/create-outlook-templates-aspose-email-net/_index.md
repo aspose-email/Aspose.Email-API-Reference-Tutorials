@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как создавать и управлять шаблонами электронной почты Outlook с помощью Aspose.Email для .NET, обеспечивая эффективную коммуникацию в вашем бизнесе."
-"title": "Создание шаблонов Outlook с помощью Aspose.Email для .NET&#58; Master Email Automation"
+"title": "Создание шаблонов Outlook с помощью Aspose.Email для .NET: Master Email Automation"
 "url": "/ru/net/outlook-pst-ost-operations/create-outlook-templates-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание шаблонов Outlook с помощью Aspose.Email для .NET
 
 Эффективное управление шаблонами электронной почты может сэкономить время и поддерживать согласованность в общении. Автоматизируйте процесс создания и изменения шаблонов электронной почты в Outlook с помощью Aspose.Email для .NET.
@@ -151,11 +146,3 @@ using Aspose.Email.Mapi;
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

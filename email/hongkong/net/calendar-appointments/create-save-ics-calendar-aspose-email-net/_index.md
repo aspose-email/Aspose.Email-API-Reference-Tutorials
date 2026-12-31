@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立日曆項目並將其儲存為 ICS 文件
 
 ## 介紹
@@ -137,20 +132,20 @@ calendar.Save(dataDir + "CalendarItem_out.ics", AppointmentSaveFormat.Ics);
 
 ## 常見問題部分
 
-1. **什麼是 ICS 文件？**
-   - ICS 檔案是一種通用日曆格式，用於儲存事件詳細資訊（如開始/結束時間和地點），與大多數日曆應用程式相容。
+**什麼是 ICS 文件？**  
+ICS 檔案是一種通用日曆格式，用於儲存事件詳細資訊（如開始/結束時間和地點），與大多數日曆應用程式相容。
 
-2. **如何解決 Aspose.Email for .NET 的安裝問題？**
-   - 確保您已透過 NuGet 或套件管理器控制台安裝了正確的版本，並檢查專案的依賴項。
+**如何解決 Aspose.Email for .NET 的安裝問題？**  
+確保您已透過 NuGet 或套件管理器控制台安裝了正確的版本，並檢查專案的依賴項。
 
-3. **我可以在商業專案中使用 Aspose.Email for .NET 嗎？**
-   - 是的，但如果在試用期之後使用，請確保獲得有效的許可證。
+**我可以在商業專案中使用 Aspose.Email for .NET 嗎？**  
+是的，但如果在試用期之後使用，請確保獲得有效的許可證。
 
-4. **保存 ICS 檔案時常見錯誤有哪些？**
-   - 常見問題包括檔案路徑不正確或寫入檔案的權限不足。
+**保存 ICS 檔案時常見錯誤有哪些？**  
+常見問題包括檔案路徑不正確或寫入檔案的權限不足。
 
-5. **如何擴展重複事件的功能？**
-   - 探索 Aspose.Email 的文檔，了解如何處理重複的約會，並利用庫提供的附加方法和屬性。
+**如何擴展重複事件的功能？**  
+探索 Aspose.Email 的文檔，了解如何處理重複的約會，並利用庫提供的附加方法和屬性。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ calendar.Save(dataDir + "CalendarItem_out.ics", AppointmentSaveFormat.Ics);
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 我們希望本指南能協助您使用 Aspose.Email for .NET 增強您的行事曆管理功能。嘗試執行這些步驟，探索該庫的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как вставить вложения MSG в определенное место с помощью Aspose.Email для .NET
 
 ## Введение
@@ -183,11 +178,3 @@ Aspose.Email поддерживает различные версии .NET Frame
 - **Поддерживать**: [Посетите форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Интегрируя эти практики в свои проекты, вы будете хорошо подготовлены к управлению вложениями электронной почты с точностью и эффективностью, используя Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

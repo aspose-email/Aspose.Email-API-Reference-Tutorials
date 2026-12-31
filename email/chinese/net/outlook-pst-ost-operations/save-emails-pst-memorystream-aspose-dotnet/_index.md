@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 将电子邮件从 PST 文件保存到 .NET 中的 MemoryStream
 ## 介绍
 从 PST 文件中提取电子邮件而不将其保存到磁盘可以显著简化数据归档和处理。本教程演示如何使用 Aspose.Email for .NET 将邮件直接保存到 `MemoryStream`，提高效率和灵活性。
@@ -117,16 +112,21 @@ foreach (MessageInfo messageInfo in inbox.EnumerateMessages())
 - 考虑将此功能集成到您现有的电子邮件管理解决方案中。
 
 ## 常见问题解答部分
-1. **我可以保存收件箱以外的文件夹中的电子邮件吗？**
-   - 是的，修改文件夹路径 `GetSubFolder("Inbox")` 为任何所需的文件夹名称。
-2. **如果 PST 文件受密码保护会发生什么情况？**
-   - 您需要提供凭证或删除保护才能访问内容。
-3. **如何处理电子邮件提取过程中的异常？**
-   - 围绕关键操作实现 try-catch 块，例如 `FromFile` 和 `SaveMessageToStream`。
-4. **是否可以从 MemoryStream 将电子邮件保存到磁盘？**
-   - 是的，通过编写 `MemoryStream` 使用标准 .NET 方法将内容写入文件。
-5. **Aspose.Email 能有效处理大型 PST 文件吗？**
-   - 是的，但请考虑优化代码以提高性能和内存使用率，如前所述。
+
+**我可以保存收件箱以外的文件夹中的电子邮件吗？**  
+是的，修改文件夹路径 `GetSubFolder("Inbox")` 为任何所需的文件夹名称。
+
+**如果 PST 文件受密码保护会发生什么情况？**  
+您需要提供凭证或删除保护才能访问内容。
+
+**如何处理电子邮件提取过程中的异常？**  
+围绕关键操作实现 try-catch 块，例如 `FromFile` 和 `SaveMessageToStream`。
+
+**是否可以从 MemoryStream 将电子邮件保存到磁盘？**  
+是的，通过编写 `MemoryStream` 使用标准 .NET 方法将内容写入文件。
+
+**Aspose.Email 能有效处理大型 PST 文件吗？**  
+是的，但请考虑优化代码以提高性能和内存使用率，如前所述。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -135,11 +135,3 @@ foreach (MessageInfo messageInfo in inbox.EnumerateMessages())
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

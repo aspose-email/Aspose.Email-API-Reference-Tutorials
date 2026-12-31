@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε και να καταχωρίσετε μηνύματα από έναν Exchange Server χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 - **Προσωρινή Άδεια:** Αποκτήστε προσωρινή άδεια από [Απόκτηση Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Αυτός ο οδηγός βοηθά στην ενσωμάτωση του Aspose.Email στις εφαρμογές Java σας, αξιοποιώντας τις ισχυρές δυνατότητές του για τη διαχείριση και επεξεργασία email σε διακομιστές Exchange. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

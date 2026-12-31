@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail automatizálás elsajátítása Aspose.Email segítségével Java-ban: Átfogó e-mail küldési útmutató
 
 ## Bevezetés
@@ -187,11 +182,3 @@ A legjobb gyakorlatok betartása biztosítja, hogy az alkalmazás reszponzív é
 
 ## Következtetés
 Most már elsajátítottad az Aspose.Email for Java használatával történő e-mail küldés alapjait. Ezzel a tudással automatizálhatsz különféle, az e-mail kommunikációval kapcsolatos feladatokat az alkalmazásaidban. Kísérletezz tovább a speciális funkciók, például a mellékletek vagy más szolgáltatásokkal való integráció felfedezésével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

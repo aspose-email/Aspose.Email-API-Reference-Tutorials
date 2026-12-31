@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подписание писем с помощью DKIM с использованием кода C#
-
 
 В современном цифровом мире обеспечение подлинности и целостности сообщений электронной почты имеет первостепенное значение. Одним из способов достижения этого является использование подписей DomainKeys Identified Mail (DKIM). В этом пошаговом руководстве мы рассмотрим, как подписывать электронные письма с помощью DKIM, используя C# и мощную библиотеку Aspose.Email for .NET.
 
@@ -131,11 +124,3 @@ DKIM означает DomainKeys Identified Mail (идентифицирован
 ### В5: Является ли DKIM единственным методом аутентификации электронной почты?
 
 Нет, существуют и другие методы, такие как SPF и DMARC, которые используются совместно с DKIM для повышения безопасности электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

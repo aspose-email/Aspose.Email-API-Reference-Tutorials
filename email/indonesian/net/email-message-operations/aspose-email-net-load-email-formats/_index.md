@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat File EML, HTML, MHTML, dan MSG Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -161,17 +156,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini dan rasakan sendiri kek
 
 ## Bagian FAQ
 
-1. **Format file apa yang didukung Aspose.Email?**
-   - Mendukung EML, HTML, MHTML, MSG, dan banyak lagi.
-   
-2. **Bagaimana saya bisa mendapatkan lisensi uji coba gratis?**
-   - Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
-3. **Dapatkah saya menggunakan Aspose.Email dalam aplikasi komersial?**
-   - Ya, setelah membeli lisensi, dapat digunakan untuk tujuan komersial.
-4. **Apa saja masalah umum saat memuat email?**
-   - Jalur berkas yang salah atau dependensi yang hilang sering kali menimbulkan masalah.
-5. **Bagaimana cara mengintegrasikan Aspose.Email dengan sistem lain?**
-   - Gunakan API yang luas untuk menghubungkan dan bertukar data antar platform yang berbeda.
+**Format file apa yang didukung Aspose.Email?**  
+Mendukung EML, HTML, MHTML, MSG, dan banyak lagi.
+
+**Bagaimana saya bisa mendapatkan lisensi uji coba gratis?**  
+Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+
+**Dapatkah saya menggunakan Aspose.Email dalam aplikasi komersial?**  
+Ya, setelah membeli lisensi, dapat digunakan untuk tujuan komersial.
+
+**Apa saja masalah umum saat memuat email?**  
+Jalur berkas yang salah atau dependensi yang hilang sering kali menimbulkan masalah.
+
+**Bagaimana cara mengintegrasikan Aspose.Email dengan sistem lain?**  
+Gunakan API yang luas untuk menghubungkan dan bertukar data antar platform yang berbeda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini dan rasakan sendiri kek
 - [Informasi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

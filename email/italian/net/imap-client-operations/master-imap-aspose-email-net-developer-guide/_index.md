@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le operazioni del client IMAP con Aspose.Email per .NET: guida per sviluppatori
 
 ## Introduzione
@@ -234,11 +229,3 @@ Ecco alcuni scenari reali in cui queste funzionalità possono essere applicate:
 1. **Archiviazione automatica delle e-mail**: Salva le email importanti localmente come parte di una strategia di backup.
 2. **Sistemi di gestione della posta elettronica**: Sviluppare strumenti per gestire in modo efficiente grandi volumi di posta elettronica.
 3. **Analisi dei dati e reporting**Estrarre e analizzare i dati di posta elettronica per scopi di business intelligence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

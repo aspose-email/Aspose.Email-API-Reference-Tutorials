@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 코드로 이메일 알림 받기
-
-
 
 디지털 시대에는 소통이 필수적이며, 이메일은 정보 교환에 가장 널리 사용되는 수단 중 하나입니다. 개발자라면 애플리케이션에서 이메일 알림을 주고받아야 할 때가 있을 것입니다. 이 단계별 튜토리얼에서는 Aspose.Email for .NET을 사용하여 C#에서 이메일 알림을 수신하는 방법을 살펴보겠습니다.
 
@@ -96,11 +88,3 @@ client.Send(msg);
    Aspose.Email은 보내거나 받을 수 있는 이메일 수에 엄격한 제한을 두지 않지만, 이메일 서버의 제한을 받을 수 있습니다.
 
 이것으로 Aspose.Email for .NET을 사용하여 C#에서 이메일 알림을 수신하는 방법에 대한 튜토리얼을 마칩니다. 이 가이드가 애플리케이션에서 이메일 알림을 구현하는 데 도움이 되었기를 바랍니다. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

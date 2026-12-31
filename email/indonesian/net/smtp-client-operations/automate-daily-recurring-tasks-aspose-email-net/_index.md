@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Tugas Harian Berulang dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -194,22 +189,14 @@ Siap untuk mempraktikkannya? Cobalah menerapkan tugas rutin harian di proyek And
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email for .NET digunakan?** 
-   Digunakan untuk membuat, mengirim, dan mengelola email dan tugas di berbagai platform secara terprogram.
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Digunakan untuk membuat, mengirim, dan mengelola email dan tugas di berbagai platform secara terprogram.
 
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   Instal melalui NuGet menggunakan perintah yang disediakan atau melalui UI Manajer Paket Visual Studio.
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Instal melalui NuGet menggunakan perintah yang disediakan atau melalui UI Manajer Paket Visual Studio.
 
-3. **Bisakah saya mengatur tugas agar berulang setiap minggu, bukan setiap hari?**
-   Ya, Anda dapat mengubah jenis pola pengulangan dan interval sesuai kebutuhan.
+**Bisakah saya mengatur tugas agar berulang setiap minggu, bukan setiap hari?**  
+Ya, Anda dapat mengubah jenis pola pengulangan dan interval sesuai kebutuhan.
 
-4. **Apa yang harus saya lakukan jika tugas saya tidak tersimpan dengan benar di Outlook?**
-   Pastikan klien Outlook Anda mendukung tugas MAPI dan verifikasi bahwa jalur file sudah benar saat menyimpan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Apa yang harus saya lakukan jika tugas saya tidak tersimpan dengan benar di Outlook?**  
+Pastikan klien Outlook Anda mendukung tugas MAPI dan verifikasi bahwa jalur file sudah benar saat menyimpan.

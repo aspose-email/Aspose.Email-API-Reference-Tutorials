@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση ημερολογίων Master με Aspose.Email .NET: Σύνδεση, ανάθεση και κοινή χρήση ημερολογίων χρησιμοποιώντας το EWS
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ client.Send(mail);
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας για να βελτιστοποιήσετε τη διαχείριση ημερολογίου με το Aspose.Email .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

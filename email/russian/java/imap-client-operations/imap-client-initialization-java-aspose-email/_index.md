@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно инициализировать и настроить клиент IMAP с помощью Aspose.Email для Java. Откройте для себя методы разбиения на страницы для оптимальной обработки электронной почты."
-"title": "Мастер инициализации клиента IMAP в Java с помощью Aspose.Email&#58; Полное руководство"
+"title": "Мастер инициализации клиента IMAP в Java с помощью Aspose.Email: Полное руководство"
 "url": "/ru/java/imap-client-operations/imap-client-initialization-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение инициализации и настройки клиента IMAP на Java с помощью Aspose.Email
 
 ## Введение
@@ -63,11 +58,4 @@ import com.aspose.email.SecurityOptions;
 ```java
 // Установить соединение с сервером IMAP
 ImapClient client = new ImapClient("server.domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

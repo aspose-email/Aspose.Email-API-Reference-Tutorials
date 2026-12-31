@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 创建和管理 MAPI 联系人：开发人员指南
 
 ## 介绍
@@ -204,20 +199,20 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 
 ## 常见问题解答部分
 
-1. **什么是 MAPI？**
-   - MAPI（消息应用程序编程接口）是一种允许应用程序发送和接收电子邮件以及管理联系人的协议。
-   
-2. **我可以在商业项目中使用 Aspose.Email for .NET 吗？**
-   - 是的，但您需要从 Aspose 获得许可证。
+**什么是 MAPI？**  
+MAPI（消息应用程序编程接口）是一种允许应用程序发送和接收电子邮件以及管理联系人的协议。
 
-3. **如何处理大量联系人数据？**
-   - 使用高效的内存管理技术并考虑异步操作。
+**我可以在商业项目中使用 Aspose.Email for .NET 吗？**  
+是的，但您需要从 Aspose 获得许可证。
 
-4. **是否有可用于解决 Aspose.Email 问题的支持？**
-   - 是的，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求帮助。
+**如何处理大量联系人数据？**  
+使用高效的内存管理技术并考虑异步操作。
 
-5. **我可以自定义 MAPI 联系人中的用户定义字段吗？**
-   - 当然！您可以根据需要添加任何自定义字段，使用 `OtherFields`。
+**是否有可用于解决 Aspose.Email 问题的支持？**  
+是的，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求帮助。
+
+**我可以自定义 MAPI 联系人中的用户定义字段吗？**  
+当然！您可以根据需要添加任何自定义字段，使用 `OtherFields`。
 
 ## 资源
 
@@ -227,11 +222,3 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 - **免费试用和临时许可证**：免费试用功能或申请临时许可证 [Aspose 下载](https://releases。aspose.com/email/net/). 
 
 今天迈出第一步，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

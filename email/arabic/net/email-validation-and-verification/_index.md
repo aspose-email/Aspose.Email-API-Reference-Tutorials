@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة البريد الإلكتروني
-
 
 ## مقدمة
 
@@ -31,11 +24,3 @@
 ## دروس تعليمية حول التحقق من صحة البريد الإلكتروني
 ### [تقنيات التحقق من صحة البريد الإلكتروني في كود C#](./email-validation-techniques-in-csharp-code/)
 تعلّم كيفية التحقق من صحة عناوين البريد الإلكتروني بفعالية باستخدام لغة C# باستخدام Aspose.Email لـ .NET. دليل خطوة بخطوة مع الكود المصدري. حسّن دقة البيانات وتجربة المستخدم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

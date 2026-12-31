@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u veilig verbinding kunt maken met een IMAP-server met SSL en Aspose.Email voor .NET. Volg deze stapsgewijze handleiding om de e-mailbeveiliging in uw applicaties te verbeteren."
-"title": "Beveiligde IMAP-verbinding met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Beveiligde IMAP-verbinding met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/secure-imap-aspose-email-dotnet-ssl/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beveiligde IMAP-verbinding met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -170,11 +165,3 @@ Klaar om te implementeren? Begin vandaag nog met het beveiligen van uw e-mailcom
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Steun](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

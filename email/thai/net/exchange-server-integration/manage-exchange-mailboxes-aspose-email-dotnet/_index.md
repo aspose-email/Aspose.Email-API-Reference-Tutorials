@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเชื่อมต่อและจัดการกล่องจดหมาย Exchange โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -195,11 +190,3 @@ A5: การทดลองใช้ฟรีมีฟังก์ชันก�
 - **ดาวน์โหลด**- [เวอร์ชันล่าสุดบน GitHub](https://releases.aspose.com/email/net/)
 - **ซื้อ**- [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ลองใช้ Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

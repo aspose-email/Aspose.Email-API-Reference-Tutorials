@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε μηνύματα PST του Outlook χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ private static String getRidOfIllegalFileNameCharacters(String strName) {
 - **Απόδειξη με έγγραφα**: [Οδηγός αναφοράς](https://reference.aspose.com/email/java/)
 - **Λήψη**: [Τελευταίες κυκλοφορίες](https://releases.aspose.com/email/java/)
 - **Αγορά**: [Αγοράστε τώρα](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

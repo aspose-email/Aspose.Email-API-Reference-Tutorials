@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ler propriedades MAPI nomeadas usando Aspose.Email para .NET
 
 ## Introdução
@@ -138,16 +133,21 @@ Seguindo este tutorial, você aprendeu a ler propriedades MAPI nomeadas com efic
 Pronto para colocar essas habilidades em prática? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, você pode começar com um teste gratuito para avaliar seus recursos.
-2. **Quais são alguns problemas comuns ao ler propriedades MAPI?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e identificadores de propriedade ausentes.
-3. **Como lidar com grandes volumes de mensagens de e-mail?**
-   - Processe mensagens em lotes e use técnicas eficientes de gerenciamento de memória.
-4. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - Ele suporta uma ampla variedade de ambientes .NET; sempre verifique as últimas notas de compatibilidade.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Email?**
-   - A documentação oficial fornece exemplos e guias abrangentes.
+
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, você pode começar com um teste gratuito para avaliar seus recursos.
+
+**Quais são alguns problemas comuns ao ler propriedades MAPI?**  
+Problemas comuns incluem caminhos de arquivo incorretos e identificadores de propriedade ausentes.
+
+**Como lidar com grandes volumes de mensagens de e-mail?**  
+Processe mensagens em lotes e use técnicas eficientes de gerenciamento de memória.
+
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Ele suporta uma ampla variedade de ambientes .NET; sempre verifique as últimas notas de compatibilidade.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Email?**  
+A documentação oficial fornece exemplos e guias abrangentes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -158,11 +158,3 @@ Pronto para colocar essas habilidades em prática? Experimente implementar esta 
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Ao dominar a técnica de leitura de propriedades MAPI nomeadas, você agora está preparado para lidar com tarefas complexas de processamento de e-mails com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

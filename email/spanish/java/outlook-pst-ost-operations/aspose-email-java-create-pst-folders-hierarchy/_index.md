@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación de archivos PST con jerarquías de carpetas anidadas mediante Aspose.Email para Java
 
 ## Introducción
@@ -133,16 +128,20 @@ Para una mayor exploración, considere integrar funcionalidades adicionales de A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la versión mínima de Java requerida para Aspose.Email?**
-   - Se recomienda JDK 16 o superior para garantizar la compatibilidad con las funciones de Aspose.Email.
-2. **¿Cómo puedo obtener una licencia de prueba gratuita?**
-   - Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/email/java/) para descargar y probar la biblioteca.
-3. **¿Cuáles son algunos problemas comunes al crear archivos PST?**
-   - Las rutas de directorio incorrectas o el uso sin licencia pueden provocar errores durante la creación de archivos.
-4. **¿Puedo crear carpetas anidadas con más de tres niveles de profundidad?**
-   - Sí, Aspose.Email admite estructuras de carpetas profundamente anidadas según las necesidades de su aplicación.
-5. **¿Cómo integro esto con otros sistemas?**
-   - Aspose.Email ofrece capacidades de integración con varios clientes y plataformas de correo electrónico, lo que permite un intercambio de datos fluido.
+**¿Cuál es la versión mínima de Java requerida para Aspose.Email?**  
+Se recomienda JDK 16 o superior para garantizar la compatibilidad con las funciones de Aspose.Email.
+
+**¿Cómo puedo obtener una licencia de prueba gratuita?**  
+Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/email/java/) para descargar y probar la biblioteca.
+
+**¿Cuáles son algunos problemas comunes al crear archivos PST?**  
+Las rutas de directorio incorrectas o el uso sin licencia pueden provocar errores durante la creación de archivos.
+
+**¿Puedo crear carpetas anidadas con más de tres niveles de profundidad?**  
+Sí, Aspose.Email admite estructuras de carpetas profundamente anidadas según las necesidades de su aplicación.
+
+**¿Cómo integro esto con otros sistemas?**  
+Aspose.Email ofrece capacidades de integración con varios clientes y plataformas de correo electrónico, lo que permite un intercambio de datos fluido.
 
 ## Recursos
 
@@ -152,11 +151,3 @@ Para una mayor exploración, considere integrar funcionalidades adicionales de A
 - [Acceso de prueba gratuito](https://releases.aspose.com/email/java/)
 - [Adquisición de Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

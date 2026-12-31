@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ जावा में IMAP निष्क्रिय मॉनिटरिंग में महारत हासिल करें
 
 ## परिचय
@@ -186,11 +181,3 @@ public class SendEmails {
 - अन्य प्रणालियों या सेवाओं के साथ एकीकरण की संभावनाओं का पता लगाएं।
 
 अपने जावा एप्लीकेशन को अगले स्तर पर ले जाने के लिए तैयार हैं? आज ही इन समाधानों को लागू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

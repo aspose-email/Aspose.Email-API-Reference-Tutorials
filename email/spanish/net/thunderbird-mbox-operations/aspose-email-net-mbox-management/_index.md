@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar archivos MBOX de forma eficiente con Aspose.Email para .NET. Esta guía explica cómo leer y escribir archivos MBOX, optimizar el rendimiento e integrarlos en sus aplicaciones."
-"title": "Domine la gestión de archivos MBOX en .NET con Aspose.Email&#58; una guía completa para usuarios de Thunderbird"
+"title": "Domine la gestión de archivos MBOX en .NET con Aspose.Email: una guía completa para usuarios de Thunderbird"
 "url": "/es/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de archivos MBOX con Aspose.Email para .NET
 
 ## Introducción
@@ -192,11 +187,3 @@ A5: Verifique el [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10
 - **Prueba gratuita**:Pruebe las funciones con una prueba gratuita [aquí](https://releases.aspose.com/email/net/).
 - **Licencia temporal**:Obtener una licencia temporal para realizar pruebas integrales [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

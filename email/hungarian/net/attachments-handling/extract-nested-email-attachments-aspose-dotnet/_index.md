@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet kinyerni beágyazott e-mail mellékleteket az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -174,25 +169,17 @@ Cselekedjen még ma, és kezdje el bevezetni ezeket a megoldásokat az alkalmaz�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy hatékony könyvtár e-mailek feldolgozásához, amely különféle formátumokat támogat, például MSG-t, EML-t stb.
-   
-2. **Hogyan kezelhetek több egymásba ágyazott mellékletet?**
-   - Ismételje át a `Attachments` gyűjteményt, és hasonló kinyerési logikát alkalmazzon minden mellékletre.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy hatékony könyvtár e-mailek feldolgozásához, amely különféle formátumokat támogat, például MSG-t, EML-t stb.
 
-3. **Ez a megoldás működhet más levelezőprogramokkal is az Outlookon kívül?**
-   - Igen, az Aspose.Email számos formátumot támogat, így sokoldalúan használható különböző környezetekben.
+**Hogyan kezelhetek több egymásba ágyazott mellékletet?**  
+Ismételje át a `Attachments` gyűjteményt, és hasonló kinyerési logikát alkalmazzon minden mellékletre.
 
-4. **Milyen gyakori problémák merülnek fel a mellékletek kibontásakor?**
-   - Gyakori buktatók a helytelen fájlelérési útvonalak és a nem támogatott mellékletformátumok; feldolgozás előtt győződjön meg a kompatibilitásról.
+**Ez a megoldás működhet más levelezőprogramokkal is az Outlookon kívül?**  
+Igen, az Aspose.Email számos formátumot támogat, így sokoldalúan használható különböző környezetekben.
 
-5. **Van-e korlátozás az ezzel a módszerrel feldolgozható e-mailek méretére vonatkozóan?**
-   - Bár az Aspose.Email robusztus, a nagyon nagy e-mailek további memóriakezelési stratégiákat igényelhetnek.
+**Milyen gyakori problémák merülnek fel a mellékletek kibontásakor?**  
+Gyakori buktatók a helytelen fájlelérési útvonalak és a nem támogatott mellékletformátumok; feldolgozás előtt győződjön meg a kompatibilitásról.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Van-e korlátozás az ezzel a módszerrel feldolgozható e-mailek méretére vonatkozóan?**  
+Bár az Aspose.Email robusztus, a nagyon nagy e-mailek további memóriakezelési stratégiákat igényelhetnek.

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connexion à Exchange Server avec IMAP à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -181,20 +176,20 @@ Ce guide vous a fourni les connaissances nécessaires pour vous connecter à un 
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Email Java ?**
-   - Il est utilisé pour les tâches de gestion des e-mails, telles que la connexion aux serveurs via IMAP et le traitement des e-mails.
+**À quoi sert Aspose.Email Java ?**  
+Il est utilisé pour les tâches de gestion des e-mails, telles que la connexion aux serveurs via IMAP et le traitement des e-mails.
 
-2. **Comment gérer les erreurs lors de la connexion ?**
-   - Utilisez des blocs try-catch autour de votre code de connexion pour gérer avec élégance les exceptions et les problèmes de journal.
+**Comment gérer les erreurs lors de la connexion ?**  
+Utilisez des blocs try-catch autour de votre code de connexion pour gérer avec élégance les exceptions et les problèmes de journal.
 
-3. **Aspose.Email Java peut-il être utilisé avec d'autres protocoles en plus d'IMAP ?**
-   - Oui, il prend également en charge POP3 et SMTP pour différentes tâches de gestion des e-mails.
+**Aspose.Email Java peut-il être utilisé avec d'autres protocoles en plus d'IMAP ?**  
+Oui, il prend également en charge POP3 et SMTP pour différentes tâches de gestion des e-mails.
 
-4. **Y a-t-il une limite au nombre de messages que je peux récupérer à la fois ?**
-   - Bien qu'il n'y ait pas de limite stricte, tenez compte des performances et de la charge du serveur lors de la récupération de grandes quantités d'e-mails.
+**Y a-t-il une limite au nombre de messages que je peux récupérer à la fois ?**  
+Bien qu'il n'y ait pas de limite stricte, tenez compte des performances et de la charge du serveur lors de la récupération de grandes quantités d'e-mails.
 
-5. **Comment gérer les licences pour Aspose.Email Java ?**
-   - Obtenez un essai gratuit ou achetez une licence sur leur site Web et appliquez-la à l'aide du `License` classe dans votre application.
+**Comment gérer les licences pour Aspose.Email Java ?**  
+Obtenez un essai gratuit ou achetez une licence sur leur site Web et appliquez-la à l'aide du `License` classe dans votre application.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)
@@ -203,11 +198,3 @@ Ce guide vous a fourni les connaissances nécessaires pour vous connecter à un 
 - [Accès d'essai gratuit](https://releases.aspose.com/email/java/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

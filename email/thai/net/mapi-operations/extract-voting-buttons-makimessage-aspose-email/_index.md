@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกปุ่มโหวตจาก MapiMessage โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -197,11 +192,3 @@ A: ใช่ คุณสามารถเข้าถึงการสนั�
 - **สนับสนุน**- [ฟอรั่มสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 การใช้ประโยชน์จากทรัพยากรเหล่านี้จะทำให้คุณมีทุกสิ่งที่จำเป็นในการเชี่ยวชาญ Aspose.Email สำหรับ .NET และปรับปรุงเวิร์กโฟลว์การประมวลผลอีเมลของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

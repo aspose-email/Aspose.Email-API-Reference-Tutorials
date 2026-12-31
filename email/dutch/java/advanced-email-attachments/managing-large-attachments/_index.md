@@ -51,10 +51,6 @@ url: /nl/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe grote e-mailbijlagen te verzenden met Aspose.Email
 
 In deze tutorial leer je hoe je **grote e-mailbijlagen** kunt verzenden met Aspose.Email voor Java, terwijl je binnen de gebruikelijke limieten voor e-mailbijlagen blijft. Je ziet hoe je bijlage‑objecten maakt, enorme bestanden streamt zonder het geheugen uit te putten, en ontvangen bijlagen veilig downloadt. Aan het einde kun je bestanden tot **2 GB** verwerken, ze comprimeren met **tot 70 %**, en je applicaties responsief houden.
@@ -227,10 +223,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

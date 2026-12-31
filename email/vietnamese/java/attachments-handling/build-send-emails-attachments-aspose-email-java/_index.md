@@ -74,11 +74,6 @@ url: /vi/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gửi Email HTML Java với Tệp Đính Kèm Sử Dụng Aspose.Email
 
 ## Giới thiệu
@@ -255,8 +250,6 @@ A: Bao quanh mã của bạn bằng khối try‑catch, ghi lại stack trace c�
 **Q: Những thực hành bảo mật tốt nhất tôi nên tuân theo là gì?**  
 A: Xác thực tất cả địa chỉ email, làm sạch đường dẫn tệp, và không bao giờ nhúng dữ liệu do người dùng cung cấp trực tiếp vào nội dung email mà không escape.
 
-## FAQ (Bổ sung)
-
 **Q: Tôi có thể sử dụng cách này mà không có máy chủ SMTP không?**  
 A: Có—Aspose.Email cho phép bạn tạo và lưu các tin nhắn (ví dụ: MSG, EML) mà không cần gửi qua SMTP.
 
@@ -289,12 +282,3 @@ Bạn hiện đã có một quy trình hoàn chỉnh, sẵn sàng cho môi trư�
 - [Cách Gửi Email Sử Dụng Aspose.Email trong Java: Hướng Dẫn Toàn Diện cho Các Hoạt Động Khách Hàng SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Làm Chủ Aspose.Email Java: Đặt Header Email Tùy Chỉnh và Gửi Email Sử Dụng SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Cách Trích Xuất Tệp Đính Kèm Từ Tin Nhắn Email Sử Dụng Aspose.Email cho Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

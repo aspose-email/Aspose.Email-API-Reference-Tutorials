@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Implementace obnovení EWS s vlastními výjimkami
 
 ## Zavedení
@@ -198,11 +193,3 @@ Jste připraveni udělat další krok? Implementujte tyto strategie ve svých pr
    - K přidání balíčku do projektu použijte Správce balíčků NuGet nebo rozhraní .NET CLI.
 3. **Mohu používat Aspose.Email se staršími verzemi .NET Frameworku?**
    - Ano, ale zajistěte kompatibilitu kontrolou dokumentace knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

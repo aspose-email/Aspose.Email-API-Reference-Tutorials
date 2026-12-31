@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Ontdek hoe u efficiënt jaarlijks terugkerende taken kunt maken met Aspose.Email voor .NET met deze stapsgewijze handleiding, compleet met codevoorbeelden en praktische toepassingen."
-"title": "Jaarlijks terugkerende taken maken met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Jaarlijks terugkerende taken maken met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen: jaarlijks terugkerende taken maken
 
 Welkom bij de uitgebreide handleiding voor het maken van jaarlijks terugkerende taken met Aspose.Email voor .NET. Deze tutorial is bedoeld voor zowel ervaren ontwikkelaars als beginners en biedt duidelijke instructies en codevoorbeelden om u te helpen bij het implementeren van terugkerende taken in uw applicaties.
@@ -149,16 +144,21 @@ U beheerst nu het maken van jaarlijks terugkerende taken met Aspose.Email voor .
 Klaar om deze oplossing te implementeren? Probeer het uit in uw volgende project!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met verschillende tijdzones voor terugkerende taken?**
-   - Pas de startdata van taken aan met `TimeZone` methoden om ervoor te zorgen dat ze in alle regio's correct worden afgestemd.
-2. **Kan ik maandelijkse terugkeerpatronen maken met Aspose.Email?**
-   - Ja, gebruik `MapiCalendarMonthlyRecurrencePattern` voor aangepaste maandelijkse schema's.
-3. **Wat zijn veelvoorkomende valkuilen bij het instellen van jaarlijkse taken?**
-   - Onjuiste omgang met tijdzones en onjuiste configuratie van einddatums of -intervallen.
-4. **Hoe krijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Meld u aan via de Aspose-website om alle mogelijkheden zonder beperkingen te evalueren.
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Email voor .NET?**
-   - Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/email/net/) En [Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor gedetailleerde handleidingen en hulp van de community.
+
+**Hoe ga ik om met verschillende tijdzones voor terugkerende taken?**  
+Pas de startdata van taken aan met `TimeZone` methoden om ervoor te zorgen dat ze in alle regio's correct worden afgestemd.
+
+**Kan ik maandelijkse terugkeerpatronen maken met Aspose.Email?**  
+Ja, gebruik `MapiCalendarMonthlyRecurrencePattern` voor aangepaste maandelijkse schema's.
+
+**Wat zijn veelvoorkomende valkuilen bij het instellen van jaarlijkse taken?**  
+Onjuiste omgang met tijdzones en onjuiste configuratie van einddatums of -intervallen.
+
+**Hoe krijg ik een tijdelijke licentie voor Aspose.Email?**  
+Meld u aan via de Aspose-website om alle mogelijkheden zonder beperkingen te evalueren.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Email voor .NET?**  
+Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/email/net/) En [Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor gedetailleerde handleidingen en hulp van de community.
 
 ## Bronnen
 - **Documentatie**: Ontdek op [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ Klaar om deze oplossing te implementeren? Probeer het uit in uw volgende project
 - **Tijdelijke licentie**: Hier aanvragen [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Omarm de kracht van Aspose.Email voor .NET om uw taakbeheerprocessen te stroomlijnen en de productiviteit van uw applicaties te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

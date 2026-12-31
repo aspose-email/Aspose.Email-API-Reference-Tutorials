@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inclure des pièces jointes dans un e-mail – Exemple C#
-
 
 ## Introduction à l'inclusion de pièces jointes dans les e-mails
 
@@ -119,11 +112,3 @@ Oui, vous pouvez configurer Aspose.Email pour envoyer des e-mails via des connex
 ### Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.Email ?
 
 Pour des informations plus détaillées sur les fonctionnalités, les classes et les méthodes d'Aspose.Email, reportez-vous à la [Référence de l'API Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

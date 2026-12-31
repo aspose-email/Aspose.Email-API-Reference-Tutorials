@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 設定語言環境並建立 PST 文件
 
 ## 介紹
@@ -135,16 +130,21 @@ Aspose.Email Java 功能多元。以下是一些實際場景：
 準備好實施這些解決方案了嗎？嘗試一下上面列出的步驟，並將其整合到您的專案中！
 
 ## 常見問題部分
-1. **如何使用 Aspose.Email 為我的 Java 應用程式設定特定的語言環境？**
-   - 使用 `CurrentThreadSettings.setLocale()` 使用所需的語言環境字串，如“en-US”。
-2. **我可以使用 Aspose.Email 批次處理電子郵件嗎？**
-   - 是的，它旨在有效地處理批量操作。
-3. **如果我的 PST 檔案建立因為權限不足而失敗怎麼辦？**
-   - 確保您的應用程式對指定的目錄路徑具有寫入權限。
-4. **如何取得 Aspose.Email Java 的臨時授權？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
-5. **在哪裡可以找到有關 Aspose.Email 功能的更詳細文件？**
-   - 看全面的 [Aspose 電子郵件文檔](https://reference。aspose.com/email/java/).
+
+**如何使用 Aspose.Email 為我的 Java 應用程式設定特定的語言環境？**  
+使用 `CurrentThreadSettings.setLocale()` 使用所需的語言環境字串，如“en-US”。
+
+**我可以使用 Aspose.Email 批次處理電子郵件嗎？**  
+是的，它旨在有效地處理批量操作。
+
+**如果我的 PST 檔案建立因為權限不足而失敗怎麼辦？**  
+確保您的應用程式對指定的目錄路徑具有寫入權限。
+
+**如何取得 Aspose.Email Java 的臨時授權？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
+
+**在哪裡可以找到有關 Aspose.Email 功能的更詳細文件？**  
+看全面的 [Aspose 電子郵件文檔](https://reference。aspose.com/email/java/).
 
 ## 資源
 - **文件**：探索所有功能 [這裡](https://reference。aspose.com/email/java/).
@@ -153,11 +153,3 @@ Aspose.Email Java 功能多元。以下是一些實際場景：
 - **免費試用**：從免費試用開始 [Aspose 的免費試用頁面](https://releases。aspose.com/email/java/).
 - **臨時執照**：取得臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群或提問 [Aspose 論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

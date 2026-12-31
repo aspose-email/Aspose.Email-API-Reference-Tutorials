@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML, HTML, MHTML és MSG fájlok betöltése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -161,17 +156,20 @@ Próbálja ki a megoldás bevezetését projektjeiben még ma, és tapasztalja m
 
 ## GYIK szekció
 
-1. **Milyen fájlformátumokat támogat az Aspose.Email?**
-   - Támogatja az EML-t, HTML-t, MHTML-t, MSG-t és egyebeket.
-   
-2. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-3. **Használhatom az Aspose.Emailt kereskedelmi alkalmazásokban?**
-   - Igen, a licenc megvásárlása után kereskedelmi célokra is felhasználható.
-4. **Milyen gyakori problémák merülhetnek fel az e-mailek betöltésekor?**
-   - A helytelen fájlelérési utak vagy a hiányzó függőségek gyakran problémákat okoznak.
-5. **Hogyan integrálhatom az Aspose.Emailt más rendszerekkel?**
-   - Használja kiterjedt API-ját a különböző platformok közötti csatlakozáshoz és adatcseréhez.
+**Milyen fájlformátumokat támogat az Aspose.Email?**  
+Támogatja az EML-t, HTML-t, MHTML-t, MSG-t és egyebeket.
+
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**Használhatom az Aspose.Emailt kereskedelmi alkalmazásokban?**  
+Igen, a licenc megvásárlása után kereskedelmi célokra is felhasználható.
+
+**Milyen gyakori problémák merülhetnek fel az e-mailek betöltésekor?**  
+A helytelen fájlelérési utak vagy a hiányzó függőségek gyakran problémákat okoznak.
+
+**Hogyan integrálhatom az Aspose.Emailt más rendszerekkel?**  
+Használja kiterjedt API-ját a különböző platformok közötti csatlakozáshoz és adatcseréhez.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Próbálja ki a megoldás bevezetését projektjeiben még ma, és tapasztalja m
 - [Ingyenes próbaverzió információi](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

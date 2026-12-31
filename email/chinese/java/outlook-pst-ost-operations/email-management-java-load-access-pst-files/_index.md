@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 和 Aspose.Email 加载和访问 Outlook PST 文件
 
 ## 介绍
@@ -141,17 +136,12 @@ Aspose.Email for Java 提供了多种可能性：
 **后续步骤**：在您自己的项目中实现此解决方案或探索 Aspose.Email for Java 提供的高级功能。
 
 ## 常见问题解答部分
-1. **什么是 PST 文件？**
-   - PST（个人存储表）文件是 Microsoft Outlook 用于在计算机本地存储电子邮件、附件和其他项目的数据格式。
-2. **我可以使用 Aspose.Email for Java 同时处理多个 PST 文件吗？**
-   - 是的，通过创建单独的 PST 文件来管理多个 PST 文件 `PersonalStorage` 每个文件的实例并独立处理它们。
-3. **如何处理大型 PST 文件而不耗尽内存？**
-   - 实施延迟加载策略并优化代码以更小的块处理数据，而不是一次将所有内容加载到内存中。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什么是 PST 文件？**  
+PST（个人存储表）文件是 Microsoft Outlook 用于在计算机本地存储电子邮件、附件和其他项目的数据格式。
 
-{{< /blocks/products/pf/main-container >}}
+**我可以使用 Aspose.Email for Java 同时处理多个 PST 文件吗？**  
+是的，通过创建单独的 PST 文件来管理多个 PST 文件 `PersonalStorage` 每个文件的实例并独立处理它们。
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**如何处理大型 PST 文件而不耗尽内存？**  
+实施延迟加载策略并优化代码以更小的块处理数据，而不是一次将所有内容加载到内存中。

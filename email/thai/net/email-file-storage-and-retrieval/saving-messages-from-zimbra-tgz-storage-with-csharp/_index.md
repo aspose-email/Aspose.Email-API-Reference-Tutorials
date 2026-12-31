@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกข้อความจาก Zimbra TGZ Storage ด้วย C#
-
 
 ในโลกของเทคโนโลยีสมัยใหม่ การเก็บรักษาและจัดการข้อมูลถือเป็นสิ่งสำคัญที่สุด ธุรกิจต่างๆ พึ่งพาการสื่อสารทางอีเมลเป็นอย่างมากสำหรับวัตถุประสงค์ต่างๆ และในฐานะนักพัฒนา คุณอาจจำเป็นต้องดึงข้อความจากที่เก็บข้อมูล Zimbra TGZ บทความนี้ให้คำแนะนำทีละขั้นตอนเกี่ยวกับวิธีการทำสิ่งนี้โดยใช้ Aspose.Email สำหรับ .NET API เราจะแนะนำขั้นตอนการบันทึกข้อความจากที่เก็บข้อมูล Zimbra TGZ ได้อย่างง่ายดาย
 
@@ -86,11 +79,3 @@ Aspose.Email สำหรับ .NET ได้รับการออกแบ�
 ### 5. ฉันสามารถค้นหาทรัพยากรเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Email สำหรับ .NET ได้จากที่ใด
 
 คุณสามารถสำรวจเอกสารประกอบที่ครอบคลุมและเข้าถึงการสนับสนุนได้ที่ [เอกสารอ้างอิง API ของ Aspose.Email สำหรับ .NET](https://reference-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

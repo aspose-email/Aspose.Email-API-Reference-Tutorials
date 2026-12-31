@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τη ρύθμιση και τη βελτιστοποίηση του προγράμματος-πελάτη IMAP Aspose.Email .NET
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ imapClient.Dispose();
    - Ελέγξτε τις ρυθμίσεις δικτύου σας και βεβαιωθείτε ότι τα στοιχεία του διακομιστή είναι σωστά. Ελέγξτε τα αρχεία καταγραφής για συγκεκριμένα μηνύματα σφάλματος.
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

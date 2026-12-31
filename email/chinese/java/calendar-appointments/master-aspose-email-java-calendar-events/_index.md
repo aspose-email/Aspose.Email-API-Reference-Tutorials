@@ -69,11 +69,6 @@ url: /zh/java/calendar-appointments/master-aspose-email-java-calendar-events/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 导出日历到 PST
 
 如果您正在构建需要与 Outlook 共享日程数据的 Java 应用程序，通常需要 **导出日历到 PST**。在本教程中，我们将逐步讲解所需的全部内容——从创建简单的约会、添加与会者，到最终将事件写入 PST 文件，全部使用 Aspose.Email for Java。完成后，您将拥有一个可在 Windows、Linux 和 macOS 上运行的生产就绪解决方案。
@@ -297,21 +292,12 @@ A: 使用 Unicode 格式（`FileFormatVersion.Unicode`）时，PST 文件可增�
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-08-01  
+**测试环境：** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**作者：** Aspose  
 
 ## 相关教程
 
 - [精通 Aspose.Email for Java：高效管理 Outlook PST 文件](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/)
 - [精通使用 Aspose.Email for Java 创建和保存日历项](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 从 ICS 文件读取多个日历事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

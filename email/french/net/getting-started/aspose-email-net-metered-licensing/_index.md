@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment implémenter des licences mesurées et charger des e-mails avec Aspose.Email pour .NET. Suivez ce guide étape par étape pour gérer efficacement les fonctionnalités de messagerie."
-"title": "Implémenter des licences mesurées dans Aspose.Email pour .NET &#58; un guide complet"
+"title": "Implémenter des licences mesurées dans Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation des licences mesurées dans Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -151,20 +146,20 @@ Ensuite, envisagez d'explorer des fonctionnalités plus avancées comme la conve
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une licence mesurée ?**
-   - Une licence mesurée vous permet de suivre et de contrôler l’utilisation des API au sein de votre application.
+**Qu'est-ce qu'une licence mesurée ?**  
+Une licence mesurée vous permet de suivre et de contrôler l’utilisation des API au sein de votre application.
 
-2. **Comment démarrer avec Aspose.Email pour .NET ?**
-   - Commencez par l’installer via NuGet, acquérir une licence et l’initialiser dans votre projet.
+**Comment démarrer avec Aspose.Email pour .NET ?**  
+Commencez par l’installer via NuGet, acquérir une licence et l’initialiser dans votre projet.
 
-3. **Puis-je traiter des pièces jointes à l'aide d'Aspose.Email ?**
-   - Oui, vous pouvez accéder et manipuler facilement les pièces jointes des e-mails.
+**Puis-je traiter des pièces jointes à l'aide d'Aspose.Email ?**  
+Oui, vous pouvez accéder et manipuler facilement les pièces jointes des e-mails.
 
-4. **Que se passe-t-il si mon utilisation de l’API dépasse la limite mesurée ?**
-   - Vous devrez acquérir des licences supplémentaires ou ajuster vos limites d'utilisation en conséquence.
+**Que se passe-t-il si mon utilisation de l’API dépasse la limite mesurée ?**  
+Vous devrez acquérir des licences supplémentaires ou ajuster vos limites d'utilisation en conséquence.
 
-5. **Où puis-je obtenir de l'aide pour les problèmes liés à Aspose.Email ?**
-   - Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10) pour obtenir l’aide d’experts et de membres de la communauté.
+**Où puis-je obtenir de l'aide pour les problèmes liés à Aspose.Email ?**  
+Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10) pour obtenir l’aide d’experts et de membres de la communauté.
 
 ## Ressources
 
@@ -174,11 +169,3 @@ Ensuite, envisagez d'explorer des fonctionnalités plus avancées comme la conve
 - **Essai gratuit**: [Commencez votre essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

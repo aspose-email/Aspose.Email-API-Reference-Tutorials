@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET による Exchange メール管理の習得
 
 ## 導入
@@ -196,11 +191,3 @@ A5: 訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 一時的
 
 ## リソース
 - **ドキュメント:** Aspose.EmailをExchangeで使用するための詳細なガイドについては、公式の [Aspose ドキュメント](https://docs。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u mapmachtigingen op Microsoft Exchange Server beheert met Aspose.Email voor Java. Deze stapsgewijze handleiding behandelt de installatie, het weergeven van mappen en het beheren van machtigingen."
-"title": "Beheer Exchange-mapmachtigingen met Aspose.Email voor Java&#58; een stapsgewijze handleiding"
+"title": "Beheer Exchange-mapmachtigingen met Aspose.Email voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor het beheren van Exchange-mapmachtigingen met Aspose.Email voor Java
 
 ## Invoering
@@ -67,11 +62,4 @@ import com.aspose.email.IEWSClient;
 
 IEWSClient client = EWSClient.getEWSClient(
     "https://outlook.office365.com/exchangeews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

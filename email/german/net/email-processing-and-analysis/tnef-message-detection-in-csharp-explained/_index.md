@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF-Nachrichtenerkennung in C# – erklärt
-
 
 Diese Anleitung erklärt Ihnen Schritt für Schritt, wie Sie TNEF-Nachrichten (Transport Neutral Encapsulation Format) mithilfe der Aspose.Email für .NET-Bibliothek erkennen. TNEF ist ein Format, das von Microsoft Outlook verwendet wird, um Rich Text und Anhänge in E-Mail-Nachrichten zu kapseln. Aspose.Email für .NET bietet leistungsstarke APIs für die Arbeit mit E-Mails und Anhängen, einschließlich TNEF-Nachrichten.
 
@@ -123,14 +116,3 @@ Ausführlichere Informationen und API-Referenzen finden Sie im [Aspose.Email fü
 ## Abschluss
 
 In dieser Anleitung haben Sie gelernt, wie Sie TNEF-Nachrichten (Transport Neutral Encapsulation Format) mithilfe der Aspose.Email für .NET-Bibliothek erkennen. TNEF-Nachrichten, die häufig von Microsoft Outlook verwendet werden, kapseln Rich Text und Anhänge in E-Mails. Mit den in dieser Anleitung beschriebenen Schritten können Sie TNEF-Nachrichten effizient identifizieren und deren Anhänge zur weiteren Verarbeitung extrahieren.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

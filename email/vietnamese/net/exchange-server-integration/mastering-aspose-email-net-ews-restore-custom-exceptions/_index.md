@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả việc khôi phục email bằng Aspose.Email cho .NET, có tính năng xử lý ngoại lệ tùy chỉnh và tích hợp Dịch vụ Web Exchange."
-"title": "Master Aspose.Email .NET&#58; Triển khai EWS Restore với các ngoại lệ tùy chỉnh"
+"title": "Master Aspose.Email .NET: Triển khai EWS Restore với các ngoại lệ tùy chỉnh"
 "url": "/vi/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Triển khai EWS Restore với các ngoại lệ tùy chỉnh
 
 ## Giới thiệu
@@ -192,17 +187,12 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 Sẵn sàng thực hiện bước tiếp theo? Triển khai các chiến lược này vào dự án của bạn và trải nghiệm quản lý email hợp lý!
 
 ## Phần Câu hỏi thường gặp
-1. **Ngoại lệ tùy chỉnh trong .NET là gì?**
-   - Cơ chế xử lý lỗi do người dùng xác định, phù hợp với các tình huống cụ thể.
-2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI để thêm gói vào dự án của bạn.
-3. **Tôi có thể sử dụng Aspose.Email với các phiên bản .NET Framework cũ hơn không?**
-   - Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu của thư viện.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Ngoại lệ tùy chỉnh trong .NET là gì?**  
+Cơ chế xử lý lỗi do người dùng xác định, phù hợp với các tình huống cụ thể.
 
-{{< /blocks/products/pf/main-container >}}
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI để thêm gói vào dự án của bạn.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Tôi có thể sử dụng Aspose.Email với các phiên bản .NET Framework cũ hơn không?**  
+Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu của thư viện.

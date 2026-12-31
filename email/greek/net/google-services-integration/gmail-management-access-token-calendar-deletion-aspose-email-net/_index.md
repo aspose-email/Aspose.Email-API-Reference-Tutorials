@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση ημερολογίου Gmail με το Aspose.Email .NET: Ανάκτηση διακριτικών πρόσβασης και αυτόματη διαγραφή
 
 ## Εισαγωγή
@@ -166,11 +161,3 @@ foreach (ExtendedCalendar calendar in calendars)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Email για .NET στη βελτιστοποίηση των εργασιών διαχείρισης του Gmail. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

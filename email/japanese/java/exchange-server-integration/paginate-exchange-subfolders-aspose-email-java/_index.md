@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java で Exchange サブフォルダーをページ分割する
 
 今日のめまぐるしく変化するビジネス環境において、メールを効率的に管理することは非常に重要です。Exchangeのサブフォルダをシームレスに操作することで、メールワークフローを効率化し、生産性を向上させたいと考えている方は、このチュートリアルをご覧ください。 **Aspose.Email for Java を使用して Exchange のサブフォルダーをページ分割する** 頼りになるガイドになります。
@@ -169,11 +164,3 @@ Aspose.Email Java を使って Exchange サブフォルダー内のページネ�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for Java を使用して電子メール管理を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET による EML から MHTML への変換の実装: 包括的なガイド
 
 ## 導入
@@ -123,16 +118,21 @@ EML から MHTML への変換が特に役立つシナリオをいくつか示し
 次のステップは？新しい電子メール メッセージの作成や Outlook や Exchange などのシステムとの統合など、Aspose.Email が提供するその他の機能を調べてみましょう。
 
 ## FAQセクション
-1. **複数の EML ファイルを一度に変換できますか?** 
-   はい、EML ファイルのディレクトリを反復処理し、それぞれに変換プロセスを適用できます。
-2. **メールに添付ファイルが含まれている場合はどうなりますか?**
-   MHTML 形式では、添付ファイルは HTML コンテンツの一部として保存されるため、出力ファイルに含まれます。
-3. **Aspose.Email for .NET の使用にはコストがかかりますか?**
-   無料トライアルは利用可能ですが、継続して使用するにはライセンスを購入する必要があります。
-4. **EML を MHTML 以外の形式に変換できますか?**
-   はい、Aspose.Email は MSG や EMLX を含むさまざまな電子メール形式をサポートしています。
-5. **Aspose.Email はどのプラットフォームをサポートしていますか?**
-   複数のオペレーティング システムにわたって .NET Framework および .NET Core と互換性があります。
+
+**複数の EML ファイルを一度に変換できますか?**  
+はい、EML ファイルのディレクトリを反復処理し、それぞれに変換プロセスを適用できます。
+
+**メールに添付ファイルが含まれている場合はどうなりますか?**  
+MHTML 形式では、添付ファイルは HTML コンテンツの一部として保存されるため、出力ファイルに含まれます。
+
+**Aspose.Email for .NET の使用にはコストがかかりますか?**  
+無料トライアルは利用可能ですが、継続して使用するにはライセンスを購入する必要があります。
+
+**EML を MHTML 以外の形式に変換できますか?**  
+はい、Aspose.Email は MSG や EMLX を含むさまざまな電子メール形式をサポートしています。
+
+**Aspose.Email はどのプラットフォームをサポートしていますか?**  
+複数のオペレーティング システムにわたって .NET Framework および .NET Core と互換性があります。
 
 ## リソース
 - **ドキュメント:** [Aspose Email for .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -143,11 +143,3 @@ EML から MHTML への変換が特に役立つシナリオをいくつか示し
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email を試して、電子メール処理プロセスを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

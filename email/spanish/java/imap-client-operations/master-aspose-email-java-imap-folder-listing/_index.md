@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email para Java: Conexiones IMAP y listados de carpetas
 
 **Descubra todo el potencial de la gestión del correo electrónico con Aspose.Email para Java**
@@ -162,16 +157,20 @@ Ya aprendió a configurar y usar Aspose.Email para Java para conectarse a un ser
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los tiempos de espera de la conexión IMAP?**
-   - Aumentar la configuración de tiempo de espera en `ImapClient` Si es necesario.
-2. **¿Puedo utilizar Aspose.Email para el procesamiento de correo electrónico a gran escala?**
-   - Sí, pero considere optimizaciones de rendimiento y prácticas de gestión de memoria.
-3. **¿Hay alguna manera de filtrar correos electrónicos por asunto o remitente usando Aspose.Email?**
-   - Utilice los métodos de criterios de búsqueda disponibles en `ImapClient` para filtrar.
-4. **¿Cómo puedo manejar los errores de protocolo de enlace SSL/TLS?**
-   - Asegúrese de que su servidor admita los protocolos requeridos y verifique la validez de su certificado de seguridad.
-5. **¿Cuáles son algunas razones comunes de fallas de autenticación con servidores IMAP?**
-   - Las credenciales incorrectas o las configuraciones de cuenta que requieren contraseñas específicas de la aplicación pueden provocar fallas.
+**¿Cómo manejo los tiempos de espera de la conexión IMAP?**  
+Aumentar la configuración de tiempo de espera en `ImapClient` Si es necesario.
+
+**¿Puedo utilizar Aspose.Email para el procesamiento de correo electrónico a gran escala?**  
+Sí, pero considere optimizaciones de rendimiento y prácticas de gestión de memoria.
+
+**¿Hay alguna manera de filtrar correos electrónicos por asunto o remitente usando Aspose.Email?**  
+Utilice los métodos de criterios de búsqueda disponibles en `ImapClient` para filtrar.
+
+**¿Cómo puedo manejar los errores de protocolo de enlace SSL/TLS?**  
+Asegúrese de que su servidor admita los protocolos requeridos y verifique la validez de su certificado de seguridad.
+
+**¿Cuáles son algunas razones comunes de fallas de autenticación con servidores IMAP?**  
+Las credenciales incorrectas o las configuraciones de cuenta que requieren contraseñas específicas de la aplicación pueden provocar fallas.
 
 ## Recursos
 - [Documentación de Java de Aspose.Email](https://reference.aspose.com/email/java/)
@@ -180,11 +179,3 @@ Ya aprendió a configurar y usar Aspose.Email para Java para conectarse a un ser
 - [Prueba gratuita](https://releases.aspose.com/email/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

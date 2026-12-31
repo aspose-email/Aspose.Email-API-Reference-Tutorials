@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Żądanie potwierdzenia odczytu wiadomości e-mail przy użyciu kodu C#
-
 
 dzisiejszej erze cyfrowej komunikacja za pośrednictwem poczty e-mail stała się integralną częścią naszego życia osobistego i zawodowego. Często wysyłając ważne wiadomości e-mail, chcemy się upewnić, że odbiorca przeczytał i potwierdził naszą wiadomość. W tym miejscu wkraczają potwierdzenia odczytu wiadomości e-mail. W tym samouczku krok po kroku przeprowadzimy Cię przez proces żądania potwierdzeń odczytu wiadomości e-mail przy użyciu języka C# z Aspose.Email dla .NET.
 
@@ -141,11 +134,3 @@ W tym samouczku sprawdziliśmy, jak żądać potwierdzeń odczytu wiadomości e-
 
 5. ### Czy przy korzystaniu z potwierdzeń odczytu wiadomości e-mail należy brać pod uwagę kwestie prywatności?
    Tak, istnieją obawy dotyczące prywatności związane ze śledzeniem wiadomości e-mail. Niektórzy odbiorcy mogą uznać to za inwazyjne, dlatego ważne jest, aby korzystać z tej funkcji odpowiedzialnie i szanować preferencje dotyczące prywatności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

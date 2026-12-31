@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική ανάγνωση email Zimbra TGZ με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: Αποκτήστε πρόσβαση σε δοκιμαστικές εκδόσεις στη διεύθυνση [Aspose Κυκλοφορίες](https://releases.aspose.com/email/net/)
 
 Βυθιστείτε στον κόσμο της διαχείρισης email με το Aspose.Email για .NET και μεταμορφώστε τις δυνατότητες διαχείρισης δεδομένων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

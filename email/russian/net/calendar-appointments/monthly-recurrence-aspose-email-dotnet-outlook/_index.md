@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить ежемесячные шаблоны повторения в задачах Outlook с помощью Aspose.Email .NET
 
 ## Введение
@@ -193,11 +188,3 @@ public static uint CalculateOccurrences(DateTime start, DateTime endBy, string r
 - **Форум поддержки:** [Присоединяйтесь к сообществу для получения помощи и советов](https://forum.aspose.com/c/email/10)
 
 Это руководство обеспечивает прочную основу для внедрения ежемесячных шаблонов повторения в задачах Outlook с использованием Aspose.Email .NET. Погрузитесь глубже в документацию, чтобы изучить больше функций и улучшить возможности планирования вашего приложения!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

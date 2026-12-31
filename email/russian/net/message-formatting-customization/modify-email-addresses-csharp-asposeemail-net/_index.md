@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить адреса электронной почты в C# с помощью Aspose.Email для .NET
 
 ## Введение
@@ -166,11 +161,3 @@ message.Save("path/to/MessageWithFriendlyName_out.eml", SaveOptions.DefaultEml);
 - **Поддерживать**: Если у вас есть вопросы, посетите [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Мы надеемся, что этот урок помог вам начать работу с Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

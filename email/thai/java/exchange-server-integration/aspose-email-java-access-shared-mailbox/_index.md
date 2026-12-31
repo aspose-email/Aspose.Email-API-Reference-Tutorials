@@ -74,11 +74,6 @@ url: /th/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึง Shared Mailbox Java ด้วย Aspose.Email – คู่มือ
 
 ## บทนำ
@@ -246,14 +241,6 @@ A: โพสต์คำถามใน [Aspose forum](https://forum.aspose.com/
 - [วิธีเชื่อมต่อกับ Exchange Server ด้วย Aspose.Email ใน Java: คู่มือทีละขั้นตอน](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [วิธีสร้างอินสแตนซ์ EWSClient ด้วย Aspose.Email for Java: คู่มือการรวม Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [เชื่อมต่อและแสดงรายการข้อความ Exchange อย่างมีประสิทธิภาพด้วย Aspose.Email for Java: คู่มือฉบับสมบูรณ์](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

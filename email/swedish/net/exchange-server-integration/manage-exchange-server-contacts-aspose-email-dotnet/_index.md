@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera Exchange Server-kontakter effektivt med Aspose.Email för .NET
 
 ## Introduktion
@@ -187,11 +182,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man ansluter till
 
 ### Uppmaning till handling
 Redo att förbättra dina kontakthanteringsprocesser? Testa att implementera dessa lösningar idag och se hur Aspose.Email för .NET kan förändra ditt arbetsflöde.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

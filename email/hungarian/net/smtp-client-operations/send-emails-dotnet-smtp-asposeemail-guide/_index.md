@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató: E-mailek programozott küldése .NET-ben az Aspose.Email használatával
 
 ## Bevezetés
@@ -139,20 +134,21 @@ Az útmutató követésével megtanultad, hogyan kezelhetsz és küldhetsz haté
 Érdemes lehet az Aspose.Email fejlettebb funkcióit is megvizsgálni, például az e-mailek elemzését vagy a mellékletek kezelését, hogy tovább bővíthesd az alkalmazásod funkcionalitását.
 
 ## GYIK szekció (H2)
-**1. kérdés: Hogyan oldhatom meg az SMTP-kapcsolattal kapcsolatos problémákat?**
-V1: Győződjön meg arról, hogy az SMTP-beállítások helyesek a konfigurációs fájlban, és hogy van hálózati kapcsolat az SMTP-kiszolgálóval.
 
-**2. kérdés: Küldhetek HTML tartalmú e-maileket az Aspose.Email használatával?**
-A2: Igen, használja a `msg.IsBodyHtml` tulajdonságot a törzs HTML-ként való beállításához a rich text formázáshoz.
+**Hogyan oldhatom meg az SMTP-kapcsolattal kapcsolatos problémákat?**  
+Győződjön meg arról, hogy az SMTP-beállítások helyesek a konfigurációs fájlban, és hogy van hálózati kapcsolat az SMTP-kiszolgálóval.
 
-**3. kérdés: Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**
-A3: Kezdje egy ingyenes próbaverzióval, majd később igényei alapján válasszon ideiglenes vagy állandó licencet.
+**Küldhetek HTML tartalmú e-maileket az Aspose.Email használatával?**  
+Igen, használja a `msg.IsBodyHtml` tulajdonságot a törzs HTML-ként való beállításához a rich text formázáshoz.
 
-**4. kérdés: Hogyan kezelhetem a nagyméretű e-mail mellékleteket?**
-A4: Optimalizálja a fájlméreteket, mielőtt e-mailekhez csatolná őket, vagy használjon felhőalapú tárhelykapcsolatokat, ahol lehetséges.
+**Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**  
+Kezdje egy ingyenes próbaverzióval, majd később igényei alapján válasszon ideiglenes vagy állandó licencet.
 
-**5. kérdés: Az Aspose.Email használható asztali és webes alkalmazásokban is?**
-V5: Teljesen biztos! Az Aspose.Email kompatibilis a különféle alkalmazástípusokban használt .NET keretrendszerekkel.
+**Hogyan kezelhetem a nagyméretű e-mail mellékleteket?**  
+Optimalizálja a fájlméreteket, mielőtt e-mailekhez csatolná őket, vagy használjon felhőalapú tárhelykapcsolatokat, ahol lehetséges.
+
+**Az Aspose.Email használható asztali és webes alkalmazásokban is?**  
+Teljesen biztos! Az Aspose.Email kompatibilis a különféle alkalmazástípusokban használt .NET keretrendszerekkel.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)
@@ -163,11 +159,3 @@ V5: Teljesen biztos! Az Aspose.Email kompatibilis a különféle alkalmazástíp
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval jó úton haladsz afelé, hogy elsajátítsd az Aspose.Email .NET alkalmazások e-mail funkcióit. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

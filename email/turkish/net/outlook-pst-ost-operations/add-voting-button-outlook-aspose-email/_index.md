@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Outlook E-postalarına Oylama Düğmeleri Ekleyin
 
 ## giriiş
@@ -144,16 +139,21 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak Outlook mesajlarına
 Bunu projelerinizde uygulamaya hazır mısınız? Deneyin ve üretkenliğinizdeki artışı deneyimleyin!
 
 ## SSS Bölümü
-1. **Oylama butonları eklerken büyük ekleri nasıl idare edebilirim?** 
-   Dosya işlemeyi optimize ettiğinizden ve görevleri daha küçük işlemlere bölmeyi düşündüğünüzden emin olun.
-2. **Oylama butonunun görünümünü özelleştirebilir miyim?** 
-   Özelleştirme seçenekleri metinle sınırlıdır; e-posta istemcinizin bu özellikleri desteklediğinden emin olun.
-3. **Birden fazla oylama butonu eklemek mümkün mü?**
-   Evet, ara `AddVotingButton` Mesajınıza eklemek istediğiniz her seçenek için.
-4. **Değişiklikten sonra mesaj kaydedilemezse ne olur?**
-   Dosya izinlerini ve disk alanını kontrol edin. Eş zamanlı yazma işlemlerinin gerçekleşmediğinden emin olun.
-5. **Performans sorunlarını nasıl giderebilirim?**
-   Kaynak kullanımını izleyin ve kod yollarını optimize edin; darboğazlara karşı uygulama profillerinizi oluşturmayı düşünün.
+
+**Oylama butonları eklerken büyük ekleri nasıl idare edebilirim?**  
+Dosya işlemeyi optimize ettiğinizden ve görevleri daha küçük işlemlere bölmeyi düşündüğünüzden emin olun.
+
+**Oylama butonunun görünümünü özelleştirebilir miyim?**  
+Özelleştirme seçenekleri metinle sınırlıdır; e-posta istemcinizin bu özellikleri desteklediğinden emin olun.
+
+**Birden fazla oylama butonu eklemek mümkün mü?**  
+Evet, ara `AddVotingButton` Mesajınıza eklemek istediğiniz her seçenek için.
+
+**Değişiklikten sonra mesaj kaydedilemezse ne olur?**  
+Dosya izinlerini ve disk alanını kontrol edin. Eş zamanlı yazma işlemlerinin gerçekleşmediğinden emin olun.
+
+**Performans sorunlarını nasıl giderebilirim?**  
+Kaynak kullanımını izleyin ve kod yollarını optimize edin; darboğazlara karşı uygulama profillerinizi oluşturmayı düşünün.
 
 ## Kaynaklar
 Daha fazla bilgi ve araçlar için şu adresi ziyaret edin:
@@ -165,11 +165,3 @@ Daha fazla bilgi ve araçlar için şu adresi ziyaret edin:
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kaynaklar ve yeni becerilerinizle, Aspose.Email for .NET kullanarak e-posta iletişimlerinizi geliştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

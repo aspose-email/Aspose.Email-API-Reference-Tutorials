@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce HTML textu z e-mailů pomocí Aspose.Email pro Javu
 
 V dnešní digitální době je efektivní extrakce informací z e-mailů klíčová pro firmy, které chtějí využít cenná data. Tento tutoriál vás provede používáním Aspose.Email pro Javu – výkonné knihovny – k extrakci HTML textu z e-mailů s URL adresami i bez nich. Ať už jde o čištění obsahu e-mailů pro analýzu nebo filtrování nepotřebných odkazů, tato dovednost může výrazně vylepšit vaše pracovní postupy pro zpracování e-mailů.
@@ -163,11 +158,3 @@ Jste připraveni implementovat toto řešení ve svých projektech? Další info
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu zpracování e-mailů s Aspose.Email pro Javu a odemkněte nové možnosti v extrakci a analýze dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

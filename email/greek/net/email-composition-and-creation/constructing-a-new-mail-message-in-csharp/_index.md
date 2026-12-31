@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου μηνύματος αλληλογραφίας σε C#
-
 
 Θέλετε να βελτιώσετε την εφαρμογή C# σας προσθέτοντας τη δυνατότητα αποστολής email μέσω προγραμματισμού; Με τη δύναμη του Aspose.Email για .NET, μπορείτε να ενσωματώσετε απρόσκοπτα λειτουργίες email στην εφαρμογή σας. Σε αυτόν τον αναλυτικό οδηγό, θα σας καθοδηγήσουμε στη διαδικασία δημιουργίας ενός νέου μηνύματος email χρησιμοποιώντας το Aspose.Email για .NET, μαζί με παραδείγματα πηγαίου κώδικα.
 
@@ -131,11 +124,3 @@ catch (Exception ex)
    Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα κώδικα στο [Αναφορά API Aspose.Email](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación y guardado de citas en formato ICS con Aspose.Email para .NET
 
 ## Introducción
@@ -145,16 +140,20 @@ Explore las características adicionales de Aspose.Email para obtener soluciones
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo las zonas horarias al crear citas?**
-   Establezca el `TimeZone` propiedad usando `TimeZoneInfo`.
-2. **¿Puedo agregar varios asistentes a la vez?**
-   Sí, use un bucle o una colección para agregar varios `MailAddress` objetos.
-3. **¿Qué pasa si mi ruta de archivo es incorrecta al guardar un archivo ICS?**
-   Asegúrese de que su aplicación tenga los permisos necesarios y verifique que el directorio exista antes de guardar.
-4. **¿Cómo puedo garantizar la compatibilidad con diferentes aplicaciones de calendario?**
-   Siga de cerca los estándares ICS y realice pruebas en múltiples plataformas cuando sea posible.
-5. **¿Puede Aspose.Email gestionar citas recurrentes?**
-   Sí, explorar `RecurrencePattern` para configurar eventos repetidos.
+**¿Cómo manejo las zonas horarias al crear citas?**  
+Establezca el `TimeZone` propiedad usando `TimeZoneInfo`.
+
+**¿Puedo agregar varios asistentes a la vez?**  
+Sí, use un bucle o una colección para agregar varios `MailAddress` objetos.
+
+**¿Qué pasa si mi ruta de archivo es incorrecta al guardar un archivo ICS?**  
+Asegúrese de que su aplicación tenga los permisos necesarios y verifique que el directorio exista antes de guardar.
+
+**¿Cómo puedo garantizar la compatibilidad con diferentes aplicaciones de calendario?**  
+Siga de cerca los estándares ICS y realice pruebas en múltiples plataformas cuando sea posible.
+
+**¿Puede Aspose.Email gestionar citas recurrentes?**  
+Sí, explorar `RecurrencePattern` para configurar eventos repetidos.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Explore las características adicionales de Aspose.Email para obtener soluciones
 - **Prueba gratuita:** [Pruebe Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

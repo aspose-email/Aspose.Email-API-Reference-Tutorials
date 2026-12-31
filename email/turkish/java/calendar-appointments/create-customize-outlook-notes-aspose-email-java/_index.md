@@ -69,11 +69,6 @@ url: /tr/java/calendar-appointments/create-customize-outlook-notes-aspose-email-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook Notlarını Java ile Oluşturma – Aspose.Email for Java
 
 ## Giriş
@@ -273,12 +268,3 @@ Artık Aspose.Email for Java kullanarak **create outlook notes java**, **msg'yi 
 - [Java'da Aspose.Email ile Outlook MSG Oluşturmayı Otomatikleştir: Tam Kılavuz](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Aspose.Email for Java Kullanarak Outlook MSG Dosyalarını Yükleme ve Ayrıştırma: Kapsamlı Kılavuz](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Aspose.Email for Java ile Outlook Kişisi Oluşturma: Adım Adım Kılavuz](/email/java/mapi-operations/create-outlook-contact-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

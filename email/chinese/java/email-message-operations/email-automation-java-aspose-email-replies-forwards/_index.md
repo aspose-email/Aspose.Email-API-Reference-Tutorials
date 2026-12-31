@@ -50,11 +50,6 @@ url: /zh/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 解析 MSG 文件 Java – 使用 Aspose.Email 实现邮件自动化
 
 ## 介绍
@@ -235,23 +230,6 @@ Aspose.Email 支持 **50 多种电子邮件格式**（包括 MSG、EML、PST 和
 
 今天就在您的项目中尝试实现这些方案，体验提升的生产力！
 
-## 常见问题
-
-1. **What is Aspose.Email for Java?**  
-   - 一个强大的库，使开发者能够以编程方式管理电子邮件，包括创建、修改和发送邮件。
-
-2. **How do I handle attachments when replying or forwarding messages?**  
-   - `MapiMessage` 类提供访问和操作邮件附件的方法。根据需要使用这些方法来包含或修改附件。
-
-3. **Can I customize the reply text further?**  
-   - 可以，您可以在 `setResponseText` 方法中使用 HTML 标签，以创意方式格式化回复。
-
-4. **What if my Java version is different from JDK 16?**  
-   - 确保在 Maven 依赖中指定正确的 `<classifier>`，或下载适用于您 Java 版本的兼容 JAR 文件。
-
-5. **Are there any limitations with the free trial license?**  
-   - 免费试用提供对所有功能的完整访问，但可能会有水印或在未购买的情况下存在时间限制。
-
 ## 常见问答
 
 **Q: Aspose.Email 是否支持解析大于 200 MB 的 MSG 文件？**  
@@ -269,6 +247,21 @@ A: 能，Aspose.Email for Java 完全兼容 Docker、Kubernetes 以及其他容�
 **Q: 我如何记录每个 MSG 文件的处理时间？**  
 A: 使用 `System.nanoTime()` 或类似 SLF4J 的日志框架将加载‑处理‑保存序列包装起来。
 
+**Q: What is Aspose.Email for Java?**  
+A: 一个强大的库，使开发者能够以编程方式管理电子邮件，包括创建、修改和发送邮件。
+
+**Q: How do I handle attachments when replying or forwarding messages?**  
+A: `MapiMessage` 类提供访问和操作邮件附件的方法。根据需要使用这些方法来包含或修改附件。
+
+**Q: Can I customize the reply text further?**  
+A: 可以，您可以在 `setResponseText` 方法中使用 HTML 标签，以创意方式格式化回复。
+
+**Q: What if my Java version is different from JDK 16?**  
+A: 确保在 Maven 依赖中指定正确的 `<classifier>`，或下载适用于您 Java 版本的兼容 JAR 文件。
+
+**Q: Are there any limitations with the free trial license?**  
+A: 免费试用提供对所有功能的完整访问，但可能会有水印或在未购买的情况下存在时间限制。
+
 ## 资源
 - [Aspose.Email 文档](https://reference.aspose.com/email/java/)
 
@@ -283,12 +276,3 @@ A: 使用 `System.nanoTime()` 或类似 SLF4J 的日志框架将加载‑处理�
 - [如何使用 Aspose.Email for Java 加载和解析 Outlook MSG 文件：综合指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [使用 Aspose.Email 提取 Java – MSG 文件中的内联附件](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [使用 Aspose.Email 在 Java 中自动化 Outlook MSG 创建：完整指南](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中进行 IMAP 邮件消息管理的综合指南
 
 在当今的数字环境中，通过编程高效地管理电子邮件对于开发人员和企业都至关重要。自动化电子邮件工作流程或将电子邮件功能集成到应用程序中需要强大的工具。本指南详细介绍了如何使用 Aspose.Email for Java 创建、管理和与 IMAP 文件夹交互。
@@ -206,21 +201,17 @@ for (ImapMessageInfo inf : messageInfos) {
 
 ## 常见问题解答部分
 
-1. **如何处理 IMAP 连接错误？**
-   - 确保服务器凭据正确并检查网络连接。
-2. **我可以将此库与其他电子邮件协议（如 SMTP）一起使用吗？**
-   - 是的，Aspose.Email 还支持 SMTP 和其他协议。
-3. **如果我的服务器需要 OAuth 身份验证怎么办？**
-   - 请参阅 [Aspose 文档](https://reference.aspose.com/email/java/) 用于设置 OAuth。
-4. **如何才能有效地管理大量电子邮件？**
-   - 实现批处理并优化连接重用。
-5. **Aspose.Email 适合企业应用吗？**
-   - 是的，它旨在根据业务需求进行扩展并支持各种高级功能。
+**如何处理 IMAP 连接错误？**  
+确保服务器凭据正确并检查网络连接。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**我可以将此库与其他电子邮件协议（如 SMTP）一起使用吗？**  
+是的，Aspose.Email 还支持 SMTP 和其他协议。
 
-{{< /blocks/products/pf/main-container >}}
+**如果我的服务器需要 OAuth 身份验证怎么办？**  
+请参阅 [Aspose 文档](https://reference.aspose.com/email/java/) 用于设置 OAuth。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**如何才能有效地管理大量电子邮件？**  
+实现批处理并优化连接重用。
 
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email 适合企业应用吗？**  
+是的，它旨在根据业务需求进行扩展并支持各种高级功能。

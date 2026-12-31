@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 SMTP 클라이언트 구성 및 이메일 전달에 대한 포괄적인 가이드
 
 ## 소개
@@ -147,16 +142,21 @@ SMTP 클라이언트를 구성하고 이메일을 전달하는 것이 매우 중
 이러한 솔루션을 구현할 준비가 되셨나요? 먼저 환경을 설정하고 Aspose.Email의 가능성을 확인해 보세요!
 
 ## FAQ 섹션
-1. **이메일 구성에서 SMTP는 무엇에 사용됩니까?**
-   - SMTP(Simple Mail Transfer Protocol)는 네트워크를 통해 이메일을 전송하는 데 사용되며, 발신자에서 수신자에게 안전하게 전달되도록 보장합니다.
-2. **Aspose.Email에서 인증 문제를 해결하려면 어떻게 해야 하나요?**
-   - 사용자 이름과 비밀번호가 정확한지 다시 한번 확인하세요. 서버에 특정 보안 옵션이나 포트가 필요한지 확인하세요.
-3. **Aspose.Email은 전달된 메시지의 첨부 파일을 처리할 수 있나요?**
-   - 네, Aspose.Email은 전달 작업 중에 이메일 첨부 파일을 원활하게 관리할 수 있도록 지원합니다.
-4. **SMTP 구성에서 SecurityOptions.SSLExplicit의 역할은 무엇입니까?**
-   - 이는 SSL 암호화가 클라이언트에 의해 명시적으로 시작되어야 함을 명시하여 서버와의 안전한 통신을 보장합니다.
-5. **Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/) 평가 제한 없이 확장된 액세스를 위한 임시 라이선스를 요청합니다.
+
+**이메일 구성에서 SMTP는 무엇에 사용됩니까?**  
+SMTP(Simple Mail Transfer Protocol)는 네트워크를 통해 이메일을 전송하는 데 사용되며, 발신자에서 수신자에게 안전하게 전달되도록 보장합니다.
+
+**Aspose.Email에서 인증 문제를 해결하려면 어떻게 해야 하나요?**  
+사용자 이름과 비밀번호가 정확한지 다시 한번 확인하세요. 서버에 특정 보안 옵션이나 포트가 필요한지 확인하세요.
+
+**Aspose.Email은 전달된 메시지의 첨부 파일을 처리할 수 있나요?**  
+네, Aspose.Email은 전달 작업 중에 이메일 첨부 파일을 원활하게 관리할 수 있도록 지원합니다.
+
+**SMTP 구성에서 SecurityOptions.SSLExplicit의 역할은 무엇입니까?**  
+이는 SSL 암호화가 클라이언트에 의해 명시적으로 시작되어야 함을 명시하여 서버와의 안전한 통신을 보장합니다.
+
+**Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/) 평가 제한 없이 확장된 액세스를 위한 임시 라이선스를 요청합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose 이메일 Java 참조](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ SMTP 클라이언트를 구성하고 이메일을 전달하는 것이 매우 중
 - **무료 체험**: [30일 무료 체험](https://releases.aspose.com/email/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

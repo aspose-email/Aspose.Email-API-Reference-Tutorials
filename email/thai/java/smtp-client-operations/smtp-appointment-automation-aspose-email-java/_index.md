@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ SMTP และการนัดหมายอัตโนมัติใน Java โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **โซลูชั่นซอฟต์แวร์ HR**ปรับปรุงเครื่องมือ HR ด้วยการตั้งค่าการนัดหมายอัตโนมัติสำหรับการสัมภาษณ์หรือการประเมินผลการปฏิบัติงาน
 
 การใช้ประโยชน์จาก Aspose.Email สำหรับ Java ช่วยให้คุณสามารถปรับปรุงการสื่อสารทางอีเมลและการจัดการการนัดหมายในแอปพลิเคชันของคุณ ส่งผลให้เวิร์กโฟลว์มีประสิทธิภาพมากขึ้นและผลผลิตเพิ่มขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

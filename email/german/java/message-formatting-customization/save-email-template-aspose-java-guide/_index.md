@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Speichern Sie E-Mails als Vorlage in Java mit Aspose.Email
 
 ## Einführung
@@ -154,11 +149,3 @@ Aspose.Email bietet umfangreiche Funktionen, darunter das Lesen, Schreiben und K
 - **Kostenlose Testversion:** [Aspose.Email Kostenlose Downloads](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

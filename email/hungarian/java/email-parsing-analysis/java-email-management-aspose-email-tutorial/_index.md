@@ -52,11 +52,6 @@ url: /hu/java/email-parsing-analysis/java-email-management-aspose-email-tutorial
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Maven: E-mailek betöltése és elemzése Java-ban
 
 **Kategória**: E-mail elemzés és feldolgozás  
@@ -236,11 +231,3 @@ Most már egy szilárd, termelés‑kész megközelítése van a **e-mailek bet�
 - [Hogyan töltsünk be EML-t az Aspose.Email for Java-val: Legjobb gyakorlatok](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Mellékletek kinyerése e-mailből az Aspose.Email for Java használatával](/email/java/advanced-email-attachments/)
 - [E-mail elemzés és feldolgozás útmutatók az Aspose.Email Java-hoz](/email/java/email-parsing-analysis/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

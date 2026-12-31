@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa PST-filer med kapslade mapphierarkier med Aspose.Email för Java
 
 ## Introduktion
@@ -133,16 +128,20 @@ För vidare utforskning, överväg att integrera ytterligare Aspose.Email-funkti
 
 ## FAQ-sektion
 
-1. **Vilken är den lägsta Java-versionen som krävs för Aspose.Email?**
-   - JDK 16 eller högre rekommenderas för att säkerställa kompatibilitet med Aspose.Email-funktioner.
-2. **Hur kan jag få en gratis provlicens?**
-   - Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/email/java/) för att ladda ner och testa biblioteket.
-3. **Vilka är några vanliga problem när man skapar PST-filer?**
-   - Felaktiga katalogsökvägar eller olicensierad användning kan leda till fel vid filskapandet.
-4. **Kan jag skapa kapslade mappar som är djupare än tre nivåer?**
-   - Ja, Aspose.Email stöder djupt kapslade mappstrukturer efter behov i ditt program.
-5. **Hur integrerar jag detta med andra system?**
-   - Aspose.Email erbjuder integrationsmöjligheter med olika e-postklienter och plattformar, vilket möjliggör sömlös datautbyte.
+**Vilken är den lägsta Java-versionen som krävs för Aspose.Email?**  
+JDK 16 eller högre rekommenderas för att säkerställa kompatibilitet med Aspose.Email-funktioner.
+
+**Hur kan jag få en gratis provlicens?**  
+Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/email/java/) för att ladda ner och testa biblioteket.
+
+**Vilka är några vanliga problem när man skapar PST-filer?**  
+Felaktiga katalogsökvägar eller olicensierad användning kan leda till fel vid filskapandet.
+
+**Kan jag skapa kapslade mappar som är djupare än tre nivåer?**  
+Ja, Aspose.Email stöder djupt kapslade mappstrukturer efter behov i ditt program.
+
+**Hur integrerar jag detta med andra system?**  
+Aspose.Email erbjuder integrationsmöjligheter med olika e-postklienter och plattformar, vilket möjliggör sömlös datautbyte.
 
 ## Resurser
 
@@ -152,11 +151,3 @@ För vidare utforskning, överväg att integrera ytterligare Aspose.Email-funkti
 - [Gratis provperiod](https://releases.aspose.com/email/java/)
 - [Tillfällig licensinhämtning](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Exchange 服务器管理
 
 ## 介绍
@@ -126,20 +121,21 @@ client.DeleteFromDistributionList(distributionLists[0], membersToDelete);
 通过结合使用 Aspose.Email .NET 和 EWS 客户端，您已经学会了如何在 Exchange Server 上高效地管理分发列表。这些技能将帮助您简化组织内部的沟通流程。接下来，您可以考虑探索更多集成或自动化其他电子邮件相关任务！
 
 ## 常见问题解答部分
-**问题 1：如何解决 Exchange 服务器的连接问题？**
-- 确保凭据和 URL 正确，并验证网络连接。
 
-**问题2：Aspose.Email 可以管理 Exchange Server 的其他方面吗？**
-- 是的，它支持消息管理和日历访问等各种操作。
+**如何解决 Exchange 服务器的连接问题？**  
+确保凭据和 URL 正确，并验证网络连接。
 
-**Q3：这个解决方案可以与第三方应用程序集成吗？**
-- 当然，只要它们可以通过 API 或 Web 服务进行交互。
+**Aspose.Email 可以管理 Exchange Server 的其他方面吗？**  
+是的，它支持消息管理和日历访问等各种操作。
 
-**Q4：免费试用许可证有哪些限制？**
-- 免费试用可能有功能限制或使用限制。
+**这个解决方案可以与第三方应用程序集成吗？**  
+当然，只要它们可以通过 API 或 Web 服务进行交互。
 
-**问题 5：如何有效地处理大型通讯组列表？**
-- 实现分页和批处理以更好地管理资源。
+**免费试用许可证有哪些限制？**  
+免费试用可能有功能限制或使用限制。
+
+**如何有效地处理大型通讯组列表？**  
+实现分页和批处理以更好地管理资源。
 
 ## 资源
 如需进一步阅读和工具，请参阅以下链接：
@@ -151,11 +147,3 @@ client.DeleteFromDistributionList(distributionLists[0], membersToDelete);
 - **支持论坛**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 探索这些资源以增强您对 Aspose.Email .NET 在管理 Exchange Server 分发列表中的理解和应用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 초안 이메일 만들기 및 저장: 단계별 가이드
 
 ## 소개
@@ -152,11 +147,3 @@ A: 네, 여러 수신자를 추가할 수 있습니다. `To` 필드 사용 `mess
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 오늘 다음 단계로 나아가 .NET 애플리케이션에서 이 강력한 이메일 관리 솔루션을 구현해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

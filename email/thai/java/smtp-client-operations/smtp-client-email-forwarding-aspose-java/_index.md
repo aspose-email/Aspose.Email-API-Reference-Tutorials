@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมในการกำหนดค่าไคลเอนต์ SMTP และการส่งต่ออีเมลด้วย Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 - **ทดลองใช้งานฟรี**- [ทดลองใช้งานฟรี 30 วัน](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

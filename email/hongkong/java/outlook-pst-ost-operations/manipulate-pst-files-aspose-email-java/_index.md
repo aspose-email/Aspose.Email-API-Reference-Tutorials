@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 操作 PST 文件
 
 ## 介紹
@@ -157,16 +152,21 @@ String dataDir = Utils.getSharedDataDir(ChangeAFoldersContainerClass.class) + "o
 準備好深入研究了嗎？嘗試在你的專案中實現這個解決方案！
 
 ## 常見問題部分
-**問題1：什麼是 Aspose.Email for Java？**
-答：它是一個提供電子郵件操作工具的函式庫，包括處理 PST 檔案。
-**問題2：如何取得Aspose.Email的許可證？**
-答：您可以免費試用或購買完整許可證 [Aspose 網站](https://purchase。aspose.com/buy).
-**問題 3：除了 IntelliJ IDEA 之外，我可以將 Aspose.Email 與其他 Java IDE 一起使用嗎？**
-答：是的，它與任何支援 Maven 依賴項的 Java IDE 相容。
-**Q4：更改資料夾的容器類別的目的是什麼？**
-答：它有助於在 PST 檔案中更有效地組織和管理電子郵件資料。
-**Q5：如何有效處理大型 PST 檔案？**
-答：以較小的批次處理它們並確保適當的資源管理以優化效能。
+
+**什麼是 Aspose.Email for Java？**  
+答: 它是一個提供電子郵件操作工具的函式庫，包括處理 PST 檔案。
+
+**如何取得Aspose.Email的許可證？**  
+答: 您可以免費試用或購買完整許可證 [Aspose 網站](https://purchase。aspose.com/buy).
+
+**除了 IntelliJ IDEA 之外，我可以將 Aspose.Email 與其他 Java IDE 一起使用嗎？**  
+答: 是的，它與任何支援 Maven 依賴項的 Java IDE 相容。
+
+**更改資料夾的容器類別的目的是什麼？**  
+答: 它有助於在 PST 檔案中更有效地組織和管理電子郵件資料。
+
+**如何有效處理大型 PST 檔案？**  
+答: 以較小的批次處理它們並確保適當的資源管理以優化效能。
 
 ## 資源
 - **文件**： [Aspose.Email for Java](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ String dataDir = Utils.getSharedDataDir(ChangeAFoldersContainerClass.class) + "o
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email 函式庫，您可以用 Java 有效率地管理 PST 檔案。立即體驗並將這些強大的功能整合到您的應用程式中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

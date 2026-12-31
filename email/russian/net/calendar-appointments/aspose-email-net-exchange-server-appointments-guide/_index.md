@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для эффективного управления назначениями на сервере Exchange, с пошаговыми инструкциями по созданию и перечислению событий с поддержкой пейджинга."
-"title": "Освоение Aspose.Email .NET для управления назначениями на сервере Exchange&#58; подробное руководство"
+"title": "Освоение Aspose.Email .NET для управления назначениями на сервере Exchange: подробное руководство"
 "url": "/ru/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET для управления назначениями на сервере Exchange
 
 Управление назначениями на сервере Exchange часто может быть сложным, особенно при работе с большими объемами данных. Это всеобъемлющее руководство проведет вас через использование **Aspose.Email для .NET** для беспрепятственного подключения к серверу Exchange, создания нескольких встреч, их перечисления с поддержкой пейджинга и оптимизации производительности.
@@ -195,11 +190,3 @@ A: Разбиение на страницы в основном использу
 
 **В: Как управлять лицензиями при развертывании приложения?**
 A: Храните файл лицензии в надежном месте и загружайте его во время выполнения, чтобы не раскрыть конфиденциальную информацию.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email によるメールテンプレートの実装
-
 
 ## 導入
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. 効果的なメール テンプレートを設計するためのベスト プラクティスはありますか?
    - はい、メールテンプレートのデザインには、レスポンシブデザイン、過剰な画像の回避、様々なメールクライアントへの最適化など、ベストプラクティスがあります。テンプレートを作成する際には、これらを考慮してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

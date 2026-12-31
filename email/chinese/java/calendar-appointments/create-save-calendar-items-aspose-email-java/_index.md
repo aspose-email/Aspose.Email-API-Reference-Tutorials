@@ -66,11 +66,6 @@ url: /zh/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 创建 Java 日历项
 
 在现代企业应用中，自动化会议邀请和日历条目可以节省大量时间。本教程展示了 **how to create calendar item java** 使用 Aspose.Email 的完整过程，涵盖从对象初始化到将约会保存为 *.ics* 文件、添加可视和音频提醒，以及从 MAPI 消息中提取收件人状态。完成后，您将能够在 Java 服务中直接嵌入功能完整的日历功能。
@@ -217,12 +212,3 @@ A: 每个文件最高可达 **2 GB**，且不会出现性能下降，这得益
 - [管理日历共享 - Aspose.Email for Java 指南](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 将 Outlook 日历项提取为 ICS](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [如何在 Java 中使用 Aspose.Email 从 ICS 文件读取多个日历事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

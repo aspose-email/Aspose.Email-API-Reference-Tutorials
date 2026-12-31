@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มประสิทธิภาพการสื่อสารด้วยการแจ้งเตือนและการติดตามทางอีเมล
-
 
 ## การแนะนำ
 
@@ -35,11 +28,3 @@
 เรียนรู้วิธีใช้โค้ด C# เพื่อขอใบรับการอ่านอีเมลโดยใช้ Aspose.Email สำหรับ .NET เพื่อปรับปรุงการติดตามการสื่อสาร
 ### [ติดตามความคืบหน้าการแปลงเอกสารอีเมลด้วยรหัส C#](./tracking-email-document-conversion-progress-with-csharp-code/)
 เรียนรู้วิธีนำการแจ้งเตือนและการติดตามอีเมลไปใช้โดยใช้ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ด ปรับปรุงการสื่อสารทางอีเมลของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

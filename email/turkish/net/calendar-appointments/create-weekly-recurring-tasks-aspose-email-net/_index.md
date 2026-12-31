@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Takvim ve Randevular için Aspose.Email .NET Kullanarak Haftalık Tekrarlayan Görevler Oluşturun
 
 ## giriiş
@@ -196,11 +191,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET ile haftalık tekrarlayan göre
 - Farklı tekrarlama desenlerini deneyin.
 - Ek işlevler için Aspose.Email'in diğer özelliklerini keşfedin.
 - Etkisini ölçeklendirmek için bu çözümü ekibinizle veya organizasyonunuzla paylaşın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

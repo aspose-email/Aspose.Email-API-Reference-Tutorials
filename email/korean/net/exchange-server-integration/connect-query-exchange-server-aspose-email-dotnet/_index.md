@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에 연결하고 쿼리하는 방법
 
 Aspose.Email for .NET을 사용하여 Exchange Web Service(EWS)에 연결하는 방법에 대한 종합 가이드에 오신 것을 환영합니다. 이 튜토리얼은 이메일 작업을 자동화하려는 개발자나 서버 기능을 향상시키려는 시스템 관리자에게 매우 유용합니다.
@@ -165,16 +160,21 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면 다음 팁을 
 Aspose.Email을 계속 활용하려면 캘린더 통합이나 첨부 파일 처리와 같은 다른 기능도 살펴보세요. 이러한 솔루션을 프로젝트에 직접 구현하여 효율성을 어떻게 향상하는지 확인해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email을 사용하려면 환경을 어떻게 설정해야 하나요?**
-   - 이전에 보여준 대로 .NET CLI나 패키지 관리자 콘솔을 통해 라이브러리를 설치하고 EWS가 활성화된 Exchange 서버에 액세스할 수 있는지 확인하세요.
-2. **모든 버전의 Exchange Server에 연결할 수 있나요?**
-   - 네, 하지만 서버가 EWS를 지원하고 인증 및 연결에 대한 특정 요구 사항을 충족하는지 확인하세요.
-3. **EWS에 연결할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 잘못된 자격 증명이나 네트워크 제한으로 인해 연결이 실패할 수 있습니다. 모든 정보가 정확한지 확인하고 필요한 경우 IT 부서에 문의하세요.
-4. **ExchangeQueryBuilder에서 쿼리 실패 문제를 해결하려면 어떻게 해야 하나요?**
-   - 설정된 기준을 다시 확인하세요. `ExchangeQueryBuilder` 예상치 못한 결과를 초래할 수 있는 구문 오류나 논리적 문제가 있는 경우.
-5. **Aspose.Email 사용자에 대한 지원이 제공되나요?**
-   - 네, 방문하세요 [Aspose 지원](https://forum.aspose.com/c/email/10) 특정 질문에 대한 도움이나 문제 해결 지원이 필요합니다.
+
+**Aspose.Email을 사용하려면 환경을 어떻게 설정해야 하나요?**  
+이전에 보여준 대로 .NET CLI나 패키지 관리자 콘솔을 통해 라이브러리를 설치하고 EWS가 활성화된 Exchange 서버에 액세스할 수 있는지 확인하세요.
+
+**모든 버전의 Exchange Server에 연결할 수 있나요?**  
+네, 하지만 서버가 EWS를 지원하고 인증 및 연결에 대한 특정 요구 사항을 충족하는지 확인하세요.
+
+**EWS에 연결할 때 흔히 발생하는 문제는 무엇입니까?**  
+잘못된 자격 증명이나 네트워크 제한으로 인해 연결이 실패할 수 있습니다. 모든 정보가 정확한지 확인하고 필요한 경우 IT 부서에 문의하세요.
+
+**ExchangeQueryBuilder에서 쿼리 실패 문제를 해결하려면 어떻게 해야 하나요?**  
+설정된 기준을 다시 확인하세요. `ExchangeQueryBuilder` 예상치 못한 결과를 초래할 수 있는 구문 오류나 논리적 문제가 있는 경우.
+
+**Aspose.Email 사용자에 대한 지원이 제공되나요?**  
+네, 방문하세요 [Aspose 지원](https://forum.aspose.com/c/email/10) 특정 질문에 대한 도움이나 문제 해결 지원이 필요합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -184,11 +184,3 @@ Aspose.Email을 계속 활용하려면 캘린더 통합이나 첨부 파일 처�
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 
 이 가이드가 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية لإرسال بريد إلكتروني SMTP باستخدام Aspose.Email Java
 
 توضح لك دروسنا التعليمية لعميل SMTP كيفية إرسال رسائل البريد الإلكتروني برمجيًا باستخدام Aspose.Email في Java. تغطي هذه الأدلة خطوة بخطوة إرسال الرسائل البسيطة والمعقدة، وتكوين خوادم SMTP، وتنفيذ الاتصالات الآمنة، ومعالجة إشعارات التسليم، وإنشاء عمليات بريد إلكتروني جماعي. يتضمن كل درس أمثلة عملية على أكواد Java لحالات إرسال البريد الإلكتروني الشائعة، مما يساعدك على بناء تطبيقات قادرة على تسليم رسائل البريد الإلكتروني بشكل موثوق مع ميزات احترافية وتكوين خادم مناسب.
@@ -165,11 +160,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

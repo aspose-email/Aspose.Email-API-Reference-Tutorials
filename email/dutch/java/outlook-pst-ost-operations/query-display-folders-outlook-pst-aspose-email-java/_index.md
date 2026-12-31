@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u door de gebruiker aangemaakte mappen in Outlook PST kunt opvragen en weergeven met Aspose.Email voor Java
 
 ## Invoering
@@ -159,17 +154,20 @@ Om de mogelijkheden van Aspose.Email verder te verkennen, kunt u de uitgebreide 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor Java?**
-   - Een uitgebreide bibliotheek voor het verwerken van e-mailformaten, inclusief PST-bestanden.
-   
-2. **Hoe stel ik Aspose.Email in met Maven?**
-   - Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
-3. **Kan deze oplossing met andere e-mailclients worden gebruikt?**
-   - Ja, maar u moet dan de bestandspaden aanpassen en mogelijk andere methoden gebruiken voor niet-Outlook-indelingen.
-4. **Wat moet ik doen als er een fout optreedt tijdens het laden van mijn PST-bestand?**
-   - Controleer of het pad correct is en zorg dat uw Aspose.Email-bibliotheek correct is geconfigureerd.
-5. **Hoe kan ik ondersteuning krijgen bij problemen met Aspose.Email?**
-   - Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp.
+**Wat is Aspose.Email voor Java?**  
+Een uitgebreide bibliotheek voor het verwerken van e-mailformaten, inclusief PST-bestanden.
+
+**Hoe stel ik Aspose.Email in met Maven?**  
+Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
+
+**Kan deze oplossing met andere e-mailclients worden gebruikt?**  
+Ja, maar u moet dan de bestandspaden aanpassen en mogelijk andere methoden gebruiken voor niet-Outlook-indelingen.
+
+**Wat moet ik doen als er een fout optreedt tijdens het laden van mijn PST-bestand?**  
+Controleer of het pad correct is en zorg dat uw Aspose.Email-bibliotheek correct is geconfigureerd.
+
+**Hoe kan ik ondersteuning krijgen bij problemen met Aspose.Email?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp.
 
 ## Bronnen
 
@@ -179,11 +177,3 @@ Om de mogelijkheden van Aspose.Email verder te verkennen, kunt u de uitgebreide 
 - Gratis proefperiode: [Proefversie downloaden](https://releases.aspose.com/email/java/)
 
 Door deze handleiding te volgen, kunt u de kracht van Aspose.Email voor Java benutten om uw Outlook PST-bestanden effectiever te beheren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

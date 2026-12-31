@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met een SMTP-client en SOCKS-proxy met Aspose.Email voor .NET
 
 ## Invoering
@@ -197,11 +192,3 @@ A5: Nee, Aspose.Email ondersteunt andere beveiligingsopties zoals SSL/TLS. Kies 
 - [Gratis proefversie van Aspose.Email](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - [Aspose E-mail Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

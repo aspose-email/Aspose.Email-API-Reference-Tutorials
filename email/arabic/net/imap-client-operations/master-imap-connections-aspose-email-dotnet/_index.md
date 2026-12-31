@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان اتصالات واستعلامات IMAP باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -233,11 +228,3 @@ query = builder.GetQuery();
 - **تنزيل المكتبة**: [إصدارات البريد الإلكتروني من Aspose](https://releases.aspose.com/email/net/)
 - **شراء الترخيص**: [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت**: [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

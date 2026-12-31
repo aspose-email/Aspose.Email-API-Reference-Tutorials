@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a gestionar y eliminar mensajes IMAP de forma eficiente mediante UID con Aspose.Email para Java. Domine la configuración, los métodos clave y los consejos de rendimiento."
-"title": "Elimine mensajes IMAP de forma eficiente mediante UID con Aspose.Email para Java&#58; una guía completa"
+"title": "Elimine mensajes IMAP de forma eficiente mediante UID con Aspose.Email para Java: una guía completa"
 "url": "/es/java/imap-client-operations/delete-imap-messages-using-uids-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eliminación eficiente de mensajes IMAP mediante UID con Aspose.Email para Java
 
 ## Introducción
@@ -192,16 +187,20 @@ Ahora comprende a fondo cómo usar Aspose.Email para Java para una gestión efic
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación?**
-   - Verifique que las credenciales sean correctas y coincidan con la configuración del servidor IMAP en su `ImapClient`.
-2. **¿Puedo eliminar mensajes de carpetas distintas a la Bandeja de entrada?**
-   - Sí, usar `client.selectFolder()` para elegir cualquier carpeta antes de realizar eliminaciones.
-3. **¿Es posible deshacer una eliminación con Aspose.Email?**
-   - Una vez eliminados, los servidores IMAP no suelen permitir la recuperación de mensajes. Asegúrese siempre de tener copias de seguridad o archivos comprimidos según sea necesario.
-4. **¿Qué pasa si encuentro tiempos de espera de conexión?**
-   - Aumente la configuración de tiempo de espera en su `ImapClient` configuración o comprobar la estabilidad de la red.
-5. **¿Puede Aspose.Email gestionar correos electrónicos cifrados para su eliminación?**
-   - Sí, pero asegúrese de que su cliente admita los protocolos de cifrado utilizados por su servidor IMAP.
+**¿Cómo manejo los errores de autenticación?**  
+Verifique que las credenciales sean correctas y coincidan con la configuración del servidor IMAP en su `ImapClient`.
+
+**¿Puedo eliminar mensajes de carpetas distintas a la Bandeja de entrada?**  
+Sí, usar `client.selectFolder()` para elegir cualquier carpeta antes de realizar eliminaciones.
+
+**¿Es posible deshacer una eliminación con Aspose.Email?**  
+Una vez eliminados, los servidores IMAP no suelen permitir la recuperación de mensajes. Asegúrese siempre de tener copias de seguridad o archivos comprimidos según sea necesario.
+
+**¿Qué pasa si encuentro tiempos de espera de conexión?**  
+Aumente la configuración de tiempo de espera en su `ImapClient` configuración o comprobar la estabilidad de la red.
+
+**¿Puede Aspose.Email gestionar correos electrónicos cifrados para su eliminación?**  
+Sí, pero asegúrese de que su cliente admita los protocolos de cifrado utilizados por su servidor IMAP.
 
 ## Recursos
 
@@ -211,11 +210,3 @@ Ahora comprende a fondo cómo usar Aspose.Email para Java para una gestión efic
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/email/java/)
 
 Para obtener más ayuda, visite el sitio web [Foro de Aspose](https://forum.aspose.com/c/email/10) Para conectar con otros usuarios y expertos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

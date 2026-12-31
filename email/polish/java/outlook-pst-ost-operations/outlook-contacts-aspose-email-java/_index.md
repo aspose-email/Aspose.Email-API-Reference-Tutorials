@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj tworzenie i zarządzanie kontaktami programu Outlook za pomocą Aspose.Email dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -157,19 +152,15 @@ Teraz wiesz, jak tworzyć i zarządzać kontaktami Outlook za pomocą Aspose.Ema
 Gotowy do rozpoczęcia? Spróbuj wdrożyć te rozwiązania w swoich projektach i zobacz, jak mogą usprawnić procesy zarządzania kontaktami!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Email dla Java za pomocą Maven?**
-   - Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml` plik i uruchom aktualizację Maven.
-2. **Czy mogę utworzyć kontakty VCard 4.0 przy użyciu tej biblioteki?**
-   - Tak, dostosuj `VCardSaveOptions.setVersion()` metoda użycia `VCardVersion.V40`.
-3. **Co zrobić, jeśli moje prawo jazdy nie zostanie uznane?**
-   - Przed utworzeniem jakichkolwiek obiektów sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy została zastosowana.
-4. **Jak obsługiwać wyjątki podczas zapisywania kontaktów?**
-   - Umieść operację zapisywania w bloku try-catch, aby zarządzać `IOException` lub inne powiązane wyjątki.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Jak zainstalować Aspose.Email dla Java za pomocą Maven?**  
+Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml` plik i uruchom aktualizację Maven.
 
-{{< /blocks/products/pf/main-container >}}
+**Czy mogę utworzyć kontakty VCard 4.0 przy użyciu tej biblioteki?**  
+Tak, dostosuj `VCardSaveOptions.setVersion()` metoda użycia `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Co zrobić, jeśli moje prawo jazdy nie zostanie uznane?**  
+Przed utworzeniem jakichkolwiek obiektów sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy została zastosowana.
 
-{{< blocks/products/products-backtop-button >}}
+**Jak obsługiwać wyjątki podczas zapisywania kontaktów?**  
+Umieść operację zapisywania w bloku try-catch, aby zarządzać `IOException` lub inne powiązane wyjątki.

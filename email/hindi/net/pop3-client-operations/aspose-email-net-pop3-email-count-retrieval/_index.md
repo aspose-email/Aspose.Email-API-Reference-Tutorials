@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": ".NET और POP3 प्रोटोकॉल के लिए Aspose.Email का उपयोग करके ईमेल गणना को कुशलतापूर्वक प्राप्त करना सीखें। वर्कफ़्लो को स्वचालित करें और अपने ईमेल प्रबंधन को सुव्यवस्थित करें।"
-"title": "POP3 का उपयोग करके Aspose.Email .NET के साथ ईमेल गणना प्राप्त करें&#58; एक व्यापक गाइड"
+"title": "POP3 का उपयोग करके Aspose.Email .NET के साथ ईमेल गणना प्राप्त करें: एक व्यापक गाइड"
 "url": "/hi/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 का उपयोग करके Aspose.Email .NET के साथ ईमेल गणना प्राप्त करें: एक व्यापक गाइड
 
 ## परिचय
@@ -77,11 +72,4 @@ using Aspose.Email.Clients.Pop3;
 इसका एक उदाहरण बनाएं `Pop3Client` अपने POP3 सर्वर विवरण के साथ:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

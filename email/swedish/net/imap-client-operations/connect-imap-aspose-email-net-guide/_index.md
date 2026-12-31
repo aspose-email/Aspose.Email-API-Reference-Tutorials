@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anslut till IMAP-servern med Aspose.Email för .NET: En utvecklarguide
 
 ## Introduktion
@@ -143,16 +138,20 @@ Nästa steg inkluderar att utforska andra funktioner som erbjuds av Aspose.Email
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email?**
-   Ett bibliotek som erbjuder ett brett utbud av funktioner för e-posthantering och integration i .NET-applikationer.
-2. **Hur hanterar jag anslutningsfel med IMAP-servrar?**
-   Kontrollera serverinformation, nätverksanslutning och autentiseringsuppgifter.
-3. **Kan jag använda detta för att skicka e-postmeddelanden också?**
-   Ja, Aspose.Email stöder även att skicka e-post via SMTP.
-4. **Vad ska jag göra om meddelandelistan är tom?**
-   Kontrollera att du har valt rätt mapp och att den innehåller meddelanden.
-5. **Finns det stöd för andra e-postprotokoll?**
-   Förutom IMAP stöder Aspose.Email även POP3 och SMTP.
+**Vad är Aspose.Email?**  
+Ett bibliotek som erbjuder ett brett utbud av funktioner för e-posthantering och integration i .NET-applikationer.
+
+**Hur hanterar jag anslutningsfel med IMAP-servrar?**  
+Kontrollera serverinformation, nätverksanslutning och autentiseringsuppgifter.
+
+**Kan jag använda detta för att skicka e-postmeddelanden också?**  
+Ja, Aspose.Email stöder även att skicka e-post via SMTP.
+
+**Vad ska jag göra om meddelandelistan är tom?**  
+Kontrollera att du har valt rätt mapp och att den innehåller meddelanden.
+
+**Finns det stöd för andra e-postprotokoll?**  
+Förutom IMAP stöder Aspose.Email även POP3 och SMTP.
 
 ## Resurser
 
@@ -163,11 +162,3 @@ Nästa steg inkluderar att utforska andra funktioner som erbjuds av Aspose.Email
 - **Supportforum:** [Ställ frågor på Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Med den här omfattande guiden är du redo att utnyttja kraften hos Aspose.Email för .NET i dina applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

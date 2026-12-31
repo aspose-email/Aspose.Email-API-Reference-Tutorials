@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Exchange Server 資料夾管理
 
 有效地管理 Exchange Server 信箱中的資料夾對於有序的電子郵件通訊和提高工作效率至關重要。本指南將向您展示如何使用 Aspose.Email for .NET 程式庫在 Exchange 伺服器上建立、管理和刪除資料夾，並充分利用其強大的功能。
@@ -246,11 +241,3 @@ public class CheckAndDeleteFolders
 - **批次：** 批次處理資料夾操作，減少伺服器負載。
 - **錯誤處理：** 針對網路問題和未經授權的存取實施強大的錯誤處理。
 - **記憶體管理：** 及時處理未使用的物體以釋放資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

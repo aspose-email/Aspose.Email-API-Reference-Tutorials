@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kütüphanesini kullanarak .NET uygulamalarınızda yinelenen etkinlikleri etkili bir şekilde yönetmeyi öğrenin. Bu kılavuz, takvim etkinlikleri oluşturmayı, yineleme kurallarını tanımlamayı ve istisnaları işlemeyi kapsar."
-"title": ".NET'te Aspose.Email ile Tekrarlayan Etkinlikler Nasıl Uygulanır&#58; Adım Adım Kılavuz"
+"title": ".NET'te Aspose.Email ile Tekrarlayan Etkinlikler Nasıl Uygulanır: Adım Adım Kılavuz"
 "url": "/tr/net/calendar-appointments/implement-recurring-events-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Email ile Tekrarlayan Etkinlikler Nasıl Uygulanır: Adım Adım Kılavuz
 
 ## giriiş
@@ -147,11 +142,3 @@ Daha fazla bilgi ve destek için:
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitimle, .NET projelerinizde Aspose.Email kütüphanesini kullanarak tekrarlayan etkinlikleri uygulamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

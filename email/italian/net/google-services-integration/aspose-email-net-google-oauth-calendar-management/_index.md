@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire Google Calendars in modo semplice utilizzando Aspose.Email per .NET. Questa guida illustra l'autenticazione OAuth e le operazioni di calendario in modo efficiente."
-"title": "Aspose.Email per .NET&#58; gestione del calendario di Google con integrazione OAuth"
+"title": "Aspose.Email per .NET: gestione del calendario di Google con integrazione OAuth"
 "url": "/it/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida completa all'implementazione di Aspose.Email per .NET: gestione dei calendari Google con OAuth
 
 ## Introduzione
@@ -162,20 +157,20 @@ Successivamente, valuta la possibilità di esplorare funzionalità aggiuntive di
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una libreria che fornisce funzionalità di gestione della posta elettronica, tra cui l'autenticazione OAuth e la gestione di Google Calendar.
+**Che cos'è Aspose.Email per .NET?**  
+Una libreria che fornisce funzionalità di gestione della posta elettronica, tra cui l'autenticazione OAuth e la gestione di Google Calendar.
 
-2. **Come posso ottenere un token di aggiornamento?**
-   - Utilizzare il `GoogleOAuthHelper.GetAccessToken` Metodo per recuperare sia i token di accesso che quelli di aggiornamento.
+**Come posso ottenere un token di aggiornamento?**  
+Utilizzare il `GoogleOAuthHelper.GetAccessToken` Metodo per recuperare sia i token di accesso che quelli di aggiornamento.
 
-3. **Posso aggiornare più calendari contemporaneamente?**
-   - Sebbene Aspose.Email gestisca un calendario per operazione, è possibile scorrere gli ID dei calendari per gli aggiornamenti in batch.
+**Posso aggiornare più calendari contemporaneamente?**  
+Sebbene Aspose.Email gestisca un calendario per operazione, è possibile scorrere gli ID dei calendari per gli aggiornamenti in batch.
 
-4. **Cosa devo fare se il mio token di accesso scade?**
-   - Utilizzare il token di aggiornamento per ottenere un nuovo token di accesso chiamando `GoogleOAuthHelper.GetAccessToken` Ancora.
+**Cosa devo fare se il mio token di accesso scade?**  
+Utilizzare il token di aggiornamento per ottenere un nuovo token di accesso chiamando `GoogleOAuthHelper.GetAccessToken` Ancora.
 
-5. **Dove posso trovare altri esempi delle funzionalità di Aspose.Email?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/email/net/) per guide complete ed esempi di codice.
+**Dove posso trovare altri esempi delle funzionalità di Aspose.Email?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/email/net/) per guide complete ed esempi di codice.
 
 ## Risorse
 
@@ -185,11 +180,3 @@ Successivamente, valuta la possibilità di esplorare funzionalità aggiuntive di
 - **Prova gratuita**: Inizia con una prova gratuita [Qui](https://releases.aspose.com/email/net/).
 - **Licenza temporanea**: Ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Visita il forum Aspose per supporto a [questo collegamento](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

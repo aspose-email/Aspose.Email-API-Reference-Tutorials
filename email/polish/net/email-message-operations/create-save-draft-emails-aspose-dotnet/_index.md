@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zautomatyzować tworzenie wiadomości e-mail i wydajnie zapisywać wersje robocze za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurowanie, tworzenie wiadomości e-mail, konwertowanie ich na wersje robocze i rozwiązywanie problemów."
-"title": "Tworzenie i zapisywanie wersji roboczych wiadomości e-mail przy użyciu Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie i zapisywanie wersji roboczych wiadomości e-mail przy użyciu Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i zapisywanie wersji roboczych wiadomości e-mail przy użyciu Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -152,11 +147,3 @@ O: Tak, możesz modyfikować właściwości wiadomości przed ich przekonwertowa
 - **Wsparcie:** [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Zrób już dziś kolejny krok i zacznij wdrażać to potężne rozwiązanie do zarządzania pocztą e-mail w swoich aplikacjach .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

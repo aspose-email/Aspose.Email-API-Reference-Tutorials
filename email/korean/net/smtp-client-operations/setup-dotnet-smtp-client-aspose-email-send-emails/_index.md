@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET SMTP 클라이언트를 설정하고 구성하는 방법을 알아보세요. 이 가이드에서는 초기화, 보안 설정, 이메일 전송 및 문제 해결 방법을 다룹니다."
-"title": "Aspose.Email을 사용하여 이메일 전송을 위한 .NET SMTP 클라이언트 설정&#58; 종합 가이드"
+"title": "Aspose.Email을 사용하여 이메일 전송을 위한 .NET SMTP 클라이언트 설정: 종합 가이드"
 "url": "/ko/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 이메일 전송을 위한 .NET SMTP 클라이언트 설정
 
 ## 소개
@@ -156,20 +151,20 @@ Aspose.Email을 .NET 애플리케이션과 통합하는 실제 사용 사례는 
 
 ## FAQ 섹션
 
-1. **SMTP 인증 오류를 처리하는 가장 좋은 방법은 무엇입니까?**
-   - 자격 증명과 네트워크 액세스를 확인하세요. 로깅을 사용하여 자세한 오류 정보를 확인하세요.
+**SMTP 인증 오류를 처리하는 가장 좋은 방법은 무엇입니까?**  
+자격 증명과 네트워크 액세스를 확인하세요. 로깅을 사용하여 자세한 오류 정보를 확인하세요.
 
-2. **Aspose.Email에서 첨부 파일이 있는 이메일을 보낼 수 있나요?**
-   - 네, 다음을 사용하여 파일을 첨부할 수 있습니다. `MailMessage.Attachments.Add()` 방법.
+**Aspose.Email에서 첨부 파일이 있는 이메일을 보낼 수 있나요?**  
+네, 다음을 사용하여 파일을 첨부할 수 있습니다. `MailMessage.Attachments.Add()` 방법.
 
-3. **이메일 전송에 실패하면 어떻게 문제를 해결하나요?**
-   - 서버 구성을 확인하고, SMTP 포트가 열려 있는지 확인하고, 예외 로그를 검토하세요.
+**이메일 전송에 실패하면 어떻게 문제를 해결하나요?**  
+서버 구성을 확인하고, SMTP 포트가 열려 있는지 확인하고, 예외 로그를 검토하세요.
 
-4. **프로덕션 서버에 접속하지 않고도 이메일 전송을 테스트할 방법이 있나요?**
-   - Aspose.Email의 테스트 기능을 사용하거나 테스트 SMTP 서버에 맞게 클라이언트를 구성하세요.
+**프로덕션 서버에 접속하지 않고도 이메일 전송을 테스트할 방법이 있나요?**  
+Aspose.Email의 테스트 기능을 사용하거나 테스트 SMTP 서버에 맞게 클라이언트를 구성하세요.
 
-5. **Aspose.Email은 어떤 보안 프로토콜을 지원하나요?**
-   - SSL/TLS를 지원합니다 `SecurityOptions.SSLExplicit` 및 기타 구성.
+**Aspose.Email은 어떤 보안 프로토콜을 지원하나요?**  
+SSL/TLS를 지원합니다 `SecurityOptions.SSLExplicit` 및 기타 구성.
 
 ## 자원
 
@@ -179,11 +174,3 @@ Aspose.Email을 .NET 애플리케이션과 통합하는 실제 사용 사례는 
 - [무료 체험판 액세스](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

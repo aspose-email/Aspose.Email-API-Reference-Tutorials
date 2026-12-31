@@ -54,11 +54,6 @@ url: /ar/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل EML إلى MHT باستخدام Aspose.Email للـ Java: دليل شامل
 
 ## المقدمة
@@ -233,11 +228,3 @@ eml.save("YOUR_OUTPUT_DIRECTORY/CustomOrderOfInformationInMHTML_1.mhtml");
 - [كيفية حفظ رسائل البريد الإلكتروني كملفات MHT باستخدام Aspose.Email للـ Java: دليل شامل](/email/java/email-message-operations/save-emails-as-mht-using-aspose-email-java/)
 - [تحويل EML إلى MSG باستخدام Aspose.Email للـ Java: دليل شامل](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [كيفية تحميل وحفظ ملفات EML في Java باستخدام Aspose.Email: دليل كامل](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /fr/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer une image dans un e‑mail HTML avec Aspose.Email pour Java
 
 Intégrer une image directement dans un e‑mail rend vos messages plus soignés et garantit que le destinataire voit les graphiques sans avoir à télécharger de fichiers séparés. **Comment intégrer une image** dans un e‑mail HTML est une exigence courante pour le branding, le marketing et les communications transactionnelles. Dans ce tutoriel, vous apprendrez comment intégrer une image dans un e‑mail HTML en utilisant Aspose.Email pour Java, en couvrant tout, de la configuration de la bibliothèque à la création d’un e‑mail HTML, l’ajout de ressources en ligne, et enfin l’envoi du message via SMTP.
@@ -142,14 +138,6 @@ Vous disposez maintenant d’une recette complète, prête pour la production, p
 **Testé avec :** Aspose.Email pour Java 24.12 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -203,11 +191,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Extraire les pièces jointes en ligne des fichiers Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Comment envoyer un e‑mail Java avec pièces jointes en utilisant Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Comment envoyer des e‑mails avec Aspose.Email en Java : guide complet des opérations du client SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

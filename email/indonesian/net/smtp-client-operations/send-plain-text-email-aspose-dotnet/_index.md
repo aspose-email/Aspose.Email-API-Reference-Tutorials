@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Teks Biasa Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -149,20 +144,20 @@ Jangan ragu untuk mencoba menerapkan langkah-langkah ini dalam proyek Anda dan l
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi SMTP?**
-   - Pastikan nama pengguna, kata sandi, dan host sudah benar. Periksa apakah ada persyaratan khusus dari penyedia SMTP Anda.
+**Bagaimana cara menangani kesalahan autentikasi SMTP?**  
+Pastikan nama pengguna, kata sandi, dan host sudah benar. Periksa apakah ada persyaratan khusus dari penyedia SMTP Anda.
 
-2. **Bisakah saya mengirim email secara asinkron menggunakan Aspose.Email untuk .NET?**
-   - Ya, jelajahi metode asinkron yang disediakan oleh pustaka untuk meningkatkan kinerja dalam aplikasi yang dapat diskalakan.
+**Bisakah saya mengirim email secara asinkron menggunakan Aspose.Email untuk .NET?**  
+Ya, jelajahi metode asinkron yang disediakan oleh pustaka untuk meningkatkan kinerja dalam aplikasi yang dapat diskalakan.
 
-3. **Apakah mungkin untuk terintegrasi dengan penyedia email lain seperti Gmail atau Outlook?**
-   - Tentu saja. Konfigurasikan `SmtpClient` contoh dengan pengaturan spesifik yang dipersyaratkan oleh penyedia pilihan Anda.
+**Apakah mungkin untuk terintegrasi dengan penyedia email lain seperti Gmail atau Outlook?**  
+Tentu saja. Konfigurasikan `SmtpClient` contoh dengan pengaturan spesifik yang dipersyaratkan oleh penyedia pilihan Anda.
 
-4. **Bagaimana jika saya perlu menambahkan lampiran ke email saya?**
-   - Gunakan `Attachments` koleksi di `MailMessage` untuk menyertakan file dengan email Anda.
+**Bagaimana jika saya perlu menambahkan lampiran ke email saya?**  
+Gunakan `Attachments` koleksi di `MailMessage` untuk menyertakan file dengan email Anda.
 
-5. **Bagaimana cara men-debug masalah saat email tidak terkirim?**
-   - Periksa log untuk pengecualian yang tertangkap selama operasi pengiriman dan verifikasi konektivitas jaringan dan pengaturan SMTP.
+**Bagaimana cara men-debug masalah saat email tidak terkirim?**  
+Periksa log untuk pengecualian yang tertangkap selama operasi pengiriman dan verifikasi konektivitas jaringan dan pengaturan SMTP.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Jangan ragu untuk mencoba menerapkan langkah-langkah ini dalam proyek Anda dan l
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

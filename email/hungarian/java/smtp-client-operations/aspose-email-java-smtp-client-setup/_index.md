@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP kliens beállítása Aspose.Email segítségével Java-ban: lépésről lépésre útmutató
 
 mai digitális környezetben az e-mailek programozott küldésének képessége elengedhetetlen különféle alkalmazásokhoz, például az ügyfélértesítésekhez és az automatizált jelentéskészítő rendszerekhez. Ez az útmutató leegyszerűsíti egy megbízható és biztonságos e-mail kliens beállítását az Aspose.Email for Java használatával.
@@ -196,11 +191,3 @@ Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java
 - **Ingyenes próbaverzió**Kezdje el az ingyenes próbaidőszakot itt: [Aspose ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: Ideiglenes engedélyt kérek a következőtől: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**Csatlakozzon a beszélgetésekhez a következő helyen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

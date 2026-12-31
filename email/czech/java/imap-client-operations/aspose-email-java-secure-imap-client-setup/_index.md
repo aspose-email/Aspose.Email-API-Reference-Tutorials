@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit zabezpečeného klienta IMAP s Aspose.Email pro Javu
 
 ## Zavedení
@@ -185,11 +180,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí knihovny Aspose.Email
 ## Zdroje
 Pro další pomoc a podrobnější informace:
 - **Dokumentace**: [Dokumentace k Aspose.Email v Javě](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

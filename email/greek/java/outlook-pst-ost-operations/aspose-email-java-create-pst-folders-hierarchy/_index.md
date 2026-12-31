@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία αρχείων PST με ιεραρχίες ενσωματωμένων φακέλων χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -152,11 +147,3 @@ personalStorage.getRootFolder().addSubFolder("Inbox\\Folder1\\Folder2");
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/email/java/)
 - [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

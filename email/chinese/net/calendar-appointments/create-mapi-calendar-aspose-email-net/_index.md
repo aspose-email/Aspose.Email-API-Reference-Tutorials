@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和管理 MAPI 日历约会
 
 ## 介绍
 
 在当今快节奏的商业世界中，高效管理日历和约会至关重要。无论您是组织会议、跟踪活动还是规划行程，拥有一个井然有序的系统都能节省时间并避免错失良机。本指南将指导您使用 Aspose.Email for .NET（一个用于管理电子邮件和相关数据格式的强大库）创建 MAPI 日历约会并将其添加到新的 PST 文件中。
-
-**关键词：** Aspose.Email for .NET、MAPI 日历、PST 文件管理
 
 ### 您将学到什么：
 - 设置 Aspose.Email 环境
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // 创建 MAPI 日历约会
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

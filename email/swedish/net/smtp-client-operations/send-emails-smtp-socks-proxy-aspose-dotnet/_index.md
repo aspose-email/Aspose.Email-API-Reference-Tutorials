@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar e-postmeddelanden med hjälp av SMTP-klient och SOCKS-proxy med Aspose.Email för .NET
 
 ## Introduktion
@@ -197,11 +192,3 @@ A5: Nej, Aspose.Email stöder andra säkerhetsalternativ som SSL/TLS. Välj base
 - [Gratis provperiod av Aspose.Email](https://releases.aspose.com/email/net/)
 - [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

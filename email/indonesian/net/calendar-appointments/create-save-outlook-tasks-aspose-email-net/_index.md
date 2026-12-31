@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyederhanakan manajemen tugas di Microsoft Outlook dengan Aspose.Email untuk .NET. Panduan komprehensif ini mencakup semuanya mulai dari pengaturan hingga penyimpanan tugas secara terprogram."
-"title": "Cara Membuat dan Menyimpan Tugas Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat dan Menyimpan Tugas Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Tugas Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -152,16 +147,21 @@ Dalam panduan ini, kami telah menjelajahi cara membuat dan menyimpan tugas Outlo
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini pada proyek Anda hari ini dan rasakan otomatisasi tugas yang efisien!
 
 ## Bagian FAQ
-1. **Bagaimana cara memulai dengan Aspose.Email untuk .NET?**
-   - Instal perpustakaan melalui NuGet, inisialisasikan di proyek Anda, dan jelajahi [dokumentasi](https://reference.aspose.com/email/net/).
-2. **Apa saja pilihan lisensi untuk Aspose.Email?**
-   - Pilihannya berkisar dari uji coba gratis hingga lisensi dan langganan sementara. Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk rinciannya.
-3. **Bisakah saya mengintegrasikan Aspose.Email dengan sistem lain?**
-   - Ya, ia menawarkan dukungan luas untuk integrasi dengan berbagai klien dan sistem email.
-4. **Bagaimana cara menangani kesalahan saat menyimpan tugas?**
-   - Pastikan jalur sudah benar dan periksa izin berkas. Lihat [forum dukungan](https://forum.aspose.com/c/email/10) untuk bantuan.
-5. **Apa yang harus saya pertimbangkan untuk kinerja optimal?**
-   - Kelola sumber daya secara efisien, gunakan metode asinkron, dan ikuti praktik manajemen memori .NET.
+
+**Bagaimana cara memulai dengan Aspose.Email untuk .NET?**  
+Instal perpustakaan melalui NuGet, inisialisasikan di proyek Anda, dan jelajahi [dokumentasi](https://reference.aspose.com/email/net/).
+
+**Apa saja pilihan lisensi untuk Aspose.Email?**  
+Pilihannya berkisar dari uji coba gratis hingga lisensi dan langganan sementara. Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk rinciannya.
+
+**Bisakah saya mengintegrasikan Aspose.Email dengan sistem lain?**  
+Ya, ia menawarkan dukungan luas untuk integrasi dengan berbagai klien dan sistem email.
+
+**Bagaimana cara menangani kesalahan saat menyimpan tugas?**  
+Pastikan jalur sudah benar dan periksa izin berkas. Lihat [forum dukungan](https://forum.aspose.com/c/email/10) untuk bantuan.
+
+**Apa yang harus saya pertimbangkan untuk kinerja optimal?**  
+Kelola sumber daya secara efisien, gunakan metode asinkron, dan ikuti praktik manajemen memori .NET.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)
@@ -172,11 +172,3 @@ Dalam panduan ini, kami telah menjelajahi cara membuat dan menyimpan tugas Outlo
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan sumber daya ini, Anda siap memanfaatkan kekuatan Aspose.Email untuk .NET dalam alur kerja manajemen tugas Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для подключения к серверу Exchange, управления беседами, автоматизации задач электронной почты и повышения производительности."
-"title": "Мастер Aspose.Email .NET&#58; эффективное подключение и управление разговорами на сервере Exchange"
+"title": "Мастер Aspose.Email .NET: эффективное подключение и управление разговорами на сервере Exchange"
 "url": "/ru/net/exchange-server-integration/master-aspose-email-connect-exchange-conversations/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: подключение и управление сеансами Exchange Server
 
 ## Введение
@@ -160,11 +155,3 @@ foreach (ExchangeConversation conversation in conversations)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы теперь готовы улучшить процесс управления электронной почтой с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

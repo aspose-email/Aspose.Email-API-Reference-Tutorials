@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 进行 Exchange 日历管理：综合指南
 
 在商业环境中高效管理日历至关重要，尤其是在使用 Microsoft Exchange Server 等工具时。本指南将指导您使用 Aspose.Email .NET 库在 Exchange 服务器上无缝管理日历约会。
@@ -157,11 +152,3 @@ Aspose.Email for .NET可以集成到各种业务工作流程中，例如：
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 深入日历管理的世界，并立即简化您的业务流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

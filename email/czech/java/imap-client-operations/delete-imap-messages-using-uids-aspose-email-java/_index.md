@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní mazání zpráv IMAP pomocí UID s Aspose.Email pro Javu
 
 ## Zavedení
@@ -211,11 +206,3 @@ Nyní máte důkladné znalosti o tom, jak používat Aspose.Email pro Javu pro 
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/email/java/)
 
 Pro další pomoc navštivte [Fórum Aspose](https://forum.aspose.com/c/email/10) spojit se s ostatními uživateli a odborníky. Hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

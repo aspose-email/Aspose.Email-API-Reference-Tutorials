@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak inicializovat ExchangeClient pomocí Aspose.Email pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -178,11 +173,3 @@ Jste připraveni posunout e-mailové funkce vaší aplikace na další úroveň?
 - **Nákup**Zvažte zakoupení licence pro přístup k plným funkcím prostřednictvím [Nákup](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Otestujte funkce s [Bezplatná zkušební verze](https://releases.aspose.com/email/net/) nebo získat dočasnou licenci.
 - **Podpora**Potřebujete pomoc? Navštivte [Fórum Aspose](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

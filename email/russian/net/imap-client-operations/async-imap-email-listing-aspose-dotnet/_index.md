@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как реализовать асинхронный список адресов электронной почты IMAP с помощью Aspose.Email для .NET. Повысьте производительность своего приложения и улучшите пользовательский опыт."
-"title": "Асинхронный список адресов электронной почты IMAP в .NET с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Асинхронный список адресов электронной почты IMAP в .NET с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/net/imap-client-operations/async-imap-email-listing-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация асинхронного списка адресов электронной почты IMAP с помощью Aspose.Email для .NET
 
 ## Введение
@@ -159,11 +154,3 @@ finally
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

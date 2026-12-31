@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MAPI Mesajlarında Takip Bayrakları Nasıl Ayarlanır
 
 ## giriiş
@@ -172,11 +167,3 @@ C5: E-posta ekleri, HTML içerik desteği veya diğer API'lerle entegrasyon gibi
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu izleyerek, Aspose.Email for .NET kullanarak e-posta uygulamalarınızı güçlü takip yetenekleriyle geliştirebilirsiniz. Avantajlarını ilk elden görmek için bu adımları bir sonraki projenizde uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối với máy chủ Exchange bằng EWS với Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Cách kết nối với Exchange Server bằng EWS với Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách kết nối với Exchange Server bằng EWS với Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối với Exchange Server bằng EWS với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ A5: Aspose.Email cung cấp nhiều tính năng bao gồm quản lý lịch và 
 - [Tham gia Diễn đàn Cộng đồng để được Hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy tự tin triển khai kết nối máy chủ Exchange của bạn và cân nhắc tham gia diễn đàn cộng đồng Aspose nếu bạn có thêm câu hỏi. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

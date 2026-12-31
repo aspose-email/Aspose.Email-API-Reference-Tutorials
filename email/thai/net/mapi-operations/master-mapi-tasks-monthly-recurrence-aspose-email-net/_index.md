@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการสร้างและจัดการงาน MAPI อย่างมีประสิทธิภาพด้วยการเกิดซ้ำรายเดือนโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการติดตั้ง การสร้างงาน และการตั้งค่ารูปแบบการเกิดซ้ำ"
-"title": "จัดการงาน MAPI อย่างละเอียดด้วยการเกิดซ้ำรายเดือนโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "จัดการงาน MAPI อย่างละเอียดด้วยการเกิดซ้ำรายเดือนโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/mapi-operations/master-mapi-tasks-monthly-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ควบคุมงาน MAPI ด้วยการเกิดซ้ำรายเดือนโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ A5: คุณสามารถเข้าถึงฟอรัมชุมช�
 - **ซื้อ:** [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [ลองใช้ Aspose.Email](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

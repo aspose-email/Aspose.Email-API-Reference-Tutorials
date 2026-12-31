@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターする: IMAP 経由で未読メールを効率的に取得する
 
 ## 導入
@@ -194,22 +189,14 @@ Aspose.Email for .NET を使用する際に最適なパフォーマンスを確�
 
 ## FAQセクション
 
-1. **TLS と SSL の違いは何ですか?**
-   - どちらも暗号化プロトコルですが、TLS は SSL のより安全なバージョンです。
+**TLS と SSL の違いは何ですか?**  
+どちらも暗号化プロトコルですが、TLS は SSL のより安全なバージョンです。
 
-2. **Aspose.Email for .NET を POP3 などの他の電子メール プロトコルで使用できますか?**
-   - はい、Aspose.Email は POP3、SMTP、Exchange Web Services (EWS) などのさまざまなプロトコルをサポートしています。
+**Aspose.Email for .NET を POP3 などの他の電子メール プロトコルで使用できますか?**  
+はい、Aspose.Email は POP3、SMTP、Exchange Web Services (EWS) などのさまざまなプロトコルをサポートしています。
 
-3. **IMAP サーバーに接続するときにエラーを処理するにはどうすればよいですか?**
-   - try-catch ブロックを使用して例外を管理し、ネットワーク関連の問題に対する再試行ロジックを実装します。
+**IMAP サーバーに接続するときにエラーを処理するにはどうすればよいですか?**  
+try-catch ブロックを使用して例外を管理し、ネットワーク関連の問題に対する再試行ロジックを実装します。
 
-4. **Aspose.Email .NET で添付ファイルをダウンロードすることは可能ですか?**
-   - もちろんです！Aspose.Email の API を使用して、電子メールの添付ファイルを取得して保存できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email .NET で添付ファイルをダウンロードすることは可能ですか?**  
+もちろんです！Aspose.Email の API を使用して、電子メールの添付ファイルを取得して保存できます。

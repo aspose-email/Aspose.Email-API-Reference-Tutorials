@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 签名电子邮件：分步指南
 
 ## 介绍
@@ -124,16 +119,21 @@ msg.Attachments.Add(new Attachment(privateCert));
 **后续步骤**：探索 Aspose.Email 的其他功能，例如通过 SMTP 发送签名的电子邮件或与其他应用程序集成。
 
 ## 常见问题解答部分
-1. **什么是数字签名？**
-   - 数字签名可验证电子邮件信息的真实性和完整性。
-2. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，您可以从试用版开始；购买扩展功能许可证。
-3. **如何解决证书错误？**
-   - 仔细检查文件路径、密码并确保证书有效。
-4. **签署电子邮件时常见问题有哪些？**
-   - 常见问题包括配置不正确和发送过程中的网络问题。
-5. **Aspose.Email 可以与其他系统集成吗？**
-   - 是的，它可以与各种平台集成以增强功能。
+
+**什么是数字签名？**  
+数字签名可验证电子邮件信息的真实性和完整性。
+
+**我可以免费使用 Aspose.Email 吗？**  
+是的，您可以从试用版开始；购买扩展功能许可证。
+
+**如何解决证书错误？**  
+仔细检查文件路径、密码并确保证书有效。
+
+**签署电子邮件时常见问题有哪些？**  
+常见问题包括配置不正确和发送过程中的网络问题。
+
+**Aspose.Email 可以与其他系统集成吗？**  
+是的，它可以与各种平台集成以增强功能。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ msg.Attachments.Add(new Attachment(privateCert));
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 准备好将您的电子邮件安全提升到新的高度了吗？立即深入了解 Aspose.Email for .NET，开始实施安全的电子邮件解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

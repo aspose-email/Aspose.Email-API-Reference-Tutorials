@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε μηνύματα από την υπηρεσία Exchange Web Service χρησιμοποιώντας το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -201,11 +196,3 @@ public static class DirectoryPaths
 - **Φόρουμ υποστήριξης:** [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει πλέον να είστε σε θέση να εφαρμόσετε μια ισχυρή λύση για την ανάκτηση μηνυμάτων από έναν διακομιστή Exchange χρησιμοποιώντας το Aspose.Email σε .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

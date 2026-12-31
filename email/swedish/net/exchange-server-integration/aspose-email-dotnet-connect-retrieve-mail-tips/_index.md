@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide till att ansluta och hämta e-posttips i Aspose.Email .NET för Exchange Server-integration
 
 Att effektivt hantera företags-e-post är avgörande för företag. Att använda Aspose.Email .NET för att ansluta till en Exchange-server och hämta e-posttips kan avsevärt förbättra effektiviteten i ditt e-postsystem. Den här handledningen guidar dig genom processen och förbättrar hur du hanterar e-postmeddelanden.
@@ -191,11 +186,3 @@ Att ansluta till en Exchange Server och hämta e-posttips med Aspose.Email .NET 
 4. **Hur kan jag uppdatera mitt Aspose.Email för .NET-paket?**
    - Använd NuGet Package Manager eller CLI-kommandon för att hämta den senaste versionen av biblioteket.
 5. **Finns det ett sätt att använda e-posttips i n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

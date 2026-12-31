@@ -52,12 +52,6 @@ url: /tr/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çoklu SMTP sunucularını Aspose.Email for Java ile yapılandırma
 
 ## Aspose.Email for Java ile Çoklu SMTP Sunucularını Yapılandırmaya Giriş
@@ -188,11 +182,3 @@ Aspose.Email for Java, **50+ e‑posta protokolünü** destekler ve standart sun
 - [Aspose.Email for Java'da Ustalık: E‑posta Otomasyonu ve SMTP İstemci İşlemleri İçin Kapsamlı Rehber](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Aspose.Email for Java ile E‑posta Otomasyonunda Ustalık: SMTP İstemci İşlemleri İçin Kapsamlı Rehber](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [Aspose.Email ile Java'da E‑posta Altbilgisi Ekleme ve SMTP Başlıklarını Özelleştirme](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Impara a inviare email con Aspose.Email in .NET con questa guida completa. Scopri installazione, configurazione e implementazione."
-"title": "Come inviare email utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come inviare email utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare email utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -178,11 +173,3 @@ A5: Sì, visita il [Forum di Aspose](https://forum.aspose.com/c/email/10) per ri
 - **Prova gratuita:** [Prova Aspose Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

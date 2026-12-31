@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérez efficacement vos contacts Exchange Server avec Aspose.Email pour .NET
 
 ## Introduction
@@ -187,11 +182,3 @@ Vous devriez maintenant maîtriser parfaitement la connexion à un serveur Excha
 
 ### Appel à l'action
 Prêt à améliorer vos processus de gestion des contacts ? Essayez ces solutions dès aujourd'hui et découvrez comment Aspose.Email pour .NET peut transformer votre flux de travail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการข้อมูลกล่องจดหมาย EWS ด้วย Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -151,11 +146,3 @@ System.out.println("Drafts URI: " + draftsUri);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ Aspose.Email for Java ในการจัดการและจัดการเวิร์กโฟลว์อีเมลของคุณอย่างมีประสิทธิภาพได้อย่างเต็มที่ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

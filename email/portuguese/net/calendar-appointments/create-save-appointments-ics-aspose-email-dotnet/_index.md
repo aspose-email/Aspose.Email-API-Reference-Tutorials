@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando e salvando compromissos no formato ICS com Aspose.Email para .NET
 
 ## Introdução
@@ -145,16 +140,20 @@ Pronto para se aprofundar? Implemente esta solução no seu projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com fusos horários ao criar compromissos?**
-   Defina o `TimeZone` propriedade usando `TimeZoneInfo`.
-2. **Posso adicionar vários participantes de uma só vez?**
-   Sim, use um loop ou coleção para adicionar vários `MailAddress` objetos.
-3. **E se o caminho do meu arquivo estiver incorreto ao salvar um arquivo ICS?**
-   Certifique-se de que seu aplicativo tenha as permissões necessárias e verifique se o diretório existe antes de salvar.
-4. **Como posso garantir a compatibilidade com diferentes aplicativos de calendário?**
-   Siga rigorosamente os padrões ICS, testando em diversas plataformas sempre que possível.
-5. **O Aspose.Email pode gerenciar compromissos recorrentes?**
-   Sim, explore `RecurrencePattern` para configurar eventos recorrentes.
+**Como lidar com fusos horários ao criar compromissos?**  
+Defina o `TimeZone` propriedade usando `TimeZoneInfo`.
+
+**Posso adicionar vários participantes de uma só vez?**  
+Sim, use um loop ou coleção para adicionar vários `MailAddress` objetos.
+
+**E se o caminho do meu arquivo estiver incorreto ao salvar um arquivo ICS?**  
+Certifique-se de que seu aplicativo tenha as permissões necessárias e verifique se o diretório existe antes de salvar.
+
+**Como posso garantir a compatibilidade com diferentes aplicativos de calendário?**  
+Siga rigorosamente os padrões ICS, testando em diversas plataformas sempre que possível.
+
+**O Aspose.Email pode gerenciar compromissos recorrentes?**  
+Sim, explore `RecurrencePattern` para configurar eventos recorrentes.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Pronto para se aprofundar? Implemente esta solução no seu projeto hoje mesmo!
 - **Teste gratuito:** [Experimente o Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

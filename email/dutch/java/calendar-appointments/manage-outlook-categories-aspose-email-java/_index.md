@@ -12,11 +12,6 @@ url: /nl/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-categorieën beheren met Aspose.Email voor Java
 
 ## Introductie
@@ -194,29 +189,20 @@ A4: Implementeer efficiënt geheugenbeheer en batch‑operaties voor optimale pr
 **Q5: Waar kan ik meer documentatie over Aspose.Email‑functies vinden?**  
 A5: Bezoek de [Aspose Email Documentation](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en API‑referenties.
 
-## Aanvullende veelgestelde vragen
-**Q: Ondersteunt Aspose.Email andere e‑mailformaten zoals EML of PST?**  
-A: Ja, de bibliotheek kan EML, MSG, PST en andere gangbare formaten lezen en schrijven.
+**Q6: Ondersteunt Aspose.Email andere e‑mailformaten zoals EML of PST?**  
+A6: Ja, de bibliotheek kan EML, MSG, PST en andere gangbare formaten lezen en schrijven.
 
-**Q: Kan ik programmatisch kleuren toewijzen aan categorieën?**  
-A: Categorie‑kleuren worden beheerd door Outlook; je kunt de categorienaam instellen en Outlook past de bijbehorende kleur toe als deze bestaat.
+**Q7: Kan ik programmatisch kleuren toewijzen aan categorieën?**  
+A7: Categorie‑kleuren worden beheerd door Outlook; je kunt de categorienaam instellen en Outlook past de bijbehorende kleur toe als deze bestaat.
 
-**Q: Hoe werk ik met categorieën in een multi‑threaded omgeving?**  
-A: Maak aparte `MapiMessage`‑instanties per thread of synchroniseer de toegang tot gedeelde objecten om concurrency‑problemen te voorkomen.
+**Q8: Hoe werk ik met categorieën in een multi‑threaded omgeving?**  
+A8: Maak aparte `MapiMessage`‑instanties per thread of synchroniseer de toegang tot gedeelde objecten om concurrency‑problemen te voorkomen.
 
-**Q: Is er een manier om alle beschikbare categorieën in het Outlook‑profiel weer te geven?**  
-A: Je kunt de standaardcategoriënlijst ophalen via de `FollowUpManager.getAllCategories()`‑methode (beschikbaar in nieuwere versies).
+**Q9: Is er een manier om alle beschikbare categorieën in het Outlook‑profiel weer te geven?**  
+A9: Je kunt de standaardcategoriënlijst ophalen via de `FollowUpManager.getAllCategories()`‑methode (beschikbaar in nieuwere versies).
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-03-28  
+**Getest met:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Auteur:** Aspose

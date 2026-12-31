@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บันทึกอีเมลเป็นเทมเพลตใน Java ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -154,11 +149,3 @@ Aspose.Email มีฟังก์ชันต่างๆ มากมาย �
 - **ทดลองใช้งานฟรี:** [ดาวน์โหลด Aspose.Email ฟรี](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

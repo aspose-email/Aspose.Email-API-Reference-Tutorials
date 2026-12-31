@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer des contacts depuis Exchange Server avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -138,20 +133,20 @@ Prêt à aller plus loin ? Explorez la documentation officielle pour découvrir
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale d’Aspose.Email pour .NET ?**
-   - Pour gérer les e-mails, les calendriers et les contacts sur les serveurs Exchange par programmation.
+**Quelle est l’utilisation principale d’Aspose.Email pour .NET ?**  
+Pour gérer les e-mails, les calendriers et les contacts sur les serveurs Exchange par programmation.
 
-2. **Puis-je récupérer plusieurs contacts à la fois en utilisant Aspose.Email ?**
-   - Oui, vous pouvez récupérer une liste de contacts et les parcourir pour effectuer des opérations en masse.
+**Puis-je récupérer plusieurs contacts à la fois en utilisant Aspose.Email ?**  
+Oui, vous pouvez récupérer une liste de contacts et les parcourir pour effectuer des opérations en masse.
 
-3. **Est-il possible de filtrer les contacts lors de la récupération ?**
-   - Bien que le filtrage direct ne soit pas pris en charge dans l'appel d'API de base, vous pouvez implémenter la logique dans votre application après avoir récupéré tous les contacts.
+**Est-il possible de filtrer les contacts lors de la récupération ?**  
+Bien que le filtrage direct ne soit pas pris en charge dans l'appel d'API de base, vous pouvez implémenter la logique dans votre application après avoir récupéré tous les contacts.
 
-4. **Comment gérer les erreurs lors de l'utilisation d'Aspose.Email pour .NET ?**
-   - Implémentez la gestion des exceptions à l’aide de blocs try-catch et consignez les détails des erreurs pour le dépannage.
+**Comment gérer les erreurs lors de l'utilisation d'Aspose.Email pour .NET ?**  
+Implémentez la gestion des exceptions à l’aide de blocs try-catch et consignez les détails des erreurs pour le dépannage.
 
-5. **Quels sont les problèmes de performances courants avec Aspose.Email ?**
-   - Les problèmes courants incluent des appels d’API excessifs, une gestion inappropriée des ressources et des méthodes de traitement des données inefficaces.
+**Quels sont les problèmes de performances courants avec Aspose.Email ?**  
+Les problèmes courants incluent des appels d’API excessifs, une gestion inappropriée des ressources et des méthodes de traitement des données inefficaces.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Prêt à aller plus loin ? Explorez la documentation officielle pour découvrir
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Passez à l’étape suivante de votre parcours avec Aspose.Email pour .NET et débloquez dès aujourd’hui de nouvelles possibilités en matière de gestion des e-mails !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

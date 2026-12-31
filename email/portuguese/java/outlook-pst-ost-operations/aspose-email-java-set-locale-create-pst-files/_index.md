@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir a localidade e criar um arquivo PST usando Aspose.Email para Java
 
 ## Introdução
@@ -135,16 +130,21 @@ Neste tutorial, você aprendeu a definir uma localidade para o seu thread atual 
 Pronto para implementar essas soluções? Experimente os passos descritos acima e integre-os aos seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Como defino uma localidade específica para meu aplicativo Java usando Aspose.Email?**
-   - Usar `CurrentThreadSettings.setLocale()` com a sequência de localidade desejada, como "en-US".
-2. **Posso usar o Aspose.Email para processamento em lote de e-mails?**
-   - Sim, ele foi projetado para lidar com operações em massa de forma eficiente.
-3. **E se a criação do meu arquivo PST falhar devido a permissões insuficientes?**
-   - Certifique-se de que seu aplicativo tenha acesso de gravação ao caminho do diretório especificado.
-4. **Como posso obter uma licença temporária para o Aspose.Email Java?**
-   - Visita [Página de Licença Temporária da Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
-5. **Onde posso encontrar documentação mais detalhada sobre os recursos do Aspose.Email?**
-   - Confira o abrangente [Documentação de e-mail Aspose](https://reference.aspose.com/email/java/).
+
+**Como defino uma localidade específica para meu aplicativo Java usando Aspose.Email?**  
+Usar `CurrentThreadSettings.setLocale()` com a sequência de localidade desejada, como "en-US".
+
+**Posso usar o Aspose.Email para processamento em lote de e-mails?**  
+Sim, ele foi projetado para lidar com operações em massa de forma eficiente.
+
+**E se a criação do meu arquivo PST falhar devido a permissões insuficientes?**  
+Certifique-se de que seu aplicativo tenha acesso de gravação ao caminho do diretório especificado.
+
+**Como posso obter uma licença temporária para o Aspose.Email Java?**  
+Visita [Página de Licença Temporária da Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
+
+**Onde posso encontrar documentação mais detalhada sobre os recursos do Aspose.Email?**  
+Confira o abrangente [Documentação de e-mail Aspose](https://reference.aspose.com/email/java/).
 
 ## Recursos
 - **Documentação**: Explore todas as funcionalidades [aqui](https://reference.aspose.com/email/java/).
@@ -153,11 +153,3 @@ Pronto para implementar essas soluções? Experimente os passos descritos acima 
 - **Teste grátis**: Comece com um teste gratuito em [Página de teste gratuito do Aspose](https://releases.aspose.com/email/java/).
 - **Licença Temporária**: Obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade ou faça perguntas sobre [Fórum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

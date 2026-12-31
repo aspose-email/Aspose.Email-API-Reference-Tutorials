@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i analizować pliki MSG programu Outlook za pomocą Aspose.Email dla języka Java
 
 ## Wstęp
@@ -160,16 +155,20 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim następnym pr
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Email za pomocą Maven?**
-   - Dodaj blok zależności pokazany wcześniej do swojego `pom.xml`.
-2. **Co zrobić, jeśli moja aplikacja musi obsługiwać wiele plików MSG jednocześnie?**
-   - Aby zwiększyć wydajność, należy rozważyć wykorzystanie przetwarzania wielowątkowego lub asynchronicznego.
-3. **Czy mogę używać Aspose.Email bez licencji?**
-   - Tak, ale z ograniczeniami dotyczącymi oceny, chyba że złożysz wniosek o licencję tymczasową.
-4. **Jak radzić sobie z wyjątkami podczas ładowania plików MSG?**
-   - Stosuj bloki try-catch w kodzie ładowania plików, aby skutecznie zarządzać potencjalnymi błędami.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Email dla Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) I [Strona do pobrania](https://releases.aspose.com/email/java/).
+**Jak skonfigurować Aspose.Email za pomocą Maven?**  
+Dodaj blok zależności pokazany wcześniej do swojego `pom.xml`.
+
+**Co zrobić, jeśli moja aplikacja musi obsługiwać wiele plików MSG jednocześnie?**  
+Aby zwiększyć wydajność, należy rozważyć wykorzystanie przetwarzania wielowątkowego lub asynchronicznego.
+
+**Czy mogę używać Aspose.Email bez licencji?**  
+Tak, ale z ograniczeniami dotyczącymi oceny, chyba że złożysz wniosek o licencję tymczasową.
+
+**Jak radzić sobie z wyjątkami podczas ładowania plików MSG?**  
+Stosuj bloki try-catch w kodzie ładowania plików, aby skutecznie zarządzać potencjalnymi błędami.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Email dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) I [Strona do pobrania](https://releases.aspose.com/email/java/).
 
 ## Zasoby
 
@@ -179,11 +178,3 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim następnym pr
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Email](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Dołącz do dyskusji](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

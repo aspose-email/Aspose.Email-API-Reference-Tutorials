@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 Java 中讀取 MBOX 文件
 
 在當今的數位世界中，管理電子郵件資料對於企業和開發者至關重要。存取儲存在 MBOX 檔案中的電子郵件是一個常見的挑戰，MBOX 檔案是一種流行的郵件歸檔格式。本指南將向您展示如何使用強大的 **Aspose.Email for Java** 圖書館.
@@ -119,16 +114,21 @@ while ((msg = reader.readNextMessage()) != null) {
 考慮探索 Aspose.Email 的更多進階功能，例如轉換電子郵件或管理附件，以進一步增強您的專案。
 
 ## 常見問題部分
-1. **如何獲得免費試用許可證？**
-   - 訪問 [免費試用頁面](https://releases.aspose.com/email/java/) 並按照提供的說明進行操作。
-2. **如果我的 MBOX 檔案太大而無法處理怎麼辦？**
-   - 考慮拆分檔案或優化 Java 記憶體設定。
-3. **我可以使用 Aspose.Email 讀取加密的 MBOX 檔案嗎？**
-   - 是的，但解密可能需要額外的步驟，具體取決於您的加密方法。
-4. **如何處理讀取過程中的異常？**
-   - 圍繞讀取邏輯實作 try-catch 區塊以有效地管理和記錄錯誤。
-5. **除了 MBOX 之外，還支援其他電子郵件格式嗎？**
-   - Aspose.Email 支援多種格式，包括 PST、MSG、EML 等。
+
+**如何獲得免費試用許可證？**  
+訪問 [免費試用頁面](https://releases.aspose.com/email/java/) 並按照提供的說明進行操作。
+
+**如果我的 MBOX 檔案太大而無法處理怎麼辦？**  
+考慮拆分檔案或優化 Java 記憶體設定。
+
+**我可以使用 Aspose.Email 讀取加密的 MBOX 檔案嗎？**  
+是的，但解密可能需要額外的步驟，具體取決於您的加密方法。
+
+**如何處理讀取過程中的異常？**  
+圍繞讀取邏輯實作 try-catch 區塊以有效地管理和記錄錯誤。
+
+**除了 MBOX 之外，還支援其他電子郵件格式嗎？**  
+Aspose.Email 支援多種格式，包括 PST、MSG、EML 等。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
@@ -137,11 +137,3 @@ while ((msg = reader.readNextMessage()) != null) {
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

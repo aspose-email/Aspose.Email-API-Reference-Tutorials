@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và cập nhật cấu hình người dùng trên Microsoft Exchange Server bằng Aspose.Email cho .NET, nâng cao khả năng quản lý email của ứng dụng."
-"title": "Cách kết nối và cập nhật cấu hình máy chủ Exchange bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách kết nối và cập nhật cấu hình máy chủ Exchange bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/connect-update-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và cập nhật cấu hình máy chủ Exchange với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -72,11 +67,4 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Khởi tạo thông tin xác thực mạng\NetworkCredential credentials = new NetworkCredential("username@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

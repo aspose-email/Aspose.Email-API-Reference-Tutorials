@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnianie tekstu HTML z wiadomości e-mail przy użyciu Aspose.Email dla języka Java
 
 W dzisiejszej erze cyfrowej skuteczne wyodrębnianie informacji z wiadomości e-mail jest kluczowe dla firm, które chcą wykorzystać cenne dane. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Email for Java — potężnej biblioteki — w celu wyodrębniania tekstu HTML z wiadomości e-mail z adresami URL lub bez nich. Niezależnie od tego, czy chodzi o oczyszczenie treści wiadomości e-mail w celu analizy, czy odfiltrowanie niepotrzebnych linków, ta umiejętność może znacznie usprawnić przepływy pracy związane z przetwarzaniem wiadomości e-mail.
@@ -138,20 +133,20 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Przejdź do zasobów
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Użyj technik przetwarzania wsadowego i zoptymalizuj ustawienia pamięci Java.
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Użyj technik przetwarzania wsadowego i zoptymalizuj ustawienia pamięci Java.
 
-2. **Czy Aspose.Email potrafi wyodrębnić również zwykły tekst?**
-   - Tak, użyj `getHtmlBodyText(false)` do konwersji HTML na zwykły tekst bez linków.
+**Czy Aspose.Email potrafi wyodrębnić również zwykły tekst?**  
+Tak, użyj `getHtmlBodyText(false)` do konwersji HTML na zwykły tekst bez linków.
 
-3. **Co się stanie, jeśli wyodrębniona zawartość będzie zawierać nieprawidłowo sformatowany kod HTML?**
-   - Rozważ użycie dodatkowych bibliotek, np. Jsoup, w celu dalszej dezynfekcji kodu HTML.
+**Co się stanie, jeśli wyodrębniona zawartość będzie zawierać nieprawidłowo sformatowany kod HTML?**  
+Rozważ użycie dodatkowych bibliotek, np. Jsoup, w celu dalszej dezynfekcji kodu HTML.
 
-4. **Czy można dostosować sposób wyodrębniania adresów URL?**
-   - Obecnie Aspose.Email zapewnia podstawowe uwzględnianie/wykluczanie za pomocą parametrów logicznych; zaawansowane dostosowywanie może wymagać przetwarzania końcowego.
+**Czy można dostosować sposób wyodrębniania adresów URL?**  
+Obecnie Aspose.Email zapewnia podstawowe uwzględnianie/wykluczanie za pomocą parametrów logicznych; zaawansowane dostosowywanie może wymagać przetwarzania końcowego.
 
-5. **Jak rozwiązywać problemy z licencjonowaniem Aspose.Email?**
-   - Upewnij się, że plik licencji jest prawidłowo umieszczony i załadowany w kontekście Twojej aplikacji.
+**Jak rozwiązywać problemy z licencjonowaniem Aspose.Email?**  
+Upewnij się, że plik licencji jest prawidłowo umieszczony i załadowany w kontekście Twojej aplikacji.
 
 ## Zasoby
 
@@ -163,11 +158,3 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Przejdź do zasobów
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z przetwarzaniem poczty e-mail z Aspose.Email for Java i odkryj nowe możliwości w zakresie ekstrakcji i analizy danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

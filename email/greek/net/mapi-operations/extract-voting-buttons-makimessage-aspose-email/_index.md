@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε κουμπιά ψηφοφορίας από το MapiMessage χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ catch (IOException e)
 - **Υποστήριξη**: [Φόρουμ υποστήριξης ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Αξιοποιώντας αυτούς τους πόρους, θα έχετε όλα όσα χρειάζεστε για να κατακτήσετε το Aspose.Email για .NET και να βελτιώσετε τις ροές εργασίας επεξεργασίας email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

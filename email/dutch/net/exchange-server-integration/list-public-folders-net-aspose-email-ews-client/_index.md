@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Openbare mappen weergeven in .NET met behulp van de EWS-client van Aspose.Email
 
 ## Invoering
@@ -155,16 +150,21 @@ Klaar om deze oplossingen te implementeren? Probeer de code op uw systeem en ont
 ## FAQ-sectie
 
 ### Veelgestelde vragen
-1. **Wat is EWS en waarom zou u het gebruiken met Aspose.Email?**
-   - Exchange Web Services (EWS) is een SOAP-gebaseerd protocol waarmee ontwikkelaars kunnen communiceren met Microsoft Exchange-mailboxen.
-2. **Kan ik submappen in openbare mappen weergeven?**
-   - Ja, u kunt de inhoud van elke map verkennen met recursieve methoden of door de URI van de bovenliggende map op te geven.
-3. **Wat moet ik doen als mijn verbinding met EWS mislukt?**
-   - Controleer de inloggegevens en netwerkconnectiviteit. Controleer de firewallregels die van invloed zijn op de toegang tot de Exchange-server.
-4. **Hoe kan ik efficiënt omgaan met een groot aantal mappen?**
-   - Implementeer paginering in uw ophaallogica voor beter beheer van bronnen.
-5. **Zijn er andere manieren om met e-mails te werken met Aspose.Email?**
-   - Ja, u kunt de functionaliteiten zoals het verzenden en ontvangen van e-mail en complexe beheertaken verkennen die beschikbaar zijn via de bibliotheek.
+
+**Wat is EWS en waarom zou u het gebruiken met Aspose.Email?**  
+Exchange Web Services (EWS) is een SOAP-gebaseerd protocol waarmee ontwikkelaars kunnen communiceren met Microsoft Exchange-mailboxen.
+
+**Kan ik submappen in openbare mappen weergeven?**  
+Ja, u kunt de inhoud van elke map verkennen met recursieve methoden of door de URI van de bovenliggende map op te geven.
+
+**Wat moet ik doen als mijn verbinding met EWS mislukt?**  
+Controleer de inloggegevens en netwerkconnectiviteit. Controleer de firewallregels die van invloed zijn op de toegang tot de Exchange-server.
+
+**Hoe kan ik efficiënt omgaan met een groot aantal mappen?**  
+Implementeer paginering in uw ophaallogica voor beter beheer van bronnen.
+
+**Zijn er andere manieren om met e-mails te werken met Aspose.Email?**  
+Ja, u kunt de functionaliteiten zoals het verzenden en ontvangen van e-mail en complexe beheertaken verkennen die beschikbaar zijn via de bibliotheek.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -175,11 +175,3 @@ Klaar om deze oplossingen te implementeren? Probeer de code op uw systeem en ont
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het eenvoudig beheren van uw openbare mappen met Aspose.Email voor .NET en verhoog uw productiviteit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

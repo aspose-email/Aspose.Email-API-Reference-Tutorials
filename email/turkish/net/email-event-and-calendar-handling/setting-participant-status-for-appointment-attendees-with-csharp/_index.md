@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Randevu Katılımcıları için Katılımcı Durumunu Ayarlama
-
 
 ## .NET için Aspose.Email'e Giriş
 
@@ -117,11 +110,3 @@ Evet, bu kılavuzda ele alınan işlevselliği, Aspose.Email for .NET kitaplığ
 ### Daha fazla doküman ve kaynağı nerede bulabilirim?
 
 Daha ayrıntılı belgeler ve kaynaklar için Aspose.Email for .NET belgelerine bakın: [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 15
 url: /java/sending-emails/adding-custom-headers-in-aspose-email/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Custom Headers in Aspose.Email
-
 
 ## Introduction
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 In this guide, you've learned how to add custom headers to an email using Aspose.Email for Java. You can customize your email messages with various headers to meet your specific requirements.
 
-
 ## FAQs (Frequently Asked Questions)
 
 ### What are custom headers in email messages?
@@ -140,11 +132,3 @@ In this guide, you've learned how to add custom headers to an email using Aspose
 
 ### How can I extract custom headers from received emails?
    You can use the `getHeaders` method on the received email's `MailMessage` object to retrieve and process custom headers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

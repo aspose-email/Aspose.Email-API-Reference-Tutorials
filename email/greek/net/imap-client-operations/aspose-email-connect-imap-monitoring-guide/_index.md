@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email για .NET: Σύνδεση και παρακολούθηση διακομιστή IMAP - Πλήρης οδηγός
 
 ## Εισαγωγή
@@ -213,11 +208,3 @@ manualResetEvent.WaitOne(5000); // Βεβαιωθείτε ότι όλα τα σ�
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Κάντε το επόμενο βήμα και ξεκινήστε να δημιουργείτε ισχυρές λύσεις email με το Aspose.Email για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

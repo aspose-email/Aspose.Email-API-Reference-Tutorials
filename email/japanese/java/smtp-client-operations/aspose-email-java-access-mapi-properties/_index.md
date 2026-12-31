@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メール自動化をマスターする: Aspose.Email Java を使用して Outlook MAPI プロパティにアクセスし、操作する
 
 ## 導入
@@ -194,21 +189,17 @@ Aspose.Email を使用する場合は、次のヒントを考慮してくださ�
 
 ## FAQセクション
 
-1. **不足しているプロパティをトラブルシューティングするにはどうすればよいですか?**
-   - MSG ファイルが破損していないこと、および正しいプロパティ タグを使用していることを確認します。
-2. **Aspose.Email は大きな添付ファイルを効率的に処理できますか?**
-   - はい。ただし、パフォーマンスを最適化するには、チャンク単位で処理することを検討してください。
-3. **電子メール自動化に関する一般的な問題は何ですか?**
-   - さまざまな電子メール形式を処理し、操作中にデータの整合性を確保します。
-4. **Microsoft 以外の電子メール クライアントはサポートされていますか?**
-   - Aspose.Email は主に Microsoft Outlook MSG ファイルに焦点を当てています。
-5. **これを既存のシステムにどのように統合できますか?**
-   - Java の統合機能を活用して、API を使用して CRM またはその他のプラットフォームに接続します。
+**不足しているプロパティをトラブルシューティングするにはどうすればよいですか?**  
+MSG ファイルが破損していないこと、および正しいプロパティ タグを使用していることを確認します。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email は大きな添付ファイルを効率的に処理できますか?**  
+はい。ただし、パフォーマンスを最適化するには、チャンク単位で処理することを検討してください。
 
-{{< /blocks/products/pf/main-container >}}
+**電子メール自動化に関する一般的な問題は何ですか?**  
+さまざまな電子メール形式を処理し、操作中にデータの整合性を確保します。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Microsoft 以外の電子メール クライアントはサポートされていますか?**  
+Aspose.Email は主に Microsoft Outlook MSG ファイルに焦点を当てています。
 
-{{< blocks/products/products-backtop-button >}}
+**これを既存のシステムにどのように統合できますか?**  
+Java の統合機能を活用して、API を使用して CRM またはその他のプラットフォームに接続します。

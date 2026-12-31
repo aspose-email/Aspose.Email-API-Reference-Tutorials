@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails sincronizados usando o Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -156,20 +151,21 @@ Agora você aprendeu a enviar e-mails de forma síncrona usando o Aspose.Email p
 Tente implementar essas habilidades em seu próximo projeto para aprimorar os recursos de comunicação do seu aplicativo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para .NET?**  
-   Uma biblioteca poderosa projetada para lidar com a criação, configuração e entrega de e-mails em aplicativos .NET.
 
-2. **Como soluciono problemas de conexão SMTP?**  
-   Verifique as configurações do servidor, verifique a conectividade de rede e garanta que as credenciais estejam corretas.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca poderosa projetada para lidar com a criação, configuração e entrega de e-mails em aplicativos .NET.
 
-3. **Posso enviar e-mails em massa com o Aspose.Email?**  
-   Sim, você pode configurar seu aplicativo para lidar com múltiplos envios de e-mail com eficiência.
+**Como soluciono problemas de conexão SMTP?**  
+Verifique as configurações do servidor, verifique a conectividade de rede e garanta que as credenciais estejam corretas.
 
-4. **O Aspose.Email é gratuito?**  
-   Uma versão de teste está disponível; no entanto, é necessária uma licença para funcionalidade completa sem limitações.
+**Posso enviar e-mails em massa com o Aspose.Email?**  
+Sim, você pode configurar seu aplicativo para lidar com múltiplos envios de e-mail com eficiência.
 
-5. **Como posso garantir que meus e-mails estejam seguros?**  
-   Use as configurações SSL/TLS e valide os certificados do servidor ao configurar seu `SmtpClient`.
+**O Aspose.Email é gratuito?**  
+Uma versão de teste está disponível; no entanto, é necessária uma licença para funcionalidade completa sem limitações.
+
+**Como posso garantir que meus e-mails estejam seguros?**  
+Use as configurações SSL/TLS e valide os certificados do servidor ao configurar seu `SmtpClient`.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -178,11 +174,3 @@ Tente implementar essas habilidades em seu próximo projeto para aprimorar os re
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

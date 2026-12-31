@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Email ke Disk Tanpa Parsing Menggunakan Aspose.Email .NET dan Pop3Client
 
 ## Perkenalan
@@ -144,16 +139,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menyimpan email langsung ke disk
 - Jelajahi fitur lain yang ditawarkan oleh Aspose.Email untuk .NET, seperti penguraian dan manipulasi email.
 
 ## Bagian FAQ
-1. **Apa manfaat menyimpan email tanpa parsing?**
-   - Ini mempertahankan struktur dan metadata email yang lengkap.
-2. **Bisakah saya menyimpan beberapa email sekaligus menggunakan metode ini?**
-   - Ya, dengan mengulangi nomor urut pesan.
-3. **Bagaimana cara menangani pengecualian selama menyimpan email?**
-   - Terapkan blok try-catch untuk mengelola kesalahan secara efektif.
-4. **Bagaimana jika server POP saya memerlukan metode autentikasi yang berbeda?**
-   - Sesuaikan `SecurityOptions` properti sebagaimana mestinya.
-5. **Apakah mungkin untuk menyimpan email dalam format selain .eml?**
-   - Meskipun tutorial ini berfokus pada penyimpanan sebagai `.eml`Aspose.Email mendukung berbagai format email untuk ekspor dan konversi.
+
+**Apa manfaat menyimpan email tanpa parsing?**  
+Ini mempertahankan struktur dan metadata email yang lengkap.
+
+**Bisakah saya menyimpan beberapa email sekaligus menggunakan metode ini?**  
+Ya, dengan mengulangi nomor urut pesan.
+
+**Bagaimana cara menangani pengecualian selama menyimpan email?**  
+Terapkan blok try-catch untuk mengelola kesalahan secara efektif.
+
+**Bagaimana jika server POP saya memerlukan metode autentikasi yang berbeda?**  
+Sesuaikan `SecurityOptions` properti sebagaimana mestinya.
+
+**Apakah mungkin untuk menyimpan email dalam format selain .eml?**  
+Meskipun tutorial ini berfokus pada penyimpanan sebagai `.eml`Aspose.Email mendukung berbagai format email untuk ekspor dan konversi.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menyimpan email langsung ke disk
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

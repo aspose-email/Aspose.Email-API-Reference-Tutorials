@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określanie adresów odbiorców w C#
-
-
 
 Ten przewodnik przeprowadzi Cię przez proces określania adresów odbiorców w C# przy użyciu biblioteki Aspose.Email dla .NET. Aspose.Email to potężne API .NET, które umożliwia pracę z wiadomościami e-mail i różnymi zadaniami związanymi z pocztą e-mail. W tym samouczku omówimy, jak dodawać adresy odbiorców do wiadomości e-mail przy użyciu biblioteki.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Aby uzyskać więcej informacji i poznać zaawansowane funkcje Aspose.Email dla platformy .NET, zapoznaj się z [Odwołania do interfejsu API Aspose](https://reference.aspose.com/email/net/).
 
 To kończy przewodnik dotyczący określania adresów odbiorców w C# przy użyciu Aspose.Email dla .NET. Nauczyłeś się, jak utworzyć wiadomość e-mail, dodać adresy odbiorców i wysłać wiadomość e-mail przy użyciu funkcji biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

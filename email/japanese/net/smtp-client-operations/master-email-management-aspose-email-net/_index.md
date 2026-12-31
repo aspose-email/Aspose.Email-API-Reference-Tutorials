@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET でメール管理をマスター: ExchangeClient の包括的な使用ガイド
 
 今日の急速に変化するデジタル世界において、効率的なメール管理は個人の生産性と仕事での成功の両面に不可欠です。このガイドでは、Aspose.Email for .NET の強力な ExchangeClient 機能を使用して、メールを効果的にフィルタリングする方法を説明します。
@@ -186,21 +181,18 @@ messages = client.ListMessages(client.MailboxInfo.InboxUri, query, false);
 Aspose.EmailのExchangeClientをマスターすることで、メール管理機能を大幅に強化できます。このガイドでは、様々なシナリオでメールを効果的にフィルタリングするために必要なツールとテクニックを解説しました。Aspose.Email for .NETの機能をさらに詳しく知りたい方は、ドキュメントをご覧いただくか、これらのソリューションをプロジェクトに実装してみてください。
 
 ## FAQセクション
-1. **Aspose.Email とは何ですか?**
-   - Aspose.Email for .NET は、C# を使用して電子メールとメールボックスの作成と管理を簡素化するライブラリです。
-2. **Aspose.Email をインストールするにはどうすればよいですか?**
-   - NuGet パッケージ マネージャー、CLI コマンド、または直接 IDE インストールを使用して、プロジェクトに追加します。
-3. **ExchangeClient の一般的な用途は何ですか?**
-   - 日付、送信者、受信者などのさまざまな基準に基づいて電子メールのフィルタリングを自動化します。
-4. **メールをコンテンツの種類別にフィルタリングできますか?**
-   - はい、次のようなクエリビルダーを使用します `ExchangeQueryBuilder`配信通知を含むコンテンツの種類を指定できます。
-5. **大きなメールボックスにアクセスしているときにアプリケーションがクラッシュしたらどうなりますか?**
-   - パフォーマンスに関する考慮事項のセクションで概説されているように、効率的なメモリ管理と接続処理を確保します。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email とは何ですか?**  
+Aspose.Email for .NET は、C# を使用して電子メールとメールボックスの作成と管理を簡素化するライブラリです。
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email をインストールするにはどうすればよいですか?**  
+NuGet パッケージ マネージャー、CLI コマンド、または直接 IDE インストールを使用して、プロジェクトに追加します。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**ExchangeClient の一般的な用途は何ですか?**  
+日付、送信者、受信者などのさまざまな基準に基づいて電子メールのフィルタリングを自動化します。
 
-{{< blocks/products/products-backtop-button >}}
+**メールをコンテンツの種類別にフィルタリングできますか?**  
+はい、次のようなクエリビルダーを使用します `ExchangeQueryBuilder`配信通知を含むコンテンツの種類を指定できます。
+
+**大きなメールボックスにアクセスしているときにアプリケーションがクラッシュしたらどうなりますか?**  
+パフォーマンスに関する考慮事項のセクションで概説されているように、効率的なメモリ管理と接続処理を確保します。

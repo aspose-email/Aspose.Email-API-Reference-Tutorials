@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 建立和管理 Exchange 資料夾
 
 ### 介紹
@@ -171,11 +166,3 @@ Aspose.Email for Java 提供了許多實用的應用程式：
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 本指南旨在協助您掌握使用 Aspose.Email for Java 高效管理 Exchange 資料夾所需的工具和知識。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

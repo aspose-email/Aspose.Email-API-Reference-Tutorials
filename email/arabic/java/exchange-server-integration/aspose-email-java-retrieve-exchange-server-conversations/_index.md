@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرداد محادثات Exchange Server باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -140,16 +135,20 @@ for (ExchangeConversation conversation : conversations) {
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ Java؟**
-   - مكتبة تسهل العمل مع خوادم البريد الإلكتروني في تطبيقات Java.
-2. **كيف أتعامل مع حجم كبير من المحادثات؟**
-   - قم بمعالجة البيانات في أجزاء قابلة للإدارة لتجنب مشاكل الذاكرة.
-3. **هل يمكنني استخدام هذه الميزة دون شراء ترخيص؟**
-   - ابدأ بإصدار تجريبي مجاني أو ترخيص مؤقت لأغراض التقييم.
-4. **ماذا لو فشل اتصالي بخادم Exchange؟**
-   - تحقق من إعدادات الشبكة وتأكد من بيانات اعتماد الخادم.
-5. **كيف يمكنني دمج Aspose.Email مع أطر عمل Java الأخرى؟**
-   - استخدم واجهة برمجة التطبيقات الخاصة به داخل مشاريعك الحالية، مما يضمن التوافق مع نظام البناء الخاص بك مثل Maven.
+**ما هو Aspose.Email لـ Java؟**  
+مكتبة تسهل العمل مع خوادم البريد الإلكتروني في تطبيقات Java.
+
+**كيف أتعامل مع حجم كبير من المحادثات؟**  
+قم بمعالجة البيانات في أجزاء قابلة للإدارة لتجنب مشاكل الذاكرة.
+
+**هل يمكنني استخدام هذه الميزة دون شراء ترخيص؟**  
+ابدأ بإصدار تجريبي مجاني أو ترخيص مؤقت لأغراض التقييم.
+
+**ماذا لو فشل اتصالي بخادم Exchange؟**  
+تحقق من إعدادات الشبكة وتأكد من بيانات اعتماد الخادم.
+
+**كيف يمكنني دمج Aspose.Email مع أطر عمل Java الأخرى؟**  
+استخدم واجهة برمجة التطبيقات الخاصة به داخل مشاريعك الحالية، مما يضمن التوافق مع نظام البناء الخاص بك مثل Maven.
 
 ## موارد
 
@@ -159,11 +158,3 @@ for (ExchangeConversation conversation : conversations) {
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

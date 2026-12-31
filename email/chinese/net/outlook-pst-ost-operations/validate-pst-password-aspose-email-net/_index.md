@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 验证 PST 密码：综合指南
 
 ## 介绍
@@ -141,16 +136,20 @@ Console.WriteLine($"Password {testPassword} is valid - {isValid}");
 
 ## 常见问题解答部分
 
-1. **如果 PST 文件路径不正确怎么办？**
-   - 确保 `dataDir` 指向存储 PST 文件的正确目录。
-2. **如何解决密码验证失败的问题？**
-   - 仔细检查提供的密码并确保它与 PST 文件上设置的密码相匹配。
-3. **此方法能有效处理大型 PST 文件吗？**
-   - 是的，Aspose.Email 针对处理大文件进行了优化；但是，请监视性能关键型应用程序中的内存使用情况。
-4. **有免费版本的 Aspose.Email 吗？**
-   - 购买之前可以使用试用版来测试该库的功能。
-5. **在哪里可以找到有关使用 Aspose 进行 .NET 电子邮件管理的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得全面的指南和示例。
+**如果 PST 文件路径不正确怎么办？**  
+确保 `dataDir` 指向存储 PST 文件的正确目录。
+
+**如何解决密码验证失败的问题？**  
+仔细检查提供的密码并确保它与 PST 文件上设置的密码相匹配。
+
+**此方法能有效处理大型 PST 文件吗？**  
+是的，Aspose.Email 针对处理大文件进行了优化；但是，请监视性能关键型应用程序中的内存使用情况。
+
+**有免费版本的 Aspose.Email 吗？**  
+购买之前可以使用试用版来测试该库的功能。
+
+**在哪里可以找到有关使用 Aspose 进行 .NET 电子邮件管理的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得全面的指南和示例。
 
 ## 资源
 
@@ -160,11 +159,3 @@ Console.WriteLine($"Password {testPassword} is valid - {isValid}");
 - **免费试用：** [免费试用 Aspose.Email](https://releases.aspose.com/email/net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

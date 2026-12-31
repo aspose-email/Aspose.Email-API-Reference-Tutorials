@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 마스터 이메일 형식 감지 및 변환
 
 오늘날의 디지털 환경에서 효과적인 이메일 커뮤니케이션은 개인적 및 업무적 상호작용 모두에 필수적입니다. 다양한 이메일 형식을 관리하는 것은 어려울 수 있으며, 특히 TNEF(Transport Neutral Encapsulation Format)와 같은 독점 형식을 다룰 때는 더욱 그렇습니다. 이 종합 가이드에서는 Aspose.Email for .NET을 사용하여 이메일 메시지가 TNEF 형식인지 감지하고 다른 형식으로 변환하는 방법을 보여줍니다.
@@ -172,11 +167,3 @@ Aspose.Email은 주로 .NET용으로 설계되었지만 Java 및 다른 언어�
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/email/10)
 
 즐거운 코딩을 하고, Aspose.Email for .NET으로 이메일 처리의 세계를 탐험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automação do Exchange Server com Aspose.Email para .NET: Conectar e Recuperar Regras
 
 ## Introdução
@@ -154,16 +149,21 @@ Neste tutorial, você aprendeu como se conectar a um servidor Exchange usando o 
 **Próximos passos**: Explore outros recursos fornecidos pelo Aspose.Email, como envio de e-mails ou gerenciamento de calendários, para aprimorar ainda mais os recursos do seu aplicativo.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com erros de autenticação com o Aspose.Email?**
-   - Certifique-se de que as credenciais estejam corretas e tenham as permissões necessárias.
-2. **O Aspose.Email pode ser usado gratuitamente em ambientes de produção?**
-   - Uma avaliação gratuita está disponível, mas é preciso adquirir uma licença para uso completo em produção.
-3. **Quais são os requisitos de sistema para usar o Aspose.Email com .NET?**
-   - Requer .NET 4.5 ou superior e um servidor Exchange com EWS habilitado.
-4. **Como gerenciar grandes conjuntos de regras de caixa de entrada com eficiência?**
-   - Use processamento em lote e técnicas de consulta eficientes para minimizar o consumo de recursos.
-5. **É possível integrar o Aspose.Email com outros clientes de e-mail além do Exchange?**
-   - Sim, o Aspose.Email suporta vários protocolos, incluindo IMAP, POP3 e SMTP.
+
+**Como lidar com erros de autenticação com o Aspose.Email?**  
+Certifique-se de que as credenciais estejam corretas e tenham as permissões necessárias.
+
+**O Aspose.Email pode ser usado gratuitamente em ambientes de produção?**  
+Uma avaliação gratuita está disponível, mas é preciso adquirir uma licença para uso completo em produção.
+
+**Quais são os requisitos de sistema para usar o Aspose.Email com .NET?**  
+Requer .NET 4.5 ou superior e um servidor Exchange com EWS habilitado.
+
+**Como gerenciar grandes conjuntos de regras de caixa de entrada com eficiência?**  
+Use processamento em lote e técnicas de consulta eficientes para minimizar o consumo de recursos.
+
+**É possível integrar o Aspose.Email com outros clientes de e-mail além do Exchange?**  
+Sim, o Aspose.Email suporta vários protocolos, incluindo IMAP, POP3 e SMTP.
 
 ## Recursos
 - [Documentação do Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -174,11 +174,3 @@ Neste tutorial, você aprendeu como se conectar a um servidor Exchange usando o 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para otimizar a automação e o gerenciamento de e-mail com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

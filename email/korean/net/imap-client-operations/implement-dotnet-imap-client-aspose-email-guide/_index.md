@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용한 .NET IMAP 클라이언트 구현: 개발자를 위한 단계별 가이드
 
 오늘날의 디지털 환경에서 이메일을 프로그래밍 방식으로 관리하는 것은 기업과 개발자에게 필수적입니다. 이메일 클라이언트를 구축하든 애플리케이션에 이메일 기능을 통합하든, Aspose.Email 라이브러리는 이 과정을 크게 간소화합니다. 이 포괄적인 가이드에서는 Aspose.Email을 사용하여 .NET IMAP 클라이언트를 초기화 및 구성하고 IMAP 서버에서 메시지를 재귀적으로 나열하는 방법을 안내합니다.
@@ -181,26 +176,23 @@ public static void ListMessagesInFolder(ImapFolderInfo folderInfo, string rootFo
 Aspose.Email의 추가 기능을 살펴보거나 다른 시스템과 통합하여 기능을 강화하세요. 확인해 보세요. [Aspose의 문서](https://reference.aspose.com/email/net/) 더 자세한 가이드와 예시를 보려면 여기를 클릭하세요.
 
 ## 자주 묻는 질문
-1. **Aspose.Email을 사용하기 위한 전제 조건은 무엇입니까?**
-   - .NET Core SDK, IMAP 지원 이메일 계정 및 기본 C# 지식.
-2. **IMAP 연결에 대한 보안 옵션을 어떻게 처리합니까?**
-   - 사용 `SecurityOptions.Auto` 자동 SSL/TLS 협상을 위해.
-3. **Gmail 이외의 다른 제공업체에서도 이 설정을 사용할 수 있나요?**
-   - 네, 호스트, 포트, 자격 증명을 적절히 조정하면 됩니다.
-4. **이메일 작업에서 예외를 처리하는 좋은 방법은 무엇입니까?**
-   - 잠재적인 연결 문제를 관리하기 위해 네트워크 작업에 try-catch 블록을 구현합니다.
-5. **대량의 이메일을 처리할 때 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 스트리밍 기술을 사용하고 연결을 효율적으로 관리하는 것을 고려하세요.
+
+**Aspose.Email을 사용하기 위한 전제 조건은 무엇입니까?**  
+.NET Core SDK, IMAP 지원 이메일 계정 및 기본 C# 지식.
+
+**IMAP 연결에 대한 보안 옵션을 어떻게 처리합니까?**  
+사용 `SecurityOptions.Auto` 자동 SSL/TLS 협상을 위해.
+
+**Gmail 이외의 다른 제공업체에서도 이 설정을 사용할 수 있나요?**  
+네, 호스트, 포트, 자격 증명을 적절히 조정하면 됩니다.
+
+**이메일 작업에서 예외를 처리하는 좋은 방법은 무엇입니까?**  
+잠재적인 연결 문제를 관리하기 위해 네트워크 작업에 try-catch 블록을 구현합니다.
+
+**대량의 이메일을 처리할 때 성능을 최적화하려면 어떻게 해야 하나요?**  
+스트리밍 기술을 사용하고 연결을 효율적으로 관리하는 것을 고려하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
 - [Aspose.Email for .NET 다운로드](https://releases.aspose.com/email/net/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

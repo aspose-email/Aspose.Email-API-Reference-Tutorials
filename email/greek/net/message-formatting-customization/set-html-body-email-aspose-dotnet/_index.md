@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε το σώμα HTML σε ένα μήνυμα ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ private static SmtpClient GetSmtpClient()
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το δωρεάν email Aspose](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Υποστήριξη Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

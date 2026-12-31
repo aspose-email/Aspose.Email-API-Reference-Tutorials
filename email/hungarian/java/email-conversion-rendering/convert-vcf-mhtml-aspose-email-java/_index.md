@@ -63,11 +63,6 @@ url: /hu/java/email-conversion-rendering/convert-vcf-mhtml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk VCF névjegyeket MHTML-re az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -215,15 +210,6 @@ A: Dolgozd fel a névjegyeket kötegekben, használj aszinkron I/O‑t, és újr
 - [EML konvertálása MHT/MHTML‑re az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Hogyan töltsünk be és mentsünk e‑maileket MHTML‑ként az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
 - [Exchange Server névjegyek kezelése az Aspose.Email for Java használatával: Teljes útmutató](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

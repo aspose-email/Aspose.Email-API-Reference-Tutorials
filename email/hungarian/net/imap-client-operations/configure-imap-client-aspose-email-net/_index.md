@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens konfigurálása az Aspose.Email for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -146,20 +141,21 @@ foreach (ImapMessageInfo message in messages)
 Ebben az útmutatóban megtanultad, hogyan konfigurálhatsz egy IMAP klienst az Aspose.Email for .NET használatával, és hogyan listázhatod hatékonyan az e-maileket az oldalbeállításokkal. Ezek a készségek kulcsfontosságúak a robusztus e-mail-kezelő alkalmazások fejlesztésében. Az Aspose.Email képességeinek további felfedezéséhez érdemes áttanulmányozni a kiterjedt dokumentációját, vagy kísérletezni a különböző konfigurációkkal.
 
 ## GYIK szekció (H2)
-**1. Hogyan kezeljem a kapcsolati időtúllépéseket?**
-- Győződjön meg arról, hogy a szerver címe helyes, és ellenőrizze a hálózati kapcsolatot.
 
-**2. Mi van, ha a hitelesítő adataim helytelenek?**
-- Ellenőrizd a felhasználónevet és a jelszót, hogy nincs-e benne elgépelés.
+**1. Hogyan kezeljem a kapcsolati időtúllépéseket?**  
+Győződjön meg arról, hogy a szerver címe helyes, és ellenőrizze a hálózati kapcsolatot.
 
-**3. Használhatom az IMAP-ot nem szabványos portokon keresztül?**
-- Igen, de győződj meg róla, hogy az e-mail szolgáltatód támogatja.
+**2. Mi van, ha a hitelesítő adataim helytelenek?**  
+Ellenőrizd a felhasználónevet és a jelszót, hogy nincs-e benne elgépelés.
 
-**4. Hogyan valósíthatom meg a lapozást az e-mailek visszakeresésében?**
-- Használat `PageSettings` annak megadására, hogy hány üzenetet kérjen le oldalanként.
+**3. Használhatom az IMAP-ot nem szabványos portokon keresztül?**  
+Igen, de győződj meg róla, hogy az e-mail szolgáltatód támogatja.
 
-**5. Milyen titkosítási protokollokat támogat az Aspose.Email?**
-- Az Aspose.Email támogatja a TLS/SSL-t a biztonságos kommunikáció érdekében.
+**4. Hogyan valósíthatom meg a lapozást az e-mailek visszakeresésében?**  
+Használat `PageSettings` annak megadására, hogy hány üzenetet kérjen le oldalanként.
+
+**5. Milyen titkosítási protokollokat támogat az Aspose.Email?**  
+Az Aspose.Email támogatja a TLS/SSL-t a biztonságos kommunikáció érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -168,11 +164,3 @@ Ebben az útmutatóban megtanultad, hogyan konfigurálhatsz egy IMAP klienst az 
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Email-t](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

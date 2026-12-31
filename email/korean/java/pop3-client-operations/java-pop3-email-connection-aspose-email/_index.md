@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java POP3 이메일 연결을 구현하는 방법
 
 **소개**
@@ -143,20 +138,20 @@ POP3 컨텍스트에서 Aspose.Email for Java를 사용할 때 다음과 같은 
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Email이란 무엇인가요?**
-   - POP3 지원을 포함한 포괄적인 이메일 조작 기능을 제공하는 라이브러리입니다.
+**Java용 Aspose.Email이란 무엇인가요?**  
+POP3 지원을 포함한 포괄적인 이메일 조작 기능을 제공하는 라이브러리입니다.
 
-2. **POP3 서버에 연결할 때 오류를 어떻게 처리합니까?**
-   - try-catch 블록을 사용하여 오류 처리를 구현하고 네트워크 문제나 인증 실패와 관련된 특정 예외를 확인합니다.
+**POP3 서버에 연결할 때 오류를 어떻게 처리합니까?**  
+try-catch 블록을 사용하여 오류 처리를 구현하고 네트워크 문제나 인증 실패와 관련된 특정 예외를 확인합니다.
 
-3. **Aspose.Email은 IMAP 서버에서도 작동할 수 있나요?**
-   - 네, Aspose.Email은 IMAP, SMTP, EWS(Exchange Web Services) 등 다양한 프로토콜을 지원합니다.
+**Aspose.Email은 IMAP 서버에서도 작동할 수 있나요?**  
+네, Aspose.Email은 IMAP, SMTP, EWS(Exchange Web Services) 등 다양한 프로토콜을 지원합니다.
 
-4. **Aspose.Email의 라이선싱 옵션은 무엇입니까?**
-   - 옵션으로는 무료 체험판, 장기 테스트를 위한 임시 라이선스, 프로덕션 사용을 위한 전체 구매 라이선스가 있습니다.
+**Aspose.Email의 라이선싱 옵션은 무엇입니까?**  
+옵션으로는 무료 체험판, 장기 테스트를 위한 임시 라이선스, 프로덕션 사용을 위한 전체 구매 라이선스가 있습니다.
 
-5. **Aspose.Email을 사용하여 이메일 검색 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 연결 풀링을 사용하고, 메시지 가져오기 크기를 제한하고, 리소스를 효율적으로 관리하여 성능을 개선하세요.
+**Aspose.Email을 사용하여 이메일 검색 성능을 최적화하려면 어떻게 해야 하나요?**  
+연결 풀링을 사용하고, 메시지 가져오기 크기를 제한하고, 리소스를 효율적으로 관리하여 성능을 개선하세요.
 
 ## 자원
 
@@ -166,11 +161,3 @@ POP3 컨텍스트에서 Aspose.Email for Java를 사용할 때 다음과 같은 
 - [무료 체험](https://releases.aspose.com/email/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

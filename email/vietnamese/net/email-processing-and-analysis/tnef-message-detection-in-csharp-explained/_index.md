@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện tin nhắn TNEF trong C# - Giải thích
-
 
 Hướng dẫn này sẽ cung cấp cho bạn lời giải thích chi tiết từng bước về cách phát hiện tin nhắn TNEF (Transport Neutral Encapsulation Format) bằng thư viện Aspose.Email for .NET. TNEF là định dạng được Microsoft Outlook sử dụng để đóng gói văn bản phong phú và tệp đính kèm trong tin nhắn email. Aspose.Email for .NET cung cấp một bộ API mạnh mẽ để làm việc với email và tệp đính kèm, bao gồm cả tin nhắn TNEF.
 
@@ -123,14 +116,3 @@ foreach (var attachment in message.Attachments)
 ## Phần kết luận
 
 Trong hướng dẫn này, bạn đã học cách phát hiện các tin nhắn TNEF (Transport Neutral Encapsulation Format) bằng cách sử dụng thư viện Aspose.Email cho .NET. Các tin nhắn TNEF, thường được Microsoft Outlook sử dụng, đóng gói văn bản phong phú và tệp đính kèm trong email. Bằng cách làm theo các bước được nêu trong hướng dẫn này, bạn có thể xác định hiệu quả các tin nhắn TNEF và trích xuất các tệp đính kèm của chúng để xử lý thêm.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

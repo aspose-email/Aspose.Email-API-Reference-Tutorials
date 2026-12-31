@@ -38,12 +38,6 @@ url: /hu/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a prioritás és fontosság fejléceket az Aspose.Email segítségével
 
 ## Gyors válaszok
@@ -155,12 +149,3 @@ V: Használd a `mailMessage.getAttachments().add(new Attachment("filePath"))`-t.
 - [Mesteri útmutató az e‑mail fejlécek testreszabásához Java-ban az Aspose.Email segítségével: Teljes útmutató](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Az Aspose.Email Java mesterfokon: Egyéni e‑mail fejlécek beállítása és e‑mail küldése SMTP használatával](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java: Átfogó útmutató e‑mail üzenetek létrehozásához és SMTP-n keresztül történő küldéséhez](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

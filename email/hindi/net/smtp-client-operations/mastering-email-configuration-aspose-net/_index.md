@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए मास्टर Aspose.Email: ईमेल गुणों को आसानी से कॉन्फ़िगर करें
 
 ## परिचय
@@ -213,11 +208,3 @@ Aspose.Email for .NET एक लाइब्रेरी है जो .NET अ�
 
 ### क्या मैं ईमेल के लिए डिलीवरी सूचनाएं कॉन्फ़िगर कर सकता हूं?
 हां, आप डिलीवरी अधिसूचना विकल्प सक्षम कर सकते हैं जैसे `OnSuccess` और `OnError` का उपयोग `DeliveryNotificationOptions` संपत्ति।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

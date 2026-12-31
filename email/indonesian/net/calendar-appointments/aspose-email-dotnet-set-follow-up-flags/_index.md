@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Tanda Tindak Lanjut dalam Draf MapiMessage Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -162,11 +157,3 @@ A5: Biasanya melibatkan penggunaan API Aspose.Email untuk membuat atau memanipul
 - **Beli Lisensi:** [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Mulai Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Minta Akses Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

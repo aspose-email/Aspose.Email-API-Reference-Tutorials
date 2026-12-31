@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier la classe de conteneur d'un dossier Outlook PST à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -134,7 +129,7 @@ Prêt à appliquer ces techniques à votre projet ? Essayez-les dès aujourd'hu
 
 ## Section FAQ
 **Q : Quel est le principal avantage de la modification de la classe de conteneur d’un dossier dans les fichiers PST Outlook ?**
-: Il permet une gestion et une catégorisation personnalisées des e-mails, utiles pour des applications spécifiques ou des exigences de conformité.
+Il permet une gestion et une catégorisation personnalisées des e-mails, utiles pour des applications spécifiques ou des exigences de conformité.
 
 **Q : Puis-je modifier la classe de conteneur de plusieurs dossiers à la fois ?**
 R : Oui, parcourez les sous-dossiers et appliquez les modifications à chacun d’eux à l’aide d’une boucle dans votre code C#.
@@ -156,11 +151,3 @@ A : Traitez les données en blocs gérables, utilisez des pratiques de gestion 
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez votre voyage avec Aspose.Email pour .NET dès aujourd'hui et transformez la façon dont vous gérez les fichiers Outlook PST !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

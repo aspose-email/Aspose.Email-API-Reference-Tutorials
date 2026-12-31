@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tích hợp Google OAuth và Gmail Calendar với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -157,20 +152,21 @@ Bạn đã học cách triển khai xác thực Google OAuth và thực hiện c
 **Các bước tiếp theo**:Khám phá thêm các chức năng của Aspose.Email hoặc tích hợp nó với các hệ thống như Microsoft Outlook hoặc các giải pháp CRM tùy chỉnh.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa mã thông báo truy cập và mã thông báo làm mới trong OAuth là gì?**
-   - Mã thông báo truy cập được sử dụng cho các yêu cầu API, trong khi mã thông báo làm mới sẽ gia hạn mã thông báo truy cập đã hết hạn mà không cần sự can thiệp của người dùng.
 
-2. **Tôi có thể sử dụng Aspose.Email để quản lý email ngoài Gmail không?**
-   - Có, nó hỗ trợ nhiều dịch vụ email khác nhau như Outlook, Yahoo Mail, v.v.
+**Sự khác biệt giữa mã thông báo truy cập và mã thông báo làm mới trong OAuth là gì?**  
+Mã thông báo truy cập được sử dụng cho các yêu cầu API, trong khi mã thông báo làm mới sẽ gia hạn mã thông báo truy cập đã hết hạn mà không cần sự can thiệp của người dùng.
 
-3. **Tôi phải xử lý lỗi OAuth bằng Google API như thế nào?**
-   - Đảm bảo thông tin đăng nhập của bạn hợp lệ và các quyền cần thiết đã được bật trong Google Developer Console.
+**Tôi có thể sử dụng Aspose.Email để quản lý email ngoài Gmail không?**  
+Có, nó hỗ trợ nhiều dịch vụ email khác nhau như Outlook, Yahoo Mail, v.v.
 
-4. **Tôi phải làm gì nếu gặp phải sự cố về hiệu suất với Aspose.Email?**
-   - Tối ưu hóa việc sử dụng API và quản lý tài nguyên hiệu quả như đã thảo luận trong phần Cân nhắc về hiệu suất.
+**Tôi phải xử lý lỗi OAuth bằng Google API như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn hợp lệ và các quyền cần thiết đã được bật trong Google Developer Console.
 
-5. **Có thể lên lịch cuộc hẹn định kỳ bằng Aspose.Email không?**
-   - Có, hãy xác định các quy tắc lặp lại khi tạo đối tượng cuộc hẹn.
+**Tôi phải làm gì nếu gặp phải sự cố về hiệu suất với Aspose.Email?**  
+Tối ưu hóa việc sử dụng API và quản lý tài nguyên hiệu quả như đã thảo luận trong phần Cân nhắc về hiệu suất.
+
+**Có thể lên lịch cuộc hẹn định kỳ bằng Aspose.Email không?**  
+Có, hãy xác định các quy tắc lặp lại khi tạo đối tượng cuộc hẹn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -181,11 +177,3 @@ Bạn đã học cách triển khai xác thực Google OAuth và thực hiện c
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Email cho .NET ngay hôm nay để hợp lý hóa hoạt động email và lịch của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

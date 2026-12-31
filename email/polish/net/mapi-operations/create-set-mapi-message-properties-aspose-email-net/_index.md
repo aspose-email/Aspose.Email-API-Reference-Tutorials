@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wiadomości MAPI przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje ustawianie szczegółów odbiorcy, właściwości niestandardowych i flag wiadomości."
-"title": "Właściwości wiadomości MAPI w .NET przy użyciu Aspose.Email&#58; Przewodnik krok po kroku"
+"title": "Właściwości wiadomości MAPI w .NET przy użyciu Aspose.Email: Przewodnik krok po kroku"
 "url": "/pl/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie właściwości wiadomości MAPI w .NET z Aspose.Email: przewodnik krok po kroku
 
 ## Wstęp
@@ -173,16 +168,21 @@ Opanowałeś już tworzenie i ustawianie właściwości w MapiMessages przy uży
 **Wezwanie do działania:** Spróbuj zastosować te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wielu odbiorców?**
-   - Dodaj każdego odbiorcę za pomocą `mapiMsg.Recipients.Add()` z różnymi `MapiRecipientType` wartości.
-2. **Czy właściwości niestandardowe można później modyfikować?**
-   - Tak, użyj `mapiMsg.SetProperty()` aby zaktualizować lub dodać nowe właściwości.
-3. **Co zrobić, jeśli wystąpią problemy z pamięcią?**
-   - Należy zadbać o właściwą utylizację obiektów i rozważyć wykorzystanie metod asynchronicznych w celu lepszego zarządzania zasobami.
-4. **Czy Aspose.Email nadaje się do przetwarzania dużej ilości wiadomości e-mail?**
-   - Oczywiście! Jest zaprojektowany dla wydajności, ale zawsze monitoruj wydajność w środowiskach produkcyjnych.
-5. **Jak rozwiązywać problemy z integracją z innymi systemami?**
-   - Jeśli w trakcie integracji wystąpią problemy, zapoznaj się ze szczegółowymi dziennikami i skorzystaj z dostępnych zasobów wsparcia.
+
+**Jak obsługiwać wielu odbiorców?**  
+Dodaj każdego odbiorcę za pomocą `mapiMsg.Recipients.Add()` z różnymi `MapiRecipientType` wartości.
+
+**Czy właściwości niestandardowe można później modyfikować?**  
+Tak, użyj `mapiMsg.SetProperty()` aby zaktualizować lub dodać nowe właściwości.
+
+**Co zrobić, jeśli wystąpią problemy z pamięcią?**  
+Należy zadbać o właściwą utylizację obiektów i rozważyć wykorzystanie metod asynchronicznych w celu lepszego zarządzania zasobami.
+
+**Czy Aspose.Email nadaje się do przetwarzania dużej ilości wiadomości e-mail?**  
+Oczywiście! Jest zaprojektowany dla wydajności, ale zawsze monitoruj wydajność w środowiskach produkcyjnych.
+
+**Jak rozwiązywać problemy z integracją z innymi systemami?**  
+Jeśli w trakcie integracji wystąpią problemy, zapoznaj się ze szczegółowymi dziennikami i skorzystaj z dostępnych zasobów wsparcia.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -191,11 +191,3 @@ Opanowałeś już tworzenie i ustawianie właściwości w MapiMessages przy uży
 - **Bezpłatna wersja próbna:** [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

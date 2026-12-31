@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten Sie MAPI-Verteilerlisten in PST-Dateien mit Aspose.Email Java
 Die Verwaltung von E-Mail-Verteilerlisten ist für Unternehmen, die Kommunikationsprozesse optimieren möchten, unerlässlich, insbesondere bei großen Kontaktmengen oder dynamischen Teams. Dieses Tutorial führt Sie durch das Erstellen und Hinzufügen von MAPI-Verteilerlisten (Messaging Application Programming Interface) zu einer PST-Datei (Personal Storage Table) mithilfe der leistungsstarken Aspose.Email-Bibliothek in Java.
 
@@ -164,11 +159,3 @@ A: Nutzen Sie effiziente Datenhandhabungstechniken wie die Stapelverarbeitung, u
 
 **F: Ist es möglich, vorhandene Kontakte in eine neue PST-Datei zu importieren?**
 A: Absolut. Sie können Kontakte aus verschiedenen Quellen lesen und programmgesteuert hinzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

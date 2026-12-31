@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать и управлять журналами MAPI в .NET с помощью Aspose.Email. Это пошаговое руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как создать журнал MAPI в .NET с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Как создать журнал MAPI в .NET с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать журнал MAPI в .NET с помощью Aspose.Email: пошаговое руководство
 
 ## Введение
@@ -170,11 +165,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(
 - **Форум поддержки:** [Задавайте вопросы](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы теперь готовы эффективно управлять журналами MAPI в приложениях .NET. Погрузитесь в ресурсы, предоставленные для дальнейшего обучения и исследования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

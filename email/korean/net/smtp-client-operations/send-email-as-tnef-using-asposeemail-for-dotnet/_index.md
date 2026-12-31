@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 풍부한 첨부 파일이 포함된 이메일을 보내는 방법을 알아보세요. 이 가이드에서는 설정, SMTP 구성 및 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 TNEF 형식으로 이메일을 보내는 방법&#58; 개발자 가이드"
+"title": "Aspose.Email for .NET을 사용하여 TNEF 형식으로 이메일을 보내는 방법: 개발자 가이드"
 "url": "/ko/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 TNEF 형식으로 이메일을 보내는 방법: 개발자 가이드
 
 ## 소개
@@ -160,20 +155,20 @@ TNEF로 이메일을 보내는 몇 가지 실용적인 응용 프로그램은 �
 
 ## FAQ 섹션
 
-1. **TNEF란 무엇인가요?**
-   - TNEF는 Transport Neutral Encapsulation Format의 약자로, Outlook에서 풍부한 콘텐츠 첨부 파일을 보내는 데 사용됩니다.
-   
-2. **Aspose.Email을 다른 .NET 프레임워크와 함께 사용할 수 있나요?**
-   - 네, .NET의 특정 버전과의 호환성을 보장하세요.
+**TNEF란 무엇인가요?**  
+TNEF는 Transport Neutral Encapsulation Format의 약자로, Outlook에서 풍부한 콘텐츠 첨부 파일을 보내는 데 사용됩니다.
 
-3. **TNEF를 사용하여 이메일 암호화를 어떻게 처리합니까?**
-   - 사용하세요 `SecurityOptions` 에 있는 재산 `SmtpClient` 보안 설정을 구성합니다.
+**Aspose.Email을 다른 .NET 프레임워크와 함께 사용할 수 있나요?**  
+네, .NET의 특정 버전과의 호환성을 보장하세요.
 
-4. **SMTP 서버가 TNEF를 지원하지 않으면 어떻게 되나요?**
-   - 다른 서버를 선택하거나 애플리케이션의 기능을 조정해야 할 수도 있습니다.
+**TNEF를 사용하여 이메일 암호화를 어떻게 처리합니까?**  
+사용하세요 `SecurityOptions` 에 있는 재산 `SmtpClient` 보안 설정을 구성합니다.
 
-5. **Aspose.Email for .NET에서 자주 발생하는 문제는 어떻게 해결할 수 있나요?**
-   - 를 참조하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티 지원 및 문제 해결 팁을 확인하세요.
+**SMTP 서버가 TNEF를 지원하지 않으면 어떻게 되나요?**  
+다른 서버를 선택하거나 애플리케이션의 기능을 조정해야 할 수도 있습니다.
+
+**Aspose.Email for .NET에서 자주 발생하는 문제는 어떻게 해결할 수 있나요?**  
+를 참조하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티 지원 및 문제 해결 팁을 확인하세요.
 
 ## 자원
 
@@ -184,11 +179,3 @@ TNEF로 이메일을 보내는 몇 가지 실용적인 응용 프로그램은 �
 - **임시 면허**: 임시 면허를 취득하세요 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/)
 
 사용해 보실 준비가 되셨나요? 이 솔루션을 프로젝트에 구현하면 이메일 커뮤니케이션 처리 방식이 향상되어 풍부한 콘텐츠를 정확하고 효과적으로 전달할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email で .NET アプリケーションを強化しましょう。HTML 本文の設定、メールを MHTML に変換、メールのプロパティを簡単に管理する方法を学びましょう。"
-"title": "Aspose.Email for .NET&#58; HTML、MHTML、メールのプロパティ操作をマスター"
+"title": "Aspose.Email for .NET: HTML、MHTML、メールのプロパティ操作をマスター"
 "url": "/ja/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET: HTML、MHTML、メールのプロパティ操作をマスターする
 
 ## 導入
@@ -169,20 +164,20 @@ Aspose.Email for .NET を使用して、HTML 本文の設定、メールの MHTM
 
 ## FAQセクション
 
-1. **HTML での電子メールのフォーマットに関する問題をトラブルシューティングするにはどうすればよいですか?**
-   - HTML が適切に構成されていることを確認し、さまざまなメール クライアントでテストして互換性を検証します。
+**HTML での電子メールのフォーマットに関する問題をトラブルシューティングするにはどうすればよいですか?**  
+HTML が適切に構成されていることを確認し、さまざまなメール クライアントでテストして互換性を検証します。
 
-2. **Aspose.Email を使用して EML 以外の形式の電子メールを変換できますか?**
-   - はい、Aspose.Email は MSG、MHTML などのさまざまな形式をサポートしています。
+**Aspose.Email を使用して EML 以外の形式の電子メールを変換できますか?**  
+はい、Aspose.Email は MSG、MHTML などのさまざまな形式をサポートしています。
 
-3. **Aspose.Email のライセンス費用はいくらですか?**
-   - 訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 現在の価格とオプションを確認します。
+**Aspose.Email のライセンス費用はいくらですか?**  
+訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 現在の価格とオプションを確認します。
 
-4. **Aspose.Email を Web アプリケーションで使用することは可能ですか?**
-   - もちろんです！デスクトップアプリケーションとWebアプリケーションの両方にシームレスに統合できます。
+**Aspose.Email を Web アプリケーションで使用することは可能ですか?**  
+もちろんです！デスクトップアプリケーションとWebアプリケーションの両方にシームレスに統合できます。
 
-5. **Aspose.Email で大きな電子メール添付ファイルを処理するにはどうすればよいですか?**
-   - ストリーミング機能を活用して、大きなファイルを処理するときにメモリを効率的に管理します。
+**Aspose.Email で大きな電子メール添付ファイルを処理するにはどうすればよいですか?**  
+ストリーミング機能を活用して、大きなファイルを処理するときにメモリを効率的に管理します。
 
 ## リソース
 
@@ -192,11 +187,3 @@ Aspose.Email for .NET を使用して、HTML 本文の設定、メールの MHTM
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

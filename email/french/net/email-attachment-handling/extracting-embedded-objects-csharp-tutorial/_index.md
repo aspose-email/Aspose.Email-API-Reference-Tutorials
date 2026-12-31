@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraction d'objets incorporés - Tutoriel C#
-
 
 ## Introduction à l'extraction d'objets incorporés - Tutoriel C#
 
@@ -113,11 +106,3 @@ Absolument ! Aspose.Email pour .NET est compatible avec les applications Web AS
 ### Où puis-je trouver plus de documentation sur Aspose.Email ?
 
 Vous pouvez trouver une documentation détaillée et des exemples de code pour Aspose.Email sur [Référence de l'API Aspose.Email pour .NET](https://reference.aspose.com/email/net/) page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

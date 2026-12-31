@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir status de participante do compromisso com Aspose.Email para .NET
 ## Como gerenciar o status do participante em compromissos usando Aspose.Email para .NET
 No ambiente de negócios acelerado de hoje, organizar e gerenciar reuniões com eficiência é crucial. Definir status de participantes como "Aceito" ou "Recusado" pode agilizar significativamente o processo de agendamento de compromissos. Este guia orientará você na implementação desse recurso usando o Aspose.Email para .NET.
@@ -160,11 +155,3 @@ R: Sim, o Aspose.Email suporta diversas plataformas, incluindo Java e Python. Co
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Experimente implementar essas soluções em seus projetos e experimente o poder otimizado do Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

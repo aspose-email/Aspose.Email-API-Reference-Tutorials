@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de segurança e autenticação de e-mail para Aspose.Email Java
 
 Nossos tutoriais de segurança e autenticação demonstram como proteger comunicações por e-mail usando o Aspose.Email para Java. Estes guias práticos abrangem a implementação de criptografia de e-mail, a adição de assinaturas digitais, a configuração da assinatura DKIM, a configuração de autenticação segura e o gerenciamento programático de conexões SSL/TLS. Cada tutorial inclui exemplos detalhados de código Java para cenários comuns de segurança, ajudando você a criar aplicativos que mantêm a confidencialidade e a integridade do e-mail, garantindo a autenticação adequada do remetente.
@@ -33,11 +28,3 @@ Aprenda a proteger arquivos PST com o Aspose.Email para Java, incluindo proteç�
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일에서 이메일을 대량으로 효율적으로 삭제하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 PST 파일에서 이메일을 대량으로 삭제하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 PST 파일에서 이메일을 대량으로 삭제하는 방법: 포괄적인 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 PST 파일에서 이메일을 대량 삭제하는 방법
 
 ## 소개
@@ -136,16 +131,21 @@ Aspose.Email for .NET을 사용하여 대량 이메일 삭제를 구현하면 �
 이메일 변환이나 고급 검색 기능 등 Aspose.Email의 다양한 기능을 살펴보고 이메일 관리 솔루션을 더욱 향상시켜 보세요.
 
 ## FAQ 섹션
-1. **받은 편지함이 아닌 다른 폴더의 이메일을 삭제할 수 있나요?**
-   - 예, "받은 편지함"을 유효한 폴더 이름으로 바꾸기만 하면 됩니다. `GetSubFolder`.
-2. **대용량 PST 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 더 작은 단위로 삭제를 처리하고 시스템 리소스를 모니터링합니다.
-3. **삭제된 이메일은 어떻게 되나요? 복구가 가능한가요?**
-   - 사전에 백업하지 않으면 삭제된 이메일은 복구할 수 없습니다.
-4. **Aspose.Email은 모든 버전의 .NET Framework와 호환됩니까?**
-   - 대부분의 최신 .NET Framework 버전과 호환됩니다. 특정 사용 사례에 대한 호환성을 확인하세요.
-5. **삭제 과정에서 오류가 발생하면 어떻게 처리합니까?**
-   - 예외를 관리하고 발생한 모든 문제를 기록하기 위해 try-catch 블록을 구현합니다.
+
+**받은 편지함이 아닌 다른 폴더의 이메일을 삭제할 수 있나요?**  
+예, "받은 편지함"을 유효한 폴더 이름으로 바꾸기만 하면 됩니다. `GetSubFolder`.
+
+**대용량 PST 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+더 작은 단위로 삭제를 처리하고 시스템 리소스를 모니터링합니다.
+
+**삭제된 이메일은 어떻게 되나요? 복구가 가능한가요?**  
+사전에 백업하지 않으면 삭제된 이메일은 복구할 수 없습니다.
+
+**Aspose.Email은 모든 버전의 .NET Framework와 호환됩니까?**  
+대부분의 최신 .NET Framework 버전과 호환됩니다. 특정 사용 사례에 대한 호환성을 확인하세요.
+
+**삭제 과정에서 오류가 발생하면 어떻게 처리합니까?**  
+예외를 관리하고 발생한 모든 문제를 기록하기 위해 try-catch 블록을 구현합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Aspose.Email for .NET을 사용하여 대량 이메일 삭제를 구현하면 �
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

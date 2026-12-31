@@ -63,10 +63,6 @@ url: /cs/java/email-message-operations/save-emails-as-mht-using-aspose-email-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít licenci Aspose.Email k uložení e‑mailů jako MHT
 
 ## Úvod
@@ -262,20 +258,12 @@ Prozkoumejte, implementujte a transformujte své zpracování e‑mailů s Aspos
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-09-22  
+**Testováno s:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose  
 
 ## Související tutoriály
 
 - [Mistrovství Aspose.Email pro Java: Průvodce licencí a zpracováním e‑mailů](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [Jak převést MSG na MHT pomocí Aspose.Email pro Java – Průvodce krok za krokem](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Jak uložit MSG e‑maily pomocí Aspose.Email pro Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

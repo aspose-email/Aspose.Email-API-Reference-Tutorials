@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear entradas de diario MAPI con archivos adjuntos en C# usando Aspose.Email .NET
 
 ## Introducción
@@ -125,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Siguiendo este tutorial, ha aprendido a crear un diario MAPI con Aspose.Email .NET. Esta biblioteca, repleta de funciones, le permite gestionar tareas de correo electrónico de forma eficiente con una fácil integración y automatización. Explore más integrando con otros sistemas o personalizando sus entradas de diario según sus necesidades específicas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un MapiJournal?**
-   - Un objeto MapiJournal representa una entrada estructurada utilizada en sistemas de correo electrónico, similar a los eventos de calendario con información adicional.
-2. **¿Cómo puedo manejar las rutas de archivos de forma segura?**
-   - Siempre valide y desinfecte las rutas de entrada para evitar vulnerabilidades de recorrido de directorio.
-3. **¿Puedo agregar varios archivos adjuntos?**
-   - Sí, itere sobre una serie de rutas de archivos para adjuntar múltiples archivos a su MapiJournal.
-4. **¿Qué pasa si mi diario no se guarda correctamente?**
-   - Asegúrese de que el directorio de salida se pueda escribir y verifique que todos los nombres de archivos sean válidos.
-5. **¿Existen limitaciones en el tamaño de los archivos adjuntos?**
-   - Consulte la documentación para conocer las restricciones específicas relacionadas con los proveedores de servicios de correo electrónico o las configuraciones del sistema.
+
+**¿Qué es un MapiJournal?**  
+Un objeto MapiJournal representa una entrada estructurada utilizada en sistemas de correo electrónico, similar a los eventos de calendario con información adicional.
+
+**¿Cómo puedo manejar las rutas de archivos de forma segura?**  
+Siempre valide y desinfecte las rutas de entrada para evitar vulnerabilidades de recorrido de directorio.
+
+**¿Puedo agregar varios archivos adjuntos?**  
+Sí, itere sobre una serie de rutas de archivos para adjuntar múltiples archivos a su MapiJournal.
+
+**¿Qué pasa si mi diario no se guarda correctamente?**  
+Asegúrese de que el directorio de salida se pueda escribir y verifique que todos los nombres de archivos sean válidos.
+
+**¿Existen limitaciones en el tamaño de los archivos adjuntos?**  
+Consulte la documentación para conocer las restricciones específicas relacionadas con los proveedores de servicios de correo electrónico o las configuraciones del sistema.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -145,11 +145,3 @@ Siguiendo este tutorial, ha aprendido a crear un diario MAPI con Aspose.Email .N
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Al dominar Aspose.Email .NET, podrá optimizar sus flujos de trabajo de correo electrónico con una automatización y organización mejoradas. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

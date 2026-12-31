@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email elsajátítása Java-ban: Átfogó útmutató az e-mail automatizáláshoz és az SMTP kliens műveletekhez
 
 ## Bevezetés
@@ -180,11 +175,3 @@ A: Kötegelt vagy sorba állító rendszerek bevezetése az e-mail-feldolgozás 
 - **Támogatás:** Csatlakozz a közösséghez és kérj segítséget [Aspose Fórum](https://forum.aspose.com/c/email/10).
 
 Készen állsz, hogy e-maileket küldj Javával? Próbáld ki az Aspose.Emailt még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

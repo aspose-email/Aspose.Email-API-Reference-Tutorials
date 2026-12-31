@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu tác vụ Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -149,20 +144,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và lư
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet UI để thêm vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet UI để thêm vào dự án của bạn.
 
-2. **Giấy phép tạm thời là gì?**
-   - Giấy phép tạm thời cho phép truy cập đầy đủ vào các tính năng mà không cần mua, lý tưởng cho việc đánh giá.
+**Giấy phép tạm thời là gì?**  
+Giấy phép tạm thời cho phép truy cập đầy đủ vào các tính năng mà không cần mua, lý tưởng cho việc đánh giá.
 
-3. **Tôi có thể sử dụng Aspose.Email trong các dự án thương mại không?**
-   - Có, nhưng bạn phải có giấy phép phù hợp từ Aspose.
+**Tôi có thể sử dụng Aspose.Email trong các dự án thương mại không?**  
+Có, nhưng bạn phải có giấy phép phù hợp từ Aspose.
 
-4. **Làm thế nào để lưu tác vụ dưới dạng tệp .msg?**
-   - Sử dụng `Save` phương pháp có đường dẫn tệp hợp lệ trên hệ thống của bạn.
+**Làm thế nào để lưu tác vụ dưới dạng tệp .msg?**  
+Sử dụng `Save` phương pháp có đường dẫn tệp hợp lệ trên hệ thống của bạn.
 
-5. **Những vấn đề thường gặp khi sử dụng Aspose.Email là gì?**
-   - Kiểm tra giấy phép chính xác, đảm bảo có đường dẫn để lưu tệp và xác minh khả năng tương thích của API.
+**Những vấn đề thường gặp khi sử dụng Aspose.Email là gì?**  
+Kiểm tra giấy phép chính xác, đảm bảo có đường dẫn để lưu tệp và xác minh khả năng tương thích của API.
 
 ## Tài nguyên
 
@@ -172,11 +167,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và lư
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

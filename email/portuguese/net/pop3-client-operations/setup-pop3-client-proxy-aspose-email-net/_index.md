@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar um cliente POP3 com proxy usando Aspose.Email para .NET
 
 ## Introdução
@@ -157,11 +152,3 @@ R5: Use uma configuração de servidor de e-mail local, como hMailServer ou Mail
 - [Teste gratuito e licença temporária](https://releases.aspose.com/email/net/)
 
 Embarque em sua jornada com o Aspose.Email hoje mesmo e libere todo o potencial da comunicação por e-mail em aplicativos .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

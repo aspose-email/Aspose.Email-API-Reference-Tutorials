@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان الاتصال بخادم Exchange باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // إنشاء مثيل لـ ExchangeClient باستخدام بيانات الاعتماد وURI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/المسؤول\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

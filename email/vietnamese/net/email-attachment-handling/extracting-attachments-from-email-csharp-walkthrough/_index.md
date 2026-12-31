@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tệp đính kèm từ Email - Hướng dẫn C#
-
 
 ## Giới thiệu về Trích xuất Tệp đính kèm từ Email - Hướng dẫn C# sử dụng Aspose.Email cho .NET
 
@@ -122,11 +115,3 @@ Aspose.Email hỗ trợ .NET Framework và .NET Core.
 ### Tôi có thể tìm thêm thông tin về Aspose.Email ở đâu?
 
 Để biết tài liệu chi tiết và ví dụ, hãy tham khảo [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

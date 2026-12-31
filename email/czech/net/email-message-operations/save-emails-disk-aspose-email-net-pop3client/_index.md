@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ukládat e-maily na disk bez parsování pomocí Aspose.Email .NET a Pop3Client
 
 ## Zavedení
@@ -162,11 +157,3 @@ V tomto tutoriálu jste se naučili, jak ukládat e-maily přímo na disk bez pa
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

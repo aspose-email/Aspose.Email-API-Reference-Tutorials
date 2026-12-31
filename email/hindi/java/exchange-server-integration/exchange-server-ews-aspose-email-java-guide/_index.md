@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Aspose.Email for Java के साथ EWS का उपयोग करके Exchange सर्वर से कैसे कनेक्ट करें। यह गाइड सेटअप, कॉन्फ़िगरेशन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Email for Java के साथ EWS का उपयोग करके Exchange सर्वर से कैसे कनेक्ट करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email for Java के साथ EWS का उपयोग करके Exchange सर्वर से कैसे कनेक्ट करें: एक व्यापक गाइड"
 "url": "/hi/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ EWS का उपयोग करके Exchange सर्वर से कैसे कनेक्ट करें
 
 ## परिचय
@@ -177,11 +172,3 @@ A5: Aspose.Email कैलेंडर प्रबंधन और संपर
 - [सहायता के लिए सामुदायिक फोरम में शामिल हों](https://forum.aspose.com/c/email/10)
 
 अपने Exchange सर्वर कनेक्शन को आत्मविश्वास के साथ क्रियान्वित करने में जुट जाएँ, और यदि आपके पास और प्रश्न हों तो Aspose के सामुदायिक फ़ोरम में शामिल होने पर विचार करें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

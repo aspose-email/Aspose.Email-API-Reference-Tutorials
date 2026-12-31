@@ -77,11 +77,6 @@ url: /el/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε Κοινόχρηστο Γραμματοκιβώτιο Java χρησιμοποιώντας Aspose.Email – Οδηγός
 
 ## Εισαγωγή
@@ -237,24 +232,15 @@ for (String item : items) {
 **Ε: Πού μπορώ να λάβω βοήθεια αν αντιμετωπίσω προβλήματα;**  
 Α: Δημοσιεύστε ερωτήσεις στο επίσημο [Aspose forum](https://forum.aspose.com/c/email/10), όπου το προσωπικό και τα μέλη της κοινότητας απαντούν γρήγορα.
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-07-08  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.9  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [How to Connect to Exchange Server using Aspose.Email in Java: Step-by-Step Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [How to Create an EWSClient Instance Using Aspose.Email for Java: Exchange Server Integration Guide](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Efficiently Connect and List Exchange Messages Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

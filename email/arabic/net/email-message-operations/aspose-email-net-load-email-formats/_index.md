@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل ملفات EML وHTML وMHTML وMSG باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -161,17 +156,20 @@ MailMessage mailMessageMsg = MailMessage.Load(dataDir + "Message.msg");
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هي تنسيقات الملفات التي يدعمها Aspose.Email؟**
-   - إنه يدعم EML، HTML، MHTML، MSG، والمزيد.
-   
-2. **كيف يمكنني الحصول على ترخيص تجريبي مجاني؟**
-   - يزور [موقع Aspose](https://purchase.aspose.com/temporary-license/) لطلب واحد.
-3. **هل يمكنني استخدام Aspose.Email في التطبيقات التجارية؟**
-   - نعم، بعد شراء الترخيص، يمكن استخدامه لأغراض تجارية.
-4. **ما هي بعض المشاكل الشائعة عند تحميل رسائل البريد الإلكتروني؟**
-   - غالبًا ما تتسبب مسارات الملفات غير الصحيحة أو التبعيات المفقودة في حدوث مشكلات.
-5. **كيف يمكنني دمج Aspose.Email مع أنظمة أخرى؟**
-   - استخدم واجهة برمجة التطبيقات الشاملة الخاصة به لتوصيل البيانات وتبادلها بين منصات مختلفة.
+**ما هي تنسيقات الملفات التي يدعمها Aspose.Email؟**  
+إنه يدعم EML، HTML، MHTML، MSG، والمزيد.
+
+**كيف يمكنني الحصول على ترخيص تجريبي مجاني؟**  
+يزور [موقع Aspose](https://purchase.aspose.com/temporary-license/) لطلب واحد.
+
+**هل يمكنني استخدام Aspose.Email في التطبيقات التجارية؟**  
+نعم، بعد شراء الترخيص، يمكن استخدامه لأغراض تجارية.
+
+**ما هي بعض المشاكل الشائعة عند تحميل رسائل البريد الإلكتروني؟**  
+غالبًا ما تتسبب مسارات الملفات غير الصحيحة أو التبعيات المفقودة في حدوث مشكلات.
+
+**كيف يمكنني دمج Aspose.Email مع أنظمة أخرى؟**  
+استخدم واجهة برمجة التطبيقات الشاملة الخاصة به لتوصيل البيانات وتبادلها بين منصات مختلفة.
 
 ## موارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ MailMessage mailMessageMsg = MailMessage.Load(dataDir + "Message.msg");
 - [معلومات عن النسخة التجريبية المجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

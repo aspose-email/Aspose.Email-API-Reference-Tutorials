@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könnyed e-mail exportálás EML-be C# használatával
-
 
 Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan exportálhatunk e-mail üzeneteket EML formátumba C# használatával az Aspose.Email for .NET segítségével. Az EML fájlokat széles körben használják e-mail üzenetek tárolására és archiválására, így ez a folyamat elengedhetetlen a különféle alkalmazásokhoz.
 
@@ -99,11 +92,3 @@ Az Aspose.Email for .NET segítségével az e-mail üzenetek EML formátumba exp
 
 ### 5. Hol kaphatok támogatást az Aspose.Emailhez?
    Támogatásért és közösségi segítségért látogassa meg a [Aspose.Email fórum](https://forum.aspose.com/c/email/12).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

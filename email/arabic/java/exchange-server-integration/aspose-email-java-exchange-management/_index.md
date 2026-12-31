@@ -58,10 +58,6 @@ url: /ar/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط خادم Exchange جافا مع Aspose.Email
 
 ## مقدمة
@@ -147,14 +143,6 @@ A: يمكن للمكتبة العمل مع صناديق بريد تتجاوز 10
 **تم الاختبار مع:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -175,11 +163,3 @@ public class ExchangeServerSetup {
 - [الاتصال بكفاءة وإدراج رسائل Exchange باستخدام Aspose.Email لجافا: دليل شامل](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [كيفية إنشاء مثيل EWSClient باستخدام Aspose.Email لجافا: دليل دمج خادم Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [كيفية الاتصال وإدراج مجلدات خادم Exchange باستخدام Aspose.Email لجافا](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET: Um guia completo para cabeçalhos de e-mail personalizados e configuração SMTP
 
 ## Introdução
@@ -185,11 +180,3 @@ R: Use blocos try-catch em torno do método de envio do seu cliente SMTP para ca
 - **Teste grátis**: [Comece com uma licença gratuita](https://releases.aspose.com/email/net/)
 - **Licença Temporária**: [Solicitar acesso temporário](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

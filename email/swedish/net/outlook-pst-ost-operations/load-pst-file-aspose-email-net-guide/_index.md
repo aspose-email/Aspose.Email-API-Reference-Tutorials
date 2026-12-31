@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här laddar du en PST-fil i .NET med Aspose.Email: En omfattande utvecklarguide
 
 ## Introduktion
@@ -125,31 +120,23 @@ Redo att testa det? Börja implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET, och varför ska jag använda det?**
-   - Det förenklar e-posthanteringsuppgifter som att ladda PST-filer, vilket gör det möjligt för utvecklare att integrera avancerade e-postfunktioner i sina applikationer.
+**Vad är Aspose.Email för .NET, och varför ska jag använda det?**  
+Det förenklar e-posthanteringsuppgifter som att ladda PST-filer, vilket gör det möjligt för utvecklare att integrera avancerade e-postfunktioner i sina applikationer.
 
-2. **Hur installerar jag Aspose.Email i mitt projekt?**
-   - Lägg till Aspose.Email-paketet med hjälp av NuGet Package Manager eller genom att köra `dotnet add package Aspose.Email` via .NET CLI.
+**Hur installerar jag Aspose.Email i mitt projekt?**  
+Lägg till Aspose.Email-paketet med hjälp av NuGet Package Manager eller genom att köra `dotnet add package Aspose.Email` via .NET CLI.
 
-3. **Kan jag ladda krypterade PST-filer med Aspose.Email?**
-   - Ja, Aspose.Email stöder laddning av krypterade PST-filer om du anger nödvändiga inloggningsuppgifter.
+**Kan jag ladda krypterade PST-filer med Aspose.Email?**  
+Ja, Aspose.Email stöder laddning av krypterade PST-filer om du anger nödvändiga inloggningsuppgifter.
 
-4. **Vilka är några vanliga problem när man laddar en PST-fil?**
-   - Vanliga problem inkluderar felaktiga sökvägar eller saknade beroenden. Se till att din installation uppfyller kraven i den här guiden.
+**Vilka är några vanliga problem när man laddar en PST-fil?**  
+Vanliga problem inkluderar felaktiga sökvägar eller saknade beroenden. Se till att din installation uppfyller kraven i den här guiden.
 
-5. **Var kan jag hitta mer information om funktionerna i Aspose.Email?**
-   - Besök [Asposes officiella dokumentation](https://reference.aspose.com/email/net/) för detaljerade guider och API-referenser.
+**Var kan jag hitta mer information om funktionerna i Aspose.Email?**  
+Besök [Asposes officiella dokumentation](https://reference.aspose.com/email/net/) för detaljerade guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose-dokumentation](https://reference.aspose.com/email/net/).
 - **Ladda ner**Hämta den senaste versionen av Aspose.Email från [Aspose-utgåvor](https://releases.aspose.com/email/net/).
 - **Köp och licensiering**Skaffa en licens eller provperiod genom [Aspose-köp](https://purchase.aspose.com/buy) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

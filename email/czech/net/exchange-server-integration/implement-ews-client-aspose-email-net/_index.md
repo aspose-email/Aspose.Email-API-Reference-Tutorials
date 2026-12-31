@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat a konfigurovat klienta EWS s Aspose.Email .NET pro integraci s Exchange Serverem
 
 ## Zavedení
@@ -65,11 +60,4 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // Inicializujte klienta EWS s přihlašovacími údaji.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

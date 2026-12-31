@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Günlük Tekrarlayan Bir MapiTask Nasıl Oluşturulur | Adım Adım Kılavuz
 
 ## giriiş
@@ -138,16 +133,21 @@ Artık bir `MapiTask` Aspose.Email for .NET kullanarak günlük tekrarlama ile. 
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu kavramları bugün bir projede uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET ne için kullanılır?**
-   - .NET uygulamalarında e-posta, takvim ve görevle ilgili işlemleri programlı olarak yönetmek için kapsamlı bir kütüphanedir.
-2. **Günlük dışında başka tekrarlama desenleri ayarlayabilir miyim?**
-   - Evet, haftalık, aylık veya özel yineleme desenlerini kullanarak yapılandırabilirsiniz. `MapiCalendarRecurrencePatternType`.
-3. **Görevleri .msg dışında bir formatta kaydetmek mümkün müdür?**
-   - Aspose.Email çeşitli formatları destekler; bkz. [GörevKaydetBiçimlendir](https://reference.aspose.com/email/net/) Daha fazla seçenek için.
-4. **Görevleri kaydederken istisnaları nasıl ele alabilirim?**
-   - Görev kaydetme mantığınız etrafına try-catch blokları uygulayarak hataları zarif bir şekilde yönetin.
-5. **Aspose.Email için geçici lisansı nereden alabilirim?**
-   - Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**Aspose.Email for .NET ne için kullanılır?**  
+.NET uygulamalarında e-posta, takvim ve görevle ilgili işlemleri programlı olarak yönetmek için kapsamlı bir kütüphanedir.
+
+**Günlük dışında başka tekrarlama desenleri ayarlayabilir miyim?**  
+Evet, haftalık, aylık veya özel yineleme desenlerini kullanarak yapılandırabilirsiniz. `MapiCalendarRecurrencePatternType`.
+
+**Görevleri .msg dışında bir formatta kaydetmek mümkün müdür?**  
+Aspose.Email çeşitli formatları destekler; bkz. [GörevKaydetBiçimlendir](https://reference.aspose.com/email/net/) Daha fazla seçenek için.
+
+**Görevleri kaydederken istisnaları nasıl ele alabilirim?**  
+Görev kaydetme mantığınız etrafına try-catch blokları uygulayarak hataları zarif bir şekilde yönetin.
+
+**Aspose.Email için geçici lisansı nereden alabilirim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu kavramları bugü
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przewodnik C# — wyodrębnianie nagłówków wiadomości e-mail
-
 
 Czy kiedykolwiek zastanawiałeś się, jak wyodrębnić nagłówki wiadomości e-mail za pomocą języka C#? Nagłówki wiadomości e-mail zawierają cenne informacje o nadawcy, odbiorcy, temacie i różnych innych szczegółach. W tym przewodniku przeprowadzimy Cię przez proces wyodrębniania nagłówków wiadomości e-mail krok po kroku za pomocą potężnej biblioteki Aspose.Email dla .NET. Ta biblioteka zapewnia kompleksowy zestaw funkcji do pracy z wiadomościami e-mail w aplikacjach .NET.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Gdzie mogę uzyskać dostęp do dokumentacji Aspose.Email i pobrać bibliotekę?
 
 Dokumentację znajdziesz pod adresem [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Aby pobrać bibliotekę, odwiedź [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 方法 - 擷取解碼後的標頭值
-
 
 在本教學中，我們將指導您使用 Aspose.Email for .NET 從電子郵件中提取解碼後的標頭值。 Aspose.Email for .NET 是一個強大的程式庫，可協助開發人員處理電子郵件的各個方面，包括讀取和操作電子郵件標頭。
 
@@ -85,11 +78,3 @@ Aspose.Email for .NET 是一個商業庫。您可以透過以下方式探索其�
 ## 結論
 
 在本教學中，您學習如何利用 Aspose.Email for .NET 從電子郵件中擷取解碼後的標頭值。 Aspose.Email for .NET 提供了一套全面的工具，使開發人員能夠有效率地處理電子郵件，包括處理標頭。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

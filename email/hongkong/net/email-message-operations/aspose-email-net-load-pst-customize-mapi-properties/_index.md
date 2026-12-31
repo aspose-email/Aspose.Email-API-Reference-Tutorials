@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 載入 PST 檔案並自訂 MAPI 屬性以高效管理電子郵件資料。立即增強您的 .NET 應用程式。"
-"title": "掌握電子郵件管理&#58;使用 Aspose.Email .NET 載入 PST 檔案並自訂 MAPI 屬性"
+"title": "掌握電子郵件管理:使用 Aspose.Email .NET 載入 PST 檔案並自訂 MAPI 屬性"
 "url": "/zh-hant/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握電子郵件管理：使用 Aspose.Email .NET 載入 PST 檔案並自訂 MAPI 屬性
 
 ## 介紹
@@ -132,11 +127,4 @@ class Program
 
         // 建立並新增自訂命名屬性
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

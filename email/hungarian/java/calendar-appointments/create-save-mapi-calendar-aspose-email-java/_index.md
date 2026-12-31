@@ -69,10 +69,6 @@ url: /hu/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outlook naptár PST exportálása Aspose.Email segítségével – Java
 
 ## Bevezetés
@@ -292,11 +288,3 @@ A mélyebb feltárásért tekintse meg a hivatalos [documentation](https://refer
 - [Outlook PST fájlok létrehozása és kezelése Aspose.Email for Java használatával](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-pst-files/)
 - [PST fájlok létrehozása Aspose.Email for Java-val](/email/java/email-parsing-analysis/aspose-email-java-create-pst-guide/)
 - [Naptárelem létrehozása Java-ban Aspose.Email használatával](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

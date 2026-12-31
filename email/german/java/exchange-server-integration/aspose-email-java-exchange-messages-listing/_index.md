@@ -68,10 +68,6 @@ url: /de/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Exchange verbindet und öffentliche Ordner in Java auflistet
 
 ## Einleitung
@@ -268,19 +264,12 @@ Sie haben nun ein vollständiges, produktionsreifes Rezept für **how to connect
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-02  
+**Getestet mit:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Wie man sich mit dem Exchange-Server verbindet mit Aspose.Email in Java: Schritt-für-Schritt-Anleitung](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Wie man sich verbindet und Exchange-Server-Ordner mit Aspose.Email für Java auflistet](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Verwalten von Exchange-Server-Ordnern mit Aspose.Email für Java: Ein umfassender Leitfaden](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

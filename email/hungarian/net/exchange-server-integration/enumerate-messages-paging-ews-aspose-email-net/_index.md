@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony e-mail-kezelés: Üzenetek számozása lapozással az EWS-ben az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -127,15 +122,20 @@ Most már alaposan ismeri az Aspose.Email for .NET és EWS használatával tört
 - Integrálható más rendszerekkel, például CRM-mel vagy analitikai eszközökkel a funkciók bővítése érdekében.
 
 ## GYIK szekció
-1. **Legfeljebb hány elemet állíthatok be oldalanként?**
+
+**Legfeljebb hány elemet állíthatok be oldalanként?**  
 A korlát az Exchange szerver konfigurációjától függ, de egy ésszerű szám, például 10-50 beállítása segít a teljesítmény hatékony kezelésében.
-2. **Hogyan kezeljem a hálózati megszakadásokat személyhívás közben?**
+
+**Hogyan kezeljem a hálózati megszakadásokat személyhívás közben?**  
 Implementáljon újrapróbálkozási logikát és kivételkezelést az ideiglenes kapcsolódási problémák esetén is megbízható működés biztosítása érdekében.
-3. **Használhatom az Aspose.Emailt más e-mail protokollokkal is az EWS-en kívül?**
+
+**Használhatom az Aspose.Emailt más e-mail protokollokkal is az EWS-en kívül?**  
 Igen, az Aspose.Email támogatja az IMAP-ot, a POP3-at és egyebeket, így sokoldalú integrációs lehetőségeket kínál.
-4. **Szükséges-e a személyhívás, ha kicsi a postaládám?**
+
+**Szükséges-e a személyhívás, ha kicsi a postaládám?**  
 Bár nem mindig szükséges, a lapozás mégis előnyökkel járhat a következetes teljesítménykezelés szempontjából.
-5. **Mi történik, ha a szerver URL-címe megváltozik a kezdeti beállítás után?**
+
+**Mi történik, ha a szerver URL-címe megváltozik a kezdeti beállítás után?**  
 Frissítse a `IEWSClient` példányt az új URL-címmel a kapcsolat fenntartása érdekében.
 
 ## Erőforrás
@@ -147,11 +147,3 @@ Frissítse a `IEWSClient` példányt az új URL-címmel a kapcsolat fenntartása
 - **Támogatás**Látogassa meg a [Aspose fórum e-mailekhez](https://forum.aspose.com/c/email/10)
 
 Kezdje el az e-mail-kezelés elsajátításának útját az Aspose.Email for .NET segítségével, és alakítsa át a nagy adathalmazok alkalmazásaiban való kezelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

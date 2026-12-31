@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "تعرف على كيفية إضافة رؤوس بريد إلكتروني مخصصة وتكوين عميل SMTP باستخدام Aspose.Email لـ .NET باستخدام هذا الدليل الشامل."
-"title": "Master Aspose.Email .NET&#58; إضافة رؤوس مخصصة وتكوين عميل SMTP"
+"title": "Master Aspose.Email .NET: إضافة رؤوس مخصصة وتكوين عميل SMTP"
 "url": "/ar/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: دليل شامل لعناوين البريد الإلكتروني المخصصة وتكوين SMTP
 
 ## مقدمة
@@ -185,11 +180,3 @@ client.Port = 25;
 - **نسخة تجريبية مجانية**: [ابدأ باستخدام ترخيص مجاني](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على الوصول المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้การจัดการการนัดหมายในปฏิทิน Exchange โดยใช้ Aspose.Email สำหรับ .NET รวมถึงการสร้าง อัปเดต และลบการประชุม เหมาะสำหรับนักพัฒนา .NET ที่ต้องการบูรณาการกับ Microsoft Exchange"
-"title": "การจัดการปฏิทิน Exchange ด้วย Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การจัดการปฏิทิน Exchange ด้วย Aspose.Email .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/exchange-calendar-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการปฏิทิน Exchange ด้วย Aspose.Email .NET: คู่มือฉบับสมบูรณ์
 
 การจัดการปฏิทินอย่างมีประสิทธิภาพในแวดวงธุรกิจถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อใช้เครื่องมืออย่าง Exchange Server ของ Microsoft คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ไลบรารี Aspose.Email .NET เพื่อจัดการการนัดหมายในปฏิทินบนเซิร์ฟเวอร์ Exchange ได้อย่างราบรื่น
@@ -157,11 +152,3 @@ A: ใช่ Aspose.Email รองรับการสร้างและจ
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 ดำดิ่งสู่โลกแห่งการจัดการปฏิทินด้วย Aspose.Email สำหรับ .NET และปรับปรุงกระบวนการทางธุรกิจของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

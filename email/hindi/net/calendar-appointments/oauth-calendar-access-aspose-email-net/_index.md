@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ OAuth प्रमाणीकरण और कैलेंडर एक्सेस प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -178,11 +173,3 @@ A5: का उपयोग करके नियम परिभाषित �
 - **सहायता:** [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 इस गाइड का पालन करके, अब आप अपनी परियोजनाओं में .NET के लिए Aspose.Email का उपयोग करके OAuth प्रमाणीकरण को लागू करने और कैलेंडर एक्सेस नियमों को प्रबंधित करने के लिए अच्छी तरह से सुसज्जित हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

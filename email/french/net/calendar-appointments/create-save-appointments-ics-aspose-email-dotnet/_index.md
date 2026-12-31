@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et enregistrer des rendez-vous au format ICS avec Aspose.Email pour .NET
 
 ## Introduction
@@ -145,16 +140,20 @@ Prêt à aller plus loin ? Implémentez cette solution dans votre projet dès a
 
 ## Section FAQ
 
-1. **Comment gérer les fuseaux horaires lors de la création de rendez-vous ?**
-   Réglez le `TimeZone` propriété utilisant `TimeZoneInfo`.
-2. **Puis-je ajouter plusieurs participants à la fois ?**
-   Oui, utilisez une boucle ou une collection pour ajouter plusieurs `MailAddress` objets.
-3. **Que faire si mon chemin de fichier est incorrect lors de l'enregistrement d'un fichier ICS ?**
-   Assurez-vous que votre application dispose des autorisations nécessaires et vérifiez que le répertoire existe avant de l'enregistrer.
-4. **Comment assurer la compatibilité avec différentes applications de calendrier ?**
-   Suivez de près les normes ICS, en effectuant des tests sur plusieurs plates-formes lorsque cela est possible.
-5. **Aspose.Email peut-il gérer les rendez-vous récurrents ?**
-   Oui, explorez `RecurrencePattern` pour configurer des événements répétitifs.
+**Comment gérer les fuseaux horaires lors de la création de rendez-vous ?**  
+Réglez le `TimeZone` propriété utilisant `TimeZoneInfo`.
+
+**Puis-je ajouter plusieurs participants à la fois ?**  
+Oui, utilisez une boucle ou une collection pour ajouter plusieurs `MailAddress` objets.
+
+**Que faire si mon chemin de fichier est incorrect lors de l'enregistrement d'un fichier ICS ?**  
+Assurez-vous que votre application dispose des autorisations nécessaires et vérifiez que le répertoire existe avant de l'enregistrer.
+
+**Comment assurer la compatibilité avec différentes applications de calendrier ?**  
+Suivez de près les normes ICS, en effectuant des tests sur plusieurs plates-formes lorsque cela est possible.
+
+**Aspose.Email peut-il gérer les rendez-vous récurrents ?**  
+Oui, explorez `RecurrencePattern` pour configurer des événements répétitifs.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Prêt à aller plus loin ? Implémentez cette solution dans votre projet dès a
 - **Essai gratuit :** [Essayez Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

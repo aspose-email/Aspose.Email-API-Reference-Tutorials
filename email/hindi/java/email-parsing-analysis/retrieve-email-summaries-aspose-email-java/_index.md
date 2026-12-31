@@ -53,11 +53,6 @@ url: /hi/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Java ट्यूटोरियल: ईमेल सारांश प्राप्त करें
 
 ## परिचय
@@ -210,12 +205,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - [Aspose.Email Java के साथ ईमेल पुनर्प्राप्ति में महारत: क्रमांक और अद्वितीय URI का उपयोग](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [Aspose.Email लाइब्रेरी का उपयोग करके Java में POP3 क्लाइंट सेटअप कैसे करें](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Aspose.Email for Java के साथ ईमेल संदेश संचालन ट्यूटोरियल](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

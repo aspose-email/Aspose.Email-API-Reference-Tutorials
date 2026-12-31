@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chargez et traitez efficacement les fichiers PST Outlook avec Aspose.Email pour Java
 
 ## Introduction
@@ -230,11 +225,3 @@ A5 : Des problèmes tels que des fichiers corrompus ou des formats non pris en 
 - **Essai gratuit :** [Essais gratuits d'Aspose Email](https://releases.aspose.com/email/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

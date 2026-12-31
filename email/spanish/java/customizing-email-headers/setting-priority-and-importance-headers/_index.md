@@ -38,12 +38,6 @@ url: /es/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer encabezados de prioridad e importancia con Aspose.Email
 
 En este tutorial completo, **aprenderás a establecer la prioridad** y los encabezados de importancia en tus mensajes de correo electrónico Java usando Aspose.Email. Ya sea que necesites **enviar correo de alta prioridad** para propuestas comerciales críticas en tiempo o simplemente quieras marcar un mensaje como importante, los pasos a continuación te guiarán a través de todo el proceso, desde la configuración del proyecto hasta el envío del mensaje final.
@@ -157,12 +151,3 @@ A: Use `mailMessage.getAttachments().add(new Attachment("filePath"))`. The libra
 - [Domina la personalización de encabezados de correo en Java con Aspose.Email: Guía completa](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Domina Aspose.Email Java: Configura encabezados de correo personalizados y envía correos usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email para Java: Guía completa para crear y enviar correos vía SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

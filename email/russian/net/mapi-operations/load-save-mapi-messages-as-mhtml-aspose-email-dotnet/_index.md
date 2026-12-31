@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить и сохранить сообщения MAPI в формате MHTML с помощью Aspose.Email для .NET
 
 ## Введение
@@ -172,11 +167,3 @@ dynamic msg.Save(outputFile, opt);
    - Используйте эффективные с точки зрения памяти методы, такие как потоковая передача для чтения/записи больших файлов.
 4. **Могу ли я интегрировать эту функцию в веб-приложение?**
    - Безусловно! Эта функция идеально подходит для веб-приложений, требующих функций управления электронной почтой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

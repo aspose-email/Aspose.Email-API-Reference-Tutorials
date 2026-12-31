@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET : implémenter la validation du certificat SSL et télécharger récursivement les messages depuis Exchange Server
 
 ## Introduction
@@ -209,11 +204,3 @@ Pour optimiser les performances lors de l'utilisation d'Aspose.Email, tenez comp
 
 ## Conclusion
 En implémentant la gestion de la validation des certificats SSL et en téléchargeant récursivement les messages depuis Exchange Server, vous garantissez des connexions sécurisées et une gestion efficace des e-mails dans vos applications .NET. Ces techniques simplifient les opérations et renforcent la sécurité des données pour les organisations utilisant des serveurs Microsoft Exchange.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

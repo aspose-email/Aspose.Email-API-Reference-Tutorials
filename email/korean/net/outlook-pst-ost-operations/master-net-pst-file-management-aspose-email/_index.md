@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 PST 파일을 효율적으로 생성, 관리 및 검색하는 방법을 알아보세요. 이메일 워크플로를 원활하게 자동화하세요."
-"title": "Aspose.Email을 활용한 .NET PST 파일 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email을 활용한 .NET PST 파일 관리 마스터하기: 종합 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 활용한 .NET PST 파일 관리 마스터하기
 
 ## 소개
@@ -90,11 +85,4 @@ Aspose.Email 라이브러리를 사용하여 받은 편지함 폴더가 있는 �
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

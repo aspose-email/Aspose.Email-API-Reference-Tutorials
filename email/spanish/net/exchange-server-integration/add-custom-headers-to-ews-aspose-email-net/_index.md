@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar encabezados personalizados a solicitudes EWS usando Aspose.Email para .NET
 
 ## Introducción
@@ -156,20 +151,20 @@ Ya domina la adición de encabezados personalizados a las solicitudes EWS con As
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos previos para utilizar Aspose.Email para .NET?**
-   - Conocimientos básicos de C# y familiaridad con Exchange Web Services (EWS).
+**¿Cuáles son los requisitos previos para utilizar Aspose.Email para .NET?**  
+Conocimientos básicos de C# y familiaridad con Exchange Web Services (EWS).
 
-2. **¿Cómo instalo Aspose.Email en mi proyecto?**
-   - Utilice NuGet, .NET CLI o la consola del administrador de paquetes como se muestra arriba.
+**¿Cómo instalo Aspose.Email en mi proyecto?**  
+Utilice NuGet, .NET CLI o la consola del administrador de paquetes como se muestra arriba.
 
-3. **¿Puedo agregar varios encabezados personalizados a una sola solicitud?**
-   - Sí, simplemente agregue cada encabezado a su colección antes de enviar la solicitud.
+**¿Puedo agregar varios encabezados personalizados a una sola solicitud?**  
+Sí, simplemente agregue cada encabezado a su colección antes de enviar la solicitud.
 
-4. **¿Qué debo hacer si encuentro problemas de autenticación?**
-   - Verifique que sus credenciales sean correctas y tengan los permisos adecuados para acceder al servidor EWS.
+**¿Qué debo hacer si encuentro problemas de autenticación?**  
+Verifique que sus credenciales sean correctas y tengan los permisos adecuados para acceder al servidor EWS.
 
-5. **¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Email?**
-   - Utilice métodos asincrónicos, administre la memoria de manera eficiente y limite las solicitudes innecesarias.
+**¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Email?**  
+Utilice métodos asincrónicos, administre la memoria de manera eficiente y limite las solicitudes innecesarias.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ Ya domina la adición de encabezados personalizados a las solicitudes EWS con As
 - [Descarga de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

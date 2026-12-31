@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak nastavit klienta IMAP v Aspose.Email pro .NET, efektivně spravovat e-mailové složky a optimalizovat své .NET aplikace s tímto komplexním průvodcem."
-"title": "Aspose.Email .NET&#58; Podrobný návod k nastavení klienta IMAP a správy složek"
+"title": "Aspose.Email .NET: Podrobný návod k nastavení klienta IMAP a správy složek"
 "url": "/cs/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce implementací Aspose.Email .NET: Nastavení klienta IMAP a správa e-mailových složek
 
 ## Zavedení
@@ -168,11 +163,3 @@ A: Mezi běžné problémy patří nesprávná konfigurace serveru, problémy s 
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Email zdarma](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

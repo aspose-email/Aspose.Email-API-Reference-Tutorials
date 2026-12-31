@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for .NET 實現高效的電子郵件處理和分析
-
 
 ## 介紹
 
@@ -51,11 +44,3 @@ Aspose.Email for .NET 教學課程「電子郵件處理和分析」為開發人�
 學習如何使用 Aspose.Email for .NET 輕鬆將 HTML 電子郵件內容轉換為純文字。詳細指南和代碼。立即探索！
 ### [使用 C# 程式碼保留原始邊界](./preserving-original-boundaries-using-csharp-code/)
 學習如何使用 C# 和 Aspose.Email for .NET 保留電子郵件附件的原始邊界。提供包含原始程式碼的逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

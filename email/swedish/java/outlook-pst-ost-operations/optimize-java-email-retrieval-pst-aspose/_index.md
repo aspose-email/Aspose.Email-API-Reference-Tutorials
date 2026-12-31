@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämtning av e-post i Java från PST-filer: Optimera med Aspose.Email
 
 ## Introduktion
@@ -179,11 +174,3 @@ Att optimera prestandan när man arbetar med PST-filer är avgörande:
 - Använd filter klokt för att minska antalet bearbetade e-postmeddelanden.
 - Hantera minne genom att stänga strömmar och objekt efter användning.
 - Uppdatera Aspose.Email för Java regelbundet för att dra nytta av förbättringar och buggfixar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

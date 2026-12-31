@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как безопасно подключиться к почтовому серверу POP3 с помощью Aspose.Email для .NET. Это пошаговое руководство охватывает настройку, подключение и лучшие практики."
-"title": "Как реализовать подключение к электронной почте POP3 в .NET с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Как реализовать подключение к электронной почте POP3 в .NET с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/net/pop3-client-operations/implement-pop3-email-connection-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать соединение электронной почты POP3 в .NET с помощью Aspose.Email
 
 ## Введение
@@ -156,11 +151,3 @@ SecurityOptions securityOptions = SecurityOptions.Auto;
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

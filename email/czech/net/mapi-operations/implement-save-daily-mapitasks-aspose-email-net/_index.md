@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementujte a ukládejte denně opakující se úlohy MapiTasks pomocí Aspose.Email v .NET
 
 ## Zavedení
@@ -213,11 +208,3 @@ A4: Rozhodně. Můžete aktualizovat `Recurrence` vlastnost existujícího MapiT
 
 **Q5: Jak zajistím kompatibilitu mezi různými prostředími .NET?**
 A5: Otestujte svou implementaci v každém cílovém prostředí a v případě potřeby použijte podmíněnou kompilaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

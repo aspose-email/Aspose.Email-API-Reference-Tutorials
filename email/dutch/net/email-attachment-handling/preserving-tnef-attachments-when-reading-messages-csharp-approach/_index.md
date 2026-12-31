@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF-bijlagen behouden bij het lezen van berichten - C#-aanpak
-
 
 ## Inleiding tot TNEF-bijlagen
 
@@ -140,11 +133,3 @@ Absoluut! Aspose.Email is ontworpen voor een breed scala aan toepassingen, van k
 ### Wordt Aspose.Email regelmatig bijgewerkt?
 
 Ja, Aspose verzorgt regelmatig updates om de compatibiliteit met de nieuwste technologieën en platforms te garanderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

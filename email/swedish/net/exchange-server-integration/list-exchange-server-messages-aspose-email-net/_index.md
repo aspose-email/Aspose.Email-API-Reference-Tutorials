@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man listar Exchange Server-meddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -168,20 +163,20 @@ För att ytterligare utöka dina färdigheter:
 
 ## FAQ-sektion
 
-1. **Vilken är den lägsta versionen av .NET som krävs för Aspose.Email?**
-   - Aspose.Email stöder .NET Framework 4.6.1 och senare, inklusive .NET Core och .NET Standard.
+**Vilken är den lägsta versionen av .NET som krävs för Aspose.Email?**  
+Aspose.Email stöder .NET Framework 4.6.1 och senare, inklusive .NET Core och .NET Standard.
 
-2. **Hur hanterar jag autentiseringsfel när jag ansluter till Exchange?**
-   - Se till att dina inloggningsuppgifter är korrekta och att server-URI:n är tillgänglig från ditt nätverk.
+**Hur hanterar jag autentiseringsfel när jag ansluter till Exchange?**  
+Se till att dina inloggningsuppgifter är korrekta och att server-URI:n är tillgänglig från ditt nätverk.
 
-3. **Kan jag lista meddelanden från andra brevlådor än Inkorgen?**
-   - Ja, ändra `MailboxInfo` med önskad mapps URI.
+**Kan jag lista meddelanden från andra brevlådor än Inkorgen?**  
+Ja, ändra `MailboxInfo` med önskad mapps URI.
 
-4. **Vad ska jag göra om mitt program får slut på minne när det bearbetar e-postmeddelanden?**
-   - Överväg att bearbeta e-postmeddelanden i mindre omgångar eller optimera din kod för att hantera stora datamängder effektivt.
+**Vad ska jag göra om mitt program får slut på minne när det bearbetar e-postmeddelanden?**  
+Överväg att bearbeta e-postmeddelanden i mindre omgångar eller optimera din kod för att hantera stora datamängder effektivt.
 
-5. **Hur kan jag integrera Aspose.Email med andra Microsoft-tjänster som Azure Active Directory?**
-   - Använd lämpliga kopplingar och autentiseringsmekanismer som tillhandahålls av Aspose.Email för integration med andra Microsoft-ekosystem.
+**Hur kan jag integrera Aspose.Email med andra Microsoft-tjänster som Azure Active Directory?**  
+Använd lämpliga kopplingar och autentiseringsmekanismer som tillhandahålls av Aspose.Email för integration med andra Microsoft-ekosystem.
 
 ## Resurser
 
@@ -191,11 +186,3 @@ För att ytterligare utöka dina färdigheter:
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

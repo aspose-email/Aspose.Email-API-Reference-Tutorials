@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả các tệp Outlook PST bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, tải, khám phá và truy xuất thông tin chi tiết về tin nhắn một cách dễ dàng."
-"title": "Master Aspose.Email for Java&#58; Quản lý hiệu quả các tệp Outlook PST"
+"title": "Master Aspose.Email for Java: Quản lý hiệu quả các tệp Outlook PST"
 "url": "/vi/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý tệp PST của Outlook với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Giải thích**:Ví dụ này lặp lại các tin nhắn trong một thư mục cụ thể, in ra thông tin chủ đề và thư mục gốc của từng tin nhắn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

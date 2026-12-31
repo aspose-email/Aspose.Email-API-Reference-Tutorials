@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace připomenutí schůzek v .NET s Aspose.Email: Kompletní průvodce
 
 **Zavedení**
@@ -217,11 +212,3 @@ Optimalizace výkonu je klíčová při práci s připomenutími v .NET:
 ## Závěr
 
 S Aspose.Email pro .NET můžete vylepšit své aplikace o funkce dynamického připomínání. Ať už se jedná o zvuková upozornění, e-mailová oznámení nebo procedurální spouštěče, tyto funkce pomáhají zajistit, aby se nezmeškala žádná schůzka. Prozkoumejte je dále integrací do širších systémů a zlepšete tak efektivitu a spolehlivost pracovních postupů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

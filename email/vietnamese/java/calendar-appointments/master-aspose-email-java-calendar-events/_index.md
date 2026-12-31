@@ -70,11 +70,6 @@ url: /vi/java/calendar-appointments/master-aspose-email-java-calendar-events/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất lịch vào PST với Aspose.Email cho Java
 
 Nếu bạn đang xây dựng một ứng dụng Java cần chia sẻ dữ liệu lịch trình với Outlook, bạn thường cần **export calendar to PST**. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn mọi thứ bạn cần — từ việc tạo một cuộc hẹn đơn giản, thêm người tham dự và cuối cùng ghi các sự kiện vào tệp PST, tất cả bằng Aspose.Email cho Java. Khi kết thúc, bạn sẽ có một giải pháp sẵn sàng cho sản xuất hoạt động trên Windows, Linux và macOS.
@@ -302,17 +297,8 @@ A: Với định dạng Unicode (`FileFormatVersion.Unicode`), tệp PST có th�
 **Kiểm tra với:** Aspose.Email cho Java 25.4 (jdk16 classifier)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Làm chủ Aspose.Email cho Java: Quản lý tệp PST Outlook một cách hiệu quả](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/)
 - [Làm chủ việc tạo và lưu các mục lịch với Aspose.Email cho Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Cách đọc nhiều sự kiện lịch từ tệp ICS bằng Aspose.Email trong Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

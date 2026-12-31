@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط مجلدات IMAP وحذفها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -142,20 +137,21 @@ catch (Exception ex)
 - دمج هذا الحل في تطبيقات أكبر لأتمتة سير عملك.
 
 ## قسم الأسئلة الشائعة
-**س1: هل يمكنني الاتصال بخوادم IMAP أخرى غير Gmail؟**
-- نعم، يمكنك ذلك. فقط غيّر `Host` المعلمة في `ImapClient` إعدادات.
 
-**س2: ماذا لو فشل الاتصال الخاص بي بسبب مشاكل في الشبكة؟**
-- تأكد من استقرار اتصالك بالإنترنت. إذا استمرت المشاكل، فتحقق من توفر الخادم.
+**س1: هل يمكنني الاتصال بخوادم IMAP أخرى غير Gmail؟**  
+نعم، يمكنك ذلك. فقط غيّر `Host` المعلمة في `ImapClient` إعدادات.
 
-**س3: كيف أتعامل مع اتصالات SSL/TLS يدويًا؟**
-- يستخدم `SecurityOptions.SSLImplicit` أو `SecurityOptions.SSLOnConnect` للتحكم اليدوي في إعدادات الأمان.
+**س2: ماذا لو فشل الاتصال الخاص بي بسبب مشاكل في الشبكة؟**  
+تأكد من استقرار اتصالك بالإنترنت. إذا استمرت المشاكل، فتحقق من توفر الخادم.
 
-**س4: هل هناك حد لعدد المجلدات التي يمكنني حذفها مرة واحدة؟**
-- لا يوجد حد محدد، ولكن يجب مراعاة تحميل الخادم وأوقات الاستجابة عند إجراء عمليات مجمعة.
+**س3: كيف أتعامل مع اتصالات SSL/TLS يدويًا؟**  
+يستخدم `SecurityOptions.SSLImplicit` أو `SecurityOptions.SSLOnConnect` للتحكم اليدوي في إعدادات الأمان.
 
-**س5: هل يمكنني استخدام Aspose.Email في المشاريع التجارية؟**
-- نعم. احصل على الترخيص المناسب من [صفحة شراء Aspose](https://purchase.aspose.com/buy).
+**س4: هل هناك حد لعدد المجلدات التي يمكنني حذفها مرة واحدة؟**  
+لا يوجد حد محدد، ولكن يجب مراعاة تحميل الخادم وأوقات الاستجابة عند إجراء عمليات مجمعة.
+
+**س5: هل يمكنني استخدام Aspose.Email في المشاريع التجارية؟**  
+نعم. احصل على الترخيص المناسب من [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 
 ## موارد
 - **التوثيق**: [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
@@ -164,11 +160,3 @@ catch (Exception ex)
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

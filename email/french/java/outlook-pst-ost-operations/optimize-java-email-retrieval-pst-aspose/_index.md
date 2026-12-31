@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à récupérer efficacement des e-mails à partir de fichiers PST avec Aspose.Email pour Java. Filtrez par importance, taille et plus encore grâce à ce guide complet."
-"title": "Récupération d'e-mails Java à partir de fichiers PST &#58; Optimisation avec Aspose.Email pour Java"
+"title": "Récupération d'e-mails Java à partir de fichiers PST: Optimisation avec Aspose.Email pour Java"
 "url": "/fr/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupération d'e-mails Java à partir de fichiers PST : optimisation avec Aspose.Email
 
 ## Introduction
@@ -179,11 +174,3 @@ L'optimisation des performances lors de l'utilisation de fichiers PST est crucia
 - Utilisez les filtres à bon escient pour réduire le nombre d’e-mails traités.
 - Gérez la mémoire en fermant les flux et les objets après utilisation.
 - Mettez régulièrement à jour Aspose.Email pour Java pour bénéficier des améliorations et des corrections de bugs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

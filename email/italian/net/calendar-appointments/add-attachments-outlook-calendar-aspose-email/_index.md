@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come aggiungere allegati agli eventi del calendario di Outlook utilizzando Aspose.Email per .NET. Questa guida completa include suggerimenti per la configurazione, l'implementazione e l'ottimizzazione."
-"title": "Come aggiungere allegati agli eventi del calendario di Outlook utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come aggiungere allegati agli eventi del calendario di Outlook utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/calendar-appointments/add-attachments-outlook-calendar-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere allegati agli eventi del calendario di Outlook utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -168,11 +163,3 @@ Aspose.Email supporta diversi client di posta elettronica, ma le funzionalità s
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Esplora queste risorse per ottenere ulteriore supporto e informazioni mentre implementi questa soluzione nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

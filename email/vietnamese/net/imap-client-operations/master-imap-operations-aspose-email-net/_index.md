@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý email hiệu quả theo chương trình bằng Aspose.Email cho .NET. Kết nối, thêm, liệt kê và xóa tin nhắn trên máy chủ IMAP một cách dễ dàng."
-"title": "Làm chủ hoạt động IMAP với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hoạt động IMAP với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ hoạt động của máy chủ IMAP với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -247,11 +242,3 @@ A: Hiện tại, các hoạt động thêm được thực hiện riêng lẻ. H
 
 **H: Tôi phải làm gì nếu máy chủ IMAP của tôi không hỗ trợ UIDPLUS?**
 A: Điều chỉnh việc triển khai của bạn để hoạt động mà không cần dựa vào các tính năng của UIDPLUS. Tham khảo tài liệu Aspose để biết các chiến lược thay thế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

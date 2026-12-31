@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Automation: dostęp i manipulowanie właściwościami MAPI programu Outlook za pomocą Aspose.Email Java
 
 ## Wstęp
@@ -194,21 +189,17 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie uzyskiwać dostęp i m
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązywać problemy związane z brakującymi nieruchomościami?**
-   - Upewnij się, że plik MSG nie jest uszkodzony i że używasz prawidłowych tagów właściwości.
-2. **Czy Aspose.Email sprawnie obsługuje duże załączniki?**
-   - Tak, ale rozważ przetwarzanie w blokach, aby zoptymalizować wydajność.
-3. **Jakie są najczęstsze problemy z automatyzacją poczty e-mail?**
-   - Obsługa różnych formatów wiadomości e-mail i zapewnienie integralności danych podczas przetwarzania.
-4. **Czy istnieje wsparcie dla klientów poczty e-mail innych niż Microsoft?**
-   - Aspose.Email obsługuje głównie pliki MSG programu Microsoft Outlook.
-5. **Jak mogę to zintegrować z istniejącymi systemami?**
-   - Użyj interfejsów API, aby połączyć się z systemem CRM lub innymi platformami, wykorzystując możliwości integracji języka Java.
+**Jak rozwiązywać problemy związane z brakującymi nieruchomościami?**  
+Upewnij się, że plik MSG nie jest uszkodzony i że używasz prawidłowych tagów właściwości.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Czy Aspose.Email sprawnie obsługuje duże załączniki?**  
+Tak, ale rozważ przetwarzanie w blokach, aby zoptymalizować wydajność.
 
-{{< /blocks/products/pf/main-container >}}
+**Jakie są najczęstsze problemy z automatyzacją poczty e-mail?**  
+Obsługa różnych formatów wiadomości e-mail i zapewnienie integralności danych podczas przetwarzania.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Czy istnieje wsparcie dla klientów poczty e-mail innych niż Microsoft?**  
+Aspose.Email obsługuje głównie pliki MSG programu Microsoft Outlook.
 
-{{< blocks/products/products-backtop-button >}}
+**Jak mogę to zintegrować z istniejącymi systemami?**  
+Użyj interfejsów API, aby połączyć się z systemem CRM lub innymi platformami, wykorzystując możliwości integracji języka Java.

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvyšte rychlost načítání e-mailů: Režim vícenásobného připojení POP3 v Aspose.Email .NET
 
 ## Zavedení
@@ -154,11 +149,3 @@ Další kroky zahrnují hloubější ponoření se do pokročilých funkcí Aspo
    
 2. **Jak nainstaluji Aspose.Email pro .NET?**
    - Pomocí poskytnutých instalačních příkazů přes .NET CLI nebo Správce balíčků přidejte Aspose.Email do svého projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

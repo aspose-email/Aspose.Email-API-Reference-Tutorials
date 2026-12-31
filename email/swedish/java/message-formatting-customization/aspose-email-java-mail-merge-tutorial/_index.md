@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du automatiserar skapandet av personliga e-postmeddelanden med Aspose.Email för Java. Den här omfattande guiden täcker mallar för dokumentkoppling, dataförberedelse och effektiv integration."
-"title": "Behärska dokumentkoppling i Java &#50; personliga e-postmeddelanden med Aspose.Email"
+"title": "Behärska dokumentkoppling i Java: personliga e-postmeddelanden med Aspose.Email"
 "url": "/sv/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Mail Merge i Java: Skapa personliga e-postmeddelanden med Aspose.Email
 
 ## Introduktion
@@ -205,16 +200,20 @@ Genom att följa den här handledningen har du lärt dig hur du konfigurerar Asp
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för Java?**
-   - Ett kraftfullt bibliotek för hantering av e-postmeddelanden i Java-applikationer.
-2. **Hur hanterar jag stora datamängder i dokumentkoppling?**
-   - Överväg att använda streaming-API:er och optimera din datastruktur.
-3. **Kan jag använda andra platsmarkörer än text i mallen?**
-   - Ja, du kan använda anpassade rutiner för att generera dynamiskt innehåll.
-4. **Vilka är vanliga problem vid installation av dokumentkoppling?**
-   - Kontrollera om det finns felaktiga platshållarnamn eller kolumner i datakällan som inte stämmer.
-5. **Hur får jag support om jag stöter på problem?**
-   - Besök Aspose-forum eller deras officiella supportkanaler.
+**Vad är Aspose.Email för Java?**  
+Ett kraftfullt bibliotek för hantering av e-postmeddelanden i Java-applikationer.
+
+**Hur hanterar jag stora datamängder i dokumentkoppling?**  
+Överväg att använda streaming-API:er och optimera din datastruktur.
+
+**Kan jag använda andra platsmarkörer än text i mallen?**  
+Ja, du kan använda anpassade rutiner för att generera dynamiskt innehåll.
+
+**Vilka är vanliga problem vid installation av dokumentkoppling?**  
+Kontrollera om det finns felaktiga platshållarnamn eller kolumner i datakällan som inte stämmer.
+
+**Hur får jag support om jag stöter på problem?**  
+Besök Aspose-forum eller deras officiella supportkanaler.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/java/)
@@ -225,11 +224,3 @@ Genom att följa den här handledningen har du lärt dig hur du konfigurerar Asp
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Ta nästa steg och börja implementera personliga e-postlösningar med Aspose.Email för Java idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

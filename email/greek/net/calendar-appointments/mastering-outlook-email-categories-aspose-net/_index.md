@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια Κατηγορίες Ηλεκτρονικού Ταχυδρομείου Outlook με το Aspose.Email .NET: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ FollowUpManager.ClearCategories(msg);
 - **Άδεια Αγοράς:** [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose.Email Δωρεάν](https://releases.aspose.com/email/net/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

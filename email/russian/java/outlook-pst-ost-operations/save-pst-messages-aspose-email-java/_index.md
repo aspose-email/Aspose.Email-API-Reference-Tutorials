@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как сохранять и управлять сообщениями PST с помощью Aspose.Email для Java. В этом руководстве рассматривается сохранение писем в виде потоков или файлов, что улучшает рабочий процесс управления электронной почтой."
-"title": "Сохранение сообщений PST в потоках и файлах с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Сохранение сообщений PST в потоках и файлах с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/outlook-pst-ost-operations/save-pst-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Сохранение сообщений PST в потоках и файлах с помощью Aspose.Email для Java
 
 ## Введение
@@ -209,11 +204,3 @@ license.setLicense("path/to/your/license.lic");
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Начните свое путешествие с Aspose.Email для Java уже сегодня и оптимизируйте процессы управления электронной почтой!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

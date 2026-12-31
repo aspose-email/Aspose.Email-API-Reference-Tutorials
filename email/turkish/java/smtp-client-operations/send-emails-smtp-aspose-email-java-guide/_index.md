@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak SMTP Üzerinden E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -155,16 +150,20 @@ Bir sonraki adımı atmak için Aspose.Email for Java'nın sunduğu diğer özel
 
 ## SSS Bölümü
 
-1. **Aspose.Email kullanarak e-postalardaki ekleri nasıl işlerim?**
-   - Kullanmak `MailMessage`'S `addAttachment()` E-postanıza dosya ekleme yöntemi.
-2. **Parola yerine kimlik doğrulama için OAuth 2.0'ı kullanabilir miyim?**
-   - Evet, Gmail'in yönergelerini izleyerek SMTP istemcisini OAuth kimlik bilgileriyle yapılandırın.
-3. **Aspose.Email üzerinden e-posta gönderirken karşılaşılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış sunucu ayarları ve ağ bağlantı sorunları yer almaktadır.
-4. **HTML formatlı e-posta göndermek mümkün müdür?**
-   - Ayarlamak `message.isBodyHtml(true);` E-postanızın gövdesinde HTML içeriğini etkinleştirmek için.
-5. **Büyük miktardaki e-postaları etkin bir şekilde nasıl yönetebilirim?**
-   - Bir kuyruk sistemi uygulamayı ve e-postaları eş zamanlı olmayan şekilde göndermeyi düşünün.
+**Aspose.Email kullanarak e-postalardaki ekleri nasıl işlerim?**  
+Kullanmak `MailMessage`'S `addAttachment()` E-postanıza dosya ekleme yöntemi.
+
+**Parola yerine kimlik doğrulama için OAuth 2.0'ı kullanabilir miyim?**  
+Evet, Gmail'in yönergelerini izleyerek SMTP istemcisini OAuth kimlik bilgileriyle yapılandırın.
+
+**Aspose.Email üzerinden e-posta gönderirken karşılaşılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış sunucu ayarları ve ağ bağlantı sorunları yer almaktadır.
+
+**HTML formatlı e-posta göndermek mümkün müdür?**  
+Ayarlamak `message.isBodyHtml(true);` E-postanızın gövdesinde HTML içeriğini etkinleştirmek için.
+
+**Büyük miktardaki e-postaları etkin bir şekilde nasıl yönetebilirim?**  
+Bir kuyruk sistemi uygulamayı ve e-postaları eş zamanlı olmayan şekilde göndermeyi düşünün.
 
 ## Kaynaklar
 
@@ -174,11 +173,3 @@ Bir sonraki adımı atmak için Aspose.Email for Java'nın sunduğu diğer özel
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/email/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Topluluk Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

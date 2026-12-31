@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET 및 EWS 클라이언트를 사용하여 Exchange 작업을 만드는 방법
 
 ## 소개
@@ -143,20 +138,20 @@ Exchange 작업을 프로그래밍 방식으로 만드는 것이 유익한 실�
 
 ## FAQ 섹션
 
-1. **EWSClient란 무엇인가요?**
-   - 그만큼 `EWSClient` Aspose.Email의 클래스로, Microsoft Exchange Web Service와의 상호작용을 용이하게 해줍니다.
+**EWSClient란 무엇인가요?**  
+그만큼 `EWSClient` Aspose.Email의 클래스로, Microsoft Exchange Web Service와의 상호작용을 용이하게 해줍니다.
 
-2. **이 방법을 사용하여 기존 작업을 업데이트할 수 있나요?**
-   - 네, 작업을 먼저 검색한 다음 변경 사항을 적용하여 작업을 수정하고 업데이트할 수 있습니다.
+**이 방법을 사용하여 기존 작업을 업데이트할 수 있나요?**  
+네, 작업을 먼저 검색한 다음 변경 사항을 적용하여 작업을 수정하고 업데이트할 수 있습니다.
 
-3. **Exchange에서 지원되는 작업 상태는 무엇입니까?**
-   - 일반적인 작업 상태에는 다음이 포함됩니다. `NotStarted`, `InProgress`, 그리고 `Completed`.
+**Exchange에서 지원되는 작업 상태는 무엇입니까?**  
+일반적인 작업 상태에는 다음이 포함됩니다. `NotStarted`, `InProgress`, 그리고 `Completed`.
 
-4. **인증 오류를 어떻게 처리하나요?**
-   - 자격 증명이 올바른지 확인하고, 네트워크 권한을 확인하고, 서버 URL이 정확한지 확인하세요.
+**인증 오류를 어떻게 처리하나요?**  
+자격 증명이 올바른지 확인하고, 네트워크 권한을 확인하고, 서버 URL이 정확한지 확인하세요.
 
-5. **Aspose.Email은 모든 버전의 .NET과 호환됩니까?**
-   - Aspose.Email은 .NET Framework와 .NET Core 버전을 모두 지원하므로 호환성이 폭넓습니다.
+**Aspose.Email은 모든 버전의 .NET과 호환됩니까?**  
+Aspose.Email은 .NET Framework와 .NET Core 버전을 모두 지원하므로 호환성이 폭넓습니다.
 
 ## 자원
 
@@ -166,11 +161,3 @@ Exchange 작업을 프로그래밍 방식으로 만드는 것이 유익한 실�
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

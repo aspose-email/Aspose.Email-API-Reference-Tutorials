@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menghubungkan dan mencantumkan pesan dari server Exchange dengan lancar menggunakan Aspose.Email untuk .NET EWS. Ikuti panduan terperinci ini untuk manajemen email yang efisien di aplikasi .NET Anda."
-"title": "Integrasikan Exchange Server dengan Aspose.Email .NET EWS&#58; Panduan Langkah demi Langkah"
+"title": "Integrasikan Exchange Server dengan Aspose.Email .NET EWS: Panduan Langkah demi Langkah"
 "url": "/id/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrasikan Exchange Server dengan Aspose.Email .NET EWS: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -163,11 +158,3 @@ A: Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk 
 - **Unduh:** Dapatkan versi terbaru Aspose.Email dari [tautan ini](https://releases.aspose.com/email/net/).
 - **Pembelian dan Lisensi:** Jelajahi opsi pembelian atau dapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/buy) Dan [Di Sini](https://purchase.aspose.com/temporary-license/), masing-masing.
 - **Mendukung:** Jika Anda mengalami masalah, hubungi forum dukungan di [Dukungan Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

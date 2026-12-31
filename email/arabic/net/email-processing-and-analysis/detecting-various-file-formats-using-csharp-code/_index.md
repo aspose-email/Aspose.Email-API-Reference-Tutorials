@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف تنسيقات الملفات المختلفة باستخدام كود C#
-
 
 كمطور، يُعد تحديد تنسيق الملف أمرًا بالغ الأهمية للمعالجة والتعديل. مع Aspose.Email لـ .NET، يمكنك تحديد تنسيقات الملفات بدقة. يقدم هذا الدليل شرحًا تفصيليًا، مع شيفرة المصدر، حول كيفية تحديد تنسيقات الملفات المختلفة باستخدام C# وAspose.Email لـ .NET.
 
@@ -127,11 +120,3 @@ namespace FileFormatDetectionDemo
 ### أين يمكنني العثور على وثائق مفصلة لـ Aspose.Email لـ .NET؟
 
 للحصول على وثائق شاملة وعينات من التعليمات البرمجية والموارد، تفضل بزيارة [مرجع Aspose.Email لـ .NET API](https://reference.aspose.com/email/net) صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

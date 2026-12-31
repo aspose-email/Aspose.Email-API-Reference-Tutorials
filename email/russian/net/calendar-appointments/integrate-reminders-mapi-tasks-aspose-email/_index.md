@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать напоминания в задачи MAPI с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Освоение напоминаний о задачах MAPI с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Освоение напоминаний о задачах MAPI с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение напоминаний о задачах MAPI с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -139,11 +134,3 @@ testTask.ReminderTime = DateTime.Now.AddMinutes(30); // Установите в�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к улучшению управления задачами с помощью Aspose.Email для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

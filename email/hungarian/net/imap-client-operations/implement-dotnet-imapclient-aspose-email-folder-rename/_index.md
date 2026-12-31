@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mappák megvalósítása és átnevezése az Aspose.Email .NET ImapClient használatával
 
 ## Bevezetés
@@ -129,20 +124,21 @@ Most már elsajátítottad, hogyan kell beállítani egy `ImapClient` és mappá
 Következő lépésként érdemes lehet megfontolni az Aspose.Email könyvtár fejlettebb funkcióinak felfedezését, vagy ezen funkciók integrálását nagyobb alkalmazásokba.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Email .NET-hez?**
-- **Egy**Ez egy átfogó könyvtár, amely leegyszerűsíti az e-mail protokollokkal való munkát .NET környezetekben.
 
-**2. kérdés: Hogyan kezeljem a kivételeket mappák átnevezésekor?**
-- **Egy**Használjon try-catch blokkokat a mappákkal kapcsolatos műveletek során felmerülő problémák szabályos rögzítésére és kezelésére.
+**Mi az Aspose.Email .NET-hez?**  
+**Egy**Ez egy átfogó könyvtár, amely leegyszerűsíti az e-mail protokollokkal való munkát .NET környezetekben.
 
-**3. kérdés: Az Aspose.Email for .NET működhet más e-mail szolgáltatókkal is a Gmailen kívül?**
-- **Egy**Igen, különféle IMAP-kiszolgálókat támogat; csak győződjön meg róla, hogy a helyes kiszolgálóadatokat adja meg.
+**Hogyan kezeljem a kivételeket mappák átnevezésekor?**  
+**Egy**Használjon try-catch blokkokat a mappákkal kapcsolatos műveletek során felmerülő problémák szabályos rögzítésére és kezelésére.
 
-**4. kérdés: Mi van, ha átnevezéskor „A mappa nem található” hibát kapok?**
-- **Egy**: Az átnevezés megkísérlése előtt ellenőrizze, hogy a mappa neve helyesen van-e leírva, és létezik-e a postaládájában.
+**Az Aspose.Email for .NET működhet más e-mail szolgáltatókkal is a Gmailen kívül?**  
+**Egy**Igen, különféle IMAP-kiszolgálókat támogat; csak győződjön meg róla, hogy a helyes kiszolgálóadatokat adja meg.
 
-**5. kérdés: Van mód ezeknek a funkcióknak a tesztelésére a tényleges e-mail hitelesítő adataim használata nélkül?**
-- **Egy**Fontold meg egy dedikált tesztelési fiók létrehozását az IMAP-kiszolgálódon, vagy használj próbaszolgáltatásokat fejlesztési célokra.
+**Mi van, ha átnevezéskor „A mappa nem található” hibát kapok?**  
+**Egy**: Az átnevezés megkísérlése előtt ellenőrizze, hogy a mappa neve helyesen van-e leírva, és létezik-e a postaládájában.
+
+**Van mód ezeknek a funkcióknak a tesztelésére a tényleges e-mail hitelesítő adataim használata nélkül?**  
+**Egy**Fontold meg egy dedikált tesztelési fiók létrehozását az IMAP-kiszolgálódon, vagy használj próbaszolgáltatásokat fejlesztési célokra.
 
 ## Erőforrás
 További olvasmányokért és forrásokért tekintse meg az alábbi linkeket:
@@ -152,11 +148,3 @@ További olvasmányokért és forrásokért tekintse meg az alábbi linkeket:
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

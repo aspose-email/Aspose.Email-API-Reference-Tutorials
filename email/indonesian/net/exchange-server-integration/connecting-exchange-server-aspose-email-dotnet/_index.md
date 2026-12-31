@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung ke Microsoft Exchange Server menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, autentikasi, dan aplikasi praktis."
-"title": "Menghubungkan ke Microsoft Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menghubungkan ke Microsoft Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan ke Microsoft Exchange Server Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -178,11 +173,3 @@ A5: Ya, Aspose.Email mendukung beberapa protokol seperti IMAP, POP3, dan SMTP un
 - **Uji Coba Gratis**: [Uji Coba Email Aspose Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose - Bagian Email](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

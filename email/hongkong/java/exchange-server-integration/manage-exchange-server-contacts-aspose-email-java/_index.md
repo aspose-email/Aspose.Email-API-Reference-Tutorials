@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 Exchange Server 聯絡人：完整指南
 
 在當今互聯互通的世界裡，有效率地管理聯絡人對於企業和個人都至關重要。以電子郵件為中心的溝通需要在 Exchange 伺服器上實現無縫的聯絡人管理。本指南將指導您使用 Aspose.Email for Java 連接到 Exchange 伺服器，建立新的聯絡人，並向其中填入電話號碼、聯絡人、URL 和電子郵件等詳細資訊。
@@ -237,16 +232,20 @@ try {
 
 ## 常見問題部分
 
-1. **如何解決 Exchange 伺服器的連線問題？**
-   - 確保您的憑證和伺服器 URI 正確。
-2. **我可以將 Aspose.Email for Java 與任何版本的 Exchange Server 一起使用嗎？**
-   - 是的，但最好測試相容性，因為功能可能會有所不同。
-3. **如果在使用 Aspose.Email 時遇到記憶體洩漏怎麼辦？**
-   - 監控應用程式的記憶體使用情況並優化資料處理實務。
-4. **如何自動更新伺服器上的聯絡人？**
-   - 安排利用 Aspose.Email 更新方法的常規腳本。
-5. **有沒有辦法在新增電子郵件地址之前驗證它們？**
-   - 實作自訂驗證邏輯或使用第三方函式庫進行預驗證。
+**如何解決 Exchange 伺服器的連線問題？**  
+確保您的憑證和伺服器 URI 正確。
+
+**我可以將 Aspose.Email for Java 與任何版本的 Exchange Server 一起使用嗎？**  
+是的，但最好測試相容性，因為功能可能會有所不同。
+
+**如果在使用 Aspose.Email 時遇到記憶體洩漏怎麼辦？**  
+監控應用程式的記憶體使用情況並優化資料處理實務。
+
+**如何自動更新伺服器上的聯絡人？**  
+安排利用 Aspose.Email 更新方法的常規腳本。
+
+**有沒有辦法在新增電子郵件地址之前驗證它們？**  
+實作自訂驗證邏輯或使用第三方函式庫進行預驗證。
 
 ## 資源
 
@@ -256,17 +255,3 @@ try {
 - [免費試用版](https://releases.aspose.com/email/java/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email) 
-
-## 關鍵字推薦
-
-- “管理 Exchange 伺服器聯絡人”
-- “Aspose.Email Java 庫”
-- “Exchange 伺服器整合”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

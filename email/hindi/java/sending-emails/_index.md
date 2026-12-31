@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Email के साथ ईमेल भेजना
-
-
 
 ## Java के लिए Aspose.Email के साथ आरंभ करना
 
@@ -46,11 +38,3 @@ Java के लिए Aspose.Email का उपयोग करके कुश
 Java के लिए Aspose.Email का उपयोग करके कस्टम हेडर जोड़कर अपने ईमेल संदेशों को बेहतर बनाने का तरीका जानें। ईमेल मेटाडेटा और संगठन में सुधार करें।
 ### [Aspose.Email के साथ ईमेल सूचनाएं भेजना](./sending-email-notifications/)
 Aspose.Email for Java के साथ प्रभावी ढंग से ईमेल सूचनाएँ भेजना सीखें। सहज संचार के लिए कोड उदाहरणों और FAQ के साथ एक व्यापक मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

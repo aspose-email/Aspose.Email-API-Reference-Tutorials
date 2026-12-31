@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 發送純文字電子郵件
 
 ## 介紹
@@ -149,20 +144,20 @@ catch (Exception ex)
 
 ## 常見問題部分
 
-1. **如何處理 SMTP 身份驗證錯誤？**
-   - 確保使用者名稱、密碼和主機正確。檢查您的 SMTP 提供者是否有任何特殊要求。
+**如何處理 SMTP 身份驗證錯誤？**  
+確保使用者名稱、密碼和主機正確。檢查您的 SMTP 提供者是否有任何特殊要求。
 
-2. **我可以使用 Aspose.Email for .NET 非同步傳送電子郵件嗎？**
-   - 是的，探索庫提供的非同步方法來增強可擴展應用程式的效能。
+**我可以使用 Aspose.Email for .NET 非同步傳送電子郵件嗎？**  
+是的，探索庫提供的非同步方法來增強可擴展應用程式的效能。
 
-3. **是否可以與 Gmail 或 Outlook 等其他電子郵件提供者整合？**
-   - 當然。配置 `SmtpClient` 具有您選擇的提供者所需的特定設定的實例。
+**是否可以與 Gmail 或 Outlook 等其他電子郵件提供者整合？**  
+當然。配置 `SmtpClient` 具有您選擇的提供者所需的特定設定的實例。
 
-4. **如果我需要在電子郵件中新增附件怎麼辦？**
-   - 使用 `Attachments` 收藏於 `MailMessage` 將文件包含在您的電子郵件中。
+**如果我需要在電子郵件中新增附件怎麼辦？**  
+使用 `Attachments` 收藏於 `MailMessage` 將文件包含在您的電子郵件中。
 
-5. **當電子郵件未發送時，我該如何調試問題？**
-   - 檢查日誌中是否存在發送操作期間捕獲的異常，並驗證網路連線和 SMTP 設定。
+**當電子郵件未發送時，我該如何調試問題？**  
+檢查日誌中是否存在發送操作期間捕獲的異常，並驗證網路連線和 SMTP 設定。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ catch (Exception ex)
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

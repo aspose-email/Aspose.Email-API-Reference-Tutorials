@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как загружать файлы EML и сохранять их как MSG с помощью Aspose.Email для .NET, сохраняя при этом оригинальные временные метки. Улучшите свои навыки управления электронной почтой сегодня."
-"title": "Мастер обработки электронной почты&#58; загрузка и сохранение писем с помощью Aspose.Email .NET"
+"title": "Мастер обработки электронной почты: загрузка и сохранение писем с помощью Aspose.Email .NET"
 "url": "/ru/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер обработки электронной почты: загрузка и сохранение писем с помощью Aspose.Email .NET
 
 ## Введение
@@ -180,11 +175,3 @@ A5: Проверьте версии пакетов, убедитесь в пра
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Мы надеемся, что это руководство поможет вам освоить обработку электронной почты с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

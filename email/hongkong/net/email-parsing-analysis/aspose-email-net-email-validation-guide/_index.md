@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 驗證電子郵件地址：綜合指南
 
 ## 介紹
@@ -137,20 +132,20 @@ else
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 用於在 .NET 應用程式中管理電子郵件操作（包括驗證）的綜合庫。
+**什麼是 Aspose.Email for .NET？**  
+用於在 .NET 應用程式中管理電子郵件操作（包括驗證）的綜合庫。
 
-2. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，在購買或取得臨時許可證之前，可以免費試用以測試功能。
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，在購買或取得臨時許可證之前，可以免費試用以測試功能。
 
-3. **如何處理無效的電子郵件地址？**
-   - 使用 `ValidationResult` 物件來獲取詳細的錯誤訊息並相應地解決問題。
+**如何處理無效的電子郵件地址？**  
+使用 `ValidationResult` 物件來獲取詳細的錯誤訊息並相應地解決問題。
 
-4. **驗證期間是否需要 DNS 查找？**
-   - 為了進行徹底的驗證，可以執行 DNS 查找作為驗證網域存在的可選步驟。
+**驗證期間是否需要 DNS 查找？**  
+為了進行徹底的驗證，可以執行 DNS 查找作為驗證網域存在的可選步驟。
 
-5. **電子郵件驗證中有哪些常見的陷阱？**
-   - 忽略國際化網域或不檢查一次性電子郵件地址是典型的疏忽。
+**電子郵件驗證中有哪些常見的陷阱？**  
+忽略國際化網域或不檢查一次性電子郵件地址是典型的疏忽。
 
 ## 資源
 
@@ -162,11 +157,3 @@ else
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 本指南為您提供使用 Aspose.Email 在 .NET 應用程式中有效實現和利用電子郵件驗證的工具。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

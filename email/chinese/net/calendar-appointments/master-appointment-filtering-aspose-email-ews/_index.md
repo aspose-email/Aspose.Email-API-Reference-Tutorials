@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Exchange Web 服务（EWS）中的预约过滤
 
 ## 介绍
@@ -153,20 +148,20 @@ Install-Package Aspose.Email
 
 ## 常见问题解答部分
 
-1. **筛选约会时如何管理不同的时区？**
-   确保 `DateTime` 查询中使用的对象通过使用 UTC 格式或相应地转换当地时间来解释时区差异。
+**筛选约会时如何管理不同的时区？**  
+确保 `DateTime` 查询中使用的对象通过使用 UTC 格式或相应地转换当地时间来解释时区差异。
 
-2. **如果在使用 EWS 时遇到身份验证错误，该怎么办？**
-   仔细检查您的凭据并确保它们具有访问邮箱和日历数据的必要权限。
+**如果在使用 EWS 时遇到身份验证错误，该怎么办？**  
+仔细检查您的凭据并确保它们具有访问邮箱和日历数据的必要权限。
 
-3. **Aspose.Email 可以与 Exchange 以外的其他电子邮件服务一起使用吗？**
-   虽然主要为 EWS 设计，但请检查 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得其他服务的支持。
+**Aspose.Email 可以与 Exchange 以外的其他电子邮件服务一起使用吗？**  
+虽然主要为 EWS 设计，但请检查 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得其他服务的支持。
 
-4. **如何有效地处理大量预约数据？**
-   实施分页或批处理技术来管理资源并提高性能。
+**如何有效地处理大量预约数据？**  
+实施分页或批处理技术来管理资源并提高性能。
 
-5. **有没有办法在不影响实时数据的情况下测试过滤？**
-   考虑使用带有示例预约的开发邮箱进行测试。
+**有没有办法在不影响实时数据的情况下测试过滤？**  
+考虑使用带有示例预约的开发邮箱进行测试。
 
 ## 资源
 
@@ -178,11 +173,3 @@ Install-Package Aspose.Email
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 有了这些资源和知识，您就能使用 Aspose.Email for .NET 实现高效的预约过滤解决方案。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

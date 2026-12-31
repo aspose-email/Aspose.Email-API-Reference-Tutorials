@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج المرفقات من ملفات MSG في Outlook باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -146,11 +141,3 @@ MapiMessage message = MapiMessage.FromFile(dataDir + "/" + fileName);
 - **منتدى الدعم**: [مجتمع البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 اتخذ الخطوة التالية وطبق ما تعلمته اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

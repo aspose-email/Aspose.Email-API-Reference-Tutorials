@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása PST üzenetek kinyeréséhez: fejlesztői útmutató
 
 ## Bevezetés
@@ -187,20 +182,20 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan használható az Aspose.Email
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a nagy PST fájlokat anélkül, hogy elfogyna a memória?**
-A1: E-mailek kötegelt feldolgozása és kinyerése; objektumok azonnali megsemmisítése az erőforrások felszabadítása érdekében.
+**Hogyan kezelhetem a nagy PST fájlokat anélkül, hogy elfogyna a memória?**  
+E-mailek kötegelt feldolgozása és kinyerése; objektumok azonnali megsemmisítése az erőforrások felszabadítása érdekében.
 
-**2. kérdés: Használható-e az Aspose.Email for .NET más e-mail formátumokkal?**
-A2: Igen, támogatja a különféle formátumokat, például az EML-t, az MSG-t és egyebeket.
+**Használható-e az Aspose.Email for .NET más e-mail formátumokkal?**  
+Igen, támogatja a különféle formátumokat, például az EML-t, az MSG-t és egyebeket.
 
-**3. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Email használatára?**
-A3: .NET Framework vagy .NET Core/5+ környezeteket igényel.
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Email használatára?**  
+.NET Framework vagy .NET Core/5+ környezeteket igényel.
 
-**4. kérdés: Hogyan oldhatom meg a PST fájl betöltése során fellépő hibákat?**
+**Hogyan oldhatom meg a PST fájl betöltése során fellépő hibákat?**  
 4. válasz: Győződjön meg arról, hogy az elérési út helyes, és hogy a fájl nem sérült. Használjon try-catch blokkokat a kivételek szabályos kezeléséhez.
 
-**5. kérdés: Van támogatás a titkosított PST fájlok feldolgozásához?**
-V5: Igen, az Aspose.Email támogatja a titkosított PST-k megnyitását, ha rendelkezik a szükséges hitelesítő adatokkal.
+**Van támogatás a titkosított PST fájlok feldolgozásához?**  
+Igen, az Aspose.Email támogatja a titkosított PST-k megnyitását, ha rendelkezik a szükséges hitelesítő adatokkal.
 
 ## Erőforrás
 
@@ -212,11 +207,3 @@ V5: Igen, az Aspose.Email támogatja a titkosított PST-k megnyitását, ha rend
 - **Támogatás:** További segítségért látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el felfedezni és bevezetni ezeket a funkciókat, hogy még ma korszerűsítse e-mail-kezelési folyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

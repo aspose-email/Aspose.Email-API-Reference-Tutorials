@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Operasi IMAP di Java Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -203,13 +198,6 @@ Dengan menguasai fungsi-fungsi IMAP ini dengan Aspose.Email untuk Java, Anda dap
 Cobalah menerapkan solusi ini hari ini untuk meningkatkan kemampuan manajemen email aplikasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email?**
-   - Pustaka yang menyediakan fitur manipulasi dan manajemen email yang komprehensif, termasuk operasi IMAP.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Apa itu Aspose.Email?**  
+Pustaka yang menyediakan fitur manipulasi dan manajemen email yang komprehensif, termasuk operasi IMAP.

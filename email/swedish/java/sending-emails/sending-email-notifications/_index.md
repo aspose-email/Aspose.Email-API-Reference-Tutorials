@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skicka e-postmeddelanden med Aspose.Email
-
 
 ## Introduktion
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Hur kan jag hantera leveransstatus och spårning av e-postmeddelanden?
    - Du kan implementera logik för att hantera aviseringar om e-postleveransstatus (DSN) och spåra e-postöppningar och klick med hjälp av ytterligare verktyg eller tjänster.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý tệp PST với Aspose.Email cho .NET: Bảo mật dữ liệu Outlook của bạn
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý dữ liệu email an toàn là rất quan trọng đối với cả mục đích sử dụng cá nhân và chuyên nghiệp. Xử lý các tệp Outlook PST—cho dù là tạo chúng, đặt mật khẩu để bảo mật hay xóa các mật khẩu đó—có thể là một thách thức. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Email cho .NET để quản lý hiệu quả các tệp PST một cách dễ dàng.
@@ -167,11 +162,3 @@ Bây giờ, bạn đã hiểu rõ cách sử dụng Aspose.Email cho .NET để 
 - [Nhận hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu thử nghiệm Aspose.Email cho .NET ngay hôm nay để nâng cao khả năng quản lý dữ liệu email của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

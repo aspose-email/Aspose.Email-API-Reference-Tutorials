@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken en berichten weergeven vanaf een Exchange-server met Aspose.Email voor .NET
 
 ## Invoering
@@ -137,17 +132,22 @@ hebt geleerd hoe u verbinding kunt maken met een Exchange-server en berichten ui
 Probeer deze oplossingen eens in uw volgende project!
 
 ## FAQ-sectie
-1. **Hoe los ik verbindingsproblemen met Aspose.Email op?**
-   - Zorg dat de server-URL's en -inloggegevens correct zijn.
-   - Controleer de netwerkconnectiviteit met de Exchange-server.
-2. **Kan Aspose.Email grote mailboxen efficiënt verwerken?**
-   - Ja, door paginering en filtertechnieken te gebruiken om de hoeveelheid data effectief te beheren.
-3. **Is het mogelijk om Aspose.Email te gebruiken met niet-Exchange-servers?**
-   - Primair ontworpen voor Exchange-servers. Er zijn echter alternatieve API's voor andere servertypen.
-4. **Wat zijn de licentiekosten voor Aspose.Email?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor gedetailleerde prijzen en opties.
-5. **Hoe kan ik bijdragen aan de community-ondersteuningsforums van Aspose?**
-   - Deel uw inzichten of zoek hulp op [Aspose Forum](https://forum.aspose.com/c/email/10).
+
+**Hoe los ik verbindingsproblemen met Aspose.Email op?**  
+Zorg dat de server-URL's en -inloggegevens correct zijn.
+- Controleer de netwerkconnectiviteit met de Exchange-server.
+
+**Kan Aspose.Email grote mailboxen efficiënt verwerken?**  
+Ja, door paginering en filtertechnieken te gebruiken om de hoeveelheid data effectief te beheren.
+
+**Is het mogelijk om Aspose.Email te gebruiken met niet-Exchange-servers?**  
+Primair ontworpen voor Exchange-servers. Er zijn echter alternatieve API's voor andere servertypen.
+
+**Wat zijn de licentiekosten voor Aspose.Email?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor gedetailleerde prijzen en opties.
+
+**Hoe kan ik bijdragen aan de community-ondersteuningsforums van Aspose?**  
+Deel uw inzichten of zoek hulp op [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 ## Bronnen
 - **Documentatie:** Ontdek diepgaande gidsen over [Aspose-documentatie](https://reference.aspose.com/email/net/)
@@ -157,11 +157,3 @@ Probeer deze oplossingen eens in uw volgende project!
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan bij [Licentieverwerving](https://purchase.aspose.com/temporary-license/)
 
 Deze handleiding helpt je bij het integreren van Aspose.Email in je Java-applicaties en het benutten van de krachtige functies voor het beheren en verwerken van e-mails op Exchange-servers. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

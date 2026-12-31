@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 이메일 메시지 본문에서 링크된 리소스를 제거하는 방법
 
 ## 소개
@@ -34,7 +29,6 @@
 ### 필수 라이브러리 및 버전
 - **.NET용 Aspose.Email**: 버전 21.11 이상을 권장합니다.
   
-
 ### 환경 설정 요구 사항
 - .NET이 설치된 개발 환경(예: Visual Studio).
 - C# 프로그래밍에 대한 기본 지식.
@@ -126,16 +120,21 @@ foreach (var attachment in mailMessage.Attachments)
 - 탐색하다 [Aspose 문서](https://reference.aspose.com/email/net/) 더욱 진보된 사용 사례의 경우.
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - 개발자가 .NET 애플리케이션에서 이메일 형식을 처리하고 조작할 수 있는 강력한 라이브러리입니다.
-2. **특정 유형의 첨부 파일만 제거할 수 있나요?**
-   - 네, 첨부 파일을 제거하기 전에 유형별로 필터링할 수 있습니다.
-3. **링크된 자료가 없는 이메일은 어떻게 처리하나요?**
-   - 코드는 문제없이 실행될 것입니다. 제거할 리소스를 찾지 못할 뿐이죠.
-4. **Aspose.Email을 상업적 목적으로 사용하는 것은 무료인가요?**
-   - 체험판은 제공되지만, 상업적으로 사용하려면 라이선스를 구매해야 합니다.
-5. **.NET에서 Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - NuGet 패키지를 지원하는 모든 .NET 환경에서는 Aspose.Email을 사용할 수 있습니다.
+
+**Aspose.Email for .NET이란 무엇인가요?**  
+개발자가 .NET 애플리케이션에서 이메일 형식을 처리하고 조작할 수 있는 강력한 라이브러리입니다.
+
+**특정 유형의 첨부 파일만 제거할 수 있나요?**  
+네, 첨부 파일을 제거하기 전에 유형별로 필터링할 수 있습니다.
+
+**링크된 자료가 없는 이메일은 어떻게 처리하나요?**  
+코드는 문제없이 실행될 것입니다. 제거할 리소스를 찾지 못할 뿐이죠.
+
+**Aspose.Email을 상업적 목적으로 사용하는 것은 무료인가요?**  
+체험판은 제공되지만, 상업적으로 사용하려면 라이선스를 구매해야 합니다.
+
+**.NET에서 Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+NuGet 패키지를 지원하는 모든 .NET 환경에서는 Aspose.Email을 사용할 수 있습니다.
 
 ## 자원
 - [Aspose 문서](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. Aspose.Email을 .NET에서 사용하는 방법에 대한 자세한 내용은 관련 자료와 문서를 참조하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

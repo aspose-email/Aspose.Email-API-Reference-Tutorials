@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 的 POP3 電子郵件用戶端教程
 
 透過我們為 Java 開發人員提供的詳細 Aspose.Email 教學課程，掌握 POP3 郵件用戶端的實作。這些逐步指南示範如何連接 POP3 伺服器、下載郵件、檢索郵件資訊以及以程式設計方式處理郵件。每個教程都提供了常見 POP3 用戶端場景的實用 Java 程式碼範例，可協助您建立能夠高效地從 POP3 郵件伺服器下載和管理郵件的應用程序，並實現可靠的效能和安全的身份驗證。
@@ -87,11 +82,3 @@
 - [Aspose.Email論壇](https://forum.aspose.com/c/email)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

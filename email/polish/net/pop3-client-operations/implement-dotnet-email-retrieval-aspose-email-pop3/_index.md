@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć pobieranie poczty e-mail .NET przy użyciu Aspose.Email i protokołu POP3
 
 ## Wstęp
@@ -152,11 +147,3 @@ A5: Używaj bezpiecznych haseł, połączeń SSL i aktualizuj bibliotekę, aby z
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/email/10)
 
 Zacznij wdrażać rozwiązanie do odzyskiwania poczty e-mail już dziś i wykorzystaj pełną moc Aspose.Email w swoich projektach .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

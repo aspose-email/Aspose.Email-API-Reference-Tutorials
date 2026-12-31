@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مواعيد تقويم MAPI وإدارتها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
 
 تُعدّ إدارة التقويمات والمواعيد بكفاءة أمرًا بالغ الأهمية في عالم الأعمال سريع الخطى اليوم. سواء كنت تُنظّم اجتماعات، أو تتبّع فعاليات، أو تُخطّط لجدولك الزمني، فإنّ وجود نظام مُنظّم جيدًا يُمكن أن يُوفّر لك الوقت ويُجنّبك تفويت الفرص. سيُرشدك هذا الدليل إلى كيفية إنشاء مواعيد تقويم MAPI وإضافتها إلى ملفات PST جديدة باستخدام Aspose.Email لـ .NET، وهي مكتبة فعّالة لإدارة رسائل البريد الإلكتروني وتنسيقات البيانات ذات الصلة.
-
-**الكلمات المفتاحية:** Aspose.Email لـ .NET، وتقويم MAPI، وإدارة ملفات PST
 
 ### ما سوف تتعلمه:
 - إعداد بيئة Aspose.Email
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // إنشاء موعد تقويم MAPI
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

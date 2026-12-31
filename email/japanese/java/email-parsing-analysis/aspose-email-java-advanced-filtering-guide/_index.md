@@ -11,11 +11,6 @@ url: /ja/java/email-parsing-analysis/aspose-email-java-advanced-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 件名でメールをフィルタリングする（Aspose.Email for Java）
 
 ## はじめに
@@ -219,36 +214,28 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 ## FAQ セクション
 
 **Q1: 日付フィルタで ParseException を処理するベストプラクティスは？**  
-- **A:** `sdf.parse()` 呼び出しは必ず try‑catch でラップし、例外を適切にハンドリングしてください。
+`sdf.parse()` 呼び出しは必ず try‑catch でラップし、例外を適切にハンドリングしてください。
 
 **Q2: Aspose.Email for Java は Exchange 以外のメールプロトコルでも使用できますか？**  
-- **A:** はい、IMAP や POP3 など複数のプロトコルをサポートしています。詳細はドキュメントをご参照ください。
+はい、IMAP や POP3 など複数のプロトコルをサポートしています。詳細はドキュメントをご参照ください。
 
 **Q3: 大規模メールボックスでクエリ性能を最適化するには？**  
-- **A:** フィルタ条件をできるだけ絞り、必要に応じてページング機構を利用してください。
+フィルタ条件をできるだけ絞り、必要に応じてページング機構を利用してください。
 
 **Q4: 無料トライアル後にすぐライセンスを購入する必要がありますか？**  
-- **A:** 無料トライアルは評価に最適ですが、ライセンスを購入すれば機能制限なくすべての機能が利用可能です。
+無料トライアルは評価に最適ですが、ライセンスを購入すれば機能制限なくすべての機能が利用可能です。
 
 **Q5: Aspose.Email を他の Java アプリケーションに統合するには？**  
-- **A:** Java プロジェクトにライブラリを追加すれば、シンプルに統合できます。
+Java プロジェクトにライブラリを追加すれば、シンプルに統合できます。
 
 **Q6: AND/OR ロジックで 2 つ以上の条件を組み合わせられますか？**  
-- **A:** はい、同じ `MailQueryBuilder` に条件をチェーンするか、必要に応じて OR 呼び出しをネストしてください。
+はい、同じ `MailQueryBuilder` に条件をチェーンするか、必要に応じて OR 呼び出しをネストしてください。
 
 **Q7: 件名フィールドでも大文字小文字区別フィルタは機能しますか？**  
-- **A:** もちろんです。任意のフィールドで大文字小文字を区別したい場合は `contains` の第2引数に `true` を渡します。
+もちろんです。任意のフィールドで大文字小文字を区別したい場合は `contains` の第2引数に `true` を渡します。
 
 ---
 
 **最終更新日:** 2026-04-11  
 **テスト環境:** Aspose.Email for Java 25.4（JDK 16）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

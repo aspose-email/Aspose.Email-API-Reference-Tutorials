@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 按日期拆分 PST 文件的指南
 
 ## 介绍
@@ -171,16 +166,20 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "Per
 
 ## 常见问题解答部分
 
-1. **除了日期之外，我还可以根据其他标准拆分 PST 文件吗？**
-   - 是的，Aspose.Email 支持除日期之外的各种过滤选项，例如发件人和主题。
-2. **如何处理查询中的重叠日期范围？**
-   - 确保您的日期范围是互斥的，除非特定用例需要有意重叠。
-3. **如果输出目录路径不正确怎么办？**
-   - 在运行拆分操作之前，请仔细检查路径语法并确保它存在或创建它。
-4. **一次拆分可以生成的 PST 文件数量有限制吗？**
-   - 生成的文件数量取决于您的标准；但是，请确保系统资源足以处理多个输出。
-5. **我可以将此方法应用于大于 2GB 的 PST 文件吗？**
-   - 是的，Aspose.Email 可以有效处理大型 PST 文件，但如果出现性能问题，请考虑将它们拆分为更小的段。
+**除了日期之外，我还可以根据其他标准拆分 PST 文件吗？**  
+是的，Aspose.Email 支持除日期之外的各种过滤选项，例如发件人和主题。
+
+**如何处理查询中的重叠日期范围？**  
+确保您的日期范围是互斥的，除非特定用例需要有意重叠。
+
+**如果输出目录路径不正确怎么办？**  
+在运行拆分操作之前，请仔细检查路径语法并确保它存在或创建它。
+
+**一次拆分可以生成的 PST 文件数量有限制吗？**  
+生成的文件数量取决于您的标准；但是，请确保系统资源足以处理多个输出。
+
+**我可以将此方法应用于大于 2GB 的 PST 文件吗？**  
+是的，Aspose.Email 可以有效处理大型 PST 文件，但如果出现性能问题，请考虑将它们拆分为更小的段。
 
 ## 资源
 
@@ -192,11 +191,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "Per
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 踏上高效电子邮件管理之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 高效管理 Exchange 信箱：綜合指南
 
 ## 介紹
@@ -201,11 +196,3 @@ A5：將 Aspose.Email 作為依賴項匯入，使用您的許可證對其進行�
 - **購買：** [購買 Aspose.Email](https://purchase.aspose.com/buy)
 - **免費試用：** [Aspose Email 免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

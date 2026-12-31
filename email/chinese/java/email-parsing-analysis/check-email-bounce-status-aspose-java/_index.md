@@ -68,15 +68,6 @@ url: /zh/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # 如何使用 Aspose.Email for Java 检查退信状态
 
 ## 介绍
@@ -165,22 +156,22 @@ license.setLicense("path_to_your_license.lic");
 
 **步骤：**
 1. **导入所需类** – 将必要的 Aspose.Email 命名空间引入作用域。  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **加载电子邮件文件** – 指定文件路径并调用 `MailMessage.load()`。  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **检查退信状态** – 调用 `mailMessage.checkBounced()`；如果返回结果不为 `null`，则表示邮件退信。  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **访问退信属性** – 从返回的对象中读取 `isBounced`、`action` 和 `recipient`。  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -293,17 +284,8 @@ A: 能，Aspose.Email 与平台无关，可在运行 Java 16+ 的 Docker 容�
 **测试环境：** Aspose.Email for Java 24.12  
 **作者：** Aspose  
 
-
-
 ## 相关教程
 
 - [How to Load Email Messages with Aspose.Email for Java: Step-by-Step Guide](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Email Parsing and Analysis Tutorials for Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP Setup: Secure Configuration and Usage Guide for Developers](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

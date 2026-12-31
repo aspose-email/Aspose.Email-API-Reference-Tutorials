@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten Sie Exchange Server-Kontakte effizient mit Aspose.Email für .NET
 
 ## Einführung
@@ -187,11 +182,3 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie mit Aspose.Email 
 
 ### Aufruf zum Handeln
 Sind Sie bereit, Ihre Kontaktverwaltungsprozesse zu verbessern? Versuchen Sie noch heute, diese Lösungen zu implementieren und sehen Sie, wie Aspose.Email für .NET Ihren Workflow verändern kann.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

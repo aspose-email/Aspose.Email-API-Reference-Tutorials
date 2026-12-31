@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 미리 알림이 포함된 Outlook 일정 이벤트를 만들고 저장하는 방법
 
 ## 소개
@@ -146,16 +141,21 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 캘린더 관리 실력을 한 단계 끌어올릴 준비가 되셨나요? 프로젝트에 이 솔루션을 도입해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email .NET을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - .NET 환경(예: Visual Studio)과 Aspose.Email 라이브러리에 대한 액세스 권한이 필요합니다.
-2. **알림을 설정할 때 오류를 어떻게 처리하나요?**
-   - 일반적인 오류를 방지하려면 입력 데이터, 특히 날짜와 시간이 유효한지 확인하세요.
-3. **이 방법을 사용하여 반복되는 이벤트를 만들 수 있나요?**
-   - 네, 수정하여 `Appointment` 변환하기 전에 객체 속성 `MapiMessage`.
-4. **이 기능을 기존 애플리케이션에 통합하는 것이 가능할까요?**
-   - 물론입니다! Aspose.Email은 다양한 .NET 애플리케이션과 통합될 수 있습니다.
-5. **라이센스 문제가 발생하면 어떻게 하나요?**
-   - 라이선스 취득 및 문제 해결에 대한 지침은 공식 Aspose 사이트를 참조하세요.
+
+**Aspose.Email .NET을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+.NET 환경(예: Visual Studio)과 Aspose.Email 라이브러리에 대한 액세스 권한이 필요합니다.
+
+**알림을 설정할 때 오류를 어떻게 처리하나요?**  
+일반적인 오류를 방지하려면 입력 데이터, 특히 날짜와 시간이 유효한지 확인하세요.
+
+**이 방법을 사용하여 반복되는 이벤트를 만들 수 있나요?**  
+네, 수정하여 `Appointment` 변환하기 전에 객체 속성 `MapiMessage`.
+
+**이 기능을 기존 애플리케이션에 통합하는 것이 가능할까요?**  
+물론입니다! Aspose.Email은 다양한 .NET 애플리케이션과 통합될 수 있습니다.
+
+**라이센스 문제가 발생하면 어떻게 하나요?**  
+라이선스 취득 및 문제 해결에 대한 지침은 공식 Aspose 사이트를 참조하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -166,11 +166,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 - [지원하다](https://forum.aspose.com/c/email/10)
 
 오늘 Aspose.Email for .NET으로 효율적인 일정 관리 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

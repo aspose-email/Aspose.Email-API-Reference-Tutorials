@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zarządzać folderami na serwerze Exchange za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, tworzenie folderów i techniki zarządzania."
-"title": "Zarządzanie folderami na serwerze Exchange Server za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Zarządzanie folderami na serwerze Exchange Server za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/exchange-server-integration/master-exchange-server-folder-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania folderami serwera Exchange za pomocą Aspose.Email dla .NET
 
 Skuteczne zarządzanie folderami w skrzynce pocztowej Exchange Server jest niezbędne do zorganizowanej komunikacji e-mailowej i zwiększonej produktywności. Ten kompleksowy przewodnik pokaże Ci, jak używać biblioteki Aspose.Email for .NET do tworzenia, zarządzania i usuwania folderów na serwerze Exchange, wykorzystując jej potężne funkcje.
@@ -246,11 +241,3 @@ Aby zoptymalizować wydajność podczas korzystania z Aspose.Email dla .NET:
 - **Przetwarzanie wsadowe:** Zarządzaj operacjami na folderach partiami, aby zmniejszyć obciążenie serwera.
 - **Obsługa błędów:** Wdrożenie niezawodnej obsługi błędów w przypadku problemów z siecią i nieautoryzowanego dostępu.
 - **Zarządzanie pamięcią:** Szybko pozbywaj się nieużywanych przedmiotów, aby uwolnić zasoby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

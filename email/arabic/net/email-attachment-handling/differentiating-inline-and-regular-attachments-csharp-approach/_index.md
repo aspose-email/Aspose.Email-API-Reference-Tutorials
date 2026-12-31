@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التمييز بين المرفقات المضمنة والمنتظمة - نهج C#
-
 
 ## مقدمة للتمييز بين المرفقات المضمنة والمنتظمة - نهج C#
 
@@ -115,11 +108,3 @@ foreach (Attachment attachment in attachments)
 ### هل يمكنني حفظ المرفقات العادية في موقع محدد على القرص؟
 
 بالتأكيد! يمكنك حفظ المرفقات العادية في مكان محدد على القرص باستخدام `Save` طريقة كائن المرفق وتوفير مسار الملف المطلوب.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

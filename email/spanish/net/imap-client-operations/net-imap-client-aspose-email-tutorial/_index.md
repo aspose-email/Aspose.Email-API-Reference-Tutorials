@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a inicializar y configurar de forma segura un cliente IMAP .NET con Aspose.Email para la recuperación automatizada de correos electrónicos. Ideal para desarrolladores que buscan optimizar sus flujos de trabajo de comunicación."
-"title": "Recupere correos electrónicos de forma segura con el cliente IMAP .NET usando Aspose.Email&#58; una guía completa"
+"title": "Recupere correos electrónicos de forma segura con el cliente IMAP .NET usando Aspose.Email: una guía completa"
 "url": "/es/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recupere correos electrónicos de forma segura con el cliente IMAP .NET usando Aspose.Email
 
 ## Introducción
@@ -146,20 +141,20 @@ Próximos pasos: experimente integrando la configuración del cliente IMAP en su
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar errores de autenticación?**
-   - Asegúrese de que las credenciales sean correctas y que el servidor admita SSL/TLS en el puerto 993.
-   
-2. **¿Puedo usar este código para otros servidores IMAP?**
-   - Sí, reemplazar `"imap.gmail.com"` con la dirección de su servidor y ajuste la configuración en consecuencia.
+**¿Cómo puedo solucionar errores de autenticación?**  
+Asegúrese de que las credenciales sean correctas y que el servidor admita SSL/TLS en el puerto 993.
 
-3. **¿Qué significa? `SecurityOptions.Auto` ¿hacer?**
-   - Negocia automáticamente el mejor protocolo de seguridad disponible (SSL/TLS).
-   
-4. **¿Cómo puedo guardar mensajes en formatos distintos a EML?**
-   - Utilice los métodos de conversión de Aspose.Email para transformar correos electrónicos guardados en diferentes formatos como MSG o PDF.
+**¿Puedo usar este código para otros servidores IMAP?**  
+Sí, reemplazar `"imap.gmail.com"` con la dirección de su servidor y ajuste la configuración en consecuencia.
 
-5. **¿Qué debo hacer si? `client.ListMessages()` ¿devuelve una colección vacía?**
-   - Verifique que tenga derechos de acceso a la bandeja de entrada y verifique si hay problemas de red.
+**¿Qué significa? `SecurityOptions.Auto` ¿hacer?**  
+Negocia automáticamente el mejor protocolo de seguridad disponible (SSL/TLS).
+
+**¿Cómo puedo guardar mensajes en formatos distintos a EML?**  
+Utilice los métodos de conversión de Aspose.Email para transformar correos electrónicos guardados en diferentes formatos como MSG o PDF.
+
+**¿Qué debo hacer si? `client.ListMessages()` ¿devuelve una colección vacía?**  
+Verifique que tenga derechos de acceso a la bandeja de entrada y verifique si hay problemas de red.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -170,11 +165,3 @@ Próximos pasos: experimente integrando la configuración del cliente IMAP en su
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Adopte el poder de Aspose.Email para .NET y revolucione el modo en que gestiona las comunicaciones por correo electrónico en sus aplicaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

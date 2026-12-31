@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e-mails Exchange avec Aspose.Email .NET
 
 ## Introduction
@@ -133,16 +128,21 @@ Dans ce guide, vous avez appris à initialiser un client Exchange, à charger de
 Prêt à passer à l'étape suivante ? Mettez en œuvre ces stratégies dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment résoudre les problèmes d’authentification avec les serveurs Exchange ?**
-   - Assurez-vous que les informations d'identification et l'URL du serveur sont correctes.
-2. **Aspose.Email peut-il gérer efficacement les pièces jointes volumineuses des e-mails ?**
-   - Oui, utilisez le traitement de flux pour gérer des fichiers volumineux.
-3. **Quels sont les goulots d’étranglement courants en termes de performances lors de l’utilisation d’Aspose.Email ?**
-   - Une mauvaise gestion de la mémoire et la gestion des pièces jointes volumineuses peuvent affecter les performances.
-4. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge une large gamme d'environnements .NET, notamment Core et Framework.
-5. **Comment personnaliser davantage les options de chargement des e-mails ?**
-   - Explorez des paramètres supplémentaires dans `EmlLoadOptions` pour un réglage fin.
+
+**Comment résoudre les problèmes d’authentification avec les serveurs Exchange ?**  
+Assurez-vous que les informations d'identification et l'URL du serveur sont correctes.
+
+**Aspose.Email peut-il gérer efficacement les pièces jointes volumineuses des e-mails ?**  
+Oui, utilisez le traitement de flux pour gérer des fichiers volumineux.
+
+**Quels sont les goulots d’étranglement courants en termes de performances lors de l’utilisation d’Aspose.Email ?**  
+Une mauvaise gestion de la mémoire et la gestion des pièces jointes volumineuses peuvent affecter les performances.
+
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge une large gamme d'environnements .NET, notamment Core et Framework.
+
+**Comment personnaliser davantage les options de chargement des e-mails ?**  
+Explorez des paramètres supplémentaires dans `EmlLoadOptions` pour un réglage fin.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -151,11 +151,3 @@ Prêt à passer à l'étape suivante ? Mettez en œuvre ces stratégies dans vo
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/email/net/)
 
 Grâce à ces ressources, vous êtes parfaitement équipé pour exploiter tout le potentiel d'Aspose.Email pour .NET et gérer vos e-mails sur les serveurs Exchange. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 프로그래밍 방식으로 이메일을 생성하고 보내는 방법을 알아보세요. 코드 예제와 구성 팁을 담은 이 상세 가이드를 통해 SMTP 클라이언트 작업을 완벽하게 익혀보세요."
-"title": "Aspose.Email for Java&#58; SMTP를 통한 이메일 생성 및 전송에 대한 포괄적인 가이드"
+"title": "Aspose.Email for Java: SMTP를 통한 이메일 생성 및 전송에 대한 포괄적인 가이드"
 "url": "/ko/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 이메일을 만들고 보내는 방법에 대한 포괄적인 가이드
 ## 소개
 Java 애플리케이션에서 프로그래밍 방식으로 이메일을 전송하는 것은 마케팅 캠페인 관리나 고객 커뮤니케이션 자동화와 같은 다양한 작업에 필수적입니다. 이 튜토리얼에서는 **Java용 Aspose.Email** SMTP를 통해 이메일 메시지를 만들고 보내면 환경을 설정하고, 메시지 속성을 구성하고, 보내기 작업을 효율적으로 처리할 수 있습니다.
@@ -152,16 +147,21 @@ Aspose.Email을 사용할 때:
 **행동 촉구:** Java와 Aspose.Email을 이용해 프로그래밍 방식으로 이메일을 보내는 기능을 활용하려면 프로젝트에 다음 단계를 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email을 사용하여 대량 이메일을 보낼 수 있나요?**
-   - 네, 수신자 목록을 반복하고 대량 발송에 맞게 SMTP 클라이언트를 구성하면 됩니다.
-2. **SMTP 서버에서 인증 오류가 발생하면 어떻게 해야 하나요?**
-   - 사용자 이름과 비밀번호 설정을 다시 한 번 확인하고, SMTP 서버가 애플리케이션의 IP 주소에서 연결을 허용하도록 구성되어 있는지 확인하세요.
-3. **이메일의 첨부파일을 어떻게 처리하나요?**
-   - 사용 `message.getAttachments().add()` 이메일을 보내기 전에 파일을 첨부하세요.
-4. **HTML 형식의 메시지를 보낼 수 있나요?**
-   - 물론입니다! 다음을 사용하여 메시지 본문을 설정하세요. `setHtmlBody()` 필요에 따라 HTML 태그를 포함합니다.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 지역사회의 지원을 받으려면 문의하거나 공식 문서를 참조하여 지침을 확인하세요.
+
+**Aspose.Email을 사용하여 대량 이메일을 보낼 수 있나요?**  
+네, 수신자 목록을 반복하고 대량 발송에 맞게 SMTP 클라이언트를 구성하면 됩니다.
+
+**SMTP 서버에서 인증 오류가 발생하면 어떻게 해야 하나요?**  
+사용자 이름과 비밀번호 설정을 다시 한 번 확인하고, SMTP 서버가 애플리케이션의 IP 주소에서 연결을 허용하도록 구성되어 있는지 확인하세요.
+
+**이메일의 첨부파일을 어떻게 처리하나요?**  
+사용 `message.getAttachments().add()` 이메일을 보내기 전에 파일을 첨부하세요.
+
+**HTML 형식의 메시지를 보낼 수 있나요?**  
+물론입니다! 다음을 사용하여 메시지 본문을 설정하세요. `setHtmlBody()` 필요에 따라 HTML 태그를 포함합니다.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 지역사회의 지원을 받으려면 문의하거나 공식 문서를 참조하여 지침을 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [공식 문서](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Aspose.Email을 사용할 때:
 - **무료 체험:** [무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

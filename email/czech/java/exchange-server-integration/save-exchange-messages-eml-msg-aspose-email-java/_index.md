@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ukládat zprávy Exchange jako EML/MSG pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -234,11 +229,3 @@ A2: Použijte `saveMessage` metoda z `IEWSClient` třída pro ukládání zpráv
 
 **Q3: Mohu používat Aspose.Email pro e-mailové servery jiných výrobců než Microsoft?**
 A3: Ano, Aspose.Email podporuje více protokolů včetně IMAP, POP3, SMTP a dalších, takže je všestranný pro různé e-mailové systémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

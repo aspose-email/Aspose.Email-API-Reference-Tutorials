@@ -10,12 +10,6 @@ url: /it/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere intestazioni in Java Email con Aspose.Email
 
 Le intestazioni email sono la spina dorsale invisibile di qualsiasi messaggio, indicando ai server di posta e ai client *chi l'ha inviata, come deve essere instradata e come deve essere trattata*. Se hai bisogno di **come aggiungere intestazioni** a una email Java—che sia per migliorare la consegna, inserire dati di tracciamento o soddisfare gli standard aziendali—Aspose.Email per Java ti offre un modo pulito e programmatico per farlo. In questo tutorial esamineremo gli scenari più comuni, dalla impostazione di campi standard come `Priority` all'inserimento di intestazioni personalizzate `X‑` e persino all'applicazione di firme DKIM.
@@ -113,11 +107,3 @@ R: Tecnicamente no, ma mantieni la dimensione totale ragionevole (meno di 8 KB
 **Ultimo aggiornamento:** 2026-03-31  
 **Testato con:** Aspose.Email per Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

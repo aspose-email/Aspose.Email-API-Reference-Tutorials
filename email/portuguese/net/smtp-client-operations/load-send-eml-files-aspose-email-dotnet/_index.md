@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e enviar arquivos EML usando Aspose.Email para .NET
 
 ## Introdução
@@ -165,20 +160,20 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar um ap
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com anexos ao carregar arquivos EML?**
-   - Use o `MailMessage.Attachments` propriedade para gerenciar anexos de arquivos.
+**Como lidar com anexos ao carregar arquivos EML?**  
+Use o `MailMessage.Attachments` propriedade para gerenciar anexos de arquivos.
 
-2. **O Aspose.Email suporta outros formatos de e-mail além do EML?**
-   - Sim, ele suporta vários formatos, incluindo MSG e MHT.
+**O Aspose.Email suporta outros formatos de e-mail além do EML?**  
+Sim, ele suporta vários formatos, incluindo MSG e MHT.
 
-3. **E se meu servidor SMTP exigir SSL/TLS?**
-   - Configure seu `SmtpClient` com as configurações de segurança apropriadas usando `client.SecurityOptions`.
+**E se meu servidor SMTP exigir SSL/TLS?**  
+Configure seu `SmtpClient` com as configurações de segurança apropriadas usando `client.SecurityOptions`.
 
-4. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
 
-5. **Quais são alguns erros comuns ao enviar e-mails e como posso corrigi-los?**
-   - Problemas comuns incluem credenciais ou configurações de servidor incorretas. Certifique-se de que todas as configurações atendam aos requisitos do seu provedor SMTP.
+**Quais são alguns erros comuns ao enviar e-mails e como posso corrigi-los?**  
+Problemas comuns incluem credenciais ou configurações de servidor incorretas. Certifique-se de que todas as configurações atendam aos requisitos do seu provedor SMTP.
 
 ## Recursos
 
@@ -191,11 +186,3 @@ Para mais aprendizado e suporte, considere estes recursos:
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Com este guia completo, você estará bem equipado para começar a utilizar o Aspose.Email para .NET em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

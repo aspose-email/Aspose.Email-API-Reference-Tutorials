@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách bảo mật thông tin liên lạc qua email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, quy trình mã hóa và các biện pháp thực hành tốt nhất."
-"title": "Mã hóa Email trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Mã hóa Email trong .NET với Aspose.Email: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mã hóa Email trong .NET với Aspose.Email: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -149,20 +144,20 @@ Bạn đã sẵn sàng bảo mật email của mình chưa? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for .NET được sử dụng để làm gì?**
-   - Đây là thư viện toàn diện để quản lý các hoạt động email, bao gồm gửi, nhận và mã hóa email trong các ứng dụng .NET.
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Đây là thư viện toàn diện để quản lý các hoạt động email, bao gồm gửi, nhận và mã hóa email trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Email trên cả Windows và Linux không?**
-   - Có, Aspose.Email hỗ trợ phát triển đa nền tảng với .NET Core.
+**Tôi có thể sử dụng Aspose.Email trên cả Windows và Linux không?**  
+Có, Aspose.Email hỗ trợ phát triển đa nền tảng với .NET Core.
 
-3. **Tôi phải xử lý lỗi trong quá trình mã hóa như thế nào?**
-   - Kiểm tra các ngoại lệ liên quan đến việc tải chứng chỉ hoặc vấn đề định dạng tin nhắn.
+**Tôi phải xử lý lỗi trong quá trình mã hóa như thế nào?**  
+Kiểm tra các ngoại lệ liên quan đến việc tải chứng chỉ hoặc vấn đề định dạng tin nhắn.
 
-4. **Có mất phí khi sử dụng Aspose.Email không?**
-   - Có bản dùng thử miễn phí; sau đó, bạn có thể cần phải mua giấy phép.
+**Có mất phí khi sử dụng Aspose.Email không?**  
+Có bản dùng thử miễn phí; sau đó, bạn có thể cần phải mua giấy phép.
 
-5. **Tôi có thể tìm thêm thông tin về tiêu chuẩn mã hóa email ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/email/net/) để biết hướng dẫn và thông số kỹ thuật chi tiết.
+**Tôi có thể tìm thêm thông tin về tiêu chuẩn mã hóa email ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/email/net/) để biết hướng dẫn và thông số kỹ thuật chi tiết.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Bạn đã sẵn sàng bảo mật email của mình chưa? Hãy thử triển k
 - **Dùng thử miễn phí:** [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

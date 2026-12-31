@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Segurança de e-mail: criptografar e descriptografar e-mails com Aspose.Email .NET
 
 ## Dominando a segurança de e-mail: um guia completo para criptografar e descriptografar e-mails usando Aspose.Email para .NET
@@ -157,16 +152,20 @@ Agora, você já deve ter uma sólida compreensão de como carregar, criptografa
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca para gerenciar e-mails, incluindo carregamento, envio e recebimento de mensagens em aplicativos .NET.
-2. **Como soluciono um erro de criptografia?**
-   - Certifique-se de que os certificados sejam válidos e não tenham expirado. Verifique os caminhos dos arquivos e as permissões.
-3. **Posso usar o Aspose.Email com outras linguagens de programação?**
-   - Sim, o Aspose fornece bibliotecas para diversas plataformas, incluindo Java e Android.
-4. **Que tipos de e-mails posso criptografar usando o Aspose.Email?**
-   - Você pode criptografar qualquer mensagem de e-mail compatível com MIME.
-5. **É possível processar vários e-mails em lote para criptografar ou descriptografar?**
-   - Sim, itere sobre uma coleção de mensagens e aplique a mesma lógica em um loop.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca para gerenciar e-mails, incluindo carregamento, envio e recebimento de mensagens em aplicativos .NET.
+
+**Como soluciono um erro de criptografia?**  
+Certifique-se de que os certificados sejam válidos e não tenham expirado. Verifique os caminhos dos arquivos e as permissões.
+
+**Posso usar o Aspose.Email com outras linguagens de programação?**  
+Sim, o Aspose fornece bibliotecas para diversas plataformas, incluindo Java e Android.
+
+**Que tipos de e-mails posso criptografar usando o Aspose.Email?**  
+Você pode criptografar qualquer mensagem de e-mail compatível com MIME.
+
+**É possível processar vários e-mails em lote para criptografar ou descriptografar?**  
+Sim, itere sobre uma coleção de mensagens e aplique a mesma lógica em um loop.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -177,11 +176,3 @@ Agora, você já deve ter uma sólida compreensão de como carregar, criptografa
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você garante que suas comunicações por e-mail permaneçam seguras e em conformidade com os mais altos padrões de proteção de dados. Comece a criptografar e descriptografar agora mesmo para proteger sua correspondência digital!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

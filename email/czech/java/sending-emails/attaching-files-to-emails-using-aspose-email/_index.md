@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Připojení souborů k e-mailům pomocí Aspose.Email
 
 ## Zavedení
@@ -142,11 +136,3 @@ Pokud máte další otázky nebo potřebujete pomoc, neváhejte se na nás obrá
 
 ### Existují nějaká omezení velikosti příloh e-mailů?
    E-mailové servery a klienti mohou mít omezení velikosti příloh. Ujistěte se, že vaše přílohy nesou přijatelné limity velikosti, abyste předešli problémům s odesíláním nebo přijímáním e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,11 +35,6 @@ url: /vi/java/email-message-operations/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển Định Dạng Email Java với Aspose.Email cho Java
 
 Trong hướng dẫn toàn diện này, bạn sẽ khám phá cách **convert email format java** bằng thư viện mạnh mẽ Aspose.Email for Java. Cho dù bạn cần di chuyển các tệp MSG cũ sang EML hiện đại, tạo bản xem trước MHTML cho lưu trữ web, hoặc xử lý hàng nghìn tin nhắn theo lô, tutorial này sẽ hướng dẫn bạn từng bước — từ tải một tin nhắn đến lưu nó ở định dạng mới.
@@ -128,11 +123,3 @@ A: Aspose cung cấp giấy phép vĩnh viễn, thuê bao và tạm thời; gi�
 - [Chuyển đổi EML sang MSG với Aspose.Email cho Java – Hướng dẫn](/email/java/email-conversion-rendering/)
 - [Các thực tiễn tốt nhất để tải email với Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Các hướng dẫn thao tác tin nhắn email với Aspose.Email cho Java](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

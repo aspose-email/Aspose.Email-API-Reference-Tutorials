@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Exchange sunucularında genişletilmiş e-posta özniteliklerini bağlamayı ve yönetmeyi öğrenin. Bu kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Email&#58;i .NET ile Exchange Server'da Özel E-posta Niteliklerini Yönetme konusunda uzmanlaşma"
+"title": "Aspose.Email:i .NET ile Exchange Server'da Özel E-posta Niteliklerini Yönetme konusunda uzmanlaşma"
 "url": "/tr/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET'te Ustalaşma: Exchange Server'a Bağlanma ve Özel E-posta Niteliklerini Yönetme
 
 ## giriiş
@@ -182,11 +177,3 @@ Ağ yapılandırmanızı gözden geçirin ve gereksiz API çağrılarını azalt
 - **Ücretsiz Deneme:** [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans:** [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come decodificare i valori delle intestazioni delle email utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -190,11 +185,3 @@ Controllare per `null` ritorna da `GetDecodedValue` e implementare la logica di 
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Con questa guida, ora sei pronto ad affrontare le sfide di decodifica delle intestazioni email nelle tue applicazioni .NET utilizzando Aspose.Email. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

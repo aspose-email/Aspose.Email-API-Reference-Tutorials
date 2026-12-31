@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met Aspose.Email Java via SOCKS en HTTP-proxy's
 
 ## Invoering
@@ -160,20 +155,20 @@ Overweeg om de andere functies van Aspose.Email te verkennen of integreer het me
 
 ## FAQ-sectie
 
-1. **Wat is een SOCKS-proxy?**
-   - Een SOCKS-proxy is een type netwerkproxy dat verkeer routeert op de transportlaag en verschillende protocollen ondersteunt, zoals HTTP en FTP.
+**Wat is een SOCKS-proxy?**  
+Een SOCKS-proxy is een type netwerkproxy dat verkeer routeert op de transportlaag en verschillende protocollen ondersteunt, zoals HTTP en FTP.
 
-2. **Hoe krijg ik een tijdelijke licentie voor Aspose.Email?**
-   - Bezoek [deze link](https://purchase.aspose.com/temporary-license/) om een gratis tijdelijke licentie aan te vragen.
+**Hoe krijg ik een tijdelijke licentie voor Aspose.Email?**  
+Bezoek [deze link](https://purchase.aspose.com/temporary-license/) om een gratis tijdelijke licentie aan te vragen.
 
-3. **Kunnen proxyservers de bezorgtijd van e-mail beïnvloeden?**
-   - Ja, het gebruik van een proxy kan latentie veroorzaken vanwege de extra routeringsstap.
+**Kunnen proxyservers de bezorgtijd van e-mail beïnvloeden?**  
+Ja, het gebruik van een proxy kan latentie veroorzaken vanwege de extra routeringsstap.
 
-4. **Is SOCKS5 beter dan HTTP voor het verzenden van e-mails?**
-   - Het hangt af van uw gebruiksscenario. SOCKS5 ondersteunt meer protocollen en authenticatiemethoden dan HTTP.
+**Is SOCKS5 beter dan HTTP voor het verzenden van e-mails?**  
+Het hangt af van uw gebruiksscenario. SOCKS5 ondersteunt meer protocollen en authenticatiemethoden dan HTTP.
 
-5. **Hoe los ik verbindingsproblemen met proxyservers op?**
-   - Zorg dat de proxy-instellingen correct zijn, controleer de netwerkconnectiviteit en controleer de logboeken op fouten.
+**Hoe los ik verbindingsproblemen met proxyservers op?**  
+Zorg dat de proxy-instellingen correct zijn, controleer de netwerkconnectiviteit en controleer de logboeken op fouten.
 
 ## Bronnen
 
@@ -183,11 +178,3 @@ Overweeg om de andere functies van Aspose.Email te verkennen of integreer het me
 - [Gratis proefversie](https://releases.aspose.com/email/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan dekódoljuk az e-mail fejléc értékeit az Aspose.Email for .NET használatával?
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Ellenőrizze `null` visszatér innen `GetDecodedValue` és szükség szerint imp
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval most már felkészülhetsz arra, hogy az Aspose.Email használatával megbirkózz az e-mail fejlécek dekódolásával kapcsolatos kihívásokkal .NET alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

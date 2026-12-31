@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt e-mailaantallen kunt ophalen met Aspose.Email voor .NET en het POP3-protocol. Automatiseer workflows en stroomlijn uw e-mailbeheer."
-"title": "E-mailtelling ophalen met Aspose.Email .NET met behulp van POP3&#58; een uitgebreide handleiding"
+"title": "E-mailtelling ophalen met Aspose.Email .NET met behulp van POP3: een uitgebreide handleiding"
 "url": "/nl/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailtelling ophalen met Aspose.Email .NET met behulp van POP3: een uitgebreide handleiding
 
 ## Invoering
@@ -77,11 +72,4 @@ Verbinding maken met een e-mailserver en e-mailaantallen ophalen kan taken autom
 Maak een exemplaar van `Pop3Client` met uw POP3-servergegevens:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

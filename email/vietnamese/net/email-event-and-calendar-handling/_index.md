@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý sự kiện và lịch email hiệu quả
-
 
 ## Giới thiệu
 
@@ -40,11 +33,3 @@ Tìm hiểu cách quản lý trạng thái người tham dự cuộc hẹn bằn
 Tìm hiểu cách sử dụng Aspose.Email cho .NET để tạo email yêu cầu cuộc hẹn nháp bằng C#. Nâng cao hiệu quả và giao tiếp kinh doanh.
 ### [Thay đổi ProdID trong các tập tin ICS bằng C#](./altering-prodid-in-ics-files-with-csharp/)
 Học cách thay đổi ProdID trong các tệp ICS bằng C# & Aspose.Email cho .NET. Hướng dẫn từng bước & mã. Đảm bảo tính toàn vẹn và khả năng tương thích của dữ liệu. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

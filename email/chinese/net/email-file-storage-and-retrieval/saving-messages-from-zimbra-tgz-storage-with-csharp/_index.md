@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 从 Zimbra TGZ 存储保存消息
-
 
 在现代科技世界中，数据保存和管理至关重要。企业出于各种目的严重依赖电子邮件通信，作为开发人员，您可能需要从 Zimbra TGZ 存储中提取消息。本文将逐步指导您如何使用 Aspose.Email for .NET API 实现此操作。我们将逐步讲解如何轻松地从 Zimbra TGZ 存储中保存消息。
 
@@ -86,11 +79,3 @@ Aspose.Email for .NET 专为 .NET 应用程序设计。此外，Aspose 也为其
 ### 5. 在哪里可以找到有关 Aspose.Email for .NET 的更多资源和支持？
 
 您可以浏览全面的文档并获得支持 [Aspose.Email for .NET API 参考](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

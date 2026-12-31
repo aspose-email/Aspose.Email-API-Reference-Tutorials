@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 簽署電子郵件：逐步指南
 
 ## 介紹
@@ -124,16 +119,21 @@ msg.Attachments.Add(new Attachment(privateCert));
 **後續步驟**：探索 Aspose.Email 的其他功能，例如透過 SMTP 發送簽署的電子郵件或與其他應用程式整合。
 
 ## 常見問題部分
-1. **什麼是數位簽章？**
-   - 數位簽章可驗證電子郵件訊息的真實性和完整性。
-2. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，您可以從試用版開始；購買擴充功能授權。
-3. **如何解決證書錯誤？**
-   - 仔細檢查檔案路徑、密碼並確保憑證有效。
-4. **簽署電子郵件時常見問題有哪些？**
-   - 常見問題包括配置不正確和發送過程中的網路問題。
-5. **Aspose.Email 可以與其他系統整合嗎？**
-   - 是的，它可以與各種平台整合以增強功能。
+
+**什麼是數位簽章？**  
+數位簽章可驗證電子郵件訊息的真實性和完整性。
+
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，您可以從試用版開始；購買擴充功能授權。
+
+**如何解決證書錯誤？**  
+仔細檢查檔案路徑、密碼並確保憑證有效。
+
+**簽署電子郵件時常見問題有哪些？**  
+常見問題包括配置不正確和發送過程中的網路問題。
+
+**Aspose.Email 可以與其他系統整合嗎？**  
+是的，它可以與各種平台整合以增強功能。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ msg.Attachments.Add(new Attachment(privateCert));
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 準備好將您的電子郵件安全提升到新的高度了嗎？立即深入了解 Aspose.Email for .NET，開始實施安全的電子郵件解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

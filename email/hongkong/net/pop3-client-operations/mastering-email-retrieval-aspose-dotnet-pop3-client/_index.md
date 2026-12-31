@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 和 POP3 掌握電子郵件擷取：開發人員指南
 
 ## 介紹
@@ -177,20 +172,20 @@ long nOccupiedSize = info.OccupiedSize;
 
 ## 常見問題部分
 
-1. **如何處理 POP3 伺服器的身份驗證錯誤？**
-   - 仔細檢查您的使用者名稱、密碼和伺服器設定。如果您使用 Gmail，請確保您的帳戶允許安全性較低的應用程式。
+**如何處理 POP3 伺服器的身份驗證錯誤？**  
+仔細檢查您的使用者名稱、密碼和伺服器設定。如果您使用 Gmail，請確保您的帳戶允許安全性較低的應用程式。
 
-2. **我可以在任何平台上使用 Aspose.Email for .NET 嗎？**
-   - 是的，它支援包括 Windows、Linux 和 macOS 在內的各種平台。
+**我可以在任何平台上使用 Aspose.Email for .NET 嗎？**  
+是的，它支援包括 Windows、Linux 和 macOS 在內的各種平台。
 
-3. **使用 POP3 而非 IMAP 會帶來哪些安全隱憂？**
-   - POP3 通常將電子郵件下載到本機設備，如果管理不當，與將電子郵件保存在伺服器上的 IMAP 相比，其安全性會降低。
+**使用 POP3 而非 IMAP 會帶來哪些安全隱憂？**  
+POP3 通常將電子郵件下載到本機設備，如果管理不當，與將電子郵件保存在伺服器上的 IMAP 相比，其安全性會降低。
 
-4. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
 
-5. **配置 Pop3Client 時有哪些常見問題？**
-   - 常見問題包括伺服器設定不正確、防火牆限製或使用過時的憑證。
+**配置 Pop3Client 時有哪些常見問題？**  
+常見問題包括伺服器設定不正確、防火牆限製或使用過時的憑證。
 
 ## 資源
 
@@ -200,11 +195,3 @@ long nOccupiedSize = info.OccupiedSize;
 - **免費試用：** [嘗試 Aspose.Email](https://releases.aspose.com/email/net/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

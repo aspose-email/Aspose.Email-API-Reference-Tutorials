@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Průvodce C# - Ukládání e-mailu jako souboru MHTML
-
 
 ## Úvod do ukládání e-mailů jako souboru MHTML
 
@@ -113,11 +106,3 @@ Rozhodně! Aspose.Email je navržen tak, aby vyhovoval potřebám jednotlivců i
 ### Jsou s používáním Aspose.Email pro .NET spojeny nějaké licenční poplatky?
 
 Ano, Aspose.Email je komerční knihovna. Podrobné informace o licencování a cenách naleznete na [Webové stránky Aspose.Email](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

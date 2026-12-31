@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra MAPI-uppgiftspåminnelser med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -114,20 +109,21 @@ I den här handledningen har du lärt dig hur du lägger till påminnelseinforma
 Utforska ytterligare funktioner i Aspose.Email för .NET och överväg att integrera det med andra system för omfattande lösningar för e-postautomation.
 
 ## FAQ-sektion
-**F1: Hur ställer jag in en påminnelse för en specifik tid?**
-- Ställ in `ReminderTime` egendom till önskad aviseringstid.
 
-**F2: Kan jag inaktivera påminnelser efter att jag har ställt in dem?**
-- Ja, bara att ställa in `ReminderSet` till falskt.
+**F1: Hur ställer jag in en påminnelse för en specifik tid?**  
+Ställ in `ReminderTime` egendom till önskad aviseringstid.
 
-**F3: Vilka är några vanliga fel när man använder Aspose.Email?**
-- Vanliga problem inkluderar felaktiga katalogsökvägar och inkompatibla biblioteksversioner.
+**F2: Kan jag inaktivera påminnelser efter att jag har ställt in dem?**  
+Ja, bara att ställa in `ReminderSet` till falskt.
 
-**F4: Hur integrerar jag detta med andra system?**
-- Använd Aspose.Emails API för att ansluta till olika e-postklienter och tjänster.
+**F3: Vilka är några vanliga fel när man använder Aspose.Email?**  
+Vanliga problem inkluderar felaktiga katalogsökvägar och inkompatibla biblioteksversioner.
 
-**F5: Finns det några begränsningar för antalet påminnelser?**
-- Det finns inga specifika begränsningar, men säkerställer effektiv minneshantering.
+**F4: Hur integrerar jag detta med andra system?**  
+Använd Aspose.Emails API för att ansluta till olika e-postklienter och tjänster.
+
+**F5: Finns det några begränsningar för antalet påminnelser?**  
+Det finns inga specifika begränsningar, men säkerställer effektiv minneshantering.
 
 ## Resurser
 För mer information och resurser, besök:
@@ -139,11 +135,3 @@ För mer information och resurser, besök:
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa för att förbättra din uppgiftshantering med Aspose.Email för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

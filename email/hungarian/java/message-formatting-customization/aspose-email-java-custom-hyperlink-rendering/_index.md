@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni hiperhivatkozás-megjelenítés Java e-mailekben az Aspose.Email használatával
 
 ## Bevezetés
@@ -161,16 +156,21 @@ Az egyéni hiperhivatkozás-megjelenítés elsajátítása Java e-mailekben az A
 Készen állsz, hogy továbbfejlesszd a képességeidet? Fedezd fel az Aspose.Email által kínált további funkciókat, és integráld azokat projektjeidbe a még hatékonyabb e-mail-feldolgozási lehetőségek érdekében.
 
 ## GYIK szekció
-1. **Hogyan állíthatok be ideiglenes licencet az Aspose.Emailhez?**
-   - Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes jogosítványért folyamodni.
-2. **Megjeleníthetek hiperhivatkozásokat az SMTP-n keresztül küldött e-mailekben az Aspose.Email segítségével?**
-   - Igen, az Aspose.Email segítségével feldolgozhatja és testreszabhatja az e-mailek tartalmát, mielőtt elküldené azt egy SMTP-kiszolgálón keresztül.
-3. **Milyen előnyei vannak a kizárásnak? `href` attribútumok az e-mailekben?**
-   - Kizárás `href` Az attribútumok fokozzák a biztonságot azáltal, hogy megakadályozzák a felhasználókat abban, hogy kifejezett szándék nélkül kattintsanak potenciálisan káros linkekre.
-4. **Hogyan kezelhetek nagy mennyiségű e-mailt hatékonyan az Aspose.Email segítségével?**
-   - Implementáljon hatékony adatstruktúrákat, és használja az Aspose beépített teljesítményoptimalizálási funkcióit az erőforrás-felhasználás hatékony kezeléséhez.
-5. **Hol találok további példákat és dokumentációt az Aspose.Emailhez?**
-   - Fedezze fel a [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/) átfogó útmutatókért és kódmintákért.
+
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Emailhez?**  
+Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) ingyenes ideiglenes jogosítványért folyamodni.
+
+**Megjeleníthetek hiperhivatkozásokat az SMTP-n keresztül küldött e-mailekben az Aspose.Email segítségével?**  
+Igen, az Aspose.Email segítségével feldolgozhatja és testreszabhatja az e-mailek tartalmát, mielőtt elküldené azt egy SMTP-kiszolgálón keresztül.
+
+**Milyen előnyei vannak a kizárásnak? `href` attribútumok az e-mailekben?**  
+Kizárás `href` Az attribútumok fokozzák a biztonságot azáltal, hogy megakadályozzák a felhasználókat abban, hogy kifejezett szándék nélkül kattintsanak potenciálisan káros linkekre.
+
+**Hogyan kezelhetek nagy mennyiségű e-mailt hatékonyan az Aspose.Email segítségével?**  
+Implementáljon hatékony adatstruktúrákat, és használja az Aspose beépített teljesítményoptimalizálási funkcióit az erőforrás-felhasználás hatékony kezeléséhez.
+
+**Hol találok további példákat és dokumentációt az Aspose.Emailhez?**  
+Fedezze fel a [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email Java referencia](https://reference.aspose.com/email/java/)
@@ -179,11 +179,3 @@ Készen állsz, hogy továbbfejlesszd a képességeidet? Fedezd fel az Aspose.Em
 - **Ingyenes próbaverzió**: [Aspose e-mail ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail közösség](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

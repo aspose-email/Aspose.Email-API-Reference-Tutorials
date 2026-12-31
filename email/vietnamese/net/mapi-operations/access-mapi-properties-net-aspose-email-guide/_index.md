@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách truy cập và lấy các thuộc tính MAPI được đặt tên từ tệp đính kèm email bằng Aspose.Email cho .NET. Hướng dẫn này đơn giản hóa quy trình, giúp các nhà phát triển ở mọi cấp độ có thể truy cập."
-"title": "Truy cập Thuộc tính MAPI trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Truy cập Thuộc tính MAPI trong .NET với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập Thuộc tính MAPI trong .NET với Aspose.Email: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ Có, quản lý hoạt động tệp hiệu quả và sử dụng các kỹ thu�
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email cho .NET](https://reference.aspose.com/email/net/)
 - **Tải về**: [Bản phát hành Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

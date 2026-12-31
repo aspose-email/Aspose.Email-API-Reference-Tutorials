@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo danh sách phân phối riêng tư trên Microsoft Exchange bằng Aspose.Email cho .NET. Tối ưu hóa việc quản lý email của bạn với hướng dẫn toàn diện này."
-"title": "Tạo danh sách phân phối riêng tư với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo danh sách phân phối riêng tư với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/smtp-client-operations/create-private-distribution-list-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo danh sách phân phối riêng tư với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -131,16 +126,21 @@ Trong hướng dẫn này, bạn đã học cách tạo danh sách phân phối 
 Hãy bắt đầu triển khai giải pháp này vào dự án của bạn và nâng cao khả năng quản lý email ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Trường hợp sử dụng chính của Aspose.Email trong việc tạo danh sách phân phối là gì?**
-   - Tự động hóa việc tạo và quản lý nhóm email trên Microsoft Exchange.
-2. **Tôi có thể tạo danh sách phân phối riêng tư mà không cần kiến thức lập trình không?**
-   - Mặc dù hướng dẫn này yêu cầu một số mã hóa C#, nhưng việc sử dụng các thư viện dựng sẵn như Aspose.Email sẽ đơn giản hóa quy trình đáng kể.
-3. **Những vấn đề thường gặp khi thiết lập xác thực máy khách EWS là gì?**
-   - Thông tin đăng nhập hoặc định dạng URL không chính xác thường gây ra lỗi xác thực; hãy kiểm tra lại các cài đặt này.
-4. **Làm thế nào tôi có thể mở rộng giải pháp email của mình bằng Aspose.Email?**
-   - Sử dụng các tính năng cho các hoạt động hàng loạt và tích hợp chúng vào các khuôn khổ tự động hóa lớn hơn.
-5. **Có giới hạn số lượng danh sách phân phối mà tôi có thể tạo không?**
-   - Cấu hình máy chủ Exchange của bạn có thể áp dụng một số giới hạn; hãy tham khảo ý kiến quản trị viên nếu cần.
+
+**Trường hợp sử dụng chính của Aspose.Email trong việc tạo danh sách phân phối là gì?**  
+Tự động hóa việc tạo và quản lý nhóm email trên Microsoft Exchange.
+
+**Tôi có thể tạo danh sách phân phối riêng tư mà không cần kiến thức lập trình không?**  
+Mặc dù hướng dẫn này yêu cầu một số mã hóa C#, nhưng việc sử dụng các thư viện dựng sẵn như Aspose.Email sẽ đơn giản hóa quy trình đáng kể.
+
+**Những vấn đề thường gặp khi thiết lập xác thực máy khách EWS là gì?**  
+Thông tin đăng nhập hoặc định dạng URL không chính xác thường gây ra lỗi xác thực; hãy kiểm tra lại các cài đặt này.
+
+**Làm thế nào tôi có thể mở rộng giải pháp email của mình bằng Aspose.Email?**  
+Sử dụng các tính năng cho các hoạt động hàng loạt và tích hợp chúng vào các khuôn khổ tự động hóa lớn hơn.
+
+**Có giới hạn số lượng danh sách phân phối mà tôi có thể tạo không?**  
+Cấu hình máy chủ Exchange của bạn có thể áp dụng một số giới hạn; hãy tham khảo ý kiến quản trị viên nếu cần.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -149,11 +149,3 @@ Hãy bắt đầu triển khai giải pháp này vào dự án của bạn và n
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

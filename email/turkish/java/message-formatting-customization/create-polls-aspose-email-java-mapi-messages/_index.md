@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ve MAPI Mesajlarını Kullanarak E-postalarda Etkileşimli Anketler Nasıl Oluşturulur
 
 ## giriiş
@@ -160,20 +155,20 @@ E-postalarınızı geliştirmeye hazır mısınız? Bu güçlü özellikleri bug
 
 ## SSS Bölümü
 
-1. **Java'da Aspose.Email'in anketler için birincil kullanımı nedir?**  
-   Aspose.Email, MAPI mesajlarına etkileşimli anketler eklemenize olanak tanır, böylece etkileşimi ve karar alma süreçlerini geliştirir.
+**Java'da Aspose.Email'in anketler için birincil kullanımı nedir?**  
+Aspose.Email, MAPI mesajlarına etkileşimli anketler eklemenize olanak tanır, böylece etkileşimi ve karar alma süreçlerini geliştirir.
 
-2. **Temel seçeneklerin ötesinde anket seçeneklerini özelleştirebilir miyim?**  
-   Evet, istediğiniz sayıda özel oylama düğmesini ayarlayarak belirleyebilirsiniz. `setVotingButtons` parametre.
+**Temel seçeneklerin ötesinde anket seçeneklerini özelleştirebilir miyim?**  
+Evet, istediğiniz sayıda özel oylama düğmesini ayarlayarak belirleyebilirsiniz. `setVotingButtons` parametre.
 
-3. **Aspose.Email için lisansa sahip olmak gerekli mi?**  
-   Değerlendirme için ücretsiz denemeyi kullanabilirsiniz ancak lisans almak sınırlamaları kaldırır ve tüm özelliklerin kilidini açar.
+**Aspose.Email için lisansa sahip olmak gerekli mi?**  
+Değerlendirme için ücretsiz denemeyi kullanabilirsiniz ancak lisans almak sınırlamaları kaldırır ve tüm özelliklerin kilidini açar.
 
-4. **MAPI mesajlarını kaydederken oluşan sorunları nasıl giderebilirim?**  
-   Çıkış dizin yolunuzun doğru olduğundan ve belirtilen konum için yazma izinlerinizin olduğundan emin olun.
+**MAPI mesajlarını kaydederken oluşan sorunları nasıl giderebilirim?**  
+Çıkış dizin yolunuzun doğru olduğundan ve belirtilen konum için yazma izinlerinizin olduğundan emin olun.
 
-5. **Aspose.Email'i kullanarak anket sistemini diğer sistemlerle entegre edebilir miyim?**  
-   Kesinlikle! Anket sonuçları daha derin içgörüler için çıkarılabilir ve CRM veya analiz platformlarına entegre edilebilir.
+**Aspose.Email'i kullanarak anket sistemini diğer sistemlerle entegre edebilir miyim?**  
+Kesinlikle! Anket sonuçları daha derin içgörüler için çıkarılabilir ve CRM veya analiz platformlarına entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Java Belgeleri](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ E-postalarınızı geliştirmeye hazır mısınız? Bu güçlü özellikleri bug
 - **Destek ve Topluluk Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Java için Aspose.Email'i kullanarak, sonuç getiren etkileşimli ve ilgi çekici e-posta iletişimleri oluşturabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

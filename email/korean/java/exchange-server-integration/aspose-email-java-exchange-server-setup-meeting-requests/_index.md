@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Microsoft Exchange Server에서 Java용 Aspose.Email을 설정하고 사용하는 방법
 
 ## 소개
@@ -179,16 +174,21 @@ Java용 Aspose.Email의 주요 기능에 초점을 맞춰 구현 과정을 관�
 Java용 Aspose.Email을 성공적으로 설정하고, Exchange Server에 연결하고, 모임 요청을 생성했습니다. 이러한 기술을 통해 조직의 커뮤니케이션 효율성을 향상시킬 수 있는 다양한 가능성을 열어줍니다. Aspose.Email의 다른 기능들을 더 자세히 알아보려면 다음 링크를 참조하세요. [선적 서류 비치](https://reference.aspose.com/email/java/).
 
 ## FAQ 섹션(H2)
-1. **Java용 Aspose.Email이란 무엇인가요?**
-   - Exchange와 같은 서버 프로토콜과의 이메일 자동화 및 통합을 간소화하는 라이브러리입니다.
-2. **Aspose.Email 라이선스를 어떻게 취득하나요?**
-   - 방문하다 [Aspose 구매 사이트](https://purchase.aspose.com/buy) 또는 같은 페이지에서 임시 라이센스를 얻으세요.
-3. **Exchange Server 없이 Aspose.Email을 사용할 수 있나요?**
-   - 네, SMTP, IMAP 등 다양한 이메일 프로토콜을 지원합니다.
-4. **설정 시 일반적인 문제는 무엇입니까? `ExchangeClient`?**
-   - 연결 오류는 종종 잘못된 서버 URL이나 자격 증명으로 인해 발생합니다.
-5. **Aspose.Email의 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 정기적인 업데이트와 효율적인 코딩 관행은 최적의 성능을 유지하는 데 도움이 됩니다.
+
+**Java용 Aspose.Email이란 무엇인가요?**  
+Exchange와 같은 서버 프로토콜과의 이메일 자동화 및 통합을 간소화하는 라이브러리입니다.
+
+**Aspose.Email 라이선스를 어떻게 취득하나요?**  
+방문하다 [Aspose 구매 사이트](https://purchase.aspose.com/buy) 또는 같은 페이지에서 임시 라이센스를 얻으세요.
+
+**Exchange Server 없이 Aspose.Email을 사용할 수 있나요?**  
+네, SMTP, IMAP 등 다양한 이메일 프로토콜을 지원합니다.
+
+**설정 시 일반적인 문제는 무엇입니까? `ExchangeClient`?**  
+연결 오류는 종종 잘못된 서버 URL이나 자격 증명으로 인해 발생합니다.
+
+**Aspose.Email의 성능을 최적화하려면 어떻게 해야 하나요?**  
+정기적인 업데이트와 효율적인 코딩 관행은 최적의 성능을 유지하는 데 도움이 됩니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/java/)
@@ -199,11 +199,3 @@ Java용 Aspose.Email을 성공적으로 설정하고, Exchange Server에 연결�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email for Java로 이메일 자동화를 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -17,12 +17,6 @@ url: /de/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Header liest und benutzerdefinierte E-Mail-Header mit Aspose.Email erstellt
 
 ## Einführung in E-Mail-Header
@@ -114,11 +108,3 @@ A: Verwenden Sie Aspose.Email’s `MailMessage.load` in einer Schleife oder nutz
 **Zuletzt aktualisiert:** 2026-04-02  
 **Getestet mit:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

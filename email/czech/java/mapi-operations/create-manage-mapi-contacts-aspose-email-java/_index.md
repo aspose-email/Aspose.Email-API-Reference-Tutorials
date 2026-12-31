@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí MAPI kontaktů s Aspose.Email pro Javu
 
 ## Zavedení
@@ -223,11 +218,3 @@ Vyzkoušejte si uvedené příklady a zjistěte, jak je lze přizpůsobit vašim
 
 ## Zdroje
 - **Dokumentace**Prozkoumejte komplexní průvodce na oficiálních stránkách s dokumentací Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,5 +1,5 @@
 ---
-title: "Implement a Bayesian Spam Filter Using Aspose.Email .NET&#58; A Step-by-Step Guide"
+title: "Implement a Bayesian Spam Filter Using Aspose.Email .NET: A Step-by-Step Guide"
 description: "Learn how to set up and train a Bayesian spam filter with Aspose.Email for .NET. Enhance your email management by filtering spam effectively."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implement a Bayesian Spam Filter Using Aspose.Email .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -226,11 +221,3 @@ Consider augmenting your dataset with more diverse samples to improve model accu
 
 **Q5: How often should I update my spam filter database?**
 Regular updates ensure the filter adapts to new types of spam, maintaining its effectiveness over time.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

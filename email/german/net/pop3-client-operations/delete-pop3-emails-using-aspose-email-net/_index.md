@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So löschen Sie POP3-E-Mails per Index mit Aspose.Email für .NET
 
 ## Einführung
@@ -145,11 +140,3 @@ A5: Obwohl Aspose.Email effizient ist, sollten Sie die Serverbeschränkungen bea
 - **Support-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Implementieren Sie diese Lösung in Ihren .NET-Projekten, um Ihren E-Mail-Posteingang effizient zu verwalten und weitere Funktionen von Aspose.Email für .NET zu erkunden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

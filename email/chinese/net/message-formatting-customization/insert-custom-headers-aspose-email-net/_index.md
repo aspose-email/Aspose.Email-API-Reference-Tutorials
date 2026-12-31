@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在电子邮件中插入自定义标题：综合教程
 
 ## 介绍
@@ -151,20 +146,20 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 
 ## 常见问题解答部分
 
-1. **什么是自定义电子邮件标题？**
-   - 自定义电子邮件标题是插入电子邮件中的附加元数据，它在正文中不可见，但可用于跟踪或合规等各种目的。
+**什么是自定义电子邮件标题？**  
+自定义电子邮件标题是插入电子邮件中的附加元数据，它在正文中不可见，但可用于跟踪或合规等各种目的。
 
-2. **如何确保与不同电子邮件客户端的兼容性？**
-   - 尽可能使用标准标题，并在流行的电子邮件客户端上进行测试，以确保一致的行为。
+**如何确保与不同电子邮件客户端的兼容性？**  
+尽可能使用标准标题，并在流行的电子邮件客户端上进行测试，以确保一致的行为。
 
-3. **自定义标题会影响电子邮件的传递率吗？**
-   - 一般来说，不需要，但要避免过度使用非标准标头，因为某些垃圾邮件过滤器可能会标记它们。
+**自定义标题会影响电子邮件的传递率吗？**  
+一般来说，不需要，但要避免过度使用非标准标头，因为某些垃圾邮件过滤器可能会标记它们。
 
-4. **如何处理 Aspose.Email 操作中的错误？**
-   - 在您的代码周围实现 try-catch 块并记录任何异常以进行故障排除。
+**如何处理 Aspose.Email 操作中的错误？**  
+在您的代码周围实现 try-catch 块并记录任何异常以进行故障排除。
 
-5. **我可以修改现有的标题而不是添加新的标题吗？**
-   - 是的，使用 `Headers["header-name"] = "new-value"` 语法来更新现有的标题。
+**我可以修改现有的标题而不是添加新的标题吗？**  
+是的，使用 `Headers["header-name"] = "new-value"` 语法来更新现有的标题。
 
 ## 资源
 
@@ -176,11 +171,3 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 本指南将为您提供使用 Aspose.Email for .NET 有效管理电子邮件自定义标头所需的所有工具和知识。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

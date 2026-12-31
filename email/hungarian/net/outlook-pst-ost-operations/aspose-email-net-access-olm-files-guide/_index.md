@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLM fájlok elérése és olvasása az Aspose.Email .NET használatával: Teljes körű útmutató fejlesztőknek
 
 ## Bevezetés
@@ -139,19 +134,20 @@ Az Aspose.Email használatakor a teljesítmény optimalizálása jelentősen nö
 Készen állsz arra, hogy ezeket a készségeket a gyakorlatba is átültesd? Alkalmazd őket a következő projektedben, és tapasztald meg az előnyeit első kézből!
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Emailt .NET-hez licenc nélkül?**
-V1: Igen, de kiértékelési módban működik, ami bizonyos korlátozásokat szab a feldolgozható elemek számára.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű OLM fájlokat?**
-A2: Kötegelt formában dolgozza fel őket, és aszinkron módszereket használjon a teljesítmény javítása érdekében.
+**Használhatom az Aspose.Emailt .NET-hez licenc nélkül?**  
+Igen, de kiértékelési módban működik, ami bizonyos korlátozásokat szab a feldolgozható elemek számára.
 
-**3. kérdés: Az Aspose.Email kompatibilis az összes .NET verzióval?**
-A3: Számos .NET keretrendszerrel kompatibilis, de a kompatibilitási részletekért mindig ellenőrizze a legfrissebb dokumentációt.
+**Hogyan kezelhetem hatékonyan a nagyméretű OLM fájlokat?**  
+Kötegelt formában dolgozza fel őket, és aszinkron módszereket használjon a teljesítmény javítása érdekében.
 
-**4. kérdés: Milyen támogatást nyújt az Aspose a problémák elhárításához?**
-A4: Az Aspose kiterjedt dokumentációt és egy közösségi fórumot kínál, ahol segítséget kérhet más felhasználóktól és fejlesztőktől.
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Számos .NET keretrendszerrel kompatibilis, de a kompatibilitási részletekért mindig ellenőrizze a legfrissebb dokumentációt.
 
-**5. kérdés: Hogyan frissíthetem az Aspose.Email legújabb verziójára?**
+**Milyen támogatást nyújt az Aspose a problémák elhárításához?**  
+Az Aspose kiterjedt dokumentációt és egy közösségi fórumot kínál, ahol segítséget kérhet más felhasználóktól és fejlesztőktől.
+
+**Hogyan frissíthetem az Aspose.Email legújabb verziójára?**  
 5. válasz: Használja a NuGet csomagkezelőt az IDE-ben, vagy futtassa a következőt: `dotnet add package Aspose.Email` frissített verziószámokkal.
 
 ## Erőforrás
@@ -161,11 +157,3 @@ A4: Az Aspose kiterjedt dokumentációt és egy közösségi fórumot kínál, a
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose Emailt ingyen](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedélykérelem**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

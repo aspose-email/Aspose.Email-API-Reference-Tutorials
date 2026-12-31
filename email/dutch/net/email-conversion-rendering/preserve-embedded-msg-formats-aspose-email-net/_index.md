@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ingesloten berichtformaten behouden bij het laden van e-mails in .NET met Aspose.Email
 
 ## Invoering
@@ -122,20 +117,20 @@ Klaar om dieper te duiken? Implementeer deze oplossing in uw projecten en ontdek
 
 ## FAQ-sectie
 
-1. **Hoe verwerkt Aspose.Email grote e-mailbestanden efficiënt?**
-   - Aspose.Email is ontworpen om grote datasets te beheren met geoptimaliseerd resourcegebruik, waardoor het geheugengebruik minimaal is.
+**Hoe verwerkt Aspose.Email grote e-mailbestanden efficiënt?**  
+Aspose.Email is ontworpen om grote datasets te beheren met geoptimaliseerd resourcegebruik, waardoor het geheugengebruik minimaal is.
 
-2. **Kan ik Aspose.Email gebruiken voor batchverwerking van e-mails?**
-   - Ja, batchbewerkingen worden ondersteund en kunnen indien nodig worden gepland of geactiveerd.
+**Kan ik Aspose.Email gebruiken voor batchverwerking van e-mails?**  
+Ja, batchbewerkingen worden ondersteund en kunnen indien nodig worden gepland of geactiveerd.
 
-3. **Wordt er ondersteuning geboden voor andere e-mailformaten dan MSG en EML?**
-   - Absoluut! Aspose.Email ondersteunt een breed scala aan formaten, waaronder PST, OST en meer.
+**Wordt er ondersteuning geboden voor andere e-mailformaten dan MSG en EML?**  
+Absoluut! Aspose.Email ondersteunt een breed scala aan formaten, waaronder PST, OST en meer.
 
-4. **Wat moet ik doen als ik problemen ondervind met het bewaren van ingesloten berichten?**
-   - Zorg ervoor dat u de nieuwste versie gebruikt en controleer de [ondersteuningsforum](https://forum.aspose.com/c/email/10) voor begeleiding.
+**Wat moet ik doen als ik problemen ondervind met het bewaren van ingesloten berichten?**  
+Zorg ervoor dat u de nieuwste versie gebruikt en controleer de [ondersteuningsforum](https://forum.aspose.com/c/email/10) voor begeleiding.
 
-5. **Kan Aspose.Email worden geïntegreerd met andere .NET-bibliotheken of -frameworks?**
-   - Ja, het is zeer compatibel met populaire .NET-bibliotheken en kan worden geïntegreerd in bredere systeemarchitecturen.
+**Kan Aspose.Email worden geïntegreerd met andere .NET-bibliotheken of -frameworks?**  
+Ja, het is zeer compatibel met populaire .NET-bibliotheken en kan worden geïntegreerd in bredere systeemarchitecturen.
 
 ## Bronnen
 
@@ -145,11 +140,3 @@ Klaar om dieper te duiken? Implementeer deze oplossing in uw projecten en ontdek
 - **Gratis proefperiode**: Test Aspose. Stuur een e-mail met een gratis proefperiode door het te downloaden [hier](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan om alle functies te verkennen [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**Voor vragen of problemen kunt u terecht op de [ondersteuningsforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

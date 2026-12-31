@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как преобразовать электронные письма из формата EML в MSG с помощью Aspose.Email, гарантируя, что тело останется в формате HTML. В этом руководстве рассматриваются настройка, этапы преобразования и советы по устранению неполадок."
-"title": "Конвертируйте EML в MSG с HTML-телом с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Конвертируйте EML в MSG с HTML-телом с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/email-message-operations/convert-eml-to-msg-html-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертация EML в MSG с HTML-телом с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -137,11 +132,3 @@ mapiMessage.Save(dataDir + "TestAppointment_out.msg");
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свой путь преобразования электронной почты с Aspose.Email для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

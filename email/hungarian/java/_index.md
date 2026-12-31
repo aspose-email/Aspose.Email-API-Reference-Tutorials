@@ -93,10 +93,6 @@ url: /hu/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk .ics fájlt Java-ban az Aspose.Email for Java használatával
 
 Ebben az oktatóanyagban megtudja, **hogyan generáljon .ics fájlt Java-ban** az Aspose.Email segítségével, hogyan csatolja a meghívót egy e‑mailhez, és opcionálisan aláírja vagy titkosítja az üzenetet. Akár belső ütemező eszközt, akár nagyszabású értesítési szolgáltatást épít, az alábbi lépések egy termelésre kész megoldást nyújtanak, amely Windows, Linux és macOS Java futtatókörnyezeteken működik.
@@ -277,11 +273,3 @@ Itt talál néhány legnépszerűbb oktatóanyagainkat, amelyekkel elkezdheti é
 - [Naptármeghívók létrehozása és küldése Aspose Email Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Több .ics esemény olvasása Aspose Email Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Hogyan hozzunk létre naptárelemet Java-ban az Aspose.Email használatával](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

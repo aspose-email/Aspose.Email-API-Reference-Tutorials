@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มส่วนหัวแบบกำหนดเองใน Aspose.Email
-
 
 ## การแนะนำ
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 ในคู่มือนี้ คุณจะได้เรียนรู้วิธีการเพิ่มส่วนหัวแบบกำหนดเองในอีเมลโดยใช้ Aspose.Email สำหรับ Java คุณสามารถปรับแต่งข้อความอีเมลของคุณด้วยส่วนหัวต่างๆ เพื่อให้ตรงตามความต้องการเฉพาะของคุณ
 
-
 ## คำถามที่พบบ่อย (FAQs)
 
 ### ส่วนหัวแบบกำหนดเองในข้อความอีเมล์คืออะไร
@@ -140,11 +132,3 @@ public class AddCustomHeadersExample {
 
 ### ฉันจะแยกส่วนหัวที่กำหนดเองจากอีเมลที่ได้รับได้อย่างไร
    คุณสามารถใช้ `getHeaders` วิธีการบนอีเมล์ที่ได้รับ `MailMessage` วัตถุในการดึงและประมวลผลส่วนหัวที่กำหนดเอง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

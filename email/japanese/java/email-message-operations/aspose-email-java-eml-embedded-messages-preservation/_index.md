@@ -54,11 +54,6 @@ url: /ja/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して EML ファイル内の埋め込みメッセージを保持する方法
 
 ## はじめに
@@ -214,11 +209,3 @@ A: 添付ファイルのコンテンツストリームがアクセス可能で�
 - [Java で Aspose.Email を使用して EML ファイルをロードおよび保存する方法：完全ガイド](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java を使用して EML ファイル内の TNEF 添付ファイルを保持する - 包括的ガイド](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Java でメール処理をマスターする：Aspose.Email で EML ファイルをロード](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

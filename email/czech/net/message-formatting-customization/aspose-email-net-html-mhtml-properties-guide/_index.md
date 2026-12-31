@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email pro .NET: Zvládněte HTML, MHTML a manipulaci s vlastnostmi e-mailů
 
 ## Zavedení
@@ -192,11 +187,3 @@ Nyní máte důkladné znalosti o tom, jak používat Aspose.Email pro .NET ke s
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

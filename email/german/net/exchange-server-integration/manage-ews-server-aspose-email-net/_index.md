@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie das EWS-Management mit Aspose.Email für .NET: Verbinden und verwalten Sie Verteilerlisten
 
 **Einführung**
@@ -178,16 +173,20 @@ Zu den nächsten Schritten gehört das Erkunden erweiterter Funktionen von Aspos
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck der Verbindung mit einem EWS-Server über Aspose.Email?**
-   - Zum programmgesteuerten Verwalten von E-Mails und Verteilerlisten.
-2. **Kann ich alle E-Mail-Ordner auflisten, nicht nur Verteilerlisten?**
-   - Ja, es stehen ähnliche Methoden zum Auflisten unterschiedlicher Arten von E-Mail-Daten zur Verfügung.
-3. **Ist es möglich, einzelne Mitglieder aus einem Verteiler zu löschen?**
-   - Während dieses Tutorial das Löschen ganzer Listen behandelt, unterstützt Aspose.Email auch Vorgänge zur Mitgliederverwaltung.
-4. **Was soll ich tun, wenn die Verbindung zum EWS-Server fehlschlägt?**
-   - Überprüfen Sie Ihre Anmeldeinformationen, Netzwerkkonnektivität und alle Firewall-Regeln, die den Zugriff beeinträchtigen könnten.
-5. **Gibt es Leistungseinbußen bei der Verwaltung großer Verteilerlisten?**
-   - Die Leistung kann durch Stapelverarbeitung und asynchrone Methoden optimiert werden.
+**Was ist der Hauptzweck der Verbindung mit einem EWS-Server über Aspose.Email?**  
+Zum programmgesteuerten Verwalten von E-Mails und Verteilerlisten.
+
+**Kann ich alle E-Mail-Ordner auflisten, nicht nur Verteilerlisten?**  
+Ja, es stehen ähnliche Methoden zum Auflisten unterschiedlicher Arten von E-Mail-Daten zur Verfügung.
+
+**Ist es möglich, einzelne Mitglieder aus einem Verteiler zu löschen?**  
+Während dieses Tutorial das Löschen ganzer Listen behandelt, unterstützt Aspose.Email auch Vorgänge zur Mitgliederverwaltung.
+
+**Was soll ich tun, wenn die Verbindung zum EWS-Server fehlschlägt?**  
+Überprüfen Sie Ihre Anmeldeinformationen, Netzwerkkonnektivität und alle Firewall-Regeln, die den Zugriff beeinträchtigen könnten.
+
+**Gibt es Leistungseinbußen bei der Verwaltung großer Verteilerlisten?**  
+Die Leistung kann durch Stapelverarbeitung und asynchrone Methoden optimiert werden.
 
 ## Ressourcen
 
@@ -197,11 +196,3 @@ Zu den nächsten Schritten gehört das Erkunden erweiterter Funktionen von Aspos
 - [Kostenloser Testdownload](https://releases.aspose.com/email/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

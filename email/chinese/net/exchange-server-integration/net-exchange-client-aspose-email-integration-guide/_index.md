@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Exchange Client 与 Aspose.Email 集成：开发人员综合指南
 
 ## 介绍
@@ -197,11 +192,3 @@ A5：检查文件夹权限并确保指定的 URI 正确。
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/email/10)
 
 本指南将帮助您掌握使用 Aspose.Email for .NET 高效集成和管理电子邮件的知识。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

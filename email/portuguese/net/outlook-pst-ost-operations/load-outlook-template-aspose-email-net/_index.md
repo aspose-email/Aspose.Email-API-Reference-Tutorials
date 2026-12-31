@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Como carregar um arquivo de modelo do Outlook no .NET usando Aspose.Email
 
 ## Introdução
@@ -127,16 +122,20 @@ Explore outros recursos do Aspose.Email para .NET para expandir as capacidades d
 
 ## Seção de perguntas frequentes
 
-1. **O que é um arquivo OFT?**
-   - Um arquivo de modelo do Outlook usado para criar modelos de e-mail padronizados.
-2. **Posso modificar o modelo carregado programaticamente?**
-   - Sim, uma vez carregado em um `MailMessage`, você pode editar campos e propriedades conforme necessário.
-3. **Como lidar com erros ao carregar modelos?**
-   - Use blocos try-catch para gerenciar exceções relacionadas a problemas de acesso ou formato de arquivo.
-4. **O Aspose.Email para .NET é compatível com todas as versões do Outlook?**
-   - Ele suporta vários formatos de e-mail, mas a compatibilidade pode variar com base nos recursos específicos usados em seus arquivos OFT.
-5. **Onde posso encontrar mais recursos sobre o Aspose.Email?**
-   - Visite-os [página de documentação](https://reference.aspose.com/email/net/) para guias abrangentes e referências de API.
+**O que é um arquivo OFT?**  
+Um arquivo de modelo do Outlook usado para criar modelos de e-mail padronizados.
+
+**Posso modificar o modelo carregado programaticamente?**  
+Sim, uma vez carregado em um `MailMessage`, você pode editar campos e propriedades conforme necessário.
+
+**Como lidar com erros ao carregar modelos?**  
+Use blocos try-catch para gerenciar exceções relacionadas a problemas de acesso ou formato de arquivo.
+
+**O Aspose.Email para .NET é compatível com todas as versões do Outlook?**  
+Ele suporta vários formatos de e-mail, mas a compatibilidade pode variar com base nos recursos específicos usados em seus arquivos OFT.
+
+**Onde posso encontrar mais recursos sobre o Aspose.Email?**  
+Visite-os [página de documentação](https://reference.aspose.com/email/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 
@@ -148,11 +147,3 @@ Explore outros recursos do Aspose.Email para .NET para expandir as capacidades d
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Com esse conhecimento, você agora está preparado para carregar e gerenciar com eficiência modelos do Outlook em seus aplicativos .NET usando o Aspose.Email. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握 Exchange 伺服器管理
 ## 介紹
 在當今快節奏的商業環境中，高效的電子郵件管理至關重要。無論您是企業 IT 專業人員，還是希望實現工作流程自動化的開發人員，連接到 Exchange 伺服器都可以顯著簡化您的操作。本指南將指導您使用 Aspose.Email for Java 連線和管理您的 Microsoft Exchange 伺服器。
@@ -172,19 +167,15 @@ public class EmailSetup {
 本指南全面介紹了使用 Aspose.Email for Java 連線和管理 Exchange Server 的步驟。遵循這些說明，您可以顯著增強應用程式的電子郵件管理功能。
 下一步包括探索 Aspose.Email 庫的更多高級功能，並將其與您的工作流程中的其他系統整合。準備好深入了解了嗎？探索 [Aspose 文檔](https://reference.aspose.com/email/java/) 以獲得進一步的見解！
 ## 常見問題部分
-1. **如何解決連線問題？**
-   - 確保伺服器 URI、使用者名稱、密碼和網域正確。
-2. **Aspose.Email 可以處理大型信箱嗎？**
-   - 是的，但要考慮針對大型資料集的效能最佳化。
-3. **生產使用的許可證要求是什麼？**
-   - 需要有效的購買或臨時許可證才能實現不受限制的完整功能。
-4. **Java 16 是嚴格要求嗎？**
-   - 雖然建議這樣做，但請檢查與您的 JDK 版本的相容性。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**如何解決連線問題？**  
+確保伺服器 URI、使用者名稱、密碼和網域正確。
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email 可以處理大型信箱嗎？**  
+是的，但要考慮針對大型資料集的效能最佳化。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**生產使用的許可證要求是什麼？**  
+需要有效的購買或臨時許可證才能實現不受限制的完整功能。
 
-{{< blocks/products/products-backtop-button >}}
+**Java 16 是嚴格要求嗎？**  
+雖然建議這樣做，但請檢查與您的 JDK 版本的相容性。

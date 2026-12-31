@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menerapkan validasi email menggunakan Aspose.Email untuk .NET untuk memastikan alamat email yang akurat dan dapat diandalkan di aplikasi Anda."
-"title": "Cara Memvalidasi Alamat Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memvalidasi Alamat Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memvalidasi Alamat Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -137,20 +132,20 @@ Siap untuk mempraktikkannya? Mulailah dengan mencoba penerapan sederhana hari in
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap untuk mengelola operasi email, termasuk validasi, dalam aplikasi .NET.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap untuk mengelola operasi email, termasuk validasi, dalam aplikasi .NET.
 
-2. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, ada uji coba gratis yang tersedia untuk menguji fitur sebelum pembelian atau perolehan lisensi sementara.
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, ada uji coba gratis yang tersedia untuk menguji fitur sebelum pembelian atau perolehan lisensi sementara.
 
-3. **Bagaimana cara menangani alamat email yang tidak valid?**
-   - Gunakan `ValidationResult` objek untuk mendapatkan pesan kesalahan terperinci dan mengatasi masalah sebagaimana mestinya.
+**Bagaimana cara menangani alamat email yang tidak valid?**  
+Gunakan `ValidationResult` objek untuk mendapatkan pesan kesalahan terperinci dan mengatasi masalah sebagaimana mestinya.
 
-4. **Apakah pencarian DNS diperlukan selama validasi?**
-   - Untuk validasi menyeluruh, pencarian DNS dapat dilakukan sebagai langkah opsional untuk memverifikasi keberadaan domain.
+**Apakah pencarian DNS diperlukan selama validasi?**  
+Untuk validasi menyeluruh, pencarian DNS dapat dilakukan sebagai langkah opsional untuk memverifikasi keberadaan domain.
 
-5. **Apa saja kendala umum dalam validasi email?**
-   - Mengabaikan domain internasional atau tidak memeriksa alamat email sekali pakai adalah kelalaian yang umum.
+**Apa saja kendala umum dalam validasi email?**  
+Mengabaikan domain internasional atau tidak memeriksa alamat email sekali pakai adalah kelalaian yang umum.
 
 ## Sumber daya
 
@@ -162,11 +157,3 @@ Siap untuk mempraktikkannya? Mulailah dengan mencoba penerapan sederhana hari in
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Panduan ini menyediakan berbagai alat untuk menerapkan dan memanfaatkan validasi email secara efektif di aplikasi .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

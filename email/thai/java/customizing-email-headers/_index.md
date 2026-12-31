@@ -9,12 +9,6 @@ url: /th/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Header ในอีเมล Java ด้วย Aspose.Email
 
 Header ของอีเมลเป็นโครงกระดูกที่มองไม่เห็นของข้อความใด ๆ ซึ่งบอกเซิร์ฟเวอร์และไคลเอนต์ว่า *ผู้ส่งคือใคร, ควรส่งต่ออย่างไร, และควรจัดการอย่างไร* หากคุณต้องการ **วิธีเพิ่ม Header** ในอีเมล Java — ไม่ว่าจะเพื่อปรับปรุงการส่ง, แทรกข้อมูลการติดตาม, หรือให้เป็นไปตามมาตรฐานขององค์กร — Aspose.Email for Java จะมอบวิธีที่สะอาดและโปรแกรมเมติกให้คุณทำได้ ในบทแนะนำนี้เราจะเดินผ่านสถานการณ์ที่พบบ่อยที่สุด ตั้งแต่การตั้งค่าฟิลด์มาตรฐานเช่น `Priority` ไปจนถึงการแทรก Header `X‑` แบบกำหนดเองและแม้กระทั่งการใช้ลายเซ็น DKIM
@@ -112,11 +106,3 @@ A: โดยเทคนิคไม่มี, แต่ควรให้ขน
 **อัปเดตล่าสุด:** 2026-03-31  
 **ทดสอบกับ:** Aspose.Email for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

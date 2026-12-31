@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でメールヘッダーを構成する
-
 
 電子メールによるコミュニケーションは、現代のビジネスや個人の交流に欠かせない要素となっています。メールの内容は重要ですが、メールに付随するヘッダーも同様に重要です。メールヘッダーは、メッセージ、送信者、受信者などに関する貴重な情報を提供します。Aspose.Email for .NET を使用してC#でメールヘッダーを設定すると、メールメッセージに埋め込まれる情報をカスタマイズおよび制御するための強力な手段となります。この記事では、Aspose.Email for .NETライブラリを使用してメールヘッダーを設定する方法を段階的に説明します。
 
@@ -141,11 +134,3 @@ Aspose.Email は、電子メール ヘッダーが正しくフォーマットさ
 ### 電子メールのヘッダーでは大文字と小文字が区別されますか?
 
 はい、メールヘッダーでは大文字と小文字は区別されません。ただし、互換性を高めるために、大文字と小文字の表記を統一することをお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

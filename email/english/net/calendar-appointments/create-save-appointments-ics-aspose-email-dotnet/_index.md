@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creating and Saving Appointments in ICS Format with Aspose.Email for .NET
 
 ## Introduction
@@ -150,16 +145,20 @@ Ready to dive deeper? Implement this solution in your project today!
 
 ## FAQ Section
 
-1. **How do I handle time zones when creating appointments?**
-   Set the `TimeZone` property using `TimeZoneInfo`.
-2. **Can I add multiple attendees at once?**
-   Yes, use a loop or collection to add multiple `MailAddress` objects.
-3. **What if my file path is incorrect while saving an ICS file?**
-   Ensure your application has necessary permissions and verify the directory exists before saving.
-4. **How do I ensure compatibility with different calendar apps?**
-   Follow ICS standards closely, testing on multiple platforms where possible.
-5. **Can Aspose.Email handle recurring appointments?**
-   Yes, explore `RecurrencePattern` for setting up repeating events.
+**How do I handle time zones when creating appointments?**  
+Set the `TimeZone` property using `TimeZoneInfo`.
+
+**Can I add multiple attendees at once?**  
+Yes, use a loop or collection to add multiple `MailAddress` objects.
+
+**What if my file path is incorrect while saving an ICS file?**  
+Ensure your application has necessary permissions and verify the directory exists before saving.
+
+**How do I ensure compatibility with different calendar apps?**  
+Follow ICS standards closely, testing on multiple platforms where possible.
+
+**Can Aspose.Email handle recurring appointments?**  
+Yes, explore `RecurrencePattern` for setting up repeating events.
 
 ## Resources
 - **Documentation:** [Aspose Email .NET Documentation](https://reference.aspose.com/email/net/)
@@ -168,11 +167,3 @@ Ready to dive deeper? Implement this solution in your project today!
 - **Free Trial:** [Try Aspose.Email](https://releases.aspose.com/email/net/)
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Email Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

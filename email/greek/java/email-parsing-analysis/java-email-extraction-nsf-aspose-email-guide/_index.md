@@ -72,10 +72,6 @@ url: /el/java/email-parsing-analysis/java-email-extraction-nsf-aspose-email-guid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Αρχεία NSF Χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -257,9 +253,9 @@ import com.aspose.email.*;
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-06-13  
+**Δοκιμάστηκε με:** Aspose.Email 25.4 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Πόροι
 - [Documentation](https://reference.aspose.com/email/java/)
@@ -268,17 +264,8 @@ import com.aspose.email.*;
 - [Free Trial and Temporary License](https://releases.aspose.com/email/java/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
-
-
 ## Σχετικά Μαθήματα
 
 - [How to Extract Outlook PST Messages Using Aspose.Email for Java: A Complete Guide](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [How to Extract Emails from Zimbra TGZ Archives Using Aspose.Email for Java: A Comprehensive Guide](/email/java/email-parsing-analysis/extract-emails-zimbra-tgz-aspose-email-java/)
 - [Extract Email Attachments Java - Using Aspose.Email for PST Files – A Step‑by‑Step Guide](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

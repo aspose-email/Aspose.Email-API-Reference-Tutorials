@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memfilter janji temu secara efisien menggunakan Aspose.Email untuk .NET dan Exchange Web Service (EWS) dengan panduan langkah demi langkah ini."
-"title": "Penyaringan Janji Temu Utama di EWS dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Penyaringan Janji Temu Utama di EWS dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/master-appointment-filtering-aspose-email-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penyaringan Janji Temu di Exchange Web Service (EWS) Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -153,20 +148,20 @@ Anda kini telah mempelajari cara terhubung ke EWS menggunakan Aspose.Email untuk
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mengelola zona waktu yang berbeda saat memfilter janji temu?**
-   Pastikan bahwa `DateTime` Objek yang digunakan dalam kueri memperhitungkan perbedaan zona waktu dengan menggunakan format UTC atau mengonversi waktu setempat sebagaimana mestinya.
+**Bagaimana cara mengelola zona waktu yang berbeda saat memfilter janji temu?**  
+Pastikan bahwa `DateTime` Objek yang digunakan dalam kueri memperhitungkan perbedaan zona waktu dengan menggunakan format UTC atau mengonversi waktu setempat sebagaimana mestinya.
 
-2. **Apa yang harus saya lakukan jika saya menemukan kesalahan autentikasi dengan EWS?**
-   Periksa ulang kredensial Anda dan pastikan mereka memiliki izin yang diperlukan untuk mengakses data kotak surat dan kalender.
+**Apa yang harus saya lakukan jika saya menemukan kesalahan autentikasi dengan EWS?**  
+Periksa ulang kredensial Anda dan pastikan mereka memiliki izin yang diperlukan untuk mengakses data kotak surat dan kalender.
 
-3. **Bisakah Aspose.Email digunakan dengan layanan email lain selain Exchange?**
-   Meskipun dirancang terutama untuk EWS, periksa [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk dukungan layanan lainnya.
+**Bisakah Aspose.Email digunakan dengan layanan email lain selain Exchange?**  
+Meskipun dirancang terutama untuk EWS, periksa [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk dukungan layanan lainnya.
 
-4. **Bagaimana cara menangani data janji temu dalam jumlah besar secara efisien?**
-   Terapkan teknik pagination atau pemrosesan batch untuk mengelola sumber daya dan meningkatkan kinerja.
+**Bagaimana cara menangani data janji temu dalam jumlah besar secara efisien?**  
+Terapkan teknik pagination atau pemrosesan batch untuk mengelola sumber daya dan meningkatkan kinerja.
 
-5. **Apakah ada cara untuk menguji penyaringan tanpa memengaruhi data langsung?**
-   Pertimbangkan untuk menggunakan kotak surat pengembangan dengan contoh janji temu untuk tujuan pengujian.
+**Apakah ada cara untuk menguji penyaringan tanpa memengaruhi data langsung?**  
+Pertimbangkan untuk menggunakan kotak surat pengembangan dengan contoh janji temu untuk tujuan pengujian.
 
 ## Sumber daya
 
@@ -178,11 +173,3 @@ Anda kini telah mempelajari cara terhubung ke EWS menggunakan Aspose.Email untuk
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan sumber daya dan pengetahuan ini, Anda diperlengkapi dengan baik untuk menerapkan solusi penyaringan janji temu yang efisien menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

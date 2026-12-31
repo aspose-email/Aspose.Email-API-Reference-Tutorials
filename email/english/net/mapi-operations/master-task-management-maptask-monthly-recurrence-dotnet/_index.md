@@ -1,5 +1,5 @@
 ---
-title: "Master Task Management in .NET&#58; Create MapiTask with Monthly Recurrence Using Aspose.Email"
+title: "Master Task Management in .NET: Create MapiTask with Monthly Recurrence Using Aspose.Email"
 description: "Learn to manage tasks efficiently using Aspose.Email for .NET. This tutorial covers creating MapiTasks, adjusting dates across time zones, and configuring endless monthly recurrences."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Task Management in .NET: Create MapiTask with Monthly Recurrence Using Aspose.Email
 
 ## Introduction
@@ -172,16 +167,20 @@ By following this tutorial, you've learned how to leverage Aspose.Email for .NET
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - It's a library providing email-related functionalities, including task creation and scheduling in .NET applications.
-2. **How do I handle time zone differences when creating tasks?**
-   - Use `TimeZone.CurrentTimeZone.GetUtcOffset` to adjust dates based on local system settings.
-3. **Can I set different recurrence patterns with Aspose.Email?**
-   - Yes, aside from monthly recurrences, you can configure daily or yearly patterns as well.
-4. **What are the licensing options for Aspose.Email?**
-   - Start with a free trial, request a temporary license, or purchase a subscription for long-term use.
-5. **How do I troubleshoot common issues with task creation?**
-   - Verify time zone settings and recurrence parameters to ensure tasks behave as expected.
+**What is Aspose.Email for .NET?**  
+It's a library providing email-related functionalities, including task creation and scheduling in .NET applications.
+
+**How do I handle time zone differences when creating tasks?**  
+Use `TimeZone.CurrentTimeZone.GetUtcOffset` to adjust dates based on local system settings.
+
+**Can I set different recurrence patterns with Aspose.Email?**  
+Yes, aside from monthly recurrences, you can configure daily or yearly patterns as well.
+
+**What are the licensing options for Aspose.Email?**  
+Start with a free trial, request a temporary license, or purchase a subscription for long-term use.
+
+**How do I troubleshoot common issues with task creation?**  
+Verify time zone settings and recurrence parameters to ensure tasks behave as expected.
 
 ## Resources
 
@@ -192,11 +191,3 @@ By following this tutorial, you've learned how to leverage Aspose.Email for .NET
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 By integrating Aspose.Email for .NET into your project, you can streamline task management processes efficiently. Try implementing these features today to see the benefits firsthand!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

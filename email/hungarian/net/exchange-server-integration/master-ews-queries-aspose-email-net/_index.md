@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EWS lekérdezések elsajátítása ÉS/VAGY logikával az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -157,16 +152,21 @@ Most már elsajátítottad az EWS-hez való csatlakozást és az összetett lek�
 - Integrálja megoldását nagyobb alkalmazásokba.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hitelesítési hibákat?**
-   - Győződjön meg arról, hogy a hitelesítő adatai helyesek, és rendelkezik a szükséges engedélyekkel az EWS eléréséhez.
-2. **Használhatom ezt nagy postaládákhoz?**
-   - Igen, de érdemes lehet optimalizálni a lekérdezéseket a teljesítmény javítása érdekében.
-3. **Mi van, ha a lekérdezésem nem ad eredményt?**
-   - Ellenőrizze a feltételeket, és győződjön meg arról, hogy azok megegyeznek a keresett e-mail címekkel.
-4. **Hogyan kezelhetem az API-ra vonatkozó díjkorlátokat?**
-   - Implementáljon újrapróbálkozási logikát, és tartsa be a Microsoft által megadott díjszabási irányelveket.
-5. **Használhatom az Aspose.Emailt más e-mail szolgáltatókkal?**
-   - Igen, az Aspose.Email az EWS-en túl számos protokollt is támogat.
+
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és rendelkezik a szükséges engedélyekkel az EWS eléréséhez.
+
+**Használhatom ezt nagy postaládákhoz?**  
+Igen, de érdemes lehet optimalizálni a lekérdezéseket a teljesítmény javítása érdekében.
+
+**Mi van, ha a lekérdezésem nem ad eredményt?**  
+Ellenőrizze a feltételeket, és győződjön meg arról, hogy azok megegyeznek a keresett e-mail címekkel.
+
+**Hogyan kezelhetem az API-ra vonatkozó díjkorlátokat?**  
+Implementáljon újrapróbálkozási logikát, és tartsa be a Microsoft által megadott díjszabási irányelveket.
+
+**Használhatom az Aspose.Emailt más e-mail szolgáltatókkal?**  
+Igen, az Aspose.Email az EWS-en túl számos protokollt is támogat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email for .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -177,11 +177,3 @@ Most már elsajátítottad az EWS-hez való csatlakozást és az összetett lek�
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével felkészült leszel arra, hogy kihasználd az Aspose.Email for .NET erejét a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

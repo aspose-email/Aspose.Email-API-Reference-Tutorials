@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear y enviar correos electrónicos de forma eficiente con el cliente SMTP de Aspose.Email .NET. Esta guía abarca la creación, configuración y resolución de problemas de correos electrónicos para mejorar la productividad."
-"title": "Cliente SMTP Aspose.Email .NET&#58; Cree y envíe correos electrónicos con Aspose.Email en C#"
+"title": "Cliente SMTP Aspose.Email .NET: Cree y envíe correos electrónicos con Aspose.Email en C#"
 "url": "/es/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y enviar correos electrónicos con Aspose.Email .NET: una guía completa del cliente SMTP
 
 En el mundo digital actual, automatizar la comunicación por correo electrónico es esencial para empresas y desarrolladores. Una gestión eficiente del correo electrónico puede ahorrar tiempo y aumentar la productividad. Este tutorial le guía en la creación y el envío de correos electrónicos utilizando las potentes funciones de Aspose.Email .NET con un cliente SMTP configurado.
@@ -165,11 +160,3 @@ Por supuesto. Usar `message.To.Add()` para cada dirección de destinatario.
 - **Foro de soporte**: [Soporte de Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Sumérgete hoy mismo en Aspose.Email para .NET y optimiza tus comunicaciones por correo electrónico. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

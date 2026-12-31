@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Opanuj programowe tworzenie i zarządzanie wiadomościami e-mail za pomocą Aspose.Email dla .NET. Naucz się krok po kroku, jak ulepszyć możliwości poczty e-mail swojej aplikacji."
-"title": "Jak tworzyć wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak tworzyć wiadomości e-mail za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć wiadomość e-mail za pomocą Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -148,20 +143,20 @@ Spróbuj i zastosuj zdobytą dziś wiedzę!
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Email for .NET w aplikacjach komercyjnych?**
-   - Tak, pod warunkiem posiadania odpowiedniej licencji od Aspose.
+**Czy mogę używać Aspose.Email for .NET w aplikacjach komercyjnych?**  
+Tak, pod warunkiem posiadania odpowiedniej licencji od Aspose.
 
-2. **Jakie formaty plików obsługuje Aspose.Email?**
-   - Obsługuje wiele formatów, m.in. EML, MSG i MHTML.
+**Jakie formaty plików obsługuje Aspose.Email?**  
+Obsługuje wiele formatów, m.in. EML, MSG i MHTML.
 
-3. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, jest kompatybilny z większością najnowszych platform .NET.
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, jest kompatybilny z większością najnowszych platform .NET.
 
-4. **Jak zarządzać dużą liczbą wiadomości e-mail?**
-   - W miarę możliwości stosuj efektywne metody zarządzania pamięcią oraz przetwarzanie wsadowe.
+**Jak zarządzać dużą liczbą wiadomości e-mail?**  
+W miarę możliwości stosuj efektywne metody zarządzania pamięcią oraz przetwarzanie wsadowe.
 
-5. **Co zrobić, jeśli podczas zapisywania wiadomości e-mail wystąpi błąd?**
-   - Sprawdź, czy ścieżki są poprawne i czy uprawnienia plików są odpowiednio ustawione.
+**Co zrobić, jeśli podczas zapisywania wiadomości e-mail wystąpi błąd?**  
+Sprawdź, czy ścieżki są poprawne i czy uprawnienia plików są odpowiednio ustawione.
 
 ## Zasoby
 
@@ -174,11 +169,3 @@ Aby uzyskać dalszą pomoc i szczegółowe informacje, odwiedź następujące ź
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zacznij już dziś tworzyć rozwiązania do zarządzania pocztą e-mail z Aspose.Email dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

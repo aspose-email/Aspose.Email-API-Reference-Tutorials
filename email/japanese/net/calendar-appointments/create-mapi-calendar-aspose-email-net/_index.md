@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で MAPI カレンダーの予定を作成および管理する方法
 
 ## 導入
 
 今日のめまぐるしく変化するビジネスの世界では、カレンダーと予定を効率的に管理することが不可欠です。会議の企画、イベントの追跡、スケジュールの計画など、整理されたシステムがあれば時間を節約し、チャンスを逃すことを防ぐことができます。このガイドでは、メールメッセージと関連データ形式を管理するための堅牢なライブラリであるAspose.Email for .NETを使用して、MAPIカレンダーの予定を作成し、新しいPSTファイルに追加する手順を説明します。
-
-**キーワード:** Aspose.Email for .NET、MAPI カレンダー、PST ファイル管理
 
 ### 学習内容:
 - Aspose.Email 環境の設定
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // MAPIカレンダーの予定を作成する
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengelola jurnal MAPI secara efisien di .NET dengan Aspose.Email. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Membuat Jurnal MAPI di .NET Menggunakan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Jurnal MAPI di .NET Menggunakan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Jurnal MAPI di .NET Menggunakan Aspose.Email: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan menambahkan jurnal M
 - **Forum Dukungan:** [Ajukan Pertanyaan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda kini siap mengelola jurnal MAPI dalam aplikasi .NET secara efektif. Pelajari sumber daya yang disediakan untuk pembelajaran dan eksplorasi lebih lanjut!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

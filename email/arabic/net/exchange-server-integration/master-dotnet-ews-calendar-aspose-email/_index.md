@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة تقويم .NET EWS مع Aspose.Email للتكامل مع Exchange Server
 
 ## مقدمة
@@ -215,11 +210,3 @@ public static void CancelAppointment(IEWSClient client, string newCalendarFolder
 ## خاتمة
 
 باتباع هذا الدليل، ستمتلك الآن الأدوات والمعرفة اللازمة لإدارة تقويمات خدمات Exchange Web Services بكفاءة باستخدام Aspose.Email لـ .NET. سواءً كنت ترغب في إنشاء مواعيد جديدة، أو تحديث مواعيد حالية، أو إدارة مجلدات التقويم، ستساعدك هذه المهارات على تبسيط سير عملك وتعزيز إنتاجيتك في بيئات المؤسسات. لمزيد من الاستكشاف، فكّر في التعمق في الميزات المتقدمة لـ Aspose.Email وEWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

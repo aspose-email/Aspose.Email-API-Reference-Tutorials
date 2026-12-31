@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile MHTML'de Bilgilerin Özel Sırasını Tanımlama
-
 
 E-posta yönetimi alanında, MHTML e-postalarındaki bilgilerin sırasını özelleştirme yeteneği değerli bir özelliktir. Aspose.Email for .NET bunu başarmak için sağlam bir çözüm sunar. Bu makalede, sizi adım adım süreçte yönlendireceğiz.
 
@@ -88,12 +81,3 @@ Kapsamlı dokümantasyon ve daha fazla ayrıntı için şu adresi ziyaret edebil
 ### 5. Aspose.Email for .NET için ek kaynakları ve desteği nerede bulabilirim?
 
 - Kapsamlı belgelere, kod örneklerine ve desteğe şu adresten erişebilirsiniz: [Aspose.Email for .NET API Belgeleri](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

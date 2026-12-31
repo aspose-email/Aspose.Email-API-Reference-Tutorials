@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile E-postalarda Alternatif Metin Nasıl Ayarlanır
 
 ## giriiş
@@ -143,11 +138,3 @@ Birden fazla alternatif görünüm ekleyebilirsiniz. `MailMessage`Belirli koşul
 - **Ücretsiz Deneme**: [Aspose.Email'i Ücretsiz Deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

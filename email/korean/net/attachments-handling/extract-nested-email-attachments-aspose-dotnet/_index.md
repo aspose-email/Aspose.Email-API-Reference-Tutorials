@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 중첩된 이메일 첨부 파일을 효율적으로 추출하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 중첩된 이메일 첨부 파일을 추출하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 중첩된 이메일 첨부 파일을 추출하는 방법: 완벽한 가이드"
 "url": "/ko/net/attachments-handling/extract-nested-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 중첩된 이메일 첨부 파일을 추출하는 방법
 
 ## 소개
@@ -174,25 +169,17 @@ Aspose.Email을 사용할 때 성능을 최적화하는 것이 중요합니다.
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - MSG, EML 등 다양한 형식을 지원하여 이메일을 처리하는 강력한 라이브러리입니다.
-   
-2. **여러 개의 중첩된 첨부 파일을 어떻게 처리하나요?**
-   - 반복하다 `Attachments` 수집하고 각 첨부 파일에 유사한 추출 논리를 적용합니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+MSG, EML 등 다양한 형식을 지원하여 이메일을 처리하는 강력한 라이브러리입니다.
 
-3. **이 솔루션은 Outlook 외의 다른 이메일 클라이언트에서도 작동할 수 있나요?**
-   - 네, Aspose.Email은 다양한 형식을 지원하므로 다양한 환경에서 다양하게 활용할 수 있습니다.
+**여러 개의 중첩된 첨부 파일을 어떻게 처리하나요?**  
+반복하다 `Attachments` 수집하고 각 첨부 파일에 유사한 추출 논리를 적용합니다.
 
-4. **첨부 파일을 추출할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적인 함정으로는 잘못된 파일 경로와 지원되지 않는 첨부 형식이 있습니다. 처리하기 전에 호환성을 확인하세요.
+**이 솔루션은 Outlook 외의 다른 이메일 클라이언트에서도 작동할 수 있나요?**  
+네, Aspose.Email은 다양한 형식을 지원하므로 다양한 환경에서 다양하게 활용할 수 있습니다.
 
-5. **이 방법으로 처리할 수 있는 이메일 크기에 제한이 있나요?**
-   - Aspose.Email은 견고하지만, 매우 큰 이메일의 경우 추가적인 메모리 관리 전략이 필요할 수 있습니다.
+**첨부 파일을 추출할 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 함정으로는 잘못된 파일 경로와 지원되지 않는 첨부 형식이 있습니다. 처리하기 전에 호환성을 확인하세요.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**이 방법으로 처리할 수 있는 이메일 크기에 제한이 있나요?**  
+Aspose.Email은 견고하지만, 매우 큰 이메일의 경우 추가적인 메모리 관리 전략이 필요할 수 있습니다.

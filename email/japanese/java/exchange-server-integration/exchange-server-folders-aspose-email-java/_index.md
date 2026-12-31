@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Exchange Server フォルダーを管理する
 
 ## 導入
@@ -154,16 +149,20 @@ Aspose.Email for Java を使用して Exchange サーバーに接続し、フォ
 
 ## FAQセクション
 
-1. **EWSとは何ですか?**
-   - Exchange Web サービス (EWS) は、Microsoft Exchange サーバーとのプログラムによる対話を可能にするプロトコルです。
-2. **ライセンスを購入せずに Aspose.Email for Java を使用できますか?**
-   - はい、まずは無料トライアルで機能をご確認ください。
-3. **認証エラーをどのように処理すればよいですか?**
-   - サーバーのURLと認証情報が正しいことを確認してください。問題が解決しない場合は、ネットワーク接続を確認してください。
-4. **EWS 以外のプロトコルもサポートされていますか?**
-   - Aspose.Email は、EWS に加えて、IMAP、POP3、SMTP などの複数のプロトコルをサポートしています。
-5. **Aspose.Email を他の Java フレームワークと統合できますか?**
-   - はい、Spring Boot アプリケーションや Java ベースのプロジェクトにシームレスに統合できます。
+**EWSとは何ですか?**  
+Exchange Web サービス (EWS) は、Microsoft Exchange サーバーとのプログラムによる対話を可能にするプロトコルです。
+
+**ライセンスを購入せずに Aspose.Email for Java を使用できますか?**  
+はい、まずは無料トライアルで機能をご確認ください。
+
+**認証エラーをどのように処理すればよいですか?**  
+サーバーのURLと認証情報が正しいことを確認してください。問題が解決しない場合は、ネットワーク接続を確認してください。
+
+**EWS 以外のプロトコルもサポートされていますか?**  
+Aspose.Email は、EWS に加えて、IMAP、POP3、SMTP などの複数のプロトコルをサポートしています。
+
+**Aspose.Email を他の Java フレームワークと統合できますか?**  
+はい、Spring Boot アプリケーションや Java ベースのプロジェクトにシームレスに統合できます。
 
 ## リソース
 - **ドキュメント**： [Aspose Email for Java ドキュメント](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ Aspose.Email for Java を使用して Exchange サーバーに接続し、フォ
 - **無料トライアル**： [Aspose Emailを無料でお試しください](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose フォーラム - メールセクション](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

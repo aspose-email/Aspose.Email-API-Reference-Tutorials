@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java：如何讀取和轉換 OST 文件
 
 ## 介紹
@@ -210,11 +205,3 @@ A2：確保安裝了 JDK 16 或更高版本以及相容的 IDE，如 IntelliJ ID
 
 **Q3：如何有效處理大型 OST 檔案？**
 A3：批次處理，謹慎管理記憶體使用，並在可行的情況下考慮非同步操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

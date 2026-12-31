@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java로 Exchange Web Services(EWS) 클라이언트 구현
 
 ## 소개
@@ -226,11 +221,3 @@ A5: 방문 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com
 - **선적 서류 비치:** [Aspose.Email .NET 문서](https://reference.aspose.com/email/net/)
 - **다운로드:** [Aspose.Email 릴리스](https://releases.aspose.com/email/net/)
 - **구입:** [Aspose Email for .NET 라이선스 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

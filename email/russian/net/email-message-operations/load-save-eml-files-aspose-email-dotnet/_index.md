@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер загрузки и сохранения EML-файлов с помощью Aspose.Email для .NET
 
 ## Введение
@@ -32,7 +27,6 @@
 ### Требуемые библиотеки, версии и зависимости
 - **Aspose.Email для .NET**: Необходим для обработки операций электронной почты. Обеспечьте совместимость с настройкой вашего проекта.
   
-
 ### Требования к настройке среды
 - Среда разработки, настроенная на .NET (предпочтительно .NET Core или .NET Framework).
 - Базовые знания C# и знакомство с операциями файлового ввода-вывода.
@@ -129,11 +123,4 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 ```csharp
 // Сохраните загруженное MailMessage обратно в файл EML в формате по умолчанию.
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

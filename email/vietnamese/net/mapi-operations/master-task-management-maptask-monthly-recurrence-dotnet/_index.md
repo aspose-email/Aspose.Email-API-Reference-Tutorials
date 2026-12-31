@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách quản lý tác vụ hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cách tạo MapiTask, điều chỉnh ngày tháng theo múi giờ và cấu hình các lần lặp lại hàng tháng vô tận."
-"title": "Quản lý tác vụ chính trong .NET&#58; Tạo MapiTask với tính năng lặp lại hàng tháng bằng Aspose.Email"
+"title": "Quản lý tác vụ chính trong .NET: Tạo MapiTask với tính năng lặp lại hàng tháng bằng Aspose.Email"
 "url": "/vi/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tác vụ chính trong .NET: Tạo MapiTask với tính năng lặp lại hàng tháng bằng Aspose.Email
 
 ## Giới thiệu
@@ -167,16 +162,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện cung cấp các chức năng liên quan đến email, bao gồm tạo và lên lịch tác vụ trong các ứng dụng .NET.
-2. **Tôi phải xử lý thế nào do chênh lệch múi giờ khi tạo nhiệm vụ?**
-   - Sử dụng `TimeZone.CurrentTimeZone.GetUtcOffset` để điều chỉnh ngày dựa trên cài đặt hệ thống cục bộ.
-3. **Tôi có thể thiết lập các mẫu lặp lại khác nhau với Aspose.Email không?**
-   - Có, ngoài việc định kỳ hàng tháng, bạn cũng có thể định cấu hình theo ngày hoặc theo năm.
-4. **Có những tùy chọn cấp phép nào cho Aspose.Email?**
-   - Bắt đầu bằng bản dùng thử miễn phí, yêu cầu giấy phép tạm thời hoặc mua đăng ký để sử dụng lâu dài.
-5. **Làm thế nào để khắc phục sự cố thường gặp khi tạo tác vụ?**
-   - Xác minh cài đặt múi giờ và tham số lặp lại để đảm bảo các tác vụ hoạt động như mong đợi.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện cung cấp các chức năng liên quan đến email, bao gồm tạo và lên lịch tác vụ trong các ứng dụng .NET.
+
+**Tôi phải xử lý thế nào do chênh lệch múi giờ khi tạo nhiệm vụ?**  
+Sử dụng `TimeZone.CurrentTimeZone.GetUtcOffset` để điều chỉnh ngày dựa trên cài đặt hệ thống cục bộ.
+
+**Tôi có thể thiết lập các mẫu lặp lại khác nhau với Aspose.Email không?**  
+Có, ngoài việc định kỳ hàng tháng, bạn cũng có thể định cấu hình theo ngày hoặc theo năm.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Email?**  
+Bắt đầu bằng bản dùng thử miễn phí, yêu cầu giấy phép tạm thời hoặc mua đăng ký để sử dụng lâu dài.
+
+**Làm thế nào để khắc phục sự cố thường gặp khi tạo tác vụ?**  
+Xác minh cài đặt múi giờ và tham số lặp lại để đảm bảo các tác vụ hoạt động như mong đợi.
 
 ## Tài nguyên
 
@@ -187,11 +186,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách tích hợp Aspose.Email cho .NET vào dự án của bạn, bạn có thể hợp lý hóa quy trình quản lý tác vụ một cách hiệu quả. Hãy thử triển khai các tính năng này ngay hôm nay để tận mắt chứng kiến những lợi ích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

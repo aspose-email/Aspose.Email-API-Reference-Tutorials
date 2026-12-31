@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat, mengonfigurasi, dan mengelola pesan MAPI menggunakan Aspose.Email untuk .NET. Temukan teknik untuk menambahkan tombol pemungutan suara dan mengoptimalkan alur kerja email di aplikasi C# Anda."
-"title": "Pesan MAPI Master dengan Aspose.Email untuk .NET&#58; Buat dan Kelola Email Secara Terprogram"
+"title": "Pesan MAPI Master dengan Aspose.Email untuk .NET: Buat dan Kelola Email Secara Terprogram"
 "url": "/id/net/mapi-operations/master-mapi-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pesan MAPI dengan Aspose.Email untuk .NET
 
 Di era digital saat ini, manajemen email yang efektif sangat penting untuk komunikasi yang lancar dalam bisnis dan tugas pribadi. Pernahkah Anda perlu membuat email secara terprogram yang menyertakan opsi tindak lanjut atau tombol pemungutan suara tertentu? Tutorial ini akan memandu Anda menggunakan fitur-fitur canggih **Aspose.Email** pustaka dalam .NET untuk mencapai hal itu.
@@ -172,16 +167,21 @@ Anda sekarang telah menjelajahi cara membuat dan mengelola pesan MAPI dengan **A
 Ambil langkah berikutnya dengan mengintegrasikan solusi ini ke dalam proyek Anda atau jelajahi fitur-fitur lebih canggih yang tersedia di Aspose.Email!
 
 ## Bagian FAQ
-1. **Apa itu MapiMessage?**
-   - Pesan MAPI adalah objek yang mewakili email, yang memungkinkan pengaturan berbagai properti seperti bendera dan opsi pemungutan suara.
-2. **Bisakah saya langsung menggunakan Aspose.Email tanpa membeli lisensi?**
-   - Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk menjelajahi fitur-fiturnya terlebih dahulu.
-3. **Bagaimana cara menghapus tombol pemungutan suara tertentu dari sebuah pesan?**
-   - Menggunakan `FollowUpManager.RemoveVotingButton()` metode, meneruskan objek pesan dan teks tombol.
-4. **Apakah mungkin membuat draf email menggunakan pustaka ini?**
-   - Ya, dengan mengaktifkan/menonaktifkan `MSGFLAG_UNSENT` tandai dengan tepat.
-5. **Apa saja pertimbangan kinerja saat menggunakan Aspose.Email?**
-   - Manajemen memori yang efisien sangatlah penting; buang objek yang tidak lagi diperlukan dan pertimbangkan operasi asinkron untuk respons aplikasi yang lebih baik.
+
+**Apa itu MapiMessage?**  
+Pesan MAPI adalah objek yang mewakili email, yang memungkinkan pengaturan berbagai properti seperti bendera dan opsi pemungutan suara.
+
+**Bisakah saya langsung menggunakan Aspose.Email tanpa membeli lisensi?**  
+Ya, mulailah dengan uji coba gratis atau lisensi sementara untuk menjelajahi fitur-fiturnya terlebih dahulu.
+
+**Bagaimana cara menghapus tombol pemungutan suara tertentu dari sebuah pesan?**  
+Menggunakan `FollowUpManager.RemoveVotingButton()` metode, meneruskan objek pesan dan teks tombol.
+
+**Apakah mungkin membuat draf email menggunakan pustaka ini?**  
+Ya, dengan mengaktifkan/menonaktifkan `MSGFLAG_UNSENT` tandai dengan tepat.
+
+**Apa saja pertimbangan kinerja saat menggunakan Aspose.Email?**  
+Manajemen memori yang efisien sangatlah penting; buang objek yang tidak lagi diperlukan dan pertimbangkan operasi asinkron untuk respons aplikasi yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)
@@ -192,11 +192,3 @@ Ambil langkah berikutnya dengan mengintegrasikan solusi ini ke dalam proyek Anda
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Tingkatkan kemampuan penanganan email Anda dengan Aspose.Email untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

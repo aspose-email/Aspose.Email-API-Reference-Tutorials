@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konfigurieren und speichern Sie E-Mail-Nachrichten mit benutzerdefinierten Headern mit Aspose.Email für .NET
 
 ## Einführung
@@ -148,11 +143,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine E-Mail-Nachricht mit Aspose.E
 Entdecken Sie weitere Funktionen von Aspose.Email, indem Sie in die [Dokumentation](https://reference.aspose.com/email/net/). Versuchen Sie, verschiedene Konfigurationen zu implementieren, um zu sehen, wie sie sich auf die Zustellung und Verarbeitung von E-Mails auswirken.
 
 ## FAQ-Bereich
-1. **Wie füge ich mehrere benutzerdefinierte Kopfzeilen hinzu?** Verwenden Sie die `Headers.Add` Methode für jeden Header, den Sie einschließen möchten, und stellen Sie sicher, dass die Namen eindeutig sind.
-2. **Kann Aspose.Email Anhänge verarbeiten?** Ja, es unterstützt das Hinzufügen verschiedener Arten von Anhängen über seine Anhangsverwaltungsfunktionen.
-3. **Gibt es beim Speichern mit Aspose.Email eine Begrenzung der E-Mail-Größe?** Obwohl .msg-Dateien inhärente Beschränkungen aufweisen (im Allgemeinen etwa 20–25 MB), kann die effiziente Verwaltung großer E-Mails Aufteilungs- oder Komprimierungstechniken erfordern.
-4. **Wie gehe ich mit Ausnahmen bei der E-Mail-Verarbeitung um?** Implementieren Sie Try-Catch-Blöcke, um Fehler beim Erstellen und Speichern von E-Mails reibungslos zu bewältigen.
-5. **Was sind einige Best Practices für die Verwendung von Aspose.Email mit benutzerdefinierten Headern?** Stellen Sie sicher, dass die Header gegebenenfalls den RFC-Standards entsprechen, vermeiden Sie die Offenlegung vertraulicher Daten und führen Sie gründliche Tests mit verschiedenen E-Mail-Clients durch.
+
+**Wie füge ich mehrere benutzerdefinierte Kopfzeilen hinzu?**  
+Verwenden Sie die `Headers.Add` Methode für jeden Header, den Sie einschließen möchten, und stellen Sie sicher, dass die Namen eindeutig sind.
+
+**Kann Aspose.Email Anhänge verarbeiten?**  
+Ja, es unterstützt das Hinzufügen verschiedener Arten von Anhängen über seine Anhangsverwaltungsfunktionen.
+
+**Gibt es beim Speichern mit Aspose.Email eine Begrenzung der E-Mail-Größe?**  
+Obwohl .msg-Dateien inhärente Beschränkungen aufweisen (im Allgemeinen etwa 20–25 MB), kann die effiziente Verwaltung großer E-Mails Aufteilungs- oder Komprimierungstechniken erfordern.
+
+**Wie gehe ich mit Ausnahmen bei der E-Mail-Verarbeitung um?**  
+Implementieren Sie Try-Catch-Blöcke, um Fehler beim Erstellen und Speichern von E-Mails reibungslos zu bewältigen.
+
+**Was sind einige Best Practices für die Verwendung von Aspose.Email mit benutzerdefinierten Headern?**  
+Stellen Sie sicher, dass die Header gegebenenfalls den RFC-Standards entsprechen, vermeiden Sie die Offenlegung vertraulicher Daten und führen Sie gründliche Tests mit verschiedenen E-Mail-Clients durch.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -161,11 +166,3 @@ Entdecken Sie weitere Funktionen von Aspose.Email, indem Sie in die [Dokumentati
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して連絡先情報を MSG ファイルとして保存する方法 (MAPI 操作)
 
 ## 導入
@@ -135,20 +130,20 @@ Aspose.Email for Java のその他の機能を調べたり、CRM システムな
 
 ## FAQセクション
 
-1. **Aspose.Email for Java は何に使用されますか?**
-   - これは、Java アプリケーション内で電子メール形式を処理し、連絡先情報を管理するための強力なライブラリです。
+**Aspose.Email for Java は何に使用されますか?**  
+これは、Java アプリケーション内で電子メール形式を処理し、連絡先情報を管理するための強力なライブラリです。
 
-2. **Aspose.Email を他のプログラミング言語で使用できますか?**
-   - はい、Aspose は .NET、C++ などに同様のライブラリを提供しています。
+**Aspose.Email を他のプログラミング言語で使用できますか?**  
+はい、Aspose は .NET、C++ などに同様のライブラリを提供しています。
 
-3. **大きな PST ファイルを効率的に処理するにはどうすればよいですか?**
-   - 非同期処理を活用し、メモリ管理を最適化してパフォーマンスを維持します。
+**大きな PST ファイルを効率的に処理するにはどうすればよいですか?**  
+非同期処理を活用し、メモリ管理を最適化してパフォーマンスを維持します。
 
-4. **Aspose.Email のライセンス オプションは何ですか?**
-   - 無料トライアル、評価用の一時ライセンス、完全購入オプションをご利用いただけます。
+**Aspose.Email のライセンス オプションは何ですか?**  
+無料トライアル、評価用の一時ライセンス、完全購入オプションをご利用いただけます。
 
-5. **MSG 形式の処理に関する詳細情報はどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/) 詳細なガイドと例については、こちらをご覧ください。
+**MSG 形式の処理に関する詳細情報はどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/) 詳細なガイドと例については、こちらをご覧ください。
 
 ## リソース
 
@@ -158,11 +153,3 @@ Aspose.Email for Java のその他の機能を調べたり、CRM システムな
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [一時アクセスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

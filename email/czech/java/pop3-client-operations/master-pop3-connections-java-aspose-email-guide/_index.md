@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí POP3 připojení v Javě s Aspose.Email: Komplexní průvodce
 
 ## Zavedení
@@ -166,11 +161,3 @@ Pokud se vám tento průvodce líbil, neváhejte se o něj podělit s kolegy, kt
 - **Bezplatná zkušební verze a dočasné licence:** [Získejte bezplatnou zkušební verzi](https://releases.aspose.com/email/java/) | [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Tato příručka si klade za cíl poskytnout solidní základ pro práci s e-mailovými servery v Javě pomocí Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

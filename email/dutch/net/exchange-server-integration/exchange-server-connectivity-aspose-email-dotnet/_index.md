@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding kunt maken, mappen kunt weergeven en e-mails kunt beheren op Microsoft Exchange Server met Aspose.Email voor .NET. Deze handleiding bevat stapsgewijze instructies, codevoorbeelden en aanbevolen procedures."
-"title": "Exchange Server-connectiviteit met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Exchange Server-connectiviteit met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-connectiviteit onder de knie krijgen met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // Maak een ExchangeClient-exemplaar met referenties en URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Beheerder\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

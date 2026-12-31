@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otimize anexos MSG removendo propriedades com Aspose.Email para .NET
 
 ## Introdução
@@ -176,11 +171,3 @@ R5: Os benefícios incluem suporte robusto para recursos de processamento de e-m
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Dê o próximo passo para dominar o processamento de e-mail com o Aspose.Email para .NET e simplifique seus anexos hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

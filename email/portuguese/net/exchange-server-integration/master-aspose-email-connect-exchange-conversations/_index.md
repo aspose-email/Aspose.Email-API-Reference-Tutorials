@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET: Conectando e Gerenciando Conversas do Exchange Server
 
 ## Introdução
@@ -140,16 +135,20 @@ Neste tutorial, você aprendeu a usar o Aspose.Email para .NET para se conectar 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros de autenticação?**
-   - Certifique-se de que suas credenciais estejam corretas e verifique se há algum problema de rede.
-2. **Este método pode ser usado para conectar ao Office 365?**
-   - Sim, a mesma abordagem funciona para conectar-se ao Microsoft Office 365 Exchange Online.
-3. **É possível filtrar conversas por data?**
-   - Implemente filtros adicionais usando os métodos da API do Aspose.Email.
-4. **Quais são as limitações de uma licença de teste gratuita?**
-   - O teste gratuito normalmente tem restrições de recursos e pode expirar após um determinado período.
-5. **Como lidar com grandes volumes de e-mails de forma eficiente?**
-   - Use paginação e lotes para gerenciar o uso de recursos de forma eficaz.
+**Como lidar com erros de autenticação?**  
+Certifique-se de que suas credenciais estejam corretas e verifique se há algum problema de rede.
+
+**Este método pode ser usado para conectar ao Office 365?**  
+Sim, a mesma abordagem funciona para conectar-se ao Microsoft Office 365 Exchange Online.
+
+**É possível filtrar conversas por data?**  
+Implemente filtros adicionais usando os métodos da API do Aspose.Email.
+
+**Quais são as limitações de uma licença de teste gratuita?**  
+O teste gratuito normalmente tem restrições de recursos e pode expirar após um determinado período.
+
+**Como lidar com grandes volumes de e-mails de forma eficiente?**  
+Use paginação e lotes para gerenciar o uso de recursos de forma eficaz.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -160,11 +159,3 @@ Neste tutorial, você aprendeu a usar o Aspose.Email para .NET para se conectar 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Com este tutorial, você agora está preparado para aprimorar seu processo de gerenciamento de e-mail usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

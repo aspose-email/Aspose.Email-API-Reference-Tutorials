@@ -15,12 +15,6 @@ url: /sv/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser rubriker och skapar anpassade e‑postrubriker med Aspose.Email
 
 ## Introduktion till e‑postrubriker
@@ -112,11 +106,3 @@ A: Använd Aspose.Email:s `MailMessage.load` i en loop eller utnyttja dess `Mail
 **Senast uppdaterad:** 2026-04-02  
 **Testad med:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

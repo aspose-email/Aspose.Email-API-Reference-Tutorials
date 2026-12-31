@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 将 EML 转换为带有 HTML 主体的 MSG：综合指南
 
 ## 介绍
@@ -113,20 +108,21 @@ mapiMessage.Save(dataDir + "TestAppointment_out.msg");
 为了进一步探索，请考虑深入了解 Aspose.Email 的其他功能或将其与您现有的系统集成。
 
 ## 常见问题解答部分
-**Q1：EML 和 MSG 格式有什么区别？**
-- **一个：** EML 文件通常用于单个电子邮件，而 MSG 格式特定于 Microsoft Outlook 并包含额外的元数据。
 
-**问题 2：如何确保转换过程中保留 HTML 格式？**
-- **一个：** 放 `ForcedRtfBodyForAppointment` 在你的 `MapiConversionOptions`。
+**EML 和 MSG 格式有什么区别？**  
+EML 文件通常用于单个电子邮件，而 MSG 格式特定于 Microsoft Outlook 并包含额外的元数据。
 
-**问题 3：Aspose.Email 可以在 EML 到 MSG 转换期间处理附件吗？**
-- **一个：** 是的，它支持无缝转换电子邮件附件。
+**如何确保转换过程中保留 HTML 格式？**  
+放 `ForcedRtfBodyForAppointment` 在你的 `MapiConversionOptions`。
 
-**问题 4：如果我转换后的电子邮件出现损坏怎么办？**
-- **一个：** 验证您使用的是正确的文件路径并且正确设置了您的选项。
+**Aspose.Email 可以在 EML 到 MSG 转换期间处理附件吗？**  
+是的，它支持无缝转换电子邮件附件。
 
-**Q5：如何获得 Aspose.Email 的临时许可证？**
-- **一个：** 访问 [临时执照](https://purchase.aspose.com/temporary-license/) 页面来请求一个。
+**如果我转换后的电子邮件出现损坏怎么办？**  
+验证您使用的是正确的文件路径并且正确设置了您的选项。
+
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [临时执照](https://purchase.aspose.com/temporary-license/) 页面来请求一个。
 
 ## 资源
 - **文档**： [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)
@@ -137,11 +133,3 @@ mapiMessage.Save(dataDir + "TestAppointment_out.msg");
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 踏上您的电子邮件转换之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

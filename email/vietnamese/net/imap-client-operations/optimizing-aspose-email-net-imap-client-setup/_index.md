@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về thiết lập và tối ưu hóa Aspose.Email .NET IMAP Client
 
 ## Giới thiệu
@@ -139,23 +134,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách cấu hình v
 ### Các bước tiếp theo
 Tiếp tục khám phá các chức năng bổ sung trong Aspose.Email cho .NET bằng cách xem xét tài liệu mở rộng của nó và thử nghiệm các cấu hình khác nhau phù hợp với nhu cầu của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
-2. **Những vấn đề thường gặp khi thiết lập máy khách IMAP là gì?**
-   - Các vấn đề thường gặp bao gồm thông tin máy chủ không chính xác, giao thức mã hóa không được hỗ trợ và hạn chế mạng.
-3. **Tôi có thể sử dụng Aspose.Email cho .NET trong các ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép cho môi trường sản xuất.
-4. **Chế độ kết nối đa dạng cải thiện hiệu suất như thế nào?**
-   - Nó cho phép xử lý nhiều hoạt động email cùng lúc, giảm thời gian thực hiện các tác vụ hàng loạt.
-5. **Tôi phải làm gì nếu kết nối IMAP của tôi không thành công?**
-   - Kiểm tra cài đặt mạng của bạn và đảm bảo thông tin chi tiết về máy chủ là chính xác. Xem lại nhật ký để biết thông báo lỗi cụ thể.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
+
+**Những vấn đề thường gặp khi thiết lập máy khách IMAP là gì?**  
+Các vấn đề thường gặp bao gồm thông tin máy chủ không chính xác, giao thức mã hóa không được hỗ trợ và hạn chế mạng.
+
+**Tôi có thể sử dụng Aspose.Email cho .NET trong các ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép cho môi trường sản xuất.
+
+**Chế độ kết nối đa dạng cải thiện hiệu suất như thế nào?**  
+Nó cho phép xử lý nhiều hoạt động email cùng lúc, giảm thời gian thực hiện các tác vụ hàng loạt.
+
+**Tôi phải làm gì nếu kết nối IMAP của tôi không thành công?**  
+Kiểm tra cài đặt mạng của bạn và đảm bảo thông tin chi tiết về máy chủ là chính xác. Xem lại nhật ký để biết thông báo lỗi cụ thể.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

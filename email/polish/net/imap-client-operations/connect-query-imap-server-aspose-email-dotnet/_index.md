@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się z serwerem IMAP i wykonać zapytanie do niego za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, połączenie, techniki zapytań i najlepsze praktyki."
-"title": "Łączenie się i wysyłanie zapytań do serwera IMAP za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Łączenie się i wysyłanie zapytań do serwera IMAP za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Łączenie się i wysyłanie zapytań do serwera IMAP za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -213,20 +208,20 @@ Zachęcamy Was do wypróbowania tych rozwiązań w Waszych projektach i dzieleni
 
 ## Sekcja FAQ
 
-1. **Jak sobie radzić z przekroczeniem limitu czasu serwera IMAP?**
-   - Upewnij się, że ustawienia sieciowe umożliwiają stabilne połączenia; w razie potrzeby dostosuj wartości limitu czasu.
+**Jak sobie radzić z przekroczeniem limitu czasu serwera IMAP?**  
+Upewnij się, że ustawienia sieciowe umożliwiają stabilne połączenia; w razie potrzeby dostosuj wartości limitu czasu.
 
-2. **Czy Aspose.Email można używać z niestandardowymi serwerami IMAP?**
-   - Tak, pod warunkiem, że obsługują standardowe protokoły IMAP.
+**Czy Aspose.Email można używać z niestandardowymi serwerami IMAP?**  
+Tak, pod warunkiem, że obsługują standardowe protokoły IMAP.
 
-3. **Jakie są korzyści ze stosowania Aspose.Email zamiast natywnych bibliotek .NET?**
-   - Oferuje bardziej kompleksowy zestaw funkcji i jest łatwiejszy w integracji w przypadku złożonych zadań, takich jak tworzenie zapytań.
+**Jakie są korzyści ze stosowania Aspose.Email zamiast natywnych bibliotek .NET?**  
+Oferuje bardziej kompleksowy zestaw funkcji i jest łatwiejszy w integracji w przypadku złożonych zadań, takich jak tworzenie zapytań.
 
-4. **Czy są obsługiwane połączenia SSL/TLS?**
-   - Tak, możesz skonfigurować `ImapClient` aby korzystać z bezpiecznych połączeń.
+**Czy są obsługiwane połączenia SSL/TLS?**  
+Tak, możesz skonfigurować `ImapClient` aby korzystać z bezpiecznych połączeń.
 
-5. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Stosuj paginację i ograniczaj liczbę wiadomości przetwarzanych w jednym zapytaniu.
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Stosuj paginację i ograniczaj liczbę wiadomości przetwarzanych w jednym zapytaniu.
 
 ## Zasoby
 
@@ -238,11 +233,3 @@ Zachęcamy Was do wypróbowania tych rozwiązań w Waszych projektach i dzieleni
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Po wykonaniu tego samouczka jesteś dobrze wyposażony, aby rozpocząć integrację funkcjonalności IMAP z aplikacjami .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

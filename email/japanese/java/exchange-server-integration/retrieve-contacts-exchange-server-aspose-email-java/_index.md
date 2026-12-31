@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange Server から連絡先を取得する方法
 
 ## 導入
@@ -107,7 +102,7 @@ for (Contact contact : contacts) {
 連絡先を取得する際に最適なパフォーマンスを確保するには:
 - 大きな連絡先リストを扱う場合は、ページ区切りを使用してメモリ使用量を最小限に抑えます。
 - 閉じる `IEWSClient` リソースを解放する操作後のインスタンス:
-  ```java
+```java
 クライアントを破棄します。
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.
@@ -118,27 +113,24 @@ By following this tutorial, you've learned how to use Aspose.Email for Java to c
 Consider extending your knowledge by experimenting with different features offered by Aspose.Email. Visit the [Aspose documentation](https://reference.aspose.com/email/java/) for more in-depth guidance.
 
 ## FAQ Section
-1. **How do I troubleshoot connection issues with Exchange Server?**
-   - Ensure network connectivity and validate server URL correctness.
-2. **Can I retrieve contacts from multiple mailboxes?**
-   - Yes, iterate over different mailbox URIs using `EWSClient`.
-3. **What if my application throws a 'permission denied' error?**
-   - Check that your account has the necessary permissions on the Exchange server.
-4. **How do I handle large contact lists efficiently?**
-   - Implement pagination techniques and optimize Java memory settings.
-5. **Where can I find additional resources for Aspose.Email?**
-   - Visit [Aspose's download page](https://releases.aspose.com/email/java/) for more tools and documentation.
+
+**How do I troubleshoot connection issues with Exchange Server?**  
+Ensure network connectivity and validate server URL correctness.
+
+**Can I retrieve contacts from multiple mailboxes?**  
+Yes, iterate over different mailbox URIs using `EWSClient`.
+
+**What if my application throws a 'permission denied' error?**  
+Check that your account has the necessary permissions on the Exchange server.
+
+**How do I handle large contact lists efficiently?**  
+Implement pagination techniques and optimize Java memory settings.
+
+**Where can I find additional resources for Aspose.Email?**  
+Visit [Aspose's download page](https://releases.aspose.com/email/java/) for more tools and documentation.
 
 ## Resources
 - **Documentation:** Explore the full capabilities of Aspose.Email at [their reference site](https://reference.aspose.com/email/java/).
 - **Download:** Get started with Aspose.Email by downloading from [their releases page](https://releases.aspose.com/email/java/).
 - **Purchase & Trial:** Consider purchasing a license or trying out the free trial via [Aspose's purchase portal](https://purchase.aspose.com/buy).
 - **Support:** For any queries, visit the [Aspose forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

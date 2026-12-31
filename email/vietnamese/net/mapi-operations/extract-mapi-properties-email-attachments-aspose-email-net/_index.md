@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất các thuộc tính MAPI có tên từ tệp đính kèm email bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ A: Chúng thường được sử dụng cho siêu dữ liệu tùy chỉnh tron
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và tận dụng tối đa Aspose.Email cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

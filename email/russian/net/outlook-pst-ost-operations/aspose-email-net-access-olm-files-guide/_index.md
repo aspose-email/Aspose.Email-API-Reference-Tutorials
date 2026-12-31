@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
-"description": "Узнайте, как эффективно получать доступ и читать файлы OLM с помощью Aspose.Email для .NET. Это всеобъемлющее руководство охватывает все&#58; от настройки до практических приложений."
-"title": "Доступ и чтение OLM-файлов с помощью Aspose.Email .NET&#58; Полное руководство для разработчиков"
+"description": "Узнайте, как эффективно получать доступ и читать файлы OLM с помощью Aspose.Email для .NET. Это всеобъемлющее руководство охватывает все: от настройки до практических приложений."
+"title": "Доступ и чтение OLM-файлов с помощью Aspose.Email .NET: Полное руководство для разработчиков"
 "url": "/ru/net/outlook-pst-ost-operations/aspose-email-net-access-olm-files-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ и чтение OLM-файлов с помощью Aspose.Email .NET: полное руководство для разработчиков
 
 ## Введение
@@ -161,11 +156,3 @@ A5: Используйте диспетчер пакетов NuGet в вашей
 - **Бесплатная пробная версия**: [Попробуйте Aspose Email бесплатно](https://releases.aspose.com/email/net/)
 - **Запрос на временную лицензию**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

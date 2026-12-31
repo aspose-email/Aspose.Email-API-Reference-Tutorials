@@ -51,11 +51,6 @@ url: /el/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ανάλυση Αρχείου MSG Java – Αυτοματοποίηση Email με Aspose.Email
 
 ## Εισαγωγή
@@ -278,12 +273,3 @@ A: Τυλίξτε τη σειρά φόρτωσης‑επεξεργασίας‑
 - [Πώς να Φορτώσετε και να Αναλύσετε Αρχεία Outlook MSG Χρησιμοποιώντας Aspose.Email για Java: Ολοκληρωμένος Οδηγός](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Εξαγωγή Ενσωματωμένων Συνημμένων Java – Αρχεία MSG με Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Αυτοματοποίηση Δημιουργίας Outlook MSG σε Java με Aspose.Email: Πλήρης Οδηγός](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

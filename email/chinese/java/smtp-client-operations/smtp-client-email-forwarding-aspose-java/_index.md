@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 配置 SMTP 客户端和转发电子邮件的综合指南
 
 ## 介绍
@@ -147,16 +142,21 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 准备好实施这些解决方案了吗？首先设置您的环境，然后深入了解 Aspose.Email 的各种可能性！
 
 ## 常见问题解答部分
-1. **SMTP 在电子邮件配置中用于什么？**
-   - SMTP（简单邮件传输协议）用于跨网络发送电子邮件，确保从发件人到收件人的安全传送。
-2. **如何解决 Aspose.Email 的身份验证问题？**
-   - 仔细检查您的用户名和密码是否正确。验证服务器是否需要特定的安全选项或端口。
-3. **Aspose.Email 可以处理转发消息中的附件吗？**
-   - 是的，Aspose.Email 支持在转发操作期间无缝管理电子邮件附件。
-4. **SecurityOptions.SSLExplicit 在 SMTP 配置中起什么作用？**
-   - 它指定 SSL 加密应由客户端明确启动，以确保与服务器的安全通信。
-5. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/temporary-license/) 请求临时许可证，以延长访问权限，不受评估限制。
+
+**SMTP 在电子邮件配置中用于什么？**  
+SMTP（简单邮件传输协议）用于跨网络发送电子邮件，确保从发件人到收件人的安全传送。
+
+**如何解决 Aspose.Email 的身份验证问题？**  
+仔细检查您的用户名和密码是否正确。验证服务器是否需要特定的安全选项或端口。
+
+**Aspose.Email 可以处理转发消息中的附件吗？**  
+是的，Aspose.Email 支持在转发操作期间无缝管理电子邮件附件。
+
+**SecurityOptions.SSLExplicit 在 SMTP 配置中起什么作用？**  
+它指定 SSL 加密应由客户端明确启动，以确保与服务器的安全通信。
+
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/temporary-license/) 请求临时许可证，以延长访问权限，不受评估限制。
 
 ## 资源
 - **文档**： [Aspose Email Java 参考](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 - **免费试用**： [30天免费试用](https://releases.aspose.com/email/java/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将 EML 转换为 MSG 格式
-
 
 ## 介绍
 
@@ -92,11 +85,3 @@ class Program
 ### 我可以使用 Aspose.Email 自定义 MSG 输出格式吗？
 
 当然，Aspose.Email for .NET 提供了各种选项，可根据您的要求定制输出 MSG 格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

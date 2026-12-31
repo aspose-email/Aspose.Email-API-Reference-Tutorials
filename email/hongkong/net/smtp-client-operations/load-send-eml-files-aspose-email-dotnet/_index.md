@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 載入和傳送 EML 文件
 
 ## 介紹
@@ -165,20 +160,20 @@ catch (Exception ex)
 
 ## 常見問題部分
 
-1. **載入 EML 檔案時如何處理附件？**
-   - 使用 `MailMessage.Attachments` 屬性來管理文件附件。
+**載入 EML 檔案時如何處理附件？**  
+使用 `MailMessage.Attachments` 屬性來管理文件附件。
 
-2. **Aspose.Email 除了 EML 之外還能支援其他電子郵件格式嗎？**
-   - 是的，它支援包括 MSG 和 MHT 在內的多種格式。
+**Aspose.Email 除了 EML 之外還能支援其他電子郵件格式嗎？**  
+是的，它支援包括 MSG 和 MHT 在內的多種格式。
 
-3. **如果我的 SMTP 伺服器需要 SSL/TLS 怎麼辦？**
-   - 配置您的 `SmtpClient` 使用適當的安全設置 `client。SecurityOptions`.
+**如果我的 SMTP 伺服器需要 SSL/TLS 怎麼辦？**  
+配置您的 `SmtpClient` 使用適當的安全設置 `client。SecurityOptions`.
 
-4. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
 
-5. **發送電子郵件時有哪些常見錯誤以及如何修復它們？**
-   - 常見問題包括憑證或伺服器設定不正確。請確保所有設定符合您的 SMTP 提供者的要求。
+**發送電子郵件時有哪些常見錯誤以及如何修復它們？**  
+常見問題包括憑證或伺服器設定不正確。請確保所有設定符合您的 SMTP 提供者的要求。
 
 ## 資源
 
@@ -191,11 +186,3 @@ catch (Exception ex)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 有了這份全面的指南，您就能在專案中充分運用 Aspose.Email for .NET 了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

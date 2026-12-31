@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # チュートリアル: Aspose.Email を使用して .NET で Outlook テンプレート ファイルを読み込む方法
 
 ## 導入
@@ -127,16 +122,20 @@ Aspose.Email for .NET のさらなる機能を活用して、アプリケーシ�
 
 ## FAQセクション
 
-1. **OFT ファイルとは何ですか?**
-   - 標準化された電子メール テンプレートを作成するために使用される Outlook テンプレート ファイル。
-2. **読み込まれたテンプレートをプログラムで変更できますか?**
-   - はい、一度ロードすると `MailMessage`必要に応じてフィールドとプロパティを編集できます。
-3. **テンプレートを読み込むときにエラーを処理するにはどうすればよいですか?**
-   - ファイル アクセスまたは形式の問題に関連する例外を管理するには、try-catch ブロックを使用します。
-4. **Aspose.Email for .NET はすべての Outlook バージョンと互換性がありますか?**
-   - さまざまな電子メール形式をサポートしていますが、OFT ファイルで使用される特定の機能に応じて互換性が異なる場合があります。
-5. **Aspose.Email に関する詳細なリソースはどこで入手できますか?**
-   - 訪問する [ドキュメントページ](https://reference.aspose.com/email/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+**OFT ファイルとは何ですか?**  
+標準化された電子メール テンプレートを作成するために使用される Outlook テンプレート ファイル。
+
+**読み込まれたテンプレートをプログラムで変更できますか?**  
+はい、一度ロードすると `MailMessage`必要に応じてフィールドとプロパティを編集できます。
+
+**テンプレートを読み込むときにエラーを処理するにはどうすればよいですか?**  
+ファイル アクセスまたは形式の問題に関連する例外を管理するには、try-catch ブロックを使用します。
+
+**Aspose.Email for .NET はすべての Outlook バージョンと互換性がありますか?**  
+さまざまな電子メール形式をサポートしていますが、OFT ファイルで使用される特定の機能に応じて互換性が異なる場合があります。
+
+**Aspose.Email に関する詳細なリソースはどこで入手できますか?**  
+訪問する [ドキュメントページ](https://reference.aspose.com/email/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 
@@ -148,11 +147,3 @@ Aspose.Email for .NET のさらなる機能を活用して、アプリケーシ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 この知識があれば、Aspose.Email を使用して .NET アプリケーションで Outlook テンプレートを効率的に読み込み、管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

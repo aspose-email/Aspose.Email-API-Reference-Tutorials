@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre allegati in linea da file MSG utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -179,11 +174,3 @@ A: Valuta la possibilità di utilizzare metodi asincroni e di ottimizzare la log
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Seguendo questo tutorial, hai sbloccato un potente strumento per la gestione dei dati email nelle tue applicazioni .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak E-postalardan HTML Gövde Metnini Çıkarma
 
 Günümüzün dijital çağında, e-postalardan bilgileri etkin bir şekilde çıkarmak, değerli verilerden yararlanmak isteyen işletmeler için hayati önem taşır. Bu eğitim, URL'li veya URL'siz e-postalardan HTML gövde metni çıkarmak için güçlü bir kütüphane olan Aspose.Email for Java'yı kullanmanıza rehberlik edecektir. İster analiz için e-posta içeriğini temizlemek ister gereksiz bağlantıları filtrelemek olsun, bu beceri e-posta işleme iş akışlarınızı önemli ölçüde iyileştirebilir.
@@ -138,20 +133,20 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Daha fazla bilgi ve de
 
 ## SSS Bölümü
 
-1. **Büyük e-posta hacimlerini nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işlem tekniklerini kullanın ve Java bellek ayarlarını optimize edin.
+**Büyük e-posta hacimlerini nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işlem tekniklerini kullanın ve Java bellek ayarlarını optimize edin.
 
-2. **Aspose.Email düz metin gövdelerini de çıkarabilir mi?**
-   - Evet, kullan `getHtmlBodyText(false)` HTML'i bağlantıları olmayan düz metne dönüştürmek için.
+**Aspose.Email düz metin gövdelerini de çıkarabilir mi?**  
+Evet, kullan `getHtmlBodyText(false)` HTML'i bağlantıları olmayan düz metne dönüştürmek için.
 
-3. **Çıkarılan içerik hatalı HTML içeriyorsa ne olur?**
-   - Daha ileri HTML temizliği için Jsoup gibi ek kütüphaneler kullanmayı düşünün.
+**Çıkarılan içerik hatalı HTML içeriyorsa ne olur?**  
+Daha ileri HTML temizliği için Jsoup gibi ek kütüphaneler kullanmayı düşünün.
 
-4. **URL çıkarma davranışını özelleştirmek mümkün müdür?**
-   - Şu anda Aspose.Email, Boole parametreleri aracılığıyla temel dahil etme/hariç tutma özelliği sağlıyor; gelişmiş özelleştirmeler için son işlem gerekebilir.
+**URL çıkarma davranışını özelleştirmek mümkün müdür?**  
+Şu anda Aspose.Email, Boole parametreleri aracılığıyla temel dahil etme/hariç tutma özelliği sağlıyor; gelişmiş özelleştirmeler için son işlem gerekebilir.
 
-5. **Aspose.Email ile ilgili lisans sorunlarını nasıl giderebilirim?**
-   - Lisans dosyanızın uygulama bağlamınıza doğru şekilde yerleştirildiğinden ve yüklendiğinden emin olun.
+**Aspose.Email ile ilgili lisans sorunlarını nasıl giderebilirim?**  
+Lisans dosyanızın uygulama bağlamınıza doğru şekilde yerleştirildiğinden ve yüklendiğinden emin olun.
 
 ## Kaynaklar
 
@@ -163,11 +158,3 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Daha fazla bilgi ve de
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java ile e-posta işleme yolculuğunuza başlayın ve veri çıkarma ve analizinde yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

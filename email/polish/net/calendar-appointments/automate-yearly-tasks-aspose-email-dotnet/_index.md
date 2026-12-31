@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja rocznych zadań powtarzających się przy użyciu Aspose.Email dla .NET
 
 Automatyzacja zadań rocznych może zaoszczędzić czas i zapobiec niedotrzymaniu terminów. W tym samouczku dowiesz się, jak skonfigurować coroczne zadanie cykliczne przy użyciu Aspose.Email dla .NET.
@@ -145,20 +140,20 @@ Poznaj więcej funkcji Aspose.Email lub spróbuj zintegrować go z innymi system
 
 ## Sekcja FAQ
 
-1. **Czy mogę zmienić częstotliwość powtarzania?**
-   Tak, dostosuj `Period` właściwość we wzorze powtarzalności umożliwiająca ustawienie różnych częstotliwości.
+**Czy mogę zmienić częstotliwość powtarzania?**  
+Tak, dostosuj `Period` właściwość we wzorze powtarzalności umożliwiająca ustawienie różnych częstotliwości.
 
-2. **Co się stanie, jeśli zmieni się moja strefa czasowa?**
-   Zaktualizuj `localZone` i ponownie obliczyć przedział czasu, aby uwzględnić dokładne ustawienia daty i godziny.
+**Co się stanie, jeśli zmieni się moja strefa czasowa?**  
+Zaktualizuj `localZone` i ponownie obliczyć przedział czasu, aby uwzględnić dokładne ustawienia daty i godziny.
 
-3. **Jak zatrzymać powtarzające się zadanie?**
-   Modyfikuj `EndType` właściwość lub usuń zadanie z systemu pamięci masowej.
+**Jak zatrzymać powtarzające się zadanie?**  
+Modyfikuj `EndType` właściwość lub usuń zadanie z systemu pamięci masowej.
 
-4. **Czy korzystanie z Aspose.Email .NET jest bezpłatne?**
-   Dostępna jest bezpłatna wersja próbna, jednak do użytku komercyjnego wymagany jest zakup licencji.
+**Czy korzystanie z Aspose.Email .NET jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak do użytku komercyjnego wymagany jest zakup licencji.
 
-5. **Czy można to zintegrować z innymi systemami?**
-   Tak, można go używać razem z narzędziami CRM i narzędziami do zarządzania projektami w celu kompleksowego planowania zadań.
+**Czy można to zintegrować z innymi systemami?**  
+Tak, można go używać razem z narzędziami CRM i narzędziami do zarządzania projektami w celu kompleksowego planowania zadań.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ Poznaj więcej funkcji Aspose.Email lub spróbuj zintegrować go z innymi system
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Ten kompleksowy przewodnik pomoże Ci sprawnie skonfigurować coroczne zadanie cykliczne z Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

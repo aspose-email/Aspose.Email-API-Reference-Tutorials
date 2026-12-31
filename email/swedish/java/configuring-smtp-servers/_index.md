@@ -68,10 +68,6 @@ url: /sv/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skickar e‑post i Java med Aspose.Email SMTP‑serverinställning
 
 Att skicka e‑post från en Java‑applikation innebar tidigare hantering av lågnivå‑socketar, anpassad autentiseringskod och mycket trial‑and‑error. **Aspose.Email for Java** eliminerar den friktionen. I den här handledningen kommer du att lära dig **hur man skickar e‑post java** genom att konfigurera en SMTP‑server, aktivera TLS/STARTTLS och tillämpa bästa praxis för massutskick. Oavsett om du bygger transaktionsvarningar, nyhetsbrevskampanjer eller systemövervakningsmeddelanden är en solid SMTP‑konfiguration grunden för pålitlig leverans.
@@ -171,21 +167,12 @@ A: Yes—enable logging by calling `client.setLogEnabled(true)`; the library wil
 **Q: Does Aspose.Email support sending attachments larger than 25 MB?**  
 A: The library imposes no inherent size limit; you must respect the maximum message size of your SMTP provider, which is typically 25 MB for most services.
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
-
+**Senast uppdaterad:** 2026-08-27  
+**Testad med:** Aspose.Email for Java 24.12  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 
 - [Skicka e‑post Java – Välj rätt SMTP‑server med Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Hur man ställer in en SMTP‑klient med Aspose.Email för Java: Steg‑för‑steg‑guide](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Behärska Aspose.Email Java: Ställ in anpassade e‑postrubriker och skicka e‑post med SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

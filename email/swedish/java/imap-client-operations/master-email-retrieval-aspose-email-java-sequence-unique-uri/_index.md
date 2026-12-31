@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
-"description": "Lär dig hur du effektivt hämtar e-postmeddelanden med Aspose.Email för Java via sekvensnummer eller unika URI&#58;er. Följ den här detaljerade guiden för att konfigurera, implementera och optimera e-posthämtning."
-"title": "Master Email Retrieval med Aspose.Email Java med hjälp av sekvensnummer och unika URI&#58;er"
+"description": "Lär dig hur du effektivt hämtar e-postmeddelanden med Aspose.Email för Java via sekvensnummer eller unika URI:er. Följ den här detaljerade guiden för att konfigurera, implementera och optimera e-posthämtning."
+"title": "Master Email Retrieval med Aspose.Email Java med hjälp av sekvensnummer och unika URI:er"
 "url": "/sv/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Retrieval med Aspose.Email Java: Använda sekvensnummer och unika URI:er
 
 ## Introduktion
@@ -172,11 +167,3 @@ Att implementera e-posthämtning med Aspose.Email i Java har flera praktiska til
 2. **Datamigrering**Överför e-postmeddelanden mellan servrar eller plattformar, och bevara deras struktur och metadata.
 3. **Skräppostfiltreringssystem**Förbehandla e-postmeddelanden för att identifiera och filtrera bort oönskade meddelanden innan de når användarna.
 4. **Kundsupportautomatisering**Extrahera nödvändig data från e-postmeddelanden för effektiva kundsupportprocesser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

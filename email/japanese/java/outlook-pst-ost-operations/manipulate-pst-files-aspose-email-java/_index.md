@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して PST ファイルを操作する
 
 ## 導入
@@ -157,16 +152,21 @@ Aspose.Email を使用する際のパフォーマンスを最適化するには:
 さらに詳しく知りたいですか？このソリューションをプロジェクトに実装してみてください。
 
 ## FAQセクション
-**Q1: Aspose.Email for Java とは何ですか?**
-A: PST ファイルの処理を含む電子メール操作用のツールを提供するライブラリです。
-**Q2: Aspose.Email のライセンスを取得するにはどうすればよいですか?**
-A: 無料トライアルを受けるか、フルライセンスを購入することができます。 [Aspose ウェブサイト](https://purchase。aspose.com/buy).
-**Q3: Aspose.Email を IntelliJ IDEA 以外の Java IDE でも使用できますか?**
-A: はい、Maven 依存関係をサポートするすべての Java IDE と互換性があります。
-**Q4: フォルダーのコンテナー クラスを変更する目的は何ですか?**
-A: PST ファイル内で電子メールデータをより効果的に整理および管理するのに役立ちます。
-**Q5: 大きな PST ファイルを効率的に処理するにはどうすればよいですか?**
-A: 小さなバッチで処理し、適切なリソース管理を行ってパフォーマンスを最適化します。
+
+**Q1: Aspose.Email for Java とは何ですか?**  
+A1: PST ファイルの処理を含む電子メール操作用のツールを提供するライブラリです。
+
+**Q2: Aspose.Email のライセンスを取得するにはどうすればよいですか?**  
+A2: 無料トライアルを受けるか、フルライセンスを購入することができます。 [Aspose ウェブサイト](https://purchase。aspose.com/buy).
+
+**Q3: Aspose.Email を IntelliJ IDEA 以外の Java IDE でも使用できますか?**  
+A3: はい、Maven 依存関係をサポートするすべての Java IDE と互換性があります。
+
+**Q4: フォルダーのコンテナー クラスを変更する目的は何ですか?**  
+A4: PST ファイル内で電子メールデータをより効果的に整理および管理するのに役立ちます。
+
+**Q5: 大きな PST ファイルを効率的に処理するにはどうすればよいですか?**  
+A5: 小さなバッチで処理し、適切なリソース管理を行ってパフォーマンスを最適化します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email for Java](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ A: 小さなバッチで処理し、適切なリソース管理を行ってパ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email ライブラリを活用することで、Java で PST ファイルを効率的に管理できます。これらの強力な機能を今すぐ試して、アプリケーションに統合しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to extract attachments from Outlook PST in Java
 
 ## Introduction
@@ -223,8 +219,6 @@ A: Absolutely. Before calling `extractAttachments`, you can inspect each `MapiMe
 **Q:** *Do I need a license for development?*  
 A: A temporary license is sufficient for testing. For production, purchase a full license to remove evaluation limitations.
 
-## Additional FAQ (AI‑friendly)
-
 **Q: How can I extract only PDF attachments (java extract pdf attachments)?**  
 A: After retrieving each `MapiAttachment`, check the file extension with `attachment.getLongFileName().endsWith(".pdf")` before saving.
 
@@ -257,12 +251,3 @@ Embrace the power of Aspose.Email for Java and revolutionize how you handle emai
 - [Efficiently Load and Process Outlook PST Files Using Aspose.Email for Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [How to Extract Outlook PST Messages Using Aspose.Email for Java: A Complete Guide](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Manipulate PST Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

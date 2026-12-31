@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ansluter du till EWS och ställer in anpassade e-postegenskaper med Aspose.Email för Java
 
 ## Introduktion
@@ -172,25 +167,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man ansluter till
 
 ## FAQ-sektion
 
-1. **Kan jag använda en testversion av Aspose.Email för Java?**
-   - Ja, du kan komma åt alla funktioner med hjälp av en gratis provperiod som finns tillgänglig på Asposes webbplats.
-2. **Vilka är de viktigaste fördelarna med anpassade e-postegenskaper?**
-   - De låter dig bifoga ytterligare metadata för bättre datahantering och integration.
-3. **Är det möjligt att skicka e-postmeddelanden asynkront med Aspose.Email?**
-   - Även om direkt asynkront stöd kan kräva ytterligare hantering, kan du hantera meddelandebearbetning i icke-blockerande trådar.
-4. **Hur felsöker jag anslutningsproblem med EWS?**
-   - Verifiera din server-URL, dina inloggningsuppgifter och säkerställ nätverksanslutningen.
-5. **Vad bör jag tänka på för prestandaoptimering?**
-   - Överväg återanvändning av anslutningar, effektiv minneshantering och asynkrona bearbetningstekniker.
+**Kan jag använda en testversion av Aspose.Email för Java?**  
+Ja, du kan komma åt alla funktioner med hjälp av en gratis provperiod som finns tillgänglig på Asposes webbplats.
+
+**Vilka är de viktigaste fördelarna med anpassade e-postegenskaper?**  
+De låter dig bifoga ytterligare metadata för bättre datahantering och integration.
+
+**Är det möjligt att skicka e-postmeddelanden asynkront med Aspose.Email?**  
+Även om direkt asynkront stöd kan kräva ytterligare hantering, kan du hantera meddelandebearbetning i icke-blockerande trådar.
+
+**Hur felsöker jag anslutningsproblem med EWS?**  
+Verifiera din server-URL, dina inloggningsuppgifter och säkerställ nätverksanslutningen.
+
+**Vad bör jag tänka på för prestandaoptimering?**  
+Överväg återanvändning av anslutningar, effektiv minneshantering och asynkrona bearbetningstekniker.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)
 - [Ladda ner Aspose.Email för Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

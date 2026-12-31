@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してカスタム ヘッダー付きの電子メール メッセージを構成して保存する方法
 
 ## 導入
@@ -148,11 +143,21 @@ msg.Save(dstEmail, SaveOptions.DefaultMsgUnicode);
 Aspose.Emailのその他の機能については、 [ドキュメント](https://reference.aspose.com/email/net/)さまざまな構成を実装して、電子メールの配信と処理にどのような影響があるかを確認してください。
 
 ## FAQセクション
-1. **複数のカスタム ヘッダーを追加するにはどうすればよいですか?** 使用 `Headers.Add` 含めるヘッダーごとにメソッドを使用して、一意の名前を確保します。
-2. **Aspose.Email は添付ファイルを処理できますか?** はい、添付ファイル管理機能を通じてさまざまな種類の添付ファイルの追加をサポートしています。
-3. **Aspose.Email で保存する場合、電子メールのサイズに制限はありますか?** .msg ファイルには、通常 20 ～ 25 MB 程度の固有の制限がありますが、大きな電子メールを効率的に管理するには、分割または圧縮の手法が必要になる場合があります。
-4. **電子メール処理で例外を処理するにはどうすればよいですか?** メールの作成および保存プロセス中のエラーを適切に管理するには、try-catch ブロックを実装します。
-5. **カスタム ヘッダーで Aspose.Email を使用する場合のベスト プラクティスは何ですか?** 該当する場合はヘッダーが RFC 標準に準拠していることを確認し、機密データの公開を回避し、さまざまな電子メール クライアントで徹底的にテストします。
+
+**複数のカスタム ヘッダーを追加するにはどうすればよいですか?**  
+使用 `Headers.Add` 含めるヘッダーごとにメソッドを使用して、一意の名前を確保します。
+
+**Aspose.Email は添付ファイルを処理できますか?**  
+はい、添付ファイル管理機能を通じてさまざまな種類の添付ファイルの追加をサポートしています。
+
+**Aspose.Email で保存する場合、電子メールのサイズに制限はありますか?**  
+.msg ファイルには、通常 20 ～ 25 MB 程度の固有の制限がありますが、大きな電子メールを効率的に管理するには、分割または圧縮の手法が必要になる場合があります。
+
+**電子メール処理で例外を処理するにはどうすればよいですか?**  
+メールの作成および保存プロセス中のエラーを適切に管理するには、try-catch ブロックを実装します。
+
+**カスタム ヘッダーで Aspose.Email を使用する場合のベスト プラクティスは何ですか?**  
+該当する場合はヘッダーが RFC 標準に準拠していることを確認し、機密データの公開を回避し、さまざまな電子メール クライアントで徹底的にテストします。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -161,11 +166,3 @@ Aspose.Emailのその他の機能については、 [ドキュメント](https:/
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

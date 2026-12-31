@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：添加和删除电子邮件附件
 
 ## 介绍
@@ -184,11 +179,3 @@ A5：是的，它可以部署在任何支持.NET应用程序的平台上，包�
 - **免费试用：** [开始免费试用](https://releases.aspose.com/email/net/)
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 社区论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

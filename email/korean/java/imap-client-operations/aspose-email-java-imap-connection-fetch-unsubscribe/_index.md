@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 IMAP 서버에 연결하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -143,16 +138,21 @@ Aspose.Email for Java를 사용하여 IMAP 서버에 연결하고, 이메일을 
 실제 시나리오에 이 솔루션을 적용하거나 Aspose.Email for Java가 제공하는 더욱 고급 기능을 탐색하여 다음 단계로 나아가세요!
 
 ## FAQ 섹션
-1. **Aspose.Email을 사용하여 IMAP 서버에 연결하려면 어떻게 해야 하나요?**
-   - 설정하세요 `ImapClient` 호스트, 포트, 사용자 이름, 비밀번호를 포함합니다.
-2. **Aspose.Email에서 사용할 수 있는 보안 옵션은 무엇입니까?**
-   - 안전한 연결을 위해 TLS 암호화 프로토콜과 SSL 암묵적 보안을 사용하세요.
-3. **이 설정을 사용하면 여러 폴더에서 이메일을 가져올 수 있나요?**
-   - 네, 다음과 같은 방법을 사용하세요. `selectFolder` 메시지를 가져오기 전에 폴더 간에 전환하세요.
-4. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄적으로 가져오고 처리 후 리소스를 삭제하여 메모리 사용량을 관리합니다.
-5. **Java용 Aspose.Email에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 예시를 확인하세요.
+
+**Aspose.Email을 사용하여 IMAP 서버에 연결하려면 어떻게 해야 하나요?**  
+설정하세요 `ImapClient` 호스트, 포트, 사용자 이름, 비밀번호를 포함합니다.
+
+**Aspose.Email에서 사용할 수 있는 보안 옵션은 무엇입니까?**  
+안전한 연결을 위해 TLS 암호화 프로토콜과 SSL 암묵적 보안을 사용하세요.
+
+**이 설정을 사용하면 여러 폴더에서 이메일을 가져올 수 있나요?**  
+네, 다음과 같은 방법을 사용하세요. `selectFolder` 메시지를 가져오기 전에 폴더 간에 전환하세요.
+
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄적으로 가져오고 처리 후 리소스를 삭제하여 메모리 사용량을 관리합니다.
+
+**Java용 Aspose.Email에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose 이메일 문서](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Aspose.Email for Java를 사용하여 IMAP 서버에 연결하고, 이메일을 
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java를 활용하여 이메일 자동화 기술을 한 단계 업그레이드해 보세요. 궁금한 사항이 있으면 언제든지 문의해 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

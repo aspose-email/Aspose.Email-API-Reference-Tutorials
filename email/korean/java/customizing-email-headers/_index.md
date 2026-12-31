@@ -9,12 +9,6 @@ url: /ko/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email를 사용한 Java 이메일에 헤더 추가 방법
 
 이메일 헤더는 모든 메시지의 보이지 않는 골격으로, 메일 서버와 클라이언트에게 *누가 보냈는지, 어떻게 라우팅되어야 하는지, 어떻게 처리되어야 하는지*를 알려줍니다. Java 이메일에 **헤더를 추가하는 방법**이 필요하다면—전송 가능성을 높이거나, 추적 데이터를 삽입하거나, 기업 표준을 충족하기 위해—Aspose.Email for Java은 깔끔하고 프로그래밍 방식으로 이를 수행할 수 있는 방법을 제공합니다. 이 튜토리얼에서는 `Priority`와 같은 표준 필드 설정부터 사용자 정의 `X‑` 헤더 삽입 및 DKIM 서명 적용까지 가장 일반적인 시나리오를 살펴봅니다.
@@ -112,11 +106,3 @@ A: 기술적으로는 제한이 없지만, 전체 크기를 적절히(8 KB 이
 **마지막 업데이트:** 2026-03-31  
 **테스트 환경:** Aspose.Email for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

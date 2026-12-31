@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как подключиться к серверу POP3 с помощью Aspose.Email для Java. В этом руководстве рассматриваются настройка, безопасные соединения и получение информации о почтовом ящике."
-"title": "Освойте POP3-подключения в Java с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Освойте POP3-подключения в Java с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/java/pop3-client-operations/master-pop3-connections-java-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение POP3-подключений в Java с помощью Aspose.Email: подробное руководство
 
 ## Введение
@@ -166,11 +161,3 @@ long nOccupiedSize = mailBoxInfo.getOccupiedSize();
 - **Бесплатная пробная версия и временные лицензии:** [Получите бесплатную пробную версию](https://releases.aspose.com/email/java/) | [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Цель этого руководства — предоставить надежную основу для работы с почтовыми серверами на Java с использованием Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

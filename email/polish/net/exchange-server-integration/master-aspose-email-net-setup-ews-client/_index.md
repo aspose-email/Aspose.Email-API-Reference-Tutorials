@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email dla .NET: Konfigurowanie klienta EWS do integracji z serwerem Exchange
 
 ## Wstęp
@@ -186,16 +181,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie 
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Email dla .NET bez licencji?** 
-   Tak, możesz zacząć od bezpłatnego okresu próbnego, ale po 30 dniach pojawią się ograniczenia.
-2. **Jakie są główne metody instalacji Aspose.Email?**
-   Aby dodać go do projektu, należy użyć interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów.
-3. **Jak ustawić strefę czasową dla mojego klienta EWS?**
-   Przypisz prawidłowy `TimezoneId` sznurek do `client.TimezoneId` nieruchomość.
-4. **Co zrobić, jeśli połączenie zostanie zerwane?**
-   Sprawdź swoje dane sieciowe, adres URL serwera i połączenie z Internetem.
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email?**
-   Operacje wsadowe, efektywne zarządzanie zasobami i skuteczne filtrowanie zapytań.
+**Czy mogę używać Aspose.Email dla .NET bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale po 30 dniach pojawią się ograniczenia.
+
+**Jakie są główne metody instalacji Aspose.Email?**  
+Aby dodać go do projektu, należy użyć interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów.
+
+**Jak ustawić strefę czasową dla mojego klienta EWS?**  
+Przypisz prawidłowy `TimezoneId` sznurek do `client.TimezoneId` nieruchomość.
+
+**Co zrobić, jeśli połączenie zostanie zerwane?**  
+Sprawdź swoje dane sieciowe, adres URL serwera i połączenie z Internetem.
+
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email?**  
+Operacje wsadowe, efektywne zarządzanie zasobami i skuteczne filtrowanie zapytań.
 
 ## Zasoby
 
@@ -205,11 +204,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie 
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/email/net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

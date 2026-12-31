@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa giao tiếp email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập thông báo gửi và bảo mật hoạt động của máy khách SMTP."
-"title": "Tự động hóa Email với Aspose.Email cho .NET&#58; Gửi Email với Thông báo Giao hàng"
+"title": "Tự động hóa Email với Aspose.Email cho .NET: Gửi Email với Thông báo Giao hàng"
 "url": "/vi/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tự động hóa email với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -139,20 +134,20 @@ Bây giờ bạn đã thành thạo việc tạo và gửi email có thông báo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý việc tạo và quản lý email theo chương trình trong các ứng dụng .NET.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý việc tạo và quản lý email theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi phải xử lý thế nào khi gửi email không thành công?**
-   - Sử dụng các tùy chọn thông báo giao hàng được thiết lập trong `MailMessage` để cảnh báo bạn về những thất bại.
+**Tôi phải xử lý thế nào khi gửi email không thành công?**  
+Sử dụng các tùy chọn thông báo giao hàng được thiết lập trong `MailMessage` để cảnh báo bạn về những thất bại.
 
-3. **Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**
-   - Có, hãy cấu hình máy khách SMTP của bạn để gửi hàng loạt và quản lý tài nguyên một cách hiệu quả.
+**Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**  
+Có, hãy cấu hình máy khách SMTP của bạn để gửi hàng loạt và quản lý tài nguyên một cách hiệu quả.
 
-4. **Tiêu đề MIME được sử dụng để làm gì?**
-   - Chúng cung cấp thông tin bổ sung về email, chẳng hạn như thông báo gửi hoặc siêu dữ liệu tùy chỉnh.
+**Tiêu đề MIME được sử dụng để làm gì?**  
+Chúng cung cấp thông tin bổ sung về email, chẳng hạn như thông báo gửi hoặc siêu dữ liệu tùy chỉnh.
 
-5. **Làm thế nào để tôi có thể dùng thử Aspose.Email miễn phí?**
-   - Truy cập trang web của họ để yêu cầu cấp giấy phép tạm thời cho mục đích đánh giá.
+**Làm thế nào để tôi có thể dùng thử Aspose.Email miễn phí?**  
+Truy cập trang web của họ để yêu cầu cấp giấy phép tạm thời cho mục đích đánh giá.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ Bây giờ bạn đã thành thạo việc tạo và gửi email có thông báo
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Cộng đồng Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

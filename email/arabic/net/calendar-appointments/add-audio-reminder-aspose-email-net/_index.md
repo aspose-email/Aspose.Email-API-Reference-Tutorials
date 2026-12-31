@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تذكيرات صوتية إلى أحداث التقويم باستخدام Aspose.Email .NET
 
 هل تفوتك اجتماعات أو مواعيد نهائية مهمة لأن التقويمات الرقمية ليست فعالة بما يكفي؟ مع تزايد العمل عن بُعد والجدولة الرقمية، من السهل إغفال الأحداث المهمة دون تذكيرات مناسبة. سيوضح لك هذا البرنامج التعليمي كيفية تحسين أحداث تقويمك باستخدام التذكيرات الصوتية باستخدام Aspose.Email لـ .NET.
@@ -166,11 +161,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics); // حفظ بتنسيق ICS
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، أصبحتَ مُلِمًّا بالمعرفة اللازمة لتطبيق تذكيرات صوتية في أحداث تقويمك باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

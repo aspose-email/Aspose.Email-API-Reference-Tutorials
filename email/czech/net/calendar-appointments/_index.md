@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro e-mailový kalendář a schůzky s Aspose.Email pro Javu
 
 Objevte, jak spravovat funkce kalendáře ve vašich aplikacích, s našimi komplexními tutoriály o Aspose.Email v Javě. Tyto podrobné návody vás naučí, jak vytvářet a manipulovat s položkami kalendáře, generovat žádosti o schůzky, zpracovávat odpovědi na schůzky a pracovat se soubory kalendáře ICS. Každý tutoriál poskytuje praktické příklady kódu Java pro běžné operace s kalendářem a pomáhá vám vytvářet efektivnější aplikace, které zvládají plánování a správu schůzek s profesionálními výsledky.
@@ -144,11 +139,3 @@ Naučte se, jak vytvořit robustní týdenní plánovač úloh pomocí Aspose.Em
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

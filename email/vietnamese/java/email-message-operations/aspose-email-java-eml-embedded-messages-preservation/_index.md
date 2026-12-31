@@ -55,11 +55,6 @@ url: /vi/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Bảo Vệ Tin Nhắn Nhúng trong Tệp EML bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -218,12 +213,3 @@ A: Đảm bảo luồng nội dung của tệp đính kèm có thể truy cập 
 - [Cách Tải và Lưu Tệp EML trong Java với Aspose.Email: Hướng Dẫn Đầy Đủ](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Bảo Vệ Tệp Đính Kèm TNEF trong Tệp EML bằng Aspose.Email cho Java - Hướng Dẫn Toàn Diện](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Thành Thạo Xử Lý Email trong Java: Tải Tệp EML với Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

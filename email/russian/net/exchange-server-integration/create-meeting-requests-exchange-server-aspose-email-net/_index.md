@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и отправлять запросы на собрания через Exchange Server с помощью Aspose.Email для .NET
 
 В сегодняшней быстро меняющейся бизнес-среде эффективная коммуникация имеет решающее значение. Управление собраниями через сервер Exchange может значительно оптимизировать ваш рабочий процесс. Это руководство расскажет вам, как подключиться к серверу Exchange с помощью протокола WebDAV и создать/отправить запросы на собрания с помощью Aspose.Email для .NET.
@@ -208,11 +203,3 @@ client.Send(msg);
 - [Поддерживать](https://forum.aspose.com/c/email/10)
 
 С помощью этих ресурсов вы сможете глубже изучить и внедрить возможности Aspose.Email в свои проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

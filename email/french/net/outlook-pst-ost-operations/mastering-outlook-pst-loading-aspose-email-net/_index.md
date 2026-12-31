@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chargez efficacement les fichiers PST Outlook avec Aspose.Email pour .NET
 
 ## Introduction
@@ -179,20 +174,20 @@ Prêt à intégrer le chargement de fichiers PST à votre projet ? Essayez-le e
 
 ## Section FAQ
 
-1. **Que faire si je rencontre une « FileNotFoundException » ?**
-   - Assurez-vous que le chemin d’accès à votre fichier PST est correct et accessible.
+**Que faire si je rencontre une « FileNotFoundException » ?**  
+Assurez-vous que le chemin d’accès à votre fichier PST est correct et accessible.
 
-2. **Puis-je charger plusieurs fichiers PST simultanément ?**
-   - Oui, en créant des `PersonalStorage` instances pour chaque fichier.
+**Puis-je charger plusieurs fichiers PST simultanément ?**  
+Oui, en créant des `PersonalStorage` instances pour chaque fichier.
 
-3. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Consultez la documentation officielle pour plus de détails sur la compatibilité avec des versions .NET spécifiques.
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Consultez la documentation officielle pour plus de détails sur la compatibilité avec des versions .NET spécifiques.
 
-4. **Comment gérer des fichiers PST volumineux sans manquer de mémoire ?**
-   - Envisagez de traiter les e-mails en lots plus petits et d’utiliser des méthodes asynchrones.
+**Comment gérer des fichiers PST volumineux sans manquer de mémoire ?**  
+Envisagez de traiter les e-mails en lots plus petits et d’utiliser des méthodes asynchrones.
 
-5. **Quelles sont les erreurs courantes lors du chargement de fichiers PST et comment peuvent-elles être résolues ?**
-   - Les problèmes courants incluent des chemins de fichiers ou des autorisations incorrects ; assurez-vous que les chemins sont corrects et accessibles.
+**Quelles sont les erreurs courantes lors du chargement de fichiers PST et comment peuvent-elles être résolues ?**  
+Les problèmes courants incluent des chemins de fichiers ou des autorisations incorrects ; assurez-vous que les chemins sont corrects et accessibles.
 
 ## Ressources
 
@@ -202,11 +197,3 @@ Prêt à intégrer le chargement de fichiers PST à votre projet ? Essayez-le e
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

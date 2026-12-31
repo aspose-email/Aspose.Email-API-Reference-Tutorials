@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีตั้งค่าไคลเอนต์ IMAP ของ Aspose.Email ใน C# พร้อมความปลอดภัยขั้นสูง คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการเริ่มต้น การกำหนดค่า และการแก้ไขปัญหา"
-"title": "การตั้งค่าไคลเอนต์ IMAP ของ Aspose.Email ใน C#&#58; คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา .NET"
+"title": "การตั้งค่าไคลเอนต์ IMAP ของ Aspose.Email ใน C#: คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา .NET"
 "url": "/th/net/imap-client-operations/comprehensive-guide-setup-aspose-email-imap-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การตั้งค่าไคลเอนต์ IMAP ของ Aspose.Email ใน C#: คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา .NET
 
 ## การแนะนำ
@@ -100,11 +95,4 @@ using Aspose.Email.Clients.Imap;
 static void Main()
 {
     using (ImapClient client = new ImapClient("imap.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

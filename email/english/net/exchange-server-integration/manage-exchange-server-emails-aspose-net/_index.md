@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manage Exchange Server Emails Effortlessly Using Aspose.Email for .NET
 
 In today's fast-paced digital world, businesses rely heavily on efficient email management systems. Many organizations use Microsoft Exchange Server as their go-to solution due to its robust features and seamless integration capabilities. However, connecting to an Exchange server programmatically can be challenging, especially when dealing with shared mailboxes or automating email retrieval processes. This tutorial will guide you through using Aspose.Email for .NET to effortlessly connect to your Exchange Server, list items from a shared mailbox, and fetch email subjects.
@@ -168,11 +163,3 @@ For more detailed information, consult the [Aspose documentation](https://refere
 - **Free Trial**: Start with a trial at [Aspose Free Trial](https://releases.aspose.com/email/net/).
 - **Temporary License**: Request one here: [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the discussion on [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

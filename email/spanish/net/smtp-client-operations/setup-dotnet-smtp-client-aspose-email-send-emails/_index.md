@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a configurar un cliente SMTP .NET con Aspose.Email. Esta guía abarca la inicialización, la configuración de seguridad, el envío de correos electrónicos y la resolución de problemas."
-"title": "Configuración del cliente SMTP .NET con Aspose.Email para el envío de correos electrónicos&#58; una guía completa"
+"title": "Configuración del cliente SMTP .NET con Aspose.Email para el envío de correos electrónicos: una guía completa"
 "url": "/es/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configuración del cliente SMTP .NET con Aspose.Email para el envío de correos electrónicos
 
 ## Introducción
@@ -156,20 +151,20 @@ Para mejorar aún más su aplicación, explore las funciones adicionales de Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de manejar los errores de autenticación SMTP?**
-   - Verifique las credenciales y el acceso a la red. Utilice el registro para obtener información detallada sobre errores.
+**¿Cuál es la mejor manera de manejar los errores de autenticación SMTP?**  
+Verifique las credenciales y el acceso a la red. Utilice el registro para obtener información detallada sobre errores.
 
-2. **¿Puede Aspose.Email enviar correos electrónicos con archivos adjuntos?**
-   - Sí, puedes adjuntar archivos usando `MailMessage.Attachments.Add()` método.
+**¿Puede Aspose.Email enviar correos electrónicos con archivos adjuntos?**  
+Sí, puedes adjuntar archivos usando `MailMessage.Attachments.Add()` método.
 
-3. **¿Cómo puedo solucionar problemas de envíos de correo electrónico fallidos?**
-   - Verifique las configuraciones del servidor, asegúrese de que el puerto SMTP esté abierto y revise los registros de excepciones.
+**¿Cómo puedo solucionar problemas de envíos de correo electrónico fallidos?**  
+Verifique las configuraciones del servidor, asegúrese de que el puerto SMTP esté abierto y revise los registros de excepciones.
 
-4. **¿Hay alguna manera de probar el envío de correo electrónico sin acceder al servidor de producción?**
-   - Utilice las funciones de prueba de Aspose.Email o configure su cliente para un servidor SMTP de prueba.
+**¿Hay alguna manera de probar el envío de correo electrónico sin acceder al servidor de producción?**  
+Utilice las funciones de prueba de Aspose.Email o configure su cliente para un servidor SMTP de prueba.
 
-5. **¿Qué protocolos de seguridad admite Aspose.Email?**
-   - Admite SSL/TLS a través de `SecurityOptions.SSLExplicit` y otras configuraciones.
+**¿Qué protocolos de seguridad admite Aspose.Email?**  
+Admite SSL/TLS a través de `SecurityOptions.SSLExplicit` y otras configuraciones.
 
 ## Recursos
 
@@ -179,11 +174,3 @@ Para mejorar aún más su aplicación, explore las funciones adicionales de Aspo
 - [Acceso de prueba gratuito](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

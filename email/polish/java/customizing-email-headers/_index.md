@@ -10,12 +10,6 @@ url: /pl/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać nagłówki w wiadomościach e‑mail Java przy użyciu Aspose.Email
 
 Nagłówki e‑mail są niewidzialnym szkieletowym elementem każdej wiadomości, informując serwery pocztowe i klientów *kto ją wysłał, jak ma być trasowana i jak ma być traktowana*. Jeśli potrzebujesz **jak dodać nagłówki** do wiadomości e‑mail w Javie — czy to w celu poprawy dostarczalności, wstawienia danych śledzenia, czy spełnienia standardów korporacyjnych — Aspose.Email for Java zapewnia czysty, programowy sposób realizacji. W tym samouczku przeprowadzimy Cię przez najczęstsze scenariusze, od ustawiania standardowych pól, takich jak `Priority`, po wstawianie własnych nagłówków `X‑` i nawet stosowanie podpisów DKIM.
@@ -113,11 +107,3 @@ Enhance Email Metadata with Aspose.Email for Java. Learn how to enrich email hea
 **Ostatnia aktualizacja:** 2026-03-31  
 **Testowano z:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

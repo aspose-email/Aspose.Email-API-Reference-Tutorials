@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình và tối ưu hóa máy khách IMAP của bạn bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và các kỹ thuật liệt kê email hiệu quả."
-"title": "Cách cấu hình máy khách IMAP với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách cấu hình máy khách IMAP với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/configure-imap-client-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình máy khách IMAP với Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -146,20 +141,21 @@ Sau đây là một số trường hợp sử dụng để cấu hình máy khá
 Trong hướng dẫn này, bạn đã học cách cấu hình máy khách IMAP bằng Aspose.Email cho .NET và liệt kê email hiệu quả với các thiết lập trang. Những kỹ năng này rất quan trọng trong việc phát triển các ứng dụng xử lý email mạnh mẽ. Để khám phá thêm về khả năng của Aspose.Email, hãy cân nhắc tìm hiểu sâu hơn về tài liệu mở rộng của nó hoặc thử nghiệm với các cấu hình khác nhau.
 
 ## Phần Câu hỏi thường gặp (H2)
-**1. Tôi phải xử lý thời gian chờ kết nối như thế nào?**
-- Đảm bảo địa chỉ máy chủ của bạn là chính xác và kiểm tra kết nối mạng.
 
-**2. Nếu thông tin đăng nhập của tôi không chính xác thì sao?**
-- Kiểm tra lại tên người dùng và mật khẩu xem có lỗi đánh máy không.
+**1. Tôi phải xử lý thời gian chờ kết nối như thế nào?**  
+Đảm bảo địa chỉ máy chủ của bạn là chính xác và kiểm tra kết nối mạng.
 
-**3. Tôi có thể sử dụng IMAP qua các cổng không chuẩn không?**
-- Có, nhưng hãy đảm bảo nhà cung cấp email của bạn hỗ trợ tính năng này.
+**2. Nếu thông tin đăng nhập của tôi không chính xác thì sao?**  
+Kiểm tra lại tên người dùng và mật khẩu xem có lỗi đánh máy không.
 
-**4. Làm thế nào để triển khai phân trang khi truy xuất email?**
-- Sử dụng `PageSettings` để chỉ định số lượng tin nhắn cần lấy trên mỗi trang.
+**3. Tôi có thể sử dụng IMAP qua các cổng không chuẩn không?**  
+Có, nhưng hãy đảm bảo nhà cung cấp email của bạn hỗ trợ tính năng này.
 
-**5. Aspose.Email hỗ trợ những giao thức mã hóa nào?**
-- Aspose.Email hỗ trợ TLS/SSL để giao tiếp an toàn.
+**4. Làm thế nào để triển khai phân trang khi truy xuất email?**  
+Sử dụng `PageSettings` để chỉ định số lượng tin nhắn cần lấy trên mỗi trang.
+
+**5. Aspose.Email hỗ trợ những giao thức mã hóa nào?**  
+Aspose.Email hỗ trợ TLS/SSL để giao tiếp an toàn.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -168,11 +164,3 @@ Trong hướng dẫn này, bạn đã học cách cấu hình máy khách IMAP b
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

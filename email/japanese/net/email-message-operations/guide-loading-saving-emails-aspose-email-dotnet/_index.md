@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メール処理をマスターする: Aspose.Email .NET でメールを読み込み、保存する
 
 ## 導入
@@ -180,11 +175,3 @@ A5: パッケージのバージョンを確認し、プロジェクト参照が�
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドが、Aspose.Email for .NET を使ったメール処理の習得に役立つことを願っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

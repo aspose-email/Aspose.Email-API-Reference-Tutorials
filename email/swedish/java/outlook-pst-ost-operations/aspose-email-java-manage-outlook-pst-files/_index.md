@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Outlook PST-filhantering med Aspose.Email för Java
 
 ## Introduktion
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Förklaring**Det här exemplet itererar igenom meddelanden i en specifik mapp och skrivs ut varje meddelandes ämne och information om den överordnade mappen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

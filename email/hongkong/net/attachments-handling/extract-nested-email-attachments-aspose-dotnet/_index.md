@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 擷取巢狀電子郵件附件
 
 ## 介紹
@@ -174,25 +169,17 @@ mailMessage.Save(outputDir + "NestedMailMessageAttachments_out.eml");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個強大的電子郵件處理庫，支援 MSG、EML 等各種格式。
-   
-2. **如何處理多個嵌套附件？**
-   - 迭代 `Attachments` 收集並對每個附件應用類似的提取邏輯。
+**什麼是 Aspose.Email for .NET？**  
+它是一個強大的電子郵件處理庫，支援 MSG、EML 等各種格式。
 
-3. **此解決方案可以與 Outlook 以外的其他電子郵件用戶端一起使用嗎？**
-   - 是的，Aspose.Email 支援多種格式，使其適用於不同的環境。
+**如何處理多個嵌套附件？**  
+迭代 `Attachments` 收集並對每個附件應用類似的提取邏輯。
 
-4. **提取附件時有哪些常見問題？**
-   - 常見的陷阱包括不正確的文件路徑和不支援的附件格式；處理之前請確保相容性。
+**此解決方案可以與 Outlook 以外的其他電子郵件用戶端一起使用嗎？**  
+是的，Aspose.Email 支援多種格式，使其適用於不同的環境。
 
-5. **使用此方法處理的電子郵件大小有限制嗎？**
-   - 雖然 Aspose.Email 非常強大，但非常大的電子郵件可能需要額外的記憶體管理策略。
+**提取附件時有哪些常見問題？**  
+常見的陷阱包括不正確的文件路徑和不支援的附件格式；處理之前請確保相容性。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**使用此方法處理的電子郵件大小有限制嗎？**  
+雖然 Aspose.Email 非常強大，但非常大的電子郵件可能需要額外的記憶體管理策略。

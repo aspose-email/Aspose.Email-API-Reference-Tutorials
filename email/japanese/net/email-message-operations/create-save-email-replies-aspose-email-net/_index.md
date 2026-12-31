@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して返信メッセージを作成し保存する方法
 
 ## 導入
 
 返信の作成を自動化して、メールコミュニケーションを効率化したいとお考えですか？Aspose.Email for .NETを使えば、このプロセスを簡単に自動化できます。このチュートリアルでは、Aspose.Emailの包括的な機能を活用して、既存のMAPIメールから返信メッセージを作成し、保存する方法を説明します。
-
-**キーワード:** Aspose.Email for .NET、電子メール自動化、返信メッセージ、MAPI
 
 ### 学習内容:
 - Aspose.Email for .NET のセットアップと使用
@@ -182,11 +175,3 @@ A: 有効なHTML/CSSを使用して返信内容をフォーマットします。
 - **無料トライアル:** [今すぐ試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour la configuration et l'optimisation du client IMAP Aspose.Email .NET
 
 ## Introduction
@@ -139,23 +134,21 @@ En suivant ce guide, vous avez appris à configurer et optimiser efficacement le
 ### Prochaines étapes
 Continuez à explorer les fonctionnalités supplémentaires d'Aspose.Email pour .NET en consultant sa documentation complète et en expérimentant différentes configurations adaptées à vos besoins.
 ## Section FAQ
-1. **Comment obtenir une licence pour Aspose.Email ?**
-   - Vous pouvez commencer avec un essai gratuit ou acheter une licence complète auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
-2. **Quels sont les problèmes courants lors de la configuration des clients IMAP ?**
-   - Les problèmes courants incluent des détails de serveur incorrects, des protocoles de cryptage non pris en charge et des restrictions réseau.
-3. **Puis-je utiliser Aspose.Email pour .NET dans des applications commerciales ?**
-   - Oui, mais vous devrez acheter une licence pour les environnements de production.
-4. **Comment le mode multi-connexion améliore-t-il les performances ?**
-   - Il permet de traiter simultanément plusieurs opérations de courrier électronique, réduisant ainsi le temps nécessaire aux tâches en masse.
-5. **Que dois-je faire si ma connexion IMAP échoue ?**
-   - Vérifiez vos paramètres réseau et assurez-vous que les informations du serveur sont correctes. Consultez les journaux pour détecter les messages d'erreur spécifiques.
+
+**Comment obtenir une licence pour Aspose.Email ?**  
+Vous pouvez commencer avec un essai gratuit ou acheter une licence complète auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
+
+**Quels sont les problèmes courants lors de la configuration des clients IMAP ?**  
+Les problèmes courants incluent des détails de serveur incorrects, des protocoles de cryptage non pris en charge et des restrictions réseau.
+
+**Puis-je utiliser Aspose.Email pour .NET dans des applications commerciales ?**  
+Oui, mais vous devrez acheter une licence pour les environnements de production.
+
+**Comment le mode multi-connexion améliore-t-il les performances ?**  
+Il permet de traiter simultanément plusieurs opérations de courrier électronique, réduisant ainsi le temps nécessaire aux tâches en masse.
+
+**Que dois-je faire si ma connexion IMAP échoue ?**  
+Vérifiez vos paramètres réseau et assurez-vous que les informations du serveur sont correctes. Consultez les journaux pour détecter les messages d'erreur spécifiques.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,15 +68,6 @@ url: /ja/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Aspose.Email for Java を使用したバウンスステータスの確認方法
 
 ## はじめに
@@ -166,22 +157,22 @@ license.setLicense("path_to_your_license.lic");
 
 ステップバイステップ:
 1. **Import Required Classes** – 必要な Aspose.Email 名前空間をスコープに持ち込みます。  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Load an Email Message File** – ファイルパスを指定し、`MailMessage.load()` を呼び出します。  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Check Bounce Status** – `mailMessage.checkBounced()` を呼び出します。結果が `null` でなければ、メールはバウンスしています。  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Access Bounce Properties** – 返されたオブジェクトから `isBounced`、`action`、`recipient` を読み取ります。  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -296,17 +287,8 @@ A: はい、Aspose.Email はプラットフォームに依存せず、Java 16+
 **テスト環境:** Aspose.Email for Java 24.12  
 **作者:** Aspose  
 
-
-
 ## 関連チュートリアル
 
 - [Aspose.Email for Java でメールメッセージをロードする方法：ステップバイステップガイド](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Aspose.Email Java 用メール解析チュートリアル](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP 設定：開発者向け安全な構成と使用ガイド](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

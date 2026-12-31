@@ -88,10 +88,6 @@ url: /el/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να καταγράψετε εργασίες με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -287,20 +283,12 @@ A: Επισκεφθείτε την [επίσημη τεκμηρίωση](https:/
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-09-12  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 
 - [Δημιουργία Εργασιών στο Microsoft Exchange Χρησιμοποιώντας Aspose.Email για Java: Ολοκληρωμένος Οδηγός](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Πώς να Συνδεθείτε σε Διακομιστή Exchange χρησιμοποιώντας Aspose.Email σε Java: Οδηγός Βήμα-Βήμα](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Διαχείριση Ραντεβού Exchange με Aspose.Email για Java: Εκτενής Οδηγός](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

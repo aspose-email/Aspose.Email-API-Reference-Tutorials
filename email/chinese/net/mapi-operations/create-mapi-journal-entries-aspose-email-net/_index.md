@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 在 C# 中创建带有附件的 MAPI 日记条目
 
 ## 介绍
@@ -125,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 通过本教程，您学习了如何使用 Aspose.Email .NET 创建 MAPI 日志。这个功能丰富的库使您能够轻松集成和自动化地高效管理电子邮件任务。您可以进一步探索如何与其他系统集成或根据特定需求自定义日志条目。
 
 ## 常见问题解答部分
-1. **什么是 MapiJournal？**
-   - MapiJournal 对象表示电子邮件系统中使用的结构化条目，类似于带有附加信息的日历事件。
-2. **如何安全地处理文件路径？**
-   - 始终验证并清理输入路径以防止目录遍历漏洞。
-3. **我可以添加多个附件吗？**
-   - 是的，遍历文件路径数组以将多个文件附加到您的 MapiJournal。
-4. **如果我的日志无法正确保存怎么办？**
-   - 确保输出目录可写并验证所有文件名均有效。
-5. **附件大小有限制吗？**
-   - 检查文档以了解与电子邮件服务提供商或系统配置相关的任何具体限制。
+
+**什么是 MapiJournal？**  
+MapiJournal 对象表示电子邮件系统中使用的结构化条目，类似于带有附加信息的日历事件。
+
+**如何安全地处理文件路径？**  
+始终验证并清理输入路径以防止目录遍历漏洞。
+
+**我可以添加多个附件吗？**  
+是的，遍历文件路径数组以将多个文件附加到您的 MapiJournal。
+
+**如果我的日志无法正确保存怎么办？**  
+确保输出目录可写并验证所有文件名均有效。
+
+**附件大小有限制吗？**  
+检查文档以了解与电子邮件服务提供商或系统配置相关的任何具体限制。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -145,11 +145,3 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过掌握 Aspose.Email .NET，您将能够通过增强的自动化和组织功能来简化电子邮件相关的工作流程。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

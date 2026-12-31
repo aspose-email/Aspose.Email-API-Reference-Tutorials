@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email kullanarak Java E-postalarında Özel Köprü Bağlantısı Oluşturma
 
 ## giriiş
@@ -161,16 +156,21 @@ Aspose.Email kullanarak Java e-postalarında özel köprü metni oluşturmada us
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Aspose.Email tarafından sunulan ek özellikleri keşfedin ve daha da güçlü e-posta işleme yetenekleri için bunları projelerinize entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Email için geçici lisans nasıl ayarlarım?**
-   - Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ücretsiz geçici lisans başvurusunda bulunmak.
-2. **Aspose.Email ile SMTP üzerinden gönderilen e-postalarda köprü metinleri oluşturabilir miyim?**
-   - Evet, Aspose.Email kullanarak e-posta içeriğini SMTP sunucusu üzerinden göndermeden önce işleyebilir ve özelleştirebilirsiniz.
-3. **Hariç tutmanın faydaları nelerdir? `href` E-postalardaki nitelikler?**
-   - Hariç `href` Nitelikler, kullanıcıların açık bir niyet olmadan potansiyel olarak zararlı bağlantılara tıklamasını önleyerek güvenliği artırır.
-4. **Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?**
-   - Verimli veri yapıları uygulayın ve kaynak kullanımını etkili bir şekilde yönetmek için Aspose'un yerleşik performans optimizasyon özelliklerini kullanın.
-5. **Aspose.Email için daha fazla örnek ve dokümanı nerede bulabilirim?**
-   - Keşfedin [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
+
+**Aspose.Email için geçici lisans nasıl ayarlarım?**  
+Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ücretsiz geçici lisans başvurusunda bulunmak.
+
+**Aspose.Email ile SMTP üzerinden gönderilen e-postalarda köprü metinleri oluşturabilir miyim?**  
+Evet, Aspose.Email kullanarak e-posta içeriğini SMTP sunucusu üzerinden göndermeden önce işleyebilir ve özelleştirebilirsiniz.
+
+**Hariç tutmanın faydaları nelerdir? `href` E-postalardaki nitelikler?**  
+Hariç `href` Nitelikler, kullanıcıların açık bir niyet olmadan potansiyel olarak zararlı bağlantılara tıklamasını önleyerek güvenliği artırır.
+
+**Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?**  
+Verimli veri yapıları uygulayın ve kaynak kullanımını etkili bir şekilde yönetmek için Aspose'un yerleşik performans optimizasyon özelliklerini kullanın.
+
+**Aspose.Email için daha fazla örnek ve dokümanı nerede bulabilirim?**  
+Keşfedin [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Java Referansı](https://reference.aspose.com/email/java/)
@@ -179,11 +179,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Aspose.Email tarafı
 - **Ücretsiz Deneme**: [Aspose E-posta Ücretsiz Denemeleri](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose E-posta Topluluğu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

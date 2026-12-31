@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して Java POP3 メール接続を実装する方法
 
 **導入**
@@ -143,20 +138,20 @@ POP3 コンテキストで Aspose.Email for Java を使用する場合は、次�
 
 ## FAQセクション
 
-1. **Aspose.Email for Java とは何ですか?**
-   - これは、POP3 サポートを含む包括的な電子メール操作機能を提供するライブラリです。
+**Aspose.Email for Java とは何ですか?**  
+これは、POP3 サポートを含む包括的な電子メール操作機能を提供するライブラリです。
 
-2. **POP3 サーバーに接続するときにエラーを処理するにはどうすればよいですか?**
-   - try-catch ブロックを使用してエラー処理を実装し、ネットワークの問題や認証の失敗に関連する特定の例外をチェックします。
+**POP3 サーバーに接続するときにエラーを処理するにはどうすればよいですか?**  
+try-catch ブロックを使用してエラー処理を実装し、ネットワークの問題や認証の失敗に関連する特定の例外をチェックします。
 
-3. **Aspose.Email は IMAP サーバーでも動作しますか?**
-   - はい、Aspose.Email は IMAP、SMTP、Exchange Web サービス (EWS) を含む複数のプロトコルをサポートしています。
+**Aspose.Email は IMAP サーバーでも動作しますか?**  
+はい、Aspose.Email は IMAP、SMTP、Exchange Web サービス (EWS) を含む複数のプロトコルをサポートしています。
 
-4. **Aspose.Email のライセンス オプションは何ですか?**
-   - オプションには、無料トライアル、拡張テスト用の一時ライセンス、実稼働環境での使用を目的とした完全購入ライセンスが含まれます。
+**Aspose.Email のライセンス オプションは何ですか?**  
+オプションには、無料トライアル、拡張テスト用の一時ライセンス、実稼働環境での使用を目的とした完全購入ライセンスが含まれます。
 
-5. **Aspose.Email で電子メールの取得パフォーマンスを最適化するにはどうすればよいですか?**
-   - 接続プールを使用し、メッセージのフェッチ サイズを制限し、リソースを効率的に管理してパフォーマンスを向上させます。
+**Aspose.Email で電子メールの取得パフォーマンスを最適化するにはどうすればよいですか?**  
+接続プールを使用し、メッセージのフェッチ サイズを制限し、リソースを効率的に管理してパフォーマンスを向上させます。
 
 ## リソース
 
@@ -166,11 +161,3 @@ POP3 コンテキストで Aspose.Email for Java を使用する場合は、次�
 - [無料トライアル](https://releases.aspose.com/email/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

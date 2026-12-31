@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно реализовать IMAP-подключения и запросы с помощью Aspose.Email для .NET. Это руководство охватывает методы настройки, подключения, запросов и оптимизации."
-"title": "Освойте IMAP-подключения и запросы в .NET с помощью Aspose.Email&#58; Полное руководство"
+"title": "Освойте IMAP-подключения и запросы в .NET с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/imap-client-operations/implement-aspose-email-imap-connections-queries-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение подключений и запросов IMAP в .NET с помощью Aspose.Email
 
 ## Введение
@@ -185,11 +180,3 @@ A: Проверьте все параметры подключения, вклю
 - **Поддерживать:** [Поддержка форума Aspose](https://forum.aspose.com/c/email/10)
 
 Изучая эти ресурсы, вы сможете углубить свое понимание и улучшить свои приложения с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

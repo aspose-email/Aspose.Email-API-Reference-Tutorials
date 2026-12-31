@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu trữ tệp đính kèm TNEF trong tin nhắn email bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -124,16 +119,21 @@ Việc lưu trữ tệp đính kèm TNEF trong tin nhắn email là rất quan t
 Khám phá các tính năng bổ sung do Aspose.Email cung cấp cho .NET và cân nhắc tích hợp chúng vào các dự án của bạn để nâng cao chức năng hơn nữa.
 
 ## Phần Câu hỏi thường gặp
-1. **TNEF là gì?**
-   - TNEF là viết tắt của Transport Neutral Encapsulation Format, chủ yếu được sử dụng trong email Outlook để đóng gói các tệp đính kèm.
-2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI như đã mô tả trước đó.
-3. **Tôi có thể sử dụng bản dùng thử miễn phí của Aspose.Email không?**
-   - Có, hãy tải xuống và dùng thử bản dùng thử miễn phí từ trang web Aspose.
-4. **Tôi phải làm gì nếu tệp đính kèm vẫn bị thiếu sau khi đặt PreserveTnefAttachments thành true?**
-   - Kiểm tra lại đường dẫn thư mục và đảm bảo mọi cấu hình được áp dụng chính xác.
-5. **Có giải pháp thay thế nào cho việc sử dụng Aspose.Email để lưu trữ tệp đính kèm TNEF không?**
-   - Trong khi các thư viện khác có thể cung cấp chức năng tương tự, Aspose.Email cung cấp giải pháp toàn diện với hỗ trợ và tài liệu hướng dẫn mạnh mẽ.
+
+**TNEF là gì?**  
+TNEF là viết tắt của Transport Neutral Encapsulation Format, chủ yếu được sử dụng trong email Outlook để đóng gói các tệp đính kèm.
+
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager UI như đã mô tả trước đó.
+
+**Tôi có thể sử dụng bản dùng thử miễn phí của Aspose.Email không?**  
+Có, hãy tải xuống và dùng thử bản dùng thử miễn phí từ trang web Aspose.
+
+**Tôi phải làm gì nếu tệp đính kèm vẫn bị thiếu sau khi đặt PreserveTnefAttachments thành true?**  
+Kiểm tra lại đường dẫn thư mục và đảm bảo mọi cấu hình được áp dụng chính xác.
+
+**Có giải pháp thay thế nào cho việc sử dụng Aspose.Email để lưu trữ tệp đính kèm TNEF không?**  
+Trong khi các thư viện khác có thể cung cấp chức năng tương tự, Aspose.Email cung cấp giải pháp toàn diện với hỗ trợ và tài liệu hướng dẫn mạnh mẽ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ Khám phá các tính năng bổ sung do Aspose.Email cung cấp cho .NET và c�
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

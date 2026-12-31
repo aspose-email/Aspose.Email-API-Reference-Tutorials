@@ -1,5 +1,5 @@
 ---
-title: "Export Email to EML Format Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Export Email to EML Format Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently export emails to EML format using Aspose.Email for .NET. This step-by-step guide covers setup, implementation, and best practices."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export Email to EML Format Using Aspose.Email for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -91,11 +86,4 @@ using Aspose.Email.Mime;
 using System.IO;
 
 string inputFilePath = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

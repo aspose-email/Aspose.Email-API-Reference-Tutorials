@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET と EWS クライアントを使用して Exchange タスクを作成する方法
 
 ## 導入
@@ -143,20 +138,20 @@ Aspose.Email for .NET を使用する場合は、次のベスト プラクティ
 
 ## FAQセクション
 
-1. **EWSClient とは何ですか?**
-   - その `EWSClient` は、Microsoft Exchange Web サービスとのやり取りを容易にする Aspose.Email のクラスです。
+**EWSClient とは何ですか?**  
+その `EWSClient` は、Microsoft Exchange Web サービスとのやり取りを容易にする Aspose.Email のクラスです。
 
-2. **この方法を使用して既存のタスクを更新できますか?**
-   - はい、最初にタスクを取得してから変更を適用することで、同様にタスクを変更および更新できます。
+**この方法を使用して既存のタスクを更新できますか?**  
+はい、最初にタスクを取得してから変更を適用することで、同様にタスクを変更および更新できます。
 
-3. **Exchange でサポートされているタスク ステータスは何ですか?**
-   - 一般的なタスクステータスには以下が含まれます `NotStarted`、 `InProgress`、 そして `Completed`。
+**Exchange でサポートされているタスク ステータスは何ですか?**  
+一般的なタスクステータスには以下が含まれます `NotStarted`、 `InProgress`、 そして `Completed`。
 
-4. **認証エラーをどのように処理すればよいですか?**
-   - 資格情報が正しいことを確認し、ネットワーク権限をチェックし、サーバー URL の正確性を検証します。
+**認証エラーをどのように処理すればよいですか?**  
+資格情報が正しいことを確認し、ネットワーク権限をチェックし、サーバー URL の正確性を検証します。
 
-5. **Aspose.Email は .NET のすべてのバージョンと互換性がありますか?**
-   - Aspose.Email は .NET Framework と .NET Core の両方のバージョンをサポートしているため、互換性は広範囲にわたります。
+**Aspose.Email は .NET のすべてのバージョンと互換性がありますか?**  
+Aspose.Email は .NET Framework と .NET Core の両方のバージョンをサポートしているため、互換性は広範囲にわたります。
 
 ## リソース
 
@@ -166,11 +161,3 @@ Aspose.Email for .NET を使用する場合は、次のベスト プラクティ
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

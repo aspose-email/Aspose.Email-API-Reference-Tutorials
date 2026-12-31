@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les ressources liées du corps d'un e-mail avec Aspose.Email .NET
 
 ## Introduction
@@ -34,7 +29,6 @@ Avant de commencer, assurez-vous d’avoir :
 ### Bibliothèques et versions requises
 - **Aspose.Email pour .NET**:La version 21.11 ou ultérieure est recommandée.
   
-
 ### Configuration requise pour l'environnement
 - Un environnement de développement avec .NET installé (par exemple, Visual Studio).
 - Connaissances de base de la programmation C#.
@@ -126,16 +120,21 @@ Pour une exploration plus approfondie, envisagez d’intégrer ces pratiques dan
 - Explorez le [Documentation Aspose](https://reference.aspose.com/email/net/) pour des cas d'utilisation plus avancés.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de traiter et de manipuler les formats de courrier électronique dans les applications .NET.
-2. **Puis-je supprimer uniquement certains types de pièces jointes ?**
-   - Oui, vous pouvez filtrer les pièces jointes par type avant de les supprimer.
-3. **Comment gérer les e-mails sans ressources liées ?**
-   - Le code s'exécutera sans problème ; il ne trouvera simplement aucune ressource à supprimer.
-4. **Aspose.Email est-il gratuit à utiliser à des fins commerciales ?**
-   - Une version d'essai est disponible, mais une licence doit être achetée pour une utilisation commerciale.
-5. **Quelle est la configuration système requise pour utiliser Aspose.Email sur .NET ?**
-   - Tout environnement .NET prenant en charge les packages NuGet peut utiliser Aspose.Email.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de traiter et de manipuler les formats de courrier électronique dans les applications .NET.
+
+**Puis-je supprimer uniquement certains types de pièces jointes ?**  
+Oui, vous pouvez filtrer les pièces jointes par type avant de les supprimer.
+
+**Comment gérer les e-mails sans ressources liées ?**  
+Le code s'exécutera sans problème ; il ne trouvera simplement aucune ressource à supprimer.
+
+**Aspose.Email est-il gratuit à utiliser à des fins commerciales ?**  
+Une version d'essai est disponible, mais une licence doit être achetée pour une utilisation commerciale.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Email sur .NET ?**  
+Tout environnement .NET prenant en charge les packages NuGet peut utiliser Aspose.Email.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ Pour une exploration plus approfondie, envisagez d’intégrer ces pratiques dan
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Nous espérons que ce tutoriel vous a été utile. N'hésitez pas à consulter les ressources et la documentation pour obtenir des conseils plus détaillés sur l'utilisation d'Aspose.Email avec .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

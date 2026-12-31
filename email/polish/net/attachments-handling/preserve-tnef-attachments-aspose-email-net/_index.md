@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zachować załączniki TNEF podczas zapisywania wiadomości e-mail jako EML za pomocą Aspose.Email dla .NET. Ten przewodnik oferuje instrukcje krok po kroku i praktyczne przypadki użycia."
-"title": "Zachowaj załączniki TNEF za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Zachowaj załączniki TNEF za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zachowaj załączniki TNEF za pomocą Aspose.Email dla .NET: Kompletny przewodnik
 
 Czy masz problemy z utrzymaniem integralności załączników TNEF podczas konwersji wiadomości e-mail? Wielu programistów zmaga się z uszkodzonymi lub niekompletnymi plikami z powodu utraty oryginalnych granic. Ten przewodnik pokaże Ci, jak używać Aspose.Email dla .NET, aby bezproblemowo zachować te kluczowe granice załączników.
@@ -127,16 +122,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak zachowywać załączniki TNEF p
 Gotowy, aby wprowadzić to w życie? Spróbuj wdrożyć te rozwiązania i zobacz, jak usprawniają one procesy zarządzania pocztą e-mail!
 
 ## Sekcja FAQ
-1. **Czym jest format TNEF i po co go zachowywać?**
-   *TNEF to skrót od Transport Neutral Encapsulation Format, używany głównie przez Microsoft Outlook. Zachowanie go zapewnia, że bogata zawartość załączników pozostanie nienaruszona.*
-2. **Czy mogę używać Aspose.Email z platformą .NET Core lub .NET 5/6+?**
-   *Tak, Aspose.Email obsługuje najnowsze wersje .NET.*
-3. **Jak rozwiązywać problemy z zachowaniem załączników TNEF?**
-   *Zapewnić `PreserveTnefAttachments` jest ustawiony na true i sprawdź, czy ścieżki plików są poprawne.*
-4. **Co zrobić, jeśli pliki EML po konwersji nadal są uszkodzone?**
-   *Sprawdź aktualizacje w Aspose.Email, ponieważ nowsze wersje mogą zawierać poprawki. Rozważ także dostosowanie opcji ładowania i zapisywania.*
-5. **Czy istnieje sposób na zautomatyzowanie tego procesu w przypadku masowego wysyłania wiadomości e-mail?**
-   *Tak, możesz wdrożyć przetwarzanie wsadowe, powtarzając pliki e-mail w obrębie logiki swojej aplikacji.*
+
+**Czym jest format TNEF i po co go zachowywać?**  
+*TNEF to skrót od Transport Neutral Encapsulation Format, używany głównie przez Microsoft Outlook. Zachowanie go zapewnia, że bogata zawartość załączników pozostanie nienaruszona.*
+
+**Czy mogę używać Aspose.Email z platformą .NET Core lub .NET 5/6+?**  
+*Tak, Aspose.Email obsługuje najnowsze wersje .NET.*
+
+**Jak rozwiązywać problemy z zachowaniem załączników TNEF?**  
+*Zapewnić `PreserveTnefAttachments` jest ustawiony na true i sprawdź, czy ścieżki plików są poprawne.*
+
+**Co zrobić, jeśli pliki EML po konwersji nadal są uszkodzone?**  
+*Sprawdź aktualizacje w Aspose.Email, ponieważ nowsze wersje mogą zawierać poprawki. Rozważ także dostosowanie opcji ładowania i zapisywania.*
+
+**Czy istnieje sposób na zautomatyzowanie tego procesu w przypadku masowego wysyłania wiadomości e-mail?**  
+*Tak, możesz wdrożyć przetwarzanie wsadowe, powtarzając pliki e-mail w obrębie logiki swojej aplikacji.*
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -147,11 +147,3 @@ Gotowy, aby wprowadzić to w życie? Spróbuj wdrożyć te rozwiązania i zobacz
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci skutecznie zarządzać załącznikami TNEF w Twoich projektach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

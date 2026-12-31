@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tingkatkan aplikasi .NET Anda dengan Aspose.Email. Pelajari cara mengatur isi HTML, mengonversi email ke MHTML, dan mengelola properti email dengan mudah."
-"title": "Aspose.Email untuk .NET&#58; Menguasai Manipulasi Properti HTML, MHTML & Email"
+"title": "Aspose.Email untuk .NET: Menguasai Manipulasi Properti HTML, MHTML & Email"
 "url": "/id/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email untuk .NET: Kuasai Manipulasi Properti HTML, MHTML & Email
 
 ## Perkenalan
@@ -169,20 +164,20 @@ Kini Anda memiliki pemahaman yang mendalam tentang cara menggunakan Aspose.Email
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah format email dalam HTML?**
-   - Pastikan HTML Anda terbentuk dengan baik dan ujilah di berbagai klien email untuk memverifikasi kompatibilitas.
+**Bagaimana cara memecahkan masalah format email dalam HTML?**  
+Pastikan HTML Anda terbentuk dengan baik dan ujilah di berbagai klien email untuk memverifikasi kompatibilitas.
 
-2. **Bisakah saya mengonversi email dari format selain EML menggunakan Aspose.Email?**
-   - Ya, Aspose.Email mendukung berbagai format seperti MSG, MHTML, dll.
+**Bisakah saya mengonversi email dari format selain EML menggunakan Aspose.Email?**  
+Ya, Aspose.Email mendukung berbagai format seperti MSG, MHTML, dll.
 
-3. **Berapa biaya lisensi untuk Aspose.Email?**
-   - Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk memeriksa harga dan pilihan terkini.
+**Berapa biaya lisensi untuk Aspose.Email?**  
+Mengunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk memeriksa harga dan pilihan terkini.
 
-4. **Apakah mungkin untuk menggunakan Aspose.Email dalam aplikasi web?**
-   - Tentu saja! Aplikasi ini dapat diintegrasikan ke dalam aplikasi desktop dan web dengan mudah.
+**Apakah mungkin untuk menggunakan Aspose.Email dalam aplikasi web?**  
+Tentu saja! Aplikasi ini dapat diintegrasikan ke dalam aplikasi desktop dan web dengan mudah.
 
-5. **Bagaimana cara menangani lampiran email besar dengan Aspose.Email?**
-   - Memanfaatkan kemampuan streaming untuk mengelola memori secara efisien saat menangani file besar.
+**Bagaimana cara menangani lampiran email besar dengan Aspose.Email?**  
+Memanfaatkan kemampuan streaming untuk mengelola memori secara efisien saat menangani file besar.
 
 ## Sumber daya
 
@@ -192,11 +187,3 @@ Kini Anda memiliki pemahaman yang mendalam tentang cara menggunakan Aspose.Email
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

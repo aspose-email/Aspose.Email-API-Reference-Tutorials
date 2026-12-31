@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवियों के लिए वैकल्पिक पाठ सेट करना - C# गाइड
-
 
 यह गाइड आपको .NET के लिए Aspose.Email का उपयोग करके ईमेल में छवियों के लिए वैकल्पिक पाठ सेट करने की प्रक्रिया से परिचित कराएगा। वैकल्पिक पाठ, जिसे "alt text" के रूप में भी जाना जाता है, का उपयोग छवि का पाठ्य विवरण प्रदान करने के लिए किया जाता है, यदि छवि प्रदर्शित नहीं हो पाती है। .NET के लिए Aspose.Email एक शक्तिशाली लाइब्रेरी है जो आपको विभिन्न प्रारूपों में ईमेल और अनुलग्नकों के साथ काम करने की अनुमति देती है। इस गाइड में, हम C# का उपयोग करके ईमेल संदेशों में छवियों के लिए वैकल्पिक पाठ सेट करने पर ध्यान केंद्रित करेंगे।
 
@@ -89,11 +82,3 @@ message.Save("output.eml", SaveOptions.DefaultEml);
 ### मैं .NET के लिए Aspose.Email पर अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप .NET के लिए Aspose.Email के साथ काम करने पर अधिक विस्तृत दस्तावेज़, ट्यूटोरियल और उदाहरण पा सकते हैं। [एपीआई संदर्भ](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizálja az e-mail-kezelést .NET-ben az Aspose.Email segítségével: Átfogó útmutató az Exchange Server integrációjához
 
 ## Bevezetés
@@ -173,20 +168,20 @@ További kutatás céljából érdemes lehet ezeket a funkciókat integrálni CR
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan hitelesíthetem magam, ha a hitelesítő adataim helytelenek?**
-- Győződjön meg arról, hogy a helyes felhasználónévvel és jelszóval rendelkezik. Használjon biztonságos módszert a hitelesítő adatok tárolására és lekérésére.
+**Hogyan hitelesíthetem magam, ha a hitelesítő adataim helytelenek?**  
+Győződjön meg arról, hogy a helyes felhasználónévvel és jelszóval rendelkezik. Használjon biztonságos módszert a hitelesítő adatok tárolására és lekérésére.
 
-**2. kérdés: Mit tegyek, ha `MoveMessageToFolder` kudarcot vall?**
-- Ellenőrizze, hogy mind a forrás-, mind a cél URI érvényes-e, és ellenőrizze a megfelelő jogosultságokat.
+**Mit tegyek, ha `MoveMessageToFolder` kudarcot vall?**  
+Ellenőrizze, hogy mind a forrás-, mind a cél URI érvényes-e, és ellenőrizze a megfelelő jogosultságokat.
 
-**3. kérdés: Szűrhetek e-maileket dátum szerint az Aspose.Email segítségével?**
-- Igen, olyan tulajdonságokat használok, mint `ReceivedTime` üzenetek szűrése a beérkezés dátuma alapján.
+**Szűrhetek e-maileket dátum szerint az Aspose.Email segítségével?**  
+Igen, olyan tulajdonságokat használok, mint `ReceivedTime` üzenetek szűrése a beérkezés dátuma alapján.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány e-mailt dolgozhatok fel egyszerre?**
-- Bár nincsenek szigorú korlátok, a kötegméretek optimalizálása segít a teljesítmény hatékony kezelésében.
+**Van-e korlátozás arra vonatkozóan, hogy hány e-mailt dolgozhatok fel egyszerre?**  
+Bár nincsenek szigorú korlátok, a kötegméretek optimalizálása segít a teljesítmény hatékony kezelésében.
 
-**5. kérdés: Hol találok további példákat az Aspose.Email képességeire?**
-- Látogatás [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Email képességeire?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 Az Aspose.Email funkcióinak mélyebb megismeréséhez tekintse meg a következő forrásokat:
@@ -194,11 +189,3 @@ Az Aspose.Email funkcióinak mélyebb megismeréséhez tekintse meg a következ�
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose letöltések](https://releases.aspose.com/email/net/)
 - **Vásárlás**Fontolja meg a licenc megvásárlását a következő címen: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**Kezdj egy ingyenes próbaverzióval az [Aspose Free Release]-en keresztül (https://releases.aspose.com/email/ne)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

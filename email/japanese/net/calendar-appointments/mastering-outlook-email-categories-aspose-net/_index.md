@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で Outlook のメール カテゴリをマスターする: 包括的なガイド
 
 ## 導入
@@ -148,17 +143,20 @@ FollowUpManager.ClearCategories(msg);
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - Outlook メッセージの操作を含む、.NET アプリケーションでの電子メール操作を管理するために設計されたライブラリ。
-   
-2. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - セットアップ セクションで説明されているように、NuGet パッケージ マネージャーまたは .NET CLI を使用します。
-3. **Aspose.Email の無料トライアルを使用できますか?**
-   - はい、一時ライセンスをダウンロードして機能を評価することができます。
-4. **カテゴリを設定するときによくある問題は何ですか?**
-   - 不正なファイル パスや一致しないカテゴリ名が一般的な問題です。エラーを回避するために正確性を確保してください。
-5. **Aspose.Email を使用してパフォーマンスを最適化するにはどうすればよいですか?**
-   - 特に大量のメッセージを処理する場合は、効率的なメモリ使用に重点を置きます。
+**Aspose.Email for .NET とは何ですか?**  
+Outlook メッセージの操作を含む、.NET アプリケーションでの電子メール操作を管理するために設計されたライブラリ。
+
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+セットアップ セクションで説明されているように、NuGet パッケージ マネージャーまたは .NET CLI を使用します。
+
+**Aspose.Email の無料トライアルを使用できますか?**  
+はい、一時ライセンスをダウンロードして機能を評価することができます。
+
+**カテゴリを設定するときによくある問題は何ですか?**  
+不正なファイル パスや一致しないカテゴリ名が一般的な問題です。エラーを回避するために正確性を確保してください。
+
+**Aspose.Email を使用してパフォーマンスを最適化するにはどうすればよいですか?**  
+特に大量のメッセージを処理する場合は、効率的なメモリ使用に重点を置きます。
 
 ## リソース
 
@@ -167,11 +165,3 @@ FollowUpManager.ClearCategories(msg);
 - **ライセンスを購入:** [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [Aspose.Email を無料でお試しください](https://releases.aspose.com/email/net/)
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

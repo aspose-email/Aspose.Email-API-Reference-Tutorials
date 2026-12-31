@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil Pemberitahuan Status Pengiriman dengan C#
-
 
 Dalam dunia komunikasi email yang serba cepat, memastikan bahwa email yang Anda kirim berhasil terkirim sangatlah penting. Salah satu cara untuk melacak status pengiriman email Anda adalah dengan menggunakan Aspose.Email untuk C#. Dalam panduan lengkap ini, kami akan memandu Anda melalui proses pengambilan notifikasi status pengiriman (DSN) dengan C# menggunakan pustaka Aspose.Email yang canggih.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. Menyesuaikan Penanganan DSN
 
 Aspose.Email memungkinkan Anda untuk menyesuaikan penanganan DSN agar sesuai dengan kebutuhan aplikasi Anda. Anda dapat mengekstrak informasi terperinci dari DSN dan mengambil tindakan yang sesuai.
@@ -79,11 +71,3 @@ A5: Kunjungi [Aspose.Email untuk dokumentasi API C#](https://reference.aspose.co
 ### 10. Kesimpulan
 
 Dalam panduan ini, kami telah mempelajari cara mengambil pemberitahuan status pengiriman dengan C# menggunakan Aspose.Email untuk C#. Melacak pengiriman email Anda sangat penting untuk komunikasi yang efektif, dan Aspose.Email menyederhanakan proses ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Email với SAAJ API trong Java để quản lý tin nhắn Exchange hiệu quả. Kết nối, liệt kê và tự động hóa xử lý email một cách liền mạch."
-"title": "Quản lý tin nhắn trao đổi bằng Aspose.Email Java&#58; Hướng dẫn toàn diện về tích hợp API SAAJ"
+"title": "Quản lý tin nhắn trao đổi bằng Aspose.Email Java: Hướng dẫn toàn diện về tích hợp API SAAJ"
 "url": "/vi/java/exchange-server-integration/aspose-email-java-saaj-api-exchange-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tin nhắn trao đổi bằng Aspose.Email Java
 
 ## Cách sử dụng Aspose.Email Java với SAAJ API để tích hợp Exchange Server
@@ -220,11 +215,3 @@ Khi làm việc với Aspose.Email và Java, hãy cân nhắc những mẹo sau 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng Aspose.Email với SAAJ API để kết nối với máy chủ Exchange và quản lý tin nhắn hiệu quả. Hãy thử nghiệm thêm bằng cách tích hợp các kỹ thuật này vào ứng dụng của bạn hoặc khám phá các tính năng khác do Aspose.Email cung cấp.
 
 **Các bước tiếp theo**:Hãy thử mở rộng chức năng tích hợp của bạn cho các quy trình công việc và hoạt động tự động hóa phức tạp hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

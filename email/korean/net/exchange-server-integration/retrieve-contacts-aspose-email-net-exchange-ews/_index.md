@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "EWS를 통해 Aspose.Email for .NET을 사용하여 Exchange 서버와 연락처 관리를 통합하는 방법을 알아보세요. 이 가이드에서는 연락처를 효율적으로 설정, 연결 및 검색하는 방법을 다룹니다."
-"title": ".NET에서 Aspose.Email 및 EWS를 사용하여 연락처 검색하기&#58; 포괄적인 가이드"
+"title": ".NET에서 Aspose.Email 및 EWS를 사용하여 연락처 검색하기: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 Aspose.Email 및 EWS를 사용하여 연락처 검색: 포괄적인 가이드
 
 ## 소개
@@ -133,16 +128,20 @@ Aspose.Email을 통해 연락처를 검색하는 것이 유익한 실제 시나�
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - EWS를 포함한 다양한 프로토콜을 통해 Exchange와 같은 이메일 서버와의 상호작용을 용이하게 해주는 라이브러리입니다.
-2. **Exchange 서버에 연결할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명을 다시 한 번 확인하고 서버 URL이 올바른지 확인하세요.
-3. **Aspose.Email을 오프라인에서 사용할 수 있나요?**
-   - 주로 온라인 서비스와 상호 작용하지만 PST나 MSG 형식과 같은 로컬 파일을 오프라인에서도 조작할 수 있습니다.
-4. **한 번에 검색할 수 있는 연락처 수에 제한이 있나요?**
-   - 연락처 제한은 Exchange 서버 구성에 따라 달라집니다. 필요한 경우 시스템 관리자에게 문의하세요.
-5. **Aspose.Email을 사용하여 연락처 정보를 업데이트하려면 어떻게 해야 하나요?**
-   - 활용하다 `UpdateContact` 속성을 수정한 후의 방법 `MapiContact`.
+**Aspose.Email for .NET이란 무엇인가요?**  
+EWS를 포함한 다양한 프로토콜을 통해 Exchange와 같은 이메일 서버와의 상호작용을 용이하게 해주는 라이브러리입니다.
+
+**Exchange 서버에 연결할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명을 다시 한 번 확인하고 서버 URL이 올바른지 확인하세요.
+
+**Aspose.Email을 오프라인에서 사용할 수 있나요?**  
+주로 온라인 서비스와 상호 작용하지만 PST나 MSG 형식과 같은 로컬 파일을 오프라인에서도 조작할 수 있습니다.
+
+**한 번에 검색할 수 있는 연락처 수에 제한이 있나요?**  
+연락처 제한은 Exchange 서버 구성에 따라 달라집니다. 필요한 경우 시스템 관리자에게 문의하세요.
+
+**Aspose.Email을 사용하여 연락처 정보를 업데이트하려면 어떻게 해야 하나요?**  
+활용하다 `UpdateContact` 속성을 수정한 후의 방법 `MapiContact`.
 
 ## 자원
 
@@ -152,11 +151,3 @@ Aspose.Email을 통해 연락처를 검색하는 것이 유익한 실제 시나�
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

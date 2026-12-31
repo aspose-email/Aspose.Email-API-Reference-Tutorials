@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels d'intégration d'Exchange Server pour Aspose.Email Java
 
 Découvrez comment intégrer Exchange Server grâce à nos tutoriels Java Aspose.Email. Ces guides détaillés expliquent comment se connecter aux serveurs Exchange, accéder aux boîtes aux lettres et aux dossiers, gérer les messages et les rendez-vous, et implémenter des fonctionnalités spécifiques à Exchange par programmation. Chaque tutoriel inclut des exemples de code Java fonctionnels qui montrent comment exploiter les services Web Exchange (EWS) et d'autres protocoles Exchange pour créer des solutions de gestion de messagerie robustes et interagissant de manière transparente avec Microsoft Exchange.
@@ -285,11 +280,3 @@ Découvrez comment gérer et mettre à jour efficacement les règles de la boît
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

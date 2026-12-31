@@ -77,10 +77,6 @@ url: /zh/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通向 eml 添加附件并将 msg 转换为 eml（Java）使用 Aspose.Email Java：处理 TNEF 与电子邮件附件  
 
 在现代以电子邮件为中心的应用中，您经常需要 **add attachment to eml**、**convert msg to eml java**，并保留像 TNEF 这样的特殊格式。无论您是在构建归档服务、迁移工具，还是客户端邮件查看器，Aspose.Email for Java 都为您提供了简洁的编程方式。在本教程中，您将看到如何 **add attachment to eml**、**convert msg to eml java**，处理批量 msg 转 eml 场景，并使用 Aspose.Email Java 库处理 TNEF 数据。
@@ -240,29 +236,27 @@ A2: 可以，您可以先使用免费试用版。不过，试用版会施加某�
 A3: Aspose.Email 支持大多数流行格式之间的转换，包括 EML、MSG 和 MHTML，但请在[文档](https://reference.aspose.com/email/java/)中确认具体格式支持情况。
 
 **Q4: How do I troubleshoot file‑not‑found errors with Aspose.Email?**  
-A5: 仔细检查您传递给 API 的文件路径是否正确，文件是否存在，以及执行进程是否对这些目录具有读写权限。
+A4: 仔细检查您传递给 API 的文件路径是否正确，文件是否存在，以及执行进程是否对这些目录具有读写权限。
 
 **Q5: What is the best way to handle large attachments with Aspose.Email?**  
 A5: 将附件分成更小的流或块进行处理，并始终及时关闭流。这可以降低内存压力，防止 `OutOfMemoryError`。
 
-## Frequently asked questions (additional)
+**Q6: Does Aspose.Email automatically strip TNEF when converting to EML?**  
+A6: 不会。默认情况下，TNEF 数据会被保留。您可以使用 `MailConversionOptions.setConvertAsTnef` 来控制此行为。
 
-**Q: Does Aspose.Email automatically strip TNEF when converting to EML?**  
-A: 不会。默认情况下，TNEF 数据会被保留。您可以使用 `MailConversionOptions.setConvertAsTnef` 来控制此行为。
+**Q7: Can I programmatically list all attachments in a loaded message?**  
+A7: 可以——使用 `mail.getAttachments()` 可获取一个集合，您可以遍历它。
 
-**Q: Can I programmatically list all attachments in a loaded message?**  
-A: 可以——使用 `mail.getAttachments()` 可获取一个集合，您可以遍历它。
-
-**Q: Is there a way to batch convert msg files to eml in one run?**  
-A: 当然。遍历文件，应用上面展示的转换步骤，并保存每个结果。
+**Q8: Is there a way to batch convert msg files to eml in one run?**  
+A8: 当然。遍历文件，应用上面展示的转换步骤，并保存每个结果。
 
 **Related resources:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | 从 Aspose.Email Java 发布页面下载临时许可证: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 
 ---
 
-**Last Updated:** 最后更新：2026-11-03  
-**Tested With:** 已测试：Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** 作者：Aspose  
+**最后更新：** 最后更新：2026-11-03  
+**测试环境：** 已测试：Aspose.Email for Java 25.4 (JDK 16)  
+**作者：** 作者：Aspose  
 
 ## Related Tutorials
 
@@ -278,10 +272,3 @@ A: 当然。遍历文件，应用上面展示的转换步骤，并保存每个�
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

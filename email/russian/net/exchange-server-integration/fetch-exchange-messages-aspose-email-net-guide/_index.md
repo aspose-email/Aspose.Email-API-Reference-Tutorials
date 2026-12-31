@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать электронные письма с сервера Exchange с помощью Aspose.Email для .NET. Это руководство охватывает настройку, подключение и извлечение сообщений."
-"title": "Как извлечь сообщения Exchange с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как извлечь сообщения Exchange с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь сообщения Exchange с помощью Aspose.Email для .NET: полное руководство
 
 ## Введение
@@ -175,11 +170,3 @@ foreach (Attachment att in msg.Attachments)
 - **Бесплатная пробная версия:** [Начните с бесплатной пробной версии](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

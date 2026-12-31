@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Anpassung von E-Mail-Headern in Java mit Aspose.Email
 
 ## Einführung
@@ -143,20 +138,20 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie E-Mail-Header mit
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für Java?**
-   - Eine umfassende Bibliothek zum Erstellen, Senden und Verwalten von E-Mails in Java-Anwendungen.
+**Was ist Aspose.Email für Java?**  
+Eine umfassende Bibliothek zum Erstellen, Senden und Verwalten von E-Mails in Java-Anwendungen.
 
-2. **Wie lege ich benutzerdefinierte Kopfzeilen in einer E-Mail fest?**
-   - Verwenden Sie die `addHeader` Methode der `MailMessage` Klasse, um zusätzliche Metadaten einzuschließen.
+**Wie lege ich benutzerdefinierte Kopfzeilen in einer E-Mail fest?**  
+Verwenden Sie die `addHeader` Methode der `MailMessage` Klasse, um zusätzliche Metadaten einzuschließen.
 
-3. **Kann ich Aspose.Email für Massen-E-Mail-Vorgänge verwenden?**
-   - Ja, aber stellen Sie sicher, dass Sie die Leistung optimieren und die Ressourcen effektiv verwalten.
+**Kann ich Aspose.Email für Massen-E-Mail-Vorgänge verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie die Leistung optimieren und die Ressourcen effektiv verwalten.
 
-4. **Wo finde ich weitere Informationen zur Verwendung von Aspose.Email?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/java/) für ausführliche Anleitungen und API-Referenzen.
+**Wo finde ich weitere Informationen zur Verwendung von Aspose.Email?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/java/) für ausführliche Anleitungen und API-Referenzen.
 
-5. **Was ist, wenn meine E-Mails nicht richtig gesendet werden?**
-   - Überprüfen Sie, ob alle erforderlichen Felder ausgefüllt sind und gültige Formate aufweisen, insbesondere E-Mail-Adressen und Kopfzeilen.
+**Was ist, wenn meine E-Mails nicht richtig gesendet werden?**  
+Überprüfen Sie, ob alle erforderlichen Felder ausgefüllt sind und gültige Formate aufweisen, insbesondere E-Mail-Adressen und Kopfzeilen.
 
 ## Ressourcen
 
@@ -166,11 +161,3 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie E-Mail-Header mit
 - **Kostenlose Testversion:** [Testen Sie Aspose Email kostenlos](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

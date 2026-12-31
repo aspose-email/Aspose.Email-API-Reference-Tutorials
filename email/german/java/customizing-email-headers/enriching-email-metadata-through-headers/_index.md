@@ -15,12 +15,6 @@ url: /de/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anreichern von E-Mail-Metadaten durch Header mit Aspose.Email
 
 ## Einführung in das Anreichern von E-Mail-Metadaten durch Header mit Aspose.Email
@@ -124,11 +118,3 @@ Durch das Erlernen **wie man Header hinzufügt** mit Aspose.Email für Java ersc
 **Zuletzt aktualisiert:** 2026-04-02  
 **Getestet mit:** Aspose.Email für Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

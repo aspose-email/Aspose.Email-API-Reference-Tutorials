@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε φακέλους PST που δημιουργήθηκαν από χρήστη χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -160,11 +155,3 @@ foreach (FolderInfo folder in subfolders)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Email δωρεάν.](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

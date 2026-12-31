@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握電子郵件自動化
 
 ## 介紹
@@ -139,20 +134,20 @@ client.Send(msg);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的庫，用於在 .NET 應用程式中以程式設計方式處理電子郵件的建立和管理。
+**什麼是 Aspose.Email for .NET？**  
+一個強大的庫，用於在 .NET 應用程式中以程式設計方式處理電子郵件的建立和管理。
 
-2. **如何處理電子郵件發送失敗？**
-   - 使用您設定的送達通知選項 `MailMessage` 提醒您發生故障。
+**如何處理電子郵件發送失敗？**  
+使用您設定的送達通知選項 `MailMessage` 提醒您發生故障。
 
-3. **我可以使用 Aspose.Email 發送大量電子郵件嗎？**
-   - 是的，設定您的 SMTP 用戶端以進行大量發送並有效管理資源。
+**我可以使用 Aspose.Email 發送大量電子郵件嗎？**  
+是的，設定您的 SMTP 用戶端以進行大量發送並有效管理資源。
 
-4. **MIME 標頭用於什麼？**
-   - 它們提供有關電子郵件的附加信息，例如傳遞通知或自訂元資料。
+**MIME 標頭用於什麼？**  
+它們提供有關電子郵件的附加信息，例如傳遞通知或自訂元資料。
 
-5. **如何免費試用 Aspose.Email？**
-   - 訪問他們的網站以申請臨時許可證以供評估。
+**如何免費試用 Aspose.Email？**  
+訪問他們的網站以申請臨時許可證以供評估。
 
 ## 資源
 - **文件**： [Aspose Email .NET 文檔](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ client.Send(msg);
 - **免費試用**： [嘗試 Aspose.Email](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 電子郵件社區](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

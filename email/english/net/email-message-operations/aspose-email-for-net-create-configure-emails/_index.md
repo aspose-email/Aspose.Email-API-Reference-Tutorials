@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email for .NET&#58; How to Create and Configure Emails Efficiently"
+title: "Aspose.Email for .NET: How to Create and Configure Emails Efficiently"
 description: "Learn how to create and configure email messages with Aspose.Email for .NET. This guide covers setting up emails, configuring properties, and saving in multiple formats."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Configure Email Messages with Aspose.Email for .NET: A Developer's Guide
 
 ## Introduction
@@ -170,11 +165,3 @@ A5: Optimize memory usage by disposing of objects correctly, consider batch proc
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 This comprehensive guide provides all the tools needed to effectively utilize Aspose.Email for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

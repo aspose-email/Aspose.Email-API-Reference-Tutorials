@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการจัดการคำขอประชุมโดยอัตโนมัติด้วย Aspose.Email สำหรับ .NET และ EWS ปรับปรุงการจัดตารางเวลา กำหนดรูปแบบการเกิดซ้ำ และปรับประสิทธิภาพให้เหมาะสม"
-"title": "ส่งคำขอประชุม EWS โดยใช้ Aspose.Email .NET&#58; คู่มือฉบับสมบูรณ์สำหรับการผสานรวม Exchange Server"
+"title": "ส่งคำขอประชุม EWS โดยใช้ Aspose.Email .NET: คู่มือฉบับสมบูรณ์สำหรับการผสานรวม Exchange Server"
 "url": "/th/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งคำขอประชุม EWS โดยใช้ Aspose.Email .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -74,11 +69,4 @@ license.SetLicense("Aspose.Email.lic");
 เริ่มต้นโดยการตั้งค่าการนัดหมายของคุณ:
 ```csharp
 // เริ่มต้นไคลเอนต์ EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

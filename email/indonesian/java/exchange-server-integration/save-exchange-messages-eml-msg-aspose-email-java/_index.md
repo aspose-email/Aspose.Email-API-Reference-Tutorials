@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menyimpan pesan Exchange sebagai EML atau MSG menggunakan Aspose.Email untuk Java. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Menyimpan Pesan Exchange sebagai EML/MSG dengan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menyimpan Pesan Exchange sebagai EML/MSG dengan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/exchange-server-integration/save-exchange-messages-eml-msg-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Pesan Exchange sebagai EML/MSG dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -234,11 +229,3 @@ A2: Gunakan `saveMessage` metode dari `IEWSClient` kelas untuk menyimpan pesan d
 
 **Q3: Dapatkah saya menggunakan Aspose.Email untuk server email non-Microsoft?**
 A3: Ya, Aspose.Email mendukung banyak protokol termasuk IMAP, POP3, SMTP, dan banyak lagi, sehingga serbaguna untuk berbagai sistem email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

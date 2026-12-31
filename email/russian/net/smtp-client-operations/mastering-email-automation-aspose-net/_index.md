@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать управление электронной почтой на сервере Exchange с помощью Aspose.Email для .NET. Это руководство охватывает инициализацию, список сообщений и сохранение писем в потоках памяти."
-"title": "Освоение автоматизации электронной почты с помощью Aspose.Email для .NET&#58; Руководство по работе с SMTP-клиентом"
+"title": "Освоение автоматизации электронной почты с помощью Aspose.Email для .NET: Руководство по работе с SMTP-клиентом"
 "url": "/ru/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты с помощью Aspose.Email для .NET: полное руководство по работе с SMTP-клиентом
 
 ## Введение
@@ -161,11 +156,3 @@ msgCollection.forEach(msgInfo => {
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы на верном пути к освоению автоматизации электронной почты с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

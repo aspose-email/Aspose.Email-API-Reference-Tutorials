@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# コードを使用して DKIM でメールに署名する
-
 
 今日のデジタル世界において、電子メール通信の真正性と整合性を確保することは極めて重要です。これを実現する方法の一つとして、DomainKeys Identified Mail（DKIM）署名の利用が挙げられます。このステップバイステップガイドでは、C#と強力なAspose.Email for .NETライブラリを用いて、DKIMで電子メールに署名する方法を解説します。
 
@@ -131,11 +124,3 @@ DKIM 署名に含める一般的なヘッダーは、「From」、「Subject」�
 ### Q5: 電子メール認証の方法は DKIM のみですか?
 
 いいえ、電子メールのセキュリティを強化するために DKIM と組み合わせて使用される SPF や DMARC などの他の方法もあります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

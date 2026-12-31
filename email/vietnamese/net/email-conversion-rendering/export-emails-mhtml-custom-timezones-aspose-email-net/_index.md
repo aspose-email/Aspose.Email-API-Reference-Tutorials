@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xuất email sang MHTML với múi giờ tùy chỉnh bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ A5: Kiểm tra đường dẫn tệp, đảm bảo định dạng EML hợp lệ
 - **Dùng thử miễn phí:** [Bắt đầu](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

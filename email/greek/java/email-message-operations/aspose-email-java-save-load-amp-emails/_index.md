@@ -66,11 +66,6 @@ url: /el/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία διαδραστικού amp email: διαχείριση email master – αποθήκευση & φόρτωση email με amp χρησιμοποιώντας το Aspose.Email for Java
 
 ## Εισαγωγή
@@ -214,12 +209,3 @@ A: Change the version number in your Maven `<dependency>` entry to the latest re
 - [Διαχείριση Email Master σε Java με Aspose.Email: Δημιουργία και Αποθήκευση Email χωρίς Προσπάθεια](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Πώς να Φορτώσετε Μηνύματα Email με Aspose.Email for Java: Οδηγός Βήμα-Βήμα](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Πώς να Δημιουργήσετε Διαδραστικές Ψηφοφορίες σε Emails Χρησιμοποιώντας Aspose.Email Java και MAPI Μηνύματα](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

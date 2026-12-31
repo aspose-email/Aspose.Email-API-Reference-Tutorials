@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du en SMTP-klient med Aspose.Email för Java: Steg-för-steg-guide
 
 dagens digitala landskap är möjligheten att skicka e-postmeddelanden programmatiskt avgörande för olika applikationer, såsom kundmeddelanden och automatiserade rapporteringssystem. Den här guiden förenklar konfigureringen av en pålitlig och säker e-postklient med Aspose.Email för Java.
@@ -196,11 +191,3 @@ Besök [Aspose-dokumentation](https://reference.aspose.com/email/java/) för det
 - **Gratis provperiod**Börja din kostnadsfria provperiod här: [Aspose Gratis Provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**Begär en tillfällig licens från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**Delta i diskussionerna på [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

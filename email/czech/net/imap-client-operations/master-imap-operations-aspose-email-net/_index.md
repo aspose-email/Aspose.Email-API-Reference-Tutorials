@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí operací serveru IMAP s Aspose.Email pro .NET
 
 ## Zavedení
@@ -247,11 +242,3 @@ A: V současné době se operace přidávání provádějí jednotlivě. Pro roz
 
 **Otázka: Co mám dělat, když můj IMAP server nepodporuje UIDPLUS?**
 A: Přizpůsobte svou implementaci tak, aby fungovala bez spoléhání se na funkce UIDPLUS. Alternativní strategie naleznete v dokumentaci k Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

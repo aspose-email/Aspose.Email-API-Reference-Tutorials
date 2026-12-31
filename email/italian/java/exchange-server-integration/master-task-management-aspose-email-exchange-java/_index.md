@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione delle attività nei server Exchange con Aspose.Email per Java
 
 Nell'attuale contesto aziendale frenetico, una gestione efficiente delle attività è fondamentale per mantenere la produttività e raggiungere gli obiettivi. Sfruttare la possibilità di interagire a livello di programmazione con server di posta elettronica come Microsoft Exchange può migliorare significativamente le capacità di gestione delle attività. Questo tutorial ti guiderà nell'utilizzo della potente libreria Java Aspose.Email per creare un'istanza client Exchange, impostare fusi orari per le attività, recuperarle in base a stati specifici e altro ancora. Sfruttando queste funzionalità, sarai in grado di automatizzare il tuo flusso di lavoro in modo impeccabile.
@@ -194,16 +189,8 @@ Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiunt
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email Java?**  
-   Aspose.Email per Java è una libreria che semplifica la comunicazione via e-mail con i server Microsoft Exchange tramite Java.
+**Che cos'è Aspose.Email Java?**  
+Aspose.Email per Java è una libreria che semplifica la comunicazione via e-mail con i server Microsoft Exchange tramite Java.
 
-2. **Come posso configurare Aspose.Email nel mio progetto?**  
-   Aggiungi la dipendenza Maven al tuo `pom.xml` e configura il tuo ambiente come descritto sopra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Come posso configurare Aspose.Email nel mio progetto?**  
+Aggiungi la dipendenza Maven al tuo `pom.xml` e configura il tuo ambiente come descritto sopra.

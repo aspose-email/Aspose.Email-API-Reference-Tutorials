@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TLS titkosítás az Aspose.Email segítségével
-
 
 Ebben az átfogó útmutatóban végigvezetjük a TLS (Transport Layer Security) titkosítás megvalósításának folyamatán a sokoldalú Aspose.Email for Java API használatával. A TLS titkosítás biztonságos és privát e-mail kommunikációt biztosít, védve az érzékeny adatait.
 
@@ -87,11 +80,3 @@ Igen, mindig tartsa naprakészen az e-mail könyvtárait és szervereit, hogy bi
 ---
 
 Ez a lépésről lépésre haladó útmutató, forráskódrészletekkel és GYIK-kel együtt, segít könnyedén megvalósítani a TLS titkosítást az Aspose.Email for Java segítségével. Védje e-mail kommunikációját a TLS titkosítás által biztosított robusztus biztonsággal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

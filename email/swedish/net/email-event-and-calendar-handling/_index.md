@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektiv hantering av e-posthändelser och kalender
-
 
 ## Introduktion
 
@@ -40,11 +33,3 @@ Lär dig hur du hanterar statusen för mötesdeltagare med hjälp av C# och Aspo
 Lär dig hur du använder Aspose.Email för .NET för att skapa utkast till e-postmeddelanden med mötesförfrågningar i C#. Förbättra affärskommunikationen och effektiviteten.
 ### [Ändra ProdID i ICS-filer med C#](./altering-prodid-in-ics-files-with-csharp/)
 Lär dig ändra ProdID i ICS-filer med hjälp av C# och Aspose.Email för .NET. Steg-för-steg-guide och kod. Säkerställ dataintegritet och kompatibilitet. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

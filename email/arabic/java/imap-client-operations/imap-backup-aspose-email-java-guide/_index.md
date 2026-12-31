@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية عمل نسخة احتياطية لرسائل البريد الإلكتروني IMAP باستخدام Aspose.Email لـ Java: دليل خطوة بخطوة
 
 في عالمنا الرقمي اليوم، تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية للتواصل الشخصي والمهني. يواجه العديد من المطورين تحدي الاتصال بخوادم البريد الإلكتروني بأمان ونسخ بياناتهم المهمة احتياطيًا بشكل موثوق. سيرشدك هذا الدليل الشامل إلى كيفية استخدام مكتبة Aspose.Email في جافا لإنشاء اتصال IMAP ونسخ مجلداتك احتياطيًا بفعالية.
@@ -166,11 +161,3 @@ imapClient.backup(foldersToBackup, outputPath, BackupOptions.None);
 
 **س2: كيف أتعامل مع كميات كبيرة من بيانات البريد الإلكتروني بكفاءة؟**
 أ2: قم بتحسين الكود الخاص بك عن طريق الترقيم عبر رسائل البريد الإلكتروني والمعالجة على دفعات لتجنب تحميل الذاكرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email 라이브러리를 사용하여 Java에서 POP3 클라이언트를 설정하는 방법
 
 ## 소개
@@ -141,16 +136,21 @@ Aspose.Email이 제공하는 다른 기능을 실험해 보면서 애플리케�
 오늘 귀하의 프로젝트에 솔루션을 구현해 보고, Java용 Aspose.Email의 모든 잠재력을 확인해 보세요!
 
 ## FAQ 섹션
-1. **연결 문제는 어떻게 해결하나요?**
-   - 서버 주소, 사용자 이름, 비밀번호가 정확한지 확인하세요.
-2. **라이선스 없이 Aspose.Email을 사용할 수 있나요?**
-   - 평가 목적으로 무료 체험판을 이용할 수 있습니다.
-3. **서버 기능을 검색하는 것의 이점은 무엇입니까?**
-   - 이를 통해 사용 가능한 기능을 효율적으로 이해하고 활용할 수 있습니다.
-4. **Aspose.Email은 모든 Java 버전과 호환됩니까?**
-   - 네, 다양한 JDK 버전을 지원하므로 사용자 환경에 따라 호환성을 확보하세요.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티와 공식적인 지원을 위해.
+
+**연결 문제는 어떻게 해결하나요?**  
+서버 주소, 사용자 이름, 비밀번호가 정확한지 확인하세요.
+
+**라이선스 없이 Aspose.Email을 사용할 수 있나요?**  
+평가 목적으로 무료 체험판을 이용할 수 있습니다.
+
+**서버 기능을 검색하는 것의 이점은 무엇입니까?**  
+이를 통해 사용 가능한 기능을 효율적으로 이해하고 활용할 수 있습니다.
+
+**Aspose.Email은 모든 Java 버전과 호환됩니까?**  
+네, 다양한 JDK 버전을 지원하므로 사용자 환경에 따라 호환성을 확보하세요.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티와 공식적인 지원을 위해.
 
 ## 자원
 - **선적 서류 비치**: [Aspose 이메일 문서](https://reference.aspose.com/email/java/)
@@ -160,11 +160,3 @@ Aspose.Email이 제공하는 다른 기능을 실험해 보면서 애플리케�
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 이러한 리소스를 활용하면 Aspose.Email을 사용하여 Java 애플리케이션에서 이메일 처리를 통합하고 최적화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 將電子郵件嵌入為附件
 
 ## 介紹
@@ -147,16 +142,20 @@ mainMessage.Attachments.Add(embedMessage);
 
 ## 常見問題部分
 
-1. **我可以將多封電子郵件嵌入為附件嗎？**
-   - 是的，您可以新增多個 `MapiMessage` 物件作為單一主訊息的附件。
-2. **Aspose.Email for .NET 是否相容於所有電子郵件格式？**
-   - 它支援許多流行的電子郵件格式，包括 MSG、EML 和 MHTML。
-3. **如何處理開發過程中的授權問題？**
-   - 利用免費試用版或從 Aspose 取得臨時授權以進行全面測試。
-4. **嵌入電子郵件時有哪些常見的陷阱？**
-   - 常見問題包括檔案路徑不正確以及使用後未正確處理物件。
-5. **此功能可以與其他系統整合嗎？**
-   - 是的，它可以與 CRM 系統或自訂應用程式整合以增強電子郵件管理。
+**我可以將多封電子郵件嵌入為附件嗎？**  
+是的，您可以新增多個 `MapiMessage` 物件作為單一主訊息的附件。
+
+**Aspose.Email for .NET 是否相容於所有電子郵件格式？**  
+它支援許多流行的電子郵件格式，包括 MSG、EML 和 MHTML。
+
+**如何處理開發過程中的授權問題？**  
+利用免費試用版或從 Aspose 取得臨時授權以進行全面測試。
+
+**嵌入電子郵件時有哪些常見的陷阱？**  
+常見問題包括檔案路徑不正確以及使用後未正確處理物件。
+
+**此功能可以與其他系統整合嗎？**  
+是的，它可以與 CRM 系統或自訂應用程式整合以增強電子郵件管理。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -167,11 +166,3 @@ mainMessage.Attachments.Add(embedMessage);
 探索這些資源以加深您的理解並充分利用 **Aspose.Email for .NET**。如果您還有其他問題，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email/10) 尋求幫助。
 
 遵循這份全面的指南，您將能夠在應用程式中有效地實現電子郵件嵌入功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit .NET SMTP klienta s Aspose.Email: Komplexní průvodce
 
 ## Zavedení
@@ -167,11 +162,3 @@ A: Použijte `MailMessage.Attachments` kolekce pro přidání souborů před ode
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Nyní, když máte znalosti a nástroje, začněte implementovat Aspose.Email ve svých .NET projektech pro bezproblémovou integraci e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

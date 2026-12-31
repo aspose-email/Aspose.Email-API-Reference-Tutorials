@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل كامل لإدارة خادم IMAP باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -70,11 +65,4 @@ using Aspose.Email.Clients.Imap;
 
 // قم بإنشاء ImapClient باستخدام تفاصيل الخادم الخاص بك.
 ImapClient client = new ImapClient("your.imapserver.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

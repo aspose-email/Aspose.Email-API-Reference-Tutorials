@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MBOX 파일을 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 MBOX 아카이브 읽기 및 쓰기, 성능 최적화, 애플리케이션 통합 방법을 다룹니다."
-"title": "Aspose.Email을 사용한 .NET 기반 MBOX 파일 관리 마스터하기&#58; Thunderbird 사용자를 위한 종합 가이드"
+"title": "Aspose.Email을 사용한 .NET 기반 MBOX 파일 관리 마스터하기: Thunderbird 사용자를 위한 종합 가이드"
 "url": "/ko/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 MBOX 파일 관리 마스터하기
 
 ## 소개
@@ -192,11 +187,3 @@ A5: 확인하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/email/10) 
 - **무료 체험**: 무료 체험판으로 기능 테스트 [여기](https://releases.aspose.com/email/net/).
 - **임시 면허**: 종합시험을 위한 임시면허 취득 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/email/10) 도움을 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciamento de contatos do Gmail com Aspose.Email para .NET: autenticação OAuth e integração com IGmailClient
 
 ## Introdução
@@ -171,16 +166,20 @@ Pronto para dar um passo adiante? Experimente implementar essas soluções em se
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com a expiração do token?**
-   - Use o token de atualização para obter novos tokens de acesso conforme necessário.
-2. **Posso criar contatos com campos personalizados?**
-   - Sim, o Aspose.Email suporta uma ampla variedade de atributos de contato.
-3. **E se minhas chamadas de API falharem intermitentemente?**
-   - Implemente a lógica de repetição e garanta a estabilidade da rede antes de executar solicitações.
-4. **Há suporte para ambientes multilíngues?**
-   - O Aspose.Email foi projetado para ser versátil em diferentes plataformas de desenvolvimento.
-5. **Como posso proteger as credenciais do cliente?**
-   - Armazene-os com segurança usando variáveis de ambiente ou um sistema de cofre seguro.
+**Como lidar com a expiração do token?**  
+Use o token de atualização para obter novos tokens de acesso conforme necessário.
+
+**Posso criar contatos com campos personalizados?**  
+Sim, o Aspose.Email suporta uma ampla variedade de atributos de contato.
+
+**E se minhas chamadas de API falharem intermitentemente?**  
+Implemente a lógica de repetição e garanta a estabilidade da rede antes de executar solicitações.
+
+**Há suporte para ambientes multilíngues?**  
+O Aspose.Email foi projetado para ser versátil em diferentes plataformas de desenvolvimento.
+
+**Como posso proteger as credenciais do cliente?**  
+Armazene-os com segurança usando variáveis de ambiente ou um sistema de cofre seguro.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ Pronto para dar um passo adiante? Experimente implementar essas soluções em se
 - [Acesso de teste gratuito](https://releases.aspose.com/email/net/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

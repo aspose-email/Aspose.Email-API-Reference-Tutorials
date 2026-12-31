@@ -64,10 +64,6 @@ url: /el/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση αρχείου EML Java – εξαγωγή συνημμένων email με Aspose.Email
 
 ## Εισαγωγή
@@ -274,10 +270,3 @@ for (int index = 0; index < attachments.size(); index++) {
 - [Ανάγνωση αρχείου EML και εμφάνιση με Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Μετατροπή EML σε MSG με Aspose.Email for Java – Οδηγός βήμα‑βήμα](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: Διατήρηση συνημμένων TNEF σε EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

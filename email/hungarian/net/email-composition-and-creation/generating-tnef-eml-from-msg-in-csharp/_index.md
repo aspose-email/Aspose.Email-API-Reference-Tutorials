@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF EML generálása MSG-ből C#-ban
-
 
 ## Bevezetés
 
@@ -105,11 +98,3 @@ Az Aspose.Email for .NET támogatja a .NET Frameworköt, valamint a .NET Core-t 
 
 ### 5. Hol találok további dokumentációt?
 Részletes API dokumentációt az Aspose.Email for .NET fájlban talál. [itt](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

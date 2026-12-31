@@ -10,12 +10,6 @@ url: /tr/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Email'de Başlıklar Nasıl Eklenir Aspose.Email ile
 
 E-posta başlıkları, herhangi bir mesajın görünmez omurgasını oluşturur ve posta sunucularına ve istemcilere *kim tarafından gönderildiğini, nasıl yönlendirileceğini ve nasıl işleneceğini* bildirir. Java e-postasına **başlık ekleme** ihtiyacınız varsa—teslimatı artırmak, izleme verileri eklemek veya kurumsal standartları karşılamak isterken—Aspose.Email for Java, bunu temiz ve programatik bir şekilde yapmanızı sağlar. Bu öğreticide, `Priority` gibi standart alanları ayarlamaktan özel `X‑` başlıkları eklemeye ve hatta DKIM imzaları uygulamaya kadar en yaygın senaryoları adım adım inceleyeceğiz.
@@ -112,11 +106,3 @@ Aspose.Email for Java ile E-posta Metaverisini Geliştirin. Daha iyi izleme ve �
 **Son Güncelleme:** 2026-03-31  
 **Test Edilen:** Aspose.Email for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

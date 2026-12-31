@@ -89,11 +89,6 @@ url: /ru/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Установить флаг Outlook Java с помощью Aspose.Email для Java
 
 ## Введение
@@ -317,17 +312,8 @@ FollowUpOptions options = FollowUpManager.getOptions(mapi);
 **Тестировано с:** Aspose.Email for Java 25.4 (JDK 16)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Управление категориями Outlook с помощью Aspose.Email for Java — Полное руководство](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Создание заметок Outlook Java с Aspose.Email – Полное руководство](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Создание задач в Microsoft Exchange с использованием Aspose.Email for Java: Полное руководство](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

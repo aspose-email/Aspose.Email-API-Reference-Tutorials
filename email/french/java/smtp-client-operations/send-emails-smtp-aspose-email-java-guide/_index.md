@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment envoyer des e-mails via SMTP avec Aspose.Email pour Java
 
 ## Introduction
@@ -155,16 +150,20 @@ Pour passer à l’étape suivante, explorez davantage de fonctionnalités offer
 
 ## Section FAQ
 
-1. **Comment gérer les pièces jointes dans les e-mails à l'aide d'Aspose.Email ?**
-   - Utiliser `MailMessage`'s `addAttachment()` méthode pour inclure des fichiers dans votre email.
-2. **Puis-je utiliser OAuth 2.0 pour l’authentification au lieu d’un mot de passe ?**
-   - Oui, configurez le client SMTP avec les informations d'identification OAuth en suivant les directives de Gmail.
-3. **Quelles sont les erreurs courantes lors de l’envoi d’e-mails via Aspose.Email ?**
-   - Les problèmes courants incluent des paramètres de serveur incorrects et des problèmes de connectivité réseau.
-4. **Est-il possible d'envoyer des e-mails au format HTML ?**
-   - Ensemble `message.isBodyHtml(true);` pour activer le contenu HTML dans le corps de votre e-mail.
-5. **Comment puis-je gérer efficacement de gros volumes d’e-mails ?**
-   - Envisagez de mettre en œuvre un système de file d’attente et d’envoyer des e-mails de manière asynchrone.
+**Comment gérer les pièces jointes dans les e-mails à l'aide d'Aspose.Email ?**  
+Utiliser `MailMessage`'s `addAttachment()` méthode pour inclure des fichiers dans votre email.
+
+**Puis-je utiliser OAuth 2.0 pour l’authentification au lieu d’un mot de passe ?**  
+Oui, configurez le client SMTP avec les informations d'identification OAuth en suivant les directives de Gmail.
+
+**Quelles sont les erreurs courantes lors de l’envoi d’e-mails via Aspose.Email ?**  
+Les problèmes courants incluent des paramètres de serveur incorrects et des problèmes de connectivité réseau.
+
+**Est-il possible d'envoyer des e-mails au format HTML ?**  
+Ensemble `message.isBodyHtml(true);` pour activer le contenu HTML dans le corps de votre e-mail.
+
+**Comment puis-je gérer efficacement de gros volumes d’e-mails ?**  
+Envisagez de mettre en œuvre un système de file d’attente et d’envoyer des e-mails de manière asynchrone.
 
 ## Ressources
 
@@ -174,11 +173,3 @@ Pour passer à l’étape suivante, explorez davantage de fonctionnalités offer
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/email/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

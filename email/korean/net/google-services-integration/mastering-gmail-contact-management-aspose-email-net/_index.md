@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Gmail 연락처 관리를 완벽하게 익히세요. OAuth 인증을 자동화하고 연락처를 효율적으로 관리하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET&#58; OAuth 인증 및 IGmailClient 통합을 통한 Gmail 연락처 관리"
+"title": "Aspose.Email for .NET: OAuth 인증 및 IGmailClient 통합을 통한 Gmail 연락처 관리"
 "url": "/ko/net/google-services-integration/mastering-gmail-contact-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 Gmail 연락처 관리: OAuth 인증 및 IGmailClient 통합
 
 ## 소개
@@ -171,16 +166,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 다음 팁을 고려�
 
 ## FAQ 섹션
 
-1. **토큰 만료를 어떻게 처리하나요?**
-   - 필요에 따라 새로 고침 토큰을 사용하여 새로운 액세스 토큰을 얻으세요.
-2. **사용자 정의 필드로 연락처를 만들 수 있나요?**
-   - 네, Aspose.Email은 다양한 연락처 속성을 지원합니다.
-3. **API 호출이 간헐적으로 실패하면 어떻게 되나요?**
-   - 요청을 실행하기 전에 재시도 논리를 구현하고 네트워크 안정성을 보장합니다.
-4. **다국어 환경을 지원합니까?**
-   - Aspose.Email은 다양한 개발 플랫폼에서 다양하게 활용할 수 있도록 설계되었습니다.
-5. **클라이언트 자격 증명을 어떻게 보호할 수 있나요?**
-   - 환경 변수나 안전한 보관 시스템을 사용하여 안전하게 저장하세요.
+**토큰 만료를 어떻게 처리하나요?**  
+필요에 따라 새로 고침 토큰을 사용하여 새로운 액세스 토큰을 얻으세요.
+
+**사용자 정의 필드로 연락처를 만들 수 있나요?**  
+네, Aspose.Email은 다양한 연락처 속성을 지원합니다.
+
+**API 호출이 간헐적으로 실패하면 어떻게 되나요?**  
+요청을 실행하기 전에 재시도 논리를 구현하고 네트워크 안정성을 보장합니다.
+
+**다국어 환경을 지원합니까?**  
+Aspose.Email은 다양한 개발 플랫폼에서 다양하게 활용할 수 있도록 설계되었습니다.
+
+**클라이언트 자격 증명을 어떻게 보호할 수 있나요?**  
+환경 변수나 안전한 보관 시스템을 사용하여 안전하게 저장하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 다음 팁을 고려�
 - [무료 체험판 액세스](https://releases.aspose.com/email/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

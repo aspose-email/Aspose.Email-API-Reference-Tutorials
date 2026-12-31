@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Omfattande guide till implementering av Aspose.Email för .NET: Hantera Google-kalendrar med OAuth
 
 ## Introduktion
@@ -162,20 +157,20 @@ I den här handledningen har du lärt dig hur du integrerar Aspose.Email för .N
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek som tillhandahåller funktioner för e-posthantering, inklusive OAuth-autentisering och hantering av Google Kalender.
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek som tillhandahåller funktioner för e-posthantering, inklusive OAuth-autentisering och hantering av Google Kalender.
 
-2. **Hur får jag tag i en uppdateringstoken?**
-   - Använd `GoogleOAuthHelper.GetAccessToken` metod för att hämta både åtkomst- och uppdateringstoken.
+**Hur får jag tag i en uppdateringstoken?**  
+Använd `GoogleOAuthHelper.GetAccessToken` metod för att hämta både åtkomst- och uppdateringstoken.
 
-3. **Kan jag uppdatera flera kalendrar samtidigt?**
-   - Medan Aspose.Email hanterar en kalender per operation, kan du loopa igenom kalender-ID:n för batchuppdateringar.
+**Kan jag uppdatera flera kalendrar samtidigt?**  
+Medan Aspose.Email hanterar en kalender per operation, kan du loopa igenom kalender-ID:n för batchuppdateringar.
 
-4. **Vad ska jag göra om min åtkomsttoken går ut?**
-   - Använd uppdateringstoken för att hämta en ny åtkomsttoken genom att anropa `GoogleOAuthHelper.GetAccessToken` igen.
+**Vad ska jag göra om min åtkomsttoken går ut?**  
+Använd uppdateringstoken för att hämta en ny åtkomsttoken genom att anropa `GoogleOAuthHelper.GetAccessToken` igen.
 
-5. **Var kan jag hitta fler exempel på Aspose.Email-funktioner?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på Aspose.Email-funktioner?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och kodexempel.
 
 ## Resurser
 
@@ -185,11 +180,3 @@ I den här handledningen har du lärt dig hur du integrerar Aspose.Email för .N
 - **Gratis provperiod**Börja med en gratis provperiod [här](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**: Skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Besök Aspose-forumet för support på [den här länken](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

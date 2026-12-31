@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버 연결을 자동화하고 받은 편지함 규칙을 가져오는 방법을 알아보세요. 효율적인 이메일 관리를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용한 Exchange Server 자동화&#58; 연결 및 규칙 검색"
+"title": "Aspose.Email for .NET을 사용한 Exchange Server 자동화: 연결 및 규칙 검색"
 "url": "/ko/net/exchange-server-integration/exchange-server-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email을 사용한 Exchange Server 자동화: 연결 및 규칙 검색
 
 ## 소개
@@ -154,16 +149,21 @@ foreach (InboxRule inboxRule in inboxRules)
 **다음 단계**: Aspose.Email이 제공하는 이메일 보내기, 일정 관리 등 다른 기능을 살펴보고 애플리케이션의 기능을 더욱 향상시켜 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email에서 인증 오류를 어떻게 처리하나요?**
-   - 자격 증명이 정확하고 필요한 권한이 있는지 확인하세요.
-2. **Aspose.Email을 프로덕션 환경에서 무료로 사용할 수 있나요?**
-   - 무료 체험판을 이용할 수 있지만, 본격적인 프로덕션 사용을 위해서는 라이선스를 구매해야 합니다.
-3. **.NET에서 Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - .NET 4.5 이상과 EWS가 활성화된 Exchange 서버가 필요합니다.
-4. **많은 양의 받은 편지함 규칙을 효율적으로 관리하려면 어떻게 해야 하나요?**
-   - 일괄 처리 및 효율적인 쿼리 기술을 사용하여 리소스 소비를 최소화합니다.
-5. **Exchange 외의 다른 이메일 클라이언트와 Aspose.Email을 통합할 수 있나요?**
-   - 네, Aspose.Email은 IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
+
+**Aspose.Email에서 인증 오류를 어떻게 처리하나요?**  
+자격 증명이 정확하고 필요한 권한이 있는지 확인하세요.
+
+**Aspose.Email을 프로덕션 환경에서 무료로 사용할 수 있나요?**  
+무료 체험판을 이용할 수 있지만, 본격적인 프로덕션 사용을 위해서는 라이선스를 구매해야 합니다.
+
+**.NET에서 Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+.NET 4.5 이상과 EWS가 활성화된 Exchange 서버가 필요합니다.
+
+**많은 양의 받은 편지함 규칙을 효율적으로 관리하려면 어떻게 해야 하나요?**  
+일괄 처리 및 효율적인 쿼리 기술을 사용하여 리소스 소비를 최소화합니다.
+
+**Exchange 외의 다른 이메일 클라이언트와 Aspose.Email을 통합할 수 있나요?**  
+네, Aspose.Email은 IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
 
 ## 자원
 - [Aspose Email .NET 문서](https://reference.aspose.com/email/net/)
@@ -174,11 +174,3 @@ foreach (InboxRule inboxRule in inboxRules)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email for .NET을 사용하여 이메일 자동화 및 관리를 간소화하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

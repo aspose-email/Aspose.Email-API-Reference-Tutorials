@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie szablonów wiadomości e-mail za pomocą Aspose.Email
-
 
 ## Wstęp
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Czy istnieją jakieś sprawdzone metody projektowania skutecznych szablonów wiadomości e-mail?
    - Tak, istnieją najlepsze praktyki dotyczące projektowania szablonów wiadomości e-mail, w tym responsywny projekt, unikanie nadmiernej liczby obrazów i optymalizacja dla różnych klientów poczty e-mail. Weź je pod uwagę podczas tworzenia szablonów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

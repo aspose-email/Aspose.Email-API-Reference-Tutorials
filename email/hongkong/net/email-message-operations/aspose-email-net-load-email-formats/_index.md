@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 載入 EML、HTML、MHTML 和 MSG 文件
 
 ## 介紹
@@ -161,17 +156,20 @@ Aspose.Email for .NET 可以增強各種實際應用程序，例如：
 
 ## 常見問題部分
 
-1. **Aspose.Email 支援哪些文件格式？**
-   - 它支援 EML、HTML、MHTML、MSG 等。
-   
-2. **如何獲得免費試用許可證？**
-   - 訪問 [Aspose的網站](https://purchase.aspose.com/temporary-license/) 請求一個。
-3. **我可以在商業應用程式中使用 Aspose.Email 嗎？**
-   - 是的，購買許可證後，可以用於商業用途。
-4. **載入電子郵件時有哪些常見問題？**
-   - 不正確的檔案路徑或缺少依賴項通常會導致問題。
-5. **如何將 Aspose.Email 與其他系統整合？**
-   - 使用其廣泛的 API 在不同平台之間連接和交換資料。
+**Aspose.Email 支援哪些文件格式？**  
+它支援 EML、HTML、MHTML、MSG 等。
+
+**如何獲得免費試用許可證？**  
+訪問 [Aspose的網站](https://purchase.aspose.com/temporary-license/) 請求一個。
+
+**我可以在商業應用程式中使用 Aspose.Email 嗎？**  
+是的，購買許可證後，可以用於商業用途。
+
+**載入電子郵件時有哪些常見問題？**  
+不正確的檔案路徑或缺少依賴項通常會導致問題。
+
+**如何將 Aspose.Email 與其他系統整合？**  
+使用其廣泛的 API 在不同平台之間連接和交換資料。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Aspose.Email for .NET 可以增強各種實際應用程序，例如：
 - [免費試用訊息](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email per Java: connessioni IMAP ed elenchi di cartelle
 
 **Sfrutta appieno il potenziale della gestione della posta elettronica con Aspose.Email per Java**
@@ -162,16 +157,20 @@ Pronti ad accettare la sfida? Iniziate a implementarla oggi stesso!
 
 ## Sezione FAQ
 
-1. **Come gestire i timeout della connessione IMAP?**
-   - Aumentare le impostazioni di timeout in `ImapClient` se necessario.
-2. **Posso usare Aspose.Email per l'elaborazione di e-mail su larga scala?**
-   - Sì, ma occorre prendere in considerazione l'ottimizzazione delle prestazioni e le pratiche di gestione della memoria.
-3. **Esiste un modo per filtrare le email in base all'oggetto o al mittente utilizzando Aspose.Email?**
-   - Utilizzare i metodi di criteri di ricerca disponibili in `ImapClient` per il filtraggio.
-4. **Come gestisco gli errori di handshake SSL/TLS?**
-   - Assicurati che il tuo server supporti i protocolli richiesti e controlla la validità del tuo certificato di sicurezza.
-5. **Quali sono le cause più comuni dei fallimenti di autenticazione sui server IMAP?**
-   - Credenziali errate o impostazioni dell'account che richiedono password specifiche per l'app possono causare errori.
+**Come gestire i timeout della connessione IMAP?**  
+Aumentare le impostazioni di timeout in `ImapClient` se necessario.
+
+**Posso usare Aspose.Email per l'elaborazione di e-mail su larga scala?**  
+Sì, ma occorre prendere in considerazione l'ottimizzazione delle prestazioni e le pratiche di gestione della memoria.
+
+**Esiste un modo per filtrare le email in base all'oggetto o al mittente utilizzando Aspose.Email?**  
+Utilizzare i metodi di criteri di ricerca disponibili in `ImapClient` per il filtraggio.
+
+**Come gestisco gli errori di handshake SSL/TLS?**  
+Assicurati che il tuo server supporti i protocolli richiesti e controlla la validità del tuo certificato di sicurezza.
+
+**Quali sono le cause più comuni dei fallimenti di autenticazione sui server IMAP?**  
+Credenziali errate o impostazioni dell'account che richiedono password specifiche per l'app possono causare errori.
 
 ## Risorse
 - [Documentazione Java di Aspose.Email](https://reference.aspose.com/email/java/)
@@ -180,11 +179,3 @@ Pronti ad accettare la sfida? Iniziate a implementarla oggi stesso!
 - [Prova gratuita](https://releases.aspose.com/email/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

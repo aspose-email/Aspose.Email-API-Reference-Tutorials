@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o gerenciamento de calendários com Aspose.Email .NET: conecte, delegue e compartilhe calendários usando o EWS
 
 ## Introdução
@@ -197,11 +192,3 @@ Para mais informações e suporte:
 - **Fórum de Suporte**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para otimizar o gerenciamento de calendário com o Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

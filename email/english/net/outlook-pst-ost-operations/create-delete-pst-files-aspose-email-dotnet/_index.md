@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Delete PST Files Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Create and Delete PST Files Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to automate the creation and deletion of Outlook PST files using Aspose.Email for .NET. This guide covers essential steps, code examples, and practical applications."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Delete PST Files Using Aspose.Email for .NET: A Complete Guide
 
 ## Introduction
@@ -198,11 +193,3 @@ A: Yes, Aspose.Email supports various formats and can work alongside popular ema
 - **Free Trial**: Try out Aspose.Email for free with a trial from [here](https://releases.aspose.com/email/net/).
 - **Temporary License**: Apply for a temporary license at [this link](https://purchase.aspose.com/temporary-license/).
 - **Support Forum**: For questions or issues, visit the [Aspose Email Support Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 連線 Exchange Server 和 IMAP
 
 ## 介紹
@@ -181,20 +176,20 @@ try {
 
 ## 常見問題部分
 
-1. **Aspose.Email Java 用於什麼？**
-   - 它用於電子郵件管理任務，例如透過 IMAP 連接到伺服器並處理電子郵件。
+**Aspose.Email Java 用於什麼？**  
+它用於電子郵件管理任務，例如透過 IMAP 連接到伺服器並處理電子郵件。
 
-2. **如何處理連線期間的錯誤？**
-   - 在連接程式碼周圍使用 try-catch 區塊來優雅地管理異常和日誌問題。
+**如何處理連線期間的錯誤？**  
+在連接程式碼周圍使用 try-catch 區塊來優雅地管理異常和日誌問題。
 
-3. **Aspose.Email Java 可以與 IMAP 以外的其他協定一起使用嗎？**
-   - 是的，它也支援 POP3 和 SMTP，以執行不同的電子郵件管理任務。
+**Aspose.Email Java 可以與 IMAP 以外的其他協定一起使用嗎？**  
+是的，它也支援 POP3 和 SMTP，以執行不同的電子郵件管理任務。
 
-4. **我一次可以取得的訊息數量有限制嗎？**
-   - 雖然沒有硬性限制，但在獲取大量電子郵件時請考慮伺服器效能和負載。
+**我一次可以取得的訊息數量有限制嗎？**  
+雖然沒有硬性限制，但在獲取大量電子郵件時請考慮伺服器效能和負載。
 
-5. **如何管理 Aspose.Email Java 的授權？**
-   - 從他們的網站獲取免費試用版或購買許可證，然後使用 `License` 應用程式中的類別。
+**如何管理 Aspose.Email Java 的授權？**  
+從他們的網站獲取免費試用版或購買許可證，然後使用 `License` 應用程式中的類別。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
@@ -203,11 +198,3 @@ try {
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [社群支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

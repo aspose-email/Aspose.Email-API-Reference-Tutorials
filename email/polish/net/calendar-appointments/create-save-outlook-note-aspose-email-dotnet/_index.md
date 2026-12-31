@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zapisywać notatki programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -132,16 +127,21 @@ Teraz wiesz, jak tworzyć i dostosowywać notatki programu Outlook za pomocą As
 Zachęcamy do zapoznania się z dodatkowymi funkcjami biblioteki Aspose.Email, takimi jak obsługa poczty e-mail czy integracja z kalendarzem, aby odkryć jeszcze większy potencjał swoich projektów.
 
 ## Sekcja FAQ
-1. **Czym jest notatka MAPI?**
-   Notatka MAPI to typ elementu w programie Outlook umożliwiający szybkie sporządzanie notatek z możliwością dostosowywania właściwości.
-2. **Czy mogę dynamicznie zmienić kolor notatki?**
-   Tak, możesz ustawić różne kolory w zależności od konkretnych warunków lub wymagań.
-3. **Czy można zapisywać notatki w innych formatach niż MSG?**
-   Obecnie zapisywanie jako `.msg` Plik jest prosty w obsłudze dzięki Aspose.Email dla .NET.
-4. **Jak radzić sobie z błędami podczas zapisywania notatek?**
-   Wdrażaj bloki try-catch wokół `Save` metoda umożliwiająca eleganckie zarządzanie potencjalnymi wyjątkami.
-5. **Czy to podejście można zastosować w aplikacjach internetowych?**
-   Tak, ale upewnij się, że środowisko serwera obsługuje wymaganą wersję platformy .NET Framework i wszystkie zależności.
+
+**Czym jest notatka MAPI?**  
+Notatka MAPI to typ elementu w programie Outlook umożliwiający szybkie sporządzanie notatek z możliwością dostosowywania właściwości.
+
+**Czy mogę dynamicznie zmienić kolor notatki?**  
+Tak, możesz ustawić różne kolory w zależności od konkretnych warunków lub wymagań.
+
+**Czy można zapisywać notatki w innych formatach niż MSG?**  
+Obecnie zapisywanie jako `.msg` Plik jest prosty w obsłudze dzięki Aspose.Email dla .NET.
+
+**Jak radzić sobie z błędami podczas zapisywania notatek?**  
+Wdrażaj bloki try-catch wokół `Save` metoda umożliwiająca eleganckie zarządzanie potencjalnymi wyjątkami.
+
+**Czy to podejście można zastosować w aplikacjach internetowych?**  
+Tak, ale upewnij się, że środowisko serwera obsługuje wymaganą wersję platformy .NET Framework i wszystkie zależności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -152,11 +152,3 @@ Zachęcamy do zapoznania się z dodatkowymi funkcjami biblioteki Aspose.Email, t
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Teraz możesz śmiało wdrożyć to rozwiązanie w swoim projekcie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

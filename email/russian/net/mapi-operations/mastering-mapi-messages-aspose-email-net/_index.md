@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно загружать, сохранять и управлять сообщениями MAPI с помощью Aspose.Email для .NET. Улучшите рабочие процессы обработки электронной почты с помощью этого всеобъемлющего руководства."
-"title": "Освойте сообщения MAPI с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Освойте сообщения MAPI с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/mapi-operations/mastering-mapi-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер сообщений MAPI с Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -208,11 +203,3 @@ public static void Run()
 
 - **Документация:** [Документация Aspose.Email для .NET](https://reference.aspose.com/email/net/)
 - **Скачать:** [Релизы Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# útmutató - E-mail mentése MHTML fájlként
-
 
 ## Bevezetés az e-mailek MHTML fájlként történő mentéséhez
 
@@ -113,11 +106,3 @@ Abszolút! Az Aspose.Email célja, hogy mind a magánszemélyek, mind a vállalk
 ### Vannak-e licencdíjak az Aspose.Email .NET-hez való használatához?
 
 Igen, az Aspose.Email egy kereskedelmi célú könyvtár. A licencelésről és az árakról részletes információkat a következő címen talál: [Aspose.Email weboldal](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Outlook PST ファイルを使いこなす
 
 ## 導入
@@ -204,11 +199,3 @@ A5: Aspose.Email は ANSI と Unicode の両方の PST ファイルをサポー�
 - **無料トライアル:** [Aspose Email 無料トライアル](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose フォーラム - サポートとコミュニティのディスカッション](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

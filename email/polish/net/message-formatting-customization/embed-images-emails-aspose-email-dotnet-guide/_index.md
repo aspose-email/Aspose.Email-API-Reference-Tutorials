@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak osadzać obrazy w wiadomościach e-mail za pomocą Aspose.Email dla .NET dzięki temu kompleksowemu przewodnikowi. Ulepsz swój marketing e-mailowy, płynnie integrując treści wizualne."
-"title": "Osadzanie obrazów w wiadomościach e-mail przy użyciu Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Osadzanie obrazów w wiadomościach e-mail przy użyciu Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzać obrazy w wiadomościach e-mail za pomocą Aspose.Email dla .NET: kompleksowy przewodnik krok po kroku
 
 Marketing e-mailowy jest istotną częścią nowoczesnej komunikacji biznesowej, a uczynienie wiadomości e-mail wizualnie atrakcyjnymi może znacznie zwiększyć wskaźniki zaangażowania. Jednym ze sposobów osiągnięcia tego jest osadzanie obrazów bezpośrednio w treści wiadomości e-mail. Ten samouczek przeprowadzi Cię przez proces osadzania obrazów w wiadomościach e-mail przy użyciu Aspose.Email dla .NET.
@@ -193,11 +188,3 @@ Niektórzy klienci domyślnie blokują obrazy. Upewnij się, że użytkownicy ma
 - **Bezpłatna wersja próbna:** [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

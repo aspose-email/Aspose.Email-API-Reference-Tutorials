@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Útmutató a PST fájlok dátum szerinti felosztásához az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -171,16 +166,20 @@ További kutatás céljából érdemes lehet további lekérdezési feltételekk
 
 ## GYIK szekció
 
-1. **A dátumon kívül más kritériumok alapján is feloszthatom a PST fájlokat?**
-   - Igen, az Aspose.Email a dátumokon túl számos szűrési lehetőséget támogat, például feladó és tárgy alapján.
-2. **Hogyan kezelhetem az átfedésben lévő dátumtartományokat a lekérdezéseimben?**
-   - Győződjön meg arról, hogy a dátumtartományok kölcsönösen kizárják egymást, kivéve, ha bizonyos felhasználási esetek miatt szándékos átfedés szükséges.
-3. **Mi van, ha a kimeneti könyvtár elérési útja helytelen?**
-   - A felosztási művelet futtatása előtt ellenőrizze az elérési út szintaxisát, és győződjön meg arról, hogy létezik, vagy hozza létre.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány PST fájl hozható létre egyetlen felosztásból?**
-   - A létrejövő fájlok száma a kritériumoktól függ; azonban győződjön meg arról, hogy a rendszer erőforrásai elegendőek több kimenet kezeléséhez.
-5. **Alkalmazhatom ezt a módszert 2 GB-nál nagyobb PST fájlokra?**
-   - Igen, az Aspose.Email hatékonyan kezeli a nagy PST fájlokat, de érdemes lehet kisebb szegmensekre bontani őket, ha teljesítményproblémák merülnek fel.
+**A dátumon kívül más kritériumok alapján is feloszthatom a PST fájlokat?**  
+Igen, az Aspose.Email a dátumokon túl számos szűrési lehetőséget támogat, például feladó és tárgy alapján.
+
+**Hogyan kezelhetem az átfedésben lévő dátumtartományokat a lekérdezéseimben?**  
+Győződjön meg arról, hogy a dátumtartományok kölcsönösen kizárják egymást, kivéve, ha bizonyos felhasználási esetek miatt szándékos átfedés szükséges.
+
+**Mi van, ha a kimeneti könyvtár elérési útja helytelen?**  
+A felosztási művelet futtatása előtt ellenőrizze az elérési út szintaxisát, és győződjön meg arról, hogy létezik, vagy hozza létre.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány PST fájl hozható létre egyetlen felosztásból?**  
+A létrejövő fájlok száma a kritériumoktól függ; azonban győződjön meg arról, hogy a rendszer erőforrásai elegendőek több kimenet kezeléséhez.
+
+**Alkalmazhatom ezt a módszert 2 GB-nál nagyobb PST fájlokra?**  
+Igen, az Aspose.Email hatékonyan kezeli a nagy PST fájlokat, de érdemes lehet kisebb szegmensekre bontani őket, ha teljesítményproblémák merülnek fel.
 
 ## Erőforrás
 
@@ -192,11 +191,3 @@ További kutatás céljából érdemes lehet további lekérdezési feltételekk
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el a hatékony e-mail-kezelés útját még ma az Aspose.Email for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

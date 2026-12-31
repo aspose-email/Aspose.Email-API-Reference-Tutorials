@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tăng hiệu suất truy xuất email của ứng dụng Java bằng Aspose.Email for Java bằng cách so sánh chế độ kết nối đa và kết nối đơn."
-"title": "Tối ưu hóa hiệu suất POP3 trong Java với Aspose.Email&#58; Hướng dẫn kết nối đa kết nối so với kết nối đơn"
+"title": "Tối ưu hóa hiệu suất POP3 trong Java với Aspose.Email: Hướng dẫn kết nối đa kết nối so với kết nối đơn"
 "url": "/vi/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa hiệu suất POP3 trong Java với Aspose.Email: Hướng dẫn kết nối nhiều kết nối so với kết nối đơn
 
 ## Giới thiệu
@@ -149,11 +144,21 @@ Bằng cách hiểu được sự khác biệt giữa chế độ đa kết nố
 Các bước tiếp theo có thể bao gồm tích hợp những tối ưu hóa này vào các hệ thống lớn hơn hoặc khám phá các tính năng khác của Aspose.Email để tăng cường hiệu suất hơn nữa.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa chế độ kết nối nhiều và kết nối đơn là gì?** Chế độ đa kết nối sử dụng nhiều kết nối cùng lúc để truy xuất dữ liệu nhanh hơn, trong khi chế độ kết nối đơn chỉ sử dụng một kết nối tại một thời điểm.
-2. **Làm thế nào để thiết lập Aspose.Email với Maven?** Thêm sự phụ thuộc đã chỉ định vào `pom.xml`.
-3. **Tôi có thể dùng thử Aspose.Email trước khi mua không?** Có, hãy tải xuống bản dùng thử miễn phí từ trang phát hành của họ.
-4. **Tôi có thể mong đợi hiệu suất tăng lên như thế nào ở chế độ đa kết nối?** Điều này phụ thuộc vào máy chủ và điều kiện mạng nhưng thường mang lại tốc độ truy cập dữ liệu nhanh hơn.
-5. **Có yêu cầu cụ thể nào khi sử dụng chế độ đa kết nối không?** Máy chủ POP3 của bạn phải hỗ trợ nhiều kết nối cùng lúc.
+
+**Sự khác biệt giữa chế độ kết nối nhiều và kết nối đơn là gì?**  
+Chế độ đa kết nối sử dụng nhiều kết nối cùng lúc để truy xuất dữ liệu nhanh hơn, trong khi chế độ kết nối đơn chỉ sử dụng một kết nối tại một thời điểm.
+
+**Làm thế nào để thiết lập Aspose.Email với Maven?**  
+Thêm sự phụ thuộc đã chỉ định vào `pom.xml`.
+
+**Tôi có thể dùng thử Aspose.Email trước khi mua không?**  
+Có, hãy tải xuống bản dùng thử miễn phí từ trang phát hành của họ.
+
+**Tôi có thể mong đợi hiệu suất tăng lên như thế nào ở chế độ đa kết nối?**  
+Điều này phụ thuộc vào máy chủ và điều kiện mạng nhưng thường mang lại tốc độ truy cập dữ liệu nhanh hơn.
+
+**Có yêu cầu cụ thể nào khi sử dụng chế độ đa kết nối không?**  
+Máy chủ POP3 của bạn phải hỗ trợ nhiều kết nối cùng lúc.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Email](https://reference.aspose.com/email/java/)
@@ -164,11 +169,3 @@ Các bước tiếp theo có thể bao gồm tích hợp những tối ưu hóa 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy thử thực hiện các chiến lược này ngay hôm nay để tối ưu hóa quy trình truy xuất email và tăng hiệu suất!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

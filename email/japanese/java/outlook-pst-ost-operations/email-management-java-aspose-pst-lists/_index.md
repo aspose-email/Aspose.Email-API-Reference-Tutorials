@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaでのメール管理：Aspose.EmailでPSTファイルを作成し、配布リストを管理する
 
 プログラムによるメール管理は、特に大量のデータを処理する場合や、個人用ストレージテーブル（PST）や配布リストの作成などのタスクを自動化する場合、企業や開発者にとって画期的な出来事となる可能性があります。 **Aspose.Email for Java**そうすれば、これらの課題に効率的に取り組む準備が整います。この包括的なチュートリアルでは、Aspose.Email for Java を使用してPSTファイルを作成し、その中で連絡先を管理する方法を解説します。
@@ -74,11 +69,4 @@ Aspose.Emailを使い始めるには、まずMavenを使ってプロジェクト
        public static void main(String[] args) throws Exception {
            // Unicode形式で新しいPSTファイルを作成する
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

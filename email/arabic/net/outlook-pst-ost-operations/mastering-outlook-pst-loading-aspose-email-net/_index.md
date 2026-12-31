@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل ملفات Outlook PST بكفاءة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -179,20 +174,20 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(path))
 
 ## قسم الأسئلة الشائعة
 
-1. **ماذا لو واجهت "FileNotFoundException"؟**
-   - تأكد من أن المسار إلى ملف PST الخاص بك صحيح ويمكن الوصول إليه.
+**ماذا لو واجهت "FileNotFoundException"؟**  
+تأكد من أن المسار إلى ملف PST الخاص بك صحيح ويمكن الوصول إليه.
 
-2. **هل يمكنني تحميل ملفات PST متعددة في نفس الوقت؟**
-   - نعم، عن طريق إنشاء منفصلة `PersonalStorage` حالات لكل ملف.
+**هل يمكنني تحميل ملفات PST متعددة في نفس الوقت؟**  
+نعم، عن طريق إنشاء منفصلة `PersonalStorage` حالات لكل ملف.
 
-3. **هل Aspose.Email متوافق مع كافة إصدارات .NET؟**
-   - تحقق من الوثائق الرسمية للحصول على تفاصيل التوافق مع إصدارات .NET المحددة.
+**هل Aspose.Email متوافق مع كافة إصدارات .NET؟**  
+تحقق من الوثائق الرسمية للحصول على تفاصيل التوافق مع إصدارات .NET المحددة.
 
-4. **كيف يمكنني التعامل مع ملفات PST الكبيرة دون نفاد الذاكرة؟**
-   - فكر في معالجة رسائل البريد الإلكتروني في دفعات أصغر واستخدام أساليب غير متزامنة.
+**كيف يمكنني التعامل مع ملفات PST الكبيرة دون نفاد الذاكرة؟**  
+فكر في معالجة رسائل البريد الإلكتروني في دفعات أصغر واستخدام أساليب غير متزامنة.
 
-5. **ما هي بعض الأخطاء الشائعة عند تحميل ملفات PST، وكيف يمكن حلها؟**
-   - تتضمن المشكلات الشائعة مسارات الملفات أو الأذونات غير الصحيحة؛ تأكد من أن المسارات صحيحة ويمكن الوصول إليها.
+**ما هي بعض الأخطاء الشائعة عند تحميل ملفات PST، وكيف يمكن حلها؟**  
+تتضمن المشكلات الشائعة مسارات الملفات أو الأذونات غير الصحيحة؛ تأكد من أن المسارات صحيحة ويمكن الوصول إليها.
 
 ## موارد
 
@@ -202,11 +197,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(path))
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

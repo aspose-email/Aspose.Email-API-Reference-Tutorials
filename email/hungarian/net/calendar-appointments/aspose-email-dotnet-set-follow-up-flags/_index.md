@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be követő jelzőket a MapiMessage vázlatokban az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -141,20 +136,20 @@ Készen állsz kipróbálni ezt a megoldást a projektjeidben? Bármilyen kérd�
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email .NET-hez?**
-A1: Egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy .NET alkalmazásokban Microsoft Outlook telepítése nélkül hozzanak létre, dolgozzanak fel és manipuláljanak e-mail üzeneteket.
+**Mi az Aspose.Email .NET-hez?**  
+Egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy .NET alkalmazásokban Microsoft Outlook telepítése nélkül hozzanak létre, dolgozzanak fel és manipuláljanak e-mail üzeneteket.
 
-**2. kérdés: Hogyan állíthatok be emlékeztetőket több címzettnek?**
-A2: Címzettek listájának ismétlése és alkalmazása `FollowUpManager.SetFlagForRecipients` a C# kódod mindegyikére.
+**Hogyan állíthatok be emlékeztetőket több címzettnek?**  
+Címzettek listájának ismétlése és alkalmazása `FollowUpManager.SetFlagForRecipients` a C# kódod mindegyikére.
 
-**3. kérdés: Az Aspose.Email az MSG-n kívül más e-mail formátumokat is képes kezelni?**
-A3: Igen, támogatja a különféle formátumokat, például az EML-t és az MBOX-ot. Lásd a [dokumentáció](https://reference.aspose.com/email/net/) további részletekért.
+**Az Aspose.Email az MSG-n kívül más e-mail formátumokat is képes kezelni?**  
+Igen, támogatja a különféle formátumokat, például az EML-t és az MBOX-ot. Lásd a [dokumentáció](https://reference.aspose.com/email/net/) további részletekért.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány nyomon követési feladatot állíthatok be?**
+**Van-e korlátozás arra vonatkozóan, hogy hány nyomon követési feladatot állíthatok be?**  
 4. válasz: Az Aspose.Email maga nem szab meg explicit korlátozásokat; a teljesítmény azonban a kiterjedt műveletek esetén a rendszer erőforrásaitól függően változhat.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Emailt a CRM rendszerekkel?**
-V5: Általában az Aspose.Email API-jának használatával hozza létre vagy manipulálja az e-maileket, és ezeket a műveleteket a CRM API-ján keresztül kapcsolja össze a zökkenőmentes adatátvitel érdekében.
+**Hogyan integrálhatom az Aspose.Emailt a CRM rendszerekkel?**  
+Általában az Aspose.Email API-jának használatával hozza létre vagy manipulálja az e-maileket, és ezeket a műveleteket a CRM API-ján keresztül kapcsolja össze a zökkenőmentes adatátvitel érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ V5: Általában az Aspose.Email API-jának használatával hozza létre vagy man
 - **Licenc vásárlása:** [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Ingyenes kezdés](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes hozzáférés kérése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập máy khách SMTP với Aspose.Email cho Java: Hướng dẫn từng bước
 
 Trong bối cảnh kỹ thuật số ngày nay, khả năng gửi email theo chương trình là điều cần thiết cho nhiều ứng dụng khác nhau như thông báo cho khách hàng và hệ thống báo cáo tự động. Hướng dẫn này giúp đơn giản hóa việc thiết lập ứng dụng email đáng tin cậy và an toàn bằng Aspose.Email for Java.
@@ -196,11 +191,3 @@ Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) để 
 - **Dùng thử miễn phí**: Bắt đầu dùng thử miễn phí tại đây: [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**:Tham gia thảo luận tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

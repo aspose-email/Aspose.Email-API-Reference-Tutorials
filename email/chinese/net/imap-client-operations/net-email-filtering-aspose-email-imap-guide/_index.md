@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 电子邮件过滤：面向开发人员的综合 IMAP 指南
 
 ## 介绍
@@ -168,20 +163,15 @@ client.Dispose();
 准备好尝试了吗？在下一个项目中运用这些技巧，简化你的电子邮件管理流程！
 
 ## 常见问题解答部分
-1. **什么是 IMAP？它与 POP3 有何不同？**
-   - IMAP（互联网消息访问协议）允许您直接在服务器上访问电子邮件，支持多台设备访问同一帐户。相比之下，POP3（邮局协议 3）会下载邮件进行本地存储，并通常会将其从服务器上删除。
-2. **如何使用 Aspose.Email 根据发件人过滤电子邮件？**
-   - 利用 `builder.From.Contains("sender@example.com")` 在你的 `ImapQueryBuilder` 过滤从特定地址发送的电子邮件。
-3. **如果我的 IMAP 连接反复失败，我该怎么办？**
-   - 检查网络连接，验证服务器详细信息和凭据，并确保没有防火墙限制阻止端口（IMAP 通常为 143）。
-4. **Aspose.Email 能有效处理大量电子邮件吗？**
-   - 是的，通过使用高效的查询构建和资源管理技术。
 
+**什么是 IMAP？它与 POP3 有何不同？**  
+IMAP（互联网消息访问协议）允许您直接在服务器上访问电子邮件，支持多台设备访问同一帐户。相比之下，POP3（邮局协议 3）会下载邮件进行本地存储，并通常会将其从服务器上删除。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**如何使用 Aspose.Email 根据发件人过滤电子邮件？**  
+利用 `builder.From.Contains("sender@example.com")` 在你的 `ImapQueryBuilder` 过滤从特定地址发送的电子邮件。
 
-{{< /blocks/products/pf/main-container >}}
+**如果我的 IMAP 连接反复失败，我该怎么办？**  
+检查网络连接，验证服务器详细信息和凭据，并确保没有防火墙限制阻止端口（IMAP 通常为 143）。
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email 能有效处理大量电子邮件吗？**  
+是的，通过使用高效的查询构建和资源管理技术。

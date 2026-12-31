@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa quản lý email trên máy chủ Exchange bằng Aspose.Email for Java. Hướng dẫn này bao gồm kết nối, truy xuất và lưu trữ email."
-"title": "Làm chủ tự động hóa Exchange Server với Aspose.Email cho Java&#58; Kết nối và lưu trữ email hiệu quả"
+"title": "Làm chủ tự động hóa Exchange Server với Aspose.Email cho Java: Kết nối và lưu trữ email hiệu quả"
 "url": "/vi/java/exchange-server-integration/mastering-exchange-server-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tự động hóa Exchange Server với Aspose.Email cho Java: Kết nối và lưu trữ email hiệu quả
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ A5: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để 
 
 - **Tài liệu**: Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Email Aspose](https://reference.aspose.com/email/java/).
 - **Tải về**: Tải phiên bản mới nhất của Aspose.Email từ [Bản phát hành](https://releases.aspose.com/email/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

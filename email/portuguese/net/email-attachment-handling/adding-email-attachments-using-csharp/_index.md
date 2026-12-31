@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando anexos de e-mail usando C#
-
 
 ## Introdução aos anexos de e-mail e Aspose.Email para .NET
 
@@ -100,11 +93,3 @@ Com certeza! Você pode definir várias propriedades da classe MailMessage, como
 ### Existe uma versão de teste gratuita do Aspose.Email para .NET disponível?
 
 Sim, você pode baixar uma versão de teste gratuita do Aspose.Email para .NET para explorar seus recursos antes de fazer uma compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

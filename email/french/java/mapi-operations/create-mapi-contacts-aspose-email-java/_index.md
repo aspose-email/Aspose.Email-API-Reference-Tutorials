@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à créer et gérer efficacement vos contacts MAPI avec Aspose.Email pour Java. Ce guide couvre tous les aspects, de la création de contacts de base à la gestion détaillée, en passant par l'ajout d'informations professionnelles."
-"title": "Créer des contacts MAPI en Java à l'aide d'Aspose.Email &#58; un guide étape par étape"
+"title": "Créer des contacts MAPI en Java à l'aide d'Aspose.Email: un guide étape par étape"
 "url": "/fr/java/mapi-operations/create-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des contacts MAPI en Java avec Aspose.Email : guide étape par étape
 
 ## Introduction
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **Systèmes CRM :** Automatisez la création de contacts dans un logiciel de gestion de la relation client.
 2. **Clients de messagerie :** Améliorez les clients de messagerie en intégrant des fonctionnalités robustes de gestion des contacts.
 3. **Synchronisation du carnet d'adresses :** Utilisez cette fonctionnalité pour synchroniser les contacts sur différentes plates-formes et appareils.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

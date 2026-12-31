@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعزيز سرعة استرجاع البريد الإلكتروني: وضع الاتصال المتعدد POP3 في Aspose.Email .NET
 
 ## مقدمة
@@ -149,16 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 تتضمن الخطوات التالية التعمق أكثر في الميزات المتقدمة لـ Aspose.Email أو تخصيص إعداد عميل POP3 لتلبية الاحتياجات المحددة في مشاريعك.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو وضع الاتصال المتعدد في Aspose.Email لـ .NET؟**
-   - يتيح وضع الاتصال المتعدد إجراء اتصالات متعددة في وقت واحد بخادم POP3، مما يعزز سرعة استرجاع البيانات وكفاءتها.
-   
-2. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - استخدم أوامر التثبيت المقدمة عبر .NET CLI أو Package Manager لإضافة Aspose.Email إلى مشروعك.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**ما هو وضع الاتصال المتعدد في Aspose.Email لـ .NET؟**  
+يتيح وضع الاتصال المتعدد إجراء اتصالات متعددة في وقت واحد بخادم POP3، مما يعزز سرعة استرجاع البيانات وكفاءتها.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم أوامر التثبيت المقدمة عبر .NET CLI أو Package Manager لإضافة Aspose.Email إلى مشروعك.

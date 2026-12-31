@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση στις επαφές Gmail χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ if (group != null)
 - **Φόρουμ Υποστήριξης & Κοινότητας:** [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Αυτός ο οδηγός στοχεύει να αποτελέσει έναν ολοκληρωμένο πόρο, που σας επιτρέπει να διαχειρίζεστε αποτελεσματικά τις επαφές Gmail στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

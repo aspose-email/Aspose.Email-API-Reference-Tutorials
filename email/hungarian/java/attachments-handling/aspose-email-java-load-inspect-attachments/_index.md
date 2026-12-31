@@ -60,11 +60,6 @@ url: /hu/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML fájlok olvasása Java-ban és mellékletek ellenőrzése
 
 ## Bevezetés
@@ -197,17 +192,8 @@ A tanulás folytatásához látogassa meg az [Aspose Documentation](https://refe
 **Tesztelve:** Aspose.Email 25.4 (JDK 16)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan töltsünk be e‑mail üzeneteket az Aspose.Email for Java&#58; Lépésről‑lépésre útmutató](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Hogyan őrizzük meg a beágyazott üzeneteket EML fájlokban az Aspose.Email for Java használatával](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [EML fájl Java – Mellékletek kinyerése az Aspose.Email segítségével](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

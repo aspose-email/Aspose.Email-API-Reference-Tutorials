@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el filtrado avanzado de correo electrónico EWS con Aspose.Email .NET
 
 ## Introducción
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## Conclusión
 Este tutorial abordó técnicas avanzadas de filtrado de correo electrónico con Aspose.Email para .NET con EWS. Al dominar estas habilidades, podrá gestionar su bandeja de entrada de forma eficiente y mejorar su productividad al gestionar grandes volúmenes de correo electrónico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

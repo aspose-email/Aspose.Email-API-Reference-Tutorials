@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Quản lý hiệu quả các tác vụ trên Microsoft Exchange Server bằng Aspose.Email cho .NET. Học cách kết nối, liệt kê, phân tích và xóa tác vụ một cách dễ dàng."
-"title": "Master Aspose.Email .NET for Exchange Task Management&#58; Tích hợp liền mạch & Hoạt động"
+"title": "Master Aspose.Email .NET for Exchange Task Management: Tích hợp liền mạch & Hoạt động"
 "url": "/vi/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Kết nối và quản lý các tác vụ Exchange một cách dễ dàng
 
 ## Giới thiệu
@@ -227,11 +222,3 @@ Việc tối ưu hóa hiệu suất là rất quan trọng khi xử lý khối l
 - Theo dõi độ trễ mạng và tải máy chủ để tối ưu hóa thời gian phản hồi.
 
 Triển khai các biện pháp này để tăng cường khả năng mở rộng và độ tin cậy của các giải pháp quản lý tác vụ của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

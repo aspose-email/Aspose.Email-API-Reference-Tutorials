@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 Exchange Server 資料夾
 
 ## 介紹
@@ -154,16 +149,20 @@ for (ExchangeFolderInfo folderInfo : folderInfoCol) {
 
 ## 常見問題部分
 
-1. **什麼是 EWS？**
-   - Exchange Web 服務 (EWS) 是一種允許以程式設計方式與 Microsoft Exchange 伺服器互動的協定。
-2. **我可以在不購買許可證的情況下使用 Aspose.Email for Java 嗎？**
-   - 是的，先免費試用一下，探索其功能。
-3. **如何處理身份驗證錯誤？**
-   - 確保您的伺服器 URL 和憑證正確無誤。如果問題仍然存在，請檢查網路連線。
-4. **除了 EWS 之外，是否還支援其他協定？**
-   - 除了 EWS 之外，Aspose.Email 還支援 IMAP、POP3 和 SMTP 等多種協定。
-5. **我可以將 Aspose.Email 與其他 Java 框架整合嗎？**
-   - 是的，它可以無縫整合到 Spring Boot 應用程式或任何基於 Java 的專案中。
+**什麼是 EWS？**  
+Exchange Web 服務 (EWS) 是一種允許以程式設計方式與 Microsoft Exchange 伺服器互動的協定。
+
+**我可以在不購買許可證的情況下使用 Aspose.Email for Java 嗎？**  
+是的，先免費試用一下，探索其功能。
+
+**如何處理身份驗證錯誤？**  
+確保您的伺服器 URL 和憑證正確無誤。如果問題仍然存在，請檢查網路連線。
+
+**除了 EWS 之外，是否還支援其他協定？**  
+除了 EWS 之外，Aspose.Email 還支援 IMAP、POP3 和 SMTP 等多種協定。
+
+**我可以將 Aspose.Email 與其他 Java 框架整合嗎？**  
+是的，它可以無縫整合到 Spring Boot 應用程式或任何基於 Java 的專案中。
 
 ## 資源
 - **文件**： [Aspose Email for Java 文檔](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ for (ExchangeFolderInfo folderInfo : folderInfoCol) {
 - **免費試用**： [免費試用 Aspose Email](https://releases.aspose.com/email/java/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇 - 電子郵件部分](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

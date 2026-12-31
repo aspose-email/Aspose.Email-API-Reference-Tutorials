@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 偵測電子郵件中的嵌入訊息
 
 ## 介紹
@@ -148,16 +143,20 @@ foreach (var attachment in mailMsg.Attachments)
 
 ## 常見問題部分
 
-1. **我可以將 Aspose.Email for .NET 與舊版的 .NET Framework 一起使用嗎？**
-   - 是的，但請檢查 Aspose 的文檔以了解支援的框架，以確保相容性。
-2. **如何處理電子郵件中的多個嵌入訊息？**
-   - 遍歷附件集合並將偵測邏輯應用於每個附件。
-3. **使用 Aspose.Email 處理的電子郵件數量有限制嗎？**
-   - 不是，但效能可能會根據系統資源和電子郵件的複雜性而有所不同。
-4. **如果嵌入訊息檢查返回 false 但我懷疑電子郵件是嵌套的，我該怎麼辦？**
-   - 驗證附件的內容類型是否符合嵌入式訊息的預期標準。
-5. **除了偵測訊息之外，我可以使用 Aspose.Email 來管理附件嗎？**
-   - 當然！ Aspose.Email 提供了豐富的功能，可以處理各種附件類型和電子郵件功能。
+**我可以將 Aspose.Email for .NET 與舊版的 .NET Framework 一起使用嗎？**  
+是的，但請檢查 Aspose 的文檔以了解支援的框架，以確保相容性。
+
+**如何處理電子郵件中的多個嵌入訊息？**  
+遍歷附件集合並將偵測邏輯應用於每個附件。
+
+**使用 Aspose.Email 處理的電子郵件數量有限制嗎？**  
+不是，但效能可能會根據系統資源和電子郵件的複雜性而有所不同。
+
+**如果嵌入訊息檢查返回 false 但我懷疑電子郵件是嵌套的，我該怎麼辦？**  
+驗證附件的內容類型是否符合嵌入式訊息的預期標準。
+
+**除了偵測訊息之外，我可以使用 Aspose.Email 來管理附件嗎？**  
+當然！ Aspose.Email 提供了豐富的功能，可以處理各種附件類型和電子郵件功能。
 
 ## 資源
 - **文件**： [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ foreach (var attachment in mailMsg.Attachments)
 - **免費試用**： [從免費試用開始](https://releases.aspose.com/email/net/)
 - **臨時執照**： [點擊此處請求](https://purchase.aspose.com/temporary-license/)
 - **支援**： [訪問論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

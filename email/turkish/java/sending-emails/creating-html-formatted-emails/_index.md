@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile HTML Biçimli E-postalar Oluşturma
-
 
 ## giriiş
 
@@ -128,13 +121,3 @@ Evet, Aspose.Email for Java hem basit hem de karmaşık HTML e-postaları oluşt
 Java için Aspose.Email, e-posta teslim durumu bildirimlerini (DSN'ler) işleme ve e-posta teslimini izleme özellikleri sunar. E-posta açılışlarını, geri dönüşlerini ve diğer teslimle ilgili olayları izlemek için mantığı uygulayabilirsiniz.
 ### Aspose.Email for Java için ek kaynakları ve belgeleri nerede bulabilirim?
 Aspose.Email for Java API belgeleri sayfasında kapsamlı belgeler, eğitimler ve örnekler bulabilirsiniz: [Java API Belgeleri için Aspose.Email](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

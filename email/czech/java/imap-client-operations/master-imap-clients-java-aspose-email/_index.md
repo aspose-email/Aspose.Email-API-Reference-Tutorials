@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak konfigurovat a používat klienty IMAP v Javě s Aspose.Email. Objevte podrobné pokyny pro efektivní nastavení a správu e-mailových protokolů."
-"title": "Zvládnutí IMAP klientů v Javě&#58; Komplexní průvodce používáním Aspose.Email"
+"title": "Zvládnutí IMAP klientů v Javě: Komplexní průvodce používáním Aspose.Email"
 "url": "/cs/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí IMAP klientů v Javě s Aspose.Email
 
 ## Zavedení
@@ -206,11 +201,3 @@ Jste připraveni posunout automatizaci e-mailů v Javě na další úroveň? Za�
 
 3. **Mohu toto nastavení použít pro účty Gmail?**
    Ano, ale ujistěte se, že v nastavení účtu Google máte povolenou možnost „Povolit méně zabezpečené aplikace“ nebo používáte ověřování OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

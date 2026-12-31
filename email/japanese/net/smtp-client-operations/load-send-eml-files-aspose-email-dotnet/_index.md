@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して EML ファイルを読み込み、送信する方法
 
 ## 導入
@@ -165,20 +160,20 @@ Aspose.Email for .NET を使用して EML ファイルを読み込み、送信�
 
 ## FAQセクション
 
-1. **EML ファイルを読み込むときに添付ファイルをどのように処理すればよいですか?**
-   - 使用 `MailMessage.Attachments` 添付ファイルを管理するためのプロパティ。
+**EML ファイルを読み込むときに添付ファイルをどのように処理すればよいですか?**  
+使用 `MailMessage.Attachments` 添付ファイルを管理するためのプロパティ。
 
-2. **Aspose.Email は EML 以外の電子メール形式をサポートできますか?**
-   - はい、MSG や MHT を含むさまざまな形式をサポートしています。
+**Aspose.Email は EML 以外の電子メール形式をサポートできますか?**  
+はい、MSG や MHT を含むさまざまな形式をサポートしています。
 
-3. **SMTP サーバーに SSL/TLS が必要な場合はどうなりますか?**
-   - 設定する `SmtpClient` 適切なセキュリティ設定を使用して `client。SecurityOptions`.
+**SMTP サーバーに SSL/TLS が必要な場合はどうなりますか?**  
+設定する `SmtpClient` 適切なセキュリティ設定を使用して `client。SecurityOptions`.
 
-4. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストします。
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストします。
 
-5. **電子メールの送信時によくあるエラーと、それを修正するにはどうすればいいでしょうか?**
-   - よくある問題としては、資格情報やサーバー設定の誤りなどが挙げられます。すべての設定がSMTPプロバイダーの要件を満たしていることを確認してください。
+**電子メールの送信時によくあるエラーと、それを修正するにはどうすればいいでしょうか?**  
+よくある問題としては、資格情報やサーバー設定の誤りなどが挙げられます。すべての設定がSMTPプロバイダーの要件を満たしていることを確認してください。
 
 ## リソース
 
@@ -191,11 +186,3 @@ Aspose.Email for .NET を使用して EML ファイルを読み込み、送信�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドを読めば、Aspose.Email for .NET をプロジェクトで活用するための準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /ja/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java を使用したメールへの画像埋め込み方法
 
 HTMLメールに画像を直接埋め込むことで、メッセージが洗練された見た目になるだけでなく、画像が別ファイルではなくMIME本文の一部になるため、**メール添付サイズを削減**できます。このチュートリアルでは、**画像付きメールの作成方法**、CID参照を使用した画像の埋め込み、そして**メール向け画像最適化**のベストプラクティスを学び、最終的なペイロードが一般的なメールボックス制限を十分に下回るようにします。
@@ -176,18 +172,11 @@ A: はい。`<img>` タグに `width`/`height` 属性を追加します。例: `
 **Q: 埋め込み画像にサイズ制限はありますか？**  
 A: 厳密な SMTP の制限はありませんが、ほとんどのメールプロバイダーは総メールサイズを 5 MB 未満に保つことを推奨しています。画像サイズを最適化すれば、この制限内に収めやすくなります。
 
-**Last Updated:** 2026-12-12  
-**Tested with:** Aspose.Email for Java 24.11 (執筆時点の最新)  
-**Author:** Aspose
+**最終更新日:** 2026-12-12  
+**テスト環境:** Aspose.Email for Java 24.11 (執筆時点の最新)  
+**作者:** Aspose
 
 ## Related tutorials
 - [Aspose.Email を使用したメール添付サイズ制限管理](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Aspose Email Java でメール添付の送信を構築](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Aspose.Email for Java を使用して msg ファイルから添付ファイルを抽出する方法](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

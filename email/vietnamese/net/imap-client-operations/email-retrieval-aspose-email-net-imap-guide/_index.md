@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Làm chủ việc truy xuất email bằng Aspose.Email cho .NET. Học cách kết nối và truy vấn máy chủ IMAP, lọc email theo ngày, người gửi hoặc tên miền và tối ưu hóa hiệu suất."
-"title": "Hướng dẫn cuối cùng&#58; Truy xuất email bằng Aspose.Email cho .NET với các hoạt động của máy khách IMAP"
+"title": "Hướng dẫn cuối cùng: Truy xuất email bằng Aspose.Email cho .NET với các hoạt động của máy khách IMAP"
 "url": "/vi/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc truy xuất email với Aspose.Email cho .NET: Hướng dẫn truy vấn và máy khách IMAP tối ưu của bạn
 
 ## Giới thiệu
@@ -210,19 +205,15 @@ Bây giờ bạn đã khám phá các tính năng mạnh mẽ của Aspose.Email
 Khám phá thêm bằng cách tích hợp các khả năng khác của Aspose.Email hoặc tìm hiểu sâu hơn về các kỹ thuật truy vấn nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Email cho .NET là gì?**
-   - Nó hỗ trợ việc quản lý và truy xuất email liền mạch thông qua các giao thức IMAP, POP3 và SMTP.
-2. **Tôi có thể kết nối tới máy chủ IMAP an toàn bằng Aspose.Email không?**
-   - Có, cấu hình của bạn `ImapClient` với các tùy chọn SSL/TLS khi cần thiết.
-3. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và cấu trúc truy vấn hiệu quả để quản lý tài nguyên hiệu quả.
-4. **Có giải pháp thay thế nào cho Aspose.Email để truy xuất email trong .NET không?**
-   - Hãy xem xét các thư viện như MailKit hoặc System.Net.Mail, nhưng Aspose.Email cung cấp chức năng rộng hơn.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Công dụng chính của Aspose.Email cho .NET là gì?**  
+Nó hỗ trợ việc quản lý và truy xuất email liền mạch thông qua các giao thức IMAP, POP3 và SMTP.
 
-{{< /blocks/products/pf/main-container >}}
+**Tôi có thể kết nối tới máy chủ IMAP an toàn bằng Aspose.Email không?**  
+Có, cấu hình của bạn `ImapClient` với các tùy chọn SSL/TLS khi cần thiết.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và cấu trúc truy vấn hiệu quả để quản lý tài nguyên hiệu quả.
 
-{{< blocks/products/products-backtop-button >}}
+**Có giải pháp thay thế nào cho Aspose.Email để truy xuất email trong .NET không?**  
+Hãy xem xét các thư viện như MailKit hoặc System.Net.Mail, nhưng Aspose.Email cung cấp chức năng rộng hơn.

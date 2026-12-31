@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace e-mailů s Aspose.Email pro Javu: Komplexní tutoriál pro odesílání e-mailů
 
 ## Zavedení
@@ -187,11 +182,3 @@ Dodržování osvědčených postupů zajišťuje, že vaše aplikace zůstane r
 
 ## Závěr
 Nyní jste zvládli základy odesílání e-mailů pomocí Aspose.Email pro Javu. S těmito znalostmi můžete automatizovat různé úkoly, které zahrnují e-mailovou komunikaci ve vašich aplikacích. Experimentujte dále s pokročilými funkcemi, jako jsou přílohy, nebo s integrací s jinými službami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

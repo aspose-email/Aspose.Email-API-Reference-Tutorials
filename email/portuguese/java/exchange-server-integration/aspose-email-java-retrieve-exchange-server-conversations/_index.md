@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperar conversas do Exchange Server usando Aspose.Email para Java
 
 ## Introdução
@@ -140,16 +135,20 @@ Você aprendeu a se conectar a um servidor Exchange usando o Aspose.Email para J
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para Java?**
-   - Uma biblioteca que simplifica o trabalho com servidores de e-mail em aplicativos Java.
-2. **Como lidar com grandes volumes de conversas?**
-   - Processe dados em pedaços gerenciáveis para evitar problemas de memória.
-3. **Posso usar esse recurso sem adquirir uma licença?**
-   - Comece com uma avaliação gratuita ou uma licença temporária para fins de avaliação.
-4. **E se minha conexão com o servidor Exchange falhar?**
-   - Verifique as configurações de rede e verifique as credenciais do servidor.
-5. **Como integro o Aspose.Email com outras estruturas Java?**
-   - Utilize sua API em seus projetos existentes, garantindo compatibilidade com seu sistema de construção, como o Maven.
+**O que é Aspose.Email para Java?**  
+Uma biblioteca que simplifica o trabalho com servidores de e-mail em aplicativos Java.
+
+**Como lidar com grandes volumes de conversas?**  
+Processe dados em pedaços gerenciáveis para evitar problemas de memória.
+
+**Posso usar esse recurso sem adquirir uma licença?**  
+Comece com uma avaliação gratuita ou uma licença temporária para fins de avaliação.
+
+**E se minha conexão com o servidor Exchange falhar?**  
+Verifique as configurações de rede e verifique as credenciais do servidor.
+
+**Como integro o Aspose.Email com outras estruturas Java?**  
+Utilize sua API em seus projetos existentes, garantindo compatibilidade com seu sistema de construção, como o Maven.
 
 ## Recursos
 
@@ -159,11 +158,3 @@ Você aprendeu a se conectar a um servidor Exchange usando o Aspose.Email para J
 - [Teste grátis](https://releases.aspose.com/email/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

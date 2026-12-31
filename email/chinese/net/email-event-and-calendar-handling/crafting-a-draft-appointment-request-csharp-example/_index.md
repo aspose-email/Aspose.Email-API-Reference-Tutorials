@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 制定预约请求草稿 - C# 示例
-
 
 在当今快节奏的世界里，有效的沟通是维持成功业务关系的关键。发送结构良好、专业撰写的预约请求邮件可以大大提高您获得重要会议的机会。在本指南中，我们将逐步讲解如何使用 Aspose.Email for .NET 库创建预约请求邮件草稿。本分步教程将帮助您将此功能无缝集成到您的 C# 应用程序中。
 
@@ -122,11 +115,3 @@ draftMessage.AddAlternateView(appointment.RequestApointment());
 ### 在哪里可以找到有关 Aspose.Email for .NET 的更多信息？
 
 如需更详细的文档和资源，您可以访问 [Aspose.Email for .NET 参考](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

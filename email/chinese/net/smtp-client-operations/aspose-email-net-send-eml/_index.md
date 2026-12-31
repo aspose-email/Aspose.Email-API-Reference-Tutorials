@@ -6,19 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 通过 EML 发送电子邮件：综合指南
 
 ## 介绍
 
 您是否希望将电子邮件功能无缝集成到您的 .NET 应用程序中？无论您是要自动发送电子邮件还是管理通信工作流，高效处理电子邮件都能节省时间并减少错误。本指南将向您展示如何使用 Aspose.Email for .NET 加载和发送 EML 格式的电子邮件。
-
-**主要关键字：** Aspose.Email .NET  
-**次要关键词：** 电子邮件自动化、SMTP 客户端配置、.NET 开发
 
 ### 您将学到什么：
 - 如何从 EML 文件加载电子邮件消息
@@ -155,20 +147,20 @@ catch (Exception ex)
 
 ## 常见问题解答部分
 
-1. **Aspose.Email for .NET 用于什么？**  
-   它是一个功能强大的电子邮件管理库，包括以各种格式读取、编写和发送电子邮件。
+**Aspose.Email for .NET 用于什么？**  
+它是一个功能强大的电子邮件管理库，包括以各种格式读取、编写和发送电子邮件。
 
-2. **我可以使用 Aspose.Email 发送 HTML 电子邮件吗？**  
-   是的，您可以通过设置 `IsBodyHtml` 属性为 true。
+**我可以使用 Aspose.Email 发送 HTML 电子邮件吗？**  
+是的，您可以通过设置 `IsBodyHtml` 属性为 true。
 
-3. **如何处理 SMTP 身份验证错误？**  
-   确保您的凭据正确并且您的服务器允许来自您的 IP 地址的连接。
+**如何处理 SMTP 身份验证错误？**  
+确保您的凭据正确并且您的服务器允许来自您的 IP 地址的连接。
 
-4. **Aspose.Email 是否支持 EML 文件中的附件？**  
-   是的，您可以使用 `MailMessage` 班级。
+**Aspose.Email 是否支持 EML 文件中的附件？**  
+是的，您可以使用 `MailMessage` 班级。
 
-5. **我可以使用这个库进行批量电子邮件处理吗？**  
-   当然！您可以通过循环发送多封邮件来优化性能，同时高效管理资源。
+**我可以使用这个库进行批量电子邮件处理吗？**  
+当然！您可以通过循环发送多封邮件来优化性能，同时高效管理资源。
 
 ## 资源
 
@@ -180,11 +172,3 @@ catch (Exception ex)
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 探索这些资源以充分利用 Aspose.Email for .NET 并增强应用程序的电子邮件功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

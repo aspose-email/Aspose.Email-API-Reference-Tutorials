@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して電子メール配信リストを作成し保存する方法
 
 ## 導入
@@ -59,7 +54,7 @@ Aspose.Email for .NET を最大限に活用するには、ライセンスが必�
 
 ### 基本的な初期化
 
-Aspose.Email for .NETをインストールし、ライセンスを取得したら、プロジェクト内で初期化します。通常、ライセンスファイルの設定と、次のような必要な名前空間のインポートが含まれます。 `Aspose。Email.Mapi`.
+Aspose.Email for .NETをインストールし、ライセンスを取得したら、プロジェクト内で初期化します。通常、ライセンスファイルの設定と、次のような必要な名前空間のインポートが含まれます。 `Aspose.Email.Mapi`.
 
 ```csharp
 // ライセンスの初期化
@@ -134,20 +129,20 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - これは、.NET アプリケーションで電子メールを操作するために設計された包括的なライブラリです。
+**Aspose.Email for .NET とは何ですか?**  
+これは、.NET アプリケーションで電子メールを操作するために設計された包括的なライブラリです。
 
-2. **プログラムで配布リストを作成できますか?**
-   - はい、上記の手順を使用します。
+**プログラムで配布リストを作成できますか?**  
+はい、上記の手順を使用します。
 
-3. **大規模なメールリストを処理するにはどうすればよいですか?**
-   - バッチ処理と効率的なメモリ管理技術を実装します。
+**大規模なメールリストを処理するにはどうすればよいですか?**  
+バッチ処理と効率的なメモリ管理技術を実装します。
 
-4. **Aspose.Email for .NET に関する詳細なリソースはどこで入手できますか?**
-   - 訪問 [公式文書](https://reference。aspose.com/email/net/).
+**Aspose.Email for .NET に関する詳細なリソースはどこで入手できますか?**  
+訪問 [公式文書](https://reference。aspose.com/email/net/).
 
-5. **ライセンスの有効期限が切れた場合はどうすればいいですか?**
-   - 新しいライセンスを購入するか、既存のライセンスを更新することを検討してください。 [Aspose サイト](https://purchase。aspose.com/buy).
+**ライセンスの有効期限が切れた場合はどうすればいいですか?**  
+新しいライセンスを購入するか、既存のライセンスを更新することを検討してください。 [Aspose サイト](https://purchase。aspose.com/buy).
 
 ## リソース
 - **ドキュメント**： [Aspose.Email for .NET の詳細はこちら](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 - **無料トライアル**： [無料トライアルから始めましょう](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [ここで問題と解決策を議論する](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

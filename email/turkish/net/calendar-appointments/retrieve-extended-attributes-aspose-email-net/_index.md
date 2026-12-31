@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Takvim Öğelerinde Genişletilmiş Nitelikler Nasıl Alınır | EWS Entegrasyon Kılavuzu
 
 ## giriiş
@@ -154,11 +149,3 @@ Ziyaret etmek [Aspose'un web sitesi](https://purchase.aspose.com/temporary-licen
 - **Destek Forumu:** https://forum.aspose.com/c/e-posta/10
 
 Aspose.Email ve yetenekleri hakkındaki anlayışınızı derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

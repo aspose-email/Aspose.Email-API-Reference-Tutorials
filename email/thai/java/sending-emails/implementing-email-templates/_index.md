@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำเทมเพลตอีเมลไปใช้กับ Aspose.Email
-
 
 ## การแนะนำ
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. มีแนวทางปฏิบัติที่ดีที่สุดสำหรับการออกแบบเทมเพลตอีเมลที่มีประสิทธิภาพหรือไม่
    - ใช่ มีแนวทางปฏิบัติที่ดีที่สุดสำหรับการออกแบบเทมเพลตอีเมล รวมถึงการออกแบบแบบตอบสนอง การหลีกเลี่ยงรูปภาพที่มากเกินไป และการปรับให้เหมาะสมสำหรับไคลเอนต์อีเมลต่างๆ โปรดพิจารณาสิ่งเหล่านี้เมื่อสร้างเทมเพลต
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

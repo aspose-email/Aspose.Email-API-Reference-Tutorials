@@ -67,10 +67,6 @@ url: /es/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer archivos adjuntos de Outlook PST en Java
 
 ## Introducción
@@ -221,18 +217,16 @@ A: Absolutamente. Antes de llamar a `extractAttachments`, puede inspeccionar cad
 **Q:** *¿Necesito una licencia para desarrollo?*  
 A: Una licencia temporal es suficiente para pruebas. Para producción, compre una licencia completa para eliminar las limitaciones de evaluación.
 
-## FAQ adicional (compatible con IA)
-
-**Q:** *¿Cómo puedo extraer solo archivos adjuntos PDF (java extract pdf attachments)?*  
+**Q: *¿Cómo puedo extraer solo archivos adjuntos PDF (java extract pdf attachments)?***  
 A: Después de obtener cada `MapiAttachment`, verifique la extensión del archivo con `attachment.getLongFileName().endsWith(".pdf")` antes de guardar.
 
-**Q:** *¿Dónde puedo encontrar ejemplos de código más detallados para el aspose email java tutorial?*  
+**Q: *¿Dónde puedo encontrar ejemplos de código más detallados para el aspose email java tutorial?***  
 A: La documentación oficial y el repositorio de ejemplos proporcionan ejemplos extensos—vea los enlaces a continuación.
 
-**Q:** *¿Es la biblioteca compatible con versiones más recientes de Java (p.ej., JDK 21)?*  
+**Q: *¿Es la biblioteca compatible con versiones más recientes de Java (p.ej., JDK 21)?***  
 A: Sí, Aspose.Email para Java es compatible hacia adelante; solo asegúrese de usar el clasificador apropiado (p.ej., `jdk21`) cuando esté disponible.
 
-**Q:** *¿Puedo ejecutar esta extracción como un trabajo programado en un servidor Linux?*  
+**Q: *¿Puedo ejecutar esta extracción como un trabajo programado en un servidor Linux?***  
 A: Absolutamente. Empaquete el código en un JAR, configure un trabajo cron y asegúrese de que el servidor tenga el JDK y el entorno Maven requeridos.
 
 ## Recursos
@@ -255,12 +249,3 @@ A: Absolutamente. Empaquete el código en un JAR, configure un trabajo cron y as
 - [Efficiently Load and Process Outlook PST Files Using Aspose.Email for Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [How to Extract Outlook PST Messages Using Aspose.Email for Java: A Complete Guide](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Manipulate PST Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

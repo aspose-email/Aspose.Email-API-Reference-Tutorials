@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Outlook 任务管理
 
 ## 介绍
@@ -158,16 +153,21 @@ class Program
 准备好迈出下一步了吗？立即在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 并按照他们的指示获取临时许可证。
-2. **我可以将任务管理与其他软件系统集成吗？**
-   - 是的，您可以使用 API 将 Aspose.Email 功能与 CRM 或 ERP 系统连接起来，以自动执行任务创建和更新。
-3. **创建 PST 文件时常见错误有哪些？**
-   - 常见问题包括文件路径错误和权限问题。请确保您的应用程序对指定目录具有写入权限。
-4. **是否可以更新现有的 MAPI 任务？**
-   - 是的，您可以通过从 PST 文件加载任务来检索和修改任务 `MapiMessage.Load` 并更新其属性。
-5. **如何高效地处理大量任务？**
-   - 考虑批量处理任务并优化异步操作的代码以提高性能。
+
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 并按照他们的指示获取临时许可证。
+
+**我可以将任务管理与其他软件系统集成吗？**  
+是的，您可以使用 API 将 Aspose.Email 功能与 CRM 或 ERP 系统连接起来，以自动执行任务创建和更新。
+
+**创建 PST 文件时常见错误有哪些？**  
+常见问题包括文件路径错误和权限问题。请确保您的应用程序对指定目录具有写入权限。
+
+**是否可以更新现有的 MAPI 任务？**  
+是的，您可以通过从 PST 文件加载任务来检索和修改任务 `MapiMessage.Load` 并更新其属性。
+
+**如何高效地处理大量任务？**  
+考虑批量处理任务并优化异步操作的代码以提高性能。
 
 ## 资源
 - [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ class Program
 - [免费试用版](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

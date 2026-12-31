@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Exchange Servers 掌握 .NET 中区分大小写的电子邮件过滤
 
 ## 介绍
@@ -150,20 +145,20 @@ Aspose.Email for .NET 为各种场景下的电子邮件管理提供了强大的�
 
 ## 常见问题解答部分
 
-**1.如何安装 Aspose.Email for .NET？**
-- 使用 .NET CLI 命令 `dotnet add package Aspose.Email`或通过包管理器 `Install-Package Aspose。Email`.
+**1.如何安装 Aspose.Email for .NET？**  
+使用 .NET CLI 命令 `dotnet add package Aspose.Email`或通过包管理器 `Install-Package Aspose.Email`.
 
-**2. 什么是区分大小写的电子邮件过滤？**
-- 指搜索主题或内容中大小写完全符合搜索条件的电子邮件。
+**2. 什么是区分大小写的电子邮件过滤？**  
+指搜索主题或内容中大小写完全符合搜索条件的电子邮件。
 
-**3. 我可以免费使用Aspose.Email吗？**
-- 是的，您可以先免费试用。如需进一步评估，请获取临时许可证。
+**3. 我可以免费使用Aspose.Email吗？**  
+是的，您可以先免费试用。如需进一步评估，请获取临时许可证。
 
-**4. 连接到 Exchange 服务器时有哪些常见问题？**
-- 确保您的凭据和服务器 URL 正确无误。请检查网络连接和防火墙设置，看看是否有阻止连接的情况。
+**4. 连接到 Exchange 服务器时有哪些常见问题？**  
+确保您的凭据和服务器 URL 正确无误。请检查网络连接和防火墙设置，看看是否有阻止连接的情况。
 
-**5.如何处理大量电子邮件过滤？**
-- 使用特定条件优化查询，并在必要时对结果进行分页，以有效管理内存使用情况。
+**5.如何处理大量电子邮件过滤？**  
+使用特定条件优化查询，并在必要时对结果进行分页，以有效管理内存使用情况。
 
 ## 资源
 
@@ -173,11 +168,3 @@ Aspose.Email for .NET 为各种场景下的电子邮件管理提供了强大的�
 - **免费试用**： [尝试 Aspose.Email](https://releases.aspose.com/email/net/)
 - **临时执照**： [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

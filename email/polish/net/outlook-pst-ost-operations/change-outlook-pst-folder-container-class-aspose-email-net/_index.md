@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić klasę kontenera folderu PST programu Outlook przy użyciu Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -156,11 +151,3 @@ A: Przetwarzaj dane w łatwych do opanowania blokach, wykorzystuj efektywne prak
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z Aspose.Email dla .NET już dziś i zmień sposób obsługi plików PST programu Outlook!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

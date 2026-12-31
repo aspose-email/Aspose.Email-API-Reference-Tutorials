@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان فئات البريد الإلكتروني في Outlook باستخدام Aspose.Email .NET: دليل شامل
 
 ## مقدمة
@@ -148,17 +143,20 @@ FollowUpManager.ClearCategories(msg);
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - مكتبة مصممة لإدارة عمليات البريد الإلكتروني في تطبيقات .NET، بما في ذلك معالجة رسائل Outlook.
-   
-2. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - استخدم مديري الحزم NuGet أو .NET CLI كما هو موضح في قسم الإعداد.
-3. **هل يمكنني استخدام نسخة تجريبية مجانية من Aspose.Email؟**
-   - نعم، يمكنك تنزيل ترخيص مؤقت لتقييم ميزاته.
-4. **ما هي بعض المشكلات الشائعة عند تعيين الفئات؟**
-   - تعد مسارات الملفات غير الصحيحة وأسماء الفئات غير المتطابقة من المشكلات النموذجية؛ لذا تأكد من الدقة لتجنب الأخطاء.
-5. **كيف يمكنني تحسين الأداء باستخدام Aspose.Email؟**
-   - ركز على الاستخدام الفعال للذاكرة، خاصة عند معالجة كميات كبيرة من الرسائل.
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة مصممة لإدارة عمليات البريد الإلكتروني في تطبيقات .NET، بما في ذلك معالجة رسائل Outlook.
+
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم مديري الحزم NuGet أو .NET CLI كما هو موضح في قسم الإعداد.
+
+**هل يمكنني استخدام نسخة تجريبية مجانية من Aspose.Email؟**  
+نعم، يمكنك تنزيل ترخيص مؤقت لتقييم ميزاته.
+
+**ما هي بعض المشكلات الشائعة عند تعيين الفئات؟**  
+تعد مسارات الملفات غير الصحيحة وأسماء الفئات غير المتطابقة من المشكلات النموذجية؛ لذا تأكد من الدقة لتجنب الأخطاء.
+
+**كيف يمكنني تحسين الأداء باستخدام Aspose.Email؟**  
+ركز على الاستخدام الفعال للذاكرة، خاصة عند معالجة كميات كبيرة من الرسائل.
 
 ## موارد
 
@@ -167,11 +165,3 @@ FollowUpManager.ClearCategories(msg);
 - **رخصة الشراء:** [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [جرب Aspose.Email مجانًا](https://releases.aspose.com/email/net/)
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

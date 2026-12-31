@@ -32,7 +32,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -61,17 +61,10 @@ url: /ja/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose を使用した ics ファイルの生成とドラフト アポイントメント作成
 
 ## はじめに
 もし **generate ics file java** を行い、Outlook の会議ドラフトを自動化したい場合は、ここが適切な場所です。このチュートリアルでは、標準準拠の ICS ファイルを作成し、ドラフト .msg に添付し、Aspose.Email for Java を使用してすべてを保存する手順を説明します。最終的に、Maven 依存関係のインストールから送信準備が整ったドラフト アポイントメントリクエストまで、エンドツーエンドのフローが完成します。
-
-**Keywords:** Aspose.Email Java, Draft Email Appointment, Java Programming
 
 このガイドでは、以下をカバーします:
 - Aspose.Email を使用した環境設定（Maven 依存関係 aspose email を含む）
@@ -201,7 +194,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### 手順 4: ドラフトリクエストの保存
 メッセージと添付を `MapiMessage` に変換し、保存します。`MapiMessage` は .msg ファイルとしてメール項目を永続化する Outlook 形式です。
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **Why?** `.msg` 形式で保存すると、Microsoft Outlook やこの形式をサポートする他のメールクライアントと容易に統合でき、実質的に **save draft outlook msg** が実現します。
 
 ## トラブルシューティングのヒント
@@ -255,12 +247,3 @@ A: 公式ドキュメントは [Aspose のドキュメントページ](https://r
 - [How to Read Multiple Calendar Events from an ICS File Using Aspose.Email in Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Create Calendar Sharing Invitation with Aspose.Email for Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [How to Extract Outlook Calendar Items to ICS Using Aspose.Email for Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

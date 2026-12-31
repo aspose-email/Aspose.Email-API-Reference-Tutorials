@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل EML إلى MSG باستخدام Aspose.Email .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -183,11 +178,3 @@ A5: من خلال تحديد خيارات الترميز مثل Unicode، يضم
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لتحويل EML إلى MSG بثقة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

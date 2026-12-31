@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Différenciation des pièces jointes en ligne et standard – Approche C#
-
 
 ## Introduction à la différenciation des pièces jointes en ligne et standard – Approche C#
 
@@ -115,11 +108,3 @@ Vous pouvez accéder au contenu d'une pièce jointe en ligne en utilisant les pr
 ### Puis-je enregistrer des pièces jointes régulières dans un emplacement spécifique sur le disque ?
 
 Absolument ! Vous pouvez enregistrer des pièces jointes régulières à un emplacement spécifique sur le disque en utilisant l' `Save` méthode de l'objet de pièce jointe et en fournissant le chemin de fichier souhaité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,12 +49,6 @@ schemas:
       their attachments.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Send Email Java with Attachments using Aspose.Email
 
 In this tutorial you’ll learn **how to send email java** with one or more document attachments by using the powerful Aspose.Email for Java library. Whether you’re building an automated notification system, a bulk‑mailing tool, or a reporting service, handling attachments is a frequent requirement, and Aspose.Email makes it straightforward and reliable.
@@ -188,11 +182,3 @@ public class ExtractAttachments {
 - [How to Send Email with Attachments Using Aspose.Email for Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Extract attachments from email using Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [Master Email Management in Java with Aspose.Email: Create and Save Emails Effortlessly](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

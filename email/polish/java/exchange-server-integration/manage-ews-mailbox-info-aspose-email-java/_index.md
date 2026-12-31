@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie informacjami o skrzynce pocztowej EWS za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -131,16 +126,20 @@ Aby jeszcze lepiej wykorzystać możliwości Aspose.Email, rozważ zapoznanie si
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Email dla Java?**
-   - Zgodny pakiet JDK (najlepiej w wersji 16 lub nowszej) i Maven do zarządzania zależnościami.
-2. **Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z EWS?**
-   - Sprawdź swoje dane uwierzytelniające i upewnij się, że mają one niezbędne uprawnienia na serwerze Exchange.
-3. **Czy mogę zarządzać wieloma skrzynkami pocztowymi jednocześnie?**
-   - Tak, poprzez tworzenie osobnych `EWSClient` wystąpień dla każdej skrzynki pocztowej.
-4. **Co powinienem zrobić, jeśli moja aplikacja działa wolno?**
-   - Zoptymalizuj wywołania sieciowe i przejrzyj swoje praktyki zarządzania pamięcią Java.
-5. **W jaki sposób mogę być na bieżąco z aktualizacjami Aspose.Email dla Java?**
-   - Regularnie sprawdzaj oficjalną dokumentację i pobieraj nowe wersje z ich witryny.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Email dla Java?**  
+Zgodny pakiet JDK (najlepiej w wersji 16 lub nowszej) i Maven do zarządzania zależnościami.
+
+**Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z EWS?**  
+Sprawdź swoje dane uwierzytelniające i upewnij się, że mają one niezbędne uprawnienia na serwerze Exchange.
+
+**Czy mogę zarządzać wieloma skrzynkami pocztowymi jednocześnie?**  
+Tak, poprzez tworzenie osobnych `EWSClient` wystąpień dla każdej skrzynki pocztowej.
+
+**Co powinienem zrobić, jeśli moja aplikacja działa wolno?**  
+Zoptymalizuj wywołania sieciowe i przejrzyj swoje praktyki zarządzania pamięcią Java.
+
+**W jaki sposób mogę być na bieżąco z aktualizacjami Aspose.Email dla Java?**  
+Regularnie sprawdzaj oficjalną dokumentację i pobieraj nowe wersje z ich witryny.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Aby jeszcze lepiej wykorzystać możliwości Aspose.Email, rozważ zapoznanie si
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony, aby wykorzystać moc Aspose.Email for Java w zarządzaniu i automatyzacji przepływów pracy poczty e-mail. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

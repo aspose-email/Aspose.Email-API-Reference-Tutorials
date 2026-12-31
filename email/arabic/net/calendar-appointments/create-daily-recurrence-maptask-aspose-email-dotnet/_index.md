@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مهمة MapiTask يومية متكررة باستخدام Aspose.Email لـ .NET | دليل خطوة بخطوة
 
 ## مقدمة
@@ -138,16 +133,21 @@ task.Save(dataDir + "/SetDailyNeverEndRecurrence_out.msg", TaskSaveFormat.Msg);
 هل أنت مستعد لتطوير مهاراتك؟ جرّب تطبيق هذه المفاهيم في مشروع اليوم!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو استخدام Aspose.Email لـ .NET؟**
-   - إنها مكتبة شاملة للتعامل مع البريد الإلكتروني والتقويم والعمليات المرتبطة بالمهام برمجيًا في تطبيقات .NET.
-2. **هل يمكنني تعيين أنماط تكرار أخرى غير اليومية؟**
-   - نعم، يمكنك تكوين أنماط التكرار الأسبوعية أو الشهرية أو المخصصة باستخدام `MapiCalendarRecurrencePatternType`.
-3. **هل من الممكن حفظ المهام بصيغة أخرى غير .msg؟**
-   - يدعم Aspose.Email تنسيقات مختلفة؛ راجع [تنسيق حفظ المهمة](https://reference.aspose.com/email/net/) لمزيد من الخيارات.
-4. **كيف أتعامل مع الاستثناءات أثناء حفظ المهام؟**
-   - قم بتنفيذ كتل try-catch حول منطق حفظ المهام الخاص بك لإدارة أي أخطاء بسلاسة.
-5. **أين يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   - قم بزيارة [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/) لطلب واحد.
+
+**ما هو استخدام Aspose.Email لـ .NET؟**  
+إنها مكتبة شاملة للتعامل مع البريد الإلكتروني والتقويم والعمليات المرتبطة بالمهام برمجيًا في تطبيقات .NET.
+
+**هل يمكنني تعيين أنماط تكرار أخرى غير اليومية؟**  
+نعم، يمكنك تكوين أنماط التكرار الأسبوعية أو الشهرية أو المخصصة باستخدام `MapiCalendarRecurrencePatternType`.
+
+**هل من الممكن حفظ المهام بصيغة أخرى غير .msg؟**  
+يدعم Aspose.Email تنسيقات مختلفة؛ راجع [تنسيق حفظ المهمة](https://reference.aspose.com/email/net/) لمزيد من الخيارات.
+
+**كيف أتعامل مع الاستثناءات أثناء حفظ المهام؟**  
+قم بتنفيذ كتل try-catch حول منطق حفظ المهام الخاص بك لإدارة أي أخطاء بسلاسة.
+
+**أين يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+قم بزيارة [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/) لطلب واحد.
 
 ## موارد
 - [التوثيق](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ task.Save(dataDir + "/SetDailyNeverEndRecurrence_out.msg", TaskSaveFormat.Msg);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

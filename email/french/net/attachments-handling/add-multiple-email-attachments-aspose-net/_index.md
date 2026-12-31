@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter plusieurs pièces jointes à un e-mail avec Aspose.Email pour .NET
 
 ## Introduction
 
 Dans le monde numérique actuel, l'envoi d'e-mails avec pièces jointes est une tâche courante, qu'il s'agisse de partager des documents, des images ou des feuilles de calcul. Cependant, joindre manuellement chaque fichier peut s'avérer fastidieux et source d'erreurs. Ce guide complet vous explique comment optimiser ce processus grâce à Aspose.Email pour .NET, une puissante bibliothèque qui simplifie la gestion des e-mails.
-
-**Mots-clés:** Aspose.Email .NET, ajout de plusieurs pièces jointes
 
 ### Ce que vous apprendrez
 - Comment configurer votre environnement avec Aspose.Email pour .NET.
@@ -149,16 +142,21 @@ Découvrez d’autres fonctionnalités d’Aspose.Email pour améliorer davantag
 **Appel à l'action :** Essayez d’implémenter cette solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Comment gérer les pièces jointes volumineuses avec Aspose.Email ?**
-   - Pensez à utiliser des API de streaming et à compresser les fichiers avant de les joindre.
-2. **Aspose.Email peut-il gérer différents formats de fichiers ?**
-   - Oui, il prend en charge une large gamme de types MIME pour différents formats de fichiers.
-3. **Quelles sont les erreurs SMTP courantes avec Aspose.Email ?**
-   - Les problèmes courants incluent les échecs d’authentification et les configurations de serveur incorrectes.
-4. **Y a-t-il une limite au nombre de pièces jointes que je peux ajouter ?**
-   - La limite dépend de votre fournisseur de messagerie, mais il est généralement conseillé de la maintenir en dessous de 20.
-5. **Comment résoudre les erreurs de pièces jointes ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects, vérifiez les autorisations suffisantes et vérifiez les paramètres SMTP.
+
+**Comment gérer les pièces jointes volumineuses avec Aspose.Email ?**  
+Pensez à utiliser des API de streaming et à compresser les fichiers avant de les joindre.
+
+**Aspose.Email peut-il gérer différents formats de fichiers ?**  
+Oui, il prend en charge une large gamme de types MIME pour différents formats de fichiers.
+
+**Quelles sont les erreurs SMTP courantes avec Aspose.Email ?**  
+Les problèmes courants incluent les échecs d’authentification et les configurations de serveur incorrectes.
+
+**Y a-t-il une limite au nombre de pièces jointes que je peux ajouter ?**  
+La limite dépend de votre fournisseur de messagerie, mais il est généralement conseillé de la maintenir en dessous de 20.
+
+**Comment résoudre les erreurs de pièces jointes ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects, vérifiez les autorisations suffisantes et vérifiez les paramètres SMTP.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -167,11 +165,3 @@ Découvrez d’autres fonctionnalités d’Aspose.Email pour améliorer davantag
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

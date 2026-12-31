@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit vlastní záhlaví e-mailů pomocí Aspose.Email pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -172,11 +167,3 @@ A: Rozhodně! Přílohy můžete přidat pomocí `Attachments.Add()` metoda na v
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 S touto příručkou jste dobře vybaveni pro práci s vlastními záhlavími e-mailů pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

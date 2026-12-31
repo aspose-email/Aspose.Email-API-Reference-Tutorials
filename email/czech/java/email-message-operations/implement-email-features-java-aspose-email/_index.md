@@ -53,11 +53,6 @@ url: /cs/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odeslat e‑mail v Javě pomocí Aspose.Email
 
 ## Úvod
@@ -208,12 +203,3 @@ A: Ověřte pravidla firewallu, potvrďte dostupnost SMTP portu a dvakrát zkont
 - [Mistrovství v Aspose.Email pro Javu: Komplexní průvodce automatizací e‑mailů a operacemi SMTP klienta](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Odesílání e‑mailů přes Exchange Server pomocí Aspose.Email pro Javu: Komplexní průvodce](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Odesílání e‑mailů s možností hlasování pomocí Aspose.Email pro Javu: Komplexní průvodce](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

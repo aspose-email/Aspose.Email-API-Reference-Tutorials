@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить ImapClient с Aspose.Email для .NET для эффективного управления флагами электронной почты. Следуйте этому пошаговому руководству для бесшовной интеграции."
-"title": "Как настроить ImapClient и удалить флаги электронной почты с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как настроить ImapClient и удалить флаги электронной почты с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/imap-client-operations/configure-imapclient-remove-email-flags-asposeemail-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить ImapClient и удалить флаги электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -143,11 +138,3 @@ catch (Exception ex)
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

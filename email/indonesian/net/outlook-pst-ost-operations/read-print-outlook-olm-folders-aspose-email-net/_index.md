@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca dan Mencetak Jalur Folder OLM Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -147,17 +142,21 @@ Dalam panduan ini, Anda telah mempelajari cara membaca dan mencetak jalur folder
 Siap menerapkan solusi ini dalam proyek Anda? Mulailah dengan bereksperimen dengan potongan kode yang disediakan dan sesuaikan dengan kebutuhan Anda. Selamat membuat kode!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani berkas OLM berukuran besar secara efisien?**
-   - Gunakan teknik pembacaan buffer dan kelola penggunaan memori secara hati-hati untuk mencegah kemacetan kinerja.
-   
-2. **Bisakah Aspose.Email digunakan untuk format selain OLM?**
-   - Ya, mendukung berbagai format file email seperti PST, MSG, EML, dan banyak lagi.
-3. **Apa keuntungan menggunakan lisensi sementara?**
-   - Lisensi sementara memungkinkan Anda mengevaluasi semua fitur tanpa batasan selama periode penilaian Anda.
-4. **Bagaimana cara mengintegrasikan fungsi ini dengan sistem lain?**
-   - Memanfaatkan titik akhir API atau mekanisme ekspor data untuk menghubungkan informasi struktur folder dengan sistem CRM atau basis data.
-5. **Apa persyaratan sistem untuk menggunakan Aspose.Email?**
-   - Pastikan Anda telah menginstal .NET Core SDK dan menyiapkan Visual Studio di mesin pengembangan Anda.
+
+**Bagaimana cara menangani berkas OLM berukuran besar secara efisien?**  
+Gunakan teknik pembacaan buffer dan kelola penggunaan memori secara hati-hati untuk mencegah kemacetan kinerja.
+
+**Bisakah Aspose.Email digunakan untuk format selain OLM?**  
+Ya, mendukung berbagai format file email seperti PST, MSG, EML, dan banyak lagi.
+
+**Apa keuntungan menggunakan lisensi sementara?**  
+Lisensi sementara memungkinkan Anda mengevaluasi semua fitur tanpa batasan selama periode penilaian Anda.
+
+**Bagaimana cara mengintegrasikan fungsi ini dengan sistem lain?**  
+Memanfaatkan titik akhir API atau mekanisme ekspor data untuk menghubungkan informasi struktur folder dengan sistem CRM atau basis data.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Email?**  
+Pastikan Anda telah menginstal .NET Core SDK dan menyiapkan Visual Studio di mesin pengembangan Anda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Mulailah dengan bereksperimen deng
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

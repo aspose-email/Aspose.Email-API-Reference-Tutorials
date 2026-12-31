@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail létrehozás és konvertálás elsajátítása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -105,16 +100,22 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes áttanulmány
 - Próbálja meg integrálni ezt a megoldást a meglévő .NET alkalmazásába.
 - Fedezze fel az Aspose.Email által kínált további funkciókat az e-mail-kezelési képességek fejlesztéséhez.
 ## GYIK szekció
-1. **Hogyan kezeljem a nagyméretű mellékleteket?**
-   - Használd a `Attachment` osztályozzon és bölcsen kezelje az erőforrásokat.
-2. **Működik az Aspose.Email HTML e-mailekkel?**
-   - Igen, beállítva `IsBodyHtml = true` a `MailMessage`.
-3. **Mi a helyzet az e-mail kódolási problémákkal?**
-   - Adja meg a karakterkódolásokat, ha problémákba ütközik a nem szabványos karakterekkel.
-4. **Hogyan javíthatom ki a konverziós hibákat?**
-   - Ellenőrizze a hiányzó függőségeket vagy a helytelen fájlelérési utakat.
-5. **Az Aspose.Email képes tömeges e-mail műveleteket kezelni?**
-   - Igen, nagy mennyiségű e-mail hatékony kezelésére van optimalizálva.
+
+**Hogyan kezeljem a nagyméretű mellékleteket?**  
+Használd a `Attachment` osztályozzon és bölcsen kezelje az erőforrásokat.
+
+**Működik az Aspose.Email HTML e-mailekkel?**  
+Igen, beállítva `IsBodyHtml = true` a `MailMessage`.
+
+**Mi a helyzet az e-mail kódolási problémákkal?**  
+Adja meg a karakterkódolásokat, ha problémákba ütközik a nem szabványos karakterekkel.
+
+**Hogyan javíthatom ki a konverziós hibákat?**  
+Ellenőrizze a hiányzó függőségeket vagy a helytelen fájlelérési utakat.
+
+**Az Aspose.Email képes tömeges e-mail műveleteket kezelni?**  
+Igen, nagy mennyiségű e-mail hatékony kezelésére van optimalizálva.
+
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
 - [Aspose.Email letöltése](https://releases.aspose.com/email/net/)
@@ -124,11 +125,3 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes áttanulmány
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató hasznosnak bizonyult, és hogy az Aspose.Email for .NET nélkülözhetetlen eszköz lesz a fejlesztői eszköztáradban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

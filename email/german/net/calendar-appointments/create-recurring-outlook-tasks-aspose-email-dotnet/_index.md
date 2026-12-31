@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und speichern Sie eine wiederkehrende Aufgabe mit Aspose.Email für .NET
 
 ## Einführung
@@ -197,11 +192,3 @@ Die nächsten Schritte könnten die Erkundung erweiterter Funktionen wie die Int
 - **Support-Forum**: [Aspose Gemeinschaft](https://forum.aspose.com/c/email/10)
 
 Experimentieren Sie ruhig mit dem Code und passen Sie ihn an Ihre spezifischen Bedürfnisse an. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

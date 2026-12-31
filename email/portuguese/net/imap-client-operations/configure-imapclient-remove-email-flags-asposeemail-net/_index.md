@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar o ImapClient e remover sinalizadores de e-mail usando o Aspose.Email para .NET
 
 ## Introdução
@@ -121,20 +116,21 @@ Agora você aprendeu como configurar um `ImapClient` Usando o Aspose.Email para 
 Os próximos passos podem incluir explorar recursos adicionais da biblioteca Aspose.Email ou integrar essa funcionalidade em sistemas maiores, como plataformas de CRM.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com erros de conexão do servidor IMAP?**
-   - Use blocos try-catch para gerenciar exceções e garantir o registro de erros adequado para depuração.
 
-2. **Posso usar o Aspose.Email para .NET com servidores que não sejam do Gmail?**
-   - Sim, configure o `ImapClient` configurações de host, nome de usuário, senha e porta de acordo com as especificações do seu provedor de e-mail.
+**Como lidar com erros de conexão do servidor IMAP?**  
+Use blocos try-catch para gerenciar exceções e garantir o registro de erros adequado para depuração.
 
-3. **Quais são algumas considerações de segurança ao usar IMAP sobre SSL?**
-   - Sempre certifique-se de que você está se conectando por uma porta segura (como 993) e verifique os certificados do servidor, se possível.
+**Posso usar o Aspose.Email para .NET com servidores que não sejam do Gmail?**  
+Sim, configure o `ImapClient` configurações de host, nome de usuário, senha e porta de acordo com as especificações do seu provedor de e-mail.
 
-4. **Como seleciono uma pasta diferente na caixa de correio?**
-   - Usar `imapClient.SelectFolder("FolderName")` para alternar entre pastas antes de executar operações.
+**Quais são algumas considerações de segurança ao usar IMAP sobre SSL?**  
+Sempre certifique-se de que você está se conectando por uma porta segura (como 993) e verifique os certificados do servidor, se possível.
 
-5. **O que acontece se a remoção de um sinalizador de e-mail falhar?**
-   - Implemente o tratamento e registro de erros adequados dentro dos seus blocos try-catch para gerenciar falhas com elegância.
+**Como seleciono uma pasta diferente na caixa de correio?**  
+Usar `imapClient.SelectFolder("FolderName")` para alternar entre pastas antes de executar operações.
+
+**O que acontece se a remoção de um sinalizador de e-mail falhar?**  
+Implemente o tratamento e registro de erros adequados dentro dos seus blocos try-catch para gerenciar falhas com elegância.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -143,11 +139,3 @@ Os próximos passos podem incluir explorar recursos adicionais da biblioteca Asp
 - [Versão de teste gratuita](https://releases.aspose.com/email/net/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

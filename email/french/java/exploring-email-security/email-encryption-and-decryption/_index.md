@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chiffrement et déchiffrement des e-mails avec Aspose.Email
-
 
 ## Introduction
 
@@ -103,11 +96,3 @@ Oui, il est conçu pour être évolutif, ce qui le rend adapté au traitement de
 Visitez la documentation de l'API [ici](https://reference.aspose.com/email/java/) pour des informations détaillées et des exemples.
 
 Vous maîtrisez désormais parfaitement le chiffrement et le déchiffrement des e-mails grâce à Aspose.Email pour Java. Sécurisez vos e-mails dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

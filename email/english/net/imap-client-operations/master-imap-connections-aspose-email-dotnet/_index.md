@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Connections and Queries with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master IMAP Connections and Queries with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to connect to an IMAP server, build complex email queries, and manage emails efficiently using Aspose.Email for .NET in this step-by-step guide."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master IMAP Connections and Queries with Aspose.Email for .NET
 
 ## Introduction
@@ -238,11 +233,3 @@ A: Yes, after fetching messages, use the `DownloadAttachment()` method provided 
 - **Download Library**: [Aspose Email Releases](https://releases.aspose.com/email/net/)
 - **Purchase License**: [Buy Aspose.Email](https://purchase.aspose.com/buy)
 - **Free Trial and Temporary Licensing**: [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

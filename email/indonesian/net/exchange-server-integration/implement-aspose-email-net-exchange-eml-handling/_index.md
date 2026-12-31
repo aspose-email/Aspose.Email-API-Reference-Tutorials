@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan Aspose.Email .NET dengan Exchange Server, mengelola email, dan menyimpannya sebagai file EML. Tingkatkan kemampuan penanganan email Anda hari ini."
-"title": "Aspose.Email .NET untuk Exchange Server dan Penanganan EML&#58; Panduan Lengkap"
+"title": "Aspose.Email .NET untuk Exchange Server dan Penanganan EML: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/implement-aspose-email-net-exchange-eml-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Aspose.Email .NET untuk Exchange Server dan Penanganan EML
 
 ## Perkenalan
@@ -170,16 +165,20 @@ Siap untuk menghadapi tantangan? Kunjungi [Dokumentasi Aspose](https://reference
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi saat menginisialisasi klien Exchange?**
-   - Periksa kembali URL server, nama pengguna, kata sandi, dan kredensial domain Anda.
-2. **Apa yang harus saya lakukan jika `ListMessages` mengembalikan koleksi kosong?**
-   - Verifikasi bahwa Anda memiliki akses ke kotak surat yang ditentukan dan periksa apakah ada masalah jaringan.
-3. **Bisakah saya menyimpan pesan dalam format selain EML?**
-   - Ya, Aspose.Email mendukung penyimpanan pesan dalam berbagai format seperti MSG, MHTML, dll.
-4. **Bagaimana saya dapat meningkatkan kinerja saat memproses sejumlah besar email?**
-   - Terapkan pemrosesan batch dan pertimbangkan operasi asinkron untuk meningkatkan efisiensi.
-5. **Di mana saya dapat menemukan sumber daya tambahan untuk pemecahan masalah?**
-   - Kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan masyarakat dan saran ahli.
+**Bagaimana cara menangani kesalahan autentikasi saat menginisialisasi klien Exchange?**  
+Periksa kembali URL server, nama pengguna, kata sandi, dan kredensial domain Anda.
+
+**Apa yang harus saya lakukan jika `ListMessages` mengembalikan koleksi kosong?**  
+Verifikasi bahwa Anda memiliki akses ke kotak surat yang ditentukan dan periksa apakah ada masalah jaringan.
+
+**Bisakah saya menyimpan pesan dalam format selain EML?**  
+Ya, Aspose.Email mendukung penyimpanan pesan dalam berbagai format seperti MSG, MHTML, dll.
+
+**Bagaimana saya dapat meningkatkan kinerja saat memproses sejumlah besar email?**  
+Terapkan pemrosesan batch dan pertimbangkan operasi asinkron untuk meningkatkan efisiensi.
+
+**Di mana saya dapat menemukan sumber daya tambahan untuk pemecahan masalah?**  
+Kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan masyarakat dan saran ahli.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -188,11 +187,3 @@ Siap untuk menghadapi tantangan? Kunjungi [Dokumentasi Aspose](https://reference
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

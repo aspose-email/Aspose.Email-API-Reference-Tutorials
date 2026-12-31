@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce zpráv TNEF v C# – vysvětlení
-
 
 Tato příručka vám poskytne podrobný a podrobný návod, jak detekovat zprávy TNEF (Transport Neutral Encapsulation Format) pomocí knihovny Aspose.Email pro .NET. TNEF je formát používaný aplikací Microsoft Outlook k zapouzdření formátovaného textu a příloh v e-mailových zprávách. Aspose.Email pro .NET nabízí výkonnou sadu API pro práci s e-maily a přílohami, včetně zpráv TNEF.
 
@@ -123,14 +116,3 @@ Podrobnější informace a reference API naleznete v [Dokumentace k Aspose.Email
 ## Závěr
 
 této příručce jste se naučili, jak detekovat zprávy TNEF (Transport Neutral Encapsulation Format) pomocí knihovny Aspose.Email pro .NET. Zprávy TNEF, často používané aplikací Microsoft Outlook, zapouzdřují formátovaný text a přílohy v e-mailech. Dodržováním kroků uvedených v této příručce můžete efektivně identifikovat zprávy TNEF a extrahovat jejich přílohy pro další zpracování.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

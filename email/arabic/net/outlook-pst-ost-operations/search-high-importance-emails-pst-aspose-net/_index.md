@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية البحث بكفاءة في ملفات PST عن الرسائل ذات الأهمية العالية باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -155,11 +150,3 @@ MessageInfoCollection highImportanceMessages = inboxFolder.GetContents(builder.G
 - **يدعم**:للحصول على مساعدة إضافية، تواصل مع المجتمع على [منتدى دعم Aspose](https://forum.aspose.com/c/email/10). 
 
 باستخدام Aspose.Email لـ .NET، يمكنك تحسين قدرتك على إدارة ملفات PST والبحث فيها بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

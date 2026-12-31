@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server 통합을 위해 Aspose.Email .NET을 사용하여 EWS 클라이언트를 구현하고 구성하는 방법
 
 ## 소개
@@ -65,11 +60,4 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // 자격 증명을 사용하여 EWS 클라이언트를 초기화합니다.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

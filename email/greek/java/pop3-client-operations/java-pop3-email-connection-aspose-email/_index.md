@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να υλοποιείτε συνδέσεις email Java POP3 χρησιμοποιώντας το Aspose.Email. Αυτός ο οδηγός καλύπτει τη ρύθμιση ενός προγράμματος-πελάτη, τη σύνδεση σε διακομιστές και την αποτελεσματική ανάκτηση κεφαλίδων email."
-"title": "Σύνδεση email Java POP3 με το Aspose.Email®&#58; Οδηγός βήμα προς βήμα"
+"title": "Σύνδεση email Java POP3 με το Aspose.Email®: Οδηγός βήμα προς βήμα"
 "url": "/el/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υλοποιήσετε σύνδεση email Java POP3 χρησιμοποιώντας το Aspose.Email
 
 **Εισαγωγή**
@@ -166,11 +161,3 @@ public class RetrieveEmailHeaders {
 - [Δωρεάν δοκιμή](https://releases.aspose.com/email/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как инициализировать тестового пользователя Google в .NET с помощью Aspose.Email для бесшовной интеграции электронной почты
 
 ## Введение
@@ -200,11 +195,3 @@ class GoogleTestUserV1(string name, string eMail, string password, string client
 - Поддерживать: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свое путешествие с Aspose.Email для .NET уже сегодня и откройте для себя новые возможности интеграции электронной почты!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

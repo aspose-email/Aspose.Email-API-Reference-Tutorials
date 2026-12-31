@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So speichern Sie ein Kalenderelement als MSG-Datei mit Aspose.Email für .NET
 
 ## Einführung
@@ -142,16 +137,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie einen Kalendereintrag mit Aspose.
 Bereit, dies in Ihren Projekten umzusetzen? Experimentieren Sie und sehen Sie, wie es Ihren Arbeitsablauf optimieren kann!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, nahtlos mit E-Mail-Nachrichten, Kalenderelementen und mehr zu arbeiten.
-2. **Wie gehe ich mit Dateiberechtigungen beim Speichern von MSG-Dateien um?**
-   - Stellen Sie sicher, dass das Verzeichnis Schreibrechte hat. Passen Sie die Zugriffsrechte gegebenenfalls an.
-3. **Kann ich mit Aspose.Email eine vorhandene MSG-Datei ändern?**
-   - Ja, verwenden `MapiMessage` Klassenmethoden zum Laden und Aktualisieren von MSG-Dateien.
-4. **Welche häufigen Probleme treten beim Speichern von Kalenderelementen als MSG auf?**
-   - Zu den Problemen zählen falsche Pfade oder nicht angewendete Lizenzen, die die Funktionalität einschränken.
-5. **Gibt es eine Möglichkeit, MSG-Exporte in großen Mengen zu automatisieren?**
-   - Ja, iterieren über `MapiCalendar` Objektsammlungen und speichern Sie jede mit ähnlicher Codelogik.
+
+**Was ist Aspose.Email für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, nahtlos mit E-Mail-Nachrichten, Kalenderelementen und mehr zu arbeiten.
+
+**Wie gehe ich mit Dateiberechtigungen beim Speichern von MSG-Dateien um?**  
+Stellen Sie sicher, dass das Verzeichnis Schreibrechte hat. Passen Sie die Zugriffsrechte gegebenenfalls an.
+
+**Kann ich mit Aspose.Email eine vorhandene MSG-Datei ändern?**  
+Ja, verwenden `MapiMessage` Klassenmethoden zum Laden und Aktualisieren von MSG-Dateien.
+
+**Welche häufigen Probleme treten beim Speichern von Kalenderelementen als MSG auf?**  
+Zu den Problemen zählen falsche Pfade oder nicht angewendete Lizenzen, die die Funktionalität einschränken.
+
+**Gibt es eine Möglichkeit, MSG-Exporte in großen Mengen zu automatisieren?**  
+Ja, iterieren über `MapiCalendar` Objektsammlungen und speichern Sie jede mit ähnlicher Codelogik.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Bereit, dies in Ihren Projekten umzusetzen? Experimentieren Sie und sehen Sie, w
 - [Kostenloser Testzugang](https://releases.aspose.com/email/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

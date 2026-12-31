@@ -69,15 +69,6 @@ url: /ar/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # كيفية التحقق من حالة الارتداد باستخدام Aspose.Email للـ Java
 
 ## المقدمة
@@ -166,22 +157,22 @@ license.setLicense("path_to_your_license.lic");
 
 **خطوة بخطوة:**
 1. **استيراد الفئات المطلوبة** – أدرج مساحات الأسماء اللازمة من Aspose.Email.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **تحميل ملف رسالة البريد** – حدد مسار الملف واستدعِ `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **فحص حالة الارتداد** – استدعِ `mailMessage.checkBounced()`؛ إذا كانت النتيجة غير `null`، فإن البريد ارتد.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **الوصول إلى خصائص الارتداد** – اقرأ `isBounced`، `action`، و`recipient` من الكائن المرتجع.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -294,17 +285,8 @@ BounceResult result = mail.checkBounced();
 **تم الاختبار مع:** Aspose.Email للـ Java 24.12  
 **المؤلف:** Aspose  
 
-
-
 ## دروس ذات صلة
 
 - [كيفية تحميل رسائل البريد الإلكتروني باستخدام Aspose.Email للـ Java: دليل خطوة بخطوة](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [دروس تحليل ومعالجة البريد الإلكتروني لـ Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [إعداد Aspose.Email Java IMAP: دليل التكوين الآمن والاستخدام للمطورين](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

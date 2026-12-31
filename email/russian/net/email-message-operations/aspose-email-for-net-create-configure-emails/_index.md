@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать и настраивать сообщения электронной почты с помощью Aspose.Email для .NET. В этом руководстве рассматривается настройка электронной почты, настройка свойств и сохранение в нескольких форматах."
-"title": "Aspose.Email для .NET&#58; Как эффективно создавать и настраивать электронные письма"
+"title": "Aspose.Email для .NET: Как эффективно создавать и настраивать электронные письма"
 "url": "/ru/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать сообщения электронной почты с помощью Aspose.Email для .NET: руководство разработчика
 
 ## Введение
@@ -165,11 +160,3 @@ A5: Оптимизируйте использование памяти, прав
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Это подробное руководство содержит все инструменты, необходимые для эффективного использования Aspose.Email для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

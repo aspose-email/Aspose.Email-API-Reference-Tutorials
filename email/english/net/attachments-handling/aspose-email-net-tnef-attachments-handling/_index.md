@@ -1,5 +1,5 @@
 ---
-title: "Handling TNEF Attachments in .NET&#58; A Comprehensive Guide Using Aspose.Email"
+title: "Handling TNEF Attachments in .NET: A Comprehensive Guide Using Aspose.Email"
 description: "Learn how to efficiently handle TNEF attachments in .NET applications with Aspose.Email. This guide covers loading, updating, and saving email messages while preserving intricate attachments."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handling TNEF Attachments in .NET: A Comprehensive Guide Using Aspose.Email
 
 ## Introduction
@@ -193,11 +188,3 @@ A5: The current implementation focuses on image updates. You can extend it to ha
 - **Documentation**: [Aspose Email for .NET](https://reference.aspose.com/email/net/)
 - **Download Library**: [Aspose Releases](https://releases.aspose.com/email/net/)
 - **Purchase License**: [Aspose Purchase](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

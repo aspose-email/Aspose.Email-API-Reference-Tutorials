@@ -1,5 +1,5 @@
 ---
-title: "Master Email Retrieval with Aspose.Email for .NET&#58; A Comprehensive Guide to POP3 Integration"
+title: "Master Email Retrieval with Aspose.Email for .NET: A Comprehensive Guide to POP3 Integration"
 description: "Learn how to connect to a POP3 server using Aspose.Email for .NET. This guide covers building complex email queries and practical applications."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Retrieval with Aspose.Email for .NET: A Comprehensive Guide to POP3 Integration
 
 ## Introduction
@@ -171,11 +166,3 @@ A5: Aspose.Email also supports IMAP integration; refer to their documentation on
 - **Download**: Get the latest version of Aspose.Email for .NET from [Releases Page](https://releases.aspose.com/email/net/)
 - **Purchase**: Buy a license or get a free trial at [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial**: Download and test Aspose.Email for .NET with this link: [Free Trial](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /ja/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java を使用した msg 添付ファイルの抽出方法
 
 現代のビジネスワークフローでは、Outlook の *.msg* メールからファイルを自動的に抽出する必要が頻繁にあります。**msg の抽出方法** 添付ファイルを Aspose.Email for Java で行うと、ローカルディスク、Exchange サーバー、または PST アーカイブ内にメッセージがある場合でも、カスタム MIME パーサーを書かずに実現できます。このガイドでは、全工程を順に説明し、なぜこのライブラリが最適なのかを解説し、EML や PST といった関連フォーマットの取り扱い方法も示します。
@@ -161,12 +157,3 @@ A: ライセンス条項を遵守すれば、1 つのライセンスで開発、
 - [Aspose.Email を使用した Java のメール添付抽出 – 完全ガイド](/email/java/attachments-handling/)
 - [Aspose Java で PST のメール添付抽出](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Aspose Email Java TNEF 添付ガイド](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

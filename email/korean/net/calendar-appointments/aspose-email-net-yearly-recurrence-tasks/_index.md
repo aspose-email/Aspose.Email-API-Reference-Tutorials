@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "이 단계별 가이드에서는 코드 예제와 실제 응용 프로그램이 포함되어 있어 Aspose.Email for .NET을 사용하여 매년 반복되는 작업을 효율적으로 만드는 방법을 알아볼 수 있습니다."
-"title": "Aspose.Email for .NET을 사용하여 연간 반복 작업 만들기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 연간 반복 작업 만들기: 종합 가이드"
 "url": "/ko/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: 연간 반복 작업 만들기
 
 Aspose.Email for .NET을 사용하여 연간 반복 작업을 만드는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 이 튜토리얼은 숙련된 개발자와 초보자 모두를 위해 설계되었으며, 애플리케이션에서 반복 작업을 구현하는 데 도움이 되는 명확한 지침과 코드 예제를 제공합니다.
@@ -149,16 +144,21 @@ Aspose.Email을 사용할 때 성능 최적화:
 이 솔루션을 구현할 준비가 되셨나요? 다음 프로젝트에서 사용해 보세요!
 
 ## FAQ 섹션
-1. **반복되는 작업에 대해 서로 다른 시간대를 어떻게 처리합니까?**
-   - 작업 시작 날짜를 조정하세요. `TimeZone` 지역 전체에서 올바르게 정렬되도록 하는 방법.
-2. **Aspose.Email을 사용하여 월별 반복 패턴을 만들 수 있나요?**
-   - 네, 사용하세요 `MapiCalendarMonthlyRecurrencePattern` 맞춤형 월별 일정을 원하시면.
-3. **연간 업무를 설정할 때 흔히 빠지기 쉬운 함정은 무엇인가요?**
-   - 시간대를 잘못 처리하고 종료 날짜나 간격을 잘못 구성했습니다.
-4. **Aspose.Email에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 제한 없이 Aspose의 모든 기능을 평가하려면 Aspose 웹사이트를 통해 신청하세요.
-5. **.NET에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/email/10) 자세한 가이드와 커뮤니티 도움말을 확인하세요.
+
+**반복되는 작업에 대해 서로 다른 시간대를 어떻게 처리합니까?**  
+작업 시작 날짜를 조정하세요. `TimeZone` 지역 전체에서 올바르게 정렬되도록 하는 방법.
+
+**Aspose.Email을 사용하여 월별 반복 패턴을 만들 수 있나요?**  
+네, 사용하세요 `MapiCalendarMonthlyRecurrencePattern` 맞춤형 월별 일정을 원하시면.
+
+**연간 업무를 설정할 때 흔히 빠지기 쉬운 함정은 무엇인가요?**  
+시간대를 잘못 처리하고 종료 날짜나 간격을 잘못 구성했습니다.
+
+**Aspose.Email에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?**  
+제한 없이 Aspose의 모든 기능을 평가하려면 Aspose 웹사이트를 통해 신청하세요.
+
+**.NET에서 Aspose.Email을 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/email/10) 자세한 가이드와 커뮤니티 도움말을 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 탐색하세요 [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ Aspose.Email을 사용할 때 성능 최적화:
 - **임시 면허**: 여기에서 요청하세요 [임시 면허](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Email for .NET의 강력한 기능을 활용하여 작업 관리 프로세스를 간소화하고 애플리케이션의 생산성을 향상시키세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

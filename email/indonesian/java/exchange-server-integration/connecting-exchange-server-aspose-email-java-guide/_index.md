@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan ke Exchange Server Menggunakan Aspose.Email untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -151,20 +146,20 @@ Siap menerapkan solusi ini? Mulailah dengan menyiapkan lingkungan Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email for Java digunakan?**
-   - Memfasilitasi manajemen email, sinkronisasi kalender, dan penanganan kontak melalui Exchange Web Services (EWS).
+**Untuk apa Aspose.Email for Java digunakan?**  
+Memfasilitasi manajemen email, sinkronisasi kalender, dan penanganan kontak melalui Exchange Web Services (EWS).
 
-2. **Bagaimana cara memecahkan masalah koneksi dengan EWS?**
-   - Verifikasi konektivitas jaringan, URL yang benar, dan kredensial autentikasi.
+**Bagaimana cara memecahkan masalah koneksi dengan EWS?**  
+Verifikasi konektivitas jaringan, URL yang benar, dan kredensial autentikasi.
 
-3. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk menjelajahi fitur tanpa pembelian.
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk menjelajahi fitur tanpa pembelian.
 
-4. **Apa praktik terbaik untuk mengelola memori Java dengan Aspose.Email?**
-   - Buang objek dengan segera dan pastikan penanganan data yang efisien untuk mengoptimalkan kinerja.
+**Apa praktik terbaik untuk mengelola memori Java dengan Aspose.Email?**  
+Buang objek dengan segera dan pastikan penanganan data yang efisien untuk mengoptimalkan kinerja.
 
-5. **Bagaimana cara memperluas fungsionalitas menggunakan EWS API?**
-   - Memanfaatkan metode ekstensif yang ditawarkan oleh `IEWSClient` untuk berinteraksi dengan berbagai sumber daya Exchange.
+**Bagaimana cara memperluas fungsionalitas menggunakan EWS API?**  
+Memanfaatkan metode ekstensif yang ditawarkan oleh `IEWSClient` untuk berinteraksi dengan berbagai sumber daya Exchange.
 
 ## Sumber daya
 
@@ -174,11 +169,3 @@ Siap menerapkan solusi ini? Mulailah dengan menyiapkan lingkungan Anda hari ini!
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis Anda](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Daftar di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

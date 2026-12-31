@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Randevu Katılımcısı Durumunu Ayarlayın
 ## Aspose.Email for .NET Kullanarak Randevularda Katılımcı Durumu Nasıl Yönetilir
 Günümüzün hızlı tempolu iş ortamında, toplantıları etkin bir şekilde organize etmek ve yönetmek hayati önem taşır. "Kabul Edildi" veya "Reddedildi" gibi katılımcı durumları belirlemek, randevu planlama sürecini önemli ölçüde kolaylaştırabilir. Bu kılavuz, Aspose.Email for .NET kullanarak bu özelliği uygulama konusunda size yol gösterecektir.
@@ -160,11 +155,3 @@ A: Evet, Aspose.Email Java ve Python dahil olmak üzere birden fazla platformu d
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu çözümleri projelerinize uygulamayı deneyin ve Aspose.Email for .NET'in akıcı gücünü deneyimleyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

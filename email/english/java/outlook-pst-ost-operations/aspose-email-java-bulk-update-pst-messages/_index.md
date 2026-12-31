@@ -1,5 +1,5 @@
 ---
-title: "Bulk Update PST Messages with Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Bulk Update PST Messages with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to efficiently bulk update Outlook PST messages using Aspose.Email for Java. This guide covers updating subjects, importance levels, and custom properties."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bulk Update PST Messages with Aspose.Email for Java: A Comprehensive Guide
 
 ## Introduction
@@ -124,11 +119,4 @@ newProperties.add(MapiPropertyTag.PR_ORG_EMAIL_ADDR_W,
 
 long itemIdTag = generateNamedPropertyTag((long) 0, (int) MapiPropertyType.PT_LONG);
 MapiProperty namedProperty1 = new MapiNamedProperty(itemIdTag, "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -59,10 +59,6 @@ url: /zh-hant/java/exchange-server-integration/aspose-email-java-exchange-client
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 初始化 ExchangeClient Java 並取得郵箱資訊
 
 ## 介紹
@@ -281,11 +277,3 @@ A：請前往 [temporary license](https://purchase.aspose.com/temporary-license/
 - [如何使用 Aspose.Email for Java 及 EWS 連接 Microsoft Exchange Server](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [使用 Aspose.Email for Java 高效連接與列出 Exchange 訊息：完整指南](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [如何使用 Aspose.Email for Java 連接並列出 Exchange Server 資料夾](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

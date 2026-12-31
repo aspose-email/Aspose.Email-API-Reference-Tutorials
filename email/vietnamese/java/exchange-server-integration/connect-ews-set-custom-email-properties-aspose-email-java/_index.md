@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối với EWS và thiết lập thuộc tính email tùy chỉnh bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -172,25 +167,21 @@ Bây giờ, bạn đã có hiểu biết vững chắc về kết nối với EW
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng phiên bản dùng thử của Aspose.Email cho Java không?**
-   - Có, bạn có thể truy cập tất cả các tính năng bằng bản dùng thử miễn phí có trên trang web của Aspose.
-2. **Những lợi ích chính của tính năng email tùy chỉnh là gì?**
-   - Chúng cho phép bạn đính kèm siêu dữ liệu bổ sung để quản lý và tích hợp dữ liệu tốt hơn.
-3. **Có thể gửi email không đồng bộ bằng Aspose.Email không?**
-   - Trong khi hỗ trợ không đồng bộ trực tiếp có thể yêu cầu xử lý bổ sung, bạn có thể quản lý việc xử lý tin nhắn trong các luồng không chặn.
-4. **Làm thế nào để khắc phục sự cố kết nối với EWS?**
-   - Xác minh URL máy chủ, thông tin đăng nhập và đảm bảo kết nối mạng.
-5. **Tôi nên cân nhắc những gì để tối ưu hóa hiệu suất?**
-   - Hãy cân nhắc việc tái sử dụng kết nối, quản lý bộ nhớ hiệu quả và các kỹ thuật xử lý không đồng bộ.
+**Tôi có thể sử dụng phiên bản dùng thử của Aspose.Email cho Java không?**  
+Có, bạn có thể truy cập tất cả các tính năng bằng bản dùng thử miễn phí có trên trang web của Aspose.
+
+**Những lợi ích chính của tính năng email tùy chỉnh là gì?**  
+Chúng cho phép bạn đính kèm siêu dữ liệu bổ sung để quản lý và tích hợp dữ liệu tốt hơn.
+
+**Có thể gửi email không đồng bộ bằng Aspose.Email không?**  
+Trong khi hỗ trợ không đồng bộ trực tiếp có thể yêu cầu xử lý bổ sung, bạn có thể quản lý việc xử lý tin nhắn trong các luồng không chặn.
+
+**Làm thế nào để khắc phục sự cố kết nối với EWS?**  
+Xác minh URL máy chủ, thông tin đăng nhập và đảm bảo kết nối mạng.
+
+**Tôi nên cân nhắc những gì để tối ưu hóa hiệu suất?**  
+Hãy cân nhắc việc tái sử dụng kết nối, quản lý bộ nhớ hiệu quả và các kỹ thuật xử lý không đồng bộ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)
 - [Tải xuống Aspose.Email cho Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

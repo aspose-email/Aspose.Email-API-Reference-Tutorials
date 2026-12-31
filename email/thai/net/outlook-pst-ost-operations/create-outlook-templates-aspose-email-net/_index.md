@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างเทมเพลต Outlook ด้วย Aspose.Email สำหรับ .NET
 
 การจัดการเทมเพลตอีเมลอย่างมีประสิทธิภาพจะช่วยประหยัดเวลาและรักษาความสม่ำเสมอในการสื่อสาร ทำให้กระบวนการสร้างและปรับเปลี่ยนเทมเพลตอีเมลใน Outlook เป็นไปโดยอัตโนมัติโดยใช้ Aspose.Email สำหรับ .NET
@@ -151,11 +146,3 @@ using Aspose.Email.Mapi;
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

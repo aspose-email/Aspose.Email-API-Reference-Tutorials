@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML szövegtörzs kinyerése e-mailekből az Aspose.Email for Java használatával
 
 A mai digitális korban az e-mailekből származó információk hatékony kinyerése kulcsfontosságú azoknak a vállalkozásoknak, amelyek értékes adatokat szeretnének hasznosítani. Ez az oktatóanyag végigvezeti Önt az Aspose.Email for Java – egy hatékony könyvtár – használatán, amellyel HTML-törzsszöveget kinyerhet URL-címmel vagy anélküli e-mailekből. Akár az e-mailek tartalmának elemzés céljából történő megtisztításáról, akár a felesleges linkek kiszűréséről van szó, ez a készség jelentősen javíthatja az e-mail-feldolgozási munkafolyamatokat.
@@ -138,20 +133,20 @@ Készen áll arra, hogy ezt a megoldást megvalósítsa projektjeiben? További 
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**
-   - Kötegelt feldolgozási technikák használata és a Java memóriabeállításainak optimalizálása.
+**Hogyan kezeljem hatékonyan a nagy mennyiségű e-mailt?**  
+Kötegelt feldolgozási technikák használata és a Java memóriabeállításainak optimalizálása.
 
-2. **Az Aspose.Email képes sima szövegtörzsek kinyerésére is?**
-   - Igen, használom `getHtmlBodyText(false)` HTML konvertálása egyszerű szöveggé linkek nélkül.
+**Az Aspose.Email képes sima szövegtörzsek kinyerésére is?**  
+Igen, használom `getHtmlBodyText(false)` HTML konvertálása egyszerű szöveggé linkek nélkül.
 
-3. **Mi van, ha a kiolvasott tartalom helytelenül formázott HTML-t tartalmaz?**
-   - Fontold meg további könyvtárak, például a Jsoup használatát a HTML további tisztításához.
+**Mi van, ha a kiolvasott tartalom helytelenül formázott HTML-t tartalmaz?**  
+Fontold meg további könyvtárak, például a Jsoup használatát a HTML további tisztításához.
 
-4. **Lehetséges az URL-kinyerés viselkedésének testreszabása?**
-   - Jelenleg az Aspose.Email alapvető belefoglalást/kizárást biztosít logikai paramétereken keresztül; a speciális testreszabáshoz utófeldolgozásra lehet szükség.
+**Lehetséges az URL-kinyerés viselkedésének testreszabása?**  
+Jelenleg az Aspose.Email alapvető belefoglalást/kizárást biztosít logikai paramétereken keresztül; a speciális testreszabáshoz utófeldolgozásra lehet szükség.
 
-5. **Hogyan oldhatom meg a licencelési problémákat az Aspose.Email használatával?**
-   - Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és betöltve az alkalmazás kontextusában.
+**Hogyan oldhatom meg a licencelési problémákat az Aspose.Email használatával?**  
+Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és betöltve az alkalmazás kontextusában.
 
 ## Erőforrás
 
@@ -163,11 +158,3 @@ Készen áll arra, hogy ezt a megoldást megvalósítsa projektjeiben? További 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Indulj el az e-mail-feldolgozási folyamatba az Aspose.Email for Java segítségével, és tárd fel az adatkinyerés és -elemzés új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

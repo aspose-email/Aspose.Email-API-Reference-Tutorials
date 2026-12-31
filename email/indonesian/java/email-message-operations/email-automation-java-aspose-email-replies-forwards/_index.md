@@ -51,11 +51,6 @@ url: /id/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengurai File MSG Java – Otomatisasi Email dengan Aspose.Email
 
 ## Pendahuluan
@@ -237,19 +232,6 @@ Dengan mengikuti tutorial ini, Anda telah belajar cara memanfaatkan Aspose.Email
 
 Cobalah menerapkan solusi ini dalam proyek Anda hari ini dan rasakan peningkatan produktivitas!
 
-## Bagian FAQ
-
-1. **Apa itu Aspose.Email untuk Java?**
-   - Perpustakaan kuat yang memungkinkan pengembang mengelola pesan email secara programatik, termasuk membuat, memodifikasi, dan mengirim email.
-2. **Bagaimana cara menangani lampiran saat membalas atau meneruskan pesan?**
-   - Kelas `MapiMessage` menyediakan metode untuk mengakses dan memanipulasi lampiran pesan. Gunakan metode ini untuk menyertakan atau mengubah lampiran sesuai kebutuhan.
-3. **Bisakah saya menyesuaikan teks balasan lebih lanjut?**
-   - Ya, Anda dapat menggunakan tag HTML dalam metode `setResponseText` untuk memformat balasan secara kreatif.
-4. **Bagaimana jika versi Java saya berbeda dari JDK 16?**
-   - Pastikan Anda menentukan `<classifier>` yang benar dalam dependensi Maven Anda atau unduh file JAR yang kompatibel dengan versi Java Anda.
-5. **Apakah ada batasan dengan lisensi percobaan gratis?**
-   - Lisensi percobaan memberikan akses penuh ke semua fitur tetapi mungkin menyertakan watermark atau memiliki batasan waktu tanpa pembelian.
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Apakah Aspose.Email mendukung penguraian file MSG yang lebih besar dari 200 MB?**  
@@ -267,6 +249,21 @@ A: Ya, Aspose.Email untuk Java sepenuhnya kompatibel dengan Docker, Kubernetes, 
 **Q: Bagaimana cara mencatat waktu pemrosesan untuk setiap file MSG?**  
 A: Bungkus urutan load‑process‑save dengan `System.nanoTime()` atau kerangka kerja logging seperti SLF4J.
 
+**Q: Apa itu Aspose.Email untuk Java?**  
+A: Perpustakaan kuat yang memungkinkan pengembang mengelola pesan email secara programatik, termasuk membuat, memodifikasi, dan mengirim email.
+
+**Q: Bagaimana cara menangani lampiran saat membalas atau meneruskan pesan?**  
+A: Kelas `MapiMessage` menyediakan metode untuk mengakses dan memanipulasi lampiran pesan. Gunakan metode ini untuk menyertakan atau mengubah lampiran sesuai kebutuhan.
+
+**Q: Bisakah saya menyesuaikan teks balasan lebih lanjut?**  
+A: Ya, Anda dapat menggunakan tag HTML dalam metode `setResponseText` untuk memformat balasan secara kreatif.
+
+**Q: Bagaimana jika versi Java saya berbeda dari JDK 16?**  
+A: Pastikan Anda menentukan `<classifier>` yang benar dalam dependensi Maven Anda atau unduh file JAR yang kompatibel dengan versi Java Anda.
+
+**Q: Apakah ada batasan dengan lisensi percobaan gratis?**  
+A: Lisensi percobaan memberikan akses penuh ke semua fitur tetapi mungkin menyertakan watermark atau memiliki batasan waktu tanpa pembelian.
+
 ## Sumber Daya
 - [Aspose.Email Documentation](https://reference.aspose.com/email/java/)
 
@@ -281,12 +278,3 @@ A: Bungkus urutan load‑process‑save dengan `System.nanoTime()` atau kerangka
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Extract Inline Attachments Java – MSG Files with Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Automate Outlook MSG Creation in Java with Aspose.Email: A Complete Guide](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

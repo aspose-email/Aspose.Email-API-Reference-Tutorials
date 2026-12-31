@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Aspose.Email untuk Java: Mengirim Email dengan Opsi Pemungutan Suara
 
 Dalam dunia digital yang serba cepat saat ini, komunikasi yang efisien sangatlah penting—terutama ketika melibatkan banyak pemangku kepentingan dalam proses pengambilan keputusan. Pemungutan suara melalui email dapat memperlancar manajemen proyek dengan mengumpulkan umpan balik secara cepat. Tutorial ini akan memandu Anda menggunakan Aspose.Email untuk Java guna mengirim email dengan opsi pemungutan suara, yang secara signifikan meningkatkan strategi komunikasi Anda.
@@ -195,11 +190,3 @@ A5: Ya, dapat diintegrasikan dengan berbagai kerangka kerja dan aplikasi Java un
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a guardar plantillas de correo electrónico de forma eficiente con Aspose.Email para Java. Esta guía ofrece instrucciones paso a paso, aplicaciones prácticas y consejos de rendimiento."
-"title": "Guardar un correo electrónico como plantilla en Java con Aspose.Email&#58; guía paso a paso"
+"title": "Guardar un correo electrónico como plantilla en Java con Aspose.Email: guía paso a paso"
 "url": "/es/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guardar correo electrónico como plantilla en Java con Aspose.Email
 
 ## Introducción
@@ -154,11 +149,3 @@ Aspose.Email ofrece amplias funcionalidades que incluyen lectura, escritura y co
 - **Prueba gratuita:** [Descargas gratuitas de Aspose.Email](https://releases.aspose.com/email/java/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

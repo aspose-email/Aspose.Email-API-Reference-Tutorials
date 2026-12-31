@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งการแปลง MHTML - การใช้งาน C#
-
 
 ## บทนำสู่การปรับแต่งการแปลง MHTML
 
@@ -75,11 +68,3 @@ Aspose.Email สำหรับ .NET นำเสนอชุดคลาสแ�
 ### Aspose.Email สำหรับ .NET เหมาะกับโปรเจ็กต์ขนาดเล็กและขนาดใหญ่หรือไม่
 
 ใช่ Aspose.Email สำหรับ .NET ได้รับการออกแบบมาให้ปรับขนาดได้ จึงเหมาะกับโปรเจ็กต์ที่มีขนาดต่างๆ กัน มีการใช้กันอย่างแพร่หลายทั้งในแอปพลิเคชันขนาดเล็กและโซลูชันระดับองค์กรขนาดใหญ่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

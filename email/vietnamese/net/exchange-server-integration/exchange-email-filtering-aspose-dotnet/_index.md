@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Lọc Email Phân biệt chữ hoa chữ thường trong .NET với Aspose.Email cho Máy chủ Exchange
 
 ## Giới thiệu
@@ -150,20 +145,20 @@ Bây giờ, bạn đã hiểu rõ cách kết nối với máy chủ Exchange v�
 
 ## Phần Câu hỏi thường gặp
 
-**1. Làm thế nào để cài đặt Aspose.Email cho .NET?**
-- Sử dụng lệnh .NET CLI `dotnet add package Aspose.Email`hoặc thông qua Trình quản lý gói với `Install-Package Aspose.Email`.
+**1. Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng lệnh .NET CLI `dotnet add package Aspose.Email`hoặc thông qua Trình quản lý gói với `Install-Package Aspose.Email`.
 
-**2. Lọc email phân biệt chữ hoa chữ thường là gì?**
-- Thuật ngữ này dùng để chỉ việc tìm kiếm các email có chữ viết hoa chính xác trong chủ đề hoặc nội dung khớp với tiêu chí tìm kiếm.
+**2. Lọc email phân biệt chữ hoa chữ thường là gì?**  
+Thuật ngữ này dùng để chỉ việc tìm kiếm các email có chữ viết hoa chính xác trong chủ đề hoặc nội dung khớp với tiêu chí tìm kiếm.
 
-**3. Tôi có thể sử dụng Aspose.Email miễn phí không?**
-- Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Để đánh giá mở rộng, hãy lấy giấy phép tạm thời.
+**3. Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Để đánh giá mở rộng, hãy lấy giấy phép tạm thời.
 
-**4. Một số vấn đề thường gặp khi kết nối với máy chủ Exchange là gì?**
-- Đảm bảo thông tin đăng nhập và URL máy chủ của bạn là chính xác. Kiểm tra kết nối mạng và cài đặt tường lửa có thể chặn kết nối.
+**4. Một số vấn đề thường gặp khi kết nối với máy chủ Exchange là gì?**  
+Đảm bảo thông tin đăng nhập và URL máy chủ của bạn là chính xác. Kiểm tra kết nối mạng và cài đặt tường lửa có thể chặn kết nối.
 
-**5. Tôi phải xử lý khối lượng lớn email cần lọc như thế nào?**
-- Tối ưu hóa truy vấn bằng cách sử dụng các điều kiện cụ thể và phân trang kết quả nếu cần để quản lý việc sử dụng bộ nhớ hiệu quả.
+**5. Tôi phải xử lý khối lượng lớn email cần lọc như thế nào?**  
+Tối ưu hóa truy vấn bằng cách sử dụng các điều kiện cụ thể và phân trang kết quả nếu cần để quản lý việc sử dụng bộ nhớ hiệu quả.
 
 ## Tài nguyên
 
@@ -173,11 +168,3 @@ Bây giờ, bạn đã hiểu rõ cách kết nối với máy chủ Exchange v�
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

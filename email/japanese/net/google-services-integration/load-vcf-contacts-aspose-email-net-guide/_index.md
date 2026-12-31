@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して VCF 連絡先を読み込む方法: 包括的なガイド
 
 ## 導入
@@ -152,11 +147,3 @@ Aspose.Email は、UTF-8 や ASCII を含む様々な文字セットをサポー
 - **無料トライアル**無料トライアルで機能をお試しください [ここ](https://releases。aspose.com/email/net/).
 - **一時ライセンス**拡張アクセスのための一時ライセンスをリクエストする [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティに参加して助けを求める [Aspose サポートフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

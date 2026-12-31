@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 회신 메시지를 만들고 저장하는 방법
 
 ## 소개
 
 답장 생성을 자동화하여 이메일 커뮤니케이션을 간소화하고 싶으신가요? Aspose.Email for .NET을 사용하면 이 과정을 손쉽게 자동화할 수 있습니다. 이 튜토리얼에서는 Aspose.Email의 다양한 기능을 활용하여 기존 MAPI 이메일에서 답장 메시지를 생성하고 저장하는 방법을 안내합니다.
-
-**키워드:** .NET용 Aspose.Email, 이메일 자동화, 회신 메시지, MAPI
 
 ### 배울 내용:
 - .NET용 Aspose.Email 설정 및 사용
@@ -182,11 +175,3 @@ A: 유효한 HTML/CSS를 사용하여 답변 내용을 포맷하세요. `Respons
 - **무료 체험:** [지금 시도해보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

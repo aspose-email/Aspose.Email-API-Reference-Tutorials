@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email cho Java: Kết nối IMAP và danh sách thư mục
 
 **Mở khóa toàn bộ tiềm năng của quản lý email với Aspose.Email cho Java**
@@ -162,16 +157,20 @@ Sẵn sàng đón nhận thử thách chưa? Hãy bắt đầu thực hiện nga
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý thời gian chờ kết nối IMAP như thế nào?**
-   - Tăng cài đặt thời gian chờ trong `ImapClient` nếu cần.
-2. **Tôi có thể sử dụng Aspose.Email để xử lý email quy mô lớn không?**
-   - Có, nhưng hãy cân nhắc đến việc tối ưu hóa hiệu suất và thực hành quản lý bộ nhớ.
-3. **Có cách nào để lọc email theo chủ đề hoặc người gửi bằng Aspose.Email không?**
-   - Sử dụng các phương pháp tiêu chí tìm kiếm có sẵn trong `ImapClient` để lọc.
-4. **Tôi phải xử lý lỗi bắt tay SSL/TLS như thế nào?**
-   - Đảm bảo máy chủ của bạn hỗ trợ các giao thức cần thiết và kiểm tra tính hợp lệ của chứng chỉ bảo mật.
-5. **Một số lý do phổ biến gây ra lỗi xác thực với máy chủ IMAP là gì?**
-   - Thông tin đăng nhập không chính xác hoặc cài đặt tài khoản yêu cầu mật khẩu dành riêng cho ứng dụng có thể gây ra lỗi.
+**Tôi phải xử lý thời gian chờ kết nối IMAP như thế nào?**  
+Tăng cài đặt thời gian chờ trong `ImapClient` nếu cần.
+
+**Tôi có thể sử dụng Aspose.Email để xử lý email quy mô lớn không?**  
+Có, nhưng hãy cân nhắc đến việc tối ưu hóa hiệu suất và thực hành quản lý bộ nhớ.
+
+**Có cách nào để lọc email theo chủ đề hoặc người gửi bằng Aspose.Email không?**  
+Sử dụng các phương pháp tiêu chí tìm kiếm có sẵn trong `ImapClient` để lọc.
+
+**Tôi phải xử lý lỗi bắt tay SSL/TLS như thế nào?**  
+Đảm bảo máy chủ của bạn hỗ trợ các giao thức cần thiết và kiểm tra tính hợp lệ của chứng chỉ bảo mật.
+
+**Một số lý do phổ biến gây ra lỗi xác thực với máy chủ IMAP là gì?**  
+Thông tin đăng nhập không chính xác hoặc cài đặt tài khoản yêu cầu mật khẩu dành riêng cho ứng dụng có thể gây ra lỗi.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Email](https://reference.aspose.com/email/java/)
@@ -180,11 +179,3 @@ Sẵn sàng đón nhận thử thách chưa? Hãy bắt đầu thực hiện nga
 - [Dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

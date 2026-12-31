@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání e-mailů ze serveru IMAP pomocí Aspose.Email pro Javu: Podrobný návod
 
 ## Zavedení
@@ -168,11 +163,3 @@ Zvažte prozkoumání pokročilejších funkcí Aspose.Email, jako je napříkla
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

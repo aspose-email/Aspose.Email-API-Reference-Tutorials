@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET SMTP 클라이언트를 설정하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -167,11 +162,3 @@ A: 사용하세요 `MailMessage.Attachments` 보내기 전에 파일을 추가�
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이제 지식과 도구를 갖추었으니 원활한 이메일 통합을 위해 .NET 프로젝트에서 Aspose.Email을 구현해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

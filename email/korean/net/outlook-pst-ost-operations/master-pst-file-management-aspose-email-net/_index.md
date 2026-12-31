@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 PST 파일을 효율적으로 관리하고 업데이트하는 방법을 알아보세요. 이 가이드에서는 모범 사례를 활용하여 PST 파일을 로드, 쿼리 및 업데이트하는 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 활용한 PST 파일 관리 마스터하기&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 활용한 PST 파일 관리 마스터하기: 단계별 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/master-pst-file-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 PST 파일 관리 마스터하기: 단계별 가이드
 
 ## 소개
@@ -146,20 +141,20 @@ inbox.ChangeMessages(changeList, updatedProperties);
 
 ## FAQ 섹션
 
-1. **PST 파일이란 무엇인가요?**
-   - PST(개인 저장 테이블) 파일은 Microsoft Outlook의 이메일, 연락처 및 일정 이벤트를 저장합니다.
+**PST 파일이란 무엇인가요?**  
+PST(개인 저장 테이블) 파일은 Microsoft Outlook의 이메일, 연락처 및 일정 이벤트를 저장합니다.
 
-2. **Aspose.Email은 대용량 PST 파일을 처리할 수 있나요?**
-   - 네, 최적화된 메모리 사용으로 대용량 파일을 효율적으로 관리합니다.
+**Aspose.Email은 대용량 PST 파일을 처리할 수 있나요?**  
+네, 최적화된 메모리 사용으로 대용량 파일을 효율적으로 관리합니다.
 
-3. **다른 이메일 형식도 지원되나요?**
-   - 물론입니다! Aspose.Email은 EML, MSG 등 다양한 형식을 지원합니다.
+**다른 이메일 형식도 지원되나요?**  
+물론입니다! Aspose.Email은 EML, MSG 등 다양한 형식을 지원합니다.
 
-4. **PST 로딩 중에 발생하는 문제를 해결하려면 어떻게 해야 하나요?**
-   - 파일 경로가 올바른지 확인하고 시스템에 해당 파일에 액세스할 수 있는 충분한 권한이 있는지 확인하세요.
+**PST 로딩 중에 발생하는 문제를 해결하려면 어떻게 해야 하나요?**  
+파일 경로가 올바른지 확인하고 시스템에 해당 파일에 액세스할 수 있는 충분한 권한이 있는지 확인하세요.
 
-5. **업데이트를 취소할 수 있나요?**
-   - 업데이트는 일반적으로 영구적이지만, 변경 사항을 적용하기 전에 백업을 유지하면 필요한 경우 되돌리는 데 도움이 될 수 있습니다.
+**업데이트를 취소할 수 있나요?**  
+업데이트는 일반적으로 영구적이지만, 변경 사항을 적용하기 전에 백업을 유지하면 필요한 경우 되돌리는 데 도움이 될 수 있습니다.
 
 ## 자원
 
@@ -171,11 +166,3 @@ inbox.ChangeMessages(changeList, updatedProperties);
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드를 통해 Aspose.Email for .NET을 활용한 PST 파일 관리의 기본을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

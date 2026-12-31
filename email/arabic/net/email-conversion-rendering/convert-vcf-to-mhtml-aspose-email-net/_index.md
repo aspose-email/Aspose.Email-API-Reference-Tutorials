@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل VCF إلى MHTML باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -167,11 +162,3 @@ mailMessage.Save(outputDirectory + "/ContactMhtml_out.mhtml", mhtSaveOptions);
 - **نسخة تجريبية مجانية**: [تجربة مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [دعم منتدى Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

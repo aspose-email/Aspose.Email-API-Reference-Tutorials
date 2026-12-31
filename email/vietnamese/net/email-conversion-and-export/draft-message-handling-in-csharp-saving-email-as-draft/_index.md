@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tin nhắn nháp trong C# - Lưu email dưới dạng bản nháp
-
 
 ## Giới thiệu
 
@@ -111,11 +104,3 @@ Hoàn toàn có thể, bằng cách làm theo các bước trong hướng dẫn 
 ### Thư viện Aspose.Email có hỗ trợ các chức năng liên quan đến email khác không?
 
 Có, thư viện Aspose.Email cung cấp nhiều tính năng để làm việc với tin nhắn email, bao gồm gửi, nhận và xử lý email và tệp đính kèm. Bạn có thể tham khảo tài liệu để biết thêm chi tiết: [đây](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

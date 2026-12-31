@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailcommunicatie kunt beveiligen met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, versleutelingsprocessen en aanbevolen procedures."
-"title": "E-mailversleuteling in .NET met Aspose.Email&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "E-mailversleuteling in .NET met Aspose.Email: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailversleuteling in .NET met Aspose.Email: een uitgebreide handleiding voor ontwikkelaars
 
 ## Invoering
@@ -149,20 +144,20 @@ Klaar om uw e-mails te beveiligen? Probeer de oplossing vandaag nog en zorg ervo
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor .NET gebruikt?**
-   - Het is een uitgebreide bibliotheek voor het beheren van e-mailbewerkingen, waaronder het verzenden, ontvangen en versleutelen van e-mails in .NET-toepassingen.
+**Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
+Het is een uitgebreide bibliotheek voor het beheren van e-mailbewerkingen, waaronder het verzenden, ontvangen en versleutelen van e-mails in .NET-toepassingen.
 
-2. **Kan ik Aspose.Email zowel op Windows als Linux gebruiken?**
-   - Ja, Aspose.Email ondersteunt platformonafhankelijke ontwikkeling met .NET Core.
+**Kan ik Aspose.Email zowel op Windows als Linux gebruiken?**  
+Ja, Aspose.Email ondersteunt platformonafhankelijke ontwikkeling met .NET Core.
 
-3. **Hoe ga ik om met fouten tijdens het versleutelen?**
-   - Controleer op uitzonderingen met betrekking tot het laden van certificaten of problemen met de berichtopmaak.
+**Hoe ga ik om met fouten tijdens het versleutelen?**  
+Controleer op uitzonderingen met betrekking tot het laden van certificaten of problemen met de berichtopmaak.
 
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Email?**
-   - Er is een gratis proefversie beschikbaar. Hierna moet u mogelijk een licentie aanschaffen.
+**Zijn er kosten verbonden aan het gebruik van Aspose.Email?**  
+Er is een gratis proefversie beschikbaar. Hierna moet u mogelijk een licentie aanschaffen.
 
-5. **Waar kan ik meer informatie vinden over e-mailversleutelingsnormen?**
-   - Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/email/net/) voor gedetailleerde handleidingen en specificaties.
+**Waar kan ik meer informatie vinden over e-mailversleutelingsnormen?**  
+Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/email/net/) voor gedetailleerde handleidingen en specificaties.
 
 ## Bronnen
 - **Documentatie:** [Aspose Email .NET Referentie](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Klaar om uw e-mails te beveiligen? Probeer de oplossing vandaag nog en zorg ervo
 - **Gratis proefperiode:** [Aspose gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

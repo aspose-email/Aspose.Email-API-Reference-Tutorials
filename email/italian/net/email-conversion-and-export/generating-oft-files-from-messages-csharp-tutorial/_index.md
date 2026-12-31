@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generazione di file OFT dai messaggi - Tutorial C#
-
 
 ## Introduzione alla generazione di file OFT
 
@@ -122,11 +115,3 @@ Assolutamente! Puoi definire i tuoi segnaposto nel modello e sostituirli con dat
 ### Come posso assicurarmi che le email che ho generato non finiscano nella cartella spam del destinatario?
 
 Per evitare che le email vengano contrassegnate come spam, assicurati di seguire le migliori pratiche per la consegna delle email. Utilizza pratiche di invio legittime, evita link eccessivi e includi le informazioni corrette sul mittente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

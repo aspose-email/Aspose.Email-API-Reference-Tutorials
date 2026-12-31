@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立具有資料夾層次結構的 PST 文件
 
 ## 介紹
@@ -132,20 +127,20 @@ Aspose.Email 可以與 CRM 或 ERP 系統集成，以有效管理客戶溝通。
 
 ## 常見問題部分
 
-1. **什麼是 PST 檔案？**
-   - Microsoft Outlook 使用 PST（個人儲存表）檔案在使用者電腦本機上儲存電子郵件、行事曆事件和其他項目。
+**什麼是 PST 檔案？**  
+Microsoft Outlook 使用 PST（個人儲存表）檔案在使用者電腦本機上儲存電子郵件、行事曆事件和其他項目。
 
-2. **我可以在 PST 檔案中建立嵌套資料夾嗎？**
-   - 是的，您可以使用字串符號定義多層資料夾層次結構，如本教學所示。
+**我可以在 PST 檔案中建立嵌套資料夾嗎？**  
+是的，您可以使用字串符號定義多層資料夾層次結構，如本教學所示。
 
-3. **Aspose.Email for .NET 免費嗎？**
-   - Aspose.Email 提供功能有限的免費試用版。如需完整使用，您需要購買許可證或申請臨時許可證。
+**Aspose.Email for .NET 免費嗎？**  
+Aspose.Email 提供功能有限的免費試用版。如需完整使用，您需要購買許可證或申請臨時許可證。
 
-4. **建立 PST 檔案時如何確保資料完整性？**
-   - 始終妥善處理異常，並在操作前驗證路徑。使用 `Dispose()` 方法。
+**建立 PST 檔案時如何確保資料完整性？**  
+始終妥善處理異常，並在操作前驗證路徑。使用 `Dispose()` 方法。
 
-5. **Aspose.Email 可以在 Web 應用程式中使用嗎？**
-   - 是的，它旨在在包括 Web 應用程式在內的各種 .NET 環境之間無縫運行。
+**Aspose.Email 可以在 Web 應用程式中使用嗎？**  
+是的，它旨在在包括 Web 應用程式在內的各種 .NET 環境之間無縫運行。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -154,11 +149,3 @@ Aspose.Email 可以與 CRM 或 ERP 系統集成，以有效管理客戶溝通。
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet mellékleteket kinyerni az Outlook PST fájlokból az Aspose.Email .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -173,11 +168,3 @@ Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/) �
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) támogatásért és közösségi beszélgetésekért.
 
 Ezzel az átfogó útmutatóval most már hatékonyan kinyerhetsz mellékleteket PST fájlokból az Aspose.Email .NET használatával. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

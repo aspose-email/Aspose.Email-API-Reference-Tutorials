@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie wiadomości z magazynu Zimbra TGZ za pomocą C#
-
 
 świecie nowoczesnej technologii najważniejsze jest zachowanie i zarządzanie danymi. Firmy w dużym stopniu polegają na komunikacji e-mailowej w różnych celach, a jako deweloper możesz napotkać potrzebę wyodrębnienia wiadomości z magazynu Zimbra TGZ. Ten artykuł zawiera przewodnik krok po kroku, jak to osiągnąć za pomocą interfejsu API Aspose.Email dla .NET. Przeprowadzimy Cię przez proces łatwego zapisywania wiadomości z magazynu Zimbra TGZ.
 
@@ -86,11 +79,3 @@ Tak, Aspose.Email dla .NET nadaje się do projektów każdej wielkości. Zapewni
 ### 5. Gdzie mogę znaleźć dodatkowe zasoby i pomoc dotyczącą Aspose.Email dla platformy .NET?
 
 Możesz zapoznać się z kompleksową dokumentacją i uzyskać dostęp do pomocy technicznej na stronie [Aspose.Email dla .NET API Reference](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

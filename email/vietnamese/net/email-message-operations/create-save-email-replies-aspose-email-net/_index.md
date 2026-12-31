@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu tin nhắn trả lời bằng Aspose.Email cho .NET
 
 ## Giới thiệu
 
 Bạn có muốn hợp lý hóa giao tiếp email của mình bằng cách tự động tạo phản hồi không? Với Aspose.Email for .NET, bạn có thể tự động hóa quy trình này một cách dễ dàng. Hướng dẫn này sẽ hướng dẫn bạn cách tạo và lưu tin nhắn phản hồi từ các email MAPI hiện có bằng các tính năng toàn diện của Aspose.Email.
-
-**Từ khóa:** Aspose.Email cho .NET, Tự động hóa Email, Trả lời Tin nhắn, MAPI
 
 ### Những gì bạn sẽ học được:
 - Thiết lập và sử dụng Aspose.Email cho .NET
@@ -182,11 +175,3 @@ A: Sử dụng bất kỳ HTML/CSS hợp lệ nào để định dạng nội du
 - **Dùng thử miễn phí:** [Hãy thử ngay bây giờ](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

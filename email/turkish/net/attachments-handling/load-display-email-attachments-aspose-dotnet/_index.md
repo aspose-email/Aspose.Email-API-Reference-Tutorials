@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Eklerini Yükleme ve Görüntüleme
 
 ## giriiş
@@ -116,16 +111,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak e-posta mesajlarını nasıl yük
 Aspose.Email'in yeteneklerini keşfetmeye devam etmek için, ekleri olan e-postalar gönderme veya karmaşık MIME türlerini ayrıştırma gibi daha gelişmiş özelliklere dalmayı düşünün. Bu çözümü bugün uygulayın ve e-posta işleme süreçlerinizi kolaylaştırın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Kütüphaneyi projenize eklemek için .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
-2. **Tam lisans olmadan Aspose.Email'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayın veya değerlendirme amaçlı geçici bir lisans talep edin.
-3. **Aspose.Email hangi dosya formatlarını işleyebilir?**
-   - EML, MSG ve MHTML gibi çeşitli e-posta formatlarını destekler.
-4. **Eksik ekleri nasıl giderebilirim?**
-   - İşleme başlamadan önce kaynak e-postaların ekler içerdiğinden emin olun.
-5. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, .NET Framework ve .NET Core/5+ ile uyumludur.
+
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Kütüphaneyi projenize eklemek için .NET CLI, Paket Yöneticisi veya NuGet kullanıcı arayüzünü kullanın.
+
+**Tam lisans olmadan Aspose.Email'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın veya değerlendirme amaçlı geçici bir lisans talep edin.
+
+**Aspose.Email hangi dosya formatlarını işleyebilir?**  
+EML, MSG ve MHTML gibi çeşitli e-posta formatlarını destekler.
+
+**Eksik ekleri nasıl giderebilirim?**  
+İşleme başlamadan önce kaynak e-postaların ekler içerdiğinden emin olun.
+
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, .NET Framework ve .NET Core/5+ ile uyumludur.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ Aspose.Email'in yeteneklerini keşfetmeye devam etmek için, ekleri olan e-posta
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile bilginizi ve yeteneklerinizi daha da geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

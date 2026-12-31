@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ مرشح البريد العشوائي البايزي باستخدام Aspose.Email .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -221,11 +216,3 @@ Aspose.Email for .NET هي مكتبة قوية مصممة لمهام معالج�
 
 **س5: ما هي المدة التي يجب أن أقوم فيها بتحديث قاعدة بيانات مرشح البريد العشوائي؟**
 تضمن التحديثات المنتظمة أن يتكيف الفلتر مع أنواع جديدة من البريد العشوائي، مما يحافظ على فعاليته بمرور الوقت.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-posta şablonlarını nasıl verimli bir şekilde kaydedeceğinizi öğrenin. Bu kılavuz adım adım talimatlar, gerçek dünya uygulamaları ve performans ipuçları sağlar."
-"title": "Aspose.Email Kullanarak Java'da E-postayı Şablon Olarak Kaydetme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak Java'da E-postayı Şablon Olarak Kaydetme: Adım Adım Kılavuz"
 "url": "/tr/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Java'da E-postayı Şablon Olarak Kaydetme
 
 ## giriiş
@@ -154,11 +149,3 @@ Aspose.Email, e-posta formatlarını okuma, yazma ve dönüştürme, takvim rand
 - **Ücretsiz Deneme:** [Aspose.Email Ücretsiz İndirmeler](https://releases.aspose.com/email/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して MHT 変換中にフォントを変更する
-
 
 今日のデジタル時代において、ドキュメントの書式設定とプレゼンテーションは、情報を効果的に伝える上で重要な役割を果たします。メールコミュニケーションにおいては、メールの見た目に一貫性とプロフェッショナルな印象を与えることが最も重要です。この記事では、C#とAspose.Email for .NETライブラリを使用して、MHT（MIME HTML）変換時にフォントを変更する手順を説明します。
 
@@ -114,11 +107,3 @@ MHTファイル内のフォントを操作するための知識とツールが�
 ### 5. アプリケーションでフォント変更プロセスを自動化できますか?
 
    はい、Aspose.Email for .NET をコードに統合することで、アプリケーション内のフォント変更を自動化できます。これにより、アプリケーションのロジックに基づいて動的なフォントカスタマイズが可能になります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

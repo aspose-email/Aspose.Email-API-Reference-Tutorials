@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak nastavit a spravovat klienty IMAP pomocí Aspose.Email pro .NET. Tato příručka popisuje připojení, přidávání zpráv a vypisování e-mailů s podporou stránkování."
-"title": "Ultimátní průvodce&#58; Nastavení klienta IMAP s Aspose.Email pro .NET"
+"title": "Ultimátní průvodce: Nastavení klienta IMAP s Aspose.Email pro .NET"
 "url": "/cs/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompletní průvodce: Nastavení klienta IMAP s Aspose.Email pro .NET
 
 ## Zavedení
@@ -198,11 +193,3 @@ A5: Ano, podporuje různé protokoly, které mohou komunikovat s více poskytova
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/email/10)
 
 Doufáme, že vám tento průvodce pomůže efektivně implementovat a spravovat e-maily pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Archiviazione e recupero efficienti dei file di posta elettronica
-
 
 ## Introduzione
 
@@ -35,11 +28,3 @@ Scopri come leggere i messaggi di archiviazione TGZ di Zimbra utilizzando C# e A
 Scopri come leggere i messaggi di archiviazione NSF utilizzando C# e Aspose.Email per .NET. Una guida passo passo con esempi di codice.
 ### [Salvataggio dei messaggi da Zimbra TGZ Storage con C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Scopri come estrarre le email di Zimbra TGZ utilizzando Aspose.Email per .NET. Guida passo passo con codice sorgente per una gestione efficiente delle email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

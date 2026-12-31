@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Email Headers Using Aspose.Email and POP3 in .NET&#58; A Comprehensive Guide"
+title: "How to Retrieve Email Headers Using Aspose.Email and POP3 in .NET: A Comprehensive Guide"
 description: "Master retrieving email headers with Aspose.Email using the POP3 protocol in .NET. This guide provides a step-by-step tutorial for developers."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Retrieve Email Headers Using Aspose.Email and POP3 in .NET: A Comprehensive Guide
 
 ## Introduction
@@ -79,11 +74,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Initialize Pop3Client instance
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

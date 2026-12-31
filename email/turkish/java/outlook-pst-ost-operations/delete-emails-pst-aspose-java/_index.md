@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST Dosyalarından E-postaları Silmek İçin Aspose.Email for Java Nasıl Uygulanır
 
 ## giriiş
@@ -139,16 +134,22 @@ Gelişmiş e-posta yönetimi çözümleri için Aspose.Email'i veritabanları ve
 Bu kılavuzu takip ederek, Aspose.Email for Java'yı kullanarak PST dosyalarından öğeleri hem tek tek hem de toplu olarak nasıl sileceğinizi öğrendiniz. Çözümü ihtiyaçlarınıza göre uyarlamak için farklı koşullar ve sorgularla denemeler yapın. Bu yetenekleri daha büyük e-posta yönetim sistemlerine entegre ederek daha fazlasını keşfedin.
 E-posta yönetimi becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümü bugün uygulamaya çalışın!
 ## SSS Bölümü
-**S: Java için Aspose.Email nedir?**
-A: Geliştiricilerin PST dosyaları da dahil olmak üzere çeşitli formatlardaki e-postaları düzenlemesine ve işlemesine olanak tanıyan bir kütüphanedir.
-**S: Aspose.Email'i kullanmak için ortamımı nasıl ayarlarım?**
-A: JDK 16 veya üzerini yükleyin, Aspose.Email'i Maven bağımlılığı olarak ekleyin ve IDE'nizi yapılandırın.
-**S: E-posta konusunun yanı sıra başka kriterlere göre de öğeleri silebilir miyim?**
-C: Evet, sorguları gönderene, tarihe veya diğer niteliklere göre filtrelemek için değiştirebilirsiniz.
-**S: PST dosyalarından e-postaları silerken karşılaşılan yaygın sorunlar nelerdir?**
-A: Doğru yol tanımlarını sağlayın ve dosya erişim hataları için istisnaları işleyin.
-**S: Aspose.Email için lisansı nasıl alabilirim?**
-A: Lisans satın almak veya değerlendirme amaçlı geçici bir lisans talebinde bulunmak için Aspose web sitesini ziyaret edin.
+
+**S: Java için Aspose.Email nedir?**  
+Geliştiricilerin PST dosyaları da dahil olmak üzere çeşitli formatlardaki e-postaları düzenlemesine ve işlemesine olanak tanıyan bir kütüphanedir.
+
+**S: Aspose.Email'i kullanmak için ortamımı nasıl ayarlarım?**  
+JDK 16 veya üzerini yükleyin, Aspose.Email'i Maven bağımlılığı olarak ekleyin ve IDE'nizi yapılandırın.
+
+**S: E-posta konusunun yanı sıra başka kriterlere göre de öğeleri silebilir miyim?**  
+Evet, sorguları gönderene, tarihe veya diğer niteliklere göre filtrelemek için değiştirebilirsiniz.
+
+**S: PST dosyalarından e-postaları silerken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru yol tanımlarını sağlayın ve dosya erişim hataları için istisnaları işleyin.
+
+**S: Aspose.Email için lisansı nasıl alabilirim?**  
+Lisans satın almak veya değerlendirme amaçlı geçici bir lisans talebinde bulunmak için Aspose web sitesini ziyaret edin.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta Java Belgeleri](https://reference.aspose.com/email/java/)
 - **İndirmek:** [Aspose E-posta Java Sürümleri](https://releases.aspose.com/email/java/)
@@ -156,11 +157,3 @@ A: Lisans satın almak veya değerlendirme amaçlı geçici bir lisans talebinde
 - **Ücretsiz Deneme:** [Aspose E-posta Ücretsiz Denemeleri](https://releases.aspose.com/email/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

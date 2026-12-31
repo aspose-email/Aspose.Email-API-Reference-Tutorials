@@ -75,10 +75,6 @@ url: /ar/java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف ics في جافا – تقويم البريد الإلكتروني والمواعيد باستخدام Aspose.Email
 
 في هذا البرنامج التعليمي ستكتشف كيفية **generate ics file java** باستخدام Aspose.Email. سواءً كنت تبني أداة جدولة اجتماعات، أو تدمج مع Microsoft Exchange، أو تحتاج ببساطة إلى تصدير بيانات التقويم، سنرشدك خلال العملية الكاملة — من إنشاء كائن الحدث إلى حفظ ملف .ics متوافق مع المعايير. كما سترى كيفية **create calendar event java** الذي يمكن إرساله أو تخزينه أو استيراده إلى أي عميل تقويم.
@@ -183,10 +179,3 @@ weight: 5
 - [تحليل ملف ics في جافا – قراءة أحداث التقويم باستخدام Aspose.Email](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [كيفية تصدير ICS – تعيين الحالة – Aspose.Email جافا](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [كيفية إنشاء عنصر تقويم جافا باستخدام Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で MSG から TNEF 形式を作成する
-
 
 ##  TNEF形式とMSGファイルの概要
 
@@ -110,11 +103,3 @@ TNEF 形式を使用すると、電子メール メッセージ内にリッチ �
 ### Aspose.Email for .NET について詳しくはどこで知ることができますか?
 
 Aspose.Email for .NETの詳細なドキュメントとリソースは以下から参照できます。 [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)このドキュメントは、ライブラリの機能や性能を調べるのに役立ちます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

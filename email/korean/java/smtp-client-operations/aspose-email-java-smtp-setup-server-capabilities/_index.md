@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 마스터하기: SMTP 클라이언트 설정 및 서버 기능 검색
 
 ## 소개
@@ -133,20 +128,20 @@ for (String str : caps) {
 
 ## FAQ 섹션
 
-1. **Aspose.Email for Java는 무엇에 사용되나요?**
-   - SMTP 클라이언트 설정, 서버 기능 검색 등의 기능을 갖춘 이메일 처리를 위한 강력한 라이브러리입니다.
+**Aspose.Email for Java는 무엇에 사용되나요?**  
+SMTP 클라이언트 설정, 서버 기능 검색 등의 기능을 갖춘 이메일 처리를 위한 강력한 라이브러리입니다.
 
-2. **Aspose.Email을 사용하여 안전한 이메일 전송을 보장하려면 어떻게 해야 하나요?**
-   - 사용 `SecurityOptions.Auto` 사용 가능한 가장 적합한 보안 프로토콜을 자동으로 선택합니다.
+**Aspose.Email을 사용하여 안전한 이메일 전송을 보장하려면 어떻게 해야 하나요?**  
+사용 `SecurityOptions.Auto` 사용 가능한 가장 적합한 보안 프로토콜을 자동으로 선택합니다.
 
-3. **모든 SMTP 서버에서 서버 기능을 검색할 수 있나요?**
-   - 네, SMTP 클라이언트가 올바르게 구성되고 연결되어 있다면 가능합니다.
+**모든 SMTP 서버에서 서버 기능을 검색할 수 있나요?**  
+네, SMTP 클라이언트가 올바르게 구성되고 연결되어 있다면 가능합니다.
 
-4. **SMTP 클라이언트가 연결에 실패하면 어떻게 해야 하나요?**
-   - 네트워크 설정을 확인하고, 올바른 자격 증명을 확인하고, 포트 접근성을 확인하세요.
+**SMTP 클라이언트가 연결에 실패하면 어떻게 해야 하나요?**  
+네트워크 설정을 확인하고, 올바른 자격 증명을 확인하고, 포트 접근성을 확인하세요.
 
-5. **Java에서 Aspose.Email을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 리소스 관리 모범 사례를 따르고 SMTP 클라이언트를 효과적으로 구성하세요.
+**Java에서 Aspose.Email을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**  
+리소스 관리 모범 사례를 따르고 SMTP 클라이언트를 효과적으로 구성하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/java/)
@@ -155,11 +150,3 @@ for (String str : caps) {
 - [무료 체험](https://releases.aspose.com/email/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a integração do Google OAuth e do calendário do Gmail com Aspose.Email para .NET
 
 ## Introdução
@@ -157,20 +152,21 @@ Você aprendeu a implementar a autenticação OAuth do Google e a executar opera
 **Próximos passos**: Explore outras funcionalidades do Aspose.Email ou integre-o com sistemas como o Microsoft Outlook ou soluções de CRM personalizadas.
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre tokens de acesso e tokens de atualização no OAuth?**
-   - Os tokens de acesso são usados para solicitações de API, enquanto os tokens de atualização renovam os tokens de acesso expirados sem intervenção do usuário.
 
-2. **Posso usar o Aspose.Email para gerenciar e-mails além do Gmail?**
-   - Sim, ele suporta vários serviços de e-mail como Outlook, Yahoo Mail e muito mais.
+**Qual é a diferença entre tokens de acesso e tokens de atualização no OAuth?**  
+Os tokens de acesso são usados para solicitações de API, enquanto os tokens de atualização renovam os tokens de acesso expirados sem intervenção do usuário.
 
-3. **Como lidar com erros de OAuth com APIs do Google?**
-   - Verifique se suas credenciais são válidas e se as permissões necessárias estão habilitadas no Google Developer Console.
+**Posso usar o Aspose.Email para gerenciar e-mails além do Gmail?**  
+Sim, ele suporta vários serviços de e-mail como Outlook, Yahoo Mail e muito mais.
 
-4. **que devo fazer se tiver problemas de desempenho com o Aspose.Email?**
-   - Otimize o uso da API e gerencie os recursos com eficiência, conforme discutido na seção Considerações de desempenho.
+**Como lidar com erros de OAuth com APIs do Google?**  
+Verifique se suas credenciais são válidas e se as permissões necessárias estão habilitadas no Google Developer Console.
 
-5. **É possível agendar compromissos recorrentes usando o Aspose.Email?**
-   - Sim, defina regras de recorrência ao criar um objeto de compromisso.
+**que devo fazer se tiver problemas de desempenho com o Aspose.Email?**  
+Otimize o uso da API e gerencie os recursos com eficiência, conforme discutido na seção Considerações de desempenho.
+
+**É possível agendar compromissos recorrentes usando o Aspose.Email?**  
+Sim, defina regras de recorrência ao criar um objeto de compromisso.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -181,11 +177,3 @@ Você aprendeu a implementar a autenticação OAuth do Google e a executar opera
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Comece sua jornada com o Aspose.Email para .NET hoje mesmo para otimizar suas operações de e-mail e calendário!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

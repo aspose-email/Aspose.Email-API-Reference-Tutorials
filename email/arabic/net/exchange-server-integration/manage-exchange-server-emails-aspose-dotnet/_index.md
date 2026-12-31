@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية توصيل رسائل البريد الإلكتروني وإدارتها على خادم Exchange باستخدام Aspose.Email .NET
 
 في بيئة الأعمال المتسارعة اليوم، تُعدّ إدارة رسائل البريد الإلكتروني بفعالية عبر خادم Exchange أمرًا بالغ الأهمية لتسهيل التواصل وزيادة الإنتاجية. سيرشدك هذا البرنامج التعليمي خطوة بخطوة حول كيفية الاتصال بخادم Exchange باستخدام مكتبة Aspose.Email .NET. سنركز تحديدًا على نقل رسائل البريد الإلكتروني في صندوق الوارد لديك بناءً على معايير محددة.
@@ -194,11 +189,3 @@ client.MoveItems(msgInfo.UniqueUri, processedFolderUri);
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/email/10)
 
 استخدم هذه المفاهيم وعدّلها لتناسب بيئتك الفريدة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

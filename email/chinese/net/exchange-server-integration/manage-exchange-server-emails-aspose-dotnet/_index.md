@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 连接和管理 Exchange 服务器上的电子邮件
 
 在当今快节奏的商业环境中，通过 Exchange 服务器有效地管理电子邮件对于简化沟通和提高生产力至关重要。本教程将逐步指导您如何使用 Aspose.Email .NET 库连接到 Exchange 服务器。我们将重点介绍如何根据特定条件移动收件箱中的电子邮件。
@@ -194,11 +189,3 @@ client.MoveItems(msgInfo.UniqueUri, processedFolderUri);
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/email/10)
 
 掌握这些概念，并根据你独特的环境进行调整。祝你编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

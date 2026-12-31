@@ -16,12 +16,6 @@ url: /pl/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie nagłówków e‑maili przy użyciu Aspose.Email – samouczek Java
 
 ## Wprowadzenie do wyodrębniania i analizy nagłówków e‑maili przy użyciu Aspose.Email
@@ -151,11 +145,3 @@ Ten **samouczek analizy nagłówków e‑maili** pokazał, jak **załadować wia
 **Ostatnia aktualizacja:** 2026-04-05  
 **Testowano z:** Aspose.Email for Java 23.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

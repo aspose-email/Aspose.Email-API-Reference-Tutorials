@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak automatyzować załączniki e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, dodawanie wielu załączników i efektywne zapisywanie wiadomości e-mail."
-"title": "Automatyzacja załączników e-mail przy użyciu Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja załączników e-mail przy użyciu Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja załączników e-mail za pomocą Aspose.Email dla .NET
 ## Jak dodać wiele załączników do wiadomości e-mail za pomocą Aspose.Email dla .NET
 ### Wstęp
@@ -147,11 +142,3 @@ O: Praktyczny limit zależy od środowiska, ale ze względu na wydajność zalec
 - **Bezpłatna wersja próbna**: [Pobierz darmową wersję](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

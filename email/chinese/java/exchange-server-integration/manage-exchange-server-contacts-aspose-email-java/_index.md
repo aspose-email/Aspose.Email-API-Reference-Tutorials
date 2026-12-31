@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 Exchange Server 联系人：完整指南
 
 在当今互联互通的世界里，高效地管理联系人对于企业和个人都至关重要。以电子邮件为中心的沟通需要在 Exchange 服务器上实现无缝的联系人管理。本指南将指导您使用 Aspose.Email for Java 连接到 Exchange 服务器，创建新的联系人，并向其中填充电话号码、联系人、URL 和电子邮件等详细信息。
@@ -237,16 +232,20 @@ try {
 
 ## 常见问题解答部分
 
-1. **如何解决 Exchange 服务器的连接问题？**
-   - 确保您的凭据和服务器 URI 正确。
-2. **我可以将 Aspose.Email for Java 与任何版本的 Exchange Server 一起使用吗？**
-   - 是的，但最好测试兼容性，因为功能可能会有所不同。
-3. **如果在使用 Aspose.Email 时遇到内存泄漏怎么办？**
-   - 监控应用程序的内存使用情况并优化数据处理实践。
-4. **如何自动更新服务器上的联系人？**
-   - 安排利用 Aspose.Email 更新方法的常规脚本。
-5. **有没有办法在添加电子邮件地址之前验证它们？**
-   - 实现自定义验证逻辑或使用第三方库进行预验证。
+**如何解决 Exchange 服务器的连接问题？**  
+确保您的凭据和服务器 URI 正确。
+
+**我可以将 Aspose.Email for Java 与任何版本的 Exchange Server 一起使用吗？**  
+是的，但最好测试兼容性，因为功能可能会有所不同。
+
+**如果在使用 Aspose.Email 时遇到内存泄漏怎么办？**  
+监控应用程序的内存使用情况并优化数据处理实践。
+
+**如何自动更新服务器上的联系人？**  
+安排利用 Aspose.Email 更新方法的常规脚本。
+
+**有没有办法在添加电子邮件地址之前验证它们？**  
+实现自定义验证逻辑或使用第三方库进行预验证。
 
 ## 资源
 
@@ -256,17 +255,3 @@ try {
 - [免费试用版](https://releases.aspose.com/email/java/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email) 
-
-## 关键词推荐
-
-- “管理 Exchange 服务器联系人”
-- “Aspose.Email Java 库”
-- “Exchange 服务器集成”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

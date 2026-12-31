@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MapiMessage 초안에 후속 조치 플래그를 설정하는 방법
 
 ## 소개
@@ -162,11 +157,3 @@ A5: 일반적으로 Aspose.Email의 API를 사용하여 이메일을 만들거�
 - **라이센스 구매:** [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [무료로 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 액세스 요청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

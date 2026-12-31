@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 고급 렌더링 옵션을 사용하여 이메일을 MHTML로 저장하는 방법
 
 ## 소개
@@ -144,20 +139,20 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 이메일, 일정 항목 및 Outlook 데이터 파일을 처리하는 포괄적인 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 이메일, 일정 항목 및 Outlook 데이터 파일을 처리하는 포괄적인 라이브러리입니다.
 
-2. **Aspose.Email을 사용하여 이메일을 PDF로 저장하려면 어떻게 해야 하나요?**
-   - 사용하세요 `SaveOptions.SaveFormat.Pdf` 옵션과 함께 `MailMessage.Save()` 방법.
+**Aspose.Email을 사용하여 이메일을 PDF로 저장하려면 어떻게 해야 하나요?**  
+사용하세요 `SaveOptions.SaveFormat.Pdf` 옵션과 함께 `MailMessage.Save()` 방법.
 
-3. **이메일의 어떤 부분을 저장할지 사용자 지정할 수 있나요?**
-   - 네, 자세한 구성을 통해 `MhtSaveOptions`.
+**이메일의 어떤 부분을 저장할지 사용자 지정할 수 있나요?**  
+네, 자세한 구성을 통해 `MhtSaveOptions`.
 
-4. **Aspose.Email을 사용하면 어떤 유형의 이메일을 로드할 수 있나요?**
-   - 다음을 포함한 다양한 형식을 지원합니다. `.msg`, `.eml`, 그리고 더 많은 것들.
+**Aspose.Email을 사용하면 어떤 유형의 이메일을 로드할 수 있나요?**  
+다음을 포함한 다양한 형식을 지원합니다. `.msg`, `.eml`, 그리고 더 많은 것들.
 
-5. **저장할 수 있는 이메일 크기에 제한이 있나요?**
-   - 시스템 리소스에 따라 성능이 달라질 수 있지만 일반적으로 대용량 이메일이 지원됩니다.
+**저장할 수 있는 이메일 크기에 제한이 있나요?**  
+시스템 리소스에 따라 성능이 달라질 수 있지만 일반적으로 대용량 이메일이 지원됩니다.
 
 ## 자원
 
@@ -167,11 +162,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

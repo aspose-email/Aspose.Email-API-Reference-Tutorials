@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการแยกคุณสมบัติ MAPI ที่มีชื่อจากอีเมลและไฟล์แนบอย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java คำแนะนำทีละขั้นตอนนี้ครอบคลุมถึงการตั้งค่า ตัวอย่างโค้ด และการใช้งานจริง"
-"title": "อ่านคุณสมบัติ MAPI ที่ตั้งชื่อใน Java ด้วย Aspose.Email&#58; คู่มือที่ครอบคลุม"
+"title": "อ่านคุณสมบัติ MAPI ที่ตั้งชื่อใน Java ด้วย Aspose.Email: คู่มือที่ครอบคลุม"
 "url": "/th/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านคุณสมบัติ MAPI ที่ตั้งชื่อโดยใช้ Aspose.Email ใน Java
 
 ## การแนะนำ
@@ -201,11 +196,3 @@ public class ReadMapiPropertyFromAttachmentFeature {
    - ใช่ ทำซ้ำผ่านคอลเลกชันสิ่งที่แนบมา และใช้ตรรกะการแยกคุณสมบัติที่คล้ายกันสำหรับแต่ละรายการ
 3. **จะเกิดอะไรขึ้นหากแอปพลิเคชันของฉันจำเป็นต้องจัดการอีเมลในรูปแบบอื่นนอกเหนือจาก MSG หรือ EML?**
    - Aspose.Email รองรับรูปแบบอีเมลต่างๆ อ้างอิง [เอกสารประกอบของ Aspose](https://docs.aspose.com/email/java/) สำหรับรายละเอียดเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

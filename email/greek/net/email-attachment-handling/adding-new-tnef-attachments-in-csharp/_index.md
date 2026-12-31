@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη νέων συνημμένων TNEF σε C#
-
 
 ## Εισαγωγή στα συνημμένα TNEF και το Aspose.Email για .NET
 
@@ -96,11 +89,3 @@ message.Save("path/to/modified_email.eml", emlSaveOptions);
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα;
 
 Για πιο λεπτομερή τεκμηρίωση και παραδείγματα κώδικα, μπορείτε να επισκεφθείτε την ιστοσελίδα [Aspose.Email για τεκμηρίωση .NET](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

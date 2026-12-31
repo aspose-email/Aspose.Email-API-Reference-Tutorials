@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Modifikasi Email dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -176,20 +171,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengubah berbagai prop
 
 ## Bagian FAQ (H2)
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Email untuk Java?**
-   - Pastikan Anda memiliki JDK 16 atau yang lebih baru dan menyertakan dependensi pustaka dalam proyek Anda.
+**Apa persyaratan sistem untuk menggunakan Aspose.Email untuk Java?**  
+Pastikan Anda memiliki JDK 16 atau yang lebih baru dan menyertakan dependensi pustaka dalam proyek Anda.
 
-2. **Bagaimana cara menangani pengecualian saat memuat berkas email?**
-   - Gunakan blok try-catch untuk mengelola potensi IOException selama operasi file.
+**Bagaimana cara menangani pengecualian saat memuat berkas email?**  
+Gunakan blok try-catch untuk mengelola potensi IOException selama operasi file.
 
-3. **Bisakah saya mengubah lampiran dengan Aspose.Email untuk Java?**
-   - Ya, Anda dapat memanipulasi lampiran menggunakan metode yang disediakan oleh perpustakaan.
+**Bisakah saya mengubah lampiran dengan Aspose.Email untuk Java?**  
+Ya, Anda dapat memanipulasi lampiran menggunakan metode yang disediakan oleh perpustakaan.
 
-4. **Apakah mungkin untuk mengirim email langsung melalui Aspose.Email?**
-   - Sementara Aspose.Email berfokus pada manipulasi dan penguraian, integrasi dengan klien SMTP dimungkinkan untuk kemampuan pengiriman.
+**Apakah mungkin untuk mengirim email langsung melalui Aspose.Email?**  
+Sementara Aspose.Email berfokus pada manipulasi dan penguraian, integrasi dengan klien SMTP dimungkinkan untuk kemampuan pengiriman.
 
-5. **Bagaimana cara mengatasi masalah memori saat memproses file email berukuran besar?**
-   - Optimalkan kode Anda dengan mengelola siklus hidup objek secara hati-hati dan pertimbangkan untuk memproses email dalam kelompok yang lebih kecil.
+**Bagaimana cara mengatasi masalah memori saat memproses file email berukuran besar?**  
+Optimalkan kode Anda dengan mengelola siklus hidup objek secara hati-hati dan pertimbangkan untuk memproses email dalam kelompok yang lebih kecil.
 
 ## Sumber daya
 
@@ -199,11 +194,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengubah berbagai prop
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

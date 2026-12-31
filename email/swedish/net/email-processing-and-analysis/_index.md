@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektiv e-posthantering och analys med Aspose.Email för .NET
-
 
 ## Introduktion
 
@@ -51,11 +44,3 @@ Lär dig hur du hämtar e-postmeddelanden om leveransstatus med hjälp av C# och
 Lär dig att enkelt konvertera HTML-e-postinnehåll till vanlig text med Aspose.Email för .NET. Detaljerad guide och kod. Utforska nu!
 ### [Bevara ursprungliga gränser med C#-kod](./preserving-original-boundaries-using-csharp-code/)
 Lär dig hur du bevarar ursprungliga gränser för e-postbilagor med hjälp av C# och Aspose.Email för .NET. Steg-för-steg-guide med källkod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

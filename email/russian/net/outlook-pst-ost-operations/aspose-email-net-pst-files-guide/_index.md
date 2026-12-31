@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как загружать и управлять файлами Outlook PST с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практические приложения для повышения производительности."
-"title": "Освоение PST-файлов с помощью Aspose.Email для .NET&#58; Полное руководство по загрузке и доступу к данным Outlook"
+"title": "Освоение PST-файлов с помощью Aspose.Email для .NET: Полное руководство по загрузке и доступу к данным Outlook"
 "url": "/ru/net/outlook-pst-ost-operations/aspose-email-net-pst-files-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение PST-файлов с помощью Aspose.Email для .NET: полное руководство по загрузке и доступу к данным Outlook
 
 ## Введение
@@ -134,11 +129,3 @@ license.SetLicense("Aspose.Total.lic");
 - **Покупка**: [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

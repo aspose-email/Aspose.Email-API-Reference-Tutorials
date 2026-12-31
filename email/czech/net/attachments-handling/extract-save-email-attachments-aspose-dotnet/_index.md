@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat a ukládat e-mailové přílohy pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -200,11 +195,3 @@ A5: Návštěva [Licenční stránka společnosti Aspose](https://purchase.aspos
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu můžete využít sílu Aspose.Email pro .NET k efektivní správě e-mailových příloh. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

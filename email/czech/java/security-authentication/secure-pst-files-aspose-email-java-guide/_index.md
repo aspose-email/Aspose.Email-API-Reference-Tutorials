@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zabezpečení souborů PST pomocí Aspose.Email pro Javu: Průvodce pro vývojáře
 
 ## Zavedení
@@ -214,11 +209,3 @@ Zde jsou některé reálné scénáře, kde lze tyto funkce použít:
 3. **Soukromí uživatelů**Povolení uživatelům nastavit si hesla k jejich osobním souborům PST zvyšuje soukromí a zabezpečení před neoprávněným přístupem.
 
 Tato příručka vás vybaví potřebnými nástroji pro efektivní správu zabezpečení souborů PST pomocí Aspose.Email pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

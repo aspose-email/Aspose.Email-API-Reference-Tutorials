@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 删除属性来优化 MSG 附件
 
 ## 介绍
@@ -176,11 +171,3 @@ A5：优点包括对电子邮件处理功能的强大支持、高性能以及易
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 掌握电子邮件处理的下一步并简化您的附件！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

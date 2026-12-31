@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man kontrollerar PST-lösenordsskydd med Aspose.Email .NET
 
 ## Introduktion
@@ -125,16 +120,21 @@ Du har lärt dig hur man implementerar en funktion som kontrollerar lösenordssk
 För att ytterligare förbättra dina färdigheter, utforska fler funktioner som erbjuds av Aspose.Email och integrera dem i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är en PST-fil?**
-   - En PST-fil (Personal Storage Table) lagrar alla objekt i Microsoft Outlook, inklusive e-postmeddelanden, kontakter och kalenderhändelser.
-2. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd .NET CLI eller pakethanteraren för att lägga till Aspose.Email-paketet i ditt projekt.
-3. **Kan jag använda den här funktionen i ett kommersiellt program?**
-   - Ja, du kan använda Aspose.Emails funktioner i kommersiella applikationer med lämplig licens.
-4. **Vad ska jag göra om min PST-fil inte öppnas?**
-   - Se till att filsökvägen är korrekt och kontrollera om det finns några problem med läsbehörighet på ditt system.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök Asposes forum för communitysupport eller kontakta deras kundtjänst för hjälp.
+
+**Vad är en PST-fil?**  
+En PST-fil (Personal Storage Table) lagrar alla objekt i Microsoft Outlook, inklusive e-postmeddelanden, kontakter och kalenderhändelser.
+
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd .NET CLI eller pakethanteraren för att lägga till Aspose.Email-paketet i ditt projekt.
+
+**Kan jag använda den här funktionen i ett kommersiellt program?**  
+Ja, du kan använda Aspose.Emails funktioner i kommersiella applikationer med lämplig licens.
+
+**Vad ska jag göra om min PST-fil inte öppnas?**  
+Se till att filsökvägen är korrekt och kontrollera om det finns några problem med läsbehörighet på ditt system.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök Asposes forum för communitysupport eller kontakta deras kundtjänst för hjälp.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ För att ytterligare förbättra dina färdigheter, utforska fler funktioner som
 - **Stöd:** [Aspose Forum - E-postsupport](https://forum.aspose.com/c/email/10)
 
 Den här omfattande guiden bör ge dig möjlighet att effektivt hantera och säkra dina PST-filer med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Làm chủ việc tích hợp các ứng dụng .NET của bạn với Microsoft Exchange Server bằng Aspose.Email. Hướng dẫn này bao gồm thiết lập, xác thực và quản lý email."
-"title": "Tích hợp .NET Exchange Client với Aspose.Email&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Tích hợp .NET Exchange Client với Aspose.Email: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tích hợp .NET Exchange Client với Aspose.Email: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ A5: Kiểm tra quyền thư mục và đảm bảo URI được chỉ định l�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn toàn diện này sẽ trang bị cho bạn kiến thức để tích hợp và quản lý email bằng Aspose.Email cho .NET một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

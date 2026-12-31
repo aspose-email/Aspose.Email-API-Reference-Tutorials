@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 擷取 IMAP 功能：逐步指南
 
 ## 介紹
@@ -121,16 +116,21 @@ foreach (string getCap in getCapabilities)
 準備好了嗎？不妨在你的下一個專案中嘗試這些步驟！
 
 ## 常見問題部分
-1. **IMAP 伺服器功能是什麼？**
-   - 它是指電子郵件伺服器支援的特定功能和命令，可以利用這些功能和命令來最佳化電子郵件管理。
-2. **如何處理 Aspose.Email 的連線錯誤？**
-   - 檢查網路設置，驗證憑證，並確保伺服器位址正確。
-3. **我可以將 Aspose.Email 用於商業項目嗎？**
-   - 是的，但您需要購買許可證才能長期使用。
-4. **檢索 IMAP 功能時有哪些常見問題？**
-   - 不正確的憑證或網路問題可能會阻止成功檢索功能。
-5. **Aspose.Email 是否與所有 .NET 版本相容？**
-   - 它旨在與 .NET Core 和 .NET Framework 協同工作，但請務必檢查最新文件以取得相容性更新。
+
+**IMAP 伺服器功能是什麼？**  
+它是指電子郵件伺服器支援的特定功能和命令，可以利用這些功能和命令來最佳化電子郵件管理。
+
+**如何處理 Aspose.Email 的連線錯誤？**  
+檢查網路設置，驗證憑證，並確保伺服器位址正確。
+
+**我可以將 Aspose.Email 用於商業項目嗎？**  
+是的，但您需要購買許可證才能長期使用。
+
+**檢索 IMAP 功能時有哪些常見問題？**  
+不正確的憑證或網路問題可能會阻止成功檢索功能。
+
+**Aspose.Email 是否與所有 .NET 版本相容？**  
+它旨在與 .NET Core 和 .NET Framework 協同工作，但請務必檢查最新文件以取得相容性更新。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -139,11 +139,3 @@ foreach (string getCap in getCapabilities)
 - [免費試用和臨時許可證](https://releases.aspose.com/email/net/)
 
 如需進一步協助，請聯絡 Aspose 支援論壇 [Aspose 論壇](https://forum.aspose.com/c/email/10).祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

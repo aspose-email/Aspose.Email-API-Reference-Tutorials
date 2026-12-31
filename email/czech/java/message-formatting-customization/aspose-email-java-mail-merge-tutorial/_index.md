@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí hromadné korespondence v Javě: Vytvářejte personalizované e-maily s Aspose.Email
 
 ## Zavedení
@@ -225,11 +220,3 @@ Díky tomuto tutoriálu jste se naučili, jak nastavit Aspose.Email pro Javu a p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Udělejte další krok a začněte implementovat personalizovaná e-mailová řešení s Aspose.Email pro Javu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

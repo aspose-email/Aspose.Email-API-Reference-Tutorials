@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile IMAP İstemcisi Nasıl Kurulur
 
 ## giriiş
@@ -144,20 +139,20 @@ Sonraki adımlar arasında Aspose.Email'in gelişmiş özelliklerini keşfetmek 
 
 ## SSS Bölümü
 
-1. **Aspose.Email'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Aspose.Email'i verimli bir şekilde çalıştırmak için Java Development Kit 16 veya üzeri gereklidir.
+**Aspose.Email'i kullanmak için sistem gereksinimleri nelerdir?**  
+Aspose.Email'i verimli bir şekilde çalıştırmak için Java Development Kit 16 veya üzeri gereklidir.
 
-2. **IMAP sunucumdaki bağlantı sorunlarını nasıl giderebilirim?**
-   - Ana bilgisayar ayrıntılarınızı, kimlik bilgilerinizi kontrol edin ve güvenlik duvarı ayarlarınızda 993 portunun açık olduğundan emin olun.
+**IMAP sunucumdaki bağlantı sorunlarını nasıl giderebilirim?**  
+Ana bilgisayar ayrıntılarınızı, kimlik bilgilerinizi kontrol edin ve güvenlik duvarı ayarlarınızda 993 portunun açık olduğundan emin olun.
 
-3. **PST dosyasından tekrarlanmayan içerikleri geri yükleyebilir miyim?**
-   - Evet, ayarlayın `ImapRestoreSettings` gerektiğinde yinelemeli geri yüklemeyi devre dışı bırakmak için.
+**PST dosyasından tekrarlanmayan içerikleri geri yükleyebilir miyim?**  
+Evet, ayarlayın `ImapRestoreSettings` gerektiğinde yinelemeli geri yüklemeyi devre dışı bırakmak için.
 
-4. **IMAP iletişiminde TLS kullanmanın faydaları nelerdir?**
-   - TLS kullanımı, istemciniz ile sunucunuz arasında değiş tokuş edilen tüm verilerin şifrelenmesini sağlayarak güvenliği artırır.
+**IMAP iletişiminde TLS kullanmanın faydaları nelerdir?**  
+TLS kullanımı, istemciniz ile sunucunuz arasında değiş tokuş edilen tüm verilerin şifrelenmesini sağlayarak güvenliği artırır.
 
-5. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) birine başvurmak.
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) birine başvurmak.
 
 ## Kaynaklar
 
@@ -167,11 +162,3 @@ Sonraki adımlar arasında Aspose.Email'in gelişmiş özelliklerini keşfetmek 
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

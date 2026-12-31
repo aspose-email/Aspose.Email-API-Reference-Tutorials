@@ -56,10 +56,6 @@ url: /pl/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić obrazy w wiadomości e‑mail przy użyciu Aspose.Email dla Javy
 
 Osadzanie obrazów bezpośrednio w wiadomości e‑mail w formacie HTML nie tylko sprawia, że wiadomość wygląda elegancko, ale także **redukuje rozmiar załącznika e‑mail** ponieważ obraz staje się częścią ciała MIME, a nie oddzielnym plikiem. W tym samouczku dowiesz się, jak **utworzyć e‑mail z obrazem**, osadzić obraz przy użyciu odwołania CID oraz zastosować najlepsze praktyki, aby **zoptymalizować obraz pod e‑mail**, tak aby ostateczna ładowność była znacznie poniżej typowych limitów skrzynki pocztowej.
@@ -186,10 +182,3 @@ A: Choć nie ma ścisłego limitu SMTP, większość dostawców poczty zaleca, a
 - [Zarządzanie limitami rozmiaru załączników e‑mail przy użyciu Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Tworzenie i wysyłanie e‑maili z załącznikami Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Jak wyodrębnić załączniki z plików msg przy użyciu Aspose.Email dla Javy](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

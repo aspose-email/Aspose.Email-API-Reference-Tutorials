@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering e-posthantering med Aspose.Email för .NET: Ladda och kontrollera studsade e-postmeddelanden och konfigurera POP3
 
 ## Introduktion
@@ -191,11 +186,3 @@ Aspose.Email stöder olika dataformat och protokoll, vilket gör det enkelt att 
 - **Köpa:** [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Testa Aspose Email gratis](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

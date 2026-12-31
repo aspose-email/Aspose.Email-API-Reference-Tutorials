@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei messaggi di bozza in C# - Salvataggio dell'email come bozza
-
 
 ## Introduzione
 
@@ -111,11 +104,3 @@ Certamente, seguendo i passaggi indicati in questa guida, potrai integrare senza
 ### La libreria Aspose.Email supporta altre funzionalità relative alla posta elettronica?
 
 Sì, la libreria Aspose.Email offre un'ampia gamma di funzionalità per lavorare con i messaggi email, tra cui l'invio, la ricezione e la gestione di email e allegati. Per maggiori dettagli, consultare la documentazione: [Qui](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

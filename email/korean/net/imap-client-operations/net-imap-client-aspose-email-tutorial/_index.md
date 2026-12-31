@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET IMAP 클라이언트를 안전하게 초기화하고 구성하여 자동 이메일 검색을 수행하는 방법을 알아보세요. 커뮤니케이션 워크플로우를 간소화하려는 개발자에게 적합합니다."
-"title": "Aspose.Email&#58;을 사용하여 .NET IMAP 클라이언트로 이메일을 안전하게 검색하는 완벽한 가이드"
+"title": "Aspose.Email:을 사용하여 .NET IMAP 클라이언트로 이메일을 안전하게 검색하는 완벽한 가이드"
 "url": "/ko/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET IMAP 클라이언트로 이메일을 안전하게 검색
 
 ## 소개
@@ -146,20 +141,20 @@ catch (Exception ex)
 
 ## FAQ 섹션
 
-1. **인증 실패 문제를 해결하려면 어떻게 해야 하나요?**
-   - 올바른 자격 증명을 확인하고 서버가 포트 993에서 SSL/TLS를 지원하는지 확인하세요.
-   
-2. **이 코드를 다른 IMAP 서버에도 사용할 수 있나요?**
-   - 네, 교체합니다 `"imap.gmail.com"` 서버의 주소에 맞게 설정을 조정하세요.
+**인증 실패 문제를 해결하려면 어떻게 해야 하나요?**  
+올바른 자격 증명을 확인하고 서버가 포트 993에서 SSL/TLS를 지원하는지 확인하세요.
 
-3. **무엇을 `SecurityOptions.Auto` 하다?**
-   - 사용 가능한 가장 좋은 보안 프로토콜(SSL/TLS)을 자동으로 협상합니다.
-   
-4. **EML이 아닌 다른 형식으로 메시지를 저장하려면 어떻게 해야 하나요?**
-   - Aspose.Email의 변환 방법을 사용하여 저장된 이메일을 MSG나 PDF와 같은 다양한 형식으로 변환합니다.
+**이 코드를 다른 IMAP 서버에도 사용할 수 있나요?**  
+네, 교체합니다 `"imap.gmail.com"` 서버의 주소에 맞게 설정을 조정하세요.
 
-5. **만약 내가 어떻게 해야 하나요? `client.ListMessages()` 빈 컬렉션을 반환합니까?**
-   - 받은 편지함에 대한 접근 권한이 있는지 확인하고 네트워크 문제가 있는지 확인하세요.
+**무엇을 `SecurityOptions.Auto` 하다?**  
+사용 가능한 가장 좋은 보안 프로토콜(SSL/TLS)을 자동으로 협상합니다.
+
+**EML이 아닌 다른 형식으로 메시지를 저장하려면 어떻게 해야 하나요?**  
+Aspose.Email의 변환 방법을 사용하여 저장된 이메일을 MSG나 PDF와 같은 다양한 형식으로 변환합니다.
+
+**만약 내가 어떻게 해야 하나요? `client.ListMessages()` 빈 컬렉션을 반환합니까?**  
+받은 편지함에 대한 접근 권한이 있는지 확인하고 네트워크 문제가 있는지 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET의 힘을 활용하여 애플리케이션에서 이메일 통신을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

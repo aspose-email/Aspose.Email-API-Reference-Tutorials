@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email Kullanarak E-postalara Dosya Ekleme
 
 ## giriiş
@@ -142,11 +136,3 @@ Başka sorularınız varsa veya yardıma ihtiyacınız varsa, lütfen bizimle il
 
 ### E-posta ekleri için boyut sınırlaması var mı?
    E-posta sunucuları ve istemcileri ek boyutu sınırlamalarına sahip olabilir. E-posta gönderme veya alma ile ilgili sorunları önlemek için eklerinizin kabul edilebilir boyut sınırları içinde olduğundan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

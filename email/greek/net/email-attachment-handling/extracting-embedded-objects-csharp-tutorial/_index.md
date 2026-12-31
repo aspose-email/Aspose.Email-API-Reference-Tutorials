@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Ενσωματωμένων Αντικειμένων - Εκμάθηση C#
-
 
 ## Εισαγωγή στην εξαγωγή ενσωματωμένων αντικειμένων - Εκμάθηση C#
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση σχετικά με το Aspose.Email;
 
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και παραδείγματα κώδικα για το Aspose.Email στη διεύθυνση [Aspose.Email για αναφορά API .NET](https://reference.aspose.com/email/net/) σελίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

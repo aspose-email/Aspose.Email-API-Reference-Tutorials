@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين المرفقات في البريد الإلكتروني - مثال C#
-
 
 ## مقدمة حول تضمين المرفقات في البريد الإلكتروني
 
@@ -119,11 +112,3 @@ class Program
 ### أين يمكنني العثور على مزيد من المعلومات حول قدرات Aspose.Email؟
 
 لمزيد من المعلومات التفصيلية حول ميزات Aspose.Email وفئاته وطرقه، راجع [مرجع واجهة برمجة التطبيقات Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

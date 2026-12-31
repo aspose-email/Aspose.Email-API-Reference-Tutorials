@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een SMTP-client instellen met Aspose.Email voor Java: stapsgewijze handleiding
 
 In het huidige digitale landschap is de mogelijkheid om e-mails programmatisch te versturen essentieel voor diverse toepassingen, zoals klantmeldingen en geautomatiseerde rapportagesystemen. Deze handleiding vereenvoudigt het instellen van een betrouwbare en veilige e-mailclient met Aspose.Email voor Java.
@@ -196,11 +191,3 @@ Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/java/) voor g
 - **Gratis proefperiode**: Start hier uw gratis proefperiode: [Aspose gratis proefperiode](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan bij [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: Neem deel aan discussies op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment sécuriser vos communications par e-mail avec Aspose.Email pour .NET. Ce guide couvre la configuration, les processus de chiffrement et les bonnes pratiques."
-"title": "Chiffrement des e-mails dans .NET avec Aspose.Email &#58; Guide complet du développeur"
+"title": "Chiffrement des e-mails dans .NET avec Aspose.Email: Guide complet du développeur"
 "url": "/fr/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chiffrement des e-mails dans .NET avec Aspose.Email : Guide complet du développeur
 
 ## Introduction
@@ -149,20 +144,20 @@ Prêt à sécuriser vos e-mails ? Essayez la solution dès aujourd'hui et assur
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque complète pour la gestion des opérations de messagerie, notamment l'envoi, la réception et le cryptage des e-mails dans les applications .NET.
+**À quoi sert Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque complète pour la gestion des opérations de messagerie, notamment l'envoi, la réception et le cryptage des e-mails dans les applications .NET.
 
-2. **Puis-je utiliser Aspose.Email sur Windows et Linux ?**
-   - Oui, Aspose.Email prend en charge le développement multiplateforme avec .NET Core.
+**Puis-je utiliser Aspose.Email sur Windows et Linux ?**  
+Oui, Aspose.Email prend en charge le développement multiplateforme avec .NET Core.
 
-3. **Comment gérer les erreurs lors du chiffrement ?**
-   - Recherchez les exceptions liées au chargement du certificat ou aux problèmes de formatage des messages.
+**Comment gérer les erreurs lors du chiffrement ?**  
+Recherchez les exceptions liées au chargement du certificat ou aux problèmes de formatage des messages.
 
-4. **Y a-t-il un coût associé à l’utilisation d’Aspose.Email ?**
-   - Un essai gratuit est disponible ; au-delà, vous devrez peut-être acheter une licence.
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Email ?**  
+Un essai gratuit est disponible ; au-delà, vous devrez peut-être acheter une licence.
 
-5. **Où puis-je trouver plus d’informations sur les normes de cryptage des e-mails ?**
-   - Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des spécifications détaillés.
+**Où puis-je trouver plus d’informations sur les normes de cryptage des e-mails ?**  
+Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des spécifications détaillés.
 
 ## Ressources
 - **Documentation:** [Référence Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Prêt à sécuriser vos e-mails ? Essayez la solution dès aujourd'hui et assur
 - **Essai gratuit :** [Essai gratuit d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

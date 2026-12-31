@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在 C# 中设置 SMTP 客户端并发送电子邮件
 
 ## 介绍
@@ -166,16 +161,20 @@ catch (Exception ex)
 
 ## 常见问题解答部分
 
-1. **有什么区别 `SmtpClient` 和 `MailMessage`？**
-   - `SmtpClient` 处理 SMTP 上的连接和传输，同时 `MailMessage` 构建电子邮件内容。
-2. **我可以将 Aspose.Email 用于商业项目吗？**
-   - 是的，Aspose.Email 支持免费试用和商业使用的付费许可。
-3. **如何有效地处理批量电子邮件发送？**
-   - 考虑使用批处理和异步方法来管理大量电子邮件。
-4. **如果我的 SMTP 服务器需要双因素身份验证 (2FA) 怎么办？**
-   - 您可能需要生成并使用应用专用密码，而不是常规帐户密码。
-5. **如何解决电子邮件发送失败的问题？**
-   - 检查日志中是否存在异常，验证网络连接，并确保 SMTP 设置正确。
+**有什么区别 `SmtpClient` 和 `MailMessage`？**  
+`SmtpClient` 处理 SMTP 上的连接和传输，同时 `MailMessage` 构建电子邮件内容。
+
+**我可以将 Aspose.Email 用于商业项目吗？**  
+是的，Aspose.Email 支持免费试用和商业使用的付费许可。
+
+**如何有效地处理批量电子邮件发送？**  
+考虑使用批处理和异步方法来管理大量电子邮件。
+
+**如果我的 SMTP 服务器需要双因素身份验证 (2FA) 怎么办？**  
+您可能需要生成并使用应用专用密码，而不是常规帐户密码。
+
+**如何解决电子邮件发送失败的问题？**  
+检查日志中是否存在异常，验证网络连接，并确保 SMTP 设置正确。
 
 ## 资源
 - **文档**： [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -186,11 +185,3 @@ catch (Exception ex)
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 按照本指南操作，您将能够顺利使用 Aspose.Email 在 .NET 应用程序中实现高效的电子邮件解决方案。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

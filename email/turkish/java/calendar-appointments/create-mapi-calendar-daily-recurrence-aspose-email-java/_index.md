@@ -46,10 +46,6 @@ url: /tr/java/calendar-appointments/create-mapi-calendar-daily-recurrence-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Günlük yineleme ve istisnalarla Outlook takvim java oluşturma
 
 Yineleyen etkinlikleri verimli bir şekilde yönetmek zor olabilir, özellikle **outlook calendar java**'nın günlük yineleme desenlerini ve ara sıra ortaya çıkan istisnaları desteklemesi gerektiğinde. Bu öğreticide Outlook takvim Java nesnelerini nasıl oluşturacağınızı, günlük yinelemeyi nasıl yapılandıracağınızı, istisna örneklerini nasıl ekleyeceğinizi ve sonunda Aspose.Email for Java kullanarak **save calendar to PST** işlemini nasıl yapacağınızı öğreneceksiniz. Sonunda, herhangi bir Java tabanlı zamanlama hizmetine ekleyebileceğiniz yeniden kullanılabilir bir kod parçacığına sahip olacaksınız.
@@ -267,11 +263,3 @@ C: Kesinlikle – burada gösterilen adımlar, takvim oluşturma ile ilgili herh
 - [Export Outlook calendar PST with Aspose.Email – Java](/email/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/)
 - [How to Create Calendar Item Java Using Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Create Calendar Sharing Invitation with Aspose.Email for Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

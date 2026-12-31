@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Impara a recuperare le intestazioni delle email con Aspose.Email utilizzando il protocollo POP3 in .NET. Questa guida fornisce un tutorial passo passo per gli sviluppatori."
-"title": "Come recuperare le intestazioni delle email utilizzando Aspose.Email e POP3 in .NET&#58; una guida completa"
+"title": "Come recuperare le intestazioni delle email utilizzando Aspose.Email e POP3 in .NET: una guida completa"
 "url": "/it/net/pop3-client-operations/aspose-email-net-retrieve-email-headers-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare le intestazioni delle email utilizzando Aspose.Email e POP3 in .NET: una guida completa
 
 ## Introduzione
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Inizializza l'istanza Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でタスク管理をマスターする
 ## 導入
 今日のペースの速い業務環境、特にMicrosoft Exchange Serverとの連携においては、効率的なタスク管理が不可欠です。このチュートリアルでは、Aspose.Email for .NETを使用してEWSクライアントを設定し、特定の条件に基づいてタスクを取得することで、タスク取得を自動化する方法を説明します。
@@ -179,27 +174,24 @@ Aspose.Email for .NET で EWS クライアントを設定し、特定の条件�
 今すぐこれらのソリューションをプロジェクトに実装して、タスク管理プロセスがどのように効率化されるかを確認してください。
 
 ## FAQセクション
-1. **Aspose.Email で認証エラーを処理するにはどうすればよいですか?**
-   - 提供された資格情報が正しく、EWS にアクセスするために必要な権限があることを確認します。
-2. **この設定を使用して複数のメールボックスからタスクを取得できますか?**
-   - はい、 `mailboxUri` 異なるメールボックスを指します。
-3. **サーバーで SSL/TLS 接続が必要な場合はどうなりますか?**
-   - 必要に応じて、安全な接続を強制するようにネットワーク クライアントを構成します。
-4. **Aspose.Email for .NET はすべての Exchange バージョンと互換性がありますか?**
-   - 複数のバージョンをサポートしていますが、ドキュメントで特定のバージョンの互換性を常に確認してください。
-5. **EWS との接続の問題をトラブルシューティングするにはどうすればよいですか?**
-   - サーバーの可用性とネットワーク構成を確認し、詳細なエラー メッセージのログを確認します。
+
+**Aspose.Email で認証エラーを処理するにはどうすればよいですか?**  
+提供された資格情報が正しく、EWS にアクセスするために必要な権限があることを確認します。
+
+**この設定を使用して複数のメールボックスからタスクを取得できますか?**  
+はい、 `mailboxUri` 異なるメールボックスを指します。
+
+**サーバーで SSL/TLS 接続が必要な場合はどうなりますか?**  
+必要に応じて、安全な接続を強制するようにネットワーク クライアントを構成します。
+
+**Aspose.Email for .NET はすべての Exchange バージョンと互換性がありますか?**  
+複数のバージョンをサポートしていますが、ドキュメントで特定のバージョンの互換性を常に確認してください。
+
+**EWS との接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+サーバーの可用性とネットワーク構成を確認し、詳細なエラー メッセージのログを確認します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
 - [ダウンロード](https://releases.aspose.com/email/net/)
 - [購入](https://purchase.aspose.com/buy)
 - [無料トライアル](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

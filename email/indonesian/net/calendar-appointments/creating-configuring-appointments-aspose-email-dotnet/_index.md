@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membuat dan mengonfigurasi janji temu secara terprogram menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, opsi konfigurasi, aplikasi praktis, dan kiat pemecahan masalah."
-"title": "Membuat dan Mengonfigurasi Janji Temu dengan Aspose.Email .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Mengonfigurasi Janji Temu dengan Aspose.Email .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Mengonfigurasi Janji Temu dengan Aspose.Email .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -134,16 +129,20 @@ Panduan ini telah membekali Anda dengan pengetahuan untuk membuat dan mengonfigu
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Email untuk menjadwalkan janji temu berulang?**
-   - Ya, dengan mengatur pola pengulangan dalam `Appointment` obyek.
-2. **Apakah mungkin untuk mengintegrasikan ini dengan kalender pihak ketiga?**
-   - Tentu saja! Gunakan format file ICS yang tersimpan untuk kompatibilitas.
-3. **Apa saja kendala umum saat membuat janji temu secara terprogram?**
-   - Pastikan zona waktu dan format tanggal konsisten di seluruh sistem.
-4. **Bagaimana cara menangani pembaruan janji temu di lingkungan multi-pengguna?**
-   - Terapkan logika untuk memeriksa janji temu yang ada sebelum memperbarui atau membuat yang baru.
-5. **Bisakah Aspose.Email menangani lampiran dalam acara kalender?**
-   - Lampiran dapat dikelola, tetapi memerlukan penanganan tambahan dalam `Appointment` obyek.
+**Dapatkah saya menggunakan Aspose.Email untuk menjadwalkan janji temu berulang?**  
+Ya, dengan mengatur pola pengulangan dalam `Appointment` obyek.
+
+**Apakah mungkin untuk mengintegrasikan ini dengan kalender pihak ketiga?**  
+Tentu saja! Gunakan format file ICS yang tersimpan untuk kompatibilitas.
+
+**Apa saja kendala umum saat membuat janji temu secara terprogram?**  
+Pastikan zona waktu dan format tanggal konsisten di seluruh sistem.
+
+**Bagaimana cara menangani pembaruan janji temu di lingkungan multi-pengguna?**  
+Terapkan logika untuk memeriksa janji temu yang ada sebelum memperbarui atau membuat yang baru.
+
+**Bisakah Aspose.Email menangani lampiran dalam acara kalender?**  
+Lampiran dapat dikelola, tetapi memerlukan penanganan tambahan dalam `Appointment` obyek.
 
 ## Sumber daya
 
@@ -154,11 +153,3 @@ Panduan ini telah membekali Anda dengan pengetahuan untuk membuat dan mengonfigu
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan lengkap ini, Anda kini siap memanfaatkan kekuatan Aspose.Email untuk .NET dalam aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

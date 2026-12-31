@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET, aby połączyć się z serwerem IMAP i pobrać jego możliwości. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby płynnie zarządzać pocztą e-mail."
-"title": "Pobierz możliwości IMAP przy użyciu Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Pobierz możliwości IMAP przy użyciu Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pobieranie możliwości IMAP przy użyciu Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -121,16 +116,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skonfigurować Aspose.Email dla
 Gotowy do rozpoczęcia? Spróbuj wdrożyć te kroki w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Czym jest możliwość działania serwera IMAP?**
-   - Odnosi się do określonych funkcji i poleceń obsługiwanych przez serwer pocztowy, które można wykorzystać do zoptymalizowania zarządzania pocztą e-mail.
-2. **Jak radzić sobie z błędami połączenia w Aspose.Email?**
-   - Sprawdź ustawienia sieciowe, zweryfikuj dane uwierzytelniające i upewnij się, że adres serwera jest prawidłowy.
-3. **Czy mogę używać Aspose.Email w projektach komercyjnych?**
-   - Tak, ale będziesz musiał kupić licencję, aby móc korzystać z usługi długoterminowo.
-4. **Jakie są najczęstsze problemy przy przywracaniu możliwości protokołu IMAP?**
-   - Nieprawidłowe dane uwierzytelniające lub problemy z siecią mogą uniemożliwić pomyślne pobranie uprawnień.
-5. **Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Jest on przeznaczony do współpracy zarówno z .NET Core, jak i .NET Framework, ale zawsze należy sprawdzać najnowszą dokumentację w celu uzyskania aktualizacji dotyczących zgodności.
+
+**Czym jest możliwość działania serwera IMAP?**  
+Odnosi się do określonych funkcji i poleceń obsługiwanych przez serwer pocztowy, które można wykorzystać do zoptymalizowania zarządzania pocztą e-mail.
+
+**Jak radzić sobie z błędami połączenia w Aspose.Email?**  
+Sprawdź ustawienia sieciowe, zweryfikuj dane uwierzytelniające i upewnij się, że adres serwera jest prawidłowy.
+
+**Czy mogę używać Aspose.Email w projektach komercyjnych?**  
+Tak, ale będziesz musiał kupić licencję, aby móc korzystać z usługi długoterminowo.
+
+**Jakie są najczęstsze problemy przy przywracaniu możliwości protokołu IMAP?**  
+Nieprawidłowe dane uwierzytelniające lub problemy z siecią mogą uniemożliwić pomyślne pobranie uprawnień.
+
+**Czy Aspose.Email jest kompatybilny ze wszystkimi wersjami .NET?**  
+Jest on przeznaczony do współpracy zarówno z .NET Core, jak i .NET Framework, ale zawsze należy sprawdzać najnowszą dokumentację w celu uzyskania aktualizacji dotyczących zgodności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -139,11 +139,3 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć te kroki w swoim następnym projekcie
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/email/net/)
 
 Aby uzyskać dalszą pomoc, skontaktuj się z forum pomocy technicznej Aspose pod adresem [Forum Aspose](https://forum.aspose.com/c/email/10). Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

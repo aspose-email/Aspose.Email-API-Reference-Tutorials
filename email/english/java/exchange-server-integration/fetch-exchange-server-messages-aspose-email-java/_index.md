@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Fetch and Enumerate Messages from an Exchange Server Using Aspose.Email for Java
 
 ## Introduction
@@ -165,20 +160,20 @@ Next steps include exploring other functionalities within Aspose.Email or integr
 
 ## FAQ Section
 
-**Q1: How do I configure multiple mailbox connections?**
-- Use separate instances of `IEWSClient` for each mailbox, providing unique credentials.
+**Q1: How do I configure multiple mailbox connections?**  
+Use separate instances of `IEWSClient` for each mailbox, providing unique credentials.
 
-**Q2: Can Aspose.Email handle attachments differently based on file type?**
-- Yes, iterate through the `msg.getAttachments()` collection and apply logic based on file extensions or MIME types.
+**Q2: Can Aspose.Email handle attachments differently based on file type?**  
+Yes, iterate through the `msg.getAttachments()` collection and apply logic based on file extensions or MIME types.
 
-**Q3: How do I troubleshoot connection issues with EWS?**
-- Ensure your server URL is correct. Verify credentials and network settings.
+**Q3: How do I troubleshoot connection issues with EWS?**  
+Ensure your server URL is correct. Verify credentials and network settings.
 
-**Q4: What are some best practices for handling large datasets with paging?**
-- Adjust the `itemsPerPage` parameter to balance between performance and memory usage.
+**Q4: What are some best practices for handling large datasets with paging?**  
+Adjust the `itemsPerPage` parameter to balance between performance and memory usage.
 
-**Q5: Is there support for other email servers besides Exchange?**
-- Aspose.Email also supports IMAP, POP3, and SMTP protocols; refer to their documentation for more details.
+**Q5: Is there support for other email servers besides Exchange?**  
+Aspose.Email also supports IMAP, POP3, and SMTP protocols; refer to their documentation for more details.
 
 ## Resources
 
@@ -188,11 +183,3 @@ Next steps include exploring other functionalities within Aspose.Email or integr
 - **Free Trial:** [Get Started with a Free Trial](https://releases.aspose.com/email/java/)
 - **Temporary License:** [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Ask Questions and Share Knowledge](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

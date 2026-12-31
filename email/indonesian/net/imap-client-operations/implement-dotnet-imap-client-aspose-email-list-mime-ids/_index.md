@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Klien IMAP .NET dengan Aspose.Email untuk Mencantumkan ID Pesan MIME
 
 ## Perkenalan
@@ -161,20 +156,20 @@ Cobalah menerapkan solusi ini hari ini untuk menyederhanakan proses manajemen em
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan .NET CLI, Package Manager, atau UI NuGet Package Manager seperti yang diuraikan di atas.
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan .NET CLI, Package Manager, atau UI NuGet Package Manager seperti yang diuraikan di atas.
 
-2. **Untuk apa ID Pesan MIME digunakan?**
-   - Mereka mengidentifikasi setiap pesan secara unik di server IMAP, berguna untuk tugas pemrosesan email.
+**Untuk apa ID Pesan MIME digunakan?**  
+Mereka mengidentifikasi setiap pesan secara unik di server IMAP, berguna untuk tugas pemrosesan email.
 
-3. **Bisakah saya menggunakan Aspose.Email tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk tujuan evaluasi.
+**Bisakah saya menggunakan Aspose.Email tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara untuk tujuan evaluasi.
 
-4. **Apa saja masalah umum saat mencantumkan ID MIME?**
-   - Masalah umum meliputi kredensial yang salah atau kesalahan jaringan; pastikan detail server Anda akurat.
+**Apa saja masalah umum saat mencantumkan ID MIME?**  
+Masalah umum meliputi kredensial yang salah atau kesalahan jaringan; pastikan detail server Anda akurat.
 
-5. **Bagaimana Aspose.Email meningkatkan manajemen email dalam aplikasi .NET?**
-   - Menyediakan peralatan yang kuat dan efisien untuk menangani email di berbagai protokol, menyederhanakan tugas integrasi dan pemrosesan.
+**Bagaimana Aspose.Email meningkatkan manajemen email dalam aplikasi .NET?**  
+Menyediakan peralatan yang kuat dan efisien untuk menangani email di berbagai protokol, menyederhanakan tugas integrasi dan pemrosesan.
 
 ## Sumber daya
 
@@ -184,11 +179,3 @@ Cobalah menerapkan solusi ini hari ini untuk menyederhanakan proses manajemen em
 - [Akses Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Informasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

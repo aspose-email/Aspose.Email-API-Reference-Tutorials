@@ -65,11 +65,6 @@ url: /hi/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # एक्सचेंज क्वेरी जावा बनाएं – तिथि द्वारा अपॉइंटमेंट फ़िल्टर करें
 
 आज के व्यावसायिक वातावरण में प्रभावी अपॉइंटमेंट प्रबंधन अत्यंत महत्वपूर्ण है, जहाँ कुशल शेड्यूलिंग संगठनात्मक उत्पादकता को बढ़ाती है। **Aspose.Email Maven निर्भरता जोड़कर** और **एक्सचेंज क्वेरी जावा बनाकर** जो विशिष्ट तिथि रेंज के आधार पर एक्सचेंज सर्वर से अपॉइंटमेंट को फ़िल्टर करता है, आप संचालन को सुव्यवस्थित कर सकते हैं और समय प्रबंधन में सुधार कर सकते हैं। यह ट्यूटोरियल आपको पूरी प्रक्रिया के माध्यम से ले जाता है, पर्यावरण सेटअप से लेकर क्वेरी निष्पादित करने तक, और दिखाता है कि आप **एक्सचेंज कैलेंडर इवेंट्स को विश्वसनीय रूप से प्राप्त** कैसे कर सकते हैं।
@@ -252,11 +247,3 @@ Aspose.Email for Java का उपयोग करके तिथि के �
 - [Aspose.Email for Java के साथ एक्सचेंज कैलेंडर कनेक्ट करने के लिए गाइड | एक्सचेंज सर्वर इंटीग्रेशन](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [जावा पेजिनेशन सर्वश्रेष्ठ प्रथाएँ – एक्सचेंज सर्वर्स के लिए Aspose.Email का उपयोग करके पेजिनेटेड अपॉइंटमेंट्स लागू करें](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Aspose.Email for Java के साथ एक्सचेंज अपॉइंटमेंट्स प्रबंधित करें: एक व्यापक गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

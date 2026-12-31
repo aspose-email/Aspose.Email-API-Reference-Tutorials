@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ लोड के दौरान एम्बेडेड MSG प्रारूप को संरक्षित करना
-
 
 आज की डिजिटल दुनिया में, ईमेल संचार व्यक्तिगत और व्यावसायिक दोनों क्षेत्रों में एक महत्वपूर्ण भूमिका निभाता है। कई बार, हमें ईमेल फ़ाइलों के साथ प्रोग्रामेटिक रूप से काम करने की आवश्यकता होती है, और EML (ईमेल) फ़ाइल की मूल सीमाओं को संरक्षित करना महत्वपूर्ण हो सकता है। इस चरण-दर-चरण मार्गदर्शिका में, हम यह पता लगाएंगे कि .NET के लिए Aspose.Email के साथ C# कोड का उपयोग करके इसे कैसे प्राप्त किया जाए।
 
@@ -82,11 +75,3 @@ Aspose.Email for .NET मुख्य रूप से C# के लिए ड�
 .NET के लिए Aspose.Email के नवीनतम अपडेट और रिलीज़ तक पहुंचने के लिए, रिलीज़ पेज पर जाएँ: [.NET रिलीज़ के लिए Aspose.Email](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come gestire programmaticamente i file PST di Outlook utilizzando Aspose.Email per Java. Questa guida illustra come caricare, navigare e modificare efficacemente le strutture dei file PST."
-"title": "Manipolare file PST utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Manipolare file PST utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipolazione di file PST utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -157,16 +152,21 @@ Seguendo questa guida, hai imparato a manipolare le strutture dei file PST utili
 Pronti ad approfondire? Provate a implementare questa soluzione nei vostri progetti!
 
 ## Sezione FAQ
-**D1: Che cos'è Aspose.Email per Java?**
-R: È una libreria che fornisce strumenti per la manipolazione della posta elettronica, inclusa la gestione dei file PST.
-**D2: Come posso ottenere una licenza per Aspose.Email?**
-A: Puoi ottenere una prova gratuita o acquistare una licenza completa da [Sito web di Aspose](https://purchase.aspose.com/buy).
-**D3: Posso utilizzare Aspose.Email con altri IDE Java oltre a IntelliJ IDEA?**
-R: Sì, è compatibile con qualsiasi IDE Java che supporti le dipendenze Maven.
-**D4: Qual è lo scopo di modificare la classe contenitore di una cartella?**
-R: Aiuta a organizzare e gestire i dati di posta elettronica in modo più efficace all'interno dei file PST.
-**D5: Come posso gestire in modo efficiente i file PST di grandi dimensioni?**
-A: Elaborarli in lotti più piccoli e garantire una corretta gestione delle risorse per ottimizzare le prestazioni.
+
+**D1: Che cos'è Aspose.Email per Java?**  
+È una libreria che fornisce strumenti per la manipolazione della posta elettronica, inclusa la gestione dei file PST.
+
+**D2: Come posso ottenere una licenza per Aspose.Email?**  
+Puoi ottenere una prova gratuita o acquistare una licenza completa da [Sito web di Aspose](https://purchase.aspose.com/buy).
+
+**D3: Posso utilizzare Aspose.Email con altri IDE Java oltre a IntelliJ IDEA?**  
+Sì, è compatibile con qualsiasi IDE Java che supporti le dipendenze Maven.
+
+**D4: Qual è lo scopo di modificare la classe contenitore di una cartella?**  
+Aiuta a organizzare e gestire i dati di posta elettronica in modo più efficace all'interno dei file PST.
+
+**D5: Come posso gestire in modo efficiente i file PST di grandi dimensioni?**  
+Elaborarli in lotti più piccoli e garantire una corretta gestione delle risorse per ottimizzare le prestazioni.
 
 ## Risorse
 - **Documentazione**: [Aspose.Email per Java](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ A: Elaborarli in lotti più piccoli e garantire una corretta gestione delle riso
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Sfruttando la libreria Aspose.Email, puoi gestire in modo efficiente i tuoi file PST in Java. Inizia a sperimentare e integra queste potenti funzionalità nelle tue applicazioni oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

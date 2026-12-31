@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 連接 IMAP 伺服器：綜合指南
 
 ## 介紹
@@ -137,20 +132,20 @@ client.SecurityOptions = SecurityOptions.Auto;
 
 ## 常見問題部分
 
-1. **什麼是 IMAP？**
-   - 網際網路訊息存取協定 (IMAP) 允許電子郵件用戶端存取儲存在郵件伺服器上的訊息。
+**什麼是 IMAP？**  
+網際網路訊息存取協定 (IMAP) 允許電子郵件用戶端存取儲存在郵件伺服器上的訊息。
 
-2. **我可以將 Aspose.Email 用於其他電子郵件協議嗎？**
-   - 是的，Aspose.Email 也支援 POP3 和 SMTP。
+**我可以將 Aspose.Email 用於其他電子郵件協議嗎？**  
+是的，Aspose.Email 也支援 POP3 和 SMTP。
 
-3. **如何處理連接到 IMAP 伺服器時出現的錯誤？**
-   - 圍繞連接邏輯實作 try-catch 區塊來捕獲以下異常 `ImapException`。
+**如何處理連接到 IMAP 伺服器時出現的錯誤？**  
+圍繞連接邏輯實作 try-catch 區塊來捕獲以下異常 `ImapException`。
 
-4. **是否有必要使用 SSL/TLS 進行安全連線？**
-   - 強烈建議使用SSL/TLS來確保傳輸過程中的資料安全。
+**是否有必要使用 SSL/TLS 進行安全連線？**  
+強烈建議使用SSL/TLS來確保傳輸過程中的資料安全。
 
-5. **我可以有效地處理大量電子郵件嗎？**
-   - 是的，請考慮使用批次操作並優化網路調用，如效能考慮部分所述。
+**我可以有效地處理大量電子郵件嗎？**  
+是的，請考慮使用批次操作並優化網路調用，如效能考慮部分所述。
 
 ## 資源
 
@@ -162,11 +157,3 @@ client.SecurityOptions = SecurityOptions.Auto;
 - **支持：** [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 透過利用這些資源，您可以進一步增強對 Aspose.Email for .NET 的理解和能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

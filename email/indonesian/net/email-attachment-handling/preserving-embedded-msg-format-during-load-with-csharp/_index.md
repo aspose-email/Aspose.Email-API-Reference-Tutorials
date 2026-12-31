@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mempertahankan Format MSG Tertanam selama Pemuatan dengan C#
-
 
 Dalam dunia digital saat ini, komunikasi email memegang peranan penting baik dalam ranah pribadi maupun profesional. Sering kali, kita perlu bekerja dengan berkas email secara terprogram, dan mempertahankan batasan asli berkas EML (Email) bisa menjadi hal yang penting. Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara mencapainya menggunakan kode C# dengan Aspose.Email untuk .NET.
 
@@ -82,11 +75,3 @@ Anda dapat menjelajahi berbagai tutorial dan contoh dalam dokumentasi API Aspose
 Untuk mengakses pembaruan dan rilis terbaru Aspose.Email untuk .NET, kunjungi halaman rilis: [Aspose.Email untuk Rilis .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer un e-mail comme modèle Outlook (.OFT) avec Aspose.Email pour .NET
 
 ## Introduction
@@ -134,20 +129,20 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fichier OFT ?**
-   - Un fichier OFT est un format de modèle utilisé par Microsoft Outlook pour enregistrer des e-mails pouvant être réutilisés.
+**Qu'est-ce qu'un fichier OFT ?**  
+Un fichier OFT est un format de modèle utilisé par Microsoft Outlook pour enregistrer des e-mails pouvant être réutilisés.
 
-2. **Puis-je enregistrer d'autres formats en utilisant Aspose.Email ?**
-   - Oui, Aspose.Email prend en charge divers formats de courrier électronique tels que MSG et EML.
+**Puis-je enregistrer d'autres formats en utilisant Aspose.Email ?**  
+Oui, Aspose.Email prend en charge divers formats de courrier électronique tels que MSG et EML.
 
-3. **Existe-t-il une limite à la taille d’un modèle d’e-mail ?**
-   - Bien qu'Aspose.Email gère bien les fichiers volumineux, assurez-vous toujours que votre application peut gérer efficacement la mémoire.
+**Existe-t-il une limite à la taille d’un modèle d’e-mail ?**  
+Bien qu'Aspose.Email gère bien les fichiers volumineux, assurez-vous toujours que votre application peut gérer efficacement la mémoire.
 
-4. **Comment résoudre le problème si mon fichier OFT n'est pas enregistré correctement ?**
-   - Vérifiez les autorisations du répertoire, validez les chemins et confirmez que toutes les configurations nécessaires sont en place.
+**Comment résoudre le problème si mon fichier OFT n'est pas enregistré correctement ?**  
+Vérifiez les autorisations du répertoire, validez les chemins et confirmez que toutes les configurations nécessaires sont en place.
 
-5. **Cela peut-il être intégré à d’autres systèmes ?**
-   - Absolument ! Aspose.Email fonctionne parfaitement dans des environnements d'automatisation plus larges ou des applications nécessitant une fonctionnalité de messagerie.
+**Cela peut-il être intégré à d’autres systèmes ?**  
+Absolument ! Aspose.Email fonctionne parfaitement dans des environnements d'automatisation plus larges ou des applications nécessitant une fonctionnalité de messagerie.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

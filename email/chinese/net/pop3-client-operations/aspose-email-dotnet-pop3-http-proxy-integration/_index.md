@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 通过 HTTP 代理访问 POP3 邮箱：分步指南
 
 ## 介绍
@@ -144,16 +139,21 @@ fine
 为了进一步探索，请考虑深入了解 Aspose.Email 文档并尝试其他功能，如 SMTP 或 IMAP 集成。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 一个强大的库，旨在处理 .NET 应用程序中的电子邮件协议。
-2. **如何为 Aspose.Email 设置临时许可证？**
-   - 通过申请临时许可证 [Aspose的网站](https://purchase。aspose.com/temporary-license/).
-3. **我可以将此设置用于不同的电子邮件服务器吗？**
-   - 是的，请确保相应地更新服务器详细信息和凭据。
-4. **如果我的应用程序无法通过代理连接，我该怎么办？**
-   - 仔细检查您的代理设置和网络权限；查阅日志以获取详细的错误消息。
-5. **如何提高电子邮件获取性能？**
-   - 尽可能使用异步方法并优化代理配置。
+
+**什么是 Aspose.Email for .NET？**  
+一个强大的库，旨在处理 .NET 应用程序中的电子邮件协议。
+
+**如何为 Aspose.Email 设置临时许可证？**  
+通过申请临时许可证 [Aspose的网站](https://purchase。aspose.com/temporary-license/).
+
+**我可以将此设置用于不同的电子邮件服务器吗？**  
+是的，请确保相应地更新服务器详细信息和凭据。
+
+**如果我的应用程序无法通过代理连接，我该怎么办？**  
+仔细检查您的代理设置和网络权限；查阅日志以获取详细的错误消息。
+
+**如何提高电子邮件获取性能？**  
+尽可能使用异步方法并优化代理配置。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ fine
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过整合本指南中的见解和代码片段，您可以在 .NET 应用程序中有效地通过 HTTP 代理实现 POP3 访问。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

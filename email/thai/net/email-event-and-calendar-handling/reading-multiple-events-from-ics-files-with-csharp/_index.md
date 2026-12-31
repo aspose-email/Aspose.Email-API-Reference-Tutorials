@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การอ่านเหตุการณ์หลายรายการจากไฟล์ ICS ด้วย C#
-
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการกิจกรรมและการนัดหมายอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและบุคคล หากคุณทำงานกับข้อมูลปฏิทินในแอปพลิเคชัน C# คุณจะพบกับไฟล์ ICS (iCalendar) บ่อยครั้ง ไฟล์เหล่านี้ประกอบด้วยข้อมูลกิจกรรมในรูปแบบมาตรฐาน ทำให้แชร์และประมวลผลได้ง่าย ในคู่มือทีละขั้นตอนนี้ เราจะมาสำรวจวิธีอ่านกิจกรรมต่างๆ จากไฟล์ ICS โดยใช้ C# และไลบรารี Aspose.Email สำหรับ .NET อันทรงพลัง
 
@@ -81,11 +74,3 @@ iCalendar (มักเรียกอีกอย่างว่า ICS) เป
 
 5. ### ฉันสามารถหาตัวอย่างและทรัพยากรเพิ่มเติมสำหรับ Aspose.Email สำหรับ .NET ได้จากที่ไหน
 คุณสามารถสำรวจเอกสาร API และตัวอย่างโค้ดได้ที่ [https://reference.aspose.com/อีเมล/เน็ต/](https://reference-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

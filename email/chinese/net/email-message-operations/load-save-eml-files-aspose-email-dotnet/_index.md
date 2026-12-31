@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Email for .NET 加载和保存 EML 文件
 
 ## 介绍
@@ -32,7 +27,6 @@
 ### 所需的库、版本和依赖项
 - **Aspose.Email for .NET**：处理电子邮件操作必不可少。确保与您的项目设置兼容。
   
-
 ### 环境设置要求
 - 使用 .NET（最好是 .NET Core 或 .NET Framework）设置的开发环境。
 - 具备C#基础知识，熟悉文件I/O操作。
@@ -129,11 +123,4 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 ```csharp
 // 将加载的 MailMessage 以默认格式保存回 EML 文件
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

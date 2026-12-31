@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 활용한 이메일 캘린더 및 약속 튜토리얼
 
 포괄적인 Aspose.Email Java 튜토리얼을 통해 애플리케이션에서 캘린더 기능을 관리하는 방법을 알아보세요. 이 단계별 가이드는 캘린더 항목 생성 및 조작, 회의 요청 생성, 약속 응답 처리, ICS 캘린더 파일 작업 방법을 알려줍니다. 각 튜토리얼은 일반적인 캘린더 작업에 대한 실용적인 Java 코드 예제를 제공하여 전문적인 결과를 바탕으로 일정 및 약속 관리를 처리하는 더욱 효율적인 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -144,11 +139,3 @@ Aspose.Email for .NET을 사용하여 강력한 주간 작업 스케줄러를 �
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

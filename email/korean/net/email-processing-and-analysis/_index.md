@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for .NET을 사용한 효율적인 이메일 처리 및 분석
-
 
 ## 소개
 
@@ -51,11 +44,3 @@ C# 및 Aspose.Email for .NET을 사용하여 이메일 배달 상태 알림을 �
 Aspose.Email for .NET을 사용하여 HTML 이메일 콘텐츠를 일반 텍스트로 손쉽게 변환하는 방법을 알아보세요. 자세한 가이드와 코드도 제공됩니다. 지금 바로 확인해 보세요!
 ### [C# 코드를 사용하여 원래 경계 유지](./preserving-original-boundaries-using-csharp-code/)
 C#과 Aspose.Email for .NET을 사용하여 이메일 첨부 파일의 원래 경계를 유지하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

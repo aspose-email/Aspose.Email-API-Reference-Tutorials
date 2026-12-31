@@ -75,10 +75,6 @@ url: /ko/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 푸터 추가 및 SMTP 헤더 사용자 지정 방법
 
 ## 소개
@@ -216,10 +212,3 @@ A: 이메일 서비스 제공업체 또는 조직의 IT 부서에서 제공하�
 - [Aspose.Email을 사용한 Java 이메일에 헤더 추가 방법](/email/java/customizing-email-headers/)
 - [Aspose.Email을 사용한 Java 이메일 전송 방법&#58; SMTP 클라이언트 작업을 위한 포괄적인 가이드](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Aspose Email Java로 메일 메시지 생성 및 구성](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

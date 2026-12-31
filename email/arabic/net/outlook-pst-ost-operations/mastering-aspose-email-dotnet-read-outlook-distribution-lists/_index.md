@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة قوائم توزيع Outlook باستخدام Aspose.Email لـ .NET: دليل شامل
 
 في ظلّ بيئة إدارة البريد الإلكتروني وأتمتته الديناميكية، قد يكون التعامل بفعالية مع قوائم التوزيع ضمن Microsoft Outlook، وخاصةً من ملفات PST، أمرًا صعبًا. سواءً كنتَ مطورًا مؤسسيًا أو مبتدئًا في تطوير .NET، فإنّ إتقان هذه المهمة ضروريٌّ لضمان سير عمل سلس في مجال الاتصالات. يرشدك هذا الدليل الشامل خلال قراءة قوائم التوزيع من ملفات PST باستخدام Aspose.Email لـ .NET بكفاءة.
@@ -58,11 +53,3 @@
    - قم بتحديد أدلة الإدخال والإخراج، والتأكد من وجودها:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

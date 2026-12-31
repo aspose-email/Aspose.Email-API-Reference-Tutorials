@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर से ईमेल को कुशलतापूर्वक सूचीबद्ध करना सीखें। यह गाइड सेटअप, विभिन्न फ़ोल्डरों में संदेशों को सूचीबद्ध करना और व्यावहारिक अनुप्रयोगों को कवर करता है।"
-"title": "Java के लिए Aspose.Email का उपयोग करके Exchange संदेशों को कैसे सूचीबद्ध करें&#58; एक संपूर्ण गाइड"
+"title": "Java के लिए Aspose.Email का उपयोग करके Exchange संदेशों को कैसे सूचीबद्ध करें: एक संपूर्ण गाइड"
 "url": "/hi/java/exchange-server-integration/list-exchange-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज संदेशों को कैसे सूचीबद्ध करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -199,11 +194,3 @@ ExchangeMessageInfoCollection sentMessages = client.listMessages(sentItemsUri);
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 ईमेल प्रबंधन को कारगर बनाने के लिए Aspose.Email for Java के साथ अपनी यात्रा शुरू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie erweiterte E-Mail-Attribute auf Exchange-Servern mit Aspose.Email für .NET verbinden und verwalten. Dieser Leitfaden behandelt Einrichtung, Implementierung und praktische Anwendungen."
-"title": "Aspose.Email meistern&#58; Benutzerdefinierte E-Mail-Attribute in Exchange Server mit .NET verwalten"
+"title": "Aspose.Email meistern: Benutzerdefinierte E-Mail-Attribute in Exchange Server mit .NET verwalten"
 "url": "/de/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET meistern: Mit Exchange Server verbinden und benutzerdefinierte E-Mail-Attribute verwalten
 
 ## Einführung
@@ -182,11 +177,3 @@ Verwenden Sie eindeutige Namen und setzen Sie diese in geeignete `KnownPropertyS
 - **Kostenlose Testversion:** [Kostenlose Testversion starten](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

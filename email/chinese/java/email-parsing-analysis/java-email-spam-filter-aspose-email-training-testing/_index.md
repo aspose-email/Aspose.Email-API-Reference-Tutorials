@@ -73,11 +73,6 @@ url: /zh/java/email-parsing-analysis/java-email-spam-filter-aspose-email-trainin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 构建 Java 垃圾邮件过滤器使用 Aspose.Email：全面的训练与测试指南
 
 ## 介绍
@@ -327,11 +322,3 @@ A：示例已在 Aspose.Email 23.10 for Java 上验证。
 - [Aspose.Email Java 电子邮件解析与分析教程](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP 设置：开发者安全配置与使用指南](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
 - [Aspose.Email Java：SMTP 客户端设置与服务器功能检索全面指南](/email/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

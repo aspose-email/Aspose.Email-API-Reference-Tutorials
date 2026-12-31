@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange Server에서 연락처를 연결하고 관리하는 방법을 알아보세요. 이 가이드에서는 연락처를 만들고, 업데이트하고, 동기화하는 방법을 자세한 정보와 함께 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange Server 연락처 관리하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange Server 연락처 관리하기: 완벽한 가이드"
 "url": "/ko/java/exchange-server-integration/manage-exchange-server-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange Server 연락처 관리: 완전한 가이드
 
 오늘날 상호 연결된 세상에서 연락처를 효율적으로 관리하는 것은 기업과 개인 모두에게 필수적입니다. 이메일 중심 커뮤니케이션을 위해서는 Exchange 서버에서 원활한 연락처 관리가 필수적입니다. 이 가이드에서는 Aspose.Email for Java를 사용하여 Exchange 서버에 연결하고, 새 연락처를 생성하고, 전화번호, 관련 인물, URL, 이메일 등 포괄적인 정보를 입력하는 방법을 안내합니다.
@@ -237,16 +232,20 @@ Exchange 서버와 함께 Aspose.Email for Java를 사용하면 다양한 실제
 
 ## FAQ 섹션
 
-1. **Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 자격 증명과 서버 URI가 올바른지 확인하세요.
-2. **모든 버전의 Exchange Server에서 Aspose.Email for Java를 사용할 수 있나요?**
-   - 네, 하지만 기능이 다를 수 있으므로 호환성을 테스트하는 것이 가장 좋습니다.
-3. **Aspose.Email을 사용하는 동안 메모리 누수가 발생하면 어떻게 해야 하나요?**
-   - 애플리케이션의 메모리 사용량을 모니터링하고 데이터 처리 방식을 최적화하세요.
-4. **서버에서 연락처 업데이트를 자동화하려면 어떻게 해야 하나요?**
-   - Aspose.Email의 업데이트 방법을 활용하는 정기적인 스크립트를 예약합니다.
-5. **이메일 주소를 추가하기 전에 검증할 방법이 있나요?**
-   - 사용자 정의 검증 논리를 구현하거나 타사 라이브러리를 사용하여 사전 검증을 수행합니다.
+**Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+자격 증명과 서버 URI가 올바른지 확인하세요.
+
+**모든 버전의 Exchange Server에서 Aspose.Email for Java를 사용할 수 있나요?**  
+네, 하지만 기능이 다를 수 있으므로 호환성을 테스트하는 것이 가장 좋습니다.
+
+**Aspose.Email을 사용하는 동안 메모리 누수가 발생하면 어떻게 해야 하나요?**  
+애플리케이션의 메모리 사용량을 모니터링하고 데이터 처리 방식을 최적화하세요.
+
+**서버에서 연락처 업데이트를 자동화하려면 어떻게 해야 하나요?**  
+Aspose.Email의 업데이트 방법을 활용하는 정기적인 스크립트를 예약합니다.
+
+**이메일 주소를 추가하기 전에 검증할 방법이 있나요?**  
+사용자 정의 검증 논리를 구현하거나 타사 라이브러리를 사용하여 사전 검증을 수행합니다.
 
 ## 자원
 
@@ -256,17 +255,3 @@ Exchange 서버와 함께 Aspose.Email for Java를 사용하면 다양한 실제
 - [무료 체험판](https://releases.aspose.com/email/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email) 
-
-## 키워드 추천
-
-- "Exchange Server 연락처 관리"
-- "Aspose.Email Java 라이브러리"
-- "Exchange 서버 통합"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل ملفات EML وإرسالها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -165,20 +160,20 @@ catch (Exception ex)
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أتعامل مع المرفقات عند تحميل ملفات EML؟**
-   - استخدم `MailMessage.Attachments` خاصية لإدارة مرفقات الملفات.
+**كيف أتعامل مع المرفقات عند تحميل ملفات EML؟**  
+استخدم `MailMessage.Attachments` خاصية لإدارة مرفقات الملفات.
 
-2. **هل يمكن لـ Aspose.Email دعم تنسيقات البريد الإلكتروني الأخرى بالإضافة إلى EML؟**
-   - نعم، فهو يدعم تنسيقات مختلفة بما في ذلك MSG وMHT.
+**هل يمكن لـ Aspose.Email دعم تنسيقات البريد الإلكتروني الأخرى بالإضافة إلى EML؟**  
+نعم، فهو يدعم تنسيقات مختلفة بما في ذلك MSG وMHT.
 
-3. **ماذا لو كان خادم SMTP الخاص بي يتطلب SSL/TLS؟**
-   - قم بتكوين `SmtpClient` مع إعدادات الأمان المناسبة باستخدام `client.SecurityOptions`.
+**ماذا لو كان خادم SMTP الخاص بي يتطلب SSL/TLS؟**  
+قم بتكوين `SmtpClient` مع إعدادات الأمان المناسبة باستخدام `client.SecurityOptions`.
 
-4. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   - يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) لطلب واحد.
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) لطلب واحد.
 
-5. **ما هي بعض الأخطاء الشائعة عند إرسال رسائل البريد الإلكتروني وكيف يمكنني إصلاحها؟**
-   - تشمل المشاكل الشائعة بيانات اعتماد أو إعدادات خادم غير صحيحة. تأكد من أن جميع الإعدادات تتوافق مع متطلبات مزود SMTP.
+**ما هي بعض الأخطاء الشائعة عند إرسال رسائل البريد الإلكتروني وكيف يمكنني إصلاحها؟**  
+تشمل المشاكل الشائعة بيانات اعتماد أو إعدادات خادم غير صحيحة. تأكد من أن جميع الإعدادات تتوافق مع متطلبات مزود SMTP.
 
 ## موارد
 
@@ -191,11 +186,3 @@ catch (Exception ex)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل الشامل، أنت جاهز تمامًا للبدء في استخدام Aspose.Email لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して OST ファイルを解析し、フォルダー名を取得する方法
 
 ## 導入
@@ -178,16 +173,21 @@ Aspose.Email と .NET を使用するときは、パフォーマンスを最適�
 このソリューションをプロジェクトに導入する準備はできましたか? 今すぐお試しください!
 
 ## FAQセクション
-1. **OST ファイルとは何ですか?**
-   - OST (オフライン ストレージ テーブル) ファイルは、Exchange メールのコピーをデバイス上にローカルに保存します。
-2. **OST ファイル内のネストされたフォルダーを処理できますか?**
-   - はい、再帰法です `WalkFolders` ネストされたフォルダ構造を効果的に処理します。
-3. **大きな OST ファイルを効率的に処理するにはどうすればよいですか?**
-   - 効率的な解析手法を使用し、リソースの使用状況を監視し、パフォーマンスを最適化します。
-4. **Aspose.Email にはライセンスが必要ですか?**
-   - 最初は無料トライアルまたは一時ライセンスで十分ですが、長期間使用するために購入を検討してください。
-5. **Aspose.Email を使用する際によくある問題は何ですか?**
-   - 一般的な問題には、ファイル パス エラーやメモリ リークなどがあり、適切な例外処理とリソース管理を確保してください。
+
+**OST ファイルとは何ですか?**  
+OST (オフライン ストレージ テーブル) ファイルは、Exchange メールのコピーをデバイス上にローカルに保存します。
+
+**OST ファイル内のネストされたフォルダーを処理できますか?**  
+はい、再帰法です `WalkFolders` ネストされたフォルダ構造を効果的に処理します。
+
+**大きな OST ファイルを効率的に処理するにはどうすればよいですか?**  
+効率的な解析手法を使用し、リソースの使用状況を監視し、パフォーマンスを最適化します。
+
+**Aspose.Email にはライセンスが必要ですか?**  
+最初は無料トライアルまたは一時ライセンスで十分ですが、長期間使用するために購入を検討してください。
+
+**Aspose.Email を使用する際によくある問題は何ですか?**  
+一般的な問題には、ファイル パス エラーやメモリ リークなどがあり、適切な例外処理とリソース管理を確保してください。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -196,11 +196,3 @@ Aspose.Email と .NET を使用するときは、パフォーマンスを最適�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat vnořené e-mailové přílohy pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -188,11 +183,3 @@ Začněte jednat ještě dnes a implementujte tato řešení do svých aplikací
 
 5. **Existuje nějaký limit velikosti e-mailů, které mohu touto metodou zpracovat?**
    - Přestože je Aspose.Email robustní, velmi velké e-maily mohou vyžadovat další strategie správy paměti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando clientes IMAP em Java com Aspose.Email
 
 ## Introdução
@@ -198,19 +193,11 @@ Pronto para levar sua automação de e-mail Java para o próximo nível? Comece 
 
 ## Seção de perguntas frequentes
 
-1. **Como configuro o Aspose.Email em um projeto não Maven?**
-   Você pode baixar manualmente os arquivos JAR do site da Aspose e adicioná-los ao caminho de construção do seu projeto.
+**Como configuro o Aspose.Email em um projeto não Maven?**  
+Você pode baixar manualmente os arquivos JAR do site da Aspose e adicioná-los ao caminho de construção do seu projeto.
 
-2. **E se meu servidor IMAP usar uma porta diferente de 993?**
-   Modificar o `setPort` método com o número de porta apropriado fornecido pelo seu provedor de serviço de e-mail.
+**E se meu servidor IMAP usar uma porta diferente de 993?**  
+Modificar o `setPort` método com o número de porta apropriado fornecido pelo seu provedor de serviço de e-mail.
 
-3. **Posso usar esta configuração para contas do Gmail?**
-   Sim, mas certifique-se de habilitar "Permitir aplicativos menos seguros" nas configurações da sua conta do Google ou use a autenticação OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Posso usar esta configuração para contas do Gmail?**  
+Sim, mas certifique-se de habilitar "Permitir aplicativos menos seguros" nas configurações da sua conta do Google ou use a autenticação OAuth 2.0.

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET の POP3 マルチ接続モードを使用して、メールの取得速度を向上させる方法を学びましょう。このガイドでは、セットアップ、構成、パフォーマンス比較について説明します。"
-"title": "メールの取得速度を向上&#58; Aspose.Email .NET の POP3 マルチ接続モード"
+"title": "メールの取得速度を向上: Aspose.Email .NET の POP3 マルチ接続モード"
 "url": "/ja/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メールの取得速度を向上: Aspose.Email .NET の POP3 マルチ接続モード
 
 ## 導入
@@ -149,16 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 次のステップでは、Aspose.Email の高度な機能を詳しく調べたり、プロジェクトの特定のニーズに合わせて POP3 クライアント設定をカスタマイズしたりします。
 
 ## FAQセクション
-1. **Aspose.Email for .NET のマルチ接続モードとは何ですか?**
-   - マルチ接続モードでは、POP3 サーバーへの複数の同時接続が可能になり、データ取得の速度と効率が向上します。
-   
-2. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - .NET CLI またはパッケージ マネージャー経由で提供されたインストール コマンドを使用して、Aspose.Email をプロジェクトに追加します。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email for .NET のマルチ接続モードとは何ですか?**  
+マルチ接続モードでは、POP3 サーバーへの複数の同時接続が可能になり、データ取得の速度と効率が向上します。
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+.NET CLI またはパッケージ マネージャー経由で提供されたインストール コマンドを使用して、Aspose.Email をプロジェクトに追加します。

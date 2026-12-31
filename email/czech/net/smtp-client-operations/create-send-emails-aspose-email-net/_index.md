@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a odesílat e-maily pomocí Aspose.Email pro .NET: Komplexní tutoriál
 
 ## Zavedení
@@ -186,11 +181,3 @@ A5: Navštivte [Fórum Aspose](https://forum.aspose.com/c/email/10) za komunitn�
 - **Zakoupit licenci**Pro přístup k plným funkcím si zakupte licenci na [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si Aspose.Email s bezplatnou zkušební verzí nebo dočasnou licencí dostupnou na adrese [Soubory ke stažení Aspose](https://releases.aspose.com/email/net/) a [Dočasná licence](https://purchase.aspose.com/temporary-license/), v uvedeném pořadí.
 - **Podpora**Pro další pomoc navštivte [Podpora Aspose](https://support.aspose.com) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

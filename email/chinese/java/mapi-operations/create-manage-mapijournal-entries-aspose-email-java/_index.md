@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 创建和管理 MAPI 日志条目
 
 以编程方式管理电子邮件相关任务可能颇具挑战性，尤其是在处理诸如在 PST 文件中创建和管理日记条目等复杂功能时。本教程将指导您使用 Java 中的 Aspose.Email 库高效地创建和管理 MAPI 日记条目和附件。通过利用 Aspose.Email for Java，您将简化电子邮件管理流程。
@@ -178,16 +173,21 @@ journal.save("YOUR_OUTPUT_DIRECTORY/JournalWithAttachments_out.msg");
 考虑探索 Aspose.Email 的其他功能，例如操作日历事件或与 Outlook 服务集成。
 
 ## 常见问题解答部分
-1. **如何解决附件问题？**
-   - 确保文件路径正确且文件存在于指定位置。
-2. **如果我的 PST 文件很大怎么办？**
-   - 考虑将条目拆分为多个 PST 以获得更好的性能。
-3. **我可以将其与其他电子邮件格式一起使用吗？**
-   - 是的，Aspose.Email 支持多种格式；请查看文档了解详情。
-4. **附件数量有限制吗？**
-   - 实际限制取决于系统的内存容量和文件大小。
-5. **如何处理 Aspose.Email 中的异常？**
-   - 使用 try-catch 块来管理潜在的 IOException 或其他异常。
+
+**如何解决附件问题？**  
+确保文件路径正确且文件存在于指定位置。
+
+**如果我的 PST 文件很大怎么办？**  
+考虑将条目拆分为多个 PST 以获得更好的性能。
+
+**我可以将其与其他电子邮件格式一起使用吗？**  
+是的，Aspose.Email 支持多种格式；请查看文档了解详情。
+
+**附件数量有限制吗？**  
+实际限制取决于系统的内存容量和文件大小。
+
+**如何处理 Aspose.Email 中的异常？**  
+使用 try-catch 块来管理潜在的 IOException 或其他异常。
 
 ## 资源
 - **文档**： [Aspose Email Java API](https://reference.aspose.com/email/java/)
@@ -195,11 +195,3 @@ journal.save("YOUR_OUTPUT_DIRECTORY/JournalWithAttachments_out.msg");
 - **购买许可证**： [购买 Aspose.Email](https://purchase.aspose.com/buy)
 - **免费试用**： [临时评估许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

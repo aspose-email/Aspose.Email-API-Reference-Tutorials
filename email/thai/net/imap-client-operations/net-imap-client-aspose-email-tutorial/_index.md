@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเริ่มต้นและกำหนดค่าไคลเอนต์ .NET IMAP อย่างปลอดภัยโดยใช้ Aspose.Email สำหรับการเรียกค้นอีเมลอัตโนมัติ เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงเวิร์กโฟลว์การสื่อสารให้มีประสิทธิภาพ"
-"title": "ดึงอีเมลอย่างปลอดภัยด้วยไคลเอนต์ .NET IMAP โดยใช้ Aspose.Email&#58; คู่มือฉบับสมบูรณ์"
+"title": "ดึงอีเมลอย่างปลอดภัยด้วยไคลเอนต์ .NET IMAP โดยใช้ Aspose.Email: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงอีเมลอย่างปลอดภัยด้วยไคลเอนต์ .NET IMAP โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ใช้พลังของ Aspose.Email สำหรับ .NET และปฏิวัติวิธีการจัดการการสื่อสารผ่านอีเมลในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

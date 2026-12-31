@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enviando e-mails com texto alternativo usando Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -180,16 +175,20 @@ Pronto para implementar esta solução em seus projetos? Acesse a seção de rec
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**  
-   É uma biblioteca projetada para ajudar desenvolvedores a criar, manipular e enviar e-mails programaticamente em aplicativos .NET.
-2. **Como faço para começar a usar o Aspose.Email?**  
-   Comece instalando o pacote via NuGet e configurando seu SMTP conforme mostrado neste guia.
-3. **Posso usar o Aspose.Email para projetos comerciais?**  
-   Sim, após comprar uma licença ou usar uma versão de teste para avaliar seus recursos.
-4. **O que são visualizações alternativas em e-mails?**  
-   Eles permitem que você envie versões em HTML e em texto simples de um e-mail, garantindo compatibilidade com todos os clientes de e-mail.
-5. **Como lidar com exceções ao enviar e-mails?**  
-   Implemente blocos try-catch em torno de seu `SmtpClient.Send` chamadas de método conforme demonstrado no tutorial.
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca projetada para ajudar desenvolvedores a criar, manipular e enviar e-mails programaticamente em aplicativos .NET.
+
+**Como faço para começar a usar o Aspose.Email?**  
+Comece instalando o pacote via NuGet e configurando seu SMTP conforme mostrado neste guia.
+
+**Posso usar o Aspose.Email para projetos comerciais?**  
+Sim, após comprar uma licença ou usar uma versão de teste para avaliar seus recursos.
+
+**O que são visualizações alternativas em e-mails?**  
+Eles permitem que você envie versões em HTML e em texto simples de um e-mail, garantindo compatibilidade com todos os clientes de e-mail.
+
+**Como lidar com exceções ao enviar e-mails?**  
+Implemente blocos try-catch em torno de seu `SmtpClient.Send` chamadas de método conforme demonstrado no tutorial.
 
 ## Recursos
 
@@ -201,11 +200,3 @@ Pronto para implementar esta solução em seus projetos? Acesse a seção de rec
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Agora que você já tem o conhecimento, comece a experimentar o Aspose.Email para .NET para aprimorar suas funcionalidades de e-mail. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

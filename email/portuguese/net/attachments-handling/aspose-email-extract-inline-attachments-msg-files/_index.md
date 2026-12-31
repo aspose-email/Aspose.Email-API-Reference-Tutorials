@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair anexos embutidos de arquivos MSG usando Aspose.Email para .NET
 
 ## Introdução
@@ -179,11 +174,3 @@ R: Considere usar métodos assíncronos e otimizar sua lógica de manipulação 
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Ao seguir este tutorial, você desbloqueou uma ferramenta poderosa para gerenciar dados de e-mail em seus aplicativos .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

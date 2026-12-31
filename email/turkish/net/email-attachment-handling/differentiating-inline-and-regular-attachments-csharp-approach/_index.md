@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır İçi ve Düzenli Ekleri Ayırt Etme - C# Yaklaşımı
-
 
 ## Satır İçi ve Düzenli Ekleri Ayırt Etmeye Giriş - C# Yaklaşımı
 
@@ -115,11 +108,3 @@ Aspose.Email kütüphanesi tarafından sağlanan uygun özellikleri kullanarak s
 ### Düzenli ekleri diskte belirli bir konuma kaydedebilir miyim?
 
 Kesinlikle! Düzenli ekleri disk üzerinde belirli bir konuma kaydedebilirsiniz. `Save` ek nesnesinin yöntemi ve istenilen dosya yolunun sağlanması.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

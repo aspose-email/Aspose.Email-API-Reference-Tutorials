@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak konwertować pliki Outlook OST do uniwersalnie kompatybilnego formatu PST przy użyciu Aspose.Email dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku i zwiększ możliwości zarządzania danymi e-mail."
-"title": "Konwersja OST do PST przy użyciu Aspose.Email dla .NET&#58; Podręcznik programisty"
+"title": "Konwersja OST do PST przy użyciu Aspose.Email dla .NET: Podręcznik programisty"
 "url": "/pl/net/outlook-pst-ost-operations/convert-ost-to-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja OST do PST przy użyciu Aspose.Email dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -142,20 +137,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie i zwiększ swoje możliwoś
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica pomiędzy plikami OST i PST?**  
-   - Pliki OST (Offline Storage Table) służą do dostępu offline w programie Microsoft Outlook, natomiast pliki PST (Personal Storage Table) to standardowe formaty służące do przechowywania wiadomości e-mail i innych elementów.
+**Jaka jest różnica pomiędzy plikami OST i PST?**  
+Pliki OST (Offline Storage Table) służą do dostępu offline w programie Microsoft Outlook, natomiast pliki PST (Personal Storage Table) to standardowe formaty służące do przechowywania wiadomości e-mail i innych elementów.
 
-2. **Czy mogę konwertować duże pliki OST bez utraty wydajności?**  
-   - Tak, przy odpowiednim zarządzaniu pamięcią i ewentualnym przetwarzaniu pliku w segmentach, można wydajnie obsługiwać większe pliki OST.
+**Czy mogę konwertować duże pliki OST bez utraty wydajności?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i ewentualnym przetwarzaniu pliku w segmentach, można wydajnie obsługiwać większe pliki OST.
 
-3. **Czy potrzebuję licencji, aby korzystać z Aspose.Email?**  
-   - Dostępny jest bezpłatny okres próbny dla podstawowych funkcji, jednak w celu uzyskania pełnego dostępu zaleca się zakupienie licencji lub uzyskanie licencji tymczasowej.
+**Czy potrzebuję licencji, aby korzystać z Aspose.Email?**  
+Dostępny jest bezpłatny okres próbny dla podstawowych funkcji, jednak w celu uzyskania pełnego dostępu zaleca się zakupienie licencji lub uzyskanie licencji tymczasowej.
 
-4. **Jakie są najczęstsze błędy podczas konwersji?**  
-   - Typowe problemy obejmują uszkodzenie pliku i błędy uprawnień. Zawsze sprawdzaj integralność plików i uprawnienia katalogów.
+**Jakie są najczęstsze błędy podczas konwersji?**  
+Typowe problemy obejmują uszkodzenie pliku i błędy uprawnień. Zawsze sprawdzaj integralność plików i uprawnienia katalogów.
 
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email?**  
-   - Aktualizuj bibliotekę, efektywnie zarządzaj zasobami i rozważ przetwarzanie dużych plików w częściach, aby zwiększyć wydajność.
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email?**  
+Aktualizuj bibliotekę, efektywnie zarządzaj zasobami i rozważ przetwarzanie dużych plików w częściach, aby zwiększyć wydajność.
 
 ## Zasoby
 
@@ -165,11 +160,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie i zwiększ swoje możliwoś
 - [Bezpłatna wersja próbna Aspose.Email](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Charger et afficher le contenu des e-mails à l'aide d'Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -154,11 +149,3 @@ Oui, vous pouvez demander de l’aide sur les forums officiels d’Aspose ou via
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous pourrez implémenter efficacement les fonctionnalités de chargement et d'affichage des e-mails dans vos applications .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

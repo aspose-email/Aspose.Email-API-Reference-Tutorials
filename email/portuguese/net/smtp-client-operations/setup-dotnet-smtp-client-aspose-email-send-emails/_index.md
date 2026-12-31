@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configurando o cliente SMTP .NET com Aspose.Email para envio de e-mail
 
 ## Introdução
@@ -156,20 +151,20 @@ Para aprimorar ainda mais seu aplicativo, explore recursos adicionais do Aspose.
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de lidar com erros de autenticação SMTP?**
-   - Verifique as credenciais e o acesso à rede. Use o registro para obter informações detalhadas sobre os erros.
+**Qual é a melhor maneira de lidar com erros de autenticação SMTP?**  
+Verifique as credenciais e o acesso à rede. Use o registro para obter informações detalhadas sobre os erros.
 
-2. **O Aspose.Email pode enviar e-mails com anexos?**
-   - Sim, você pode anexar arquivos usando `MailMessage.Attachments.Add()` método.
+**O Aspose.Email pode enviar e-mails com anexos?**  
+Sim, você pode anexar arquivos usando `MailMessage.Attachments.Add()` método.
 
-3. **Como posso solucionar problemas de envios de e-mail com falha?**
-   - Verifique as configurações do servidor, certifique-se de que a porta SMTP esteja aberta e revise os logs de exceções.
+**Como posso solucionar problemas de envios de e-mail com falha?**  
+Verifique as configurações do servidor, certifique-se de que a porta SMTP esteja aberta e revise os logs de exceções.
 
-4. **Existe uma maneira de testar o envio de e-mails sem atingir o servidor de produção?**
-   - Use os recursos de teste do Aspose.Email ou configure seu cliente para um servidor SMTP de teste.
+**Existe uma maneira de testar o envio de e-mails sem atingir o servidor de produção?**  
+Use os recursos de teste do Aspose.Email ou configure seu cliente para um servidor SMTP de teste.
 
-5. **Quais protocolos de segurança o Aspose.Email suporta?**
-   - Suporta SSL/TLS através de `SecurityOptions.SSLExplicit` e outras configurações.
+**Quais protocolos de segurança o Aspose.Email suporta?**  
+Suporta SSL/TLS através de `SecurityOptions.SSLExplicit` e outras configurações.
 
 ## Recursos
 
@@ -179,11 +174,3 @@ Para aprimorar ainda mais seu aplicativo, explore recursos adicionais do Aspose.
 - [Acesso de teste gratuito](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

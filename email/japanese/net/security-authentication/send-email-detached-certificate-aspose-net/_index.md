@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して分離された証明書付きのメールを送信する方法
 
 ## 導入
@@ -154,11 +149,21 @@ Aspose.Email を .NET で使用する場合のパフォーマンスを最適化�
 次のステップとしては、Aspose.Email の追加機能の検討や、これらのメール機能をより大規模なアプリケーションに統合することなどが考えられます。ぜひ、ここで学んだことを実践し、さらに発展させてください。
 
 ## FAQセクション
-1. **分離証明書とは何ですか?** 分離された証明書署名は、電子メールの内容にデジタル署名を埋め込まなくても信頼性を提供します。
-2. **電子メールの送信時に例外を処理するにはどうすればよいですか?** try-catch ブロックを使用して、SMTP 操作中に発生したエラーをキャプチャし、ログに記録します。
-3. **Aspose.Email を他のプログラミング言語で使用できますか?** はい、Aspose.Email は Java や C++ を含む複数のプラットフォームで利用できます。
-4. **SMTP 設定を構成するときによくある問題は何ですか?** 資格情報やポート構成が正しくないと、接続に失敗することがよくあります。
-5. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?** 訪問 [Aspose ウェブサイト](https://purchase.aspose.com/temporary-license/) 無料の一時ライセンスをリクエストしてください。
+
+**分離証明書とは何ですか?**  
+分離された証明書署名は、電子メールの内容にデジタル署名を埋め込まなくても信頼性を提供します。
+
+**電子メールの送信時に例外を処理するにはどうすればよいですか?**  
+try-catch ブロックを使用して、SMTP 操作中に発生したエラーをキャプチャし、ログに記録します。
+
+**Aspose.Email を他のプログラミング言語で使用できますか?**  
+はい、Aspose.Email は Java や C++ を含む複数のプラットフォームで利用できます。
+
+**SMTP 設定を構成するときによくある問題は何ですか?**  
+資格情報やポート構成が正しくないと、接続に失敗することがよくあります。
+
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Aspose ウェブサイト](https://purchase.aspose.com/temporary-license/) 無料の一時ライセンスをリクエストしてください。
 
 ## リソース
 - **ドキュメント:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ Aspose.Email を .NET で使用する場合のパフォーマンスを最適化�
 - **無料トライアル:** https://releases.aspose.com/email/net/
 - **一時ライセンス:** https://purchase.aspose.com/temporary-license/
 - **サポートフォーラム:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

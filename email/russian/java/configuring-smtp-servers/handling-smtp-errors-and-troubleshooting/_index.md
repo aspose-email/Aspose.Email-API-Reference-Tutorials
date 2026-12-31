@@ -10,12 +10,6 @@ url: /ru/java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка ошибок SMTP и устранение неполадок с Aspose.Email
 
 ## Введение в ошибки SMTP
@@ -151,11 +145,3 @@ A: Вы можете вызвать `message.getMimeContent();`, чтобы по
 **Последнее обновление:** 2026-03-31  
 **Тестировано с:** Aspose.Email for Java 23.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

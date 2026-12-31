@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 從電子郵件正文中刪除連結資源
 
 ## 介紹
@@ -34,7 +29,6 @@
 ### 所需的庫和版本
 - **Aspose.Email for .NET**：建議使用 21.11 或更高版本。
   
-
 ### 環境設定要求
 - 安裝了 .NET 的開發環境（例如 Visual Studio）。
 - C# 程式設計的基本知識。
@@ -126,16 +120,21 @@ foreach (var attachment in mailMessage.Attachments)
 - 探索 [Aspose 文檔](https://reference.aspose.com/email/net/) 用於更高級的用例。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的庫，允許開發人員在 .NET 應用程式中處理和操作電子郵件格式。
-2. **我可以只刪除特定類型的附件嗎？**
-   - 是的，您可以在刪除附件之前按類型進行過濾。
-3. **如何處理沒有連結資源的電子郵件？**
-   - 程式碼將順利執行；它只是找不到任何需要刪除的資源。
-4. **Aspose.Email 可以免費用於商業目的嗎？**
-   - 有試用版可用，但必須購買許可證才能用於商業用途。
-5. **在 .NET 上使用 Aspose.Email 的系統需求是什麼？**
-   - 任何支援 NuGet 套件的 .NET 環境都可以使用 Aspose.Email。
+
+**什麼是 Aspose.Email for .NET？**  
+一個強大的庫，允許開發人員在 .NET 應用程式中處理和操作電子郵件格式。
+
+**我可以只刪除特定類型的附件嗎？**  
+是的，您可以在刪除附件之前按類型進行過濾。
+
+**如何處理沒有連結資源的電子郵件？**  
+程式碼將順利執行；它只是找不到任何需要刪除的資源。
+
+**Aspose.Email 可以免費用於商業目的嗎？**  
+有試用版可用，但必須購買許可證才能用於商業用途。
+
+**在 .NET 上使用 Aspose.Email 的系統需求是什麼？**  
+任何支援 NuGet 套件的 .NET 環境都可以使用 Aspose.Email。
 
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 希望本教學對您有所幫助。歡迎您深入了解相關資源和文檔，以獲取更多關於如何在 .NET 中使用 Aspose.Email 的詳細指導！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

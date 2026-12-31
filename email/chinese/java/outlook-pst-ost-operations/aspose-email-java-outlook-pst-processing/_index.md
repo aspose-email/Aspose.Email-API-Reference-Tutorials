@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 高效加载和处理 Outlook PST 文件
 
 ## 介绍
@@ -230,11 +225,3 @@ A5：可能会出现文件损坏或格式不受支持等问题；请确保代码
 - **免费试用：** [Aspose Email 免费试用](https://releases.aspose.com/email/java/)
 - **临时执照：** [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

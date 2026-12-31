@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak uzyskać dostęp i pobrać nazwane właściwości MAPI z załączników e-mail przy użyciu Aspose.Email dla .NET. Ten przewodnik upraszcza proces, czyniąc go dostępnym dla programistów na wszystkich poziomach."
-"title": "Dostęp do właściwości MAPI w .NET za pomocą Aspose.Email&#58; Kompleksowy przewodnik"
+"title": "Dostęp do właściwości MAPI w .NET za pomocą Aspose.Email: Kompleksowy przewodnik"
 "url": "/pl/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do właściwości MAPI w .NET za pomocą Aspose.Email: kompleksowy przewodnik
 
 ## Wstęp
@@ -195,11 +190,3 @@ Tak, zarządzaj wydajnie operacjami na plikach i korzystaj z odpowiednich techni
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email dla .NET](https://reference.aspose.com/email/net/)
 - **Pobierać**: [Wydania Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

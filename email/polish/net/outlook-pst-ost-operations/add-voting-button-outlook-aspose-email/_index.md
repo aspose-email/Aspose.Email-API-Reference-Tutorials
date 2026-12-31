@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie przycisków głosowania do wiadomości e-mail programu Outlook przy użyciu Aspose.Email .NET
 
 ## Wstęp
@@ -144,16 +139,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak dodawać przycis
 Gotowy, aby wdrożyć to w swoich projektach? Spróbuj i doświadcz wzrostu produktywności!
 
 ## Sekcja FAQ
-1. **Jak poradzić sobie z dużymi załącznikami podczas dodawania przycisków do głosowania?** 
-   Zadbaj o optymalizację obsługi plików i rozważ podzielenie zadań na mniejsze operacje.
-2. **Czy mogę dostosować wygląd przycisku głosowania?** 
-   Opcje dostosowywania ograniczają się do tekstu. Upewnij się, że Twój klient poczty e-mail obsługuje te funkcje.
-3. **Czy można dodać wiele przycisków do głosowania?**
-   Tak, zadzwoń `AddVotingButton` dla każdej opcji, którą chcesz uwzględnić w swojej wiadomości.
-4. **Co się stanie, jeśli wiadomość nie zostanie zapisana po modyfikacji?**
-   Sprawdź uprawnienia plików i miejsce na dysku. Upewnij się, że nie występują żadne równoczesne operacje zapisu.
-5. **Jak mogę rozwiązać problemy z wydajnością?**
-   Monitoruj wykorzystanie zasobów i optymalizuj ścieżki kodu; rozważ utworzenie profilu aplikacji pod kątem wąskich gardeł.
+
+**Jak poradzić sobie z dużymi załącznikami podczas dodawania przycisków do głosowania?**  
+Zadbaj o optymalizację obsługi plików i rozważ podzielenie zadań na mniejsze operacje.
+
+**Czy mogę dostosować wygląd przycisku głosowania?**  
+Opcje dostosowywania ograniczają się do tekstu. Upewnij się, że Twój klient poczty e-mail obsługuje te funkcje.
+
+**Czy można dodać wiele przycisków do głosowania?**  
+Tak, zadzwoń `AddVotingButton` dla każdej opcji, którą chcesz uwzględnić w swojej wiadomości.
+
+**Co się stanie, jeśli wiadomość nie zostanie zapisana po modyfikacji?**  
+Sprawdź uprawnienia plików i miejsce na dysku. Upewnij się, że nie występują żadne równoczesne operacje zapisu.
+
+**Jak mogę rozwiązać problemy z wydajnością?**  
+Monitoruj wykorzystanie zasobów i optymalizuj ścieżki kodu; rozważ utworzenie profilu aplikacji pod kątem wąskich gardeł.
 
 ## Zasoby
 Aby uzyskać dalsze informacje i narzędzia, odwiedź stronę:
@@ -165,11 +165,3 @@ Aby uzyskać dalsze informacje i narzędzia, odwiedź stronę:
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Dzięki tym zasobom i nowym umiejętnościom jesteś dobrze wyposażony, aby udoskonalić komunikację e-mailową przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s hlavičkou e-mailu
-
 
 ## Zavedení
 
@@ -41,11 +34,3 @@ Naučte se, jak přizpůsobit pořadí MHTML pomocí C# a Aspose.Email pro .NET.
 Naučte se, jak extrahovat hlavičky e-mailů v C# pomocí Aspose.Email pro .NET. Podrobný návod se zdrojovým kódem pro efektivní analýzu e-mailů. 
 ### [Zadávání vlastních záhlaví v C#](./specifying-custom-headers-in-csharp/)
 Naučte se, jak v jazyce C# pomocí Aspose.Email pro .NET zadat vlastní záhlaví a vylepšit tak e-mailovou komunikaci. Tato podrobná příručka poskytuje vhled do vytváření personalizovaných záhlaví e-mailů pro lepší zapojení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

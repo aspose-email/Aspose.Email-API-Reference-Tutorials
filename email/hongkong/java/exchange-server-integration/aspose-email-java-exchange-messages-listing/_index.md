@@ -66,10 +66,6 @@ url: /zh-hant/java/exchange-server-integration/aspose-email-java-exchange-messag
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中連接 Exchange 並列出公共資料夾
 
 ## 簡介
@@ -266,20 +262,12 @@ A: 透過設定 `Logger.setLevel(Level.INFO)` 並將輸出導向檔案或監控�
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**最後更新：** 2026-10-02  
+**測試環境：** Aspose.Email for Java 25.4  
+**作者：** Aspose
 
 ## 相關教學
 
 - [如何在 Java 中使用 Aspose.Email 連接 Exchange 伺服器：逐步指南](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [如何使用 Aspose.Email for Java 連接並列出 Exchange 伺服器資料夾](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [使用 Aspose.Email for Java 管理 Exchange 伺服器資料夾：完整指南](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

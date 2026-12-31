@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment connecter et gérer les contacts Exchange avec Aspose.Email pour Java
 
 ## Introduction
@@ -143,16 +138,21 @@ Félicitations ! Vous avez appris à vous connecter à un serveur Exchange, à 
 **Prochaines étapes :** Expérimentez des fonctionnalités supplémentaires telles que l'envoi d'e-mails ou la gestion des événements du calendrier à l'aide d'Aspose.Email pour une productivité accrue.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Il s'agit d'une bibliothèque permettant aux développeurs d'interagir avec les protocoles et formats de messagerie, y compris Exchange Server.
-2. **Comment obtenir une licence pour Aspose.Email ?**
-   - Vous pouvez obtenir un essai gratuit temporaire ou acheter une licence complète via leur site Web officiel.
-3. **Puis-je gérer d’autres services de messagerie à l’aide d’Aspose.Email ?**
-   - Oui, il prend en charge plusieurs protocoles et formats au-delà de Microsoft Exchange.
-4. **Quels sont les avantages de l’utilisation de sous-dossiers dans Contacts ?**
-   - Les sous-dossiers aident à organiser les contacts par catégories telles que les départements ou les projets, améliorant ainsi l'accessibilité et l'efficacité de la gestion.
-5. **Comment résoudre les problèmes de connexion avec Exchange Server ?**
-   - Vérifiez l’URL de votre serveur, vos informations d’identification et vos paramètres réseau ; consultez la documentation Aspose.Email pour les erreurs courantes.
+
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Il s'agit d'une bibliothèque permettant aux développeurs d'interagir avec les protocoles et formats de messagerie, y compris Exchange Server.
+
+**Comment obtenir une licence pour Aspose.Email ?**  
+Vous pouvez obtenir un essai gratuit temporaire ou acheter une licence complète via leur site Web officiel.
+
+**Puis-je gérer d’autres services de messagerie à l’aide d’Aspose.Email ?**  
+Oui, il prend en charge plusieurs protocoles et formats au-delà de Microsoft Exchange.
+
+**Quels sont les avantages de l’utilisation de sous-dossiers dans Contacts ?**  
+Les sous-dossiers aident à organiser les contacts par catégories telles que les départements ou les projets, améliorant ainsi l'accessibilité et l'efficacité de la gestion.
+
+**Comment résoudre les problèmes de connexion avec Exchange Server ?**  
+Vérifiez l’URL de votre serveur, vos informations d’identification et vos paramètres réseau ; consultez la documentation Aspose.Email pour les erreurs courantes.
 
 ## Ressources
 - **Documentation:** [Référence Java pour la messagerie Aspose](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Félicitations ! Vous avez appris à vous connecter à un serveur Exchange, à 
 - **Soutien:** [Forums Aspose](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour approfondir vos connaissances et développer vos compétences avec Aspose.Email pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

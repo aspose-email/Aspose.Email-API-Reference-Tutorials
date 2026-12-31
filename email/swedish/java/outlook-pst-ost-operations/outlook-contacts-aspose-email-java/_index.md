@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra skapande och hantering av Outlook-kontakter med Aspose.Email för Java: En omfattande guide
 
 ## Introduktion
@@ -157,19 +152,15 @@ Du har nu lärt dig hur du skapar och hanterar Outlook-kontakter med Aspose.Emai
 Redo att komma igång? Försök att implementera dessa lösningar i dina projekt och se hur de kan effektivisera dina kontakthanteringsprocesser!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Email för Java med hjälp av Maven?**
-   - Lägg till beroendekodssnippet som anges ovan i din `pom.xml` filen och kör en Maven-uppdatering.
-2. **Kan jag skapa VCard 4.0-kontakter med det här biblioteket?**
-   - Ja, justera `VCardSaveOptions.setVersion()` metod att använda `VCardVersion.V40`.
-3. **Vad händer om mitt körkort inte erkänns?**
-   - Se till att sökvägen till din licensfil är korrekt och att den har tillämpats innan du skapar några objekt.
-4. **Hur hanterar jag undantag när jag sparar kontakter?**
-   - Slå in din sparoperation i ett try-catch-block för att hantera `IOException` eller andra relaterade undantag.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Hur installerar jag Aspose.Email för Java med hjälp av Maven?**  
+Lägg till beroendekodssnippet som anges ovan i din `pom.xml` filen och kör en Maven-uppdatering.
 
-{{< /blocks/products/pf/main-container >}}
+**Kan jag skapa VCard 4.0-kontakter med det här biblioteket?**  
+Ja, justera `VCardSaveOptions.setVersion()` metod att använda `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Vad händer om mitt körkort inte erkänns?**  
+Se till att sökvägen till din licensfil är korrekt och att den har tillämpats innan du skapar några objekt.
 
-{{< blocks/products/products-backtop-button >}}
+**Hur hanterar jag undantag när jag sparar kontakter?**  
+Slå in din sparoperation i ett try-catch-block för att hantera `IOException` eller andra relaterade undantag.

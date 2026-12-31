@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestanden aan e-mails toevoegen met Aspose.Email
 
 ## Invoering
@@ -142,11 +136,3 @@ Als u nog vragen heeft of hulp nodig heeft, neem dan gerust contact met ons op.
 
 ### Zijn er beperkingen aan de bestandsgrootte van e-mailbijlagen?
    E-mailservers en -clients kunnen beperkingen hebben wat betreft de grootte van bijlagen. Zorg ervoor dat uw bijlagen binnen de acceptabele groottelimieten vallen om problemen met het verzenden of ontvangen van e-mails te voorkomen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

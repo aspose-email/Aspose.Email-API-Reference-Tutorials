@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí operací s klienty IMAP v .NET s Aspose.Email
 
 ## Zavedení
@@ -207,11 +202,3 @@ Nyní jste se naučili, jak připojovat, mazat a přejmenovávat složky pomocí
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu jste nyní vybaveni k tomu, abyste s jistotou zvládali operace klientů IMAP pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

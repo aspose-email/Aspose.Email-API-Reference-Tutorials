@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить безопасный IMAP-клиент с Aspose.Email для Java
 
 ## Введение
@@ -185,11 +180,3 @@ for (int i = 0; i < 20; i++) {
 ## Ресурсы
 Для получения дополнительной помощи и более подробной информации:
 - **Документация**: [Документация Java Aspose.Email](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスター: カスタム例外を使用した EWS 復元の実装
 
 ## 導入
@@ -192,17 +187,12 @@ Aspose.Email for .NET を使用する場合:
 次のステップに進む準備はできましたか？これらの戦略をプロジェクトに実装し、合理化された電子メール管理を体験してください。
 
 ## FAQセクション
-1. **.NET のカスタム例外とは何ですか?**
-   - 特定のシナリオに合わせて調整されたユーザー定義のエラー処理メカニズム。
-2. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - NuGet パッケージ マネージャーまたは .NET CLI を使用して、パッケージをプロジェクトに追加します。
-3. **Aspose.Email を古いバージョンの .NET Framework で使用できますか?**
-   - はい。ただし、ライブラリのドキュメントをチェックして互換性を確認してください。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**.NET のカスタム例外とは何ですか?**  
+特定のシナリオに合わせて調整されたユーザー定義のエラー処理メカニズム。
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+NuGet パッケージ マネージャーまたは .NET CLI を使用して、パッケージをプロジェクトに追加します。
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email を古いバージョンの .NET Framework で使用できますか?**  
+はい。ただし、ライブラリのドキュメントをチェックして互換性を確認してください。

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 解析 OST 文件并检索文件夹名称
 
 ## 介绍
@@ -178,16 +173,21 @@ using (Stream s = File.OpenRead(path))
 准备好在您的项目中实施此解决方案了吗？立即试用！
 
 ## 常见问题解答部分
-1. **什么是 OST 文件？**
-   - OST（离线存储表）文件将 Exchange 电子邮件的副本本地存储在您的设备上。
-2. **我可以处理 OST 文件中的嵌套文件夹吗？**
-   - 是的，递归方法 `WalkFolders` 有效地处理嵌套文件夹结构。
-3. **如何有效地处理大型 OST 文件？**
-   - 使用高效的解析技术并监控资源使用情况以优化性能。
-4. **Aspose.Email 需要许可证吗？**
-   - 最初免费试用或临时许可证就足够了，但可以考虑购买以延长使用时间。
-5. **使用 Aspose.Email 时有哪些常见问题？**
-   - 常见问题包括文件路径错误和内存泄漏；确保正确的异常处理和资源管理。
+
+**什么是 OST 文件？**  
+OST（离线存储表）文件将 Exchange 电子邮件的副本本地存储在您的设备上。
+
+**我可以处理 OST 文件中的嵌套文件夹吗？**  
+是的，递归方法 `WalkFolders` 有效地处理嵌套文件夹结构。
+
+**如何有效地处理大型 OST 文件？**  
+使用高效的解析技术并监控资源使用情况以优化性能。
+
+**Aspose.Email 需要许可证吗？**  
+最初免费试用或临时许可证就足够了，但可以考虑购买以延长使用时间。
+
+**使用 Aspose.Email 时有哪些常见问题？**  
+常见问题包括文件路径错误和内存泄漏；确保正确的异常处理和资源管理。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -196,11 +196,3 @@ using (Stream s = File.OpenRead(path))
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

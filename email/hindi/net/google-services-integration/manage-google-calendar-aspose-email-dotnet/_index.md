@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Google कैलेंडर अपॉइंटमेंट प्रबंधित करें
 
 ## परिचय
@@ -173,11 +168,3 @@ Aspose.Email के साथ काम करते समय, प्रदर�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 इस ट्यूटोरियल का पालन करके, अब आप .NET के लिए Aspose.Email का उपयोग करके Google कैलेंडर अपॉइंटमेंट को प्रभावी ढंग से प्रबंधित करने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

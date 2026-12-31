@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать управление электронной почтой с помощью Aspose.Email для Java, получая доступ к свойствам Microsoft Outlook MAPI и управляя ими."
-"title": "Мастер автоматизации электронной почты&#58; доступ и управление свойствами Outlook MAPI с помощью Aspose.Email Java"
+"title": "Мастер автоматизации электронной почты: доступ и управление свойствами Outlook MAPI с помощью Aspose.Email Java"
 "url": "/ru/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер автоматизации электронной почты: доступ и управление свойствами Outlook MAPI с помощью Aspose.Email Java
 
 ## Введение
@@ -204,11 +199,3 @@ System.out.println("Reloaded = " + mapi2.getAttachments().get_Item(mapi2.getAtta
    - Aspose.Email в первую очередь ориентирован на файлы Microsoft Outlook MSG.
 5. **Как я могу интегрировать это в существующие системы?**
    - Используйте API для подключения к CRM или другим платформам, используя возможности интеграции Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

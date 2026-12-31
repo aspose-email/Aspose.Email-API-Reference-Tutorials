@@ -49,10 +49,6 @@ url: /th/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งไฟล์แนบอีเมลขนาดใหญ่ด้วย Aspose.Email
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **ส่งไฟล์แนบอีเมลขนาดใหญ่** ด้วย Aspose.Email สำหรับ Java พร้อมปฏิบัติตามขนาดไฟล์แนบอีเมลทั่วไป คุณจะเห็นวิธีสร้างอ็อบเจ็กต์ไฟล์แนบ, สตรีมไฟล์ขนาดมหาศาลโดยไม่ทำให้หน่วยความจำหมด, และดาวน์โหลดไฟล์แนบที่ได้รับอย่างปลอดภัย เมื่อเสร็จแล้วคุณจะสามารถจัดการไฟล์ขนาดสูงสุด **2 GB**, บีบอัดไฟล์ได้ **สูงสุด 70 %**, และทำให้แอปพลิเคชันของคุณตอบสนองได้
@@ -223,10 +219,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

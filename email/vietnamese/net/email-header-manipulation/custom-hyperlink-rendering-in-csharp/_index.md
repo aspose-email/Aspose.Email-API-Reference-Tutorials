@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất siêu liên kết tùy chỉnh trong C#
-
 
 Trong thế giới giao tiếp qua email, việc làm cho các siêu liên kết nổi bật và trông hấp dẫn là rất quan trọng để thu hút sự chú ý của người đọc. Là một người viết SEO thành thạo, tôi sẽ hướng dẫn bạn quy trình kết xuất siêu liên kết tùy chỉnh trong C# bằng Aspose.Email cho .NET. Chúng ta sẽ khám phá cách cải thiện giao diện của siêu liên kết trong tin nhắn email của bạn, khiến chúng hấp dẫn hơn đối với người nhận.
 
@@ -126,11 +119,3 @@ Nâng cao khả năng giao tiếp qua email của bạn bằng cách tùy chỉn
 ---
 
 Trong hướng dẫn toàn diện này, chúng tôi đã khám phá cách kết xuất siêu liên kết tùy chỉnh trong C# bằng Aspose.Email cho .NET, cho phép bạn tạo các tin nhắn email hấp dẫn với các siêu liên kết được thiết kế đẹp mắt. Đừng bỏ lỡ cơ hội nâng cao khả năng giao tiếp qua email của bạn và làm cho các tin nhắn của bạn nổi bật. Truy cập liên kết được cung cấp để bắt đầu hành trình tạo ra các email hấp dẫn hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

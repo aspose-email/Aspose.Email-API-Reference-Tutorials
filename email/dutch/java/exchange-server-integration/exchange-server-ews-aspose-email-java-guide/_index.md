@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u verbinding kunt maken met een Exchange-server via EWS met Aspose.Email voor Java. Deze handleiding behandelt installatie, configuratie en praktische toepassingen."
-"title": "Verbinding maken met Exchange Server via EWS met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Verbinding maken met Exchange Server via EWS met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met Exchange Server via EWS met Aspose.Email voor Java
 
 ## Invoering
@@ -177,11 +172,3 @@ A5: Aspose.Email biedt een breed scala aan functies, waaronder agendabeheer en c
 - [Sluit je aan bij het Community Forum voor ondersteuning](https://forum.aspose.com/c/email/10)
 
 Ga vol vertrouwen aan de slag met de implementatie van je Exchange-serververbinding en overweeg om lid te worden van het Aspose communityforum als je nog vragen hebt. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,12 +16,6 @@ url: /tr/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başlıkları Okuma ve Aspose.Email ile E-posta Özel Başlıkları Oluşturma
 
 ## E-posta Başlıklarına Giriş
@@ -113,11 +107,3 @@ C: Aspose.Email’in `MailMessage.load` metodunu bir döngüde kullanın veya to
 **Son Güncelleme:** 2026-04-02  
 **Test Edilen:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

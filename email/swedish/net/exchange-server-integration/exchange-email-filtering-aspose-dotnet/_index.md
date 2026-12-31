@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Skiftlägeskänslig e-postfiltrering i .NET med Aspose.Email för Exchange-servrar
 
 ## Introduktion
@@ -150,20 +145,20 @@ För att ytterligare förbättra dina färdigheter kan du utforska ytterligare f
 
 ## FAQ-sektion
 
-**1. Hur installerar jag Aspose.Email för .NET?**
-- Använd .NET CLI-kommandot `dotnet add package Aspose.Email`, eller via pakethanteraren med `Install-Package Aspose.Email`.
+**1. Hur installerar jag Aspose.Email för .NET?**  
+Använd .NET CLI-kommandot `dotnet add package Aspose.Email`, eller via pakethanteraren med `Install-Package Aspose.Email`.
 
-**2. Vad är skiftlägeskänslig e-postfiltrering?**
-- Det syftar på att söka efter e-postmeddelanden där exakt versaler i ämnen eller innehåll matchar sökkriterierna.
+**2. Vad är skiftlägeskänslig e-postfiltrering?**  
+Det syftar på att söka efter e-postmeddelanden där exakt versaler i ämnen eller innehåll matchar sökkriterierna.
 
-**3. Kan jag använda Aspose.Email gratis?**
-- Ja, du kan börja med en gratis provperiod. För en längre utvärdering, skaffa en tillfällig licens.
+**3. Kan jag använda Aspose.Email gratis?**  
+Ja, du kan börja med en gratis provperiod. För en längre utvärdering, skaffa en tillfällig licens.
 
-**4. Vilka är några vanliga problem när man ansluter till en Exchange-server?**
-- Se till att dina inloggningsuppgifter och server-URL är korrekta. Kontrollera nätverksanslutningen och brandväggsinställningar som kan blockera anslutningen.
+**4. Vilka är några vanliga problem när man ansluter till en Exchange-server?**  
+Se till att dina inloggningsuppgifter och server-URL är korrekta. Kontrollera nätverksanslutningen och brandväggsinställningar som kan blockera anslutningen.
 
-**5. Hur hanterar jag stora mängder e-postfiltrering?**
-- Optimera frågor genom att använda specifika villkor och paginera resultat om det behövs för att hantera minnesanvändningen effektivt.
+**5. Hur hanterar jag stora mängder e-postfiltrering?**  
+Optimera frågor genom att använda specifika villkor och paginera resultat om det behövs för att hantera minnesanvändningen effektivt.
 
 ## Resurser
 
@@ -173,11 +168,3 @@ För att ytterligare förbättra dina färdigheter kan du utforska ytterligare f
 - **Gratis provperiod**: [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

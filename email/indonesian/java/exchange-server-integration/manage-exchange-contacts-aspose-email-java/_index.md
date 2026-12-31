@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mengelola Kontak Exchange Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -143,16 +138,21 @@ Selamat! Anda telah mempelajari cara terhubung ke Exchange Server, membuat subfo
 **Langkah Berikutnya:** Bereksperimenlah dengan fungsionalitas tambahan seperti mengirim email atau mengelola acara kalender menggunakan Aspose.Email untuk meningkatkan produktivitas.
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk Java?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk berinteraksi dengan protokol dan format email, termasuk Exchange Server.
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**
-   - Anda bisa mendapatkan uji coba gratis sementara atau membeli lisensi penuh melalui situs web resmi mereka.
-3. **Bisakah saya mengelola layanan email lain menggunakan Aspose.Email?**
-   - Ya, ini mendukung beberapa protokol dan format di luar Microsoft Exchange.
-4. **Apa manfaat menggunakan subfolder di Kontak?**
-   - Subfolder membantu mengatur kontak berdasarkan kategori seperti departemen atau proyek, meningkatkan aksesibilitas dan efisiensi manajemen.
-5. **Bagaimana cara memecahkan masalah koneksi dengan Exchange Server?**
-   - Verifikasi URL server, kredensial, dan pengaturan jaringan Anda; periksa dokumentasi Aspose.Email untuk kesalahan umum.
+
+**Apa itu Aspose.Email untuk Java?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk berinteraksi dengan protokol dan format email, termasuk Exchange Server.
+
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**  
+Anda bisa mendapatkan uji coba gratis sementara atau membeli lisensi penuh melalui situs web resmi mereka.
+
+**Bisakah saya mengelola layanan email lain menggunakan Aspose.Email?**  
+Ya, ini mendukung beberapa protokol dan format di luar Microsoft Exchange.
+
+**Apa manfaat menggunakan subfolder di Kontak?**  
+Subfolder membantu mengatur kontak berdasarkan kategori seperti departemen atau proyek, meningkatkan aksesibilitas dan efisiensi manajemen.
+
+**Bagaimana cara memecahkan masalah koneksi dengan Exchange Server?**  
+Verifikasi URL server, kredensial, dan pengaturan jaringan Anda; periksa dokumentasi Aspose.Email untuk kesalahan umum.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose Email](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Selamat! Anda telah mempelajari cara terhubung ke Exchange Server, membuat subfo
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk memperluas pemahaman dan kemampuan Anda dengan Aspose.Email untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

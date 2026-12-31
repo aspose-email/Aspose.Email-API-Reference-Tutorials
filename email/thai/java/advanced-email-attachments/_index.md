@@ -74,10 +74,6 @@ url: /th/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงไฟล์แนบจาก msg ด้วย Aspose.Email สำหรับ Java
 
 ในกระบวนการทำงานธุรกิจสมัยใหม่ คุณมักต้องดึงไฟล์ออกจากอีเมล Outlook *.msg* โดยอัตโนมัติ **How to extract msg** ด้วย Aspose.Email for Java ช่วยให้คุณทำได้โดยไม่ต้องเขียนตัวแยกวิเคราะห์ MIME เอง ไม่ว่าจะเป็นข้อความที่อยู่บนดิสก์ท้องถิ่น, เซิร์ฟเวอร์ Exchange, หรือภายในไฟล์ PST คู่มือฉบับนี้จะพาคุณผ่านกระบวนการทั้งหมด, อธิบายว่าทำไมไลบรารีนี้เป็นตัวเลือกที่เหมาะสม, และแสดงวิธีจัดการรูปแบบที่เกี่ยวข้องเช่น EML และ PST.
@@ -169,11 +165,3 @@ weight: 13
 - [ดึงไฟล์แนบอีเมล Java ด้วย Aspose.Email – คู่มือเต็ม](/email/java/attachments-handling/)
 - [ดึงไฟล์แนบอีเมล Pst Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [คู่มือไฟล์แนบ Tnef ของ Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /zh-hant/java/advanced-email-attachments/extracting-attachments-from-email-
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose Email for Java 保存附件
 
 當您需要從 MSG 或 EML 檔案 **保存電子郵件附件** 時，本指南將示範如何使用 Aspose Email for Java **保存附件**，讓此工作變得輕鬆。完成本教學後，您將擁有一個可直接執行的 Java 程式，能從訊息中提取所有附件並存入您選擇的資料夾。
@@ -148,23 +144,15 @@ A: 如需任何技術協助或諮詢，請透過 Aspose 的支援渠道聯絡其
 
 ---
 
-**Last Updated:** 2026-12-28  
-**Tested With:** Aspose.Email for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-12-28  
+**測試環境：** Aspose.Email for Java 24.11 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 
 - [使用 Aspose.Email 的 Java 電子郵件附件提取 – 完整指南](/email/java/attachments-handling/)
 - [提取 Msg 檔案內嵌附件 – Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java 高手級 Msg 附件解析](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-
-
-
-
-
-
 
 ```java
 import com.aspose.email.MailMessage;
@@ -183,10 +171,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

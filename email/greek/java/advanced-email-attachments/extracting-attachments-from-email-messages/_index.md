@@ -74,10 +74,6 @@ url: /el/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε συνημμένα με το Aspose Email for Java
 
 Όταν χρειάζεται να **αποθηκεύσετε συνημμένα email** από αρχεία MSG ή EML, αυτός ο οδηγός δείχνει **πώς να αποθηκεύσετε συνημμένα** χρησιμοποιώντας το Aspose Email for Java, καθιστώντας την εργασία χωρίς κόπο. Στο τέλος του tutorial θα έχετε ένα έτοιμο‑για‑εκτέλεση πρόγραμμα Java που εξάγει κάθε συνημμένο από ένα μήνυμα και το αποθηκεύει σε φάκελο της επιλογής σας.
@@ -179,10 +175,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

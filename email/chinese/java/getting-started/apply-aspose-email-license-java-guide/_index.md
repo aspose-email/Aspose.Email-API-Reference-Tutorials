@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中应用 Aspose.Email 许可证
 
 ## 介绍
@@ -171,11 +166,3 @@ A5：访问 [Aspose 文档](https://reference.aspose.com/email/java/) 以获得�
 - **免费试用**：试用 [免费试用版](https://releases。aspose.com/email/java/).
 - **临时执照**申请临时驾照 [Aspose的网站](https://purchase。aspose.com/temporary-license/).
 - **支持**：如果遇到问题，请从 Aspose 支持论坛或文档获取帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

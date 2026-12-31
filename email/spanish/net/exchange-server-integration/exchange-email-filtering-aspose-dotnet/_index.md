@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine el filtrado de correo electrónico con distinción entre mayúsculas y minúsculas en .NET con Aspose.Email para servidores Exchange
 
 ## Introducción
@@ -150,20 +145,20 @@ Para mejorar aún más sus habilidades, explore las funciones adicionales que of
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cómo instalo Aspose.Email para .NET?**
-- Utilice el comando CLI .NET `dotnet add package Aspose.Email`, o a través del Administrador de paquetes con `Install-Package Aspose.Email`.
+**1. ¿Cómo instalo Aspose.Email para .NET?**  
+Utilice el comando CLI .NET `dotnet add package Aspose.Email`, o a través del Administrador de paquetes con `Install-Package Aspose.Email`.
 
-**2. ¿Qué es el filtrado de correo electrónico que distingue entre mayúsculas y minúsculas?**
-- Se refiere a la búsqueda de correos electrónicos donde la capitalización exacta en los asuntos o el contenido coincide con los criterios de búsqueda.
+**2. ¿Qué es el filtrado de correo electrónico que distingue entre mayúsculas y minúsculas?**  
+Se refiere a la búsqueda de correos electrónicos donde la capitalización exacta en los asuntos o el contenido coincide con los criterios de búsqueda.
 
-**3. ¿Puedo utilizar Aspose.Email gratis?**
-- Sí, puedes empezar con una prueba gratuita. Para una evaluación más extensa, obtén una licencia temporal.
+**3. ¿Puedo utilizar Aspose.Email gratis?**  
+Sí, puedes empezar con una prueba gratuita. Para una evaluación más extensa, obtén una licencia temporal.
 
-**4. ¿Cuáles son algunos problemas comunes al conectarse a un servidor Exchange?**
-- Asegúrese de que sus credenciales y la URL del servidor sean correctas. Compruebe la conectividad de red y la configuración del firewall que pueda bloquear la conexión.
+**4. ¿Cuáles son algunos problemas comunes al conectarse a un servidor Exchange?**  
+Asegúrese de que sus credenciales y la URL del servidor sean correctas. Compruebe la conectividad de red y la configuración del firewall que pueda bloquear la conexión.
 
-**5. ¿Cómo puedo gestionar grandes volúmenes de filtrado de correo electrónico?**
-- Optimice las consultas mediante el uso de condiciones específicas y paginar los resultados si es necesario para administrar el uso de memoria de manera eficaz.
+**5. ¿Cómo puedo gestionar grandes volúmenes de filtrado de correo electrónico?**  
+Optimice las consultas mediante el uso de condiciones específicas y paginar los resultados si es necesario para administrar el uso de memoria de manera eficaz.
 
 ## Recursos
 
@@ -173,11 +168,3 @@ Para mejorar aún más sus habilidades, explore las funciones adicionales que of
 - **Prueba gratuita**: [Pruebe Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

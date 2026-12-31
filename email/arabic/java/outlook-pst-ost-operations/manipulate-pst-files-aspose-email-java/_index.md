@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # التعامل مع ملفات PST باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -157,16 +152,21 @@ String dataDir = Utils.getSharedDataDir(ChangeAFoldersContainerClass.class) + "o
 هل أنت مستعد للتعمق أكثر؟ جرّب تطبيق هذا الحل في مشاريعك!
 
 ## قسم الأسئلة الشائعة
-**س1: ما هو Aspose.Email لـ Java؟**
-ج: إنها مكتبة توفر أدوات لمعالجة البريد الإلكتروني، بما في ذلك التعامل مع ملفات PST.
-**س2: كيف يمكنني الحصول على ترخيص لـ Aspose.Email؟**
-ج: يمكنك الحصول على نسخة تجريبية مجانية أو شراء ترخيص كامل من [موقع Aspose](https://purchase.aspose.com/buy).
-**س3: هل يمكنني استخدام Aspose.Email مع بيئات التطوير المتكاملة Java الأخرى بالإضافة إلى IntelliJ IDEA؟**
-ج: نعم، إنه متوافق مع أي بيئة تطوير متكاملة Java تدعم تبعيات Maven.
-**س4: ما هو الغرض من تغيير فئة حاوية المجلد؟**
-ج: يساعد في تنظيم وإدارة بيانات البريد الإلكتروني بشكل أكثر فعالية داخل ملفات PST.
-**س5: كيف أتعامل مع ملفات PST الكبيرة بكفاءة؟**
-أ: معالجتها في دفعات أصغر وضمان إدارة الموارد بشكل صحيح لتحسين الأداء.
+
+**س1: ما هو Aspose.Email لـ Java؟**  
+إنها مكتبة توفر أدوات لمعالجة البريد الإلكتروني، بما في ذلك التعامل مع ملفات PST.
+
+**س2: كيف يمكنني الحصول على ترخيص لـ Aspose.Email؟**  
+يمكنك الحصول على نسخة تجريبية مجانية أو شراء ترخيص كامل من [موقع Aspose](https://purchase.aspose.com/buy).
+
+**س3: هل يمكنني استخدام Aspose.Email مع بيئات التطوير المتكاملة Java الأخرى بالإضافة إلى IntelliJ IDEA؟**  
+نعم، إنه متوافق مع أي بيئة تطوير متكاملة Java تدعم تبعيات Maven.
+
+**س4: ما هو الغرض من تغيير فئة حاوية المجلد؟**  
+يساعد في تنظيم وإدارة بيانات البريد الإلكتروني بشكل أكثر فعالية داخل ملفات PST.
+
+**س5: كيف أتعامل مع ملفات PST الكبيرة بكفاءة؟**  
+معالجتها في دفعات أصغر وضمان إدارة الموارد بشكل صحيح لتحسين الأداء.
 
 ## موارد
 - **التوثيق**: [Aspose.Email لـ Java](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ String dataDir = Utils.getSharedDataDir(ChangeAFoldersContainerClass.class) + "o
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 باستخدام مكتبة Aspose.Email، يمكنك إدارة ملفات PST بكفاءة باستخدام Java. ابدأ بتجربة هذه الميزات الفعّالة ودمجها في تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

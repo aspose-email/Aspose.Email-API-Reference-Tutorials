@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "透過本指南了解如何設定 SMTP 用戶端並取得伺服器功能，掌握 Aspose.Email for Java 的使用方法。增強您應用程式中電子郵件通訊的安全性。"
-"title": "Aspose.Email Java&#58; SMTP 用戶端設定與伺服器功能檢索綜合指南"
+"title": "Aspose.Email Java: SMTP 用戶端設定與伺服器功能檢索綜合指南"
 "url": "/zh-hant/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java：設定 SMTP 用戶端和檢索伺服器功能
 
 ## 介紹
@@ -133,20 +128,20 @@ for (String str : caps) {
 
 ## 常見問題部分
 
-1. **Aspose.Email for Java 用於什麼？**
-   - 它是一個功能強大的電子郵件處理庫，具有 SMTP 用戶端設定和伺服器功能檢索等功能。
+**Aspose.Email for Java 用於什麼？**  
+它是一個功能強大的電子郵件處理庫，具有 SMTP 用戶端設定和伺服器功能檢索等功能。
 
-2. **如何確保使用 Aspose.Email 安全地傳輸電子郵件？**
-   - 使用 `SecurityOptions.Auto` 自動選擇最佳可用的安全協定。
+**如何確保使用 Aspose.Email 安全地傳輸電子郵件？**  
+使用 `SecurityOptions.Auto` 自動選擇最佳可用的安全協定。
 
-3. **我可以從任何 SMTP 伺服器檢索伺服器功能嗎？**
-   - 是的，只要您的 SMTP 用戶端配置正確並連接正確。
+**我可以從任何 SMTP 伺服器檢索伺服器功能嗎？**  
+是的，只要您的 SMTP 用戶端配置正確並連接正確。
 
-4. **如果我的 SMTP 用戶端連線失敗，我該怎麼辦？**
-   - 檢查網路設置，確保憑證正確，並驗證連接埠可存取性。
+**如果我的 SMTP 用戶端連線失敗，我該怎麼辦？**  
+檢查網路設置，確保憑證正確，並驗證連接埠可存取性。
 
-5. **使用 Aspose.Email for Java 時如何優化效能？**
-   - 遵循資源管理最佳實務並有效設定您的 SMTP 用戶端。
+**使用 Aspose.Email for Java 時如何優化效能？**  
+遵循資源管理最佳實務並有效設定您的 SMTP 用戶端。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
@@ -155,11 +150,3 @@ for (String str : caps) {
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

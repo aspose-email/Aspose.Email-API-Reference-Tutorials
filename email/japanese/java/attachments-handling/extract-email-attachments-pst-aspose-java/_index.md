@@ -65,10 +65,6 @@ url: /ja/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outlook PST から添付ファイルを Java で抽出する方法
 
 ## はじめに
@@ -219,18 +215,16 @@ A: あります。`extractAttachments` を呼び出す前に、各 `MapiMessage`
 **Q:** *開発用にライセンスは必要ですか？*  
 A: テストにはテンポラリライセンスで十分です。本番環境では評価制限を解除するためにフルライセンスを購入してください。
 
-## 追加 FAQ (AI‑friendly)
-
-**Q:** PDF 添付ファイルだけを抽出するにはどうすればよいですか（java extract pdf attachments）？  
+**Q: PDF 添付ファイルだけを抽出するにはどうすればよいですか（java extract pdf attachments）？**  
 A: 各 `MapiAttachment` を取得した後、`attachment.getLongFileName().endsWith(".pdf")` で拡張子を確認し、PDF のみ保存してください。
 
-**Q:** aspose email java tutorial の詳細なコード例はどこで見つかりますか？  
+**Q: aspose email java tutorial の詳細なコード例はどこで見つかりますか？**  
 A: 公式ドキュメントとサンプルリポジトリに豊富な例があります—以下のリンクをご参照ください。
 
-**Q:** ライブラリは新しい Java バージョン（例: JDK 21）に対応していますか？  
+**Q: ライブラリは新しい Java バージョン（例: JDK 21）に対応していますか？**  
 A: はい、Aspose.Email for Java は将来のバージョンにも前方互換です。利用可能になったら適切な classifier（例: `jdk21`）を使用してください。
 
-**Q:** Linux サーバーで定期ジョブとしてこの抽出を実行できますか？  
+**Q: Linux サーバーで定期ジョブとしてこの抽出を実行できますか？**  
 A: もちろんです。コードを JAR にパッケージ化し、cron ジョブを設定すれば、必要な JDK と Maven ランタイムがインストールされたサーバーで自動実行できます。
 
 ## リソース
@@ -253,12 +247,3 @@ Aspose.Email for Java の力を活用し、メール添付ファイルの取り�
 - [Aspose.Email for Java を使用して Outlook PST ファイルを効率的にロードおよび処理する](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Aspose.Email for Java を使用して Outlook PST メッセージを抽出する方法: 完全ガイド](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Aspose.Email for Java を使用して PST ファイルを操作する: 包括的ガイド](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

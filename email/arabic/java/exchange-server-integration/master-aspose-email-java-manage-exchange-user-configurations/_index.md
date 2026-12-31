@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email Java: إدارة تكوينات المستخدم في Exchange
 
 قد تكون إدارة إعدادات المستخدمين على Microsoft Exchange صعبة، لكن Aspose.Email لـ Java يُبسّط هذه العملية بشكل كبير. يرشدك هذا البرنامج التعليمي خلال إدارة إعدادات المستخدمين على خادم Exchange باستخدام Aspose.Email لـ Java، ويغطي قراءة الإعدادات وإنشائها وتحديثها وحذفها.
@@ -183,11 +178,3 @@ client.deleteUserConfiguration(userConfigName);
 - **شراء**: يزور [صفحة شراء Aspose](https://purchase.aspose.com/buy) للترخيص.
 - **نسخة تجريبية مجانية**:اختبار الميزات دون الالتزام بها [صفحة تنزيل النسخة التجريبية](https://releases.aspose.com/email/java/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت عن طريق [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

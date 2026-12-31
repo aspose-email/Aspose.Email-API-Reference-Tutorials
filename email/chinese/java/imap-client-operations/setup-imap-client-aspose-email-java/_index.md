@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 设置 IMAP 客户端
 
 ## 介绍
@@ -144,20 +139,20 @@ imapClient.restore(pst, settings);
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Email 的系统要求是什么？**
-   - 要有效运行 Aspose.Email，需要 Java Development Kit 16 或更高版本。
+**使用 Aspose.Email 的系统要求是什么？**  
+要有效运行 Aspose.Email，需要 Java Development Kit 16 或更高版本。
 
-2. **如何解决 IMAP 服务器的连接问题？**
-   - 检查您的主机详细信息、凭据，并确保防火墙设置中的端口 993 已打开。
+**如何解决 IMAP 服务器的连接问题？**  
+检查您的主机详细信息、凭据，并确保防火墙设置中的端口 993 已打开。
 
-3. **我可以从 PST 文件恢复非递归内容吗？**
-   - 是的，调整 `ImapRestoreSettings` 如果需要，禁用递归恢复。
+**我可以从 PST 文件恢复非递归内容吗？**  
+是的，调整 `ImapRestoreSettings` 如果需要，禁用递归恢复。
 
-4. **使用 TLS 进行 IMAP 通信有哪些好处？**
-   - 使用 TLS 可确保客户端和服务器之间交换的所有数据都经过加密，从而增强安全性。
+**使用 TLS 进行 IMAP 通信有哪些好处？**  
+使用 TLS 可确保客户端和服务器之间交换的所有数据都经过加密，从而增强安全性。
 
-5. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请一个。
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请一个。
 
 ## 资源
 
@@ -167,11 +162,3 @@ imapClient.restore(pst, settings);
 - **免费试用**： [获取免费试用](https://releases.aspose.com/email/java/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

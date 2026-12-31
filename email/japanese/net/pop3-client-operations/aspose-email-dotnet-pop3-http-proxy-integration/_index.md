@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して HTTP プロキシ経由で POP3 メールボックスにアクセスする: ステップバイステップ ガイド
 
 ## 導入
@@ -144,16 +139,21 @@ HTTP プロキシ経由で POP3 メールボックスにアクセスすると、
 さらに詳しく調べるには、Aspose.Email のドキュメントを詳しく読み、SMTP または IMAP 統合などの追加機能を試してみることを検討してください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - .NET アプリケーションで電子メール プロトコルを処理するために設計された強力なライブラリです。
-2. **Aspose.Email の一時ライセンスを設定するにはどうすればよいですか?**
-   - 一時ライセンスを申請するには [Asposeのウェブサイト](https://purchase。aspose.com/temporary-license/).
-3. **この設定を別のメールサーバーで使用できますか?**
-   - はい、サーバーの詳細と資格情報を適宜更新してください。
-4. **アプリケーションがプロキシ経由で接続に失敗した場合はどうすればよいですか?**
-   - プロキシ設定とネットワーク権限を再確認してください。詳細なエラー メッセージについてはログを参照してください。
-5. **メール取得のパフォーマンスを向上させるにはどうすればよいですか?**
-   - 可能な場合は非同期メソッドを使用し、プロキシ構成を最適化します。
+
+**Aspose.Email for .NET とは何ですか?**  
+.NET アプリケーションで電子メール プロトコルを処理するために設計された強力なライブラリです。
+
+**Aspose.Email の一時ライセンスを設定するにはどうすればよいですか?**  
+一時ライセンスを申請するには [Asposeのウェブサイト](https://purchase。aspose.com/temporary-license/).
+
+**この設定を別のメールサーバーで使用できますか?**  
+はい、サーバーの詳細と資格情報を適宜更新してください。
+
+**アプリケーションがプロキシ経由で接続に失敗した場合はどうすればよいですか?**  
+プロキシ設定とネットワーク権限を再確認してください。詳細なエラー メッセージについてはログを参照してください。
+
+**メール取得のパフォーマンスを向上させるにはどうすればよいですか?**  
+可能な場合は非同期メソッドを使用し、プロキシ構成を最適化します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ HTTP プロキシ経由で POP3 メールボックスにアクセスすると、
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドの洞察とコードスニペットを統合することで、.NETアプリケーションにHTTPプロキシ経由のPOP3アクセスを効果的に実装できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

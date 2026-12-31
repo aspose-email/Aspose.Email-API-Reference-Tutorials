@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola data email secara efektif menggunakan Aspose.Email untuk .NET dengan memuat file PST dan menyesuaikan properti MAPI. Tingkatkan aplikasi .NET Anda hari ini."
-"title": "Manajemen Email Master&#58; Muat File PST dan Sesuaikan Properti MAPI dengan Aspose.Email .NET"
+"title": "Manajemen Email Master: Muat File PST dan Sesuaikan Properti MAPI dengan Aspose.Email .NET"
 "url": "/id/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manajemen Email Master: Muat File PST dan Sesuaikan Properti MAPI dengan Aspose.Email .NET
 
 ## Perkenalan
@@ -132,11 +127,4 @@ class Program
 
         // Buat dan tambahkan properti dengan nama khusus
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

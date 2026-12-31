@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les opérations du serveur IMAP avec Aspose.Email pour .NET
 
 ## Introduction
@@ -247,11 +242,3 @@ R : Actuellement, les opérations d'ajout sont effectuées individuellement. En
 
 **Q : Que dois-je faire si UIDPLUS n’est pas pris en charge par mon serveur IMAP ?**
 R : Adaptez votre implémentation pour qu'elle fonctionne sans recourir aux fonctionnalités UIDPLUS. Consultez la documentation Aspose pour d'autres stratégies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

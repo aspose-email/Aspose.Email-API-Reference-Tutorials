@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod e-mailu na MHT s časovým pásmem v C#
-
 
 ## Úvod do konverze e-mailů E-mail na MHT s časovým pásmem
 
@@ -113,11 +106,3 @@ Ano, informace o časovém pásmu se během procesu převodu zachovávají. Zpra
 ### Jak si mohu stáhnout nejnovější verzi Aspose.Email pro .NET?
 
 Nejnovější verzi si můžete stáhnout ze stránky s vydáními: [Stáhněte si Aspose.Email pro .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

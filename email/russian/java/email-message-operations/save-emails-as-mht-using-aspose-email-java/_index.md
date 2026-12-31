@@ -66,10 +66,6 @@ url: /ru/java/email-message-operations/save-emails-as-mht-using-aspose-email-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать лицензию Aspose.Email для сохранения электронных писем в формате MHT
 
 ## Введение
@@ -284,11 +280,3 @@ A: Да. `MailMessage.load` может читать EML, MSG и другие п�
 - [Освоение Aspose.Email для Java: руководство по лицензированию и работе с электронной почтой](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [Как конвертировать MSG в MHT с помощью Aspose.Email для Java – пошаговое руководство](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Как сохранять MSG‑письма с Aspose.Email для Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

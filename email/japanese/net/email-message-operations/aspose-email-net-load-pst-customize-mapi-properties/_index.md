@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET でPSTファイルの読み込みとMAPIプロパティのカスタマイズを行い、メールデータを効果的に管理する方法を学びましょう。今すぐ.NETアプリケーションを強化しましょう。"
-"title": "Aspose.Email .NET でメール管理をマスターする&#58; PST ファイルの読み込みと MAPI プロパティのカスタマイズ"
+"title": "Aspose.Email .NET でメール管理をマスターする: PST ファイルの読み込みと MAPI プロパティのカスタマイズ"
 "url": "/ja/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メール管理をマスターする: Aspose.Email .NET で PST ファイルを読み込み、MAPI プロパティをカスタマイズする
 
 ## 導入
@@ -132,11 +127,4 @@ class Program
 
         // カスタム名前付きプロパティの作成と追加
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

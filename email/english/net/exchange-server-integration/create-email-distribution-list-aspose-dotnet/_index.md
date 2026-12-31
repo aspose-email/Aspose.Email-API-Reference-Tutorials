@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save an Email Distribution List Using Aspose.Email for .NET
 
 ## Introduction
@@ -139,20 +134,20 @@ To further enhance your skills, explore additional features of Aspose.Email for 
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET?**
-   - It’s a comprehensive library designed to work with emails in .NET applications.
+**What is Aspose.Email for .NET?**  
+It’s a comprehensive library designed to work with emails in .NET applications.
 
-2. **Can I create distribution lists programmatically?**
-   - Yes, using the steps outlined above.
+**Can I create distribution lists programmatically?**  
+Yes, using the steps outlined above.
 
-3. **How do I handle large email lists?**
-   - Implement batch processing and efficient memory management techniques.
+**How do I handle large email lists?**  
+Implement batch processing and efficient memory management techniques.
 
-4. **Where can I find more resources on Aspose.Email for .NET?**
-   - Visit the [official documentation](https://reference.aspose.com/email/net/).
+**Where can I find more resources on Aspose.Email for .NET?**  
+Visit the [official documentation](https://reference.aspose.com/email/net/).
 
-5. **What should I do if my license expires?**
-   - Consider purchasing a new license or renewing your existing one through the [Aspose site](https://purchase.aspose.com/buy).
+**What should I do if my license expires?**  
+Consider purchasing a new license or renewing your existing one through the [Aspose site](https://purchase.aspose.com/buy).
 
 ## Resources
 - **Documentation**: [Learn more about Aspose.Email for .NET](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ To further enhance your skills, explore additional features of Aspose.Email for 
 - **Free Trial**: [Start with a free trial](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Apply for a temporary license](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Discuss issues and solutions here](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

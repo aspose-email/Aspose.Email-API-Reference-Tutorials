@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vlastní vykreslování hypertextových odkazů v e-mailech Java pomocí Aspose.Email
 
 ## Zavedení
@@ -179,11 +174,3 @@ Jste připraveni posunout své dovednosti dále? Prozkoumejte další funkce, kt
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze e-mailů Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [E-mailová komunita Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

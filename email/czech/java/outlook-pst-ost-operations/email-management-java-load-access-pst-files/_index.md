@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání a přístup k souborům PST aplikace Outlook pomocí Javy s Aspose.Email
 
 ## Zavedení
@@ -147,11 +142,3 @@ V tomto tutoriálu jste se naučili, jak načítat a přistupovat k souborům PS
    - Ano, spravovat více souborů PST vytvořením samostatných `PersonalStorage` instance pro každý soubor a jejich nezávislé zpracování.
 3. **Jak zpracuji velké soubory PST, aniž by mi došla paměť?**
    - Implementujte strategie líného načítání a optimalizujte svůj kód tak, aby zpracovával data v menších blocích, spíše než aby se vše načítalo do paměti najednou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

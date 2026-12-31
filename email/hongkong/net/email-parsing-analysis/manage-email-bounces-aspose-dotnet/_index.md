@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 高效管理電子郵件退回
 
 ## 介紹
@@ -172,11 +167,3 @@ string originalMessageToAddress1 = result.OriginalMessage.To[0].Address;
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 希望本教學對您有所幫助。立即開始實作 Aspose.Email for .NET，掌控您的電子郵件管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

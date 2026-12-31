@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление контактами Exchange Server с помощью Aspose.Email для .NET
 
 ## Введение
@@ -187,11 +182,3 @@ catch (Exception ex)
 
 ### Призыв к действию
 Готовы улучшить процессы управления контактами? Попробуйте внедрить эти решения сегодня и посмотрите, как Aspose.Email для .NET может преобразовать ваш рабочий процесс.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

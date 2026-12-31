@@ -67,11 +67,6 @@ url: /el/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε αντικείμενο ημερολογίου Java χρησιμοποιώντας το Aspose.Email
 
 Στις σύγχρονες επιχειρηματικές εφαρμογές, η αυτοματοποίηση προσκλήσεων συναντήσεων και καταχωρήσεων ημερολογίου εξοικονομεί αμέτρητες ώρες. Αυτό το μάθημα δείχνει **πώς να δημιουργήσετε αντικείμενο ημερολογίου java** με το Aspose.Email, καλύπτοντας τα πάντα από την αρχικοποίηση του αντικειμένου μέχρι την αποθήκευση ενός ραντεβού ως αρχείο *.ics*, την προσθήκη οπτικών και ηχητικών υπενθυμίσεων, και την εξαγωγή καταστάσεων παραληπτών από μηνύματα MAPI. Στο τέλος, θα μπορείτε να ενσωματώσετε πλήρως λειτουργικότητα ημερολογίου απευθείας στις υπηρεσίες Java σας.
@@ -219,12 +214,3 @@ weight: 1
 - [Διαχείριση Κοινής Χρήσης Ημερολογίου - Οδηγός Aspose.Email για Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Πώς να εξάγετε στοιχεία ημερολογίου Outlook σε ICS χρησιμοποιώντας το Aspose.Email για Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [Πώς να διαβάσετε πολλαπλά γεγονότα ημερολογίου από αρχείο ICS χρησιμοποιώντας το Aspose.Email σε Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

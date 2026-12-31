@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailheaders instelt en aanpast met Aspose.Email voor Java. Deze handleiding behandelt installatie, programmeertechnieken en praktische toepassingen."
-"title": "Leer e-mailheaders aanpassen in Java met Aspose.Email&#58; een complete gids"
+"title": "Leer e-mailheaders aanpassen in Java met Aspose.Email: een complete gids"
 "url": "/nl/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van de aanpassing van e-mailheaders in Java met behulp van Aspose.Email
 
 ## Invoering
@@ -143,20 +138,20 @@ U zou nu een goed begrip moeten hebben van hoe u e-mailheaders kunt instellen en
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor Java?**
-   - Een uitgebreide bibliotheek voor het maken, verzenden en beheren van e-mails in Java-toepassingen.
+**Wat is Aspose.Email voor Java?**  
+Een uitgebreide bibliotheek voor het maken, verzenden en beheren van e-mails in Java-toepassingen.
 
-2. **Hoe stel ik aangepaste headers in een e-mail in?**
-   - Gebruik de `addHeader` methode van de `MailMessage` klasse om eventuele aanvullende metagegevens op te nemen.
+**Hoe stel ik aangepaste headers in een e-mail in?**  
+Gebruik de `addHeader` methode van de `MailMessage` klasse om eventuele aanvullende metagegevens op te nemen.
 
-3. **Kan ik Aspose.Email gebruiken voor bulk-e-mailbewerkingen?**
-   - Ja, maar zorg ervoor dat u de prestaties optimaliseert en uw middelen effectief beheert.
+**Kan ik Aspose.Email gebruiken voor bulk-e-mailbewerkingen?**  
+Ja, maar zorg ervoor dat u de prestaties optimaliseert en uw middelen effectief beheert.
 
-4. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Email?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en API-referenties.
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Email?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/java/) voor gedetailleerde handleidingen en API-referenties.
 
-5. **Wat moet ik doen als mijn e-mails niet goed worden verzonden?**
-   - Controleer of alle verplichte velden zijn ingesteld en de juiste indeling hebben, met name e-mailadressen en headers.
+**Wat moet ik doen als mijn e-mails niet goed worden verzonden?**  
+Controleer of alle verplichte velden zijn ingesteld en de juiste indeling hebben, met name e-mailadressen en headers.
 
 ## Bronnen
 
@@ -166,11 +161,3 @@ U zou nu een goed begrip moeten hebben van hoe u e-mailheaders kunt instellen en
 - **Gratis proefperiode:** [Probeer Aspose Email gratis](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

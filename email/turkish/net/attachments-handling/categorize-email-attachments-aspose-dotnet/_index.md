@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email .NET kullanarak e-posta eklerini satır içi veya normal olarak nasıl etkili bir şekilde kategorilere ayıracağınızı öğrenin. Bu ayrıntılı kılavuzla e-posta yönetimi becerilerinizi geliştirin."
-"title": "Aspose.Email .NET ile E-posta Eklerini Kategorilendirin&#58; Satır İçi ve Düzenli Ekleri Belirleyin"
+"title": "Aspose.Email .NET ile E-posta Eklerini Kategorilendirin: Satır İçi ve Düzenli Ekleri Belirleyin"
 "url": "/tr/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile E-posta Eklerini Sınıflandırın: Satır İçi ve Düzenli Ekleri Belirleyin
 
 ## giriiş
@@ -133,11 +128,21 @@ Tebrikler! Aspose.Email .NET kullanarak e-posta eklerini nasıl tanımlayacağı
 Daha fazla araştırma için Aspose.Email'in sunduğu diğer özellikleri daha derinlemesine incelemeyi veya yeteneklerini tam olarak kullanabilmek için diğer sistemlerle ek entegrasyon olanaklarını keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Satır içi ekler ile normal ekler arasındaki fark nedir?**  Satır içi ekler, e-posta gövdesinin içine gömülür (örneğin, HTML e-postalarındaki resimler), normal ekler ise e-postaya eklenen ayrı dosyalardır.
-2. **Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?** E-postaları gruplar halinde işlemeyi ve mümkün olduğunda eşzamansız işlemleri kullanmayı düşünün.
-3. **Aspose.Email MSG dışındaki e-posta formatlarıyla çalışabilir mi?** Evet, Aspose.Email EML, MBOX ve daha fazlası dahil olmak üzere çeşitli e-posta formatlarını destekler.
-4. **Mesajları yüklerken bir hatayla karşılaşırsam ne olur?** Dosya yollarının doğru olduğundan ve dosyalara erişmek için uygun izinlere sahip olduğunuzdan emin olun.
-5. **Büyük eklerle çalışırken bellek kullanımını nasıl optimize edebilirim?** Nesneleri uygun şekilde elden çıkarın ve büyük verileri işlerken akış tekniklerini kullanın.
+
+**Satır içi ekler ile normal ekler arasındaki fark nedir?**  
+Satır içi ekler, e-posta gövdesinin içine gömülür (örneğin, HTML e-postalarındaki resimler), normal ekler ise e-postaya eklenen ayrı dosyalardır.
+
+**Aspose.Email ile büyük hacimli e-postaları nasıl verimli bir şekilde yönetebilirim?**  
+E-postaları gruplar halinde işlemeyi ve mümkün olduğunda eşzamansız işlemleri kullanmayı düşünün.
+
+**Aspose.Email MSG dışındaki e-posta formatlarıyla çalışabilir mi?**  
+Evet, Aspose.Email EML, MBOX ve daha fazlası dahil olmak üzere çeşitli e-posta formatlarını destekler.
+
+**Mesajları yüklerken bir hatayla karşılaşırsam ne olur?**  
+Dosya yollarının doğru olduğundan ve dosyalara erişmek için uygun izinlere sahip olduğunuzdan emin olun.
+
+**Büyük eklerle çalışırken bellek kullanımını nasıl optimize edebilirim?**  
+Nesneleri uygun şekilde elden çıkarın ve büyük verileri işlerken akış tekniklerini kullanın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ Daha fazla araştırma için Aspose.Email'in sunduğu diğer özellikleri daha d
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

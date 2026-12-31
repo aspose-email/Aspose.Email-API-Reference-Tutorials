@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email dengan Notifikasi Pengiriman Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -192,11 +187,3 @@ A5: Tidak ada batasan bawaan dalam pustaka, tetapi perhatikan batasan dan kebija
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap tutorial ini bermanfaat bagi Anda. Selamat membuat kode, dan jangan ragu untuk menjelajahi lebih jauh fungsi-fungsi yang ditawarkan oleh Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir sinalizadores de acompanhamento em mensagens MAPI usando Aspose.Email para .NET
 
 ## Introdução
@@ -172,11 +167,3 @@ R5: Explore recursos adicionais, como anexos de e-mail, suporte a conteúdo HTML
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você pode aprimorar seus aplicativos de e-mail com poderosos recursos de acompanhamento usando o Aspose.Email para .NET. Experimente implementar essas etapas em seu próximo projeto para ver os benefícios em primeira mão!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

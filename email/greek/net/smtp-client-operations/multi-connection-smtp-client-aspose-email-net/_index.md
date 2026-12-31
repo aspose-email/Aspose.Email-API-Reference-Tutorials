@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε έναν υπολογιστή-πελάτη SMTP για αποστολή email πολλαπλών συνδέσεων με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -189,11 +184,3 @@ smtpClient.Send(messages); // Αποστολή όλων των έτοιμων μ
    - Οι πολλαπλές συνδέσεις μπορούν να μειώσουν τον χρόνο που απαιτείται για την αποστολή μεγάλου όγκου email, επιτρέποντας ταυτόχρονες αποστολές.
 2. **Μπορώ να χρησιμοποιήσω το Aspose.Email για εφαρμογές πέρα από το .NET;**
    - Ναι, η Aspose προσφέρει βιβλιοθήκες για Java, C++ και άλλες πλατφόρμες, καθεμία με παρόμοια χαρακτηριστικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

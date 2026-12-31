@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Научитесь эффективно управлять задачами с помощью Aspose.Email для .NET. В этом руководстве рассматривается создание MapiTasks, настройка дат в разных часовых поясах и настройка бесконечных ежемесячных повторений."
-"title": "Главное управление задачами в .NET&#58; Создание MapiTask с ежемесячным повторением с помощью Aspose.Email"
+"title": "Главное управление задачами в .NET: Создание MapiTask с ежемесячным повторением с помощью Aspose.Email"
 "url": "/ru/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление основными задачами в .NET: создание MapiTask с ежемесячным повторением с помощью Aspose.Email
 
 ## Введение
@@ -187,11 +182,3 @@ public class Feature2
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Интегрируя Aspose.Email для .NET в свой проект, вы можете эффективно оптимизировать процессы управления задачами. Попробуйте внедрить эти функции сегодня, чтобы увидеть преимущества из первых рук!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

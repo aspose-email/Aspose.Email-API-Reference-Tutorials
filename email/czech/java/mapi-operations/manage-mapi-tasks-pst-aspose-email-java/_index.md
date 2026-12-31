@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa úloh MAPI v PST pomocí Aspose.Email pro Javu
 
 Efektivní správa úloh Microsoft Outlook MAPI je klíčová jak pro osobní produktivitu, tak pro úspěch firemních projektů. Tato komplexní příručka vás provede vytvářením a správou úloh MAPI pomocí výkonné knihovny Aspose.Email pro Javu.
@@ -178,11 +173,3 @@ Dodržováním tohoto návodu jste se naučili, jak vytvářet a spravovat úloh
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

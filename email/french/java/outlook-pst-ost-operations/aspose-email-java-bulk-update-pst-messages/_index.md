@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment mettre à jour efficacement et en masse les messages PST Outlook avec Aspose.Email pour Java. Ce guide couvre la mise à jour des sujets, des niveaux d'importance et des propriétés personnalisées."
-"title": "Mise à jour groupée des messages PST avec Aspose.Email pour Java &#58; un guide complet"
+"title": "Mise à jour groupée des messages PST avec Aspose.Email pour Java: un guide complet"
 "url": "/fr/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mise à jour groupée des messages PST avec Aspose.Email pour Java : guide complet
 
 ## Introduction
@@ -119,11 +114,4 @@ newProperties.add(MapiPropertyTag.PR_ORG_EMAIL_ADDR_W,
 
 long itemIdTag = generateNamedPropertyTag((long) 0, (int) MapiPropertyType.PT_LONG);
 MapiProperty namedProperty1 = new MapiNamedProperty(itemIdTag, "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

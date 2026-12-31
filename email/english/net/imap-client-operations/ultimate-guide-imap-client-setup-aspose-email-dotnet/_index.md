@@ -1,5 +1,5 @@
 ---
-title: "Ultimate Guide&#58; Setting Up an IMAP Client with Aspose.Email for .NET"
+title: "Ultimate Guide: Setting Up an IMAP Client with Aspose.Email for .NET"
 description: "Learn how to set up and manage IMAP clients using Aspose.Email for .NET. This guide covers connecting, appending messages, and listing emails with paging support."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ultimate Guide: Setting Up an IMAP Client with Aspose.Email for .NET
 
 ## Introduction
@@ -203,11 +198,3 @@ A5: Yes, it supports various protocols that can interact with multiple email ser
 - **Support Forum**: [Ask Questions](https://forum.aspose.com/c/email/10)
 
 We hope this guide helps you implement and manage emails efficiently using Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

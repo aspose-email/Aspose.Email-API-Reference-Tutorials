@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 비동기 IMAP 이메일 목록 구현
 
 ## 소개
@@ -141,16 +136,21 @@ finally
 Aspose.Email이 제공하는 추가 기능을 살펴보고 더 복잡한 워크플로나 시스템에 통합해 보세요. 지금 바로 프로젝트에 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **비동기 작업 중에 오류를 어떻게 처리합니까?**
-   - try-catch 블록을 사용하여 예외를 포착하고 문제 해결을 위해 오류 메시지를 기록합니다.
-2. **Gmail 외의 다른 이메일 제공자에서도 사용할 수 있나요?**
-   - 네, 조정하세요 `Host`, `Username`, `Password`, 그리고 `Port` 설정을 적절히 변경하세요.
-3. **연결 시간이 초과되면 어떻게 해야 하나요?**
-   - 네트워크 안정성을 확인하고 코드에 재시도 논리를 구현하는 것을 고려하세요.
-4. **Aspose.Email .NET은 모든 버전의 .NET Core/5+와 호환됩니까?**
-   - 네, 다양한 .NET 프레임워크와 버전을 지원합니다.
-5. **제목 대신 날짜별로 이메일을 필터링하려면 어떻게 해야 하나요?**
-   - 사용하세요 `builder.Date` 쿼리에서 날짜 범위를 지정하는 속성입니다.
+
+**비동기 작업 중에 오류를 어떻게 처리합니까?**  
+try-catch 블록을 사용하여 예외를 포착하고 문제 해결을 위해 오류 메시지를 기록합니다.
+
+**Gmail 외의 다른 이메일 제공자에서도 사용할 수 있나요?**  
+네, 조정하세요 `Host`, `Username`, `Password`, 그리고 `Port` 설정을 적절히 변경하세요.
+
+**연결 시간이 초과되면 어떻게 해야 하나요?**  
+네트워크 안정성을 확인하고 코드에 재시도 논리를 구현하는 것을 고려하세요.
+
+**Aspose.Email .NET은 모든 버전의 .NET Core/5+와 호환됩니까?**  
+네, 다양한 .NET 프레임워크와 버전을 지원합니다.
+
+**제목 대신 날짜별로 이메일을 필터링하려면 어떻게 해야 하나요?**  
+사용하세요 `builder.Date` 쿼리에서 날짜 범위를 지정하는 속성입니다.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ Aspose.Email이 제공하는 추가 기능을 살펴보고 더 복잡한 워크�
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la gestion des e-mails : connectez-vous à Exchange Server avec Aspose.Email pour .NET
 
 **Automatisez les tâches de messagerie de manière transparente sur votre serveur Exchange à l'aide d'Aspose.Email pour .NET et créez des règles de boîte de réception pour améliorer la productivité.**
@@ -151,16 +146,21 @@ Explorez davantage en personnalisant les règles en fonction de conditions plus 
 **Appel à l'action :** Essayez de mettre en œuvre ces solutions dans votre environnement pour constater les avantages par vous-même !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque qui permet des tâches de gestion des e-mails, notamment l'envoi, la réception et l'organisation des e-mails via des serveurs Exchange.
-2. **Puis-je me connecter à n’importe quel serveur Exchange en utilisant cette méthode ?**
-   - Oui, à condition que vous disposiez des informations d'identification et de l'URL correctes.
-3. **Comment gérer les erreurs d’authentification lors de la connexion au serveur ?**
-   - Vérifiez votre nom d’utilisateur, votre mot de passe, votre domaine et votre connectivité réseau.
-4. **Quels sont les problèmes courants liés à la création de règles ?**
-   - Assurez-vous que les identifiants de dossier existent ; vérifiez que les conditions sont correctement configurées en fonction du contenu de l'e-mail ou de l'expéditeur.
-5. **Y a-t-il une limite au nombre de règles que je peux créer ?**
-   - Bien qu'Aspose.Email n'impose pas de limites, vérifiez la politique de votre serveur Exchange pour connaître les éventuelles restrictions.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque qui permet des tâches de gestion des e-mails, notamment l'envoi, la réception et l'organisation des e-mails via des serveurs Exchange.
+
+**Puis-je me connecter à n’importe quel serveur Exchange en utilisant cette méthode ?**  
+Oui, à condition que vous disposiez des informations d'identification et de l'URL correctes.
+
+**Comment gérer les erreurs d’authentification lors de la connexion au serveur ?**  
+Vérifiez votre nom d’utilisateur, votre mot de passe, votre domaine et votre connectivité réseau.
+
+**Quels sont les problèmes courants liés à la création de règles ?**  
+Assurez-vous que les identifiants de dossier existent ; vérifiez que les conditions sont correctement configurées en fonction du contenu de l'e-mail ou de l'expéditeur.
+
+**Y a-t-il une limite au nombre de règles que je peux créer ?**  
+Bien qu'Aspose.Email n'impose pas de limites, vérifiez la politique de votre serveur Exchange pour connaître les éventuelles restrictions.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -171,11 +171,3 @@ Explorez davantage en personnalisant les règles en fonction de conditions plus 
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 L’utilisation d’Aspose.Email pour .NET peut transformer la façon dont vous gérez votre serveur Exchange, ce qui en fait un outil puissant dans votre arsenal de développement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

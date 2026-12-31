@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 EWS 和 Aspose.Email for .NET 连接到 Exchange Server
 
 ## 介绍
@@ -154,20 +149,20 @@ client.Dispose(); // 通过处置客户端来释放资源
 
 ## 常见问题解答部分
 
-1. **Exchange 中的 EWS 是什么？**
-   - Exchange Web 服务 (EWS) 是一种 API，可以访问 Microsoft Exchange 服务器上的电子邮件、日历和联系人信息。
+**Exchange 中的 EWS 是什么？**  
+Exchange Web 服务 (EWS) 是一种 API，可以访问 Microsoft Exchange 服务器上的电子邮件、日历和联系人信息。
 
-2. **如何使用 Aspose.Email for .NET 处理身份验证错误？**
-   - 验证您的凭据和服务器 URL。确保您拥有执行 EWS 操作所需的权限。
+**如何使用 Aspose.Email for .NET 处理身份验证错误？**  
+验证您的凭据和服务器 URL。确保您拥有执行 EWS 操作所需的权限。
 
-3. **我可以在 Web 应用程序中使用 Aspose.Email 吗？**
-   - 是的，Aspose.Email 可以集成到 ASP.NET 应用程序中。
+**我可以在 Web 应用程序中使用 Aspose.Email 吗？**  
+是的，Aspose.Email 可以集成到 ASP.NET 应用程序中。
 
-4. **如何有效地管理大量电子邮件？**
-   - 实现分页或批处理来处理大型数据集，而不会占用过多的系统资源。
+**如何有效地管理大量电子邮件？**  
+实现分页或批处理来处理大型数据集，而不会占用过多的系统资源。
 
-5. **什么是就地存档？**
-   - 就地存档允许您存储旧消息而无需将其从邮箱中删除，从而有助于组织和合规性。
+**什么是就地存档？**  
+就地存档允许您存储旧消息而无需将其从邮箱中删除，从而有助于组织和合规性。
 
 ## 资源
 
@@ -179,11 +174,3 @@ client.Dispose(); // 通过处置客户端来释放资源
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 通过遵循这份全面的指南，您现在就可以充分利用 Aspose.Email for .NET 的强大功能来管理 Exchange 服务器通信。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

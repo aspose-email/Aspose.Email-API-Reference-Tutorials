@@ -15,12 +15,6 @@ url: /ar/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إثراء بيانات تعريف البريد الإلكتروني عبر الرؤوس باستخدام Aspose.Email
 
 ## مقدمة في إثراء بيانات تعريف البريد الإلكتروني عبر الرؤوس باستخدام Aspose.Email
@@ -122,11 +116,3 @@ message.save("path/to/modified/email.eml");
 **آخر تحديث:** 2026-04-02  
 **تم الاختبار مع:** Aspose.Email for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握電子郵件修改
 
 ## 介紹
@@ -176,20 +171,20 @@ license.setLicense("path/to/your/license.lic");
 
 ## 常見問題部分（H2）
 
-1. **使用 Aspose.Email for Java 的系統需求是什麼？**
-   - 確保您擁有 JDK 16 或更高版本，並在專案中包含庫相依性。
+**使用 Aspose.Email for Java 的系統需求是什麼？**  
+確保您擁有 JDK 16 或更高版本，並在專案中包含庫相依性。
 
-2. **如何處理載入電子郵件檔案時出現的異常？**
-   - 使用 try-catch 區塊來管理檔案操作期間可能出現的 IOException。
+**如何處理載入電子郵件檔案時出現的異常？**  
+使用 try-catch 區塊來管理檔案操作期間可能出現的 IOException。
 
-3. **我可以使用 Aspose.Email for Java 修改附件嗎？**
-   - 是的，您可以使用庫提供的方法來操作附件。
+**我可以使用 Aspose.Email for Java 修改附件嗎？**  
+是的，您可以使用庫提供的方法來操作附件。
 
-4. **是否可以直接透過 Aspose.Email 發送電子郵件？**
-   - 雖然 Aspose.Email 專注於操作和解析，但可以與 SMTP 用戶端整合以實現發送功能。
+**是否可以直接透過 Aspose.Email 發送電子郵件？**  
+雖然 Aspose.Email 專注於操作和解析，但可以與 SMTP 用戶端整合以實現發送功能。
 
-5. **處理大型電子郵件檔案時如何解決記憶體問題？**
-   - 透過仔細管理物件生命週期來優化您的程式碼，並考慮以較小的批次處理電子郵件。
+**處理大型電子郵件檔案時如何解決記憶體問題？**  
+透過仔細管理物件生命週期來優化您的程式碼，並考慮以較小的批次處理電子郵件。
 
 ## 資源
 
@@ -199,11 +194,3 @@ license.setLicense("path/to/your/license.lic");
 - **免費試用：** [開始免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 電子郵件支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

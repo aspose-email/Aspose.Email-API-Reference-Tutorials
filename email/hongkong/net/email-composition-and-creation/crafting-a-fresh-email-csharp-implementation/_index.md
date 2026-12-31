@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 製作一封新鮮的電子郵件 - C# 實現
 
-
 在現代通訊世界中，電子郵件仍然是主要的溝通方式。以程式設計方式撰寫和發送電子郵件可以大幅簡化各種業務流程，例如發送交易通知、行銷活動等等。在本文中，我們將探索如何在 Aspose.Email for .NET 程式庫的幫助下使用 C# 建立一封全新的電子郵件。我們將逐步講解從環境設定到發送電子郵件的所有內容，並附上完整的原始碼範例。
-
 
 ## 先決條件
 
@@ -114,11 +106,3 @@
 ### 我可以使用 Aspose.Email 傳送 HTML 格式的電子郵件嗎？
 
 當然！您可以使用 `HtmlBody` 的財產 `MailMessage` 類。這可讓您在電子郵件中包含豐富的內容和樣式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

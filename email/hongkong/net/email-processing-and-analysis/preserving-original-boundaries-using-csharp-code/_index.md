@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 程式碼保留原始邊界
-
 
 ## 保留原始邊界的簡介
 
@@ -115,11 +108,3 @@ message.Save("path/to/modified-email.msg", SaveOptions.DefaultMsg);
 ### 在哪裡可以找到有關 Aspose.Email for .NET 的更多資訊？
 
 您可以在 [Aspose.Email文檔](https://reference.aspose.com/email/net/) 頁。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

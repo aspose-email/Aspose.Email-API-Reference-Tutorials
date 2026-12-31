@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Zimbra TGZ メールを効率的に読む
 
 ## 導入
@@ -150,16 +145,21 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 ## FAQセクション
 
 ### よくある質問:
-1. **Zimbra TGZ 形式とは何ですか?**
-   - Zimbra サーバーが電子メールを保存するために使用する独自のアーカイブ形式。
-2. **大きな TGZ ファイルを効率的に処理するにはどうすればよいですか?**
-   - メッセージをバッチで処理するか、非同期メソッドを使用します。
-3. **Aspose.Email は Zimbra TGZ 以外の電子メール形式も読み取ることができますか?**
-   - はい、PST、OST、MSG など幅広い形式をサポートしています。
-4. **アーカイブの読み取り中にエラーが発生した場合はどうなりますか?**
-   - ファイル パスの正確性を確認し、アクセス権限をチェックし、例外メッセージを確認して洞察を得ます。
-5. **Aspose.Email ユーザー向けのサポートはありますか?**
-   - はい、ヘルプは [Asposeのフォーラム](https://forum。aspose.com/c/email/10).
+
+**Zimbra TGZ 形式とは何ですか?**  
+Zimbra サーバーが電子メールを保存するために使用する独自のアーカイブ形式。
+
+**大きな TGZ ファイルを効率的に処理するにはどうすればよいですか?**  
+メッセージをバッチで処理するか、非同期メソッドを使用します。
+
+**Aspose.Email は Zimbra TGZ 以外の電子メール形式も読み取ることができますか?**  
+はい、PST、OST、MSG など幅広い形式をサポートしています。
+
+**アーカイブの読み取り中にエラーが発生した場合はどうなりますか?**  
+ファイル パスの正確性を確認し、アクセス権限をチェックし、例外メッセージを確認して洞察を得ます。
+
+**Aspose.Email ユーザー向けのサポートはありますか?**  
+はい、ヘルプは [Asposeのフォーラム](https://forum。aspose.com/c/email/10).
 
 ## リソース
 
@@ -169,11 +169,3 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 - **無料トライアルと一時ライセンス**試用版にアクセスするには [Aspose リリース](https://releases.aspose.com/email/net/)
 
 Aspose.Email for .NET で電子メール管理の世界に飛び込み、データ処理機能を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

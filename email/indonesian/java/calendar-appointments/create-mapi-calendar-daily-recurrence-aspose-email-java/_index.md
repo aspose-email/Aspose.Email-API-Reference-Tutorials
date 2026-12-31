@@ -47,10 +47,6 @@ url: /id/java/calendar-appointments/create-mapi-calendar-daily-recurrence-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat outlook calendar java dengan pengulangan harian dan pengecualian
 
 Mengelola acara berulang secara efisien dapat menjadi tantangan, terutama ketika Anda membutuhkan **outlook calendar java** yang mendukung pola pengulangan harian dan pengecualian sesekali. Dalam tutorial ini Anda akan belajar cara membuat objek Outlook calendar Java, mengonfigurasi pengulangan harian, menambahkan contoh pengecualian, dan akhirnya **save calendar to PST** menggunakan Aspose.Email untuk Java. Pada akhir tutorial Anda akan memiliki cuplikan kode yang dapat digunakan kembali dan dapat disisipkan ke layanan penjadwalan berbasis Java apa pun.
@@ -259,20 +255,12 @@ A: Tentu – langkah‑langkah yang ditunjukkan di sini merupakan bagian inti da
 
 ---
 
-**Last updated:** 2026-09-17  
-**Tested with:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-17  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Ekspor PST Kalender Outlook dengan Aspose.Email – Java](/email/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/)
 - [Cara Membuat Item Kalender Java Menggunakan Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Buat Undangan Berbagi Kalender dengan Aspose.Email untuk Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

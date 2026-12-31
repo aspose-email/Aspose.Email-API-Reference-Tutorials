@@ -72,11 +72,6 @@ url: /ko/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용한 첨부 파일이 있는 HTML 이메일 Java 전송
 
 ## 소개
@@ -252,8 +247,6 @@ A: 코드를 try‑catch 블록으로 감싸고, 예외 스택 트레이스를 �
 **Q: 따라야 할 보안 모범 사례는 무엇인가요?**  
 A: 모든 이메일 주소를 검증하고, 파일 경로를 정화하며, 사용자 제공 데이터를 이스케이프 없이 이메일 본문에 직접 삽입하지 않아야 합니다.
 
-## FAQ (추가)
-
 **Q: SMTP 서버 없이 이 방식을 사용할 수 있나요?**  
 A: 예—Aspose.Email를 사용하면 SMTP를 통해 전송하지 않고도 메시지(MSG, EML 등)를 생성하고 저장할 수 있습니다.
 
@@ -286,12 +279,3 @@ A: 실제로 제한은 메모리와 수신 메일 서버 정책에 의해 결정
 - [Aspose.Email을 사용해 Java에서 이메일 보내기: SMTP 클라이언트 작업을 위한 종합 가이드](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java를 사용해 이메일 메시지에서 첨부 파일 추출하기](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

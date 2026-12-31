@@ -69,11 +69,6 @@ url: /el/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε μηνύματα email με Aspose.Email για Java – πώς να φορτώσετε email
 
 ## Εισαγωγή
@@ -239,11 +234,3 @@ A: Η επίσημη τεκμηρίωση και τα δείγματα έργω�
 - [Πώς να Φορτώσετε και να Αποθηκεύσετε Αρχεία EML σε Java με το Aspose.Email: Πλήρης Οδηγός](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Ανάγνωση αρχείου eml java και επιθεώρηση συνημμένων με το Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Μετατροπή EML σε MSG Χρησιμοποιώντας το Aspose.Email για Java: Αναλυτικός Οδηγός](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

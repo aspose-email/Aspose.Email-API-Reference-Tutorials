@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تكرار رسائل Java MAPI باستخدام Aspose.Email: دليل شامل
 
 ## مقدمة
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### خاتمة
 
 يقدم هذا الدليل شرحًا شاملاً لإعداد Aspose.Email لجافا وتنفيذ مجموعة قابلة للتكرار من رسائل MAPI. باتباع هذه الخطوات، يمكنك تحسين عمليات أتمتة البريد الإلكتروني لديك بفعالية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

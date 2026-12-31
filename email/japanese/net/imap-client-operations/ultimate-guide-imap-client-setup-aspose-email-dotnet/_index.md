@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して IMAP クライアントを設定および管理する方法を学びます。このガイドでは、接続、メッセージの追加、ページングサポートを使用したメールの一覧表示について説明します。"
-"title": "究極ガイド&#58; Aspose.Email for .NET を使用した IMAP クライアントの設定"
+"title": "究極ガイド: Aspose.Email for .NET を使用した IMAP クライアントの設定"
 "url": "/ja/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 究極ガイド: Aspose.Email for .NET を使用した IMAP クライアントの設定
 
 ## 導入
@@ -198,11 +193,3 @@ A5: はい、複数の電子メール サービス プロバイダーと対話�
 - **サポートフォーラム**： [質問する](https://forum.aspose.com/c/email/10)
 
 このガイドが、Aspose.Email for .NET を使用したメールの効率的な実装と管理に役立つことを願っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

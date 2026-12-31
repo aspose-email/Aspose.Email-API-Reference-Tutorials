@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come inviare email tramite SMTP con Aspose.Email per Java. Questa guida illustra l'installazione, la configurazione e l'invio sicuro di email."
-"title": "Come inviare email tramite SMTP utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come inviare email tramite SMTP utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare e-mail tramite SMTP utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -155,16 +150,20 @@ Per compiere il passo successivo, esplora altre funzionalità offerte da Aspose.
 
 ## Sezione FAQ
 
-1. **Come posso gestire gli allegati nelle e-mail utilizzando Aspose.Email?**
-   - Utilizzo `MailMessage`'S `addAttachment()` Metodo per includere file nella tua email.
-2. **Posso usare OAuth 2.0 per l'autenticazione invece di una password?**
-   - Sì, configura il client SMTP con le credenziali OAuth seguendo le linee guida di Gmail.
-3. **Quali sono gli errori più comuni quando si inviano email tramite Aspose.Email?**
-   - Tra i problemi più comuni rientrano impostazioni errate del server e problemi di connettività di rete.
-4. **È possibile inviare e-mail in formato HTML?**
-   - Impostato `message.isBodyHtml(true);` per abilitare il contenuto HTML nel corpo della tua email.
-5. **Come posso gestire in modo efficiente grandi volumi di e-mail?**
-   - Si consideri l'implementazione di un sistema di code e l'invio di e-mail in modo asincrono.
+**Come posso gestire gli allegati nelle e-mail utilizzando Aspose.Email?**  
+Utilizzo `MailMessage`'S `addAttachment()` Metodo per includere file nella tua email.
+
+**Posso usare OAuth 2.0 per l'autenticazione invece di una password?**  
+Sì, configura il client SMTP con le credenziali OAuth seguendo le linee guida di Gmail.
+
+**Quali sono gli errori più comuni quando si inviano email tramite Aspose.Email?**  
+Tra i problemi più comuni rientrano impostazioni errate del server e problemi di connettività di rete.
+
+**È possibile inviare e-mail in formato HTML?**  
+Impostato `message.isBodyHtml(true);` per abilitare il contenuto HTML nel corpo della tua email.
+
+**Come posso gestire in modo efficiente grandi volumi di e-mail?**  
+Si consideri l'implementazione di un sistema di code e l'invio di e-mail in modo asincrono.
 
 ## Risorse
 
@@ -174,11 +173,3 @@ Per compiere il passo successivo, esplora altre funzionalità offerte da Aspose.
 - [Download di prova gratuito](https://releases.aspose.com/email/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto della comunità](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

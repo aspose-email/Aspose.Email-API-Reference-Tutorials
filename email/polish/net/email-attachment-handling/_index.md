@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie załącznikami do wiadomości e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -54,12 +48,3 @@ Dowiedz się, jak wyodrębnić osadzone załączniki z plików MSG za pomocą j�
 Dowiedz się, jak zachować osadzony format MSG za pomocą Aspose.Email dla .NET. Przewodnik krok po kroku z kodem źródłowym.
 ### [Zachowywanie załączników TNEF podczas odczytywania wiadomości — podejście C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Dowiedz się, jak zachowywać załączniki w formacie TNEF za pomocą Aspose.Email dla platformy .NET, korzystając z tego przewodnika krok po kroku z kodem źródłowym.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

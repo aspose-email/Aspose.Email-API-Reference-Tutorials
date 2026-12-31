@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 UID를 사용하여 IMAP 메시지를 효율적으로 삭제
 
 ## 소개
@@ -192,16 +187,20 @@ client.commitDeletes();
 
 ## FAQ 섹션
 
-1. **인증 오류를 어떻게 처리하나요?**
-   - 자격 증명이 올바르고 사용자의 IMAP 서버 설정과 일치하는지 확인하십시오. `ImapClient`.
-2. **받은 편지함 외의 폴더에서 메시지를 삭제할 수 있나요?**
-   - 네, 사용하세요 `client.selectFolder()` 삭제를 수행하기 전에 폴더를 선택하세요.
-3. **Aspose.Email을 사용하여 삭제를 취소할 수 있나요?**
-   - 삭제된 메시지는 일반적으로 IMAP 서버에서 복구할 수 없습니다. 필요에 따라 백업이나 보관 파일을 항상 보관하세요.
-4. **연결 시간 초과가 발생하면 어떻게 되나요?**
-   - 시간 초과 설정을 늘리세요 `ImapClient` 구성 또는 네트워크 안정성을 확인하세요.
-5. **Aspose.Email은 암호화된 이메일을 삭제하는 데 사용할 수 있나요?**
-   - 네, 하지만 클라이언트가 IMAP 서버에서 사용하는 암호화 프로토콜을 지원하는지 확인하세요.
+**인증 오류를 어떻게 처리하나요?**  
+자격 증명이 올바르고 사용자의 IMAP 서버 설정과 일치하는지 확인하십시오. `ImapClient`.
+
+**받은 편지함 외의 폴더에서 메시지를 삭제할 수 있나요?**  
+네, 사용하세요 `client.selectFolder()` 삭제를 수행하기 전에 폴더를 선택하세요.
+
+**Aspose.Email을 사용하여 삭제를 취소할 수 있나요?**  
+삭제된 메시지는 일반적으로 IMAP 서버에서 복구할 수 없습니다. 필요에 따라 백업이나 보관 파일을 항상 보관하세요.
+
+**연결 시간 초과가 발생하면 어떻게 되나요?**  
+시간 초과 설정을 늘리세요 `ImapClient` 구성 또는 네트워크 안정성을 확인하세요.
+
+**Aspose.Email은 암호화된 이메일을 삭제하는 데 사용할 수 있나요?**  
+네, 하지만 클라이언트가 IMAP 서버에서 사용하는 암호화 프로토콜을 지원하는지 확인하세요.
 
 ## 자원
 
@@ -211,11 +210,3 @@ client.commitDeletes();
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/email/java/)
 
 추가 지원이 필요하면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10) 다른 사용자 및 전문가와 소통하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

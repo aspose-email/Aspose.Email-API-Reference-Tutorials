@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosíthatjuk az e-mail címeket C#-ban az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -143,20 +138,20 @@ A továbblépéshez fedezze fel az Aspose.Email további funkcióit, például a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez való használatának fő előnye?**
-   - Robusztus API-jával leegyszerűsíti az összetett e-mail műveleteket, olyan feladatokat, mint a címmódosítás, egyszerűvé és hatékonnyá téve.
+**Mi az Aspose.Email .NET-hez való használatának fő előnye?**  
+Robusztus API-jával leegyszerűsíti az összetett e-mail műveleteket, olyan feladatokat, mint a címmódosítás, egyszerűvé és hatékonnyá téve.
 
-2. **Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásban?**
-   - Igen, vásárolhat licencet kereskedelmi célú felhasználásra. Látogassa meg a következőt: [vásárlási oldal](https://purchase.aspose.com/buy) a részletekért.
+**Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásban?**  
+Igen, vásárolhat licencet kereskedelmi célú felhasználásra. Látogassa meg a következőt: [vásárlási oldal](https://purchase.aspose.com/buy) a részletekért.
 
-3. **Hogyan kezeljem a hibákat az e-mail címek módosításakor?**
-   - Implementálj kivételkezelést a kódblokkjaid köré, és az Aspose.Email dokumentációjában keresd a konkrét hibakódokat.
+**Hogyan kezeljem a hibákat az e-mail címek módosításakor?**  
+Implementálj kivételkezelést a kódblokkjaid köré, és az Aspose.Email dokumentációjában keresd a konkrét hibakódokat.
 
-4. **Támogatott a nem angol karakterek használata a felhasználóbarát nevekben?**
-   - Igen, az Aspose.Email támogatja az UTF-8 kódolást, amely lehetővé teszi a nemzetközi karakterek használatát az e-mail fejlécekben.
+**Támogatott a nem angol karakterek használata a felhasználóbarát nevekben?**  
+Igen, az Aspose.Email támogatja az UTF-8 kódolást, amely lehetővé teszi a nemzetközi karakterek használatát az e-mail fejlécekben.
 
-5. **Hol találok további példákat az Aspose.Email .NET használatára?**
-   - Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Email .NET használatára?**  
+Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**További információért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/email/net/)
@@ -166,11 +161,3 @@ A továbblépéshez fedezze fel az Aspose.Email további funkcióit, például a
 - **Támogatás**Kérdések esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az oktatóanyag segített elkezdeni az Aspose.Email for .NET használatát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

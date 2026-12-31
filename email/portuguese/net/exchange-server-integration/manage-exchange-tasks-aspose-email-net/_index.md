@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para gerenciar tarefas do Exchange com Aspose.Email para .NET
 
 ## Introdução
@@ -145,16 +140,21 @@ Seguindo este guia, você aprendeu a gerenciar tarefas do Exchange com eficiênc
 Considere explorar recursos mais avançados oferecidos pelo Aspose.Email ou integrá-lo com outras soluções empresariais para aprimorar ainda mais suas capacidades.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Email para .NET?**
-   - Instale via NuGet usando os comandos fornecidos anteriormente.
-2. **Posso usar o Aspose.Email com outros serviços de e-mail?**
-   - Sim, ele suporta vários protocolos, incluindo IMAP, POP3 e SMTP.
-3. **Quais são alguns problemas comuns com a exclusão de tarefas?**
-   - Certifique-se de ter as permissões apropriadas; verifique a conectividade do servidor.
-4. **Existe uma maneira de filtrar tarefas por intervalo de datas?**
-   - Use condições de filtragem adicionais no `FilterAndDeleteTasks` método para critérios de data.
-5. **Como posso lidar com grandes volumes de tarefas com eficiência?**
-   - Otimize seu código para processamento em lote e considere paginação para recuperação de tarefas.
+
+**Como instalo o Aspose.Email para .NET?**  
+Instale via NuGet usando os comandos fornecidos anteriormente.
+
+**Posso usar o Aspose.Email com outros serviços de e-mail?**  
+Sim, ele suporta vários protocolos, incluindo IMAP, POP3 e SMTP.
+
+**Quais são alguns problemas comuns com a exclusão de tarefas?**  
+Certifique-se de ter as permissões apropriadas; verifique a conectividade do servidor.
+
+**Existe uma maneira de filtrar tarefas por intervalo de datas?**  
+Use condições de filtragem adicionais no `FilterAndDeleteTasks` método para critérios de data.
+
+**Como posso lidar com grandes volumes de tarefas com eficiência?**  
+Otimize seu código para processamento em lote e considere paginação para recuperação de tarefas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Considere explorar recursos mais avançados oferecidos pelo Aspose.Email ou inte
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para dominar o gerenciamento de tarefas do Exchange com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

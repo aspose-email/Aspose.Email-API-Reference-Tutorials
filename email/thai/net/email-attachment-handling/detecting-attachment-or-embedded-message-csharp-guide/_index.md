@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจจับสิ่งที่แนบมาหรือข้อความที่ฝังอยู่ - คู่มือ C#
-
 
 ## บทนำสู่การตรวจจับสิ่งที่แนบมาหรือข้อความที่ฝังอยู่ - คู่มือ C#
 
@@ -114,11 +107,3 @@ foreach (AlternateView alternateView in message.AlternateViews)
 ### ฉันสามารถปรับแต่งการประมวลผลสิ่งที่แนบมาและข้อความที่ฝังได้หรือไม่
 
 แน่นอน คุณสามารถปรับแต่งการประมวลผลไฟล์แนบและข้อความที่ฝังไว้เพื่อให้ตรงตามความต้องการเฉพาะของแอปพลิเคชันของคุณได้ Aspose.Email มี API ที่ยืดหยุ่นสำหรับจุดประสงค์นี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

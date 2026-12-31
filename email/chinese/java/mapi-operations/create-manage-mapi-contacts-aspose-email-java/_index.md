@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握 MAPI 联系人
 
 ## 介绍
@@ -223,11 +218,3 @@ MapiContact contactReadFromFile = MapiContact.fromVCard(dataDir + "microsoft.vcf
 
 ## 资源
 - **文档**：在 Aspose 的官方文档网站上探索综合指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

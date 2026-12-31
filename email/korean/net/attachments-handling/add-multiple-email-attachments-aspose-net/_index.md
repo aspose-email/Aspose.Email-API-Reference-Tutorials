@@ -1,23 +1,16 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일에 여러 첨부 파일을 효율적으로 추가하는 방법을 알아보세요. 이 가이드에서는 단계별 지침과 모범 사례를 제공합니다."
-"title": "Aspose.Email for .NET을 사용하여 여러 이메일 첨부 파일을 추가하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 여러 이메일 첨부 파일을 추가하는 방법: 종합 가이드"
 "url": "/ko/net/attachments-handling/add-multiple-email-attachments-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 여러 이메일 첨부 파일을 추가하는 방법
 
 ## 소개
 
 오늘날 디지털 세상에서는 문서, 이미지, 스프레드시트 등 첨부 파일이 포함된 이메일을 보내는 것이 흔한 일입니다. 하지만 각 파일을 수동으로 첨부하는 것은 번거롭고 오류가 발생하기 쉽습니다. 이 종합 가이드에서는 이메일 처리를 간소화하는 강력한 라이브러리인 Aspose.Email for .NET을 사용하여 이 프로세스를 간소화하는 방법을 보여줍니다.
-
-**키워드:** Aspose.Email .NET, 여러 첨부 파일 추가
 
 ### 당신이 배울 것
 - Aspose.Email for .NET으로 환경을 설정하는 방법.
@@ -149,16 +142,21 @@ Aspose.Email의 다른 기능을 살펴보고 이메일 처리 역량을 더욱 
 **행동 촉구:** 다음 프로젝트에 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email에서 대용량 첨부 파일을 어떻게 처리하나요?**
-   - 파일을 첨부하기 전에 스트리밍 API를 사용하고 압축하는 것을 고려하세요.
-2. **Aspose.Email은 다양한 파일 형식을 처리할 수 있나요?**
-   - 네, 다양한 파일 형식에 대해 광범위한 MIME 유형을 지원합니다.
-3. **Aspose.Email에서 자주 발생하는 SMTP 오류는 무엇인가요?**
-   - 일반적인 문제로는 인증 실패, 잘못된 서버 구성 등이 있습니다.
-4. **첨부파일 수에 제한이 있나요?**
-   - 제한은 이메일 제공업체에 따라 다르지만 일반적으로 20 이하로 유지하는 것이 좋습니다.
-5. **첨부 파일 오류는 어떻게 해결하나요?**
-   - 파일 경로가 올바른지 확인하고, 충분한 권한이 있는지 확인하고, SMTP 설정을 확인하세요.
+
+**Aspose.Email에서 대용량 첨부 파일을 어떻게 처리하나요?**  
+파일을 첨부하기 전에 스트리밍 API를 사용하고 압축하는 것을 고려하세요.
+
+**Aspose.Email은 다양한 파일 형식을 처리할 수 있나요?**  
+네, 다양한 파일 형식에 대해 광범위한 MIME 유형을 지원합니다.
+
+**Aspose.Email에서 자주 발생하는 SMTP 오류는 무엇인가요?**  
+일반적인 문제로는 인증 실패, 잘못된 서버 구성 등이 있습니다.
+
+**첨부파일 수에 제한이 있나요?**  
+제한은 이메일 제공업체에 따라 다르지만 일반적으로 20 이하로 유지하는 것이 좋습니다.
+
+**첨부 파일 오류는 어떻게 해결하나요?**  
+파일 경로가 올바른지 확인하고, 충분한 권한이 있는지 확인하고, SMTP 설정을 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -167,11 +165,3 @@ Aspose.Email의 다른 기능을 살펴보고 이메일 처리 역량을 더욱 
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

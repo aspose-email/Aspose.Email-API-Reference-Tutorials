@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir Exchange sunucusundaki klasörleri nasıl yöneteceğinizi öğrenin. EWS üzerinden bağlanın, alt klasörleri listeleyin ve klasör türlerini verimli bir şekilde yönetin."
-"title": "Java için Aspose.Email Kullanarak Exchange Server Klasörlerini Yönetin&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Email Kullanarak Exchange Server Klasörlerini Yönetin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server Klasörlerini Aspose.Email for Java ile Yönetin
 
 ## giriiş
@@ -154,16 +149,20 @@ Daha fazla özelliği keşfetmek için şu adresi ziyaret edin: [Java Belgeleri 
 
 ## SSS Bölümü
 
-1. **EWS Nedir?**
-   - Exchange Web Services (EWS), Microsoft Exchange sunucularıyla programlı etkileşime izin veren bir protokoldür.
-2. **Lisans satın almadan Aspose.Email for Java'yı kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayın.
-3. **Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Sunucu URL'nizin ve kimlik bilgilerinizin doğru olduğundan emin olun. Sorunlar devam ederse ağ bağlantısını kontrol edin.
-4. **EWS dışında başka protokoller için destek var mı?**
-   - Aspose.Email, EWS'nin yanı sıra IMAP, POP3 ve SMTP gibi birden fazla protokolü destekler.
-5. **Aspose.Email'i diğer Java framework'leriyle entegre edebilir miyim?**
-   - Evet, Spring Boot uygulamalarına veya herhangi bir Java tabanlı projeye sorunsuz bir şekilde entegre edilebilir.
+**EWS Nedir?**  
+Exchange Web Services (EWS), Microsoft Exchange sunucularıyla programlı etkileşime izin veren bir protokoldür.
+
+**Lisans satın almadan Aspose.Email for Java'yı kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayın.
+
+**Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Sunucu URL'nizin ve kimlik bilgilerinizin doğru olduğundan emin olun. Sorunlar devam ederse ağ bağlantısını kontrol edin.
+
+**EWS dışında başka protokoller için destek var mı?**  
+Aspose.Email, EWS'nin yanı sıra IMAP, POP3 ve SMTP gibi birden fazla protokolü destekler.
+
+**Aspose.Email'i diğer Java framework'leriyle entegre edebilir miyim?**  
+Evet, Spring Boot uygulamalarına veya herhangi bir Java tabanlı projeye sorunsuz bir şekilde entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Java Belgeleri için Aspose E-posta](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ Daha fazla özelliği keşfetmek için şu adresi ziyaret edin: [Java Belgeleri 
 - **Ücretsiz Deneme**: [Aspose E-postayı Ücretsiz Deneyin](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum - E-posta Bölümü](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": ".NET की AMP तकनीक के लिए Aspose.Email का उपयोग करके इंटरैक्टिव और आकर्षक ईमेल बनाने का तरीका जानें। एनिमेशन, कैरोसेल और फ़ॉर्म जैसी गतिशील सामग्री के साथ अपनी ईमेल मार्केटिंग रणनीति को बेहतर बनाएँ।"
-"title": "Aspose.Email .NET AMP&#58; के साथ इंटरैक्टिव ईमेल बनाएं एक व्यापक गाइड"
+"title": "Aspose.Email .NET AMP: के साथ इंटरैक्टिव ईमेल बनाएं एक व्यापक गाइड"
 "url": "/hi/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET AMP के साथ इंटरैक्टिव ईमेल बनाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -301,11 +296,3 @@ msgWithTimer.Save(dataDir + "AmpEmailWithTimer.eml");
 - अपने अभियानों के लिए सबसे उपयुक्त AMP घटकों को खोजने के लिए विभिन्न AMP घटकों के साथ प्रयोग करें.
 - संगतता सुनिश्चित करने के लिए विभिन्न डिवाइसों और ईमेल क्लाइंटों पर अपने ईमेल का परीक्षण करें।
 - अपने इंटरैक्टिव ईमेल के प्रभाव को मापने के लिए सहभागिता मीट्रिक्स पर नज़र रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

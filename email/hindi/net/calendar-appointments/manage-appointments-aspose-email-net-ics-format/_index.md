@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ICS प्रारूप में अपॉइंटमेंट कैसे बनाएं और प्रबंधित करें
 
 ## परिचय
@@ -196,11 +191,3 @@ A5: सुनिश्चित करें कि फ़ाइल पथ स�
 - **सहायता**: [Aspose फ़ोरम - ईमेल अनुभाग](https://forum.aspose.com/c/email/10)
 
 इस व्यापक गाइड के साथ, आप .NET के लिए Aspose.Email का उपयोग करके ICS अपॉइंटमेंट को लागू करने और प्रबंधित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in röstningsalternativ i MAPI-meddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -151,16 +146,21 @@ Genom att följa den här guiden har du lärt dig hur du ställer in röstningsa
 **Nästa steg**Experimentera med olika konfigurationer och utforska ytterligare funktioner som erbjuds av Aspose.Email.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Email gratis?**
-   - Ja, du kan börja med en gratis provperiod för att testa dess grundläggande funktioner.
-2. **Hur förbättrar röstningsalternativ kommunikationseffektiviteten?**
-   - De möjliggör snabb insamling av feedback utan behov av separata möten eller formulär.
-3. **Vad kostar licensen för Aspose.Email?**
-   - Licensinformation och priser varierar; kolla Asposes officiella webbplats för aktuella erbjudanden.
-4. **Är Aspose.Email kompatibelt med alla e-postklienter?**
-   - Den stöder ett brett utbud av MAPI-kompatibla klienter, även om funktionerna kan variera något.
-5. **Hur felsöker jag problem med meddelandeleverans?**
-   - Kontrollera nätverksinställningarna och se till att konfigurationerna i din kod är korrekta för sömlös meddelandebehandling.
+
+**Kan jag använda Aspose.Email gratis?**  
+Ja, du kan börja med en gratis provperiod för att testa dess grundläggande funktioner.
+
+**Hur förbättrar röstningsalternativ kommunikationseffektiviteten?**  
+De möjliggör snabb insamling av feedback utan behov av separata möten eller formulär.
+
+**Vad kostar licensen för Aspose.Email?**  
+Licensinformation och priser varierar; kolla Asposes officiella webbplats för aktuella erbjudanden.
+
+**Är Aspose.Email kompatibelt med alla e-postklienter?**  
+Den stöder ett brett utbud av MAPI-kompatibla klienter, även om funktionerna kan variera något.
+
+**Hur felsöker jag problem med meddelandeleverans?**  
+Kontrollera nätverksinställningarna och se till att konfigurationerna i din kod är korrekta för sömlös meddelandebehandling.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Genom att följa den här guiden har du lärt dig hur du ställer in röstningsa
 - **Gratis provperiod**: [Kom igång](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Ansök här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Gemenskapsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

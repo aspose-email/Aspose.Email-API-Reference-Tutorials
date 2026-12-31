@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Email Định dạng HTML với Aspose.Email
-
 
 ## Giới thiệu
 
@@ -128,13 +121,3 @@ Có, Aspose.Email for Java phù hợp để tạo cả email HTML đơn giản v
 Aspose.Email for Java cung cấp các tính năng để xử lý thông báo trạng thái gửi email (DSN) và theo dõi việc gửi email. Bạn có thể triển khai logic để theo dõi việc mở email, trả lại và các sự kiện liên quan đến việc gửi email khác.
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.Email for Java ở đâu?
 Bạn có thể tìm thấy tài liệu, hướng dẫn và ví dụ toàn diện trên trang tài liệu API Aspose.Email cho Java: [Tài liệu API Aspose.Email cho Java](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

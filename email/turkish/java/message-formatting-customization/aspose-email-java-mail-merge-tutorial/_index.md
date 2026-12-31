@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak kişiselleştirilmiş e-posta oluşturmayı nasıl otomatikleştireceğinizi öğrenin. Bu kapsamlı kılavuz, posta birleştirme şablonlarını, veri hazırlamayı ve etkili entegrasyonu kapsar."
-"title": "Java'da Master Mail Merge&#58; Aspose.Email ile Kişiselleştirilmiş E-postalar"
+"title": "Java'da Master Mail Merge: Aspose.Email ile Kişiselleştirilmiş E-postalar"
 "url": "/tr/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Posta Birleştirmede Ustalaşma: Aspose.Email ile Kişiselleştirilmiş E-postalar Oluşturun
 
 ## giriiş
@@ -205,16 +200,20 @@ Bu öğreticiyi takip ederek, Aspose.Email for Java'yı nasıl kuracağınızı 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Email nedir?**
-   - Java uygulamaları içerisinde e-postaları yönetmek için güçlü bir kütüphane.
-2. **Posta Birleştirmede büyük veri kümelerini nasıl işlerim?**
-   - Akış API'lerini kullanmayı ve veri yapınızı optimize etmeyi düşünün.
-3. **Şablonda metin dışında yer tutucular kullanabilir miyim?**
-   - Evet, dinamik içerik üretmek için özel rutinleri kullanabilirsiniz.
-4. **Posta Birleştirme kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı yer tutucu adlarını veya eşleşmeyen veri kaynağı sütunlarını kontrol edin.
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Aspose forumlarını veya resmi destek kanallarını ziyaret edin.
+**Java için Aspose.Email nedir?**  
+Java uygulamaları içerisinde e-postaları yönetmek için güçlü bir kütüphane.
+
+**Posta Birleştirmede büyük veri kümelerini nasıl işlerim?**  
+Akış API'lerini kullanmayı ve veri yapınızı optimize etmeyi düşünün.
+
+**Şablonda metin dışında yer tutucular kullanabilir miyim?**  
+Evet, dinamik içerik üretmek için özel rutinleri kullanabilirsiniz.
+
+**Posta Birleştirme kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı yer tutucu adlarını veya eşleşmeyen veri kaynağı sütunlarını kontrol edin.
+
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Aspose forumlarını veya resmi destek kanallarını ziyaret edin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/java/)
@@ -225,11 +224,3 @@ Bu öğreticiyi takip ederek, Aspose.Email for Java'yı nasıl kuracağınızı 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bir sonraki adımı atın ve bugün Aspose.Email for Java ile kişiselleştirilmiş e-posta çözümlerini uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

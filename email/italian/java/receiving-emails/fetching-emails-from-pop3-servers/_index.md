@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recupero di email dai server POP3 con Aspose.Email
 
 In questa guida completa, ti guideremo attraverso il processo di recupero delle email dai server POP3 utilizzando la potente libreria Aspose.Email per Java. Che tu stia creando un client di posta elettronica, automatizzando l'elaborazione delle email o semplicemente debba recuperare email da un server POP3, questo tutorial passo passo ti fornirà le conoscenze e il codice sorgente di cui hai bisogno.
@@ -167,11 +161,3 @@ Sì, Aspose.Email per Java è compatibile con un'ampia gamma di versioni di Java
 
 ### 4. Posso pianificare attività di recupero email con Aspose.Email per Java?
 Sì, è possibile pianificare le attività di recupero delle e-mail utilizzando le librerie di pianificazione Java o framework come Quartz Scheduler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

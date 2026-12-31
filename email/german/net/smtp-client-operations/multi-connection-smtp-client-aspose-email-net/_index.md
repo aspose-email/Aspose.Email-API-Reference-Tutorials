@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET einen SMTP-Client mit Mehrfachverbindungsfunktionen konfigurieren und optimieren und so die Effizienz beim E-Mail-Versand steigern."
-"title": "Aspose.Email für .NET&#58; Installationshandbuch für den SMTP-Client mit mehreren Verbindungen"
+"title": "Aspose.Email für .NET: Installationshandbuch für den SMTP-Client mit mehreren Verbindungen"
 "url": "/de/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konfigurieren Sie einen SMTP-Client für den E-Mail-Versand über mehrere Verbindungen mit Aspose.Email für .NET
 
 ## Einführung
@@ -185,15 +180,8 @@ Bereit, Ihr neues Wissen in die Praxis umzusetzen? Tauchen Sie noch heute in kom
 
 ## FAQ-Bereich
 
-1. **Welchen Vorteil bietet die Verwendung mehrerer SMTP-Verbindungen?**
-   - Durch die gleichzeitige Versendung mehrerer Verbindungen lässt sich die zum Senden großer Mengen von E-Mails benötigte Zeit reduzieren.
-2. **Kann ich Aspose.Email für Anwendungen jenseits von .NET verwenden?**
-   - Ja, Aspose bietet Bibliotheken für Java, C++ und andere Plattformen, jeweils mit ähnlichen Funktionen.
+**Welchen Vorteil bietet die Verwendung mehrerer SMTP-Verbindungen?**  
+Durch die gleichzeitige Versendung mehrerer Verbindungen lässt sich die zum Senden großer Mengen von E-Mails benötigte Zeit reduzieren.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kann ich Aspose.Email für Anwendungen jenseits von .NET verwenden?**  
+Ja, Aspose bietet Bibliotheken für Java, C++ und andere Plattformen, jeweils mit ähnlichen Funktionen.

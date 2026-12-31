@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar eficientemente los contactos PST de Outlook con Aspose.Email para .NET. Esta guía explica cómo cargar, extraer y guardar datos de contactos en formato vCard."
-"title": "Cómo cargar y guardar contactos PST de Outlook con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo cargar y guardar contactos PST de Outlook con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y guardar contactos PST de Outlook con Aspose.Email para .NET
 
 ## Introducción
@@ -168,20 +163,20 @@ Siguiendo esta guía, ha aprendido a cargar archivos PST de Outlook y a extraer 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo cargar archivos PST desde el almacenamiento en la nube?**
-   - Sí, necesitarás pasos adicionales para descargar el archivo localmente antes de cargarlo.
+**¿Puedo cargar archivos PST desde el almacenamiento en la nube?**  
+Sí, necesitarás pasos adicionales para descargar el archivo localmente antes de cargarlo.
 
-2. **¿Qué pasa si mi archivo PST está encriptado?**
-   - Asegúrese de tener la contraseña correcta configurada al acceder al archivo PST mediante Aspose.Email.
+**¿Qué pasa si mi archivo PST está encriptado?**  
+Asegúrese de tener la contraseña correcta configurada al acceder al archivo PST mediante Aspose.Email.
 
-3. **¿Cómo puedo manejar archivos PST grandes sin quedarme sin memoria?**
-   - Considere procesar los contactos en lotes más pequeños y desechar los objetos rápidamente.
+**¿Cómo puedo manejar archivos PST grandes sin quedarme sin memoria?**  
+Considere procesar los contactos en lotes más pequeños y desechar los objetos rápidamente.
 
-4. **¿Se puede utilizar este método con versiones anteriores de Outlook?**
-   - Sí, siempre que el formato PST sea compatible con esas versiones.
+**¿Se puede utilizar este método con versiones anteriores de Outlook?**  
+Sí, siempre que el formato PST sea compatible con esas versiones.
 
-5. **¿Cuáles son algunos errores comunes que puedo encontrar?**
-   - Las carpetas faltantes o rutas de archivos incorrectas pueden generar excepciones; asegúrese de que las estructuras de sus directorios sean precisas.
+**¿Cuáles son algunos errores comunes que puedo encontrar?**  
+Las carpetas faltantes o rutas de archivos incorrectas pueden generar excepciones; asegúrese de que las estructuras de sus directorios sean precisas.
 
 ## Recursos
 
@@ -193,11 +188,3 @@ Siguiendo esta guía, ha aprendido a cargar archivos PST de Outlook y a extraer 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Este tutorial te ayudará a gestionar eficazmente tus contactos de correo electrónico con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

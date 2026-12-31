@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握高级 EWS 电子邮件过滤
 
 ## 介绍
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## 结论
 本教程涵盖了使用 Aspose.Email for .NET 和 EWS 进行高级电子邮件过滤的技术。掌握这些技能后，您可以高效地管理收件箱，提高处理大量电子邮件的效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

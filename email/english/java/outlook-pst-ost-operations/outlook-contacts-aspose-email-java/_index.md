@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Creating and Managing Outlook Contacts with Aspose.Email for Java: A Comprehensive Guide
 
 ## Introduction
@@ -162,19 +157,15 @@ You've now learned how to create and manage Outlook contacts using Aspose.Email 
 Ready to get started? Try implementing these solutions in your projects and see how they can streamline your contact management processes!
 
 ## FAQ Section
-1. **How do I install Aspose.Email for Java using Maven?**
-   - Add the dependency snippet provided above into your `pom.xml` file and run a Maven update.
-2. **Can I create VCard 4.0 contacts with this library?**
-   - Yes, adjust the `VCardSaveOptions.setVersion()` method to use `VCardVersion.V40`.
-3. **What if my license is not recognized?**
-   - Ensure your license file path is correct and that it has been applied before creating any objects.
-4. **How do I handle exceptions when saving contacts?**
-   - Wrap your save operation in a try-catch block to manage `IOException` or other related exceptions.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**How do I install Aspose.Email for Java using Maven?**  
+Add the dependency snippet provided above into your `pom.xml` file and run a Maven update.
 
-{{< /blocks/products/pf/main-container >}}
+**Can I create VCard 4.0 contacts with this library?**  
+Yes, adjust the `VCardSaveOptions.setVersion()` method to use `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**What if my license is not recognized?**  
+Ensure your license file path is correct and that it has been applied before creating any objects.
 
-{{< blocks/products/products-backtop-button >}}
+**How do I handle exceptions when saving contacts?**  
+Wrap your save operation in a try-catch block to manage `IOException` or other related exceptions.

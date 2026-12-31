@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استرداد البريد الإلكتروني باستخدام Aspose.Email لـ .NET: دليلك الشامل لعميل IMAP والاستعلام
 
 ## مقدمة
@@ -210,19 +205,15 @@ Console.WriteLine($"Number of messages found: {messages.Count}");
 استكشف المزيد من خلال دمج إمكانيات Aspose.Email الأخرى أو الغوص في تقنيات الاستعلام المتقدمة.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو الاستخدام الأساسي لـ Aspose.Email لـ .NET؟**
-   - إنه يسهل استرجاع البريد الإلكتروني وإدارته بشكل سلس عبر بروتوكولات IMAP وPOP3 وSMTP.
-2. **هل يمكنني الاتصال بخادم IMAP آمن باستخدام Aspose.Email؟**
-   - نعم، قم بتكوين `ImapClient` مع خيارات SSL/TLS حسب الحاجة.
-3. **كيف أتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**
-   - استخدم معالجة الدفعات وهياكل الاستعلام الفعالة لإدارة الموارد بشكل فعال.
-4. **ما هي البدائل لـ Aspose.Email لاسترجاع البريد الإلكتروني في .NET؟**
-   - خذ بعين الاعتبار المكتبات مثل MailKit أو System.Net.Mail، ولكن Aspose.Email يوفر وظائف أوسع.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**ما هو الاستخدام الأساسي لـ Aspose.Email لـ .NET؟**  
+إنه يسهل استرجاع البريد الإلكتروني وإدارته بشكل سلس عبر بروتوكولات IMAP وPOP3 وSMTP.
 
-{{< /blocks/products/pf/main-container >}}
+**هل يمكنني الاتصال بخادم IMAP آمن باستخدام Aspose.Email؟**  
+نعم، قم بتكوين `ImapClient` مع خيارات SSL/TLS حسب الحاجة.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**كيف أتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**  
+استخدم معالجة الدفعات وهياكل الاستعلام الفعالة لإدارة الموارد بشكل فعال.
 
-{{< blocks/products/products-backtop-button >}}
+**ما هي البدائل لـ Aspose.Email لاسترجاع البريد الإلكتروني في .NET؟**  
+خذ بعين الاعتبار المكتبات مثل MailKit أو System.Net.Mail، ولكن Aspose.Email يوفر وظائف أوسع.

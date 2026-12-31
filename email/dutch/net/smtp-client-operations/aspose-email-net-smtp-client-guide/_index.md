@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt e-mails kunt maken en verzenden met de SMTP-client van Aspose.Email .NET. Deze handleiding behandelt het maken, configureren en oplossen van problemen met e-mails voor een verbeterde productiviteit."
-"title": "Aspose.Email .NET SMTP-client&#58; e-mails maken en verzenden met Aspose.Email in C#"
+"title": "Aspose.Email .NET SMTP-client: e-mails maken en verzenden met Aspose.Email in C#"
 "url": "/nl/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails maken en verzenden met Aspose.Email .NET: een uitgebreide handleiding voor SMTP-clients
 
 In de huidige digitale wereld is het automatiseren van e-mailcommunicatie essentieel voor bedrijven en ontwikkelaars. Efficiënte e-mailverwerking kan tijd besparen en de productiviteit verhogen. Deze tutorial begeleidt u bij het opstellen en verzenden van e-mails met behulp van de krachtige mogelijkheden van Aspose.Email .NET met een SMTP-clientconfiguratie.
@@ -165,11 +160,3 @@ Absoluut. Gebruik `message.To.Add()` voor elk ontvangeradres.
 - **Ondersteuningsforum**: [Aspose.E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Duik vandaag nog in Aspose.Email voor .NET en stroomlijn uw e-mailcommunicatieprocessen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

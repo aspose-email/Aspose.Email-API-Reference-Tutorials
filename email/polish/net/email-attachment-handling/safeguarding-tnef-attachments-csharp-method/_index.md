@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpieczanie załączników TNEF — metoda C#
-
 
 ## Wprowadzenie do zabezpieczania załączników TNEF
 
@@ -103,11 +96,3 @@ Aspose często wydaje aktualizacje i ulepszenia swoich bibliotek. Zaleca się sp
 ### Czy mogę używać Aspose.Email w projektach komercyjnych?
 
 Tak, możesz używać Aspose.Email w projektach komercyjnych. Jednak pamiętaj o zapoznaniu się z warunkami licencyjnymi Aspose, aby zapewnić zgodność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

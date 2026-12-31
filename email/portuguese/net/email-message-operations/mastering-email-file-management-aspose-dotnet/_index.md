@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de arquivos de e-mail em .NET com Aspose.Email
 
 ## Introdução
@@ -177,16 +172,20 @@ Implemente essas soluções em seus projetos e veja a diferença que elas fazem!
 
 ## Seção de perguntas frequentes
 
-1. **Quais formatos o Aspose.Email for .NET pode manipular?**
-   - Ele suporta uma ampla variedade de formatos de e-mail, incluindo EML, MSG, MHTML e muito mais.
-2. **Posso extrair anexos de e-mails criptografados?**
-   - Sim, mas você precisará descriptografar os e-mails antes de processá-los com o Aspose.Email.
-3. **É possível modificar um e-mail antes de salvar anexos?**
-   - Com certeza! Use o `MailMessage` opor-se à edição ou atualização de e-mails conforme necessário.
-4. **Como lidar com arquivos de e-mail grandes de forma eficiente?**
-   - Processe arquivos em pedaços e use técnicas de gerenciamento de memória, como descartar fluxos após o uso.
-5. **O Aspose.Email pode ser usado para enviar e-mails?**
-   - Sim, ele suporta vários protocolos, incluindo SMTP para envio de e-mails programaticamente.
+**Quais formatos o Aspose.Email for .NET pode manipular?**  
+Ele suporta uma ampla variedade de formatos de e-mail, incluindo EML, MSG, MHTML e muito mais.
+
+**Posso extrair anexos de e-mails criptografados?**  
+Sim, mas você precisará descriptografar os e-mails antes de processá-los com o Aspose.Email.
+
+**É possível modificar um e-mail antes de salvar anexos?**  
+Com certeza! Use o `MailMessage` opor-se à edição ou atualização de e-mails conforme necessário.
+
+**Como lidar com arquivos de e-mail grandes de forma eficiente?**  
+Processe arquivos em pedaços e use técnicas de gerenciamento de memória, como descartar fluxos após o uso.
+
+**O Aspose.Email pode ser usado para enviar e-mails?**  
+Sim, ele suporta vários protocolos, incluindo SMTP para envio de e-mails programaticamente.
 
 ## Recursos
 
@@ -196,11 +195,3 @@ Implemente essas soluções em seus projetos e veja a diferença que elas fazem!
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

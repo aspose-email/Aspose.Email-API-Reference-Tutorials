@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails efficiënt kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt het maken, toevoegen en beheren van aangepaste vlaggen in IMAP-mailboxen met praktische C#-voorbeelden."
-"title": "Beheer e-mailbeheer met Aspose.Email .NET&#58; maak, voeg toe en beheer aangepaste vlaggen in IMAP-mailboxen"
+"title": "Beheer e-mailbeheer met Aspose.Email .NET: maak, voeg toe en beheer aangepaste vlaggen in IMAP-mailboxen"
 "url": "/nl/net/email-message-operations/mastering-email-management-asposeemail-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer e-mailbeheer met Aspose.Email .NET: aangepaste vlaggen in IMAP-mailboxen maken, toevoegen en beheren
 
 In de snelle digitale wereld van vandaag is het efficiënt beheren van e-mails via een IMAP-server cruciaal voor zowel particulieren als bedrijven. Deze tutorial laat je zien hoe je de kracht van Aspose.Email voor .NET kunt benutten om aangepaste vlaggen in e-mailberichten in een IMAP-mailbox te maken, toe te voegen en te beheren. Of je nu je e-mailworkflow wilt automatiseren of naadloze communicatie wilt garanderen, deze handleiding biedt uitgebreide stappen met praktische voorbeelden.
@@ -206,11 +201,3 @@ A5: Bezoek de [Aspose.Email .NET-documentatie](https://reference.aspose.com/emai
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Ga aan de slag met het beheersen van e-mailbeheer met Aspose.Email voor .NET en transformeer de manier waarop u e-mails binnen uw organisatie verwerkt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So lesen Sie eine MAPI-Notiz mit Aspose.Email für .NET
 
 ## Einführung
@@ -137,20 +132,20 @@ Bereit zum Ausprobieren? Experimentieren Sie mit verschiedenen Nachrichtentypen 
 
 ## FAQ-Bereich
 
-1. **Was ist eine MAPI-Notiz?**  
-   Eine MAPI-Notiz ist Teil einer E-Mail-Nachricht, die benutzerdefinierte Informationen im von Microsoft Outlook verwendeten Format speichert.
+**Was ist eine MAPI-Notiz?**  
+Eine MAPI-Notiz ist Teil einer E-Mail-Nachricht, die benutzerdefinierte Informationen im von Microsoft Outlook verwendeten Format speichert.
 
-2. **Wie gehe ich mit Fehlern beim Lesen einer MAPI-Notiz um?**  
-   Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Ihre Anwendung Dateizugriffsprobleme ordnungsgemäß behandelt.
+**Wie gehe ich mit Fehlern beim Lesen einer MAPI-Notiz um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und sicherzustellen, dass Ihre Anwendung Dateizugriffsprobleme ordnungsgemäß behandelt.
 
-3. **Kann Aspose.Email neben Notizen auch andere Nachrichtentypen lesen?**  
-   Ja, es unterstützt verschiedene Nachrichtentypen wie E-Mails, Anhänge, Kalendereinträge usw.
+**Kann Aspose.Email neben Notizen auch andere Nachrichtentypen lesen?**  
+Ja, es unterstützt verschiedene Nachrichtentypen wie E-Mails, Anhänge, Kalendereinträge usw.
 
-4. **Was sind die Systemanforderungen für die Verwendung von Aspose.Email in .NET?**  
-   Sie benötigen eine kompatible .NET-Umgebung und müssen sicherstellen, dass alle Abhängigkeiten korrekt installiert sind.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Email in .NET?**  
+Sie benötigen eine kompatible .NET-Umgebung und müssen sicherstellen, dass alle Abhängigkeiten korrekt installiert sind.
 
-5. **Gibt es Support, wenn ich Probleme mit Aspose.Email habe?**  
-   Ja, Sie können über das Aspose-Forum auf Support zugreifen oder sich direkt an das Support-Team wenden.
+**Gibt es Support, wenn ich Probleme mit Aspose.Email habe?**  
+Ja, Sie können über das Aspose-Forum auf Support zugreifen oder sich direkt an das Support-Team wenden.
 
 ## Ressourcen
 
@@ -162,11 +157,3 @@ Bereit zum Ausprobieren? Experimentieren Sie mit verschiedenen Nachrichtentypen 
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Diese Anleitung soll Ihnen helfen, die Funktionalität zum Lesen von MAPI-Notizen mit Aspose.Email für .NET effektiv zu implementieren und zu erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

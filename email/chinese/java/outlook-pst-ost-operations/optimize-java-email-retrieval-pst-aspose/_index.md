@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java 从 PST 文件检索电子邮件：使用 Aspose.Email 进行优化
 
 ## 介绍
@@ -179,11 +174,3 @@ FolderInfoCollection foldersWithSubFolders = inboxFolder.getSubFolders(builder.g
 - 明智地使用过滤器来减少处理的电子邮件数量。
 - 通过在使用后关闭流和对象来管理内存。
 - 定期更新 Aspose.Email for Java 以获得改进和错误修复。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

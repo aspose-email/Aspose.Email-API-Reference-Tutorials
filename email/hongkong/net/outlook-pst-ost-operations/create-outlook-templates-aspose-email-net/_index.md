@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 建立 Outlook 模板
 
 有效率地管理電子郵件範本可以節省時間並保持溝通的一致性。使用 Aspose.Email for .NET 自動化在 Outlook 中建立和修改電子郵件範本的過程。
@@ -129,20 +124,20 @@ using Aspose.Email.Mapi;
 
 ## 常見問題部分
 
-1. **如何確保我的 Outlook 範本與不同版本的 Outlook 相容？**
-   - Aspose.Email 遵循標準電子郵件格式，確保與各種 Outlook 版本的兼容性。
+**如何確保我的 Outlook 範本與不同版本的 Outlook 相容？**  
+Aspose.Email 遵循標準電子郵件格式，確保與各種 Outlook 版本的兼容性。
 
-2. **將現有模板保存為 OFT 後我可以修改它嗎？**
-   - 是的，將 OFT 檔案重新載入到 `MapiMessage` 物件並在重新儲存之前進行更改。
+**將現有模板保存為 OFT 後我可以修改它嗎？**  
+是的，將 OFT 檔案重新載入到 `MapiMessage` 物件並在重新儲存之前進行更改。
 
-3. **使用 Aspose.Email for .NET 與 Outlook 範本時常見的陷阱有哪些？**
-   - 確保正確指定檔案路徑並處理檔案操作期間的異常。
+**使用 Aspose.Email for .NET 與 Outlook 範本時常見的陷阱有哪些？**  
+確保正確指定檔案路徑並處理檔案操作期間的異常。
 
-4. **是否可以將此解決方案與 Outlook 以外的其他電子郵件用戶端整合？**
-   - 雖然 Aspose.Email 針對 Outlook 進行了最佳化，但許多功能可以適應其他電子郵件協定（如 SMTP 或 IMAP）的使用。
+**是否可以將此解決方案與 Outlook 以外的其他電子郵件用戶端整合？**  
+雖然 Aspose.Email 針對 Outlook 進行了最佳化，但許多功能可以適應其他電子郵件協定（如 SMTP 或 IMAP）的使用。
 
-5. **如何管理 Aspose.Email 大規模部署的授權？**
-   - 對於企業解決方案，請聯絡 Aspose 討論根據您的需求量身定制的大量授權和支援選項。
+**如何管理 Aspose.Email 大規模部署的授權？**  
+對於企業解決方案，請聯絡 Aspose 討論根據您的需求量身定制的大量授權和支援選項。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -151,11 +146,3 @@ using Aspose.Email.Mapi;
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

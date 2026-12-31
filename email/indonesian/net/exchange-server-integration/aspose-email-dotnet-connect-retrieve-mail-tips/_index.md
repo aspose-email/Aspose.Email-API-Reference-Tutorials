@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan untuk Menghubungkan dan Mengambil Email Tips di Aspose.Email .NET untuk Integrasi Exchange Server
 
 Mengelola email perusahaan secara efisien sangat penting bagi bisnis. Menggunakan Aspose.Email .NET untuk terhubung ke server Exchange dan mengambil tip email dapat meningkatkan efisiensi sistem email Anda secara signifikan. Tutorial ini akan memandu Anda melalui proses tersebut, meningkatkan cara Anda menangani notifikasi email.
@@ -191,11 +186,3 @@ Menghubungkan ke Exchange Server dan mengambil tip email menggunakan Aspose.Emai
 4. **Bagaimana cara memperbarui paket Aspose.Email untuk .NET saya?**
    - Gunakan NuGet Package Manager atau perintah CLI untuk mengambil versi terbaru pustaka.
 5. **Apakah ada cara untuk menggunakan tip email di n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

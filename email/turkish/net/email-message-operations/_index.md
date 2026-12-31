@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile E-posta Mesaj İşlemleri Eğitimleri
 
 E-posta mesajı işlemleri eğitimlerimiz, Java'da e-posta dosyalarını programatik olarak işlemek için kapsamlı rehberlik sağlar. Yeni e-posta mesajları oluşturmayı, çeşitli kaynaklardan mevcut dosyaları açmayı, farklı biçimlerde kaydetmeyi ve popüler e-posta biçimleri arasında dönüştürmeyi öğrenmek için bu adım adım kılavuzları izleyin. Bu pratik eğitimler, Java'da sağlam e-posta işleme uygulamaları oluşturmak için mesaj dönüştürme, e-posta özellikleri yönetimi ve optimizasyon teknikleri için eksiksiz kod örnekleri içerir.
@@ -126,11 +121,3 @@ Aspose.Email for .NET kullanarak Microsoft Exchange'de e-posta işlemlerini nas�
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

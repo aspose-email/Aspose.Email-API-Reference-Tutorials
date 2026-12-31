@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 이메일에서 HTML 본문 텍스트 추출
 
 오늘날의 디지털 시대에 이메일에서 정보를 효율적으로 추출하는 것은 귀중한 데이터를 활용하려는 기업에게 매우 중요합니다. 이 튜토리얼에서는 강력한 라이브러리인 Aspose.Email for Java를 사용하여 URL 유무와 관계없이 이메일에서 HTML 본문 텍스트를 추출하는 방법을 안내합니다. 분석을 위해 이메일 내용을 정리하거나 불필요한 링크를 필터링하는 등, 이 기술은 이메일 처리 워크플로를 크게 향상시킬 수 있습니다.
@@ -138,20 +133,20 @@ Aspose.Email을 사용할 때 최적의 성능을 얻으려면:
 
 ## FAQ 섹션
 
-1. **대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리 기술을 사용하고 Java 메모리 설정을 최적화합니다.
+**대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리 기술을 사용하고 Java 메모리 설정을 최적화합니다.
 
-2. **Aspose.Email은 일반 텍스트 본문도 추출할 수 있나요?**
-   - 네, 사용하세요 `getHtmlBodyText(false)` HTML을 링크 없는 일반 텍스트로 변환합니다.
+**Aspose.Email은 일반 텍스트 본문도 추출할 수 있나요?**  
+네, 사용하세요 `getHtmlBodyText(false)` HTML을 링크 없는 일반 텍스트로 변환합니다.
 
-3. **추출된 콘텐츠에 잘못된 HTML이 포함되어 있는 경우는 어떻게 되나요?**
-   - 추가적인 HTML 정리를 위해 Jsoup와 같은 추가 라이브러리를 사용하는 것을 고려하세요.
+**추출된 콘텐츠에 잘못된 HTML이 포함되어 있는 경우는 어떻게 되나요?**  
+추가적인 HTML 정리를 위해 Jsoup와 같은 추가 라이브러리를 사용하는 것을 고려하세요.
 
-4. **URL 추출 동작을 사용자 정의하는 것이 가능합니까?**
-   - 현재 Aspose.Email은 부울 매개변수를 통해 기본적인 포함/제외 기능을 제공합니다. 고급 사용자 정의에는 후처리가 필요할 수 있습니다.
+**URL 추출 동작을 사용자 정의하는 것이 가능합니까?**  
+현재 Aspose.Email은 부울 매개변수를 통해 기본적인 포함/제외 기능을 제공합니다. 고급 사용자 정의에는 후처리가 필요할 수 있습니다.
 
-5. **Aspose.Email의 라이선스 문제를 해결하려면 어떻게 해야 하나요?**
-   - 라이선스 파일이 애플리케이션 컨텍스트에 올바르게 배치되고 로드되었는지 확인하세요.
+**Aspose.Email의 라이선스 문제를 해결하려면 어떻게 해야 하나요?**  
+라이선스 파일이 애플리케이션 컨텍스트에 올바르게 배치되고 로드되었는지 확인하세요.
 
 ## 자원
 
@@ -163,11 +158,3 @@ Aspose.Email을 사용할 때 최적의 성능을 얻으려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java로 이메일 처리 여정을 시작하고 데이터 추출 및 분석에서 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

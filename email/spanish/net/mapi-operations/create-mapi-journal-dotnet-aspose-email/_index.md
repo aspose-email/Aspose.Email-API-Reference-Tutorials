@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear y administrar eficientemente diarios MAPI en .NET con Aspose.Email. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo crear un diario MAPI en .NET con Aspose.Email&#58; guía paso a paso"
+"title": "Cómo crear un diario MAPI en .NET con Aspose.Email: guía paso a paso"
 "url": "/es/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un diario MAPI en .NET con Aspose.Email: guía paso a paso
 
 ## Introducción
@@ -170,11 +165,3 @@ En este tutorial, aprendió a crear y agregar registros MAPI a un archivo PST co
 - **Foro de soporte:** [Hacer las cuestiones](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía, ya podrá administrar eficazmente los diarios MAPI en aplicaciones .NET. ¡Explore los recursos disponibles para aprender y explorar más!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

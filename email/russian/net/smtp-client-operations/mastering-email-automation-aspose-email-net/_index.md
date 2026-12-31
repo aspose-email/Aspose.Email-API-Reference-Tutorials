@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать задачи электронной почты с помощью Aspose.Email для .NET. Это руководство охватывает настройку, основные функции и практические приложения."
-"title": "Освойте автоматизацию электронной почты в .NET с помощью Aspose.Email&#58; Полное руководство по работе с SMTP-клиентом"
+"title": "Освойте автоматизацию электронной почты в .NET с помощью Aspose.Email: Полное руководство по работе с SMTP-клиентом"
 "url": "/ru/net/smtp-client-operations/mastering-email-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты: внедрение Aspose.Email .NET
 
 ## Введение
@@ -163,11 +158,3 @@ Aspose.Email для .NET универсален. Вот несколько ре�
 - [Бесплатная пробная загрузка](https://releases.aspose.com/email/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

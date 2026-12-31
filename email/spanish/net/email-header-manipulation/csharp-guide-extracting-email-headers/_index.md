@@ -1,20 +1,13 @@
 ---
 "description": "Aprenda a extraer encabezados de correo electrónico en C# con Aspose.Email para .NET. Guía paso a paso con código fuente para un análisis eficiente de correo electrónico."
-"linktitle": "Guía de C#&#58; Extracción de encabezados de correo electrónico"
+"linktitle": "Guía de C#: Extracción de encabezados de correo electrónico"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Guía de C#&#58; Extracción de encabezados de correo electrónico"
+"title": "Guía de C#: Extracción de encabezados de correo electrónico"
 "url": "/es/net/email-header-manipulation/csharp-guide-extracting-email-headers/"
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guía de C#: Extracción de encabezados de correo electrónico
-
 
 ¿Alguna vez te has preguntado cómo extraer encabezados de correo electrónico con C#? Estos contienen información valiosa sobre el remitente, el destinatario, el asunto y otros detalles. En esta guía, te guiaremos paso a paso en el proceso de extracción de encabezados de correo electrónico con la potente biblioteca Aspose.Email para .NET. Esta biblioteca ofrece un conjunto completo de funciones para trabajar con correos electrónicos en tus aplicaciones .NET.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### ¿Dónde puedo acceder a la documentación de Aspose.Email y descargar la biblioteca?
 
 Puede encontrar la documentación en [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Para descargar la biblioteca, visite [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

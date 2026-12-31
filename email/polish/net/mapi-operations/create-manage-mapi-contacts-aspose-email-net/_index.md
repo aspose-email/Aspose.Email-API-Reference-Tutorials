@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak tworzyć i zarządzać kontaktami MAPI w aplikacjach .NET przy użyciu Aspose.Email. Ten kompleksowy przewodnik obejmuje konfigurację, implementację i praktyczne przypadki użycia."
-"title": "Jak tworzyć i zarządzać kontaktami MAPI za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć i zarządzać kontaktami MAPI za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zarządzać kontaktami MAPI za pomocą Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -143,20 +138,20 @@ Zachęcamy do dalszego odkrywania i wdrażania tych rozwiązań w swoich projekt
 
 ## Sekcja FAQ
 
-1. **Czym jest MAPI?**
-   - MAPI to skrót od Messaging Application Programming Interface, który ułatwia integrację aplikacji do przesyłania wiadomości z innymi usługami.
+**Czym jest MAPI?**  
+MAPI to skrót od Messaging Application Programming Interface, który ułatwia integrację aplikacji do przesyłania wiadomości z innymi usługami.
 
-2. **Jak radzić sobie z dużymi zbiorami danych kontaktowych?**
-   - Stosuj efektywne techniki zarządzania pamięcią i optymalizuj operacje wejścia/wyjścia, aby efektywnie zarządzać dużymi zbiorami danych.
+**Jak radzić sobie z dużymi zbiorami danych kontaktowych?**  
+Stosuj efektywne techniki zarządzania pamięcią i optymalizuj operacje wejścia/wyjścia, aby efektywnie zarządzać dużymi zbiorami danych.
 
-3. **Czy mogę zintegrować kontakty Aspose.Email z programem Outlook?**
-   - Tak, Aspose.Email obsługuje eksportowanie kontaktów w formatach zgodnych z programem Microsoft Outlook, co umożliwia bezproblemową integrację.
+**Czy mogę zintegrować kontakty Aspose.Email z programem Outlook?**  
+Tak, Aspose.Email obsługuje eksportowanie kontaktów w formatach zgodnych z programem Microsoft Outlook, co umożliwia bezproblemową integrację.
 
-4. **Jakie są najczęstsze problemy przy tworzeniu kontaktów MAPI?**
-   - Nieprawidłowe ścieżki i brakujące odwołania do bibliotek to częste problemy. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane.
+**Jakie są najczęstsze problemy przy tworzeniu kontaktów MAPI?**  
+Nieprawidłowe ścieżki i brakujące odwołania do bibliotek to częste problemy. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane.
 
-5. **Czy istnieje wsparcie dla aktualizacji kontaktów?**
-   - Tak, możesz modyfikować istniejące kontakty, wczytując je do `MapiContact` obiekt i aktualizowanie jego właściwości przed zapisaniem.
+**Czy istnieje wsparcie dla aktualizacji kontaktów?**  
+Tak, możesz modyfikować istniejące kontakty, wczytując je do `MapiContact` obiekt i aktualizowanie jego właściwości przed zapisaniem.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -167,11 +162,3 @@ Zachęcamy do dalszego odkrywania i wdrażania tych rozwiązań w swoich projekt
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Skorzystaj z tych zasobów, aby pogłębić swoje zrozumienie i udoskonalić implementację Aspose.Email dla .NET w zarządzaniu kontaktami MAPI. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

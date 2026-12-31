@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Niestandardowe renderowanie hiperłączy w wiadomościach e-mail w języku Java przy użyciu Aspose.Email
 
 ## Wstęp
@@ -161,16 +156,21 @@ Opanowanie niestandardowego renderowania hiperłączy w wiadomościach e-mail w 
 Gotowy, aby rozwinąć swoje umiejętności? Poznaj dodatkowe funkcje oferowane przez Aspose.Email i zintegruj je ze swoimi projektami, aby uzyskać jeszcze bardziej wydajne możliwości przetwarzania wiadomości e-mail.
 
 ## Sekcja FAQ
-1. **Jak skonfigurować tymczasową licencję dla Aspose.Email?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) aby ubiegać się o bezpłatną licencję tymczasową.
-2. **Czy za pomocą Aspose.Email mogę wyświetlać hiperłącza w wiadomościach e-mail wysyłanych za pośrednictwem protokołu SMTP?**
-   - Tak, możesz przetwarzać i dostosowywać treść wiadomości e-mail przed jej wysłaniem przez serwer SMTP za pomocą Aspose.Email.
-3. **Jakie są korzyści z wykluczenia `href` atrybuty w wiadomościach e-mail?**
-   - Wyłączając `href` Atrybuty te zwiększają bezpieczeństwo, uniemożliwiając użytkownikom klikanie potencjalnie szkodliwych linków bez wyraźnego zamiaru.
-4. **Jak wydajnie obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email?**
-   - Wdrażaj wydajne struktury danych i wykorzystuj wbudowane funkcje optymalizacji wydajności Aspose, aby skutecznie zarządzać wykorzystaniem zasobów.
-5. **Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.Email?**
-   - Odkryj [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+
+**Jak skonfigurować tymczasową licencję dla Aspose.Email?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) aby ubiegać się o bezpłatną licencję tymczasową.
+
+**Czy za pomocą Aspose.Email mogę wyświetlać hiperłącza w wiadomościach e-mail wysyłanych za pośrednictwem protokołu SMTP?**  
+Tak, możesz przetwarzać i dostosowywać treść wiadomości e-mail przed jej wysłaniem przez serwer SMTP za pomocą Aspose.Email.
+
+**Jakie są korzyści z wykluczenia `href` atrybuty w wiadomościach e-mail?**  
+Wyłączając `href` Atrybuty te zwiększają bezpieczeństwo, uniemożliwiając użytkownikom klikanie potencjalnie szkodliwych linków bez wyraźnego zamiaru.
+
+**Jak wydajnie obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email?**  
+Wdrażaj wydajne struktury danych i wykorzystuj wbudowane funkcje optymalizacji wydajności Aspose, aby skutecznie zarządzać wykorzystaniem zasobów.
+
+**Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.Email?**  
+Odkryj [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Email Java Reference](https://reference.aspose.com/email/java/)
@@ -179,11 +179,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Poznaj dodatkowe funkcje oferowane 
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne poczty e-mail Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność e-mailowa Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

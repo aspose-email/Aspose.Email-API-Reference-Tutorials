@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email theo chương trình bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập môi trường của bạn, cấu hình máy khách SMTP và nhiều hơn nữa."
-"title": "Cách gửi email bằng Aspose.Email cho .NET bằng SMTP&#58; Hướng dẫn toàn diện"
+"title": "Cách gửi email bằng Aspose.Email cho .NET bằng SMTP: Hướng dẫn toàn diện"
 "url": "/vi/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email bằng Aspose.Email cho .NET bằng SMTP
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ A: Vâng, sử dụng `Attachments.Add()` phương pháp trên một `MailMessag
 - **Dùng thử miễn phí**: [Hãy thử Aspose Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

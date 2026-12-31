@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по сообщениям и свойствам MAPI для Aspose.Email Java
 
 Освойте манипуляцию сообщениями MAPI с помощью наших подробных учебных пособий Aspose.Email для разработчиков Java. Эти пошаговые руководства показывают, как работать со свойствами MAPI, создавать и изменять элементы, совместимые с Outlook, такие как контакты, задачи и заметки, а также внедрять расширенную настройку сообщений с использованием атрибутов MAPI. Каждое учебное пособие содержит практические примеры кода Java для работы с базовым форматом сообщений элементов Outlook, помогая вам создавать специализированные приложения электронной почты, которым требуется прямой доступ к свойствам сообщений.
@@ -69,11 +64,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

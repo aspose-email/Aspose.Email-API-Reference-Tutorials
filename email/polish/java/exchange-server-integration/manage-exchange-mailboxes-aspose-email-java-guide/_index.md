@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak automatyzować i zarządzać skrzynkami pocztowymi Microsoft Exchange Server za pomocą Aspose.Email for Java. Usprawnij przetwarzanie wiadomości e-mail, pobieraj informacje o skrzynkach pocztowych, wyświetlaj wiadomości i usuwaj wiadomości e-mail bez wysiłku."
-"title": "Zarządzaj skrzynkami pocztowymi Exchange w sposób efektywny, korzystając z Aspose.Email for Java&#58; Kompleksowy przewodnik"
+"title": "Zarządzaj skrzynkami pocztowymi Exchange w sposób efektywny, korzystając z Aspose.Email for Java: Kompleksowy przewodnik"
 "url": "/pl/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzaj skrzynkami pocztowymi Exchange w sposób efektywny, korzystając z Aspose.Email for Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -201,11 +196,3 @@ A5: Zaimportuj Aspose.Email jako zależność, skonfiguruj go przy użyciu swoje
 - **Zakup:** [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Bezpłatne wersje próbne poczty e-mail Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

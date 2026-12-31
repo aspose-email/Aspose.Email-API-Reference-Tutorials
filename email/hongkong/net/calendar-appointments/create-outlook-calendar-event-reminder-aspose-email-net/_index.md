@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立並儲存帶有提醒的 Outlook 日曆事件
 
 ## 介紹
@@ -146,16 +141,21 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 準備好提升您的行事曆管理技能了嗎？不妨嘗試在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **使用 Aspose.Email .NET 的系統需求是什麼？**
-   - 您需要一個 .NET 環境（例如，Visual Studio）並且可以存取 Aspose.Email 程式庫。
-2. **設定提醒時如何處理錯誤？**
-   - 確保輸入的資料有效，尤其是日期和時間，以避免常見錯誤。
-3. **我可以使用這種方法建立重複事件嗎？**
-   - 是的，透過修改 `Appointment` 物件屬性，然後再將其轉換為 `MapiMessage`。
-4. **是否可以將此功能整合到現有應用程式中？**
-   - 當然！ Aspose.Email 可以與各種 .NET 應用程式整合。
-5. **如果我遇到許可證問題怎麼辦？**
-   - 請參閱 Aspose 官方網站以取得有關取得和排除許可證故障的指導。
+
+**使用 Aspose.Email .NET 的系統需求是什麼？**  
+您需要一個 .NET 環境（例如，Visual Studio）並且可以存取 Aspose.Email 程式庫。
+
+**設定提醒時如何處理錯誤？**  
+確保輸入的資料有效，尤其是日期和時間，以避免常見錯誤。
+
+**我可以使用這種方法建立重複事件嗎？**  
+是的，透過修改 `Appointment` 物件屬性，然後再將其轉換為 `MapiMessage`。
+
+**是否可以將此功能整合到現有應用程式中？**  
+當然！ Aspose.Email 可以與各種 .NET 應用程式整合。
+
+**如果我遇到許可證問題怎麼辦？**  
+請參閱 Aspose 官方網站以取得有關取得和排除許可證故障的指導。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -166,11 +166,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 - [支援](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 踏上高效行事曆管理之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

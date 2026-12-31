@@ -13,11 +13,6 @@ url: /pl/java/email-parsing-analysis/aspose-email-java-advanced-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Filtruj e‑maile według tematu przy użyciu Aspose.Email dla Javy
 
 ## Wprowadzenie
@@ -81,19 +76,25 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Ta funkcja filtruje e‑maile w skrzynce Exchange na podstawie konkretnych słów kluczowych w temacie oraz dat wewnętrznych.
 
 #### Implementacja krok po kroku:
-1. **Zainicjalizuj Query Builder:** ```java
+1. **Zainicjalizuj Query Builder:**
+
+```java
    SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
    ExchangeQueryBuilder builder = new ExchangeQueryBuilder();
    builder.getSubject().contains("Newsletter");
    ```
-2. **Ustaw filtr daty:** ```java
+2. **Ustaw filtr daty:**
+
+```java
    try {
        builder.getInternalDate().on(sdf.parse("10/05/2016 10:00:00"));
    } catch (ParseException e) {
        e.printStackTrace(); // Handle parsing errors gracefully
    }
    ```
-3. **Wykonaj zapytanie:** ```java
+3. **Wykonaj zapytanie:**
+
+```java
    MailQuery query = builder.getQuery();
    ExchangeMessageInfoCollection messages = client.listMessages(client.getMailboxInfo().getInboxUri(), query, false);
    ```
@@ -103,7 +104,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile, które dotarły dzisiaj.
 
 #### Implementacja:
-1. **Zbuduj zapytanie:** ```java
+1. **Zbuduj zapytanie:**
+
+```java
    MailQueryBuilder builderToday = new MailQueryBuilder();
    builderToday.getInternalDate().on(new Date());
    ```
@@ -115,7 +118,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Filtruj e‑maile otrzymane przed dzisiaj i od jednego dnia temu.
 
 #### Implementacja:
-1. **Skonfiguruj przedział dat:** ```java
+1. **Skonfiguruj przedział dat:**
+
+```java
    MailQueryBuilder builderDateRange = new MailQueryBuilder();
    builderDateRange.getInternalDate().beforeOrEqual(new Date());
    builderDateRange.getInternalDate().since(new Date(System.currentTimeMillis() - TimeUnit.DAYS.toMillis(1)));
@@ -126,7 +131,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile od określonego nadawcy.
 
 #### Implementacja:
-1. **Ustaw zapytanie:** ```java
+1. **Ustaw zapytanie:**
+
+```java
    MailQueryBuilder builderSender = new MailQueryBuilder();
    builderSender.getFrom().contains("saqib.razzaq@127.0.0.1");
    ```
@@ -136,7 +143,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile z określonej domeny.
 
 #### Implementacja:
-1. **Filtrowanie oparte na domenie:** ```java
+1. **Filtrowanie oparte na domenie:**
+
+```java
    MailQueryBuilder builderDomain = new MailQueryBuilder();
    builderDomain.getFrom().contains("SpecificHost.com");
    ```
@@ -146,7 +155,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile wysłane do określonego odbiorcy.
 
 #### Implementacja:
-1. **Ustawienie zapytania odbiorcy:** ```java
+1. **Ustawienie zapytania odbiorcy:**
+
+```java
    MailQueryBuilder builderRecipient = new MailQueryBuilder();
    builderRecipient.getTo().contains("recipient@example.com");
    ```
@@ -156,7 +167,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Użyj operacji logicznych AND, aby połączyć wiele warunków.
 
 #### Implementacja:
-1. **Ustaw połączone warunki:** ```java
+1. **Ustaw połączone warunki:**
+
+```java
    MailQueryBuilder builderAnd = new MailQueryBuilder();
    builderAnd.getFrom().contains("SpecificHost.com");
    builderAnd.getInternalDate().before(new Date());
@@ -168,7 +181,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Pobierz e‑maile przy użyciu warunków logicznych OR.
 
 #### Implementacja:
-1. **Ustawienie warunku OR:** ```java
+1. **Ustawienie warunku OR:**
+
+```java
    MailQueryBuilder builderOr = new MailQueryBuilder();
    builderOr.or(builderOr.getSubject().contains("test"), builderOr.getFrom().contains("noreply@host.com"));
    ```
@@ -178,7 +193,9 @@ Ta sekcja rozkłada każdą funkcję na przystępne kroki, umożliwiając implem
 **Przegląd:** Wykorzystaj filtry rozróżniające wielkość liter dla adresów e‑mail.
 
 #### Implementacja:
-1. **Filtrowanie rozróżniające wielkość liter:** ```java
+1. **Filtrowanie rozróżniające wielkość liter:**
+
+```java
    MailQueryBuilder builderCaseSensitive = new MailQueryBuilder();
    builderCaseSensitive.getFrom().contains("tesT", true);
    ```
@@ -209,36 +226,28 @@ Optymalizacja wydajności jest kluczowa przy obsłudze dużych wolumenów danych
 ## Sekcja FAQ
 
 **Q1: Jaki jest najlepszy sposób obsługi ParseException w filtrach dat?**  
-- **A:** Zawsze otaczaj wywołania `sdf.parse()` blokami try‑catch, aby łagodnie obsługiwać wyjątki parsowania.
+Zawsze otaczaj wywołania `sdf.parse()` blokami try‑catch, aby łagodnie obsługiwać wyjątki parsowania.
 
 **Q2: Czy mogę używać Aspose.Email dla Javy z innymi protokołami e‑mail niż Exchange?**  
-- **A:** Tak, Aspose.Email obsługuje różne protokoły, w tym IMAP i POP3. Zapoznaj się z dokumentacją po szczegóły.
+Tak, Aspose.Email obsługuje różne protokoły, w tym IMAP i POP3. Zapoznaj się z dokumentacją po szczegóły.
 
 **Q3: Jak mogę zoptymalizować wydajność zapytań w dużych skrzynkach?**  
-- **A:** Optymalizuj, ograniczając warunki filtrów tak bardzo, jak to możliwe, i rozważ użycie mechanizmów stronicowania.
+Optymalizuj, ograniczając warunki filtrów tak bardzo, jak to możliwe, i rozważ użycie mechanizmów stronicowania.
 
 **Q4: Czy konieczne jest natychmiastowe zakupienie licencji po wypróbowaniu wersji próbnej?**  
-- **A:** Chociaż wersja próbna jest doskonała do oceny, zakup licencji odblokowuje wszystkie funkcje bez ograniczeń.
+Chociaż wersja próbna jest doskonała do oceny, zakup licencji odblokowuje wszystkie funkcje bez ograniczeń.
 
 **Q5: Jak zintegrować Aspose.Email z innymi aplikacjami Java?**  
-- **A:** Użyj Aspose.Email jako biblioteki w swoich projektach Java. Oferuje prostą integrację.
+Użyj Aspose.Email jako biblioteki w swoich projektach Java. Oferuje prostą integrację.
 
 **Q6: Czy mogę połączyć więcej niż dwa warunki przy użyciu logiki AND/OR?**  
-- **A:** Tak — łańcuchuj dodatkowe warunki na tym samym `MailQueryBuilder` lub zagnieżdżaj wywołania OR w razie potrzeby.
+Tak — łańcuchuj dodatkowe warunki na tym samym `MailQueryBuilder` lub zagnieżdżaj wywołania OR w razie potrzeby.
 
 **Q7: Czy filtrowanie rozróżniające wielkość liter działa również dla tematu?**  
-- **A:** Zdecydowanie tak. Przekaż `true` do metody `contains` dla dowolnego pola, które chcesz dopasować rozróżniając wielkość liter.
+Zdecydowanie tak. Przekaż `true` do metody `contains` dla dowolnego pola, które chcesz dopasować rozróżniając wielkość liter.
 
 ---
 
 **Ostatnia aktualizacja:** 2026-04-11  
 **Testowano z:** Aspose.Email dla Javy 25.4 (JDK 16)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

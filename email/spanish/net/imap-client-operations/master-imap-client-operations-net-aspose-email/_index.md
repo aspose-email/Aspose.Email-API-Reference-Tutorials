@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a gestionar eficientemente las operaciones de correo electrónico con Aspose.Email para .NET. Esta guía explica cómo conectar, eliminar y renombrar carpetas IMAP de forma segura."
-"title": "Domine las operaciones del cliente IMAP en .NET con Aspose.Email&#58; Conectar, eliminar y renombrar carpetas"
+"title": "Domine las operaciones del cliente IMAP en .NET con Aspose.Email: Conectar, eliminar y renombrar carpetas"
 "url": "/es/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando las operaciones del cliente IMAP en .NET con Aspose.Email
 
 ## Introducción
@@ -187,16 +182,20 @@ Ya ha aprendido a conectar, eliminar y renombrar carpetas con la biblioteca Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación del servidor IMAP?**
-   - Asegúrese de que las credenciales sean correctas y verifique los permisos de red.
-2. **¿Qué debo hacer si una carpeta no existe al cambiarle el nombre?**
-   - Confirme que el nombre de la carpeta exista antes de intentar cambiarle el nombre.
-3. **¿Se puede utilizar Aspose.Email con otros protocolos de correo electrónico?**
-   - Sí, Aspose.Email también admite POP3 y SMTP.
-4. **¿Cómo puedo optimizar el rendimiento de Aspose.Email en aplicaciones de gran escala?**
-   - Utilice configuraciones de conexión eficientes y administre los recursos adecuadamente.
-5. **¿Cuáles son algunas palabras clave de cola larga relacionadas con Aspose.Email .NET?**
-   - Operaciones del cliente IMAP de Aspose.Email .NET. Conexiones IMAP seguras con Aspose.Email.
+**¿Cómo manejo los errores de autenticación del servidor IMAP?**  
+Asegúrese de que las credenciales sean correctas y verifique los permisos de red.
+
+**¿Qué debo hacer si una carpeta no existe al cambiarle el nombre?**  
+Confirme que el nombre de la carpeta exista antes de intentar cambiarle el nombre.
+
+**¿Se puede utilizar Aspose.Email con otros protocolos de correo electrónico?**  
+Sí, Aspose.Email también admite POP3 y SMTP.
+
+**¿Cómo puedo optimizar el rendimiento de Aspose.Email en aplicaciones de gran escala?**  
+Utilice configuraciones de conexión eficientes y administre los recursos adecuadamente.
+
+**¿Cuáles son algunas palabras clave de cola larga relacionadas con Aspose.Email .NET?**  
+Operaciones del cliente IMAP de Aspose.Email .NET. Conexiones IMAP seguras con Aspose.Email.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ Ya ha aprendido a conectar, eliminar y renombrar carpetas con la biblioteca Aspo
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía, ya está preparado para gestionar operaciones de clientes IMAP con confianza usando Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

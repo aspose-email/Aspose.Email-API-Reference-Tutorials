@@ -51,11 +51,6 @@ url: /fr/java/email-message-operations/load-display-eml-emails-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et afficher les e‑mails EML à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -248,12 +243,3 @@ Vous avez maintenant appris comment **read eml file**, le charger dans un objet 
 - [Extraction du texte du corps HTML des e‑mails avec Aspose.Email pour Java](/email/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/)
 - [Lire un fichier eml en Java et inspecter les pièces jointes avec Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Convertir EML en MSG avec Aspose.Email pour Java : guide complet](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

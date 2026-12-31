@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java ile özel e-posta başlıklarını nasıl ayarlayacağınızı ve SMTP kullanarak e-postaları nasıl göndereceğinizi öğrenin. E-posta işlevselliğinizi ve iletilebilirliğinizi geliştirin."
-"title": "Aspose.Email Java&#58;da Ustalaşma Özel E-posta Başlıkları Ayarlama ve SMTP Kullanarak E-posta Gönderme"
+"title": "Aspose.Email Java:da Ustalaşma Özel E-posta Başlıkları Ayarlama ve SMTP Kullanarak E-posta Gönderme"
 "url": "/tr/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java'da Ustalaşma: Özel E-posta Başlıkları Ayarlama ve E-postaları SMTP ile Gönderme
 
 ## giriiş
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // Özel bir başlık ekleyin
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní správa soukromých distribučních seznamů Exchange pomocí Aspose.Email pro Javu
 
 dnešním rychle se měnícím obchodním světě je efektivní správa komunikace klíčem ke zvýšení produktivity a spolupráce. Organizace se často potýkají s problémy při správě distribučních seznamů e-mailů na serverech Microsoft Exchange. S Aspose.Email pro Javu můžete zefektivnit proces vytváření, načítání, úpravy a mazání soukromých distribučních seznamů, a tím vylepšit pracovní postup vaší organizace.
@@ -181,11 +176,3 @@ A: Mezi běžné problémy patří konflikty závislostí a nastavení licencí.
 - **Stáhnout knihovnu**Začněte s Aspose.Email pro Javu od [zde](https://releases.aspose.com/email/java/)
 - **Zakoupit licenci**Zvažte zakoupení licence pro plné funkce [zde](https://purchase.aspose.com/buy)
 - **Fórum podpory**Připojte se ke komunitě a ptejte se na [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して Microsoft Exchange Web サービスに接続する方法を学びます。このガイドでは、EWS クライアントの設定、ユーザー設定の読み取り、パフォーマンスの最適化について説明します。"
-"title": "Aspose.Email for .NET を使用した EWS への接続と構成の読み取り方法&#58; Exchange Server 統合ガイド"
+"title": "Aspose.Email for .NET を使用した EWS への接続と構成の読み取り方法: Exchange Server 統合ガイド"
 "url": "/ja/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Web サービスに接続し、構成を読み取る方法
 
 ## 導入
@@ -178,16 +173,20 @@ Aspose.Email を EWS と共に使用する場合、アプリケーションの�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - これは、EWS、POP3、IMAP などの電子メール プロトコルで動作するように設計されたライブラリです。
-2. **EWS に接続するときに認証エラーを処理するにはどうすればよいですか?**
-   - 資格情報を再確認し、必要な権限があることを確認してください。
-3. **Aspose.Email はオンプレミスの Exchange サーバーで使用できますか?**
-   - はい。ただし、サーバーが EWS をサポートしていること、および正しい URI の詳細を提供していることを確認してください。
-4. **Aspose.Email を使用する際によく発生するパフォーマンスの問題にはどのようなものがありますか?**
-   - ネットワーク遅延、不適切なリソースの処分、非効率的なデータ処理はパフォーマンスに影響を及ぼす可能性があります。
-5. **Aspose.Email のサポートはどこで受けられますか?**
-   - 訪問する [サポートフォーラム](https://forum.aspose.com/c/email/10) または公式ドキュメントを参照してください。
+**Aspose.Email for .NET とは何ですか?**  
+これは、EWS、POP3、IMAP などの電子メール プロトコルで動作するように設計されたライブラリです。
+
+**EWS に接続するときに認証エラーを処理するにはどうすればよいですか?**  
+資格情報を再確認し、必要な権限があることを確認してください。
+
+**Aspose.Email はオンプレミスの Exchange サーバーで使用できますか?**  
+はい。ただし、サーバーが EWS をサポートしていること、および正しい URI の詳細を提供していることを確認してください。
+
+**Aspose.Email を使用する際によく発生するパフォーマンスの問題にはどのようなものがありますか?**  
+ネットワーク遅延、不適切なリソースの処分、非効率的なデータ処理はパフォーマンスに影響を及ぼす可能性があります。
+
+**Aspose.Email のサポートはどこで受けられますか?**  
+訪問する [サポートフォーラム](https://forum.aspose.com/c/email/10) または公式ドキュメントを参照してください。
 
 ## リソース
 
@@ -196,11 +195,3 @@ Aspose.Email を EWS と共に使用する場合、アプリケーションの�
 - **購入**フル機能のライセンスを購入する [購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアル**無料トライアルでぜひお試しください。 [Aspose ダウンロード](https://releases.aspose.com/email/net/)
 - **一時ライセンス**より広範なテストのために Aspose の Web サイトから入手してください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

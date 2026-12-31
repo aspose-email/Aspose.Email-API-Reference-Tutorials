@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET ile e-posta oluşturmayı otomatikleştirmeyi ve taslakları verimli bir şekilde kaydetmeyi öğrenin. Bu kılavuz, e-postaları kurmayı, oluşturmayı, taslaklara dönüştürmeyi ve sorun gidermeyi kapsar."
-"title": "Aspose.Email for .NET Kullanarak Taslak E-postalar Oluşturun ve Kaydedin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Taslak E-postalar Oluşturun ve Kaydedin: Adım Adım Kılavuz"
 "url": "/tr/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Taslak E-postalar Oluşturun ve Kaydedin: Adım Adım Kılavuz
 
 ## giriiş
@@ -152,11 +147,3 @@ C: Evet, mesajları taslak olarak dönüştürmeden ve kaydetmeden önce mesaj �
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bugün bir sonraki adımı atın ve bu güçlü e-posta yönetim çözümünü .NET uygulamalarınızda uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنية C# - تحويل نص HTML إلى نص عادي
-
 
 في عصرنا الرقمي اليوم، يلعب التواصل عبر البريد الإلكتروني دورًا محوريًا في حياتنا الشخصية والمهنية. غالبًا ما تحتوي رسائل البريد الإلكتروني على محتوى بتنسيق HTML لعرض أفضل. ومع ذلك، قد تحتاج في بعض الأحيان إلى استخراج النص العادي من نص HTML لرسالة البريد الإلكتروني. سترشدك هذه المقالة خلال عملية تحقيق هذه المهمة بكفاءة باستخدام لغات البرمجة C# وAspose.Email وAspose.Words لـ .NET.
 
@@ -83,11 +76,3 @@ A3: تم تصميم Aspose.Words للتعامل مع المستندات الكب
 A5: يمكنك استكشاف وثائق وموارد واجهة برمجة التطبيقات على موقع Aspose على [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) و [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 الآن وقد أتقنتَ فن تحويل محتوى البريد الإلكتروني HTML إلى نص عادي، يمكنك تحسين قدراتك في معالجة البريد الإلكتروني باستخدام C#. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

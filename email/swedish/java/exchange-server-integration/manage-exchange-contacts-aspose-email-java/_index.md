@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och hanterar Exchange-kontakter med Aspose.Email för Java
 
 ## Introduktion
@@ -143,16 +138,21 @@ Grattis! Du har lärt dig hur du ansluter till en Exchange Server, skapar underm
 **Nästa steg:** Experimentera med ytterligare funktioner som att skicka e-postmeddelanden eller hantera kalenderhändelser med Aspose.Email för ökad produktivitet.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för Java?**
-   - Det är ett bibliotek som gör det möjligt för utvecklare att interagera med e-postprotokoll och -format, inklusive Exchange Server.
-2. **Hur får jag en licens för Aspose.Email?**
-   - Du kan få en tillfällig gratis provperiod eller köpa en fullständig licens via deras officiella webbplats.
-3. **Kan jag hantera andra e-posttjänster med Aspose.Email?**
-   - Ja, den stöder flera protokoll och format utöver Microsoft Exchange.
-4. **Vilka är fördelarna med att använda undermappar i Kontakter?**
-   - Undermappar hjälper till att organisera kontakter efter kategorier som avdelningar eller projekt, vilket förbättrar tillgängligheten och hanteringseffektiviteten.
-5. **Hur felsöker jag anslutningsproblem med Exchange Server?**
-   - Verifiera din server-URL, inloggningsuppgifter och nätverksinställningar; kontrollera Aspose.Email-dokumentationen för vanliga fel.
+
+**Vad är Aspose.Email för Java?**  
+Det är ett bibliotek som gör det möjligt för utvecklare att interagera med e-postprotokoll och -format, inklusive Exchange Server.
+
+**Hur får jag en licens för Aspose.Email?**  
+Du kan få en tillfällig gratis provperiod eller köpa en fullständig licens via deras officiella webbplats.
+
+**Kan jag hantera andra e-posttjänster med Aspose.Email?**  
+Ja, den stöder flera protokoll och format utöver Microsoft Exchange.
+
+**Vilka är fördelarna med att använda undermappar i Kontakter?**  
+Undermappar hjälper till att organisera kontakter efter kategorier som avdelningar eller projekt, vilket förbättrar tillgängligheten och hanteringseffektiviteten.
+
+**Hur felsöker jag anslutningsproblem med Exchange Server?**  
+Verifiera din server-URL, inloggningsuppgifter och nätverksinställningar; kontrollera Aspose.Email-dokumentationen för vanliga fel.
 
 ## Resurser
 - **Dokumentation:** [Aspose e-post Java-referens](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Grattis! Du har lärt dig hur du ansluter till en Exchange Server, skapar underm
 - **Stöd:** [Aspose-forum](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för att utöka din förståelse och dina förmågor med Aspose.Email för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

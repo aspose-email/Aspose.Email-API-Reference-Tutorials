@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till en annan postlåda med Aspose.Email .NET: En omfattande guide
 
 ## Introduktion
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Initiera en ExchangeClient med autentiseringsuppgifter
 ExchangeClient client = new ExchangeClient(
     "http://Maskinnamn/utbyte/användarnamn\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

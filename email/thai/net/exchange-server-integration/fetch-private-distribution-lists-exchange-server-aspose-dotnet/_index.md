@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการดึงรายชื่อการแจกจ่ายส่วนตัวและสมาชิกจากเซิร์ฟเวอร์ Exchange อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ปรับปรุงการจัดการอีเมลในแอปพลิเคชันของคุณด้วยคู่มือทีละขั้นตอนนี้"
-"title": "วิธีการดึงรายชื่อการแจกจ่ายส่วนตัวจาก Exchange Server โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการดึงรายชื่อการแจกจ่ายส่วนตัวจาก Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงรายชื่อการแจกจ่ายส่วนตัวจาก Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -68,11 +63,4 @@ Install-Package Aspose.Email
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://อีเมล: outlook.office365.com/ews/exchange.asmx
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

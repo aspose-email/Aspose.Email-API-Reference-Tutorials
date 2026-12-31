@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 TNEF 메시지 감지 - 설명
-
 
 이 가이드에서는 Aspose.Email for .NET 라이브러리를 사용하여 TNEF(Transport Neutral Encapsulation Format) 메시지를 감지하는 방법을 단계별로 자세히 설명합니다. TNEF는 Microsoft Outlook에서 이메일 메시지 내의 서식 있는 텍스트와 첨부 파일을 캡슐화하는 데 사용되는 형식입니다. Aspose.Email for .NET은 TNEF 메시지를 포함한 이메일 및 첨부 파일 처리를 위한 강력한 API 세트를 제공합니다.
 
@@ -123,14 +116,3 @@ foreach (var attachment in message.Attachments)
 ## 결론
 
 이 가이드에서는 Aspose.Email for .NET 라이브러리를 사용하여 TNEF(Transport Neutral Encapsulation Format) 메시지를 감지하는 방법을 알아보았습니다. Microsoft Outlook에서 자주 사용되는 TNEF 메시지는 이메일 내의 서식 있는 텍스트와 첨부 파일을 캡슐화합니다. 이 가이드에 설명된 단계를 따르면 TNEF 메시지를 효율적으로 식별하고 추가 처리를 위해 첨부 파일을 추출할 수 있습니다.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

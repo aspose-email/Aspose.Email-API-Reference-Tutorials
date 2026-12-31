@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการผสานรวมการตรวจสอบสิทธิ์ Google OAuth และจัดการปฏิทิน Gmail โดยใช้ Aspose.Email สำหรับ .NET ปรับปรุงกระบวนการจัดการปฏิทินและการตรวจสอบสิทธิ์ผู้ใช้ของคุณให้มีประสิทธิภาพ"
-"title": "การจัดการปฏิทิน Google OAuth และ Gmail พร้อม Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การจัดการปฏิทิน Google OAuth และ Gmail พร้อม Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การตรวจสอบสิทธิ์ Google OAuth และการจัดการปฏิทิน Gmail ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 ด้วยความรู้ดังกล่าว คุณก็พร้อมที่จะใช้ประโยชน์จาก Aspose.Email สำหรับ .NET อย่างเต็มที่ในโครงการของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

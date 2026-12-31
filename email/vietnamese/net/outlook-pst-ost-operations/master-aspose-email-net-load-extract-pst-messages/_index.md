@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách tải và trích xuất email hiệu quả, bao gồm các mục lịch, từ các tệp Outlook PST bằng Aspose.Email cho .NET."
-"title": "Làm chủ Aspose.Email .NET&#58; Tải và Trích xuất Email từ Tệp PST"
+"title": "Làm chủ Aspose.Email .NET: Tải và Trích xuất Email từ Tệp PST"
 "url": "/vi/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Tải và trích xuất email từ tệp PST
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ A: Aspose.Email hỗ trợ nhiều định dạng khác nhau bao gồm MSG, EML,
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình làm chủ khả năng quản lý email với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

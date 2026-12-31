@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat MapiTasks Berulang Mingguan di .NET Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -190,11 +185,3 @@ A: MapiTask mewakili tugas Outlook dengan properti seperti subjek, tanggal jatuh
 
 **T: Dapatkah saya menyesuaikan pola pengulangan lebih lanjut?**
 A: Ya, Anda dapat menggunakan jenis pengulangan yang berbeda seperti harian atau bulanan dengan menyesuaikan `PatternType` milik `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

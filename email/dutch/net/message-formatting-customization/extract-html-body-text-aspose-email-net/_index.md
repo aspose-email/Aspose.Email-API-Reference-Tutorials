@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-hoofdtekst als platte tekst extraheren met Aspose.Email .NET voor e-mailgegevensverwerking
 
 ## Invoering
@@ -129,16 +124,20 @@ Klaar om je project verder te brengen? Ontdek meer functies in de [Aspose.Email-
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email .NET gebruikt?**
-   - Het is een bibliotheek waarmee u e-mailbestanden en berichten programmatisch kunt beheren, inclusief lezen, schrijven en wijzigen.
-2. **Hoe kan ik URL's in geëxtraheerde tekst opnemen?**
-   - Stel de parameter in op true bij het aanroepen `GetHtmlBodyText`.
-3. **Kan ik platte tekst uit meerdere e-mails tegelijk halen?**
-   - Ja, u kunt elk e-mailbestand afzonderlijk verwerken of voor meer efficiëntie parallelle verwerkingstechnieken gebruiken.
-4. **Wat gebeurt er als mijn rijbewijs ongeldig is?**
-   - U bent beperkt tot de proeffunctionaliteiten totdat een geldige licentie is aangevraagd.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email?**
-   - Bezoek de [Aspose.Email GitHub-repository](https://github.com/aspose-email/Aspose.Email-for-.NET) voor codevoorbeelden en tutorials.
+**Waarvoor wordt Aspose.Email .NET gebruikt?**  
+Het is een bibliotheek waarmee u e-mailbestanden en berichten programmatisch kunt beheren, inclusief lezen, schrijven en wijzigen.
+
+**Hoe kan ik URL's in geëxtraheerde tekst opnemen?**  
+Stel de parameter in op true bij het aanroepen `GetHtmlBodyText`.
+
+**Kan ik platte tekst uit meerdere e-mails tegelijk halen?**  
+Ja, u kunt elk e-mailbestand afzonderlijk verwerken of voor meer efficiëntie parallelle verwerkingstechnieken gebruiken.
+
+**Wat gebeurt er als mijn rijbewijs ongeldig is?**  
+U bent beperkt tot de proeffunctionaliteiten totdat een geldige licentie is aangevraagd.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Email?**  
+Bezoek de [Aspose.Email GitHub-repository](https://github.com/aspose-email/Aspose.Email-for-.NET) voor codevoorbeelden en tutorials.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -149,11 +148,3 @@ Klaar om je project verder te brengen? Ontdek meer functies in de [Aspose.Email-
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met Aspose.Email .NET en stroomlijn uw e-mailverwerkingstaken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

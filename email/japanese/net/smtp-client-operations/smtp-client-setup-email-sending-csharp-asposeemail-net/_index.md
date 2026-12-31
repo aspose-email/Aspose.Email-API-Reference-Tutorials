@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して C# で SMTP クライアントを設定し、メールを送信する方法
 
 ## 導入
@@ -166,16 +161,20 @@ catch (Exception ex)
 
 ## FAQセクション
 
-1. **違いは何ですか？ `SmtpClient` そして `MailMessage`？**
-   - `SmtpClient` SMTP経由の接続と送信を処理し、 `MailMessage` 電子メールの内容を構築します。
-2. **Aspose.Email を商用プロジェクトに使用できますか?**
-   - はい、Aspose.Email は無料トライアルと商用利用の有料ライセンスの両方をサポートしています。
-3. **大量のメール送信を効率的に処理するにはどうすればよいですか?**
-   - 大量の電子メールを管理するには、バッチ処理と非同期メソッドの使用を検討してください。
-4. **SMTP サーバーで 2 要素認証 (2FA) が必要な場合はどうなりますか?**
-   - 通常のアカウント パスワードの代わりに、アプリ固有のパスワードを生成して使用する必要がある場合があります。
-5. **メール送信の失敗をトラブルシューティングするにはどうすればよいですか?**
-   - ログで例外を確認し、ネットワーク接続を確認し、SMTP 設定が正しいことを確認します。
+**違いは何ですか？ `SmtpClient` そして `MailMessage`？**  
+`SmtpClient` SMTP経由の接続と送信を処理し、 `MailMessage` 電子メールの内容を構築します。
+
+**Aspose.Email を商用プロジェクトに使用できますか?**  
+はい、Aspose.Email は無料トライアルと商用利用の有料ライセンスの両方をサポートしています。
+
+**大量のメール送信を効率的に処理するにはどうすればよいですか?**  
+大量の電子メールを管理するには、バッチ処理と非同期メソッドの使用を検討してください。
+
+**SMTP サーバーで 2 要素認証 (2FA) が必要な場合はどうなりますか?**  
+通常のアカウント パスワードの代わりに、アプリ固有のパスワードを生成して使用する必要がある場合があります。
+
+**メール送信の失敗をトラブルシューティングするにはどうすればよいですか?**  
+ログで例外を確認し、ネットワーク接続を確認し、SMTP 設定が正しいことを確認します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -186,11 +185,3 @@ catch (Exception ex)
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 このガイドに従えば、Aspose.Email を使って .NET アプリケーションに効率的なメールソリューションを実装できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

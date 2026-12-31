@@ -70,11 +70,6 @@ url: /vi/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Cuộc hẹn Chuyên sâu với Aspose.Email Java: Hướng dẫn Toàn diện về Tích hợp API EWS
 
 ## Giới thiệu
@@ -248,21 +243,12 @@ A: Chắc chắn – nó được thiết kế cho môi trường doanh nghiệp
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Email 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-01  
+**Kiểm tra với:** Aspose.Email 25.4 for Java (JDK 16)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Tạo Lịch Exchange Java với Aspose.Email – Hướng dẫn đầy đủ](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [Thành thạo việc Tạo và Lưu mục Lịch với Aspose.Email cho Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Tạo Lời mời Chia sẻ Lịch với Aspose.Email cho Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

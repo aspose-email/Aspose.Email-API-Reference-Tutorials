@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta ile Tekrarlayan Randevuları Otomatikleştirin ve Gönderin
 
 ## giriiş
@@ -162,16 +157,21 @@ Bu eğitim, Aspose.Email for .NET kullanarak tekrarlayan randevularla e-posta me
 Aspose.Email'in daha fazla özelliğini keşfetmek için şu adımları izleyin: [belgeleme](https://reference.aspose.com/email/net/)Planlama süreçlerini etkin bir şekilde kolaylaştırmak için bu çözümü projelerinize entegre edin.
 
 ## SSS Bölümü (H2)
-1. **SMTP ile kimlik doğrulama sorunlarını nasıl çözebilirim?**
-   - Kimlik bilgilerinizi doğrulayın ve Gmail hesapları için daha az güvenli uygulama erişiminin etkinleştirildiğinden emin olun.
-2. **E-postanın içeriğini daha fazla özelleştirebilir miyim?**
-   - Evet, e-postalarınızı zenginleştirmek için HTML gövdelerini veya eklerini kullanın.
-3. **Randevumun haftalık yerine günlük olarak tekrarlanması gerekirse ne olur?**
-   - Kullanmak `DailyRecurrencePattern` benzer parametrelerle `WeeklyRecurrencePattern`.
-4. **Başarısız e-posta gönderim sorunlarını nasıl giderebilirim?**
-   - Ağ bağlantısını, SMTP sunucusu ayarlarını ve alıcının spam filtrelerini kontrol edin.
-5. **Aspose.Email'i CRM sistemleriyle entegre etmek mümkün müdür?**
-   - Evet, e-posta göndermeden önce CRM'inizden iletişim bilgilerini almak için Aspose.Email API'lerini kullanın.
+
+**SMTP ile kimlik doğrulama sorunlarını nasıl çözebilirim?**  
+Kimlik bilgilerinizi doğrulayın ve Gmail hesapları için daha az güvenli uygulama erişiminin etkinleştirildiğinden emin olun.
+
+**E-postanın içeriğini daha fazla özelleştirebilir miyim?**  
+Evet, e-postalarınızı zenginleştirmek için HTML gövdelerini veya eklerini kullanın.
+
+**Randevumun haftalık yerine günlük olarak tekrarlanması gerekirse ne olur?**  
+Kullanmak `DailyRecurrencePattern` benzer parametrelerle `WeeklyRecurrencePattern`.
+
+**Başarısız e-posta gönderim sorunlarını nasıl giderebilirim?**  
+Ağ bağlantısını, SMTP sunucusu ayarlarını ve alıcının spam filtrelerini kontrol edin.
+
+**Aspose.Email'i CRM sistemleriyle entegre etmek mümkün müdür?**  
+Evet, e-posta göndermeden önce CRM'inizden iletişim bilgilerini almak için Aspose.Email API'lerini kullanın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -180,11 +180,3 @@ Aspose.Email'in daha fazla özelliğini keşfetmek için şu adımları izleyin:
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

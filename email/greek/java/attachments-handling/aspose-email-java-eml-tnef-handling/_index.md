@@ -87,10 +87,6 @@ url: /el/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αρχειοθέτηση email Outlook με TNEF σε EML χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -373,10 +369,3 @@ A: Ναι—όταν αποθηκευτεί με `PreserveTnefAttachments`, το
 - [Διατήρηση συνημμένων TNEF σε αρχεία EML χρησιμοποιώντας το Aspose.Email για Java – ένας ολοκληρωμένος οδηγός](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)  
 - [Μετατροπή msg σε eml java – Οδηγός συνημμένων TNEF του Aspose.Email](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)  
 - [Ανάγνωση αρχείου eml java και έλεγχος συνημμένων με το Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

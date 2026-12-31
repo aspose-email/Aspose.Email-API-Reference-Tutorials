@@ -75,11 +75,6 @@ url: /nl/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot gedeelde mailbox Java met Aspose.Email – Gids
 
 ## Inleiding
@@ -238,7 +233,7 @@ A: Plaats vragen op het officiële [Aspose forum](https://forum.aspose.com/c/ema
 
 ---
 
-**Last Updated:** 2026-07-08  
+**Laatst bijgewerkt:** 2026-07-08  
 **Getest met:** Aspose.Email for Java 24.9  
 **Auteur:** Aspose
 
@@ -247,15 +242,6 @@ A: Plaats vragen op het officiële [Aspose forum](https://forum.aspose.com/c/ema
 - [Hoe verbinding te maken met Exchange Server met Aspose.Email in Java: Stapsgewijze gids](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hoe een EWSClient‑instantie te maken met Aspose.Email voor Java: Exchange Server‑integratiegids](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Efficiënt verbinden en Exchange‑berichten opsommen met Aspose.Email voor Java: Een uitgebreide gids](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

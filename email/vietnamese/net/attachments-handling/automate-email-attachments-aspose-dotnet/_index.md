@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa tệp đính kèm email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, thêm nhiều tệp đính kèm và lưu email hiệu quả."
-"title": "Tự động hóa tệp đính kèm email bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa tệp đính kèm email bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa tệp đính kèm email với Aspose.Email cho .NET
 ## Cách Thêm Nhiều Tệp Đính Kèm Vào Email Bằng Aspose.Email Cho .NET
 ### Giới thiệu
@@ -147,11 +142,3 @@ A: Giới hạn thực tế phụ thuộc vào môi trường của bạn, nhưn
 - **Dùng thử miễn phí**: [Tải xuống phiên bản miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

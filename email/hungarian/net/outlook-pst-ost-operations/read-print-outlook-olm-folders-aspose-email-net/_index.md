@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Outlook OLM mappaútvonalainak olvasása és nyomtatása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -147,17 +142,21 @@ Ebben az útmutatóban megtanultad, hogyan olvashatod és nyomtathatod ki az Out
 Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Kezdd azzal, hogy kísérletezel a mellékelt kódrészletekkel, és igazítod őket az igényeidhez. Jó kódolást!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem hatékonyan a nagy OLM fájlokat?**
-   - Használjon pufferelt olvasási technikákat, és kezelje gondosan a memóriahasználatot a teljesítménybeli szűk keresztmetszetek elkerülése érdekében.
-   
-2. **Használható az Aspose.Email az OLM-en kívüli formátumokhoz is?**
-   - Igen, több e-mail fájlformátumot is támogat, például PST, MSG, EML és egyebeket.
-3. **Mi az előnye az ideiglenes jogosítvány használatának?**
-   - Egy ideiglenes licenc lehetővé teszi, hogy korlátozás nélkül kipróbálhassa az összes funkciót az értékelési időszak alatt.
-4. **Hogyan integrálhatom ezt a funkciót más rendszerekkel?**
-   - Használjon API végpontokat vagy adatexportálási mechanizmusokat a mappaszerkezeti információk CRM- vagy adatbázis-rendszerekkel való összekapcsolásához.
-5. **Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**
-   - Győződjön meg arról, hogy a .NET Core SDK telepítve van, és a Visual Studio beállítva van a fejlesztőgépén.
+
+**Hogyan kezelhetem hatékonyan a nagy OLM fájlokat?**  
+Használjon pufferelt olvasási technikákat, és kezelje gondosan a memóriahasználatot a teljesítménybeli szűk keresztmetszetek elkerülése érdekében.
+
+**Használható az Aspose.Email az OLM-en kívüli formátumokhoz is?**  
+Igen, több e-mail fájlformátumot is támogat, például PST, MSG, EML és egyebeket.
+
+**Mi az előnye az ideiglenes jogosítvány használatának?**  
+Egy ideiglenes licenc lehetővé teszi, hogy korlátozás nélkül kipróbálhassa az összes funkciót az értékelési időszak alatt.
+
+**Hogyan integrálhatom ezt a funkciót más rendszerekkel?**  
+Használjon API végpontokat vagy adatexportálási mechanizmusokat a mappaszerkezeti információk CRM- vagy adatbázis-rendszerekkel való összekapcsolásához.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**  
+Győződjön meg arról, hogy a .NET Core SDK telepítve van, és a Visual Studio beállítva van a fejlesztőgépén.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Kezd
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

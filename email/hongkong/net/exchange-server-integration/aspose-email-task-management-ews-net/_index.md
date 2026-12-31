@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 和 EWS 整合在 .NET 中實現高效的任務管理
 
 在當今快節奏的商業環境中，高效的任務管理對於處理多個專案或協調團隊至關重要。本教學將指導您使用 Aspose.Email .NET 整合 Exchange Web 服務 (EWS) 以實現無縫的任務管理。
@@ -168,11 +163,3 @@ A5：訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 尋求社群支
 - **購買**：如果需要，可以透過以下方式購買許可證 [Aspose 購買頁面](https://purchase.aspose.com/buy)
 - **免費試用**：免費試用 Aspose.Email [Aspose 免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**：申請臨時駕照 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /hu/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki msg mellékleteket az Aspose.Email for Java segítségével
 
 A modern üzleti munkafolyamatokban gyakran szükséges automatikusan kinyerni fájlokat az Outlook *.msg* e‑mailekből. A **How to extract msg** mellékletek az Aspose.Email for Java segítségével lehetővé teszi ezt anélkül, hogy saját MIME elemzőt írnánk, függetlenül attól, hogy az üzenetek helyi lemezen, egy Exchange szerveren vagy egy PST archívumban vannak. Ez az útmutató végigvezeti a teljes folyamaton, elmagyarázza, miért a megfelelő választás a könyvtár, és bemutatja, hogyan kezelhetők a kapcsolódó formátumok, például az EML és PST.
@@ -161,11 +157,3 @@ A: Egyetlen licenc lefedi az összes környezetet (fejlesztés, tesztelés, term
 - [E‑mail mellékletek kinyerése Java-val az Aspose.Email‑el – Teljes útmutató](/email/java/attachments-handling/)
 - [E‑mail mellékletek kinyerése PST‑ből Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Aspose Email Java Tnef mellékletek útmutató](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

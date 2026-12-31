@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u veilig e-mailverzending implementeert met Aspose.Email in .NET, met de nadruk op het instellen van een SSL/TLS-compatibele SMTP-client. Deze handleiding behandelt de configuratie, het veilig maken van e-mails en het optimaliseren van de prestaties."
-"title": "Hoe u beveiligde e-mails kunt verzenden in .NET met Aspose.Email&#58; een SSL SMTP-clienthandleiding"
+"title": "Hoe u beveiligde e-mails kunt verzenden in .NET met Aspose.Email: een SSL SMTP-clienthandleiding"
 "url": "/nl/net/security-authentication/secure-email-sending-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Veilige e-mails verzenden in .NET met Aspose.Email: een handleiding voor SSL SMTP-clients
 
 ## Invoering
@@ -188,11 +183,3 @@ Zeker! Je kunt een lijst met ontvangers of berichten configureren en doorlopen o
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog aan uw veilige e-mailreis met Aspose.Email voor .NET en verbeter de beveiliging van uw applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrazione di oggetti incorporati da e-mail con C#
-
 
 ## Introduzione agli oggetti incorporati nelle e-mail
 
@@ -121,11 +114,3 @@ Sì, è possibile manipolare gli oggetti incorporati estratti prima di salvarli.
 ### Dove posso trovare altri esempi di utilizzo di Aspose.Email per .NET?
 
 Puoi trovare altri esempi di codice e tutorial in [Riferimento API](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

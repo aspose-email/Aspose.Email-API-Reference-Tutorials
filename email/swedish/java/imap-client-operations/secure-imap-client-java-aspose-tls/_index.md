@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Säker IMAP-klientkonfiguration i Java med Aspose.Email
 
 ## Introduktion
@@ -138,20 +133,20 @@ Försök att implementera dessa lösningar i ditt projekt idag!
 
 ## FAQ-sektion
 
-1. **Hur verifierar jag om min server stöder TLS?**
-   - Kontrollera dokumentationen för din e-postleverantör eller server för information om vilka protokoll och portar som stöds.
+**Hur verifierar jag om min server stöder TLS?**  
+Kontrollera dokumentationen för din e-postleverantör eller server för information om vilka protokoll och portar som stöds.
 
-2. **Vad ska jag göra om jag stöter på autentiseringsfel?**
-   - Se till att inloggningsuppgifterna är korrekta och matchar de som används av andra IMAP-klienter som Thunderbird eller Outlook.
+**Vad ska jag göra om jag stöter på autentiseringsfel?**  
+Se till att inloggningsuppgifterna är korrekta och matchar de som används av andra IMAP-klienter som Thunderbird eller Outlook.
 
-3. **Kan jag anpassa säkerhetsalternativen ytterligare?**
-   - Ja, utforska `SecurityOptions` för att finjustera dina anslutningsinställningar baserat på specifika serverkrav.
+**Kan jag anpassa säkerhetsalternativen ytterligare?**  
+Ja, utforska `SecurityOptions` för att finjustera dina anslutningsinställningar baserat på specifika serverkrav.
 
-4. **Varför är multianslutningsläget viktigt för prestanda?**
-   - Det gör det möjligt att hämta flera e-postmeddelanden samtidigt, vilket minskar väntetider och förbättrar dataflödet i applikationer som bearbetar stora volymer e-postdata.
+**Varför är multianslutningsläget viktigt för prestanda?**  
+Det gör det möjligt att hämta flera e-postmeddelanden samtidigt, vilket minskar väntetider och förbättrar dataflödet i applikationer som bearbetar stora volymer e-postdata.
 
-5. **Vad händer om jag behöver en annan version av Aspose.Email?**
-   - Besök [Aspose-nedladdningar](https://releases.aspose.com/email/java/) sida för att hitta andra versioner eller söka efter uppdateringar på deras [Köpsida](https://purchase.aspose.com/buy).
+**Vad händer om jag behöver en annan version av Aspose.Email?**  
+Besök [Aspose-nedladdningar](https://releases.aspose.com/email/java/) sida för att hitta andra versioner eller söka efter uppdateringar på deras [Köpsida](https://purchase.aspose.com/buy).
 
 ## Resurser
 
@@ -161,11 +156,3 @@ Försök att implementera dessa lösningar i ditt projekt idag!
 - **Gratis provperiod**: [Aspose Gratis Provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

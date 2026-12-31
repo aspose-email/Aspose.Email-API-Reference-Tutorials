@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση Exchange Server με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ client.DeleteFromDistributionList(distributionLists[0], membersToDelete);
 - **Φόρουμ Υποστήριξης**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Εξερευνήστε αυτούς τους πόρους για να βελτιώσετε την κατανόηση και την εφαρμογή του Aspose.Email .NET στη διαχείριση λιστών διανομής του Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

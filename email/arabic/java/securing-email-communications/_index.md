@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأمين اتصالات البريد الإلكتروني باستخدام Aspose.Email لـ Java
-
 
 في عصرٍ تلعب فيه الاتصالات عبر البريد الإلكتروني دورًا محوريًا في المجالين الشخصي والمهني، أصبح ضمان أمان المعلومات الحساسة المُشاركة عبر البريد الإلكتروني أمرًا بالغ الأهمية. يُمكّن Aspose.Email لـ Java المطورين من تعزيز اتصالات البريد الإلكتروني، من خلال توفير تشفير قوي وتوقيعات رقمية وميزات أمان أخرى. في هذا البرنامج التعليمي الشامل، نتعمق في الجوانب المختلفة لتأمين اتصالات البريد الإلكتروني باستخدام Aspose.Email لـ Java.
 
@@ -32,11 +25,3 @@
 ## تأمين اتصالات البريد الإلكتروني باستخدام دروس Aspose.Email لـ Java
 ### [تشفير TLS مع Aspose.Email](./tls-encryption/)
 تعرّف على كيفية تطبيق تشفير TLS مع Aspose.Email لجافا. اتبع دليلنا خطوة بخطوة، مع الكود المصدري والأسئلة الشائعة، لضمان اتصال بريد إلكتروني آمن.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

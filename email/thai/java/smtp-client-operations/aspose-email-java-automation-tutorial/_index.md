@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการอีเมลอัตโนมัติด้วย Aspose.Email สำหรับ Java: การส่งและการซิงโครไนซ์ข้อความ
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ Aspose.Email Java นำเสนอแอปพลิเคชันอเน�
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/email/java/)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ศักยภาพทั้งหมดของ Aspose.Email Java เพื่อทำให้กระบวนการส่งอีเมลของคุณเป็นแบบอัตโนมัติและมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

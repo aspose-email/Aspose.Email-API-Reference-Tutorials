@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar servidores Exchange con Aspose.Email para .NET. Esta guía explica cómo conectarse mediante EWS, cómo listar subcarpetas y cómo optimizar sus flujos de trabajo de correo electrónico."
-"title": "Administración de servidores Exchange con Aspose.Email .NET&#58; una guía completa para la integración de EWS y el manejo de carpetas"
+"title": "Administración de servidores Exchange con Aspose.Email .NET: una guía completa para la integración de EWS y el manejo de carpetas"
 "url": "/es/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar las conexiones de Exchange Server y la administración de carpetas con Aspose.Email .NET
 
 ## Introducción
@@ -190,20 +185,20 @@ Ya domina la conexión a un servidor Exchange mediante EWS y el listado de subca
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca que facilita la gestión del correo electrónico a través de varios protocolos como EWS.
-   
-2. **¿Cómo obtengo una licencia para Aspose.Email?**
-   - Puede comenzar con una prueba gratuita, solicitar una licencia temporal o comprar una licencia completa.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca que facilita la gestión del correo electrónico a través de varios protocolos como EWS.
 
-3. **¿Puedo utilizar Aspose.Email sin un servidor Exchange?**
-   - Sí, admite múltiples protocolos y servicios de correo electrónico más allá de los servidores Exchange.
+**¿Cómo obtengo una licencia para Aspose.Email?**  
+Puede comenzar con una prueba gratuita, solicitar una licencia temporal o comprar una licencia completa.
 
-4. **¿Cuáles son los beneficios de utilizar EWS con Aspose.Email?**
-   - Proporciona acceso detallado a los datos del buzón de Exchange, lo que permite capacidades de gestión avanzadas.
+**¿Puedo utilizar Aspose.Email sin un servidor Exchange?**  
+Sí, admite múltiples protocolos y servicios de correo electrónico más allá de los servidores Exchange.
 
-5. **¿Cómo puedo solucionar problemas de conectividad con mi servidor Exchange?**
-   - Verifique sus credenciales de red, verifique la disponibilidad del servidor y asegúrese de estar utilizando la URI correcta para su configuración.
+**¿Cuáles son los beneficios de utilizar EWS con Aspose.Email?**  
+Proporciona acceso detallado a los datos del buzón de Exchange, lo que permite capacidades de gestión avanzadas.
+
+**¿Cómo puedo solucionar problemas de conectividad con mi servidor Exchange?**  
+Verifique sus credenciales de red, verifique la disponibilidad del servidor y asegúrese de estar utilizando la URI correcta para su configuración.
 
 ## Recursos
 
@@ -211,11 +206,3 @@ Ya domina la conexión a un servidor Exchange mediante EWS y el listado de subca
 - **Descargar**: [Comunicados de Aspose.Email](https://releases.aspose.com/email/net/)
 - **Compra**: [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Prueba gratuita de Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

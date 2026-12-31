@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить клиент .NET SMTP с помощью Aspose.Email, включая методы аутентификации, параметры доставки и настройки времени ожидания для надежной связи по электронной почте."
-"title": "Как настроить SMTP-клиент .NET с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Как настроить SMTP-клиент .NET с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить SMTP-клиент .NET с Aspose.Email: подробное руководство
 
 ## Введение
@@ -167,11 +162,3 @@ A: Распространенные проблемы включают невер
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Теперь, когда вы вооружены знаниями и инструментами, начните внедрять Aspose.Email в свои проекты .NET для беспрепятственной интеграции электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

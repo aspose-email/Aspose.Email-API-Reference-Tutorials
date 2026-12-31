@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie niestandardowej klasy TestUser w .NET przy użyciu Aspose.Email do operacji MAPI
 
 ## Wstęp
@@ -187,20 +182,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak zaprojektować niestandardowy `Te
 
 ## Sekcja FAQ
 
-1. **Czym jest przeciążanie operatorów w języku C#?**
-   - Przeciążanie operatorów pozwala na dostosowanie zachowania standardowych operatorów (np. `==`) na własne zajęcia.
+**Czym jest przeciążanie operatorów w języku C#?**  
+Przeciążanie operatorów pozwala na dostosowanie zachowania standardowych operatorów (np. `==`) na własne zajęcia.
 
-2. **Jak zainstalować Aspose.Email za pomocą NuGet?**
-   - Otwórz interfejs użytkownika Menedżera pakietów NuGet, wyszukaj „Aspose.Email” i kliknij Zainstaluj.
+**Jak zainstalować Aspose.Email za pomocą NuGet?**  
+Otwórz interfejs użytkownika Menedżera pakietów NuGet, wyszukaj „Aspose.Email” i kliknij Zainstaluj.
 
-3. **Czy mogę używać Aspose.Email w projekcie komercyjnym?**
-   - Tak, ale po zakończeniu bezpłatnego okresu próbnego musisz zakupić licencję.
+**Czy mogę używać Aspose.Email w projekcie komercyjnym?**  
+Tak, ale po zakończeniu bezpłatnego okresu próbnego musisz zakupić licencję.
 
-4. **Czym jest konwersja niejawna w języku C#?**
-   - Konwersja niejawna pozwala na użycie obiektu jednego typu jako innego, bez konieczności jawnego rzutowania.
+**Czym jest konwersja niejawna w języku C#?**  
+Konwersja niejawna pozwala na użycie obiektu jednego typu jako innego, bez konieczności jawnego rzutowania.
 
-5. **Jak radzić sobie z wartościami null w porównaniach użytkowników?**
-   - Upewnij się, że `Equals` Metoda ta sprawnie obsługuje sprawdzanie wartości null, zwracając wartość false, jeśli którykolwiek z operandów ma wartość null.
+**Jak radzić sobie z wartościami null w porównaniach użytkowników?**  
+Upewnij się, że `Equals` Metoda ta sprawnie obsługuje sprawdzanie wartości null, zwracając wartość false, jeśli którykolwiek z operandów ma wartość null.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email dla .NET](https://reference.aspose.com/email/net/)
@@ -211,11 +206,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak zaprojektować niestandardowy `Te
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Wdrażając te kroki, możesz skutecznie tworzyć i zarządzać niestandardowymi klasami użytkowników w środowisku .NET, wykorzystując jednocześnie zaawansowane funkcje pakietu Aspose.Email do usprawnienia obsługi poczty e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

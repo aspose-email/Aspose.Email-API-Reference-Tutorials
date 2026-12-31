@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando arquivos de e-mail HTML usando C# - Salvar como HTML
-
 
 ## Introdução à criação de arquivos de e-mail HTML
 
@@ -121,11 +114,3 @@ Sim, o Aspose.Email suporta .NET Core, permitindo que você crie aplicativos mul
 ### Onde posso encontrar mais exemplos e documentação?
 
 Você pode explorar exemplos abrangentes e documentação detalhada sobre o [Documentação do Aspose.Email](https://reference.aspose.com/email/net) página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

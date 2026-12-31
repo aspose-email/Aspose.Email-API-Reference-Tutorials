@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengelola Janji Kalender MAPI dengan Aspose.Email untuk .NET
 
 ## Perkenalan
 
 Mengelola kalender dan janji temu secara efisien sangat penting dalam dunia bisnis yang serba cepat saat ini. Baik Anda menyelenggarakan rapat, melacak acara, atau merencanakan jadwal, memiliki sistem yang terorganisasi dengan baik dapat menghemat waktu dan mencegah peluang yang terlewat. Panduan ini akan memandu Anda membuat janji temu kalender MAPI dan menambahkannya ke file PST baru menggunakan Aspose.Email for .NET—pustaka yang tangguh untuk mengelola pesan email dan format data terkait.
-
-**Kata kunci:** Aspose.Email untuk .NET, Kalender MAPI, Manajemen File PST
 
 ### Apa yang Akan Anda Pelajari:
 - Menyiapkan lingkungan Aspose.Email
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // Buat janji temu kalender MAPI
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

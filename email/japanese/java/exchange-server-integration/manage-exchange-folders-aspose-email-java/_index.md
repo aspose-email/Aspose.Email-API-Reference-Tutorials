@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Exchange フォルダーを作成および管理する方法
 
 ### 導入
@@ -171,11 +166,3 @@ Aspose.Email for Java は数多くの実用的なアプリケーションを提�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドは、Aspose.Email for Java を使用して Exchange フォルダーを効率的に管理するために必要なツールと知識を習得することを目的としています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

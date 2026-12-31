@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज कैलेंडर को कैसे कनेक्ट करें
 
 ## परिचय
@@ -213,11 +208,3 @@ for (MapiCalendar cal : mapiCalendarList) {
 
 ## निष्कर्ष
 इस ट्यूटोरियल में, हमने यह पता लगाया है कि जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज सर्वर से कैसे कनेक्ट किया जाए और कैलेंडर आइटम कैसे प्रबंधित किए जाएँ। इन चरणों का पालन करके, आप अपने जावा अनुप्रयोगों में एक्सचेंज कैलेंडर कार्यक्षमताओं को प्रभावी ढंग से एकीकृत कर सकते हैं, जिससे उत्पादकता और स्वचालन क्षमताएँ बढ़ जाती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

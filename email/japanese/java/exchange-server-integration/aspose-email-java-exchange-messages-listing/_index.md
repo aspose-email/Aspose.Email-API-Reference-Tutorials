@@ -66,10 +66,6 @@ url: /ja/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exchange に接続し、Javaでパブリックフォルダーを一覧表示する方法
 
 ## はじめに
@@ -275,10 +271,3 @@ A: `Logger.setLevel(Level.INFO)` を設定し、出力先をファイルまた�
 - [Java で Aspose.Email を使用して Exchange サーバーに接続する方法：ステップバイステップガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java を使用して Exchange サーバーフォルダーに接続し一覧表示する方法](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Aspose.Email for Java を使用した Exchange サーバーフォルダー管理：包括的ガイド](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

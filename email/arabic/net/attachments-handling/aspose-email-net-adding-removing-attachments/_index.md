@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: إضافة مرفقات البريد الإلكتروني وإزالتها
 
 ## مقدمة
@@ -184,11 +179,3 @@ A4: تأكد من صحة مسارات الملفات وإمكانية الوصو
 - **نسخة تجريبية مجانية:** [ابدأ بالتجربة المجانية](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [منتدى مجتمع Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

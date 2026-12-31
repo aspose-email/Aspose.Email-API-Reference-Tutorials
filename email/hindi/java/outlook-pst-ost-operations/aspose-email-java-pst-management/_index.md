@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Aspose.Email for Java के साथ Outlook PST फ़ाइलें कैसे बनाएँ और प्रबंधित करें। यह गाइड सेटअप, PST फ़ाइलें बनाना, फ़ोल्डर जोड़ना और दस्तावेज़ सम्मिलित करना शामिल करता है।"
-"title": "Aspose.Email for Java का उपयोग करके PST फ़ाइलें कैसे बनाएँ और प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Email for Java का उपयोग करके PST फ़ाइलें कैसे बनाएँ और प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/java/outlook-pst-ost-operations/aspose-email-java-pst-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java को कैसे लागू करें: PST फ़ाइलें बनाएँ और प्रबंधित करें
 
 ## परिचय
@@ -208,11 +203,3 @@ pst.dispose();
 - **प्रलेखन**: [Aspose.Email जावा संदर्भ](https://reference.aspose.com/email/java/)
 - **Java के लिए Aspose.Email डाउनलोड करें**: [विज्ञप्ति पृष्ठ](https://releases.aspose.com/email/java/)
 - **खरीद या परीक्षण लाइसेंस**: [Aspose खरीद](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

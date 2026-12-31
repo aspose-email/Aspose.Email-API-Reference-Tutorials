@@ -51,11 +51,6 @@ url: /pl/java/email-message-operations/load-display-eml-emails-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i wyświetlać wiadomości EML przy użyciu Aspose.Email dla Javy
 
 ## Wprowadzenie
@@ -261,12 +256,3 @@ You've now learned how to **read eml file**, load it into a `MailMessage` object
 - [Wyodrębnianie tekstu ciała HTML z e‑maili przy użyciu Aspose.Email dla Javy](/email/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/)
 - [Odczyt pliku eml w Javie i przeglądanie załączników przy użyciu Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Konwersja EML do MSG przy użyciu Aspose.Email dla Javy: Kompletny przewodnik](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

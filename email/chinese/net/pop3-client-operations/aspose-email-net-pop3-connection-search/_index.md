@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 连接和搜索 POP3 电子邮件
 
 **使用 Aspose.Email for .NET 掌握电子邮件管理：POP3 连接和搜索综合指南**
@@ -200,21 +195,18 @@ namespace EmailSearchExample
 准备好实施这些解决方案了吗？不妨在下一个项目中尝试一下，亲眼见证效率的提升！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 一个强大的库，可简化 .NET 应用程序中的电子邮件操作，提供连接到 POP3 服务器和应用搜索过滤器等功能。
-2. **我需要任何特殊设置才能使用 Aspose.Email 吗？**
-   - 确保您拥有兼容的 .NET 环境并可以访问您的 POP3 服务器凭据。
-3. **这个图书馆能处理大量的电子邮件吗？**
-   - 是的，它是为在小型和企业环境中高效处理电子邮件操作而设计的。
-4. **使用 Aspose.Email 处理敏感数据有多安全？**
-   - 它支持安全连接（POP3S）并遵守安全和数据保护的最佳实践。
-5. **我可以在哪里找到更多资源或支持？**
-   - 访问 [Aspose 文档](https://docs.aspose.com/email/net/) 以及社区论坛以获得进一步的帮助。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什么是 Aspose.Email for .NET？**  
+一个强大的库，可简化 .NET 应用程序中的电子邮件操作，提供连接到 POP3 服务器和应用搜索过滤器等功能。
 
-{{< /blocks/products/pf/main-container >}}
+**我需要任何特殊设置才能使用 Aspose.Email 吗？**  
+确保您拥有兼容的 .NET 环境并可以访问您的 POP3 服务器凭据。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**这个图书馆能处理大量的电子邮件吗？**  
+是的，它是为在小型和企业环境中高效处理电子邮件操作而设计的。
 
-{{< blocks/products/products-backtop-button >}}
+**使用 Aspose.Email 处理敏感数据有多安全？**  
+它支持安全连接（POP3S）并遵守安全和数据保护的最佳实践。
+
+**我可以在哪里找到更多资源或支持？**  
+访问 [Aspose 文档](https://docs.aspose.com/email/net/) 以及社区论坛以获得进一步的帮助。

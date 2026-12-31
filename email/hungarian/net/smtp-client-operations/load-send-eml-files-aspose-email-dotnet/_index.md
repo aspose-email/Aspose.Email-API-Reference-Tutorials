@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML fájlok betöltése és küldése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -165,20 +160,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbálj m
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a mellékleteket EML fájlok betöltésekor?**
-   - Használd a `MailMessage.Attachments` tulajdonság a fájlmellékletek kezeléséhez.
+**Hogyan kezeljem a mellékleteket EML fájlok betöltésekor?**  
+Használd a `MailMessage.Attachments` tulajdonság a fájlmellékletek kezeléséhez.
 
-2. **Az Aspose.Email támogat más e-mail formátumokat is az EML-en kívül?**
-   - Igen, támogatja a különféle formátumokat, beleértve az MSG-t és az MHT-t.
+**Az Aspose.Email támogat más e-mail formátumokat is az EML-en kívül?**  
+Igen, támogatja a különféle formátumokat, beleértve az MSG-t és az MHT-t.
 
-3. **Mi van, ha az SMTP-kiszolgálóm SSL/TLS-t igényel?**
-   - Konfigurálja a `SmtpClient` a megfelelő biztonsági beállításokkal a `client.SecurityOptions`.
+**Mi van, ha az SMTP-kiszolgálóm SSL/TLS-t igényel?**  
+Konfigurálja a `SmtpClient` a megfelelő biztonsági beállításokkal a `client.SecurityOptions`.
 
-4. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-5. **Milyen gyakori hibákat követhetek el e-mailek küldésekor, és hogyan javíthatom ki őket?**
-   - Gyakori problémák lehetnek a helytelen hitelesítő adatok vagy a szerverbeállítások. Győződjön meg arról, hogy minden konfiguráció megfelel az SMTP-szolgáltató követelményeinek.
+**Milyen gyakori hibákat követhetek el e-mailek küldésekor, és hogyan javíthatom ki őket?**  
+Gyakori problémák lehetnek a helytelen hitelesítő adatok vagy a szerverbeállítások. Győződjön meg arról, hogy minden konfiguráció megfelel az SMTP-szolgáltató követelményeinek.
 
 ## Erőforrás
 
@@ -191,11 +186,3 @@ További tanulásért és támogatásért tekintse meg ezeket a forrásokat:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az átfogó útmutatóval minden szükséges eszközzel felkészülhetsz arra, hogy elkezdhesd használni az Aspose.Email for .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

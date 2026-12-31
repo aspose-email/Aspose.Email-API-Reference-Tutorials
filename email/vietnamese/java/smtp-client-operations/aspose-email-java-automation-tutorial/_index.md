@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa quy trình email bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, gửi email qua EWSClient và đồng bộ hóa tin nhắn hiệu quả."
-"title": "Tự động hóa email với Aspose.Email cho Java&#58; Hướng dẫn toàn diện về hoạt động của máy khách SMTP"
+"title": "Tự động hóa email với Aspose.Email cho Java: Hướng dẫn toàn diện về hoạt động của máy khách SMTP"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-automation-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tự động hóa email với Aspose.Email cho Java: Gửi và đồng bộ hóa tin nhắn
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Sẵn sàng đưa kỹ năng tự động hóa email Java của bạn lên một
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/email/java/)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể khai thác toàn bộ tiềm năng của Aspose.Email Java để tự động hóa quy trình email của mình một cách hiệu quả. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

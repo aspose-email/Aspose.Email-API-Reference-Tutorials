@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo hacer copias de seguridad de carpetas de Exchange con Aspose.Email para .NET
 
 ## Introducción
@@ -170,11 +165,3 @@ A5: La versión de prueba permite probar todas las funciones, pero podría inclu
 - **Licencia de compra**: [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchaselicense.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

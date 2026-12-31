@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建电子邮件：分步指南
 
 ## 介绍
@@ -148,20 +143,20 @@ Aspose.Email for .NET 功能多样，提供多种实际应用：
 
 ## 常见问题解答部分
 
-1. **我可以在商业应用程序中使用 Aspose.Email for .NET 吗？**
-   - 是的，只要您拥有 Aspose 颁发的适当许可证。
+**我可以在商业应用程序中使用 Aspose.Email for .NET 吗？**  
+是的，只要您拥有 Aspose 颁发的适当许可证。
 
-2. **Aspose.Email 可以处理哪些文件格式？**
-   - 它支持多种格式，包括 EML、MSG 和 MHTML 等。
+**Aspose.Email 可以处理哪些文件格式？**  
+它支持多种格式，包括 EML、MSG 和 MHTML 等。
 
-3. **Aspose.Email 是否与所有版本的 .NET 兼容？**
-   - 是的，它与大多数最新的 .NET 框架兼容。
+**Aspose.Email 是否与所有版本的 .NET 兼容？**  
+是的，它与大多数最新的 .NET 框架兼容。
 
-4. **如何管理大量电子邮件？**
-   - 尽可能利用高效的内存管理实践和批处理。
+**如何管理大量电子邮件？**  
+尽可能利用高效的内存管理实践和批处理。
 
-5. **如果我在保存电子邮件时遇到错误怎么办？**
-   - 确保路径正确且文件权限设置适当。
+**如果我在保存电子邮件时遇到错误怎么办？**  
+确保路径正确且文件权限设置适当。
 
 ## 资源
 
@@ -174,11 +169,3 @@ Aspose.Email for .NET 功能多样，提供多种实际应用：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for .NET 构建您的电子邮件管理解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

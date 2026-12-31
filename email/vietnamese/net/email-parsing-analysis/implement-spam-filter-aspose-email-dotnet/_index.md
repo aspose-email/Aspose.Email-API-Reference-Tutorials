@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách thiết lập và đào tạo bộ lọc thư rác Bayesian với Aspose.Email cho .NET. Nâng cao khả năng quản lý email của bạn bằng cách lọc thư rác hiệu quả."
-"title": "Triển khai Bộ lọc thư rác Bayesian bằng Aspose.Email .NET&#58; Hướng dẫn từng bước"
+"title": "Triển khai Bộ lọc thư rác Bayesian bằng Aspose.Email .NET: Hướng dẫn từng bước"
 "url": "/vi/net/email-parsing-analysis/implement-spam-filter-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Bộ lọc thư rác Bayesian bằng Aspose.Email .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -221,11 +216,3 @@ Hãy cân nhắc việc bổ sung thêm nhiều mẫu đa dạng hơn vào tập
 
 **Câu hỏi 5: Tôi nên cập nhật cơ sở dữ liệu bộ lọc thư rác của mình bao lâu một lần?**
 Việc cập nhật thường xuyên đảm bảo bộ lọc thích ứng với các loại thư rác mới, đồng thời duy trì hiệu quả theo thời gian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

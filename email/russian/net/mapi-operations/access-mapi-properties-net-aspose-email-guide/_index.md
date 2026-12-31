@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как получить доступ и извлечь именованные свойства MAPI из вложений электронной почты с помощью Aspose.Email для .NET. Это руководство упрощает процесс, делая его доступным для разработчиков на всех уровнях."
-"title": "Доступ к свойствам MAPI в .NET с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Доступ к свойствам MAPI в .NET с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к свойствам MAPI в .NET с помощью Aspose.Email: подробное руководство
 
 ## Введение
@@ -195,11 +190,3 @@ Aspose.Email для .NET упрощает задачи обработки эле
 ## Ресурсы
 - **Документация**: [Документация Aspose.Email для .NET](https://reference.aspose.com/email/net/)
 - **Скачать**: [Релизы Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

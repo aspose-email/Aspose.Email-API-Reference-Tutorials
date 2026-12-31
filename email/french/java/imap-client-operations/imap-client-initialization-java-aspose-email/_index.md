@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'initialisation et la configuration du client IMAP en Java avec Aspose.Email
 
 ## Introduction
@@ -63,11 +58,4 @@ Créer un `ImapClient` objet, spécifiant les détails et les informations d'ide
 ```java
 // Établir une connexion au serveur IMAP
 ImapClient client = new ImapClient("server.domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

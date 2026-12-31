@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailek aláírása DKIM-mel C# kód használatával
-
 
 A mai digitális világban kiemelkedő fontosságú az e-mail kommunikáció hitelességének és integritásának biztosítása. Ennek egyik módja a DomainKeys Identified Mail (DKIM) aláírások használata. Ebben a lépésről lépésre bemutatjuk, hogyan írhatunk alá e-maileket DKIM-mel C# és a hatékony Aspose.Email for .NET könyvtár használatával.
 
@@ -131,11 +124,3 @@ DKIM aláírásban gyakran szerepeltetendő fejlécek a „Feladó”, a „Tár
 ### 5. kérdés: A DKIM az egyetlen módszer az e-mail hitelesítésre?
 
 Nem, vannak más módszerek is, mint például az SPF és a DMARC, amelyeket a DKIM-mel együtt használnak a fokozott e-mail biztonság érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

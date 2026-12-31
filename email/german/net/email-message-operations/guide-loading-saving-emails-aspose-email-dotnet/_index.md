@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie EML-Dateien laden und mit Aspose.Email für .NET als MSG speichern, wobei die ursprünglichen Zeitstempel erhalten bleiben. Verbessern Sie noch heute Ihre E-Mail-Verwaltung."
-"title": "Meistern Sie die E-Mail-Verarbeitung&#58; Laden und Speichern von E-Mails mit Aspose.Email .NET"
+"title": "Meistern Sie die E-Mail-Verarbeitung: Laden und Speichern von E-Mails mit Aspose.Email .NET"
 "url": "/de/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Handling meistern: E-Mails laden und speichern mit Aspose.Email .NET
 
 ## Einführung
@@ -180,11 +175,3 @@ A5: Überprüfen Sie die Paketversionen, stellen Sie die korrekten Projektrefere
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, die E-Mail-Verarbeitung mit Aspose.Email für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

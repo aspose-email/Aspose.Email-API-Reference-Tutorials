@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nové poštovní zprávy v C#
-
 
 Chcete vylepšit svou C# aplikaci přidáním možnosti programově odesílat e-maily? Díky síle Aspose.Email pro .NET můžete bezproblémově integrovat e-mailové funkce do své aplikace. V tomto podrobném návodu vás provedeme procesem vytvoření nové e-mailové zprávy pomocí Aspose.Email pro .NET, doplněným příklady zdrojového kódu.
 
@@ -131,11 +124,3 @@ Gratulujeme! Úspěšně jste se naučili, jak vytvořit novou e-mailovou zpráv
    Komplexní dokumentaci a příklady kódu naleznete na [Referenční informace k API Aspose.Email](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

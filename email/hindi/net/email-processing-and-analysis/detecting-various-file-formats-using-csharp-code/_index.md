@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# कोड का उपयोग करके विभिन्न फ़ाइल स्वरूपों का पता लगाना
-
 
 एक डेवलपर के रूप में, फ़ाइल के प्रारूप की पहचान करना प्रोसेसिंग और हेरफेर के लिए महत्वपूर्ण है। .NET के लिए Aspose.Email के साथ, आप फ़ाइल प्रारूपों का सटीक रूप से पता लगा सकते हैं। यह गाइड स्रोत कोड के साथ एक चरण-दर-चरण ट्यूटोरियल प्रदान करता है, जिसमें C# और .NET के लिए Aspose.Email का उपयोग करके विभिन्न फ़ाइल प्रारूपों का पता लगाने का तरीका बताया गया है।
 
@@ -127,11 +120,3 @@ namespace FileFormatDetectionDemo
 ### मैं .NET के लिए Aspose.Email हेतु विस्तृत दस्तावेज़ कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण, कोड नमूने और संसाधनों के लिए, यहां जाएं [.NET API संदर्भ के लिए Aspose.Email](https://reference.aspose.com/email/net) पृष्ठ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

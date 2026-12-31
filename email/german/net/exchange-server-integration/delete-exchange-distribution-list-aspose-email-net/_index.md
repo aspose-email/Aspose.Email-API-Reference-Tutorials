@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-Verteilerlisten mit Aspose.Email für .NET löschen
 
 ## Einführung
@@ -142,16 +137,21 @@ Sie haben nun gelernt, wie Sie eine Exchange-Verteilerliste mit Aspose.Email fü
 Bereit für die Implementierung dieser Lösung? Testen Sie sie noch heute und optimieren Sie Ihre Exchange-Verwaltung!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email .NET?**
-   - Eine leistungsstarke Bibliothek, die eine nahtlose Interaktion mit E-Mail-Servern, einschließlich Microsoft Exchange, ermöglicht.
-2. **Wie gehe ich mit Ausnahmen beim Löschen einer Liste um?**
-   - Verwenden Sie Try-Catch-Blöcke, um mögliche Fehler während des Löschvorgangs zu verwalten.
-3. **Kann diese Methode für andere Listentypen verwendet werden?**
-   - Obwohl der Schwerpunkt auf Verteilerlisten liegt, gibt es ähnliche Methoden für Kontaktgruppen und Ressourcenlisten.
-4. **Welche Fallstricke gibt es häufig bei der Verwendung von Aspose.Email .NET?**
-   - Zu den häufigsten Problemen zählen falsche Anmeldeinformationen und Probleme mit der Netzwerkverbindung.
-5. **Gibt es eine Möglichkeit, alle Verteilerlisten vor dem Löschen aufzulisten?**
-   - Ja, Sie können `client.ListDistributionLists()` um alle verfügbaren Listen zur Überprüfung abzurufen.
+
+**Was ist Aspose.Email .NET?**  
+Eine leistungsstarke Bibliothek, die eine nahtlose Interaktion mit E-Mail-Servern, einschließlich Microsoft Exchange, ermöglicht.
+
+**Wie gehe ich mit Ausnahmen beim Löschen einer Liste um?**  
+Verwenden Sie Try-Catch-Blöcke, um mögliche Fehler während des Löschvorgangs zu verwalten.
+
+**Kann diese Methode für andere Listentypen verwendet werden?**  
+Obwohl der Schwerpunkt auf Verteilerlisten liegt, gibt es ähnliche Methoden für Kontaktgruppen und Ressourcenlisten.
+
+**Welche Fallstricke gibt es häufig bei der Verwendung von Aspose.Email .NET?**  
+Zu den häufigsten Problemen zählen falsche Anmeldeinformationen und Probleme mit der Netzwerkverbindung.
+
+**Gibt es eine Möglichkeit, alle Verteilerlisten vor dem Löschen aufzulisten?**  
+Ja, Sie können `client.ListDistributionLists()` um alle verfügbaren Listen zur Überprüfung abzurufen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Bereit für die Implementierung dieser Lösung? Testen Sie sie noch heute und op
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Erkunden Sie diese Ressourcen für ausführlichere Informationen und Unterstützung bei der Verwendung **Aspose.Email .NET** effektiv.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

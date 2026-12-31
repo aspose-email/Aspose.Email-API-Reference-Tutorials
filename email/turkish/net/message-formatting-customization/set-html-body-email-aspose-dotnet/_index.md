@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Bir E-postada HTML Gövdesi Nasıl Ayarlanır
 
 ## giriiş
@@ -168,11 +163,3 @@ C: Evet, performansı optimize etmek için doğru yapılandırmayla toplu işlem
 - **Ücretsiz Deneme**: [Ücretsiz Aspose E-postayı deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

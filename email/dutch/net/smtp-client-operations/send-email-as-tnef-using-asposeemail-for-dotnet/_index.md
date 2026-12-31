@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails met uitgebreide bijlagen kunt versturen met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, SMTP-configuratie en praktische toepassingen."
-"title": "E-mails verzenden als TNEF met Aspose.Email voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "E-mails verzenden als TNEF met Aspose.Email voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden als TNEF met Aspose.Email voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -160,20 +155,20 @@ Je beheerst nu het verzenden van e-mails als TNEF met Aspose.Email voor .NET. De
 
 ## FAQ-sectie
 
-1. **Wat is TNEF?**
-   - TNEF staat voor Transport Neutral Encapsulation Format en wordt door Outlook gebruikt om bijlagen met rijke inhoud te versturen.
-   
-2. **Kan ik Aspose.Email gebruiken met andere .NET-frameworks?**
-   - Ja, zorg voor compatibiliteit met uw specifieke versie van .NET.
+**Wat is TNEF?**  
+TNEF staat voor Transport Neutral Encapsulation Format en wordt door Outlook gebruikt om bijlagen met rijke inhoud te versturen.
 
-3. **Hoe ga ik om met e-mailversleuteling met TNEF?**
-   - Gebruik de `SecurityOptions` eigendom in de `SmtpClient` om beveiligingsinstellingen te configureren.
+**Kan ik Aspose.Email gebruiken met andere .NET-frameworks?**  
+Ja, zorg voor compatibiliteit met uw specifieke versie van .NET.
 
-4. **Wat als mijn SMTP-server TNEF niet ondersteunt?**
-   - Mogelijk moet u een andere server kiezen of de functionaliteit van uw toepassing aanpassen.
+**Hoe ga ik om met e-mailversleuteling met TNEF?**  
+Gebruik de `SecurityOptions` eigendom in de `SmtpClient` om beveiligingsinstellingen te configureren.
 
-5. **Hoe kan ik veelvoorkomende problemen met Aspose.Email voor .NET oplossen?**
-   - Raadpleeg de [Aspose Forum](https://forum.aspose.com/c/email/10) voor communityondersteuning en tips voor probleemoplossing.
+**Wat als mijn SMTP-server TNEF niet ondersteunt?**  
+Mogelijk moet u een andere server kiezen of de functionaliteit van uw toepassing aanpassen.
+
+**Hoe kan ik veelvoorkomende problemen met Aspose.Email voor .NET oplossen?**  
+Raadpleeg de [Aspose Forum](https://forum.aspose.com/c/email/10) voor communityondersteuning en tips voor probleemoplossing.
 
 ## Bronnen
 
@@ -184,11 +179,3 @@ Je beheerst nu het verzenden van e-mails als TNEF met Aspose.Email voor .NET. De
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie via [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
 
 Klaar om het uit te proberen? Door deze oplossing in uw projecten te implementeren, verbetert u de manier waarop u e-mailcommunicatie verwerkt en zorgt u ervoor dat rijke content nauwkeurig en effectief wordt geleverd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

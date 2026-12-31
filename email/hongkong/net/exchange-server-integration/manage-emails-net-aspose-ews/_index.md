@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email EWS 在 .NET 中管理電子郵件：Exchange Server 整合綜合指南
 
 ## 介紹
@@ -165,20 +160,20 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 
 ## 常見問題部分
 
-1. **什麼是 Exchange Web 服務 (EWS)？**
-   - EWS 提供對 Exchange Server 功能的程式存取，實現與電子郵件、行事曆、聯絡人等的互動。
+**什麼是 Exchange Web 服務 (EWS)？**  
+EWS 提供對 Exchange Server 功能的程式存取，實現與電子郵件、行事曆、聯絡人等的互動。
 
-2. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
 
-3. **我可以在多執行緒環境中使用 Aspose.Email 嗎？**
-   - 是的，但要妥善管理實例以避免執行緒之間發生衝突。
+**我可以在多執行緒環境中使用 Aspose.Email 嗎？**  
+是的，但要妥善管理實例以避免執行緒之間發生衝突。
 
-4. **連線到 Exchange Server 時常見問題有哪些？**
-   - 網路連線問題、憑證不正確或伺服器停機可能會導致連線失敗。
+**連線到 Exchange Server 時常見問題有哪些？**  
+網路連線問題、憑證不正確或伺服器停機可能會導致連線失敗。
 
-5. **如何使用 Aspose.Email 優化電子郵件處理效能？**
-   - 使用非同步操作和適當的資源管理技術來提高效率。
+**如何使用 Aspose.Email 優化電子郵件處理效能？**  
+使用非同步操作和適當的資源管理技術來提高效率。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -187,11 +182,3 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 - [免費試用版](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιστοποιήστε τα συνημμένα MSG αφαιρώντας ιδιότητες με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ A5: Τα οφέλη περιλαμβάνουν ισχυρή υποστήριξη
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Κάντε το επόμενο βήμα στην τελειοποίηση της επεξεργασίας email με το Aspose.Email για .NET και βελτιστοποιήστε τα συνημμένα σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren und benennen Sie Ordner mit Aspose.Email .NET ImapClient
 
 ## Einführung
@@ -129,20 +124,21 @@ Sie beherrschen nun die Einrichtung eines `ImapClient` und benennen Sie Ordner m
 Erwägen Sie als nächste Schritte, erweiterte Funktionen der Aspose.Email-Bibliothek zu erkunden oder diese Funktionen in größere Anwendungen zu integrieren.
 
 ## FAQ-Bereich
-**F1: Was ist Aspose.Email für .NET?**
-- **A**: Es handelt sich um eine umfassende Bibliothek, die die Arbeit mit E-Mail-Protokollen in .NET-Umgebungen vereinfacht.
 
-**F2: Wie gehe ich mit Ausnahmen beim Umbenennen von Ordnern um?**
-- **A**: Verwenden Sie Try-Catch-Blöcke, um alle Probleme während Ordnervorgängen ordnungsgemäß zu erfassen und zu beheben.
+**F1: Was ist Aspose.Email für .NET?**  
+**A**: Es handelt sich um eine umfassende Bibliothek, die die Arbeit mit E-Mail-Protokollen in .NET-Umgebungen vereinfacht.
 
-**F3: Kann Aspose.Email für .NET mit anderen E-Mail-Anbietern außer Gmail funktionieren?**
-- **A**: Ja, es werden verschiedene IMAP-Server unterstützt. Stellen Sie einfach sicher, dass Sie die richtigen Serverdetails angeben.
+**F2: Wie gehe ich mit Ausnahmen beim Umbenennen von Ordnern um?**  
+**A**: Verwenden Sie Try-Catch-Blöcke, um alle Probleme während Ordnervorgängen ordnungsgemäß zu erfassen und zu beheben.
 
-**F4: Was passiert, wenn beim Umbenennen die Fehlermeldung „Ordner nicht gefunden“ auftritt?**
-- **A**: Überprüfen Sie, ob der Ordnername richtig geschrieben ist und in Ihrem Postfach vorhanden ist, bevor Sie versuchen, ihn umzubenennen.
+**F3: Kann Aspose.Email für .NET mit anderen E-Mail-Anbietern außer Gmail funktionieren?**  
+**A**: Ja, es werden verschiedene IMAP-Server unterstützt. Stellen Sie einfach sicher, dass Sie die richtigen Serverdetails angeben.
 
-**F5: Gibt es eine Möglichkeit, diese Funktionen zu testen, ohne meine tatsächlichen E-Mail-Anmeldeinformationen zu verwenden?**
-- **A**: Erwägen Sie die Einrichtung eines dedizierten Testkontos auf Ihrem IMAP-Server oder verwenden Sie Mock-Dienste für Entwicklungszwecke.
+**F4: Was passiert, wenn beim Umbenennen die Fehlermeldung „Ordner nicht gefunden“ auftritt?**  
+**A**: Überprüfen Sie, ob der Ordnername richtig geschrieben ist und in Ihrem Postfach vorhanden ist, bevor Sie versuchen, ihn umzubenennen.
+
+**F5: Gibt es eine Möglichkeit, diese Funktionen zu testen, ohne meine tatsächlichen E-Mail-Anmeldeinformationen zu verwenden?**  
+**A**: Erwägen Sie die Einrichtung eines dedizierten Testkontos auf Ihrem IMAP-Server oder verwenden Sie Mock-Dienste für Entwicklungszwecke.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen finden Sie unter den folgenden Links:
@@ -152,11 +148,3 @@ Weitere Informationen und Ressourcen finden Sie unter den folgenden Links:
 - [Kostenloser Testdownload](https://releases.aspose.com/email/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

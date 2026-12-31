@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email Java: Gerenciamento eficiente de e-mail com EWS
 
 ## Introdução
@@ -162,20 +157,20 @@ Neste tutorial, você aprendeu a se conectar aos Serviços Web do Microsoft Exch
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visita [Página de licenciamento da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença de teste gratuita.
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visita [Página de licenciamento da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença de teste gratuita.
 
-2. **Posso usar o Aspose.Email com outros servidores de e-mail além do Exchange?**
-   - Sim, o Aspose.Email suporta vários protocolos, incluindo IMAP, POP3 e SMTP, além de EWS.
+**Posso usar o Aspose.Email com outros servidores de e-mail além do Exchange?**  
+Sim, o Aspose.Email suporta vários protocolos, incluindo IMAP, POP3 e SMTP, além de EWS.
 
-3. **O que devo fazer se tiver problemas de conexão?**
-   - Verifique as configurações de rede, certifique-se de que as credenciais corretas estejam sendo usadas e verifique as configurações de firewall que podem bloquear o acesso ao URL do servidor.
+**O que devo fazer se tiver problemas de conexão?**  
+Verifique as configurações de rede, certifique-se de que as credenciais corretas estejam sendo usadas e verifique as configurações de firewall que podem bloquear o acesso ao URL do servidor.
 
-4. **Como posso lidar com grandes volumes de e-mails com eficiência?**
-   - Use técnicas de paginação ou processamento em lote fornecidas pelo Aspose.Email para gerenciar o uso de memória de forma eficaz.
+**Como posso lidar com grandes volumes de e-mails com eficiência?**  
+Use técnicas de paginação ou processamento em lote fornecidas pelo Aspose.Email para gerenciar o uso de memória de forma eficaz.
 
-5. **Onde posso encontrar mais recursos sobre como usar o Aspose.Email para Java?**
-   - Explore abrangente [documentação](https://reference.aspose.com/email/java/) e fóruns da comunidade para orientação adicional.
+**Onde posso encontrar mais recursos sobre como usar o Aspose.Email para Java?**  
+Explore abrangente [documentação](https://reference.aspose.com/email/java/) e fóruns da comunidade para orientação adicional.
 
 ## Recursos
 - Documentação: [Referência Java do Aspose Email](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Neste tutorial, você aprendeu a se conectar aos Serviços Web do Microsoft Exch
 - Teste gratuito: [Licença Temporária e Testes](https://releases.aspose.com/email/java/)
 - Licença temporária: [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - Apoiar: [Fórum Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

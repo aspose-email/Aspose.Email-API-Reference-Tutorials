@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách cập nhật danh bạ trên máy chủ Exchange bằng Aspose.Email for Java. Hướng dẫn này bao gồm kết nối, truy xuất và sửa đổi thông tin chi tiết danh bạ một cách dễ dàng."
-"title": "Làm chủ Aspose.Email cho Java&#58; Cập nhật danh bạ Exchange Server hiệu quả"
+"title": "Làm chủ Aspose.Email cho Java: Cập nhật danh bạ Exchange Server hiệu quả"
 "url": "/vi/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email cho Java: Cập nhật danh bạ Exchange Server hiệu quả
 
 Bạn có muốn quản lý danh bạ máy chủ Exchange của tổ chức mình hiệu quả hơn không? Khám phá cách Aspose.Email for Java đơn giản hóa tương tác với Microsoft Exchange Web Services (EWS). Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách kết nối với máy chủ Exchange, truy xuất và cập nhật thông tin chi tiết danh bạ một cách liền mạch. Đến cuối hướng dẫn này, bạn sẽ thành thạo trong việc quản lý danh bạ Exchange bằng Aspose.Email trong các ứng dụng Java của mình.
@@ -151,11 +146,3 @@ A5: Hãy lưu ý đến giới hạn tốc độ do máy chủ Exchange áp đ�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình làm chủ quản lý danh bạ với Aspose.Email for Java ngay hôm nay và cách mạng hóa cách tổ chức của bạn xử lý các tương tác với máy chủ Exchange!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

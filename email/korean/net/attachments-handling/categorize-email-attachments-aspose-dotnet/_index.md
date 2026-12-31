@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email .NET을 사용하여 이메일 첨부 파일을 인라인 또는 일반으로 효율적으로 분류하는 방법을 알아보세요. 이 자세한 가이드를 통해 이메일 관리 역량을 향상시켜 보세요."
-"title": "Aspose.Email .NET을 사용하여 이메일 첨부 파일 분류하기&#58; 인라인 및 일반 첨부 파일 식별"
+"title": "Aspose.Email .NET을 사용하여 이메일 첨부 파일 분류하기: 인라인 및 일반 첨부 파일 식별"
 "url": "/ko/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 이메일 첨부 파일 분류: 인라인 및 일반 첨부 파일 식별
 
 ## 소개
@@ -133,11 +128,21 @@ Aspose.Email .NET을 사용할 때 성능을 최적화하려면 다음 사항을
 더 자세히 알아보려면 Aspose.Email이 제공하는 다른 기능을 더 자세히 살펴보거나 다른 시스템과의 추가 통합 가능성을 살펴보고 해당 기능을 최대한 활용하세요.
 
 ## FAQ 섹션
-1. **인라인 첨부파일과 일반 첨부파일의 차이점은 무엇인가요?**  인라인 첨부 파일은 이메일 본문에 내장되어 있는 반면(예: HTML 이메일의 이미지), 일반 첨부 파일은 이메일에 첨부되는 별도의 파일입니다.
-2. **Aspose.Email을 사용하여 대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?** 가능하면 이메일을 일괄 처리하고 비동기 작업을 활용하는 것을 고려하세요.
-3. **Aspose.Email은 MSG 이외의 이메일 형식에서도 작동할 수 있나요?** 네, Aspose.Email은 EML, MBOX 등 다양한 이메일 형식을 지원합니다.
-4. **메시지를 로딩하는 동안 오류가 발생하면 어떻게 해야 하나요?** 파일 경로가 올바른지, 그리고 파일에 접근할 수 있는 적절한 권한이 있는지 확인하세요.
-5. **대용량 첨부 파일을 작업할 때 메모리 사용량을 최적화하려면 어떻게 해야 하나요?** 객체를 적절히 폐기하고 스트리밍 기술을 사용하여 대용량 데이터를 처리합니다.
+
+**인라인 첨부파일과 일반 첨부파일의 차이점은 무엇인가요?**  
+인라인 첨부 파일은 이메일 본문에 내장되어 있는 반면(예: HTML 이메일의 이미지), 일반 첨부 파일은 이메일에 첨부되는 별도의 파일입니다.
+
+**Aspose.Email을 사용하여 대량의 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+가능하면 이메일을 일괄 처리하고 비동기 작업을 활용하는 것을 고려하세요.
+
+**Aspose.Email은 MSG 이외의 이메일 형식에서도 작동할 수 있나요?**  
+네, Aspose.Email은 EML, MBOX 등 다양한 이메일 형식을 지원합니다.
+
+**메시지를 로딩하는 동안 오류가 발생하면 어떻게 해야 하나요?**  
+파일 경로가 올바른지, 그리고 파일에 접근할 수 있는 적절한 권한이 있는지 확인하세요.
+
+**대용량 첨부 파일을 작업할 때 메모리 사용량을 최적화하려면 어떻게 해야 하나요?**  
+객체를 적절히 폐기하고 스트리밍 기술을 사용하여 대용량 데이터를 처리합니다.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ Aspose.Email .NET을 사용할 때 성능을 최적화하려면 다음 사항을
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

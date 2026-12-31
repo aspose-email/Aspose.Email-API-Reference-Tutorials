@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere promemoria audio agli eventi del calendario utilizzando Aspose.Email .NET
 
 Stai perdendo riunioni o scadenze importanti perché i calendari digitali non sono abbastanza efficaci? Con l'avvento del lavoro da remoto e della pianificazione digitale, è facile trascurare eventi cruciali senza promemoria adeguati. Questo tutorial ti mostrerà come migliorare gli eventi del tuo calendario con promemoria audio utilizzando Aspose.Email per .NET.
@@ -166,11 +161,3 @@ R: Inizia con una prova gratuita. Per un utilizzo prolungato, valuta l'acquisto 
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, avrai acquisito le conoscenze necessarie per implementare promemoria audio negli eventi del tuo calendario utilizzando Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET の MAPI プロパティへのアクセス: 包括的なガイド
 
 ## 導入
@@ -181,7 +176,7 @@ Aspose.Email for .NET を使用する場合に最適なパフォーマンスを�
 Aspose.Email for .NET は、電子メールの読み取り、書き込み、送信などの電子メール処理タスクを簡素化します。
 
 **2. プロジェクトに Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-NuGetパッケージマネージャーを使用してインストールします。 `Install-Package Aspose。Email`.
+NuGetパッケージマネージャーを使用してインストールします。 `Install-Package Aspose.Email`.
 
 **3. ANSI プロパティと Unicode プロパティの両方にアクセスできますか?**
 はい、互換性を確保するためにプロパティの両方のバージョンを取得します。
@@ -195,11 +190,3 @@ NuGetパッケージマネージャーを使用してインストールします
 ## リソース
 - **ドキュメント**： [Aspose.Email for .NET ドキュメント](https://reference.aspose.com/email/net/)
 - **ダウンロード**： [Aspose.Email リリース](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

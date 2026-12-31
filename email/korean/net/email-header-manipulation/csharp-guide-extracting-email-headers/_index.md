@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 가이드 - 이메일 헤더 추출
-
 
 C#을 사용하여 이메일 헤더를 추출하는 방법을 궁금해하신 적 있으신가요? 이메일 헤더에는 발신자, 수신자, 제목 및 기타 다양한 세부 정보에 대한 중요한 정보가 포함되어 있습니다. 이 가이드에서는 강력한 Aspose.Email for .NET 라이브러리를 사용하여 이메일 헤더를 추출하는 단계별 과정을 안내해 드립니다. 이 라이브러리는 .NET 애플리케이션에서 이메일 작업을 위한 포괄적인 기능 세트를 제공합니다.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Aspose.Email 설명서는 어디에서 볼 수 있고, 라이브러리는 어디서 다운로드할 수 있나요?
 
 설명서는 다음에서 찾을 수 있습니다. [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)라이브러리를 다운로드하려면 다음을 방문하세요. [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

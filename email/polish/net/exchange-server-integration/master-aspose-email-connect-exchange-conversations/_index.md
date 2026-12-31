@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET: łączenie i zarządzanie konwersacjami serwera Exchange
 
 ## Wstęp
@@ -140,16 +135,20 @@ W tym samouczku dowiedziałeś się, jak używać Aspose.Email dla .NET do łąc
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami uwierzytelniania?**
-   - Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy nie występują żadne problemy sieciowe.
-2. **Czy można użyć tej metody do połączenia z Office 365?**
-   - Tak, takie samo podejście można zastosować w przypadku łączenia się z usługą Microsoft Office 365 Exchange Online.
-3. **Czy można filtrować konwersacje według daty?**
-   - Wdrożenie dodatkowych filtrów przy użyciu metod API Aspose.Email.
-4. **Jakie są ograniczenia bezpłatnej licencji próbnej?**
-   - Bezpłatny okres próbny zazwyczaj ma ograniczenia co do funkcji i może wygasnąć po upływie określonego czasu.
-5. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Wykorzystaj paginację i przetwarzanie wsadowe, aby efektywnie zarządzać wykorzystaniem zasobów.
+**Jak radzić sobie z błędami uwierzytelniania?**  
+Sprawdź, czy Twoje dane uwierzytelniające są prawidłowe i czy nie występują żadne problemy sieciowe.
+
+**Czy można użyć tej metody do połączenia z Office 365?**  
+Tak, takie samo podejście można zastosować w przypadku łączenia się z usługą Microsoft Office 365 Exchange Online.
+
+**Czy można filtrować konwersacje według daty?**  
+Wdrożenie dodatkowych filtrów przy użyciu metod API Aspose.Email.
+
+**Jakie są ograniczenia bezpłatnej licencji próbnej?**  
+Bezpłatny okres próbny zazwyczaj ma ograniczenia co do funkcji i może wygasnąć po upływie określonego czasu.
+
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Wykorzystaj paginację i przetwarzanie wsadowe, aby efektywnie zarządzać wykorzystaniem zasobów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -160,11 +159,3 @@ W tym samouczku dowiedziałeś się, jak używać Aspose.Email dla .NET do łąc
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu samouczkowi jesteś teraz wyposażony w narzędzia do usprawnienia procesu zarządzania pocztą e-mail przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

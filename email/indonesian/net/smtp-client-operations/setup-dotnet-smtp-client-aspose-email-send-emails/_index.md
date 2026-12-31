@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan dan mengonfigurasi klien SMTP .NET menggunakan Aspose.Email. Panduan ini mencakup inisialisasi, pengaturan keamanan, pengiriman email, dan pemecahan masalah."
-"title": "Menyiapkan Klien SMTP .NET dengan Aspose.Email untuk Pengiriman Email&#58; Panduan Lengkap"
+"title": "Menyiapkan Klien SMTP .NET dengan Aspose.Email untuk Pengiriman Email: Panduan Lengkap"
 "url": "/id/net/smtp-client-operations/setup-dotnet-smtp-client-aspose-email-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyiapkan Klien SMTP .NET dengan Aspose.Email untuk Pengiriman Email
 
 ## Perkenalan
@@ -156,20 +151,20 @@ Untuk lebih menyempurnakan aplikasi Anda, jelajahi fitur-fitur tambahan Aspose.E
 
 ## Bagian FAQ
 
-1. **Apa cara terbaik untuk menangani kesalahan autentikasi SMTP?**
-   - Verifikasi kredensial dan akses jaringan. Gunakan pencatatan untuk wawasan kesalahan yang terperinci.
+**Apa cara terbaik untuk menangani kesalahan autentikasi SMTP?**  
+Verifikasi kredensial dan akses jaringan. Gunakan pencatatan untuk wawasan kesalahan yang terperinci.
 
-2. **Bisakah Aspose.Email mengirim email dengan lampiran?**
-   - Ya, Anda dapat melampirkan file menggunakan `MailMessage.Attachments.Add()` metode.
+**Bisakah Aspose.Email mengirim email dengan lampiran?**  
+Ya, Anda dapat melampirkan file menggunakan `MailMessage.Attachments.Add()` metode.
 
-3. **Bagaimana cara memecahkan masalah pengiriman email yang gagal?**
-   - Periksa konfigurasi server, pastikan port SMTP terbuka, dan tinjau log pengecualian.
+**Bagaimana cara memecahkan masalah pengiriman email yang gagal?**  
+Periksa konfigurasi server, pastikan port SMTP terbuka, dan tinjau log pengecualian.
 
-4. **Apakah ada cara untuk menguji pengiriman email tanpa masuk ke server produksi?**
-   - Gunakan fitur pengujian Aspose.Email atau konfigurasikan klien Anda untuk server SMTP pengujian.
+**Apakah ada cara untuk menguji pengiriman email tanpa masuk ke server produksi?**  
+Gunakan fitur pengujian Aspose.Email atau konfigurasikan klien Anda untuk server SMTP pengujian.
 
-5. **Protokol keamanan apa yang didukung Aspose.Email?**
-   - Mendukung SSL/TLS melalui `SecurityOptions.SSLExplicit` dan konfigurasi lainnya.
+**Protokol keamanan apa yang didukung Aspose.Email?**  
+Mendukung SSL/TLS melalui `SecurityOptions.SSLExplicit` dan konfigurasi lainnya.
 
 ## Sumber daya
 
@@ -179,11 +174,3 @@ Untuk lebih menyempurnakan aplikasi Anda, jelajahi fitur-fitur tambahan Aspose.E
 - [Akses Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

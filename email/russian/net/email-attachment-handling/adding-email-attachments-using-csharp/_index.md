@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление вложений в электронные письма с помощью C#
-
 
 ## Введение в вложения электронной почты и Aspose.Email для .NET
 
@@ -100,11 +93,3 @@ client.Send(message);
 ### Существует ли бесплатная пробная версия Aspose.Email для .NET?
 
 Да, вы можете загрузить бесплатную пробную версию Aspose.Email для .NET, чтобы изучить ее возможности перед покупкой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

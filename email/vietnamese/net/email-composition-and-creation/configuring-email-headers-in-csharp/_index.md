@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình Tiêu đề Email trong C#
-
 
 Giao tiếp qua email đã trở thành một phần không thể thiếu trong các tương tác kinh doanh và cá nhân hiện đại. Trong khi nội dung của email rất quan trọng, thì tiêu đề đi kèm với email cũng quan trọng không kém. Tiêu đề email cung cấp thông tin có giá trị về tin nhắn, người gửi, người nhận, v.v. Cấu hình tiêu đề email trong C# bằng Aspose.Email cho .NET cung cấp một cách mạnh mẽ để tùy chỉnh và kiểm soát thông tin được nhúng trong tin nhắn email. Trong bài viết này, chúng ta sẽ khám phá cách cấu hình tiêu đề email từng bước bằng thư viện Aspose.Email cho .NET.
 
@@ -141,11 +134,3 @@ Aspose.Email cung cấp các tính năng xác thực để đảm bảo tiêu đ
 ### Tiêu đề email có phân biệt chữ hoa chữ thường không?
 
 Có, tiêu đề email không phân biệt chữ hoa chữ thường. Tuy nhiên, nên duy trì chữ viết hoa nhất quán để tương thích tốt hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

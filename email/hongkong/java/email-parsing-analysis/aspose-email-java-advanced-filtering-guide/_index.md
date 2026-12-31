@@ -11,11 +11,6 @@ url: /zh-hant/java/email-parsing-analysis/aspose-email-java-advanced-filtering-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 以 Aspose.Email for Java 按主旨篩選電子郵件
 
 ## 介紹
@@ -219,34 +214,26 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 ## 常見問答
 
 **Q1: 處理日期篩選時的 ParseException 最佳方式是什麼？**  
-- **A:** 永遠以 try‑catch 包住 `sdf.parse()` 呼叫，以優雅地處理解析例外。
+永遠以 try‑catch 包住 `sdf.parse()` 呼叫，以優雅地處理解析例外。
 
 **Q2: 除了 Exchange，我可以在 Java 中使用 Aspose.Email 搭配其他郵件協議嗎？**  
-- **A:** 可以，Aspose.Email 支援多種協議，包括 IMAP 與 POP3。詳情請參考文件。
+可以，Aspose.Email 支援多種協議，包括 IMAP 與 POP3。詳情請參考文件。
 
 **Q3: 如何在大型信箱中優化查詢效能？**  
-- **A:** 盡可能縮小篩選條件範圍，並考慮使用分頁機制。
+盡可能縮小篩選條件範圍，並考慮使用分頁機制。
 
 **Q4: 試用免費版後是否必須立即購買授權？**  
-- **A:** 雖然免費試用適合評估，但購買授權可解除所有功能限制。
+雖然免費試用適合評估，但購買授權可解除所有功能限制。
 
 **Q5: 如何將 Aspose.Email 整合至其他 Java 應用程式？**  
-- **A:** 直接將 Aspose.Email 作為函式庫加入您的 Java 專案，即可輕鬆整合。
+直接將 Aspose.Email 作為函式庫加入您的 Java 專案，即可輕鬆整合。
 
 **Q6: 可以結合超過兩個條件使用 AND/OR 邏輯嗎？**  
-- **A:** 可以——在同一個 `MailQueryBuilder` 上鏈接更多條件，或依需求巢狀使用 OR 呼叫。
+可以——在同一個 `MailQueryBuilder` 上鏈接更多條件，或依需求巢狀使用 OR 呼叫。
 
 **Q7: 大小寫敏感的篩選是否也適用於主旨欄位？**  
-- **A:** 完全支援。對任何欄位使用 `contains` 時，只要傳入 `true` 即可啟用大小寫敏感匹配。
+完全支援。對任何欄位使用 `contains` 時，只要傳入 `true` 即可啟用大小寫敏感匹配。
 
 **最後更新：** 2026-04-11  
 **測試環境：** Aspose.Email for Java 25.4 (JDK 16)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

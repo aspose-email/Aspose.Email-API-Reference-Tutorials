@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 和 SMTP 配置實現非同步電子郵件發送
 
 ## 介紹
@@ -202,11 +197,3 @@ static AsyncCallback Callback = delegate(IAsyncResult ar)
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 遵循這份全面的指南，您可以使用 Aspose.Email 在 .NET 應用程式中有效地實現非同步電子郵件發送。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

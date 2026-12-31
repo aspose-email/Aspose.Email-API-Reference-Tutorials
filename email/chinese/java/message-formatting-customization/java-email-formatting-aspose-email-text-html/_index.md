@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email 在 Java 中格式化电子邮件，以实现可自定义的文本和 HTML 输出。本指南涵盖分步说明、最佳实践和实际应用。"
-"title": "使用 Aspose.Email 进行 Java 电子邮件格式化&#58;文本和 HTML 自定义指南"
+"title": "使用 Aspose.Email 进行 Java 电子邮件格式化:文本和 HTML 自定义指南"
 "url": "/zh/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 电子邮件格式：自定义文本和 HTML 选项
 
 ## 介绍
@@ -150,16 +145,21 @@ system.out.println(formattedHtml);
 准备好更进一步了吗？深入研究以下资源，获取更多信息和支持！
 
 ## 常见问题解答部分
-1. **我如何处理不同时区的约会？**
-   - 使用 `Appointment` 类似方法 `setTimeZone()` 有效地管理时区差异。
-2. **我可以格式化重复的约会吗？**
-   - 是的，Aspose.Email 支持一系列事件中每次发生的格式化细节。
-3. **如果我的电子邮件格式显示不正确怎么办？**
-   - 确保电子邮件客户端支持 HTML 并使用不同的客户端测试兼容性。
-4. **是否支持其他语言或字符集？**
-   - 是的，通过在格式选项中设置适当的语言环境来处理国际化。
-5. **如何解决 Aspose.Email 的问题？**
-   - 查阅 Aspose 论坛或文档，或联系他们的支持团队获取具体指导。
+
+**我如何处理不同时区的约会？**  
+使用 `Appointment` 类似方法 `setTimeZone()` 有效地管理时区差异。
+
+**我可以格式化重复的约会吗？**  
+是的，Aspose.Email 支持一系列事件中每次发生的格式化细节。
+
+**如果我的电子邮件格式显示不正确怎么办？**  
+确保电子邮件客户端支持 HTML 并使用不同的客户端测试兼容性。
+
+**是否支持其他语言或字符集？**  
+是的，通过在格式选项中设置适当的语言环境来处理国际化。
+
+**如何解决 Aspose.Email 的问题？**  
+查阅 Aspose 论坛或文档，或联系他们的支持团队获取具体指导。
 
 ## 资源
 - [Aspose.Email Java 文档](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ system.out.println(formattedHtml);
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过这份全面的指南，您可以利用 Aspose.Email for Java 的强大功能，像专业人士一样格式化您的电子邮件约会！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

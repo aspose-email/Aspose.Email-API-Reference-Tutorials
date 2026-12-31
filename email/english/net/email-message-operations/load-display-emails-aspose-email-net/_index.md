@@ -1,5 +1,5 @@
 ---
-title: "Load and Display Email Content Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Load and Display Email Content Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to effectively load and display email text and RTF bodies in .NET applications using Aspose.Email. This tutorial covers setup, code examples, and practical use cases."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Load and Display Email Content Using Aspose.Email for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -159,11 +154,3 @@ Yes, you can seek help on the official Aspose forums or through their support ch
 - **Support Forum**: [Aspose Email Support](https://forum.aspose.com/c/email/10)
 
 By following this guide, you can efficiently implement email loading and displaying features in your .NET applications using Aspose.Email. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

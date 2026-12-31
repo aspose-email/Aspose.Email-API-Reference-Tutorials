@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض أحداث التقويم باستخدام كود C#
-
-
 
 في عصرنا الرقمي، تُعدّ إدارة أحداث التقويم بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. يوفر Aspose.Email لـ .NET مجموعة أدوات فعّالة للتعامل مع أحداث التقويم وتحقيق أقصى استفادة من احتياجاتك في الجدولة. في هذا الدليل المُفصّل، سنشرح لك عملية عرض أحداث التقويم باستخدام لغة C# مع Aspose.Email لـ .NET.
 
@@ -98,11 +90,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
    نعم، يوفر Aspose.Email مجموعة واسعة من الميزات لإدارة البريد الإلكتروني، بما في ذلك إرسال رسائل البريد الإلكتروني واستلامها ومعالجتها.
 
 لا تتردد في استكشاف [وثائق واجهة برمجة تطبيقات Aspose.Email](https://reference.aspose.com/email/net/) لمزيد من التفاصيل وخيارات الاستخدام المتقدمة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

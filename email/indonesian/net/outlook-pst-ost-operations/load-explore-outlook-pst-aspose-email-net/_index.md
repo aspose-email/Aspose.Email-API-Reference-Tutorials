@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola file PST Outlook dengan mudah menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penginstalan, pemuatan, pengambilan format, dan penjelajahan folder."
-"title": "Menguasai File Outlook PST&#58; Memuat dan Menjelajahi Menggunakan Aspose.Email untuk .NET"
+"title": "Menguasai File Outlook PST: Memuat dan Menjelajahi Menggunakan Aspose.Email untuk .NET"
 "url": "/id/net/outlook-pst-ost-operations/load-explore-outlook-pst-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai File PST Outlook dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -204,11 +199,3 @@ A5: Aspose.Email mendukung file PST ANSI dan Unicode, tetapi selalu verifikasi k
 - **Uji Coba Gratis:** [Uji Coba Email Aspose Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose - Dukungan dan Diskusi Komunitas](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับข้อความและคุณสมบัติ MAPI สำหรับ Aspose.Email Java
 
 เรียนรู้การจัดการข้อความ MAPI ด้วยบทช่วยสอน Aspose.Email โดยละเอียดสำหรับนักพัฒนา Java คำแนะนำทีละขั้นตอนเหล่านี้สาธิตวิธีทำงานกับคุณสมบัติ MAPI สร้างและแก้ไขรายการที่เข้ากันได้กับ Outlook เช่น รายชื่อผู้ติดต่อ งาน และบันทึก และปรับแต่งข้อความขั้นสูงโดยใช้แอตทริบิวต์ MAPI บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java ในทางปฏิบัติสำหรับการทำงานกับรูปแบบข้อความพื้นฐานของรายการ Outlook ช่วยให้คุณสร้างแอปพลิเคชันอีเมลเฉพาะทางที่ต้องเข้าถึงคุณสมบัติข้อความโดยตรง
@@ -129,11 +124,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

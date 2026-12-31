@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook PST 연락처를 로드하고 저장하는 방법
 
 ## 소개
@@ -168,20 +163,20 @@ Aspose.Email for .NET을 사용하는 동안 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **클라우드 스토리지에서 PST 파일을 로드할 수 있나요?**
-   - 네, 파일을 로드하기 전에 로컬로 다운로드하려면 추가 단계가 필요합니다.
+**클라우드 스토리지에서 PST 파일을 로드할 수 있나요?**  
+네, 파일을 로드하기 전에 로컬로 다운로드하려면 추가 단계가 필요합니다.
 
-2. **PST 파일이 암호화된 경우는 어떻게 되나요?**
-   - Aspose.Email을 사용하여 PST 파일에 액세스할 때 올바른 비밀번호를 설정했는지 확인하세요.
+**PST 파일이 암호화된 경우는 어떻게 되나요?**  
+Aspose.Email을 사용하여 PST 파일에 액세스할 때 올바른 비밀번호를 설정했는지 확인하세요.
 
-3. **메모리가 부족해지지 않고 대용량 PST 파일을 처리하려면 어떻게 해야 하나요?**
-   - 적은 양의 접촉을 여러 차례에 걸쳐 처리하고, 물건은 즉시 폐기하는 것을 고려하세요.
+**메모리가 부족해지지 않고 대용량 PST 파일을 처리하려면 어떻게 해야 하나요?**  
+적은 양의 접촉을 여러 차례에 걸쳐 처리하고, 물건은 즉시 폐기하는 것을 고려하세요.
 
-4. **이 방법을 이전 버전의 Outlook에서도 사용할 수 있나요?**
-   - 네, 해당 버전에서 PST 형식이 지원되는 한 가능합니다.
+**이 방법을 이전 버전의 Outlook에서도 사용할 수 있나요?**  
+네, 해당 버전에서 PST 형식이 지원되는 한 가능합니다.
 
-5. **제가 흔히 접할 수 있는 오류는 무엇이 있나요?**
-   - 폴더가 없거나 파일 경로가 올바르지 않으면 예외가 발생할 수 있으므로 디렉터리 구조가 정확한지 확인하세요.
+**제가 흔히 접할 수 있는 오류는 무엇이 있나요?**  
+폴더가 없거나 파일 경로가 올바르지 않으면 예외가 발생할 수 있으므로 디렉터리 구조가 정확한지 확인하세요.
 
 ## 자원
 
@@ -193,11 +188,3 @@ Aspose.Email for .NET을 사용하는 동안 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼은 Aspose.Email for .NET을 사용하여 효율적인 이메일 연락처 관리를 시작하는 데 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

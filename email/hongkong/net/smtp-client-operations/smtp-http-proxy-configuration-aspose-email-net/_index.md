@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中為 SMTP 設定 HTTP 代理
 ## 介紹
 以程式設計方式發送電子郵件對於企業和開發人員至關重要，尤其是在網路限制需要使用代理的情況下。本指南將指導您在 .NET 應用程式中使用 Aspose.Email 庫設定 HTTP 代理，確保即使在受限網路環境下也能實現無縫的電子郵件通訊。
@@ -131,16 +126,22 @@ mailMessage.Dispose();
 依照本指南，您已成功使用 .NET 中的 Aspose.Email 設定了 HTTP 代理，用於 SMTP 通訊。此設定使您的應用程式即使在受限網路中也能可靠地發送電子郵件。
 為了進一步提高您的技能，請考慮探索 Aspose.Email 庫的其他功能並將其整合到更複雜的電子郵件工作流程中。
 ## 常見問題部分（H2）
-1. **如何處理代理身份驗證？**
-   - 如果您的代理需要身份驗證，請在建立時指定使用者憑證 `HttpProxy` 實例。
-2. **如果電子郵件未發送，我該怎麼辦？**
-   - 驗證 SMTP 伺服器詳細信息，檢查網路連接，並確保代理設定正確。
-3. **Aspose.Email 可以處理電子郵件中的附件嗎？**
-   - 是的，你可以將附件添加到你的 `MailMessage` 發送之前先設定實例。
-4. **有沒有辦法有效率地發送大量電子郵件？**
-   - 考慮批次技術並監控網路使用情況以獲得最佳效能。
-5. **Aspose.Email 有哪些授權選項？**
-   - 您可以根據需要開始免費試用、獲取臨時許可證或購買完整許可證。
+
+**如何處理代理身份驗證？**  
+如果您的代理需要身份驗證，請在建立時指定使用者憑證 `HttpProxy` 實例。
+
+**如果電子郵件未發送，我該怎麼辦？**  
+驗證 SMTP 伺服器詳細信息，檢查網路連接，並確保代理設定正確。
+
+**Aspose.Email 可以處理電子郵件中的附件嗎？**  
+是的，你可以將附件添加到你的 `MailMessage` 發送之前先設定實例。
+
+**有沒有辦法有效率地發送大量電子郵件？**  
+考慮批次技術並監控網路使用情況以獲得最佳效能。
+
+**Aspose.Email 有哪些授權選項？**  
+您可以根據需要開始免費試用、獲取臨時許可證或購買完整許可證。
+
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
 - [下載最新版本](https://releases.aspose.com/email/net/)
@@ -148,11 +149,3 @@ mailMessage.Dispose();
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [社區支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

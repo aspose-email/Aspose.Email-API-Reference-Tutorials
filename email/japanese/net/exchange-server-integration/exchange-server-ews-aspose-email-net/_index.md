@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EWS と Aspose.Email for .NET を使用して Exchange Server に接続する方法
 
 ## 導入
@@ -154,20 +149,20 @@ client.Dispose(); // クライアントを破棄してリソースを解放す�
 
 ## FAQセクション
 
-1. **Exchange の EWS とは何ですか?**
-   - Exchange Web サービス (EWS) は、Microsoft Exchange サーバー上の電子メール、予定表、連絡先情報へのアクセスを可能にする API です。
+**Exchange の EWS とは何ですか?**  
+Exchange Web サービス (EWS) は、Microsoft Exchange サーバー上の電子メール、予定表、連絡先情報へのアクセスを可能にする API です。
 
-2. **Aspose.Email for .NET で認証エラーを処理するにはどうすればよいですか?**
-   - 資格情報とサーバーURLを確認してください。EWS操作を実行するために必要な権限があることを確認してください。
+**Aspose.Email for .NET で認証エラーを処理するにはどうすればよいですか?**  
+資格情報とサーバーURLを確認してください。EWS操作を実行するために必要な権限があることを確認してください。
 
-3. **Aspose.Email を Web アプリケーションで使用できますか?**
-   - はい、Aspose.Email は ASP.NET アプリケーションに統合できます。
+**Aspose.Email を Web アプリケーションで使用できますか?**  
+はい、Aspose.Email は ASP.NET アプリケーションに統合できます。
 
-4. **大量の電子メールを効率的に管理するにはどうすればよいでしょうか?**
-   - システム リソースに負担をかけずに大規模なデータセットを処理するために、ページ区切りまたはバッチ処理を実装します。
+**大量の電子メールを効率的に管理するにはどうすればよいでしょうか?**  
+システム リソースに負担をかけずに大規模なデータセットを処理するために、ページ区切りまたはバッチ処理を実装します。
 
-5. **インプレース アーカイブとは何ですか?**
-   - インプレース アーカイブを使用すると、メールボックスから古いメッセージを削除せずに保存できるため、整理とコンプライアンスに役立ちます。
+**インプレース アーカイブとは何ですか?**  
+インプレース アーカイブを使用すると、メールボックスから古いメッセージを削除せずに保存できるため、整理とコンプライアンスに役立ちます。
 
 ## リソース
 
@@ -179,11 +174,3 @@ client.Dispose(); // クライアントを破棄してリソースを解放す�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドに従うことで、Aspose.Email for .NET のパワーを駆使して Exchange サーバーとの通信を管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,11 +38,6 @@ url: /zh/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email 的 Exchange Web Services Java 集成教程
 
 将 **exchange web services java** 集成到您的应用程序中，可直接与 Microsoft Exchange Server 通信，让您能够以编程方式控制邮箱、文件夹、约会和联系人。在此中心，您将找到精选的逐步教程，演示如何使用 Aspose.Email for Java 构建强大、企业级的电子邮件解决方案。无论是移动邮件、备份文件夹还是自动化日历事件，这些指南都覆盖了所有常见场景，并提供可直接运行的 Java 代码。
@@ -159,11 +154,3 @@ A: Java 8 或更高版本；该库完全兼容 Java 11、17 以及更新的 
 - [使用 Aspose.Email for Java 连接 Exchange Server：综合指南](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [使用 Aspose.Email 在 Java 中访问 Exchange 邮箱：综合指南](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [使用 Aspose.Email for Java 轻松备份 Exchange 文件夹：综合指南](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

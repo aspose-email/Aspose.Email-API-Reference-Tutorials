@@ -10,12 +10,6 @@ url: /it/java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione degli errori SMTP e risoluzione dei problemi con Aspose.Email
 
 ## Introduzione agli errori SMTP
@@ -151,11 +145,3 @@ A: Puoi chiamare `message.getMimeContent();` per recuperare la stringa MIME grez
 **Ultimo aggiornamento:** 2026-03-31  
 **Testato con:** Aspose.Email per Java 23.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

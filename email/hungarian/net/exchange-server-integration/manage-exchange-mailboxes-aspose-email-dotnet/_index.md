@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange postafiókok csatlakoztatása és kezelése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -175,19 +170,19 @@ következő lépések közé tartozik az Aspose.Email által biztosított továb
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Email for .NET-et más levelezőszerverekhez való csatlakozáshoz az Exchange-en kívül?**
-V1: Igen, az Aspose.Email különféle protokolokat támogat, például az IMAP-ot, a POP3-at és az SMTP-t. Ellenőrizze a [dokumentáció](https://reference.aspose.com/email/net/) konkrét útmutatókhoz.
+**Használhatom az Aspose.Email for .NET-et más levelezőszerverekhez való csatlakozáshoz az Exchange-en kívül?**  
+Igen, az Aspose.Email különféle protokolokat támogat, például az IMAP-ot, a POP3-at és az SMTP-t. Ellenőrizze a [dokumentáció](https://reference.aspose.com/email/net/) konkrét útmutatókhoz.
 
-**2. kérdés: Lehetséges tömeges műveleteket végrehajtani az Aspose.Email segítségével?**
-A2: Teljesen biztos! Az Aspose.Email nagyméretű e-mail-feldolgozási feladatok hatékony kezelésére szolgál.
+**Lehetséges tömeges műveleteket végrehajtani az Aspose.Email segítségével?**  
+Teljesen biztos! Az Aspose.Email nagyméretű e-mail-feldolgozási feladatok hatékony kezelésére szolgál.
 
-**3. kérdés: Mit tegyek, ha megszakad a kapcsolatom az EWS használata közben?**
+**Mit tegyek, ha megszakad a kapcsolatom az EWS használata közben?**  
 3. válasz: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és az Exchange szerver URL-címe pontos. Ellenőrizze a hálózati beállításokat és a tűzfalszabályokat, amelyek blokkolhatják a kommunikációt.
 
-**4. kérdés: Hogyan oldhatom meg az üzenetek törlésével kapcsolatos problémákat?**
+**Hogyan oldhatom meg az üzenetek törlésével kapcsolatos problémákat?**  
 4. válasz: Ellenőrizze a törlendő üzenetek azonosítására használt kritériumokat, és győződjön meg arról, hogy rendelkezik a megfelelő engedélyekkel a postaládához.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Email próbaverzióban történő használatának?**
+**Vannak-e korlátozások az Aspose.Email próbaverzióban történő használatának?**  
 5. válasz: Az ingyenes próbaverzió korlátozott funkciókat kínál. Az összes funkció feloldásához érdemes lehet ideiglenes vagy teljes licencet vásárolni.
 
 ## Erőforrás
@@ -195,11 +190,3 @@ A2: Teljesen biztos! Az Aspose.Email nagyméretű e-mail-feldolgozási feladatok
 - **Letöltés**: [Legújabb verzió a GitHubon](https://releases.aspose.com/email/net/)
 - **Vásárlás**: [Licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Email-t](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

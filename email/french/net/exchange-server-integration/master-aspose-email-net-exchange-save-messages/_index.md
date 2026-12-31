@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer des e-mails Exchange au format MSG avec Aspose.Email .NET : guide complet
 
 ## Introduction
@@ -150,16 +145,21 @@ Dans ce tutoriel, nous avons découvert comment configurer un client Exchange av
 Prêt à améliorer vos compétences en automatisation des e-mails ? Essayez d'intégrer ces fonctionnalités à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque conçue pour faciliter la gestion et le traitement des e-mails dans les applications .NET.
-2. **Comment gérer les erreurs d'authentification avec Aspose.Email ?**
-   - Assurez-vous que les informations d’identification sont correctes ; vérifiez la connectivité du serveur et les paramètres du pare-feu.
-3. **Puis-je utiliser Aspose.Email pour des déploiements à grande échelle ?**
-   - Oui, c'est évolutif, mais assurez-vous que votre infrastructure peut supporter la charge.
-4. **Dans quels formats les e-mails peuvent-ils être enregistrés à l'aide d'Aspose.Email ?**
-   - Principalement des fichiers MSG, avec des options de conversion vers d'autres formats comme EML ou PST.
-5. **Comment obtenir une licence temporaire pour des tests prolongés ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour plus de détails sur l'acquisition d'un permis temporaire.
+
+**À quoi sert Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque conçue pour faciliter la gestion et le traitement des e-mails dans les applications .NET.
+
+**Comment gérer les erreurs d'authentification avec Aspose.Email ?**  
+Assurez-vous que les informations d’identification sont correctes ; vérifiez la connectivité du serveur et les paramètres du pare-feu.
+
+**Puis-je utiliser Aspose.Email pour des déploiements à grande échelle ?**  
+Oui, c'est évolutif, mais assurez-vous que votre infrastructure peut supporter la charge.
+
+**Dans quels formats les e-mails peuvent-ils être enregistrés à l'aide d'Aspose.Email ?**  
+Principalement des fichiers MSG, avec des options de conversion vers d'autres formats comme EML ou PST.
+
+**Comment obtenir une licence temporaire pour des tests prolongés ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour plus de détails sur l'acquisition d'un permis temporaire.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Aspose](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ Prêt à améliorer vos compétences en automatisation des e-mails ? Essayez d'
 - **Achat**: Achetez des licences directement via [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Commencez par un essai gratuit sur [Essai gratuit d'Aspose](https://releases.aspose.com/email/net/)
 - **Soutien**:Demandez de l'aide et partagez vos idées sur le [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

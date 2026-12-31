@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine as categorias de e-mail do Outlook com Aspose.Email .NET: um guia completo
 
 ## Introdução
@@ -148,17 +143,20 @@ Pronto para implementar? Comece a experimentar os trechos de código fornecidos 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - Uma biblioteca projetada para gerenciar operações de e-mail em aplicativos .NET, incluindo manipulação de mensagens do Outlook.
-   
-2. **Como instalo o Aspose.Email para .NET?**
-   - Use os gerenciadores de pacotes NuGet ou o .NET CLI, conforme descrito na seção de configuração.
-3. **Posso usar uma avaliação gratuita do Aspose.Email?**
-   - Sim, você pode baixar uma licença temporária para avaliar seus recursos.
-4. **Quais são alguns problemas comuns ao definir categorias?**
-   - Caminhos de arquivo incorretos e nomes de categorias incompatíveis são problemas típicos; garanta a precisão para evitar erros.
-5. **Como posso otimizar o desempenho usando o Aspose.Email?**
-   - Concentre-se no uso eficiente da memória, especialmente ao processar grandes volumes de mensagens.
+**O que é Aspose.Email para .NET?**  
+Uma biblioteca projetada para gerenciar operações de e-mail em aplicativos .NET, incluindo manipulação de mensagens do Outlook.
+
+**Como instalo o Aspose.Email para .NET?**  
+Use os gerenciadores de pacotes NuGet ou o .NET CLI, conforme descrito na seção de configuração.
+
+**Posso usar uma avaliação gratuita do Aspose.Email?**  
+Sim, você pode baixar uma licença temporária para avaliar seus recursos.
+
+**Quais são alguns problemas comuns ao definir categorias?**  
+Caminhos de arquivo incorretos e nomes de categorias incompatíveis são problemas típicos; garanta a precisão para evitar erros.
+
+**Como posso otimizar o desempenho usando o Aspose.Email?**  
+Concentre-se no uso eficiente da memória, especialmente ao processar grandes volumes de mensagens.
 
 ## Recursos
 
@@ -167,11 +165,3 @@ Pronto para implementar? Comece a experimentar os trechos de código fornecidos 
 - **Licença de compra:** [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Experimente o Aspose.Email gratuitamente](https://releases.aspose.com/email/net/)
 - **Fórum de suporte:** [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

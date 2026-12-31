@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment automatiser les tâches de gestion des e-mails, telles que la connexion, la création de dossiers et le déplacement de messages, avec Aspose.Email et C#. Idéal pour les développeurs souhaitant optimiser leurs opérations de messagerie."
-"title": "Maîtriser les opérations IMAP en C# avec Aspose.Email pour .NET &#58; un guide complet"
+"title": "Maîtriser les opérations IMAP en C# avec Aspose.Email pour .NET: un guide complet"
 "url": "/fr/net/imap-client-operations/master-imap-operations-csharp-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les opérations IMAP en C# avec Aspose.Email pour .NET : un guide complet
 
 ## Introduction
@@ -163,11 +158,3 @@ A5 : Les problèmes courants incluent des paramètres de serveur incorrects et 
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Maintenant que vous disposez des connaissances nécessaires pour maîtriser les opérations IMAP à l'aide d'Aspose.Email pour .NET, allez-y et automatisez vos tâches de gestion de messagerie comme un pro !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

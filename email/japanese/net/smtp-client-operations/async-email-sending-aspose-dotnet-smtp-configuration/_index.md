@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET と SMTP 構成を使用して非同期メール送信を実装する方法
 
 ## 導入
@@ -202,11 +197,3 @@ A: Aspose.Email は、.NET Core や .NET Framework を含む複数の .NET フ�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドに従うことで、Aspose.Email を使用して .NET アプリケーションに非同期メール送信を効果的に実装できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

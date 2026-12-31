@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเข้าถึงและดึงคุณสมบัติ MAPI ที่มีชื่อจากไฟล์แนบอีเมลโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้จะทำให้กระบวนการนี้ง่ายขึ้น ทำให้นักพัฒนาทุกระดับสามารถเข้าถึงได้"
-"title": "เข้าถึงคุณสมบัติ MAPI ใน .NET ด้วย Aspose.Email&#58; คู่มือฉบับสมบูรณ์"
+"title": "เข้าถึงคุณสมบัติ MAPI ใน .NET ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึงคุณสมบัติ MAPI ใน .NET ด้วย Aspose.Email: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -181,7 +176,7 @@ namespace EmailFeatures
 Aspose.Email สำหรับ .NET ทำให้กระบวนการประมวลผลอีเมล เช่น การอ่าน การเขียน และการส่งอีเมล ง่ายขึ้น
 
 **2. ฉันจะติดตั้ง Aspose.Email สำหรับ .NET ในโปรเจ็กต์ของฉันได้อย่างไร?**
-ติดตั้งโดยใช้ตัวจัดการแพ็คเกจ NuGet ด้วย `Install-Package Aspose-Email`.
+ติดตั้งโดยใช้ตัวจัดการแพ็คเกจ NuGet ด้วย `Install-Package Aspose.Email`.
 
 **3. ฉันสามารถเข้าถึงคุณสมบัติ ANSI และ Unicode ได้หรือไม่**
 ใช่ ดึงข้อมูลทั้งสองเวอร์ชันของคุณสมบัติเพื่อให้แน่ใจว่ามีความเข้ากันได้
@@ -195,11 +190,3 @@ Aspose.Email สำหรับ .NET ทำให้กระบวนการ�
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสาร Aspose.Email สำหรับ .NET](https://reference.aspose.com/email/net/)
 - **ดาวน์โหลด**- [การเปิดตัวอีเมล Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

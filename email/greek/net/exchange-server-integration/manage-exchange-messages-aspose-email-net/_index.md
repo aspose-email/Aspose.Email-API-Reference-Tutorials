@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση email Exchange με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -196,11 +191,3 @@ A5: Επίσκεψη [Σελίδα αγορών της Aspose](https://purchase.
 
 ## Πόροι
 - **Απόδειξη με έγγραφα:** Για λεπτομερή οδηγό σχετικά με τη χρήση του Aspose.Email με το Exchange, ανατρέξτε στην επίσημη ιστοσελίδα. [Τεκμηρίωση Aspose](https://docs.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

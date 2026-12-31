@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線和管理 Exchange 信箱
 
 ## 介紹
@@ -195,11 +190,3 @@ A5：免費試用版功能有限。如需解鎖所有功能，請考慮取得臨
 - **下載**： [GitHub 上的最新版本](https://releases.aspose.com/email/net/)
 - **購買**： [購買許可證](https://purchase.aspose.com/buy)
 - **免費試用**： [嘗試 Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

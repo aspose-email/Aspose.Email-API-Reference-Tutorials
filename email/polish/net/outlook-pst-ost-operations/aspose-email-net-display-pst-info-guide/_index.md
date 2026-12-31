@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET, aby wyświetlać szczegółowe informacje o folderach w pliku Outlook PST. Ulepsz swoje zadania związane z zarządzaniem pocztą e-mail dzięki temu łatwemu w użyciu przewodnikowi."
-"title": "Wyświetlanie informacji o pliku PST programu Outlook za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wyświetlanie informacji o pliku PST programu Outlook za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyświetlanie informacji o pliku PST programu Outlook przy użyciu Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -143,20 +138,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoim kolej
 
 ## Sekcja FAQ
 
-1. **Czym jest plik PST?** 
-   Plik PST (Personal Storage Table) jest używany przez program Microsoft Outlook do przechowywania wiadomości e-mail, kontaktów i innych elementów lokalnie na komputerze.
+**Czym jest plik PST?**  
+Plik PST (Personal Storage Table) jest używany przez program Microsoft Outlook do przechowywania wiadomości e-mail, kontaktów i innych elementów lokalnie na komputerze.
 
-2. **Jak zainstalować Aspose.Email dla .NET?**
-   Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano wcześniej w tym przewodniku.
+**Jak zainstalować Aspose.Email dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano wcześniej w tym przewodniku.
 
-3. **Czy mogę uzyskać dostęp do podfolderów w pliku PST za pomocą Aspose.Email?**
-   Tak, możesz pobrać i obsługiwać wszystkie podfoldery w pliku PST za pomocą `GetSubFolders()` metoda.
+**Czy mogę uzyskać dostęp do podfolderów w pliku PST za pomocą Aspose.Email?**  
+Tak, możesz pobrać i obsługiwać wszystkie podfoldery w pliku PST za pomocą `GetSubFolders()` metoda.
 
-4. **Jakie informacje można wyodrębnić z folderu PST?**
-   Można wyodrębnić szczegóły takie jak nazwa folderu, łączna liczba elementów oraz liczba nieprzeczytanych elementów.
+**Jakie informacje można wyodrębnić z folderu PST?**  
+Można wyodrębnić szczegóły takie jak nazwa folderu, łączna liczba elementów oraz liczba nieprzeczytanych elementów.
 
-5. **Czy istnieją jakieś ograniczenia w dostępie do dużych plików PST?**
-   Duże pliki PST mogą wymagać efektywnego zarządzania pamięcią, aby zapobiec problemom z wydajnością.
+**Czy istnieją jakieś ograniczenia w dostępie do dużych plików PST?**  
+Duże pliki PST mogą wymagać efektywnego zarządzania pamięcią, aby zapobiec problemom z wydajnością.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoim kolej
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

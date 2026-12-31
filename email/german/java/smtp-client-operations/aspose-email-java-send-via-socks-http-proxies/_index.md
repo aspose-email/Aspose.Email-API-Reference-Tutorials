@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So senden Sie E-Mails mit Aspose.Email Java über SOCKS- und HTTP-Proxys
 
 ## Einführung
@@ -160,20 +155,20 @@ Erwägen Sie, weitere von Aspose.Email angebotene Funktionen zu erkunden oder es
 
 ## FAQ-Bereich
 
-1. **Was ist ein SOCKS-Proxy?**
-   - Ein SOCKS-Proxy ist eine Art Netzwerkproxy, der den Datenverkehr auf der Transportebene weiterleitet und verschiedene Protokolle wie HTTP und FTP unterstützt.
+**Was ist ein SOCKS-Proxy?**  
+Ein SOCKS-Proxy ist eine Art Netzwerkproxy, der den Datenverkehr auf der Transportebene weiterleitet und verschiedene Protokolle wie HTTP und FTP unterstützt.
 
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**
-   - Besuchen [dieser Link](https://purchase.aspose.com/temporary-license/) um eine kostenlose temporäre Lizenz zu beantragen.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**  
+Besuchen [dieser Link](https://purchase.aspose.com/temporary-license/) um eine kostenlose temporäre Lizenz zu beantragen.
 
-3. **Können Proxys die E-Mail-Zustellungszeit beeinflussen?**
-   - Ja, die Verwendung eines Proxys kann aufgrund des zusätzlichen Routing-Schritts zu Latenzen führen.
+**Können Proxys die E-Mail-Zustellungszeit beeinflussen?**  
+Ja, die Verwendung eines Proxys kann aufgrund des zusätzlichen Routing-Schritts zu Latenzen führen.
 
-4. **Ist SOCKS5 zum Senden von E-Mails besser als HTTP?**
-   - Das hängt von Ihrem Anwendungsfall ab. SOCKS5 unterstützt im Vergleich zu HTTP mehr Protokolle und Authentifizierungsmethoden.
+**Ist SOCKS5 zum Senden von E-Mails besser als HTTP?**  
+Das hängt von Ihrem Anwendungsfall ab. SOCKS5 unterstützt im Vergleich zu HTTP mehr Protokolle und Authentifizierungsmethoden.
 
-5. **Wie behebe ich Verbindungsprobleme mit Proxys?**
-   - Stellen Sie sicher, dass die Proxy-Einstellungen korrekt sind, überprüfen Sie die Netzwerkkonnektivität und prüfen Sie die Protokolle auf Fehler.
+**Wie behebe ich Verbindungsprobleme mit Proxys?**  
+Stellen Sie sicher, dass die Proxy-Einstellungen korrekt sind, überprüfen Sie die Netzwerkkonnektivität und prüfen Sie die Protokolle auf Fehler.
 
 ## Ressourcen
 
@@ -183,11 +178,3 @@ Erwägen Sie, weitere von Aspose.Email angebotene Funktionen zu erkunden oder es
 - [Kostenlose Testversion](https://releases.aspose.com/email/java/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

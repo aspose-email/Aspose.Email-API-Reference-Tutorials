@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل بريد إلكتروني آمنة في .NET باستخدام Aspose.Email: دليل عميل SSL SMTP
 
 ## مقدمة
@@ -188,11 +183,3 @@ catch (Exception ex)
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك الآمنة للبريد الإلكتروني مع Aspose.Email لـ .NET اليوم وقم بتعزيز أمان تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

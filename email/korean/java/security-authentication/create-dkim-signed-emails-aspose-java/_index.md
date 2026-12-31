@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 DKIM 서명 이메일을 구현하고 전송하는 방법을 알아보세요. 이 단계별 가이드를 통해 이메일 보안을 강화하세요."
-"title": "Aspose.Email for Java를 사용하여 DKIM 서명 이메일을 만드는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 사용하여 DKIM 서명 이메일을 만드는 방법: 종합 가이드"
 "url": "/ko/java/security-authentication/create-dkim-signed-emails-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 DKIM 서명 이메일을 만드는 방법: 포괄적인 가이드
 
 오늘날의 디지털 시대에 이메일의 신뢰성을 보장하는 것은 개인적 및 업무적 의사소통 모두에 매우 중요합니다. 이메일의 신뢰성을 확인하는 효과적인 방법 중 하나는 도메인키 식별 메일(DKIM)을 구현하는 것입니다. 이 종합 가이드에서는 Aspose.Email for Java를 사용하여 DKIM 서명 이메일을 생성하고 전송하는 방법을 보여줍니다.
@@ -84,11 +79,4 @@ DKIM 서명을 만들려면 서명될 헤더와 함께 도메인과 선택기를
 #### 새 DKIMSignatureInfo 개체 만들기
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

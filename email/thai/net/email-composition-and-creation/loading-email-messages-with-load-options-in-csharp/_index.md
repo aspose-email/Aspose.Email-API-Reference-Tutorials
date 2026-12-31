@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การโหลดข้อความอีเมล์ด้วยตัวเลือกการโหลดใน C#
-
 
 ## บทนำสู่ Aspose.Email สำหรับ .NET
 
@@ -165,11 +158,3 @@ var email = MailMessage.Load(filePath, loadOptions);
 ### ฉันควรทำอย่างไรหากพบข้อผิดพลาดขณะโหลดอีเมล์?
 
 หากคุณพบข้อผิดพลาดระหว่างการโหลดอีเมล โปรดแน่ใจว่าได้รวมโค้ดการโหลดไว้ในบล็อก try-catch เพื่อจัดการข้อยกเว้น ซึ่งจะช่วยให้คุณระบุและแก้ไขปัญหาต่างๆ ที่เกิดขึ้นได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

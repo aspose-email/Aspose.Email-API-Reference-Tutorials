@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Outlook PST ファイルを作成および管理する方法
 
 ## 導入
@@ -153,20 +148,20 @@ PST ファイルを操作する際のパフォーマンスを最適化するこ�
 
 ## FAQセクション
 
-1. **大きな PST ファイルを効率的に処理するにはどうすればよいですか?**
-   - バッチ処理を使用してメモリ使用量を最適化し、大量のボリュームを効率的に管理します。
+**大きな PST ファイルを効率的に処理するにはどうすればよいですか?**  
+バッチ処理を使用してメモリ使用量を最適化し、大量のボリュームを効率的に管理します。
 
-2. **PST ファイル内の既存の電子メールを変更できますか?**
-   - はい、Aspose.Email の機能を使用して、PST 内のメッセージを更新または操作できます。
+**PST ファイル内の既存の電子メールを変更できますか?**  
+はい、Aspose.Email の機能を使用して、PST 内のメッセージを更新または操作できます。
 
-3. **Aspose.Email のライセンス オプションは何ですか?**
-   - オプションには無料トライアル、一時ライセンス、完全購入などが含まれます。 [アポーズ](https://purchase。aspose.com/buy).
+**Aspose.Email のライセンス オプションは何ですか?**  
+オプションには無料トライアル、一時ライセンス、完全購入などが含まれます。 [アポーズ](https://purchase。aspose.com/buy).
 
-4. **PST 管理を他の Java アプリケーションと統合するにはどうすればよいですか?**
-   - Aspose.Email の API を活用して、電子メール処理機能をシームレスに組み込みます。
+**PST 管理を他の Java アプリケーションと統合するにはどうすればよいですか?**  
+Aspose.Email の API を活用して、電子メール処理機能をシームレスに組み込みます。
 
-5. **Aspose.Email for Java に関するその他のリソースはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/) そして [ダウンロードページ](https://releases。aspose.com/email/java/).
+**Aspose.Email for Java に関するその他のリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/) そして [ダウンロードページ](https://releases。aspose.com/email/java/).
 
 これらのテクニックを習得することで、Aspose.Email for Java を使用した Java アプリケーションのメール管理機能を強化できます。コーディングを楽しみましょう！
 
@@ -177,11 +172,3 @@ PST ファイルを操作する際のパフォーマンスを最適化するこ�
 - **無料トライアル**： [Aspose 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

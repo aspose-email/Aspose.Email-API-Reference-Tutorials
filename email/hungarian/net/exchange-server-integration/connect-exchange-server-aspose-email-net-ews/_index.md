@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server integrálása az Aspose.Email .NET EWS-sel: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -163,11 +158,3 @@ V: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/n
 - **Letöltés:** Szerezd meg az Aspose.Email legújabb verzióját innen: [ezt a linket](https://releases.aspose.com/email/net/).
 - **Vásárlás és licencelés:** Vásárlási lehetőségek felfedezése vagy ideiglenes licenc beszerzése [itt](https://purchase.aspose.com/buy) és [itt](https://purchase.aspose.com/temporary-license/), rendre.
 - **Támogatás:** Ha bármilyen problémába ütközik, forduljon a támogatási fórumhoz a következő címen: [Aspose támogatás](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

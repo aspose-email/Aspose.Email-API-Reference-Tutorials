@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan dan menampilkan warna kalender Gmail di aplikasi Anda menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, autentikasi OAuth2, dan kasus penggunaan praktis."
-"title": "Akses Warna Kalender Gmail dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Akses Warna Kalender Gmail dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/google-services-integration/access-gmail-calendar-colors-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Warna Kalender Gmail dengan Aspose.Email untuk .NET: Panduan Lengkap
 
 Integrasikan dan kelola data warna kalender dari akun Gmail pengguna dengan mulus menggunakan Aspose.Email untuk .NET.
@@ -175,11 +170,3 @@ Untuk eksplorasi dan dukungan lebih lanjut:
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk mengintegrasikan warna kalender Gmail ke dalam aplikasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

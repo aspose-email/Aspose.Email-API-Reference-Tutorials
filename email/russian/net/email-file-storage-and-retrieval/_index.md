@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективное хранение и извлечение файлов электронной почты
-
 
 ## Введение
 
@@ -35,11 +28,3 @@
 Узнайте, как читать сообщения хранилища NSF с помощью C# и Aspose.Email для .NET. Пошаговое руководство с примерами кода.
 ### [Сохранение сообщений из хранилища Zimbra TGZ с помощью C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Узнайте, как извлекать электронные письма Zimbra TGZ с помощью Aspose.Email для .NET. Пошаговое руководство с исходным кодом для эффективного управления электронной почтой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

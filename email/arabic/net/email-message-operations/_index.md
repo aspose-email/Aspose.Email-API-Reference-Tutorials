@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول عمليات رسائل البريد الإلكتروني باستخدام Aspose.Email لـ Java
 
 توفر دروسنا التعليمية حول عمليات رسائل البريد الإلكتروني إرشادات شاملة للتعامل مع ملفات البريد الإلكتروني برمجيًا باستخدام جافا. اتبع هذه الإرشادات خطوة بخطوة لتتعلم كيفية إنشاء رسائل بريد إلكتروني جديدة، وفتح ملفات موجودة من مصادر مختلفة، وحفظها بتنسيقات مختلفة، والتحويل بين تنسيقات البريد الإلكتروني الشائعة. تتضمن هذه الدروس العملية أمثلة برمجية شاملة لتحويل الرسائل، وإدارة خصائص البريد الإلكتروني، وتقنيات التحسين لبناء تطبيقات معالجة بريد إلكتروني فعّالة باستخدام جافا.
@@ -126,11 +121,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

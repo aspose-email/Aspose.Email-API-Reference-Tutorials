@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ وإدارة مهام MAPI المتكررة في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. احفظ المهمة**
 بعد ذلك، احفظ هذه المهمة في ملف بتنسيق MSG باستخدام `Save` طريقة:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### إضافة التكرار اليومي إلى مهمة MAPI
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. احفظ المهمة مع التكرار**
 احفظه كما هو الحال مع المهمة الأساسية:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### إضافة التكرار الأسبوعي إلى مهمة MAPI
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. احفظ المهمة**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### إضافة التكرار الشهري إلى مهمة MAPI
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. احفظ المهمة**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### إضافة التكرار السنوي إلى مهمة MAPI
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. احفظ المهمة**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## التطبيقات العملية
@@ -218,11 +218,3 @@ task.Recurrence = yearlyRecurrence;
 ### الخطوات التالية
 - تجربة تكوينات التكرار المختلفة.
 - استكشف وثائق Aspose.Email الشاملة للحصول على ميزات أكثر تقدمًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取嵌入物件 - C# 教程
-
 
 ## 擷取嵌入物件簡介 - C# 教程
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### 在哪裡可以找到有關 Aspose.Email 的更多文件？
 
 您可以在以下位置找到 Aspose.Email 的詳細文件和程式碼範例 [Aspose.Email for .NET API 參考](https://reference.aspose.com/email/net/) 頁。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

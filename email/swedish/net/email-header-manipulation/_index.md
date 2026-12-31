@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulering av e-postrubrik
-
 
 ## Introduktion
 
@@ -41,11 +34,3 @@ Lär dig hur du anpassar MHTML-ordning med C# och Aspose.Email för .NET. Steg-f
 Lär dig hur du extraherar e-postrubriker i C# med Aspose.Email för .NET. Steg-för-steg-guide med källkod för effektiv e-postanalys. 
 ### [Ange anpassade rubriker i C#](./specifying-custom-headers-in-csharp/)
 Lär dig hur du anger anpassade rubriker i C# med hjälp av Aspose.Email för .NET för att förbättra e-postkommunikationen. Den här steg-för-steg-guiden ger insikter i hur du skapar personliga e-postrubriker för förbättrat engagemang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके Exchange में सबफ़ोल्डर्स को कुशलतापूर्वक पृष्ठांकित करना सीखें। यह मार्गदर्शिका सेटअप, कनेक्शन और पृष्ठांकन तकनीकों को कवर करती है।"
-"title": "Aspose.Email Java का उपयोग करके एक्सचेंज सबफ़ोल्डर्स को पेजिनेट करें&#58; एक कुशल गाइड"
+"title": "Aspose.Email Java का उपयोग करके एक्सचेंज सबफ़ोल्डर्स को पेजिनेट करें: एक कुशल गाइड"
 "url": "/hi/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के साथ Exchange सबफ़ोल्डर्स को पृष्ठांकित करना
 
 आज के तेज़-तर्रार कारोबारी माहौल में ईमेल को कुशलतापूर्वक प्रबंधित करना बहुत ज़रूरी है। अगर आप अपने ईमेल वर्कफ़्लो को सुव्यवस्थित करना चाहते हैं और Exchange सबफ़ोल्डर्स में आसानी से नेविगेट करके उत्पादकता में सुधार करना चाहते हैं, तो यह ट्यूटोरियल आपके लिए है। **जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज में सबफ़ोल्डर्स को पृष्ठांकित करना** आपका मार्गदर्शक होगा।
@@ -169,11 +164,3 @@ Aspose.Email Java के साथ Exchange सबफ़ोल्डर्स �
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 आज ही Aspose.Email for Java के साथ अपने ईमेल प्रबंधन को बेहतर बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

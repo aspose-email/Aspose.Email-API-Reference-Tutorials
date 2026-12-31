@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 개인화된 대량 이메일을 프로그래밍 방식으로 만들고 발송하는 방법을 알아보세요. HTML 및 SMTP 통합으로 이메일 캠페인을 간소화하세요."
-"title": "Aspose.Email for .NET&#58; HTML 및 SMTP 통합을 통한 대량 이메일 작성 및 전송 마스터하기"
+"title": "Aspose.Email for .NET: HTML 및 SMTP 통합을 통한 대량 이메일 작성 및 전송 마스터하기"
 "url": "/ko/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 대량 이메일 생성 마스터하기: HTML 및 SMTP 통합
 
 ## 소개
@@ -163,16 +158,20 @@ foreach (DataRow currentRow in dt.Rows)
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - 개발자가 프로그래밍 방식으로 이메일을 만들고, 조작하고, 보낼 수 있는 강력한 라이브러리입니다.
-2. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 임시 라이센스로 시작하세요. [Aspose 사이트](https://purchase.aspose.com/temporary-license/).
-3. **이메일의 HTML 본문을 사용자 지정하려면 어떻게 해야 하나요?**
-   - HTML 콘텐츠 내에서 플레이스홀더를 사용하고 Aspose.Email의 템플릿 엔진을 사용하여 이를 동적으로 병합합니다.
-4. **일반적인 SMTP 오류는 무엇이며, 어떻게 문제를 해결할 수 있나요?**
-   - 문제는 종종 잘못된 자격 증명이나 서버 구성으로 인해 발생합니다. 모든 설정이 정확한지 확인하고 [SMTP 문제 해결 가이드](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **이메일을 비동기적으로 보낼 수 있나요?**
-   - 네, 대량 이메일 작업 시 더 나은 성능을 위해 비동기 패턴을 구현합니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+개발자가 프로그래밍 방식으로 이메일을 만들고, 조작하고, 보낼 수 있는 강력한 라이브러리입니다.
+
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 임시 라이센스로 시작하세요. [Aspose 사이트](https://purchase.aspose.com/temporary-license/).
+
+**이메일의 HTML 본문을 사용자 지정하려면 어떻게 해야 하나요?**  
+HTML 콘텐츠 내에서 플레이스홀더를 사용하고 Aspose.Email의 템플릿 엔진을 사용하여 이를 동적으로 병합합니다.
+
+**일반적인 SMTP 오류는 무엇이며, 어떻게 문제를 해결할 수 있나요?**  
+문제는 종종 잘못된 자격 증명이나 서버 구성으로 인해 발생합니다. 모든 설정이 정확한지 확인하고 [SMTP 문제 해결 가이드](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**이메일을 비동기적으로 보낼 수 있나요?**  
+네, 대량 이메일 작업 시 더 나은 성능을 위해 비동기 패턴을 구현합니다.
 
 ## 자원
 
@@ -182,11 +181,3 @@ foreach (DataRow currentRow in dt.Rows)
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

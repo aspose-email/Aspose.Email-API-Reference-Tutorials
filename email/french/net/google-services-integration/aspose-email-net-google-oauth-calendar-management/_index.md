@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment gérer efficacement vos agendas Google avec Aspose.Email pour .NET. Ce guide couvre l'authentification OAuth et les opérations d'agenda."
-"title": "Aspose.Email pour .NET &#58; maîtrisez la gestion de Google Agenda avec l'intégration OAuth"
+"title": "Aspose.Email pour .NET: maîtrisez la gestion de Google Agenda avec l'intégration OAuth"
 "url": "/fr/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour l'implémentation d'Aspose.Email pour .NET : gestion des calendriers Google avec OAuth
 
 ## Introduction
@@ -162,20 +157,20 @@ Ensuite, envisagez d’explorer des fonctionnalités supplémentaires d’Aspose
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque fournissant des fonctionnalités de gestion des e-mails, notamment l'authentification OAuth et la gestion de Google Agenda.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque fournissant des fonctionnalités de gestion des e-mails, notamment l'authentification OAuth et la gestion de Google Agenda.
 
-2. **Comment obtenir un jeton d'actualisation ?**
-   - Utilisez le `GoogleOAuthHelper.GetAccessToken` méthode pour récupérer les jetons d'accès et d'actualisation.
+**Comment obtenir un jeton d'actualisation ?**  
+Utilisez le `GoogleOAuthHelper.GetAccessToken` méthode pour récupérer les jetons d'accès et d'actualisation.
 
-3. **Puis-je mettre à jour plusieurs calendriers à la fois ?**
-   - Bien qu'Aspose.Email gère un calendrier par opération, vous pouvez parcourir les ID de calendrier pour les mises à jour par lots.
+**Puis-je mettre à jour plusieurs calendriers à la fois ?**  
+Bien qu'Aspose.Email gère un calendrier par opération, vous pouvez parcourir les ID de calendrier pour les mises à jour par lots.
 
-4. **Que dois-je faire si mon jeton d’accès expire ?**
-   - Utilisez le jeton d'actualisation pour obtenir un nouveau jeton d'accès en appelant `GoogleOAuthHelper.GetAccessToken` encore.
+**Que dois-je faire si mon jeton d’accès expire ?**  
+Utilisez le jeton d'actualisation pour obtenir un nouveau jeton d'accès en appelant `GoogleOAuthHelper.GetAccessToken` encore.
 
-5. **Où puis-je trouver plus d'exemples de fonctionnalités d'Aspose.Email ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides complets et des exemples de code.
+**Où puis-je trouver plus d'exemples de fonctionnalités d'Aspose.Email ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides complets et des exemples de code.
 
 ## Ressources
 
@@ -185,11 +180,3 @@ Ensuite, envisagez d’explorer des fonctionnalités supplémentaires d’Aspose
 - **Essai gratuit**: Commencez par un essai gratuit [ici](https://releases.aspose.com/email/net/).
 - **Licence temporaire**: Obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Visitez le forum Aspose pour obtenir de l'aide à [ce lien](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

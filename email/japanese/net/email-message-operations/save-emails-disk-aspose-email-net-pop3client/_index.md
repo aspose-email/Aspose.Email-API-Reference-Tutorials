@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET と Pop3Client を使用してメールを解析せずにディスクに保存する方法
 
 ## 導入
@@ -144,16 +139,21 @@ client.SecurityOptions = SecurityOptions.Auto;
 - 電子メールの解析や操作など、Aspose.Email for .NET が提供するその他の機能について説明します。
 
 ## FAQセクション
-1. **解析せずにメールを保存する利点は何ですか?**
-   - 電子メールの完全な構造とメタデータが保持されます。
-2. **この方法を使用して複数のメールを一度に保存できますか?**
-   - はい、メッセージシーケンス番号を反復処理することで可能です。
-3. **電子メールの保存中に例外が発生した場合、どうすれば処理できますか?**
-   - エラーを効果的に管理するには、try-catch ブロックを実装します。
-4. **POP サーバーで異なる認証方法が必要な場合はどうなりますか?**
-   - 調整する `SecurityOptions` それに応じて財産。
-5. **メールを .eml 以外の形式で保存することは可能ですか?**
-   - このチュートリアルでは、 `.eml`Aspose.Email は、エクスポートと変換のためのさまざまな電子メール形式をサポートしています。
+
+**解析せずにメールを保存する利点は何ですか?**  
+電子メールの完全な構造とメタデータが保持されます。
+
+**この方法を使用して複数のメールを一度に保存できますか?**  
+はい、メッセージシーケンス番号を反復処理することで可能です。
+
+**電子メールの保存中に例外が発生した場合、どうすれば処理できますか?**  
+エラーを効果的に管理するには、try-catch ブロックを実装します。
+
+**POP サーバーで異なる認証方法が必要な場合はどうなりますか?**  
+調整する `SecurityOptions` それに応じて財産。
+
+**メールを .eml 以外の形式で保存することは可能ですか?**  
+このチュートリアルでは、 `.eml`Aspose.Email は、エクスポートと変換のためのさまざまな電子メール形式をサポートしています。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ client.SecurityOptions = SecurityOptions.Auto;
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

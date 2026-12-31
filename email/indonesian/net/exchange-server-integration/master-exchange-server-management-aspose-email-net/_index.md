@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menguasai pengelolaan server Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan melalui EWS, membuat daftar subfolder, dan mengoptimalkan alur kerja email Anda."
-"title": "Kuasai Manajemen Exchange Server dengan Aspose.Email .NET&#58; Panduan Lengkap untuk Integrasi EWS dan Penanganan Folder"
+"title": "Kuasai Manajemen Exchange Server dengan Aspose.Email .NET: Panduan Lengkap untuk Integrasi EWS dan Penanganan Folder"
 "url": "/id/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Koneksi Exchange Server dan Manajemen Folder dengan Aspose.Email .NET
 
 ## Perkenalan
@@ -190,20 +185,20 @@ Siap untuk melangkah ke tahap berikutnya? Coba terapkan solusi ini di lingkungan
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang memfasilitasi manajemen email melalui berbagai protokol seperti EWS.
-   
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**
-   - Anda dapat memulai dengan uji coba gratis, mengajukan lisensi sementara, atau membeli lisensi penuh.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang memfasilitasi manajemen email melalui berbagai protokol seperti EWS.
 
-3. **Bisakah saya menggunakan Aspose.Email tanpa server Exchange?**
-   - Ya, ia mendukung berbagai protokol dan layanan email selain hanya server Exchange.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**  
+Anda dapat memulai dengan uji coba gratis, mengajukan lisensi sementara, atau membeli lisensi penuh.
 
-4. **Apa keuntungan menggunakan EWS dengan Aspose.Email?**
-   - Menyediakan akses terperinci terhadap data kotak surat Exchange, memungkinkan kemampuan manajemen tingkat lanjut.
+**Bisakah saya menggunakan Aspose.Email tanpa server Exchange?**  
+Ya, ia mendukung berbagai protokol dan layanan email selain hanya server Exchange.
 
-5. **Bagaimana cara memecahkan masalah konektivitas dengan server Exchange saya?**
-   - Verifikasi kredensial jaringan Anda, periksa ketersediaan server, dan pastikan Anda menggunakan URI yang benar untuk pengaturan Anda.
+**Apa keuntungan menggunakan EWS dengan Aspose.Email?**  
+Menyediakan akses terperinci terhadap data kotak surat Exchange, memungkinkan kemampuan manajemen tingkat lanjut.
+
+**Bagaimana cara memecahkan masalah konektivitas dengan server Exchange saya?**  
+Verifikasi kredensial jaringan Anda, periksa ketersediaan server, dan pastikan Anda menggunakan URI yang benar untuk pengaturan Anda.
 
 ## Sumber daya
 
@@ -211,11 +206,3 @@ Siap untuk melangkah ke tahap berikutnya? Coba terapkan solusi ini di lingkungan
 - **Unduh**: [Rilis Aspose.Email](https://releases.aspose.com/email/net/)
 - **Pembelian**: [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

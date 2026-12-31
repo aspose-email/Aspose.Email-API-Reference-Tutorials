@@ -1,23 +1,15 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengelola file PST Outlook secara efisien menggunakan Aspose.Email for .NET, termasuk menambahkan subfolder seperti 'Kotak Masuk' atau 'Item Terkirim'. Sederhanakan tugas pengelolaan email Anda secara terprogram."
-"title": "Membuat dan Mengelola File PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Mengelola File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/create-manage-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Mengelola File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
 Mengelola data email secara efisien sangat penting di dunia digital saat ini, terutama saat menangani sejumlah besar email yang disimpan dalam file PST Outlook. Namun, bagaimana jika Anda dapat menyederhanakan proses ini secara terprogram? Tutorial ini akan memandu Anda membuat file PST baru dan menambahkan subfolder menggunakan Aspose.Email for .NET API—yang akan membuat tugas pengelolaan email Anda lancar dan otomatis.
-
-**Kata Kunci Utama:** Aspose.Email .NET
-**Kata Kunci Sekunder:** Buat PST, Tambahkan Subfolder, Manajemen Outlook
 
 ### Apa yang Akan Anda Pelajari:
 - Cara membuat file PST baru dengan format Unicode
@@ -161,20 +153,20 @@ Siap menerapkan pengetahuan baru Anda? Cobalah menerapkan solusi ini dalam proye
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file PST besar secara efisien menggunakan Aspose.Email untuk .NET?**
-   - Pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil dan mudah dikelola, lalu gunakan teknik pemrosesan batch.
+**Bagaimana cara menangani file PST besar secara efisien menggunakan Aspose.Email untuk .NET?**  
+Pertimbangkan untuk memecah tugas menjadi bagian-bagian yang lebih kecil dan mudah dikelola, lalu gunakan teknik pemrosesan batch.
 
-2. **Bisakah saya membuat subfolder bersarang dalam berkas PST?**
-   - Ya, Anda dapat menambahkan subfolder secara rekursif untuk mengatur email Anda lebih lanjut.
+**Bisakah saya membuat subfolder bersarang dalam berkas PST?**  
+Ya, Anda dapat menambahkan subfolder secara rekursif untuk mengatur email Anda lebih lanjut.
 
-3. **Apa batasan pembuatan file PST dengan Aspose.Email untuk .NET?**
-   - Meskipun ampuh, pastikan kepatuhan terhadap spesifikasi format Outlook saat menggunakan format Unicode atau ANSI.
+**Apa batasan pembuatan file PST dengan Aspose.Email untuk .NET?**  
+Meskipun ampuh, pastikan kepatuhan terhadap spesifikasi format Outlook saat menggunakan format Unicode atau ANSI.
 
-4. **Bagaimana cara mengatasi masalah jalur file selama pembuatan PST?**
-   - Periksa ulang izin dan jalur direktori untuk memastikan aksesibilitas oleh aplikasi Anda.
+**Bagaimana cara mengatasi masalah jalur file selama pembuatan PST?**  
+Periksa ulang izin dan jalur direktori untuk memastikan aksesibilitas oleh aplikasi Anda.
 
-5. **Bisakah Aspose.Email digunakan dalam lingkungan multi-threaded untuk memproses beberapa file PST secara bersamaan?**
-   - Ya, tetapi kelola keamanan utas dengan hati-hati untuk menghindari konflik saat mengakses sumber daya bersama.
+**Bisakah Aspose.Email digunakan dalam lingkungan multi-threaded untuk memproses beberapa file PST secara bersamaan?**  
+Ya, tetapi kelola keamanan utas dengan hati-hati untuk menghindari konflik saat mengakses sumber daya bersama.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -185,11 +177,3 @@ Siap menerapkan pengetahuan baru Anda? Cobalah menerapkan solusi ini dalam proye
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Panduan ini akan menjadi pengantar komprehensif Anda untuk mengelola file PST menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

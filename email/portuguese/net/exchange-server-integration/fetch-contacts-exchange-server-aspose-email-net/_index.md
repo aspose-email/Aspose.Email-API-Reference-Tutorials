@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como obter contatos do Exchange Server usando Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -138,20 +133,20 @@ Pronto para ir mais longe? Explore a documentação oficial para se aprofundar n
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal do Aspose.Email para .NET?**
-   - Para gerenciar e-mails, calendários e contatos em servidores Exchange programaticamente.
+**Qual é o uso principal do Aspose.Email para .NET?**  
+Para gerenciar e-mails, calendários e contatos em servidores Exchange programaticamente.
 
-2. **Posso buscar vários contatos de uma só vez usando o Aspose.Email?**
-   - Sim, você pode recuperar uma lista de contatos e iterar sobre eles para executar operações em massa.
+**Posso buscar vários contatos de uma só vez usando o Aspose.Email?**  
+Sim, você pode recuperar uma lista de contatos e iterar sobre eles para executar operações em massa.
 
-3. **É possível filtrar contatos durante a recuperação?**
-   - Embora a filtragem direta não seja suportada na chamada de API básica, você pode implementar a lógica em seu aplicativo depois de buscar todos os contatos.
+**É possível filtrar contatos durante a recuperação?**  
+Embora a filtragem direta não seja suportada na chamada de API básica, você pode implementar a lógica em seu aplicativo depois de buscar todos os contatos.
 
-4. **Como lidar com erros ao usar o Aspose.Email para .NET?**
-   - Implemente o tratamento de exceções usando blocos try-catch e registre detalhes de erros para solução de problemas.
+**Como lidar com erros ao usar o Aspose.Email para .NET?**  
+Implemente o tratamento de exceções usando blocos try-catch e registre detalhes de erros para solução de problemas.
 
-5. **Quais são alguns problemas comuns de desempenho com o Aspose.Email?**
-   - Problemas comuns incluem chamadas de API excessivas, gerenciamento inadequado de recursos e métodos ineficientes de processamento de dados.
+**Quais são alguns problemas comuns de desempenho com o Aspose.Email?**  
+Problemas comuns incluem chamadas de API excessivas, gerenciamento inadequado de recursos e métodos ineficientes de processamento de dados.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Pronto para ir mais longe? Explore a documentação oficial para se aprofundar n
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Dê o próximo passo em sua jornada com o Aspose.Email para .NET e descubra novas possibilidades no gerenciamento de e-mail hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

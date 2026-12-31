@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment valider les mots de passe PST avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -141,16 +136,20 @@ Pour une exploration plus approfondie, envisagez de plonger plus profondément d
 
 ## Section FAQ
 
-1. **Que faire si le chemin du fichier PST est incorrect ?**
-   - Assurer `dataDir` pointe vers le répertoire correct où vos fichiers PST sont stockés.
-2. **Comment résoudre les problèmes de validation de mot de passe ?**
-   - Vérifiez le mot de passe fourni et assurez-vous qu'il correspond à celui défini dans le fichier PST.
-3. **Cette méthode peut-elle gérer efficacement les fichiers PST volumineux ?**
-   - Oui, Aspose.Email est optimisé pour la gestion de fichiers volumineux ; cependant, surveillez l'utilisation de la mémoire dans les applications critiques en termes de performances.
-4. **Existe-t-il une version gratuite d'Aspose.Email disponible ?**
-   - Une version d'essai est disponible pour tester les capacités de la bibliothèque avant l'achat.
-5. **Où puis-je trouver plus d'informations sur la gestion des e-mails .NET avec Aspose ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des exemples complets.
+**Que faire si le chemin du fichier PST est incorrect ?**  
+Assurer `dataDir` pointe vers le répertoire correct où vos fichiers PST sont stockés.
+
+**Comment résoudre les problèmes de validation de mot de passe ?**  
+Vérifiez le mot de passe fourni et assurez-vous qu'il correspond à celui défini dans le fichier PST.
+
+**Cette méthode peut-elle gérer efficacement les fichiers PST volumineux ?**  
+Oui, Aspose.Email est optimisé pour la gestion de fichiers volumineux ; cependant, surveillez l'utilisation de la mémoire dans les applications critiques en termes de performances.
+
+**Existe-t-il une version gratuite d'Aspose.Email disponible ?**  
+Une version d'essai est disponible pour tester les capacités de la bibliothèque avant l'achat.
+
+**Où puis-je trouver plus d'informations sur la gestion des e-mails .NET avec Aspose ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/email/net/) pour des guides et des exemples complets.
 
 ## Ressources
 
@@ -160,11 +159,3 @@ Pour une exploration plus approfondie, envisagez de plonger plus profondément d
 - **Essai gratuit :** [Essayez Aspose.Email gratuitement](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

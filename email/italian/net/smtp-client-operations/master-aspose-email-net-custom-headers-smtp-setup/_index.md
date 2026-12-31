@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come aggiungere intestazioni email personalizzate e configurare un client SMTP utilizzando Aspose.Email per .NET con questa guida completa."
-"title": "Master Aspose.Email .NET&#58; Aggiungi intestazioni personalizzate e configura il client SMTP"
+"title": "Master Aspose.Email .NET: Aggiungi intestazioni personalizzate e configura il client SMTP"
 "url": "/it/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET: una guida completa alle intestazioni email personalizzate e alla configurazione SMTP
 
 ## Introduzione
@@ -185,11 +180,3 @@ R: Utilizza blocchi try-catch attorno al metodo send del tuo client SMTP per cat
 - **Prova gratuita**: [Inizia con una licenza gratuita](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi l'accesso temporaneo](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

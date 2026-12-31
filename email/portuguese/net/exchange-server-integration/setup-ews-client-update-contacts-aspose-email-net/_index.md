@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar um cliente EWS e atualizar contatos usando Aspose.Email para .NET
 
 ## Introdução
@@ -204,11 +199,3 @@ A5: Use conexões seguras (HTTPS) e siga as práticas recomendadas para gerencia
 - **Teste gratuito:** [Experimente o Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Fórum de suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

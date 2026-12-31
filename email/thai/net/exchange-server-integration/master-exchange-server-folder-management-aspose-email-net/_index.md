@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการโฟลเดอร์ของ Exchange Server ด้วย Aspose.Email สำหรับ .NET
 
 การจัดการโฟลเดอร์ในกล่องจดหมาย Exchange Server อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการสื่อสารทางอีเมลที่เป็นระเบียบและเพิ่มประสิทธิภาพการทำงาน คู่มือฉบับสมบูรณ์นี้จะแสดงวิธีการใช้ไลบรารี Aspose.Email สำหรับ .NET เพื่อสร้าง จัดการ และลบโฟลเดอร์บนเซิร์ฟเวอร์ Exchange ของคุณ โดยใช้ประโยชน์จากคุณลักษณะอันทรงพลังของไลบรารี
@@ -246,11 +241,3 @@ public class CheckAndDeleteFolders
 - **การประมวลผลแบบแบตช์:** จัดการการดำเนินการโฟลเดอร์แบบเป็นชุดเพื่อลดภาระของเซิร์ฟเวอร์
 - **การจัดการข้อผิดพลาด:** ใช้การจัดการข้อผิดพลาดที่แข็งแกร่งสำหรับปัญหาด้านเครือข่ายและการเข้าถึงที่ไม่ได้รับอนุญาต
 - **การจัดการหน่วยความจำ:** กำจัดสิ่งของที่ไม่ได้ใช้ทันทีเพื่อปลดปล่อยทรัพยากร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

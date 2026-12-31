@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 szerver képességeinek elérése és lekérése az Aspose.Email használatával .NET-hez C#-ban
 
 ## Bevezetés
@@ -81,11 +76,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Hozz létre egy példányt a Pop3Client osztályból
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

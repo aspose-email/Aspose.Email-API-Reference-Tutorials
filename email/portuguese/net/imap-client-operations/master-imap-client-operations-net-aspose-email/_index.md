@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando as operações do cliente IMAP no .NET com Aspose.Email
 
 ## Introdução
@@ -187,16 +182,20 @@ Agora você aprendeu a conectar, excluir e renomear pastas usando a biblioteca A
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros de autenticação do servidor IMAP?**
-   - Certifique-se de que as credenciais estejam corretas e verifique as permissões de rede.
-2. **que devo fazer se uma pasta não existir ao renomeá-la?**
-   - Confirme se o nome da pasta existe antes de tentar renomeá-la.
-3. **O Aspose.Email pode ser usado com outros protocolos de e-mail?**
-   - Sim, o Aspose.Email também suporta POP3 e SMTP.
-4. **Como posso otimizar o desempenho do Aspose.Email em aplicativos de larga escala?**
-   - Use configurações de conexão eficientes e gerencie os recursos adequadamente.
-5. **Quais são algumas palavras-chave de cauda longa relacionadas ao Aspose.Email .NET?**
-   - "Operações do cliente Aspose.Email .NET IMAP", "Conexões IMAP seguras com Aspose.Email"
+**Como lidar com erros de autenticação do servidor IMAP?**  
+Certifique-se de que as credenciais estejam corretas e verifique as permissões de rede.
+
+**que devo fazer se uma pasta não existir ao renomeá-la?**  
+Confirme se o nome da pasta existe antes de tentar renomeá-la.
+
+**O Aspose.Email pode ser usado com outros protocolos de e-mail?**  
+Sim, o Aspose.Email também suporta POP3 e SMTP.
+
+**Como posso otimizar o desempenho do Aspose.Email em aplicativos de larga escala?**  
+Use configurações de conexão eficientes e gerencie os recursos adequadamente.
+
+**Quais são algumas palavras-chave de cauda longa relacionadas ao Aspose.Email .NET?**  
+"Operações do cliente Aspose.Email .NET IMAP", "Conexões IMAP seguras com Aspose.Email"
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ Agora você aprendeu a conectar, excluir e renomear pastas usando a biblioteca A
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você estará preparado para lidar com operações de clientes IMAP com confiança usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

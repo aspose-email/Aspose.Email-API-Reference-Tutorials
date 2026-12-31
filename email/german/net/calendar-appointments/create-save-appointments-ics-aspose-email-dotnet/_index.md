@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Speichern von Terminen im ICS-Format mit Aspose.Email für .NET
 
 ## Einführung
@@ -145,16 +140,20 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung noch heute in Ihr 
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich bei der Terminerstellung mit Zeitzonen um?**
-   Legen Sie die `TimeZone` Eigentum mit `TimeZoneInfo`.
-2. **Kann ich mehrere Teilnehmer gleichzeitig hinzufügen?**
-   Ja, verwenden Sie eine Schleife oder Sammlung, um mehrere hinzuzufügen `MailAddress` Objekte.
-3. **Was passiert, wenn mein Dateipfad beim Speichern einer ICS-Datei falsch ist?**
-   Stellen Sie sicher, dass Ihre Anwendung über die erforderlichen Berechtigungen verfügt, und überprüfen Sie vor dem Speichern, ob das Verzeichnis vorhanden ist.
-4. **Wie stelle ich die Kompatibilität mit verschiedenen Kalender-Apps sicher?**
-   Halten Sie sich strikt an die ICS-Standards und testen Sie nach Möglichkeit auf mehreren Plattformen.
-5. **Kann Aspose.Email wiederkehrende Termine verarbeiten?**
-   Ja, erkunden `RecurrencePattern` zum Einrichten wiederkehrender Ereignisse.
+**Wie gehe ich bei der Terminerstellung mit Zeitzonen um?**  
+Legen Sie die `TimeZone` Eigentum mit `TimeZoneInfo`.
+
+**Kann ich mehrere Teilnehmer gleichzeitig hinzufügen?**  
+Ja, verwenden Sie eine Schleife oder Sammlung, um mehrere hinzuzufügen `MailAddress` Objekte.
+
+**Was passiert, wenn mein Dateipfad beim Speichern einer ICS-Datei falsch ist?**  
+Stellen Sie sicher, dass Ihre Anwendung über die erforderlichen Berechtigungen verfügt, und überprüfen Sie vor dem Speichern, ob das Verzeichnis vorhanden ist.
+
+**Wie stelle ich die Kompatibilität mit verschiedenen Kalender-Apps sicher?**  
+Halten Sie sich strikt an die ICS-Standards und testen Sie nach Möglichkeit auf mehreren Plattformen.
+
+**Kann Aspose.Email wiederkehrende Termine verarbeiten?**  
+Ja, erkunden `RecurrencePattern` zum Einrichten wiederkehrender Ereignisse.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Email .NET Dokumentation](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung noch heute in Ihr 
 - **Kostenlose Testversion:** [Versuchen Sie Aspose.Email](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

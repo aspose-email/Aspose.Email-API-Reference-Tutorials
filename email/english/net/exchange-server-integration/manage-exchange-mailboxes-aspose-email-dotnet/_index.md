@@ -1,5 +1,5 @@
 ---
-title: "How to Manage Exchange Mailboxes with Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "How to Manage Exchange Mailboxes with Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to connect and manage Microsoft Exchange mailboxes using Aspose.Email for .NET. Streamline email automation with our step-by-step guide."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect and Manage Exchange Mailboxes Using Aspose.Email for .NET
 
 ## Introduction
@@ -200,11 +195,3 @@ A5: The free trial allows limited functionality. To unlock all features, conside
 - **Download**: [Latest Version on GitHub](https://releases.aspose.com/email/net/)
 - **Purchase**: [Buy License](https://purchase.aspose.com/buy)
 - **Free Trial**: [Try Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

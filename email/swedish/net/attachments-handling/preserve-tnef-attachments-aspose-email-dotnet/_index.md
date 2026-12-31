@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här bevarar du TNEF-bilagor i e-postmeddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -124,16 +119,21 @@ Att bevara TNEF-bilagor i e-postmeddelanden är viktigt för utvecklare som hant
 Utforska ytterligare funktioner som erbjuds av Aspose.Email för .NET och överväg att integrera dem i dina projekt för att ytterligare förbättra funktionaliteten.
 
 ## FAQ-sektion
-1. **Vad är TNEF?**
-   - TNEF står för Transport Neutral Encapsulation Format och används främst i Outlook-e-postmeddelanden för att inkapsla bilagor.
-2. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet enligt beskrivningen tidigare.
-3. **Kan jag använda en gratis provperiod av Aspose.Email?**
-   - Ja, ladda ner och testa en gratis provversion från Asposes webbplats.
-4. **Vad ska jag göra om bilagor fortfarande saknas efter att jag har ställt in PreserveTnefAttachments till sant?**
-   - Dubbelkolla dina katalogsökvägar och se till att alla konfigurationer är korrekt tillämpade.
-5. **Finns det alternativ till att använda Aspose.Email för att bevara TNEF-bilagor?**
-   - Medan andra bibliotek kan erbjuda liknande funktioner, tillhandahåller Aspose.Email en omfattande lösning med robust support och dokumentation.
+
+**Vad är TNEF?**  
+TNEF står för Transport Neutral Encapsulation Format och används främst i Outlook-e-postmeddelanden för att inkapsla bilagor.
+
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet enligt beskrivningen tidigare.
+
+**Kan jag använda en gratis provperiod av Aspose.Email?**  
+Ja, ladda ner och testa en gratis provversion från Asposes webbplats.
+
+**Vad ska jag göra om bilagor fortfarande saknas efter att jag har ställt in PreserveTnefAttachments till sant?**  
+Dubbelkolla dina katalogsökvägar och se till att alla konfigurationer är korrekt tillämpade.
+
+**Finns det alternativ till att använda Aspose.Email för att bevara TNEF-bilagor?**  
+Medan andra bibliotek kan erbjuda liknande funktioner, tillhandahåller Aspose.Email en omfattande lösning med robust support och dokumentation.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ Utforska ytterligare funktioner som erbjuds av Aspose.Email för .NET och överv
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

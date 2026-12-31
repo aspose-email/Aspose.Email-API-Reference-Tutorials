@@ -11,11 +11,6 @@ keywords:
 - filter emails by domain
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Filter emails by subject with Aspose.Email for Java
 
 ## Introduction
@@ -219,36 +214,28 @@ Optimizing performance is crucial when handling large volumes of email data:
 ## FAQ Section
 
 **Q1: What is the best way to handle ParseException in date filters?**  
-- **A:** Always wrap `sdf.parse()` calls in try‑catch blocks to gracefully handle parsing exceptions.
+Always wrap `sdf.parse()` calls in try‑catch blocks to gracefully handle parsing exceptions.
 
 **Q2: Can I use Aspose.Email for Java with other email protocols besides Exchange?**  
-- **A:** Yes, Aspose.Email supports various protocols including IMAP and POP3. Refer to the documentation for details.
+Yes, Aspose.Email supports various protocols including IMAP and POP3. Refer to the documentation for details.
 
 **Q3: How can I optimize query performance in large mailboxes?**  
-- **A:** Optimize by narrowing down filter conditions as much as possible and consider using paging mechanisms.
+Optimize by narrowing down filter conditions as much as possible and consider using paging mechanisms.
 
 **Q4: Is it necessary to purchase a license immediately after trying the free trial?**  
-- **A:** While the free trial is excellent for evaluation, purchasing a license unlocks all features without limitations.
+While the free trial is excellent for evaluation, purchasing a license unlocks all features without limitations.
 
 **Q5: How do I integrate Aspose.Email with other Java applications?**  
-- **A:** Use Aspose.Email as a library in your Java projects. It offers straightforward integration.
+Use Aspose.Email as a library in your Java projects. It offers straightforward integration.
 
 **Q6: Can I combine more than two conditions with AND/OR logic?**  
-- **A:** Yes—chain additional conditions on the same `MailQueryBuilder` or nest OR calls as needed.
+Yes—chain additional conditions on the same `MailQueryBuilder` or nest OR calls as needed.
 
 **Q7: Does case‑sensitive filtering work for the subject line as well?**  
-- **A:** Absolutely. Pass `true` to the `contains` method for any field you want to match case‑sensitively.
+Absolutely. Pass `true` to the `contains` method for any field you want to match case‑sensitively.
 
 ---
 
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

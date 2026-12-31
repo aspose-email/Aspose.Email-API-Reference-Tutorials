@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan ke Server POP3 dengan SSL Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -155,16 +150,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah dan lihat bagaimana pengam
 
 ## Bagian FAQ
 
-1. **Apa itu POP3 SSL, dan mengapa menggunakannya?**
-   - Mengambil email dengan aman dari server menggunakan enkripsi.
-2. **Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**
-   - Periksa pengaturan jaringan dan pastikan kredensial yang benar.
-3. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, versi uji coba tersedia, tetapi beberapa fitur mungkin terbatas tanpa lisensi.
-4. **Apa manfaat menggunakan .NET untuk aplikasi email?**
-   - Menawarkan pustaka yang tangguh seperti Aspose.Email untuk pengembangan yang efisien.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat mengambil email secara massal?**
-   - Gunakan pemrosesan batch dan kelola memori secara efektif.
+**Apa itu POP3 SSL, dan mengapa menggunakannya?**  
+Mengambil email dengan aman dari server menggunakan enkripsi.
+
+**Bagaimana cara menangani kesalahan koneksi dengan Aspose.Email?**  
+Periksa pengaturan jaringan dan pastikan kredensial yang benar.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, versi uji coba tersedia, tetapi beberapa fitur mungkin terbatas tanpa lisensi.
+
+**Apa manfaat menggunakan .NET untuk aplikasi email?**  
+Menawarkan pustaka yang tangguh seperti Aspose.Email untuk pengembangan yang efisien.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat mengambil email secara massal?**  
+Gunakan pemrosesan batch dan kelola memori secara efektif.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah dan lihat bagaimana pengam
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Informasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan csatlakozhatunk SSL-t támogató POP3-kiszolgálóhoz az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -155,16 +150,20 @@ Készen áll arra, hogy ezt a megoldást megvalósítsa a projektjében? Próbá
 
 ## GYIK szekció
 
-1. **Mi az a POP3 SSL, és miért érdemes használni?**
-   - Biztonságosan fogadja az e-maileket a szerverről titkosítás segítségével.
-2. **Hogyan kezelhetem a csatlakozási hibákat az Aspose.Email segítségével?**
-   - Ellenőrizze a hálózati beállításokat, és győződjön meg a hitelesítő adatok helyességéről.
-3. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, elérhető próbaverzió, de licenc nélkül egyes funkciók korlátozottak lehetnek.
-4. **Milyen előnyei vannak a .NET használatának e-mail alkalmazásokhoz?**
-   - Robusztus könyvtárakat kínál, mint például az Aspose.Email, a hatékony fejlesztéshez.
-5. **Hogyan optimalizálhatom a teljesítményt tömeges e-mail-lekérésekkor?**
-   - Használja a kötegelt feldolgozást és kezelje hatékonyan a memóriát.
+**Mi az a POP3 SSL, és miért érdemes használni?**  
+Biztonságosan fogadja az e-maileket a szerverről titkosítás segítségével.
+
+**Hogyan kezelhetem a csatlakozási hibákat az Aspose.Email segítségével?**  
+Ellenőrizze a hálózati beállításokat, és győződjön meg a hitelesítő adatok helyességéről.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, elérhető próbaverzió, de licenc nélkül egyes funkciók korlátozottak lehetnek.
+
+**Milyen előnyei vannak a .NET használatának e-mail alkalmazásokhoz?**  
+Robusztus könyvtárakat kínál, mint például az Aspose.Email, a hatékony fejlesztéshez.
+
+**Hogyan optimalizálhatom a teljesítményt tömeges e-mail-lekérésekkor?**  
+Használja a kötegelt feldolgozást és kezelje hatékonyan a memóriát.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ Készen áll arra, hogy ezt a megoldást megvalósítsa a projektjében? Próbá
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 讀取命名 MAPI 屬性
 
 ## 介紹
@@ -138,16 +133,21 @@ emailLicense.SetLicense("Aspose.Total.lic");
 準備好將這些技能付諸實踐了嗎？不妨在下一個專案中嘗試這個解決方案！
 
 ## 常見問題部分
-1. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，您可以先免費試用來評估其功能。
-2. **讀取 MAPI 屬性時有哪些常見問題？**
-   - 常見問題包括檔案路徑不正確和缺少屬性標識符。
-3. **如何處理大量電子郵件？**
-   - 批次處理訊息並使用高效的記憶體管理技術。
-4. **Aspose.Email 是否與所有 .NET 版本相容？**
-   - 它支援廣泛的 .NET 環境；請務必檢查最新的兼容性說明。
-5. **在哪裡可以找到更多使用 Aspose.Email 的範例？**
-   - 官方文件提供了全面的範例和指南。
+
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，您可以先免費試用來評估其功能。
+
+**讀取 MAPI 屬性時有哪些常見問題？**  
+常見問題包括檔案路徑不正確和缺少屬性標識符。
+
+**如何處理大量電子郵件？**  
+批次處理訊息並使用高效的記憶體管理技術。
+
+**Aspose.Email 是否與所有 .NET 版本相容？**  
+它支援廣泛的 .NET 環境；請務必檢查最新的兼容性說明。
+
+**在哪裡可以找到更多使用 Aspose.Email 的範例？**  
+官方文件提供了全面的範例和指南。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -158,11 +158,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 透過掌握讀取命名 MAPI 屬性的技術，您現在能夠有效率地處理複雜的電子郵件處理任務了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak nawiązać połączenie i zarządzać wiadomościami e-mail IMAP przy użyciu Aspose.Email dla platformy .NET. Udoskonal swoje aplikacje .NET dzięki wydajnym funkcjom zarządzania wiadomościami e-mail."
-"title": "Poznaj operacje klienta IMAP z Aspose.Email dla .NET&#58; Podręcznik programisty"
+"title": "Poznaj operacje klienta IMAP z Aspose.Email dla .NET: Podręcznik programisty"
 "url": "/pl/net/imap-client-operations/master-imap-aspose-email-net-developer-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie operacji klienta IMAP z Aspose.Email dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -234,11 +229,3 @@ Oto kilka scenariuszy z życia wziętych, w których te funkcje mogą zostać za
 1. **Automatyczne archiwizowanie poczty e-mail**:Zapisuj ważne wiadomości e-mail lokalnie jako część strategii tworzenia kopii zapasowych.
 2. **Systemy zarządzania pocztą elektroniczną**:Opracowanie narzędzi umożliwiających efektywne zarządzanie dużą ilością wiadomości e-mail.
 3. **Analiza danych i raportowanie**:Ekstrahuj i analizuj dane e-mail w celach Business Intelligence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

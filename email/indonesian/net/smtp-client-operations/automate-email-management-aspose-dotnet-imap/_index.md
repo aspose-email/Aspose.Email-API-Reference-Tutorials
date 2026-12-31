@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan pengelolaan email menggunakan Aspose.Email untuk .NET. Hubungkan ke server IMAP, jalankan kueri penelusuran, dan sederhanakan kotak masuk Anda secara terprogram."
-"title": "Otomatiskan Manajemen Email dengan Aspose.Email .NET&#58; Hubungkan dan Cari Server IMAP Secara Efisien"
+"title": "Otomatiskan Manajemen Email dengan Aspose.Email .NET: Hubungkan dan Cari Server IMAP Secara Efisien"
 "url": "/id/net/smtp-client-operations/automate-email-management-aspose-dotnet-imap/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Manajemen Email dengan Aspose.Email .NET: Hubungkan dan Cari Server IMAP Secara Efisien
 
 ## Perkenalan
@@ -134,15 +129,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara terhubung ke server I
 Siap untuk melangkah lebih jauh? Jelajahi integrasi fitur-fitur ini ke dalam aplikasi yang lebih besar atau otomatisasi tugas yang lebih rumit dengan fungsi Aspose.Email tambahan.
 
 ## Bagian FAQ
-1. **Berapa nomor port default untuk IMAP?**
+
+**Berapa nomor port default untuk IMAP?**  
 Port default adalah 143, tetapi koneksi aman biasanya menggunakan port 993.
-2. **Bagaimana cara menangani SSL/TLS dengan Aspose.Email?**
+
+**Bagaimana cara menangani SSL/TLS dengan Aspose.Email?**  
 Konfigurasikan Anda `ImapClient` untuk mengaktifkan SSL sesuai kebutuhan: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Bisakah saya mencari email yang lebih lama dari sekarang?**
+
+**Bisakah saya mencari email yang lebih lama dari sekarang?**  
 Ya, sesuaikan `InternalDate.On` metode atau menggunakan rentang tanggal di `ImapQueryBuilder`.
-4. **Bagaimana jika server IMAP saya memerlukan autentikasi melalui OAuth2?**
+
+**Bagaimana jika server IMAP saya memerlukan autentikasi melalui OAuth2?**  
 Aspose.Email mendukung OAuth2. Terapkan langkah-langkah yang diperlukan untuk mengautentikasi menggunakan token OAuth.
-5. **Bagaimana cara menangani email bervolume besar secara efisien?**
+
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
 Gunakan batching dan optimalkan kueri Anda untuk memproses email dalam potongan-potongan yang dapat dikelola.
 
 ## Sumber daya
@@ -154,11 +154,3 @@ Gunakan batching dan optimalkan kueri Anda untuk memproses email dalam potongan-
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah mengotomatiskan tugas manajemen email Anda hari ini dengan Aspose.Email untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

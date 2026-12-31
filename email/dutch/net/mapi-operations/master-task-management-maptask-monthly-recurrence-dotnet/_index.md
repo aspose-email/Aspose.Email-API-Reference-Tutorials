@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer taken efficiënt beheren met Aspose.Email voor .NET. Deze tutorial behandelt het maken van MapiTasks, het aanpassen van datums in verschillende tijdzones en het configureren van eindeloze maandelijkse herhalingen."
-"title": "Master Taakbeheer in .NET&#58; Maak een MapiTask met maandelijkse herhaling met behulp van Aspose.E-mail"
+"title": "Master Taakbeheer in .NET: Maak een MapiTask met maandelijkse herhaling met behulp van Aspose.E-mail"
 "url": "/nl/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Task Management in .NET: Maak een MapiTask met maandelijkse herhaling met behulp van Aspose.Email
 
 ## Invoering
@@ -167,16 +162,20 @@ Door deze tutorial te volgen, hebt u geleerd hoe u Aspose.Email voor .NET kunt g
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Het is een bibliotheek met e-mailfunctionaliteiten, waaronder het maken en plannen van taken in .NET-toepassingen.
-2. **Hoe ga ik om met tijdsverschillen bij het aanmaken van taken?**
-   - Gebruik `TimeZone.CurrentTimeZone.GetUtcOffset` om datums aan te passen op basis van de lokale systeeminstellingen.
-3. **Kan ik verschillende herhalingspatronen instellen met Aspose.Email?**
-   - Ja, naast maandelijkse herhalingen kunt u ook dagelijkse of jaarlijkse patronen configureren.
-4. **Wat zijn de licentieopties voor Aspose.Email?**
-   - Begin met een gratis proefperiode, vraag een tijdelijke licentie aan of koop een abonnement voor langdurig gebruik.
-5. **Hoe los ik veelvoorkomende problemen met het maken van taken op?**
-   - Controleer de tijdzone-instellingen en herhalingsparameters om ervoor te zorgen dat taken zich gedragen zoals verwacht.
+**Wat is Aspose.Email voor .NET?**  
+Het is een bibliotheek met e-mailfunctionaliteiten, waaronder het maken en plannen van taken in .NET-toepassingen.
+
+**Hoe ga ik om met tijdsverschillen bij het aanmaken van taken?**  
+Gebruik `TimeZone.CurrentTimeZone.GetUtcOffset` om datums aan te passen op basis van de lokale systeeminstellingen.
+
+**Kan ik verschillende herhalingspatronen instellen met Aspose.Email?**  
+Ja, naast maandelijkse herhalingen kunt u ook dagelijkse of jaarlijkse patronen configureren.
+
+**Wat zijn de licentieopties voor Aspose.Email?**  
+Begin met een gratis proefperiode, vraag een tijdelijke licentie aan of koop een abonnement voor langdurig gebruik.
+
+**Hoe los ik veelvoorkomende problemen met het maken van taken op?**  
+Controleer de tijdzone-instellingen en herhalingsparameters om ervoor te zorgen dat taken zich gedragen zoals verwacht.
 
 ## Bronnen
 
@@ -187,11 +186,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u Aspose.Email voor .NET kunt g
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door Aspose.Email voor .NET in uw project te integreren, kunt u taakbeheerprocessen efficiënt stroomlijnen. Probeer deze functies vandaag nog uit en ervaar de voordelen zelf!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

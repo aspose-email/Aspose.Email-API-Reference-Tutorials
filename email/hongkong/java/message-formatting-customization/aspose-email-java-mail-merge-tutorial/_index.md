@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 郵件合併：使用 Aspose.Email 建立個人化電子郵件
 
 ## 介紹
@@ -205,16 +200,20 @@ try {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for Java？**
-   - 一個用於在 Java 應用程式中處理電子郵件的強大程式庫。
-2. **如何在郵件合併中處理大型資料集？**
-   - 考慮使用串流 API 並優化資料結構。
-3. **我可以在模板中使用文字以外的佔位符嗎？**
-   - 是的，您可以使用自訂例程來產生動態內容。
-4. **郵件合併設定期間常見問題有哪些？**
-   - 檢查佔位符名稱是否不正確或資料來源列是否不符。
-5. **如果遇到問題，如何獲得支援？**
-   - 請造訪 Aspose 論壇或其官方支援管道。
+**什麼是 Aspose.Email for Java？**  
+一個用於在 Java 應用程式中處理電子郵件的強大程式庫。
+
+**如何在郵件合併中處理大型資料集？**  
+考慮使用串流 API 並優化資料結構。
+
+**我可以在模板中使用文字以外的佔位符嗎？**  
+是的，您可以使用自訂例程來產生動態內容。
+
+**郵件合併設定期間常見問題有哪些？**  
+檢查佔位符名稱是否不正確或資料來源列是否不符。
+
+**如果遇到問題，如何獲得支援？**  
+請造訪 Aspose 論壇或其官方支援管道。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/java/)
@@ -225,11 +224,3 @@ try {
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 採取下一步行動，立即開始使用 Aspose.Email for Java 實施個人化電子郵件解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

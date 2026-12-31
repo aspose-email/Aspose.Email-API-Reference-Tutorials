@@ -14,12 +14,6 @@ keywords:
 - detect phishing email
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Email Headers with Aspose.Email – Java Tutorial
 
 ## Introduction to Extracting and Analyzing Email Headers with Aspose.Email
@@ -146,11 +140,3 @@ This **email header analysis tutorial** has shown you how to **load email messag
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

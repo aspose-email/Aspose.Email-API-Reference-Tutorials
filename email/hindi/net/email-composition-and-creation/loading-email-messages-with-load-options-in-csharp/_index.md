@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में लोड विकल्पों के साथ ईमेल संदेश लोड करना
-
 
 ## .NET के लिए Aspose.Email का परिचय
 
@@ -165,11 +158,3 @@ var email = MailMessage.Load(filePath, loadOptions);
 ### यदि ईमेल लोड करते समय मुझे कोई त्रुटि आती है तो मुझे क्या करना चाहिए?
 
 यदि आपको ईमेल लोड करते समय कोई त्रुटि मिलती है, तो अपवादों को संभालने के लिए अपने लोडिंग कोड को try-catch ब्लॉक में लपेटना सुनिश्चित करें। इससे आपको उत्पन्न होने वाली किसी भी समस्या को पहचानने और उसका समाधान करने में मदद मिलेगी।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Empfangen von E-Mail-Benachrichtigungen mit C#-Code
-
-
 
 Im digitalen Zeitalter ist Kommunikation unerlässlich, und E-Mail ist nach wie vor eines der beliebtesten Mittel zum Informationsaustausch. Als Entwickler müssen Sie möglicherweise E-Mail-Benachrichtigungen in Ihren Anwendungen senden und empfangen. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie E-Mail-Benachrichtigungen mit C# und Aspose.Email für .NET empfangen.
 
@@ -96,11 +88,3 @@ Wenn Sie diese Schritte befolgen, können Sie E-Mail-Benachrichtigungen nahtlos 
    Aspose.Email legt keine strengen Beschränkungen hinsichtlich der Anzahl der E-Mails fest, die Sie senden oder empfangen können. Es können jedoch Einschränkungen Ihres E-Mail-Servers vorliegen.
 
 Damit ist unser Tutorial zum Empfangen von E-Mail-Benachrichtigungen mit C# und Aspose.Email für .NET abgeschlossen. Wir hoffen, dieser Leitfaden hat Ihnen bei der Implementierung von E-Mail-Benachrichtigungen in Ihren Anwendungen geholfen. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

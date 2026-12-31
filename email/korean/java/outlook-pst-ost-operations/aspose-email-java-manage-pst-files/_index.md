@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Outlook PST 파일을 만들고 관리하는 방법
 
 ## 소개
@@ -153,20 +148,20 @@ Aspose.Email for Java의 PST 관리 기능은 다양한 실제 시나리오에�
 
 ## FAQ 섹션
 
-1. **대용량 PST 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리를 사용하고 메모리 사용량을 최적화하여 대용량 데이터를 효과적으로 관리합니다.
+**대용량 PST 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리를 사용하고 메모리 사용량을 최적화하여 대용량 데이터를 효과적으로 관리합니다.
 
-2. **PST 파일에 있는 기존 이메일을 수정할 수 있나요?**
-   - 네, Aspose.Email의 기능을 사용하여 PST 내의 메시지를 업데이트하거나 조작할 수 있습니다.
+**PST 파일에 있는 기존 이메일을 수정할 수 있나요?**  
+네, Aspose.Email의 기능을 사용하여 PST 내의 메시지를 업데이트하거나 조작할 수 있습니다.
 
-3. **Aspose.Email의 라이선싱 옵션은 무엇입니까?**
-   - 옵션에는 무료 평가판, 임시 라이센스 및 전체 구매가 포함됩니다. [아스포제](https://purchase.aspose.com/buy).
+**Aspose.Email의 라이선싱 옵션은 무엇입니까?**  
+옵션에는 무료 평가판, 임시 라이센스 및 전체 구매가 포함됩니다. [아스포제](https://purchase.aspose.com/buy).
 
-4. **PST 관리를 다른 Java 애플리케이션과 통합하려면 어떻게 해야 하나요?**
-   - Aspose.Email의 API를 활용하여 이메일 처리 기능을 원활하게 통합하세요.
+**PST 관리를 다른 Java 애플리케이션과 통합하려면 어떻게 해야 하나요?**  
+Aspose.Email의 API를 활용하여 이메일 처리 기능을 원활하게 통합하세요.
 
-5. **Java용 Aspose.Email에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 그리고 [다운로드 페이지](https://releases.aspose.com/email/java/).
+**Java용 Aspose.Email에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 그리고 [다운로드 페이지](https://releases.aspose.com/email/java/).
 
 이러한 기술을 익히면 Aspose.Email for Java를 사용하여 Java 애플리케이션의 이메일 관리 기능을 향상시킬 수 있습니다. 즐거운 코딩 되세요!
 
@@ -177,11 +172,3 @@ Aspose.Email for Java의 PST 관리 기능은 다양한 실제 시나리오에�
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허**: [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

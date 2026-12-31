@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des en-têtes personnalisés aux requêtes EWS avec Aspose.Email pour .NET
 
 ## Introduction
@@ -156,20 +151,20 @@ Prêt à mettre cela en pratique ? Essayez dès aujourd'hui d'intégrer une sol
 
 ## Section FAQ
 
-1. **Quelles sont les conditions préalables à l’utilisation d’Aspose.Email pour .NET ?**
-   - Connaissances de base de C# et familiarité avec Exchange Web Services (EWS).
+**Quelles sont les conditions préalables à l’utilisation d’Aspose.Email pour .NET ?**  
+Connaissances de base de C# et familiarité avec Exchange Web Services (EWS).
 
-2. **Comment installer Aspose.Email dans mon projet ?**
-   - Utilisez NuGet, .NET CLI ou la console du gestionnaire de packages comme indiqué ci-dessus.
+**Comment installer Aspose.Email dans mon projet ?**  
+Utilisez NuGet, .NET CLI ou la console du gestionnaire de packages comme indiqué ci-dessus.
 
-3. **Puis-je ajouter plusieurs en-têtes personnalisés à une seule demande ?**
-   - Oui, ajoutez simplement chaque en-tête à votre collection avant d'envoyer la demande.
+**Puis-je ajouter plusieurs en-têtes personnalisés à une seule demande ?**  
+Oui, ajoutez simplement chaque en-tête à votre collection avant d'envoyer la demande.
 
-4. **Que dois-je faire si je rencontre des problèmes d’authentification ?**
-   - Vérifiez que vos informations d’identification sont correctes et que vous disposez des autorisations appropriées pour accéder au serveur EWS.
+**Que dois-je faire si je rencontre des problèmes d’authentification ?**  
+Vérifiez que vos informations d’identification sont correctes et que vous disposez des autorisations appropriées pour accéder au serveur EWS.
 
-5. **Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Email ?**
-   - Utilisez des méthodes asynchrones, gérez efficacement la mémoire et limitez les requêtes inutiles.
+**Comment puis-je optimiser les performances lors de l'utilisation d'Aspose.Email ?**  
+Utilisez des méthodes asynchrones, gérez efficacement la mémoire et limitez les requêtes inutiles.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ Prêt à mettre cela en pratique ? Essayez dès aujourd'hui d'intégrer une sol
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

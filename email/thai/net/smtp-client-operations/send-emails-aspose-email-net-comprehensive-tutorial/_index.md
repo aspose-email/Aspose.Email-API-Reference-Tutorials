@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้การส่งอีเมลด้วย Aspose.Email ใน .NET โดยใช้คู่มือที่ครอบคลุมนี้ เรียนรู้การตั้งค่า การกำหนดค่า และการใช้งาน"
-"title": "วิธีการส่งอีเมลโดยใช้ Aspose.Email สำหรับ .NET&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "วิธีการส่งอีเมลโดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งอีเมลโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ A5: ใช่ เยี่ยมชม [ฟอรั่ม Aspose](https://forum
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Email](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

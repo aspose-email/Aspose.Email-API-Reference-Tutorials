@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak bezproblemowo łączyć i dołączać wiadomości e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie się z serwerami IMAP, tworzenie wiadomości e-mail i praktyczne zastosowania."
-"title": "Jak połączyć i dołączyć wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak połączyć i dołączyć wiadomości e-mail za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć i dołączyć wiadomości e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -169,16 +164,21 @@ W tym samouczku nauczyłeś się, jak połączyć się z serwerem IMAP za pomoc�
 Aby nadal korzystać z funkcji Aspose.Email, warto zapoznać się z dodatkowymi funkcjonalnościami, takimi jak pobieranie i przetwarzanie wiadomości e-mail z serwerów.
 
 ## Sekcja FAQ
-1. **Jakie są wymagania wstępne, aby móc korzystać z Aspose.Email?**
-   - Wymagana jest podstawowa znajomość języka C# oraz środowisko programistyczne .NET.
-2. **Jak uzyskać licencję na Aspose.Email?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby kupić lub poprosić o licencję tymczasową.
-3. **Czy mogę używać Aspose.Email z innymi protokołami pocztowymi, np. POP3?**
-   - Tak, Aspose.Email obsługuje różne protokoły, w tym POP3 i SMTP.
-4. **Co powinienem zrobić, jeśli wystąpią problemy z połączeniem?**
-   - Sprawdź ustawienia sieciowe i upewnij się, że serwer IMAP jest dostępny na porcie 993.
-5. **W jaki sposób mogę obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email?**
-   - Aby uzyskać optymalną wydajność, należy rozważyć przetwarzanie wsadowe i efektywne zarządzanie zasobami.
+
+**Jakie są wymagania wstępne, aby móc korzystać z Aspose.Email?**  
+Wymagana jest podstawowa znajomość języka C# oraz środowisko programistyczne .NET.
+
+**Jak uzyskać licencję na Aspose.Email?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby kupić lub poprosić o licencję tymczasową.
+
+**Czy mogę używać Aspose.Email z innymi protokołami pocztowymi, np. POP3?**  
+Tak, Aspose.Email obsługuje różne protokoły, w tym POP3 i SMTP.
+
+**Co powinienem zrobić, jeśli wystąpią problemy z połączeniem?**  
+Sprawdź ustawienia sieciowe i upewnij się, że serwer IMAP jest dostępny na porcie 993.
+
+**W jaki sposób mogę obsługiwać duże ilości wiadomości e-mail za pomocą Aspose.Email?**  
+Aby uzyskać optymalną wydajność, należy rozważyć przetwarzanie wsadowe i efektywne zarządzanie zasobami.
 
 ## Zasoby
 - [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ Aby nadal korzystać z funkcji Aspose.Email, warto zapoznać się z dodatkowymi 
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i maksymalnie wykorzystać potencjał Aspose.Email w aplikacjach .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

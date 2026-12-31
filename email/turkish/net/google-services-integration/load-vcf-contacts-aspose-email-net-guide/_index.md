@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile VCF kişilerini nasıl verimli bir şekilde yükleyeceğinizi ve yöneteceğinizi öğrenin. Bu kılavuz kurulum, kodlama, entegrasyon ve performans optimizasyonunu kapsar."
-"title": "Aspose.Email for .NET Kullanarak VCF Kişilerini Yükleyin&#58; Google Hizmetleri Entegrasyonuna Yönelik Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak VCF Kişilerini Yükleyin: Google Hizmetleri Entegrasyonuna Yönelik Adım Adım Kılavuz"
 "url": "/tr/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak VCF Kişileri Nasıl Yüklenir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -152,11 +147,3 @@ Dosya yolunun ve kodlamanın doğru olduğundan emin olun. Yaygın sorunlar içi
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle özellikleri deneyin [Burada](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: Genişletilmiş erişim için geçici bir lisans talep edin [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın ve yardım isteyin [Aspose Destek Forumu](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

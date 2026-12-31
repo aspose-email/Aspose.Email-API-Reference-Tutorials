@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a formatear correos electrónicos en Java con Aspose.Email para obtener resultados de texto y HTML personalizables. Esta guía incluye instrucciones paso a paso, recomendaciones y aplicaciones prácticas."
-"title": "Formato de correo electrónico en Java con Aspose.Email&#58; Guía de personalización de texto y HTML"
+"title": "Formato de correo electrónico en Java con Aspose.Email: Guía de personalización de texto y HTML"
 "url": "/es/java/message-formatting-customization/java-email-formatting-aspose-email-text-html/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el formato de correo electrónico en Java con Aspose.Email: Texto personalizado y opciones HTML
 
 ## Introducción
@@ -150,16 +145,21 @@ Ahora que has aprendido a dar formato a las citas por correo electrónico con As
 ¿Listo para ir más allá? ¡Consulta los recursos a continuación para obtener más información y apoyo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar diferentes zonas horarias con mis citas?**
-   - Usar `Appointment` métodos como `setTimeZone()` para gestionar eficazmente las diferencias de zona horaria.
-2. **¿Puedo formatear citas recurrentes?**
-   - Sí, Aspose.Email admite el formato de los detalles de cada ocurrencia dentro de una serie.
-3. **¿Qué pasa si mi formato no se muestra correctamente en los correos electrónicos?**
-   - Asegúrese de que el cliente de correo electrónico admita HTML y pruebe con diferentes clientes la compatibilidad.
-4. **¿Hay soporte para otros idiomas o conjuntos de caracteres?**
-   - Sí, maneja la internacionalización configurando las configuraciones regionales apropiadas en tus opciones de formato.
-5. **¿Cómo puedo solucionar problemas con Aspose.Email?**
-   - Consulte los foros o la documentación de Aspose, o comuníquese con su equipo de soporte para obtener orientación específica.
+
+**¿Cómo puedo manejar diferentes zonas horarias con mis citas?**  
+Usar `Appointment` métodos como `setTimeZone()` para gestionar eficazmente las diferencias de zona horaria.
+
+**¿Puedo formatear citas recurrentes?**  
+Sí, Aspose.Email admite el formato de los detalles de cada ocurrencia dentro de una serie.
+
+**¿Qué pasa si mi formato no se muestra correctamente en los correos electrónicos?**  
+Asegúrese de que el cliente de correo electrónico admita HTML y pruebe con diferentes clientes la compatibilidad.
+
+**¿Hay soporte para otros idiomas o conjuntos de caracteres?**  
+Sí, maneja la internacionalización configurando las configuraciones regionales apropiadas en tus opciones de formato.
+
+**¿Cómo puedo solucionar problemas con Aspose.Email?**  
+Consulte los foros o la documentación de Aspose, o comuníquese con su equipo de soporte para obtener orientación específica.
 
 ## Recursos
 - [Documentación de Java de Aspose.Email](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Ahora que has aprendido a dar formato a las citas por correo electrónico con As
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Con esta guía completa, está listo para aprovechar el poder de Aspose.Email para Java para formatear sus citas por correo electrónico como un profesional!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

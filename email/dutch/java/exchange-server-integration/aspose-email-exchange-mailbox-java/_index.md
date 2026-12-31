@@ -58,11 +58,6 @@ url: /nl/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot Exchange-mailboxen in Java met Aspose.Email
 
 ## Inleiding
@@ -270,21 +265,12 @@ Door deze gids te volgen heeft u nu een solide basis voor **asp email exchange i
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-03  
+**Getest met:** Aspose.Email for Java 24.9  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [How to Create an EWSClient Instance Using Aspose.Email for Java: Exchange Server Integration Guide](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [How to Connect to Exchange Server using Aspose.Email in Java: Step-by-Step Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [How to Access Shared Mailboxes Using Aspose.Email for Java: A Complete Guide](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

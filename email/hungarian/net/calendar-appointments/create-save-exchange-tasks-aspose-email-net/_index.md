@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-feladat létrehozása és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -149,20 +144,20 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és menthetsz E
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - A projekthez való hozzáadáshoz használd a .NET CLI-t, a Package Managert vagy a NuGet felhasználói felületét.
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+A projekthez való hozzáadáshoz használd a .NET CLI-t, a Package Managert vagy a NuGet felhasználói felületét.
 
-2. **Mi az az ideiglenes jogosítvány?**
-   - Az ideiglenes licenc teljes hozzáférést biztosít a funkciókhoz vásárlás nélkül, ideális kiértékeléshez.
+**Mi az az ideiglenes jogosítvány?**  
+Az ideiglenes licenc teljes hozzáférést biztosít a funkciókhoz vásárlás nélkül, ideális kiértékeléshez.
 
-3. **Használhatom az Aspose.Emailt kereskedelmi projektekben?**
-   - Igen, de ehhez be kell szereznie a megfelelő licencet az Aspose-tól.
+**Használhatom az Aspose.Emailt kereskedelmi projektekben?**  
+Igen, de ehhez be kell szereznie a megfelelő licencet az Aspose-tól.
 
-4. **Hogyan menthetem el a feladatokat .msg fájlként?**
-   - Használd a `Save` metódus érvényes fájlútvonallal a rendszeren.
+**Hogyan menthetem el a feladatokat .msg fájlként?**  
+Használd a `Save` metódus érvényes fájlútvonallal a rendszeren.
 
-5. **Milyen gyakori problémák merülnek fel az Aspose.Email használatakor?**
-   - Ellenőrizze a megfelelő licencelést, a fájlok mentéséhez szükséges elérési utak meglétét, és az API-kompatibilitást.
+**Milyen gyakori problémák merülnek fel az Aspose.Email használatakor?**  
+Ellenőrizze a megfelelő licencelést, a fájlok mentéséhez szükséges elérési utak meglétét, és az API-kompatibilitást.
 
 ## Erőforrás
 
@@ -172,11 +167,3 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és menthetsz E
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

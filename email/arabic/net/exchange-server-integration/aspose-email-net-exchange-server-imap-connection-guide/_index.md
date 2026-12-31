@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الاتصال بخادم Exchange باستخدام Aspose.Email .NET: دليل ImapClient الشامل
 
 ## مقدمة
@@ -178,13 +173,6 @@ imapClient.Dispose(); // إصدار الموارد.
 فكّر في دمج هذه الإمكانيات في مشاريع أكبر لزيادة الإنتاجية وتبسيط سير العمل. هل أنت مستعد للتنفيذ؟ تفضل بزيارة [الموارد الرسمية لـ Aspose](https://reference.aspose.com/email/net/) للبدء!
 
 ## قسم الأسئلة الشائعة
-**1. ما هو Aspose.Email .NET، ولماذا يجب علي استخدامه؟**
-- *إجابة*Aspose.Email .NET هي مكتبة لإدارة مهام البريد الإلكتروني برمجيًا في تطبيقات .NET. تدعم العديد من البروتوكولات، بما في ذلك IMAP للاتصال بخوادم Exchange.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**1. ما هو Aspose.Email .NET، ولماذا يجب علي استخدامه؟**  
+*إجابة*Aspose.Email .NET هي مكتبة لإدارة مهام البريد الإلكتروني برمجيًا في تطبيقات .NET. تدعم العديد من البروتوكولات، بما في ذلك IMAP للاتصال بخوادم Exchange.

@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skicka e-postmeddelanden med Aspose.Email för Java
-
-
 
 ## Komma igång med Aspose.Email för Java
 
@@ -46,11 +38,3 @@ Lär dig hur du skickar massutskick av e-postmeddelanden effektivt med Aspose.Em
 Lär dig hur du förbättrar dina e-postmeddelanden genom att lägga till anpassade rubriker med Aspose.Email för Java. Förbättra e-postmetadata och organisation.
 ### [Skicka e-postmeddelanden med Aspose.Email](./sending-email-notifications/)
 Lär dig att skicka e-postmeddelanden effektivt med Aspose.Email för Java. En omfattande guide med kodexempel och vanliga frågor för smidig kommunikation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

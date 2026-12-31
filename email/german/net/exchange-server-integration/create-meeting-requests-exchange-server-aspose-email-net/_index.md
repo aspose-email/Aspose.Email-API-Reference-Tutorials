@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und senden Sie Besprechungsanfragen über Exchange Server mit Aspose.Email für .NET
 
 Im heutigen schnelllebigen Geschäftsumfeld ist effiziente Kommunikation entscheidend. Die Verwaltung von Meetings über einen Exchange-Server kann Ihren Workflow erheblich optimieren. Dieses Tutorial zeigt Ihnen, wie Sie sich über das WebDAV-Protokoll mit einem Exchange-Server verbinden und Meeting-Anfragen mit Aspose.Email für .NET erstellen und versenden.
@@ -183,20 +178,20 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren und zu s
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Ja, es ist eine Testversion verfügbar, um die Funktionen zu erkunden.
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, es ist eine Testversion verfügbar, um die Funktionen zu erkunden.
 
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit Exchange Server um?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass der Server Verbindungen von Ihrem Netzwerk zulässt.
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit Exchange Server um?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen korrekt sind und dass der Server Verbindungen von Ihrem Netzwerk zulässt.
 
-3. **Was soll ich tun, wenn mein Termin nicht im Kalender der Empfänger angezeigt wird?**
-   - Stellen Sie sicher, dass Ihre E-Mail eine gültige Kalendereinladung als alternative Ansicht enthält.
+**Was soll ich tun, wenn mein Termin nicht im Kalender der Empfänger angezeigt wird?**  
+Stellen Sie sicher, dass Ihre E-Mail eine gültige Kalendereinladung als alternative Ansicht enthält.
 
-4. **Kann diese Methode für verschiedene Servertypen verwendet werden?**
-   - Dieses Tutorial konzentriert sich auf Exchange-Server, aber Aspose.Email unterstützt verschiedene Protokolle.
+**Kann diese Methode für verschiedene Servertypen verwendet werden?**  
+Dieses Tutorial konzentriert sich auf Exchange-Server, aber Aspose.Email unterstützt verschiedene Protokolle.
 
-5. **Wie kann ich Besprechungsabsagen über den Code verwalten?**
-   - Ändern Sie die Termindetails und senden Sie den Termin mit aktualisierten Informationen erneut, um die Teilnehmer zu benachrichtigen.
+**Wie kann ich Besprechungsabsagen über den Code verwalten?**  
+Ändern Sie die Termindetails und senden Sie den Termin mit aktualisierten Informationen erneut, um die Teilnehmer zu benachrichtigen.
 
 ## Ressourcen
 
@@ -208,11 +203,3 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren und zu s
 - [Unterstützung](https://forum.aspose.com/c/email/10)
 
 Mit diesen Ressourcen können Sie mehr entdecken und die Funktionen von Aspose.Email in Ihren Projekten implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for .NET ile Verimli E-posta İşleme ve Analizi
-
 
 ## giriiş
 
@@ -51,11 +44,3 @@ C# ve Aspose.Email for .NET kullanarak e-posta Teslimat Durumu Bildirimlerinin n
 Aspose.Email for .NET kullanarak HTML e-posta içeriğini zahmetsizce düz metne dönüştürmeyi öğrenin. Ayrıntılı kılavuz ve kod. Şimdi keşfedin!
 ### [C# Kodunu Kullanarak Orijinal Sınırları Koruma](./preserving-original-boundaries-using-csharp-code/)
 C# ve Aspose.Email for .NET kullanarak e-posta eklerinin orijinal sınırlarının nasıl korunacağını öğrenin. Kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

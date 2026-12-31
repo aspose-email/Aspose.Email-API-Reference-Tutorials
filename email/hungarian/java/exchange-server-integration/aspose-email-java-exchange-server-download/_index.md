@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek letöltése az Exchange Serverről az Aspose.Email Java használatával
 
 ## Bevezetés
@@ -157,16 +152,21 @@ Most már elsajátítottad, hogyan tölthetsz le üzeneteket az Exchange Server 
 Részletesebb információkért és támogatásért tekintse meg az alábbi forrásokat.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy mennyiségű e-mailt?**
-   - Fontolja meg a kérések oldalszámozását vagy szűrők használatát az adatok hatékony kezelése érdekében.
-2. **Lefuthat ez a szkript ütemezetten?**
-   - Igen, integráld feladatütemezőkkel, például cron feladatokkal a rendszeres végrehajtás érdekében.
-3. **Mi van, ha az Exchange-kiszolgálóm VPN mögött van?**
-   - Győződjön meg arról, hogy a hálózati konfigurációja lehetővé teszi a VPN-en keresztüli kapcsolatot.
-4. **Hogyan szabhatom testre az üzenetek mentési formátumait?**
-   - Módosítsa a `save` metódusparamétereket a különböző fájlformátum-követelményeknek megfelelően.
-5. **Ingyenesen használható az Aspose.Email Java kereskedelmi célokra?**
-   - Licenc szükséges hozzá; azonban elkezdheti egy próbaverzióval, és szükség esetén teljes licencet vásárolhat.
+
+**Hogyan kezeljem a nagy mennyiségű e-mailt?**  
+Fontolja meg a kérések oldalszámozását vagy szűrők használatát az adatok hatékony kezelése érdekében.
+
+**Lefuthat ez a szkript ütemezetten?**  
+Igen, integráld feladatütemezőkkel, például cron feladatokkal a rendszeres végrehajtás érdekében.
+
+**Mi van, ha az Exchange-kiszolgálóm VPN mögött van?**  
+Győződjön meg arról, hogy a hálózati konfigurációja lehetővé teszi a VPN-en keresztüli kapcsolatot.
+
+**Hogyan szabhatom testre az üzenetek mentési formátumait?**  
+Módosítsa a `save` metódusparamétereket a különböző fájlformátum-követelményeknek megfelelően.
+
+**Ingyenesen használható az Aspose.Email Java kereskedelmi célokra?**  
+Licenc szükséges hozzá; azonban elkezdheti egy próbaverzióval, és szükség esetén teljes licencet vásárolhat.
 
 ## Erőforrás
 - [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ Részletesebb információkért és támogatásért tekintse meg az alábbi forr
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Vezesse be ezt a megoldást még ma, és egyszerűsítse e-mail-kezelési munkafolyamatát!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

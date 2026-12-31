@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odesílání e-mailových oznámení pomocí Aspose.Email
-
 
 ## Zavedení
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Jak mohu spravovat stav doručení e-mailových oznámení a sledovat je?
    - Můžete implementovat logiku pro zpracování oznámení o stavu doručení e-mailů (DSN) a sledovat otevírání a kliknutí na e-maily pomocí dalších nástrojů nebo služeb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

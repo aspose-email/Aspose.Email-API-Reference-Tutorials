@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tích hợp chức năng email vào ứng dụng .NET của bạn bằng cách kết nối với Microsoft Exchange Web Service với Aspose.Email. Hướng dẫn này bao gồm thiết lập, kết nối và truy cập các thư mục tùy chỉnh."
-"title": "Kết nối với Dịch vụ Web Exchange bằng Aspose.Email cho .NET&#58; Truy cập Thư mục Tùy chỉnh và Quản lý Email"
+"title": "Kết nối với Dịch vụ Web Exchange bằng Aspose.Email cho .NET: Truy cập Thư mục Tùy chỉnh và Quản lý Email"
 "url": "/vi/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kết nối với Dịch vụ Web Exchange bằng Aspose.Email cho .NET: Truy cập Thư mục Tùy chỉnh và Quản lý Email
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Khám phá thêm nhiều tính năng của Aspose.Email bằng cách tìm hiểu
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

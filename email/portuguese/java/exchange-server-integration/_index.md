@@ -39,11 +39,6 @@ url: /pt/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de Integração Java do Exchange Web Services para Aspose.Email
 
 Integrar **exchange web services java** em suas aplicações permite que você se comunique diretamente com o Microsoft Exchange Server, proporcionando controle programático sobre caixas de correio, pastas, compromissos e contatos. Neste hub você encontrará uma coleção curada de tutoriais passo a passo que demonstram como usar o Aspose.Email para Java para construir soluções de e‑mail robustas e de nível empresarial. Seja para mover e‑mails, fazer backup de pastas ou automatizar eventos de calendário, estes guias cobrem todos os cenários comuns com código Java pronto para execução.
@@ -162,11 +157,3 @@ A: Java 8 ou posterior; a biblioteca é totalmente compatível com Java 11, 
 - [Conectar ao Exchange Server Usando Aspose.Email para Java: Um Guia Abrangente](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Acessar Caixas de Correio Exchange em Java Usando Aspose.Email: Um Guia Abrangente](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [Fazer Backup de Pastas Exchange Facilmente com Aspose.Email para Java: Um Guia Abrangente](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

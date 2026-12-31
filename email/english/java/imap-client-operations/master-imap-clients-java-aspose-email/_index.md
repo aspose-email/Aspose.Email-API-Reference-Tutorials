@@ -1,5 +1,5 @@
 ---
-title: "Mastering IMAP Clients in Java&#58; A Comprehensive Guide Using Aspose.Email"
+title: "Mastering IMAP Clients in Java: A Comprehensive Guide Using Aspose.Email"
 description: "Learn how to configure and utilize IMAP clients in Java with Aspose.Email. Discover step-by-step guidance for setting up and managing email protocols efficiently."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering IMAP Clients in Java with Aspose.Email
 
 ## Introduction
@@ -203,19 +198,11 @@ Ready to take your Java email automation to the next level? Start implementing t
 
 ## FAQ Section
 
-1. **How do I set up Aspose.Email in a non-Maven project?**
-   You can manually download the JAR files from the Aspose website and add them to your project's build path.
+**How do I set up Aspose.Email in a non-Maven project?**  
+You can manually download the JAR files from the Aspose website and add them to your project's build path.
 
-2. **What if my IMAP server uses a different port than 993?**
-   Modify the `setPort` method with the appropriate port number provided by your email service provider.
+**What if my IMAP server uses a different port than 993?**  
+Modify the `setPort` method with the appropriate port number provided by your email service provider.
 
-3. **Can I use this setup for Gmail accounts?**
-   Yes, but ensure that you enable 'Allow less secure apps' in your Google account settings or use OAuth 2.0 authentication.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Can I use this setup for Gmail accounts?**  
+Yes, but ensure that you enable 'Allow less secure apps' in your Google account settings or use OAuth 2.0 authentication.

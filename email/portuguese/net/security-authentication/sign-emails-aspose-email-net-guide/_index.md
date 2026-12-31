@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como assinar e-mails com Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -124,16 +119,21 @@ Neste tutorial, abordamos como carregar certificados X.509 e assinar e-mails usa
 **Próximos passos**: Explore recursos adicionais do Aspose.Email, como enviar e-mails assinados por SMTP ou integrar com outros aplicativos.
 
 ## Seção de perguntas frequentes
-1. **O que é uma assinatura digital?**
-   - Uma assinatura digital verifica a autenticidade e a integridade de uma mensagem de e-mail.
-2. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, você pode começar com uma versão de teste; comprar licenças para recursos estendidos.
-3. **Como soluciono erros de certificado?**
-   - Verifique novamente os caminhos dos arquivos, as senhas e certifique-se de que os certificados sejam válidos.
-4. **Quais são os problemas comuns ao assinar e-mails?**
-   - Problemas comuns incluem configurações incorretas e problemas de rede durante o envio.
-5. **O Aspose.Email pode ser integrado a outros sistemas?**
-   - Sim, ele pode ser integrado a diversas plataformas para melhorar a funcionalidade.
+
+**O que é uma assinatura digital?**  
+Uma assinatura digital verifica a autenticidade e a integridade de uma mensagem de e-mail.
+
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, você pode começar com uma versão de teste; comprar licenças para recursos estendidos.
+
+**Como soluciono erros de certificado?**  
+Verifique novamente os caminhos dos arquivos, as senhas e certifique-se de que os certificados sejam válidos.
+
+**Quais são os problemas comuns ao assinar e-mails?**  
+Problemas comuns incluem configurações incorretas e problemas de rede durante o envio.
+
+**O Aspose.Email pode ser integrado a outros sistemas?**  
+Sim, ele pode ser integrado a diversas plataformas para melhorar a funcionalidade.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Neste tutorial, abordamos como carregar certificados X.509 e assinar e-mails usa
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Pronto para levar a segurança do seu e-mail para o próximo nível? Mergulhe no Aspose.Email para .NET e comece a implementar soluções de e-mail seguras hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

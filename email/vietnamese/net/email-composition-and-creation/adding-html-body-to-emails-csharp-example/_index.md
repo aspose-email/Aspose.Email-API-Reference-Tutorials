@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Nội dung HTML vào Email - Ví dụ C#
-
 
 Giao tiếp qua email đã trở thành một phần không thể thiếu trong các tương tác kinh doanh và cá nhân hiện đại. Trong khi email dạng văn bản thuần túy phục vụ mục đích của chúng, việc kết hợp nội dung HTML vào email có thể cải thiện đáng kể tính hấp dẫn trực quan và chức năng của chúng. Trong bài viết này, chúng tôi sẽ cung cấp cho bạn hướng dẫn từng bước toàn diện, hoàn chỉnh với các ví dụ về mã nguồn trong C#, về cách thêm nội dung HTML vào email bằng Aspose.Email cho .NET.
 
@@ -88,11 +81,3 @@ Việc kết hợp nội dung HTML vào email của bạn bằng Aspose.Email fo
 
 ### Tôi có thể tìm tài liệu đầy đủ về Aspose.Email cho .NET ở đâu?
    Bạn có thể truy cập tài liệu Aspose tại [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

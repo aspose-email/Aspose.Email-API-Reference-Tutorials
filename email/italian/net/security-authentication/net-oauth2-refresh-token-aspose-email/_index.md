@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire la scadenza dei token OAuth2 e implementare token di aggiornamento utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Implementazione dell'accesso al token di aggiornamento in .NET con Aspose.Email&#58; una guida completa"
+"title": "Implementazione dell'accesso al token di aggiornamento in .NET con Aspose.Email: una guida completa"
 "url": "/it/net/security-authentication/net-oauth2-refresh-token-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementazione dell'accesso al token di aggiornamento in .NET con Aspose.Email
 
 ## Introduzione
@@ -210,11 +205,3 @@ Assicurati di intercettare le eccezioni quando effettui richieste HTTP. Implemen
 
 ### Aspose.Email può essere utilizzato sia per inviare che per ricevere email?
 Sì! Supporta un'ampia gamma di protocolli, tra cui SMTP, IMAP e POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

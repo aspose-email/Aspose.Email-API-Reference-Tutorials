@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ ईमेल से एम्बेडेड ऑब्जेक्ट निकालना
-
 
 ## ईमेल में एम्बेडेड ऑब्जेक्ट का परिचय
 
@@ -121,11 +114,3 @@ namespace EmbeddedObjectExtractor
 ### मैं .NET के लिए Aspose.Email का उपयोग करने के अधिक उदाहरण कहां पा सकता हूं?
 
 आप अधिक कोड उदाहरण और ट्यूटोरियल यहां पा सकते हैं [एपीआई संदर्भ](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

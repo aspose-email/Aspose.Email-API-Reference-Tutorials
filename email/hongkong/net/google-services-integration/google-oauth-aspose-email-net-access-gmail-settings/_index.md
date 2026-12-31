@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何將 Google OAuth 與 Aspose.Email for .NET 集成，以安全地存取 Gmail 設定。請依照本指南進行設定、令牌檢索和實際應用。"
-"title": "在 .NET 中實作 Google OAuth&#58; 使用 Aspose.Email for .NET 存取 Gmail 設定"
+"title": "在 .NET 中實作 Google OAuth: 使用 Aspose.Email for .NET 存取 Gmail 設定"
 "url": "/zh-hant/net/google-services-integration/google-oauth-aspose-email-net-access-gmail-settings/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中實現 Google OAuth：使用 Aspose.Email 安全存取 Gmail 設定
 
 ## 介紹
@@ -172,19 +167,15 @@ foreach (KeyValuePair<string, string> pair in settings)
 深入了解 [Aspose 文檔](https://reference.aspose.com/email/net/) 解鎖更多潛在用途和高級功能。立即嘗試在您的專案中實施這些解決方案！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個簡化 .NET 應用程式中的電子郵件管理的程式庫，可與各種電子郵件協定和服務無縫整合。
-2. **如何處理過期的存取權杖？**
-   - 使用刷新令牌來取得新的存取令牌，而無需使用者重新進行身份驗證。
-3. **此設定可以用於非 Gmail 帳戶嗎？**
-   - 是的，但您需要透過為其他電子郵件提供者適當配置 OAuth 憑證來確保相容性。
-4. **.NET 中的 Google OAuth 有哪些常見問題？**
-   - 常見的挑戰包括不正確的客戶端配置和令牌過期處理。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什麼是 Aspose.Email for .NET？**  
+它是一個簡化 .NET 應用程式中的電子郵件管理的程式庫，可與各種電子郵件協定和服務無縫整合。
 
-{{< /blocks/products/pf/main-container >}}
+**如何處理過期的存取權杖？**  
+使用刷新令牌來取得新的存取令牌，而無需使用者重新進行身份驗證。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**此設定可以用於非 Gmail 帳戶嗎？**  
+是的，但您需要透過為其他電子郵件提供者適當配置 OAuth 憑證來確保相容性。
 
-{{< blocks/products/products-backtop-button >}}
+**.NET 中的 Google OAuth 有哪些常見問題？**  
+常見的挑戰包括不正確的客戶端配置和令牌過期處理。

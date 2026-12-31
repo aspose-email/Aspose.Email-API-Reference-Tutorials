@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مهام Exchange باستخدام Aspose.Email لـ .NET وEWS Client
 
 ## مقدمة
@@ -143,20 +138,20 @@ client.CreateTask(tasksUri, task);
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو EWSClient؟**
-   - ال `EWSClient` هي فئة في Aspose.Email تعمل على تسهيل التفاعل مع خدمة Microsoft Exchange Web Service.
+**ما هو EWSClient؟**  
+ال `EWSClient` هي فئة في Aspose.Email تعمل على تسهيل التفاعل مع خدمة Microsoft Exchange Web Service.
 
-2. **هل يمكنني استخدام هذه الطريقة لتحديث المهام الموجودة؟**
-   - نعم، يمكنك تعديل وتحديث المهام بطريقة مماثلة عن طريق استردادها أولاً ثم تطبيق التغييرات.
+**هل يمكنني استخدام هذه الطريقة لتحديث المهام الموجودة؟**  
+نعم، يمكنك تعديل وتحديث المهام بطريقة مماثلة عن طريق استردادها أولاً ثم تطبيق التغييرات.
 
-3. **ما هي حالات المهام المدعومة في Exchange؟**
-   - تشمل حالات المهام الشائعة ما يلي `NotStarted`، `InProgress`، و `Completed`.
+**ما هي حالات المهام المدعومة في Exchange؟**  
+تشمل حالات المهام الشائعة ما يلي `NotStarted`، `InProgress`، و `Completed`.
 
-4. **كيف أتعامل مع أخطاء المصادقة؟**
-   - تأكد من صحة بيانات الاعتماد الخاصة بك، وتحقق من أذونات الشبكة، وتحقق من دقة عنوان URL الخاص بالخادم.
+**كيف أتعامل مع أخطاء المصادقة؟**  
+تأكد من صحة بيانات الاعتماد الخاصة بك، وتحقق من أذونات الشبكة، وتحقق من دقة عنوان URL الخاص بالخادم.
 
-5. **هل Aspose.Email متوافق مع كافة إصدارات .NET؟**
-   - يدعم Aspose.Email كل من إصداري .NET Framework و.NET Core، لذا يجب أن يكون التوافق واسعًا.
+**هل Aspose.Email متوافق مع كافة إصدارات .NET؟**  
+يدعم Aspose.Email كل من إصداري .NET Framework و.NET Core، لذا يجب أن يكون التوافق واسعًا.
 
 ## موارد
 
@@ -166,11 +161,3 @@ client.CreateTask(tasksUri, task);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

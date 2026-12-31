@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 設定 ImapClient 並刪除電子郵件標記
 
 ## 介紹
@@ -121,20 +116,21 @@ catch (Exception ex)
 下一步可能包括探索 Aspose.Email 庫的其他功能或將此功能整合到 CRM 平台等更大的系統中。
 
 ## 常見問題部分
-1. **如何處理 IMAP 伺服器連線錯誤？**
-   - 使用 try-catch 區塊來管理異常並確保正確的錯誤記錄以供調試。
 
-2. **我可以將 Aspose.Email for .NET 與非 Gmail 伺服器一起使用嗎？**
-   - 是的，配置 `ImapClient` 根據您的電子郵件提供者的規格設定主機、使用者名稱、密碼和連接埠。
+**如何處理 IMAP 伺服器連線錯誤？**  
+使用 try-catch 區塊來管理異常並確保正確的錯誤記錄以供調試。
 
-3. **使用 IMAP over SSL 時需要考慮哪些安全性問題？**
-   - 請務必確保您透過安全連接埠（如 993）進行連接，並在可能的情況下驗證伺服器憑證。
+**我可以將 Aspose.Email for .NET 與非 Gmail 伺服器一起使用嗎？**  
+是的，配置 `ImapClient` 根據您的電子郵件提供者的規格設定主機、使用者名稱、密碼和連接埠。
 
-4. **如何選擇郵箱中的其他資料夾？**
-   - 使用 `imapClient.SelectFolder("FolderName")` 在執行操作之前在資料夾之間切換。
+**使用 IMAP over SSL 時需要考慮哪些安全性問題？**  
+請務必確保您透過安全連接埠（如 993）進行連接，並在可能的情況下驗證伺服器憑證。
 
-5. **如果電子郵件標誌刪除失敗會發生什麼？**
-   - 在 try-catch 區塊中實現適當的錯誤處理和日誌記錄，以優雅地管理故障。
+**如何選擇郵箱中的其他資料夾？**  
+使用 `imapClient.SelectFolder("FolderName")` 在執行操作之前在資料夾之間切換。
+
+**如果電子郵件標誌刪除失敗會發生什麼？**  
+在 try-catch 區塊中實現適當的錯誤處理和日誌記錄，以優雅地管理故障。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -143,11 +139,3 @@ catch (Exception ex)
 - [免費試用版](https://releases.aspose.com/email/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

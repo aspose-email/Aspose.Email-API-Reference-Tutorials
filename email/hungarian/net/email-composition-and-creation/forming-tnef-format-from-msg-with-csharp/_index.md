@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF formátum létrehozása MSG-ből C#-val
-
 
 ##  Bevezetés a TNEF formátumba és az MSG fájlokba
 
@@ -110,11 +103,3 @@ Igen, a tesztelés és az érvényesítés kulcsfontosságú lépések annak biz
 ### Hol tudhatok meg többet az Aspose.Email .NET-hez való használatáról?
 
 Az Aspose.Email for .NET részletes dokumentációját és forrásait itt találja: [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Ez a dokumentáció segít felfedezni a könyvtár funkcióit és lehetőségeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

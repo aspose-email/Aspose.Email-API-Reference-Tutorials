@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุม: ส่งอีเมลโดยใช้โปรแกรมใน .NET โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ A5: แน่นอน! Aspose.Email เข้ากันได้กับ .NE
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 ด้วยคู่มือนี้ คุณจะสามารถเรียนรู้ฟังก์ชันอีเมลในแอปพลิเคชัน .NET โดยใช้ Aspose.Email ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Détection des formats de fichiers de courrier électronique avec Aspose.Email pour .NET
 
 ## Introduction
@@ -178,11 +173,3 @@ A5 : Oui, il prend en charge .NET Core et d’autres environnements compatibles
 - **Essai gratuit**: [Essayez Aspose.Email gratuitement](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Visitez le forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zainicjować ExchangeClient za pomocą Aspose.Email dla .NET: Kompletny przewodnik
 
 ## Wstęp
@@ -156,20 +151,20 @@ Gotowy, aby przenieść możliwości poczty e-mail swojej aplikacji na wyższy p
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania wstępne, aby móc korzystać z Aspose.Email .NET?**
-   - Potrzebne jest zgodne środowisko .NET i dane uwierzytelniające do serwera Exchange.
+**Jakie są wymagania wstępne, aby móc korzystać z Aspose.Email .NET?**  
+Potrzebne jest zgodne środowisko .NET i dane uwierzytelniające do serwera Exchange.
 
-2. **Jak poradzić sobie z problemami uwierzytelniania w ExchangeClient?**
-   - Upewnij się, że podałeś prawidłowe dane logowania i sprawdź, czy istnieją jakieś ograniczenia sieciowe uniemożliwiające dostęp.
+**Jak poradzić sobie z problemami uwierzytelniania w ExchangeClient?**  
+Upewnij się, że podałeś prawidłowe dane logowania i sprawdź, czy istnieją jakieś ograniczenia sieciowe uniemożliwiające dostęp.
 
-3. **Czy Aspose.Email może zarządzać wiadomościami e-mail z różnych wersji serwerów Exchange?**
-   - Tak, Aspose.Email obsługuje szeroką gamę wersji serwera Microsoft Exchange.
+**Czy Aspose.Email może zarządzać wiadomościami e-mail z różnych wersji serwerów Exchange?**  
+Tak, Aspose.Email obsługuje szeroką gamę wersji serwera Microsoft Exchange.
 
-4. **Czy można filtrować wiadomości według innych kryteriów niż ID?**
-   - Chociaż ten samouczek skupia się na identyfikatorach wiadomości, Aspose.Email oferuje dodatkowe metody filtrowania według daty, nadawcy i innych kryteriów.
+**Czy można filtrować wiadomości według innych kryteriów niż ID?**  
+Chociaż ten samouczek skupia się na identyfikatorach wiadomości, Aspose.Email oferuje dodatkowe metody filtrowania według daty, nadawcy i innych kryteriów.
 
-5. **Co powinienem zrobić, jeśli metoda ListMessagesById nie zwróci żadnych wyników?**
-   - Sprawdź, czy identyfikator wiadomości jest poprawny i sprawdź poprawność identyfikatora URI skrzynki odbiorczej.
+**Co powinienem zrobić, jeśli metoda ListMessagesById nie zwróci żadnych wyników?**  
+Sprawdź, czy identyfikator wiadomości jest poprawny i sprawdź poprawność identyfikatora URI skrzynki odbiorczej.
 
 ## Zasoby
 
@@ -178,11 +173,3 @@ Gotowy, aby przenieść możliwości poczty e-mail swojej aplikacji na wyższy p
 - **Zakup**:Rozważ zakup licencji zapewniającej pełny dostęp do funkcji za pośrednictwem [Zakup](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Testuj funkcje za pomocą [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/) lub uzyskaj tymczasową licencję.
 - **Wsparcie**: Potrzebujesz pomocy? Odwiedź [Forum Aspose](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Outlook-aktivitetshantering med Aspose.Email för .NET
 
 ## Introduktion
@@ -158,16 +153,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar och konfigurerar
 Redo att ta nästa steg? Implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur får jag en tillfällig licens för Aspose.Email?**
-   - Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) och följ deras instruktioner för att erhålla ett tillfälligt körkort.
-2. **Kan jag integrera uppgiftshantering med andra programvarusystem?**
-   - Ja, du kan använda API:er för att koppla samman Aspose.Email-funktioner med CRM- eller ERP-system för att automatisera skapande och uppdateringar av uppgifter.
-3. **Vilka är de vanligaste felen när man skapar PST-filer?**
-   - Vanliga problem inkluderar fel i sökvägen och behörighetsproblem. Se till att ditt program har skrivåtkomst till den angivna katalogen.
-4. **Är det möjligt att uppdatera en befintlig MAPI-uppgift?**
-   - Ja, du kan hämta och ändra uppgifter genom att läsa in dem från en PST-fil med hjälp av `MapiMessage.Load` och uppdaterar sina fastigheter.
-5. **Hur hanterar jag stora mängder uppgifter effektivt?**
-   - Överväg att bearbeta uppgifter i batchar och optimera din kod för asynkrona operationer för att förbättra prestandan.
+
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) och följ deras instruktioner för att erhålla ett tillfälligt körkort.
+
+**Kan jag integrera uppgiftshantering med andra programvarusystem?**  
+Ja, du kan använda API:er för att koppla samman Aspose.Email-funktioner med CRM- eller ERP-system för att automatisera skapande och uppdateringar av uppgifter.
+
+**Vilka är de vanligaste felen när man skapar PST-filer?**  
+Vanliga problem inkluderar fel i sökvägen och behörighetsproblem. Se till att ditt program har skrivåtkomst till den angivna katalogen.
+
+**Är det möjligt att uppdatera en befintlig MAPI-uppgift?**  
+Ja, du kan hämta och ändra uppgifter genom att läsa in dem från en PST-fil med hjälp av `MapiMessage.Load` och uppdaterar sina fastigheter.
+
+**Hur hanterar jag stora mängder uppgifter effektivt?**  
+Överväg att bearbeta uppgifter i batchar och optimera din kod för asynkrona operationer för att förbättra prestandan.
 
 ## Resurser
 - [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Redo att ta nästa steg? Implementera den här lösningen i dina projekt idag!
 - [Gratis provversion](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

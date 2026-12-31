@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Exchange Server 文件夹管理
 
 有效地管理 Exchange Server 邮箱中的文件夹对于有序的电子邮件通信和提高工作效率至关重要。本指南将向您展示如何使用 Aspose.Email for .NET 库在 Exchange 服务器上创建、管理和删除文件夹，并充分利用其强大的功能。
@@ -246,11 +241,3 @@ public class CheckAndDeleteFolders
 - **批处理：** 批量处理文件夹操作，减少服务器负载。
 - **错误处理：** 针对网络问题和未经授权的访问实施强大的错误处理。
 - **内存管理：** 及时处理未使用的物体以释放资源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

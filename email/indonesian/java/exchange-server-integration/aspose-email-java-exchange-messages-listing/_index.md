@@ -68,10 +68,6 @@ url: /id/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghubungkan Exchange dan menampilkan folder publik di Java
 
 ## Pendahuluan
@@ -277,10 +273,3 @@ Anda kini memiliki resep lengkap yang siap produksi untuk **cara menghubungkan e
 - [Cara Menghubungkan ke Server Exchange menggunakan Aspose.Email di Java: Panduan Langkah-demi-Langkah](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Cara Menghubungkan dan Menampilkan Folder Server Exchange Menggunakan Aspose.Email untuk Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Kelola Folder Server Exchange Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

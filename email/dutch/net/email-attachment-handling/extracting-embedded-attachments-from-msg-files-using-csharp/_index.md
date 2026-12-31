@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten bijlagen uit MSG-bestanden extraheren met C#
-
 
 ## Inleiding tot ingebedde bijlagen
 
@@ -111,11 +104,3 @@ Ja, Aspose.Email is een commerciële bibliotheek. Gedetailleerde licentie-inform
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 
 Gedetailleerde voorbeelden en documentatie over het gebruik van Aspose.Email voor .NET vindt u in de [documentatie](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,11 +75,6 @@ url: /fr/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder à la boîte aux lettres partagée Java avec Aspose.Email – Guide
 
 ## Introduction
@@ -247,15 +242,6 @@ R : Posez vos questions sur le [forum officiel Aspose](https://forum.aspose.com/
 - [Comment se connecter à un serveur Exchange avec Aspose.Email en Java : guide étape par étape](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Comment créer une instance EWSClient avec Aspose.Email pour Java : guide d’intégration du serveur Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Connexion efficace et listage des messages Exchange avec Aspose.Email pour Java : guide complet](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

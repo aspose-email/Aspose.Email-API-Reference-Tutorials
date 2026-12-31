@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Outlook テンプレートを作成する
 
 メールテンプレートを効率的に管理することで、時間を節約し、コミュニケーションの一貫性を維持できます。Aspose.Email for .NET を使用すれば、Outlook でのメールテンプレートの作成と変更のプロセスを自動化できます。
@@ -129,20 +124,20 @@ Aspose.Email for .NET を使用して Outlook メールテンプレートを効�
 
 ## FAQセクション
 
-1. **Outlook テンプレートがさまざまなバージョンの Outlook と互換性があることを確認するにはどうすればよいですか?**
-   - Aspose.Email は、標準の電子メール形式に準拠することで、さまざまな Outlook バージョン間の互換性を確保します。
+**Outlook テンプレートがさまざまなバージョンの Outlook と互換性があることを確認するにはどうすればよいですか?**  
+Aspose.Email は、標準の電子メール形式に準拠することで、さまざまな Outlook バージョン間の互換性を確保します。
 
-2. **既存のテンプレートを OFT として保存した後で変更できますか?**
-   - はい、OFTファイルを再度読み込みます `MapiMessage` オブジェクトを編集し、変更を加えてから再度保存してください。
+**既存のテンプレートを OFT として保存した後で変更できますか?**  
+はい、OFTファイルを再度読み込みます `MapiMessage` オブジェクトを編集し、変更を加えてから再度保存してください。
 
-3. **Aspose.Email for .NET を Outlook テンプレートと共に使用する場合のよくある落とし穴は何ですか?**
-   - ファイルへのパスが正しく指定されていることを確認し、ファイル操作中に例外を処理します。
+**Aspose.Email for .NET を Outlook テンプレートと共に使用する場合のよくある落とし穴は何ですか?**  
+ファイルへのパスが正しく指定されていることを確認し、ファイル操作中に例外を処理します。
 
-4. **このソリューションを Outlook 以外の電子メール クライアントと統合することは可能ですか?**
-   - Aspose.Email は Outlook 用に最適化されていますが、多くの機能は SMTP や IMAP などの他の電子メール プロトコルで使用できるように適応できます。
+**このソリューションを Outlook 以外の電子メール クライアントと統合することは可能ですか?**  
+Aspose.Email は Outlook 用に最適化されていますが、多くの機能は SMTP や IMAP などの他の電子メール プロトコルで使用できるように適応できます。
 
-5. **Aspose.Email の大規模展開のライセンスをどのように管理すればよいですか?**
-   - エンタープライズ ソリューションについては、Aspose に問い合わせて、ニーズに合わせた一括ライセンスおよびサポート オプションについてご相談ください。
+**Aspose.Email の大規模展開のライセンスをどのように管理すればよいですか?**  
+エンタープライズ ソリューションについては、Aspose に問い合わせて、ニーズに合わせた一括ライセンスおよびサポート オプションについてご相談ください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -151,11 +146,3 @@ Aspose.Email for .NET を使用して Outlook メールテンプレートを効�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

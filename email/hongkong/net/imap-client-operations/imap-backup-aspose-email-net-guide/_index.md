@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 實作 IMAP 備份：開發人員指南
 
 ## 介紹
@@ -193,20 +188,20 @@ imapClient.Backup(folderInfos, dataDir + "/YOUR_OUTPUT_DIRECTORY/ImapBackup.pst"
 
 ## 常見問題部分
 
-1. **處理 IMAP 身份驗證錯誤的最佳方法是什麼？**
-   - 確保您的憑證正確，並且您的電子郵件帳戶上的雙重認證設定已正確配置。
+**處理 IMAP 身份驗證錯誤的最佳方法是什麼？**  
+確保您的憑證正確，並且您的電子郵件帳戶上的雙重認證設定已正確配置。
 
-2. **如何優化大型郵箱的備份效能？**
-   - 使用多連接模式，如果適用則調整批量大小，並考慮網路頻寬限制。
+**如何優化大型郵箱的備份效能？**  
+使用多連接模式，如果適用則調整批量大小，並考慮網路頻寬限制。
 
-3. **Aspose.Email 可以處理不同的 IMAP 伺服器配置嗎？**
-   - 是的，它支援各種安全選項和連接設定以適應不同的伺服器要求。
+**Aspose.Email 可以處理不同的 IMAP 伺服器配置嗎？**  
+是的，它支援各種安全選項和連接設定以適應不同的伺服器要求。
 
-4. **可以同時備份多個帳號的電子郵件嗎？**
-   - 雖然單一操作不直接支持，但您可以使用多執行緒技術為每個帳戶實作並行處理。
+**可以同時備份多個帳號的電子郵件嗎？**  
+雖然單一操作不直接支持，但您可以使用多執行緒技術為每個帳戶實作並行處理。
 
-5. **備份過程中途失敗怎麼辦？**
-   - 查看錯誤日誌中的具體問題並確保有足夠的磁碟空間可用於產生 PST 檔案。
+**備份過程中途失敗怎麼辦？**  
+查看錯誤日誌中的具體問題並確保有足夠的磁碟空間可用於產生 PST 檔案。
 
 ## 資源
 
@@ -218,11 +213,3 @@ imapClient.Backup(folderInfos, dataDir + "/YOUR_OUTPUT_DIRECTORY/ImapBackup.pst"
 - **支援論壇：** [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 立即開始在您的 .NET 應用程式中實現這些強大的電子郵件管理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

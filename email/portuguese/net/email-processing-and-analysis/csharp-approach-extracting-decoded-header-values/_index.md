@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abordagem C# - Extraindo Valores de Cabeçalho Decodificados
-
 
 Neste tutorial, guiaremos você pelo processo de utilização do Aspose.Email para .NET para extrair valores de cabeçalho decodificados de mensagens de e-mail. O Aspose.Email para .NET é uma biblioteca robusta que permite aos desenvolvedores trabalhar com vários aspectos das mensagens de e-mail, incluindo a leitura e a manipulação de cabeçalhos.
 
@@ -85,11 +78,3 @@ Aspose.Email para .NET é uma biblioteca comercial. Você pode explorar seus rec
 ## Conclusão
 
 Neste tutorial, você aprendeu a utilizar o Aspose.Email para .NET para extrair valores de cabeçalho decodificados de mensagens de e-mail. O Aspose.Email para .NET oferece um conjunto abrangente de ferramentas que capacita os desenvolvedores a trabalhar com eficiência com mensagens de e-mail, incluindo o tratamento de cabeçalhos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

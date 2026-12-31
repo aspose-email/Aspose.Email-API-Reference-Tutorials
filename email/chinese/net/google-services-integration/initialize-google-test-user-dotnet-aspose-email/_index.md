@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中初始化 Google 测试用户以实现无缝电子邮件集成
 
 ## 介绍
@@ -175,20 +170,20 @@ class GoogleTestUserV1(string name, string eMail, string password, string client
 
 ## 常见问题解答部分
 
-1. **如何获取 Google 测试用户的 OAuth2 凭据？**
-   - 在中创建一个项目 [Google 开发者控制台](https://console.developers.google.com/)，启用 Gmail API，并创建 OAuth 2.0 凭据。
+**如何获取 Google 测试用户的 OAuth2 凭据？**  
+在中创建一个项目 [Google 开发者控制台](https://console.developers.google.com/)，启用 Gmail API，并创建 OAuth 2.0 凭据。
 
-2. **Aspose.Email 可以与 Google 以外的其他电子邮件提供商一起使用吗？**
-   - 是的，它支持多种电子邮件服务的各种协议，例如 IMAP、POP3、SMTP。
+**Aspose.Email 可以与 Google 以外的其他电子邮件提供商一起使用吗？**  
+是的，它支持多种电子邮件服务的各种协议，例如 IMAP、POP3、SMTP。
 
-3. **在这种情况下，刷新令牌的意义是什么？**
-   - 刷新令牌允许您的应用程序无需重复登录即可访问用户数据，从而促进更顺畅的测试环境。
+**在这种情况下，刷新令牌的意义是什么？**  
+刷新令牌允许您的应用程序无需重复登录即可访问用户数据，从而促进更顺畅的测试环境。
 
-4. **如何解决 Aspose.Email 初始化的常见问题？**
-   - 检查您的网络连接，验证 API 密钥和令牌，并参考 [Aspose 文档](https://reference.aspose.com/email/net/) 了解详细的故障排除步骤。
+**如何解决 Aspose.Email 初始化的常见问题？**  
+检查您的网络连接，验证 API 密钥和令牌，并参考 [Aspose 文档](https://reference.aspose.com/email/net/) 了解详细的故障排除步骤。
 
-5. **在哪里可以找到更多使用 Aspose.Email 的示例？**
-   - 访问 [Aspose.Email GitHub 存储库](https://github.com/aspose-email/Aspose.Email-for-.NET) 并探索各种代码示例。
+**在哪里可以找到更多使用 Aspose.Email 的示例？**  
+访问 [Aspose.Email GitHub 存储库](https://github.com/aspose-email/Aspose.Email-for-.NET) 并探索各种代码示例。
 
 ## 资源
 
@@ -200,11 +195,3 @@ class GoogleTestUserV1(string name, string eMail, string password, string client
 - 支持： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 立即踏上 Aspose.Email for .NET 之旅，开启电子邮件集成的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

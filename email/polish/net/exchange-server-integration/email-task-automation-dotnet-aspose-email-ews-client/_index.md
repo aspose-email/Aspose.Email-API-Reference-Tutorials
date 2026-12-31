@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj automatyzację zadań związanych z pocztą e-mail w środowisku .NET z klientem Aspose.Email EWS: przewodnik krok po kroku dotyczący integracji z serwerem Exchange
 
 ## Wstęp
@@ -92,11 +87,4 @@ using System.Net;
 // Utwórz wystąpienie klasy ExchangeClient, podając poświadczenia
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

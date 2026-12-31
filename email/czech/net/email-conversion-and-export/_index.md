@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prozkoumání konverze a exportu e-mailů
-
 
 ## Zavedení
 
@@ -47,11 +40,3 @@ Naučte se, jak implementovat zpracování konceptů e-mailů v C# pomocí Aspos
 Naučte se, jak vytvářet e-mailové soubory HTML pomocí C# a Aspose.Email pro .NET. Podrobný návod se zdrojovým kódem pro bezproblémové přizpůsobení e-mailů.
 ### [Generování OFT souborů ze zpráv - C# tutoriál](./generating-oft-files-from-messages-csharp-tutorial/)
 Naučte se, jak vytvářet soubory OFT ze zpráv pomocí Aspose.Email pro .NET. Podrobný návod se zdrojovým kódem pro efektivní generování šablon e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

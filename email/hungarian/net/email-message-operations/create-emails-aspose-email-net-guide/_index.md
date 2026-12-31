@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail létrehozása az Aspose.Email for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -148,20 +143,20 @@ Próbáld ki, és alkalmazd a ma tanultakat!
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásokban?**
-   - Igen, amennyiben rendelkezik a megfelelő Aspose engedéllyel.
+**Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásokban?**  
+Igen, amennyiben rendelkezik a megfelelő Aspose engedéllyel.
 
-2. **Milyen fájlformátumokat tud kezelni az Aspose.Email?**
-   - Több formátumot is támogat, többek között az EML-t, az MSG-t és az MHTML-t.
+**Milyen fájlformátumokat tud kezelni az Aspose.Email?**  
+Több formátumot is támogat, többek között az EML-t, az MSG-t és az MHTML-t.
 
-3. **Az Aspose.Email kompatibilis a .NET összes verziójával?**
-   - Igen, kompatibilis a legtöbb legújabb .NET keretrendszerrel.
+**Az Aspose.Email kompatibilis a .NET összes verziójával?**  
+Igen, kompatibilis a legtöbb legújabb .NET keretrendszerrel.
 
-4. **Hogyan kezeljem a nagy mennyiségű e-mailt?**
-   - Használjon hatékony memóriakezelési gyakorlatokat és kötegelt feldolgozást, ahol lehetséges.
+**Hogyan kezeljem a nagy mennyiségű e-mailt?**  
+Használjon hatékony memóriakezelési gyakorlatokat és kötegelt feldolgozást, ahol lehetséges.
 
-5. **Mi van, ha hibát tapasztalok az e-mailek mentése közben?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, és a fájlengedélyek megfelelően vannak beállítva.
+**Mi van, ha hibát tapasztalok az e-mailek mentése közben?**  
+Győződjön meg arról, hogy az elérési utak helyesek, és a fájlengedélyek megfelelően vannak beállítva.
 
 ## Erőforrás
 
@@ -174,11 +169,3 @@ További segítségért és részletes információkért látogassa meg ezeket a
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el e-mail-kezelési megoldásainak kiépítését még ma az Aspose.Email for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar los contactos de Gmail de forma eficiente con Aspose.Email para .NET. Esta guía abarca la configuración, la autenticación OAuth, la recuperación y la eliminación de contactos."
-"title": "Dominar la gestión de contactos de Gmail con Aspose.Email para .NET&#58; una guía completa"
+"title": "Dominar la gestión de contactos de Gmail con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/google-services-integration/gmail-contacts-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de contactos de Gmail con Aspose.Email para .NET
 
 En el panorama digital actual, la gestión eficiente de los contactos de correo electrónico es esencial, tanto para uso personal como para comunicaciones empresariales. Esta guía completa te guiará en el uso de Aspose.Email para .NET para gestionar tus contactos de Gmail sin problemas. Al finalizar este tutorial, dominarás la inicialización de los asistentes de Google OAuth, la recuperación de todos tus contactos de Gmail y la eliminación de algunos específicos, todo ello en un entorno .NET.
@@ -190,11 +185,3 @@ A3: Por supuesto. Usa el `UpdateContact` método en `IGmailClient` para modifica
 
 **P4: ¿Cuáles son las implicaciones de seguridad de almacenar tokens OAuth?**
 A4: Almacene de forma segura los tokens de acceso y actualización, preferiblemente cifrados, para evitar el acceso no autorizado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

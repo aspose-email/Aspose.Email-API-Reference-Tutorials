@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a enviar correos electrónicos mediante SMTP con Aspose.Email para Java. Esta guía explica la configuración y el envío seguro de correos electrónicos."
-"title": "Cómo enviar correos electrónicos a través de SMTP con Aspose.Email para Java&#58; una guía completa"
+"title": "Cómo enviar correos electrónicos a través de SMTP con Aspose.Email para Java: una guía completa"
 "url": "/es/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correos electrónicos a través de SMTP usando Aspose.Email para Java
 
 ## Introducción
@@ -155,16 +150,20 @@ Para dar el siguiente paso, explore más funciones que ofrece Aspose.Email para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los archivos adjuntos en los correos electrónicos usando Aspose.Email?**
-   - Usar `MailMessage`'s `addAttachment()` Método para incluir archivos en su correo electrónico.
-2. **¿Puedo utilizar OAuth 2.0 para la autenticación en lugar de una contraseña?**
-   - Sí, configure el cliente SMTP con credenciales OAuth siguiendo las pautas de Gmail.
-3. **¿Cuáles son los errores comunes al enviar correos electrónicos a través de Aspose.Email?**
-   - Los problemas comunes incluyen configuraciones incorrectas del servidor y problemas de conectividad de red.
-4. **¿Es posible enviar correos electrónicos con formato HTML?**
-   - Colocar `message.isBodyHtml(true);` para habilitar contenido HTML en el cuerpo de su correo electrónico.
-5. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Considere implementar un sistema de cola y enviar correos electrónicos de forma asincrónica.
+**¿Cómo manejo los archivos adjuntos en los correos electrónicos usando Aspose.Email?**  
+Usar `MailMessage`'s `addAttachment()` Método para incluir archivos en su correo electrónico.
+
+**¿Puedo utilizar OAuth 2.0 para la autenticación en lugar de una contraseña?**  
+Sí, configure el cliente SMTP con credenciales OAuth siguiendo las pautas de Gmail.
+
+**¿Cuáles son los errores comunes al enviar correos electrónicos a través de Aspose.Email?**  
+Los problemas comunes incluyen configuraciones incorrectas del servidor y problemas de conectividad de red.
+
+**¿Es posible enviar correos electrónicos con formato HTML?**  
+Colocar `message.isBodyHtml(true);` para habilitar contenido HTML en el cuerpo de su correo electrónico.
+
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Considere implementar un sistema de cola y enviar correos electrónicos de forma asincrónica.
 
 ## Recursos
 
@@ -174,11 +173,3 @@ Para dar el siguiente paso, explore más funciones que ofrece Aspose.Email para 
 - [Descarga de prueba gratuita](https://releases.aspose.com/email/java/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de la comunidad](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gửi Email Hàng Loạt Với Aspose.Email
-
 
 ## Giới thiệu
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 Trong hướng dẫn này, bạn đã học cách gửi email hàng loạt bằng Aspose.Email for Java. Bạn có thể tùy chỉnh tin nhắn email, thêm người nhận và gửi chúng hiệu quả đến nhiều người nhận, biến nó thành một công cụ hữu ích cho tiếp thị và truyền thông qua email.
 
-
 ## FAQ (Câu hỏi thường gặp)
 
 ### Tôi có thể gửi email đến nhiều người nhận bằng Aspose.Email for Java không?
@@ -140,11 +132,3 @@ Trong hướng dẫn này, bạn đã học cách gửi email hàng loạt bằn
 
 ### Tôi có thể xử lý email bị trả lại hoặc không thành công khi gửi hàng loạt như thế nào?
    Aspose.Email cung cấp các tính năng để xử lý thông báo trạng thái gửi (DSN) và theo dõi trạng thái gửi email. Bạn có thể triển khai logic để xử lý email bị trả lại hoặc không thành công khi cần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

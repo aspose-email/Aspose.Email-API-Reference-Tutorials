@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าข้อความทางเลือกสำหรับรูปภาพ - คำแนะนำ C#
-
 
 คู่มือนี้จะแนะนำคุณเกี่ยวกับขั้นตอนการตั้งค่าข้อความทางเลือกสำหรับรูปภาพในอีเมลโดยใช้ Aspose.Email สำหรับ .NET ข้อความทางเลือกหรือที่เรียกว่า "ข้อความทางเลือก" ใช้เพื่อระบุข้อความอธิบายรูปภาพในกรณีที่ไม่สามารถแสดงรูปภาพได้ Aspose.Email สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณทำงานกับอีเมลและไฟล์แนบในรูปแบบต่างๆ ได้ ในคู่มือนี้ เราจะเน้นที่การตั้งค่าข้อความทางเลือกสำหรับรูปภาพในข้อความอีเมลโดยใช้ C#
 
@@ -89,11 +82,3 @@ message.Save("output.eml", SaveOptions.DefaultEml);
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Email สำหรับ .NET ได้จากที่ใด
 
 คุณสามารถค้นหาเอกสารประกอบ บทช่วยสอน และตัวอย่างโดยละเอียดเพิ่มเติมเกี่ยวกับการทำงานกับ Aspose.Email สำหรับ .NET ได้ใน [เอกสารอ้างอิง API](https://reference-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

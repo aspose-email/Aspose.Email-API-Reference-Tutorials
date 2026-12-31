@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как настроить SMTP-клиент и пересылать письма с помощью Aspose.Email для Java. Это всеобъемлющее руководство охватывает настройку, параметры безопасности и практические приложения."
-"title": "Как настроить SMTP-клиент и пересылать электронные письма с помощью Aspose.Email для Java&#58; пошаговое руководство"
+"title": "Как настроить SMTP-клиент и пересылать электронные письма с помощью Aspose.Email для Java: пошаговое руководство"
 "url": "/ru/java/smtp-client-operations/smtp-client-email-forwarding-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по настройке SMTP-клиента и пересылке писем с помощью Aspose.Email для Java
 
 ## Введение
@@ -165,11 +160,3 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 - **Бесплатная пробная версия**: [30-дневная бесплатная пробная версия](https://releases.aspose.com/email/java/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

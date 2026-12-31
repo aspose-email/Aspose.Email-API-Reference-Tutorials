@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Exchange Server-anslutning med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // Skapa en instans av ExchangeClient med autentiseringsuppgifter och URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administratör\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

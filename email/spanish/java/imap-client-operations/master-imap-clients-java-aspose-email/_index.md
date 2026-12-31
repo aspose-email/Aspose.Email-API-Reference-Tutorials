@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar y utilizar clientes IMAP en Java con Aspose.Email. Descubra la guía paso a paso para configurar y administrar protocolos de correo electrónico de forma eficiente."
-"title": "Dominar los clientes IMAP en Java&#58; una guía completa con Aspose.Email"
+"title": "Dominar los clientes IMAP en Java: una guía completa con Aspose.Email"
 "url": "/es/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los clientes IMAP en Java con Aspose.Email
 
 ## Introducción
@@ -198,19 +193,11 @@ En este tutorial, hemos explorado cómo configurar un cliente IMAP con Aspose.Em
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro Aspose.Email en un proyecto que no es Maven?**
-   Puede descargar manualmente los archivos JAR del sitio web de Aspose y agregarlos a la ruta de compilación de su proyecto.
+**¿Cómo configuro Aspose.Email en un proyecto que no es Maven?**  
+Puede descargar manualmente los archivos JAR del sitio web de Aspose y agregarlos a la ruta de compilación de su proyecto.
 
-2. **¿Qué pasa si mi servidor IMAP utiliza un puerto diferente al 993?**
-   Modificar el `setPort` método con el número de puerto apropiado proporcionado por su proveedor de servicios de correo electrónico.
+**¿Qué pasa si mi servidor IMAP utiliza un puerto diferente al 993?**  
+Modificar el `setPort` método con el número de puerto apropiado proporcionado por su proveedor de servicios de correo electrónico.
 
-3. **¿Puedo utilizar esta configuración para cuentas de Gmail?**
-   Sí, pero asegúrate de habilitar “Permitir aplicaciones menos seguras” en la configuración de tu cuenta de Google o usar la autenticación OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**¿Puedo utilizar esta configuración para cuentas de Gmail?**  
+Sí, pero asegúrate de habilitar “Permitir aplicaciones menos seguras” en la configuración de tu cuenta de Google o usar la autenticación OAuth 2.0.

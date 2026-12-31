@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP mappák csatlakoztatása és törlése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -142,20 +137,21 @@ További felfedezésért merüljön el a [Aspose dokumentáció](https://referen
 - Integrálja ezt a megoldást nagyobb alkalmazásokba a munkafolyamatok automatizálása érdekében.
 
 ## GYIK szekció
-**1. kérdés: Csatlakozhatok a Gmailen kívüli IMAP-kiszolgálókhoz?**
-- Igen, megteheted. Csak változtasd meg a `Host` paraméter a `ImapClient` konfiguráció.
 
-**2. kérdés: Mi van, ha hálózati problémák miatt megszakad a kapcsolatom?**
-- Győződjön meg arról, hogy az internetkapcsolata stabil. Ha a problémák továbbra is fennállnak, ellenőrizze a szerver elérhetőségét.
+**Csatlakozhatok a Gmailen kívüli IMAP-kiszolgálókhoz?**  
+Igen, megteheted. Csak változtasd meg a `Host` paraméter a `ImapClient` konfiguráció.
 
-**3. kérdés: Hogyan kezelhetem manuálisan az SSL/TLS kapcsolatokat?**
-- Használat `SecurityOptions.SSLImplicit` vagy `SecurityOptions.SSLOnConnect` a biztonsági beállítások manuális vezérléséhez.
+**Mi van, ha hálózati problémák miatt megszakad a kapcsolatom?**  
+Győződjön meg arról, hogy az internetkapcsolata stabil. Ha a problémák továbbra is fennállnak, ellenőrizze a szerver elérhetőségét.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy egyszerre hány mappát törölhetek?**
-- Nincs konkrét korlát, de tömeges műveletek végrehajtásakor vegye figyelembe a szerver terhelését és a válaszidőket.
+**Hogyan kezelhetem manuálisan az SSL/TLS kapcsolatokat?**  
+Használat `SecurityOptions.SSLImplicit` vagy `SecurityOptions.SSLOnConnect` a biztonsági beállítások manuális vezérléséhez.
 
-**5. kérdés: Használhatom az Aspose.Emailt kereskedelmi projektekben?**
-- Igen. Szerezze be a megfelelő engedélyt a következő helyről: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány mappát törölhetek?**  
+Nincs konkrét korlát, de tömeges műveletek végrehajtásakor vegye figyelembe a szerver terhelését és a válaszidőket.
+
+**Használhatom az Aspose.Emailt kereskedelmi projektekben?**  
+Igen. Szerezze be a megfelelő engedélyt a következő helyről: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -164,11 +160,3 @@ További felfedezésért merüljön el a [Aspose dokumentáció](https://referen
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

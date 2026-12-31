@@ -67,10 +67,6 @@ url: /it/java/email-message-operations/load-save-emails-mhtml-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare msg e salvare come MHTML usando Aspose.Email per Java
 
 ## Introduzione
@@ -308,11 +304,3 @@ A: Elabora i file in batch, rilascia ogni `MailMessage` dopo il salvataggio e ut
 - [Come caricare e analizzare file Outlook MSG usando Aspose.Email per Java: Guida completa](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Maven Aspose.Email per Java: salvare email come file MHT](/email/java/email-message-operations/save-emails-as-mht-using-aspose-email-java/)
 - [Come estrarre gli allegati dai file msg usando Aspose.Email per Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

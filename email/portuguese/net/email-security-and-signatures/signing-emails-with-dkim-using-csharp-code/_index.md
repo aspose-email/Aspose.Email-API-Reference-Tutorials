@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assinando e-mails com DKIM usando código C#
-
 
 No mundo digital de hoje, garantir a autenticidade e a integridade das comunicações por e-mail é de suma importância. Uma maneira de conseguir isso é usando assinaturas DomainKeys Identified Mail (DKIM). Neste guia passo a passo, exploraremos como assinar e-mails com DKIM usando C# e a poderosa biblioteca Aspose.Email para .NET.
 
@@ -131,11 +124,3 @@ Cabeçalhos comuns a serem incluídos na assinatura DKIM são "De", "Assunto" e 
 ### Q5: O DKIM é o único método para autenticação de e-mail?
 
 Não, existem outros métodos como SPF e DMARC que são usados em conjunto com DKIM para maior segurança de e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

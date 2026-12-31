@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik C# - Mengubah Isi HTML menjadi Teks Biasa
-
 
 Di era digital saat ini, komunikasi email memegang peranan penting dalam kehidupan pribadi dan profesional kita. Sering kali, email berisi konten berformat HTML untuk penyajian yang lebih baik. Namun, ada situasi di mana Anda mungkin perlu mengekstrak teks biasa dari isi HTML email. Artikel ini akan memandu Anda melalui proses penyelesaian tugas ini secara efisien menggunakan C#, Aspose.Email, dan Aspose.Words untuk .NET.
 
@@ -83,11 +76,3 @@ A4: Ya, Aspose.Email menyediakan kemampuan luas untuk otomatisasi email, menjadi
 A5: Anda dapat menjelajahi dokumentasi dan sumber daya API di situs web Aspose di [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) Dan [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 Sekarang setelah Anda menguasai seni mengonversi konten email HTML ke teks biasa, Anda dapat meningkatkan kemampuan pemrosesan email Anda dalam C#. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

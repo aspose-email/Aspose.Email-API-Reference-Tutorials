@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 分割大型 PST 文件
 
 ## 介紹
@@ -143,16 +138,21 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir))
 ## 常見問題部分
 
 ### 常見問題
-1. **拆分過程中出現異常如何處理？**
-   - 使用 try-catch 區塊來優雅地管理意外錯誤。
-2. **我可以根據文件內容動態定制塊大小嗎？**
-   - 是的，調整 `SplitInto` 根據您的特定要求來指定方法參數。
-3. **拆分 PST 檔案時可以追蹤進度嗎？**
-   - 訂閱類似活動 `StorageProcessed` 和 `ItemMoved` 監測進展。
-4. **如果我的應用程式在拆分過程中記憶體不足，我該怎麼辦？**
-   - 優化程式碼以更好地利用內存，可能透過逐步處理較小的部分來實現。
-5. **拆分 PST 檔案後如何確保資料完整性？**
-   - 驗證每個區塊以確認所有電子郵件和附件都已正確傳輸。
+
+**拆分過程中出現異常如何處理？**  
+使用 try-catch 區塊來優雅地管理意外錯誤。
+
+**我可以根據文件內容動態定制塊大小嗎？**  
+是的，調整 `SplitInto` 根據您的特定要求來指定方法參數。
+
+**拆分 PST 檔案時可以追蹤進度嗎？**  
+訂閱類似活動 `StorageProcessed` 和 `ItemMoved` 監測進展。
+
+**如果我的應用程式在拆分過程中記憶體不足，我該怎麼辦？**  
+優化程式碼以更好地利用內存，可能透過逐步處理較小的部分來實現。
+
+**拆分 PST 檔案後如何確保資料完整性？**  
+驗證每個區塊以確認所有電子郵件和附件都已正確傳輸。
 
 ## 資源
 - **文件**： [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir))
 - **免費試用**： [嘗試 Aspose.Email](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

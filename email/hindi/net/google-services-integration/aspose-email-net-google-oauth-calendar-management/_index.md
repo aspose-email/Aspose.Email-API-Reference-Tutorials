@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके Google कैलेंडर को सहजता से प्रबंधित करना सीखें। यह मार्गदर्शिका OAuth प्रमाणीकरण और कैलेंडर संचालन को कुशलतापूर्वक कवर करती है।"
-"title": "Aspose.Email for .NET&#58; OAuth एकीकरण के साथ Google कैलेंडर प्रबंधन में महारत हासिल करें"
+"title": "Aspose.Email for .NET: OAuth एकीकरण के साथ Google कैलेंडर प्रबंधन में महारत हासिल करें"
 "url": "/hi/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email को लागू करने के लिए व्यापक गाइड: OAuth के साथ Google कैलेंडर प्रबंधित करना
 
 ## परिचय
@@ -162,20 +157,20 @@ Aspose.Email का उपयोग करके अपने जीमेल �
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
-1. **.NET के लिए Aspose.Email क्या है?**
-   - एक लाइब्रेरी जो OAuth प्रमाणीकरण और गूगल कैलेंडर प्रबंधन सहित ईमेल प्रबंधन कार्यक्षमताएं प्रदान करती है।
+**.NET के लिए Aspose.Email क्या है?**  
+एक लाइब्रेरी जो OAuth प्रमाणीकरण और गूगल कैलेंडर प्रबंधन सहित ईमेल प्रबंधन कार्यक्षमताएं प्रदान करती है।
 
-2. **मैं रिफ्रेश टोकन कैसे प्राप्त कर सकता हूँ?**
-   - उपयोग `GoogleOAuthHelper.GetAccessToken` एक्सेस और रिफ्रेश टोकन दोनों को पुनः प्राप्त करने की विधि।
+**मैं रिफ्रेश टोकन कैसे प्राप्त कर सकता हूँ?**  
+उपयोग `GoogleOAuthHelper.GetAccessToken` एक्सेस और रिफ्रेश टोकन दोनों को पुनः प्राप्त करने की विधि।
 
-3. **क्या मैं एक साथ कई कैलेंडर अपडेट कर सकता हूँ?**
-   - जबकि Aspose.Email प्रति ऑपरेशन एक कैलेंडर को संभालता है, आप बैच अपडेट के लिए कैलेंडर आईडी के माध्यम से लूप कर सकते हैं।
+**क्या मैं एक साथ कई कैलेंडर अपडेट कर सकता हूँ?**  
+जबकि Aspose.Email प्रति ऑपरेशन एक कैलेंडर को संभालता है, आप बैच अपडेट के लिए कैलेंडर आईडी के माध्यम से लूप कर सकते हैं।
 
-4. **यदि मेरा एक्सेस टोकन समाप्त हो जाए तो मुझे क्या करना चाहिए?**
-   - कॉल करके नया एक्सेस टोकन प्राप्त करने के लिए रिफ्रेश टोकन का उपयोग करें `GoogleOAuthHelper.GetAccessToken` दोबारा।
+**यदि मेरा एक्सेस टोकन समाप्त हो जाए तो मुझे क्या करना चाहिए?**  
+कॉल करके नया एक्सेस टोकन प्राप्त करने के लिए रिफ्रेश टोकन का उपयोग करें `GoogleOAuthHelper.GetAccessToken` दोबारा।
 
-5. **मैं Aspose.Email सुविधाओं के और अधिक उदाहरण कहां पा सकता हूं?**
-   - दौरा करना [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/email/net/) व्यापक गाइड और कोड नमूनों के लिए.
+**मैं Aspose.Email सुविधाओं के और अधिक उदाहरण कहां पा सकता हूं?**  
+दौरा करना [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/email/net/) व्यापक गाइड और कोड नमूनों के लिए.
 
 ## संसाधन
 
@@ -185,11 +180,3 @@ Aspose.Email का उपयोग करके अपने जीमेल �
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ शुरुआत करें [यहाँ](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समर्थन के लिए Aspose फोरम पर जाएँ [इस लिंक](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

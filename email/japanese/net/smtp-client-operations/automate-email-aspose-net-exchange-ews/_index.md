@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Exchange Web サービス (EWS) を使用してメール送信を自動化する
 
 ## 導入
@@ -149,20 +144,20 @@ Aspose.Email for .NET を使用して Exchange Web Services 経由でメール�
 
 ## FAQセクション
 
-**Q1: Aspose.Email を使用するのに必要な .NET の最小バージョンは何ですか?**
-- A1: 少なくとも .NET Framework 4.5 または .NET Core 2.0。
+**Q1: Aspose.Email を使用するのに必要な .NET の最小バージョンは何ですか?**  
+少なくとも .NET Framework 4.5 または .NET Core 2.0。
 
-**Q2: Exchange サーバーに接続するときに認証失敗を処理するにはどうすればよいですか?**
-- A2: 資格情報とドメインの正確性を確認し、ネットワーク接続を確認します。
+**Q2: Exchange サーバーに接続するときに認証失敗を処理するにはどうすればよいですか?**  
+資格情報とドメインの正確性を確認し、ネットワーク接続を確認します。
 
-**Q3: Aspose.Email for .NET を使用して添付ファイル付きのメールを送信できますか?**
-- A3: はい、ファイルを追加してください `Attachments` コレクションの `MailMessage`。
+**Q3: Aspose.Email for .NET を使用して添付ファイル付きのメールを送信できますか?**  
+はい、ファイルを追加してください `Attachments` コレクションの `MailMessage`。
 
-**Q4: このソリューションを ASP.NET Core Web アプリケーションに統合することは可能ですか?**
-- A4: もちろんです! このセットアップは、ASP.NET Core を含むあらゆる .NET 環境で動作します。
+**Q4: このソリューションを ASP.NET Core Web アプリケーションに統合することは可能ですか?**  
+もちろんです! このセットアップは、ASP.NET Core を含むあらゆる .NET 環境で動作します。
 
-**Q5: メールを送信するときに複数の受信者をどのように処理しますか?**
-- A5: セミコロンで区切られた文字列を使用するか、各受信者を次のように追加します。 `msg.To.Add()` 方法。
+**Q5: メールを送信するときに複数の受信者をどのように処理しますか?**  
+セミコロンで区切られた文字列を使用するか、各受信者を次のように追加します。 `msg.To.Add()` 方法。
 
 ## リソース
 
@@ -172,11 +167,3 @@ Aspose.Email for .NET を使用して Exchange Web Services 経由でメール�
 - [無料トライアルダウンロード](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

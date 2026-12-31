@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول تكامل خدمة البريد الإلكتروني من Google مع Aspose.Email Java
 
 تعلم كيفية التكامل مع خدمات بريد جوجل الإلكتروني باستخدام دروس Aspose.Email التعليمية الخاصة بلغة جافا. ترشدك هذه الأدلة الشاملة خلال عملية الاتصال بـ Gmail، وتقويم جوجل، وجهات اتصال جوجل، وخدمات جوجل الأخرى، وتطبيق مصادقة OAuth، والوصول إلى ميزات واجهة برمجة التطبيقات (API) المتخصصة، ومعالجة متطلبات الخدمة برمجيًا. يتضمن كل درس أمثلة عملية لأكواد جافا لسيناريوهات تكامل الخدمات، مما يساعدك على بناء تطبيقات تتصل بسلاسة بمنصات جوجل مع الحفاظ على المصادقة الصحيحة والامتثال لواجهة برمجة التطبيقات.
@@ -72,11 +67,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 EML 파일 로드 및 저장 마스터하기
 
 ## 소개
@@ -32,7 +27,6 @@
 ### 필수 라이브러리, 버전 및 종속성
 - **.NET용 Aspose.Email**: 이메일 작업 처리에 필수적입니다. 프로젝트 설정과의 호환성을 확인하세요.
   
-
 ### 환경 설정 요구 사항
 - .NET(가급적 .NET Core 또는 .NET Framework)으로 설정된 개발 환경입니다.
 - C#에 대한 기본 지식과 파일 I/O 작업에 대한 익숙함이 필요합니다.
@@ -129,11 +123,4 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 ```csharp
 // 로드된 MailMessage를 기본 형식의 EML 파일로 다시 저장합니다.
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

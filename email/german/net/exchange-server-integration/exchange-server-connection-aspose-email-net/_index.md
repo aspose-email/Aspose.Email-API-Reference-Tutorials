@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verbinden Sie einen Exchange-Server mit Aspose.Email für .NET
 
 ## Einführung
@@ -159,20 +154,20 @@ Versuchen Sie noch heute, diese Verbindung in Ihrem Projekt zu implementieren, u
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine Bibliothek, die die E-Mail-Automatisierung auf Exchange-Servern mit .NET erleichtert.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine Bibliothek, die die E-Mail-Automatisierung auf Exchange-Servern mit .NET erleichtert.
 
-2. **Kann ich Aspose.Email mit verschiedenen Versionen von .NET verwenden?**
-   - Ja, es unterstützt .NET Framework und .NET Core/5+/6+.
+**Kann ich Aspose.Email mit verschiedenen Versionen von .NET verwenden?**  
+Ja, es unterstützt .NET Framework und .NET Core/5+/6+.
 
-3. **Benötige ich eine Internetverbindung, um eine Verbindung zu meinem lokalen Exchange-Server herzustellen?**
-   - Eine Internetverbindung ist nur erforderlich, wenn Ihr Server eine Authentifizierung über das Internet erfordert.
+**Benötige ich eine Internetverbindung, um eine Verbindung zu meinem lokalen Exchange-Server herzustellen?**  
+Eine Internetverbindung ist nur erforderlich, wenn Ihr Server eine Authentifizierung über das Internet erfordert.
 
-4. **Wie gehe ich mit dem Ablauf der Lizenz für Aspose.Email um?**
-   - Erneuern Sie Ihre Lizenz über die [Aspose-Kaufseite](https://purchase.aspose.com/buy) bevor es abläuft.
+**Wie gehe ich mit dem Ablauf der Lizenz für Aspose.Email um?**  
+Erneuern Sie Ihre Lizenz über die [Aspose-Kaufseite](https://purchase.aspose.com/buy) bevor es abläuft.
 
-5. **Welche häufigen Probleme treten bei der Verbindung mit Exchange Server auf?**
-   - Zu den häufigsten Problemen zählen falsche Server-URLs, ungültige Anmeldeinformationen und Probleme mit der Netzwerkverbindung.
+**Welche häufigen Probleme treten bei der Verbindung mit Exchange Server auf?**  
+Zu den häufigsten Problemen zählen falsche Server-URLs, ungültige Anmeldeinformationen und Probleme mit der Netzwerkverbindung.
 
 ## Ressourcen
 
@@ -184,11 +179,3 @@ Versuchen Sie noch heute, diese Verbindung in Ihrem Projekt zu implementieren, u
 - **Unterstützung:** [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Dieses Tutorial soll Ihnen einen effizienten Einstieg ermöglichen. Für detailliertere Anleitungen und Updates lesen Sie bitte immer die offizielle Dokumentation. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

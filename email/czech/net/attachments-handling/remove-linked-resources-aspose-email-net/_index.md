@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit propojené zdroje z těla e-mailové zprávy pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -34,7 +29,6 @@ Než začneme, ujistěte se, že máte:
 ### Požadované knihovny a verze
 - **Aspose.Email pro .NET**Doporučuje se verze 21.11 nebo novější.
   
-
 ### Požadavky na nastavení prostředí
 - Vývojové prostředí s nainstalovaným .NET (např. Visual Studio).
 - Základní znalost programování v C#.
@@ -146,11 +140,3 @@ Pro další zkoumání zvažte integraci těchto postupů do větších aplikac�
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Doufáme, že byl tento návod užitečný. Neváhejte se ponořit do zdrojů a dokumentace, kde najdete podrobnější pokyny k používání Aspose.Email s .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

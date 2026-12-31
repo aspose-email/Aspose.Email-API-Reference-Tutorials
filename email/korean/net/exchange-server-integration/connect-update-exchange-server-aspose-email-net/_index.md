@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에서 사용자 구성을 연결하고 업데이트하는 방법을 알아보고 애플리케이션의 이메일 관리 기능을 향상시켜 보세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange Server 구성을 연결하고 업데이트하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange Server 구성을 연결하고 업데이트하는 방법: 종합 가이드"
 "url": "/ko/net/exchange-server-integration/connect-update-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server 구성을 연결하고 업데이트하는 방법
 
 ## 소개
@@ -72,11 +67,4 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // 네트워크 자격 증명 초기화\NetworkCredential 자격 증명 = new NetworkCredential("username@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

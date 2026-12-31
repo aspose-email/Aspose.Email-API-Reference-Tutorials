@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как инициализировать ExchangeClient с помощью Aspose.Email для .NET и эффективно перечислять сообщения по идентификатору. Освойте управление электронной почтой в своих приложениях .NET."
-"title": "Как инициализировать ExchangeClient с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как инициализировать ExchangeClient с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/initialize-exchange-client-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как инициализировать ExchangeClient с помощью Aspose.Email для .NET: полное руководство
 
 ## Введение
@@ -178,11 +173,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **Покупка**: Рассмотрите возможность приобретения лицензии для доступа ко всем функциям через [Покупка](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Тестовые функции с [Бесплатная пробная версия](https://releases.aspose.com/email/net/) или получить временную лицензию.
 - **Поддерживать**: Нужна помощь? Посетите [Форум Aspose](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

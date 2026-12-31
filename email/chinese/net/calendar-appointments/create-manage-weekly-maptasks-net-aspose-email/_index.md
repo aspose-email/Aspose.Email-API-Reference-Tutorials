@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中创建每周重复的 MapiTasks
 
 ## 介绍
@@ -183,18 +178,10 @@ task.Save(dataDir + "/SetWeeklyEndAfterDateMultipleDaysRecurrence_out.msg", Task
 ## 常见问题解答
 
 **问：如何安装 Aspose.Email for .NET？**
-答：您可以使用命令通过 NuGet 包管理器安装它 `Install-Package Aspose。Email`.
+答：您可以使用命令通过 NuGet 包管理器安装它 `Install-Package Aspose.Email`.
 
 **问：什么是 MapiTask？**
 答：MapiTask 代表具有主题、截止日期和重复模式等属性的 Outlook 任务。
 
 **问：我可以进一步自定义重复模式吗？**
 答：是的，您可以通过调整 `PatternType` 的财产 `MapiCalendarRecurrencePattern`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

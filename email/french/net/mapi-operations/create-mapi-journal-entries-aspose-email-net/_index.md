@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des entrées de journal MAPI avec pièces jointes en C# avec Aspose.Email .NET
 
 ## Introduction
@@ -125,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 En suivant ce tutoriel, vous avez appris à créer un journal MAPI avec Aspose.Email .NET. Cette bibliothèque riche en fonctionnalités vous permet de gérer efficacement vos tâches de messagerie grâce à une intégration et une automatisation simplifiées. Poursuivez votre exploration en intégrant d'autres systèmes ou en personnalisant vos entrées de journal selon vos besoins spécifiques.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un MapiJournal ?**
-   - Un objet MapiJournal représente une entrée structurée utilisée dans les systèmes de messagerie, semblable aux événements de calendrier avec des informations supplémentaires.
-2. **Comment gérer les chemins de fichiers en toute sécurité ?**
-   - Validez et nettoyez toujours les chemins d’entrée pour éviter les vulnérabilités de traversée de répertoire.
-3. **Puis-je ajouter plusieurs pièces jointes ?**
-   - Oui, parcourez un tableau de chemins de fichiers pour joindre plusieurs fichiers à votre MapiJournal.
-4. **Que faire si mon journal ne s'enregistre pas correctement ?**
-   - Assurez-vous que le répertoire de sortie est accessible en écriture et vérifiez que tous les noms de fichiers sont valides.
-5. **Existe-t-il des limites quant à la taille des pièces jointes ?**
-   - Consultez la documentation pour connaître les éventuelles contraintes spécifiques liées aux fournisseurs de services de messagerie ou aux configurations système.
+
+**Qu'est-ce qu'un MapiJournal ?**  
+Un objet MapiJournal représente une entrée structurée utilisée dans les systèmes de messagerie, semblable aux événements de calendrier avec des informations supplémentaires.
+
+**Comment gérer les chemins de fichiers en toute sécurité ?**  
+Validez et nettoyez toujours les chemins d’entrée pour éviter les vulnérabilités de traversée de répertoire.
+
+**Puis-je ajouter plusieurs pièces jointes ?**  
+Oui, parcourez un tableau de chemins de fichiers pour joindre plusieurs fichiers à votre MapiJournal.
+
+**Que faire si mon journal ne s'enregistre pas correctement ?**  
+Assurez-vous que le répertoire de sortie est accessible en écriture et vérifiez que tous les noms de fichiers sont valides.
+
+**Existe-t-il des limites quant à la taille des pièces jointes ?**  
+Consultez la documentation pour connaître les éventuelles contraintes spécifiques liées aux fournisseurs de services de messagerie ou aux configurations système.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -145,11 +145,3 @@ En suivant ce tutoriel, vous avez appris à créer un journal MAPI avec Aspose.E
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 En maîtrisant Aspose.Email .NET, vous serez prêt à optimiser vos flux de travail liés aux e-mails grâce à une automatisation et une organisation optimisées. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

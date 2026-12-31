@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yeni TNEF Ekleri Ekleme
-
 
 ## TNEF Ekleri ve .NET için Aspose.Email'e Giriş
 
@@ -96,11 +89,3 @@ Evet, uygun lisansa sahip olduğunuz takdirde Aspose.Email for .NET'i hem kişis
 ### Daha fazla doküman ve örneği nerede bulabilirim?
 
 Daha ayrıntılı dokümantasyon ve kod örnekleri için şu adresi ziyaret edebilirsiniz: [Aspose.Email for .NET belgeleri](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

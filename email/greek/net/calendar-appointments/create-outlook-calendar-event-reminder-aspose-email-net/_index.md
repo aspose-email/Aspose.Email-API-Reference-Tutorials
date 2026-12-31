@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε ένα συμβάν ημερολογίου του Outlook με υπενθύμιση χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -166,11 +161,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 - [Υποστήριξη](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας προς την αποτελεσματική διαχείριση ημερολογίου σήμερα με το Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

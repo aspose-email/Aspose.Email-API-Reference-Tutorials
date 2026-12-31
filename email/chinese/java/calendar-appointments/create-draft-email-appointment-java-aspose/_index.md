@@ -30,7 +30,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -59,17 +59,10 @@ url: /zh/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose 生成 Java ics 文件并草拟约会
 
 ## 介绍
 如果您需要 **生成 ics 文件 java** 并自动化 Outlook 会议草稿，您来对地方了。本教程将手把手教您创建符合标准的 ICS 文件，将其附加到草稿 .msg 中，并使用 Aspose.Email for Java 保存所有内容。完成后，您将拥有完整的端到端流程——从 Maven 依赖安装到可发送的草稿约会请求。
-
-**关键字：** Aspose.Email Java、草稿邮件约会、Java 编程
 
 本指南将涵盖：
 - 使用 Aspose.Email 设置环境（包括 Maven 依赖 aspose email）
@@ -201,7 +194,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### 步骤 4：保存草稿请求
 将消息和附件转换为 `MapiMessage` 并保存。`MapiMessage` 是 Outlook .msg 格式的表示，用于将电子邮件项持久化为 .msg 文件。
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **为什么？** 以 `.msg` 格式保存可轻松与 Microsoft Outlook 或其他支持该格式的邮件客户端集成，从而实现 **save draft outlook msg**。
 
 ## 故障排除技巧
@@ -255,12 +247,3 @@ CODE_BLOCK_PLACEHOLDER_6_END
 - [使用 Aspose.Email for Java 读取 ICS 文件中的多个日历事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [使用 Aspose.Email for Java 创建日历共享邀请](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [使用 Aspose.Email for Java 将 Outlook 日历项导出为 ICS](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

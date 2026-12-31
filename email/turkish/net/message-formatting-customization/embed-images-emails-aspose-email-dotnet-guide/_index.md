@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Bu kapsamlı kılavuzla Aspose.Email for .NET kullanarak e-postalara görsel yerleştirmeyi öğrenin. Görsel içeriği sorunsuz bir şekilde entegre ederek e-posta pazarlamanızı geliştirin."
-"title": "Aspose.Email for .NET Kullanarak E-postalara Resim Yerleştirme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak E-postalara Resim Yerleştirme: Adım Adım Kılavuz"
 "url": "/tr/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-postalara Resim Nasıl Gömülür: Kapsamlı Adım Adım Kılavuz
 
 E-posta pazarlaması, modern iş iletişiminin önemli bir parçasıdır ve e-postalarınızı görsel olarak çekici hale getirmek etkileşim oranlarını önemli ölçüde artırabilir. Bunu başarmanın bir yolu, görselleri doğrudan e-posta içeriğinize yerleştirmektir. Bu eğitim, Aspose.Email for .NET kullanarak e-postalara görsel yerleştirme sürecinde size rehberlik edecektir.
@@ -193,11 +188,3 @@ Bazı istemciler varsayılan olarak görselleri engeller. Kullanıcılarınızı
 - **Ücretsiz Deneme:** [Ücretsiz Deneme Alın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

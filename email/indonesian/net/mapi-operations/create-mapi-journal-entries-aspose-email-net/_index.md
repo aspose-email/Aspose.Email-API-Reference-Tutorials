@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Entri Jurnal MAPI dengan Lampiran di C# Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -125,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat Jurnal MAPI menggunakan Aspose.Email .NET. Pustaka yang kaya fitur ini memungkinkan Anda mengelola tugas email secara efisien dengan kemudahan integrasi dan otomatisasi. Jelajahi lebih jauh dengan mengintegrasikan dengan sistem lain atau menyesuaikan entri jurnal Anda untuk kebutuhan tertentu.
 
 ## Bagian FAQ
-1. **Apa itu MapiJournal?**
-   - Objek MapiJournal mewakili entri terstruktur yang digunakan dalam sistem email, mirip dengan acara kalender dengan informasi tambahan.
-2. **Bagaimana cara menangani jalur berkas dengan aman?**
-   - Selalu validasi dan bersihkan jalur input untuk mencegah kerentanan traversal direktori.
-3. **Bisakah saya menambahkan beberapa lampiran?**
-   - Ya, ulangi serangkaian jalur file untuk melampirkan beberapa file ke MapiJournal Anda.
-4. **Bagaimana jika jurnal saya tidak tersimpan dengan benar?**
-   - Pastikan direktori keluaran dapat ditulis dan verifikasi bahwa semua nama file valid.
-5. **Apakah ada batasan ukuran lampiran?**
-   - Periksa dokumentasi untuk batasan khusus apa pun yang terkait dengan penyedia layanan email atau konfigurasi sistem.
+
+**Apa itu MapiJournal?**  
+Objek MapiJournal mewakili entri terstruktur yang digunakan dalam sistem email, mirip dengan acara kalender dengan informasi tambahan.
+
+**Bagaimana cara menangani jalur berkas dengan aman?**  
+Selalu validasi dan bersihkan jalur input untuk mencegah kerentanan traversal direktori.
+
+**Bisakah saya menambahkan beberapa lampiran?**  
+Ya, ulangi serangkaian jalur file untuk melampirkan beberapa file ke MapiJournal Anda.
+
+**Bagaimana jika jurnal saya tidak tersimpan dengan benar?**  
+Pastikan direktori keluaran dapat ditulis dan verifikasi bahwa semua nama file valid.
+
+**Apakah ada batasan ukuran lampiran?**  
+Periksa dokumentasi untuk batasan khusus apa pun yang terkait dengan penyedia layanan email atau konfigurasi sistem.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -145,11 +145,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat Jurnal MAPI m
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan menguasai Aspose.Email .NET, Anda siap menyederhanakan alur kerja terkait email dengan otomatisasi dan pengaturan yang lebih baik. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

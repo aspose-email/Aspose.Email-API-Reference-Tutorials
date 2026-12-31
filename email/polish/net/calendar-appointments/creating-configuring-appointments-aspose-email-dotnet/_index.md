@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak programowo tworzyć i konfigurować spotkania przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, opcje konfiguracji, praktyczne zastosowania i wskazówki dotyczące rozwiązywania problemów."
-"title": "Tworzenie i konfigurowanie spotkań za pomocą Aspose.Email .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i konfigurowanie spotkań za pomocą Aspose.Email .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/creating-configuring-appointments-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i konfigurowanie spotkań za pomocą Aspose.Email .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -134,16 +129,20 @@ Ten przewodnik wyposażył Cię w wiedzę, aby tworzyć i konfigurować spotkani
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Email do planowania cyklicznych spotkań?**
-   - Tak, poprzez ustawienie wzorców powtarzania w ramach `Appointment` obiekt.
-2. **Czy można zintegrować tę funkcję z kalendarzami innych firm?**
-   - Oczywiście! Użyj zapisanego formatu pliku ICS dla kompatybilności.
-3. **Jakie są najczęstsze pułapki przy programowym tworzeniu spotkań?**
-   - Upewnij się, że strefy czasowe i formaty daty są spójne we wszystkich systemach.
-4. **Jak obsługiwać aktualizacje terminów spotkań w środowisku wielodostępnym?**
-   - Wprowadź logikę umożliwiającą sprawdzenie istniejących spotkań przed ich aktualizacją lub utworzeniem nowych.
-5. **Czy Aspose.Email obsługuje załączniki w wydarzeniach kalendarzowych?**
-   - Załącznikami można zarządzać, ale wymagają one dodatkowej obsługi w ramach `Appointment` obiekt.
+**Czy mogę używać Aspose.Email do planowania cyklicznych spotkań?**  
+Tak, poprzez ustawienie wzorców powtarzania w ramach `Appointment` obiekt.
+
+**Czy można zintegrować tę funkcję z kalendarzami innych firm?**  
+Oczywiście! Użyj zapisanego formatu pliku ICS dla kompatybilności.
+
+**Jakie są najczęstsze pułapki przy programowym tworzeniu spotkań?**  
+Upewnij się, że strefy czasowe i formaty daty są spójne we wszystkich systemach.
+
+**Jak obsługiwać aktualizacje terminów spotkań w środowisku wielodostępnym?**  
+Wprowadź logikę umożliwiającą sprawdzenie istniejących spotkań przed ich aktualizacją lub utworzeniem nowych.
+
+**Czy Aspose.Email obsługuje załączniki w wydarzeniach kalendarzowych?**  
+Załącznikami można zarządzać, ale wymagają one dodatkowej obsługi w ramach `Appointment` obiekt.
 
 ## Zasoby
 
@@ -154,11 +153,3 @@ Ten przewodnik wyposażył Cię w wiedzę, aby tworzyć i konfigurować spotkani
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz gotowy wykorzystać moc Aspose.Email dla .NET w swoich aplikacjach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

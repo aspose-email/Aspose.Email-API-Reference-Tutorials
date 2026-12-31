@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 電子郵件安全：使用 Aspose.Email .NET 加密和解密電子郵件
 
 ## 掌握電子郵件安全：使用 Aspose.Email for .NET 加密和解密電子郵件的綜合指南
@@ -157,16 +152,20 @@ Aspose.Email 的功能遠不止本基礎教學。以下是一些實際應用：
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 用於管理電子郵件的程式庫，包括在 .NET 應用程式內載入、傳送和接收訊息。
-2. **如何解決加密錯誤？**
-   - 確保憑證有效且未過期。檢查檔案路徑和權限。
-3. **我可以將 Aspose.Email 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 為包括 Java 和 Android 在內的多個平台提供了函式庫。
-4. **我可以使用 Aspose.Email 加密哪些類型的電子郵件？**
-   - 您可以加密任何符合 MIME 標準的電子郵件。
-5. **是否可以批次處理多封電子郵件進行加密或解密？**
-   - 是的，遍歷訊息集合併在循環中應用相同的邏輯。
+**什麼是 Aspose.Email for .NET？**  
+用於管理電子郵件的程式庫，包括在 .NET 應用程式內載入、傳送和接收訊息。
+
+**如何解決加密錯誤？**  
+確保憑證有效且未過期。檢查檔案路徑和權限。
+
+**我可以將 Aspose.Email 與其他程式語言一起使用嗎？**  
+是的，Aspose 為包括 Java 和 Android 在內的多個平台提供了函式庫。
+
+**我可以使用 Aspose.Email 加密哪些類型的電子郵件？**  
+您可以加密任何符合 MIME 標準的電子郵件。
+
+**是否可以批次處理多封電子郵件進行加密或解密？**  
+是的，遍歷訊息集合併在循環中應用相同的邏輯。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -177,11 +176,3 @@ Aspose.Email 的功能遠不止本基礎教學。以下是一些實際應用：
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 遵循本指南，您可以確保您的電子郵件通訊安全無虞，並符合最高的資料保護標準。立即開始加密和解密，保護您的數位通訊！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

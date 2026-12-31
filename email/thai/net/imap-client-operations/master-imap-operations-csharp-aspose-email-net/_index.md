@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการจัดการอีเมลโดยอัตโนมัติ เช่น การเชื่อมต่อ การสร้างโฟลเดอร์ และการย้ายข้อความโดยใช้ Aspose.Email ด้วย C# เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงการทำงานอีเมลให้มีประสิทธิภาพยิ่งขึ้น"
-"title": "เรียนรู้การใช้งาน IMAP ใน C# โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "เรียนรู้การใช้งาน IMAP ใน C# โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/master-imap-operations-csharp-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้งาน IMAP ใน C# โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ A5: ปัญหาทั่วไป ได้แก่ การตั้ง�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ตอนนี้คุณได้รับความรู้ในการจัดการ IMAP โดยใช้ Aspose.Email สำหรับ .NET แล้ว เริ่มต้นจัดการงานอีเมลของคุณแบบอัตโนมัติเหมือนมืออาชีพได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

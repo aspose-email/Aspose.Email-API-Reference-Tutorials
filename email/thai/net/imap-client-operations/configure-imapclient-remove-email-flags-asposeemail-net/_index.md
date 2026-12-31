@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการตั้งค่า ImapClient ด้วย Aspose.Email สำหรับ .NET เพื่อจัดการแฟล็กอีเมลอย่างมีประสิทธิภาพ ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อการบูรณาการที่ราบรื่น"
-"title": "วิธีการกำหนดค่า ImapClient และลบแฟล็กอีเมลโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการกำหนดค่า ImapClient และลบแฟล็กอีเมลโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/configure-imapclient-remove-email-flags-asposeemail-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการกำหนดค่า ImapClient และลบแฟล็กอีเมลโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -143,11 +138,3 @@ catch (Exception ex)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

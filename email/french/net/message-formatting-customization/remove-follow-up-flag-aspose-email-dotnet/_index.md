@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer l'indicateur de suivi dans les e-mails Outlook avec Aspose.Email pour .NET
 
 ## Introduction
@@ -154,16 +149,20 @@ Dans une prochaine étape, intégrez ces compétences dans vos projets ou automa
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète pour gérer les e-mails par programmation dans les applications .NET.
-2. **Puis-je utiliser Aspose.Email avec d'autres langages de programmation ?**
-   - Oui, il est disponible pour plusieurs plates-formes, notamment Java et C++.
-3. **Une licence est-elle requise pour utiliser Aspose.Email ?**
-   - Une licence complète est nécessaire ; commencez par un essai gratuit ou une licence temporaire.
-4. **Comment résoudre les problèmes courants dans Aspose.Email ?**
-   - Consultez le [Forums Aspose](https://forum.aspose.com/c/email/10) et la documentation pour le support.
-5. **Quelles sont les autres fonctionnalités de messagerie offertes par Aspose.Email ?**
-   - Prend en charge la création, la lecture, l'envoi d'e-mails, entre autres.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète pour gérer les e-mails par programmation dans les applications .NET.
+
+**Puis-je utiliser Aspose.Email avec d'autres langages de programmation ?**  
+Oui, il est disponible pour plusieurs plates-formes, notamment Java et C++.
+
+**Une licence est-elle requise pour utiliser Aspose.Email ?**  
+Une licence complète est nécessaire ; commencez par un essai gratuit ou une licence temporaire.
+
+**Comment résoudre les problèmes courants dans Aspose.Email ?**  
+Consultez le [Forums Aspose](https://forum.aspose.com/c/email/10) et la documentation pour le support.
+
+**Quelles sont les autres fonctionnalités de messagerie offertes par Aspose.Email ?**  
+Prend en charge la création, la lecture, l'envoi d'e-mails, entre autres.
 
 ## Ressources
 - **Documentation**: En savoir plus sur [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/).
@@ -172,11 +171,3 @@ Dans une prochaine étape, intégrez ces compétences dans vos projets ou automa
 - **Essai gratuit**: Commencez par un essai à [Essais gratuits d'Aspose](https://releases.aspose.com/email/net/).
 - **Licence temporaire**:Demandez ici : [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions sur le [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

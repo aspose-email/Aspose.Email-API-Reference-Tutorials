@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificazione dei messaggi TNEF con il codice C#
-
 
 Aspose.Email per .NET è una potente libreria che offre un supporto completo per l'utilizzo di vari formati e protocolli di posta elettronica in C#. In questa guida dettagliata, esploreremo come identificare i messaggi TNEF (Transport Neutral Encapsulation Format) utilizzando il codice C# e la libreria Aspose.Email. TNEF è un formato di posta elettronica proprietario utilizzato da Microsoft Outlook per incapsulare testo RTF e allegati nei messaggi di posta elettronica.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Gestione degli allegati nei messaggi TNEF
 
 I messaggi TNEF contengono spesso allegati. Per estrarre e salvare questi allegati, è possibile utilizzare il seguente codice:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 In questa guida abbiamo spiegato come identificare i messaggi TNEF utilizzando il codice C# e la libreria Aspose.Email per .NET. Abbiamo imparato a caricare messaggi email, a determinare se sono messaggi TNEF, a estrarre testo e allegati e persino a convertire i messaggi TNEF in formati standard. Seguendo questi passaggi, potrete lavorare efficacemente con i messaggi TNEF e garantire la compatibilità tra diversi client di posta elettronica.
 
-
 ## Domande frequenti
 
 ### Come posso installare la libreria Aspose.Email per .NET?
@@ -112,11 +103,3 @@ Sì, puoi trovare documentazione dettagliata ed esempi di codice su come utilizz
 ### Aspose.Email può gestire l'elaborazione delle email su piattaforme diverse?
 
 Assolutamente sì, Aspose.Email è una libreria multipiattaforma che può essere utilizzata per sviluppare applicazioni su diverse piattaforme, tra cui Windows, macOS e Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

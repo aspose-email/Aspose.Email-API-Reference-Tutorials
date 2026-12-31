@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 Exchange 公用資料夾下載郵件：綜合指南
 
 ## 介紹
@@ -155,16 +150,22 @@ if (publicFolder.ChildFolderCount > 0)
 現在您已經學習如何使用 Aspose.Email for .NET 從 Exchange 公用資料夾下載郵件。此功能可顯著增強您的電子郵件管理策略，使其更有效率和自動化。 
 接下來，考慮探索 Aspose.Email 提供的其他功能或將此解決方案整合到更大的工作流程中。
 ## 常見問題部分
-1. **EWS 和 IMAP/POP3 有什麼不同？**
-   - 與 IMAP 和 POP3 相比，EWS 提供了與 Exchange 特定功能的更深層的整合。
-2. **如何有效地處理大型公共資料夾？**
-   - 使用批次和分頁來有效地管理記憶體使用情況。
-3. **Aspose.Email .NET 是否與所有版本的 Exchange Server 相容？**
-   - 是的，它支援多種 Exchange 伺服器版本；但是，請驗證特定功能的兼容性。
-4. **認證失敗怎麼辦？**
-   - 檢查您的憑證和對 Exchange 伺服器的網路存取權限。
-5. **該解決方案可以適用於其他電子郵件服務嗎？**
-   - 雖然 Aspose.Email 主要針對 Microsoft 服務，但它透過一些客製化也為各種平台提供支援。
+
+**EWS 和 IMAP/POP3 有什麼不同？**  
+與 IMAP 和 POP3 相比，EWS 提供了與 Exchange 特定功能的更深層的整合。
+
+**如何有效地處理大型公共資料夾？**  
+使用批次和分頁來有效地管理記憶體使用情況。
+
+**Aspose.Email .NET 是否與所有版本的 Exchange Server 相容？**  
+是的，它支援多種 Exchange 伺服器版本；但是，請驗證特定功能的兼容性。
+
+**認證失敗怎麼辦？**  
+檢查您的憑證和對 Exchange 伺服器的網路存取權限。
+
+**該解決方案可以適用於其他電子郵件服務嗎？**  
+雖然 Aspose.Email 主要針對 Microsoft 服務，但它透過一些客製化也為各種平台提供支援。
+
 ## 資源
 - **文件**： [Aspose Email .NET 文檔](https://reference.aspose.com/email/net/)
 - **下載**： [Aspose Email 發布](https://releases.aspose.com/email/net/)
@@ -173,11 +174,3 @@ if (publicFolder.ChildFolderCount > 0)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇支持](https://forum.aspose.com/c/email/10)
 透過遵循這份全面的指南，您將能夠使用 Aspose.Email for .NET 實作並擴充從 Exchange 公用資料夾下載郵件的功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

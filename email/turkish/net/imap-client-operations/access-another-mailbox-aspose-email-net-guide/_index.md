@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": ".NET uygulamalarınızda Aspose.Email .NET ile birden fazla e-posta hesabını nasıl yöneteceğinizi öğrenin. Bu kılavuz kurulum, posta kutularına erişim ve sorun giderme konularını kapsar."
-"title": "Aspose.Email .NET&#58;i Kullanarak Başka Bir Posta Kutusuna Erişim Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email .NET:i Kullanarak Başka Bir Posta Kutusuna Erişim Kapsamlı Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Başka Bir Posta Kutusuna Erişim: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Kimlik bilgileriyle bir ExchangeClient başlatın
 ExchangeClient client = new ExchangeClient(
     "http://MakineAdı/değişim/KullanıcıAdı\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

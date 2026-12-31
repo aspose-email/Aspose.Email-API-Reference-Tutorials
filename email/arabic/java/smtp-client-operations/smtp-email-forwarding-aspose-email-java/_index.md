@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إعادة توجيه البريد الإلكتروني SMTP باستخدام Aspose.Email لـ Java: دليل شامل
 
 في العصر الرقمي، تُعدّ إدارة رسائل البريد الإلكتروني برمجيًا أمرًا ضروريًا للمطورين الذين يعملون على أنظمة اتصالات المؤسسات أو العملاء. يقدم هذا الدليل شرحًا تفصيليًا لإعداد عميل SMTP باستخدام Aspose.Email لـ Java لإعادة توجيه رسائل البريد الإلكتروني بكفاءة دون الحاجة إلى استخدام `MailMessage`دعنا نستكشف كيف يمكن لهذه الأداة القوية تلبية احتياجات أتمتة البريد الإلكتروني لديك.
@@ -127,11 +122,4 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // قم بإعادة توجيه البريد الإلكتروني باستخدام مثيل SmtpClient ومجموعة المستلمين.
     client.forward("Sender@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

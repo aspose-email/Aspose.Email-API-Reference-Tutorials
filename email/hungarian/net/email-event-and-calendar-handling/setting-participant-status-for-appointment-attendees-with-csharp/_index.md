@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Résztvevői állapot beállítása találkozó résztvevőinek C#-vel
-
 
 ## Bevezetés az Aspose.Email .NET-hez használatába
 
@@ -117,11 +110,3 @@ Igen, az ebben az útmutatóban tárgyalt funkciókat könnyen integrálhatja me
 ### Hol találok további dokumentációt és forrásokat?
 
 Részletesebb dokumentációért és forrásokért tekintse meg az Aspose.Email for .NET dokumentációját: [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

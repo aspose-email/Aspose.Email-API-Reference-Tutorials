@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Pesan Draft dalam C# - Menyimpan Email sebagai Draft
-
 
 ## Perkenalan
 
@@ -111,11 +104,3 @@ Tentu saja, dengan mengikuti langkah-langkah yang disediakan dalam panduan ini, 
 ### Apakah pustaka Aspose.Email mendukung fungsionalitas terkait email lainnya?
 
 Ya, pustaka Aspose.Email menawarkan berbagai fitur untuk bekerja dengan pesan email, termasuk mengirim, menerima, dan memanipulasi email dan lampiran. Anda dapat merujuk ke dokumentasi untuk keterangan lebih rinci: [Di Sini](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

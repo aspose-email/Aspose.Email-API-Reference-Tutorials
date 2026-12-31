@@ -89,11 +89,6 @@ url: /ru/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как выполнять постраничный вывод встреч в Java с Aspose.Email
 
 ## Введение
@@ -271,9 +266,9 @@ while (page != null && page.getItems() != null) {
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-16  
+**Тестировано с:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Автор:** Aspose
 
 ```xml
 <dependency>
@@ -357,11 +352,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Пагинация подпапок Exchange с использованием Aspose.Email Java: Эффективное руководство](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Управление встречами Exchange с Aspose.Email for Java: Полное руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Создание календаря Exchange в Java с Aspose.Email – Полное руководство](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

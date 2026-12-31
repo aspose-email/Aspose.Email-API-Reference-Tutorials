@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 載入時保留嵌入的 MSG 格式
-
 
 在當今的數位世界中，電子郵件通訊在個人和職業領域都扮演著至關重要的角色。很多時候，我們需要以程式設計方式處理電子郵件文件，而保留 EML（電子郵件）文件的原始邊界至關重要。在本逐步指南中，我們將探索如何使用 C# 程式碼和 Aspose.Email for .NET 來實現這一點。
 
@@ -82,11 +75,3 @@ Aspose.Email for .NET 主要為 C# 設計，但它可以整合到以其他 .NET 
 若要存取 Aspose.Email for .NET 的最新更新和發布，請造訪發布頁面： [Aspose.Email for .NET 發布](https://releases。aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

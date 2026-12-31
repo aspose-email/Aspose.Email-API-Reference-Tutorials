@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir Exchange sunucusunda e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz e-postaları bağlamayı, almayı ve arşivlemeyi kapsar."
-"title": "Aspose.Email for Java ile Exchange Server Otomasyonunda Ustalaşma&#58; E-postaları Verimli Şekilde Bağlayın ve Arşivleyin"
+"title": "Aspose.Email for Java ile Exchange Server Otomasyonunda Ustalaşma: E-postaları Verimli Şekilde Bağlayın ve Arşivleyin"
 "url": "/tr/java/exchange-server-integration/mastering-exchange-server-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Exchange Server Otomasyonunda Ustalaşma: E-postaları Verimli Şekilde Bağlayın ve Arşivleyin
 
 ## giriiş
@@ -206,11 +201,3 @@ A5: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk uz
 
 - **Belgeleme**: Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/).
 - **İndirmek**: Aspose.Email'in en son sürümünü [Sürümler](https://releases.aspose.com/email/java/ adresinden edinin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

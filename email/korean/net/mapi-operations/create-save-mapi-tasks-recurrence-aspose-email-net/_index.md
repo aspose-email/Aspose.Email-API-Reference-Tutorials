@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 반복을 통해 MAPI 작업을 생성하고 저장하는 방법 가이드
 
 ## 소개
@@ -182,11 +177,3 @@ A5: 네, Aspose 포럼을 방문하여 도움을 받으시거나 포괄적인 �
 - **구입**: [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Email을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

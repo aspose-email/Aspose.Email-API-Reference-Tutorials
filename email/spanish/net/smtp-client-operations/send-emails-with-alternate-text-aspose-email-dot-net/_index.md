@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a enviar correos electrónicos accesibles con texto alternativo usando Aspose.Email para .NET. Esta guía abarca la configuración, la configuración de SMTP y aplicaciones prácticas."
-"title": "Cómo enviar correos electrónicos con texto alternativo usando Aspose.Email para .NET&#58; Guía para desarrolladores"
+"title": "Cómo enviar correos electrónicos con texto alternativo usando Aspose.Email para .NET: Guía para desarrolladores"
 "url": "/es/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Envío de correos electrónicos con texto alternativo mediante Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -180,16 +175,20 @@ En este tutorial, explicamos cómo enviar correos electrónicos con texto altern
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**  
-   Es una biblioteca diseñada para ayudar a los desarrolladores a crear, manipular y enviar correos electrónicos mediante programación dentro de aplicaciones .NET.
-2. **¿Cómo puedo empezar a utilizar Aspose.Email?**  
-   Comience instalando el paquete a través de NuGet y configurando su configuración SMTP como se muestra en esta guía.
-3. **¿Puedo utilizar Aspose.Email para proyectos comerciales?**  
-   Sí, después de comprar una licencia o utilizar una versión de prueba para evaluar sus características.
-4. **¿Qué son las vistas alternativas en los correos electrónicos?**  
-   Permiten enviar versiones HTML y de texto simple de un correo electrónico, lo que garantiza la compatibilidad con todos los clientes de correo electrónico.
-5. **¿Cómo manejo las excepciones al enviar correos electrónicos?**  
-   Implementa bloques try-catch alrededor de tu `SmtpClient.Send` llamadas a métodos como se muestra en el tutorial.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca diseñada para ayudar a los desarrolladores a crear, manipular y enviar correos electrónicos mediante programación dentro de aplicaciones .NET.
+
+**¿Cómo puedo empezar a utilizar Aspose.Email?**  
+Comience instalando el paquete a través de NuGet y configurando su configuración SMTP como se muestra en esta guía.
+
+**¿Puedo utilizar Aspose.Email para proyectos comerciales?**  
+Sí, después de comprar una licencia o utilizar una versión de prueba para evaluar sus características.
+
+**¿Qué son las vistas alternativas en los correos electrónicos?**  
+Permiten enviar versiones HTML y de texto simple de un correo electrónico, lo que garantiza la compatibilidad con todos los clientes de correo electrónico.
+
+**¿Cómo manejo las excepciones al enviar correos electrónicos?**  
+Implementa bloques try-catch alrededor de tu `SmtpClient.Send` llamadas a métodos como se muestra en el tutorial.
 
 ## Recursos
 
@@ -201,11 +200,3 @@ En este tutorial, explicamos cómo enviar correos electrónicos con texto altern
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Ahora que ya tienes los conocimientos necesarios, empieza a experimentar con Aspose.Email para .NET y mejora tus funciones de correo electrónico. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

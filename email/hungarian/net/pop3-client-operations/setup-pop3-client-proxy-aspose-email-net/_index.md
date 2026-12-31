@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 kliens beállítása proxyval az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -135,19 +130,20 @@ Sikeresen megtanultad, hogyan állíts be egy POP3 klienst proxy beállításokk
 - Fontolja meg egy átfogó e-mail-kezelő eszköz létrehozását, amely magában foglalja ezeket a technikákat.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Emailt bármilyen proxy szerverrel?**
-V1: Igen, amennyiben a proxy támogatja a POP3 kliens által használt protokollt (HTTP vagy SOCKS).
 
-**2. kérdés: Hogyan kezeljem a hitelesítést mind az e-mail fiókomhoz, mind a proxyhoz?**
-A2: Használjon külön hitelesítő adatokat mindegyikhez; győződjön meg arról, hogy helyesen vannak beállítva a `Pop3Client` inicializálás.
+**Használhatom az Aspose.Emailt bármilyen proxy szerverrel?**  
+Igen, amennyiben a proxy támogatja a POP3 kliens által használt protokollt (HTTP vagy SOCKS).
 
-**3. kérdés: Mit tegyek, ha a kapcsolatom folyamatosan időtúllépést okoz?**
+**Hogyan kezeljem a hitelesítést mind az e-mail fiókomhoz, mind a proxyhoz?**  
+Használjon külön hitelesítő adatokat mindegyikhez; győződjön meg arról, hogy helyesen vannak beállítva a `Pop3Client` inicializálás.
+
+**Mit tegyek, ha a kapcsolatom folyamatosan időtúllépést okoz?**  
 3. válasz: Ellenőrizze a proxybeállításokat, a hálózati engedélyeket, és ellenőrizze a szerver állapotát az időtúllépési problémák megoldása érdekében.
 
-**4. kérdés: Vannak-e korlátozások az Aspose.Email proxykkal történő használatára vonatkozóan?**
-A4: A fő korlátozás annak biztosítása, hogy mind a POP3-kiszolgáló, mind a proxy támogassa a szükséges protokollokat. 
+**Vannak-e korlátozások az Aspose.Email proxykkal történő használatára vonatkozóan?**  
+A fő korlátozás annak biztosítása, hogy mind a POP3-kiszolgáló, mind a proxy támogassa a szükséges protokollokat. 
 
-**5. kérdés: Hogyan tesztelhetem a konfigurációmat helyben a telepítés előtt?**
+**Hogyan tesztelhetem a konfigurációmat helyben a telepítés előtt?**  
 5. válasz: Használjon helyi e-mail szerver beállítást, például a hMailServer-t vagy a MailHog-ot a POP3 interakciók szimulálásához.
 
 ## Erőforrás
@@ -157,11 +153,3 @@ A4: A fő korlátozás annak biztosítása, hogy mind a POP3-kiszolgáló, mind 
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/email/net/)
 
 Induljon el az Aspose.Email útjára még ma, és aknázza ki az e-mailes kommunikáció teljes potenciálját a .NET alkalmazásokon belül!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

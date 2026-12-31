@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn chuyển đổi và kết xuất email cho Aspose.Email Java
 
 Làm chủ các hoạt động chuyển đổi email với hướng dẫn chi tiết Aspose.Email dành cho các nhà phát triển Java của chúng tôi. Các hướng dẫn thực tế này trình bày cách chuyển đổi giữa các định dạng email (EML, MSG, MHTML, HTML), hiển thị tin nhắn với định dạng phù hợp, tùy chỉnh các tùy chọn chuyển đổi và bảo toàn độ trung thực trực quan theo chương trình. Mỗi hướng dẫn cung cấp các ví dụ mã Java đang hoạt động cho các tình huống chuyển đổi phổ biến, giúp bạn xây dựng các ứng dụng chuyển đổi nội dung email trong khi vẫn duy trì định dạng, tệp đính kèm và các thành phần tin nhắn quan trọng khác.
@@ -60,11 +55,3 @@ Tìm hiểu cách bảo toàn định dạng tin nhắn nhúng khi tải email b
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

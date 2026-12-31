@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání HTML těla do e-mailů - příklad v C#
-
 
 E-mailová komunikace se stala nedílnou součástí moderních obchodních i osobních interakcí. Zatímco e-maily v prostém textu plní svůj účel, začlenění HTML obsahu do e-mailů může výrazně zlepšit jejich vizuální atraktivitu a funkčnost. V tomto článku vám poskytneme komplexní podrobný návod, doplněný příklady zdrojového kódu v C#, jak přidat HTML tělo do e-mailů pomocí Aspose.Email pro .NET.
 
@@ -88,11 +81,3 @@ Začlenění HTML obsahu do vašich e-mailových zpráv pomocí Aspose.Email pro
 
 ### Kde najdu komplexní dokumentaci k Aspose.Email pro .NET?
    Dokumentaci k Aspose si můžete prohlédnout na adrese [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

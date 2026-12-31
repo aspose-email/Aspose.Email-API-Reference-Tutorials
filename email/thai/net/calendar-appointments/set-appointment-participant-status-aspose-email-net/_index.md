@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # กำหนดสถานะผู้เข้าร่วมการนัดหมายด้วย Aspose.Email สำหรับ .NET
 ## วิธีการจัดการสถานะผู้เข้าร่วมในการนัดหมายโดยใช้ Aspose.Email สำหรับ .NET
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดระเบียบและจัดการการประชุมอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ การกำหนดสถานะของผู้เข้าร่วม เช่น "ยอมรับ" หรือ "ปฏิเสธ" จะทำให้กระบวนการกำหนดเวลาการนัดหมายมีประสิทธิภาพมากขึ้นอย่างมาก คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้งานฟีเจอร์นี้โดยใช้ Aspose.Email สำหรับ .NET
@@ -160,11 +155,3 @@ A: ใช่ Aspose.Email รองรับแพลตฟอร์มต่า
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 ลองนำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณและสัมผัสกับประสบการณ์พลังที่เพิ่มประสิทธิภาพของ Aspose.Email สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java 的 MBOX 檔案：在應用程式中高效讀寫
 
 ## 介紹
@@ -177,20 +172,20 @@ Aspose.Email for Java 適用於多種場景，例如：
 
 ## 常見問題部分
 
-1. **什麼是 MBOX 檔案？**
-   - MBOX 檔案是一些電子郵件用戶端用來將訊息儲存在單一文字檔案中的標準格式。
+**什麼是 MBOX 檔案？**  
+MBOX 檔案是一些電子郵件用戶端用來將訊息儲存在單一文字檔案中的標準格式。
 
-2. **我可以將 Aspose.Email 用於商業用途嗎？**
-   - 是的，您可以在評估免費試用版後購買商業用途許可證。
+**我可以將 Aspose.Email 用於商業用途嗎？**  
+是的，您可以在評估免費試用版後購買商業用途許可證。
 
-3. **如何有效處理大型 MBOX 檔案？**
-   - 批量處理電子郵件並仔細管理資源以優化效能。
+**如何有效處理大型 MBOX 檔案？**  
+批量處理電子郵件並仔細管理資源以優化效能。
 
-4. **讀取 MBOX 檔案時有哪些常見問題？**
-   - 確保檔案路徑正確並且您有足夠的權限存取它。
+**讀取 MBOX 檔案時有哪些常見問題？**  
+確保檔案路徑正確並且您有足夠的權限存取它。
 
-5. **Aspose.Email 可以與其他 Java 函式庫整合嗎？**
-   - 是的，它可以與各種 Java 框架和庫整合以增強功能。
+**Aspose.Email 可以與其他 Java 函式庫整合嗎？**  
+是的，它可以與各種 Java 框架和庫整合以增強功能。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
@@ -201,11 +196,3 @@ Aspose.Email for Java 適用於多種場景，例如：
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 探索這些資源以加深您的理解並使用 Aspose.Email 增強您的 Java 電子郵件處理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

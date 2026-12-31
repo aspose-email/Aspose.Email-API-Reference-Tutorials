@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email .NET para Google OAuth y la gestión de calendarios
 
 ## Introducción
@@ -179,25 +174,22 @@ Este tutorial abordó la configuración de Aspose.Email para .NET, la implementa
 Para una mayor exploración, considere profundizar en el tema. [Documentación de Aspose.Email](https://reference.aspose.com/email/net/) o explorar funciones avanzadas como el manejo de archivos adjuntos y correos electrónicos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email?**
-   - Una biblioteca .NET que simplifica la creación, manipulación y gestión de correos electrónicos.
-2. **¿Cómo obtengo credenciales OAuth para Google?**
-   - Crea un proyecto en Google Cloud Console para obtener el ID y el secreto del cliente.
-3. **¿Puedo administrar varios calendarios con Aspose.Email?**
-   - Sí, puedes crear, obtener y actualizar varios calendarios por usuario.
-4. **¿Cuáles son los problemas comunes al utilizar Aspose.Email para OAuth?**
-   - Asegúrese de que las credenciales sean correctas; los tokens deben actualizarse periódicamente.
-5. **¿Cómo manejo los archivos adjuntos de correo electrónico con Aspose.Email?**
-   - Utilice los métodos de manejo de archivos adjuntos de la biblioteca para agregar o recuperar archivos adjuntos de manera eficiente.
+
+**¿Qué es Aspose.Email?**  
+Una biblioteca .NET que simplifica la creación, manipulación y gestión de correos electrónicos.
+
+**¿Cómo obtengo credenciales OAuth para Google?**  
+Crea un proyecto en Google Cloud Console para obtener el ID y el secreto del cliente.
+
+**¿Puedo administrar varios calendarios con Aspose.Email?**  
+Sí, puedes crear, obtener y actualizar varios calendarios por usuario.
+
+**¿Cuáles son los problemas comunes al utilizar Aspose.Email para OAuth?**  
+Asegúrese de que las credenciales sean correctas; los tokens deben actualizarse periódicamente.
+
+**¿Cómo manejo los archivos adjuntos de correo electrónico con Aspose.Email?**  
+Utilice los métodos de manejo de archivos adjuntos de la biblioteca para agregar o recuperar archivos adjuntos de manera eficiente.
 
 ## Recursos
 - **Documentación:** [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)
 - **Descargar:** [Notas de la versión de correo electrónico de Aspose](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

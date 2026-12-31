@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak Belirli Bir Konuma MSG Ekleri Nasıl Eklenir
 
 ## giriiş
@@ -183,11 +178,3 @@ Aspose tarafından sunulan farklı lisanslama seçenekleri arasından seçim yap
 - **Destek**: [Aspose Destek Forumunu ziyaret edin](https://forum.aspose.com/c/email/10)
 
 Bu uygulamaları projelerinize entegre ederek, Aspose.Email for .NET'i kullanarak e-posta eklerini hassas ve verimli bir şekilde yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

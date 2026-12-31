@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для подключения, управления и составления списка писем с сервера IMAP с помощью C#. Идеально подходит для разработчиков, ищущих эффективную интеграцию электронной почты."
-"title": "Подключение к серверу IMAP с помощью Aspose.Email для .NET&#58; Руководство разработчика"
+"title": "Подключение к серверу IMAP с помощью Aspose.Email для .NET: Руководство разработчика"
 "url": "/ru/net/imap-client-operations/connect-imap-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение к серверу IMAP с помощью Aspose.Email для .NET: руководство разработчика
 
 ## Введение
@@ -163,11 +158,3 @@ client.Password = "password"; // Ваш пароль электронной по
 - **Форум поддержки:** [Задавайте вопросы на форуме Aspose](https://forum.aspose.com/c/email/10)
 
 С этим всеобъемлющим руководством вы готовы использовать мощь Aspose.Email для .NET в своих приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

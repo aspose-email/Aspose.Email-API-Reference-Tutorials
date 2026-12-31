@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te Geçersiz SSL Sertifikaları Nasıl Atlatılır
 
 ## giriiş
@@ -140,20 +135,20 @@ Bunu uygulamaya koymaya hazır mısınız? Aşağıdaki kaynaklar bölümüne gi
 
 ## SSS Bölümü
 
-1. **SSL sertifikası nedir?**
-   - SSL sertifikası, verileri şifreleyerek istemci ile sunucu arasındaki güvenli iletişimi sağlar.
+**SSL sertifikası nedir?**  
+SSL sertifikası, verileri şifreleyerek istemci ile sunucu arasındaki güvenli iletişimi sağlar.
 
-2. **SSL sertifikalarını ne zaman göz ardı etmeliyim?**
-   - Bunları yalnızca test veya geliştirme amaçlı üretim dışı ortamlarda görmezden gelmeyi düşünün.
+**SSL sertifikalarını ne zaman göz ardı etmeliyim?**  
+Bunları yalnızca test veya geliştirme amaçlı üretim dışı ortamlarda görmezden gelmeyi düşünün.
 
-3. **Üretimde SSL doğrulamasını atlatmak güvenli midir?**
-   - Hayır, güvenliği sağlamak için canlı uygulamalarda her zaman sıkı SSL doğrulamasını zorunlu kılın.
+**Üretimde SSL doğrulamasını atlatmak güvenli midir?**  
+Hayır, güvenliği sağlamak için canlı uygulamalarda her zaman sıkı SSL doğrulamasını zorunlu kılın.
 
-4. **Aspose.Email lisansını nasıl edinebilirim?**
-   - Deneme ve satın alma seçeneklerini keşfetmek için resmi Aspose sitesini ziyaret edin.
+**Aspose.Email lisansını nasıl edinebilirim?**  
+Deneme ve satın alma seçeneklerini keşfetmek için resmi Aspose sitesini ziyaret edin.
 
-5. **Başka ağ sorunlarıyla karşılaşırsam ne olur?**
-   - Ağ yapılandırmanızı doğrulayın ve daha fazla yardım için Aspose'un destek ekibine danışın.
+**Başka ağ sorunlarıyla karşılaşırsam ne olur?**  
+Ağ yapılandırmanızı doğrulayın ve daha fazla yardım için Aspose'un destek ekibine danışın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ Bunu uygulamaya koymaya hazır mısınız? Aşağıdaki kaynaklar bölümüne gi
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu çözümü Aspose.Email for .NET ile uygulamak, geliştirme sürecinizi önemli ölçüde iyileştirebilir ve SSL sertifikası kesintileri olmadan sağlam uygulamalar oluşturmaya odaklanmanızı sağlayabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

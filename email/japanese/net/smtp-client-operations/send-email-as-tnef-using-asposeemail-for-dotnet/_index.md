@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して TNEF 形式でメールを送信する方法: 開発者ガイド
 
 ## 導入
@@ -160,20 +155,20 @@ Aspose.Email for .NET を使って TNEF 形式でメールを送信する方法�
 
 ## FAQセクション
 
-1. **TNEFとは何ですか？**
-   - TNEF は Transport Neutral Encapsulation Format の略で、Outlook でリッチ コンテンツの添付ファイルを送信するために使用されます。
-   
-2. **Aspose.Email を他の .NET フレームワークで使用できますか?**
-   - はい、特定の .NET バージョンとの互換性を確認してください。
+**TNEFとは何ですか？**  
+TNEF は Transport Neutral Encapsulation Format の略で、Outlook でリッチ コンテンツの添付ファイルを送信するために使用されます。
 
-3. **TNEF で電子メールの暗号化を処理するにはどうすればよいですか?**
-   - 使用 `SecurityOptions` の財産 `SmtpClient` セキュリティ設定を構成します。
+**Aspose.Email を他の .NET フレームワークで使用できますか?**  
+はい、特定の .NET バージョンとの互換性を確認してください。
 
-4. **SMTP サーバーが TNEF をサポートしていない場合はどうなりますか?**
-   - 別のサーバーを選択するか、アプリケーションの機能を調整する必要がある場合があります。
+**TNEF で電子メールの暗号化を処理するにはどうすればよいですか?**  
+使用 `SecurityOptions` の財産 `SmtpClient` セキュリティ設定を構成します。
 
-5. **Aspose.Email for .NET の一般的な問題をトラブルシューティングするにはどうすればよいですか?**
-   - 参照 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティ サポートとトラブルシューティングのヒントについては、こちらをご覧ください。
+**SMTP サーバーが TNEF をサポートしていない場合はどうなりますか?**  
+別のサーバーを選択するか、アプリケーションの機能を調整する必要がある場合があります。
+
+**Aspose.Email for .NET の一般的な問題をトラブルシューティングするにはどうすればよいですか?**  
+参照 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティ サポートとトラブルシューティングのヒントについては、こちらをご覧ください。
 
 ## リソース
 
@@ -184,11 +179,3 @@ Aspose.Email for .NET を使って TNEF 形式でメールを送信する方法�
 - **一時ライセンス**一時ライセンスを取得するには [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 
 試してみませんか？このソリューションをプロジェクトに実装すると、電子メール通信の処理方法が向上し、リッチ コンテンツが正確かつ効果的に配信されるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

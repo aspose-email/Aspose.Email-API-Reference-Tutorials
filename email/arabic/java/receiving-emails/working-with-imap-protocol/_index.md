@@ -7,17 +7,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع بروتوكول IMAP في Aspose.Email
 
-
 في هذا الدليل الشامل، سنشرح لك كيفية استخدام IMAP (بروتوكول الوصول إلى رسائل الإنترنت) في Aspose.Email لجافا. IMAP هو بروتوكول شائع الاستخدام للوصول إلى رسائل البريد الإلكتروني وإدارتها على خادم البريد. مع Aspose.Email لجافا، يمكنك بسهولة دمج وظيفة IMAP في تطبيقات جافا. لنبدأ!
-
 
 ## 1. مقدمة إلى بروتوكول IMAP
 
@@ -190,11 +182,3 @@ try {
    قم بزيارة Aspose.Email للحصول على وثائق API الخاصة بـ Java على [https://reference.aspose.com/email/java/](https://reference.aspose.com/email/java/) للحصول على أدلة شاملة ومراجع API وعينات التعليمات البرمجية.
 
 الآن وقد أصبحتَ مُلِمًّا بكيفية العمل مع بروتوكول IMAP في Aspose.Email لجافا، يُمكنك بناء حلول إدارة بريد إلكتروني فعّالة مُصمّمة خصيصًا لتلبية احتياجاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

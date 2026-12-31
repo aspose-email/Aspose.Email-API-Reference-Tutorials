@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerando TNEF EML a partir de MSG em C#
-
 
 ## Introdução
 
@@ -105,11 +98,3 @@ O Aspose.Email para .NET oferece suporte ao .NET Framework, bem como ao .NET Cor
 
 ### 5. Onde posso encontrar mais documentação?
 Você pode encontrar documentação detalhada da API no Aspose.Email para .NET [aqui](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

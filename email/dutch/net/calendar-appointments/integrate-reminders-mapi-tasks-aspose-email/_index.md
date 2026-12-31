@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u herinneringen kunt integreren in MAPI-taken met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "MAPI-taakherinneringen onder de knie krijgen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "MAPI-taakherinneringen onder de knie krijgen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-taakherinneringen onder de knie krijgen met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -114,20 +109,21 @@ In deze tutorial hebt u geleerd hoe u herinneringsinformatie kunt toevoegen aan 
 Ontdek de extra functies van Aspose.Email voor .NET en overweeg de integratie met andere systemen voor uitgebreide oplossingen voor e-mailautomatisering.
 
 ## FAQ-sectie
-**V1: Hoe stel ik een herinnering in voor een specifiek tijdstip?**
-- Stel de `ReminderTime` eigenschap aan uw gewenste meldingstijd.
 
-**V2: Kan ik herinneringen uitschakelen nadat ik ze heb ingesteld?**
-- Ja, gewoon instellen `ReminderSet` naar vals.
+**V1: Hoe stel ik een herinnering in voor een specifiek tijdstip?**  
+Stel de `ReminderTime` eigenschap aan uw gewenste meldingstijd.
 
-**V3: Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.Email?**
-- Veelvoorkomende problemen zijn onder meer onjuiste directorypaden en incompatibele bibliotheekversies.
+**V2: Kan ik herinneringen uitschakelen nadat ik ze heb ingesteld?**  
+Ja, gewoon instellen `ReminderSet` naar vals.
 
-**V4: Hoe integreer ik dit met andere systemen?**
-- Gebruik de API van Aspose.Email om verbinding te maken met verschillende e-mailclients en -services.
+**V3: Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.Email?**  
+Veelvoorkomende problemen zijn onder meer onjuiste directorypaden en incompatibele bibliotheekversies.
 
-**V5: Zijn er beperkingen aan het aantal herinneringen?**
-- Er zijn geen specifieke beperkingen, maar zorg voor efficiënt geheugenbeheer.
+**V4: Hoe integreer ik dit met andere systemen?**  
+Gebruik de API van Aspose.Email om verbinding te maken met verschillende e-mailclients en -services.
+
+**V5: Zijn er beperkingen aan het aantal herinneringen?**  
+Er zijn geen specifieke beperkingen, maar zorg voor efficiënt geheugenbeheer.
 
 ## Bronnen
 Voor meer informatie en bronnen, bezoek:
@@ -139,11 +135,3 @@ Voor meer informatie en bronnen, bezoek:
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het verbeteren van taakbeheer met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

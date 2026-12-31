@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak czytać notatkę MAPI przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -137,20 +132,20 @@ Gotowy, aby to wypróbować? Eksperymentuj z różnymi typami wiadomości i zoba
 
 ## Sekcja FAQ
 
-1. **Czym jest notatka MAPI?**  
-   Notatka MAPI to część wiadomości e-mail, która przechowuje zdefiniowane przez użytkownika informacje w formacie używanym przez program Microsoft Outlook.
+**Czym jest notatka MAPI?**  
+Notatka MAPI to część wiadomości e-mail, która przechowuje zdefiniowane przez użytkownika informacje w formacie używanym przez program Microsoft Outlook.
 
-2. **Jak radzić sobie z błędami podczas odczytywania notatki MAPI?**  
-   Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że Twoja aplikacja prawidłowo obsługuje problemy z dostępem do plików.
+**Jak radzić sobie z błędami podczas odczytywania notatki MAPI?**  
+Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że Twoja aplikacja prawidłowo obsługuje problemy z dostępem do plików.
 
-3. **Czy Aspose.Email może odczytywać inne typy wiadomości oprócz notatek?**  
-   Tak, obsługuje różne typy wiadomości, takie jak wiadomości e-mail, załączniki, wpisy w kalendarzu itp.
+**Czy Aspose.Email może odczytywać inne typy wiadomości oprócz notatek?**  
+Tak, obsługuje różne typy wiadomości, takie jak wiadomości e-mail, załączniki, wpisy w kalendarzu itp.
 
-4. **Jakie są wymagania systemowe do korzystania z Aspose.Email w środowisku .NET?**  
-   Potrzebne jest zgodne środowisko .NET i należy się upewnić, że wszystkie zależności zostały poprawnie zainstalowane.
+**Jakie są wymagania systemowe do korzystania z Aspose.Email w środowisku .NET?**  
+Potrzebne jest zgodne środowisko .NET i należy się upewnić, że wszystkie zależności zostały poprawnie zainstalowane.
 
-5. **Czy mogę liczyć na pomoc, jeśli napotkam problemy z Aspose.Email?**  
-   Tak, możesz uzyskać pomoc poprzez forum Aspose lub skontaktować się bezpośrednio z ich zespołem wsparcia.
+**Czy mogę liczyć na pomoc, jeśli napotkam problemy z Aspose.Email?**  
+Tak, możesz uzyskać pomoc poprzez forum Aspose lub skontaktować się bezpośrednio z ich zespołem wsparcia.
 
 ## Zasoby
 
@@ -162,11 +157,3 @@ Gotowy, aby to wypróbować? Eksperymentuj z różnymi typami wiadomości i zoba
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Ten przewodnik powinien umożliwić Ci skuteczną implementację i rozszerzenie funkcjonalności odczytu notatek MAPI za pomocą Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

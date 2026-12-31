@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 存取 .NET 中的 MAPI 屬性：綜合指南
 
 ## 介紹
@@ -181,7 +176,7 @@ namespace EmailFeatures
 Aspose.Email for .NET 簡化了電子郵件處理任務，例如閱讀、撰寫和發送電子郵件。
 
 **2. 如何在我的專案中安裝 Aspose.Email for .NET？**
-使用 NuGet 套件管理器安裝 `Install-Package Aspose。Email`.
+使用 NuGet 套件管理器安裝 `Install-Package Aspose.Email`.
 
 **3.我可以同時存取 ANSI 和 Unicode 屬性嗎？**
 是的，檢索屬性的兩個版本以確保相容性。
@@ -195,11 +190,3 @@ Aspose.Email for .NET 簡化了電子郵件處理任務，例如閱讀、撰寫�
 ## 資源
 - **文件**： [Aspose.Email for .NET 文檔](https://reference.aspose.com/email/net/)
 - **下載**： [Aspose.Email 發布](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

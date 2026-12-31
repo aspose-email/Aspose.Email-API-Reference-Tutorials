@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail-érvényesítés és -ellenőrzés
-
 
 ## Bevezetés
 
@@ -31,11 +24,3 @@ Az e-mail-ellenőrzési oktatóanyagok arra összpontosítanak, hogy a fejleszt�
 ## E-mail-érvényesítési és -ellenőrzési oktatóanyagok
 ### [E-mail-érvényesítési technikák C# kódban](./email-validation-techniques-in-csharp-code/)
 Tanuld meg, hogyan validálhatod hatékonyan az e-mail címeket C#-ban az Aspose.Email for .NET használatával. Lépésről lépésre útmutató forráskóddal. Növeld az adatok pontosságát és a felhasználói élményt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

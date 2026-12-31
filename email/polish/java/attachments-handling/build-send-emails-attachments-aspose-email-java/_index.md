@@ -74,11 +74,6 @@ url: /pl/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wysyłanie wiadomości e‑mail HTML w Javie z załącznikami przy użyciu Aspose.Email
 
 ## Wprowadzenie
@@ -253,8 +248,6 @@ A: Wrap your code in a try‑catch block, log the exception stack trace, and ena
 **Q: Jakie najlepsze praktyki bezpieczeństwa powinienem stosować?**  
 A: Validate all email addresses, sanitize file paths, and never embed user‑provided data directly into the email body without escaping.
 
-## FAQ (Dodatkowe)
-
 **Q: Czy mogę używać tego podejścia bez serwera SMTP?**  
 A: Yes—Aspose.Email lets you create and save messages (e.g., MSG, EML) without sending them through SMTP.
 
@@ -287,12 +280,3 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy dla **wysyłać e‑ma
 - [Jak wysyłać e‑maile przy użyciu Aspose.Email w Javie: Kompletny przewodnik po operacjach klienta SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Mistrzostwo Aspose.Email Java: Ustawianie niestandardowych nagłówków e‑mail i wysyłanie e‑maili przy użyciu SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Jak wyodrębnić załączniki e‑mail z wiadomości przy użyciu Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

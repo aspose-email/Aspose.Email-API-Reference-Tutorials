@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk e-maileket programozottan az Aspose.Email használatával .NET-ben: Teljes körű útmutató
 
 ## Bevezetés
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // Inicializálás a Gmail SMTP-szerverének adataival
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

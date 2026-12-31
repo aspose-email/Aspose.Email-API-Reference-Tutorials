@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và gửi email theo chương trình bằng Aspose.Email cho Java. Làm chủ hoạt động của máy khách SMTP với hướng dẫn chi tiết này, có các ví dụ về mã và mẹo cấu hình."
-"title": "Aspose.Email cho Java&#58; Hướng dẫn toàn diện về cách tạo và gửi email qua SMTP"
+"title": "Aspose.Email cho Java: Hướng dẫn toàn diện về cách tạo và gửi email qua SMTP"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về cách tạo và gửi email bằng Aspose.Email cho Java
 ## Giới thiệu
 Gửi email theo chương trình từ ứng dụng Java là rất quan trọng đối với nhiều tác vụ khác nhau như quản lý chiến dịch tiếp thị hoặc tự động hóa giao tiếp với khách hàng. Hướng dẫn này bao gồm việc sử dụng **Aspose.Email cho Java** để tạo và gửi tin nhắn email qua SMTP, cho phép bạn thiết lập môi trường, cấu hình thuộc tính tin nhắn và xử lý các hoạt động gửi một cách hiệu quả.
@@ -152,16 +147,21 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo và gửi email b
 **Kêu gọi hành động:** Hãy thử triển khai các bước này vào dự án của bạn để khai thác sức mạnh của việc gửi email theo chương trình bằng Java và Aspose.Email!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**
-   - Có, bằng cách lặp lại danh sách người nhận và cấu hình máy khách SMTP của bạn để gửi thư với khối lượng lớn.
-2. **Tôi phải làm gì nếu gặp lỗi xác thực với máy chủ SMTP của mình?**
-   - Kiểm tra lại cài đặt tên người dùng và mật khẩu của bạn và đảm bảo máy chủ SMTP được cấu hình để chấp nhận kết nối từ địa chỉ IP của ứng dụng.
-3. **Tôi phải xử lý tệp đính kèm trong email như thế nào?**
-   - Sử dụng `message.getAttachments().add()` để đính kèm tệp trước khi gửi email.
-4. **Có thể gửi tin nhắn định dạng HTML không?**
-   - Chắc chắn rồi! Đặt nội dung tin nhắn của bạn bằng cách sử dụng `setHtmlBody()` và bao gồm các thẻ HTML nếu cần.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc tham khảo tài liệu chính thức để được hướng dẫn.
+
+**Tôi có thể gửi email hàng loạt bằng Aspose.Email không?**  
+Có, bằng cách lặp lại danh sách người nhận và cấu hình máy khách SMTP của bạn để gửi thư với khối lượng lớn.
+
+**Tôi phải làm gì nếu gặp lỗi xác thực với máy chủ SMTP của mình?**  
+Kiểm tra lại cài đặt tên người dùng và mật khẩu của bạn và đảm bảo máy chủ SMTP được cấu hình để chấp nhận kết nối từ địa chỉ IP của ứng dụng.
+
+**Tôi phải xử lý tệp đính kèm trong email như thế nào?**  
+Sử dụng `message.getAttachments().add()` để đính kèm tệp trước khi gửi email.
+
+**Có thể gửi tin nhắn định dạng HTML không?**  
+Chắc chắn rồi! Đặt nội dung tin nhắn của bạn bằng cách sử dụng `setHtmlBody()` và bao gồm các thẻ HTML nếu cần.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc tham khảo tài liệu chính thức để được hướng dẫn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu chính thức](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo và gửi email b
 - **Dùng thử miễn phí:** [Dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

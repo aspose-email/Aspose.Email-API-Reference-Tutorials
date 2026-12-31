@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج نص HTML كنص عادي باستخدام Aspose.Email .NET لمعالجة بيانات البريد الإلكتروني
 
 ## مقدمة
@@ -129,16 +124,20 @@ string body_without_url = mail.GetHtmlBodyText(false); // 'false' لاستبعا
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو استخدام Aspose.Email .NET؟**
-   - إنها مكتبة لإدارة ملفات البريد الإلكتروني والرسائل برمجيًا، بما في ذلك القراءة والكتابة والتعديل.
-2. **كيف أقوم بتضمين عناوين URL في النص المستخرج؟**
-   - تعيين المعلمة إلى true عند الاتصال `GetHtmlBodyText`.
-3. **هل يمكنني استخراج نص عادي من رسائل بريد إلكتروني متعددة مرة واحدة؟**
-   - نعم، قم بمعالجة كل ملف بريد إلكتروني على حدة أو استخدم تقنيات المعالجة المتوازية لتحقيق الكفاءة.
-4. **ماذا يحدث إذا كان ترخيصي غير صالح؟**
-   - سيتم تقييدك على الوظائف التجريبية حتى يتم تطبيق ترخيص صالح.
-5. **أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Email؟**
-   - قم بزيارة [مستودع Aspose.Email على GitHub](https://github.com/aspose-email/Aspose.Email-for-.NET) للحصول على عينات التعليمات البرمجية والبرامج التعليمية.
+**ما هو استخدام Aspose.Email .NET؟**  
+إنها مكتبة لإدارة ملفات البريد الإلكتروني والرسائل برمجيًا، بما في ذلك القراءة والكتابة والتعديل.
+
+**كيف أقوم بتضمين عناوين URL في النص المستخرج؟**  
+تعيين المعلمة إلى true عند الاتصال `GetHtmlBodyText`.
+
+**هل يمكنني استخراج نص عادي من رسائل بريد إلكتروني متعددة مرة واحدة؟**  
+نعم، قم بمعالجة كل ملف بريد إلكتروني على حدة أو استخدم تقنيات المعالجة المتوازية لتحقيق الكفاءة.
+
+**ماذا يحدث إذا كان ترخيصي غير صالح؟**  
+سيتم تقييدك على الوظائف التجريبية حتى يتم تطبيق ترخيص صالح.
+
+**أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Email؟**  
+قم بزيارة [مستودع Aspose.Email على GitHub](https://github.com/aspose-email/Aspose.Email-for-.NET) للحصول على عينات التعليمات البرمجية والبرامج التعليمية.
 
 ## موارد
 - **التوثيق:** [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
@@ -149,11 +148,3 @@ string body_without_url = mail.GetHtmlBodyText(false); // 'false' لاستبعا
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك مع Aspose.Email .NET اليوم وقم بتبسيط مهام معالجة البريد الإلكتروني لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

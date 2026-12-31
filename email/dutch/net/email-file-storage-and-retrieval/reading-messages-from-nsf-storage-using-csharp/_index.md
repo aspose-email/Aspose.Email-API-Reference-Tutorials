@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berichten lezen uit NSF-opslag met C#
-
 
 ## Inleiding tot het lezen van berichten uit NSF-opslag met behulp van C#
 
@@ -26,7 +19,6 @@ Voordat we beginnen met coderen, moet u ervoor zorgen dat de volgende vereisten 
 
 1. Visual Studio of een andere gewenste C#-ontwikkelomgeving.
 2. Aspose.Email voor .NET-bibliotheek. U kunt het downloaden van [hier](https://releases.aspose.com/email/net).
-
 
 ## Importeer noodzakelijke bibliotheken
 - Importeer de naamruimten Aspose.Email en Aspose.Email.Storage.Nsf in uw C#-project:
@@ -81,11 +73,3 @@ Ja, Aspose.Email voor .NET is compatibel met zowel Windows als .NET Core.
 
 ### 5. Zijn er beperkingen bij het werken met Zimbra TGZ-opslag met Aspose.Email voor .NET?
 Aspose.Email voor .NET biedt robuuste mogelijkheden voor het werken met Zimbra TGZ-opslag, maar houd rekening met de specifieke beperkingen die in de documentatie worden genoemd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

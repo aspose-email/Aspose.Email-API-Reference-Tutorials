@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie połączeń serwera IMAP w .NET z Aspose.Email
 
 ## Wstęp
@@ -114,16 +109,21 @@ Poznaj więcej funkcji Aspose.Email, takich jak pobieranie wiadomości e-mail lu
 Wypróbuj to rozwiązanie w swoim kolejnym projekcie i przekonaj się, jak łatwo jest programowo obsługiwać wiadomości e-mail!
 
 ## Sekcja FAQ
-1. **Czym jest serwer IMAP?**
-   - Serwer IMAP (Internet Message Access Protocol) przechowuje wiadomości e-mail na serwerze centralnym, umożliwiając klientom zdalne przeglądanie i zarządzanie swoimi skrzynkami pocztowymi.
-2. **Jak rozwiązywać problemy z połączeniem w Aspose.Email?**
-   - Upewnij się, że używasz prawidłowego adresu serwera, nazwy użytkownika i hasła. Sprawdź problemy z siecią lub ograniczenia zapory, które mogą blokować połączenia.
-3. **Czy mogę używać Aspose.Email w zastosowaniach komercyjnych?**
-   - Tak, ale będziesz musiał kupić licencję do użytku komercyjnego po zakończeniu okresu próbnego.
-4. **Jakie funkcje bezpieczeństwa obsługuje Aspose.Email przy łączeniu się z serwerami IMAP?**
-   - Obsługuje szyfrowanie SSL/TLS w celu zabezpieczenia komunikacji z serwerem.
-5. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Wykorzystaj przetwarzanie wsadowe i metody asynchroniczne udostępniane przez Aspose.Email do efektywnego zarządzania zasobami.
+
+**Czym jest serwer IMAP?**  
+Serwer IMAP (Internet Message Access Protocol) przechowuje wiadomości e-mail na serwerze centralnym, umożliwiając klientom zdalne przeglądanie i zarządzanie swoimi skrzynkami pocztowymi.
+
+**Jak rozwiązywać problemy z połączeniem w Aspose.Email?**  
+Upewnij się, że używasz prawidłowego adresu serwera, nazwy użytkownika i hasła. Sprawdź problemy z siecią lub ograniczenia zapory, które mogą blokować połączenia.
+
+**Czy mogę używać Aspose.Email w zastosowaniach komercyjnych?**  
+Tak, ale będziesz musiał kupić licencję do użytku komercyjnego po zakończeniu okresu próbnego.
+
+**Jakie funkcje bezpieczeństwa obsługuje Aspose.Email przy łączeniu się z serwerami IMAP?**  
+Obsługuje szyfrowanie SSL/TLS w celu zabezpieczenia komunikacji z serwerem.
+
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Wykorzystaj przetwarzanie wsadowe i metody asynchroniczne udostępniane przez Aspose.Email do efektywnego zarządzania zasobami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email dla .NET](https://reference.aspose.com/email/net/)
@@ -132,11 +132,3 @@ Wypróbuj to rozwiązanie w swoim kolejnym projekcie i przekonaj się, jak łatw
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/email/net/)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do opanowania połączeń serwera IMAP w .NET z Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

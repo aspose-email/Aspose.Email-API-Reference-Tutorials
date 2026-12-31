@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera MAPI-uppgifter i PST med Aspose.Email för Java
 
 Att hantera MAPI-uppgifter i Microsoft Outlook effektivt är avgörande för både personlig produktivitet och framgång i företagsprojekt. Den här omfattande guiden guidar dig genom att skapa och hantera MAPI-uppgifter med hjälp av det kraftfulla Aspose.Email för Java-biblioteket.
@@ -156,20 +151,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar och hanterar MAP
 - Dela denna kunskap med kollegor för att öka teamets effektivitet.
 
 ## FAQ-sektion
-1. **Vad är en MAPI-uppgift?**
-   En MAPI-uppgift är ett objekt i Microsoft Outlook som används för att spåra aktiviteter och deadlines.
 
-2. **Hur hanterar jag stora PST-filer effektivt?**
-   Arkivera regelbundet gamla uppgifter, optimera mappstrukturer och övervaka minnesanvändningen.
+**Vad är en MAPI-uppgift?**  
+En MAPI-uppgift är ett objekt i Microsoft Outlook som används för att spåra aktiviteter och deadlines.
 
-3. **Kan Aspose.Email hantera flera filformat?**
-   Ja, den stöder olika e-post- och lagringsformat, inklusive EML, MSG och PST.
+**Hur hanterar jag stora PST-filer effektivt?**  
+Arkivera regelbundet gamla uppgifter, optimera mappstrukturer och övervaka minnesanvändningen.
 
-4. **Finns det en gräns för antalet uppgifter i en PST-fil?**
-   Begränsningarna beror på dina systemresurser; att hantera stora mängder data effektivt är nyckeln.
+**Kan Aspose.Email hantera flera filformat?**  
+Ja, den stöder olika e-post- och lagringsformat, inklusive EML, MSG och PST.
 
-5. **Vilka är vanliga fel när man anger aktivitetsegenskaper?**
-   Vanliga problem inkluderar felaktiga datumformat eller nullvärden för obligatoriska fält.
+**Finns det en gräns för antalet uppgifter i en PST-fil?**  
+Begränsningarna beror på dina systemresurser; att hantera stora mängder data effektivt är nyckeln.
+
+**Vilka är vanliga fel när man anger aktivitetsegenskaper?**  
+Vanliga problem inkluderar felaktiga datumformat eller nullvärden för obligatoriska fält.
 
 ## Resurser
 - [Aspose.Email Java-dokumentation](https://reference.aspose.com/email/java/)
@@ -178,11 +174,3 @@ Genom att följa den här guiden har du lärt dig hur du skapar och hanterar MAP
 - [Gratis provperiod](https://releases.aspose.com/email/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

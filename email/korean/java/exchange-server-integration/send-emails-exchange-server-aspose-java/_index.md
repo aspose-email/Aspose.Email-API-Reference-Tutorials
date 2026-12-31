@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Microsoft Exchange 서버를 통해 이메일을 보내는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제, 그리고 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange Server를 통해 이메일 보내기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange Server를 통해 이메일 보내기: 종합 가이드"
 "url": "/ko/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server를 통해 Aspose.Email for Java를 사용하여 이메일을 보내는 방법
 
 ## 소개
@@ -190,11 +185,3 @@ Aspose.Email for Java는 다재다능하여 다양한 애플리케이션을 제�
 
 ## 결론
 이 가이드를 따르면 초기화 방법을 배울 수 있습니다. `ExchangeClient`, 생성하다 `MailMessage`Aspose.Email for Java를 사용하여 Microsoft Exchange 서버를 통해 이메일을 보낼 수 있습니다. 이러한 지식은 Java 애플리케이션 내에서 안정적인 이메일 자동화를 가능하게 하여 다양한 사용 사례에서 커뮤니케이션 효율성을 향상시킵니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

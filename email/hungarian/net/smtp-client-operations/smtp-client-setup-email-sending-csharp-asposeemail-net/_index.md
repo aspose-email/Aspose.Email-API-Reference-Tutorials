@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP kliens beállítása és e-mailek küldése C#-ban az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -166,16 +161,20 @@ Kísérletezz az Aspose.Email további funkcióival, például mellékletekkel, 
 
 ## GYIK szekció
 
-1. **Mi a különbség a következők között: `SmtpClient` és `MailMessage`?**
-   - `SmtpClient` kezeli az SMTP-n keresztüli kapcsolatot és átvitelt, miközben `MailMessage` összeállítja az e-mail tartalmát.
-2. **Használhatom az Aspose.Emailt kereskedelmi projektekhez?**
-   - Igen, az Aspose.Email támogatja mind az ingyenes próbaverziókat, mind a fizetős licenceket kereskedelmi felhasználásra.
-3. **Hogyan kezeljem hatékonyan a tömeges e-mail küldést?**
-   - Fontolja meg a kötegelt feldolgozás és az aszinkron módszerek használatát nagy mennyiségű e-mail kezeléséhez.
-4. **Mi van, ha az SMTP-kiszolgálóm kétfaktoros hitelesítést (2FA) igényel?**
-   - Előfordulhat, hogy a szokásos fiókjelszava helyett alkalmazásspecifikus jelszót kell létrehoznia és használnia.
-5. **Hogyan oldhatom meg az e-mail küldési hibákat?**
-   - Ellenőrizze a naplókat kivételek után, ellenőrizze a hálózati kapcsolatot, és gondoskodjon a helyes SMTP-beállításokról.
+**Mi a különbség a következők között: `SmtpClient` és `MailMessage`?**  
+`SmtpClient` kezeli az SMTP-n keresztüli kapcsolatot és átvitelt, miközben `MailMessage` összeállítja az e-mail tartalmát.
+
+**Használhatom az Aspose.Emailt kereskedelmi projektekhez?**  
+Igen, az Aspose.Email támogatja mind az ingyenes próbaverziókat, mind a fizetős licenceket kereskedelmi felhasználásra.
+
+**Hogyan kezeljem hatékonyan a tömeges e-mail küldést?**  
+Fontolja meg a kötegelt feldolgozás és az aszinkron módszerek használatát nagy mennyiségű e-mail kezeléséhez.
+
+**Mi van, ha az SMTP-kiszolgálóm kétfaktoros hitelesítést (2FA) igényel?**  
+Előfordulhat, hogy a szokásos fiókjelszava helyett alkalmazásspecifikus jelszót kell létrehoznia és használnia.
+
+**Hogyan oldhatom meg az e-mail küldési hibákat?**  
+Ellenőrizze a naplókat kivételek után, ellenőrizze a hálózati kapcsolatot, és gondoskodjon a helyes SMTP-beállításokról.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -186,11 +185,3 @@ Kísérletezz az Aspose.Email további funkcióival, például mellékletekkel, 
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével jó úton haladsz afelé, hogy hatékony e-mail megoldásokat valósíts meg .NET alkalmazásaidban az Aspose.Email segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Outlook 대화를 연결하고 관리하는 방법
 
 ## 소개
@@ -159,17 +154,21 @@ foreach (var messageInfo in messages)
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET을 사용하면 어떤 이점이 있나요?**
-   - 강력한 이메일 관리 기능을 제공합니다.
-   - EWS와 완벽하게 통합되어 Exchange 사서함에 대한 포괄적인 제어 기능을 제공합니다.
-2. **Outlook 365에서 이 라이브러리를 사용할 수 있나요?**
-   - 네, Aspose.Email은 Outlook 365를 포함한 다양한 버전의 Outlook에 대한 연결을 지원합니다.
-3. **Aspose.Email .NET의 시스템 요구 사항은 무엇입니까?**
-   - .NET Framework 또는 .NET Core를 지원하는 모든 환경과 호환됩니다.
-4. **EWS 클라이언트 연결을 설정할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명과 도메인이 올바르게 구성되었는지 확인하고 Exchange 서버에 대한 네트워크 액세스를 확인하세요.
-5. **멀티스레드 이메일 처리를 지원합니까?**
-   - 네, Aspose.Email은 비동기 작업을 지원하므로 여러 이메일 작업을 동시에 효율적으로 처리할 수 있습니다.
+**Aspose.Email for .NET을 사용하면 어떤 이점이 있나요?**  
+강력한 이메일 관리 기능을 제공합니다.
+- EWS와 완벽하게 통합되어 Exchange 사서함에 대한 포괄적인 제어 기능을 제공합니다.
+
+**Outlook 365에서 이 라이브러리를 사용할 수 있나요?**  
+네, Aspose.Email은 Outlook 365를 포함한 다양한 버전의 Outlook에 대한 연결을 지원합니다.
+
+**Aspose.Email .NET의 시스템 요구 사항은 무엇입니까?**  
+.NET Framework 또는 .NET Core를 지원하는 모든 환경과 호환됩니다.
+
+**EWS 클라이언트 연결을 설정할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명과 도메인이 올바르게 구성되었는지 확인하고 Exchange 서버에 대한 네트워크 액세스를 확인하세요.
+
+**멀티스레드 이메일 처리를 지원합니까?**  
+네, Aspose.Email은 비동기 작업을 지원하므로 여러 이메일 작업을 동시에 효율적으로 처리할 수 있습니다.
 
 ## 자원
 - **선적 서류 비치:** [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -178,11 +177,3 @@ foreach (var messageInfo in messages)
 - **무료 체험:** [Aspose 무료 체험판](https://releases.aspose.com/email/net/)
 - **임시 면허:** [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

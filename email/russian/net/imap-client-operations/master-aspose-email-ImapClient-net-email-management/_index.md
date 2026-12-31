@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой в .NET с помощью Aspose.Email: подробное руководство по ImapClient
 
 ## Введение
@@ -163,11 +158,3 @@ Aspose предлагает исчерпывающую документацию 
 ## Ресурсы
 - **Документация**: [Документация Aspose.Email](https://reference.aspose.com/email/net/)
 - **Скачать**: [Релизы Aspose.Email](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

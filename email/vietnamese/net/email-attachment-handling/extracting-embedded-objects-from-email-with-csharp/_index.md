@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất các đối tượng nhúng từ email bằng C#
-
 
 ## Giới thiệu về các đối tượng nhúng trong email
 
@@ -121,11 +114,3 @@ Có, bạn có thể thao tác các đối tượng nhúng đã trích xuất tr
 ### Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Email cho .NET ở đâu?
 
 Bạn có thể tìm thấy nhiều ví dụ về mã và hướng dẫn hơn trong [Tài liệu tham khảo API](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

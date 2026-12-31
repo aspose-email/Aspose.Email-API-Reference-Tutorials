@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "จัดการงานบน Microsoft Exchange Server อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET เรียนรู้วิธีเชื่อมต่อ แสดงรายการ แยกวิเคราะห์ และลบงานได้อย่างง่ายดาย"
-"title": "เชี่ยวชาญ Aspose.Email .NET สำหรับการจัดการงาน Exchange &#58; การบูรณาการและการดำเนินการที่ราบรื่น"
+"title": "เชี่ยวชาญ Aspose.Email .NET สำหรับการจัดการงาน Exchange: การบูรณาการและการดำเนินการที่ราบรื่น"
 "url": "/th/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email .NET: เชื่อมต่อและจัดการงาน Exchange ได้อย่างง่ายดาย
 
 ## การแนะนำ
@@ -227,11 +222,3 @@ public class DeleteExchangeTask {
 - ตรวจสอบเวลาแฝงของเครือข่ายและโหลดของเซิร์ฟเวอร์เพื่อเพิ่มประสิทธิภาพเวลาตอบสนอง
 
 นำแนวทางปฏิบัตินี้ไปใช้เพื่อปรับปรุงความสามารถในการปรับขนาดและความน่าเชื่อถือของโซลูชันการจัดการงานของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

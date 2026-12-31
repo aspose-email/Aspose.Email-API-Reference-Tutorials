@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekstrak Objek Tertanam - Tutorial C#
-
 
 ## Pengantar Ekstraksi Objek Tertanam - Tutorial C#
 
@@ -113,11 +106,3 @@ Tentu saja! Aspose.Email untuk .NET kompatibel dengan aplikasi web ASP.NET, apli
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Email?
 
 Anda dapat menemukan dokumentasi terperinci dan contoh kode untuk Aspose.Email di [Referensi API Aspose.Email untuk .NET](https://reference.aspose.com/email/net/) halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

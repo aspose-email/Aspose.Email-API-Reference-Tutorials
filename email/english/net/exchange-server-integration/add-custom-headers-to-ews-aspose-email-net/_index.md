@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Custom Headers to EWS Requests Using Aspose.Email for .NET
 
 ## Introduction
@@ -161,20 +156,20 @@ Ready to put this into action? Try implementing a custom header solution in your
 
 ## FAQ Section
 
-1. **What are the prerequisites for using Aspose.Email for .NET?**
-   - Basic knowledge of C# and familiarity with Exchange Web Services (EWS).
+**What are the prerequisites for using Aspose.Email for .NET?**  
+Basic knowledge of C# and familiarity with Exchange Web Services (EWS).
 
-2. **How do I install Aspose.Email in my project?**
-   - Use NuGet, .NET CLI, or the Package Manager Console as demonstrated above.
+**How do I install Aspose.Email in my project?**  
+Use NuGet, .NET CLI, or the Package Manager Console as demonstrated above.
 
-3. **Can I add multiple custom headers to a single request?**
-   - Yes, simply add each header to your collection before sending the request.
+**Can I add multiple custom headers to a single request?**  
+Yes, simply add each header to your collection before sending the request.
 
-4. **What should I do if I encounter authentication issues?**
-   - Verify that your credentials are correct and have appropriate permissions for accessing the EWS server.
+**What should I do if I encounter authentication issues?**  
+Verify that your credentials are correct and have appropriate permissions for accessing the EWS server.
 
-5. **How can I optimize performance when using Aspose.Email?**
-   - Use asynchronous methods, manage memory efficiently, and limit unnecessary requests.
+**How can I optimize performance when using Aspose.Email?**  
+Use asynchronous methods, manage memory efficiently, and limit unnecessary requests.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -183,11 +178,3 @@ Ready to put this into action? Try implementing a custom header solution in your
 - [Free Trial Download](https://releases.aspose.com/email/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

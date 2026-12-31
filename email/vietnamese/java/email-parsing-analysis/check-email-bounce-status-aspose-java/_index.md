@@ -69,15 +69,6 @@ url: /vi/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Cách Kiểm Tra Trạng Thái Bounce với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -163,22 +154,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Các bước:**
 1. **Nhập các lớp cần thiết** – đưa các namespace của Aspose.Email vào phạm vi.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Tải tệp tin tin nhắn email** – chỉ định đường dẫn tệp và gọi `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Kiểm tra trạng thái bounce** – gọi `mailMessage.checkBounced()`; nếu kết quả không phải `null`, email đã bounce.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Truy cập các thuộc tính bounce** – đọc `isBounced`, `action` và `recipient` từ đối tượng trả về.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -289,17 +280,8 @@ Sẵn sàng triển khai? Bắt đầu với phụ thuộc Maven, tải một em
 **Được kiểm tra với:** Aspose.Email for Java 24.12  
 **Tác giả:** Aspose  
 
-
-
 ## Hướng dẫn liên quan
 
 - [Cách tải tin nhắn email với Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Hướng dẫn phân tích và xử lý email cho Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Cài đặt Aspose.Email Java IMAP: Hướng dẫn cấu hình bảo mật và sử dụng cho nhà phát triển](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

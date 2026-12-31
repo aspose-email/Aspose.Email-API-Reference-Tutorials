@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony e-mail-feldolgozás és -elemzés az Aspose.Email for .NET segítségével
-
 
 ## Bevezetés
 
@@ -51,11 +44,3 @@ Tanulja meg, hogyan kérhet le e-mail kézbesítési állapotértesítéseket C#
 Tanuld meg, hogyan konvertálhatsz könnyedén HTML e-mail tartalmat sima szöveggé az Aspose.Email for .NET segítségével. Részletes útmutató és kód. Fedezd fel most!
 ### [Eredeti határok megőrzése C# kóddal](./preserving-original-boundaries-using-csharp-code/)
 Tanuld meg, hogyan őrizheted meg az e-mail mellékletek eredeti határait C# és Aspose.Email for .NET használatával. Lépésről lépésre útmutató forráskóddal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

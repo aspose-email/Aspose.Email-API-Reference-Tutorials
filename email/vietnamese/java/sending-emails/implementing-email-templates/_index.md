@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai mẫu email với Aspose.Email
-
 
 ## Giới thiệu
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Có phương pháp nào tốt nhất để thiết kế mẫu email hiệu quả không?
    - Có, có những phương pháp hay nhất cho thiết kế mẫu email, bao gồm thiết kế phản hồi, tránh hình ảnh quá mức và tối ưu hóa cho nhiều ứng dụng email khác nhau. Hãy cân nhắc những điều này khi tạo mẫu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

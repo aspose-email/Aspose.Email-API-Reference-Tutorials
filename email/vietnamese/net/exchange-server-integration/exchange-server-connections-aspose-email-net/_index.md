@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối liền mạch với máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, quản lý email trong các thư mục như Deleted Items và các ứng dụng thực tế."
-"title": "Tích hợp Exchange Server với Aspose.Email .NET&#58; Kết nối và quản lý email dễ dàng"
+"title": "Tích hợp Exchange Server với Aspose.Email .NET: Kết nối và quản lý email dễ dàng"
 "url": "/vi/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tích hợp Exchange Server với Aspose.Email .NET
 
 Bạn đã chán những quy trình rườm rà khi kết nối với máy chủ Exchange của Microsoft? Hãy khám phá cách Aspose.Email for .NET đơn giản hóa các tác vụ này, cho phép tích hợp liền mạch với Microsoft Exchange Web Services (EWS). Hướng dẫn này sẽ hướng dẫn bạn cách kết nối với máy chủ Exchange và quản lý email trong thư mục Deleted Items. Tìm hiểu các kỹ thuật hiệu quả bằng cách sử dụng các công cụ mạnh mẽ của Aspose.Email.
@@ -156,11 +151,3 @@ A5: Ghé thăm [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để b
 - **Ủng hộ**: Tham gia diễn đàn cộng đồng để được giải đáp thắc mắc và hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
 
 Sẵn sàng bắt đầu quản lý email Exchange của bạn như một chuyên gia? Hãy khám phá Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

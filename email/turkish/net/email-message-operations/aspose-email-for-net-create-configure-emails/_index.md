@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET ile e-posta mesajlarının nasıl oluşturulacağını ve yapılandırılacağını öğrenin. Bu kılavuz, e-postaları ayarlamayı, özellikleri yapılandırmayı ve birden fazla biçimde kaydetmeyi kapsar."
-"title": "Aspose.Email for .NET&#58; E-postaları Verimli Şekilde Nasıl Oluşturur ve Yapılandırırsınız"
+"title": "Aspose.Email for .NET: E-postaları Verimli Şekilde Nasıl Oluşturur ve Yapılandırırsınız"
 "url": "/tr/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile E-posta Mesajları Nasıl Oluşturulur ve Yapılandırılır: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -165,11 +160,3 @@ C5: Nesneleri doğru şekilde imha ederek bellek kullanımını optimize edin, b
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuz, Aspose.Email for .NET'i etkili bir şekilde kullanmak için gereken tüm araçları sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

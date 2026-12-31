@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Daftar Distribusi Pribadi Exchange secara Efisien dengan Aspose.Email untuk Java
 
 Dalam dunia bisnis yang serba cepat saat ini, mengelola komunikasi secara efisien adalah kunci untuk meningkatkan produktivitas dan kolaborasi. Organisasi sering menghadapi tantangan dalam menangani daftar distribusi email di server Microsoft Exchange. Dengan Aspose.Email untuk Java, Anda dapat menyederhanakan proses pembuatan, pengambilan, modifikasi, dan penghapusan daftar distribusi pribadi, sehingga meningkatkan alur kerja organisasi Anda.
@@ -181,11 +176,3 @@ A: Tantangan umum meliputi konflik ketergantungan dan pengaturan lisensi. Lihat 
 - **Unduh Perpustakaan**: Memulai dengan Aspose.Email untuk Java dari [Di Sini](https://releases.aspose.com/email/java/)
 - **Beli Lisensi**: Pertimbangkan untuk membeli lisensi untuk fitur lengkap [Di Sini](https://purchase.aspose.com/buy)
 - **Forum Dukungan**Bergabunglah dengan komunitas dan ajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

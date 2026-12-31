@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مهمة Exchange وحفظها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -149,20 +144,20 @@ task.Subject = taskSubject;
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - استخدم .NET CLI أو Package Manager أو NuGet UI لإضافته إلى مشروعك.
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم .NET CLI أو Package Manager أو NuGet UI لإضافته إلى مشروعك.
 
-2. **ما هو الترخيص المؤقت؟**
-   - يتيح الترخيص المؤقت الوصول الكامل إلى الميزات دون الحاجة إلى الشراء، وهو مثالي للتقييم.
+**ما هو الترخيص المؤقت؟**  
+يتيح الترخيص المؤقت الوصول الكامل إلى الميزات دون الحاجة إلى الشراء، وهو مثالي للتقييم.
 
-3. **هل يمكنني استخدام Aspose.Email في المشاريع التجارية؟**
-   - نعم، ولكن يجب عليك الحصول على الترخيص المناسب من Aspose.
+**هل يمكنني استخدام Aspose.Email في المشاريع التجارية؟**  
+نعم، ولكن يجب عليك الحصول على الترخيص المناسب من Aspose.
 
-4. **كيف يمكنني حفظ المهام كملفات .msg؟**
-   - استخدم `Save` الطريقة ذات مسار الملف الصالح على نظامك.
+**كيف يمكنني حفظ المهام كملفات .msg؟**  
+استخدم `Save` الطريقة ذات مسار الملف الصالح على نظامك.
 
-5. **ما هي المشكلات الشائعة عند استخدام Aspose.Email؟**
-   - تحقق من الترخيص الصحيح، وتأكد من وجود مسارات لحفظ الملفات، وتحقق من توافق واجهة برمجة التطبيقات.
+**ما هي المشكلات الشائعة عند استخدام Aspose.Email؟**  
+تحقق من الترخيص الصحيح، وتأكد من وجود مسارات لحفظ الملفات، وتحقق من توافق واجهة برمجة التطبيقات.
 
 ## موارد
 
@@ -172,11 +167,3 @@ task.Subject = taskSubject;
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

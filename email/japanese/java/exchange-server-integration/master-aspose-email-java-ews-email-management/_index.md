@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java をマスターする: EWS による効率的なメール管理
 
 ## 導入
@@ -162,20 +157,20 @@ Aspose.Email Java を使用する際のパフォーマンスを最適化する�
 
 ## FAQセクション
 
-1. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeのライセンスページ](https://purchase.aspose.com/temporary-license/) 無料試用ライセンスを申請します。
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeのライセンスページ](https://purchase.aspose.com/temporary-license/) 無料試用ライセンスを申請します。
 
-2. **Aspose.Email を Exchange 以外のメール サーバーで使用できますか?**
-   - はい、Aspose.Email は EWS に加えて IMAP、POP3、SMTP などのさまざまなプロトコルをサポートしています。
+**Aspose.Email を Exchange 以外のメール サーバーで使用できますか?**  
+はい、Aspose.Email は EWS に加えて IMAP、POP3、SMTP などのさまざまなプロトコルをサポートしています。
 
-3. **接続の問題が発生した場合はどうすればよいですか?**
-   - ネットワーク設定を確認し、正しい資格情報が使用されていることを確認し、サーバー URL へのアクセスをブロックする可能性のあるファイアウォール構成を確認します。
+**接続の問題が発生した場合はどうすればよいですか?**  
+ネットワーク設定を確認し、正しい資格情報が使用されていることを確認し、サーバー URL へのアクセスをブロックする可能性のあるファイアウォール構成を確認します。
 
-4. **大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**
-   - Aspose.Email が提供するページングまたはバッチ処理テクニックを使用して、メモリ使用量を効率的に管理します。
+**大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**  
+Aspose.Email が提供するページングまたはバッチ処理テクニックを使用して、メモリ使用量を効率的に管理します。
 
-5. **Aspose.Email for Java の使用に関する詳細なリソースはどこで入手できますか?**
-   - 包括的な探索 [ドキュメント](https://reference.aspose.com/email/java/) 追加のガイダンスについては、コミュニティ フォーラムをご覧ください。
+**Aspose.Email for Java の使用に関する詳細なリソースはどこで入手できますか?**  
+包括的な探索 [ドキュメント](https://reference.aspose.com/email/java/) 追加のガイダンスについては、コミュニティ フォーラムをご覧ください。
 
 ## リソース
 - ドキュメント: [Aspose Email Java リファレンス](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Aspose.Email Java を使用する際のパフォーマンスを最適化する�
 - 無料トライアル: [一時ライセンスとトライアル](https://releases.aspose.com/email/java/)
 - 一時ライセンス: [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - サポート： [Asposeフォーラム](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

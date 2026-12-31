@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีเพิ่มประสิทธิภาพการดึงอีเมลของแอปพลิเคชัน Java โดยใช้ Aspose.Email สำหรับ Java โดยเปรียบเทียบโหมดการเชื่อมต่อหลายรายการและโหมดการเชื่อมต่อรายการเดียว"
-"title": "เพิ่มประสิทธิภาพการทำงานของ POP3 ใน Java ด้วย Aspose.Email&#58; คู่มือเปรียบเทียบการเชื่อมต่อหลายจุดกับการเชื่อมต่อจุดเดียว"
+"title": "เพิ่มประสิทธิภาพการทำงานของ POP3 ใน Java ด้วย Aspose.Email: คู่มือเปรียบเทียบการเชื่อมต่อหลายจุดกับการเชื่อมต่อจุดเดียว"
 "url": "/th/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพการทำงานของ POP3 ใน Java ด้วย Aspose อีเมล: คำแนะนำการเชื่อมต่อหลายจุดเทียบกับการเชื่อมต่อจุดเดียว
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ pop3Client.setUseMultiConnection(โหมด MultiConnection.เปิดใช
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ลองใช้กลยุทธ์เหล่านี้วันนี้เพื่อเพิ่มประสิทธิภาพกระบวนการค้นหาอีเมลและเพิ่มประสิทธิภาพการทำงาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come convertire le email dal formato EML al formato MSG utilizzando Aspose.Email, assicurandoti che il corpo rimanga in HTML. Questa guida illustra la configurazione, le fasi di conversione e i suggerimenti per la risoluzione dei problemi."
-"title": "Convertire EML in MSG con corpo HTML utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Convertire EML in MSG con corpo HTML utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/email-message-operations/convert-eml-to-msg-html-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire EML in MSG con corpo HTML utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -113,20 +108,21 @@ In questa guida, hai imparato come convertire i file EML in formato MSG con corp
 Per approfondire ulteriormente, valuta la possibilità di approfondire altre funzionalità di Aspose.Email o di integrarlo nei tuoi sistemi esistenti.
 
 ## Sezione FAQ
-**D1: Qual è la differenza tra i formati EML e MSG?**
-- **UN:** I file EML vengono solitamente utilizzati per singoli messaggi di posta elettronica, mentre il formato MSG è specifico di Microsoft Outlook e include metadati aggiuntivi.
 
-**D2: Come posso garantire che la formattazione HTML venga preservata durante la conversione?**
-- **UN:** Impostato `ForcedRtfBodyForAppointment` troppo falso nel tuo `MapiConversionOptions`.
+**D1: Qual è la differenza tra i formati EML e MSG?**  
+I file EML vengono solitamente utilizzati per singoli messaggi di posta elettronica, mentre il formato MSG è specifico di Microsoft Outlook e include metadati aggiuntivi.
 
-**D3: Aspose.Email può gestire gli allegati durante la conversione da EML a MSG?**
-- **UN:** Sì, supporta senza problemi la conversione degli allegati e-mail.
+**D2: Come posso garantire che la formattazione HTML venga preservata durante la conversione?**  
+Impostato `ForcedRtfBodyForAppointment` troppo falso nel tuo `MapiConversionOptions`.
 
-**D4: Cosa succede se le mie email convertite sembrano danneggiate?**
-- **UN:** Verifica di utilizzare i percorsi file corretti e di aver impostato correttamente le opzioni.
+**D3: Aspose.Email può gestire gli allegati durante la conversione da EML a MSG?**  
+Sì, supporta senza problemi la conversione degli allegati e-mail.
 
-**D5: Come posso ottenere una licenza temporanea per Aspose.Email?**
-- **UN:** Visita il [Licenza temporanea](https://purchase.aspose.com/temporary-license/) pagina per richiederne uno.
+**D4: Cosa succede se le mie email convertite sembrano danneggiate?**  
+Verifica di utilizzare i percorsi file corretti e di aver impostato correttamente le opzioni.
+
+**D5: Come posso ottenere una licenza temporanea per Aspose.Email?**  
+Visita il [Licenza temporanea](https://purchase.aspose.com/temporary-license/) pagina per richiederne uno.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -137,11 +133,3 @@ Per approfondire ulteriormente, valuta la possibilità di approfondire altre fun
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia oggi stesso il tuo percorso di conversione email con Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

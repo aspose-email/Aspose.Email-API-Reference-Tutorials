@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Atribut Tambahan dalam Item Kalender Menggunakan Aspose.Email untuk .NET | Panduan Integrasi EWS
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Mengunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) u
 - **Forum Dukungan:** https://forum.aspose.com/c/email/10
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang Aspose.Email dan kemampuannya. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

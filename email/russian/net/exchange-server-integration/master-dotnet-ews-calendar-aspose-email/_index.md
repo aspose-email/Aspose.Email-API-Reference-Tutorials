@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления календарем .NET EWS с помощью интеграции Aspose.Email для Exchange Server
 
 ## Введение
@@ -215,11 +210,3 @@ public static void CancelAppointment(IEWSClient client, string newCalendarFolder
 ## Заключение
 
 Следуя этому руководству, вы теперь имеете инструменты и знания для эффективного управления календарями Exchange Web Services с помощью Aspose.Email для .NET. Будь то создание новых встреч, обновление существующих или управление папками календаря, эти навыки помогут оптимизировать ваш рабочий процесс и повысить производительность в корпоративных средах. Для дальнейшего изучения рассмотрите возможность погружения в более продвинутые функции Aspose.Email и EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

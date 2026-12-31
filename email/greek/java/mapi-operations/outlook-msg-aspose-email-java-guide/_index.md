@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να φορτώνετε και να αναλύετε αποτελεσματικά αρχεία MSG του Outlook χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την πρόσβαση στις ιδιότητες email και πρακτικές εφαρμογές."
-"title": "Πώς να φορτώσετε και να αναλύσετε αρχεία MSG του Outlook χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να φορτώσετε και να αναλύσετε αρχεία MSG του Outlook χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/mapi-operations/outlook-msg-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να αναλύσετε αρχεία MSG του Outlook χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ system.out.println("Recipient Type : " + recipientType);
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Email](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Συμμετέχετε στη συζήτηση](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

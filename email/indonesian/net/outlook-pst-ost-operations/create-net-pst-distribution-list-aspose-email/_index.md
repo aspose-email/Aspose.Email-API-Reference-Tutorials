@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan pembuatan daftar distribusi di Outlook dengan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Cara Membuat Daftar Distribusi .NET PST Menggunakan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Daftar Distribusi .NET PST Menggunakan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/outlook-pst-ost-operations/create-net-pst-distribution-list-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Daftar Distribusi .NET PST Menggunakan Aspose.Email: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -150,11 +145,3 @@ A: Pastikan sistem Anda memenuhi persyaratan versi .NET framework yang ditentuka
 - **Mendukung**:Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk bantuan lebih lanjut.
 
 Dengan panduan ini, Anda akan diperlengkapi dengan baik untuk mengimplementasikan daftar distribusi PST menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

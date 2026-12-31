@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment créer et personnaliser des messages MAPI avec Aspose.Email pour .NET. Ce guide couvre la définition des informations sur les destinataires, les propriétés personnalisées et les indicateurs de message."
-"title": "Maîtriser les propriétés des messages MAPI dans .NET à l'aide d'Aspose.Email &#58; un guide étape par étape"
+"title": "Maîtriser les propriétés des messages MAPI dans .NET à l'aide d'Aspose.Email: un guide étape par étape"
 "url": "/fr/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les propriétés des messages MAPI dans .NET avec Aspose.Email : guide étape par étape
 
 ## Introduction
@@ -173,16 +168,21 @@ Vous maîtrisez désormais la création et la définition de propriétés pour M
 **Appel à l'action :** Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui !
 
 ## Section FAQ
-1. **Comment gérer plusieurs destinataires ?**
-   - Ajoutez chaque destinataire en utilisant `mapiMsg.Recipients.Add()` avec différents `MapiRecipientType` valeurs.
-2. **Les propriétés personnalisées peuvent-elles être modifiées ultérieurement ?**
-   - Oui, utilisez `mapiMsg.SetProperty()` pour mettre à jour ou ajouter de nouvelles propriétés.
-3. **Que faire si je rencontre des problèmes de mémoire ?**
-   - Assurez-vous d’éliminer correctement les objets et envisagez d’utiliser des méthodes asynchrones pour une meilleure gestion des ressources.
-4. **Aspose.Email est-il adapté au traitement de courriers électroniques à volume élevé ?**
-   - Absolument ! Conçu pour l'efficacité, il faut toujours surveiller les performances en production.
-5. **Comment résoudre les problèmes d’intégration avec d’autres systèmes ?**
-   - Consultez les journaux détaillés et utilisez les ressources d’assistance disponibles si vous rencontrez des problèmes lors de l’intégration.
+
+**Comment gérer plusieurs destinataires ?**  
+Ajoutez chaque destinataire en utilisant `mapiMsg.Recipients.Add()` avec différents `MapiRecipientType` valeurs.
+
+**Les propriétés personnalisées peuvent-elles être modifiées ultérieurement ?**  
+Oui, utilisez `mapiMsg.SetProperty()` pour mettre à jour ou ajouter de nouvelles propriétés.
+
+**Que faire si je rencontre des problèmes de mémoire ?**  
+Assurez-vous d’éliminer correctement les objets et envisagez d’utiliser des méthodes asynchrones pour une meilleure gestion des ressources.
+
+**Aspose.Email est-il adapté au traitement de courriers électroniques à volume élevé ?**  
+Absolument ! Conçu pour l'efficacité, il faut toujours surveiller les performances en production.
+
+**Comment résoudre les problèmes d’intégration avec d’autres systèmes ?**  
+Consultez les journaux détaillés et utilisez les ressources d’assistance disponibles si vous rencontrez des problèmes lors de l’intégration.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -191,11 +191,3 @@ Vous maîtrisez désormais la création et la définition de propriétés pour M
 - **Essai gratuit :** [Commencez avec un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "學習如何使用強大的 Aspose.Email for .NET 程式庫來掌握 IMAP 電子郵件管理。本指南涵蓋如何連接 IMAP 伺服器、檢索郵箱資訊（例如「收件匣」和「已傳送郵件」）以及如何解決常見問題。"
-"title": "使用 Aspose.Email .NET 掌握 IMAP 電子郵件管理&#58; 連接並檢索郵箱信息"
+"title": "使用 Aspose.Email .NET 掌握 IMAP 電子郵件管理: 連接並檢索郵箱信息"
 "url": "/zh-hant/net/imap-client-operations/imap-email-management-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 IMAP 電子郵件管理：連線和擷取郵箱資訊
 
 ## 介紹
@@ -142,20 +137,21 @@ string trashUri = mailboxInfo.Trash;
 準備好更進一步了嗎？嘗試在您的專案中實施這些解決方案，看看它們如何簡化您的電子郵件管理流程。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個全面的電子郵件管理庫，支援 IMAP、SMTP、POP3 等各種協定。
 
-2. **我可以將 Aspose.Email 與任何程式語言一起使用嗎？**
-   - 雖然本指南重點介紹 C#，但 Aspose.Email 也透過各自的 API 支援 Java 和其他語言。
+**什麼是 Aspose.Email for .NET？**  
+一個全面的電子郵件管理庫，支援 IMAP、SMTP、POP3 等各種協定。
 
-3. **如何解決 IMAP 伺服器的連線問題？**
-   - 檢查您的憑證，確保連接埠 993 已打開，並驗證 TLS 加密設定是否正確配置。
+**我可以將 Aspose.Email 與任何程式語言一起使用嗎？**  
+雖然本指南重點介紹 C#，但 Aspose.Email 也透過各自的 API 支援 Java 和其他語言。
 
-4. **是否可以使用 Aspose.Email 從收件匣以外的資料夾中擷取電子郵件？**
-   - 是的，您可以存取和管理 IMAP 伺服器上任何郵箱資料夾中的電子郵件。
+**如何解決 IMAP 伺服器的連線問題？**  
+檢查您的憑證，確保連接埠 993 已打開，並驗證 TLS 加密設定是否正確配置。
 
-5. **連接到 IMAP 伺服器時 Aspose.Email 如何處理安全性？**
-   - 它支援 TLS 加密並允許配置不同的安全性選項以確保電子郵件通訊的安全性。
+**是否可以使用 Aspose.Email 從收件匣以外的資料夾中擷取電子郵件？**  
+是的，您可以存取和管理 IMAP 伺服器上任何郵箱資料夾中的電子郵件。
+
+**連接到 IMAP 伺服器時 Aspose.Email 如何處理安全性？**  
+它支援 TLS 加密並允許配置不同的安全性選項以確保電子郵件通訊的安全性。
 
 ## 資源
 - [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)
@@ -166,11 +162,3 @@ string trashUri = mailboxInfo.Trash;
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 透過探索這些資源，您可以更深入地了解 Aspose.Email 的功能並在電子郵件管理解決方案中充分發揮其潛力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

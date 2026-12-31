@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java Verteilerlisten erstellen und verwalten. Optimieren Sie die E-Mail-Kommunikation mit dieser Schritt-für-Schritt-Anleitung."
-"title": "Erstellen einer Verteilerliste mit Aspose.Email für Java&#58; MAPI-Betriebshandbuch"
+"title": "Erstellen einer Verteilerliste mit Aspose.Email für Java: MAPI-Betriebshandbuch"
 "url": "/de/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie eine Verteilerliste mit Aspose.Email für Java
 
 ## Einführung
@@ -139,16 +134,20 @@ Sie sollten nun wissen, wie Sie mit Aspose.Email für Java eine Verteilerliste e
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für Java?**
-   - Eine umfassende Bibliothek für E-Mail-Verarbeitungsaufgaben in Java-Anwendungen.
-2. **Wie installiere ich Aspose.Email für Java mit Maven?**
-   - Fügen Sie die Abhängigkeit zu Ihrem `pom.xml` wie oben gezeigt.
-3. **Kann ich Aspose.Email für die E-Mail-Verwaltung im großen Maßstab verwenden?**
-   - Ja, es ist für die effiziente Abwicklung von Massenvorgängen konzipiert.
-4. **Was muss ich zur Leistungsoptimierung beachten?**
-   - Verwalten Sie die Speichernutzung und halten Sie die Listengrößen angemessen.
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Email für Java?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/java/) und Download-Seite für detaillierte Anleitungen und Updates.
+**Was ist Aspose.Email für Java?**  
+Eine umfassende Bibliothek für E-Mail-Verarbeitungsaufgaben in Java-Anwendungen.
+
+**Wie installiere ich Aspose.Email für Java mit Maven?**  
+Fügen Sie die Abhängigkeit zu Ihrem `pom.xml` wie oben gezeigt.
+
+**Kann ich Aspose.Email für die E-Mail-Verwaltung im großen Maßstab verwenden?**  
+Ja, es ist für die effiziente Abwicklung von Massenvorgängen konzipiert.
+
+**Was muss ich zur Leistungsoptimierung beachten?**  
+Verwalten Sie die Speichernutzung und halten Sie die Listengrößen angemessen.
+
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Email für Java?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/java/) und Download-Seite für detaillierte Anleitungen und Updates.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose Email Java-Dokumentation](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ Sie sollten nun wissen, wie Sie mit Aspose.Email für Java eine Verteilerliste e
 - **Kaufen**: Erwägen Sie den Erwerb einer Volllizenz für die kommerzielle Nutzung unter [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Probieren Sie es mit einer kostenlosen oder temporären Lizenz aus, die über die jeweiligen Links verfügbar ist.
 - **Unterstützung**: Treten Sie der Community bei und erhalten Sie Unterstützung auf der [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

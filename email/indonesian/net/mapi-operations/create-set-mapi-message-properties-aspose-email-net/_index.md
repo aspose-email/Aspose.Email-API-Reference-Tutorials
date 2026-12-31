@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan menyesuaikan pesan MAPI menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan detail penerima, properti khusus, dan tanda pesan."
-"title": "Menguasai Properti Pesan MAPI di .NET Menggunakan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Menguasai Properti Pesan MAPI di .NET Menggunakan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Properti Pesan MAPI di .NET dengan Aspose.Email: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -173,16 +168,21 @@ Anda kini telah menguasai pembuatan dan pengaturan properti pada MapiMessages me
 **Ajakan Bertindak:** Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani banyak penerima?**
-   - Tambahkan setiap penerima menggunakan `mapiMsg.Recipients.Add()` dengan berbeda `MapiRecipientType` nilai-nilai.
-2. **Bisakah properti khusus dimodifikasi nanti?**
-   - Ya, gunakan `mapiMsg.SetProperty()` untuk memperbarui atau menambahkan properti baru.
-3. **Bagaimana jika saya mengalami masalah memori?**
-   - Pastikan pembuangan objek dilakukan dengan benar dan pertimbangkan penggunaan metode asinkron untuk manajemen sumber daya yang lebih baik.
-4. **Apakah Aspose.Email cocok untuk pemrosesan email bervolume tinggi?**
-   - Tentu saja! Dirancang untuk efisiensi, tetapi selalu pantau kinerja di lingkungan produksi.
-5. **Bagaimana cara memecahkan masalah integrasi dengan sistem lain?**
-   - Lihat log terperinci dan manfaatkan sumber daya dukungan yang tersedia jika Anda menghadapi masalah selama integrasi.
+
+**Bagaimana cara menangani banyak penerima?**  
+Tambahkan setiap penerima menggunakan `mapiMsg.Recipients.Add()` dengan berbeda `MapiRecipientType` nilai-nilai.
+
+**Bisakah properti khusus dimodifikasi nanti?**  
+Ya, gunakan `mapiMsg.SetProperty()` untuk memperbarui atau menambahkan properti baru.
+
+**Bagaimana jika saya mengalami masalah memori?**  
+Pastikan pembuangan objek dilakukan dengan benar dan pertimbangkan penggunaan metode asinkron untuk manajemen sumber daya yang lebih baik.
+
+**Apakah Aspose.Email cocok untuk pemrosesan email bervolume tinggi?**  
+Tentu saja! Dirancang untuk efisiensi, tetapi selalu pantau kinerja di lingkungan produksi.
+
+**Bagaimana cara memecahkan masalah integrasi dengan sistem lain?**  
+Lihat log terperinci dan manfaatkan sumber daya dukungan yang tersedia jika Anda menghadapi masalah selama integrasi.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -191,11 +191,3 @@ Anda kini telah menguasai pembuatan dan pengaturan properti pada MapiMessages me
 - **Uji Coba Gratis:** [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

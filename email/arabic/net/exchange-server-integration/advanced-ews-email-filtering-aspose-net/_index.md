@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تصفية البريد الإلكتروني المتقدمة في EWS باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## خاتمة
 تناول هذا البرنامج التعليمي تقنيات متقدمة لتصفية البريد الإلكتروني باستخدام Aspose.Email لـ .NET مع EWS. بإتقان هذه المهارات، يمكنك إدارة صندوق الوارد بكفاءة، مما يُحسّن إنتاجيتك في التعامل مع كميات كبيرة من رسائل البريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

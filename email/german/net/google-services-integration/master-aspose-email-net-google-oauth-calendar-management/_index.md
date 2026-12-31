@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET für Google OAuth und Kalenderverwaltung beherrschen
 
 ## Einführung
@@ -179,25 +174,22 @@ Dieses Tutorial behandelte die Einrichtung von Aspose.Email für .NET, die Imple
 Für weitere Erkundungen sollten Sie tiefer in die [Aspose.Email-Dokumentation](https://reference.aspose.com/email/net/) oder erkunden Sie erweiterte Funktionen wie die Handhabung von Anhängen und E-Mails.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email?**
-   - Eine .NET-Bibliothek, die die Erstellung, Bearbeitung und Verwaltung von E-Mails vereinfacht.
-2. **Wie erhalte ich OAuth-Anmeldeinformationen für Google?**
-   - Erstellen Sie ein Projekt in der Google Cloud Console, um die Client-ID und das Geheimnis zu erhalten.
-3. **Kann ich mit Aspose.Email mehrere Kalender verwalten?**
-   - Ja, Sie können mehrere Kalender pro Benutzer erstellen, abrufen und aktualisieren.
-4. **Welche Probleme treten häufig bei der Verwendung von Aspose.Email für OAuth auf?**
-   - Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind. Token müssen regelmäßig aktualisiert werden.
-5. **Wie verarbeite ich E-Mail-Anhänge mit Aspose.Email?**
-   - Verwenden Sie die Methoden zur Anhangsverwaltung der Bibliothek, um Anhänge effizient hinzuzufügen oder abzurufen.
+
+**Was ist Aspose.Email?**  
+Eine .NET-Bibliothek, die die Erstellung, Bearbeitung und Verwaltung von E-Mails vereinfacht.
+
+**Wie erhalte ich OAuth-Anmeldeinformationen für Google?**  
+Erstellen Sie ein Projekt in der Google Cloud Console, um die Client-ID und das Geheimnis zu erhalten.
+
+**Kann ich mit Aspose.Email mehrere Kalender verwalten?**  
+Ja, Sie können mehrere Kalender pro Benutzer erstellen, abrufen und aktualisieren.
+
+**Welche Probleme treten häufig bei der Verwendung von Aspose.Email für OAuth auf?**  
+Stellen Sie sicher, dass die Anmeldeinformationen korrekt sind. Token müssen regelmäßig aktualisiert werden.
+
+**Wie verarbeite ich E-Mail-Anhänge mit Aspose.Email?**  
+Verwenden Sie die Methoden zur Anhangsverwaltung der Bibliothek, um Anhänge effizient hinzuzufügen oder abzurufen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/net/)
 - **Herunterladen:** [Versionshinweise zu Aspose Email](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

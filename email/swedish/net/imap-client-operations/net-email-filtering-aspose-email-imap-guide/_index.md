@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig att effektivt filtrera e-postmeddelanden i .NET-applikationer med hjälp av Aspose.Emails IMAP-guide. Denna omfattande handledning täcker installation, anslutning och komplexa frågor."
-"title": "Bemästra .NET e-postfiltrering med Aspose.Email &#50; Omfattande IMAP-guide för utvecklare"
+"title": "Bemästra .NET e-postfiltrering med Aspose.Email: Omfattande IMAP-guide för utvecklare"
 "url": "/sv/net/imap-client-operations/net-email-filtering-aspose-email-imap-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering .NET e-postfiltrering med Aspose.Email: En omfattande IMAP-guide för utvecklare
 
 ## Introduktion
@@ -168,20 +163,15 @@ För att utforska funktionerna i Aspose.Email ytterligare, överväg att dyka ne
 Redo att testa det? Implementera dessa tekniker i ditt nästa projekt och effektivisera dina e-posthanteringsprocesser!
 
 ## FAQ-sektion
-1. **Vad är IMAP, och hur skiljer det sig från POP3?**
-   - IMAP (Internet Message Access Protocol) låter dig komma åt e-postmeddelanden direkt på servern, vilket stöder flera enheter som använder samma konto. POP3 (Post Office Protocol 3) laddar däremot ner meddelanden för lokal lagring och tar vanligtvis bort dem från servern.
-2. **Hur kan jag filtrera e-postmeddelanden baserat på avsändare med Aspose.Email?**
-   - Utnyttja `builder.From.Contains("sender@example.com")` i din `ImapQueryBuilder` för att filtrera e-postmeddelanden som skickas från en specifik adress.
-3. **Vad ska jag göra om min IMAP-anslutning misslyckas upprepade gånger?**
-   - Kontrollera nätverksanslutningen, verifiera serverinformation och inloggningsuppgifter och se till att inga brandväggsrestriktioner blockerar porten (vanligtvis 143 för IMAP).
-4. **Kan Aspose.Email hantera stora volymer e-postmeddelanden effektivt?**
-   - Ja, genom att använda effektiva tekniker för frågebyggande och resurshantering.
 
+**Vad är IMAP, och hur skiljer det sig från POP3?**  
+IMAP (Internet Message Access Protocol) låter dig komma åt e-postmeddelanden direkt på servern, vilket stöder flera enheter som använder samma konto. POP3 (Post Office Protocol 3) laddar däremot ner meddelanden för lokal lagring och tar vanligtvis bort dem från servern.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Hur kan jag filtrera e-postmeddelanden baserat på avsändare med Aspose.Email?**  
+Utnyttja `builder.From.Contains("sender@example.com")` i din `ImapQueryBuilder` för att filtrera e-postmeddelanden som skickas från en specifik adress.
 
-{{< /blocks/products/pf/main-container >}}
+**Vad ska jag göra om min IMAP-anslutning misslyckas upprepade gånger?**  
+Kontrollera nätverksanslutningen, verifiera serverinformation och inloggningsuppgifter och se till att inga brandväggsrestriktioner blockerar porten (vanligtvis 143 för IMAP).
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kan Aspose.Email hantera stora volymer e-postmeddelanden effektivt?**  
+Ja, genom att använda effektiva tekniker för frågebyggande och resurshantering.

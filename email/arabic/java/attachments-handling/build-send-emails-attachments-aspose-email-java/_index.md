@@ -73,11 +73,6 @@ url: /ar/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إرسال بريد إلكتروني HTML Java مع مرفقات باستخدام Aspose.Email
 
 ## مقدمة
@@ -245,14 +240,13 @@ message.save(outputDir + "AddAttachmentToANewEmailMessage_out.msg", SaveOptions.
 **س:** ما هي أفضل ممارسات الأمان التي يجب اتباعها؟  
 **ج:** تحقق من صحة جميع عناوين البريد الإلكتروني، نظّف مسارات الملفات، ولا تقم أبدًا بإدراج بيانات مقدمة من المستخدم مباشرةً في محتوى البريد دون تعقيم.
 
-## أسئلة شائعة (إضافية)
-**س:** هل يمكنني استخدام هذا النهج بدون خادم SMTP؟  
+**س: هل يمكنني استخدام هذا النهج بدون خادم SMTP؟**  
 **ج:** نعم—يتيح لك Aspose.Email إنشاء وحفظ الرسائل (مثل MSG، EML) دون إرسالها عبر SMTP.
 
-**س:** هل يدعم Aspose.Email تشفير المرفقات؟  
+**س: هل يدعم Aspose.Email تشفير المرفقات؟**  
 **ج:** نعم، يمكنك تشفير الرسالة بالكامل أو مرفقات محددة باستخدام ميزات الأمان في الـ API.
 
-**س:** ما هو الحد الأقصى لعدد المرفقات التي يمكنني إضافتها؟  
+**س: ما هو الحد الأقصى لعدد المرفقات التي يمكنني إضافتها؟**  
 **ج:** عمليًا، الحد يتحكم به الذاكرة وسياسات خادم البريد المستلم، وليس المكتبة نفسها.
 
 ## الخلاصة
@@ -276,11 +270,3 @@ message.save(outputDir + "AddAttachmentToANewEmailMessage_out.msg", SaveOptions.
 - [كيفية إرسال رسائل البريد باستخدام Aspose.Email في Java: دليل شامل لعمليات عميل SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل عبر SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [كيفية استخراج مرفقات البريد من رسائل البريد باستخدام Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

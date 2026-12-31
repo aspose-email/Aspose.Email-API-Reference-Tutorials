@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 從 MAPI 訊息中提取投票結果
 
 您是否希望簡化直接從電子郵件中讀取投票結果的流程？在當今的數位通訊領域，高效地管理和分析回應至關重要。本指南將指導您使用 Aspose.Email for .NET 輕鬆地從 MAPI 訊息中提取投票資訊。
@@ -122,16 +117,21 @@ foreach (MapiRecipient recipient in msg.Recipients)
 下一步，考慮探索 Aspose.Email 的其他功能，例如以程式設計方式建立或修改電子郵件。
 
 ## 常見問題部分
-1. **從 MAPI 訊息中提取投票結果的主要用例是什麼？**
-   - 它是自動化調查和回饋收集過程的理想選擇。
-2. **我可以使用此方法閱讀非投票電子郵件的回應嗎？**
-   - 此特定功能針對的是 MAPI 訊息中的投票屬性。
-3. **如何處理訊息載入過程中的錯誤？**
-   - 實作 try-catch 區塊來優雅地處理諸如文件未找到或存取問題之類的異常。
-4. **可處理的收件人回覆數量是否有限制？**
-   - 沒有具體限制，但效能可能因係統資源和訊息複雜性而異。
-5. **處理電子郵件回覆時如何確保資料隱私？**
-   - 始終遵守 GDPR 等資料保護法規，確保敏感資訊得到適當處理。
+
+**從 MAPI 訊息中提取投票結果的主要用例是什麼？**  
+它是自動化調查和回饋收集過程的理想選擇。
+
+**我可以使用此方法閱讀非投票電子郵件的回應嗎？**  
+此特定功能針對的是 MAPI 訊息中的投票屬性。
+
+**如何處理訊息載入過程中的錯誤？**  
+實作 try-catch 區塊來優雅地處理諸如文件未找到或存取問題之類的異常。
+
+**可處理的收件人回覆數量是否有限制？**  
+沒有具體限制，但效能可能因係統資源和訊息複雜性而異。
+
+**處理電子郵件回覆時如何確保資料隱私？**  
+始終遵守 GDPR 等資料保護法規，確保敏感資訊得到適當處理。
 
 ## 資源
 - **文件**： [Aspose.Email for .NET 文檔](https://reference.aspose.com/email/net/)
@@ -140,11 +140,3 @@ foreach (MapiRecipient recipient in msg.Recipients)
 - **免費試用**： [Aspose Email 免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

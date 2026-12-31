@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come configurare e utilizzare Aspose.Email per Java con Microsoft Exchange Server
 
 ## Introduzione
@@ -179,16 +174,21 @@ Per garantire prestazioni ottimali:
 Hai configurato Aspose.Email per Java, ti sei connesso a un server Exchange e hai creato richieste di riunione. Queste competenze aprono numerose possibilità per migliorare l'efficienza della comunicazione della tua organizzazione. Continua a esplorare le altre funzionalità di Aspose.Email consultando [documentazione](https://reference.aspose.com/email/java/).
 
 ## Sezione FAQ (H2)
-1. **Che cos'è Aspose.Email per Java?**
-   - Una libreria che semplifica l'automazione della posta elettronica e l'integrazione con protocolli server come Exchange.
-2. **Come posso acquisire una licenza per Aspose.Email?**
-   - Visita [Sito di acquisto di Aspose](https://purchase.aspose.com/buy) oppure ottenere una licenza temporanea dalla stessa pagina.
-3. **Posso usare Aspose.Email senza un server Exchange?**
-   - Sì, supporta vari protocolli di posta elettronica, tra cui SMTP e IMAP.
-4. **Quali sono i problemi comuni durante la configurazione `ExchangeClient`?**
-   - Gli errori di connessione spesso si verificano a causa di URL del server o credenziali errate.
-5. **Come posso ottimizzare le prestazioni con Aspose.Email?**
-   - Aggiornamenti regolari e pratiche di codifica efficienti aiutano a mantenere prestazioni ottimali.
+
+**Che cos'è Aspose.Email per Java?**  
+Una libreria che semplifica l'automazione della posta elettronica e l'integrazione con protocolli server come Exchange.
+
+**Come posso acquisire una licenza per Aspose.Email?**  
+Visita [Sito di acquisto di Aspose](https://purchase.aspose.com/buy) oppure ottenere una licenza temporanea dalla stessa pagina.
+
+**Posso usare Aspose.Email senza un server Exchange?**  
+Sì, supporta vari protocolli di posta elettronica, tra cui SMTP e IMAP.
+
+**Quali sono i problemi comuni durante la configurazione `ExchangeClient`?**  
+Gli errori di connessione spesso si verificano a causa di URL del server o credenziali errate.
+
+**Come posso ottimizzare le prestazioni con Aspose.Email?**  
+Aggiornamenti regolari e pratiche di codifica efficienti aiutano a mantenere prestazioni ottimali.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/java/)
@@ -199,11 +199,3 @@ Hai configurato Aspose.Email per Java, ti sei connesso a un server Exchange e ha
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare l'automazione delle e-mail con Aspose.Email per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

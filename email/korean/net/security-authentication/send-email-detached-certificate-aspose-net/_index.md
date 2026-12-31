@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 분리된 인증서로 이메일을 전송하여 이메일 보안을 강화하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 분리된 인증서로 이메일을 보내는 방법&#58; 안전한 접근 방식"
+"title": "Aspose.Email for .NET을 사용하여 분리된 인증서로 이메일을 보내는 방법: 안전한 접근 방식"
 "url": "/ko/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 분리된 인증서로 이메일을 보내는 방법
 
 ## 소개
@@ -154,11 +149,21 @@ private static SmtpClient GetSmtpClient()
 다음 단계로는 Aspose.Email의 추가 기능을 살펴보거나 이러한 이메일 기능을 더 큰 규모의 애플리케이션에 통합하는 것이 포함될 수 있습니다. 여기에서 배운 내용을 바탕으로 직접 실험하고 확장해 보시기를 권장합니다.
 
 ## FAQ 섹션
-1. **분리된 증명서란 무엇입니까?** 분리된 인증서 서명은 이메일 콘텐츠에 디지털 서명을 포함하지 않고도 진위성을 제공합니다.
-2. **이메일을 보낼 때 예외가 발생하면 어떻게 처리하나요?** SMTP 작업 중에 발생하는 모든 오류를 캡처하고 기록하려면 try-catch 블록을 사용합니다.
-3. **Aspose.Email을 다른 프로그래밍 언어와 함께 사용할 수 있나요?** 네, Aspose.Email은 Java와 C++를 포함한 다양한 플랫폼에서 사용할 수 있습니다.
-4. **SMTP 설정을 구성할 때 흔히 발생하는 문제는 무엇입니까?** 잘못된 자격 증명이나 포트 구성으로 인해 연결에 실패하는 경우가 많습니다.
-5. **Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?** 방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 무료 임시 면허증을 요청하세요.
+
+**분리된 증명서란 무엇입니까?**  
+분리된 인증서 서명은 이메일 콘텐츠에 디지털 서명을 포함하지 않고도 진위성을 제공합니다.
+
+**이메일을 보낼 때 예외가 발생하면 어떻게 처리하나요?**  
+SMTP 작업 중에 발생하는 모든 오류를 캡처하고 기록하려면 try-catch 블록을 사용합니다.
+
+**Aspose.Email을 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose.Email은 Java와 C++를 포함한 다양한 플랫폼에서 사용할 수 있습니다.
+
+**SMTP 설정을 구성할 때 흔히 발생하는 문제는 무엇입니까?**  
+잘못된 자격 증명이나 포트 구성으로 인해 연결에 실패하는 경우가 많습니다.
+
+**Aspose.Email에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 무료 임시 면허증을 요청하세요.
 
 ## 자원
 - **선적 서류 비치:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ private static SmtpClient GetSmtpClient()
 - **무료 체험:** https://releases.aspose.com/email/net/
 - **임시 면허:** https://purchase.aspose.com/temporary-license/
 - **지원 포럼:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

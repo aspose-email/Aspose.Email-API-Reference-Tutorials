@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng cách tạo và cập nhật các quy tắc hộp thư đến Exchange bằng Aspose.Email for Java. Nâng cao năng suất trong quy trình làm việc kỹ thuật số của bạn."
-"title": "Tự động hóa email chuyên nghiệp&#58; Tạo và quản lý các quy tắc hộp thư đến Exchange với Aspose.Email cho Java"
+"title": "Tự động hóa email chuyên nghiệp: Tạo và quản lý các quy tắc hộp thư đến Exchange với Aspose.Email cho Java"
 "url": "/vi/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tự động hóa email: Tạo và quản lý các quy tắc hộp thư đến Exchange với Aspose.Email cho Java
 
 Trong môi trường kỹ thuật số phát triển nhanh như hiện nay, việc quản lý email hiệu quả là điều cần thiết để duy trì năng suất. Tự động sắp xếp các tin nhắn đến dựa trên các tiêu chí cụ thể có thể tiết kiệm thời gian và giảm nguy cơ bỏ lỡ các thông tin liên lạc quan trọng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Email for Java để kết nối với máy chủ Exchange và quản lý các quy tắc hộp thư đến hiệu quả.
@@ -201,12 +196,3 @@ A5: Sử dụng các khối try-catch xung quanh các cuộc gọi và hoạt đ
 - **Mua:** Tìm hiểu thêm về việc xin giấy phép trên [trang mua hàng](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Kiểm tra các tính năng với bản dùng thử miễn phí có sẵn tại [Trang phát hành của Aspose](https://releases.aspose.com/email/java/).
 - **Giấy phép tạm thời:** Nhận giấy phép tạm thời để truy cập đầy đủ tính năng từ Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

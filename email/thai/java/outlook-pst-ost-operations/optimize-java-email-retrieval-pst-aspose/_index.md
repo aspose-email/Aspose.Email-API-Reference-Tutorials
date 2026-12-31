@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีการดึงอีเมลจากไฟล์ PST อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java กรองตามความสำคัญ ขนาด และอื่นๆ ด้วยคู่มือที่ครอบคลุมนี้"
-"title": "การดึงอีเมล Java จากไฟล์ PST&#58; เพิ่มประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java"
+"title": "การดึงอีเมล Java จากไฟล์ PST: เพิ่มประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java"
 "url": "/th/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การดึงอีเมล Java จากไฟล์ PST: เพิ่มประสิทธิภาพโดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ FolderInfoCollection foldersWithSubFolders = inboxFolder.getSubFolders(builder.g
 - ใช้ตัวกรองอย่างชาญฉลาดเพื่อลดจำนวนอีเมลที่ได้รับการประมวลผล
 - จัดการหน่วยความจำโดยการปิดสตรีมและอ็อบเจ็กต์หลังการใช้งาน
 - อัปเดต Aspose.Email สำหรับ Java เป็นประจำเพื่อรับประโยชน์จากการปรับปรุงและการแก้ไขจุดบกพร่อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

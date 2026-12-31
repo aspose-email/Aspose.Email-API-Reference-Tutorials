@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione di file PST con gerarchie di cartelle nidificate utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -133,16 +128,20 @@ Per ulteriori approfondimenti, valuta la possibilità di integrare nei tuoi prog
 
 ## Sezione FAQ
 
-1. **Qual è la versione minima di Java richiesta per Aspose.Email?**
-   - Per garantire la compatibilità con le funzionalità di Aspose.Email, si consiglia JDK 16 o versione successiva.
-2. **Come posso ottenere una licenza di prova gratuita?**
-   - Visita [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/java/) per scaricare e provare la libreria.
-3. **Quali sono alcuni problemi comuni durante la creazione di file PST?**
-   - Percorsi di directory errati o un utilizzo non autorizzato possono causare errori durante la creazione dei file.
-4. **Posso creare cartelle nidificate con profondità superiore a tre livelli?**
-   - Sì, Aspose.Email supporta strutture di cartelle profondamente nidificate in base alle esigenze dell'applicazione.
-5. **Come posso integrarlo con altri sistemi?**
-   - Aspose.Email offre funzionalità di integrazione con vari client e piattaforme di posta elettronica, consentendo uno scambio di dati senza interruzioni.
+**Qual è la versione minima di Java richiesta per Aspose.Email?**  
+Per garantire la compatibilità con le funzionalità di Aspose.Email, si consiglia JDK 16 o versione successiva.
+
+**Come posso ottenere una licenza di prova gratuita?**  
+Visita [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/java/) per scaricare e provare la libreria.
+
+**Quali sono alcuni problemi comuni durante la creazione di file PST?**  
+Percorsi di directory errati o un utilizzo non autorizzato possono causare errori durante la creazione dei file.
+
+**Posso creare cartelle nidificate con profondità superiore a tre livelli?**  
+Sì, Aspose.Email supporta strutture di cartelle profondamente nidificate in base alle esigenze dell'applicazione.
+
+**Come posso integrarlo con altri sistemi?**  
+Aspose.Email offre funzionalità di integrazione con vari client e piattaforme di posta elettronica, consentendo uno scambio di dati senza interruzioni.
 
 ## Risorse
 
@@ -152,11 +151,3 @@ Per ulteriori approfondimenti, valuta la possibilità di integrare nei tuoi prog
 - [Accesso di prova gratuito](https://releases.aspose.com/email/java/)
 - [Acquisizione di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

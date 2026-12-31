@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z EWS i ustawić niestandardowe właściwości poczty e-mail za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -172,25 +167,21 @@ Teraz powinieneś mieć solidne zrozumienie łączenia się z EWS i zarządzania
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać wersji próbnej Aspose.Email dla Java?**
-   - Tak, możesz uzyskać dostęp do wszystkich funkcji korzystając z bezpłatnej wersji próbnej dostępnej na stronie internetowej Aspose.
-2. **Jakie są główne korzyści wynikające z niestandardowych właściwości poczty e-mail?**
-   - Umożliwiają dołączanie dodatkowych metadanych w celu lepszego zarządzania danymi i ich integracji.
-3. **Czy za pomocą Aspose.Email można asynchronicznie wysyłać wiadomości e-mail?**
-   - Chociaż bezpośrednia obsługa asynchroniczna może wymagać dodatkowej obsługi, możesz zarządzać przetwarzaniem wiadomości w wątkach nieblokujących.
-4. **Jak rozwiązywać problemy z połączeniem za pomocą EWS?**
-   - Sprawdź adres URL serwera, dane uwierzytelniające i upewnij się, że masz łączność sieciową.
-5. **Na co powinienem zwrócić uwagę, optymalizując wydajność?**
-   - Należy wziąć pod uwagę ponowne wykorzystanie połączenia, efektywne zarządzanie pamięcią i asynchroniczne techniki przetwarzania.
+**Czy mogę używać wersji próbnej Aspose.Email dla Java?**  
+Tak, możesz uzyskać dostęp do wszystkich funkcji korzystając z bezpłatnej wersji próbnej dostępnej na stronie internetowej Aspose.
+
+**Jakie są główne korzyści wynikające z niestandardowych właściwości poczty e-mail?**  
+Umożliwiają dołączanie dodatkowych metadanych w celu lepszego zarządzania danymi i ich integracji.
+
+**Czy za pomocą Aspose.Email można asynchronicznie wysyłać wiadomości e-mail?**  
+Chociaż bezpośrednia obsługa asynchroniczna może wymagać dodatkowej obsługi, możesz zarządzać przetwarzaniem wiadomości w wątkach nieblokujących.
+
+**Jak rozwiązywać problemy z połączeniem za pomocą EWS?**  
+Sprawdź adres URL serwera, dane uwierzytelniające i upewnij się, że masz łączność sieciową.
+
+**Na co powinienem zwrócić uwagę, optymalizując wydajność?**  
+Należy wziąć pod uwagę ponowne wykorzystanie połączenia, efektywne zarządzanie pamięcią i asynchroniczne techniki przetwarzania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)
 - [Pobierz Aspose.Email dla Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

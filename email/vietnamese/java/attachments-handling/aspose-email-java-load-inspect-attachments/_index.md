@@ -58,11 +58,6 @@ url: /vi/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Đọc Tệp EML trong Java và Kiểm Tra Tệp Đính Kèm
 
 ## Giới thiệu
@@ -193,17 +188,8 @@ Bây giờ bạn đã biết cách **đọc eml** với Aspose.Email, tải tin 
 **Kiểm tra với:** Aspose.Email 25.4 (JDK 16)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tải tin nhắn email với Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Cách bảo tồn tin nhắn nhúng trong tệp EML bằng Aspose.Email cho Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Phân tích tệp EML Java – Trích xuất tệp đính kèm với Aspose.Email](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET for Exchange Server 整合中的連線與擷取郵件提示指南
 
 有效率地管理公司郵件對企業至關重要。使用 Aspose.Email .NET 連線到 Exchange 伺服器並擷取郵件提醒，可以顯著提升您的郵件系統效率。本教學將引導您完成整個流程，提升您處理郵件通知的能力。
@@ -191,11 +186,3 @@ foreach (MailTips tip in tips)
 4. **如何更新我的 Aspose.Email for .NET 套件？**
    - 使用 NuGet 套件管理器或 CLI 命令來取得庫的最新版本。
 5. **有沒有辦法在 n 中使用郵件提示
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

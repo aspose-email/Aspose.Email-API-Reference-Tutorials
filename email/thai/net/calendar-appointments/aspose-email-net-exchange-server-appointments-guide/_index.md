@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Email .NET สำหรับการจัดการการนัดหมายบน Exchange Server
 
 การจัดการการนัดหมายในเซิร์ฟเวอร์ Exchange มักเป็นเรื่องท้าทาย โดยเฉพาะเมื่อต้องจัดการกับข้อมูลปริมาณมาก คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้งาน **Aspose.Email สำหรับ .NET** เพื่อเชื่อมต่อกับ Exchange Server ได้อย่างราบรื่น สร้างการนัดหมายหลายรายการ แสดงรายการด้วยการรองรับการแบ่งหน้า และเพิ่มประสิทธิภาพการทำงาน
@@ -195,11 +190,3 @@ A: การเรียกเพจจิ้งใช้เป็นหลั�
 
 **ถาม: ฉันจะจัดการใบอนุญาตเมื่อใช้งานแอปพลิเคชันได้อย่างไร**
 ก: จัดเก็บไฟล์ใบอนุญาตอย่างปลอดภัยและโหลดในขณะรันไทม์เพื่อหลีกเลี่ยงการเปิดเผยข้อมูลที่ละเอียดอ่อน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

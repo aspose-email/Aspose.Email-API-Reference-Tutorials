@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail értesítések fogadása C# kóddal
-
-
 
 A digitális korban a kommunikáció elengedhetetlen, és az e-mail továbbra is az információcsere egyik legnépszerűbb eszköze. Fejlesztőként előfordulhat, hogy e-mail értesítéseket kell küldenie és fogadnia az alkalmazásaiban. Ebben a lépésről lépésre bemutató útmutatóban megvizsgáljuk, hogyan fogadhat e-mail értesítéseket C#-ban az Aspose.Email for .NET használatával.
 
@@ -96,11 +88,3 @@ következő lépéseket követve zökkenőmentesen integrálhatja az e-mail ért
    Az Aspose.Email nem szab szigorú korlátozásokat a küldhető és fogadható e-mailek számára vonatkozóan, de ez az e-mail szerver korlátaitól függhet.
 
 Ezzel véget ért az e-mail értesítések fogadásáról szóló oktatóanyagunk C#-ban az Aspose.Email for .NET használatával. Reméljük, hogy hasznosnak találta ezt az útmutatót az e-mail értesítések alkalmazásaiban való megvalósításában. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

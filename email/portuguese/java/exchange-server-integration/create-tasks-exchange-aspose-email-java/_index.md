@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar uma nova tarefa no Microsoft Exchange usando Aspose.Email para Java
 
 ## Introdução
@@ -144,16 +139,21 @@ Ao seguir este tutorial, você aprendeu como aproveitar **Aspose.Email para Java
 Pronto para levar seu projeto adiante? Implemente estes conceitos hoje mesmo e veja os ganhos de eficiência em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Email para Java?**
-   - É uma biblioteca poderosa projetada para interagir com clientes de e-mail como o Microsoft Exchange por meio do EWS.
-2. **Posso usar o Aspose.Email sem comprá-lo imediatamente?**
-   - Sim, você pode começar com um teste gratuito ou obter uma licença temporária.
-3. **Quais são alguns erros comuns ao conectar-se ao Exchange?**
-   - Credenciais incorretas, URLs de servidor inválidas e problemas de rede são culpados frequentes.
-4. **Como posso solucionar problemas de desempenho com o Aspose.Email?**
-   - Garanta um gerenciamento de memória eficiente e considere otimizar os processos de criação de tarefas agrupando solicitações.
-5. **O Aspose.Email pode ser integrado com outros aplicativos Java?**
-   - Com certeza! É altamente versátil e pode ser facilmente integrado a vários sistemas baseados em Java.
+
+**Para que é usado o Aspose.Email para Java?**  
+É uma biblioteca poderosa projetada para interagir com clientes de e-mail como o Microsoft Exchange por meio do EWS.
+
+**Posso usar o Aspose.Email sem comprá-lo imediatamente?**  
+Sim, você pode começar com um teste gratuito ou obter uma licença temporária.
+
+**Quais são alguns erros comuns ao conectar-se ao Exchange?**  
+Credenciais incorretas, URLs de servidor inválidas e problemas de rede são culpados frequentes.
+
+**Como posso solucionar problemas de desempenho com o Aspose.Email?**  
+Garanta um gerenciamento de memória eficiente e considere otimizar os processos de criação de tarefas agrupando solicitações.
+
+**O Aspose.Email pode ser integrado com outros aplicativos Java?**  
+Com certeza! É altamente versátil e pode ser facilmente integrado a vários sistemas baseados em Java.
 
 ## Recursos
 - [Aspose.Email para documentação Java](https://reference.aspose.com/email/java/)
@@ -162,11 +162,3 @@ Pronto para levar seu projeto adiante? Implemente estes conceitos hoje mesmo e v
 - [Versão de teste gratuita](https://releases.aspose.com/email/java/)
 - [Informações sobre licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

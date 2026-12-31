@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer .NET IMAP-berichten beheren met Aspose.Email. Deze handleiding behandelt het controleren van UID-ondersteuning, het toevoegen van berichten en meer om uw e-mailbeheervaardigheden te verbeteren."
-"title": ".NET IMAP-berichten met Aspose.Email&#58; een complete CRUD-handleiding voor efficiënt e-mailbeheer"
+"title": ".NET IMAP-berichten met Aspose.Email: een complete CRUD-handleiding voor efficiënt e-mailbeheer"
 "url": "/nl/net/imap-client-operations/net-imap-messaging-aspose-email-crud-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET IMAP-berichten met Aspose.Email: uitgebreide CRUD-bedieningshandleiding
 
 ## Invoering
@@ -217,11 +212,3 @@ try {
 ## Conclusie
 
 Door deze handleiding te volgen, kunt u CRUD-bewerkingen effectief implementeren met Aspose.Email voor .NET in uw IMAP-applicaties. Dit verbetert niet alleen de functionaliteit, maar zorgt ook voor efficiënt e-mailbeheer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

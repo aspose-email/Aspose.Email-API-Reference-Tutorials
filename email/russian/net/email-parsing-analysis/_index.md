@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по разбору и анализу электронной почты для Aspose.Email Java
 
 Наши руководства по разбору и анализу электронной почты покажут вам, как извлекать ценную информацию из сообщений электронной почты с помощью Aspose.Email в Java. Эти пошаговые руководства показывают, как разбирать заголовки электронной почты, извлекать информацию о получателе, анализировать содержимое сообщений, обрабатывать уведомления о возврате и программно внедрять расширенную аналитику электронной почты. Каждое руководство включает практические примеры кода Java для распространенных сценариев анализа электронной почты, помогая вам создавать приложения, которые могут эффективно извлекать, обрабатывать и использовать данные электронной почты.
@@ -69,11 +64,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

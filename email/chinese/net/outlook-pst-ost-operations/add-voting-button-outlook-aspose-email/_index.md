@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 向 Outlook 电子邮件添加投票按钮
 
 ## 介绍
@@ -144,16 +139,21 @@ mapi.Save(dataDir + "/UpdatedMessage_out.msg");
 准备好在你的项目中实现它了吗？快来尝试一下，体验一下生产力的提升吧！
 
 ## 常见问题解答部分
-1. **添加投票按钮时如何处理大附件？** 
-   确保优化文件处理并考虑将任务分解为更小的操作。
-2. **我可以自定义投票按钮的外观吗？** 
-   自定义选项仅限于文本；确保您的电子邮件客户端支持这些功能。
-3. **可以添加多个投票按钮吗？**
-   是的，打电话 `AddVotingButton` 对于您希望在消息中包含的每个选项。
-4. **修改消息后保存失败怎么办？**
-   检查文件权限和磁盘空间。确保没有发生并发写入操作。
-5. **如何解决性能问题？**
-   监控资源使用情况并优化代码路径；考虑分析应用程序的瓶颈。
+
+**添加投票按钮时如何处理大附件？**  
+确保优化文件处理并考虑将任务分解为更小的操作。
+
+**我可以自定义投票按钮的外观吗？**  
+自定义选项仅限于文本；确保您的电子邮件客户端支持这些功能。
+
+**可以添加多个投票按钮吗？**  
+是的，打电话 `AddVotingButton` 对于您希望在消息中包含的每个选项。
+
+**修改消息后保存失败怎么办？**  
+检查文件权限和磁盘空间。确保没有发生并发写入操作。
+
+**如何解决性能问题？**  
+监控资源使用情况并优化代码路径；考虑分析应用程序的瓶颈。
 
 ## 资源
 如需进一步阅读和使用工具，请访问：
@@ -165,11 +165,3 @@ mapi.Save(dataDir + "/UpdatedMessage_out.msg");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 有了这些资源和新技能，您就可以使用 Aspose.Email for .NET 增强您的电子邮件通信功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera bilagor eller inbäddade meddelanden - C#-guide
-
 
 ## Introduktion till att identifiera bilagor eller inbäddade meddelanden - C#-guide
 
@@ -114,11 +107,3 @@ Du bör implementera lämpliga felhanteringsmekanismer med hjälp av try-catch-b
 ### Kan jag anpassa bearbetningen av bilagor och inbäddade meddelanden?
 
 Absolut, du kan skräddarsy bearbetningen av bilagor och inbäddade meddelanden för att möta just din applikations behov. Aspose.Email tillhandahåller flexibla API:er för detta ändamål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

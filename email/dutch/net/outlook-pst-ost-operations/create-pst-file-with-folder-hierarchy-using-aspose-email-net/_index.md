@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een PST-bestand met maphiërarchie maken met Aspose.Email voor .NET
 
 ## Invoering
@@ -132,20 +127,20 @@ Probeer deze technieken in uw projecten toe te passen en deel uw ervaringen!
 
 ## FAQ-sectie
 
-1. **Wat is een PST-bestand?**
-   - Een PST-bestand (Personal Storage Table) wordt door Microsoft Outlook gebruikt om e-mailberichten, agenda-items en andere items lokaal op de computer van een gebruiker op te slaan.
+**Wat is een PST-bestand?**  
+Een PST-bestand (Personal Storage Table) wordt door Microsoft Outlook gebruikt om e-mailberichten, agenda-items en andere items lokaal op de computer van een gebruiker op te slaan.
 
-2. **Kan ik geneste mappen aanmaken binnen het PST-bestand?**
-   - Ja, u kunt meerdere niveaus van maphiërarchie definiëren met behulp van tekenreeksnotatie, zoals in deze tutorial wordt getoond.
+**Kan ik geneste mappen aanmaken binnen het PST-bestand?**  
+Ja, u kunt meerdere niveaus van maphiërarchie definiëren met behulp van tekenreeksnotatie, zoals in deze tutorial wordt getoond.
 
-3. **Is Aspose.Email voor .NET gratis?**
-   - Aspose.Email biedt een gratis proefperiode met beperkte functionaliteit. Voor volledige toegang moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
+**Is Aspose.Email voor .NET gratis?**  
+Aspose.Email biedt een gratis proefperiode met beperkte functionaliteit. Voor volledige toegang moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
 
-4. **Hoe garandeer ik de integriteit van gegevens bij het maken van PST-bestanden?**
-   - Behandel uitzonderingen altijd correct en valideer uw paden vóór bewerkingen. Verwijder resources met behulp van de `Dispose()` methode.
+**Hoe garandeer ik de integriteit van gegevens bij het maken van PST-bestanden?**  
+Behandel uitzonderingen altijd correct en valideer uw paden vóór bewerkingen. Verwijder resources met behulp van de `Dispose()` methode.
 
-5. **Kan Aspose.Email gebruikt worden in webapplicaties?**
-   - Ja, het is ontworpen om naadloos te werken in verschillende .NET-omgevingen, waaronder webapplicaties.
+**Kan Aspose.Email gebruikt worden in webapplicaties?**  
+Ja, het is ontworpen om naadloos te werken in verschillende .NET-omgevingen, waaronder webapplicaties.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -154,11 +149,3 @@ Probeer deze technieken in uw projecten toe te passen en deel uw ervaringen!
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

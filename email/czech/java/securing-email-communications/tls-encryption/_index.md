@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šifrování TLS s Aspose.Email
-
 
 V tomto komplexním průvodci vás provedeme procesem implementace šifrování TLS (Transport Layer Security) pomocí všestranného rozhraní Aspose.Email for Java API. Šifrování TLS zajišťuje bezpečnou a soukromou e-mailovou komunikaci a chrání vaše citlivé informace.
 
@@ -87,11 +80,3 @@ Ano, vždy udržujte své e-mailové knihovny a servery aktuální, abyste měli
 ---
 
 Tato podrobná příručka, doplněná úryvky zdrojového kódu a často kladenými dotazy, by vám měla pomoci bez námahy implementovat šifrování TLS s Aspose.Email pro Javu. Chraňte svou e-mailovou komunikaci pomocí robustního zabezpečení, které šifrování TLS poskytuje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak dodawać niestandardowe nagłówki wiadomości e-mail i konfigurować klienta SMTP przy użyciu Aspose.Email dla platformy .NET, korzystając z tego kompleksowego przewodnika."
-"title": "Master Aspose.Email .NET&#58; Dodaj niestandardowe nagłówki i skonfiguruj klienta SMTP"
+"title": "Master Aspose.Email .NET: Dodaj niestandardowe nagłówki i skonfiguruj klienta SMTP"
 "url": "/pl/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET: kompleksowy przewodnik po niestandardowych nagłówkach wiadomości e-mail i konfiguracji SMTP
 
 ## Wstęp
@@ -185,11 +180,3 @@ A: Użyj bloków try-catch wokół metody wysyłania klienta SMTP, aby przechwyt
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnej licencji](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o dostęp tymczasowy](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

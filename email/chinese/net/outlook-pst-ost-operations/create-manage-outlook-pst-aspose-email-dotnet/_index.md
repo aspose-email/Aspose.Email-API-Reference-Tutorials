@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和管理 Outlook PST 文件
 
 ## 介绍
@@ -158,20 +153,20 @@ license.SetLicense("Path_to_Your_License_File.lic");
 
 ## 常见问题解答部分
 
-1. **什么是 PST 文件？**
-   - PST 文件是 Microsoft Outlook 的个人存储表，用于存储消息、日历事件和其他项目的副本。
+**什么是 PST 文件？**  
+PST 文件是 Microsoft Outlook 的个人存储表，用于存储消息、日历事件和其他项目的副本。
 
-2. **如何使用 Aspose.Email 高效处理大型 PST 文件？**
-   - 考虑使用批处理和高效的数据结构来优化性能。
+**如何使用 Aspose.Email 高效处理大型 PST 文件？**  
+考虑使用批处理和高效的数据结构来优化性能。
 
-3. **我可以在 PST 文件中添加电子邮件附件吗？**
-   - 是的，你可以使用 `MapiMessage` 添加消息时包含附件的方法。
+**我可以在 PST 文件中添加电子邮件附件吗？**  
+是的，你可以使用 `MapiMessage` 添加消息时包含附件的方法。
 
-4. **如果我的许可证在开发过程中过期怎么办？**
-   - 继续使用有限的免费试用版进行测试，并考虑购买扩展许可证以实现不间断访问。
+**如果我的许可证在开发过程中过期怎么办？**  
+继续使用有限的免费试用版进行测试，并考虑购买扩展许可证以实现不间断访问。
 
-5. **如何将数据从一个 PST 文件迁移到另一个 PST 文件？**
-   - 加载源和目标 PST 文件，然后使用 Aspose.Email 的 API 方法传输项目。
+**如何将数据从一个 PST 文件迁移到另一个 PST 文件？**  
+加载源和目标 PST 文件，然后使用 Aspose.Email 的 API 方法传输项目。
 
 ## 资源
 
@@ -183,11 +178,3 @@ license.SetLicense("Path_to_Your_License_File.lic");
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 有了这份全面的指南，您就可以开始使用 Aspose.Email for .NET 创建和管理 PST 文件了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

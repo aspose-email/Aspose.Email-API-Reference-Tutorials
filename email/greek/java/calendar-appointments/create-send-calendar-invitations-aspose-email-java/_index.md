@@ -76,10 +76,6 @@ url: /el/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση κοινής χρήσης ημερολογίου: Οδηγός Aspose.Email για Java
 
 ## Εισαγωγή στη διαχείριση κοινής χρήσης ημερολογίου
@@ -279,10 +275,3 @@ A: Απόλυτα – αντικαταστήστε το `ExchangeDelegateFolderP
 - [Πώς να δημιουργήσετε στοιχείο ημερολογίου Java χρησιμοποιώντας το Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java Φίλτρο ραντεβού Exchange κατά ημερομηνία](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Δημιουργία Exchange Calendar Java με Aspose.Email – Πλήρης Οδηγός](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

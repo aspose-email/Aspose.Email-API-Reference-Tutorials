@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące operacji na plikach Outlook PST i OST dla Aspose.Email Java
 
 Naucz się pracować z plikami pamięci masowej Microsoft Outlook, korzystając z naszych kompleksowych samouczków Aspose.Email Java. Te szczegółowe przewodniki pokazują, jak tworzyć, ładować i manipulować plikami PST i OST, wyodrębniać i zapisywać wiadomości, zarządzać folderami i podfolderami oraz wykonywać zaawansowane operacje na magazynach danych Outlook programowo. Każdy samouczek zawiera działające przykłady kodu Java dla typowych scenariuszy PST/OST, pomagając w tworzeniu aplikacji, które mogą skutecznie przetwarzać i zarządzać osobistymi plikami pamięci masowej Outlook.
@@ -96,11 +91,3 @@ Dowiedz się, jak bezproblemowo przesyłać wiadomości między plikami Outlook 
 - [Forum e-mailowe Aspose](https://forum.aspose.com/c/email)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

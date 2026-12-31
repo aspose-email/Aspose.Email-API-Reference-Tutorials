@@ -80,10 +80,6 @@ url: /zh/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for Java 在 Exchange Server 上进行主邮件管理
 
 在现代企业环境中，**exchange web services java** 是对 Microsoft Exchange 进行编程访问的核心。使用 Aspose.Email for Java 可以让您摆脱原始 SOAP 调用，提供干净、类型安全的 API 来自动化邮箱操作，例如创建、追加和检索邮件。
@@ -266,17 +262,10 @@ A: 再次检查凭证，确保账户未被锁定，并确认 Exchange 服务器�
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## 相关教程
 
 - [如何使用 Aspose.Email 在 Java 中连接 Exchange Server：分步指南](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [使用 Aspose.Email for Java 高效连接并列出 Exchange 消息：综合指南](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [如何使用 Aspose.Email Java 从 Exchange Server 下载邮件](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τη δημιουργία MSG του Outlook με το Aspose.Email για Java
 ## Πλήρης οδηγός για τη δημιουργία και διαχείριση αρχείων μηνυμάτων του Outlook με το Aspose.Email για Java
 ### Εισαγωγή
@@ -157,11 +152,3 @@ MapiMessage msg = new MapiMessage("sender@test.com", "recipient@test.com",
 - **Λήψη Aspose.Email:** [Aspose Κυκλοφορίες](https://releases.aspose.com/email/java/)
 - **Άδεια Αγοράς:** [Αγοράστε τώρα](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Ξεκινήστε τη δωρεάν δοκιμή σας](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

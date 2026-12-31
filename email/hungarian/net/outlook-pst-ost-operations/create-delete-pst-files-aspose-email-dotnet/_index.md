@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájlok létrehozása és törlése az Aspose.Email for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -193,11 +188,3 @@ V: Igen, az Aspose.Email számos formátumot támogat, és működik a népszer�
 - **Ingyenes próbaverzió**Próbálja ki az Aspose.Emailt ingyenesen egy próbaverzióval a következő címen: [itt](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**Ideiglenes jogosítvány igénylése a következő címen: [ezt a linket](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**Kérdések vagy problémák esetén látogassa meg a következőt: [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

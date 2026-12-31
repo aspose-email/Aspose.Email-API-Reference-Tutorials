@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De opvolgvlag in Outlook-e-mails verwijderen met Aspose.Email voor .NET
 
 ## Invoering
@@ -154,16 +149,20 @@ Integreer vervolgens deze vaardigheden in uw projecten of automatiseer meer aspe
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een uitgebreide bibliotheek voor het programmatisch verwerken van e-mails in .NET-toepassingen.
-2. **Kan ik Aspose.Email gebruiken met andere programmeertalen?**
-   - Ja, het is beschikbaar voor meerdere platforms, waaronder Java en C++.
-3. **Is er een licentie vereist om Aspose.Email te gebruiken?**
-   - Er is een licentie voor alle functies nodig. Begin met een gratis proefversie of een tijdelijke licentie.
-4. **Hoe los ik veelvoorkomende problemen in Aspose.Email op?**
-   - Raadpleeg de [Aspose-forums](https://forum.aspose.com/c/email/10) en documentatie voor ondersteuning.
-5. **Welke andere e-mailfuncties biedt Aspose.Email?**
-   - Ondersteunt onder andere het maken, lezen en verzenden van e-mails.
+**Wat is Aspose.Email voor .NET?**  
+Een uitgebreide bibliotheek voor het programmatisch verwerken van e-mails in .NET-toepassingen.
+
+**Kan ik Aspose.Email gebruiken met andere programmeertalen?**  
+Ja, het is beschikbaar voor meerdere platforms, waaronder Java en C++.
+
+**Is er een licentie vereist om Aspose.Email te gebruiken?**  
+Er is een licentie voor alle functies nodig. Begin met een gratis proefversie of een tijdelijke licentie.
+
+**Hoe los ik veelvoorkomende problemen in Aspose.Email op?**  
+Raadpleeg de [Aspose-forums](https://forum.aspose.com/c/email/10) en documentatie voor ondersteuning.
+
+**Welke andere e-mailfuncties biedt Aspose.Email?**  
+Ondersteunt onder andere het maken, lezen en verzenden van e-mails.
 
 ## Bronnen
 - **Documentatie**: Meer informatie vindt u op [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/).
@@ -172,11 +171,3 @@ Integreer vervolgens deze vaardigheden in uw projecten of automatiseer meer aspe
 - **Gratis proefperiode**: Begin met een proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Hier aanvragen: [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Neem deel aan discussies op de [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

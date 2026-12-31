@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 載入和解析 Outlook MSG 文件
 
 ## 介紹
@@ -160,16 +155,20 @@ system.out.println("Recipient Type : " + recipientType);
 
 ## 常見問題部分
 
-1. **如何使用 Maven 設定 Aspose.Email？**
-   - 將前面顯示的依賴區塊新增到您的 `pom。xml`.
-2. **如果我的應用程式需要同時處理多個 MSG 檔案怎麼辦？**
-   - 考慮使用多線程或非同步處理來提高效率。
-3. **我可以在沒有許可證的情況下使用 Aspose.Email 嗎？**
-   - 是的，但除非您申請臨時許可證，否則評估會有限制。
-4. **如何處理載入 MSG 檔案時出現的異常？**
-   - 在檔案載入程式碼周圍使用 try-catch 區塊來有效地管理潛在錯誤。
-5. **在哪裡可以找到更多有關 Aspose.Email for Java 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 和 [下載頁面](https://releases。aspose.com/email/java/).
+**如何使用 Maven 設定 Aspose.Email？**  
+將前面顯示的依賴區塊新增到您的 `pom。xml`.
+
+**如果我的應用程式需要同時處理多個 MSG 檔案怎麼辦？**  
+考慮使用多線程或非同步處理來提高效率。
+
+**我可以在沒有許可證的情況下使用 Aspose.Email 嗎？**  
+是的，但除非您申請臨時許可證，否則評估會有限制。
+
+**如何處理載入 MSG 檔案時出現的異常？**  
+在檔案載入程式碼周圍使用 try-catch 區塊來有效地管理潛在錯誤。
+
+**在哪裡可以找到更多有關 Aspose.Email for Java 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 和 [下載頁面](https://releases。aspose.com/email/java/).
 
 ## 資源
 
@@ -179,11 +178,3 @@ system.out.println("Recipient Type : " + recipientType);
 - **免費試用**： [嘗試 Aspose.Email](https://releases.aspose.com/email/java/)
 - **臨時執照**： [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [參與討論](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

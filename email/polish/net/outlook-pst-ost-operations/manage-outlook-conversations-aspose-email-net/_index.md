@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i zarządzać konwersacjami programu Outlook za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -159,17 +154,21 @@ W kolejnych krokach rozważ zbadanie dodatkowych funkcji Aspose.Email dla .NET, 
 
 ## Sekcja FAQ
 
-1. **Jakie są korzyści ze stosowania Aspose.Email dla .NET?**
-   - Zapewnia rozbudowane możliwości zarządzania pocztą e-mail.
-   - Bezproblemowa integracja z EWS, zapewniająca kompleksową kontrolę nad skrzynkami pocztowymi Exchange.
-2. **Czy mogę używać tej biblioteki w programie Outlook 365?**
-   - Tak, Aspose.Email obsługuje łączenie się z różnymi wersjami programu Outlook, w tym Outlook 365.
-3. **Jakie są wymagania systemowe dla Aspose.Email .NET?**
-   - Zgodność z każdym środowiskiem obsługującym .NET Framework lub .NET Core.
-4. **Jak poradzić sobie z błędami uwierzytelniania podczas konfigurowania połączeń klienta EWS?**
-   - Sprawdź, czy Twoje dane uwierzytelniające i domena są prawidłowo skonfigurowane, a także zweryfikuj dostęp sieciowy do serwera Exchange.
-5. **Czy istnieje wsparcie dla wielowątkowego przetwarzania wiadomości e-mail?**
-   - Tak, Aspose.Email obsługuje operacje asynchroniczne, co pozwala na efektywną obsługę wielu zadań związanych z pocztą elektroniczną jednocześnie.
+**Jakie są korzyści ze stosowania Aspose.Email dla .NET?**  
+Zapewnia rozbudowane możliwości zarządzania pocztą e-mail.
+- Bezproblemowa integracja z EWS, zapewniająca kompleksową kontrolę nad skrzynkami pocztowymi Exchange.
+
+**Czy mogę używać tej biblioteki w programie Outlook 365?**  
+Tak, Aspose.Email obsługuje łączenie się z różnymi wersjami programu Outlook, w tym Outlook 365.
+
+**Jakie są wymagania systemowe dla Aspose.Email .NET?**  
+Zgodność z każdym środowiskiem obsługującym .NET Framework lub .NET Core.
+
+**Jak poradzić sobie z błędami uwierzytelniania podczas konfigurowania połączeń klienta EWS?**  
+Sprawdź, czy Twoje dane uwierzytelniające i domena są prawidłowo skonfigurowane, a także zweryfikuj dostęp sieciowy do serwera Exchange.
+
+**Czy istnieje wsparcie dla wielowątkowego przetwarzania wiadomości e-mail?**  
+Tak, Aspose.Email obsługuje operacje asynchroniczne, co pozwala na efektywną obsługę wielu zadań związanych z pocztą elektroniczną jednocześnie.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -178,11 +177,3 @@ W kolejnych krokach rozważ zbadanie dodatkowych funkcji Aspose.Email dla .NET, 
 - **Bezpłatna wersja próbna:** [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

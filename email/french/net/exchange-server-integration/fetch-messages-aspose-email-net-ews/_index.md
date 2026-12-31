@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer des messages depuis le service Web Exchange à l'aide d'Aspose.Email .NET
 
 ## Introduction
@@ -176,20 +171,20 @@ En suivant ce tutoriel, vous avez appris à vous connecter efficacement à un se
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs d’authentification ?**  
-   Assurez-vous que vos informations d’identification sont correctes et que votre compte a accès à EWS.
+**Comment gérer les erreurs d’authentification ?**  
+Assurez-vous que vos informations d’identification sont correctes et que votre compte a accès à EWS.
 
-2. **Puis-je récupérer des messages à partir de sous-dossiers ?**  
-   Oui, spécifiez l'URI du dossier dans `ListMessages` méthode.
+**Puis-je récupérer des messages à partir de sous-dossiers ?**  
+Oui, spécifiez l'URI du dossier dans `ListMessages` méthode.
 
-3. **Que se passe-t-il si ma connexion expire ?**  
-   Vérifiez la connectivité réseau et envisagez d’augmenter les paramètres de délai d’expiration.
+**Que se passe-t-il si ma connexion expire ?**  
+Vérifiez la connectivité réseau et envisagez d’augmenter les paramètres de délai d’expiration.
 
-4. **Comment filtrer les e-mails par date ou par expéditeur ?**  
-   Utilisez les options de filtrage EWS pour affiner la liste avant de récupérer les messages.
+**Comment filtrer les e-mails par date ou par expéditeur ?**  
+Utilisez les options de filtrage EWS pour affiner la liste avant de récupérer les messages.
 
-5. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
-   Oui, il prend en charge une gamme de frameworks .NET à partir de la version 2.0.
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge une gamme de frameworks .NET à partir de la version 2.0.
 
 ## Ressources
 
@@ -201,11 +196,3 @@ En suivant ce tutoriel, vous avez appris à vous connecter efficacement à un se
 - **Forum d'assistance :** [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous serez désormais en mesure de mettre en œuvre une solution robuste pour récupérer les messages d'un serveur Exchange avec Aspose.Email dans .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

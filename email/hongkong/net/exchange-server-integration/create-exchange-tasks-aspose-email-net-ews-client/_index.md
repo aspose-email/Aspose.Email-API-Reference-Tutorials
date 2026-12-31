@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 和 EWS 用戶端建立 Exchange 任務
 
 ## 介紹
@@ -143,20 +138,20 @@ client.CreateTask(tasksUri, task);
 
 ## 常見問題部分
 
-1. **什麼是 EWSClient？**
-   - 這 `EWSClient` 是 Aspose.Email 中的一個類，可促進與 Microsoft Exchange Web 服務的交互。
+**什麼是 EWSClient？**  
+這 `EWSClient` 是 Aspose.Email 中的一個類，可促進與 Microsoft Exchange Web 服務的交互。
 
-2. **我可以使用此方法來更新現有任務嗎？**
-   - 是的，您可以透過先檢索任務然後套用變更來以類似的方式修改和更新任務。
+**我可以使用此方法來更新現有任務嗎？**  
+是的，您可以透過先檢索任務然後套用變更來以類似的方式修改和更新任務。
 
-3. **Exchange 支援哪些任務狀態？**
-   - 常見的任務狀態包括 `NotStarted`， `InProgress`， 和 `Completed`。
+**Exchange 支援哪些任務狀態？**  
+常見的任務狀態包括 `NotStarted`， `InProgress`， 和 `Completed`。
 
-4. **如何處理身份驗證錯誤？**
-   - 確保您的憑證正確，檢查網路權限，並驗證伺服器 URL 的準確性。
+**如何處理身份驗證錯誤？**  
+確保您的憑證正確，檢查網路權限，並驗證伺服器 URL 的準確性。
 
-5. **Aspose.Email 是否與所有版本的 .NET 相容？**
-   - Aspose.Email 支援 .NET Framework 和 .NET Core 版本，因此相容性應該很廣泛。
+**Aspose.Email 是否與所有版本的 .NET 相容？**  
+Aspose.Email 支援 .NET Framework 和 .NET Core 版本，因此相容性應該很廣泛。
 
 ## 資源
 
@@ -166,11 +161,3 @@ client.CreateTask(tasksUri, task);
 - [免費試用版](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [社群支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

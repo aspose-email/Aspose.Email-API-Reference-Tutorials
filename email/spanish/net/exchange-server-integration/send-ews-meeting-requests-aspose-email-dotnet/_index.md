@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar las solicitudes de reunión con Aspose.Email para .NET y EWS. Optimice la programación, defina patrones de recurrencia y optimice el rendimiento."
-"title": "Enviar solicitudes de reunión de EWS mediante Aspose.Email .NET&#58; una guía completa para la integración de Exchange Server"
+"title": "Enviar solicitudes de reunión de EWS mediante Aspose.Email .NET: una guía completa para la integración de Exchange Server"
 "url": "/es/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enviar solicitudes de reunión de EWS mediante Aspose.Email .NET: Guía para desarrolladores
 
 ## Introducción
@@ -74,11 +69,4 @@ Crear y enviar solicitudes de reunión a través de EWS implica crear una cita, 
 Comience por programar su cita:
 ```csharp
 // Inicializar el cliente EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chia nhỏ các tệp PST lớn bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -143,16 +138,21 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này và xem n
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp
-1. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình phân tách như thế nào?**
-   - Sử dụng khối try-catch để quản lý các lỗi không mong muốn một cách khéo léo.
-2. **Tôi có thể tùy chỉnh kích thước khối động dựa trên nội dung tệp không?**
-   - Vâng, điều chỉnh `SplitInto` tham số phương pháp khi cần thiết cho các yêu cầu cụ thể của bạn.
-3. **Có thể theo dõi tiến trình khi chia nhỏ tệp PST không?**
-   - Đăng ký các sự kiện như `StorageProcessed` Và `ItemMoved` để theo dõi tiến độ.
-4. **Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ trong quá trình phân tách?**
-   - Tối ưu hóa mã của bạn để sử dụng bộ nhớ tốt hơn, có thể bằng cách xử lý các phần nhỏ hơn theo từng bước.
-5. **Làm thế nào để đảm bảo tính toàn vẹn của dữ liệu sau khi chia tách tệp PST?**
-   - Xác thực từng phần để đảm bảo tất cả email và tệp đính kèm đều được chuyển chính xác.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình phân tách như thế nào?**  
+Sử dụng khối try-catch để quản lý các lỗi không mong muốn một cách khéo léo.
+
+**Tôi có thể tùy chỉnh kích thước khối động dựa trên nội dung tệp không?**  
+Vâng, điều chỉnh `SplitInto` tham số phương pháp khi cần thiết cho các yêu cầu cụ thể của bạn.
+
+**Có thể theo dõi tiến trình khi chia nhỏ tệp PST không?**  
+Đăng ký các sự kiện như `StorageProcessed` Và `ItemMoved` để theo dõi tiến độ.
+
+**Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ trong quá trình phân tách?**  
+Tối ưu hóa mã của bạn để sử dụng bộ nhớ tốt hơn, có thể bằng cách xử lý các phần nhỏ hơn theo từng bước.
+
+**Làm thế nào để đảm bảo tính toàn vẹn của dữ liệu sau khi chia tách tệp PST?**  
+Xác thực từng phần để đảm bảo tất cả email và tệp đính kèm đều được chuyển chính xác.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này và xem n
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

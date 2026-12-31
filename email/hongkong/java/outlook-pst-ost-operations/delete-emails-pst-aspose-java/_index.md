@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何利用 Aspose.Email for Java 從 Outlook PST 檔案中刪除電子郵件
 
 ## 介紹
@@ -139,16 +134,22 @@ inbox.deleteChildItems(deleteList);
 透過本指南，您已經學習如何使用 Aspose.Email for Java 從 PST 檔案中逐一或批次刪除專案。您可以嘗試不同的條件和查詢，以客製化適合您需求的解決方案。您還可以進一步探索如何將這些功能整合到更大型的電子郵件管理系統中。
 準備好將您的電子郵件管理技能提升到新的水平了嗎？立即嘗試實施此解決方案！
 ## 常見問題部分
-**Q：什麼是 Aspose.Email for Java？**
-答：它是一個允許開發人員操作和處理各種格式的電子郵件（包括 PST 檔案）的函式庫。
-**Q：如何設定使用 Aspose.Email 的環境？**
-答：安裝 JDK 16 或更高版本，新增 Aspose.Email 作為 Maven 依賴項，並設定您的 IDE。
-**Q：除了電子郵件主題之外，我還可以根據其他標準刪除項目嗎？**
-答：是的，您可以修改查詢以按寄件者、日期或其他屬性進行篩選。
-**Q：從 PST 檔案中刪除電子郵件時有哪些常見問題？**
-答：確保路徑定義正確，並處理檔案存取錯誤異常。
-**Q：如何取得 Aspose.Email 的許可證？**
-答：請造訪 Aspose 網站購買許可證或申請臨時許可證以進行評估。
+
+**Q: 什麼是 Aspose.Email for Java？**  
+答: 它是一個允許開發人員操作和處理各種格式的電子郵件（包括 PST 檔案）的函式庫。
+
+**Q: 如何設定使用 Aspose.Email 的環境？**  
+答: 安裝 JDK 16 或更高版本，新增 Aspose.Email 作為 Maven 依賴項，並設定您的 IDE。
+
+**Q: 除了電子郵件主題之外，我還可以根據其他標準刪除項目嗎？**  
+答: 是的，您可以修改查詢以按寄件者、日期或其他屬性進行篩選。
+
+**Q: 從 PST 檔案中刪除電子郵件時有哪些常見問題？**  
+答: 確保路徑定義正確，並處理檔案存取錯誤異常。
+
+**Q: 如何取得 Aspose.Email 的許可證？**  
+答: 請造訪 Aspose 網站購買許可證或申請臨時許可證以進行評估。
+
 ## 資源
 - **文件:** [Aspose Email Java 文檔](https://reference.aspose.com/email/java/)
 - **下載：** [Aspose Email Java 版本](https://releases.aspose.com/email/java/)
@@ -156,11 +157,3 @@ inbox.deleteChildItems(deleteList);
 - **免費試用：** [Aspose Email 免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

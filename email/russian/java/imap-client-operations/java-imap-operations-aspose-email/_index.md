@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте операции IMAP в Java с помощью Aspose.Email
 
 ## Введение
@@ -205,11 +200,3 @@ Aspose.Email для Java можно интегрировать в различн
 ## Раздел часто задаваемых вопросов
 1. **Что такое Aspose.Email?**
    - Библиотека, предоставляющая комплексные функции обработки и управления электронной почтой, включая операции IMAP.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Exchange 配布リストを削除する
 
 ## 導入
@@ -142,16 +137,21 @@ Aspose.Email for .NET を使用して、メンバーをリスト化せずに Exc
 このソリューションを実装する準備はできましたか? 今すぐ試して、Exchange 管理タスクを効率化しましょう。
 
 ## FAQセクション
-1. **Aspose.Email .NET とは何ですか?**
-   - Microsoft Exchange を含む電子メール サーバーとのシームレスなやり取りを可能にする強力なライブラリ。
-2. **リストを削除するときに例外を処理するにはどうすればよいですか?**
-   - 削除プロセス中に発生する可能性のあるエラーを管理するには、try-catch ブロックを使用します。
-3. **この方法は他の種類のリストにも使用できますか?**
-   - 配布リストに重点を置いていますが、連絡先グループやリソース リストにも同様の方法が存在します。
-4. **Aspose.Email .NET の使用時によくある落とし穴は何ですか?**
-   - よくある問題としては、資格情報の誤りやネットワーク接続の問題などがあります。
-5. **削除前にすべての配布リストを一覧表示する方法はありますか?**
-   - はい、使えます `client.ListDistributionLists()` レビュー用に利用可能なすべてのリストを取得します。
+
+**Aspose.Email .NET とは何ですか?**  
+Microsoft Exchange を含む電子メール サーバーとのシームレスなやり取りを可能にする強力なライブラリ。
+
+**リストを削除するときに例外を処理するにはどうすればよいですか?**  
+削除プロセス中に発生する可能性のあるエラーを管理するには、try-catch ブロックを使用します。
+
+**この方法は他の種類のリストにも使用できますか?**  
+配布リストに重点を置いていますが、連絡先グループやリソース リストにも同様の方法が存在します。
+
+**Aspose.Email .NET の使用時によくある落とし穴は何ですか?**  
+よくある問題としては、資格情報の誤りやネットワーク接続の問題などがあります。
+
+**削除前にすべての配布リストを一覧表示する方法はありますか?**  
+はい、使えます `client.ListDistributionLists()` レビュー用に利用可能なすべてのリストを取得します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Aspose.Email for .NET を使用して、メンバーをリスト化せずに Exc
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 使用に関するより詳しい情報とサポートについては、以下のリソースをご覧ください。 **Aspose.Email .NET** 効果的に。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

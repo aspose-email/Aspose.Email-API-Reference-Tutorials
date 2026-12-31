@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で SMTP クライアントを構成し、メールを転送するための包括的なガイド
 
 ## 導入
@@ -147,16 +142,21 @@ SMTP クライアントを構成して電子メールを転送することが非
 これらのソリューションを実装する準備はできていますか? まずは環境を設定して、Aspose.Email の可能性を体験してください。
 
 ## FAQセクション
-1. **電子メール構成で SMTP は何に使用されますか?**
-   - SMTP (Simple Mail Transfer Protocol) は、ネットワーク経由で電子メールを送信し、送信者から受信者への安全な配信を保証するために使用されます。
-2. **Aspose.Email の認証問題をトラブルシューティングするにはどうすればよいですか?**
-   - ユーザー名とパスワードの正確性を再確認してください。サーバーが特定のセキュリティオプションやポートを必要としていないか確認してください。
-3. **Aspose.Email は転送されたメッセージの添付ファイルを処理できますか?**
-   - はい、Aspose.Email は転送操作中に電子メールの添付ファイルをシームレスに管理することをサポートしています。
-4. **SMTP 構成における SecurityOptions.SSLExplicit の役割は何ですか?**
-   - SSL 暗号化はクライアントによって明示的に開始され、サーバーとの安全な通信が保証されることを指定します。
-5. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeの購入ページ](https://purchase.aspose.com/temporary-license/) 評価制限なしで拡張アクセスするための一時ライセンスをリクエストします。
+
+**電子メール構成で SMTP は何に使用されますか?**  
+SMTP (Simple Mail Transfer Protocol) は、ネットワーク経由で電子メールを送信し、送信者から受信者への安全な配信を保証するために使用されます。
+
+**Aspose.Email の認証問題をトラブルシューティングするにはどうすればよいですか?**  
+ユーザー名とパスワードの正確性を再確認してください。サーバーが特定のセキュリティオプションやポートを必要としていないか確認してください。
+
+**Aspose.Email は転送されたメッセージの添付ファイルを処理できますか?**  
+はい、Aspose.Email は転送操作中に電子メールの添付ファイルをシームレスに管理することをサポートしています。
+
+**SMTP 構成における SecurityOptions.SSLExplicit の役割は何ですか?**  
+SSL 暗号化はクライアントによって明示的に開始され、サーバーとの安全な通信が保証されることを指定します。
+
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeの購入ページ](https://purchase.aspose.com/temporary-license/) 評価制限なしで拡張アクセスするための一時ライセンスをリクエストします。
 
 ## リソース
 - **ドキュメント**： [Aspose Email Java リファレンス](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ SMTP クライアントを構成して電子メールを転送することが非
 - **無料トライアル**： [30日間無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

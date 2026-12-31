@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء المواعيد وحفظها بتنسيق ICS باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -145,16 +140,20 @@ Console.WriteLine($"Appointment saved as {icsFileName}");
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أتعامل مع المناطق الزمنية عند إنشاء المواعيد؟**
-   اضبط `TimeZone` استخدام الممتلكات `TimeZoneInfo`.
-2. **هل يمكنني إضافة عدة مشاركين في وقت واحد؟**
-   نعم، استخدم حلقة أو مجموعة لإضافة عناصر متعددة `MailAddress` أشياء.
-3. **ماذا لو كان مسار الملف الخاص بي غير صحيح أثناء حفظ ملف ICS؟**
-   تأكد من أن تطبيقك لديه الأذونات اللازمة وتحقق من وجود الدليل قبل الحفظ.
-4. **كيف يمكنني التأكد من التوافق مع تطبيقات التقويم المختلفة؟**
-   اتبع معايير ICS عن كثب، واختبرها على منصات متعددة عندما يكون ذلك ممكنًا.
-5. **هل يمكن لـ Aspose.Email التعامل مع المواعيد المتكررة؟**
-   نعم، استكشف `RecurrencePattern` لإعداد الأحداث المتكررة.
+**كيف أتعامل مع المناطق الزمنية عند إنشاء المواعيد؟**  
+اضبط `TimeZone` استخدام الممتلكات `TimeZoneInfo`.
+
+**هل يمكنني إضافة عدة مشاركين في وقت واحد؟**  
+نعم، استخدم حلقة أو مجموعة لإضافة عناصر متعددة `MailAddress` أشياء.
+
+**ماذا لو كان مسار الملف الخاص بي غير صحيح أثناء حفظ ملف ICS؟**  
+تأكد من أن تطبيقك لديه الأذونات اللازمة وتحقق من وجود الدليل قبل الحفظ.
+
+**كيف يمكنني التأكد من التوافق مع تطبيقات التقويم المختلفة؟**  
+اتبع معايير ICS عن كثب، واختبرها على منصات متعددة عندما يكون ذلك ممكنًا.
+
+**هل يمكن لـ Aspose.Email التعامل مع المواعيد المتكررة؟**  
+نعم، استكشف `RecurrencePattern` لإعداد الأحداث المتكررة.
 
 ## موارد
 - **التوثيق:** [توثيق Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Console.WriteLine($"Appointment saved as {icsFileName}");
 - **نسخة تجريبية مجانية:** [جرب Aspose.Email](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

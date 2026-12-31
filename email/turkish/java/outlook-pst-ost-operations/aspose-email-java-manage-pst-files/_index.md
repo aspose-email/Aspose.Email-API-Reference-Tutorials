@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak Outlook PST Dosyaları Nasıl Oluşturulur ve Yönetilir
 
 ## giriiş
@@ -153,20 +148,20 @@ Bu kılavuzu izleyerek artık Aspose.Email for Java kullanarak PST dosyaları ol
 
 ## SSS Bölümü
 
-1. **Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-   - Büyük hacimleri etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve bellek kullanımını optimize edin.
+**Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Büyük hacimleri etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve bellek kullanımını optimize edin.
 
-2. **PST dosyasındaki mevcut e-postaları değiştirebilir miyim?**
-   - Evet, PST içindeki mesajları güncellemek veya düzenlemek için Aspose.Email'in özelliklerini kullanın.
+**PST dosyasındaki mevcut e-postaları değiştirebilir miyim?**  
+Evet, PST içindeki mesajları güncellemek veya düzenlemek için Aspose.Email'in özelliklerini kullanın.
 
-3. **Aspose.Email için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz denemeler, geçici lisanslar ve tam satın alımlar yer almaktadır. [Aspose](https://purchase.aspose.com/buy).
+**Aspose.Email için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz denemeler, geçici lisanslar ve tam satın alımlar yer almaktadır. [Aspose](https://purchase.aspose.com/buy).
 
-4. **PST yönetimini diğer Java uygulamalarıyla nasıl entegre edebilirim?**
-   - E-posta işleme özelliklerini sorunsuz bir şekilde entegre etmek için Aspose.Email'in API'sinden yararlanın.
+**PST yönetimini diğer Java uygulamalarıyla nasıl entegre edebilirim?**  
+E-posta işleme özelliklerini sorunsuz bir şekilde entegre etmek için Aspose.Email'in API'sinden yararlanın.
 
-5. **Aspose.Email for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) Ve [indirme sayfası](https://releases.aspose.com/email/java/).
+**Aspose.Email for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) Ve [indirme sayfası](https://releases.aspose.com/email/java/).
 
 Bu tekniklere hakim olarak, Aspose.Email for Java'yı kullanarak Java uygulamalarınızın e-posta yönetim yeteneklerini geliştirebilirsiniz. İyi kodlamalar!
 
@@ -177,11 +172,3 @@ Bu tekniklere hakim olarak, Aspose.Email for Java'yı kullanarak Java uygulamala
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

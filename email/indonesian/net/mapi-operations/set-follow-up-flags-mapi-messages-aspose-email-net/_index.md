@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Bendera Tindak Lanjut pada Pesan MAPI Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -172,11 +167,3 @@ A5: Jelajahi fitur tambahan seperti lampiran email, dukungan konten HTML, atau i
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda dapat menyempurnakan aplikasi email Anda dengan kemampuan tindak lanjut yang canggih menggunakan Aspose.Email for .NET. Cobalah menerapkan langkah-langkah ini dalam proyek Anda berikutnya untuk melihat manfaatnya secara langsung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

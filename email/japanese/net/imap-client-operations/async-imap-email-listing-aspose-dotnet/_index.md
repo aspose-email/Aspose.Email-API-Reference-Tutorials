@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した非同期 IMAP メール リストの実装
 
 ## 導入
@@ -141,16 +136,21 @@ finally
 Aspose.Email が提供するさらなる機能をご覧いただき、より複雑なワークフローやシステムへの統合をご検討ください。ぜひこのソリューションを今すぐプロジェクトに導入してみてください。
 
 ## FAQセクション
-1. **非同期操作中にエラーを処理するにはどうすればよいですか?**
-   - try-catch ブロックを使用して例外をキャッチし、トラブルシューティングのためにエラー メッセージをログに記録します。
-2. **Gmail 以外のメールプロバイダーでも使用できますか?**
-   - はい、調整してください `Host`、 `Username`、 `Password`、 そして `Port` それに応じて設定します。
-3. **接続がタイムアウトした場合はどうすればいいですか?**
-   - ネットワークの安定性を確認し、コードに再試行ロジックを実装することを検討してください。
-4. **Aspose.Email .NET は、.NET Core/5+ のすべてのバージョンと互換性がありますか?**
-   - はい、幅広い .NET フレームワークとバージョンをサポートしています。
-5. **件名ではなく日付でメールをフィルタリングするにはどうすればいいですか?**
-   - 使用 `builder.Date` クエリ内の日付範囲を指定するためのプロパティ。
+
+**非同期操作中にエラーを処理するにはどうすればよいですか?**  
+try-catch ブロックを使用して例外をキャッチし、トラブルシューティングのためにエラー メッセージをログに記録します。
+
+**Gmail 以外のメールプロバイダーでも使用できますか?**  
+はい、調整してください `Host`、 `Username`、 `Password`、 そして `Port` それに応じて設定します。
+
+**接続がタイムアウトした場合はどうすればいいですか?**  
+ネットワークの安定性を確認し、コードに再試行ロジックを実装することを検討してください。
+
+**Aspose.Email .NET は、.NET Core/5+ のすべてのバージョンと互換性がありますか?**  
+はい、幅広い .NET フレームワークとバージョンをサポートしています。
+
+**件名ではなく日付でメールをフィルタリングするにはどうすればいいですか?**  
+使用 `builder.Date` クエリ内の日付範囲を指定するためのプロパティ。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ Aspose.Email が提供するさらなる機能をご覧いただき、より複�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

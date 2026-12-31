@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как отправлять электронные письма с помощью Aspose.Email для Java. В этом руководстве описывается настройка, конфигурирование клиентов SMTP и эффективная обработка исключений."
-"title": "Полное руководство по отправке электронных писем с помощью операций SMTP-клиента Aspose.Email Java&#58;"
+"title": "Полное руководство по отправке электронных писем с помощью операций SMTP-клиента Aspose.Email Java:"
 "url": "/ru/java/smtp-client-operations/send-emails-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по отправке электронных писем с помощью Aspose.Email Java
 
 В современном цифровом мире автоматизация электронной почты имеет важное значение для компаний, стремящихся оптимизировать процессы, такие как уведомления пользователей или рассылки новостей. Библиотека Aspose.Email в Java упрощает интеграцию этой функциональности в ваши приложения. Это полное руководство проведет вас через настройку и конфигурирование Aspose.Email для Java для отправки писем с использованием SMTP.
@@ -159,11 +154,3 @@ try {
 - [Бесплатная пробная версия](https://releases.aspose.com/email/java/)
 - [Приобретение временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

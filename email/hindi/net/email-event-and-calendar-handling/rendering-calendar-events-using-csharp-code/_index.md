@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# कोड का उपयोग करके कैलेंडर ईवेंट प्रस्तुत करना
-
-
 
 आज के डिजिटल युग में, कैलेंडर ईवेंट को कुशलतापूर्वक प्रबंधित करना व्यवसायों और व्यक्तियों दोनों के लिए महत्वपूर्ण है। Aspose.Email for .NET कैलेंडर ईवेंट के साथ काम करने और अपनी शेड्यूलिंग आवश्यकताओं का अधिकतम लाभ उठाने के लिए उपकरणों का एक शक्तिशाली सेट प्रदान करता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Email for .NET के साथ C# कोड का उपयोग करके कैलेंडर ईवेंट रेंडर करने की प्रक्रिया से अवगत कराएँगे।
 
@@ -98,11 +90,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
    हां, Aspose.Email ईमेल प्रबंधन के लिए कई प्रकार की सुविधाएं प्रदान करता है, जिसमें ईमेल भेजना, प्राप्त करना और प्रसंस्करण शामिल है।
 
 बेझिझक अन्वेषण करें [Aspose.Email API दस्तावेज़](https://reference.aspose.com/email/net/) अधिक जानकारी और उन्नत उपयोग परिदृश्यों के लिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

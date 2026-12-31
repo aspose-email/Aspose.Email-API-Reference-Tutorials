@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 建立和管理 Outlook PST 文件
 
 ## 介紹
@@ -153,20 +148,20 @@ Aspose.Email for Java 的 PST 管理功能可以在各種實際場景中利用�
 
 ## 常見問題部分
 
-1. **如何有效處理大型 PST 檔案？**
-   - 使用批次並優化記憶體使用來有效管理大量資料。
+**如何有效處理大型 PST 檔案？**  
+使用批次並優化記憶體使用來有效管理大量資料。
 
-2. **我可以修改 PST 檔案中現有的電子郵件嗎？**
-   - 是的，使用 Aspose.Email 的功能來更新或操作 PST 中的消息。
+**我可以修改 PST 檔案中現有的電子郵件嗎？**  
+是的，使用 Aspose.Email 的功能來更新或操作 PST 中的消息。
 
-3. **Aspose.Email 有哪些授權選項？**
-   - 選項包括免費試用、臨時許可證以及完整購買 [Aspose](https://purchase。aspose.com/buy).
+**Aspose.Email 有哪些授權選項？**  
+選項包括免費試用、臨時許可證以及完整購買 [Aspose](https://purchase。aspose.com/buy).
 
-4. **如何將 PST 管理與其他 Java 應用程式整合？**
-   - 利用 Aspose.Email 的 API 無縫整合電子郵件處理功能。
+**如何將 PST 管理與其他 Java 應用程式整合？**  
+利用 Aspose.Email 的 API 無縫整合電子郵件處理功能。
 
-5. **在哪裡可以找到更多有關 Aspose.Email for Java 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 和 [下載頁面](https://releases。aspose.com/email/java/).
+**在哪裡可以找到更多有關 Aspose.Email for Java 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 和 [下載頁面](https://releases。aspose.com/email/java/).
 
 透過掌握這些技巧，您可以使用 Aspose.Email for Java 來增強 Java 應用程式的電子郵件管理功能。祝您編碼愉快！
 
@@ -177,11 +172,3 @@ Aspose.Email for Java 的 PST 管理功能可以在各種實際場景中利用�
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照**： [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

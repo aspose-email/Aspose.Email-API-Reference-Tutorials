@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Email 中添加自定义标头
-
 
 ## 介绍
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 在本指南中，您学习了如何使用 Aspose.Email for Java 为电子邮件添加自定义标头。您可以使用各种标头自定义电子邮件，以满足您的特定需求。
 
-
 ## 常见问题解答
 
 ### 电子邮件中的自定义标题是什么？
@@ -140,11 +132,3 @@ public class AddCustomHeadersExample {
 
 ### 如何从收到的电子邮件中提取自定义标题？
    您可以使用 `getHeaders` 收到的电子邮件的方法 `MailMessage` 对象来检索和处理自定义标题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

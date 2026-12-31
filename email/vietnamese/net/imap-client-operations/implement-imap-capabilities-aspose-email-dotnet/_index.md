@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để kết nối với máy chủ IMAP và truy xuất các chức năng của nó. Thực hiện theo hướng dẫn toàn diện này để quản lý email liền mạch."
-"title": "Truy xuất khả năng IMAP bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Truy xuất khả năng IMAP bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/imap-client-operations/implement-imap-capabilities-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy xuất khả năng IMAP bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -121,16 +116,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 Sẵn sàng bắt đầu chưa? Hãy thử áp dụng các bước này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Khả năng của máy chủ IMAP là gì?**
-   - Thuật ngữ này đề cập đến các tính năng và lệnh cụ thể được máy chủ email hỗ trợ, có thể được sử dụng để tối ưu hóa việc quản lý email.
-2. **Tôi phải xử lý lỗi kết nối với Aspose.Email như thế nào?**
-   - Kiểm tra cài đặt mạng, xác minh thông tin đăng nhập và đảm bảo địa chỉ máy chủ là chính xác.
-3. **Tôi có thể sử dụng Aspose.Email cho các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng lâu dài.
-4. **Một số vấn đề phổ biến khi truy xuất chức năng IMAP là gì?**
-   - Thông tin đăng nhập không chính xác hoặc sự cố mạng có thể ngăn cản việc truy xuất khả năng thành công.
-5. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Nó được thiết kế để hoạt động với cả .NET Core và .NET Framework, nhưng hãy luôn kiểm tra tài liệu mới nhất để biết bản cập nhật về khả năng tương thích.
+
+**Khả năng của máy chủ IMAP là gì?**  
+Thuật ngữ này đề cập đến các tính năng và lệnh cụ thể được máy chủ email hỗ trợ, có thể được sử dụng để tối ưu hóa việc quản lý email.
+
+**Tôi phải xử lý lỗi kết nối với Aspose.Email như thế nào?**  
+Kiểm tra cài đặt mạng, xác minh thông tin đăng nhập và đảm bảo địa chỉ máy chủ là chính xác.
+
+**Tôi có thể sử dụng Aspose.Email cho các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng lâu dài.
+
+**Một số vấn đề phổ biến khi truy xuất chức năng IMAP là gì?**  
+Thông tin đăng nhập không chính xác hoặc sự cố mạng có thể ngăn cản việc truy xuất khả năng thành công.
+
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Nó được thiết kế để hoạt động với cả .NET Core và .NET Framework, nhưng hãy luôn kiểm tra tài liệu mới nhất để biết bản cập nhật về khả năng tương thích.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -139,11 +139,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử áp dụng các bước này vào d�
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/email/net/)
 
 Để được hỗ trợ thêm, hãy liên hệ với diễn đàn hỗ trợ Aspose tại [Diễn đàn Aspose](https://forum.aspose.com/c/email/10). Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": ".NET'te MAPI günlüklerini Aspose.Email ile nasıl etkili bir şekilde oluşturacağınızı ve yöneteceğinizi öğrenin. Bu adım adım kılavuz, kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Email Kullanarak .NET'te MAPI Günlüğü Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak .NET'te MAPI Günlüğü Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET'te MAPI Günlüğü Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,11 +165,3 @@ Bu eğitimde, Aspose.Email for .NET kullanarak bir PST dosyasına MAPI günlükl
 - **Destek Forumu:** [Sorular Sorun](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, artık .NET uygulamaları içinde MAPI günlüklerini etkili bir şekilde yönetmeye hazırsınız. Daha fazla öğrenme ve keşif için sağlanan kaynaklara dalın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

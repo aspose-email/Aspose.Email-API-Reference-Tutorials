@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET für sichere SMTP-Weiterleitung und E-Mail-Automatisierung beherrschen
 
 ## Einführung
@@ -153,16 +148,21 @@ Bereit, das Gelernte umzusetzen? Versuchen Sie noch heute, ein automatisiertes E
 ## FAQ-Bereich
 
 Hier sind einige häufig gestellte Fragen und Antworten zur Verwendung von Aspose.Email für .NET:
-1. **Wie gehe ich mit Ausnahmen während SMTP-Vorgängen um?**
-   - Verwenden Sie Try-Catch-Blöcke um `SmtpClient` Methoden zur ordnungsgemäßen Verwaltung netzwerkbezogener Fehler.
-2. **Was passiert, wenn mein SMTP-Server einen anderen Port verwendet?**
-   - Passen Sie die `Port` Eigentum in Ihrem `SmtpClient` Konfiguration entsprechend.
-3. **Kann ich E-Mails mit Anhängen weiterleiten?**
-   - Ja, laden Sie die E-Mail mit Anhängen hoch und verwenden Sie dieselbe Weiterleitungsmethode wie oben gezeigt.
-4. **Wie sichere ich meine SMTP-Anmeldeinformationen?**
-   - Vermeiden Sie es, sie direkt in Ihren Quellcode einzubinden. Erwägen Sie die Verwendung von Umgebungsvariablen oder eines sicheren Tresordienstes.
-5. **Welche Alternativen zu SSLExplicit gibt es hinsichtlich der Sicherheitsoptionen?**
-   - Weitere Optionen sind `Auto`, `SSLImplicit`, Und `None`, abhängig von den Serverfunktionen und -anforderungen.
+
+**Wie gehe ich mit Ausnahmen während SMTP-Vorgängen um?**  
+Verwenden Sie Try-Catch-Blöcke um `SmtpClient` Methoden zur ordnungsgemäßen Verwaltung netzwerkbezogener Fehler.
+
+**Was passiert, wenn mein SMTP-Server einen anderen Port verwendet?**  
+Passen Sie die `Port` Eigentum in Ihrem `SmtpClient` Konfiguration entsprechend.
+
+**Kann ich E-Mails mit Anhängen weiterleiten?**  
+Ja, laden Sie die E-Mail mit Anhängen hoch und verwenden Sie dieselbe Weiterleitungsmethode wie oben gezeigt.
+
+**Wie sichere ich meine SMTP-Anmeldeinformationen?**  
+Vermeiden Sie es, sie direkt in Ihren Quellcode einzubinden. Erwägen Sie die Verwendung von Umgebungsvariablen oder eines sicheren Tresordienstes.
+
+**Welche Alternativen zu SSLExplicit gibt es hinsichtlich der Sicherheitsoptionen?**  
+Weitere Optionen sind `Auto`, `SSLImplicit`, Und `None`, abhängig von den Serverfunktionen und -anforderungen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email .NET-Referenz](https://reference.aspose.com/email/net/)
@@ -170,11 +170,3 @@ Hier sind einige häufig gestellte Fragen und Antworten zur Verwendung von Aspos
 - **Kaufen**: [Aspose.Email kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

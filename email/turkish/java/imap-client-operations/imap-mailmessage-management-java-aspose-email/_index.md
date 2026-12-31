@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email ile IMAP MailMessage Yönetimine Kapsamlı Kılavuz
 
 Günümüzün dijital ortamında, programlama yoluyla e-postaları etkin bir şekilde yönetmek geliştiriciler ve işletmeler için olmazsa olmazdır. E-posta iş akışlarını otomatikleştirmek veya e-posta işlevlerini uygulamalara entegre etmek güçlü araçlar gerektirir. Bu kılavuz, IMAP klasörleri oluşturmak, yönetmek ve bunlarla etkileşim kurmak için Aspose.Email for Java'yı kullanma konusunda kapsamlı bir yol gösterici bilgi sağlar.
@@ -206,21 +201,17 @@ Bu kılavuz, IMAP posta iletilerini etkili bir şekilde yönetmek için Aspose.E
 
 ## SSS Bölümü
 
-1. **IMAP bağlantı hatalarını nasıl halledebilirim?**
-   - Doğru sunucu kimlik bilgilerini sağlayın ve ağ bağlantısını kontrol edin.
-2. **Bu kütüphaneyi SMTP gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.Email diğer protokollerin yanı sıra SMTP'yi de destekliyor.
-3. **Sunucum OAuth kimlik doğrulaması gerektiriyorsa ne yapmalıyım?**
-   - Şuna bakın: [Aspose belgeleri](https://reference.aspose.com/email/java/) OAuth kurulumu için.
-4. **Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**
-   - Toplu işlemeyi uygulayın ve bağlantının yeniden kullanımını optimize edin.
-5. **Aspose.Email kurumsal uygulamalar için uygun mudur?**
-   - Evet, iş ihtiyaçlarına göre ölçeklenebilecek şekilde tasarlanmıştır ve çeşitli gelişmiş özellikleri destekler.
+**IMAP bağlantı hatalarını nasıl halledebilirim?**  
+Doğru sunucu kimlik bilgilerini sağlayın ve ağ bağlantısını kontrol edin.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Bu kütüphaneyi SMTP gibi diğer e-posta protokolleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Email diğer protokollerin yanı sıra SMTP'yi de destekliyor.
 
-{{< /blocks/products/pf/main-container >}}
+**Sunucum OAuth kimlik doğrulaması gerektiriyorsa ne yapmalıyım?**  
+Şuna bakın: [Aspose belgeleri](https://reference.aspose.com/email/java/) OAuth kurulumu için.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Büyük miktardaki e-postaları nasıl etkili bir şekilde yönetebilirim?**  
+Toplu işlemeyi uygulayın ve bağlantının yeniden kullanımını optimize edin.
 
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email kurumsal uygulamalar için uygun mudur?**  
+Evet, iş ihtiyaçlarına göre ölçeklenebilecek şekilde tasarlanmıştır ve çeşitli gelişmiş özellikleri destekler.

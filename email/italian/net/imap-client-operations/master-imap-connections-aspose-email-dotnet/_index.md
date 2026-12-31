@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti a un server IMAP, creare query e-mail complesse e gestire le e-mail in modo efficiente utilizzando Aspose.Email per .NET in questa guida dettagliata."
-"title": "Padroneggia le connessioni e le query IMAP con Aspose.Email per .NET&#58; una guida completa"
+"title": "Padroneggia le connessioni e le query IMAP con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestisci connessioni e query IMAP con Aspose.Email per .NET
 
 ## Introduzione
@@ -233,11 +228,3 @@ A: Sì, dopo aver recuperato i messaggi, utilizzare il `DownloadAttachment()` me
 - **Scarica la libreria**: [Comunicati stampa di Aspose](https://releases.aspose.com/email/net/)
 - **Acquista licenza**: [Acquista Aspose.Email](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea**: [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

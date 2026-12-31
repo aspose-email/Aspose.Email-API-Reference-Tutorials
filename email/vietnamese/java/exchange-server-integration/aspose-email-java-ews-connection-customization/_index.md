@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối, tùy chỉnh tiêu đề và liệt kê tin nhắn trong hộp thư Exchange bằng Aspose.Email for Java. Nâng cao khả năng quản lý email của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ Aspose.Email cho Java&#58; Kết nối và tùy chỉnh các yêu cầu EWS"
+"title": "Làm chủ Aspose.Email cho Java: Kết nối và tùy chỉnh các yêu cầu EWS"
 "url": "/vi/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email cho Java: Kết nối và tùy chỉnh các yêu cầu EWS
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc quản lý giao tiếp email hiệu quả là rất quan trọng đối với cả doanh nghiệp và nhà phát triển. Aspose.Email for Java cung cấp giải pháp mạnh mẽ để hợp lý hóa các tương tác với Microsoft Exchange Web Services (EWS). Hướng dẫn này sẽ hướng dẫn bạn cách kết nối với EWS bằng Aspose.Email for Java, thêm tiêu đề tùy chỉnh vào yêu cầu của bạn và liệt kê các tin nhắn trong hộp thư đến—các kỹ năng cần thiết cho bất kỳ ai muốn nâng cao khả năng quản lý email của mình.
@@ -151,11 +146,3 @@ Bằng cách thành thạo kết nối và tùy chỉnh các yêu cầu EWS bằ
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình với Aspose.Email for Java ngay hôm nay và cách mạng hóa cách bạn xử lý các hoạt động email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

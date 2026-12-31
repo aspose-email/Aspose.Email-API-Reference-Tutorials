@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用して電子メール通信を自動化する方法を学びましょう。このガイドでは、配信通知の設定と安全なSMTPクライアント操作について説明します。"
-"title": "Aspose.Email for .NET でメール自動化をマスターする&#58; 配信通知付きのメール送信"
+"title": "Aspose.Email for .NET でメール自動化をマスターする: 配信通知付きのメール送信"
 "url": "/ja/net/smtp-client-operations/mastering-email-automation-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でメール自動化をマスターする
 
 ## 導入
@@ -139,20 +134,20 @@ Aspose.Email for .NET を使って、配信通知付きのメールを作成し�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - .NET アプリケーション内で電子メールの作成と管理をプログラム的に処理するための強力なライブラリ。
+**Aspose.Email for .NET とは何ですか?**  
+.NET アプリケーション内で電子メールの作成と管理をプログラム的に処理するための強力なライブラリ。
 
-2. **メール配信に失敗した場合、どのように対処すればよいですか?**
-   - 配信通知オプションを設定する `MailMessage` 失敗を警告します。
+**メール配信に失敗した場合、どのように対処すればよいですか?**  
+配信通知オプションを設定する `MailMessage` 失敗を警告します。
 
-3. **Aspose.Email を使用して大量のメールを送信できますか?**
-   - はい、SMTP クライアントをバッチ送信用に構成し、リソースを効率的に管理します。
+**Aspose.Email を使用して大量のメールを送信できますか?**  
+はい、SMTP クライアントをバッチ送信用に構成し、リソースを効率的に管理します。
 
-4. **MIME ヘッダーは何に使用されますか?**
-   - 配信通知やカスタム メタデータなど、電子メールに関する追加情報を提供します。
+**MIME ヘッダーは何に使用されますか?**  
+配信通知やカスタム メタデータなど、電子メールに関する追加情報を提供します。
 
-5. **Aspose.Email の無料トライアルを入手するにはどうすればよいですか?**
-   - 評価目的で一時ライセンスをリクエストするには、Web サイトにアクセスしてください。
+**Aspose.Email の無料トライアルを入手するにはどうすればよいですか?**  
+評価目的で一時ライセンスをリクエストするには、Web サイトにアクセスしてください。
 
 ## リソース
 - **ドキュメント**： [Aspose Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ Aspose.Email for .NET を使って、配信通知付きのメールを作成し�
 - **無料トライアル**： [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose Emailコミュニティ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

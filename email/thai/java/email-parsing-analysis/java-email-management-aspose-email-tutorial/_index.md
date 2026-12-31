@@ -51,11 +51,6 @@ url: /th/java/email-parsing-analysis/java-email-management-aspose-email-tutorial
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Maven: โหลดและแยกวิเคราะห์อีเมลใน Java
 
 **หมวดหมู่**: การแยกวิเคราะห์และวิเคราะห์อีเมล  
@@ -233,11 +228,3 @@ You now have a solid, production‑ready approach for **การโหลดแ
 - [วิธีโหลด EML ด้วย Aspose.Email for Java: แนวทางปฏิบัติที่ดีที่สุด](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [ดึงไฟล์แนบจากอีเมลโดยใช้ Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [บทแนะนำการแยกวิเคราะห์และวิเคราะห์อีเมลสำหรับ Aspose.Email Java](/email/java/email-parsing-analysis/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

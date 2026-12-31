@@ -56,11 +56,6 @@ url: /pl/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zachować osadzone wiadomości w plikach EML przy użyciu Aspose.Email dla Javy
 
 ## Wprowadzenie
@@ -219,12 +214,3 @@ A: Upewnij się, że strumień zawartości załącznika jest dostępny i zaktual
 - [Jak ładować i zapisywać pliki EML w Javie przy użyciu Aspose.Email: Kompletny przewodnik](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Zachowanie załączników TNEF w plikach EML przy użyciu Aspose.Email dla Javy – Kompletny przewodnik](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Mistrzostwo przetwarzania e‑mail w Javie: Ładowanie plików EML z Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

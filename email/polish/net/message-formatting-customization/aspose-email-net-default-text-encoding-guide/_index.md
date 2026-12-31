@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zapewnić spójne kodowanie tekstu dla wiadomości e-mail w .NET przy użyciu Aspose.Email. Ten przewodnik obejmuje instalację, konfigurację i implementację."
-"title": "Ustawianie domyślnego kodowania tekstu w .NET przy użyciu Aspose.Email&#58; Kompletny przewodnik"
+"title": "Ustawianie domyślnego kodowania tekstu w .NET przy użyciu Aspose.Email: Kompletny przewodnik"
 "url": "/pl/net/message-formatting-customization/aspose-email-net-default-text-encoding-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustawianie domyślnego kodowania tekstu za pomocą Aspose.Email w .NET: Twój kompletny przewodnik
 
 ## Wstęp
@@ -180,11 +175,3 @@ Upewnij się, że wybrane kodowanie obsługuje wszystkie znaki w Twojej treści.
 - **Licencja tymczasowa:** [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz dobrze wyposażony do implementacji i optymalizacji kodowania tekstu w swoich aplikacjach e-mailowych przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

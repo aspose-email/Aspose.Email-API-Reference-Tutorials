@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε να διαχειρίζεστε αποτελεσματικά τις σημαίες email χρησιμοποιώντας το Aspose.Email για Java. Ορίστε και καταργήστε σημαίες μηνυμάτων IMAP χωρίς κόπο στις εφαρμογές Java που χρησιμοποιείτε."
-"title": "Κύριος έλεγχος σημαιών IMAP με το Aspose.Email Java &#58; Αποτελεσματική διαχείριση σημαιών email"
+"title": "Κύριος έλεγχος σημαιών IMAP με το Aspose.Email Java: Αποτελεσματική διαχείριση σημαιών email"
 "url": "/el/java/imap-client-operations/aspose-email-java-imap-flags-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύριος έλεγχος σημαιών IMAP με το Aspose.Email Java: Αποτελεσματική διαχείριση σημαιών email
 Στη σημερινή ψηφιακή εποχή, η αποτελεσματική διαχείριση των εισερχομένων email είναι ζωτικής σημασίας. Είτε επισημαίνουμε τα email ως αναγνωσμένα είτε ως μη αναγνωσμένα για την παρακολούθηση των αναγκών προσοχής, η χειροκίνητη διεκπεραίωση αυτών των εργασιών —ειδικά για μεγάλους όγκους— μπορεί να είναι τρομακτική. **Aspose.Email για Java** απλοποιεί τη διαχείριση των σημαιών μηνυμάτων IMAP στις εφαρμογές σας. Σε αυτό το σεμινάριο, θα μάθετε πώς να ορίζετε και να καταργείτε αυτές τις σημαίες απρόσκοπτα χρησιμοποιώντας το Aspose.Email.
 
@@ -137,11 +132,3 @@ client.removeMessageFlags(1, ImapMessageFlags.isRead());
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε να εξερευνάτε τις δυνατότητες του Aspose.Email για Java σήμερα και βελτιστοποιήστε τη διαδικασία διαχείρισης email σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

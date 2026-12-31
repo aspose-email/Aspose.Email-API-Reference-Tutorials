@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email による .NET メールフィルタリングのマスター: 開発者向け総合 IMAP ガイド
 
 ## 導入
@@ -168,20 +163,15 @@ Aspose.Email の機能をさらに詳しく調べるには、豊富なドキュ�
 試してみませんか？次のプロジェクトでこれらのテクニックを実装し、メール管理プロセスを効率化しましょう。
 
 ## FAQセクション
-1. **IMAP とは何ですか? POP3 とどう違うのですか?**
-   - IMAP（インターネット メッセージ アクセス プロトコル）を使用すると、サーバー上のメールに直接アクセスでき、複数のデバイスから同じアカウントにアクセスできます。一方、POP3（Post Office Protocol 3）では、メッセージをローカル ストレージにダウンロードし、通常はサーバーから削除します。
-2. **Aspose.Email を使用して送信者に基づいて電子メールをフィルターするにはどうすればよいですか?**
-   - 利用する `builder.From.Contains("sender@example.com")` あなたの `ImapQueryBuilder` 特定のアドレスから送信されたメールをフィルタリングします。
-3. **IMAP 接続が繰り返し失敗する場合はどうすればいいですか?**
-   - ネットワーク接続を確認し、サーバーの詳細と資格情報を確認し、ファイアウォールの制限によってポート (通常、IMAP の場合は 143) がブロックされていないことを確認します。
-4. **Aspose.Email は大量の電子メールを効率的に処理できますか?**
-   - はい、効率的なクエリ構築とリソース管理技術を使用することで可能です。
 
+**IMAP とは何ですか? POP3 とどう違うのですか?**  
+IMAP（インターネット メッセージ アクセス プロトコル）を使用すると、サーバー上のメールに直接アクセスでき、複数のデバイスから同じアカウントにアクセスできます。一方、POP3（Post Office Protocol 3）では、メッセージをローカル ストレージにダウンロードし、通常はサーバーから削除します。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email を使用して送信者に基づいて電子メールをフィルターするにはどうすればよいですか?**  
+利用する `builder.From.Contains("sender@example.com")` あなたの `ImapQueryBuilder` 特定のアドレスから送信されたメールをフィルタリングします。
 
-{{< /blocks/products/pf/main-container >}}
+**IMAP 接続が繰り返し失敗する場合はどうすればいいですか?**  
+ネットワーク接続を確認し、サーバーの詳細と資格情報を確認し、ファイアウォールの制限によってポート (通常、IMAP の場合は 143) がブロックされていないことを確認します。
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email は大量の電子メールを効率的に処理できますか?**  
+はい、効率的なクエリ構築とリソース管理技術を使用することで可能です。

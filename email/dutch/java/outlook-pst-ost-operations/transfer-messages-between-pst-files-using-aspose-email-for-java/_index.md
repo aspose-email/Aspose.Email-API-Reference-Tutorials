@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u naadloos berichten kunt overbrengen tussen Outlook PST-bestanden met Aspose.Email voor Java. Deze handleiding biedt stapsgewijze instructies, aanbevolen procedures en tips voor probleemoplossing."
-"title": "Berichten overbrengen tussen PST-bestanden met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Berichten overbrengen tussen PST-bestanden met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Berichten overbrengen tussen PST-bestanden met Aspose.Email voor Java
 
 ## Invoering
@@ -169,16 +164,21 @@ In deze tutorial heb je geleerd hoe je berichten kunt overbrengen tussen PST-bes
 Wij moedigen u aan om deze oplossing in uw projecten te implementeren en de verdere mogelijkheden met Aspose.Email voor Java te verkennen!
 
 ## FAQ-sectie
-1. **Kan ik berichten overbrengen tussen PST-bestanden op verschillende machines?**
-   - Ja, zolang de PST-bestanden toegankelijk zijn vanuit de omgeving van uw applicatie.
-2. **Wat moet ik doen als een bericht niet wordt overgebracht?**
-   - Controleer of er fouten in uw code zitten en zorg dat het bronbericht niet beschadigd is.
-3. **Hoe kan ik grote PST-bestanden efficiënt verwerken?**
-   - Maak gebruik van batchverwerking en houd het geheugengebruik nauwlettend in de gaten om uitputting van de bronnen te voorkomen.
-4. **Is het mogelijk om berichten te filteren voordat ze worden verzonden?**
-   - Ja, u kunt aangepaste logica implementeren om berichten te filteren op basis van criteria zoals datum of afzender.
-5. **Kan ik Aspose.Email voor Java gebruiken in een commerciële applicatie?**
-   - Jazeker, maar zorg er dan wel voor dat je de juiste licentie van Aspose krijgt.
+
+**Kan ik berichten overbrengen tussen PST-bestanden op verschillende machines?**  
+Ja, zolang de PST-bestanden toegankelijk zijn vanuit de omgeving van uw applicatie.
+
+**Wat moet ik doen als een bericht niet wordt overgebracht?**  
+Controleer of er fouten in uw code zitten en zorg dat het bronbericht niet beschadigd is.
+
+**Hoe kan ik grote PST-bestanden efficiënt verwerken?**  
+Maak gebruik van batchverwerking en houd het geheugengebruik nauwlettend in de gaten om uitputting van de bronnen te voorkomen.
+
+**Is het mogelijk om berichten te filteren voordat ze worden verzonden?**  
+Ja, u kunt aangepaste logica implementeren om berichten te filteren op basis van criteria zoals datum of afzender.
+
+**Kan ik Aspose.Email voor Java gebruiken in een commerciële applicatie?**  
+Jazeker, maar zorg er dan wel voor dat je de juiste licentie van Aspose krijgt.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)
@@ -187,11 +187,3 @@ Wij moedigen u aan om deze oplossing in uw projecten te implementeren en de verd
 - [Gratis proefperiode](https://releases.aspose.com/email/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

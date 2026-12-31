@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ साप्ताहिक कार्य शेड्यूलर: कैलेंडर और अपॉइंटमेंट्स में महारत हासिल करना
 
 ## परिचय
@@ -144,11 +139,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **सहायता:** चर्चा में शामिल हों या सहायता लें [एस्पोज फोरम](https://forum.aspose.com/c/email/10).
 
 .NET के लिए Aspose.Email का लाभ उठाकर, आप शक्तिशाली शेड्यूलिंग एप्लिकेशन बना सकते हैं जो उत्पादकता बढ़ाते हैं और कार्य प्रबंधन को सुव्यवस्थित करते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

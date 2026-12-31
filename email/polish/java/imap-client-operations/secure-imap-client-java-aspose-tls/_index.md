@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skonfigurować bezpiecznego klienta IMAP w Javie z Aspose.Email, wdrażając szyfrowanie TLS i tryb wielu połączeń w celu zwiększenia bezpieczeństwa i wydajności."
-"title": "Bezpieczna konfiguracja klienta IMAP w Javie przy użyciu Aspose.Email&#58; TLS i przewodnik po połączeniach wielokrotnych"
+"title": "Bezpieczna konfiguracja klienta IMAP w Javie przy użyciu Aspose.Email: TLS i przewodnik po połączeniach wielokrotnych"
 "url": "/pl/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bezpieczna konfiguracja klienta IMAP w Javie przy użyciu Aspose.Email
 
 ## Wstęp
@@ -138,20 +133,20 @@ Wypróbuj te rozwiązania w swoim projekcie już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak sprawdzić, czy mój serwer obsługuje protokół TLS?**
-   - Aby uzyskać informacje na temat obsługiwanych protokołów i portów, skontaktuj się z dostawcą poczty e-mail lub zapoznaj się z dokumentacją serwera.
+**Jak sprawdzić, czy mój serwer obsługuje protokół TLS?**  
+Aby uzyskać informacje na temat obsługiwanych protokołów i portów, skontaktuj się z dostawcą poczty e-mail lub zapoznaj się z dokumentacją serwera.
 
-2. **Co powinienem zrobić, jeśli wystąpią błędy uwierzytelniania?**
-   - Sprawdź, czy dane uwierzytelniające są poprawne i zgodne z danymi używanymi przez innych klientów IMAP, np. Thunderbird lub Outlook.
+**Co powinienem zrobić, jeśli wystąpią błędy uwierzytelniania?**  
+Sprawdź, czy dane uwierzytelniające są poprawne i zgodne z danymi używanymi przez innych klientów IMAP, np. Thunderbird lub Outlook.
 
-3. **Czy mogę dodatkowo dostosować opcje zabezpieczeń?**
-   - Tak, eksploruj `SecurityOptions` aby dostosować ustawienia połączenia do konkretnych wymagań serwera.
+**Czy mogę dodatkowo dostosować opcje zabezpieczeń?**  
+Tak, eksploruj `SecurityOptions` aby dostosować ustawienia połączenia do konkretnych wymagań serwera.
 
-4. **Dlaczego tryb wielokrotnego połączenia ma znaczenie dla wydajności?**
-   - Umożliwia pobieranie wielu wiadomości e-mail jednocześnie, skracając czas oczekiwania i zwiększając przepustowość aplikacji przetwarzających duże ilości danych e-mail.
+**Dlaczego tryb wielokrotnego połączenia ma znaczenie dla wydajności?**  
+Umożliwia pobieranie wielu wiadomości e-mail jednocześnie, skracając czas oczekiwania i zwiększając przepustowość aplikacji przetwarzających duże ilości danych e-mail.
 
-5. **A co jeśli potrzebuję innej wersji Aspose.Email?**
-   - Odwiedź [Pobieranie Aspose](https://releases.aspose.com/email/java/) strona, aby znaleźć inne wersje lub sprawdzić aktualizacje [Strona zakupu](https://purchase.aspose.com/buy).
+**A co jeśli potrzebuję innej wersji Aspose.Email?**  
+Odwiedź [Pobieranie Aspose](https://releases.aspose.com/email/java/) strona, aby znaleźć inne wersje lub sprawdzić aktualizacje [Strona zakupu](https://purchase.aspose.com/buy).
 
 ## Zasoby
 
@@ -161,11 +156,3 @@ Wypróbuj te rozwiązania w swoim projekcie już dziś!
 - **Bezpłatna wersja próbna**: [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia e-mailowego Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

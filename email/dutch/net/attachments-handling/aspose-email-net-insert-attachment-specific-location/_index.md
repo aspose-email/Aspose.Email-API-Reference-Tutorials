@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MSG-bijlagen op een specifieke locatie invoegen met Aspose.Email voor .NET
 
 ## Invoering
@@ -183,11 +178,3 @@ Evalueer de omvang van uw project, inclusief het aantal gebruikers en het volume
 - **Steun**: [Bezoek het Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Door deze werkwijzen in uw projecten te integreren, bent u goed toegerust om e-mailbijlagen nauwkeurig en efficiënt te beheren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

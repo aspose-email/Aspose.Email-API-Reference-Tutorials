@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 库在 Java 中设置 POP3 客户端
 
 ## 介绍
@@ -141,16 +136,21 @@ for (String str : caps) {
 立即尝试在您的项目中实施该解决方案，并探索 Aspose.Email for Java 的全部潜力！
 
 ## 常见问题解答部分
-1. **如何解决连接问题？**
-   - 验证服务器地址、用户名和密码的正确性。
-2. **我可以在没有许可证的情况下使用 Aspose.Email 吗？**
-   - 可以免费试用以进行评估。
-3. **检索服务器功能有哪些好处？**
-   - 它使您能够有效地了解和利用可用的功能。
-4. **Aspose.Email 是否与所有 Java 版本兼容？**
-   - 是的，它支持各种 JDK 版本；确保与您的环境兼容。
-5. **如果遇到问题，我可以在哪里获得支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 获得社区和官方支持。
+
+**如何解决连接问题？**  
+验证服务器地址、用户名和密码的正确性。
+
+**我可以在没有许可证的情况下使用 Aspose.Email 吗？**  
+可以免费试用以进行评估。
+
+**检索服务器功能有哪些好处？**  
+它使您能够有效地了解和利用可用的功能。
+
+**Aspose.Email 是否与所有 Java 版本兼容？**  
+是的，它支持各种 JDK 版本；确保与您的环境兼容。
+
+**如果遇到问题，我可以在哪里获得支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 获得社区和官方支持。
 
 ## 资源
 - **文档**： [Aspose 电子邮件文档](https://reference.aspose.com/email/java/)
@@ -160,11 +160,3 @@ for (String str : caps) {
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 有了这些资源，您就可以开始使用 Aspose.Email 在 Java 应用程序中集成和优化电子邮件处理了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

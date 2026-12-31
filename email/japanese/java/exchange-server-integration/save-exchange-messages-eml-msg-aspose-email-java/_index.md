@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Exchange メッセージを EML/MSG として保存する方法
 
 ## 導入
@@ -234,11 +229,3 @@ A2: `saveMessage` 方法から `IEWSClient` メッセージ URI と出力パス�
 
 **Q3: Aspose.Email を Microsoft 以外の電子メール サーバーで使用できますか?**
 A3: はい、Aspose.Email は IMAP、POP3、SMTP などの複数のプロトコルをサポートしており、さまざまな電子メール システムに幅広く対応できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

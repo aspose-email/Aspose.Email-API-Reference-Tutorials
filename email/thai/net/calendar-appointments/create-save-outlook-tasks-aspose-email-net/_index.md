@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกงาน Outlook โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ task.Save(outputPath, TaskSaveFormat.Msg);
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 ด้วยทรัพยากรเหล่านี้ คุณพร้อมที่จะควบคุมพลังของ Aspose.Email สำหรับ .NET ในเวิร์กโฟลว์การจัดการงานของคุณแล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

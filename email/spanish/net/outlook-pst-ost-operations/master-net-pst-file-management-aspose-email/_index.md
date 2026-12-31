@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a crear, administrar y buscar archivos PST de forma eficiente con Aspose.Email para .NET. Automatice sus flujos de trabajo de correo electrónico sin problemas."
-"title": "Domine la gestión de archivos PST .NET con Aspose.Email&#58; una guía completa"
+"title": "Domine la gestión de archivos PST .NET con Aspose.Email: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión de archivos PST .NET con Aspose.Email
 
 ## Introducción
@@ -90,11 +85,4 @@ Utilice la biblioteca Aspose.Email para crear un nuevo archivo PST con una carpe
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

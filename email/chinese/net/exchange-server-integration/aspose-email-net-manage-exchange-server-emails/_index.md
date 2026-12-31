@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "使用 Aspose.Email for .NET 掌握 Exchange Server 上的电子邮件管理。学习如何有效地创建、验证和检索电子邮件。"
-"title": "Aspose.Email .NET&#58; Exchange Server 上的高效电子邮件管理"
+"title": "Aspose.Email .NET: Exchange Server 上的高效电子邮件管理"
 "url": "/zh/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 管理 Exchange Server 上的电子邮件
 
 ## 介绍
@@ -151,20 +146,21 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 探索 Aspose.Email 的更多功能，例如日历集成或联系人管理，以充分利用其在您的应用程序中的潜力。
 
 ## 常见问题解答部分
-1. **如何为 Aspose.Email 设置临时许可证？**
-   - 访问 [临时执照](https://purchase.aspose.com/temporary-license/) 页面并按照提供的说明进行操作。
 
-2. **哪些版本的 .NET 与 Aspose.Email 兼容？**
-   - Aspose.Email 支持 .NET Framework 4.0 或更高版本和 .NET Core。
+**如何为 Aspose.Email 设置临时许可证？**  
+访问 [临时执照](https://purchase.aspose.com/temporary-license/) 页面并按照提供的说明进行操作。
 
-3. **我可以使用 Aspose.Email 管理 Exchange Server 上的日历吗？**
-   - 是的，Aspose.Email 为管理日历事件提供了广泛的支持。
+**哪些版本的 .NET 与 Aspose.Email 兼容？**  
+Aspose.Email 支持 .NET Framework 4.0 或更高版本和 .NET Core。
 
-4. **如何使用 Aspose.Email 处理电子邮件操作期间的错误？**
-   - 在代码周围实现 try-catch 块并参考 [文档](https://reference.aspose.com/email/net/) 以获得特定的错误处理技术。
+**我可以使用 Aspose.Email 管理 Exchange Server 上的日历吗？**  
+是的，Aspose.Email 为管理日历事件提供了广泛的支持。
 
-5. **是否可以将 Aspose.Email 集成到 Web 应用程序中？**
-   - 当然，Aspose.Email 可以无缝集成到 ASP.NET 应用程序中。
+**如何使用 Aspose.Email 处理电子邮件操作期间的错误？**  
+在代码周围实现 try-catch 块并参考 [文档](https://reference.aspose.com/email/net/) 以获得特定的错误处理技术。
+
+**是否可以将 Aspose.Email 集成到 Web 应用程序中？**  
+当然，Aspose.Email 可以无缝集成到 ASP.NET 应用程序中。
 
 ## 资源
 - **文档：** 探索详细指南和 API 参考 [Aspose 文档](https://reference。aspose.com/email/net/).
@@ -172,11 +168,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **购买许可证：** 通过以下方式获得永久许可证 [购买页面](https://purchase。aspose.com/buy).
 - **免费试用：** 开始免费试用，评估功能 [免费试用](https://releases。aspose.com/email/net/).
 - **临时执照：** 在评估期间申请临时许可证以获得完全访问权限。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

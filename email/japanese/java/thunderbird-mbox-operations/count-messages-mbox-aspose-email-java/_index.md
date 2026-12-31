@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java を使用して MBOX ファイル内のメッセージをカウントする: 包括的なガイド
 
 ## 導入
@@ -145,11 +140,3 @@ A5: 提供されている追加の方法を調べる `MboxrdStorageReader` メ�
 - **無料トライアル**： [Aspose Email 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose フォーラム サポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Belirli ölçütlere göre Microsoft Exchange Server'dan görevleri almak için Aspose.Email for .NET kullanarak verimli bir EWS istemcisinin nasıl kurulacağını öğrenin."
-"title": "Aspose.Email for .NET ile Ana Görev Yönetimi&#58; Verimli EWS İstemcisi Kurulumu ve Görev Alma"
+"title": "Aspose.Email for .NET ile Ana Görev Yönetimi: Verimli EWS İstemcisi Kurulumu ve Görev Alma"
 "url": "/tr/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Görev Yönetiminde Ustalaşın
 ## giriiş
 Günümüzün hızlı tempolu çalışma ortamlarında, özellikle Microsoft Exchange Server ile arayüz oluştururken, verimli görev yönetimi hayati önem taşır. Bu eğitim, bir EWS istemcisi ayarlayarak ve görevleri belirli ölçütlere göre getirerek Aspose.Email for .NET kullanarak görev alma işleminin nasıl otomatikleştirileceğini gösterir.
@@ -179,27 +174,24 @@ Artık Aspose.Email for .NET ile bir EWS istemcisini nasıl kuracağınızı ve 
 Bu çözümleri bugün projelerinize uygulamaya çalışın ve görev yönetimi süreçlerinizi ne kadar kolaylaştırdıklarını görün!
 
 ## SSS Bölümü
-1. **Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**
-   - Sağlanan kimlik bilgilerinin doğru olduğundan ve EWS'ye erişim için gerekli izinlere sahip olduğundan emin olun.
-2. **Bu kurulumu kullanarak birden fazla posta kutusundan görev alabilir miyim?**
-   - Evet, değiştirerek `mailboxUri` farklı posta kutularına işaret etmek için.
-3. **Sunucum SSL/TLS bağlantılarına ihtiyaç duyarsa ne olur?**
-   - Gerektiğinde güvenli bağlantıları zorunlu kılmak için ağ istemcinizi yapılandırın.
-4. **Aspose.Email for .NET tüm Exchange sürümleriyle uyumlu mudur?**
-   - Birden fazla sürümü destekler, ancak her zaman belgelerde belirli sürüm uyumluluğunu kontrol edin.
-5. **EWS ile bağlantı sorunlarını nasıl giderebilirim?**
-   - Sunucu kullanılabilirliğini ve ağ yapılandırmalarını doğrulayın; ayrıntılı hata mesajları için günlükleri inceleyin.
+
+**Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**  
+Sağlanan kimlik bilgilerinin doğru olduğundan ve EWS'ye erişim için gerekli izinlere sahip olduğundan emin olun.
+
+**Bu kurulumu kullanarak birden fazla posta kutusundan görev alabilir miyim?**  
+Evet, değiştirerek `mailboxUri` farklı posta kutularına işaret etmek için.
+
+**Sunucum SSL/TLS bağlantılarına ihtiyaç duyarsa ne olur?**  
+Gerektiğinde güvenli bağlantıları zorunlu kılmak için ağ istemcinizi yapılandırın.
+
+**Aspose.Email for .NET tüm Exchange sürümleriyle uyumlu mudur?**  
+Birden fazla sürümü destekler, ancak her zaman belgelerde belirli sürüm uyumluluğunu kontrol edin.
+
+**EWS ile bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu kullanılabilirliğini ve ağ yapılandırmalarını doğrulayın; ayrıntılı hata mesajları için günlükleri inceleyin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
 - [İndirmek](https://releases.aspose.com/email/net/)
 - [Satın almak](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

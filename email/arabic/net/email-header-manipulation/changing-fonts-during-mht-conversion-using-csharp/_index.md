@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير الخطوط أثناء تحويل MHT باستخدام C#
-
 
 في عصرنا الرقمي، يلعب تنسيق المستندات وعرضها دورًا حاسمًا في إيصال المعلومات بفعالية. عند التواصل عبر البريد الإلكتروني، يُعدّ ضمان ظهور رسائلك الإلكترونية بشكل متسق واحترافي أمرًا بالغ الأهمية. سترشدك هذه المقالة خلال عملية تغيير الخطوط أثناء تحويل MHT (MIME HTML) باستخدام C# مع مكتبة Aspose.Email لـ .NET.
 
@@ -114,11 +107,3 @@ message.Save("output.mht", SaveOptions.DefaultMhtml);
 ### 5. هل يمكنني أتمتة عملية تغيير الخط في تطبيقاتي؟
 
    نعم، يمكنك أتمتة تغييرات الخطوط في تطبيقاتك بدمج Aspose.Email لـ .NET في برمجتك. يتيح لك هذا تخصيص الخطوط ديناميكيًا بناءً على منطق تطبيقك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

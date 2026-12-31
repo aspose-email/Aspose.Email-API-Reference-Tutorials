@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po zarządzaniu wiadomościami IMAP w Javie z Aspose.Email
 
 dzisiejszym cyfrowym środowisku efektywne zarządzanie wiadomościami e-mail za pomocą programowania jest niezbędne zarówno dla deweloperów, jak i firm. Automatyzacja przepływów pracy z wiadomościami e-mail lub integrowanie funkcji wiadomości e-mail z aplikacjami wymaga potężnych narzędzi. Ten przewodnik zawiera dokładny przewodnik po korzystaniu z Aspose.Email for Java w celu tworzenia, zarządzania i interakcji z folderami IMAP.
@@ -206,21 +201,17 @@ W tym przewodniku opisano, jak używać Aspose.Email for Java do efektywnego zar
 
 ## Sekcja FAQ
 
-1. **Jak sobie radzić z błędami połączenia IMAP?**
-   - Sprawdź poprawność danych uwierzytelniających serwera i łączność sieciową.
-2. **Czy mogę używać tej biblioteki z innymi protokołami pocztowymi, np. SMTP?**
-   - Tak, Aspose.Email obsługuje także SMTP i inne protokoły.
-3. **Co zrobić, jeśli mój serwer wymaga uwierzytelnienia OAuth?**
-   - Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/email/java/) do skonfigurowania protokołu OAuth.
-4. **Jak mogę efektywnie zarządzać dużą liczbą wiadomości e-mail?**
-   - Wdrożenie przetwarzania wsadowego i optymalizacja ponownego wykorzystania połączeń.
-5. **Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**
-   - Tak, jest zaprojektowany tak, aby dostosowywać się do potrzeb biznesowych i obsługuje wiele zaawansowanych funkcji.
+**Jak sobie radzić z błędami połączenia IMAP?**  
+Sprawdź poprawność danych uwierzytelniających serwera i łączność sieciową.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Czy mogę używać tej biblioteki z innymi protokołami pocztowymi, np. SMTP?**  
+Tak, Aspose.Email obsługuje także SMTP i inne protokoły.
 
-{{< /blocks/products/pf/main-container >}}
+**Co zrobić, jeśli mój serwer wymaga uwierzytelnienia OAuth?**  
+Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/email/java/) do skonfigurowania protokołu OAuth.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Jak mogę efektywnie zarządzać dużą liczbą wiadomości e-mail?**  
+Wdrożenie przetwarzania wsadowego i optymalizacja ponownego wykorzystania połączeń.
 
-{{< blocks/products/products-backtop-button >}}
+**Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**  
+Tak, jest zaprojektowany tak, aby dostosowywać się do potrzeb biznesowych i obsługuje wiele zaawansowanych funkcji.

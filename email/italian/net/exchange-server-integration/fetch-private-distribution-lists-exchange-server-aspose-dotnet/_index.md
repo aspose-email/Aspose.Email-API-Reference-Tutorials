@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come recuperare in modo efficiente liste di distribuzione private e i relativi membri da un server Exchange utilizzando Aspose.Email per .NET. Semplifica la gestione della posta elettronica nelle tue applicazioni con questa guida dettagliata."
-"title": "Come recuperare elenchi di distribuzione privati da Exchange Server utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come recuperare elenchi di distribuzione privati da Exchange Server utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare elenchi di distribuzione privati da Exchange Server utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -68,11 +63,4 @@ Per prima cosa, crea un'istanza di `IEWSClient` fornendo l'URL del server e i de
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

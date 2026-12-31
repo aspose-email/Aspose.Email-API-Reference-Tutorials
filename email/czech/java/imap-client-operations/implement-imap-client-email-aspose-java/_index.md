@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace klienta IMAP a vytváření e-mailů pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -175,11 +170,3 @@ Pro více informací se podívejte na následující zdroje:
 - **Fórum podpory:** [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Experimentujte s těmito nástroji a technikami a vylepšete e-mailové funkce svých Java aplikací ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

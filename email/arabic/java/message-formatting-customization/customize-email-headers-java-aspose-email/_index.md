@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تخصيص عناوين البريد الإلكتروني في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -143,20 +138,20 @@ message.addHeader("X-Custom-Header", "HeaderValue");
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ Java؟**
-   - مكتبة شاملة لإنشاء رسائل البريد الإلكتروني وإرسالها وإدارتها في تطبيقات Java.
+**ما هو Aspose.Email لـ Java؟**  
+مكتبة شاملة لإنشاء رسائل البريد الإلكتروني وإرسالها وإدارتها في تطبيقات Java.
 
-2. **كيف أقوم بتعيين رؤوس مخصصة في البريد الإلكتروني؟**
-   - استخدم `addHeader` طريقة `MailMessage` الفئة لتشمل أي بيانات وصفية إضافية.
+**كيف أقوم بتعيين رؤوس مخصصة في البريد الإلكتروني؟**  
+استخدم `addHeader` طريقة `MailMessage` الفئة لتشمل أي بيانات وصفية إضافية.
 
-3. **هل يمكنني استخدام Aspose.Email لعمليات البريد الإلكتروني بالجملة؟**
-   - نعم، ولكن تأكد من تحسين الأداء وإدارة الموارد بشكل فعال.
+**هل يمكنني استخدام Aspose.Email لعمليات البريد الإلكتروني بالجملة؟**  
+نعم، ولكن تأكد من تحسين الأداء وإدارة الموارد بشكل فعال.
 
-4. **أين يمكنني العثور على مزيد من المعلومات حول استخدام Aspose.Email؟**
-   - قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/java/) للحصول على إرشادات مفصلة ومراجع API.
+**أين يمكنني العثور على مزيد من المعلومات حول استخدام Aspose.Email؟**  
+قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/java/) للحصول على إرشادات مفصلة ومراجع API.
 
-5. **ماذا لو لم يتم إرسال رسائل البريد الإلكتروني الخاصة بي بشكل صحيح؟**
-   - تأكد من تعيين جميع الحقول المطلوبة واتباع التنسيقات الصالحة، وخاصة عناوين البريد الإلكتروني والرؤوس.
+**ماذا لو لم يتم إرسال رسائل البريد الإلكتروني الخاصة بي بشكل صحيح؟**  
+تأكد من تعيين جميع الحقول المطلوبة واتباع التنسيقات الصالحة، وخاصة عناوين البريد الإلكتروني والرؤوس.
 
 ## موارد
 
@@ -166,11 +161,3 @@ message.addHeader("X-Custom-Header", "HeaderValue");
 - **نسخة تجريبية مجانية:** [جرب Aspose Email مجانًا](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

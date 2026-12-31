@@ -77,10 +77,6 @@ url: /es/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un pie de página y personalizar los encabezados SMTP en Java
 
 ## Introducción
@@ -216,10 +212,3 @@ client.send(message);
 - [Cómo agregar encabezados en correo Java con Aspose.Email](/email/java/customizing-email-headers/)
 - [Cómo enviar correos usando Aspose.Email en Java&#58; Guía completa para operaciones del cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Crear y configurar mensaje de correo Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

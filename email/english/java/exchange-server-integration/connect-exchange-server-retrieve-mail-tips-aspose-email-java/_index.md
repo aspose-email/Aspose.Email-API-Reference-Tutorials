@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect to an Exchange Server and Retrieve Mail Tips Using Aspose.Email for Java
 
 In today's fast-paced business environment, managing email communication efficiently is crucial. Many organizations face challenges when handling large volumes of emails and ensuring smooth delivery. Connecting to an Exchange server can help streamline these processes by automating tasks such as retrieving mail tips, which provide valuable insights into the status of your emails. In this tutorial, we'll explore how you can leverage Aspose.Email for Java to connect to an Exchange Server and retrieve Mail Tips efficiently.
@@ -192,11 +187,3 @@ A: Yes, it is designed with enterprise-level features and robust performance cap
 ## Resources
 - **Documentation**: For detailed API references and guides, visit [Aspose Email Documentation](https://reference.aspose.com/email/java/).
 - **Download**: Get the latest version of Aspose.Email for Java from [Aspose Downloads](https://releases.aspose.com/email/java/) or via Maven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

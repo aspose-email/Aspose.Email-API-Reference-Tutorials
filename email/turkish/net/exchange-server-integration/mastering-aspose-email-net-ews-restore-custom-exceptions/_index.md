@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Özel istisna işleme ve Exchange Web Hizmetleri entegrasyonunu içeren Aspose.Email for .NET'i kullanarak e-posta geri yüklemesini etkili bir şekilde nasıl yöneteceğinizi öğrenin."
-"title": "Master Aspose.Email .NET&#58; Özel İstisnalarla EWS Restore'u Uygulayın"
+"title": "Master Aspose.Email .NET: Özel İstisnalarla EWS Restore'u Uygulayın"
 "url": "/tr/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Özel İstisnalarla EWS Geri Yüklemeyi Uygulayın
 
 ## giriiş
@@ -192,17 +187,12 @@ Bu öğreticiyi takip ederek, belirli senaryoları ele almak için özel istisna
 Bir sonraki adımı atmaya hazır mısınız? Bu stratejileri projelerinize uygulayın ve e-posta yönetiminin sorunsuz bir şekilde gerçekleşmesini deneyimleyin!
 
 ## SSS Bölümü
-1. **.NET'te özel istisna nedir?**
-   - Belirli senaryolara göre uyarlanmış, kullanıcı tanımlı bir hata işleme mekanizması.
-2. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Paketi projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
-3. **Aspose.Email'i .NET Framework'ün eski sürümleriyle kullanabilir miyim?**
-   - Evet, ancak kütüphanenin belgelerini kontrol ederek uyumluluğundan emin olun.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**.NET'te özel istisna nedir?**  
+Belirli senaryolara göre uyarlanmış, kullanıcı tanımlı bir hata işleme mekanizması.
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Paketi projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email'i .NET Framework'ün eski sürümleriyle kullanabilir miyim?**  
+Evet, ancak kütüphanenin belgelerini kontrol ederek uyumluluğundan emin olun.

@@ -10,12 +10,6 @@ url: /pt/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Cabeçalhos em Email Java com Aspose.Email
 
 Os cabeçalhos de email são a espinha dorsal invisível de qualquer mensagem, informando aos servidores de correio e aos clientes *quem a enviou, como deve ser roteada e como deve ser tratada*. Se você precisa **adicionar cabeçalhos** a um email Java — seja para melhorar a entregabilidade, inserir dados de rastreamento ou atender a padrões corporativos — Aspose.Email for Java oferece uma maneira limpa e programática de fazer isso. Neste tutorial, percorreremos os cenários mais comuns, desde a definição de campos padrão como `Priority` até a inserção de cabeçalhos personalizados `X‑` e até a aplicação de assinaturas DKIM.
@@ -113,11 +107,3 @@ A: Tecnicamente não, mas mantenha o tamanho total razoável (menos de 8 KB) p
 **Última Atualização:** 2026-03-31  
 **Testado com:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

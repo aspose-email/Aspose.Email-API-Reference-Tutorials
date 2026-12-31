@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a spravovat schůzky ve formátu ICS pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -196,11 +191,3 @@ A5: Ujistěte se, že je cesta k souboru správná, formát souboru je platný a
 - **Podpora**: [Fórum Aspose - e-mailová sekce](https://forum.aspose.com/c/email/10)
 
 S tímto komplexním průvodcem jste dobře vybaveni k implementaci a správě schůzek ICS pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

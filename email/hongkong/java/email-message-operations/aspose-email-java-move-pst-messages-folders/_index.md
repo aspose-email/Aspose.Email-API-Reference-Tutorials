@@ -26,14 +26,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -60,11 +52,6 @@ url: /zh-hant/java/email-message-operations/aspose-email-java-move-pst-messages-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email Java 移動 pst 資料夾和訊息
 
 在需要重新整理大型 Outlook PST 檔案時，高效的電子郵件管理至關重要。在本教學中，您將學習如何使用 Aspose.Email for Java 以程式方式 **移動 pst** 資料夾和訊息，實現自動化清理、遷移和歸檔，而無需啟動 Outlook。完整 API 詳細資訊請參閱 [Aspose Email Java Reference](https://reference.aspose.com/email/java/).
@@ -128,7 +115,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### 步驟 1：載入 PST 檔案
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### 步驟 2：存取預定義資料夾
 - **收件匣資料夾**：  
@@ -136,7 +123,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
     ```  
 - **已刪除項目資料夾**：  
-  ```java
+```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
 FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
 ```  
@@ -196,21 +183,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### 步驟 2：移動所有子資料夾
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### 將子資料夾的所有內容移動至 PST 中的另一個資料夾
 `moveAllContents`（使用 `moveItem` 的自訂迴圈）可重新定位子資料夾內的所有訊息。
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### 步驟 1：存取來源與目標資料夾
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### 步驟 2：從收件匣取得特定子資料夾
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### 步驟 3：移動子資料夾的所有內容
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## 實務應用
 Moving pst folders and messages is useful for:
@@ -265,17 +246,8 @@ Moving pst folders and messages is useful for:
 **測試環境：** Aspose.Email for Java 25.4 (JDK 16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Email for Java 大量更新 PST 訊息：完整指南](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [如何使用 Aspose.Email for Java 提取 Outlook PST 訊息：完整指南](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [使用 Aspose.Email for Java 在 PST 檔案之間傳輸訊息：完整指南](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

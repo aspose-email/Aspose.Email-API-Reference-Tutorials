@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt benoemde MAPI-eigenschappen uit e-mails en bijlagen kunt extraheren met Aspose.Email voor Java. Deze stapsgewijze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Lees Named MAPI-eigenschappen in Java met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "Lees Named MAPI-eigenschappen in Java met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benoemde MAPI-eigenschappen lezen met Aspose.Email in Java
 
 ## Invoering
@@ -195,17 +190,11 @@ Probeer het eens! De implementatie van deze oplossing kan de manier waarop u e-m
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote e-mails efficiënt met Aspose.Email?**
-   - Gebruik streaming-API's om bijlagen te verwerken zonder dat u hele bestanden in het geheugen hoeft te laden.
-2. **Kan ik eigenschappen van meerdere bijlagen tegelijkertijd lezen?**
-   - Ja, u kunt over de bijlageverzameling itereren en voor elk item een vergelijkbare logica voor eigenschapsextractie toepassen.
-3. **Wat als mijn applicatie e-mails in andere formaten dan MSG of EML moet verwerken?**
-   - Aspose.Email ondersteunt verschillende e-mailformaten; zie [Aspose's documentatie](https://docs.aspose.com/email/java/) voor details.
+**Hoe verwerk ik grote e-mails efficiënt met Aspose.Email?**  
+Gebruik streaming-API's om bijlagen te verwerken zonder dat u hele bestanden in het geheugen hoeft te laden.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Kan ik eigenschappen van meerdere bijlagen tegelijkertijd lezen?**  
+Ja, u kunt over de bijlageverzameling itereren en voor elk item een vergelijkbare logica voor eigenschapsextractie toepassen.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Wat als mijn applicatie e-mails in andere formaten dan MSG of EML moet verwerken?**  
+Aspose.Email ondersteunt verschillende e-mailformaten; zie [Aspose's documentatie](https://docs.aspose.com/email/java/) voor details.

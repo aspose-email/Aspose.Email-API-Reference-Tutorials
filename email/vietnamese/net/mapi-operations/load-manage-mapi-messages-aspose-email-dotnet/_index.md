@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và quản lý tin nhắn MAPI bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm cách tải tin nhắn MAPI, tạo ghi chú và quản lý tệp PST."
-"title": "Tải và quản lý tin nhắn MAPI với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tải và quản lý tin nhắn MAPI với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/mapi-operations/load-manage-mapi-messages-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và quản lý tin nhắn MAPI với Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -136,11 +131,4 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // Tạo thư mục 'Ghi chú' để lưu trữ ghi chú của bạn.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

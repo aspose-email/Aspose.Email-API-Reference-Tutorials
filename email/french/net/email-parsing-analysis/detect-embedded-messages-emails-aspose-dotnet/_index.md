@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment détecter les messages intégrés dans les e-mails avec Aspose.Email pour .NET
 
 ## Introduction
@@ -148,16 +143,20 @@ Prêt à développer vos compétences ? Essayez dès aujourd'hui d'intégrer ce
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Email pour .NET avec des versions plus anciennes de .NET Frameworks ?**
-   - Oui, mais assurez-vous de la compatibilité en vérifiant la documentation d'Aspose pour les frameworks pris en charge.
-2. **Comment gérer plusieurs messages intégrés dans un e-mail ?**
-   - Parcourez la collection de pièces jointes et appliquez la logique de détection à chaque pièce jointe.
-3. **Existe-t-il une limite au nombre d'e-mails que je peux traiter avec Aspose.Email ?**
-   - Non, mais les performances peuvent varier en fonction des ressources système et de la complexité des e-mails.
-4. **Que dois-je faire si la vérification du message intégré renvoie faux mais que je soupçonne qu'un e-mail est imbriqué ?**
-   - Vérifiez que le type de contenu de la pièce jointe correspond aux normes attendues pour les messages intégrés.
-5. **Puis-je utiliser Aspose.Email pour gérer les pièces jointes autrement que pour détecter les messages ?**
-   - Absolument ! Aspose.Email offre une large gamme de fonctionnalités pour gérer différents types de pièces jointes et fonctionnalités de messagerie.
+**Puis-je utiliser Aspose.Email pour .NET avec des versions plus anciennes de .NET Frameworks ?**  
+Oui, mais assurez-vous de la compatibilité en vérifiant la documentation d'Aspose pour les frameworks pris en charge.
+
+**Comment gérer plusieurs messages intégrés dans un e-mail ?**  
+Parcourez la collection de pièces jointes et appliquez la logique de détection à chaque pièce jointe.
+
+**Existe-t-il une limite au nombre d'e-mails que je peux traiter avec Aspose.Email ?**  
+Non, mais les performances peuvent varier en fonction des ressources système et de la complexité des e-mails.
+
+**Que dois-je faire si la vérification du message intégré renvoie faux mais que je soupçonne qu'un e-mail est imbriqué ?**  
+Vérifiez que le type de contenu de la pièce jointe correspond aux normes attendues pour les messages intégrés.
+
+**Puis-je utiliser Aspose.Email pour gérer les pièces jointes autrement que pour détecter les messages ?**  
+Absolument ! Aspose.Email offre une large gamme de fonctionnalités pour gérer différents types de pièces jointes et fonctionnalités de messagerie.
 
 ## Ressources
 - **Documentation**: [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ Prêt à développer vos compétences ? Essayez dès aujourd'hui d'intégrer ce
 - **Essai gratuit**: [Commencez par un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Visitez le forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

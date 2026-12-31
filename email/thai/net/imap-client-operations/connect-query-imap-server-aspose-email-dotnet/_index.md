@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเชื่อมต่อและสอบถามเซิร์ฟเวอร์ IMAP โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การเชื่อมต่อ เทคนิคการสอบถาม และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "การเชื่อมต่อและการสอบถามเซิร์ฟเวอร์ IMAP ด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การเชื่อมต่อและการสอบถามเซิร์ฟเวอร์ IMAP ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเชื่อมต่อและการสอบถามเซิร์ฟเวอร์ IMAP ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -238,11 +233,3 @@ Aspose.Email สำหรับ .NET นำเสนอกรณีการใ�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 หากทำตามบทช่วยสอนนี้ คุณก็พร้อมที่จะเริ่มบูรณาการฟังก์ชัน IMAP เข้ากับแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.Email แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

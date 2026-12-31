@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení výchozího kódování textu pomocí Aspose.Email v .NET: Váš kompletní průvodce
 
 ## Zavedení
@@ -180,11 +175,3 @@ Ujistěte se, že zvolené kódování podporuje všechny znaky ve vašem obsahu
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto návodu jste nyní dobře vybaveni k implementaci a optimalizaci kódování textu ve vašich e-mailových aplikacích pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

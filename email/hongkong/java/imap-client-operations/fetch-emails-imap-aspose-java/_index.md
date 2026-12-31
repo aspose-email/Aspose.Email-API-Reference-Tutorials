@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 從 IMAP 伺服器取得電子郵件：逐步指南
 
 ## 介紹
@@ -150,16 +145,21 @@ Aspose.Email for Java 為各種用例提供了多功能解決方案：
 不妨探索 Aspose.Email 的更多進階功能，例如處理附件或與其他電子郵件協定（如 POP3 和 SMTP）整合。立即行動，實施這些解決方案，簡化您的電子郵件處理任務！
 
 ## 常見問題部分（H2）
-1. **使用 Aspose.Email for Java 的主要好處是什麼？**
-   - 它簡化了與電子郵件伺服器的連接以及以程式設計方式管理電子郵件，從而提高了工作效率。
-2. **如何處理取得電子郵件時的錯誤？**
-   - 在程式碼周圍實作錯誤處理機制（例如 try-catch 區塊），以便優雅地管理異常。
-3. **我可以將 Aspose.Email 與其他 Java 框架（如 Spring Boot）一起使用嗎？**
-   - 是的，它可以整合到各種基於 Java 的應用程式中，以實現無縫電子郵件管理。
-4. **Aspose.Email 支援哪些安全協定？**
-   - 它支援 SSL/TLS 加密協定以確保安全連線。
-5. **獲取大量電子郵件時如何優化效能？**
-   - 利用批次和高效的記憶體管理技術來提高效能。
+
+**使用 Aspose.Email for Java 的主要好處是什麼？**  
+它簡化了與電子郵件伺服器的連接以及以程式設計方式管理電子郵件，從而提高了工作效率。
+
+**如何處理取得電子郵件時的錯誤？**  
+在程式碼周圍實作錯誤處理機制（例如 try-catch 區塊），以便優雅地管理異常。
+
+**我可以將 Aspose.Email 與其他 Java 框架（如 Spring Boot）一起使用嗎？**  
+是的，它可以整合到各種基於 Java 的應用程式中，以實現無縫電子郵件管理。
+
+**Aspose.Email 支援哪些安全協定？**  
+它支援 SSL/TLS 加密協定以確保安全連線。
+
+**獲取大量電子郵件時如何優化效能？**  
+利用批次和高效的記憶體管理技術來提高效能。
 
 ## 資源
 - [Aspose 電子郵件文檔](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Aspose.Email for Java 為各種用例提供了多功能解決方案：
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

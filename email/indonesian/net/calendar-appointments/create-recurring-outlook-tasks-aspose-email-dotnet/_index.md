@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengotomatiskan tugas berulang di Microsoft Outlook menggunakan Aspose.Email untuk .NET. Panduan ini mencakup instalasi, pengaturan, dan aplikasi praktis."
-"title": "Membuat Tugas Outlook Berulang dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Tugas Outlook Berulang dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Tugas Berulang Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -197,11 +192,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur yang lebih canggih seperti
 - **Forum Dukungan**: [Komunitas Aspose](https://forum.aspose.com/c/email/10)
 
 Jangan ragu untuk bereksperimen dengan kode dan menyesuaikannya agar sesuai dengan kebutuhan spesifik Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

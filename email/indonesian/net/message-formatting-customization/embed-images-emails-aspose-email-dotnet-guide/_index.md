@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menyematkan gambar dalam email menggunakan Aspose.Email untuk .NET dengan panduan lengkap ini. Tingkatkan pemasaran email Anda dengan mengintegrasikan konten visual secara mulus."
-"title": "Menyisipkan Gambar dalam Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menyisipkan Gambar dalam Email Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyisipkan Gambar dalam Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap Langkah demi Langkah
 
 Pemasaran email merupakan bagian penting dari komunikasi bisnis modern, dan membuat email Anda menarik secara visual dapat meningkatkan tingkat keterlibatan secara signifikan. Salah satu cara untuk mencapainya adalah dengan menyematkan gambar langsung ke dalam konten email Anda. Tutorial ini akan memandu Anda melalui proses penyematan gambar dalam email menggunakan Aspose.Email untuk .NET.
@@ -193,11 +188,3 @@ Beberapa klien memblokir gambar secara default. Pastikan pengguna Anda mengaktif
 - **Uji Coba Gratis:** [Dapatkan Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

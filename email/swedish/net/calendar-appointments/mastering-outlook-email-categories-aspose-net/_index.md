@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hanterar och kategoriserar dina e-postmeddelanden i Outlook med Aspose.Email för .NET. Följ den här guiden för att förbättra organisationen och produktiviteten av e-post."
-"title": "Bemästra Outlook e-postkategorier med Aspose.Email .NET &#5; En omfattande guide"
+"title": "Bemästra Outlook e-postkategorier med Aspose.Email .NET: En omfattande guide"
 "url": "/sv/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Outlook-e-postkategorier med Aspose.Email .NET: En omfattande guide
 
 ## Introduktion
@@ -148,17 +143,20 @@ Redo att implementera? Börja experimentera med de medföljande kodavsnitten och
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek utformat för att hantera e-poståtgärder i .NET-applikationer, inklusive hantering av Outlook-meddelanden.
-   
-2. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd NuGet-pakethanterare eller .NET CLI enligt beskrivningen i installationsavsnittet.
-3. **Kan jag använda en gratis provperiod av Aspose.Email?**
-   - Ja, du kan ladda ner en tillfällig licens för att utvärdera dess funktioner.
-4. **Vilka är några vanliga problem när man sätter kategorier?**
-   - Felaktiga sökvägar och felaktiga kategorinamn är vanliga problem; se till att de är noggranna för att undvika fel.
-5. **Hur kan jag optimera prestandan med Aspose.Email?**
-   - Fokusera på effektiv minnesanvändning, särskilt vid bearbetning av stora volymer meddelanden.
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek utformat för att hantera e-poståtgärder i .NET-applikationer, inklusive hantering av Outlook-meddelanden.
+
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd NuGet-pakethanterare eller .NET CLI enligt beskrivningen i installationsavsnittet.
+
+**Kan jag använda en gratis provperiod av Aspose.Email?**  
+Ja, du kan ladda ner en tillfällig licens för att utvärdera dess funktioner.
+
+**Vilka är några vanliga problem när man sätter kategorier?**  
+Felaktiga sökvägar och felaktiga kategorinamn är vanliga problem; se till att de är noggranna för att undvika fel.
+
+**Hur kan jag optimera prestandan med Aspose.Email?**  
+Fokusera på effektiv minnesanvändning, särskilt vid bearbetning av stora volymer meddelanden.
 
 ## Resurser
 
@@ -167,11 +165,3 @@ Redo att implementera? Börja experimentera med de medföljande kodavsnitten och
 - **Köplicens:** [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Testa Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Supportforum:** [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

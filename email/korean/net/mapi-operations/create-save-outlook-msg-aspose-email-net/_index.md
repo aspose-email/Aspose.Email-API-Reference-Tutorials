@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook MSG 파일을 만들고 저장하는 방법을 알아보세요. 이 가이드에서는 설정, 코딩 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Outlook MSG 파일 만들기 및 저장하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Outlook MSG 파일 만들기 및 저장하기: 종합 가이드"
 "url": "/ko/net/mapi-operations/create-save-outlook-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook MSG 파일을 만들고 저장하는 방법
 
 ## 소개
@@ -158,11 +153,3 @@ A: .NET 환경이 올바르게 설정되어 있는지 확인하세요. Aspose.Em
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 코드를 실험하고 더욱 자세히 알아보며 Aspose.Email for .NET이 제공하는 모든 기능을 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

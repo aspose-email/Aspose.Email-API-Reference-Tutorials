@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رسالة بريد جديدة في C#
-
 
 هل ترغب في تحسين تطبيق C# الخاص بك بإضافة إمكانية إرسال رسائل البريد الإلكتروني برمجيًا؟ بفضل قوة Aspose.Email لـ .NET، يمكنك دمج وظائف البريد الإلكتروني بسلاسة في تطبيقك. في هذا الدليل التفصيلي، سنشرح لك عملية إنشاء رسالة بريد إلكتروني جديدة باستخدام Aspose.Email لـ .NET، مع أمثلة من الكود المصدري.
 
@@ -131,11 +124,3 @@ catch (Exception ex)
    يمكنك العثور على وثائق شاملة وأمثلة التعليمات البرمجية على [مرجع واجهة برمجة التطبيقات Aspose.Email](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

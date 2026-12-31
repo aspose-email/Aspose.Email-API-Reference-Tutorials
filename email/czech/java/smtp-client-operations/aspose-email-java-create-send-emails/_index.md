@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak programově vytvářet a odesílat e-maily pomocí Aspose.Email pro Javu. Zvládněte operace s klientem SMTP s touto podrobnou příručkou, která obsahuje příklady kódu a tipy pro konfiguraci."
-"title": "Aspose.Email pro Javu&#58; Komplexní průvodce vytvářením a odesíláním e-mailů přes SMTP"
+"title": "Aspose.Email pro Javu: Komplexní průvodce vytvářením a odesíláním e-mailů přes SMTP"
 "url": "/cs/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce vytvářením a odesíláním e-mailů pomocí Aspose.Email pro Javu
 ## Zavedení
 Programové odesílání e-mailů z aplikace Java je klíčové pro různé úkoly, jako je správa marketingových kampaní nebo automatizace komunikace se zákazníky. Tento tutoriál se zabývá používáním **Aspose.Email pro Javu** vytvářet a odesílat e-mailové zprávy přes protokol SMTP, což vám umožní nastavit prostředí, konfigurovat vlastnosti zpráv a efektivně zpracovávat operace odesílání.
@@ -170,11 +165,3 @@ V této příručce jste se naučili, jak vytvářet a odesílat e-maily pomocí
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze](https://releases.aspose.com/email/java/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

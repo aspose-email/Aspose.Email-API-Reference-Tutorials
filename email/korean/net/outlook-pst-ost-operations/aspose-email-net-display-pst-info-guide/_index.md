@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일 내 폴더에 대한 자세한 정보를 표시하는 방법을 알아보세요. 따라 하기 쉬운 이 가이드로 이메일 관리 업무를 더욱 효율적으로 개선하세요."
-"title": "Aspose.Email for .NET을 사용하여 Outlook PST 파일 정보 표시하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Outlook PST 파일 정보 표시하기: 종합 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook PST 파일 정보 표시
 
 ## 소개
@@ -143,20 +138,20 @@ foreach (FolderInfo folderInfo in folderInfoCollection)
 
 ## FAQ 섹션
 
-1. **PST 파일이란 무엇인가요?** 
-   PST(개인 저장 테이블) 파일은 Microsoft Outlook에서 이메일, 연락처 및 기타 항목을 컴퓨터에 로컬로 저장하는 데 사용됩니다.
+**PST 파일이란 무엇인가요?**  
+PST(개인 저장 테이블) 파일은 Microsoft Outlook에서 이메일, 연락처 및 기타 항목을 컴퓨터에 로컬로 저장하는 데 사용됩니다.
 
-2. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   이 가이드의 앞부분에서 보여준 대로 .NET CLI나 패키지 관리자를 사용하세요.
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+이 가이드의 앞부분에서 보여준 대로 .NET CLI나 패키지 관리자를 사용하세요.
 
-3. **Aspose.Email을 사용하여 PST 파일 내의 하위 폴더에 액세스할 수 있나요?**
-   예, 다음을 사용하여 PST 파일 내의 모든 하위 폴더를 검색하고 상호 작용할 수 있습니다. `GetSubFolders()` 방법.
+**Aspose.Email을 사용하여 PST 파일 내의 하위 폴더에 액세스할 수 있나요?**  
+예, 다음을 사용하여 PST 파일 내의 모든 하위 폴더를 검색하고 상호 작용할 수 있습니다. `GetSubFolders()` 방법.
 
-4. **PST 폴더에서 어떤 종류의 정보를 추출할 수 있나요?**
-   폴더 이름, 총 항목 수, 읽지 않은 항목 수 등의 세부 정보를 추출할 수 있습니다.
+**PST 폴더에서 어떤 종류의 정보를 추출할 수 있나요?**  
+폴더 이름, 총 항목 수, 읽지 않은 항목 수 등의 세부 정보를 추출할 수 있습니다.
 
-5. **대용량 PST 파일에 접근할 때 제한이 있나요?**
-   대용량 PST 파일의 경우 성능 문제를 방지하기 위해 효율적인 메모리 관리가 필요할 수 있습니다.
+**대용량 PST 파일에 접근할 때 제한이 있나요?**  
+대용량 PST 파일의 경우 성능 문제를 방지하기 위해 효율적인 메모리 관리가 필요할 수 있습니다.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ foreach (FolderInfo folderInfo in folderInfoCollection)
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

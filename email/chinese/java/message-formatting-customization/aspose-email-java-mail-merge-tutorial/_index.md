@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 邮件合并：使用 Aspose.Email 创建个性化电子邮件
 
 ## 介绍
@@ -205,16 +200,20 @@ try {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for Java？**
-   - 一个用于在 Java 应用程序中处理电子邮件的强大库。
-2. **如何在邮件合并中处理大型数据集？**
-   - 考虑使用流式 API 并优化数据结构。
-3. **我可以在模板中使用文本以外的占位符吗？**
-   - 是的，您可以使用自定义例程来生成动态内容。
-4. **邮件合并设置期间常见问题有哪些？**
-   - 检查占位符名称是否不正确或数据源列是否不匹配。
-5. **如果遇到问题，如何获得支持？**
-   - 访问 Aspose 论坛或其官方支持渠道。
+**什么是 Aspose.Email for Java？**  
+一个用于在 Java 应用程序中处理电子邮件的强大库。
+
+**如何在邮件合并中处理大型数据集？**  
+考虑使用流式 API 并优化数据结构。
+
+**我可以在模板中使用文本以外的占位符吗？**  
+是的，您可以使用自定义例程来生成动态内容。
+
+**邮件合并设置期间常见问题有哪些？**  
+检查占位符名称是否不正确或数据源列是否不匹配。
+
+**如果遇到问题，如何获得支持？**  
+访问 Aspose 论坛或其官方支持渠道。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/java/)
@@ -225,11 +224,3 @@ try {
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 采取下一步行动，立即开始使用 Aspose.Email for Java 实施个性化电子邮件解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

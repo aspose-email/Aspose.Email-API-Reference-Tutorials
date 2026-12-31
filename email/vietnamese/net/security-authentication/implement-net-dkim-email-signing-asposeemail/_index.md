@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách triển khai ký DomainKeys Identified Mail (DKIM) trong .NET bằng Aspose.Email để liên lạc email an toàn. Hướng dẫn toàn diện này bao gồm tải khóa riêng, cấu hình chữ ký DKIM và gửi email đã ký qua SMTP."
-"title": "Triển khai .NET DKIM Signing với Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Triển khai .NET DKIM Signing với Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/security-authentication/implement-net-dkim-email-signing-asposeemail/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai ký .NET DKIM với Aspose.Email: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ Bản dùng thử miễn phí thường cung cấp chức năng hoặc thời gi
 
 **Câu hỏi 5: Làm thế nào để tôi có thể khắc phục sự cố khi đăng nhập DKIM trong .NET?**
 Kiểm tra định dạng khóa riêng của bạn, đảm bảo cấu hình SMTP chính xác và xác minh rằng các tiêu đề bạn muốn ký được thêm chính xác vào `DKIMSignatureInfo`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

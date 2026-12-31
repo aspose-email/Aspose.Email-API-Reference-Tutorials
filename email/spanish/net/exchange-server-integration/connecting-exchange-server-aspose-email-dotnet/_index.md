@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectarse a un servidor Microsoft Exchange con Aspose.Email para .NET. Esta guía abarca la configuración, la autenticación y las aplicaciones prácticas."
-"title": "Conexión a Microsoft Exchange Server mediante Aspose.Email para .NET&#58; una guía completa"
+"title": "Conexión a Microsoft Exchange Server mediante Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conexión a Microsoft Exchange Server mediante Aspose.Email para .NET
 
 ## Introducción
@@ -178,11 +173,3 @@ A5: Sí, Aspose.Email admite múltiples protocolos como IMAP, POP3 y SMTP para u
 - **Prueba gratuita**: [Pruebas gratuitas de Aspose Email](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro Aspose - Sección de correo electrónico](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

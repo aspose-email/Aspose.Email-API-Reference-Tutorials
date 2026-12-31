@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie zarządzać kontaktami Outlook PST przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje ładowanie, wyodrębnianie i zapisywanie danych kontaktowych w formacie vCard."
-"title": "Jak ładować i zapisywać kontakty Outlook PST za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak ładować i zapisywać kontakty Outlook PST za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i zapisywać kontakty Outlook PST za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -168,20 +163,20 @@ Gotowy, aby wykorzystać swoje nowo nabyte umiejętności w praktyce? Eksperymen
 
 ## Sekcja FAQ
 
-1. **Czy mogę ładować pliki PST z pamięci masowej w chmurze?**
-   - Tak, przed załadowaniem pliku konieczne będzie wykonanie dodatkowych czynności w celu jego lokalnego pobrania.
+**Czy mogę ładować pliki PST z pamięci masowej w chmurze?**  
+Tak, przed załadowaniem pliku konieczne będzie wykonanie dodatkowych czynności w celu jego lokalnego pobrania.
 
-2. **Co zrobić, jeśli mój plik PST jest zaszyfrowany?**
-   - Upewnij się, że ustawiłeś prawidłowe hasło podczas uzyskiwania dostępu do pliku PST za pomocą Aspose.Email.
+**Co zrobić, jeśli mój plik PST jest zaszyfrowany?**  
+Upewnij się, że ustawiłeś prawidłowe hasło podczas uzyskiwania dostępu do pliku PST za pomocą Aspose.Email.
 
-3. **Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**
-   - Rozważ przetwarzanie kontaktów w mniejszych partiach i szybkie usuwanie obiektów.
+**Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**  
+Rozważ przetwarzanie kontaktów w mniejszych partiach i szybkie usuwanie obiektów.
 
-4. **Czy tę metodę można stosować w przypadku starszych wersji programu Outlook?**
-   - Tak, pod warunkiem, że format PST jest obsługiwany przez te wersje.
+**Czy tę metodę można stosować w przypadku starszych wersji programu Outlook?**  
+Tak, pod warunkiem, że format PST jest obsługiwany przez te wersje.
 
-5. **Jakie typowe błędy mogę napotkać?**
-   - Brakujące foldery lub nieprawidłowe ścieżki plików mogą powodować wyjątki. Upewnij się, że struktura katalogów jest prawidłowa.
+**Jakie typowe błędy mogę napotkać?**  
+Brakujące foldery lub nieprawidłowe ścieżki plików mogą powodować wyjątki. Upewnij się, że struktura katalogów jest prawidłowa.
 
 ## Zasoby
 
@@ -193,11 +188,3 @@ Gotowy, aby wykorzystać swoje nowo nabyte umiejętności w praktyce? Eksperymen
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Ten samouczek służy jako Twoja brama do wydajnego zarządzania kontaktami e-mailowymi za pomocą Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

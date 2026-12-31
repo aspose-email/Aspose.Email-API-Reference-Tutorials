@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola Google Calendars dengan mudah menggunakan Aspose.Email for .NET. Panduan ini membahas autentikasi OAuth dan operasi kalender secara efisien."
-"title": "Aspose.Email untuk .NET&#58; Kuasai Manajemen Kalender Google dengan Integrasi OAuth"
+"title": "Aspose.Email untuk .NET: Kuasai Manajemen Kalender Google dengan Integrasi OAuth"
 "url": "/id/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Menerapkan Aspose.Email untuk .NET: Mengelola Kalender Google dengan OAuth
 
 ## Perkenalan
@@ -162,20 +157,20 @@ Berikutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspose.Email atau men
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang menyediakan fungsionalitas penanganan email, termasuk autentikasi OAuth dan manajemen Google Kalender.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang menyediakan fungsionalitas penanganan email, termasuk autentikasi OAuth dan manajemen Google Kalender.
 
-2. **Bagaimana cara memperoleh token penyegaran?**
-   - Gunakan `GoogleOAuthHelper.GetAccessToken` metode untuk mengambil token akses dan penyegaran.
+**Bagaimana cara memperoleh token penyegaran?**  
+Gunakan `GoogleOAuthHelper.GetAccessToken` metode untuk mengambil token akses dan penyegaran.
 
-3. **Bisakah saya memperbarui beberapa kalender sekaligus?**
-   - Sementara Aspose.Email menangani satu kalender per operasi, Anda dapat mengulang ID kalender untuk pembaruan batch.
+**Bisakah saya memperbarui beberapa kalender sekaligus?**  
+Sementara Aspose.Email menangani satu kalender per operasi, Anda dapat mengulang ID kalender untuk pembaruan batch.
 
-4. **Apa yang harus saya lakukan jika token akses saya kedaluwarsa?**
-   - Gunakan token penyegaran untuk mendapatkan token akses baru dengan memanggil `GoogleOAuthHelper.GetAccessToken` lagi.
+**Apa yang harus saya lakukan jika token akses saya kedaluwarsa?**  
+Gunakan token penyegaran untuk mendapatkan token akses baru dengan memanggil `GoogleOAuthHelper.GetAccessToken` lagi.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Email?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Email?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 
@@ -185,11 +180,3 @@ Berikutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspose.Email atau men
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis [Di Sini](https://releases.aspose.com/email/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Kunjungi forum Aspose untuk dukungan di [tautan ini](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta e-postantal med Aspose.Email .NET med POP3: En omfattande guide
 
 ## Introduktion
@@ -77,11 +72,4 @@ Att ansluta till en e-postserver och hämta e-posträkningar kan automatisera up
 Skapa en instans av `Pop3Client` med dina POP3-serveruppgifter:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

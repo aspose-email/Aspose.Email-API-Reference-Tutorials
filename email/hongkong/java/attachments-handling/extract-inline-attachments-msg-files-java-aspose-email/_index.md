@@ -62,10 +62,6 @@ url: /zh-hant/java/attachments-handling/extract-inline-attachments-msg-files-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 msg 檔案 Java 並提取內嵌附件
 
 ## 介紹
@@ -279,11 +275,3 @@ static void SaveAttachment(MapiAttachment attachment, String fileName) throws IO
 - [如何使用 Aspose.Email for Java 載入與解析 Outlook MSG 檔案：完整指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [如何使用 Aspose.Email for Java 從 msg 檔案提取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Aspose Email Java 主題：Msg 附件解析](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

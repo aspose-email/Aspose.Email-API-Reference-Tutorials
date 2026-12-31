@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition d'un texte alternatif pour les images - Guide C#
-
 
 Ce guide vous explique comment définir un texte alternatif pour les images dans les e-mails avec Aspose.Email pour .NET. Le texte alternatif, également appelé « texte alternatif », sert à fournir une description textuelle d'une image lorsque celle-ci ne peut pas être affichée. Aspose.Email pour .NET est une bibliothèque puissante qui vous permet de travailler avec des e-mails et des pièces jointes dans différents formats. Dans ce guide, nous nous concentrerons sur la définition d'un texte alternatif pour les images dans les e-mails en C#.
 
@@ -89,11 +82,3 @@ Pour ajouter des images en tant que ressources liées dans un e-mail, vous pouve
 ### Où puis-je trouver plus de documentation sur Aspose.Email pour .NET ?
 
 Vous pouvez trouver une documentation plus détaillée, des tutoriels et des exemples sur l'utilisation d'Aspose.Email pour .NET dans le [Référence de l'API](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

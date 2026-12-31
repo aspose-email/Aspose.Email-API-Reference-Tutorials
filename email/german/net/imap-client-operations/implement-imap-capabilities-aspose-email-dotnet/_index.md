@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Abrufen von IMAP-Funktionen mit Aspose.Email für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -121,16 +116,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Email für .NET einrichten
 Bereit loszulegen? Versuchen Sie, diese Schritte in Ihrem nächsten Projekt umzusetzen!
 
 ## FAQ-Bereich
-1. **Was ist die Funktion eines IMAP-Servers?**
-   - Es bezieht sich auf bestimmte Funktionen und Befehle, die von einem E-Mail-Server unterstützt werden und für eine optimierte E-Mail-Verwaltung genutzt werden können.
-2. **Wie behandle ich Verbindungsfehler mit Aspose.Email?**
-   - Überprüfen Sie die Netzwerkeinstellungen, überprüfen Sie die Anmeldeinformationen und stellen Sie sicher, dass die Serveradresse korrekt ist.
-3. **Kann ich Aspose.Email für kommerzielle Projekte verwenden?**
-   - Ja, aber für die langfristige Nutzung müssen Sie eine Lizenz erwerben.
-4. **Welche häufigen Probleme treten beim Abrufen von IMAP-Funktionen auf?**
-   - Falsche Anmeldeinformationen oder Netzwerkprobleme können den erfolgreichen Abruf der Funktionen verhindern.
-5. **Ist Aspose.Email mit allen .NET-Versionen kompatibel?**
-   - Es ist für die Verwendung mit .NET Core und .NET Framework konzipiert. Überprüfen Sie jedoch immer die neueste Dokumentation auf Kompatibilitätsupdates.
+
+**Was ist die Funktion eines IMAP-Servers?**  
+Es bezieht sich auf bestimmte Funktionen und Befehle, die von einem E-Mail-Server unterstützt werden und für eine optimierte E-Mail-Verwaltung genutzt werden können.
+
+**Wie behandle ich Verbindungsfehler mit Aspose.Email?**  
+Überprüfen Sie die Netzwerkeinstellungen, überprüfen Sie die Anmeldeinformationen und stellen Sie sicher, dass die Serveradresse korrekt ist.
+
+**Kann ich Aspose.Email für kommerzielle Projekte verwenden?**  
+Ja, aber für die langfristige Nutzung müssen Sie eine Lizenz erwerben.
+
+**Welche häufigen Probleme treten beim Abrufen von IMAP-Funktionen auf?**  
+Falsche Anmeldeinformationen oder Netzwerkprobleme können den erfolgreichen Abruf der Funktionen verhindern.
+
+**Ist Aspose.Email mit allen .NET-Versionen kompatibel?**  
+Es ist für die Verwendung mit .NET Core und .NET Framework konzipiert. Überprüfen Sie jedoch immer die neueste Dokumentation auf Kompatibilitätsupdates.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -139,11 +139,3 @@ Bereit loszulegen? Versuchen Sie, diese Schritte in Ihrem nächsten Projekt umzu
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/email/net/)
 
 Weitere Unterstützung erhalten Sie im Aspose-Supportforum unter [Aspose Forum](https://forum.aspose.com/c/email/10). Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

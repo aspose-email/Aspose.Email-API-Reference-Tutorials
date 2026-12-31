@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire les propriétés MAPI nommées des pièces jointes d'un e-mail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -178,11 +173,3 @@ R : Ils sont souvent utilisés pour les métadonnées personnalisées dans les p
 - **Forum d'assistance**: [Assistance par e-mail Aspose.](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour approfondir votre compréhension et tirer le meilleur parti d'Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

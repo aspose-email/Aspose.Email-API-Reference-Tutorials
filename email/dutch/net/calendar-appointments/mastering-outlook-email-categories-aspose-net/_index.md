@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u uw e-mails in Outlook efficiënt kunt beheren en categoriseren met Aspose.Email voor .NET. Volg deze handleiding om de organisatie en productiviteit van uw e-mail te verbeteren."
-"title": "Beheers Outlook-e-mailcategorieën met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Beheers Outlook-e-mailcategorieën met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers Outlook-e-mailcategorieën met Aspose.Email .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -148,17 +143,20 @@ Klaar om te implementeren? Experimenteer met de meegeleverde codefragmenten en p
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een bibliotheek die is ontworpen voor het beheren van e-mailbewerkingen in .NET-toepassingen, inclusief het bewerken van Outlook-berichten.
-   
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik NuGet-pakketbeheerders of de .NET CLI zoals beschreven in het installatiegedeelte.
-3. **Kan ik een gratis proefversie van Aspose.Email gebruiken?**
-   - Ja, u kunt een tijdelijke licentie downloaden om de functies ervan te evalueren.
-4. **Wat zijn enkele veelvoorkomende problemen bij het instellen van categorieën?**
-   - Onjuiste bestandspaden en niet-overeenkomende categorienamen zijn typische problemen. Zorg voor nauwkeurigheid om fouten te voorkomen.
-5. **Hoe kan ik de prestaties van Aspose.Email optimaliseren?**
-   - Besteed aandacht aan efficiënt geheugengebruik, vooral bij het verwerken van grote hoeveelheden berichten.
+**Wat is Aspose.Email voor .NET?**  
+Een bibliotheek die is ontworpen voor het beheren van e-mailbewerkingen in .NET-toepassingen, inclusief het bewerken van Outlook-berichten.
+
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik NuGet-pakketbeheerders of de .NET CLI zoals beschreven in het installatiegedeelte.
+
+**Kan ik een gratis proefversie van Aspose.Email gebruiken?**  
+Ja, u kunt een tijdelijke licentie downloaden om de functies ervan te evalueren.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van categorieën?**  
+Onjuiste bestandspaden en niet-overeenkomende categorienamen zijn typische problemen. Zorg voor nauwkeurigheid om fouten te voorkomen.
+
+**Hoe kan ik de prestaties van Aspose.Email optimaliseren?**  
+Besteed aandacht aan efficiënt geheugengebruik, vooral bij het verwerken van grote hoeveelheden berichten.
 
 ## Bronnen
 
@@ -167,11 +165,3 @@ Klaar om te implementeren? Experimenteer met de meegeleverde codefragmenten en p
 - **Licentie kopen:** [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Probeer Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

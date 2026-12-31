@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的 Aspose.Email：計量許可證和電子郵件處理的綜合指南
 
 歡迎閱讀 Aspose.Email for Java 的權威指南。在當今的數位時代，高效的電子郵件管理對於希望增強溝通流程的企業至關重要。本教學將示範如何使用 Aspose.Email for Java 應用計量授權並處理各種電子郵件操作。
@@ -158,11 +153,3 @@ Aspose.Email 功能多元。以下是一些實際使用案例：
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 立即透過 Aspose.Email for Java 進入電子郵件管理的世界，在您的應用程式中解鎖新的可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

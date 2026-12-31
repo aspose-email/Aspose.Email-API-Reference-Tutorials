@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 创建并保存电子邮件草稿：分步指南
 
 ## 介绍
@@ -152,11 +147,3 @@ mapiMsg.Save(dstEmail);
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 今天就采取下一步行动，开始在您的 .NET 应用程序中实施这个强大的电子邮件管理解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

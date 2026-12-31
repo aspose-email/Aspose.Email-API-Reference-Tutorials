@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключать и управлять расширенными атрибутами электронной почты на серверах Exchange с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практические приложения."
-"title": "Освоение Aspose.Email&#58; Управление пользовательскими атрибутами электронной почты в Exchange Server с помощью .NET"
+"title": "Освоение Aspose.Email: Управление пользовательскими атрибутами электронной почты в Exchange Server с помощью .NET"
 "url": "/ru/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: подключение к Exchange Server и управление пользовательскими атрибутами электронной почты
 
 ## Введение
@@ -182,11 +177,3 @@ Aspose.Email в первую очередь предназначен для се
 - **Бесплатная пробная версия:** [Начать бесплатную пробную версию](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

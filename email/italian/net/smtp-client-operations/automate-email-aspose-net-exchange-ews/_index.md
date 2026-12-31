@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza l'invio di e-mail con Aspose.Email per .NET utilizzando Exchange Web Services (EWS)
 
 ## Introduzione
@@ -149,20 +144,20 @@ Pronti a implementare queste soluzioni nel vostro progetto? Esplorate subito le 
 
 ## Sezione FAQ
 
-**D1: Qual è la versione minima di .NET richiesta per utilizzare Aspose.Email?**
-- A1: Almeno .NET Framework 4.5 o .NET Core 2.0.
+**D1: Qual è la versione minima di .NET richiesta per utilizzare Aspose.Email?**  
+Almeno .NET Framework 4.5 o .NET Core 2.0.
 
-**D2: Come posso gestire gli errori di autenticazione quando mi connetto a un server Exchange?**
-- A2: Verificare le credenziali e l'accuratezza del dominio e controllare la connettività di rete.
+**D2: Come posso gestire gli errori di autenticazione quando mi connetto a un server Exchange?**  
+Verificare le credenziali e l'accuratezza del dominio e controllare la connettività di rete.
 
-**D3: Posso inviare e-mail con allegati utilizzando Aspose.Email per .NET?**
-- A3: Sì, aggiungi file al `Attachments` raccolta di un `MailMessage`.
+**D3: Posso inviare e-mail con allegati utilizzando Aspose.Email per .NET?**  
+Sì, aggiungi file al `Attachments` raccolta di un `MailMessage`.
 
-**D4: È possibile integrare questa soluzione in un'applicazione web ASP.NET Core?**
-- A4: Assolutamente! Questa configurazione funziona in qualsiasi ambiente .NET, incluso ASP.NET Core.
+**D4: È possibile integrare questa soluzione in un'applicazione web ASP.NET Core?**  
+Assolutamente! Questa configurazione funziona in qualsiasi ambiente .NET, incluso ASP.NET Core.
 
-**D5: Come posso gestire più destinatari quando invio email?**
-- A5: Utilizzare una stringa separata da punto e virgola o aggiungere ogni destinatario con `msg.To.Add()` metodo.
+**D5: Come posso gestire più destinatari quando invio email?**  
+Utilizzare una stringa separata da punto e virgola o aggiungere ogni destinatario con `msg.To.Add()` metodo.
 
 ## Risorse
 
@@ -172,11 +167,3 @@ Pronti a implementare queste soluzioni nel vostro progetto? Esplorate subito le 
 - [Download di prova gratuito](https://releases.aspose.com/email/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で毎週定期的に実行される MapiTasks を作成する方法
 
 ## 導入
@@ -183,18 +178,10 @@ Aspose.Email の機能をさらに詳しく調べたり、より複雑なシナ�
 ## よくある質問
 
 **Q: Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-A: NuGetパッケージマネージャーから次のコマンドを使ってインストールできます。 `Install-Package Aspose。Email`.
+A: NuGetパッケージマネージャーから次のコマンドを使ってインストールできます。 `Install-Package Aspose.Email`.
 
 **Q: MapiTask とは何ですか?**
 A: MapiTask は、件名、期日、定期的なパターンなどのプロパティを持つ Outlook タスクを表します。
 
 **Q: 繰り返しパターンをさらにカスタマイズできますか?**
 A: はい、毎日や毎月など、異なる繰り返しタイプを使用できます。 `PatternType` の所有物 `MapiCalendarRecurrencePattern`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

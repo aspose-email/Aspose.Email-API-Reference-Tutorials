@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tambahkan Tombol Pemungutan Suara ke Email Outlook Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -144,16 +139,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menambahkan tombol pem
 Siap menerapkannya dalam proyek Anda? Cobalah, dan rasakan peningkatan produktivitas!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani lampiran berukuran besar saat menambahkan tombol pemungutan suara?** 
-   Pastikan Anda mengoptimalkan penanganan berkas dan pertimbangkan untuk memecah tugas menjadi operasi yang lebih kecil.
-2. **Bisakah saya menyesuaikan tampilan tombol pemungutan suara?** 
-   Pilihan penyesuaian terbatas pada teks; pastikan klien email Anda mendukung fitur ini.
-3. **Apakah mungkin untuk menambahkan beberapa tombol pemungutan suara?**
-   Ya, telepon `AddVotingButton` untuk setiap opsi yang ingin Anda sertakan dalam pesan Anda.
-4. **Bagaimana jika pesan gagal disimpan setelah modifikasi?**
-   Periksa izin berkas dan ruang disk. Pastikan tidak ada operasi penulisan bersamaan yang terjadi.
-5. **Bagaimana saya dapat memecahkan masalah kinerja?**
-   Pantau penggunaan sumber daya dan optimalkan jalur kode; pertimbangkan untuk membuat profil aplikasi Anda guna menemukan hambatan.
+
+**Bagaimana cara menangani lampiran berukuran besar saat menambahkan tombol pemungutan suara?**  
+Pastikan Anda mengoptimalkan penanganan berkas dan pertimbangkan untuk memecah tugas menjadi operasi yang lebih kecil.
+
+**Bisakah saya menyesuaikan tampilan tombol pemungutan suara?**  
+Pilihan penyesuaian terbatas pada teks; pastikan klien email Anda mendukung fitur ini.
+
+**Apakah mungkin untuk menambahkan beberapa tombol pemungutan suara?**  
+Ya, telepon `AddVotingButton` untuk setiap opsi yang ingin Anda sertakan dalam pesan Anda.
+
+**Bagaimana jika pesan gagal disimpan setelah modifikasi?**  
+Periksa izin berkas dan ruang disk. Pastikan tidak ada operasi penulisan bersamaan yang terjadi.
+
+**Bagaimana saya dapat memecahkan masalah kinerja?**  
+Pantau penggunaan sumber daya dan optimalkan jalur kode; pertimbangkan untuk membuat profil aplikasi Anda guna menemukan hambatan.
 
 ## Sumber daya
 Untuk bacaan dan alat lebih lanjut, kunjungi:
@@ -165,11 +165,3 @@ Untuk bacaan dan alat lebih lanjut, kunjungi:
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan sumber daya ini dan keterampilan baru Anda, Anda siap untuk meningkatkan komunikasi email Anda menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

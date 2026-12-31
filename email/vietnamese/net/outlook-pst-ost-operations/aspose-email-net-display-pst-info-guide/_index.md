@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để hiển thị thông tin chi tiết về các thư mục trong tệp Outlook PST. Nâng cao nhiệm vụ quản lý email của bạn với hướng dẫn dễ làm theo này."
-"title": "Hiển thị thông tin tệp Outlook PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Hiển thị thông tin tệp Outlook PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hiển thị thông tin tệp Outlook PST bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -143,20 +138,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các giải pháp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp PST là gì?** 
-   Tệp PST (Bảng lưu trữ cá nhân) được Microsoft Outlook sử dụng để lưu trữ email, danh bạ và các mục khác cục bộ trên máy tính của bạn.
+**Tệp PST là gì?**  
+Tệp PST (Bảng lưu trữ cá nhân) được Microsoft Outlook sử dụng để lưu trữ email, danh bạ và các mục khác cục bộ trên máy tính của bạn.
 
-2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   Sử dụng .NET CLI hoặc Package Manager như đã trình bày trước đó trong hướng dẫn này.
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như đã trình bày trước đó trong hướng dẫn này.
 
-3. **Tôi có thể truy cập các thư mục con trong tệp PST bằng Aspose.Email không?**
-   Có, bạn có thể truy xuất và tương tác với tất cả các thư mục con bên trong tệp PST bằng cách sử dụng `GetSubFolders()` phương pháp.
+**Tôi có thể truy cập các thư mục con trong tệp PST bằng Aspose.Email không?**  
+Có, bạn có thể truy xuất và tương tác với tất cả các thư mục con bên trong tệp PST bằng cách sử dụng `GetSubFolders()` phương pháp.
 
-4. **Có thể trích xuất loại thông tin nào từ thư mục PST?**
-   Bạn có thể trích xuất các thông tin chi tiết như tên thư mục, tổng số mục và số mục chưa đọc.
+**Có thể trích xuất loại thông tin nào từ thư mục PST?**  
+Bạn có thể trích xuất các thông tin chi tiết như tên thư mục, tổng số mục và số mục chưa đọc.
 
-5. **Có bất kỳ hạn chế nào khi truy cập các tệp PST lớn không?**
-   Các tệp PST lớn có thể yêu cầu quản lý bộ nhớ hiệu quả để ngăn ngừa các vấn đề về hiệu suất.
+**Có bất kỳ hạn chế nào khi truy cập các tệp PST lớn không?**  
+Các tệp PST lớn có thể yêu cầu quản lý bộ nhớ hiệu quả để ngăn ngừa các vấn đề về hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các giải pháp
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

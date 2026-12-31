@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skicka e-postmeddelanden med alternativ text med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -180,16 +175,20 @@ Redo att implementera den här lösningen i dina projekt? Gå till resursavsnitt
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**  
-   Det är ett bibliotek utformat för att hjälpa utvecklare att skapa, manipulera och skicka e-postmeddelanden programmatiskt inom .NET-applikationer.
-2. **Hur kommer jag igång med Aspose.Email?**  
-   Börja med att installera paketet via NuGet och konfigurera din SMTP-konfiguration enligt den här guiden.
-3. **Kan jag använda Aspose.Email för kommersiella projekt?**  
-   Ja, efter att ha köpt en licens eller använt en testversion för att utvärdera dess funktioner.
-4. **Vad är alternativa vyer i e-postmeddelanden?**  
-   De låter dig skicka både HTML- och vanlig textversion av ett e-postmeddelande, vilket säkerställer kompatibilitet med alla e-postklienter.
-5. **Hur hanterar jag undantag när jag skickar e-post?**  
-   Implementera try-catch-block runt din `SmtpClient.Send` metodanrop som visas i handledningen.
+**Vad är Aspose.Email för .NET?**  
+Det är ett bibliotek utformat för att hjälpa utvecklare att skapa, manipulera och skicka e-postmeddelanden programmatiskt inom .NET-applikationer.
+
+**Hur kommer jag igång med Aspose.Email?**  
+Börja med att installera paketet via NuGet och konfigurera din SMTP-konfiguration enligt den här guiden.
+
+**Kan jag använda Aspose.Email för kommersiella projekt?**  
+Ja, efter att ha köpt en licens eller använt en testversion för att utvärdera dess funktioner.
+
+**Vad är alternativa vyer i e-postmeddelanden?**  
+De låter dig skicka både HTML- och vanlig textversion av ett e-postmeddelande, vilket säkerställer kompatibilitet med alla e-postklienter.
+
+**Hur hanterar jag undantag när jag skickar e-post?**  
+Implementera try-catch-block runt din `SmtpClient.Send` metodanrop som visas i handledningen.
 
 ## Resurser
 
@@ -201,11 +200,3 @@ Redo att implementera den här lösningen i dina projekt? Gå till resursavsnitt
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Nu när du har kunskapen kan du börja experimentera med Aspose.Email för .NET för att förbättra dina e-postfunktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

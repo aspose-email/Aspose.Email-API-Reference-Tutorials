@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके किसी अन्य मेलबॉक्स तक पहुँचें: एक व्यापक गाइड
 
 ## परिचय
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // क्रेडेंशियल के साथ ExchangeClient आरंभ करें
 ExchangeClient client = new ExchangeClient(
     "http://मशीननाम/एक्सचेंज/उपयोगकर्ता नाम\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 從 Exchange Web 服務取得訊息
 
 ## 介紹
@@ -176,20 +171,20 @@ public static class DirectoryPaths
 
 ## 常見問題部分
 
-1. **如何處理身份驗證錯誤？**  
-   確保您的憑證正確並且您的帳戶可以存取 EWS。
+**如何處理身份驗證錯誤？**  
+確保您的憑證正確並且您的帳戶可以存取 EWS。
 
-2. **我可以從子資料夾中獲取訊息嗎？**  
-   是的，請在 `ListMessages` 方法。
+**我可以從子資料夾中獲取訊息嗎？**  
+是的，請在 `ListMessages` 方法。
 
-3. **如果我的連線逾時怎麼辦？**  
-   檢查網路連線並考慮增加逾時設定。
+**如果我的連線逾時怎麼辦？**  
+檢查網路連線並考慮增加逾時設定。
 
-4. **如何按日期或寄件者過濾電子郵件？**  
-   在取得訊息之前使用 EWS 過濾選項來縮小清單範圍。
+**如何按日期或寄件者過濾電子郵件？**  
+在取得訊息之前使用 EWS 過濾選項來縮小清單範圍。
 
-5. **Aspose.Email 是否與所有 .NET 版本相容？**  
-   是的，它支援從 2.0 開始的一系列 .NET 框架。
+**Aspose.Email 是否與所有 .NET 版本相容？**  
+是的，它支援從 2.0 開始的一系列 .NET 框架。
 
 ## 資源
 
@@ -201,11 +196,3 @@ public static class DirectoryPaths
 - **支援論壇：** [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 按照本指南操作，您現在應該能夠使用 .NET 中的 Aspose.Email 實現一個強大的解決方案，用於從 Exchange 伺服器取得郵件。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

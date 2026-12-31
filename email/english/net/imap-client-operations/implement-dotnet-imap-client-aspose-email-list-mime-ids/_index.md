@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement a .NET IMAP Client with Aspose.Email for Listing MIME Message IDs
 
 ## Introduction
@@ -166,20 +161,20 @@ Try implementing this solution today to streamline your email management process
 
 ## FAQ Section
 
-1. **How do I install Aspose.Email for .NET?**
-   - Use the .NET CLI, Package Manager, or NuGet Package Manager UI as outlined above.
+**How do I install Aspose.Email for .NET?**  
+Use the .NET CLI, Package Manager, or NuGet Package Manager UI as outlined above.
 
-2. **What are MIME Message IDs used for?**
-   - They uniquely identify each message in an IMAP server, useful for email processing tasks.
+**What are MIME Message IDs used for?**  
+They uniquely identify each message in an IMAP server, useful for email processing tasks.
 
-3. **Can I use Aspose.Email without purchasing a license?**
-   - Yes, you can start with a free trial or obtain a temporary license for evaluation purposes.
+**Can I use Aspose.Email without purchasing a license?**  
+Yes, you can start with a free trial or obtain a temporary license for evaluation purposes.
 
-4. **What are common issues when listing MIME IDs?**
-   - Common issues include incorrect credentials or network errors; ensure your server details are accurate.
+**What are common issues when listing MIME IDs?**  
+Common issues include incorrect credentials or network errors; ensure your server details are accurate.
 
-5. **How does Aspose.Email improve email management in .NET applications?**
-   - It provides robust, efficient tools to handle emails across various protocols, streamlining integration and processing tasks.
+**How does Aspose.Email improve email management in .NET applications?**  
+It provides robust, efficient tools to handle emails across various protocols, streamlining integration and processing tasks.
 
 ## Resources
 
@@ -189,11 +184,3 @@ Try implementing this solution today to streamline your email management process
 - [Free Trial Access](https://releases.aspose.com/email/net/)
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

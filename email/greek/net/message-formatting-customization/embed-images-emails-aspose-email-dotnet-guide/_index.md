@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενσωματώσετε εικόνες σε email χρησιμοποιώντας το Aspose.Email για .NET: Ένας ολοκληρωμένος οδηγός βήμα προς βήμα
 
 Το μάρκετινγκ μέσω email αποτελεί ουσιαστικό μέρος της σύγχρονης επιχειρηματικής επικοινωνίας και η δημιουργία οπτικά ελκυστικών email μπορεί να βελτιώσει σημαντικά τα ποσοστά αλληλεπίδρασης. Ένας τρόπος για να το πετύχετε αυτό είναι ενσωματώνοντας εικόνες απευθείας στο περιεχόμενο του email σας. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία ενσωμάτωσης εικόνων σε email χρησιμοποιώντας το Aspose.Email για .NET.
@@ -193,11 +188,3 @@ mail.Save(dataDir + "/EmbeddedImage_out.msg", SaveOptions.DefaultMsgUnicode);
 - **Δωρεάν δοκιμή:** [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

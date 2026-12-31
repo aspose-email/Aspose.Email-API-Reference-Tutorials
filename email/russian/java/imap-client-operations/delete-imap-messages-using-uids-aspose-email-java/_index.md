@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно управлять и удалять сообщения IMAP с помощью UID с Aspose.Email для Java. Освойте настройку, ключевые методы и советы по производительности."
-"title": "Эффективное удаление сообщений IMAP с использованием UID с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Эффективное удаление сообщений IMAP с использованием UID с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/imap-client-operations/delete-imap-messages-using-uids-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное удаление сообщений IMAP с использованием UID с помощью Aspose.Email для Java
 
 ## Введение
@@ -211,11 +206,3 @@ client.commitDeletes();
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/email/java/)
 
 Для получения дополнительной помощи посетите [Форум Aspose](https://forum.aspose.com/c/email/10) для связи с другими пользователями и экспертами. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

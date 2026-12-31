@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ทำให้การจัดการอีเมลเป็นแบบอัตโนมัติด้วย Aspose.Email .NET: เชื่อมต่อและค้นหาเซิร์ฟเวอร์ IMAP อย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -154,11 +149,3 @@ Aspose.Email รองรับ OAuth2 ปฏิบัติตามขั้�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นจัดการงานอีเมลของคุณโดยอัตโนมัติวันนี้ด้วย Aspose.Email สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

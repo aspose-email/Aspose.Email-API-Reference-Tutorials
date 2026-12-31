@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezproblemowy eksport wiadomości e-mail do EML przy użyciu języka C#
-
 
 tym samouczku pokażemy, jak eksportować wiadomości e-mail do formatu EML za pomocą języka C# i programu Aspose.Email dla platformy .NET. Pliki EML są powszechnie używane do przechowywania i archiwizowania wiadomości e-mail, co sprawia, że proces ten jest niezbędny w wielu aplikacjach.
 
@@ -99,11 +92,3 @@ Eksportowanie wiadomości e-mail do formatu EML przy użyciu języka C# z Aspose
 
 ### 5. Gdzie mogę uzyskać pomoc dotyczącą Aspose.Email?
    Aby uzyskać wsparcie i pomoc społeczności, odwiedź stronę [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/12).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

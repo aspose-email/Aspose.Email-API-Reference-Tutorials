@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identification des messages TNEF avec du code C#
-
 
 Aspose.Email pour .NET est une bibliothèque puissante offrant une prise en charge complète de divers formats et protocoles d'e-mail en C#. Dans ce guide étape par étape, nous découvrirons comment identifier les messages TNEF (Transport Neutral Encapsulation Format) à l'aide de code C# et de la bibliothèque Aspose.Email. TNEF est un format d'e-mail propriétaire utilisé par Microsoft Outlook pour encapsuler du texte enrichi et des pièces jointes dans les e-mails.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Gestion des pièces jointes dans les messages TNEF
 
 Les messages TNEF contiennent souvent des pièces jointes. Pour extraire et enregistrer ces pièces jointes, utilisez le code suivant :
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 Dans ce guide, nous avons exploré comment identifier les messages TNEF à l'aide de code C# et de la bibliothèque Aspose.Email pour .NET. Nous avons appris à charger des e-mails, à déterminer s'il s'agit de messages TNEF, à extraire du texte et des pièces jointes, et même à convertir des messages TNEF aux formats standard. En suivant ces étapes, vous pourrez travailler efficacement avec les messages TNEF et garantir la compatibilité entre différents clients de messagerie.
 
-
 ## FAQ
 
 ### Comment puis-je installer la bibliothèque Aspose.Email pour .NET ?
@@ -112,11 +103,3 @@ Oui, vous pouvez trouver une documentation détaillée et des exemples de code s
 ### Aspose.Email peut-il gérer le traitement des e-mails sur différentes plates-formes ?
 
 Absolument, Aspose.Email est une bibliothèque multiplateforme qui peut être utilisée pour développer des applications sur différentes plates-formes, notamment Windows, macOS et Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

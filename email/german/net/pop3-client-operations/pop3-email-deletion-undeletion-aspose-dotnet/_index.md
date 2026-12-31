@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So löschen und machen Sie das Löschen von POP3-E-Mails mit Aspose.Email für .NET rückgängig
 
 Im digitalen Zeitalter ist effizientes E-Mail-Management entscheidend für Produktivität und Sicherheit. Die Verwaltung von E-Mails kann komplex sein, insbesondere wenn es um das Löschen und Wiederherstellen wichtiger Nachrichten geht. Dieses Tutorial führt Sie durch die Verbindung zu einem POP3-Server mit Aspose.Email für .NET, das Löschen von E-Mails und das anschließende Abbrechen der Löschungen. Am Ende dieses Artikels haben Sie gelernt, wie Sie diese Funktionen nahtlos implementieren.
@@ -85,11 +80,4 @@ Die Verbindung mit einem POP3-Server ist der erste Schritt zur programmgesteuert
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

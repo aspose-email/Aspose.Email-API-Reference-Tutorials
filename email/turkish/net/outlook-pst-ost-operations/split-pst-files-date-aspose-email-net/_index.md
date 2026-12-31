@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak PST Dosyalarını Tarihe Göre Bölme Kılavuzu
 
 ## giriiş
@@ -171,16 +166,20 @@ Daha detaylı araştırma için ek sorgu ölçütleriyle denemeler yapmayı veya
 
 ## SSS Bölümü
 
-1. **PST dosyalarını tarih dışındaki kriterlere göre bölebilir miyim?**
-   - Evet, Aspose.Email tarihlerin ötesinde gönderen ve konu gibi çeşitli filtreleme seçeneklerini destekler.
-2. **Sorgularımda çakışan tarih aralıklarını nasıl hallederim?**
-   - Belirli kullanım durumları için kasıtlı bir örtüşme gerekmediği sürece tarih aralıklarınızın birbirini dışladığından emin olun.
-3. **Çıkış dizini yolu yanlışsa ne olur?**
-   - Yol sözdizimini iki kez kontrol edin ve bölme işlemini çalıştırmadan önce mevcut olduğundan emin olun veya oluşturun.
-4. **Tek bir bölmeden üretilebilecek PST dosyasının sayısında bir sınır var mı?**
-   - Ortaya çıkan dosya sayısı kriterlerinize bağlıdır; ancak sistem kaynaklarının birden fazla çıktıyı işlemek için yeterli olduğundan emin olun.
-5. **Bu yöntemi 2GB'tan büyük PST dosyalarına uygulayabilir miyim?**
-   - Evet, Aspose.Email büyük PST dosyalarını etkili bir şekilde işler, ancak performans sorunları ortaya çıkarsa bunları daha küçük parçalara bölmeyi düşünün.
+**PST dosyalarını tarih dışındaki kriterlere göre bölebilir miyim?**  
+Evet, Aspose.Email tarihlerin ötesinde gönderen ve konu gibi çeşitli filtreleme seçeneklerini destekler.
+
+**Sorgularımda çakışan tarih aralıklarını nasıl hallederim?**  
+Belirli kullanım durumları için kasıtlı bir örtüşme gerekmediği sürece tarih aralıklarınızın birbirini dışladığından emin olun.
+
+**Çıkış dizini yolu yanlışsa ne olur?**  
+Yol sözdizimini iki kez kontrol edin ve bölme işlemini çalıştırmadan önce mevcut olduğundan emin olun veya oluşturun.
+
+**Tek bir bölmeden üretilebilecek PST dosyasının sayısında bir sınır var mı?**  
+Ortaya çıkan dosya sayısı kriterlerinize bağlıdır; ancak sistem kaynaklarının birden fazla çıktıyı işlemek için yeterli olduğundan emin olun.
+
+**Bu yöntemi 2GB'tan büyük PST dosyalarına uygulayabilir miyim?**  
+Evet, Aspose.Email büyük PST dosyalarını etkili bir şekilde işler, ancak performans sorunları ortaya çıkarsa bunları daha küçük parçalara bölmeyi düşünün.
 
 ## Kaynaklar
 
@@ -192,11 +191,3 @@ Daha detaylı araştırma için ek sorgu ölçütleriyle denemeler yapmayı veya
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile etkili e-posta yönetimi yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

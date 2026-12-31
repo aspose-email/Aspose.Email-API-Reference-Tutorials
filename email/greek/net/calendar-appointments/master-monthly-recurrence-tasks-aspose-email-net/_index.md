@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email .NET: Υλοποίηση μηνιαίων εργασιών επανάληψης
 
 ## Εισαγωγή
@@ -160,11 +155,3 @@ A5: Ελέγξτε τα αρχεία καταγραφής και βεβαιωθ�
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Αυτός ο ολοκληρωμένος οδηγός ενδυναμώνει τις εφαρμογές σας με προηγμένες δυνατότητες προγραμματισμού χρησιμοποιώντας το Aspose.Email για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

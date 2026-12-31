@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 创建 ExchangeClient 实例：分步指南
 
 ## 介绍
@@ -142,20 +137,20 @@ ExchangeClient client = new ExchangeClient(mailboxUri, username, password);
 
 ## 常见问题解答部分（H2）
 
-1. **什么是 Aspose.Email for Java？**
-   - 它是一个允许 Java 应用程序与各种电子邮件服务器（包括 Microsoft Exchange）交互的库。
+**什么是 Aspose.Email for Java？**  
+它是一个允许 Java 应用程序与各种电子邮件服务器（包括 Microsoft Exchange）交互的库。
 
-2. **如何在创建 `ExchangeClient` 实例？**
-   - 验证您的凭据并确保服务器 URL 正确。
+**如何在创建 `ExchangeClient` 实例？**  
+验证您的凭据并确保服务器 URL 正确。
 
-3. **我可以在商业项目中使用 Aspose.Email for Java 吗？**
-   - 是的，但您需要有效的许可证。您可以先免费试用，也可以购买许可证。
+**我可以在商业项目中使用 Aspose.Email for Java 吗？**  
+是的，但您需要有效的许可证。您可以先免费试用，也可以购买许可证。
 
-4. **使用 Aspose.Email 时有哪些常见的性能问题？**
-   - 网络延迟和内存使用效率低下是常见问题。通过批量操作和有效管理资源进行优化。
+**使用 Aspose.Email 时有哪些常见的性能问题？**  
+网络延迟和内存使用效率低下是常见问题。通过批量操作和有效管理资源进行优化。
 
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 寻求社区支持或直接联系 Aspose。
+**如果遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 寻求社区支持或直接联系 Aspose。
 
 ## 资源（H2）
 
@@ -165,11 +160,3 @@ ExchangeClient client = new ExchangeClient(mailboxUri, username, password);
 - **免费试用：** [尝试 Aspose.Email for Java](https://releases.aspose.com/email/java/)
 - **临时执照：** [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

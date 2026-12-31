@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить аудионапоминания к событиям календаря с помощью Aspose.Email .NET
 
 Вы пропускаете важные встречи или сроки, потому что цифровые календари недостаточно эффективны? С ростом удаленной работы и цифрового планирования легко упустить важные события без надлежащих напоминаний. В этом руководстве вы узнаете, как улучшить события календаря с помощью аудионапоминаний с помощью Aspose.Email для .NET.
@@ -166,11 +161,3 @@ A: Начните с бесплатной пробной версии. Для д
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы вооружились знаниями для внедрения аудионапоминаний в события вашего календаря с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

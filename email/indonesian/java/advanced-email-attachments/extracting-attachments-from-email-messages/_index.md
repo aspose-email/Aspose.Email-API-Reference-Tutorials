@@ -74,10 +74,6 @@ url: /id/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan lampiran dengan Aspose Email untuk Java
 
 Ketika Anda perlu **menyimpan lampiran email** dari file MSG atau EML, panduan ini menunjukkan **cara menyimpan lampiran** menggunakan Aspose Email untuk Java, membuat tugas ini menjadi mudah. Pada akhir tutorial, Anda akan memiliki program Java siap‑jalankan yang mengekstrak setiap lampiran dari sebuah pesan dan menyimpannya ke folder pilihan Anda.
@@ -162,14 +158,6 @@ Menyimpan lampiran email adalah tugas umum dalam aplikasi pemrosesan email, dan 
 - [Ekstrak Lampiran Inline File Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master Parsing Lampiran Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.email.MailMessage;
 import com.aspose.email.Attachment;
@@ -187,10 +175,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và gửi tin nhắn có tùy chọn bỏ phiếu bằng Aspose.Email cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách tận dụng thư viện Aspose.Email cho .NET để tạo và gửi email có tùy chọn bỏ phiếu. Trong môi trường kinh doanh năng động ngày nay, việc thu thập phản hồi hiệu quả là rất quan trọng. Cho dù tiến hành khảo sát hay tìm kiếm sự chấp thuận của nhóm, việc tích hợp các nút bỏ phiếu vào email của bạn có thể hợp lý hóa quy trình ra quyết định.
@@ -149,11 +144,3 @@ Bây giờ bạn đã biết cách tạo và gửi email có tùy chọn bỏ ph
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

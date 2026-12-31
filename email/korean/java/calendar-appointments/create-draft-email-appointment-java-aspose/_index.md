@@ -32,7 +32,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -61,17 +61,10 @@ url: /ko/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ics 파일을 Java로 생성하고 Aspose로 약속 초안 만들기
 
 ## 소개
 **ics 파일을 Java로 생성**하고 Outlook 회의 초안을 자동화해야 한다면, 여기가 바로 적합한 곳입니다. 이 튜토리얼에서는 표준을 준수하는 ICS 파일을 만들고, 이를 초안 .msg에 첨부한 뒤 Aspose.Email for Java로 모든 것을 저장하는 과정을 안내합니다. 최종적으로 Maven 의존성 설치부터 보낼 준비가 된 초안 약속 요청까지 완전한 엔드‑투‑엔드 흐름을 갖게 됩니다.
-
-**키워드:** Aspose.Email Java, Draft Email Appointment, Java Programming
 
 이 가이드에서는 다음을 다룹니다:
 - Aspose.Email으로 환경 설정하기 (Maven 의존성 aspose email 포함)
@@ -203,7 +196,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### 단계 4: 초안 요청 저장
 메시지와 첨부 파일을 `MapiMessage`로 변환하고 저장합니다. `MapiMessage`는 이메일 항목을 .msg 파일로 지속시키는 Outlook .msg 형식 표현입니다.
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **왜?** `.msg` 형식으로 저장하면 Microsoft Outlook 또는 이 형식을 지원하는 다른 이메일 클라이언트와 쉽게 통합할 수 있으며, 효과적으로 **초안 Outlook msg 저장**을 수행합니다.
 
 ## 문제 해결 팁
@@ -257,12 +249,3 @@ A: 공식 문서는 [Aspose 문서 페이지](https://reference.aspose.com/email
 - [Aspose.Email을 사용하여 Java에서 ICS 파일의 여러 캘린더 이벤트 읽는 방법](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Aspose.Email for Java로 캘린더 공유 초대 만들기](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Aspose.Email for Java를 사용하여 Outlook 캘린더 항목을 ICS로 추출하는 방법](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

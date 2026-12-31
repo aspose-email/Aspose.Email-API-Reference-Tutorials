@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách hợp nhất các thư mục PST với Aspose.Email cho .NET. Hướng dẫn này cung cấp phương pháp từng bước, từ thiết lập đến thực hiện, nâng cao khả năng quản lý Outlook PST & OST."
-"title": "Cách hợp nhất các thư mục PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách hợp nhất các thư mục PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách hợp nhất các thư mục PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Mặc dù hướng dẫn này tập trung vào .NET, Aspose.Email cũng có sẵ
 - **Diễn đàn hỗ trợ**: [Cộng đồng Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn quản lý hiệu quả các tệp PST của mình bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,15 +69,6 @@ url: /pt/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Como Verificar o Status de Bounce com Aspose.Email para Java
 
 ## Introdução
@@ -166,22 +157,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Passo a passo:**
 1. **Importar Classes Necessárias** – traga os namespaces necessários do Aspose.Email para o escopo.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Carregar um Arquivo de Mensagem de E‑mail** – especifique o caminho do arquivo e invoque `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Verificar o Status de Bounce** – chame `mailMessage.checkBounced()`; se o resultado não for `null`, o e‑mail foi devolvido.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Acessar Propriedades de Bounce** – leia `isBounced`, `action` e `recipient` do objeto retornado.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -290,21 +281,12 @@ Pronto para implementar? Comece com a dependência Maven, carregue um e‑mail d
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
-
-
+**Última atualização:** 2026-06-13  
+**Testado com:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 
 - [Como Carregar Mensagens de E‑mail com Aspose.Email para Java: Guia Passo a Passo](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Tutoriais de Análise e Parsing de E‑mail para Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Configuração IMAP do Aspose.Email Java: Guia Seguro de Configuração e Uso para Desenvolvedores](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

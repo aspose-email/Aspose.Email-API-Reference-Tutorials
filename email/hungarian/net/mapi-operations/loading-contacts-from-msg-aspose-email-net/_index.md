@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan tölthetünk be névjegyeket MSG fájlokból az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -121,16 +116,21 @@ Mostanra már alaposan ismernie kell a névjegyek betöltésének módját MSG f
 Készen áll arra, hogy még jobban kihasználja alkalmazása képességeit? Próbálja ki ezt a megoldást még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Email for .NET-et?**
-   - Ez egy hatékony könyvtár e-mail üzenetek és kapcsolódó elemek kezeléséhez .NET alkalmazásokban.
-2. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Ingyenes próbaverzióval kezdheted a funkciók tesztelését, de a folyamatos használathoz licencre lesz szükséged.
-3. **Hogyan kezelhetem hatékonyan a nagyméretű MSG fájlokat?**
-   - Használja a kötegelt feldolgozást és az aszinkron műveleteket a teljesítmény hatékony kezeléséhez.
-4. **Milyen gyakori problémák merülnek fel az MSG fájlok betöltésekor?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az Aspose.Email for .NET megfelelően van konfigurálva érvényes licenccel.
-5. **Konvertálhatok más típusú e-mail fájlokat az Aspose.Email használatával?**
-   - Igen, az Aspose.Email különféle formátumokat támogat, például az EML-t, a PST-t és egyebeket.
+
+**Mire használják az Aspose.Email for .NET-et?**  
+Ez egy hatékony könyvtár e-mail üzenetek és kapcsolódó elemek kezeléséhez .NET alkalmazásokban.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Ingyenes próbaverzióval kezdheted a funkciók tesztelését, de a folyamatos használathoz licencre lesz szükséged.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű MSG fájlokat?**  
+Használja a kötegelt feldolgozást és az aszinkron műveleteket a teljesítmény hatékony kezeléséhez.
+
+**Milyen gyakori problémák merülnek fel az MSG fájlok betöltésekor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az Aspose.Email for .NET megfelelően van konfigurálva érvényes licenccel.
+
+**Konvertálhatok más típusú e-mail fájlokat az Aspose.Email használatával?**  
+Igen, az Aspose.Email különféle formátumokat támogat, például az EML-t, a PST-t és egyebeket.
 
 ## Erőforrás
 - [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)
@@ -141,11 +141,3 @@ Készen áll arra, hogy még jobban kihasználja alkalmazása képességeit? Pr�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezt az átfogó útmutatót követve felkészülhetsz arra, hogy az Aspose.Email for .NET-et integráld az alkalmazásaidba, és kihasználd a robusztus funkcióit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

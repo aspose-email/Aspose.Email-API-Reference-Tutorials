@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться к Microsoft Exchange Server с помощью Aspose.Email для Java и EWS
 
 Интеграция служб электронной почты в приложения имеет решающее значение для эффективной коммуникации и управления данными. Подключение приложения Java к Microsoft Exchange Server с помощью Exchange Web Service (EWS) обеспечивает оптимизированный доступ к функциям почтового ящика. Это руководство проведет вас через подключение к Exchange Server с помощью Aspose.Email для Java, что позволит обеспечить надежное взаимодействие через EWS.
@@ -157,11 +152,3 @@ EWS означает Exchange Web Service — веб-службу, котора�
 - **Документация**: Изучите подробные руководства на [Документация по электронной почте Aspose](https://reference.aspose.com/email/java/).
 - **Скачать**: Получите последнюю версию библиотеки Aspose.Email от [здесь](https://releases.aspose.com/email/java/).
 - **Покупка и пробная версия**: Рассмотрите возможность бесплатной пробной версии или покупки лицензий через [Сайт Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

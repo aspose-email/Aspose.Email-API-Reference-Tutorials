@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일을 통해 반복 약속을 자동화하고 전송합니다.
 
 ## 소개
@@ -162,16 +157,21 @@ Aspose.Email을 사용할 때 성능을 향상시키려면:
 Aspose.Email의 더 많은 기능을 살펴보려면 다음을 확인하세요. [선적 서류 비치](https://reference.aspose.com/email/net/)이 솔루션을 프로젝트에 통합하여 일정 관리 프로세스를 효과적으로 간소화하세요.
 
 ## FAQ 섹션(H2)
-1. **SMTP 인증 문제는 어떻게 처리하나요?**
-   - 자격 증명을 확인하고 Gmail 계정에 대해 보안 수준이 낮은 앱 액세스가 활성화되어 있는지 확인하세요.
-2. **이메일 내용을 더욱 세부적으로 사용자 지정할 수 있나요?**
-   - 네, HTML 본문이나 첨부 파일을 사용해 이메일을 더욱 풍부하게 만드세요.
-3. **매주가 아닌 매일 예약을 해야 하는 경우는 어떻게 되나요?**
-   - 사용 `DailyRecurrencePattern` 유사한 매개변수를 사용하여 `WeeklyRecurrencePattern`.
-4. **이메일 전송에 실패하면 어떻게 문제를 해결하나요?**
-   - 네트워크 연결, SMTP 서버 설정, 수신자의 스팸 필터를 확인하세요.
-5. **Aspose.Email을 CRM 시스템과 통합하는 것이 가능합니까?**
-   - 네, Aspose.Email API를 사용하여 이메일을 보내기 전에 CRM에서 연락처 정보를 가져옵니다.
+
+**SMTP 인증 문제는 어떻게 처리하나요?**  
+자격 증명을 확인하고 Gmail 계정에 대해 보안 수준이 낮은 앱 액세스가 활성화되어 있는지 확인하세요.
+
+**이메일 내용을 더욱 세부적으로 사용자 지정할 수 있나요?**  
+네, HTML 본문이나 첨부 파일을 사용해 이메일을 더욱 풍부하게 만드세요.
+
+**매주가 아닌 매일 예약을 해야 하는 경우는 어떻게 되나요?**  
+사용 `DailyRecurrencePattern` 유사한 매개변수를 사용하여 `WeeklyRecurrencePattern`.
+
+**이메일 전송에 실패하면 어떻게 문제를 해결하나요?**  
+네트워크 연결, SMTP 서버 설정, 수신자의 스팸 필터를 확인하세요.
+
+**Aspose.Email을 CRM 시스템과 통합하는 것이 가능합니까?**  
+네, Aspose.Email API를 사용하여 이메일을 보내기 전에 CRM에서 연락처 정보를 가져옵니다.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -180,11 +180,3 @@ Aspose.Email의 더 많은 기능을 살펴보려면 다음을 확인하세요. 
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

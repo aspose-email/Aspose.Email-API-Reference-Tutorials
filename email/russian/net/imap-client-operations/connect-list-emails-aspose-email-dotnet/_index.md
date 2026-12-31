@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключиться к Exchange Web Services с помощью Aspose.Email для .NET. Это руководство охватывает настройку, список писем в вашем почтовом ящике и решение распространенных проблем."
-"title": "Подключение и список адресов электронной почты с помощью Aspose.Email для .NET&#58; Полное руководство по работе с клиентом IMAP"
+"title": "Подключение и список адресов электронной почты с помощью Aspose.Email для .NET: Полное руководство по работе с клиентом IMAP"
 "url": "/ru/net/imap-client-operations/connect-list-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение и список адресов электронной почты с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -153,11 +148,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к автоматизации управления электронной почтой в приложениях .NET уже сегодня, используя мощную библиотеку Aspose.Email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraer el texto del cuerpo HTML como texto sin formato con Aspose.Email .NET para el procesamiento de datos de correo electrónico
 
 ## Introducción
@@ -129,16 +124,20 @@ Siguiendo esta guía, ha aprendido a extraer texto sin formato del contenido HTM
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Email .NET?**
-   - Es una biblioteca para administrar archivos y mensajes de correo electrónico mediante programación, incluida la lectura, la escritura y la modificación.
-2. **¿Cómo incluyo URL en el texto extraído?**
-   - Establezca el parámetro en verdadero al llamar `GetHtmlBodyText`.
-3. **¿Puedo extraer texto sin formato de varios correos electrónicos a la vez?**
-   - Sí, procese cada archivo de correo electrónico individualmente o utilice técnicas de procesamiento paralelo para lograr una mayor eficiencia.
-4. **¿Qué pasa si mi licencia no es válida?**
-   - Estará limitado a funcionalidades de prueba hasta que se aplique una licencia válida.
-5. **¿Dónde puedo encontrar más ejemplos de uso de Aspose.Email?**
-   - Visita el [Repositorio de GitHub de Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) Para ejemplos de código y tutoriales.
+**¿Para qué se utiliza Aspose.Email .NET?**  
+Es una biblioteca para administrar archivos y mensajes de correo electrónico mediante programación, incluida la lectura, la escritura y la modificación.
+
+**¿Cómo incluyo URL en el texto extraído?**  
+Establezca el parámetro en verdadero al llamar `GetHtmlBodyText`.
+
+**¿Puedo extraer texto sin formato de varios correos electrónicos a la vez?**  
+Sí, procese cada archivo de correo electrónico individualmente o utilice técnicas de procesamiento paralelo para lograr una mayor eficiencia.
+
+**¿Qué pasa si mi licencia no es válida?**  
+Estará limitado a funcionalidades de prueba hasta que se aplique una licencia válida.
+
+**¿Dónde puedo encontrar más ejemplos de uso de Aspose.Email?**  
+Visita el [Repositorio de GitHub de Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) Para ejemplos de código y tutoriales.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -149,11 +148,3 @@ Siguiendo esta guía, ha aprendido a extraer texto sin formato del contenido HTM
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Email .NET y agilice sus tareas de procesamiento de correo electrónico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

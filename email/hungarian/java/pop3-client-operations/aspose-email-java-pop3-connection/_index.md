@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet biztonságosan csatlakozni egy POP3-kiszolgálóhoz Java-ban az Aspose.Email használatával
 ## Bevezetés
 Nehezen tudsz csatlakozni egy POP3-kiszolgálóhoz Java használatával? Ez az útmutató segít biztonságosan csatlakozni a POP3-kiszolgálókhoz az Aspose.Email for Java használatával, függetlenül attól, hogy SSL-t igényelnek-e, vagy HTTP proxyn keresztüli hozzáférést. A bemutató végére könnyedén beállíthatod a biztonságos e-mail kapcsolatokat.
@@ -102,16 +97,22 @@ Most már tudja, hogyan csatlakozhat POP3-kiszolgálókhoz különféle konfigur
 - Fontolja meg ennek a beállításnak a nagyobb alkalmazásokba való integrálását az automatizált e-mail-kezelés érdekében.
 **Cselekvésre ösztönzés:** Vezesse be ezeket a megoldásokat projektjeibe még ma, és egyszerűsítse e-mail-kapcsolatát!
 ## GYIK szekció
-1. **Hogyan kezeljem a POP3 szerverek hitelesítési hibáit?**
-   - Győződjön meg arról, hogy a megadott hitelesítő adatok helyesek, és rendelkeznek a szükséges engedélyekkel.
-2. **Mi van, ha a szerverem nem szabványos portot használ SSL-kapcsolatokhoz?**
-   - Adja meg a helyes portot a következővel: `client.setPort(portNumber);`.
-3. **Használható az Aspose.Email webes alkalmazásokban?**
-   - Igen, integrálható szervletekbe vagy bármilyen Java alapú webes alkalmazásba.
-4. **Hogyan oldhatom meg a proxy hitelesítési problémákat az Aspose.Email használatával?**
-   - Konfigurálja a proxybeállításokat úgy, hogy tartalmazzák a hitelesítő adatokat, ha a hálózati beállítás megköveteli.
-5. **Milyen alternatívái vannak az e-mailek kezelésének Javában?**
-   - Fontold meg a JavaMail API vagy más könyvtárak, például az Apache Commons Email használatát, bár az Aspose.Email fejlett funkciókat és támogatást is kínál.
+
+**Hogyan kezeljem a POP3 szerverek hitelesítési hibáit?**  
+Győződjön meg arról, hogy a megadott hitelesítő adatok helyesek, és rendelkeznek a szükséges engedélyekkel.
+
+**Mi van, ha a szerverem nem szabványos portot használ SSL-kapcsolatokhoz?**  
+Adja meg a helyes portot a következővel: `client.setPort(portNumber);`.
+
+**Használható az Aspose.Email webes alkalmazásokban?**  
+Igen, integrálható szervletekbe vagy bármilyen Java alapú webes alkalmazásba.
+
+**Hogyan oldhatom meg a proxy hitelesítési problémákat az Aspose.Email használatával?**  
+Konfigurálja a proxybeállításokat úgy, hogy tartalmazzák a hitelesítő adatokat, ha a hálózati beállítás megköveteli.
+
+**Milyen alternatívái vannak az e-mailek kezelésének Javában?**  
+Fontold meg a JavaMail API vagy más könyvtárak, például az Apache Commons Email használatát, bár az Aspose.Email fejlett funkciókat és támogatást is kínál.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email Java dokumentáció](https://reference.aspose.com/email/java/)
 - **Letöltés:** [Aspose.Email Java kiadások](https://releases.aspose.com/email/java/)
@@ -120,11 +121,3 @@ Most már tudja, hogyan csatlakozhat POP3-kiszolgálókhoz különféle konfigur
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 Ez az útmutató felvértezi Önt azzal a tudással, amellyel magabiztosan megvalósíthatja és kezelheti a POP3-kiszolgálókapcsolatokat az Aspose.Email for Java használatával, ezáltal javítva e-mail-kezelési képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

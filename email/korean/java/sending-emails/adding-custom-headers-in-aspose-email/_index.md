@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email에 사용자 정의 헤더 추가
-
 
 ## 소개
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 이 가이드에서는 Aspose.Email for Java를 사용하여 이메일에 사용자 지정 헤더를 추가하는 방법을 알아보았습니다. 특정 요구 사항에 맞게 다양한 헤더로 이메일 메시지를 사용자 지정할 수 있습니다.
 
-
 ## FAQ(자주 묻는 질문)
 
 ### 이메일 메시지의 사용자 정의 헤더란 무엇인가요?
@@ -140,11 +132,3 @@ public class AddCustomHeadersExample {
 
 ### 받은 이메일에서 사용자 정의 헤더를 추출하려면 어떻게 해야 하나요?
    당신은 사용할 수 있습니다 `getHeaders` 받은 이메일의 방법 `MailMessage` 사용자 정의 헤더를 검색하고 처리하는 객체입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

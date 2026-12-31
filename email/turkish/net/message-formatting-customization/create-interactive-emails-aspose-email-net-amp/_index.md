@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET'in AMP teknolojisini kullanarak etkileşimli ve ilgi çekici e-postalar oluşturmayı öğrenin. Animasyonlar, dönen reklamlar ve formlar gibi dinamik içeriklerle e-posta pazarlama stratejinizi geliştirin."
-"title": "Aspose.Email ile Etkileşimli E-postalar Oluşturun .NET AMP&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile Etkileşimli E-postalar Oluşturun .NET AMP: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Etkileşimli E-postalar Oluşturun .NET AMP: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -301,11 +296,3 @@ Bu kılavuzu izleyerek, Aspose.Email for .NET kullanarak etkileşimli ve ilgi ç
 - Kampanyalarınız için en uygun olanı bulmak amacıyla farklı AMP bileşenlerini deneyin.
 - Uyumluluğu sağlamak için e-postalarınızı farklı cihazlarda ve e-posta istemcilerinde test edin.
 - Etkileşimli e-postalarınızın etkisini ölçmek için etkileşim ölçümlerini izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

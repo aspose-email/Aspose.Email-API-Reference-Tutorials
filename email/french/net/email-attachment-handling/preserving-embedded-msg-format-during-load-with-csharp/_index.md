@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conservation du format MSG intégré lors du chargement avec C#
-
 
 Dans le monde numérique d'aujourd'hui, la communication par e-mail joue un rôle essentiel, tant dans la sphère personnelle que professionnelle. Il est souvent nécessaire de manipuler des fichiers e-mail par programmation, et préserver les limites d'origine d'un fichier EML (e-mail) peut s'avérer crucial. Dans ce guide étape par étape, nous découvrirons comment y parvenir en utilisant du code C# avec Aspose.Email pour .NET.
 
@@ -82,11 +75,3 @@ Vous pouvez explorer une variété de tutoriels et d'exemples dans la documentat
 Pour accéder aux dernières mises à jour et versions d'Aspose.Email pour .NET, visitez la page de publication : [Aspose.Email pour les versions .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

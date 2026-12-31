@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook メールのフォローアップ フラグを削除する方法
 
 ## 導入
@@ -154,16 +149,20 @@ Aspose.Email for .NET を使用して Outlook メッセージからフォロー�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - .NET アプリケーションでプログラムによって電子メールを処理するための包括的なライブラリ。
-2. **Aspose.Email を他のプログラミング言語で使用できますか?**
-   - はい、Java や C++ を含む複数のプラットフォームで利用できます。
-3. **Aspose.Email を使用するにはライセンスが必要ですか?**
-   - フル機能のライセンスが必要です。無料トライアルまたは一時ライセンスから始めてください。
-4. **Aspose.Email の一般的な問題をトラブルシューティングするにはどうすればよいですか?**
-   - ご相談ください [Asposeフォーラム](https://forum.aspose.com/c/email/10) サポートのためのドキュメントもございます。
-5. **Aspose.Email が提供するその他の電子メール機能は何ですか?**
-   - 電子メールの作成、読み取り、送信などをサポートします。
+**Aspose.Email for .NET とは何ですか?**  
+.NET アプリケーションでプログラムによって電子メールを処理するための包括的なライブラリ。
+
+**Aspose.Email を他のプログラミング言語で使用できますか?**  
+はい、Java や C++ を含む複数のプラットフォームで利用できます。
+
+**Aspose.Email を使用するにはライセンスが必要ですか?**  
+フル機能のライセンスが必要です。無料トライアルまたは一時ライセンスから始めてください。
+
+**Aspose.Email の一般的な問題をトラブルシューティングするにはどうすればよいですか?**  
+ご相談ください [Asposeフォーラム](https://forum.aspose.com/c/email/10) サポートのためのドキュメントもございます。
+
+**Aspose.Email が提供するその他の電子メール機能は何ですか?**  
+電子メールの作成、読み取り、送信などをサポートします。
 
 ## リソース
 - **ドキュメント**詳細はこちら [Aspose Email ドキュメント](https://reference。aspose.com/email/net/).
@@ -172,11 +171,3 @@ Aspose.Email for .NET を使用して Outlook メッセージからフォロー�
 - **無料トライアル**トライアルを開始 [Aspose 無料トライアル](https://releases。aspose.com/email/net/).
 - **一時ライセンス**リクエストはこちら: [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加する [Asposeフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

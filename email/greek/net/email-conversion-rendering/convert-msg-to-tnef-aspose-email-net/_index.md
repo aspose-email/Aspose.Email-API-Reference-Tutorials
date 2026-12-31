@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε MSG σε TNEF πολλαπλών τμημάτων email χρησιμοποιώντας το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ MailMessage message = mapiMsg.ToMailMessage(mco);
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας για την τελειοποίηση των μετατροπών email και βελτιώστε τη διαλειτουργικότητα του συστήματός σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

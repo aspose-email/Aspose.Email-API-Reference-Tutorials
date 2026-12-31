@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez les tâches quotidiennes récurrentes avec Aspose.Email pour .NET
 
 ## Introduction
@@ -194,22 +189,14 @@ Prêt à mettre cela en pratique ? Essayez d'intégrer une tâche quotidienne r
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Email pour .NET ?** 
-   Il est utilisé pour créer, envoyer et gérer des e-mails et des tâches sur diverses plates-formes par programmation.
+**À quoi sert Aspose.Email pour .NET ?**  
+Il est utilisé pour créer, envoyer et gérer des e-mails et des tâches sur diverses plates-formes par programmation.
 
-2. **Comment installer Aspose.Email pour .NET ?**
-   Installez-le via NuGet à l’aide des commandes fournies ou via l’interface utilisateur du gestionnaire de packages de Visual Studio.
+**Comment installer Aspose.Email pour .NET ?**  
+Installez-le via NuGet à l’aide des commandes fournies ou via l’interface utilisateur du gestionnaire de packages de Visual Studio.
 
-3. **Puis-je définir une tâche qui se répète chaque semaine plutôt que chaque jour ?**
-   Oui, vous pouvez modifier le type de modèle de récurrence et l'intervalle selon vos besoins.
+**Puis-je définir une tâche qui se répète chaque semaine plutôt que chaque jour ?**  
+Oui, vous pouvez modifier le type de modèle de récurrence et l'intervalle selon vos besoins.
 
-4. **Que dois-je faire si mes tâches ne sont pas enregistrées correctement dans Outlook ?**
-   Assurez-vous que votre client Outlook prend en charge les tâches MAPI et vérifiez que le chemin du fichier est correct lors de l’enregistrement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Que dois-je faire si mes tâches ne sont pas enregistrées correctement dans Outlook ?**  
+Assurez-vous que votre client Outlook prend en charge les tâches MAPI et vérifiez que le chemin du fichier est correct lors de l’enregistrement.

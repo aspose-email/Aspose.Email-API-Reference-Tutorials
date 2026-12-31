@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 메시지에서 투표 옵션을 설정하는 방법
 
 ## 소개
@@ -151,16 +146,21 @@ Aspose.Email을 CRM 플랫폼 등의 다른 시스템과 통합하면 데이터 
 **다음 단계**: 다양한 구성을 실험하고 Aspose.Email이 제공하는 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 기본 기능을 테스트해 보실 수 있습니다.
-2. **투표 옵션은 어떻게 의사소통의 효율성을 높이는가?**
-   - 별도의 회의나 양식이 필요 없이 빠르게 피드백을 수집할 수 있습니다.
-3. **Aspose.Email의 라이선스 비용은 얼마입니까?**
-   - 라이선스 세부 정보와 가격은 다양합니다. 현재 제공되는 혜택에 대한 자세한 내용은 Aspose 공식 웹사이트를 확인하세요.
-4. **Aspose.Email은 모든 이메일 클라이언트와 호환됩니까?**
-   - 다양한 MAPI 호환 클라이언트를 지원하지만 기능은 약간씩 다를 수 있습니다.
-5. **메시지 전달 문제를 해결하려면 어떻게 해야 하나요?**
-   - 원활한 메시지 처리를 위해 네트워크 설정을 확인하고 코드 내에서 올바른 구성이 적용되었는지 확인하세요.
+
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기본 기능을 테스트해 보실 수 있습니다.
+
+**투표 옵션은 어떻게 의사소통의 효율성을 높이는가?**  
+별도의 회의나 양식이 필요 없이 빠르게 피드백을 수집할 수 있습니다.
+
+**Aspose.Email의 라이선스 비용은 얼마입니까?**  
+라이선스 세부 정보와 가격은 다양합니다. 현재 제공되는 혜택에 대한 자세한 내용은 Aspose 공식 웹사이트를 확인하세요.
+
+**Aspose.Email은 모든 이메일 클라이언트와 호환됩니까?**  
+다양한 MAPI 호환 클라이언트를 지원하지만 기능은 약간씩 다를 수 있습니다.
+
+**메시지 전달 문제를 해결하려면 어떻게 해야 하나요?**  
+원활한 메시지 처리를 위해 네트워크 설정을 확인하고 코드 내에서 올바른 구성이 적용되었는지 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email .NET 문서](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Aspose.Email을 CRM 플랫폼 등의 다른 시스템과 통합하면 데이터 
 - **무료 체험**: [시작하기](https://releases.aspose.com/email/net/)
 - **임시 면허**: [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [커뮤니티 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và quản lý các cuộc hội thoại Outlook với Aspose.Email .NET
 
 ## Giới thiệu
@@ -159,17 +154,21 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung củ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc sử dụng Aspose.Email cho .NET là gì?**
-   - Cung cấp khả năng quản lý email mạnh mẽ.
-   - Tích hợp liền mạch với EWS, cung cấp khả năng kiểm soát toàn diện các hộp thư Exchange.
-2. **Tôi có thể sử dụng thư viện này cho Outlook 365 không?**
-   - Có, Aspose.Email hỗ trợ kết nối với nhiều phiên bản Outlook khác nhau, bao gồm cả Outlook 365.
-3. **Yêu cầu hệ thống cho Aspose.Email .NET là gì?**
-   - Tương thích với mọi môi trường hỗ trợ .NET Framework hoặc .NET Core.
-4. **Tôi phải xử lý lỗi xác thực như thế nào khi thiết lập kết nối máy khách EWS?**
-   - Đảm bảo thông tin đăng nhập và tên miền của bạn được cấu hình chính xác và xác minh quyền truy cập mạng vào máy chủ Exchange của bạn.
-5. **Có hỗ trợ xử lý email đa luồng không?**
-   - Có, Aspose.Email hỗ trợ các hoạt động không đồng bộ, cho phép xử lý hiệu quả nhiều tác vụ email cùng lúc.
+**Lợi ích của việc sử dụng Aspose.Email cho .NET là gì?**  
+Cung cấp khả năng quản lý email mạnh mẽ.
+- Tích hợp liền mạch với EWS, cung cấp khả năng kiểm soát toàn diện các hộp thư Exchange.
+
+**Tôi có thể sử dụng thư viện này cho Outlook 365 không?**  
+Có, Aspose.Email hỗ trợ kết nối với nhiều phiên bản Outlook khác nhau, bao gồm cả Outlook 365.
+
+**Yêu cầu hệ thống cho Aspose.Email .NET là gì?**  
+Tương thích với mọi môi trường hỗ trợ .NET Framework hoặc .NET Core.
+
+**Tôi phải xử lý lỗi xác thực như thế nào khi thiết lập kết nối máy khách EWS?**  
+Đảm bảo thông tin đăng nhập và tên miền của bạn được cấu hình chính xác và xác minh quyền truy cập mạng vào máy chủ Exchange của bạn.
+
+**Có hỗ trợ xử lý email đa luồng không?**  
+Có, Aspose.Email hỗ trợ các hoạt động không đồng bộ, cho phép xử lý hiệu quả nhiều tác vụ email cùng lúc.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)
@@ -178,11 +177,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung củ
 - **Dùng thử miễn phí:** [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

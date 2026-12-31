@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد عميل POP3 مع وكيل باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -157,11 +152,3 @@ A5: استخدم إعداد خادم البريد الإلكتروني المح�
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/email/net/)
 
 ابدأ رحلتك مع Aspose.Email اليوم، واكتشف الإمكانات الكاملة للتواصل عبر البريد الإلكتروني داخل تطبيقات .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

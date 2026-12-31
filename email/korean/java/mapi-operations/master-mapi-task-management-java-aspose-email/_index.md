@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java에서 MAPI 작업을 관리하는 방법을 알아보세요. Outlook 스타일 작업을 효율적으로 생성하고, 읽고, 개선해 보세요."
-"title": "Aspose.Email을 사용한 Java에서의 MAPI 작업 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email을 사용한 Java에서의 MAPI 작업 관리 마스터하기: 종합 가이드"
 "url": "/ko/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 MAPI 작업 관리 마스터하기
 
 효율적인 작업 관리는 생산성과 조직력에 필수적입니다. 적절한 도구를 사용하면 이 프로세스를 원활하게 간소화할 수 있습니다. 이 포괄적인 가이드에서는 Aspose.Email for Java를 사용하여 Microsoft Outlook 스타일의 MAPI 작업을 생성, 저장, 읽기 및 조작하는 방법을 살펴봅니다. Aspose.Email을 활용하면 애플리케이션에서 작업 관리를 손쉽게 자동화할 수 있습니다. 숙련된 개발자든 이제 막 시작하는 개발자든, 이 가이드는 MAPI 작업 관리를 완벽하게 수행하는 데 필요한 기술을 제공합니다.
@@ -113,7 +108,7 @@ task.setBilling("청구 정보 테스트");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +148,7 @@ MSG 파일에서 기존 MAPI 작업을 읽는 방법을 알아보세요.
 
 2. **작업 변환 및 저장:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +159,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +171,7 @@ Date date = calendar.getTime();
 
 2. **알림이 포함된 작업 만들기:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(날짜);
@@ -185,7 +180,7 @@ testTask.setReminderFileParameter(YOUR_DOCUMENT_DIRECTORY + "Alarm01.wav");
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +210,7 @@ testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 
 3. **첨부 파일과 함께 작업 저장:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_with_Attachment.msg", TaskSaveFormat.Msg);
 ```
 
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

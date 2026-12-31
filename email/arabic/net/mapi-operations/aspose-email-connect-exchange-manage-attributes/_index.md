@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: الاتصال بخادم Exchange وإدارة سمات البريد الإلكتروني المخصصة
 
 ## مقدمة
@@ -182,11 +177,3 @@ string fetchedValue = mapiMessage.NamedProperties[pd].GetString();
 - **نسخة تجريبية مجانية:** [ابدأ تجربة مجانية](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

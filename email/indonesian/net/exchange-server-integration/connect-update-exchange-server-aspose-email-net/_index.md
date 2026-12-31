@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan dan memperbarui konfigurasi pengguna di Microsoft Exchange Server menggunakan Aspose.Email untuk .NET, yang meningkatkan kemampuan manajemen email aplikasi Anda."
-"title": "Cara Menghubungkan dan Memperbarui Konfigurasi Exchange Server Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menghubungkan dan Memperbarui Konfigurasi Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/connect-update-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Memperbarui Konfigurasi Exchange Server dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -72,11 +67,4 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // Inisialisasi kredensial jaringan\NetworkCredential credentials = new NetworkCredential("nama pengguna@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

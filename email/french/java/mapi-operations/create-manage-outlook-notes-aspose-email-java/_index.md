@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et gérer des notes Outlook avec Aspose.Email pour Java
 
 ## Introduction
@@ -170,20 +165,20 @@ Vous devriez maintenant maîtriser la création et la lecture de notes Outlook a
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une note MAPI ?**
-   - Une note MAPI est un type de message utilisé dans Microsoft Outlook pour stocker des notes avec un formatage de texte enrichi.
+**Qu'est-ce qu'une note MAPI ?**  
+Une note MAPI est un type de message utilisé dans Microsoft Outlook pour stocker des notes avec un formatage de texte enrichi.
 
-2. **Comment gérer les exceptions lors de l’enregistrement d’une note ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions IOException potentielles pendant les opérations sur les fichiers.
+**Comment gérer les exceptions lors de l’enregistrement d’une note ?**  
+Utilisez des blocs try-catch pour gérer les exceptions IOException potentielles pendant les opérations sur les fichiers.
 
-3. **Puis-je personnaliser davantage l’apparence de mes notes ?**
-   - Oui, explorez les propriétés et méthodes supplémentaires disponibles dans `MapiNote` pour la personnalisation.
+**Puis-je personnaliser davantage l’apparence de mes notes ?**  
+Oui, explorez les propriétés et méthodes supplémentaires disponibles dans `MapiNote` pour la personnalisation.
 
-4. **Quels sont les problèmes courants liés à l’intégration d’Aspose.Email ?**
-   - Assurez-vous que toutes les dépendances sont correctement configurées dans votre chemin de build pour éviter les erreurs d'exécution.
+**Quels sont les problèmes courants liés à l’intégration d’Aspose.Email ?**  
+Assurez-vous que toutes les dépendances sont correctement configurées dans votre chemin de build pour éviter les erreurs d'exécution.
 
-5. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide auprès de la communauté ou contactez leur service client.
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide auprès de la communauté ou contactez leur service client.
 
 ## Ressources
 
@@ -193,11 +188,3 @@ Vous devriez maintenant maîtriser la création et la lecture de notes Outlook a
 - **Essai gratuit**Téléchargez et testez la bibliothèque sans limitations depuis [Essais gratuits d'Aspose](https://releases.aspose.com/email/java/)
 - **Licence temporaire**:Demander un permis temporaire sur [Page de licences d'Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez les discussions ou demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

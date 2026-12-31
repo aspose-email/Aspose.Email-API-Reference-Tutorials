@@ -7,17 +7,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Email 中使用 IMAP 協議
 
-
 在本指南中，我們將帶您了解如何在 Aspose.Email for Java 中使用 IMAP（Internet 訊息存取協定）。 IMAP 是一種廣泛使用的協議，用於存取和管理郵件伺服器上的電子郵件訊息。透過 Aspose.Email for Java，您可以輕鬆地將 IMAP 功能整合到您的 Java 應用程式中。現在就開始吧！
-
 
 ## 1.IMAP協議簡介
 
@@ -190,11 +182,3 @@ try {
    存取 Aspose.Email for Java API 文檔 [https://reference.aspose.com/email/java/](https://reference.aspose.com/email/java/) 提供全面的指南、API 參考和程式碼範例。
 
 現在您已經對 Aspose.Email for Java 中的 IMAP 協定有了深入的理解，您可以根據自己的特定需求建立強大的電子郵件管理解決方案。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

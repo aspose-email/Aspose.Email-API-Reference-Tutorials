@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní správa kontaktů na Exchange Serveru s Aspose.Email pro .NET
 
 ## Zavedení
@@ -187,11 +182,3 @@ Nyní byste měli mít solidní znalosti o tom, jak se připojit k serveru Excha
 
 ### Výzva k akci
 Jste připraveni vylepšit své procesy správy kontaktů? Vyzkoušejte tato řešení implementovat ještě dnes a uvidíte, jak Aspose.Email pro .NET dokáže transformovat váš pracovní postup.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ MAPI कैलेंडर अपॉइंटमेंट कैसे बनाएं और प्रबंधित करें
 
 ## परिचय
 
 आज की तेज़-तर्रार व्यावसायिक दुनिया में कैलेंडर और अपॉइंटमेंट को कुशलतापूर्वक प्रबंधित करना ज़रूरी है। चाहे आप मीटिंग आयोजित कर रहे हों, इवेंट ट्रैक कर रहे हों या अपना शेड्यूल प्लान कर रहे हों, एक सुव्यवस्थित सिस्टम होने से समय की बचत हो सकती है और छूटे हुए अवसरों को रोका जा सकता है। यह गाइड आपको MAPI कैलेंडर अपॉइंटमेंट बनाने और उन्हें Aspose.Email for .NET का उपयोग करके नई PST फ़ाइलों में जोड़ने के बारे में बताएगी - ईमेल संदेशों और संबंधित डेटा फ़ॉर्मेट को प्रबंधित करने के लिए एक मज़बूत लाइब्रेरी।
-
-**कीवर्ड:** .NET, MAPI कैलेंडर, PST फ़ाइल प्रबंधन के लिए Aspose.Email
 
 ### आप क्या सीखेंगे:
 - Aspose.Email वातावरण सेट अप करना
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // MAPI कैलेंडर अपॉइंटमेंट बनाएँ
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

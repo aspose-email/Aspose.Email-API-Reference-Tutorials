@@ -67,10 +67,6 @@ url: /id/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak lampiran dari Outlook PST dengan Java
 
 ## Pendahuluan
@@ -220,18 +216,16 @@ A: Tentu saja. Sebelum memanggil `extractAttachments`, Anda dapat memeriksa seti
 **Q:** *Apakah saya memerlukan lisensi untuk pengembangan?*  
 A: Lisensi sementara sudah cukup untuk pengujian. Untuk produksi, beli lisensi penuh untuk menghapus batasan evaluasi.
 
-## FAQ Tambahan (AI‑friendly)
-
-**Q:** *Bagaimana saya dapat mengekstrak hanya lampiran PDF (java extract pdf attachments)?*  
+**Q: *Bagaimana saya dapat mengekstrak hanya lampiran PDF (java extract pdf attachments)?***  
 A: Setelah mengambil setiap `MapiAttachment`, periksa ekstensi file dengan `attachment.getLongFileName().endsWith(".pdf")` sebelum menyimpan.
 
-**Q:** *Di mana saya dapat menemukan contoh kode yang lebih detail untuk tutorial aspose email java?*  
+**Q: *Di mana saya dapat menemukan contoh kode yang lebih detail untuk tutorial aspose email java?***  
 A: Dokumentasi resmi dan repositori contoh menyediakan contoh yang luas—lihat tautan di bawah.
 
-**Q:** *Apakah perpustakaan ini kompatibel dengan versi Java yang lebih baru (mis., JDK 21)?*  
+**Q: *Apakah perpustakaan ini kompatibel dengan versi Java yang lebih baru (mis., JDK 21)?***  
 A: Ya, Aspose.Email untuk Java bersifat forward‑compatible; pastikan Anda menggunakan classifier yang tepat (mis., `jdk21`) ketika tersedia.
 
-**Q:** *Bisakah saya menjalankan ekstraksi ini sebagai pekerjaan terjadwal di server Linux?*  
+**Q: *Bisakah saya menjalankan ekstraksi ini sebagai pekerjaan terjadwal di server Linux?***  
 A: Tentu saja. Paketkan kode menjadi JAR, konfigurasikan cron job, dan pastikan server memiliki JDK dan runtime Maven yang diperlukan.
 
 ## Sumber Daya
@@ -245,21 +239,12 @@ Manfaatkan kekuatan Aspose.Email untuk Java dan revolusi cara Anda menangani lam
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-02  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Memuat dan Memproses File Outlook PST Secara Efisien Menggunakan Aspose.Email untuk Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Cara Mengekstrak Pesan Outlook PST Menggunakan Aspose.Email untuk Java: Panduan Lengkap](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Memanipulasi File PST Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

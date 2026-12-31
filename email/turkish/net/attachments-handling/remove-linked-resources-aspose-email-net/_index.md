@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak E-posta Mesajı Gövdesinden Bağlantılı Kaynaklar Nasıl Kaldırılır
 
 ## giriiş
@@ -34,7 +29,6 @@ Başlamadan önce şunlara sahip olduğunuzdan emin olun:
 ### Gerekli Kütüphaneler ve Sürümler
 - **.NET için Aspose.Email**: 21.11 veya üzeri sürüm önerilir.
   
-
 ### Çevre Kurulum Gereksinimleri
 - .NET yüklü bir geliştirme ortamı (örneğin, Visual Studio).
 - C# programlamanın temel bilgisi.
@@ -126,16 +120,21 @@ Daha detaylı araştırma için bu uygulamaları daha büyük uygulamalara enteg
 - Keşfedin [Aspose Belgeleri](https://reference.aspose.com/email/net/) daha gelişmiş kullanım durumları için.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında e-posta formatlarını işlemesine ve düzenlemesine olanak tanıyan güçlü bir kütüphane.
-2. **Sadece belirli türdeki ekleri mi kaldırabilirim?**
-   - Evet, ekleri kaldırmadan önce türlerine göre filtreleyebilirsiniz.
-3. **Bağlantılı kaynağı olmayan e-postaları nasıl yönetirim?**
-   - Kod sorunsuz bir şekilde çalışacaktır; kaldırılacak kaynak bulamayacaktır.
-4. **Aspose.Email ticari amaçlarla ücretsiz kullanılabilir mi?**
-   - Deneme sürümü mevcut ancak ticari kullanım için lisans satın alınması gerekiyor.
-5. **Aspose.Email'i .NET üzerinde kullanmak için sistem gereksinimleri nelerdir?**
-   - NuGet paketlerini destekleyen herhangi bir .NET ortamı Aspose.Email'i kullanabilir.
+
+**Aspose.Email for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında e-posta formatlarını işlemesine ve düzenlemesine olanak tanıyan güçlü bir kütüphane.
+
+**Sadece belirli türdeki ekleri mi kaldırabilirim?**  
+Evet, ekleri kaldırmadan önce türlerine göre filtreleyebilirsiniz.
+
+**Bağlantılı kaynağı olmayan e-postaları nasıl yönetirim?**  
+Kod sorunsuz bir şekilde çalışacaktır; kaldırılacak kaynak bulamayacaktır.
+
+**Aspose.Email ticari amaçlarla ücretsiz kullanılabilir mi?**  
+Deneme sürümü mevcut ancak ticari kullanım için lisans satın alınması gerekiyor.
+
+**Aspose.Email'i .NET üzerinde kullanmak için sistem gereksinimleri nelerdir?**  
+NuGet paketlerini destekleyen herhangi bir .NET ortamı Aspose.Email'i kullanabilir.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ Daha detaylı araştırma için bu uygulamaları daha büyük uygulamalara enteg
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitimin faydalı olduğunu umuyoruz. Aspose.Email'i .NET ile kullanma konusunda daha detaylı rehberlik için kaynaklara ve belgelere göz atmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

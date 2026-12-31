@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 IMAP4 ID 확장 기능과 확장 목록 명령 지원을 활용하는 방법을 알아보세요. Java 애플리케이션에서 이메일 관리를 간소화하세요."
-"title": "Aspose.Email for Java의 IMAP4 ID 및 확장 목록 기능 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for Java의 IMAP4 ID 및 확장 목록 기능 마스터하기: 종합 가이드"
 "url": "/ko/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java에서 IMAP4 ID 및 확장 목록 기능 마스터하기
 
 ## 소개
@@ -150,16 +145,21 @@ IMAP4 ID 확장은 클라이언트와 서버 간의 양방향 통신 회선을 �
 더 깊이 파고들 준비가 되셨나요? 이 개념들을 프로젝트에 적용해 보거나 [Aspose.Email 문서](https://reference.aspose.com/email/java/) 더 자세한 정보를 얻으려면.
 
 ## FAQ 섹션
-1. **IMAP4 ID 확장자는 무엇인가요?**
-   - 클라이언트가 자신의 기능과 신원을 서버에 전달하는 데 사용됩니다.
-2. **Aspose.Email에서 연결 오류를 어떻게 처리하나요?**
-   - 네트워크 호출 주변에 try-catch 블록을 구현하고 특정 예외를 확인합니다.
-3. **다른 이메일 제공업체에서도 Aspose.Email을 사용할 수 있나요?**
-   - 네, Gmail, Yahoo 등 다양한 IMAP 서버를 지원합니다.
-4. **IMAP에서 확장 목록 명령을 사용하면 어떤 이점이 있나요?**
-   - 이를 통해 이름뿐만 아니라 자세한 폴더 속성을 검색할 수 있습니다.
-5. **Aspose.Email Java는 엔터프라이즈 애플리케이션에 적합합니까?**
-   - 물론입니다. 강력한 기능 세트 덕분에 기업 수준의 이메일 솔루션에 이상적입니다.
+
+**IMAP4 ID 확장자는 무엇인가요?**  
+클라이언트가 자신의 기능과 신원을 서버에 전달하는 데 사용됩니다.
+
+**Aspose.Email에서 연결 오류를 어떻게 처리하나요?**  
+네트워크 호출 주변에 try-catch 블록을 구현하고 특정 예외를 확인합니다.
+
+**다른 이메일 제공업체에서도 Aspose.Email을 사용할 수 있나요?**  
+네, Gmail, Yahoo 등 다양한 IMAP 서버를 지원합니다.
+
+**IMAP에서 확장 목록 명령을 사용하면 어떤 이점이 있나요?**  
+이를 통해 이름뿐만 아니라 자세한 폴더 속성을 검색할 수 있습니다.
+
+**Aspose.Email Java는 엔터프라이즈 애플리케이션에 적합합니까?**  
+물론입니다. 강력한 기능 세트 덕분에 기업 수준의 이메일 솔루션에 이상적입니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ IMAP4 ID 확장은 클라이언트와 서버 간의 양방향 통신 회선을 �
 - [무료 체험](https://releases.aspose.com/email/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

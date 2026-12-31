@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile Outlook'ta dağıtım listelerinin oluşturulmasını otomatikleştirmeyi öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Email Kullanarak .NET PST Dağıtım Listesi Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak .NET PST Dağıtım Listesi Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/net/outlook-pst-ost-operations/create-net-pst-distribution-list-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET PST Dağıtım Listesi Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -150,11 +145,3 @@ A: Sisteminizin Aspose.Email tarafından belirtilen .NET framework sürüm gerek
 - **Destek**: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Daha fazla yardım için.
 
 Bu kılavuzla, Aspose.Email for .NET kullanarak PST dağıtım listelerini uygulamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

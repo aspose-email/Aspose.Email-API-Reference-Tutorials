@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email के साथ ईमेल टेम्पलेट्स को क्रियान्वित करना
-
 
 ## परिचय
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. क्या प्रभावी ईमेल टेम्पलेट्स डिजाइन करने के लिए कोई सर्वोत्तम अभ्यास हैं?
    - हां, ईमेल टेम्पलेट डिज़ाइन के लिए कुछ बेहतरीन अभ्यास हैं, जिनमें रिस्पॉन्सिव डिज़ाइन, अत्यधिक छवियों से बचना और विभिन्न ईमेल क्लाइंट के लिए अनुकूलन शामिल हैं। टेम्पलेट बनाते समय इन पर विचार करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

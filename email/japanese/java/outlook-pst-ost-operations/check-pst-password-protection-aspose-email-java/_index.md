@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java で PST のパスワード保護をチェックするための包括的なガイド
 
 ## 導入
@@ -171,16 +166,20 @@ PST ファイルの作成や変更、メッセージの抽出など、Aspose.Ema
 
 ## FAQセクション
 
-1. **PST ファイルがパスワードで保護されているかどうかを確認する目的は何ですか?**
-   - データのセキュリティを確保し、電子メール アーカイブのアクセス制御対策を検証します。
-2. **ディレクトリ内の複数の PST ファイルをどのように処理しますか?**
-   - Java のファイル処理機能を使用して、ファイルを反復処理し、各ファイルに同じロジックを適用します。
-3. **Aspose.Email は PST ファイル内の暗号化された電子メールで動作しますか?**
-   - はい、電子メールの保存と暗号化のさまざまな側面を管理できます。
-4. **もし `isPasswordValid()` falseを返しますか?**
-   - 入力されたパスワードを確認するか、PST ファイルが別のメカニズムによって保護されているかどうかを確認します。
-5. **Aspose.Email for Java に関する詳細なドキュメントはどこで入手できますか?**
-   - 訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/email/java/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+**PST ファイルがパスワードで保護されているかどうかを確認する目的は何ですか?**  
+データのセキュリティを確保し、電子メール アーカイブのアクセス制御対策を検証します。
+
+**ディレクトリ内の複数の PST ファイルをどのように処理しますか?**  
+Java のファイル処理機能を使用して、ファイルを反復処理し、各ファイルに同じロジックを適用します。
+
+**Aspose.Email は PST ファイル内の暗号化された電子メールで動作しますか?**  
+はい、電子メールの保存と暗号化のさまざまな側面を管理できます。
+
+**もし `isPasswordValid()` falseを返しますか?**  
+入力されたパスワードを確認するか、PST ファイルが別のメカニズムによって保護されているかどうかを確認します。
+
+**Aspose.Email for Java に関する詳細なドキュメントはどこで入手できますか?**  
+訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/email/java/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 
 ## リソース
 
@@ -190,11 +189,3 @@ PST ファイルの作成や変更、メッセージの抽出など、Aspose.Ema
 - **無料トライアル**無料トライアルで、制限のない機能をお試しください [ここ](https://releases。aspose.com/email/java/).
 - **一時ライセンス**評価期間の延長を申請するには、こちらをクリックしてください。 [リンク](https://purchase。aspose.com/temporary-license/).
 - **サポート**サポートが必要な場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

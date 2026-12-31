@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как реализовать безопасную отправку электронной почты с помощью Aspose.Email в .NET, сосредоточившись на настройке SMTP-клиента с поддержкой SSL/TLS. Это руководство охватывает конфигурацию, безопасное создание электронных писем и оптимизацию производительности."
-"title": "Как отправлять безопасные электронные письма в .NET с помощью Aspose.Email&#58; Руководство по клиенту SSL SMTP"
+"title": "Как отправлять безопасные электронные письма в .NET с помощью Aspose.Email: Руководство по клиенту SSL SMTP"
 "url": "/ru/net/security-authentication/secure-email-sending-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправлять безопасные электронные письма в .NET с помощью Aspose.Email: руководство по SSL SMTP-клиенту
 
 ## Введение
@@ -188,11 +183,3 @@ catch (Exception ex)
 - **Форум поддержки:** [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к безопасной электронной почте с Aspose.Email для .NET уже сегодня и повысьте безопасность своих приложений!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

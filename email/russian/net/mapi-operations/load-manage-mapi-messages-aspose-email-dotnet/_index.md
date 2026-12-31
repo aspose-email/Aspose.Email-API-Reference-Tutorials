@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как загружать и управлять сообщениями MAPI с помощью Aspose.Email для .NET. Это полное руководство охватывает загрузку сообщений MAPI, создание заметок и управление файлами PST."
-"title": "Загрузка и управление сообщениями MAPI с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Загрузка и управление сообщениями MAPI с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/mapi-operations/load-manage-mapi-messages-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Загрузка и управление сообщениями MAPI с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -136,11 +131,4 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // Создайте папку «Заметки» для хранения ваших заметок.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

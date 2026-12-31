@@ -70,12 +70,6 @@ url: /sv/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose.Email för Java för att konvertera EML till MSG
 
 Att konvertera e‑postfiler från **EML** (RFC 822‑standarden) till **MSG** (Microsoft Outlooks proprietära format) är en vanlig uppgift när man integrerar Java‑backend med Outlook‑baserade arbetsflöden. I den här guiden lär du dig **hur du använder Aspose** för att utföra den konverteringen snabbt, pålitligt och i skala. Vi går igenom miljöinställning, Maven‑beroende, licensiering, inläsning av en EML‑fil, anpassade konverteringsalternativ och slutligen sparande av en ren MSG‑fil. När du är klar kan du hantera enskilda meddelanden eller batch‑konvertera tusentals EML‑filer med bara några rader Java‑kod.
@@ -261,8 +255,6 @@ A: Absolut. Aspose.Email kopierar automatiskt alla bilagor från EML till MSG‑
 **Testad med:** Aspose.Email för Java 25.4 (JDK 16 classifier)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -331,10 +323,3 @@ try {
 - [Hur man bevarar inbäddade meddelanden i EML‑filer med Aspose.Email för Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Hur man konverterar MSG till MHT med Aspose.Email för Java – En omfattande guide](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Hur man extraherar e‑postbilagor från EML‑filer med Aspose.Email för Java – En komplett guide](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

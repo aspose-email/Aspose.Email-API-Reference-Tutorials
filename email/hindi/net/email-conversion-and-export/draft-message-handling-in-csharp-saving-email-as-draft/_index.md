@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में ड्राफ्ट संदेश प्रबंधन - ईमेल को ड्राफ्ट के रूप में सहेजना
-
 
 ## परिचय
 
@@ -111,11 +104,3 @@ loadedDraft.Save("updated_draft.eml", SaveOptions.DefaultEml);
 ### क्या Aspose.Email लाइब्रेरी अन्य ईमेल-संबंधी कार्यात्मकताओं का समर्थन करती है?
 
 हां, Aspose.Email लाइब्रेरी ईमेल संदेशों के साथ काम करने के लिए कई तरह की सुविधाएँ प्रदान करती है, जिसमें ईमेल और अनुलग्नक भेजना, प्राप्त करना और उनमें हेरफेर करना शामिल है। अधिक जानकारी के लिए आप दस्तावेज़ देख सकते हैं: [यहाँ](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

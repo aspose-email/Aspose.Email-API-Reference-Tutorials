@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook PST ファイルのパスワードを管理および削除する方法
 
 ## 導入
@@ -149,20 +144,20 @@ Aspose.Email for .NET を使用して PST ファイルを管理すると便利�
 
 ## FAQセクション
 
-1. **Aspose.Email を無料で使用できますか?**
-   - はい、30 日間の無料トライアルから開始し、評価期間を延長するために一時ライセンスをリクエストしてください。
+**Aspose.Email を無料で使用できますか?**  
+はい、30 日間の無料トライアルから開始し、評価期間を延長するために一時ライセンスをリクエストしてください。
 
-2. **大きな PST ファイルを効率的に処理するにはどうすればよいですか?**
-   - 非同期メソッドとバッチ処理を利用してパフォーマンスを最適化します。
+**大きな PST ファイルを効率的に処理するにはどうすればよいですか?**  
+非同期メソッドとバッチ処理を利用してパフォーマンスを最適化します。
 
-3. **Aspose.Email はすべての .NET バージョンと互換性がありますか?**
-   - .NET Coreと.NET Frameworkのフルバージョンの両方をサポートしています。新しいバージョンとの互換性については、公式サイトでご確認ください。
+**Aspose.Email はすべての .NET バージョンと互換性がありますか?**  
+.NET Coreと.NET Frameworkのフルバージョンの両方をサポートしています。新しいバージョンとの互換性については、公式サイトでご確認ください。
 
-4. **ライセンス エラーが発生した場合はどうなりますか?**
-   - ライセンス ファイルがプロジェクト ディレクトリに正しく配置され、適切に参照されていることを確認します。
+**ライセンス エラーが発生した場合はどうなりますか?**  
+ライセンス ファイルがプロジェクト ディレクトリに正しく配置され、適切に参照されていることを確認します。
 
-5. **Aspose.Email を使用せずに PST ファイルからパスワードを削除できますか?**
-   - サードパーティのツールを使用することも可能ではありますが、Aspose.Email は .NET アプリケーション向けにカスタマイズされたプログラムによるアプローチを提供します。
+**Aspose.Email を使用せずに PST ファイルからパスワードを削除できますか?**  
+サードパーティのツールを使用することも可能ではありますが、Aspose.Email は .NET アプリケーション向けにカスタマイズされたプログラムによるアプローチを提供します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Aspose.Email for .NET を使用して PST ファイルを管理すると便利�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

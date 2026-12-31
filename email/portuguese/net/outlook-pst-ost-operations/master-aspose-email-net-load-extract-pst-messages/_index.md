@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET: Carregar e Extrair E-mails de Arquivos PST
 
 ## Introdução
@@ -152,11 +147,3 @@ R: O Aspose.Email suporta uma variedade de formatos, incluindo MSG, EML e muito 
 - **Apoiar:** [Suporte do Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para dominar o gerenciamento de e-mail com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

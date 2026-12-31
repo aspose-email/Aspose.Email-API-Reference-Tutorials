@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyambung ke server IMAP, membuat kueri email kompleks, dan mengelola email secara efisien menggunakan Aspose.Email untuk .NET dalam panduan langkah demi langkah ini."
-"title": "Menguasai Koneksi dan Kueri IMAP dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Koneksi dan Kueri IMAP dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Koneksi dan Kueri IMAP dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -233,11 +228,3 @@ A: Ya, setelah mengambil pesan, gunakan `DownloadAttachment()` metode yang dised
 - **Unduh Perpustakaan**: [Rilis Email Aspose](https://releases.aspose.com/email/net/)
 - **Beli Lisensi**: [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis dan Lisensi Sementara**: [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

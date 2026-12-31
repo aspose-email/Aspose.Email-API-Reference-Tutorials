@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in anpassade e-postrubriker med Aspose.Email för .NET: En komplett guide
 
 ## Introduktion
@@ -172,11 +167,3 @@ A: Absolut! Du kan lägga till bilagor med hjälp av `Attachments.Add()` metod p
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Med den här guiden är du väl rustad för att hantera anpassade e-postrubriker med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

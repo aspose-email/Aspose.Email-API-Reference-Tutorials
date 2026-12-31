@@ -13,11 +13,6 @@ url: /zh-hant/java/email-conversion-rendering/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 電子郵件轉換與渲染教學
 
 如果您需要快速 **將 EML 轉換為 MSG**，且保留所有附件、格式細節與中繼資料，您來對地方了。本指南將帶您走過 **Aspose.Email 轉換** 最常見的情境，說明開發者為何選擇此函式庫，並示範如何在需要時將郵件渲染為 HTML 或 MHTML。完成後，您即可在任何 Java 應用程式中整合可靠的郵件轉換功能。
@@ -111,11 +106,3 @@ A: API 會將每個附件的資料流複製到目標格式的附件集合中，�
 **最後更新：** 2026-04-11  
 **測試環境：** Aspose.Email for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

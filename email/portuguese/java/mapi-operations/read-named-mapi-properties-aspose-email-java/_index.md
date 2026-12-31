@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ler propriedades MAPI nomeadas usando Aspose.Email em Java
 
 ## Introdução
@@ -195,17 +190,11 @@ Por que não experimentar? Implementar esta solução pode melhorar significativ
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com e-mails grandes de forma eficiente com o Aspose.Email?**
-   - Utilize APIs de streaming para processar anexos sem carregar arquivos inteiros na memória.
-2. **Posso ler propriedades de vários anexos simultaneamente?**
-   - Sim, itere sobre a coleção de anexos e aplique lógica de extração de propriedade semelhante para cada item.
-3. **E se meu aplicativo precisar manipular e-mails em formatos diferentes de MSG ou EML?**
-   - Aspose.Email suporta vários formatos de e-mail; consulte [Documentação do Aspose](https://docs.aspose.com/email/java/) para mais detalhes.
+**Como lidar com e-mails grandes de forma eficiente com o Aspose.Email?**  
+Utilize APIs de streaming para processar anexos sem carregar arquivos inteiros na memória.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Posso ler propriedades de vários anexos simultaneamente?**  
+Sim, itere sobre a coleção de anexos e aplique lógica de extração de propriedade semelhante para cada item.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**E se meu aplicativo precisar manipular e-mails em formatos diferentes de MSG ou EML?**  
+Aspose.Email suporta vários formatos de e-mail; consulte [Documentação do Aspose](https://docs.aspose.com/email/java/) para mais detalhes.

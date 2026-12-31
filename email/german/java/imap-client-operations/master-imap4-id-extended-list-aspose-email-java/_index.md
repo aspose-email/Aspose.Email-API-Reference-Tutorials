@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung der IMAP4-ID und der erweiterten Listenfunktionen in Aspose.Email für Java
 
 ## Einführung
@@ -150,16 +145,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie die IMAP4-ID- und erweiterten List
 Bereit, tiefer einzutauchen? Versuchen Sie, diese Konzepte in einem Projekt anzuwenden oder erkunden Sie die [Aspose.Email-Dokumentation](https://reference.aspose.com/email/java/) für weitere Einblicke.
 
 ## FAQ-Bereich
-1. **Was ist die IMAP4-ID-Erweiterung?**
-   - Es wird von Clients verwendet, um dem Server ihre Fähigkeiten und Identität mitzuteilen.
-2. **Wie behandle ich Verbindungsfehler in Aspose.Email?**
-   - Implementieren Sie Try-Catch-Blöcke um Netzwerkaufrufe und prüfen Sie auf bestimmte Ausnahmen.
-3. **Kann ich Aspose.Email mit verschiedenen E-Mail-Anbietern verwenden?**
-   - Ja, es unterstützt eine Vielzahl von IMAP-Servern, darunter Gmail, Yahoo und andere.
-4. **Welche Vorteile bietet die Verwendung erweiterter Listenbefehle in IMAP?**
-   - Sie ermöglichen Ihnen, über bloße Namen hinaus detaillierte Ordnerattribute abzurufen.
-5. **Ist Aspose.Email Java für Unternehmensanwendungen geeignet?**
-   - Auf jeden Fall, sein robuster Funktionsumfang macht es ideal für E-Mail-Lösungen auf Unternehmensebene.
+
+**Was ist die IMAP4-ID-Erweiterung?**  
+Es wird von Clients verwendet, um dem Server ihre Fähigkeiten und Identität mitzuteilen.
+
+**Wie behandle ich Verbindungsfehler in Aspose.Email?**  
+Implementieren Sie Try-Catch-Blöcke um Netzwerkaufrufe und prüfen Sie auf bestimmte Ausnahmen.
+
+**Kann ich Aspose.Email mit verschiedenen E-Mail-Anbietern verwenden?**  
+Ja, es unterstützt eine Vielzahl von IMAP-Servern, darunter Gmail, Yahoo und andere.
+
+**Welche Vorteile bietet die Verwendung erweiterter Listenbefehle in IMAP?**  
+Sie ermöglichen Ihnen, über bloße Namen hinaus detaillierte Ordnerattribute abzurufen.
+
+**Ist Aspose.Email Java für Unternehmensanwendungen geeignet?**  
+Auf jeden Fall, sein robuster Funktionsumfang macht es ideal für E-Mail-Lösungen auf Unternehmensebene.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Konzepte in einem Projekt anzu
 - [Kostenlose Testversion](https://releases.aspose.com/email/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

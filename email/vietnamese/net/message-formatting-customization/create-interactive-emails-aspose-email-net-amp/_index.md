@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo email tương tác và hấp dẫn bằng công nghệ AMP của Aspose.Email cho .NET. Nâng cao chiến lược tiếp thị qua email của bạn bằng nội dung động như hoạt ảnh, băng chuyền và biểu mẫu."
-"title": "Tạo Email Tương tác với Aspose.Email .NET AMP&#58; Hướng dẫn Toàn diện"
+"title": "Tạo Email Tương tác với Aspose.Email .NET AMP: Hướng dẫn Toàn diện"
 "url": "/vi/net/message-formatting-customization/create-interactive-emails-aspose-email-net-amp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Email Tương tác với Aspose.Email .NET AMP: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -301,11 +296,3 @@ Bằng cách làm theo hướng dẫn này, bạn có thể tạo email AMP tư�
 - Thử nghiệm với nhiều thành phần AMP khác nhau để tìm ra thành phần phù hợp nhất cho chiến dịch của bạn.
 - Kiểm tra email của bạn trên nhiều thiết bị và ứng dụng email khác nhau để đảm bảo khả năng tương thích.
 - Theo dõi số liệu về mức độ tương tác để đo lường tác động của email tương tác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

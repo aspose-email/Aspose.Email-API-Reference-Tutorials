@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera MAPI-distributionslistor i PST-filer med Aspose.Email Java
 Att hantera e-postdistributionslistor är avgörande för företag som strävar efter att effektivisera kommunikationsprocesser, särskilt när de hanterar stora kontaktvolymer eller dynamiska team. Den här handledningen guidar dig genom att skapa och lägga till MAPI-distributionslistor (Messaging Application Programming Interface) till en PST-fil (Personal Storage Table) med hjälp av det kraftfulla Aspose.Email-biblioteket i Java.
 
@@ -164,11 +159,3 @@ A: Använd effektiva datahanteringstekniker som batchbehandling för att hantera
 
 **F: Är det möjligt att importera befintliga kontakter till en ny PST-fil?**
 A: Absolut. Du kan läsa kontakter från olika källor och lägga till dem programmatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

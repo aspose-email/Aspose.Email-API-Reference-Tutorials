@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre e salvare gli allegati di posta elettronica utilizzando Aspose.Email per .NET: una guida passo passo
 
 ## Introduzione
@@ -200,11 +195,3 @@ A5: Visita [Pagina delle licenze di Aspose](https://purchase.aspose.com/buy) per
 - **Supporto:** [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, potrai sfruttare la potenza di Aspose.Email per .NET per gestire efficacemente gli allegati email. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

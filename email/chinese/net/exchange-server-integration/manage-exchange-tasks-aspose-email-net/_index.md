@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 管理 Exchange 任务的综合指南
 
 ## 介绍
@@ -145,16 +140,21 @@ Aspose.Email for .NET 可以在各种场景中使用：
 考虑探索 Aspose.Email 提供的更多高级功能或将其与其他企业解决方案集成以进一步增强您的能力。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Email for .NET？**
-   - 使用之前提供的命令通过 NuGet 安装。
-2. **我可以将 Aspose.Email 与其他电子邮件服务一起使用吗？**
-   - 是的，它支持多种协议，包括 IMAP、POP3 和 SMTP。
-3. **任务删除有哪些常见问题？**
-   - 确保您拥有适当的权限；检查服务器连接。
-4. **有没有办法按日期范围过滤任务？**
-   - 使用附加过滤条件 `FilterAndDeleteTasks` 日期标准的方法。
-5. **如何高效地处理大量任务？**
-   - 优化批处理代码并考虑分页以进行任务检索。
+
+**如何安装 Aspose.Email for .NET？**  
+使用之前提供的命令通过 NuGet 安装。
+
+**我可以将 Aspose.Email 与其他电子邮件服务一起使用吗？**  
+是的，它支持多种协议，包括 IMAP、POP3 和 SMTP。
+
+**任务删除有哪些常见问题？**  
+确保您拥有适当的权限；检查服务器连接。
+
+**有没有办法按日期范围过滤任务？**  
+使用附加过滤条件 `FilterAndDeleteTasks` 日期标准的方法。
+
+**如何高效地处理大量任务？**  
+优化批处理代码并考虑分页以进行任务检索。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Aspose.Email for .NET 可以在各种场景中使用：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for .NET 掌握 Exchange 任务管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

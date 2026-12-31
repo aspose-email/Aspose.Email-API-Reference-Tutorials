@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลบไฟล์แนบจากอีเมล - การใช้งาน C#
-
 
 ## บทนำเกี่ยวกับการลบไฟล์แนบจากอีเมล
 
@@ -105,11 +98,3 @@ message.Save("path/to/save/modified/email.eml");
 ### ฉันสามารถทดสอบไลบรารี Aspose.Email ก่อนที่จะรวมเข้าในโครงการของฉันได้หรือไม่
 
 ใช่ Aspose มีไลบรารีรุ่นทดลองใช้ที่คุณสามารถดาวน์โหลดและทดสอบได้ก่อนตัดสินใจซื้อ เยี่ยมชมเว็บไซต์ของพวกเขาเพื่อดูข้อมูลเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدراج رسائل Exchange Server باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -168,20 +163,20 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو الحد الأدنى لإصدار .NET المطلوب لـ Aspose.Email؟**
-   - يدعم Aspose.Email .NET Framework 4.6.1 والإصدارات الأحدث، بما في ذلك .NET Core و.NET Standard.
+**ما هو الحد الأدنى لإصدار .NET المطلوب لـ Aspose.Email؟**  
+يدعم Aspose.Email .NET Framework 4.6.1 والإصدارات الأحدث، بما في ذلك .NET Core و.NET Standard.
 
-2. **كيف أتعامل مع أخطاء المصادقة عند الاتصال بـ Exchange؟**
-   - تأكد من صحة بيانات الاعتماد الخاصة بك ومن إمكانية الوصول إلى عنوان URI الخاص بالخادم من شبكتك.
+**كيف أتعامل مع أخطاء المصادقة عند الاتصال بـ Exchange؟**  
+تأكد من صحة بيانات الاعتماد الخاصة بك ومن إمكانية الوصول إلى عنوان URI الخاص بالخادم من شبكتك.
 
-3. **هل يمكنني إدراج الرسائل من صناديق البريد الأخرى غير صندوق الوارد؟**
-   - نعم، تعديل `MailboxInfo` مع عنوان URI للمجلد المطلوب.
+**هل يمكنني إدراج الرسائل من صناديق البريد الأخرى غير صندوق الوارد؟**  
+نعم، تعديل `MailboxInfo` مع عنوان URI للمجلد المطلوب.
 
-4. **ماذا يجب أن أفعل إذا نفدت ذاكرة تطبيقي أثناء معالجة رسائل البريد الإلكتروني؟**
-   - فكر في معالجة رسائل البريد الإلكتروني في دفعات أصغر أو قم بتحسين الكود الخاص بك للتعامل مع مجموعات البيانات الكبيرة بكفاءة.
+**ماذا يجب أن أفعل إذا نفدت ذاكرة تطبيقي أثناء معالجة رسائل البريد الإلكتروني؟**  
+فكر في معالجة رسائل البريد الإلكتروني في دفعات أصغر أو قم بتحسين الكود الخاص بك للتعامل مع مجموعات البيانات الكبيرة بكفاءة.
 
-5. **كيف يمكنني دمج Aspose.Email مع خدمات Microsoft الأخرى مثل Azure Active Directory؟**
-   - استخدم الموصلات وآليات المصادقة المناسبة التي يوفرها Aspose.Email للتكامل مع أنظمة Microsoft البيئية الأخرى.
+**كيف يمكنني دمج Aspose.Email مع خدمات Microsoft الأخرى مثل Azure Active Directory؟**  
+استخدم الموصلات وآليات المصادقة المناسبة التي يوفرها Aspose.Email للتكامل مع أنظمة Microsoft البيئية الأخرى.
 
 ## موارد
 
@@ -191,11 +186,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

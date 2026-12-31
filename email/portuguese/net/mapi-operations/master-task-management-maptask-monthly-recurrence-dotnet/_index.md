@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciamento de Tarefas Mestre em .NET: Crie MapiTask com Recorrência Mensal Usando Aspose.Email
 
 ## Introdução
@@ -167,16 +162,20 @@ Seguindo este tutorial, você aprendeu a utilizar o Aspose.Email para .NET para 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - É uma biblioteca que fornece funcionalidades relacionadas a e-mail, incluindo criação e agendamento de tarefas em aplicativos .NET.
-2. **Como lidar com diferenças de fuso horário ao criar tarefas?**
-   - Usar `TimeZone.CurrentTimeZone.GetUtcOffset` para ajustar datas com base nas configurações do sistema local.
-3. **Posso definir diferentes padrões de recorrência com o Aspose.Email?**
-   - Sim, além das recorrências mensais, você também pode configurar padrões diários ou anuais.
-4. **Quais são as opções de licenciamento para o Aspose.Email?**
-   - Comece com um teste gratuito, solicite uma licença temporária ou adquira uma assinatura para uso de longo prazo.
-5. **Como soluciono problemas comuns com a criação de tarefas?**
-   - Verifique as configurações de fuso horário e os parâmetros de recorrência para garantir que as tarefas se comportem conforme o esperado.
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca que fornece funcionalidades relacionadas a e-mail, incluindo criação e agendamento de tarefas em aplicativos .NET.
+
+**Como lidar com diferenças de fuso horário ao criar tarefas?**  
+Usar `TimeZone.CurrentTimeZone.GetUtcOffset` para ajustar datas com base nas configurações do sistema local.
+
+**Posso definir diferentes padrões de recorrência com o Aspose.Email?**  
+Sim, além das recorrências mensais, você também pode configurar padrões diários ou anuais.
+
+**Quais são as opções de licenciamento para o Aspose.Email?**  
+Comece com um teste gratuito, solicite uma licença temporária ou adquira uma assinatura para uso de longo prazo.
+
+**Como soluciono problemas comuns com a criação de tarefas?**  
+Verifique as configurações de fuso horário e os parâmetros de recorrência para garantir que as tarefas se comportem conforme o esperado.
 
 ## Recursos
 
@@ -187,11 +186,3 @@ Seguindo este tutorial, você aprendeu a utilizar o Aspose.Email para .NET para 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Ao integrar o Aspose.Email para .NET ao seu projeto, você pode otimizar os processos de gerenciamento de tarefas com eficiência. Experimente implementar esses recursos hoje mesmo e veja os benefícios em primeira mão!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

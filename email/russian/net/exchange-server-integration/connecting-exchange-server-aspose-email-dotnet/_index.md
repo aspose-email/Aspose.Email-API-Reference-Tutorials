@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключиться к Microsoft Exchange Server с помощью Aspose.Email для .NET. Это руководство охватывает настройку, аутентификацию и практические приложения."
-"title": "Подключение к Microsoft Exchange Server с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Подключение к Microsoft Exchange Server с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение к Microsoft Exchange Server с помощью Aspose.Email для .NET
 
 ## Введение
@@ -178,11 +173,3 @@ A5: Да, Aspose.Email поддерживает несколько проток�
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose - Раздел электронной почты](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

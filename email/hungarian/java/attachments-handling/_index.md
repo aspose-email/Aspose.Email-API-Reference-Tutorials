@@ -86,10 +86,6 @@ title: Hogyan lehet kinyerni az e‑mail mellékleteket Java-ban az Aspose.Email
   – teljes útmutató
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E‑mail mellékletek kinyerése Java-val az Aspose.Email segítségével – teljes útmutató
 
 Ebben az oktatóanyagról megtanulja, hogyan **extract email attachments java** vég‑től‑végig használva az Aspose.Email for Java könyvtárat. Akár egy levelezésfeldolgozó szolgáltatást épít, Outlook adatokat archivál, vagy fájlokat szeretne kinyerni MSG, EML vagy PST üzenetekből, az alábbi lépések gyorsan, megbízhatóan és minimális memóriaigénnyel mutatják be a megoldást.
@@ -173,46 +169,39 @@ A: Amikor a `Attachment.save()`-t használja, a könyvtár automatikusan kezeli 
 
 ## További források
 
-- [Aspose.Email for Java dokumentáció]({{< relref "/java/" >}})
-- [Aspose.Email for Java API referencia]({{< relref "/java/" >}})
-- [Aspose.Email for Java letöltése]({{< relref "/java/" >}})
+- [Aspose.Email for Java dokumentáció](../)
+- [Aspose.Email for Java API referencia](../)
+- [Aspose.Email for Java letöltése](../)
 - [Aspose.Email fórum](https://forum.aspose.com/c/email)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
 
 ### Elérhető oktatóanyagok
 
-- [Aspose.Email for Java: Hatékony MSG mellékletek elemzése és kezelése]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
-- [Aspose.Email for Java: Hogyan elemezzük és mentsük el hatékonyan az e‑mail mellékleteket]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
-- [E‑mail mellékletek kinyerése PST fájlokból az Aspose.Email for Java segítségével: Lépésről‑lépésre útmutató]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
-- [Inline mellékletek kinyerése MSG fájlokból az Aspose.Email Java-ban]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
-- [Hogyan építsünk és küldjünk e‑mailt mellékletekkel az Aspose.Email for Java segítségével]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
-- [Hogyan töltsünk be és ellenőrizzük az e‑mail mellékleteket az Aspose.Email for Java segítségével: Fejlesztői útmutató]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
-- [Hogyan kezeljünk EML mellékleteket az Aspose.Email for Java segítségével: Teljes útmutató]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Hogyan szerezzük meg az e‑mail mellékletek tartalomleírásait az Aspose.Email for Java segítségével]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
-- [MSG mellékletek beszúrása és cseréje az Aspose.Email Java-val: Átfogó útmutató]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
-- [Az Aspose.Email Java mesterfokon: TNEF mellékletek kezelése és konverziós technikák]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
-- [EML fájlkezelés TNEF mellékletekkel az Aspose.Email for Java segítségével]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
-- [TNEF mellékletek megőrzése EML fájlokban az Aspose.Email for Java segítségével: Átfogó útmutató]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
+- [Aspose.Email for Java: Hatékony MSG mellékletek elemzése és kezelése](aspose-email-java-master-msg-attachments-parsing/)
+- [Aspose.Email for Java: Hogyan elemezzük és mentsük el hatékonyan az e‑mail mellékleteket](aspose-email-java-parse-save-attachments/)
+- [E‑mail mellékletek kinyerése PST fájlokból az Aspose.Email for Java segítségével: Lépésről‑lépésre útmutató](extract-email-attachments-pst-aspose-java/)
+- [Inline mellékletek kinyerése MSG fájlokból az Aspose.Email Java-ban](extract-inline-attachments-msg-files-java-aspose-email/)
+- [Hogyan építsünk és küldjünk e‑mailt mellékletekkel az Aspose.Email for Java segítségével](build-send-emails-attachments-aspose-email-java/)
+- [Hogyan töltsünk be és ellenőrizzük az e‑mail mellékleteket az Aspose.Email for Java segítségével: Fejlesztői útmutató](aspose-email-java-load-inspect-attachments/)
+- [Hogyan kezeljünk EML mellékleteket az Aspose.Email for Java segítségével: Teljes útmutató](manage-eml-attachments-aspose-email-java/)
+- [Hogyan szerezzük meg az e‑mail mellékletek tartalomleírásait az Aspose.Email for Java segítségével](retrieve-email-attachment-content-descriptions-aspose-email-java/)
+- [MSG mellékletek beszúrása és cseréje az Aspose.Email Java-val: Átfogó útmutató](mastering-attachment-manipulation-aspose-email-java/)
+- [Az Aspose.Email Java mesterfokon: TNEF mellékletek kezelése és konverziós technikák](aspose-email-java-tnef-attachments-guide/)
+- [EML fájlkezelés TNEF mellékletekkel az Aspose.Email for Java segítségével](aspose-email-java-eml-tnef-handling/)
+- [TNEF mellékletek megőrzése EML fájlokban az Aspose.Email for Java segítségével: Átfogó útmutató](preserve-tnef-attachments-eml-aspose-email-java/)
 
 ### Kapcsolódó oktatóanyagok
 
-- [Hogyan töltsünk be és mentsünk EML fájlokat Java-ban az Aspose.Email segítségével: Teljes útmutató]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
-- [Hogyan nyerjünk ki e‑mail mellékleteket EML fájlokból az Aspose.Email for Java segítségével – Teljes útmutató]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [E‑mail mellékletek kinyerése Java-ban – Aspose.Email PST fájlokhoz – Lépésről‑lépésre útmutató]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [Hogyan töltsünk be és mentsünk EML fájlokat Java-ban az Aspose.Email segítségével: Teljes útmutató](../email-message-operations/load-save-eml-aspose-email-java/)
+- [Hogyan nyerjünk ki e‑mail mellékleteket EML fájlokból az Aspose.Email for Java segítségével – Teljes útmutató](manage-eml-attachments-aspose-email-java/)
+- [E‑mail mellékletek kinyerése Java-ban – Aspose.Email PST fájlokhoz – Lépésről‑lépésre útmutató](extract-email-attachments-pst-aspose-java/)
 
 ---
 
 **Legutóbb frissítve:** 2026-12-17  
 **Tesztelve a következővel:** Aspose.Email for Java 24.9  
 **Szerző:** Aspose
-
-
-
-
-
-
-
 
 ```java
 // Example: Extract attachments from a PST file
@@ -225,10 +214,3 @@ for (MessageInfo msgInfo : inbox.getContents()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

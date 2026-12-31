@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghapus Lampiran dari Email - Implementasi C#
-
 
 ## Pengantar tentang Menghapus Lampiran dari Email
 
@@ -105,11 +98,3 @@ Untuk informasi dan dokumentasi lebih rinci tentang Aspose.Email untuk .NET, kun
 ### Dapatkah saya menguji pustaka Aspose.Email sebelum mengintegrasikannya ke proyek saya?
 
 Ya, Aspose menyediakan versi uji coba pustakanya yang dapat Anda unduh dan uji sebelum memutuskan untuk membeli. Kunjungi situs web mereka untuk informasi lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

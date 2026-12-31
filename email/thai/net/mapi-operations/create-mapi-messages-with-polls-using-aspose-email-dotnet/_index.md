@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างข้อความ MAPI แบบโต้ตอบพร้อมการสำรวจโดยใช้ Aspose.Email สำหรับ .NET
 
 การสร้างอีเมลแบบมืออาชีพด้วยฟีเจอร์แบบโต้ตอบ เช่น โพลล์ จะช่วยปรับปรุงการสื่อสารขององค์กรได้อย่างมาก ในคู่มือฉบับสมบูรณ์นี้ เราจะมาสำรวจวิธีการสร้างและบันทึกข้อความ MAPI พร้อมตัวเลือกโพลล์ที่ฝังไว้โดยใช้ Aspose.Email สำหรับ .NET ฟีเจอร์นี้ช่วยให้ผู้รับมีส่วนร่วมโดยให้โหวตหัวข้อเฉพาะได้โดยตรงภายในอีเมล
@@ -170,11 +165,3 @@ A5: ใช่ ข้อความ MAPI สามารถรวมเข้า
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ หากคุณมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติม โปรดติดต่อเราในฟอรัมชุมชน Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj integrowanie aplikacji .NET z Microsoft Exchange Server przy użyciu Aspose.Email. Ten przewodnik obejmuje konfigurację, uwierzytelnianie i zarządzanie pocztą e-mail."
-"title": "Integracja klienta .NET Exchange z Aspose.Email&#58; Kompleksowy przewodnik dla programistów"
+"title": "Integracja klienta .NET Exchange z Aspose.Email: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/exchange-server-integration/net-exchange-client-aspose-email-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integracja klienta .NET Exchange z Aspose.Email: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -197,11 +192,3 @@ A5: Sprawdź uprawnienia folderu i upewnij się, że określony adres URI jest p
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/email/10)
 
 Ten kompleksowy przewodnik powinien wyposażyć Cię w wiedzę, jak skutecznie integrować i zarządzać wiadomościami e-mail za pomocą Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

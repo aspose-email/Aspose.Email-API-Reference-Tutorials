@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OAuth Gmail Erişim ve İletişim Yönetimini Aspose.Email for .NET ile Entegre Etme
 
 ## giriiş
@@ -156,16 +151,21 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak OAuth Gmail erişimi
 **Sonraki Adımlar**Aspose.Email tarafından sağlanan ek özellikleri deneyin ve diğer entegrasyonları keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - Geliştiricilerin çeşitli platformlarda e-postalarla çalışmasına olanak tanıyan güçlü bir kütüphane.
-2. **Süresi dolan OAuth token'larını nasıl idare edebilirim?**
-   - Gerektiğinde yeni bir erişim belirteci almak için yenileme belirtecini kullanın.
-3. **Birden fazla Gmail hesabından aynı anda kişileri alabilir miyim?**
-   - Evet, ayrı başlatarak `IGmailClient` Her hesap için örnekler.
-4. **Kişileri hangi formatlarda kaydedebilirim?**
-   - MSG ve VCF, Aspose.Email tarafından desteklenen yaygın olarak kullanılan formatlardır.
-5. **Alabileceğim kişi sayısında bir sınırlama var mı?**
-   - Google API'lerinin kullanım sınırları vardır; ayrıntılar için belgelerine bakın.
+
+**Aspose.Email for .NET nedir?**  
+Geliştiricilerin çeşitli platformlarda e-postalarla çalışmasına olanak tanıyan güçlü bir kütüphane.
+
+**Süresi dolan OAuth token'larını nasıl idare edebilirim?**  
+Gerektiğinde yeni bir erişim belirteci almak için yenileme belirtecini kullanın.
+
+**Birden fazla Gmail hesabından aynı anda kişileri alabilir miyim?**  
+Evet, ayrı başlatarak `IGmailClient` Her hesap için örnekler.
+
+**Kişileri hangi formatlarda kaydedebilirim?**  
+MSG ve VCF, Aspose.Email tarafından desteklenen yaygın olarak kullanılan formatlardır.
+
+**Alabileceğim kişi sayısında bir sınırlama var mı?**  
+Google API'lerinin kullanım sınırları vardır; ayrıntılar için belgelerine bakın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak OAuth Gmail erişimi
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu teknikleri bugünden itibaren projelerinize uygulamaya başlayın ve .NET uygulamalarınızın işlevselliğini güvenli ve etkili e-posta yönetimiyle artırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

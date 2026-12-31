@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 將 MAPI 訊息載入並儲存為 MHTML
 
 ## 介紹
@@ -164,19 +159,15 @@ dynamic msg.Save(outputFile, opt);
 - 探索 Aspose.Email for .NET 提供的其他功能。
 
 ## 常見問題部分
-1. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，您可以從 30 天的免費試用許可證開始，無限制地測試全部功能。
-2. **除了 MAPI 和 MHTML 之外，Aspose.Email 還支援哪些格式？**
-   - 它支援各種電子郵件格式，包括 EML、MSG、PST 等。
-3. **如何在 Aspose.Email 中處理大檔案？**
-   - 使用串流等節省記憶體的技術來讀取/寫入大檔案。
-4. **我可以將此功能整合到 Web 應用程式中嗎？**
-   - 當然！此功能非常適合需要電子郵件管理功能的 Web 應用程式。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，您可以從 30 天的免費試用許可證開始，無限制地測試全部功能。
 
-{{< /blocks/products/pf/main-container >}}
+**除了 MAPI 和 MHTML 之外，Aspose.Email 還支援哪些格式？**  
+它支援各種電子郵件格式，包括 EML、MSG、PST 等。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**如何在 Aspose.Email 中處理大檔案？**  
+使用串流等節省記憶體的技術來讀取/寫入大檔案。
 
-{{< blocks/products/products-backtop-button >}}
+**我可以將此功能整合到 Web 應用程式中嗎？**  
+當然！此功能非常適合需要電子郵件管理功能的 Web 應用程式。

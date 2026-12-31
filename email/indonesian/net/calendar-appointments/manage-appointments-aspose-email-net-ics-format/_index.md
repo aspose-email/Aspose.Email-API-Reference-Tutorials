@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengelola Janji Temu dalam Format ICS Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -196,11 +191,3 @@ A5: Pastikan jalur file benar, format file valid, dan Anda telah menangani segal
 - **Mendukung**: [Forum Aspose - Bagian Email](https://forum.aspose.com/c/email/10)
 
 Dengan panduan lengkap ini, Anda akan diperlengkapi dengan baik untuk menerapkan dan mengelola janji temu ICS menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

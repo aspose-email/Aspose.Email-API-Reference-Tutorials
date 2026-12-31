@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать создание и управление файлами Outlook MSG с помощью Aspose.Email для Java. Освойте такие методы, как сжатие тела и преобразование формата."
-"title": "Автоматизация создания сообщений MSG Outlook на Java с помощью Aspose.Email&#58; Полное руководство"
+"title": "Автоматизация создания сообщений MSG Outlook на Java с помощью Aspose.Email: Полное руководство"
 "url": "/ru/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте создание сообщений MSG Outlook с помощью Aspose.Email для Java
 ## Полное руководство по созданию и управлению файлами сообщений Outlook с помощью Aspose.Email для Java
 ### Введение
@@ -157,11 +152,3 @@ MapiMessage msg = new MapiMessage("sender@test.com", "recipient@test.com",
 - **Загрузить Aspose.Email:** [Релизы Aspose](https://releases.aspose.com/email/java/)
 - **Лицензия на покупку:** [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Начните бесплатную пробную версию](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail automatizálás elsajátítása az Aspose.Email segítségével Java-ban: Üzenetek küldése és szinkronizálása
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Készen állsz, hogy a következő szintre emeld Java e-mail automatizálási k�
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/email/java/)
 
 Az útmutató követésével kihasználhatod az Aspose.Email Java teljes potenciálját az e-mail folyamatok hatékony automatizálásához. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

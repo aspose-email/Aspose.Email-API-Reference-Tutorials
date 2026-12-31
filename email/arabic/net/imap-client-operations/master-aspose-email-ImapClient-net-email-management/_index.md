@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني في .NET باستخدام Aspose.Email: دليل ImapClient الشامل
 
 ## مقدمة
@@ -163,11 +158,3 @@ using (ImapClient client = new ImapClient("host.domain.com", "username", "passwo
 ## موارد
 - **التوثيق**: [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
 - **تحميل**: [إصدارات Aspose.Email](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

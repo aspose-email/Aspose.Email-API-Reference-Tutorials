@@ -65,11 +65,6 @@ url: /ja/java/email-parsing-analysis/aspose-email-java-msg-receipts-vote-results
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for JavaでMSGファイルを読む方法
 
 ## はじめに
@@ -238,9 +233,9 @@ A: 公式の Aspose Email フォーラムでコミュニティの助けを求め
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**最終更新日:** 2026-06-13  
+**テスト環境:** Aspose.Email for Java 25.4  
+**作者:** Aspose
 
 ```java
             System.out.println("Response time: " + 
@@ -255,11 +250,3 @@ A: 公式の Aspose Email フォーラムでコミュニティの助けを求め
 - [Aspose.Email for Java を使用した Outlook MSG ファイルのロードと解析: 包括的ガイド](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Aspose.Email for Java で MSG を EML に変換し添付ファイルを管理](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 - [Aspose.Email で Java のインライン添付ファイルを抽出 – MSG ファイル](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

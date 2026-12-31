@@ -48,10 +48,6 @@ url: /java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Email Filtering with Aspose.Email Java & EWS: A Complete Guide
 
 ## Introduction
@@ -230,15 +226,6 @@ A: Yes—pass a `SortDirection` and the property you want to sort on (e.g., `Dat
 - [How to Download Emails from Exchange Server Using Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [Manage EWS Mailbox Information Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
 
-
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.email.MailQueryBuilder;
 import java.util.Date;
@@ -333,10 +320,3 @@ public class CombineQueriesWithOR {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email untuk Java: Koneksi IMAP & Daftar Folder
 
 **Buka Potensi Penuh Manajemen Email dengan Aspose.Email untuk Java**
@@ -162,16 +157,20 @@ Siap menghadapi tantangan? Mulailah menerapkannya hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani batas waktu koneksi IMAP?**
-   - Meningkatkan pengaturan batas waktu di `ImapClient` jika diperlukan.
-2. **Dapatkah saya menggunakan Aspose.Email untuk pemrosesan email berskala besar?**
-   - Ya, tetapi pertimbangkan pengoptimalan kinerja dan praktik manajemen memori.
-3. **Apakah ada cara untuk memfilter email berdasarkan subjek atau pengirim menggunakan Aspose.Email?**
-   - Gunakan metode kriteria pencarian yang tersedia di `ImapClient` untuk penyaringan.
-4. **Bagaimana cara menangani kesalahan jabat tangan SSL/TLS?**
-   - Pastikan server Anda mendukung protokol yang diperlukan, dan periksa validitas sertifikat keamanan Anda.
-5. **Apa sajakah alasan umum kegagalan autentikasi dengan server IMAP?**
-   - Kredensial yang salah atau pengaturan akun yang memerlukan kata sandi khusus aplikasi dapat menyebabkan kegagalan.
+**Bagaimana cara menangani batas waktu koneksi IMAP?**  
+Meningkatkan pengaturan batas waktu di `ImapClient` jika diperlukan.
+
+**Dapatkah saya menggunakan Aspose.Email untuk pemrosesan email berskala besar?**  
+Ya, tetapi pertimbangkan pengoptimalan kinerja dan praktik manajemen memori.
+
+**Apakah ada cara untuk memfilter email berdasarkan subjek atau pengirim menggunakan Aspose.Email?**  
+Gunakan metode kriteria pencarian yang tersedia di `ImapClient` untuk penyaringan.
+
+**Bagaimana cara menangani kesalahan jabat tangan SSL/TLS?**  
+Pastikan server Anda mendukung protokol yang diperlukan, dan periksa validitas sertifikat keamanan Anda.
+
+**Apa sajakah alasan umum kegagalan autentikasi dengan server IMAP?**  
+Kredensial yang salah atau pengaturan akun yang memerlukan kata sandi khusus aplikasi dapat menyebabkan kegagalan.
 
 ## Sumber daya
 - [Dokumentasi Java Aspose.Email](https://reference.aspose.com/email/java/)
@@ -180,11 +179,3 @@ Siap menghadapi tantangan? Mulailah menerapkannya hari ini!
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

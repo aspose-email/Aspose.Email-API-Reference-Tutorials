@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء ملفات Outlook PST وإدارتها باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -153,20 +148,20 @@ pst.getRootFolder().getSubFolder("myInbox").addMessage(message);
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أتعامل مع ملفات PST الكبيرة بكفاءة؟**
-   - استخدم معالجة الدفعات وقم بتحسين استخدام الذاكرة لإدارة كميات كبيرة بشكل فعال.
+**كيف أتعامل مع ملفات PST الكبيرة بكفاءة؟**  
+استخدم معالجة الدفعات وقم بتحسين استخدام الذاكرة لإدارة كميات كبيرة بشكل فعال.
 
-2. **هل يمكنني تعديل رسائل البريد الإلكتروني الموجودة في ملف PST؟**
-   - نعم، يمكنك استخدام ميزات Aspose.Email لتحديث الرسائل أو معالجتها داخل ملف PST.
+**هل يمكنني تعديل رسائل البريد الإلكتروني الموجودة في ملف PST؟**  
+نعم، يمكنك استخدام ميزات Aspose.Email لتحديث الرسائل أو معالجتها داخل ملف PST.
 
-3. **ما هي خيارات الترخيص لـ Aspose.Email؟**
-   - تتضمن الخيارات تجارب مجانية، وتراخيص مؤقتة، وعمليات شراء كاملة من [أسبوزي](https://purchase.aspose.com/buy).
+**ما هي خيارات الترخيص لـ Aspose.Email؟**  
+تتضمن الخيارات تجارب مجانية، وتراخيص مؤقتة، وعمليات شراء كاملة من [أسبوزي](https://purchase.aspose.com/buy).
 
-4. **كيف يمكنني دمج إدارة PST مع تطبيقات Java الأخرى؟**
-   - استخدم واجهة برمجة التطبيقات الخاصة بـ Aspose.Email لدمج ميزات التعامل مع البريد الإلكتروني بسلاسة.
+**كيف يمكنني دمج إدارة PST مع تطبيقات Java الأخرى؟**  
+استخدم واجهة برمجة التطبيقات الخاصة بـ Aspose.Email لدمج ميزات التعامل مع البريد الإلكتروني بسلاسة.
 
-5. **أين يمكنني العثور على المزيد من الموارد حول Aspose.Email لـ Java؟**
-   - قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/java/) و [صفحة التحميل](https://releases.aspose.com/email/java/).
+**أين يمكنني العثور على المزيد من الموارد حول Aspose.Email لـ Java؟**  
+قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/java/) و [صفحة التحميل](https://releases.aspose.com/email/java/).
 
 بإتقان هذه التقنيات، يمكنك تحسين إمكانيات إدارة البريد الإلكتروني لتطبيقات جافا باستخدام Aspose.Email لجافا. برمجة ممتعة!
 
@@ -177,11 +172,3 @@ pst.getRootFolder().getSubFolder("myInbox").addMessage(message);
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

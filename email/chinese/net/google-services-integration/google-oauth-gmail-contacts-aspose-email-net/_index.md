@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 集成 Google OAuth 和 Gmail 联系人
 
 ## 介绍
@@ -177,11 +172,3 @@ A5：探索 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得�
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/email/10)
 
 按照本指南，您可以使用 Aspose.Email 将 OAuth 令牌检索和 Gmail 联系人更新有效地集成到您的 .NET 应用程序中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

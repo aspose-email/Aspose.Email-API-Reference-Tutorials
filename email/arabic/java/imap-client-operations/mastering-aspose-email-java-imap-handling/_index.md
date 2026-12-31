@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email Java للتعامل بكفاءة مع رسائل IMAP
 
 ## مقدمة
@@ -187,11 +182,3 @@ ImapMessageInfoCollection coll = client.listMessages(5);
 
 ## خاتمة
 زوّدك هذا البرنامج التعليمي بالمعرفة اللازمة لاستخدام Aspose.Email Java لإدارة عمليات رسائل IMAP بكفاءة. بإتقان هذه التقنيات، يمكنك أتمتة وتبسيط عمليات إدارة البريد الإلكتروني لديك، مما يعزز الإنتاجية وقدرات التكامل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

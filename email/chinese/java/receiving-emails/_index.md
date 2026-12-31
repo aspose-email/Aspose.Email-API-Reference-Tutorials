@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for Java 接收电子邮件
-
 
 ## 轻松接收电子邮件
 
@@ -37,11 +30,3 @@ Aspose.Email for Java 提供处理电子邮件的高级功能，包括支持 IMA
 了解如何使用 Aspose.Email for Java 中的 IMAP 协议来有效地管理您的电子邮件通信。
 ### [在 Aspose.Email 中处理电子邮件附件](./handling-email-attachments/)
 学习如何使用 Aspose.Email for Java 处理电子邮件附件。本指南包含源代码和常见问题解答，可帮助您高效地管理电子邮件附件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

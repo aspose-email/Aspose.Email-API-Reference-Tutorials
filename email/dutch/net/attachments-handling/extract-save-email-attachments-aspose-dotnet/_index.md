@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailbijlagen extraheren en opslaan met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -200,11 +195,3 @@ A5: Bezoek [De licentiepagina van Aspose](https://purchase.aspose.com/buy) voor 
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, kunt u de kracht van Aspose.Email voor .NET optimaal benutten om e-mailbijlagen effectief te beheren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

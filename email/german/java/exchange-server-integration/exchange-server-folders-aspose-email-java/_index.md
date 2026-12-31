@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten Sie Exchange Server-Ordner mit Aspose.Email für Java
 
 ## Einführung
@@ -154,16 +149,20 @@ Entdecken Sie weitere Funktionen auf der [Aspose Email für Java-Dokumentation](
 
 ## FAQ-Bereich
 
-1. **Was ist EWS?**
-   - Exchange Web Services (EWS) ist ein Protokoll, das eine programmgesteuerte Interaktion mit Microsoft Exchange-Servern ermöglicht.
-2. **Kann ich Aspose.Email für Java verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion, um die Funktionen kennenzulernen.
-3. **Wie gehe ich mit Authentifizierungsfehlern um?**
-   - Stellen Sie sicher, dass Ihre Server-URL und Anmeldeinformationen korrekt sind. Überprüfen Sie die Netzwerkverbindung, falls weiterhin Probleme auftreten.
-4. **Gibt es Unterstützung für andere Protokolle außer EWS?**
-   - Aspose.Email unterstützt neben EWS mehrere Protokolle wie IMAP, POP3 und SMTP.
-5. **Kann ich Aspose.Email in andere Java-Frameworks integrieren?**
-   - Ja, es kann nahtlos in Spring Boot-Anwendungen oder jedes Java-basierte Projekt integriert werden.
+**Was ist EWS?**  
+Exchange Web Services (EWS) ist ein Protokoll, das eine programmgesteuerte Interaktion mit Microsoft Exchange-Servern ermöglicht.
+
+**Kann ich Aspose.Email für Java verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion, um die Funktionen kennenzulernen.
+
+**Wie gehe ich mit Authentifizierungsfehlern um?**  
+Stellen Sie sicher, dass Ihre Server-URL und Anmeldeinformationen korrekt sind. Überprüfen Sie die Netzwerkverbindung, falls weiterhin Probleme auftreten.
+
+**Gibt es Unterstützung für andere Protokolle außer EWS?**  
+Aspose.Email unterstützt neben EWS mehrere Protokolle wie IMAP, POP3 und SMTP.
+
+**Kann ich Aspose.Email in andere Java-Frameworks integrieren?**  
+Ja, es kann nahtlos in Spring Boot-Anwendungen oder jedes Java-basierte Projekt integriert werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Email für Java-Dokumentation](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ Entdecken Sie weitere Funktionen auf der [Aspose Email für Java-Dokumentation](
 - **Kostenlose Testversion**: [Testen Sie Aspose Email kostenlos](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose-Forum – E-Mail-Bereich](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

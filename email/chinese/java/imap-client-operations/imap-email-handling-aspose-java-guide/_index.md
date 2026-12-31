@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中高效处理 IMAP 电子邮件：分页检索和显示指南
 
 ## 介绍
@@ -148,16 +143,21 @@ for (ImapMessageInfo message : messages) {
 准备好尝试了吗？把今天学到的知识运用到测试项目中，探索各种可能性！
 
 ## 常见问题解答部分
-1. **如果不使用 Maven，如何为 Java 设置 Aspose.Email？**
-   - 从以下位置下载 JAR 文件 [Aspose 下载](https://releases.aspose.com/email/java/) 并将其添加到项目的类路径中。
-2. **我可以将 Aspose.Email for Java 与其他电子邮件协议（如 SMTP 或 POP3）一起使用吗？**
-   - 是的，Aspose.Email 支持多种协议，包括 SMTP、POP3 等。
-3. **有效处理大量电子邮件的最佳方法是什么？**
-   - 利用分页并优化排序参数来有效管理内存使用。
-4. **如何确保我的电子邮件检索过程的安全？**
-   - 使用 SSL/TLS 加密并确保已更新您的安全设置 `ImapClient`。
-5. **如果我遇到 Aspose.Email for Java 的性能问题怎么办？**
-   - 审查资源利用率、优化配置并咨询 [Aspose 论坛](https://forum.aspose.com/c/email/10) 以获得支持。
+
+**如果不使用 Maven，如何为 Java 设置 Aspose.Email？**  
+从以下位置下载 JAR 文件 [Aspose 下载](https://releases.aspose.com/email/java/) 并将其添加到项目的类路径中。
+
+**我可以将 Aspose.Email for Java 与其他电子邮件协议（如 SMTP 或 POP3）一起使用吗？**  
+是的，Aspose.Email 支持多种协议，包括 SMTP、POP3 等。
+
+**有效处理大量电子邮件的最佳方法是什么？**  
+利用分页并优化排序参数来有效管理内存使用。
+
+**如何确保我的电子邮件检索过程的安全？**  
+使用 SSL/TLS 加密并确保已更新您的安全设置 `ImapClient`。
+
+**如果我遇到 Aspose.Email for Java 的性能问题怎么办？**  
+审查资源利用率、优化配置并咨询 [Aspose 论坛](https://forum.aspose.com/c/email/10) 以获得支持。
 
 ## 资源
 - **文档**： [Aspose Email Java 文档](https://reference.aspose.com/email/java/)
@@ -166,11 +166,3 @@ for (ImapMessageInfo message : messages) {
 - **免费试用**： [Aspose 免费试用](https://releases.aspose.com/email/java/)
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

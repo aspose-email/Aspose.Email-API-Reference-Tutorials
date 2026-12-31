@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phông chữ tùy chỉnh trong chuyển đổi EML sang MHT với Aspose.Email
 
 Khi chuyển đổi email từ định dạng EML sang MHT, việc tùy chỉnh phông chữ có thể cải thiện khả năng trình bày và duy trì tính nhất quán của thương hiệu. Hướng dẫn này trình bày cách áp dụng các kiểu phông chữ tùy chỉnh bằng Aspose.Email cho .NET.
@@ -131,11 +126,3 @@ Khám phá thêm nhiều tính năng của Aspose.Email bằng cách truy cập 
 - **Mua & Cấp phép**: [Aspose.Trang mua hàng](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Dùng thử Aspose miễn phí](https://releases.aspose.com/email/net/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

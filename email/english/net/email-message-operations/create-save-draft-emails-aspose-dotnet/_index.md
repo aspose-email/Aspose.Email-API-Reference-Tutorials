@@ -1,5 +1,5 @@
 ---
-title: "Create & Save Draft Emails Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Create & Save Draft Emails Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to automate email creation and save drafts efficiently with Aspose.Email for .NET. This guide covers setting up, creating emails, converting them to drafts, and troubleshooting."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create & Save Draft Emails Using Aspose.Email for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -157,11 +152,3 @@ A: Yes, you can manipulate message properties before converting and saving them 
 - **Support:** [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 Take the next step today and start implementing this powerful email management solution in your .NET applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

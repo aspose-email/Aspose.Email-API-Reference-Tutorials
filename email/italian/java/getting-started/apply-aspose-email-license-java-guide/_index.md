@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Padroneggia l'applicazione della licenza Aspose.Email in Java utilizzando due metodi. Impara ad applicare file e flussi di dati per un'elaborazione email fluida."
-"title": "Come applicare la licenza Aspose.Email in Java&#58; guida completa e suggerimenti"
+"title": "Come applicare la licenza Aspose.Email in Java: guida completa e suggerimenti"
 "url": "/it/java/getting-started/apply-aspose-email-license-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come applicare una licenza Aspose.Email in Java
 
 ## Introduzione
@@ -171,11 +166,3 @@ A5: Visita il [Documentazione di Aspose](https://reference.aspose.com/email/java
 - **Prova gratuita**: Prova le funzionalità con il [versione di prova gratuita](https://releases.aspose.com/email/java/).
 - **Licenza temporanea**: Richiedi una licenza temporanea su [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: In caso di problemi, rivolgiti ai forum di supporto o alla documentazione di Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

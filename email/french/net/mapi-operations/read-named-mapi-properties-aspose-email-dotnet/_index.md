@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lire les propriétés MAPI nommées avec Aspose.Email pour .NET
 
 ## Introduction
@@ -138,16 +133,21 @@ En suivant ce tutoriel, vous avez appris à lire efficacement les propriétés M
 Prêt à mettre ces compétences en pratique ? Essayez d'intégrer cette solution à votre prochain projet !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour évaluer ses capacités.
-2. **Quels sont les problèmes courants lors de la lecture des propriétés MAPI ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des identifiants de propriété manquants.
-3. **Comment gérer de gros volumes de messages électroniques ?**
-   - Traitez les messages par lots et utilisez des techniques efficaces de gestion de la mémoire.
-4. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge une large gamme d'environnements .NET ; vérifiez toujours les dernières notes de compatibilité.
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Email ?**
-   - La documentation officielle fournit des exemples et des guides complets.
+
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit pour évaluer ses capacités.
+
+**Quels sont les problèmes courants lors de la lecture des propriétés MAPI ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des identifiants de propriété manquants.
+
+**Comment gérer de gros volumes de messages électroniques ?**  
+Traitez les messages par lots et utilisez des techniques efficaces de gestion de la mémoire.
+
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge une large gamme d'environnements .NET ; vérifiez toujours les dernières notes de compatibilité.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Email ?**  
+La documentation officielle fournit des exemples et des guides complets.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -158,11 +158,3 @@ Prêt à mettre ces compétences en pratique ? Essayez d'intégrer cette soluti
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 En maîtrisant la technique de lecture des propriétés MAPI nommées, vous êtes désormais équipé pour gérer efficacement des tâches complexes de traitement des e-mails. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

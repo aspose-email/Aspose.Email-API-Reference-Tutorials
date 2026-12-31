@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して MAPI 操作を行う .NET でカスタム TestUser クラスを作成する
 
 ## 導入
@@ -187,20 +182,20 @@ Aspose.Emailをお使いの場合のパフォーマンスを最適化するに�
 
 ## FAQセクション
 
-1. **C# における演算子オーバーロードとは何ですか?**
-   - 演算子のオーバーロードにより、標準演算子の動作をカスタマイズできます（例： `==`) を独自のクラスに使用できます。
+**C# における演算子オーバーロードとは何ですか?**  
+演算子のオーバーロードにより、標準演算子の動作をカスタマイズできます（例： `==`) を独自のクラスに使用できます。
 
-2. **NuGet を使用して Aspose.Email をインストールするにはどうすればよいですか?**
-   - NuGet パッケージ マネージャー UI を開き、「Aspose.Email」を検索して、「インストール」をクリックします。
+**NuGet を使用して Aspose.Email をインストールするにはどうすればよいですか?**  
+NuGet パッケージ マネージャー UI を開き、「Aspose.Email」を検索して、「インストール」をクリックします。
 
-3. **Aspose.Email を商用プロジェクトで使用できますか?**
-   - はい、ただし無料試用期間が終了した後はライセンスを購入する必要があります。
+**Aspose.Email を商用プロジェクトで使用できますか?**  
+はい、ただし無料試用期間が終了した後はライセンスを購入する必要があります。
 
-4. **C# における暗黙的な変換とは何ですか?**
-   - 暗黙的な変換により、明示的なキャストを行わなくても、ある型のオブジェクトを別の型として使用できます。
+**C# における暗黙的な変換とは何ですか?**  
+暗黙的な変換により、明示的なキャストを行わなくても、ある型のオブジェクトを別の型として使用できます。
 
-5. **ユーザー比較で null 値をどのように処理すればよいですか?**
-   - 確実に `Equals` このメソッドは null チェックを適切に処理し、いずれかのオペランドが null の場合は false を返します。
+**ユーザー比較で null 値をどのように処理すればよいですか?**  
+確実に `Equals` このメソッドは null チェックを適切に処理し、いずれかのオペランドが null の場合は false を返します。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email for .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -211,11 +206,3 @@ Aspose.Emailをお使いの場合のパフォーマンスを最適化するに�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 これらの手順を実装することで、Aspose.Email の強力な機能を活用して電子メール操作を強化しながら、.NET でカスタム ユーザー クラスを効果的に作成および管理できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить ImapClient Aspose.Email для операций IMAP, настроить параметры и эффективно восстановить письма из файлов PST. Расширьте возможности управления электронной почтой."
-"title": "Мастер Aspose.Email .NET&#58; Настройка ImapClient и восстановление писем из файлов PST"
+"title": "Мастер Aspose.Email .NET: Настройка ImapClient и восстановление писем из файлов PST"
 "url": "/ru/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: настройка ImapClient и восстановление писем из файлов PST
 
 ## Введение
@@ -163,11 +158,3 @@ imapClient.Restore(pst, settings);
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Запросить сейчас](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

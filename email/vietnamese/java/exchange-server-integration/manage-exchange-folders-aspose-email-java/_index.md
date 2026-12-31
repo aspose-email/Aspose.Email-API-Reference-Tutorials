@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và quản lý thư mục Exchange bằng Aspose.Email cho Java
 
 ### Giới thiệu
@@ -171,11 +166,3 @@ Trong suốt hướng dẫn này, bạn đã học cách sử dụng Aspose.Emai
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn toàn diện này nhằm mục đích cung cấp cho bạn các công cụ và kiến thức cần thiết để quản lý thư mục Exchange hiệu quả bằng Aspose.Email for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

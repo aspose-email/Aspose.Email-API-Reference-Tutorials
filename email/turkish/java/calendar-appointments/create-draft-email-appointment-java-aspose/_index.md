@@ -34,7 +34,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -63,17 +63,10 @@ url: /tr/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose ile Java’da ics dosyası oluşturma ve taslak randevular
 
 ## Giriş
 Eğer **generate ics file java** ve Outlook toplantı taslaklarını otomatikleştirmek istiyorsanız, doğru yerdesiniz. Bu öğretici, standartlara uygun bir ICS dosyası oluşturmayı, bunu bir taslak .msg dosyasına eklemeyi ve her şeyi Aspose.Email for Java ile kaydetmeyi adım adım gösterir. Sonunda, Maven bağımlılığı kurulumundan gönderilmeye hazır bir taslak randevu isteğine kadar tam bir uçtan uca akışa sahip olacaksınız.
-
-**Anahtar Kelimeler:** Aspose.Email Java, Draft Email Appointment, Java Programming
 
 Bu rehberde şunları ele alacağız:
 - Aspose.Email ile ortamınızı kurma (Maven bağımlılığı aspose email dahil)
@@ -205,7 +198,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### Adım 4: Taslak İsteği Kaydetme
 Mesajınızı ve ekinizi bir `MapiMessage`'a dönüştürün ve kaydedin. `MapiMessage`, e‑posta öğelerini .msg dosyaları olarak kalıcı tutmak için kullanılan Outlook .msg formatı temsilidir.
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **Neden?** `.msg` formatında kaydetmek, bu formatı destekleyen Microsoft Outlook veya diğer e‑posta istemcileriyle kolay entegrasyon sağlar, etkili bir şekilde **save draft outlook msg**.
 
 ## Sorun Giderme İpuçları
@@ -261,12 +253,3 @@ A: Resmi dokümantasyona [Aspose Dokümantasyon Sayfası](https://reference.aspo
 - [Aspose.Email ile Java’da bir ICS Dosyasından Birden Çok Takvim Etkinliği Okuma](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Aspose.Email for Java ile Takvim Paylaşım Davetiyesi Oluşturma](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Aspose.Email for Java ile Outlook Takvim Öğelerini ICS’ye Çıkarma](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

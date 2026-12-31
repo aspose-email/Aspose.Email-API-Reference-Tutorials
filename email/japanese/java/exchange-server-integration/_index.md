@@ -38,11 +38,6 @@ url: /ja/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email の Exchange Web Services Java 統合チュートリアル
 
 ## クイック回答
@@ -268,11 +263,3 @@ A: Java 8 以上。ライブラリは Java 11、17 などの最新 LTS リ�
 - [Aspose.Email for Java で Exchange Server に接続する包括的ガイド](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Aspose.Email を使用した Java での Exchange メールボックスへのアクセス：包括的ガイド](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [Aspose.Email for Java で Exchange フォルダーを簡単にバックアップする包括的ガイド](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

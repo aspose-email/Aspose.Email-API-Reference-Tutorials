@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة ملفات PST باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -148,11 +143,3 @@ A5: على الرغم من وجود مكتبات أخرى، فإن Aspose.Email 
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/email/10)
 
 يهدف هذا البرنامج التعليمي إلى تزويدك بالمعرفة والأدوات اللازمة لإدارة ملفات OST/PST بفعالية باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

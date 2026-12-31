@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة علامة المتابعة في رسائل البريد الإلكتروني في Outlook باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -154,16 +149,20 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - مكتبة شاملة للتعامل مع رسائل البريد الإلكتروني برمجيًا في تطبيقات .NET.
-2. **هل يمكنني استخدام Aspose.Email مع لغات برمجة أخرى؟**
-   - نعم، إنه متاح لمنصات متعددة بما في ذلك Java وC++.
-3. **هل يلزم الحصول على ترخيص لاستخدام Aspose.Email؟**
-   - يجب أن يكون لديك ترخيص كامل الميزات؛ ابدأ بإصدار تجريبي مجاني أو ترخيص مؤقت.
-4. **كيف يمكنني استكشاف الأخطاء وإصلاحها في Aspose.Email؟**
-   - استشر [منتديات Aspose](https://forum.aspose.com/c/email/10) والتوثيق للدعم.
-5. **ما هي بعض ميزات البريد الإلكتروني الأخرى التي يقدمها Aspose.Email؟**
-   - يدعم إنشاء رسائل البريد الإلكتروني وقراءتها وإرسالها وغير ذلك الكثير.
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة شاملة للتعامل مع رسائل البريد الإلكتروني برمجيًا في تطبيقات .NET.
+
+**هل يمكنني استخدام Aspose.Email مع لغات برمجة أخرى؟**  
+نعم، إنه متاح لمنصات متعددة بما في ذلك Java وC++.
+
+**هل يلزم الحصول على ترخيص لاستخدام Aspose.Email؟**  
+يجب أن يكون لديك ترخيص كامل الميزات؛ ابدأ بإصدار تجريبي مجاني أو ترخيص مؤقت.
+
+**كيف يمكنني استكشاف الأخطاء وإصلاحها في Aspose.Email؟**  
+استشر [منتديات Aspose](https://forum.aspose.com/c/email/10) والتوثيق للدعم.
+
+**ما هي بعض ميزات البريد الإلكتروني الأخرى التي يقدمها Aspose.Email؟**  
+يدعم إنشاء رسائل البريد الإلكتروني وقراءتها وإرسالها وغير ذلك الكثير.
 
 ## موارد
 - **التوثيق**:تعرف على المزيد في [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/net/).
@@ -172,11 +171,3 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة في [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:اطلب هنا: [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y administrar contactos de Outlook de forma eficiente con Aspose.Email para Java. Siga esta guía paso a paso con ejemplos de código y prácticas recomendadas."
-"title": "Cómo crear un contacto de Outlook con Aspose.Email para Java&#58; guía paso a paso"
+"title": "Cómo crear un contacto de Outlook con Aspose.Email para Java: guía paso a paso"
 "url": "/es/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un contacto de Outlook con Aspose.Email para Java: una guía completa
 
 ## Introducción
@@ -160,11 +155,3 @@ A5: Use las dependencias de Maven o Gradle para incluir Aspose.Email en su proye
 - **Compra**:Para comprar una licencia, visite [Página de compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**Pruebe funciones con funcionalidad limitada a través de [Prueba gratuita](https://releases.aspose.com/email/java/) o obtener una licencia temporal en [Licencia temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Para cualquier consulta, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách chuyển đổi email từ định dạng EML sang MSG bằng Aspose.Email, đảm bảo nội dung vẫn ở dạng HTML. Hướng dẫn này bao gồm thiết lập, các bước chuyển đổi và mẹo khắc phục sự cố."
-"title": "Chuyển đổi EML sang MSG với HTML Body bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi EML sang MSG với HTML Body bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/email-message-operations/convert-eml-to-msg-html-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi EML sang MSG với HTML Body bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -113,20 +108,21 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi tệp EML sang
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu các tính năng khác của Aspose.Email hoặc tích hợp nó với các hệ thống hiện có của bạn.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Sự khác biệt giữa định dạng EML và MSG là gì?**
-- **MỘT:** Tệp EML thường được sử dụng cho từng email riêng lẻ, trong khi định dạng MSG dành riêng cho Microsoft Outlook và bao gồm siêu dữ liệu bổ sung.
 
-**Câu hỏi 2: Làm thế nào để đảm bảo định dạng HTML được giữ nguyên trong quá trình chuyển đổi?**
-- **MỘT:** Bộ `ForcedRtfBodyForAppointment` để sai trong bạn `MapiConversionOptions`.
+**Câu hỏi 1: Sự khác biệt giữa định dạng EML và MSG là gì?**  
+Tệp EML thường được sử dụng cho từng email riêng lẻ, trong khi định dạng MSG dành riêng cho Microsoft Outlook và bao gồm siêu dữ liệu bổ sung.
 
-**Câu hỏi 3: Aspose.Email có thể xử lý tệp đính kèm trong quá trình chuyển đổi EML sang MSG không?**
-- **MỘT:** Có, nó hỗ trợ chuyển đổi tệp đính kèm email một cách liền mạch.
+**Câu hỏi 2: Làm thế nào để đảm bảo định dạng HTML được giữ nguyên trong quá trình chuyển đổi?**  
+Bộ `ForcedRtfBodyForAppointment` để sai trong bạn `MapiConversionOptions`.
 
-**Câu hỏi 4: Tôi phải làm sao nếu email đã chuyển đổi của tôi bị hỏng?**
-- **MỘT:** Xác minh rằng bạn đang sử dụng đúng đường dẫn tệp và đã thiết lập tùy chọn đúng cách.
+**Câu hỏi 3: Aspose.Email có thể xử lý tệp đính kèm trong quá trình chuyển đổi EML sang MSG không?**  
+Có, nó hỗ trợ chuyển đổi tệp đính kèm email một cách liền mạch.
 
-**Câu hỏi 5: Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Email?**
-- **MỘT:** Ghé thăm [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang để yêu cầu một.
+**Câu hỏi 4: Tôi phải làm sao nếu email đã chuyển đổi của tôi bị hỏng?**  
+Xác minh rằng bạn đang sử dụng đúng đường dẫn tệp và đã thiết lập tùy chọn đúng cách.
+
+**Câu hỏi 5: Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Email?**  
+Ghé thăm [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang để yêu cầu một.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -137,11 +133,3 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi tệp EML sang
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình chuyển đổi email của bạn với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

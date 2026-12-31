@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak OAuth kimlik doğrulamasını nasıl uygulayacağınızı ve Google Takvim erişimini nasıl yöneteceğinizi öğrenin. Bu kapsamlı kılavuz, kurulumu, kod örneklerini ve en iyi uygulamaları kapsar."
-"title": "Aspose.Email for .NET ile OAuth Kimlik Doğrulaması ve Takvim Erişim Yönetimi&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email for .NET ile OAuth Kimlik Doğrulaması ve Takvim Erişim Yönetimi: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/calendar-appointments/oauth-calendar-access-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile OAuth Kimlik Doğrulaması ve Takvim Erişim Yönetiminde Uzmanlaşma
 
 ## giriiş
@@ -178,11 +173,3 @@ A5: Kuralları kullanarak tanımlayın `AccessControlRule` kısıtlamak istediğ
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek artık projelerinizde Aspose.Email for .NET kullanarak OAuth kimlik doğrulamasını uygulamak ve takvim erişim kurallarını yönetmek için iyi bir donanıma sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

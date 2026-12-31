@@ -49,10 +49,6 @@ tags:
 title: Batch save emails with Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch save emails with Aspose.Email for Java
 
 In this guide you’ll discover how to **batch save emails** and modify their content using Aspose.Email for Java. Whether you need to archive thousands of messages, rename subjects, or convert email EML files, the steps below cover everything—from licensing to Maven integration and saving in MSG or EML formats.
@@ -176,11 +172,3 @@ A: Loop through a list of file paths, load each message, apply modifications, an
 - [How to Save Exchange Messages as EML and MSG Using Aspose.Email for Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [How to Save MSG Emails with Aspose.Email for Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Convert EML to MSG with Aspose.Email for Java – Step‑by‑Step Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

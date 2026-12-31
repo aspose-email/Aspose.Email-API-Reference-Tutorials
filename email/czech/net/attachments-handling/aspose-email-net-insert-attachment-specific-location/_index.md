@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit přílohy MSG na určité místo pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -183,11 +178,3 @@ Vyhodnoťte rozsah svého projektu, včetně počtu uživatelů a objemu zpracov
 - **Podpora**: [Navštivte fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Integrací těchto postupů do vašich projektů budete dobře vybaveni pro přesnou a efektivní správu e-mailových příloh pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

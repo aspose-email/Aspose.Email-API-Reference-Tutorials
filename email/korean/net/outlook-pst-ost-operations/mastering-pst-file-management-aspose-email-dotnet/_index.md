@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일을 효율적으로 관리하고 변환하는 방법을 알아보세요. 이 가이드에서는 설정, 실제 활용 방법, 성능 최적화에 대해 다룹니다."
-"title": "PST 파일 관리 마스터하기&#58; Aspose.Email for .NET에 대한 포괄적인 가이드"
+"title": "PST 파일 관리 마스터하기: Aspose.Email for .NET에 대한 포괄적인 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/mastering-pst-file-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 PST 파일 관리 마스터하기
 
 ## 소개
@@ -148,11 +143,3 @@ A5: 다른 라이브러리도 있지만 Aspose.Email은 기업 사용 사례에 
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼은 Aspose.Email for .NET을 사용하여 OST/PST 파일을 효과적으로 관리하는 데 필요한 지식과 도구를 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

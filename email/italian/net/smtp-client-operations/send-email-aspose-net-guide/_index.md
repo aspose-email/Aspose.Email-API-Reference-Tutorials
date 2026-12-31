@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come inviare email a livello di codice con Aspose.Email per .NET. Questa guida illustra la creazione di messaggi email, la configurazione dei client SMTP e la gestione efficace delle eccezioni."
-"title": "Inviare email tramite programmazione in .NET utilizzando Aspose.Email&#58; una guida completa"
+"title": "Inviare email tramite programmazione in .NET utilizzando Aspose.Email: una guida completa"
 "url": "/it/net/smtp-client-operations/send-email-aspose-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare email tramite programmazione usando Aspose.Email in .NET: una guida completa
 
 ## Introduzione
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // Inizializza con i dettagli del server SMTP di Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

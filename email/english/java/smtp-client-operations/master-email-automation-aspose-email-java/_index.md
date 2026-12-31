@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation&#58; Create and Manage Exchange Inbox Rules with Aspose.Email for Java"
+title: "Master Email Automation: Create and Manage Exchange Inbox Rules with Aspose.Email for Java"
 description: "Learn how to automate email management by creating and updating Exchange inbox rules using Aspose.Email for Java. Enhance productivity in your digital workflow."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Email Automation: Creating and Managing Exchange Inbox Rules with Aspose.Email for Java
 
 In today's fast-paced digital environment, efficiently managing emails is essential for maintaining productivity. Automating the sorting of incoming messages based on specific criteria can save time and reduce the risk of missing important communications. This tutorial will guide you through using Aspose.Email for Java to connect to an Exchange server and manage inbox rules effectively.
@@ -206,12 +201,3 @@ A5: Use try-catch blocks around network calls and operations that may fail, prov
 - **Purchase:** Learn more about obtaining a license on the [purchase page](https://purchase.aspose.com/buy).
 - **Free Trial:** Test features with a free trial available at [Aspose's releases page](https://releases.aspose.com/email/java/).
 - **Temporary License:** Acquire a temporary license for full feature access from Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

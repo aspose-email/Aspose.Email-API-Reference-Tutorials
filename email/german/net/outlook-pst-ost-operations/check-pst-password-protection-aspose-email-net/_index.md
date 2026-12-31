@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So überprüfen Sie den PST-Passwortschutz mit Aspose.Email .NET
 
 ## Einführung
@@ -125,16 +120,21 @@ Sie haben gelernt, wie Sie eine Funktion implementieren, die den Kennwortschutz 
 Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie weitere Funktionen von Aspose.Email und integrieren Sie sie in Ihre Projekte.
 
 ## FAQ-Bereich
-1. **Was ist eine PST-Datei?**
-   - In einer Personal Storage Table (PST)-Datei werden alle Elemente in Microsoft Outlook gespeichert, einschließlich E-Mails, Kontakte und Kalenderereignisse.
-2. **Wie installiere ich Aspose.Email für .NET?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, um das Aspose.Email-Paket zu Ihrem Projekt hinzuzufügen.
-3. **Kann ich diese Funktion in einer kommerziellen Anwendung verwenden?**
-   - Ja, Sie können die Funktionen von Aspose.Email mit der entsprechenden Lizenz in kommerziellen Anwendungen nutzen.
-4. **Was soll ich tun, wenn meine PST-Datei nicht geöffnet wird?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist, und prüfen Sie, ob auf Ihrem System Probleme mit den Leseberechtigungen vorliegen.
-5. **Wo erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie das Forum von Aspose für Community-Support oder wenden Sie sich an den Kundendienst, wenn Sie Hilfe benötigen.
+
+**Was ist eine PST-Datei?**  
+In einer Personal Storage Table (PST)-Datei werden alle Elemente in Microsoft Outlook gespeichert, einschließlich E-Mails, Kontakte und Kalenderereignisse.
+
+**Wie installiere ich Aspose.Email für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, um das Aspose.Email-Paket zu Ihrem Projekt hinzuzufügen.
+
+**Kann ich diese Funktion in einer kommerziellen Anwendung verwenden?**  
+Ja, Sie können die Funktionen von Aspose.Email mit der entsprechenden Lizenz in kommerziellen Anwendungen nutzen.
+
+**Was soll ich tun, wenn meine PST-Datei nicht geöffnet wird?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist, und prüfen Sie, ob auf Ihrem System Probleme mit den Leseberechtigungen vorliegen.
+
+**Wo erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie das Forum von Aspose für Community-Support oder wenden Sie sich an den Kundendienst, wenn Sie Hilfe benötigen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Email .NET Dokumentation](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie weitere Funktionen von A
 - **Unterstützung:** [Aspose Forum - E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Dieser umfassende Leitfaden soll Ihnen helfen, Ihre PST-Dateien mit Aspose.Email für .NET effizient zu verwalten und zu sichern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

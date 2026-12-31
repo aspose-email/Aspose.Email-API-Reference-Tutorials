@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Automation: Åtkomst till och manipulera Outlook MAPI-egenskaper med Aspose.Email Java
 
 ## Introduktion
@@ -194,21 +189,17 @@ Genom att följa den här handledningen har du lärt dig hur du effektivt kommer
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag saknade egenskaper?**
-   - Se till att MSG-filen inte är skadad och att du använder rätt egenskapstaggar.
-2. **Kan Aspose.Email hantera stora bilagor effektivt?**
-   - Ja, men överväg att bearbeta i bitar för att optimera prestandan.
-3. **Vilka är några vanliga problem med e-postautomatisering?**
-   - Hantera olika e-postformat och säkerställa dataintegritet under hantering.
-4. **Finns det stöd för e-postklienter som inte kommer från Microsoft?**
-   - Aspose.Email fokuserar främst på Microsoft Outlook MSG-filer.
-5. **Hur kan jag integrera detta i befintliga system?**
-   - Använd API:er för att ansluta till CRM eller andra plattformar och utnyttja Javas integrationsmöjligheter.
+**Hur felsöker jag saknade egenskaper?**  
+Se till att MSG-filen inte är skadad och att du använder rätt egenskapstaggar.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Kan Aspose.Email hantera stora bilagor effektivt?**  
+Ja, men överväg att bearbeta i bitar för att optimera prestandan.
 
-{{< /blocks/products/pf/main-container >}}
+**Vilka är några vanliga problem med e-postautomatisering?**  
+Hantera olika e-postformat och säkerställa dataintegritet under hantering.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Finns det stöd för e-postklienter som inte kommer från Microsoft?**  
+Aspose.Email fokuserar främst på Microsoft Outlook MSG-filer.
 
-{{< blocks/products/products-backtop-button >}}
+**Hur kan jag integrera detta i befintliga system?**  
+Använd API:er för att ansluta till CRM eller andra plattformar och utnyttja Javas integrationsmöjligheter.

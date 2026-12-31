@@ -47,10 +47,6 @@ url: /zh-hant/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email 發送大型電子郵件附件
 
 在本教學中，您將學習如何使用 Aspose.Email for Java **發送大型電子郵件附件**，同時保持在一般的電子郵件附件大小限制內。您將看到如何建立附件物件、在不耗盡記憶體的情況下串流巨大的檔案，以及安全地下載收到的附件。完成後，您將能處理高達 **2 GB** 的檔案，將其壓縮 **最高可達 70 %**，並保持應用程式的回應性。
@@ -221,10 +217,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para configurar e otimizar o cliente Aspose.Email .NET IMAP
 
 ## Introdução
@@ -139,23 +134,21 @@ Seguindo este guia, você aprendeu a configurar e otimizar o cliente IMAP .NET d
 ### Próximos passos
 Continue explorando funcionalidades adicionais no Aspose.Email para .NET revisando sua extensa documentação e experimentando diferentes configurações adaptadas às suas necessidades.
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença para o Aspose.Email?**
-   - Você pode começar com um teste gratuito ou comprar uma licença completa da [Site Aspose](https://purchase.aspose.com/buy).
-2. **Quais são os problemas comuns ao configurar clientes IMAP?**
-   - Problemas comuns incluem detalhes incorretos do servidor, protocolos de criptografia não suportados e restrições de rede.
-3. **Posso usar o Aspose.Email para .NET em aplicativos comerciais?**
-   - Sim, mas você precisará comprar uma licença para ambientes de produção.
-4. **Como o modo de multiconexão melhora o desempenho?**
-   - Ele permite que várias operações de e-mail sejam processadas simultaneamente, reduzindo o tempo gasto em tarefas em massa.
-5. **que devo fazer se minha conexão IMAP falhar?**
-   - Verifique as configurações de rede e certifique-se de que os detalhes do servidor estejam corretos. Consulte os logs para encontrar mensagens de erro específicas.
+
+**Como obtenho uma licença para o Aspose.Email?**  
+Você pode começar com um teste gratuito ou comprar uma licença completa da [Site Aspose](https://purchase.aspose.com/buy).
+
+**Quais são os problemas comuns ao configurar clientes IMAP?**  
+Problemas comuns incluem detalhes incorretos do servidor, protocolos de criptografia não suportados e restrições de rede.
+
+**Posso usar o Aspose.Email para .NET em aplicativos comerciais?**  
+Sim, mas você precisará comprar uma licença para ambientes de produção.
+
+**Como o modo de multiconexão melhora o desempenho?**  
+Ele permite que várias operações de e-mail sejam processadas simultaneamente, reduzindo o tempo gasto em tarefas em massa.
+
+**que devo fazer se minha conexão IMAP falhar?**  
+Verifique as configurações de rede e certifique-se de que os detalhes do servidor estejam corretos. Consulte os logs para encontrar mensagens de erro específicas.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

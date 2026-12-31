@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和保存电子邮件分发列表
 
 ## 介绍
@@ -59,7 +54,7 @@ Install-Package Aspose.Email
 
 ### 基本初始化
 
-安装 Aspose.Email for .NET 并获取许可证后，请在项目中初始化它。这通常涉及设置许可证文件并导入必要的命名空间，例如 `Aspose。Email.Mapi`.
+安装 Aspose.Email for .NET 并获取许可证后，请在项目中初始化它。这通常涉及设置许可证文件并导入必要的命名空间，例如 `Aspose.Email.Mapi`.
 
 ```csharp
 // 初始化许可证
@@ -134,20 +129,20 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 它是一个综合性的库，旨在处理 .NET 应用程序中的电子邮件。
+**什么是 Aspose.Email for .NET？**  
+它是一个综合性的库，旨在处理 .NET 应用程序中的电子邮件。
 
-2. **我可以通过编程创建分发列表吗？**
-   - 是的，使用上面概述的步骤。
+**我可以通过编程创建分发列表吗？**  
+是的，使用上面概述的步骤。
 
-3. **我如何处理大量电子邮件列表？**
-   - 实现批处理和高效的内存管理技术。
+**我如何处理大量电子邮件列表？**  
+实现批处理和高效的内存管理技术。
 
-4. **在哪里可以找到有关 Aspose.Email for .NET 的更多资源？**
-   - 访问 [官方文档](https://reference。aspose.com/email/net/).
+**在哪里可以找到有关 Aspose.Email for .NET 的更多资源？**  
+访问 [官方文档](https://reference。aspose.com/email/net/).
 
-5. **如果我的执照过期了该怎么办？**
-   - 考虑购买新许可证或通过以下方式续订现有许可证 [Aspose 网站](https://purchase。aspose.com/buy).
+**如果我的执照过期了该怎么办？**  
+考虑购买新许可证或通过以下方式续订现有许可证 [Aspose 网站](https://purchase。aspose.com/buy).
 
 ## 资源
 - **文档**： [了解有关 Aspose.Email for .NET 的更多信息](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 - **免费试用**： [从免费试用开始](https://releases.aspose.com/email/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [在此讨论问题和解决方案](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

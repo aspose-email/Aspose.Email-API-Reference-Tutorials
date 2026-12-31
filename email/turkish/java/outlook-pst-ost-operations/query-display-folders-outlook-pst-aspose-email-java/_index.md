@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Outlook PST'de Kullanıcı Tarafından Oluşturulan Klasörleri Sorgulama ve Görüntüleme
 
 ## giriiş
@@ -159,17 +154,20 @@ Aspose.Email'in yeteneklerini daha fazla keşfetmek için kapsamlı belgelerine 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Email nedir?**
-   - PST dosyaları da dahil olmak üzere e-posta formatlarını yönetmek için kapsamlı bir kütüphane.
-   
-2. **Maven kullanarak Aspose.Email'i nasıl kurarım?**
-   - Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
-3. **Bu çözüm diğer e-posta istemcileriyle de kullanılabilir mi?**
-   - Evet, ancak dosya yollarını ayarlamanız ve Outlook dışındaki biçimler için farklı yöntemler kullanmanız gerekebilir.
-4. **PST dosyamı yüklerken bir hatayla karşılaşırsam ne olur?**
-   - Yolun doğru olduğundan ve Aspose.Email kütüphanenizin doğru şekilde yapılandırıldığından emin olun.
-5. **Aspose.Email sorunlarıyla ilgili nasıl destek alabilirim?**
-   - Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) yardım için.
+**Java için Aspose.Email nedir?**  
+PST dosyaları da dahil olmak üzere e-posta formatlarını yönetmek için kapsamlı bir kütüphane.
+
+**Maven kullanarak Aspose.Email'i nasıl kurarım?**  
+Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
+
+**Bu çözüm diğer e-posta istemcileriyle de kullanılabilir mi?**  
+Evet, ancak dosya yollarını ayarlamanız ve Outlook dışındaki biçimler için farklı yöntemler kullanmanız gerekebilir.
+
+**PST dosyamı yüklerken bir hatayla karşılaşırsam ne olur?**  
+Yolun doğru olduğundan ve Aspose.Email kütüphanenizin doğru şekilde yapılandırıldığından emin olun.
+
+**Aspose.Email sorunlarıyla ilgili nasıl destek alabilirim?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) yardım için.
 
 ## Kaynaklar
 
@@ -179,11 +177,3 @@ Aspose.Email'in yeteneklerini daha fazla keşfetmek için kapsamlı belgelerine 
 - Ücretsiz Deneme: [Denemeyi İndir](https://releases.aspose.com/email/java/)
 
 Bu kılavuzu takip ederek, Outlook PST dosyalarınızı daha etkili bir şekilde yönetmek için Aspose.Email for Java'nın gücünden yararlanabilirsiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

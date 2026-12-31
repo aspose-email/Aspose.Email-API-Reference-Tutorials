@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でメールを接続して追加する方法
 
 ## 導入
@@ -169,16 +164,21 @@ Aspose.Email を .NET アプリケーションに統合する実際の使用例�
 Aspose.Email の機能をさらに詳しく調べるには、サーバーから電子メールを取得して処理するなどの追加機能について調べることを検討してください。
 
 ## FAQセクション
-1. **Aspose.Email を使用するための前提条件は何ですか?**
-   - C# と .NET 開発環境に関する基本的な知識が必要です。
-2. **Aspose.Email のライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 一時ライセンスを購入またはリクエストします。
-3. **Aspose.Email を POP3 などの他の電子メール プロトコルで使用できますか?**
-   - はい、Aspose.Email は POP3 や SMTP を含むさまざまなプロトコルをサポートしています。
-4. **接続の問題が発生した場合はどうすればよいですか?**
-   - ネットワーク設定を確認し、IMAP サーバーがポート 993 でアクセス可能であることを確認します。
-5. **Aspose.Email で大量の電子メールを処理するにはどうすればよいですか?**
-   - 最適なパフォーマンスを得るには、バッチ処理と効率的なリソース管理を検討してください。
+
+**Aspose.Email を使用するための前提条件は何ですか?**  
+C# と .NET 開発環境に関する基本的な知識が必要です。
+
+**Aspose.Email のライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeの購入ページ](https://purchase.aspose.com/buy) 一時ライセンスを購入またはリクエストします。
+
+**Aspose.Email を POP3 などの他の電子メール プロトコルで使用できますか?**  
+はい、Aspose.Email は POP3 や SMTP を含むさまざまなプロトコルをサポートしています。
+
+**接続の問題が発生した場合はどうすればよいですか?**  
+ネットワーク設定を確認し、IMAP サーバーがポート 993 でアクセス可能であることを確認します。
+
+**Aspose.Email で大量の電子メールを処理するにはどうすればよいですか?**  
+最適なパフォーマンスを得るには、バッチ処理と効率的なリソース管理を検討してください。
 
 ## リソース
 - [Aspose Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ Aspose.Email の機能をさらに詳しく調べるには、サーバーから�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを参照して、.NET アプリケーションにおける Aspose.Email の理解を深め、その可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять электронной почтой POP3 с помощью Aspose.Email для .NET. В этом руководстве рассматривается подключение к серверу, применение регистрозависимых фильтров поиска и оптимизация рабочего процесса управления электронной почтой."
-"title": "Как подключаться и искать электронные письма POP3 с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как подключаться и искать электронные письма POP3 с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/pop3-client-operations/aspose-email-net-pop3-connection-search/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и искать электронные письма POP3 с помощью Aspose.Email для .NET
 
 **Мастер управления электронной почтой с Aspose.Email для .NET: полное руководство по подключению и поиску по протоколу POP3**
@@ -210,11 +205,3 @@ namespace EmailSearchExample
    - Он поддерживает защищенные соединения (POP3S) и соответствует лучшим практикам обеспечения безопасности и защиты данных.
 5. **Где я могу найти дополнительные ресурсы или поддержку?**
    - Посетите [Документация Aspose](https://docs.aspose.com/email/net/) и форумы сообщества для получения дальнейшей помощи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

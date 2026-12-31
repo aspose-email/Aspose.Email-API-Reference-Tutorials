@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 设置预约出席者的参与者状态
-
 
 ## Aspose.Email for .NET简介
 
@@ -117,11 +110,3 @@ appointment.Attendees[1].ParticipantStatus = AppointmentParticipantStatus.Declin
 ### 在哪里可以找到更多文档和资源？
 
 有关更详细的文档和资源，请参阅 Aspose.Email for .NET 文档： [Aspose.Email for .NET 文档](https://reference。aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách trích xuất hiệu quả các tin nhắn từ tệp Outlook PST bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Cách trích xuất tin nhắn Outlook PST bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách trích xuất tin nhắn Outlook PST bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất tin nhắn Outlook PST bằng Aspose.Email cho Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A: Các tùy chọn bao gồm giấy phép dùng thử miễn phí, giấy phép
 - **Tài liệu**: [Hướng dẫn tham khảo](https://reference.aspose.com/email/java/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/email/java/)
 - **Mua**: [Mua ngay](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

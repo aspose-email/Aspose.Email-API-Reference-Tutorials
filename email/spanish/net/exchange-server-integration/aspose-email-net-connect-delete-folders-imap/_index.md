@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectar y eliminar carpetas IMAP usando Aspose.Email para .NET
 
 ## Introducción
@@ -142,20 +137,21 @@ Para explorar más, sumérjase en el [Documentación de Aspose](https://referenc
 - Integre esta solución en aplicaciones más grandes para automatizar su flujo de trabajo.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo conectarme a otros servidores IMAP además de Gmail?**
-- Sí, puedes. Solo cambia el `Host` parámetro en el `ImapClient` configuración.
 
-**P2: ¿Qué pasa si mi conexión falla debido a problemas de red?**
-- Asegúrese de que su conexión a internet sea estable. Si el problema persiste, verifique la disponibilidad del servidor.
+**¿Puedo conectarme a otros servidores IMAP además de Gmail?**  
+Sí, puedes. Solo cambia el `Host` parámetro en el `ImapClient` configuración.
 
-**P3: ¿Cómo manejo las conexiones SSL/TLS manualmente?**
-- Usar `SecurityOptions.SSLImplicit` o `SecurityOptions.SSLOnConnect` para el control manual sobre la configuración de seguridad.
+**¿Qué pasa si mi conexión falla debido a problemas de red?**  
+Asegúrese de que su conexión a internet sea estable. Si el problema persiste, verifique la disponibilidad del servidor.
 
-**P4: ¿Existe un límite en la cantidad de carpetas que puedo eliminar a la vez?**
-- No hay un límite específico, pero tenga en cuenta la carga del servidor y los tiempos de respuesta al realizar operaciones masivas.
+**¿Cómo manejo las conexiones SSL/TLS manualmente?**  
+Usar `SecurityOptions.SSLImplicit` o `SecurityOptions.SSLOnConnect` para el control manual sobre la configuración de seguridad.
 
-**Q5: ¿Puedo utilizar Aspose.Email en proyectos comerciales?**
-- Sí. Adquiera una licencia apropiada de [Página de compra de Aspose](https://purchase.aspose.com/buy).
+**¿Existe un límite en la cantidad de carpetas que puedo eliminar a la vez?**  
+No hay un límite específico, pero tenga en cuenta la carga del servidor y los tiempos de respuesta al realizar operaciones masivas.
+
+**¿Puedo utilizar Aspose.Email en proyectos comerciales?**  
+Sí. Adquiera una licencia apropiada de [Página de compra de Aspose](https://purchase.aspose.com/buy).
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -164,11 +160,3 @@ Para explorar más, sumérjase en el [Documentación de Aspose](https://referenc
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Obtener una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

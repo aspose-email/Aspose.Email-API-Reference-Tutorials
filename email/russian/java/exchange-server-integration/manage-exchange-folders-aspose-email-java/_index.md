@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и управлять папками Exchange с помощью Aspose.Email для Java
 
 ### Введение
@@ -171,11 +166,3 @@ Aspose.Email для Java предлагает множество практич�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Это всеобъемлющее руководство призвано снабдить вас инструментами и знаниями, необходимыми для эффективного управления папками Exchange с помощью Aspose.Email для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

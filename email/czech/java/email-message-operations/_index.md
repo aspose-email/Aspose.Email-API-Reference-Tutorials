@@ -35,11 +35,6 @@ url: /cs/java/email-message-operations/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod formátu e‑mailu v Javě s Aspose.Email pro Java
 
 V tomto komplexním průvodci objevíte, jak **convert email format java** pomocí výkonné knihovny Aspose.Email pro Java. Ať už potřebujete migrovat staré soubory MSG na moderní EML, generovat náhledy MHTML pro webové archivy nebo hromadně zpracovat tisíce zpráv, tento tutoriál vás provede každým krokem – od načtení zprávy až po uložení v novém formátu.
@@ -125,20 +120,12 @@ A: Aspose nabízí trvalé, předplatné a dočasné licence; dočasná licence 
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest stable)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-23  
+**Testováno s:** Aspose.Email for Java 24.12 (latest stable)  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Převod EML na MSG s Aspose.Email pro Java – Průvodce](/email/java/email-conversion-rendering/)
 - [Nejlepší postupy pro načítání e‑mailů s Aspose.Email pro Java: Kompletní průvodce](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Tutoriály operací e‑mailových zpráv s Aspose.Email pro Java](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

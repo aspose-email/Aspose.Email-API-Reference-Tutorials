@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server の予定管理のための Aspose.Email .NET の習得
 
 Exchangeサーバーでの予定管理は、特に大量のデータを扱う場合には困難を伴うことがよくあります。この包括的なガイドでは、 **Aspose.Email for .NET** Exchange Server にシームレスに接続し、複数の予定を作成し、ページング サポートを使用して予定を一覧表示し、パフォーマンスを最適化します。
@@ -195,11 +190,3 @@ A: ページングは主に予定の一覧表示に使用されます。他の�
 
 **Q: アプリケーションを展開するときにライセンスを管理するにはどうすればよいですか?**
 A: 機密情報の漏洩を防ぐため、ライセンス ファイルを安全に保存し、実行時にロードしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

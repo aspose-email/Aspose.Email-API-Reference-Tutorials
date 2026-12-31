@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az Aspose.Email .NET-hez való megvalósításához: Google Naptárak kezelése OAuth használatával
 
 ## Bevezetés
@@ -162,20 +157,20 @@ Ezután érdemes lehet az Aspose.Email további funkcióit is megvizsgálni, vag
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy olyan könyvtár, amely e-mail-kezelési funkciókat kínál, beleértve az OAuth hitelesítést és a Google Naptár kezelését.
+**Mi az Aspose.Email .NET-hez?**  
+Egy olyan könyvtár, amely e-mail-kezelési funkciókat kínál, beleértve az OAuth hitelesítést és a Google Naptár kezelését.
 
-2. **Hogyan szerezhetek frissítési tokent?**
-   - Használd a `GoogleOAuthHelper.GetAccessToken` metódus mind a hozzáférési, mind a frissítési tokenek lekérésére.
+**Hogyan szerezhetek frissítési tokent?**  
+Használd a `GoogleOAuthHelper.GetAccessToken` metódus mind a hozzáférési, mind a frissítési tokenek lekérésére.
 
-3. **Frissíthetek egyszerre több naptárat?**
-   - Míg az Aspose.Email műveletenként egy naptárat kezel, a kötegelt frissítésekhez ciklusonként is végighaladhat a naptárazonosítókon.
+**Frissíthetek egyszerre több naptárat?**  
+Míg az Aspose.Email műveletenként egy naptárat kezel, a kötegelt frissítésekhez ciklusonként is végighaladhat a naptárazonosítókon.
 
-4. **Mit tegyek, ha lejár a hozzáférési tokenem?**
-   - Használja a frissítési tokent egy új hozzáférési token beszerzéséhez a hívás segítségével. `GoogleOAuthHelper.GetAccessToken` újra.
+**Mit tegyek, ha lejár a hozzáférési tokenem?**  
+Használja a frissítési tokent egy új hozzáférési token beszerzéséhez a hívás segítségével. `GoogleOAuthHelper.GetAccessToken` újra.
 
-5. **Hol találok további példákat az Aspose.Email funkcióira?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Email funkcióira?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 
@@ -185,11 +180,3 @@ Ezután érdemes lehet az Aspose.Email további funkcióit is megvizsgálni, vag
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval [itt](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Látogassa meg az Aspose fórumot támogatásért a következő címen: [ezt a linket](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

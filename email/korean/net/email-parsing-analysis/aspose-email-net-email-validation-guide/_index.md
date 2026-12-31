@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일 유효성 검사를 구현하고 애플리케이션에서 정확하고 신뢰할 수 있는 이메일 주소를 보장하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일 주소를 검증하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 주소를 검증하는 방법: 종합 가이드"
 "url": "/ko/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 주소를 검증하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -137,20 +132,20 @@ else
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 유효성 검사를 포함한 이메일 작업을 관리하기 위한 포괄적인 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 유효성 검사를 포함한 이메일 작업을 관리하기 위한 포괄적인 라이브러리입니다.
 
-2. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 구매 또는 임시 라이선스 취득 전에 기능을 테스트해 볼 수 있는 무료 체험판이 제공됩니다.
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 구매 또는 임시 라이선스 취득 전에 기능을 테스트해 볼 수 있는 무료 체험판이 제공됩니다.
 
-3. **유효하지 않은 이메일 주소는 어떻게 처리하나요?**
-   - 사용하세요 `ValidationResult` 자세한 오류 메시지를 받고 그에 따라 문제를 해결하려면 객체를 사용하세요.
+**유효하지 않은 이메일 주소는 어떻게 처리하나요?**  
+사용하세요 `ValidationResult` 자세한 오류 메시지를 받고 그에 따라 문제를 해결하려면 객체를 사용하세요.
 
-4. **검증 중에 DNS 조회가 필요합니까?**
-   - 철저한 검증을 위해 DNS 조회를 선택적 단계로 수행하여 도메인 존재 여부를 확인할 수 있습니다.
+**검증 중에 DNS 조회가 필요합니까?**  
+철저한 검증을 위해 DNS 조회를 선택적 단계로 수행하여 도메인 존재 여부를 확인할 수 있습니다.
 
-5. **이메일 검증에서 흔히 저지르는 함정은 무엇인가요?**
-   - 국제화된 도메인을 무시하거나 일회용 이메일 주소를 확인하지 않는 것은 전형적인 실수입니다.
+**이메일 검증에서 흔히 저지르는 함정은 무엇인가요?**  
+국제화된 도메인을 무시하거나 일회용 이메일 주소를 확인하지 않는 것은 전형적인 실수입니다.
 
 ## 자원
 
@@ -162,11 +157,3 @@ else
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드에서는 Aspose.Email을 사용하여 .NET 애플리케이션에서 이메일 유효성 검사를 효과적으로 구현하고 활용하는 도구를 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

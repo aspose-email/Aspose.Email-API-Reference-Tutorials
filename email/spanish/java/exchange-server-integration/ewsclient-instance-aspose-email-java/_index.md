@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear una instancia de EWSClient usando Aspose.Email para Java
 ## Introducción
 Navegar por el mundo de la automatización del correo electrónico puede ser un desafío, especialmente al trabajar con Exchange Web Services (EWS). Ya sea que gestione el correo electrónico de una gran empresa o integre servicios de terceros, crear una conexión sólida es crucial. Este tutorial le guiará en la configuración de una instancia de EWSClient con Aspose.Email para Java, lo que permite una integración fluida y una funcionalidad mejorada.
@@ -88,16 +83,22 @@ En este tutorial, aprendió a configurar y crear una instancia de EWSClient con 
 **Próximos pasos:**
 Explore las funcionalidades adicionales de la biblioteca Aspose.Email, como la gestión de eventos del calendario o la gestión de archivos adjuntos. Considere integrar estas funciones en sus proyectos para ampliar aún más las capacidades de su aplicación.
 ## Sección de preguntas frecuentes
-1. **¿Qué es EWS?**
-   - Los servicios web de Exchange (EWS) permiten el acceso programático a los buzones de correo de Microsoft Exchange y a los servicios relacionados.
-2. **¿Puedo utilizar Aspose.Email para Java en un proyecto comercial?**
-   - Sí, pero necesitarás adquirir la licencia adecuada.
-3. **¿Cuáles son los problemas comunes al conectarse a EWS?**
-   - Las credenciales o URL de servidor incorrectas son culpables comunes.
-4. **¿Cómo manejo las excepciones en mi código?**
-   - Utilice bloques try-catch en sus operaciones de red para administrar las excepciones con elegancia.
-5. **¿Aspose.Email es compatible con todas las versiones de Java?**
-   - Se recomienda utilizar JDK 16 o superior para compatibilidad con las últimas funciones de la biblioteca.
+
+**¿Qué es EWS?**  
+Los servicios web de Exchange (EWS) permiten el acceso programático a los buzones de correo de Microsoft Exchange y a los servicios relacionados.
+
+**¿Puedo utilizar Aspose.Email para Java en un proyecto comercial?**  
+Sí, pero necesitarás adquirir la licencia adecuada.
+
+**¿Cuáles son los problemas comunes al conectarse a EWS?**  
+Las credenciales o URL de servidor incorrectas son culpables comunes.
+
+**¿Cómo manejo las excepciones en mi código?**  
+Utilice bloques try-catch en sus operaciones de red para administrar las excepciones con elegancia.
+
+**¿Aspose.Email es compatible con todas las versiones de Java?**  
+Se recomienda utilizar JDK 16 o superior para compatibilidad con las últimas funciones de la biblioteca.
+
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/java/)
 - [Descargar Aspose.Email para Java](https://releases.aspose.com/email/java/)
@@ -105,11 +106,3 @@ Explore las funcionalidades adicionales de la biblioteca Aspose.Email, como la g
 - [Oferta de prueba gratuita](https://releases.aspose.com/email/java/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Soporte comunitario de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

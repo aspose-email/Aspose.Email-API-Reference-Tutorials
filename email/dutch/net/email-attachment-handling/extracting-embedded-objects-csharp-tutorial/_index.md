@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten objecten extraheren - C#-zelfstudie
-
 
 ## Inleiding tot het extraheren van ingebedde objecten - C#-zelfstudie
 
@@ -113,11 +106,3 @@ Absoluut! Aspose.Email voor .NET is compatibel met ASP.NET-webtoepassingen, desk
 ### Waar kan ik meer documentatie over Aspose.Email vinden?
 
 Gedetailleerde documentatie en codevoorbeelden voor Aspose vindt u hier. E-mail op [Aspose.Email voor .NET API-referentie](https://reference.aspose.com/email/net/) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

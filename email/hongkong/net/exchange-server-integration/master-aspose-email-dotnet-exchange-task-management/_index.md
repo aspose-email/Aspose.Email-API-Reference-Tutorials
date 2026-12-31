@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：輕鬆連線和管理 Exchange 任務
 
 ## 介紹
@@ -227,11 +222,3 @@ public class DeleteExchangeTask {
 - 監控網路延遲和伺服器負載以優化回應時間。
 
 實施這些實踐可以增強任務管理解決方案的可擴展性和可靠性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

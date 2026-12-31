@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och hanterar Exchange-postlådor med Aspose.Email för .NET
 
 ## Introduktion
@@ -195,11 +190,3 @@ A5: Den kostnadsfria provperioden tillåter begränsad funktionalitet. För att 
 - **Ladda ner**: [Senaste versionen på GitHub](https://releases.aspose.com/email/net/)
 - **Köpa**: [Köp licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Prova Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

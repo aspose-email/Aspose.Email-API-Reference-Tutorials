@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt e-mails kunt ophalen met Aspose.Email voor Java op basis van volgnummers of unieke URI's. Volg deze gedetailleerde handleiding voor het instellen, implementeren en optimaliseren van e-mailophaling."
-"title": "Beheers e-mailophaling met Aspose.Email Java&#58; gebruik van volgnummers en unieke URI's"
+"title": "Beheers e-mailophaling met Aspose.Email Java: gebruik van volgnummers en unieke URI's"
 "url": "/nl/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail ophalen met Aspose.Email Java: gebruik van volgnummers en unieke URI's
 
 ## Invoering
@@ -172,11 +167,3 @@ Het implementeren van e-mail ophalen met Aspose.Email Java kent verschillende pr
 2. **Gegevensmigratie**E-mails overbrengen tussen servers of platforms, waarbij de structuur en metagegevens behouden blijven.
 3. **Spamfiltersystemen**: Verwerk e-mails vooraf om ongewenste berichten te identificeren en filteren voordat ze gebruikers bereiken.
 4. **Automatisering van klantenondersteuning**: Haal de benodigde gegevens uit e-mails voor gestroomlijnde klantondersteuningsprocessen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

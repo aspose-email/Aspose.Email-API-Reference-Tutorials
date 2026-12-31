@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Outlook タスク管理をマスターする
 
 ## 導入
@@ -158,16 +153,21 @@ Outlook タスクをプログラムで管理すると便利なシナリオを次
 次のステップに進む準備はできましたか？今すぐこのソリューションをプロジェクトに実装しましょう。
 
 ## FAQセクション
-1. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [Asposeのウェブサイト](https://purchase.aspose.com/temporary-license/) 一時ライセンスを取得するための指示に従ってください。
-2. **タスク管理を他のソフトウェア システムと統合できますか?**
-   - はい、API を使用して Aspose.Email の機能を CRM または ERP システムに接続し、タスクの作成と更新を自動化できます。
-3. **PST ファイルを作成するときによくあるエラーは何ですか?**
-   - よくある問題としては、ファイルパスエラーや権限の問題などがあります。アプリケーションに指定されたディレクトリへの書き込み権限があることを確認してください。
-4. **既存の MAPI タスクを更新することは可能ですか?**
-   - はい、PSTファイルからタスクをロードして取得したり変更したりできます。 `MapiMessage.Load` プロパティを更新します。
-5. **大量のタスクを効率的に処理するにはどうすればよいでしょうか?**
-   - パフォーマンスを向上させるには、タスクをバッチで処理し、非同期操作用にコードを最適化することを検討してください。
+
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [Asposeのウェブサイト](https://purchase.aspose.com/temporary-license/) 一時ライセンスを取得するための指示に従ってください。
+
+**タスク管理を他のソフトウェア システムと統合できますか?**  
+はい、API を使用して Aspose.Email の機能を CRM または ERP システムに接続し、タスクの作成と更新を自動化できます。
+
+**PST ファイルを作成するときによくあるエラーは何ですか?**  
+よくある問題としては、ファイルパスエラーや権限の問題などがあります。アプリケーションに指定されたディレクトリへの書き込み権限があることを確認してください。
+
+**既存の MAPI タスクを更新することは可能ですか?**  
+はい、PSTファイルからタスクをロードして取得したり変更したりできます。 `MapiMessage.Load` プロパティを更新します。
+
+**大量のタスクを効率的に処理するにはどうすればよいでしょうか?**  
+パフォーマンスを向上させるには、タスクをバッチで処理し、非同期操作用にコードを最適化することを検討してください。
 
 ## リソース
 - [Aspose.Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Outlook タスクをプログラムで管理すると便利なシナリオを次
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

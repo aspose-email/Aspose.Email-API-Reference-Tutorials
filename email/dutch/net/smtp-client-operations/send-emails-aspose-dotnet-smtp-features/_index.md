@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u programmatisch e-mails kunt verzenden met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van uw omgeving, het configureren van SMTP-clients en meer."
-"title": "E-mails verzenden met Aspose.Email voor .NET met behulp van SMTP&#58; een uitgebreide handleiding"
+"title": "E-mails verzenden met Aspose.Email voor .NET met behulp van SMTP: een uitgebreide handleiding"
 "url": "/nl/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met Aspose.Email voor .NET met behulp van SMTP
 
 ## Invoering
@@ -186,11 +181,3 @@ A: Ja, gebruik de `Attachments.Add()` methode op een `MailMessage` object om bes
 - **Gratis proefperiode**: [Probeer Aspose Email](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

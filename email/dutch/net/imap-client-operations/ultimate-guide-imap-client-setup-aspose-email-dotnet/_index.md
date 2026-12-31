@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u IMAP-clients instelt en beheert met Aspose.Email voor .NET. Deze handleiding behandelt het verbinden, toevoegen van berichten en het weergeven van e-mails met pagineringsondersteuning."
-"title": "Ultieme handleiding&#58; een IMAP-client instellen met Aspose.Email voor .NET"
+"title": "Ultieme handleiding: een IMAP-client instellen met Aspose.Email voor .NET"
 "url": "/nl/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ultieme gids: een IMAP-client instellen met Aspose.Email voor .NET
 
 ## Invoering
@@ -198,11 +193,3 @@ A5: Ja, het ondersteunt verschillende protocollen die met meerdere e-mail servic
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/email/10)
 
 We hopen dat deze handleiding je helpt bij het efficiënt implementeren en beheren van e-mails met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

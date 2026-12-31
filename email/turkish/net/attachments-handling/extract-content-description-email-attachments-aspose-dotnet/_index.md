@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Eklerinden 'Content-Description' Nasıl Çıkarılır
 
 ## giriiş
@@ -113,16 +108,21 @@ Bu eğitim, Aspose.Email for .NET kullanarak bir e-posta ekinden 'Content-Descri
 **Sonraki Adımlar**Aspose.Email'in ek özelliklerini veya e-postalardaki gömülü görselleri yönetme gibi diğer işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email nedir?**
-   - .NET uygulamalarında e-posta işleme için kapsamlı bir kütüphane.
-2. **'İçerik Açıklaması' olmayan ekleri nasıl işlerim?**
-   - Günlük kaydı veya manuel inceleme işaretleri gibi yedek mekanizmalar uygulayın.
-3. **Aspose.Email kullanarak diğer başlıkları çıkarabilir miyim?**
-   - Evet, adlarını belirterek çeşitli başlıklara erişin `Headers` koleksiyon.
-4. **Eklerden biri eksikse ne yapmalıyım?**
-   - Ekleri olmayan e-postaları sorunsuz bir şekilde yönetmek için hata işleme özelliğini ekleyin.
-5. **Aspose.Email büyük ölçekli uygulamalar için uygun mudur?**
-   - Kesinlikle, ancak performans iyileştirmelerini ve kaynak yönetiminin en iyi uygulamalarını göz önünde bulundurun.
+
+**Aspose.Email nedir?**  
+.NET uygulamalarında e-posta işleme için kapsamlı bir kütüphane.
+
+**'İçerik Açıklaması' olmayan ekleri nasıl işlerim?**  
+Günlük kaydı veya manuel inceleme işaretleri gibi yedek mekanizmalar uygulayın.
+
+**Aspose.Email kullanarak diğer başlıkları çıkarabilir miyim?**  
+Evet, adlarını belirterek çeşitli başlıklara erişin `Headers` koleksiyon.
+
+**Eklerden biri eksikse ne yapmalıyım?**  
+Ekleri olmayan e-postaları sorunsuz bir şekilde yönetmek için hata işleme özelliğini ekleyin.
+
+**Aspose.Email büyük ölçekli uygulamalar için uygun mudur?**  
+Kesinlikle, ancak performans iyileştirmelerini ve kaynak yönetiminin en iyi uygulamalarını göz önünde bulundurun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email .NET Referansı](https://reference.aspose.com/email/net/)
@@ -131,11 +131,3 @@ Bu eğitim, Aspose.Email for .NET kullanarak bir e-posta ekinden 'Content-Descri
 - **Ücretsiz Deneme**: [Aspose.Email Ücretsiz Denemeyi Deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose E-posta Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

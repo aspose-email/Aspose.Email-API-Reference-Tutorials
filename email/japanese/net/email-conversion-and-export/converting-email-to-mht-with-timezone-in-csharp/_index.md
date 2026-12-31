@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でタイムゾーン付きメールを MHT に変換する
-
 
 ## メールをタイムゾーン付きMHTに変換する方法
 
@@ -113,11 +106,3 @@ Aspose.Email for .NET は、複雑なメール関連タスクを簡素化し、�
 ### Aspose.Email for .NET の最新バージョンをダウンロードするにはどうすればいいですか?
 
 最新バージョンはリリース ページからダウンロードできます。 [Aspose.Email for .NET をダウンロード](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

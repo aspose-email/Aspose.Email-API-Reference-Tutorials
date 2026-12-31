@@ -63,10 +63,6 @@ url: /el/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αρχικοποίηση του ExchangeClient Java και ανάκτηση πληροφοριών γραμματοκιβωτίου
 
 ## Εισαγωγή
@@ -274,19 +270,12 @@ System.out.println("Inbox URI: " + inboxUri);
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-09-27  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να συνδεθείτε σε διακομιστή Microsoft Exchange χρησιμοποιώντας το Aspose.Email for Java και EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Αποτελεσματική σύνδεση και λίστα μηνυμάτων Exchange χρησιμοποιώντας το Aspose.Email for Java: Ένας ολοκληρωμένος οδηγός](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Πώς να συνδεθείτε και να καταγράψετε φακέλους διακομιστή Exchange χρησιμοποιώντας το Aspose.Email for Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

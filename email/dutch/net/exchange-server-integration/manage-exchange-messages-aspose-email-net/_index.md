@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Stroomlijn e-mailbeheer in een Microsoft Exchange-omgeving met Aspose.Email .NET. Leer hoe u berichten efficiënt kunt verbinden, weergeven en opslaan."
-"title": "Exchange-e-mailbeheer onder de knie krijgen&#58; Aspose.Email .NET gebruiken voor naadloze integratie"
+"title": "Exchange-e-mailbeheer onder de knie krijgen: Aspose.Email .NET gebruiken voor naadloze integratie"
 "url": "/nl/net/exchange-server-integration/manage-exchange-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers Exchange-e-mailbeheer met Aspose.Email .NET
 
 ## Invoering
@@ -196,11 +191,3 @@ A5: Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om een
 
 ## Bronnen
 - **Documentatie:** Voor een gedetailleerde handleiding over het gebruik van Aspose.Email met Exchange, raadpleeg de officiële [Aspose-documentatie](https://docs.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

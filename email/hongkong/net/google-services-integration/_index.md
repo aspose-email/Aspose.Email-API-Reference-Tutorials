@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 的 Google 電子郵件服務整合教學課程
 
 使用我們的 Aspose.Email Java 教學學習如何與 Google 電子郵件服務整合。這些全面的指南將指導您如何連接 Gmail、Google 日曆、Google 通訊錄和其他 Google 服務，如何實現 OAuth 身份驗證，如何存取專用 API 功能，以及如何以程式設計方式處理特定服務的要求。每個教學都包含適用於服務整合場景的 Java 程式碼範例，可協助您建立與 Google 平台無縫連接的應用程序，同時保持正確的身份驗證和 API 合規性。
@@ -72,11 +67,3 @@
 - [Aspose.Email論壇](https://forum.aspose.com/c/email)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

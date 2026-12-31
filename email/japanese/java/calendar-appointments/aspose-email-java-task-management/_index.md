@@ -86,10 +86,6 @@ url: /ja/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java を使用したタスクの一覧取得方法
 
 ## はじめに
@@ -285,11 +281,3 @@ Aspose.Email for Java の力を活用し、Exchange タスク管理を今すぐ�
 - [Aspose.Email for Java を使用した Microsoft Exchange でのタスク作成: 完全ガイド](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Aspose.Email を使用した Java での Exchange Server 接続方法: ステップバイステップガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java で Exchange の予定を管理する: 包括的ガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

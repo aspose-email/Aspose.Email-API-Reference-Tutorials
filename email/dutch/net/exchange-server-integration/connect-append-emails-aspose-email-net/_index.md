@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u naadloos e-mails kunt koppelen en toevoegen met Aspose.Email voor .NET. Deze handleiding behandelt het verbinden met IMAP-servers, het maken van e-mailberichten en praktische toepassingen."
-"title": "E-mails verbinden en toevoegen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "E-mails verbinden en toevoegen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verbinden en toevoegen met Aspose.Email voor .NET
 
 ## Invoering
@@ -169,16 +164,21 @@ In deze tutorial heb je geleerd hoe je verbinding kunt maken met een IMAP-server
 Als u de functies van Aspose.Email verder wilt verkennen, kunt u ook dieper ingaan op aanvullende functionaliteiten, zoals het ophalen en verwerken van e-mails van servers.
 
 ## FAQ-sectie
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Email?**
-   - U hebt een basiskennis van C# en een .NET-ontwikkelomgeving nodig.
-2. **Hoe verkrijg ik een licentie voor Aspose.Email?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om een tijdelijke licentie te kopen of aan te vragen.
-3. **Kan ik Aspose.Email gebruiken met andere e-mailprotocollen, zoals POP3?**
-   - Ja, Aspose.Email ondersteunt verschillende protocollen, waaronder POP3 en SMTP.
-4. **Wat moet ik doen als ik verbindingsproblemen heb?**
-   - Controleer uw netwerkinstellingen en zorg ervoor dat de IMAP-server toegankelijk is via poort 993.
-5. **Hoe kan ik grote hoeveelheden e-mail verwerken met Aspose.Email?**
-   - Overweeg batchverwerking en efficiënt resourcebeheer voor optimale prestaties.
+
+**Wat zijn de vereisten voor het gebruik van Aspose.Email?**  
+U hebt een basiskennis van C# en een .NET-ontwikkelomgeving nodig.
+
+**Hoe verkrijg ik een licentie voor Aspose.Email?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om een tijdelijke licentie te kopen of aan te vragen.
+
+**Kan ik Aspose.Email gebruiken met andere e-mailprotocollen, zoals POP3?**  
+Ja, Aspose.Email ondersteunt verschillende protocollen, waaronder POP3 en SMTP.
+
+**Wat moet ik doen als ik verbindingsproblemen heb?**  
+Controleer uw netwerkinstellingen en zorg ervoor dat de IMAP-server toegankelijk is via poort 993.
+
+**Hoe kan ik grote hoeveelheden e-mail verwerken met Aspose.Email?**  
+Overweeg batchverwerking en efficiënt resourcebeheer voor optimale prestaties.
 
 ## Bronnen
 - [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ Als u de functies van Aspose.Email verder wilt verkennen, kunt u ook dieper inga
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Verken deze bronnen om uw begrip te verdiepen en het potentieel van Aspose.Email in uw .NET-toepassingen te maximaliseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

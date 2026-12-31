@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να στέλνετε email χρησιμοποιώντας το Aspose.Email σε Java με αυτόν τον ολοκληρωμένο οδηγό. Ανακαλύψτε τα βήματα εγκατάστασης, σύνδεσης και ενσωμάτωσης για αποτελεσματικό αυτοματισμό email."
-"title": "Πώς να στέλνετε email χρησιμοποιώντας το Aspose.Email σε Java&#58; Ένας πλήρης οδηγός για λειτουργίες πελατών SMTP"
+"title": "Πώς να στέλνετε email χρησιμοποιώντας το Aspose.Email σε Java: Ένας πλήρης οδηγός για λειτουργίες πελατών SMTP"
 "url": "/el/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να στείλετε email χρησιμοποιώντας το Aspose.Email σε Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -71,11 +66,4 @@
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://exchange.aspose.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

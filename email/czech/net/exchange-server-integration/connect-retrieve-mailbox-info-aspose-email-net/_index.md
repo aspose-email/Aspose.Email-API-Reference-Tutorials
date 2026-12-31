@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a načíst informace o poštovní schránce pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -156,11 +151,3 @@ Pro další zkoumání zvažte ponoření se do dalších funkcí nabízených s
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Začněte implementovat svá řešení pro správu e-mailů s Aspose.Email .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 自动执行日常重复任务
 
 ## 介绍
@@ -194,22 +189,14 @@ task.Save(@"YOUR_OUTPUT_DIRECTORY\SetRecurrenceEveryDayInterval_out.msg", TaskSa
 
 ## 常见问题解答部分
 
-1. **Aspose.Email for .NET 用于什么？** 
-   它用于以编程方式跨各种平台创建、发送和管理电子邮件和任务。
+**Aspose.Email for .NET 用于什么？**  
+它用于以编程方式跨各种平台创建、发送和管理电子邮件和任务。
 
-2. **如何安装 Aspose.Email for .NET？**
-   使用提供的命令或通过 Visual Studio 的包管理器 UI 通过 NuGet 安装它。
+**如何安装 Aspose.Email for .NET？**  
+使用提供的命令或通过 Visual Studio 的包管理器 UI 通过 NuGet 安装它。
 
-3. **我可以将任务设置为每周重复而不是每天重复吗？**
-   是的，您可以根据需要修改重复模式类型和间隔。
+**我可以将任务设置为每周重复而不是每天重复吗？**  
+是的，您可以根据需要修改重复模式类型和间隔。
 
-4. **如果我的任务无法在 Outlook 中正确保存，我该怎么办？**
-   确保您的 Outlook 客户端支持 MAPI 任务，并在保存时验证文件路径是否正确。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**如果我的任务无法在 Outlook 中正确保存，我该怎么办？**  
+确保您的 Outlook 客户端支持 MAPI 任务，并在保存时验证文件路径是否正确。

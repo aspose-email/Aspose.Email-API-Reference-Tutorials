@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Pesan Email dengan Opsi Muat di C#
-
 
 ## Pengantar Aspose.Email untuk .NET
 
@@ -165,11 +158,3 @@ Tentu saja! Aspose.Email untuk .NET mendukung pemuatan dan penanganan email yang
 ### Apa yang harus saya lakukan jika saya menemukan kesalahan saat memuat email?
 
 Jika Anda mengalami kesalahan selama pemuatan email, pastikan untuk membungkus kode pemuatan Anda dalam blok try-catch untuk menangani pengecualian. Ini akan membantu Anda mengidentifikasi dan mengatasi masalah apa pun yang muncul.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

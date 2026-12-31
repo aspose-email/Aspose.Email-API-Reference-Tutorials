@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man tar bort och ångrar borttagning av POP3-e-postmeddelanden med Aspose.Email för .NET
 
 I dagens digitala tidsålder är effektiv e-posthantering avgörande för att upprätthålla produktivitet och säkerhet. Att hantera e-postmeddelanden kan vara komplext, särskilt när det gäller radering och återställning av viktiga meddelanden. Den här handledningen guidar dig genom att ansluta till en POP3-server med Aspose.Email för .NET, radera e-postmeddelanden och därefter avbryta dessa raderingar. I slutet av den här artikeln har du lärt dig hur du implementerar dessa funktioner sömlöst.
@@ -85,11 +80,4 @@ Att ansluta till en POP3-server är det första steget i att hantera dina e-post
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

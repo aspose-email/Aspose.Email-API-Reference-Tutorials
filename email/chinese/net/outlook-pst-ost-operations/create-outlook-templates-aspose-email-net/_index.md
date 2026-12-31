@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 创建 Outlook 模板
 
 高效管理电子邮件模板可以节省时间并保持沟通的一致性。使用 Aspose.Email for .NET 自动化在 Outlook 中创建和修改电子邮件模板的过程。
@@ -129,20 +124,20 @@ using Aspose.Email.Mapi;
 
 ## 常见问题解答部分
 
-1. **如何确保我的 Outlook 模板与不同版本的 Outlook 兼容？**
-   - Aspose.Email 遵循标准电子邮件格式，确保与各种 Outlook 版本的兼容性。
+**如何确保我的 Outlook 模板与不同版本的 Outlook 兼容？**  
+Aspose.Email 遵循标准电子邮件格式，确保与各种 Outlook 版本的兼容性。
 
-2. **将现有模板保存为 OFT 后我可以修改它吗？**
-   - 是的，将 OFT 文件重新加载到 `MapiMessage` 对象并在重新保存之前进行更改。
+**将现有模板保存为 OFT 后我可以修改它吗？**  
+是的，将 OFT 文件重新加载到 `MapiMessage` 对象并在重新保存之前进行更改。
 
-3. **使用 Aspose.Email for .NET 与 Outlook 模板时常见的陷阱有哪些？**
-   - 确保正确指定文件路径并处理文件操作期间的异常。
+**使用 Aspose.Email for .NET 与 Outlook 模板时常见的陷阱有哪些？**  
+确保正确指定文件路径并处理文件操作期间的异常。
 
-4. **是否可以将此解决方案与 Outlook 以外的其他电子邮件客户端集成？**
-   - 虽然 Aspose.Email 针对 Outlook 进行了优化，但许多功能可以适应其他电子邮件协议（如 SMTP 或 IMAP）的使用。
+**是否可以将此解决方案与 Outlook 以外的其他电子邮件客户端集成？**  
+虽然 Aspose.Email 针对 Outlook 进行了优化，但许多功能可以适应其他电子邮件协议（如 SMTP 或 IMAP）的使用。
 
-5. **如何管理 Aspose.Email 大规模部署的许可证？**
-   - 对于企业解决方案，请联系 Aspose 讨论根据您的需求定制的批量许可和支持选项。
+**如何管理 Aspose.Email 大规模部署的许可证？**  
+对于企业解决方案，请联系 Aspose 讨论根据您的需求定制的批量许可和支持选项。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -151,11 +146,3 @@ using Aspose.Email.Mapi;
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

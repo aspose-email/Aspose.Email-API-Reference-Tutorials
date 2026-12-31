@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال وقراءة التكوينات من خدمات Exchange Web Services باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -178,16 +173,20 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - إنها مكتبة مصممة للعمل مع بروتوكولات البريد الإلكتروني مثل EWS وPOP3 وIMAP.
-2. **كيف أتعامل مع أخطاء المصادقة عند الاتصال بـ EWS؟**
-   - تأكد من صحة بيانات الاعتماد الخاصة بك وتأكد من حصولك على الأذونات اللازمة.
-3. **هل يمكن استخدام Aspose.Email مع خوادم Exchange المحلية؟**
-   - نعم، ولكن تأكد من أن الخادم يدعم EWS ومن تقديم تفاصيل URI الصحيحة.
-4. **ما هي بعض مشكلات الأداء الشائعة عند استخدام Aspose.Email؟**
-   - يمكن أن يؤثر زمن انتقال الشبكة والتخلص غير السليم من الموارد والمعالجة غير الفعالة للبيانات على الأداء.
-5. **أين يمكنني العثور على الدعم لـ Aspose.Email؟**
-   - قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/email/10) أو راجع الوثائق الرسمية.
+**ما هو Aspose.Email لـ .NET؟**  
+إنها مكتبة مصممة للعمل مع بروتوكولات البريد الإلكتروني مثل EWS وPOP3 وIMAP.
+
+**كيف أتعامل مع أخطاء المصادقة عند الاتصال بـ EWS؟**  
+تأكد من صحة بيانات الاعتماد الخاصة بك وتأكد من حصولك على الأذونات اللازمة.
+
+**هل يمكن استخدام Aspose.Email مع خوادم Exchange المحلية؟**  
+نعم، ولكن تأكد من أن الخادم يدعم EWS ومن تقديم تفاصيل URI الصحيحة.
+
+**ما هي بعض مشكلات الأداء الشائعة عند استخدام Aspose.Email؟**  
+يمكن أن يؤثر زمن انتقال الشبكة والتخلص غير السليم من الموارد والمعالجة غير الفعالة للبيانات على الأداء.
+
+**أين يمكنني العثور على الدعم لـ Aspose.Email؟**  
+قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/email/10) أو راجع الوثائق الرسمية.
 
 ## موارد
 
@@ -196,11 +195,3 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 - **شراء**:شراء ترخيص للميزات الكاملة على [صفحة الشراء](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة باستخدام النسخة التجريبية المجانية المتوفرة على [تنزيلات Aspose](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**:احصل على واحدة لإجراء اختبارات أكثر شمولاً من موقع Aspose على الويب
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

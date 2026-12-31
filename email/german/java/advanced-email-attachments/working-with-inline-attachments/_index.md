@@ -51,10 +51,6 @@ url: /de/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in HTML-E-Mail mit Aspose.Email für Java einbettet
 
 Ein Bild direkt in eine E‑Mail einzubetten lässt Ihre Nachrichten professionell aussehen und stellt sicher, dass der Empfänger die Grafiken sieht, ohne separate Dateien herunterladen zu müssen. **How to embed image** in einer HTML‑E‑Mail ist ein häufiges Bedürfnis für Branding, Marketing und transaktionale Kommunikation. In diesem Tutorial lernen Sie, wie Sie ein Bild in einer HTML‑E‑Mail mit Aspose.Email für Java einbetten, von der Bibliotheks‑Einrichtung über das Erstellen einer HTML‑E‑Mail, das Hinzufügen von Inline‑Ressourcen bis hin zum Senden der Nachricht über SMTP.
@@ -142,14 +138,6 @@ Sie haben nun ein vollständiges, produktionsbereites Rezept für **how to embed
 **Getestet mit:** Aspose.Email for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -203,11 +191,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Inline‑Anhänge aus Msg‑Dateien Java Aspose Email extrahieren](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Wie man E‑Mail in Java mit Anhängen über Aspose.Email sendet](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Wie man E‑Mails mit Aspose.Email in Java sendet: Ein umfassender Leitfaden für SMTP‑Client‑Operationen](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

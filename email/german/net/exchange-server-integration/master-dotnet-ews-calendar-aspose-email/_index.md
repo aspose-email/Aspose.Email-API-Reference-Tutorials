@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung der .NET EWS-Kalenderverwaltung mit Aspose.Email für die Exchange Server-Integration
 
 ## Einführung
@@ -215,11 +210,3 @@ Dieser Code storniert den ersten aufgeführten Termin in einem Kalenderordner. S
 ## Abschluss
 
 Mit dieser Anleitung verfügen Sie nun über die Tools und Kenntnisse, um Exchange Web Services-Kalender mit Aspose.Email für .NET effizient zu verwalten. Ob Sie neue Termine erstellen, bestehende aktualisieren oder Kalenderordner verwalten – diese Fähigkeiten helfen Ihnen, Ihren Workflow zu optimieren und die Produktivität in Unternehmensumgebungen zu steigern. Für weitere Informationen können Sie sich mit den erweiterten Funktionen von Aspose.Email und EWS befassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

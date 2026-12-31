@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar compromissos do Google Agenda usando Aspose.Email para .NET
 
 ## Introdução
@@ -173,11 +168,3 @@ Para uma exploração mais aprofundada, consulte estes recursos:
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Seguindo este tutorial, você agora está preparado para gerenciar compromissos do Google Agenda usando o Aspose.Email para .NET com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

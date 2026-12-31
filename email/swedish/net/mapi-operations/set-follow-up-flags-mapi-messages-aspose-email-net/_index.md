@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in uppföljningsflaggor på MAPI-meddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ A5: Utforska ytterligare funktioner som e-postbilagor, stöd för HTML-innehåll
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här guiden kan du förbättra dina e-postprogram med kraftfulla uppföljningsfunktioner med Aspose.Email för .NET. Försök att implementera dessa steg i ditt nästa projekt för att se fördelarna på nära håll!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

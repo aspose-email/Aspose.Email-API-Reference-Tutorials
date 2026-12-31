@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a spravovat kontakty Exchange pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -163,11 +158,3 @@ Gratulujeme! Naučili jste se, jak se připojit k serveru Exchange, vytvářet p
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/email/10)
 
 Prozkoumejte tyto zdroje a rozšířte si znalosti a schopnosti s Aspose.Email pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

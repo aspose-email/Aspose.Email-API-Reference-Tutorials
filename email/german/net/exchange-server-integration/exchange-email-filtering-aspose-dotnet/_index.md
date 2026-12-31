@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Groß- und Kleinschreibung-sensitiven E-Mail-Filterung in .NET mit Aspose.Email für Exchange-Server
 
 ## Einführung
@@ -150,20 +145,20 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie die zusätzlichen Funkti
 
 ## FAQ-Bereich
 
-**1. Wie installiere ich Aspose.Email für .NET?**
-- Verwenden des .NET CLI-Befehls `dotnet add package Aspose.Email`oder über den Paketmanager mit `Install-Package Aspose.Email`.
+**1. Wie installiere ich Aspose.Email für .NET?**  
+Verwenden des .NET CLI-Befehls `dotnet add package Aspose.Email`oder über den Paketmanager mit `Install-Package Aspose.Email`.
 
-**2. Was ist die Groß-/Kleinschreibung-sensitive E-Mail-Filterung?**
-- Es bezieht sich auf die Suche nach E-Mails, bei denen die Groß- und Kleinschreibung im Betreff oder Inhalt den Suchkriterien entspricht.
+**2. Was ist die Groß-/Kleinschreibung-sensitive E-Mail-Filterung?**  
+Es bezieht sich auf die Suche nach E-Mails, bei denen die Groß- und Kleinschreibung im Betreff oder Inhalt den Suchkriterien entspricht.
 
-**3. Kann ich Aspose.Email kostenlos nutzen?**
-- Ja, Sie können mit einer kostenlosen Testversion beginnen. Für eine längere Evaluierung erwerben Sie eine temporäre Lizenz.
+**3. Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen. Für eine längere Evaluierung erwerben Sie eine temporäre Lizenz.
 
-**4. Welche Probleme treten häufig bei der Verbindung mit einem Exchange-Server auf?**
-- Stellen Sie sicher, dass Ihre Anmeldeinformationen und die Server-URL korrekt sind. Überprüfen Sie die Netzwerkkonnektivität und die Firewall-Einstellungen, da diese die Verbindung blockieren könnten.
+**4. Welche Probleme treten häufig bei der Verbindung mit einem Exchange-Server auf?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen und die Server-URL korrekt sind. Überprüfen Sie die Netzwerkkonnektivität und die Firewall-Einstellungen, da diese die Verbindung blockieren könnten.
 
-**5. Wie gehe ich mit der Filterung großer Mengen von E-Mails um?**
-- Optimieren Sie Abfragen durch die Verwendung bestimmter Bedingungen und paginieren Sie die Ergebnisse bei Bedarf, um die Speichernutzung effektiv zu verwalten.
+**5. Wie gehe ich mit der Filterung großer Mengen von E-Mails um?**  
+Optimieren Sie Abfragen durch die Verwendung bestimmter Bedingungen und paginieren Sie die Ergebnisse bei Bedarf, um die Speichernutzung effektiv zu verwalten.
 
 ## Ressourcen
 
@@ -173,11 +168,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie die zusätzlichen Funkti
 - **Kostenlose Testversion**: [Versuchen Sie Aspose.Email](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

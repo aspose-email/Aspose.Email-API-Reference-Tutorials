@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML formátumú e-mailek létrehozása az Aspose.Email segítségével
-
 
 ## Bevezetés
 
@@ -128,13 +121,3 @@ Igen, az Aspose.Email for Java alkalmas mind egyszerű, mind összetett HTML e-m
 Az Aspose.Email for Java funkciókat kínál az e-mail kézbesítési állapotértesítések (DSN) kezelésére és az e-mail kézbesítésének nyomon követésére. Logikát valósíthat meg az e-mailek megnyitásának, a visszapattanásoknak és más, a kézbesítéssel kapcsolatos események nyomon követésére.
 ### Hol találok további forrásokat és dokumentációt az Aspose.Email for Java-hoz?
 Átfogó dokumentációt, oktatóanyagokat és példákat találsz az Aspose.Email for Java API dokumentációs oldalán: [Aspose.Email Java API dokumentációhoz](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

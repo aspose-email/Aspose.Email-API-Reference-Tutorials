@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มความเร็วในการเรียกค้นอีเมล: โหมดการเชื่อมต่อหลายจุดแบบ POP3 ของ Aspose.Email .NET
 
 ## การแนะนำ
@@ -154,11 +149,3 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
    
 2. **ฉันจะติดตั้ง Aspose.Email สำหรับ .NET ได้อย่างไร?**
    - ใช้คำสั่งการติดตั้งที่ให้มาผ่าน .NET CLI หรือตัวจัดการแพ็คเกจเพื่อเพิ่ม Aspose.Email ลงในโปรเจ็กต์ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

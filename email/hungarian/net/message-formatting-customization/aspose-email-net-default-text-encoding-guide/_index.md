@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alapértelmezett szövegkódolás beállítása az Aspose.Email segítségével .NET-ben: Teljes körű útmutató
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Győződjön meg arról, hogy a kiválasztott kódolás támogatja a tartalomban
 - **Ideiglenes engedély:** [Ideiglenes jogosítvány beszerzése](https://purchase.aspose.com/temporary-license/)
 
 Az útmutató követésével most már felkészült leszel arra, hogy az Aspose.Email for .NET használatával szövegkódolást valósíts meg és optimalizálj az e-mail alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

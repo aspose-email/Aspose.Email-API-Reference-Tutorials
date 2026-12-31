@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание интерактивных сообщений MAPI с опросами с помощью Aspose.Email для .NET
 
 Создание профессиональных писем с интерактивными функциями, такими как опросы, может значительно улучшить организационную коммуникацию. В этом всеобъемлющем руководстве мы рассмотрим, как создавать и сохранять сообщения MAPI со встроенными опциями опросов с помощью Aspose.Email для .NET. Эта функция вовлекает получателей, позволяя им голосовать по определенным темам непосредственно в письме.
@@ -170,11 +165,3 @@ A5: Да, сообщения MAPI можно интегрировать в ра�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Надеемся, это руководство было полезным. Если у вас есть вопросы или вам нужна дополнительная помощь, смело обращайтесь на форумы сообщества Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

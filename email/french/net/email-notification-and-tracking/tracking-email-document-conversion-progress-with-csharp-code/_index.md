@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suivi de la conversion des documents de courrier électronique avec le code C#
-
 
 À l'ère du numérique, la communication par e-mail joue un rôle crucial, tant dans la vie personnelle que professionnelle. En tant que programmeur, vous avez peut-être déjà eu besoin de gérer et de manipuler des e-mails par programmation. Une tâche courante consiste à suivre la progression de la conversion de documents électroniques. Dans cet article, nous vous guiderons pas à pas à travers ce processus en utilisant C# et Aspose.Email pour .NET.
 
@@ -90,7 +83,6 @@ Félicitations ! Vous avez implémenté avec succès le suivi de la conversion 
 
 Pour plus d'informations et une documentation détaillée, visitez le [Référence de l'API Aspose.Email pour .NET](https://reference.aspose.com/email/net/).
 
-
 ## FAQ
 
 ### Qu'est-ce qu'Aspose.Email pour .NET ?
@@ -109,11 +101,3 @@ Oui, il existe d’autres bibliothèques, mais Aspose.Email pour .NET est connu 
 Vous pouvez explorer le [Référence de l'API Aspose.Email pour .NET](https://reference.aspose.com/email/net/) pour des tutoriels, des exemples et une documentation détaillée.
 
 Vous êtes désormais bien équipé pour gérer la conversion de documents électroniques dans vos applications C# en toute confiance. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

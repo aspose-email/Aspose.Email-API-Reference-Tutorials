@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدارة قوائم توزيع Exchange باستخدام Aspose.Email لـ .NET
 
 في عالمنا الرقمي المتسارع، تُعدّ إدارة قوائم توزيع البريد الإلكتروني بفعالية أمرًا بالغ الأهمية للمؤسسات التي تعتمد على أدوات اتصال مثل Microsoft Exchange Server. سواء كنت متخصصًا في تكنولوجيا المعلومات أو مطورًا يسعى لتبسيط سير عملك، فإن دمج Aspose.Email لـ .NET يُبسّط هذه العملية بشكل كبير. سيرشدك هذا الدليل الشامل خلال عملية الاتصال بخادم Exchange، وإنشاء قوائم التوزيع وتكوينها، وإدارة أعضائها باستخدام Aspose.Email لـ .NET.
@@ -160,25 +155,20 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو استخدام Aspose.Email لـ .NET؟**
-   
-   يوفر Aspose.Email لـ .NET أدوات قوية لمعالجة البريد الإلكتروني وإدارته، بما في ذلك الاتصال بخوادم Microsoft Exchange.
+**ما هو استخدام Aspose.Email لـ .NET؟**  
+يوفر Aspose.Email لـ .NET أدوات قوية لمعالجة البريد الإلكتروني وإدارته، بما في ذلك الاتصال بخوادم Microsoft Exchange.
 
-2. **كيف أتعامل مع أخطاء المصادقة عند الاتصال بـ EWS؟**
-   
-   تأكد من صحة بيانات الاعتماد الخاصة بك وأن عنوان URL الخاص بالخادم يتطابق مع إعدادات البيئة الخاصة بك.
+**كيف أتعامل مع أخطاء المصادقة عند الاتصال بـ EWS؟**  
+تأكد من صحة بيانات الاعتماد الخاصة بك وأن عنوان URL الخاص بالخادم يتطابق مع إعدادات البيئة الخاصة بك.
 
-3. **هل يمكنني استخدام هذا البرنامج التعليمي مع أي إصدار من .NET؟**
-   
-   نعم، طالما أنك تستخدم إصدارًا متوافقًا (على سبيل المثال، .NET Framework 4.x أو أحدث، .NET Core/5+/6+).
+**هل يمكنني استخدام هذا البرنامج التعليمي مع أي إصدار من .NET؟**  
+نعم، طالما أنك تستخدم إصدارًا متوافقًا (على سبيل المثال، .NET Framework 4.x أو أحدث، .NET Core/5+/6+).
 
-4. **ماذا يجب أن أفعل إذا فشل تحديث قائمة التوزيع؟**
-   
-   تأكد من أن `ChangeKey` محدثة وصالحة قبل إجراء أي تغييرات.
+**ماذا يجب أن أفعل إذا فشل تحديث قائمة التوزيع؟**  
+تأكد من أن `ChangeKey` محدثة وصالحة قبل إجراء أي تغييرات.
 
-5. **كيف يمكنني الحصول على الدعم لمشاكل Aspose.Email؟**
-   
-   قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/email/10) للحصول على المساعدة في أي مشكلة تواجهها.
+**كيف يمكنني الحصول على الدعم لمشاكل Aspose.Email؟**  
+قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/email/10) للحصول على المساعدة في أي مشكلة تواجهها.
 
 ## موارد
 
@@ -187,11 +177,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **شراء**:فكر في شراء ترخيص للاستخدام طويل الأمد في [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مدتها 30 يومًا من [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

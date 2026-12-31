@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لتطبيق Aspose.Email على .NET: إدارة تقويمات Google باستخدام OAuth
 
 ## مقدمة
@@ -162,20 +157,20 @@ Install-Package Aspose.Email
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - مكتبة توفر وظائف التعامل مع البريد الإلكتروني، بما في ذلك مصادقة OAuth وإدارة تقويم Google.
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة توفر وظائف التعامل مع البريد الإلكتروني، بما في ذلك مصادقة OAuth وإدارة تقويم Google.
 
-2. **كيف أحصل على رمز التحديث؟**
-   - استخدم `GoogleOAuthHelper.GetAccessToken` طريقة لاسترجاع رموز الوصول والتحديث.
+**كيف أحصل على رمز التحديث؟**  
+استخدم `GoogleOAuthHelper.GetAccessToken` طريقة لاسترجاع رموز الوصول والتحديث.
 
-3. **هل يمكنني تحديث تقويمات متعددة في وقت واحد؟**
-   - على الرغم من أن Aspose.Email يتعامل مع تقويم واحد لكل عملية، يمكنك التنقل بين معرفات التقويم للحصول على تحديثات الدفعة.
+**هل يمكنني تحديث تقويمات متعددة في وقت واحد؟**  
+على الرغم من أن Aspose.Email يتعامل مع تقويم واحد لكل عملية، يمكنك التنقل بين معرفات التقويم للحصول على تحديثات الدفعة.
 
-4. **ماذا يجب أن أفعل إذا انتهت صلاحية رمز الوصول الخاص بي؟**
-   - استخدم رمز التحديث للحصول على رمز وصول جديد عن طريق الاتصال `GoogleOAuthHelper.GetAccessToken` مرة أخرى.
+**ماذا يجب أن أفعل إذا انتهت صلاحية رمز الوصول الخاص بي؟**  
+استخدم رمز التحديث للحصول على رمز وصول جديد عن طريق الاتصال `GoogleOAuthHelper.GetAccessToken` مرة أخرى.
 
-5. **أين يمكنني العثور على المزيد من الأمثلة لميزات Aspose.Email؟**
-   - قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/net/) للحصول على أدلة شاملة وعينات التعليمات البرمجية.
+**أين يمكنني العثور على المزيد من الأمثلة لميزات Aspose.Email؟**  
+قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/net/) للحصول على أدلة شاملة وعينات التعليمات البرمجية.
 
 ## موارد
 
@@ -185,11 +180,3 @@ Install-Package Aspose.Email
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية [هنا](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:قم بزيارة منتدى Aspose للحصول على الدعم على [هذا الرابط](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

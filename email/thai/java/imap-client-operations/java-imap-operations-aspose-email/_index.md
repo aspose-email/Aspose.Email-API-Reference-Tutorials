@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้งาน IMAP ใน Java โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -203,13 +198,6 @@ Aspose.Email สำหรับ Java สามารถรวมเข้าก�
 ลองใช้โซลูชันเหล่านี้วันนี้เพื่อปรับปรุงความสามารถในการจัดการอีเมลของแอปพลิเคชันของคุณ!
 
 ## ส่วนคำถามที่พบบ่อย
-1. **Aspose.Email คืออะไร?**
-   - ไลบรารีที่มอบคุณสมบัติการจัดการและจัดการอีเมลที่ครอบคลุม รวมถึงการทำงานของ IMAP
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email คืออะไร?**  
+ไลบรารีที่มอบคุณสมบัติการจัดการและจัดการอีเมลที่ครอบคลุม รวมถึงการทำงานของ IMAP

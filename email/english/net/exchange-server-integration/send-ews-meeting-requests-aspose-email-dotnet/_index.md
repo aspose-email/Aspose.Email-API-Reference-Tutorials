@@ -1,5 +1,5 @@
 ---
-title: "Send EWS Meeting Requests Using Aspose.Email .NET&#58; A Complete Guide for Exchange Server Integration"
+title: "Send EWS Meeting Requests Using Aspose.Email .NET: A Complete Guide for Exchange Server Integration"
 description: "Learn how to automate meeting requests with Aspose.Email for .NET and EWS. Streamline scheduling, define recurrence patterns, and optimize performance."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Send EWS Meeting Requests Using Aspose.Email .NET: A Developer's Guide
 
 ## Introduction
@@ -79,11 +74,4 @@ Creating and sending meeting requests via EWS involves creating an appointment, 
 Start by setting up your appointment:
 ```csharp
 // Initialize the EWS client\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u contactpersonen op een Exchange-server kunt bijwerken met Aspose.Email voor Java. Deze handleiding behandelt hoe u eenvoudig contactgegevens kunt koppelen, ophalen en wijzigen."
-"title": "Master Aspose.Email voor Java&#58; Exchange Server-contacten efficiënt bijwerken"
+"title": "Master Aspose.Email voor Java: Exchange Server-contacten efficiënt bijwerken"
 "url": "/nl/java/exchange-server-integration/master-aspose-email-java-update-exchange-server-contacts/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email voor Java: Exchange Server-contacten efficiënt bijwerken
 
 Wilt u de Exchange-servercontacten van uw organisatie efficiënter beheren? Ontdek hoe Aspose.Email voor Java de interactie met Microsoft Exchange Web Services (EWS) vereenvoudigt. Deze uitgebreide handleiding begeleidt u bij het naadloos verbinden met een Exchange-server en het ophalen en bijwerken van contactgegevens. Aan het einde van deze tutorial bent u bedreven in het beheren van Exchange-contacten met Aspose.Email binnen uw Java-applicaties.
@@ -151,11 +146,3 @@ A5: Wees u bewust van de tarieflimieten die de Exchange-server oplegt en verwerk
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog aan uw reis om contactbeheer onder de knie te krijgen met Aspose.Email voor Java en revolutioneer de manier waarop uw organisatie omgaat met Exchange Server-interacties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

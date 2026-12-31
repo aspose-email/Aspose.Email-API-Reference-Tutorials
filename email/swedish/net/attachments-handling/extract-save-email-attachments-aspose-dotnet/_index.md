@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar och sparar e-postbilagor med Aspose.Email för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -200,11 +195,3 @@ A5: Besök [Asposes licenssida](https://purchase.aspose.com/buy) för detaljerad
 - **Stöd:** [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här guiden kan du utnyttja kraften i Aspose.Email för .NET för att hantera e-postbilagor effektivt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

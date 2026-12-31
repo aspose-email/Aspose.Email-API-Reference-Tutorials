@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisać element kalendarza jako plik MSG przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -142,16 +137,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zapisać element
 Gotowy do wdrożenia tego w swoich projektach? Eksperymentuj i zobacz, jak może to usprawnić Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Biblioteka umożliwiająca programistom płynną pracę z wiadomościami e-mail, elementami kalendarza i innymi elementami.
-2. **Jak zarządzać uprawnieniami plików podczas zapisywania plików MSG?**
-   - Upewnij się, że katalog ma uprawnienia do zapisu; w razie potrzeby zmień prawa dostępu.
-3. **Czy mogę zmodyfikować istniejący plik MSG za pomocą Aspose.Email?**
-   - Tak, użyj `MapiMessage` Metody klasy służące do ładowania i aktualizowania plików MSG.
-4. **Jakie są najczęstsze problemy występujące podczas zapisywania elementów kalendarza w postaci wiadomości MSG?**
-   - Problemy obejmują nieprawidłowe ścieżki lub niezastosowane licencje ograniczające funkcjonalność.
-5. **Czy istnieje sposób na zautomatyzowanie hurtowego eksportu MSG?**
-   - Tak, powtórz `MapiCalendar` kolekcje obiektów i zapisz każdą z nich, korzystając z podobnej logiki kodu.
+
+**Czym jest Aspose.Email dla .NET?**  
+Biblioteka umożliwiająca programistom płynną pracę z wiadomościami e-mail, elementami kalendarza i innymi elementami.
+
+**Jak zarządzać uprawnieniami plików podczas zapisywania plików MSG?**  
+Upewnij się, że katalog ma uprawnienia do zapisu; w razie potrzeby zmień prawa dostępu.
+
+**Czy mogę zmodyfikować istniejący plik MSG za pomocą Aspose.Email?**  
+Tak, użyj `MapiMessage` Metody klasy służące do ładowania i aktualizowania plików MSG.
+
+**Jakie są najczęstsze problemy występujące podczas zapisywania elementów kalendarza w postaci wiadomości MSG?**  
+Problemy obejmują nieprawidłowe ścieżki lub niezastosowane licencje ograniczające funkcjonalność.
+
+**Czy istnieje sposób na zautomatyzowanie hurtowego eksportu MSG?**  
+Tak, powtórz `MapiCalendar` kolekcje obiektów i zapisz każdą z nich, korzystając z podobnej logiki kodu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Gotowy do wdrożenia tego w swoich projektach? Eksperymentuj i zobacz, jak może
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

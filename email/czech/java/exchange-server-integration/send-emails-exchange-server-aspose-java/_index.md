@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odesílat e-maily pomocí Aspose.Email pro Javu přes Exchange Server
 
 ## Zavedení
@@ -190,11 +185,3 @@ Pro optimální výkon:
 
 ## Závěr
 Dodržováním tohoto návodu jste se naučili, jak inicializovat `ExchangeClient`, vytvořit `MailMessage`a odesílat e-maily prostřednictvím serveru Microsoft Exchange pomocí Aspose.Email pro Javu. Tato znalost umožňuje spolehlivou automatizaci e-mailů ve vašich aplikacích Java a zvyšuje efektivitu komunikace v různých případech použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

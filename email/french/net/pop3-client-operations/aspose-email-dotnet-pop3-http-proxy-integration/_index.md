@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder aux boîtes aux lettres POP3 via un proxy HTTP avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -144,16 +139,21 @@ En suivant ce guide, vous disposez désormais de bases solides pour accéder aux
 Pour une exploration plus approfondie, envisagez de plonger plus profondément dans la documentation Aspose.Email et d'expérimenter des fonctionnalités supplémentaires telles que l'intégration SMTP ou IMAP.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque puissante conçue pour gérer les protocoles de messagerie dans les applications .NET.
-2. **Comment configurer une licence temporaire pour Aspose.Email ?**
-   - Demandez une licence temporaire via [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
-3. **Puis-je utiliser cette configuration avec différents serveurs de messagerie ?**
-   - Oui, assurez-vous de mettre à jour les détails du serveur et les informations d'identification en conséquence.
-4. **Que dois-je faire si mon application ne parvient pas à se connecter via un proxy ?**
-   - Vérifiez vos paramètres proxy et vos autorisations réseau ; consultez les journaux pour obtenir des messages d’erreur détaillés.
-5. **Comment puis-je améliorer les performances de récupération des e-mails ?**
-   - Utilisez des méthodes asynchrones lorsque cela est possible et optimisez votre configuration proxy.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque puissante conçue pour gérer les protocoles de messagerie dans les applications .NET.
+
+**Comment configurer une licence temporaire pour Aspose.Email ?**  
+Demandez une licence temporaire via [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Puis-je utiliser cette configuration avec différents serveurs de messagerie ?**  
+Oui, assurez-vous de mettre à jour les détails du serveur et les informations d'identification en conséquence.
+
+**Que dois-je faire si mon application ne parvient pas à se connecter via un proxy ?**  
+Vérifiez vos paramètres proxy et vos autorisations réseau ; consultez les journaux pour obtenir des messages d’erreur détaillés.
+
+**Comment puis-je améliorer les performances de récupération des e-mails ?**  
+Utilisez des méthodes asynchrones lorsque cela est possible et optimisez votre configuration proxy.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Pour une exploration plus approfondie, envisagez de plonger plus profondément d
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 En intégrant les informations et les extraits de code de ce guide, vous pourrez implémenter efficacement l'accès POP3 via un proxy HTTP dans vos applications .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して Exchange Server 上のメールに接続し管理する方法
 
 今日のめまぐるしく変化するビジネス環境において、Exchangeサーバーを通じたメールの効率的な管理は、コミュニケーションの効率化と生産性向上に不可欠です。このチュートリアルでは、Aspose.Email .NETライブラリを使用してExchangeサーバーに接続する方法を段階的に解説します。特に、特定の条件に基づいて受信トレイ内のメールを移動する方法について詳しく説明します。
@@ -194,11 +189,3 @@ Aspose.Email for .NET を使用して、Exchange サーバー上のメールに�
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/email/10)
 
 これらの概念を、ご自身の環境に合わせて応用してみてください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

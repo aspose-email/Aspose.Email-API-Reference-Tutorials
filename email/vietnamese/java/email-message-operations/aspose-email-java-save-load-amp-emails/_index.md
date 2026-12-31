@@ -65,11 +65,6 @@ url: /vi/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo email amp tương tác: quản lý email chính – lưu & tải email với amp bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -212,12 +207,3 @@ A: Change the version number in your Maven `<dependency>` entry to the latest re
 - [Quản lý email chính trong Java với Aspose.Email: Tạo và lưu email một cách dễ dàng](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Cách tải tin nhắn email bằng Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Cách tạo khảo sát tương tác trong email bằng Aspose.Email Java và tin nhắn MAPI](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come elencare in modo efficiente le email da un server Exchange utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, l'elenco dei messaggi in diverse cartelle e applicazioni pratiche."
-"title": "Come elencare i messaggi di Exchange utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come elencare i messaggi di Exchange utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/list-exchange-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come elencare i messaggi di Exchange utilizzando Aspose.Email per Java: una guida completa
 
 ## Introduzione
@@ -199,11 +194,3 @@ Assolutamente sì. Assicurati che l'URL del server sia aggiornato in modo da rif
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia il tuo percorso con Aspose.Email per Java per semplificare la gestione della posta elettronica.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

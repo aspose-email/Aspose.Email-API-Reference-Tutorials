@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で受信者アドレスを指定する
-
-
 
 このガイドでは、Aspose.Email for .NETライブラリを使用してC#で受信者アドレスを指定する手順を詳しく説明します。Aspose.Emailは、電子メールメッセージや様々な電子メール関連タスクを操作できる強力な.NET APIです。このチュートリアルでは、ライブラリを使用して電子メールメッセージに受信者アドレスを追加する方法について説明します。
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Aspose.Email for .NET の詳細情報および高度な機能については、 [Aspose API リファレンス](https://reference。aspose.com/email/net/).
 
 Aspose.Email for .NET を使用してC#で受信者アドレスを指定するガイドはこれで終了です。ライブラリの機能を使用して、メールメッセージを作成し、受信者アドレスを追加し、メールを送信する方法を学びました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

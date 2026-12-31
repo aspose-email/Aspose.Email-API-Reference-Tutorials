@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oorspronkelijke grenzen behouden met C#-code
-
 
 ## Inleiding tot het behoud van oorspronkelijke grenzen
 
@@ -115,11 +108,3 @@ Met de Aspose.Email-bibliotheek kunt u bijlagen met afbeeldingen laden en bewerk
 ### Waar kan ik meer informatie vinden over Aspose.Email voor .NET?
 
 Uitgebreide documentatie en voorbeelden vindt u op de [Aspose.Email-documentatie](https://reference.aspose.com/email/net/) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

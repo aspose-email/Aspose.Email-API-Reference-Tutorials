@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membedakan Lampiran Inline dan Regular - Pendekatan C#
-
 
 ## Pengantar untuk Membedakan Lampiran Inline dan Regular - Pendekatan C#
 
@@ -115,11 +108,3 @@ Anda dapat mengakses konten lampiran sebaris dengan menggunakan properti yang se
 ### Dapatkah saya menyimpan lampiran biasa ke lokasi tertentu di disk?
 
 Tentu saja! Anda dapat menyimpan lampiran reguler ke lokasi tertentu di disk dengan memanfaatkan `Save` metode objek lampiran dan menyediakan jalur file yang diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

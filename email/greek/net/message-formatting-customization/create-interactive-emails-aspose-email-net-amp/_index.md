@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε διαδραστικά email με το Aspose.Email .NET AMP: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -301,11 +296,3 @@ msgWithTimer.Save(dataDir + "AmpEmailWithTimer.eml");
 - Πειραματιστείτε με διαφορετικά στοιχεία AMP για να βρείτε την καλύτερη επιλογή για τις καμπάνιες σας.
 - Δοκιμάστε τα email σας σε διάφορες συσκευές και προγράμματα-πελάτες email για να διασφαλίσετε τη συμβατότητα.
 - Παρακολουθήστε μετρήσεις αλληλεπίδρασης για να μετρήσετε τον αντίκτυπο των διαδραστικών σας μηνυμάτων ηλεκτρονικού ταχυδρομείου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

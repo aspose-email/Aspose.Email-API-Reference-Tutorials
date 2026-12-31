@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Imposta lo stato del partecipante all'appuntamento con Aspose.Email per .NET
 ## Come gestire lo stato dei partecipanti negli appuntamenti utilizzando Aspose.Email per .NET
 Nell'attuale contesto aziendale frenetico, organizzare e gestire le riunioni in modo efficiente è fondamentale. Impostare lo stato dei partecipanti come "Accettati" o "Rifiutati" può semplificare notevolmente il processo di pianificazione degli appuntamenti. Questa guida vi guiderà nell'implementazione di questa funzionalità utilizzando Aspose.Email per .NET.
@@ -160,11 +155,3 @@ R: Sì, Aspose.Email supporta diverse piattaforme, tra cui Java e Python. Consul
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Prova a implementare queste soluzioni nei tuoi progetti e scopri la potenza ottimizzata di Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

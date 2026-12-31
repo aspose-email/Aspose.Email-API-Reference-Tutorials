@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 创建日历和约会的每周重复任务
 
 ## 介绍
@@ -196,11 +191,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - 尝试不同的重复模式。
 - 探索 Aspose.Email 的其他功能以获取更多功能。
 - 在您的团队或组织内分享此解决方案以扩大其影响力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate ics file java – email calendar and appointments with Aspose.Email
 
 In this tutorial you’ll discover how to **generate ics file java** programs with Aspose.Email. Whether you’re building a meeting scheduler, integrating with Microsoft Exchange, or simply need to export calendar data, we’ll walk you through the complete process—from creating the event object to saving a standards‑compliant .ics file. You’ll also see how to **create calendar event java** that can be sent, stored, or imported into any calendar client.
@@ -186,11 +182,3 @@ A: Yes. Load the Outlook item with `MapiMessage.fromFile("appointment.msg")` and
 - [Parse ics file java – Read Calendar Events with Aspose.Email](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [How to Export ICS – Set Status – Aspose.Email Java](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [How to Create Calendar Item Java Using Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 实现异步 POP3 电子邮件查询
 
 ## 介绍
@@ -151,20 +146,20 @@ client.Password = "password";
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Email for .NET？**
-   - 使用 .NET CLI、包管理器控制台或 NuGet UI 将其添加为包。
+**如何安装 Aspose.Email for .NET？**  
+使用 .NET CLI、包管理器控制台或 NuGet UI 将其添加为包。
 
-2. **设置 POP3 客户端时常见问题有哪些？**
-   - 确保服务器详细信息和凭证正确。验证 SSL/TLS 配置等安全设置。
+**设置 POP3 客户端时常见问题有哪些？**  
+确保服务器详细信息和凭证正确。验证 SSL/TLS 配置等安全设置。
 
-3. **我可以将 Aspose.Email 用于商业用途吗？**
-   - 是的，请从 Aspose 网站购买许可证以供商业使用。
+**我可以将 Aspose.Email 用于商业用途吗？**  
+是的，请从 Aspose 网站购买许可证以供商业使用。
 
-4. **异步查询如何提高性能？**
-   - 它允许您的应用程序在等待电子邮件数据时执行其他任务，从而增强响应能力。
+**异步查询如何提高性能？**  
+它允许您的应用程序在等待电子邮件数据时执行其他任务，从而增强响应能力。
 
-5. **与 Aspose.Email 有哪些集成可能性？**
-   - 与 CRM 系统集成、自动化工作流程或增强自定义电子邮件客户端。
+**与 Aspose.Email 有哪些集成可能性？**  
+与 CRM 系统集成、自动化工作流程或增强自定义电子邮件客户端。
 
 ## 资源
 
@@ -174,11 +169,3 @@ client.Password = "password";
 - **免费试用**： [免费试用 Aspose.Email](https://releases.aspose.com/email/net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailbeheer op een Exchange-server kunt automatiseren met Aspose.Email voor Java. Deze handleiding behandelt het koppelen, ophalen en archiveren van e-mails."
-"title": "Beheers Exchange Server-automatisering met Aspose.Email voor Java&#58; verbind en archiveer e-mails efficiënt"
+"title": "Beheers Exchange Server-automatisering met Aspose.Email voor Java: verbind en archiveer e-mails efficiënt"
 "url": "/nl/java/exchange-server-integration/mastering-exchange-server-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers Exchange Server-automatisering met Aspose.Email voor Java: e-mails efficiënt verbinden en archiveren
 
 ## Invoering
@@ -206,11 +201,3 @@ A5: Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) om in contact 
 
 - **Documentatie**: Ontdek gedetailleerde handleidingen en API-referenties op [Aspose E-maildocumentatie](https://reference.aspose.com/email/java/).
 - **Download**: Download de nieuwste versie van Aspose. E-mail van [Releases](https://releases.aspose.com/email/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الرؤوس المخصصة في C#
-
-
 
 ## مقدمة
 
@@ -105,11 +97,3 @@ client.Send(message);
 في عالم التواصل عبر البريد الإلكتروني المتغير، تُحدث الرؤوس المخصصة نقلة نوعية، إذ تُتيح تفاعلات مُخصصة وفعّالة. مع Aspose.Email لـ .NET، تُصبح عملية تحديد الرؤوس المخصصة في C# أكثر سلاسة وكفاءة. باتباع الخطوات الموضحة في هذا الدليل، يُمكنك الاستفادة من قوة الرؤوس المخصصة لتحسين التصنيف والتخصيص والتفاعل في جهود التواصل عبر البريد الإلكتروني.
 
 إذا كنت مستعدًا للارتقاء بمستوى تواصلك عبر البريد الإلكتروني، فانغمس في عالم العناوين المخصصة باستخدام Aspose.Email لـ .NET. بإتقان هذه التقنية، يمكنك إرسال رسائل بريد إلكتروني تلقى صدى لدى المستلمين وتوفر تجربة سلسة وجذابة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握電子郵件管理：載入和檢查退回的電子郵件以及設定 POP3
 
 ## 介紹
@@ -191,11 +186,3 @@ Aspose.Email支援各種資料格式和協議，可輕鬆與現有企業解決�
 - **購買：** [購買 Aspose.Email](https://purchase.aspose.com/buy)
 - **免費試用：** [免費試用 Aspose Email](https://releases.aspose.com/email/net/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 连接 Exchange Server 并查找对话：分步指南
 
 ## 介绍
@@ -155,16 +150,20 @@ Aspose.Email for .NET 可以集成到各种系统中以执行电子邮件管理�
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？** 
-   它是 .NET 环境中用于电子邮件处理和管理的强大库。
-2. **如何在我的项目中安装 Aspose.Email？**
-   使用 NuGet 包管理器或 CLI 命令，如前所述。
-3. **我可以将 Aspose.Email 与任何版本的 Exchange Server 一起使用吗？**
-   是的，它支持各种版本，但始终检查特定功能的兼容性。
-4. **如果我在连接服务器时遇到身份验证错误怎么办？**
-   验证您的凭据并确保用户帐户具有足够的权限。
-5. **如何才能有效地管理大量电子邮件？**
-   考虑批处理、异步操作和有效的内存管理技术。
+**什么是 Aspose.Email for .NET？**  
+它是 .NET 环境中用于电子邮件处理和管理的强大库。
+
+**如何在我的项目中安装 Aspose.Email？**  
+使用 NuGet 包管理器或 CLI 命令，如前所述。
+
+**我可以将 Aspose.Email 与任何版本的 Exchange Server 一起使用吗？**  
+是的，它支持各种版本，但始终检查特定功能的兼容性。
+
+**如果我在连接服务器时遇到身份验证错误怎么办？**  
+验证您的凭据并确保用户帐户具有足够的权限。
+
+**如何才能有效地管理大量电子邮件？**  
+考虑批处理、异步操作和有效的内存管理技术。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ Aspose.Email for .NET 可以集成到各种系统中以执行电子邮件管理�
 - [免费试用版下载](https://releases.aspose.com/email/net/)
 - [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

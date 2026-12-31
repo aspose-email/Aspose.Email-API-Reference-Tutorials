@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 和 Pop3Client 將電子郵件儲存到磁碟而無需解析
 
 ## 介紹
@@ -144,16 +139,21 @@ client.SecurityOptions = SecurityOptions.Auto;
 - 探索 Aspose.Email for .NET 提供的其他功能，例如電子郵件解析和操作。
 
 ## 常見問題部分
-1. **保存電子郵件而不進行解析有什麼好處？**
-   - 它保留了電子郵件的完整結構和元資料。
-2. **我可以使用此方法一次儲存多封電子郵件嗎？**
-   - 是的，透過迭代訊息序號。
-3. **如何處理電子郵件保存過程中的異常？**
-   - 實作 try-catch 區塊以有效地管理錯誤。
-4. **如果我的 POP 伺服器需要不同的身份驗證方法怎麼辦？**
-   - 調整 `SecurityOptions` 相應的財產。
-5. **是否可以將電子郵件儲存為 .eml 以外的格式？**
-   - 雖然本教程重點關注保存為 `.eml`，Aspose.Email支援各種電子郵件格式的匯出和轉換。
+
+**保存電子郵件而不進行解析有什麼好處？**  
+它保留了電子郵件的完整結構和元資料。
+
+**我可以使用此方法一次儲存多封電子郵件嗎？**  
+是的，透過迭代訊息序號。
+
+**如何處理電子郵件保存過程中的異常？**  
+實作 try-catch 區塊以有效地管理錯誤。
+
+**如果我的 POP 伺服器需要不同的身份驗證方法怎麼辦？**  
+調整 `SecurityOptions` 相應的財產。
+
+**是否可以將電子郵件儲存為 .eml 以外的格式？**  
+雖然本教程重點關注保存為 `.eml`，Aspose.Email支援各種電子郵件格式的匯出和轉換。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ client.SecurityOptions = SecurityOptions.Auto;
 - [免費試用版](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

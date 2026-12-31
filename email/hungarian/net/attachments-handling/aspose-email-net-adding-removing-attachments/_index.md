@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email .NET elsajátítása: E-mail mellékletek hozzáadása és eltávolítása
 
 ## Bevezetés
@@ -162,20 +157,21 @@ A teljesítmény optimalizálása az Aspose.Email .NET használatakor:
 Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan az e-mail mellékleteket az Aspose.Email for .NET segítségével. Ezek a készségek számos alkalmazásban alkalmazhatók, javítva az e-mail-kezelési képességeidet a .NET keretrendszeren belül. Folytasd az Aspose.Email kiterjedt funkcióinak felfedezését, és fontold meg a meglévő projektekbe való integrálását a jobb funkcionalitás érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem a mellékletek méretkorlátjait?**
-V1: E-mailek küldése előtt ellenőrizze a szerver irányelveit a mellékletek maximális méretével kapcsolatban, hogy elkerülje a kézbesítési problémákat.
 
-**2. kérdés: Az Aspose.Email képes kezelni a titkosított mellékleteket?**
-A2: Igen, de további kódtárakra vagy egyéni logikára lehet szükség a titkosítási és visszafejtési folyamatokhoz.
+**Hogyan kezelhetem a mellékletek méretkorlátjait?**  
+E-mailek küldése előtt ellenőrizze a szerver irányelveit a mellékletek maximális méretével kapcsolatban, hogy elkerülje a kézbesítési problémákat.
 
-**3. kérdés: Van támogatás több címzettnek egyetlen e-mailben?**
-A3: Feltétlenül! Használd `message.To.Add("recipient@example.com");` annyi címzett hozzáadásához, amennyire szükség van.
+**Az Aspose.Email képes kezelni a titkosított mellékleteket?**  
+Igen, de további kódtárakra vagy egyéni logikára lehet szükség a titkosítási és visszafejtési folyamatokhoz.
 
-**4. kérdés: Milyen alternatívák vannak, ha hibákat tapasztalok a mellékletekkel?**
+**Van támogatás több címzettnek egyetlen e-mailben?**  
+Feltétlenül! Használd `message.To.Add("recipient@example.com");` annyi címzett hozzáadásához, amennyire szükség van.
+
+**Milyen alternatívák vannak, ha hibákat tapasztalok a mellékletekkel?**  
 4. válasz: Csatolás előtt győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők, és ellenőrizze, hogy a fájlok nem sérültek-e.
 
-**5. kérdés: Használható az Aspose.Email felhőalapú környezetben?**
-V5: Igen, bármilyen, .NET alkalmazásokat támogató platformon telepíthető, beleértve az olyan felhőszolgáltatásokat is, mint az Azure vagy az AWS.
+**Használható az Aspose.Email felhőalapú környezetben?**  
+Igen, bármilyen, .NET alkalmazásokat támogató platformon telepíthető, beleértve az olyan felhőszolgáltatásokat is, mint az Azure vagy az AWS.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)
@@ -184,11 +180,3 @@ V5: Igen, bármilyen, .NET alkalmazásokat támogató platformon telepíthető, 
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose Közösségi Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

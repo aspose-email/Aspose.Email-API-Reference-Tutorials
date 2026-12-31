@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียกค้นอีเมลหลักด้วย Aspose.Email Java: การใช้หมายเลขลำดับและ URI ที่ไม่ซ้ำกัน
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ for (int i = 1; i < iMessageCount; i++) {
 2. **การโยกย้ายข้อมูล**:ถ่ายโอนอีเมลระหว่างเซิร์ฟเวอร์หรือแพลตฟอร์ม โดยรักษาโครงสร้างและข้อมูลเมตาไว้
 3. **ระบบกรองสแปม**:ประมวลผลอีเมลล่วงหน้าเพื่อระบุและกรองข้อความที่ไม่ต้องการออกก่อนที่จะถึงผู้ใช้
 4. **การสนับสนุนลูกค้าอัตโนมัติ**:ดึงข้อมูลที่จำเป็นจากอีเมลเพื่อกระบวนการสนับสนุนลูกค้าที่มีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

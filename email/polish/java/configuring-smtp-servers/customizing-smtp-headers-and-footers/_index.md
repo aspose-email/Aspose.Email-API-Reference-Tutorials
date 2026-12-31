@@ -76,10 +76,6 @@ url: /pl/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać stopkę i dostosować nagłówki SMTP w Javie
 
 ## Wprowadzenie
@@ -217,11 +213,3 @@ client.send(message);
 - [Jak dodać nagłówki w e‑mailu Java przy użyciu Aspose.Email](/email/java/customizing-email-headers/)
 - [Jak wysyłać e‑maile przy użyciu Aspose.Email w Javie&#58; Kompletny przewodnik po operacjach klienta SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Utwórz i skonfiguruj wiadomość pocztową Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

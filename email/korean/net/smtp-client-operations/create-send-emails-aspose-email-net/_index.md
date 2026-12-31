@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일을 만들고 보내는 방법: 포괄적인 튜토리얼
 
 ## 소개
@@ -186,11 +181,3 @@ A5: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 지역�
 - **라이센스 구매**전체 기능을 사용하려면 라이선스를 구매하세요. [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: 무료 평가판 또는 임시 라이선스를 사용하여 Aspose.Email을 테스트해 보세요. [Aspose 다운로드](https://releases.aspose.com/email/net/) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/)각각.
 - **지원하다**: 추가 지원이 필요하면 다음을 방문하세요. [Aspose 지원](https://support.aspose.com) 페이지.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

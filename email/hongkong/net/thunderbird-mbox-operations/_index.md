@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 的 Thunderbird 和 MBOX 檔案操作教學
 
 我們的 Thunderbird 和 MBOX 教學提供了使用 Aspose.Email 在 Java 中處理開源電子郵件格式的全面指導。這些詳細的指南示範如何存取 Thunderbird 郵件儲存、處理 MBOX 檔案、從檔案中提取郵件以及如何以程式設計方式處理開源電子郵件格式。每個教學課程都包含常見操作的 Java 程式碼範例，可協助您建立能夠與 Thunderbird 無縫整合並處理標準 MBOX 檔案集的應用程序，同時保持電子郵件內容的完整性。
@@ -42,11 +37,3 @@
 - [Aspose.Email論壇](https://forum.aspose.com/c/email)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

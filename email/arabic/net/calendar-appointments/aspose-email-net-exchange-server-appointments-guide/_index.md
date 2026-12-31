@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Email .NET لإدارة مواعيد Exchange Server
 
 قد تكون إدارة المواعيد في خادم Exchange صعبةً في كثير من الأحيان، خاصةً عند التعامل مع كميات كبيرة من البيانات. سيرشدك هذا الدليل الشامل إلى كيفية استخدام **Aspose.Email لـ .NET** للاتصال بسلاسة بخادم Exchange، وإنشاء مواعيد متعددة، وإدراجها مع دعم الترقيم، وتحسين الأداء.
@@ -195,11 +190,3 @@ Install-Package Aspose.Email
 
 **س: كيف يمكنني إدارة التراخيص عند نشر تطبيقي؟**
 أ: قم بتخزين ملف الترخيص بشكل آمن وتحميله أثناء وقت التشغيل لتجنب الكشف عن المعلومات الحساسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah ProdID dalam File ICS dengan C#
-
 
 Jika Anda bekerja dengan acara kalender di aplikasi C#, Anda mungkin mengalami kebutuhan untuk mengubah Product Identifier (ProdID) di file ICS (iCalendar). ProdID merupakan komponen penting dari file ICS karena mengidentifikasi sumber data kalender. Dalam artikel ini, kami akan memandu Anda melalui proses mengubah ProdID di file ICS menggunakan C# dengan bantuan Aspose.Email for .NET.
 
@@ -94,11 +87,3 @@ Tidak ada batasan signifikan saat memodifikasi ProdID dalam file ICS menggunakan
 ### 4. Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Email untuk .NET?
 
 Untuk dokumentasi, sumber daya, dan detail yang lengkap tentang Aspose.Email untuk .NET, kunjungi situs web Aspose. Anda juga dapat mengakses referensi API untuk informasi lebih mendalam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

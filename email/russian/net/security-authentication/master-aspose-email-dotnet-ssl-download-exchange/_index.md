@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: реализация проверки SSL-сертификата и рекурсивная загрузка сообщений с сервера Exchange
 
 ## Введение
@@ -209,11 +204,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/ex
 
 ## Заключение
 Реализуя обработку проверки SSL-сертификата и рекурсивную загрузку сообщений с Exchange Server, вы можете обеспечить безопасные соединения и эффективное управление электронной почтой в своих приложениях .NET. Эти методы оптимизируют операции и повышают безопасность данных для организаций, использующих серверы Microsoft Exchange.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat dan Mengakses File PST Outlook Menggunakan Java dengan Aspose.Email
 
 ## Perkenalan
@@ -141,17 +136,12 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat dan mengakses file PST Ou
 **Langkah Berikutnya**Terapkan solusi ini dalam proyek Anda sendiri atau jelajahi fungsionalitas lanjutan yang ditawarkan oleh Aspose.Email untuk Java.
 
 ## Bagian FAQ
-1. **Apa itu berkas PST?**
-   - File PST (Personal Storage Table) adalah format data yang digunakan oleh Microsoft Outlook untuk menyimpan email, lampiran, dan item lainnya secara lokal di komputer Anda.
-2. **Bisakah saya memproses beberapa file PST secara bersamaan menggunakan Aspose.Email untuk Java?**
-   - Ya, kelola beberapa file PST dengan membuat file terpisah `PersonalStorage` contoh untuk setiap berkas dan memprosesnya secara independen.
-3. **Bagaimana cara menangani file PST besar tanpa kehabisan memori?**
-   - Terapkan strategi pemuatan lambat dan optimalkan kode Anda untuk memproses data dalam potongan yang lebih kecil daripada memuat semuanya ke dalam memori sekaligus.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Apa itu berkas PST?**  
+File PST (Personal Storage Table) adalah format data yang digunakan oleh Microsoft Outlook untuk menyimpan email, lampiran, dan item lainnya secara lokal di komputer Anda.
 
-{{< /blocks/products/pf/main-container >}}
+**Bisakah saya memproses beberapa file PST secara bersamaan menggunakan Aspose.Email untuk Java?**  
+Ya, kelola beberapa file PST dengan membuat file terpisah `PersonalStorage` contoh untuk setiap berkas dan memprosesnya secara independen.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Bagaimana cara menangani file PST besar tanpa kehabisan memori?**  
+Terapkan strategi pemuatan lambat dan optimalkan kode Anda untuk memproses data dalam potongan yang lebih kecil daripada memuat semuanya ke dalam memori sekaligus.

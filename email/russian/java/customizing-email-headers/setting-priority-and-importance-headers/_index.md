@@ -38,12 +38,6 @@ url: /ru/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить заголовки приоритета и важности с Aspose.Email
 
 В этом полном руководстве **вы узнаете, как установить заголовки приоритета** и важности в ваших Java‑сообщениях электронной почты с помощью Aspose.Email. Независимо от того, нужно ли вам **отправить письмо с высоким приоритетом** для критически важных бизнес‑предложений или просто пометить сообщение как важное, нижеописанные шаги проведут вас через весь процесс — от настройки проекта до отправки готового сообщения.
@@ -159,12 +153,3 @@ client.send(message);
 - [Мастерская по настройке заголовков электронной почты в Java с Aspose.Email: Полное руководство](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Освоение Aspose.Email Java: Установка пользовательских заголовков и отправка писем через SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java: Полное руководство по созданию и отправке писем через SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

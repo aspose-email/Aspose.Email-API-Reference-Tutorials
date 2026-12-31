@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การตรวจสอบ IMAP Idle ใน Java ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ public class SendEmails {
 - สำรวจความเป็นไปได้ในการบูรณาการกับระบบหรือบริการอื่น
 
 พร้อมที่จะยกระดับแอปพลิเคชัน Java ของคุณหรือยัง? ใช้โซลูชันเหล่านี้วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

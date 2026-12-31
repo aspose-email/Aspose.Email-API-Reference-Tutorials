@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về MAPI Message và Property cho Aspose.Email Java
 
 Làm chủ thao tác tin nhắn MAPI với hướng dẫn chi tiết Aspose.Email dành cho nhà phát triển Java của chúng tôi. Các hướng dẫn từng bước này trình bày cách làm việc với các thuộc tính MAPI, tạo và sửa đổi các mục tương thích với Outlook như danh bạ, tác vụ và ghi chú, và triển khai tùy chỉnh tin nhắn nâng cao bằng các thuộc tính MAPI. Mỗi hướng dẫn cung cấp các ví dụ mã Java thực tế để làm việc với định dạng tin nhắn cơ bản của các mục Outlook, giúp bạn xây dựng các ứng dụng email chuyên biệt yêu cầu truy cập trực tiếp vào các thuộc tính tin nhắn.
@@ -129,11 +124,3 @@ Học cách kết nối và quản lý các thuộc tính email mở rộng trê
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

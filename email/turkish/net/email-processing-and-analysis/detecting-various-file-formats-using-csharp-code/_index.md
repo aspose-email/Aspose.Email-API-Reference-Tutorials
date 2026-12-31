@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Kodunu Kullanarak Çeşitli Dosya Biçimlerini Algılama
-
 
 Bir geliştirici olarak, bir dosyanın biçimini belirlemek, işleme ve düzenleme için çok önemlidir. Aspose.Email for .NET ile dosya biçimlerini doğru bir şekilde tespit edebilirsiniz. Bu kılavuz, C# ve Aspose.Email for .NET kullanarak çeşitli dosya biçimlerinin nasıl tespit edileceğine dair kaynak koduyla birlikte adım adım bir eğitim sağlar.
 
@@ -127,11 +120,3 @@ Kesinlikle, Aspose.Email dosya formatlarını algılamak için web uygulamaları
 ### Aspose.Email for .NET için detaylı dokümantasyonu nerede bulabilirim?
 
 Kapsamlı dokümantasyon, kod örnekleri ve kaynaklar için şu adresi ziyaret edin: [Aspose.Email for .NET API Referansı](https://reference.aspose.com/email/net) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

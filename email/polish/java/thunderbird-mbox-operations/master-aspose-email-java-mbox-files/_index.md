@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email Java dla plików MBOX: Odczyt i zapis w wydajny sposób w aplikacjach
 
 ## Wstęp
@@ -177,20 +172,20 @@ Gotowy, aby przenieść obsługę poczty e-mail w Javie na wyższy poziom? Zaczn
 
 ## Sekcja FAQ
 
-1. **Czym jest plik MBOX?**
-   - Plik MBOX to standardowy format używany przez niektórych klientów poczty e-mail do przechowywania wiadomości w pojedynczym pliku tekstowym.
+**Czym jest plik MBOX?**  
+Plik MBOX to standardowy format używany przez niektórych klientów poczty e-mail do przechowywania wiadomości w pojedynczym pliku tekstowym.
 
-2. **Czy mogę używać Aspose.Email w celach komercyjnych?**
-   - Tak, możesz zakupić licencję do użytku komercyjnego po zapoznaniu się z bezpłatnym okresem próbnym.
+**Czy mogę używać Aspose.Email w celach komercyjnych?**  
+Tak, możesz zakupić licencję do użytku komercyjnego po zapoznaniu się z bezpłatnym okresem próbnym.
 
-3. **Jak wydajnie obsługiwać duże pliki MBOX?**
-   - Przetwarzaj wiadomości e-mail w partiach i ostrożnie zarządzaj zasobami, aby zoptymalizować wydajność.
+**Jak wydajnie obsługiwać duże pliki MBOX?**  
+Przetwarzaj wiadomości e-mail w partiach i ostrożnie zarządzaj zasobami, aby zoptymalizować wydajność.
 
-4. **Jakie są najczęstsze problemy przy odczycie plików MBOX?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz wystarczające uprawnienia dostępu do niego.
+**Jakie są najczęstsze problemy przy odczycie plików MBOX?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz wystarczające uprawnienia dostępu do niego.
 
-5. **Czy Aspose.Email można zintegrować z innymi bibliotekami Java?**
-   - Tak, można go zintegrować z różnymi frameworkami i bibliotekami Java w celu uzyskania rozszerzonej funkcjonalności.
+**Czy Aspose.Email można zintegrować z innymi bibliotekami Java?**  
+Tak, można go zintegrować z różnymi frameworkami i bibliotekami Java w celu uzyskania rozszerzonej funkcjonalności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)
@@ -201,11 +196,3 @@ Gotowy, aby przenieść obsługę poczty e-mail w Javie na wyższy poziom? Zaczn
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i zwiększyć możliwości obsługi poczty e-mail w języku Java za pomocą Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

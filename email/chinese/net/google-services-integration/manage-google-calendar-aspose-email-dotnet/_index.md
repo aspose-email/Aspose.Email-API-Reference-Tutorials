@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 管理 Google 日历约会
 
 ## 介绍
@@ -173,11 +168,3 @@ Aspose.Email for .NET 提供了强大的功能，可应用于各种场景：
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 通过学习本教程，您现在能够使用 Aspose.Email for .NET 有效地管理 Google 日历预约。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

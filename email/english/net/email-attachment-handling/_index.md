@@ -7,12 +7,6 @@ weight: 12
 url: /net/email-attachment-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Email Attachment Handling with Aspose.Email for .NET
 
 ## Introduction
@@ -54,12 +48,3 @@ Learn how to extract embedded attachments from MSG files using C# and Aspose.Ema
 Learn how to preserve embedded MSG format using Aspose.Email for .NET. Step-by-step guide with source code.
 ### [Preserving TNEF Attachments when Reading Messages - C# Approach](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Learn how to preserve TNEF attachments using Aspose.Email for .NET in this step-by-step guide with source code.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

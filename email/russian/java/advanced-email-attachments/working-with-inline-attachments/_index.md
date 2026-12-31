@@ -51,10 +51,6 @@ url: /ru/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встроить изображение в HTML‑письмо с помощью Aspose.Email для Java
 
 Встраивание изображения непосредственно в письмо делает ваши сообщения более профессиональными и гарантирует, что получатель увидит графику без необходимости загружать отдельные файлы. **Как встроить изображение** в HTML‑письмо — распространённая потребность для брендинга, маркетинга и транзакционных коммуникаций. В этом руководстве вы узнаете, как встроить изображение в HTML‑письмо с использованием Aspose.Email для Java, охватывая всё от настройки библиотеки до создания HTML‑письма, добавления inline‑ресурсов и отправки сообщения через SMTP.
@@ -138,17 +134,9 @@ A: Да, он работает с любым сервером SMTP, IMAP или 
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-
-
-
-
-
-
-
+**Последнее обновление:** 2026-10-23  
+**Тестировано с:** Aspose.Email for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose  
 
 ```java
 // Import necessary classes
@@ -203,11 +191,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Извлечение встроенных вложений из файлов Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Как отправить email Java с вложениями с помощью Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Как отправлять письма с помощью Aspose.Email в Java: Полное руководство по операциям SMTP‑клиента](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

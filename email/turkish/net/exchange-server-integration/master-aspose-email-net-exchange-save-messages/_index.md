@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Microsoft Exchange Server'dan e-postaları MSG dosyaları olarak kaydetmek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin. Bu kılavuz, kurulumu, mesaj listelemeyi ve pratik örneklerle kaydetmeyi kapsar."
-"title": "Aspose.Email .NET&#58;i Kullanarak Exchange E-postalarını MSG Olarak Nasıl Kaydedebilirsiniz? Tam Bir Kılavuz"
+"title": "Aspose.Email .NET:i Kullanarak Exchange E-postalarını MSG Olarak Nasıl Kaydedebilirsiniz? Tam Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Exchange E-postalarını MSG Olarak Nasıl Kaydedebilirsiniz: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -150,16 +145,21 @@ Bu eğitimde, Aspose.Email for .NET kullanarak bir Exchange istemcisinin nasıl 
 E-posta otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu özellikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET ne için kullanılır?**
-   - .NET uygulamaları içerisinde e-posta yönetimini ve işlenmesini kolaylaştırmak için tasarlanmış bir kütüphanedir.
-2. **Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**
-   - Kimlik bilgilerinizin doğru olduğundan emin olun; sunucu bağlantısını ve güvenlik duvarı ayarlarını kontrol edin.
-3. **Aspose.Email'i büyük ölçekli dağıtımlarda kullanabilir miyim?**
-   - Evet ölçeklenebilir ancak altyapınızın yükü destekleyebildiğinden emin olun.
-4. **Aspose.Email kullanılarak e-postalar hangi formatlarda kaydedilebilir?**
-   - Öncelikle MSG dosyaları, EML veya PST gibi diğer formatlara dönüştürme seçenekleri de mevcut.
-5. **Genişletilmiş test için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) Geçici lisans alma hakkında ayrıntılı bilgi için.
+
+**Aspose.Email for .NET ne için kullanılır?**  
+.NET uygulamaları içerisinde e-posta yönetimini ve işlenmesini kolaylaştırmak için tasarlanmış bir kütüphanedir.
+
+**Aspose.Email'de kimlik doğrulama hatalarını nasıl hallederim?**  
+Kimlik bilgilerinizin doğru olduğundan emin olun; sunucu bağlantısını ve güvenlik duvarı ayarlarını kontrol edin.
+
+**Aspose.Email'i büyük ölçekli dağıtımlarda kullanabilir miyim?**  
+Evet ölçeklenebilir ancak altyapınızın yükü destekleyebildiğinden emin olun.
+
+**Aspose.Email kullanılarak e-postalar hangi formatlarda kaydedilebilir?**  
+Öncelikle MSG dosyaları, EML veya PST gibi diğer formatlara dönüştürme seçenekleri de mevcut.
+
+**Genişletilmiş test için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) Geçici lisans alma hakkında ayrıntılı bilgi için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ E-posta otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız?
 - **Satın almak**: Lisansları doğrudan şu şekilde satın alın: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - **Destek**: Yardım isteyin ve fikirlerinizi paylaşın [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

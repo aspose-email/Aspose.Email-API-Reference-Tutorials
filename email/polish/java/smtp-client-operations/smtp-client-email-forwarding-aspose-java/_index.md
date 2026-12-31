@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po konfiguracji klienta SMTP i przekazywaniu wiadomości e-mail za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -147,16 +142,21 @@ Opanowałeś już konfigurację klienta SMTP i przekazywanie wiadomości e-mail 
 Gotowy do wdrożenia tych rozwiązań? Zacznij od skonfigurowania swojego środowiska i zanurz się w możliwościach Aspose.Email!
 
 ## Sekcja FAQ
-1. **Do czego służy protokół SMTP w konfiguracjach poczty e-mail?**
-   - Protokół SMTP (Simple Mail Transfer Protocol) służy do przesyłania wiadomości e-mail przez sieci, zapewniając bezpieczne dostarczanie wiadomości od nadawcy do odbiorcy.
-2. **Jak rozwiązywać problemy z uwierzytelnianiem w Aspose.Email?**
-   - Sprawdź dwukrotnie poprawność nazwy użytkownika i hasła. Sprawdź, czy serwer wymaga określonych opcji zabezpieczeń lub portów.
-3. **Czy Aspose.Email obsługuje załączniki w przesyłanych dalej wiadomościach?**
-   - Tak, Aspose.Email umożliwia bezproblemowe zarządzanie załącznikami do wiadomości e-mail podczas przesyłania dalej.
-4. **Jaka jest rola SecurityOptions.SSLExplicit w konfiguracji SMTP?**
-   - Określa, że szyfrowanie SSL powinno być jawnie inicjowane przez klienta, co gwarantuje bezpieczną komunikację z serwerem.
-5. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję zapewniającą rozszerzony dostęp bez ograniczeń dotyczących oceny.
+
+**Do czego służy protokół SMTP w konfiguracjach poczty e-mail?**  
+Protokół SMTP (Simple Mail Transfer Protocol) służy do przesyłania wiadomości e-mail przez sieci, zapewniając bezpieczne dostarczanie wiadomości od nadawcy do odbiorcy.
+
+**Jak rozwiązywać problemy z uwierzytelnianiem w Aspose.Email?**  
+Sprawdź dwukrotnie poprawność nazwy użytkownika i hasła. Sprawdź, czy serwer wymaga określonych opcji zabezpieczeń lub portów.
+
+**Czy Aspose.Email obsługuje załączniki w przesyłanych dalej wiadomościach?**  
+Tak, Aspose.Email umożliwia bezproblemowe zarządzanie załącznikami do wiadomości e-mail podczas przesyłania dalej.
+
+**Jaka jest rola SecurityOptions.SSLExplicit w konfiguracji SMTP?**  
+Określa, że szyfrowanie SSL powinno być jawnie inicjowane przez klienta, co gwarantuje bezpieczną komunikację z serwerem.
+
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję zapewniającą rozszerzony dostęp bez ograniczeń dotyczących oceny.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Email Java Reference](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ Gotowy do wdrożenia tych rozwiązań? Zacznij od skonfigurowania swojego środo
 - **Bezpłatna wersja próbna**: [30-dniowy bezpłatny okres próbny](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

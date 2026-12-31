@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET para extração de mensagens PST: um guia para desenvolvedores
 
 ## Introdução
@@ -212,11 +207,3 @@ R5: Sim, o Aspose.Email suporta a abertura de PSTs criptografados se você tiver
 - **Apoiar:** Para obter mais assistência, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Comece a explorar e implementar essas funcionalidades para otimizar seus processos de gerenciamento de e-mail hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

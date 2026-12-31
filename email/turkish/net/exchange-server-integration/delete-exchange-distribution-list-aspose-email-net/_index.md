@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Üyeleri listelemeden, gizliliği ve verimliliği koruyarak Aspose.Email for .NET kullanarak bir Exchange dağıtım listesinin nasıl silineceğini öğrenin."
-"title": "Aspose.Email for .NET Kullanarak Exchange Dağıtım Listesini Silme&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Exchange Dağıtım Listesini Silme: Tam Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Dağıtım Listelerini Silin
 
 ## giriiş
@@ -142,16 +137,21 @@ Artık üyelerini listelemeden Aspose.Email for .NET kullanarak bir Exchange da�
 Bu çözümü uygulamaya hazır mısınız? Bugün deneyin ve Exchange yönetim görevlerinizi kolaylaştırın!
 
 ## SSS Bölümü
-1. **Aspose.Email .NET nedir?**
-   - Microsoft Exchange de dahil olmak üzere e-posta sunucularıyla sorunsuz etkileşim sağlayan güçlü bir kütüphane.
-2. **Bir listeyi silerken istisnaları nasıl ele alırım?**
-   - Silme işlemi sırasında oluşabilecek hataları yönetmek için try-catch bloklarını kullanın.
-3. **Bu yöntem diğer liste tipleri için de kullanılabilir mi?**
-   - Dağıtım listelerine odaklanılmış olsa da, benzer yöntemler iletişim grupları ve kaynak listeleri için de mevcuttur.
-4. **Aspose.Email .NET kullanımında sık karşılaşılan hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış kimlik bilgileri ve ağ bağlantı sorunları yer almaktadır.
-5. **Silmeden önce tüm dağıtım listelerini listelemenin bir yolu var mı?**
-   - Evet, kullanabilirsiniz `client.ListDistributionLists()` İnceleme için tüm mevcut listeleri almak.
+
+**Aspose.Email .NET nedir?**  
+Microsoft Exchange de dahil olmak üzere e-posta sunucularıyla sorunsuz etkileşim sağlayan güçlü bir kütüphane.
+
+**Bir listeyi silerken istisnaları nasıl ele alırım?**  
+Silme işlemi sırasında oluşabilecek hataları yönetmek için try-catch bloklarını kullanın.
+
+**Bu yöntem diğer liste tipleri için de kullanılabilir mi?**  
+Dağıtım listelerine odaklanılmış olsa da, benzer yöntemler iletişim grupları ve kaynak listeleri için de mevcuttur.
+
+**Aspose.Email .NET kullanımında sık karşılaşılan hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış kimlik bilgileri ve ağ bağlantı sorunları yer almaktadır.
+
+**Silmeden önce tüm dağıtım listelerini listelemenin bir yolu var mı?**  
+Evet, kullanabilirsiniz `client.ListDistributionLists()` İnceleme için tüm mevcut listeleri almak.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Bu çözümü uygulamaya hazır mısınız? Bugün deneyin ve Exchange yönetim 
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Daha ayrıntılı bilgi ve kullanım desteği için bu kaynakları inceleyin **Aspose.E-posta .NET** etkili bir şekilde.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

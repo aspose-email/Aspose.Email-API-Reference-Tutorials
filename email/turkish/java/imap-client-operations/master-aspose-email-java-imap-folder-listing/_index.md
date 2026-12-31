@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email'de Ustalaşma: IMAP Bağlantıları ve Klasör Listeleri
 
 **Aspose.Email for Java ile E-posta Yönetiminin Tam Potansiyelini Açığa Çıkarın**
@@ -162,16 +157,20 @@ Meydan okumaya hazır mısınız? Bugün uygulamaya başlayın!
 
 ## SSS Bölümü
 
-1. **IMAP bağlantı zaman aşımlarını nasıl yönetebilirim?**
-   - Zaman aşımı ayarlarını artırın `ImapClient` eğer gerekirse.
-2. **Aspose.Email'i büyük ölçekli e-posta işlemleri için kullanabilir miyim?**
-   - Evet, ancak performans iyileştirmelerini ve bellek yönetimi uygulamalarını da göz önünde bulundurun.
-3. **Aspose.Email kullanarak e-postaları konuya veya gönderene göre filtrelemenin bir yolu var mı?**
-   - Mevcut arama kriteri yöntemlerini kullanın `ImapClient` filtreleme için.
-4. **SSL/TLS el sıkışma hatalarını nasıl hallederim?**
-   - Sunucunuzun gerekli protokolleri desteklediğinden emin olun ve güvenlik sertifikanızın geçerliliğini kontrol edin.
-5. **IMAP sunucularında kimlik doğrulama hatalarının yaygın nedenleri nelerdir?**
-   - Uygulamaya özel şifreler gerektiren yanlış kimlik bilgileri veya hesap ayarları başarısızlıklara yol açabilir.
+**IMAP bağlantı zaman aşımlarını nasıl yönetebilirim?**  
+Zaman aşımı ayarlarını artırın `ImapClient` eğer gerekirse.
+
+**Aspose.Email'i büyük ölçekli e-posta işlemleri için kullanabilir miyim?**  
+Evet, ancak performans iyileştirmelerini ve bellek yönetimi uygulamalarını da göz önünde bulundurun.
+
+**Aspose.Email kullanarak e-postaları konuya veya gönderene göre filtrelemenin bir yolu var mı?**  
+Mevcut arama kriteri yöntemlerini kullanın `ImapClient` filtreleme için.
+
+**SSL/TLS el sıkışma hatalarını nasıl hallederim?**  
+Sunucunuzun gerekli protokolleri desteklediğinden emin olun ve güvenlik sertifikanızın geçerliliğini kontrol edin.
+
+**IMAP sunucularında kimlik doğrulama hatalarının yaygın nedenleri nelerdir?**  
+Uygulamaya özel şifreler gerektiren yanlış kimlik bilgileri veya hesap ayarları başarısızlıklara yol açabilir.
 
 ## Kaynaklar
 - [Aspose.Email Java Belgeleri](https://reference.aspose.com/email/java/)
@@ -180,11 +179,3 @@ Meydan okumaya hazır mısınız? Bugün uygulamaya başlayın!
 - [Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το φιλτράρισμα email με διάκριση πεζών-κεφαλαίων σε .NET με το Aspose.Email για Exchange Servers
 
 ## Εισαγωγή
@@ -173,11 +168,3 @@ public static void FilterEmailsUsingCaseSensitivity()
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Email](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

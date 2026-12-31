@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中使用 Aspose.Email 和 EWS 檢索聯絡人：綜合指南
 
 ## 介紹
@@ -133,16 +128,20 @@ foreach (MapiContact contact in contacts)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個透過各種協定（包括 EWS）促進與 Exchange 等電子郵件伺服器互動的程式庫。
-2. **連接到 Exchange 伺服器時如何處理身份驗證錯誤？**
-   - 仔細檢查您的憑證並確保伺服器 URL 正確。
-3. **Aspose.Email 可以離線工作嗎？**
-   - 雖然它主要與線上服務交互，但您可以離線操作本機文件，例如 PST 或 MSG 格式。
-4. **我一次可以檢索的聯絡人數量有限制嗎？**
-   - 聯絡限制取決於您的 Exchange 伺服器設定；如有需要，請諮詢您的系統管理員。
-5. **如何使用 Aspose.Email 更新聯絡人資訊？**
-   - 利用 `UpdateContact` 修改屬性後的方法 `MapiContact`。
+**什麼是 Aspose.Email for .NET？**  
+它是一個透過各種協定（包括 EWS）促進與 Exchange 等電子郵件伺服器互動的程式庫。
+
+**連接到 Exchange 伺服器時如何處理身份驗證錯誤？**  
+仔細檢查您的憑證並確保伺服器 URL 正確。
+
+**Aspose.Email 可以離線工作嗎？**  
+雖然它主要與線上服務交互，但您可以離線操作本機文件，例如 PST 或 MSG 格式。
+
+**我一次可以檢索的聯絡人數量有限制嗎？**  
+聯絡限制取決於您的 Exchange 伺服器設定；如有需要，請諮詢您的系統管理員。
+
+**如何使用 Aspose.Email 更新聯絡人資訊？**  
+利用 `UpdateContact` 修改屬性後的方法 `MapiContact`。
 
 ## 資源
 
@@ -152,11 +151,3 @@ foreach (MapiContact contact in contacts)
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

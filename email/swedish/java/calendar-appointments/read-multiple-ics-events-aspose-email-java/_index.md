@@ -43,11 +43,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Aspose.Email for Java
-    question: "Parse ics file java** by reading multiple calendar events from an ICS
-      file using the `CalendarReader` class  \n- Store and manipulate the extracted
-      event data  \n- Apply common configurations, licensing tips, and troubleshooting
-      tricks  \n\nReady to boost your calendar‑handling capabilities? Let’s dive in.\n\n##
-      Quick Answers\n- **What library handles multiple calendar events?"
+    question: What library handles multiple calendar events?
   - answer: '`com.aspose:aspose-email:25.4` with `jdk16` classifier'
     question: Which Maven coordinates do I need?
   - answer: Yes, a license unlocks full functionality (see **aspose email license
@@ -68,10 +64,6 @@ title: Läs flera kalenderhändelser från en ics-fil med aspose email java ics
 url: /sv/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/
 weight: 1
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Läs flera kalenderhändelser från en ics‑fil med aspose email java ics
 
@@ -250,20 +242,12 @@ Du har nu en solid, produktionsklar metod för **parse ics file java** och för 
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-07  
+**Testad med:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Generate .ics File Java – Create Calendar Invite with Aspose.Email for Java – Full Tutorial](/email/java/)
 - [Master Aspose Email Java Calendar Events](/email/java/calendar-appointments/master-aspose-email-java-calendar-events/)
 - [Aspose Email Java Set Participant Status Write Ics](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

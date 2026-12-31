@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các tác vụ email hiệu quả trong các ứng dụng .NET của bạn bằng cách sử dụng máy khách Aspose.Email EWS. Hướng dẫn này bao gồm kết nối với máy chủ Exchange, gửi tác vụ theo chương trình và tối ưu hóa hiệu suất."
-"title": "Tự động hóa tác vụ email trong .NET với Aspose.Email EWS Client&#58; Hướng dẫn từng bước để tích hợp Exchange Server"
+"title": "Tự động hóa tác vụ email trong .NET với Aspose.Email EWS Client: Hướng dẫn từng bước để tích hợp Exchange Server"
 "url": "/vi/net/exchange-server-integration/email-task-automation-dotnet-aspose-email-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa tác vụ email trong .NET với Aspose.Email EWS Client: Hướng dẫn từng bước để tích hợp Exchange Server
 
 ## Giới thiệu
@@ -92,11 +87,4 @@ using System.Net;
 // Tạo phiên bản của lớp ExchangeClient bằng cách cung cấp thông tin xác thực
 IEWSClient client = EWSClient.GetEWSClient(
     "https://triển vọng.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

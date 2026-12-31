@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u terugkerende MAPI-taken in .NET implementeert en beheert met Aspose.Email
 
 ## Invoering
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Sla de taak op**
 Sla deze taak vervolgens op in een bestand in MSG-formaat met behulp van de `Save` methode:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Dagelijkse herhaling toevoegen aan een MAPI-taak
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. Sla de taak op met herhaling**
 Sla het op als een basistaak:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Wekelijkse herhaling toevoegen aan een MAPI-taak
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Sla de taak op**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Maandelijkse herhaling toevoegen aan een MAPI-taak
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Sla de taak op**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Jaarlijkse herhaling toevoegen aan een MAPI-taak
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Sla de taak op**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Praktische toepassingen
@@ -218,11 +218,3 @@ Je beheerst nu het maken van MAPI-taken met verschillende herhalingspatronen met
 ### Volgende stappen
 - Experimenteer met verschillende herhalingsconfiguraties.
 - Ontdek de uitgebreide documentatie van Aspose.Email voor meer geavanceerde functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

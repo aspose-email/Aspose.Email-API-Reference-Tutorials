@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 电子邮件中自定义超链接渲染
 
 ## 介绍
@@ -161,16 +156,21 @@ private static String renderHyperlinkWithoutHref(String source) {
 准备好进一步提升您的技能了吗？探索 Aspose.Email 提供的其他功能，并将其集成到您的项目中，以获得更强大的电子邮件处理功能。
 
 ## 常见问题解答部分
-1. **如何为 Aspose.Email 设置临时许可证？**
-   - 访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请免费临时驾照。
-2. **我可以使用 Aspose.Email 在通过 SMTP 发送的电子邮件中呈现超链接吗？**
-   - 是的，您可以在使用 Aspose.Email 通过 SMTP 服务器发送电子邮件之前处理和自定义电子邮件内容。
-3. **排除有什么好处 `href` 电子邮件中的属性？**
-   - 排除 `href` 属性通过阻止用户在没有明确意图的情况下点击潜在有害的链接来增强安全性。
-4. **如何使用 Aspose.Email 高效处理大量电子邮件？**
-   - 实施高效的数据结构并利用 Aspose 的内置性能优化功能来有效地管理资源使用情况。
-5. **在哪里可以找到 Aspose.Email 的更多示例和文档？**
-   - 探索 [Aspose 电子邮件文档](https://reference.aspose.com/email/java/) 以获得全面的指南和代码示例。
+
+**如何为 Aspose.Email 设置临时许可证？**  
+访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请免费临时驾照。
+
+**我可以使用 Aspose.Email 在通过 SMTP 发送的电子邮件中呈现超链接吗？**  
+是的，您可以在使用 Aspose.Email 通过 SMTP 服务器发送电子邮件之前处理和自定义电子邮件内容。
+
+**排除有什么好处 `href` 电子邮件中的属性？**  
+排除 `href` 属性通过阻止用户在没有明确意图的情况下点击潜在有害的链接来增强安全性。
+
+**如何使用 Aspose.Email 高效处理大量电子邮件？**  
+实施高效的数据结构并利用 Aspose 的内置性能优化功能来有效地管理资源使用情况。
+
+**在哪里可以找到 Aspose.Email 的更多示例和文档？**  
+探索 [Aspose 电子邮件文档](https://reference.aspose.com/email/java/) 以获得全面的指南和代码示例。
 
 ## 资源
 - **文档**： [Aspose Email Java 参考](https://reference.aspose.com/email/java/)
@@ -179,11 +179,3 @@ private static String renderHyperlinkWithoutHref(String source) {
 - **免费试用**： [Aspose Email 免费试用](https://releases.aspose.com/email/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 电子邮件社区](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

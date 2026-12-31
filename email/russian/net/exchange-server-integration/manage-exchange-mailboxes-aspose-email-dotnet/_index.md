@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключать и управлять почтовыми ящиками Microsoft Exchange с помощью Aspose.Email для .NET. Оптимизируйте автоматизацию электронной почты с помощью нашего пошагового руководства."
-"title": "Как управлять почтовыми ящиками Exchange с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как управлять почтовыми ящиками Exchange с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/manage-exchange-mailboxes-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключить и управлять почтовыми ящиками Exchange с помощью Aspose.Email для .NET
 
 ## Введение
@@ -195,11 +190,3 @@ A5: Бесплатная пробная версия позволяет испо
 - **Скачать**: [Последняя версия на GitHub](https://releases.aspose.com/email/net/)
 - **Покупка**: [Купить лицензию](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

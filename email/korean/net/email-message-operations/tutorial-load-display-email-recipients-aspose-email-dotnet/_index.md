@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "이 단계별 가이드를 통해 Aspose.Email for .NET을 사용하여 이메일 수신자 정보를 효율적으로 로드하고 표시하는 방법을 알아보세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일 수신자 로드 및 표시하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 수신자 로드 및 표시하기: 종합 가이드"
 "url": "/ko/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 수신자 로드 및 표시
 ## 소개
 오늘날의 디지털 세상에서 기업과 개발자 모두에게 이메일 데이터를 효과적으로 관리하는 것은 필수적입니다. 내부 도구를 개발하든 이메일 워크플로를 자동화하든, 이메일에서 수신자 정보를 추출하고 표시하면 생산성을 높일 수 있습니다. 이 종합 가이드에서는 Aspose.Email for .NET을 사용하여 이메일 메시지를 로드하고 수신자 정보를 표시하는 방법을 안내합니다.
@@ -113,16 +108,22 @@ foreach (MapiRecipient recip in message.Recipients)
 이 튜토리얼에서는 Aspose.Email을 사용하여 이메일 메시지를 로드하고 수신자 정보를 표시하는 방법을 알아보았습니다. 이러한 기본 지식을 바탕으로 더욱 복잡한 이메일 처리 애플리케이션을 구축하거나 다른 시스템과 통합할 수 있습니다.
 다음 단계로, Aspose.Email for .NET의 추가 기능(예: 이메일 전송 또는 다양한 이메일 형식 간 변환)을 살펴보는 것을 고려해 보세요. 라이브러리를 직접 사용해 보고 프로젝트에 어떻게 적용할 수 있는지 확인해 보세요.
 ## FAQ 섹션
-1. **MapiMessage란 무엇인가요?**
-   - MAPI 형식의 메시지를 처리하는 데 사용되는 Aspose.Email의 클래스입니다.
-2. **Aspose.Email for .NET을 시작하려면 어떻게 해야 하나요?**
-   - NuGet을 통해 라이브러리를 설치하고 라이선스를 설정하세요.
-3. **MSG 외의 다른 형식의 이메일을 처리할 수 있나요?**
-   - 네, Aspose.Email은 EML, MBOX 등 다양한 이메일 형식을 지원합니다.
-4. **Aspose.Email for .NET을 사용할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 파일 경로 오류와 라이선스 없는 기능 제한이 있습니다. 이러한 문제를 방지하려면 적절한 설정을 확인하세요.
-5. **대용량 이메일 데이터세트의 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 비동기 처리를 사용하고 사용 후 객체를 삭제하여 메모리를 효율적으로 관리합니다.
+
+**MapiMessage란 무엇인가요?**  
+MAPI 형식의 메시지를 처리하는 데 사용되는 Aspose.Email의 클래스입니다.
+
+**Aspose.Email for .NET을 시작하려면 어떻게 해야 하나요?**  
+NuGet을 통해 라이브러리를 설치하고 라이선스를 설정하세요.
+
+**MSG 외의 다른 형식의 이메일을 처리할 수 있나요?**  
+네, Aspose.Email은 EML, MBOX 등 다양한 이메일 형식을 지원합니다.
+
+**Aspose.Email for .NET을 사용할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 파일 경로 오류와 라이선스 없는 기능 제한이 있습니다. 이러한 문제를 방지하려면 적절한 설정을 확인하세요.
+
+**대용량 이메일 데이터세트의 성능을 최적화하려면 어떻게 해야 하나요?**  
+비동기 처리를 사용하고 사용 후 객체를 삭제하여 메모리를 효율적으로 관리합니다.
+
 ## 자원
 - **선적 서류 비치**: [Aspose.Email .NET 문서](https://reference.aspose.com/email/net/)
 - **다운로드**: [Aspose 이메일 릴리스](https://releases.aspose.com/email/net/)
@@ -131,11 +132,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 이 가이드가 Aspose.Email for .NET을 사용하여 이메일 수신자 정보를 관리하는 방법을 보여주는 데 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

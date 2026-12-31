@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 检索用户创建的 PST 文件夹
 
 ## 介绍
@@ -142,16 +137,21 @@ foreach (FolderInfo folder in subfolders)
 为了进一步探索，请考虑深入了解 Aspose.Email 的更多高级功能或将其与数据库等其他系统集成，以获得全面的数据管理解决方案。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Email？**
-   - 使用 Visual Studio 中的 NuGet 包管理器添加库。
-2. **我可以在 Windows 和 Linux 上使用 Aspose.Email 吗？**
-   - 是的，它支持与 .NET Core 兼容的多个平台。
-3. **使用 Aspose.Email 时管理内存的最佳方法是什么？**
-   - 使用后务必妥善处理物体以释放资源。
-4. **生产使用是否需要许可证？**
-   - 试用期结束后，需要购买或临时许可证。
-5. **如何根据其他标准过滤文件夹？**
-   - 调整 `PersonalStorageQueryBuilder` 根据您的需要。
+
+**如何安装 Aspose.Email？**  
+使用 Visual Studio 中的 NuGet 包管理器添加库。
+
+**我可以在 Windows 和 Linux 上使用 Aspose.Email 吗？**  
+是的，它支持与 .NET Core 兼容的多个平台。
+
+**使用 Aspose.Email 时管理内存的最佳方法是什么？**  
+使用后务必妥善处理物体以释放资源。
+
+**生产使用是否需要许可证？**  
+试用期结束后，需要购买或临时许可证。
+
+**如何根据其他标准过滤文件夹？**  
+调整 `PersonalStorageQueryBuilder` 根据您的需要。
 
 ## 资源
 - **文档**： [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ foreach (FolderInfo folder in subfolders)
 - **免费试用**： [免费试用 Aspose.Email](https://releases.aspose.com/email/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anhänge in E-Mails einfügen – C#-Beispiel
-
 
 ## Einführung zum Einfügen von Anhängen in E-Mails
 
@@ -119,11 +112,3 @@ Ja, Sie können Aspose.Email so konfigurieren, dass E-Mails über sichere Verbin
 ### Wo finde ich weitere Informationen zu den Funktionen von Aspose.Email?
 
 Ausführlichere Informationen zu den Funktionen, Klassen und Methoden von Aspose.Email finden Sie im [Aspose.Email API-Referenz](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

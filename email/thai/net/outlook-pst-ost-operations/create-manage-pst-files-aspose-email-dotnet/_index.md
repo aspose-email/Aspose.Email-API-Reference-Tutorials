@@ -6,18 +6,10 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและจัดการไฟล์ PST โดยใช้ Aspose.Email สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
 การจัดการข้อมูลอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญในโลกดิจิทัลทุกวันนี้ โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับอีเมลจำนวนมากที่เก็บไว้ในไฟล์ PST ของ Outlook แต่จะเป็นอย่างไรหากคุณสามารถปรับกระบวนการนี้ให้มีประสิทธิภาพด้วยโปรแกรมได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างไฟล์ PST ใหม่และเพิ่มโฟลเดอร์ย่อยโดยใช้ Aspose.Email สำหรับ .NET API ซึ่งจะทำให้การจัดการอีเมลของคุณราบรื่นและอัตโนมัติมากขึ้น
-
-**คำสำคัญหลัก:** Aspose.อีเมล .NET
-**คำสำคัญรอง:** สร้าง PST, เพิ่มโฟลเดอร์ย่อย, จัดการ Outlook
 
 ### สิ่งที่คุณจะได้เรียนรู้:
 - วิธีการสร้างไฟล์ PST ใหม่ด้วยรูปแบบ Unicode
@@ -185,11 +177,3 @@ personalStorage.RootFolder.AddSubFolder("SentItems");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 คู่มือนี้ควรเป็นแนวทางเบื้องต้นสำหรับการจัดการไฟล์ PST โดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

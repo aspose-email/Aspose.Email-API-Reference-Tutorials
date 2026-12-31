@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar un cliente IMAP seguro en Java con Aspose.Email, implementando encriptación TLS y modo de conexión múltiple para mejorar la seguridad y el rendimiento."
-"title": "Configuración de cliente IMAP seguro en Java con Aspose.Email&#58; Guía de TLS y conexiones múltiples"
+"title": "Configuración de cliente IMAP seguro en Java con Aspose.Email: Guía de TLS y conexiones múltiples"
 "url": "/es/java/imap-client-operations/secure-imap-client-java-aspose-tls/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configuración segura de cliente IMAP en Java mediante Aspose.Email
 
 ## Introducción
@@ -138,20 +133,20 @@ Aprendió a configurar un cliente IMAP con Aspose.Email para Java con cifrado TL
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo verifico si mi servidor admite TLS?**
-   - Consulte con su proveedor de correo electrónico o la documentación del servidor para conocer los protocolos y puertos compatibles.
+**¿Cómo verifico si mi servidor admite TLS?**  
+Consulte con su proveedor de correo electrónico o la documentación del servidor para conocer los protocolos y puertos compatibles.
 
-2. **¿Qué debo hacer si encuentro errores de autenticación?**
-   - Asegúrese de que las credenciales sean correctas y coincidan con las utilizadas por otros clientes IMAP como Thunderbird o Outlook.
+**¿Qué debo hacer si encuentro errores de autenticación?**  
+Asegúrese de que las credenciales sean correctas y coincidan con las utilizadas por otros clientes IMAP como Thunderbird o Outlook.
 
-3. **¿Puedo personalizar aún más las opciones de seguridad?**
-   - Sí, explorar `SecurityOptions` para ajustar la configuración de su conexión en función de los requisitos específicos del servidor.
+**¿Puedo personalizar aún más las opciones de seguridad?**  
+Sí, explorar `SecurityOptions` para ajustar la configuración de su conexión en función de los requisitos específicos del servidor.
 
-4. **¿Por qué es importante el modo de conexión múltiple para el rendimiento?**
-   - Permite obtener varios correos electrónicos simultáneamente, lo que reduce los tiempos de espera y mejora el rendimiento en aplicaciones que procesan grandes volúmenes de datos de correo electrónico.
+**¿Por qué es importante el modo de conexión múltiple para el rendimiento?**  
+Permite obtener varios correos electrónicos simultáneamente, lo que reduce los tiempos de espera y mejora el rendimiento en aplicaciones que procesan grandes volúmenes de datos de correo electrónico.
 
-5. **¿Qué pasa si necesito una versión diferente de Aspose.Email?**
-   - Visita el [Descargas de Aspose](https://releases.aspose.com/email/java/) página para encontrar otras versiones o buscar actualizaciones en sus [Página de compra](https://purchase.aspose.com/buy).
+**¿Qué pasa si necesito una versión diferente de Aspose.Email?**  
+Visita el [Descargas de Aspose](https://releases.aspose.com/email/java/) página para encontrar otras versiones o buscar actualizaciones en sus [Página de compra](https://purchase.aspose.com/buy).
 
 ## Recursos
 
@@ -161,11 +156,3 @@ Aprendió a configurar un cliente IMAP con Aspose.Email para Java con cifrado TL
 - **Prueba gratuita**: [Prueba gratuita de Aspose](https://releases.aspose.com/email/java/)
 - **Licencia temporal**: [Obtener una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

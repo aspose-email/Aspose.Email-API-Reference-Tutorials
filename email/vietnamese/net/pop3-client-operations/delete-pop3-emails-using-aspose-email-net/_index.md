@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động xóa email POP3 theo chỉ mục bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, kết nối và viết tập lệnh với các phương pháp hay nhất."
-"title": "Cách xóa email POP3 theo chỉ mục bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa email POP3 theo chỉ mục bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/pop3-client-operations/delete-pop3-emails-using-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa email POP3 theo chỉ mục bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ A5: Mặc dù Aspose.Email hiệu quả, nhưng hãy lưu ý đến các hạn c
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Triển khai giải pháp này vào các dự án .NET của bạn để quản lý hộp thư đến email hiệu quả và khám phá thêm các khả năng mà Aspose.Email cung cấp cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

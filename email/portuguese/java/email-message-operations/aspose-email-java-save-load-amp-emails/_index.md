@@ -65,11 +65,6 @@ url: /pt/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criar email interativo amp: gerenciamento mestre de email – salvar e carregar emails com amp usando Aspose.Email para Java
 
 ## Introdução
@@ -213,12 +208,3 @@ A: Altere o número da versão na sua entrada Maven `<dependency>` para a últim
 - [Master Email Management in Java with Aspose.Email&#58; Create and Save Emails Effortlessly](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [How to Load Email Messages with Aspose.Email for Java&#58; Step-by-Step Guide](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [How to Create Interactive Polls in Emails Using Aspose.Email Java and MAPI Messages](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

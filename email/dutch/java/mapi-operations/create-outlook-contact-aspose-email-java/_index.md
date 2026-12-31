@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt Outlook-contactpersonen kunt aanmaken en beheren met Aspose.Email voor Java. Volg deze stapsgewijze handleiding met codevoorbeelden en best practices."
-"title": "Hoe u een Outlook-contactpersoon maakt met Aspose.Email voor Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u een Outlook-contactpersoon maakt met Aspose.Email voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Outlook-contactpersoon maken met Aspose.Email voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -160,11 +155,3 @@ A5: Gebruik Maven- of Gradle-afhankelijkheden om Aspose.Email in uw project op t
 - **Aankoop**: Om een licentie te kopen, bezoek [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Probeer functies met beperkte functionaliteit uit via de [Gratis proefperiode](https://releases.aspose.com/email/java/) of een tijdelijke vergunning verkrijgen bij [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

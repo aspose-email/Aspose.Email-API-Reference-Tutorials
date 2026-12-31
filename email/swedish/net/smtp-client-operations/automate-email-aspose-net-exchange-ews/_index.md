@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera e-postutskick med Aspose.Email för .NET med hjälp av Exchange Web Services (EWS)
 
 ## Introduktion
@@ -149,20 +144,20 @@ Redo att implementera dessa lösningar i ditt projekt? Utforska funktionerna hos
 
 ## FAQ-sektion
 
-**F1: Vilken är den lägsta versionen av .NET som krävs för att använda Aspose.Email?**
-- A1: Minst .NET Framework 4.5 eller .NET Core 2.0.
+**F1: Vilken är den lägsta versionen av .NET som krävs för att använda Aspose.Email?**  
+Minst .NET Framework 4.5 eller .NET Core 2.0.
 
-**F2: Hur hanterar jag autentiseringsfel när jag ansluter till en Exchange-server?**
-- A2: Verifiera inloggningsuppgifter och domänens noggrannhet och kontrollera nätverksanslutningen.
+**F2: Hur hanterar jag autentiseringsfel när jag ansluter till en Exchange-server?**  
+Verifiera inloggningsuppgifter och domänens noggrannhet och kontrollera nätverksanslutningen.
 
-**F3: Kan jag skicka e-postmeddelanden med bilagor med Aspose.Email för .NET?**
-- A3: Ja, lägg till filer till `Attachments` samling av en `MailMessage`.
+**F3: Kan jag skicka e-postmeddelanden med bilagor med Aspose.Email för .NET?**  
+Ja, lägg till filer till `Attachments` samling av en `MailMessage`.
 
-**F4: Är det möjligt att integrera den här lösningen i en ASP.NET Core-webbapplikation?**
-- A4: Absolut! Den här installationen fungerar i alla .NET-miljöer, inklusive ASP.NET Core.
+**F4: Är det möjligt att integrera den här lösningen i en ASP.NET Core-webbapplikation?**  
+Absolut! Den här installationen fungerar i alla .NET-miljöer, inklusive ASP.NET Core.
 
-**F5: Hur hanterar jag flera mottagare när jag skickar e-post?**
-- A5: Använd en semikolonavgränsad sträng eller lägg till varje mottagare med `msg.To.Add()` metod.
+**F5: Hur hanterar jag flera mottagare när jag skickar e-post?**  
+Använd en semikolonavgränsad sträng eller lägg till varje mottagare med `msg.To.Add()` metod.
 
 ## Resurser
 
@@ -172,11 +167,3 @@ Redo att implementera dessa lösningar i ditt projekt? Utforska funktionerna hos
 - [Gratis provversion nedladdning](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

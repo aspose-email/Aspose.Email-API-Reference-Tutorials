@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo lớp TestUser tùy chỉnh trong .NET bằng Aspose.Email cho các hoạt động MAPI
 
 ## Giới thiệu
@@ -187,20 +182,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách thi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Quá tải toán tử trong C# là gì?**
-   - Quá tải toán tử cho phép tùy chỉnh hành vi của các toán tử chuẩn (ví dụ: `==`) cho lớp học của riêng bạn.
+**Quá tải toán tử trong C# là gì?**  
+Quá tải toán tử cho phép tùy chỉnh hành vi của các toán tử chuẩn (ví dụ: `==`) cho lớp học của riêng bạn.
 
-2. **Làm thế nào để cài đặt Aspose.Email bằng NuGet?**
-   - Mở Giao diện người dùng Trình quản lý gói NuGet, tìm kiếm "Aspose.Email" và nhấp vào Cài đặt.
+**Làm thế nào để cài đặt Aspose.Email bằng NuGet?**  
+Mở Giao diện người dùng Trình quản lý gói NuGet, tìm kiếm "Aspose.Email" và nhấp vào Cài đặt.
 
-3. **Tôi có thể sử dụng Aspose.Email trong một dự án thương mại không?**
-   - Có, nhưng bạn cần phải mua giấy phép sau khi thời gian dùng thử miễn phí kết thúc.
+**Tôi có thể sử dụng Aspose.Email trong một dự án thương mại không?**  
+Có, nhưng bạn cần phải mua giấy phép sau khi thời gian dùng thử miễn phí kết thúc.
 
-4. **Chuyển đổi ngầm định trong C# là gì?**
-   - Chuyển đổi ngầm định cho phép một đối tượng của một kiểu được sử dụng như một đối tượng khác mà không cần ép kiểu rõ ràng.
+**Chuyển đổi ngầm định trong C# là gì?**  
+Chuyển đổi ngầm định cho phép một đối tượng của một kiểu được sử dụng như một đối tượng khác mà không cần ép kiểu rõ ràng.
 
-5. **Tôi xử lý giá trị null trong so sánh người dùng như thế nào?**
-   - Đảm bảo của bạn `Equals` phương thức xử lý kiểm tra null một cách nhẹ nhàng, trả về false nếu bất kỳ toán hạng nào là null.
+**Tôi xử lý giá trị null trong so sánh người dùng như thế nào?**  
+Đảm bảo của bạn `Equals` phương thức xử lý kiểm tra null một cách nhẹ nhàng, trả về false nếu bất kỳ toán hạng nào là null.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email cho .NET](https://reference.aspose.com/email/net/)
@@ -211,11 +206,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách thi�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách thực hiện các bước này, bạn có thể tạo và quản lý hiệu quả các lớp người dùng tùy chỉnh trong .NET đồng thời tận dụng các tính năng mạnh mẽ của Aspose.Email để nâng cao hoạt động email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

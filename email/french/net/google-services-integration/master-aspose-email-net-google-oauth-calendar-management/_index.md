@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET pour Google OAuth et la gestion du calendrier
 
 ## Introduction
@@ -179,25 +174,22 @@ Ce tutoriel a abordé la configuration d'Aspose.Email pour .NET, la mise en œuv
 Pour une exploration plus approfondie, envisagez de plonger plus profondément dans le [Documentation Aspose.Email](https://reference.aspose.com/email/net/) ou explorer des fonctionnalités avancées telles que la gestion des pièces jointes et des e-mails.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email ?**
-   - Une bibliothèque .NET qui simplifie la création, la manipulation et la gestion des e-mails.
-2. **Comment obtenir les informations d'identification OAuth pour Google ?**
-   - Créez un projet dans la console Google Cloud pour obtenir l’ID client et le secret.
-3. **Puis-je gérer plusieurs calendriers avec Aspose.Email ?**
-   - Oui, vous pouvez créer, récupérer et mettre à jour plusieurs calendriers par utilisateur.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Email pour OAuth ?**
-   - Assurez-vous que les informations d’identification sont correctes ; les jetons doivent être actualisés périodiquement.
-5. **Comment gérer les pièces jointes des e-mails avec Aspose.Email ?**
-   - Utilisez les méthodes de gestion des pièces jointes de la bibliothèque pour ajouter ou récupérer des pièces jointes efficacement.
+
+**Qu'est-ce qu'Aspose.Email ?**  
+Une bibliothèque .NET qui simplifie la création, la manipulation et la gestion des e-mails.
+
+**Comment obtenir les informations d'identification OAuth pour Google ?**  
+Créez un projet dans la console Google Cloud pour obtenir l’ID client et le secret.
+
+**Puis-je gérer plusieurs calendriers avec Aspose.Email ?**  
+Oui, vous pouvez créer, récupérer et mettre à jour plusieurs calendriers par utilisateur.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Email pour OAuth ?**  
+Assurez-vous que les informations d’identification sont correctes ; les jetons doivent être actualisés périodiquement.
+
+**Comment gérer les pièces jointes des e-mails avec Aspose.Email ?**  
+Utilisez les méthodes de gestion des pièces jointes de la bibliothèque pour ajouter ou récupérer des pièces jointes efficacement.
 
 ## Ressources
 - **Documentation:** [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)
 - **Télécharger:** [Notes de publication d'Aspose Email](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

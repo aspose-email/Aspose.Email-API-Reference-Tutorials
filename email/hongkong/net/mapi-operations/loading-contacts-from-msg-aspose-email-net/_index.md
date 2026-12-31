@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 MSG 檔案載入聯絡人
 
 ## 介紹
@@ -121,16 +116,21 @@ MapiContact mapiContact = (MapiContact)msg.ToMapiMessageItem();
 準備好進一步提升您的應用程式功能了嗎？立即嘗試實施此解決方案！
 
 ## 常見問題部分
-1. **Aspose.Email for .NET 用於什麼？**
-   - 它是一個用於管理 .NET 應用程式中的電子郵件訊息和相關專案的強大的庫。
-2. **我可以免費使用 Aspose.Email 嗎？**
-   - 您可以先免費試用來測試其功能，但需要許可證才能繼續使用。
-3. **如何有效處理大型 MSG 檔案？**
-   - 使用批次和非同步操作來有效地管理效能。
-4. **載入 MSG 檔案時常見問題有哪些？**
-   - 確保檔案路徑正確，並且 Aspose.Email for .NET 已正確配置並具有有效授權。
-5. **我可以使用 Aspose.Email 轉換其他類型的電子郵件檔案嗎？**
-   - 是的，Aspose.Email 支援各種格式，如 EML、PST 等。
+
+**Aspose.Email for .NET 用於什麼？**  
+它是一個用於管理 .NET 應用程式中的電子郵件訊息和相關專案的強大的庫。
+
+**我可以免費使用 Aspose.Email 嗎？**  
+您可以先免費試用來測試其功能，但需要許可證才能繼續使用。
+
+**如何有效處理大型 MSG 檔案？**  
+使用批次和非同步操作來有效地管理效能。
+
+**載入 MSG 檔案時常見問題有哪些？**  
+確保檔案路徑正確，並且 Aspose.Email for .NET 已正確配置並具有有效授權。
+
+**我可以使用 Aspose.Email 轉換其他類型的電子郵件檔案嗎？**  
+是的，Aspose.Email 支援各種格式，如 EML、PST 等。
 
 ## 資源
 - [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)
@@ -141,11 +141,3 @@ MapiContact mapiContact = (MapiContact)msg.ToMapiMessageItem();
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 透過遵循這份全面的指南，您將能夠將 Aspose.Email for .NET 整合到您的應用程式中，並充分利用其強大的功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u het maken van e-mails kunt automatiseren en concepten efficiënt kunt opslaan met Aspose.Email voor .NET. Deze handleiding behandelt het instellen en maken van e-mails, het converteren ervan naar concepten en het oplossen van problemen."
-"title": "Concept-e-mails maken en opslaan met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "Concept-e-mails maken en opslaan met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/email-message-operations/create-save-draft-emails-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Concept-e-mails maken en opslaan met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -152,11 +147,3 @@ A: Ja, u kunt de eigenschappen van berichten bewerken voordat u ze converteert e
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Zet vandaag nog de volgende stap en begin met de implementatie van deze krachtige oplossing voor e-mailbeheer in uw .NET-applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

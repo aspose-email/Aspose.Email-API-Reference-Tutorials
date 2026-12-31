@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Öka e-posthämtningshastigheten: Aspose.Email .NETs POP3-multianslutningsläge
 
 ## Introduktion
@@ -149,16 +144,9 @@ Vid det här laget bör du ha en tydlig förståelse för hur man konfigurerar A
 Nästa steg inkluderar att fördjupa sig i avancerade funktioner i Aspose.Email eller skräddarsy POP3-klientinställningarna för att möta specifika behov i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är multianslutningsläge i Aspose.Email för .NET?**
-   - Fleranslutningsläget möjliggör flera samtidiga anslutningar till en POP3-server, vilket förbättrar hastigheten och effektiviteten vid datahämtning.
-   
-2. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd de medföljande installationskommandona via .NET CLI eller pakethanteraren för att lägga till Aspose.Email i ditt projekt.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Vad är multianslutningsläge i Aspose.Email för .NET?**  
+Fleranslutningsläget möjliggör flera samtidiga anslutningar till en POP3-server, vilket förbättrar hastigheten och effektiviteten vid datahämtning.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd de medföljande installationskommandona via .NET CLI eller pakethanteraren för att lägga till Aspose.Email i ditt projekt.

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して代替テキスト付きのメールを送信する: 包括的なガイド
 
 ## 導入
@@ -180,16 +175,20 @@ Aspose.Email for .NET を使用して電子メールを送信する場合は、�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**  
-   これは、開発者が .NET アプリケーション内でプログラムによって電子メールを作成、操作、送信できるように設計されたライブラリです。
-2. **Aspose.Email を使い始めるにはどうすればよいですか?**  
-   まず、NuGet 経由でパッケージをインストールし、このガイドに示されているように SMTP 構成を設定します。
-3. **Aspose.Email を商用プロジェクトに使用できますか?**  
-   はい、ライセンスを購入するか、試用版を使用して機能を評価すれば可能です。
-4. **電子メールの代替ビューとは何ですか?**  
-   HTML 形式とプレーン テキスト形式の両方の電子メールを送信できるため、すべての電子メール クライアントとの互換性が確保されます。
-5. **電子メールの送信時に例外を処理するにはどうすればよいですか?**  
-   try-catchブロックを実装する `SmtpClient.Send` チュートリアルで示されているようにメソッド呼び出しを行います。
+**Aspose.Email for .NET とは何ですか?**  
+これは、開発者が .NET アプリケーション内でプログラムによって電子メールを作成、操作、送信できるように設計されたライブラリです。
+
+**Aspose.Email を使い始めるにはどうすればよいですか?**  
+まず、NuGet 経由でパッケージをインストールし、このガイドに示されているように SMTP 構成を設定します。
+
+**Aspose.Email を商用プロジェクトに使用できますか?**  
+はい、ライセンスを購入するか、試用版を使用して機能を評価すれば可能です。
+
+**電子メールの代替ビューとは何ですか?**  
+HTML 形式とプレーン テキスト形式の両方の電子メールを送信できるため、すべての電子メール クライアントとの互換性が確保されます。
+
+**電子メールの送信時に例外を処理するにはどうすればよいですか?**  
+try-catchブロックを実装する `SmtpClient.Send` チュートリアルで示されているようにメソッド呼び出しを行います。
 
 ## リソース
 
@@ -201,11 +200,3 @@ Aspose.Email for .NET を使用して電子メールを送信する場合は、�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 知識が身についたので、Aspose.Email for .NET を試して、メール機能を強化してみましょう。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

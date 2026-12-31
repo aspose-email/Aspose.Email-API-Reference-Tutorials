@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet kinyerni a „Tartalomleírás” részt e-mail mellékletekből az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -113,16 +108,21 @@ Ez az oktatóanyag végigvezetett azon, hogyan kinyerheted a „Content-Descript
 **Következő lépések**Fedezze fel az Aspose.Email további funkcióit vagy más lehetőségeket, például az e-mailekbe ágyazott képek kezelését.
 
 ## GYIK szekció
-1. **Mi az Aspose.Email?**
-   - Átfogó könyvtár e-mail-feldolgozáshoz .NET alkalmazásokban.
-2. **Hogyan kezeljem a „Tartalomleírás” nélküli mellékleteket?**
-   - Tartalék mechanizmusok, például naplózás vagy manuális felülvizsgálati jelzők alkalmazása.
-3. **Ki tudom nyerni más fejléceket az Aspose.Email használatával?**
-   - Igen, a különböző fejlécek eléréséhez a nevük megadásával `Headers` gyűjtemény.
-4. **Mit tegyek, ha hiányzik egy melléklet?**
-   - Hibakezelés beépítése a mellékletek nélküli e-mailek szabályos kezeléséhez.
-5. **Alkalmas az Aspose.Email nagyméretű alkalmazásokhoz?**
-   - Teljesen egyetértek, de érdemes figyelembe venni a teljesítményoptimalizálást és az erőforrás-gazdálkodás legjobb gyakorlatait.
+
+**Mi az Aspose.Email?**  
+Átfogó könyvtár e-mail-feldolgozáshoz .NET alkalmazásokban.
+
+**Hogyan kezeljem a „Tartalomleírás” nélküli mellékleteket?**  
+Tartalék mechanizmusok, például naplózás vagy manuális felülvizsgálati jelzők alkalmazása.
+
+**Ki tudom nyerni más fejléceket az Aspose.Email használatával?**  
+Igen, a különböző fejlécek eléréséhez a nevük megadásával `Headers` gyűjtemény.
+
+**Mit tegyek, ha hiányzik egy melléklet?**  
+Hibakezelés beépítése a mellékletek nélküli e-mailek szabályos kezeléséhez.
+
+**Alkalmas az Aspose.Email nagyméretű alkalmazásokhoz?**  
+Teljesen egyetértek, de érdemes figyelembe venni a teljesítményoptimalizálást és az erőforrás-gazdálkodás legjobb gyakorlatait.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET referencia](https://reference.aspose.com/email/net/)
@@ -131,11 +131,3 @@ Ez az oktatóanyag végigvezetett azon, hogyan kinyerheted a „Content-Descript
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Email ingyenes próbaverzióját](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

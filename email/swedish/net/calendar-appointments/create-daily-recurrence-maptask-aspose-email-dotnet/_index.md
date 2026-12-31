@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar en daglig återkommande MapiTask med Aspose.Email för .NET | Steg-för-steg-guide
 
 ## Introduktion
@@ -138,16 +133,21 @@ Nu vet du hur man skapar och konfigurerar en `MapiTask` med daglig återkommande
 Redo att ta dina kunskaper vidare? Försök att implementera dessa koncept i ett projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Email för .NET till?**
-   - Det är ett omfattande bibliotek för att hantera e-post, kalender och uppgiftsrelaterade operationer programmatiskt i .NET-applikationer.
-2. **Kan jag ställa in andra återkommande mönster förutom dagligen?**
-   - Ja, du kan konfigurera veckovisa, månatliga eller anpassade återkommande mönster med hjälp av `MapiCalendarRecurrencePatternType`.
-3. **Är det möjligt att spara uppgifter i andra format än .msg?**
-   - Aspose.Email stöder olika format; se [Uppgiftssparformat](https://reference.aspose.com/email/net/) för fler alternativ.
-4. **Hur hanterar jag undantag när jag sparar uppgifter?**
-   - Implementera try-catch-block runt din logik för att spara uppgifter för att hantera eventuella fel på ett smidigt sätt.
-5. **Var kan jag få en tillfällig licens för Aspose.Email?**
-   - Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
+
+**Vad används Aspose.Email för .NET till?**  
+Det är ett omfattande bibliotek för att hantera e-post, kalender och uppgiftsrelaterade operationer programmatiskt i .NET-applikationer.
+
+**Kan jag ställa in andra återkommande mönster förutom dagligen?**  
+Ja, du kan konfigurera veckovisa, månatliga eller anpassade återkommande mönster med hjälp av `MapiCalendarRecurrencePatternType`.
+
+**Är det möjligt att spara uppgifter i andra format än .msg?**  
+Aspose.Email stöder olika format; se [Uppgiftssparformat](https://reference.aspose.com/email/net/) för fler alternativ.
+
+**Hur hanterar jag undantag när jag sparar uppgifter?**  
+Implementera try-catch-block runt din logik för att spara uppgifter för att hantera eventuella fel på ett smidigt sätt.
+
+**Var kan jag få en tillfällig licens för Aspose.Email?**  
+Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Redo att ta dina kunskaper vidare? Försök att implementera dessa koncept i ett
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

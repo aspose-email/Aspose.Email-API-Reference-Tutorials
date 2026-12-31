@@ -50,10 +50,6 @@ url: /pl/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wysyłać duże załączniki e‑mail przy użyciu Aspose.Email
 
 W tym samouczku dowiesz się, jak **wysyłać duże załączniki e‑mail** przy użyciu Aspose.Email dla Javy, pozostając w typowych limitach rozmiaru załączników. Zobaczysz, jak tworzyć obiekty załączników, strumieniować ogromne pliki bez wyczerpywania pamięci oraz bezpiecznie pobierać otrzymane załączniki. Po zakończeniu będziesz w stanie obsługiwać pliki do **2 GB**, kompresować je **do 70 %** i utrzymywać responsywność aplikacji.
@@ -226,10 +222,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

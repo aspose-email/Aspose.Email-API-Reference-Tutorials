@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 EWS 邮箱信息
 
 ## 介绍
@@ -131,16 +126,20 @@ System.out.println("Drafts URI: " + draftsUri);
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Email for Java 的系统要求是什么？**
-   - 兼容的 JDK（最好是 16 或更高版本）和 Maven 用于依赖管理。
-2. **连接到 EWS 时如何处理身份验证错误？**
-   - 验证您的凭据并确保它们在 Exchange 服务器上具有必要的权限。
-3. **我可以同时管理多个邮箱吗？**
-   - 是的，通过创建单独的 `EWSClient` 每个邮箱的实例。
-4. **如果我的应用程序性能缓慢，我该怎么办？**
-   - 优化网络调用并检查您的 Java 内存管理实践。
-5. **我如何才能跟上 Aspose.Email for Java 的更新？**
-   - 定期检查官方文档并从其网站下载新版本。
+**使用 Aspose.Email for Java 的系统要求是什么？**  
+兼容的 JDK（最好是 16 或更高版本）和 Maven 用于依赖管理。
+
+**连接到 EWS 时如何处理身份验证错误？**  
+验证您的凭据并确保它们在 Exchange 服务器上具有必要的权限。
+
+**我可以同时管理多个邮箱吗？**  
+是的，通过创建单独的 `EWSClient` 每个邮箱的实例。
+
+**如果我的应用程序性能缓慢，我该怎么办？**  
+优化网络调用并检查您的 Java 内存管理实践。
+
+**我如何才能跟上 Aspose.Email for Java 的更新？**  
+定期检查官方文档并从其网站下载新版本。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ System.out.println("Drafts URI: " + draftsUri);
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过遵循本指南，您将能够充分利用 Aspose.Email for Java 的强大功能，高效地管理和自动化您的电子邮件工作流程。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z serwerem POP3 obsługującym protokół SSL za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -155,16 +150,20 @@ Gotowy do wdrożenia tego rozwiązania w swoim projekcie? Wypróbuj i zobacz, ja
 
 ## Sekcja FAQ
 
-1. **Czym jest protokół POP3 SSL i dlaczego warto z niego korzystać?**
-   - Bezpieczne pobieranie wiadomości e-mail z serwera przy użyciu szyfrowania.
-2. **Jak radzić sobie z błędami połączenia w Aspose.Email?**
-   - Sprawdź ustawienia sieciowe i upewnij się, że dane uwierzytelniające są prawidłowe.
-3. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, dostępna jest wersja próbna, ale bez licencji niektóre funkcje mogą być ograniczone.
-4. **Jakie są korzyści z używania platformy .NET w aplikacjach pocztowych?**
-   - Oferuje solidne biblioteki, takie jak Aspose.Email, umożliwiające efektywny rozwój.
-5. **Jak mogę zoptymalizować wydajność podczas masowego pobierania wiadomości e-mail?**
-   - Korzystaj z przetwarzania wsadowego i efektywnie zarządzaj pamięcią.
+**Czym jest protokół POP3 SSL i dlaczego warto z niego korzystać?**  
+Bezpieczne pobieranie wiadomości e-mail z serwera przy użyciu szyfrowania.
+
+**Jak radzić sobie z błędami połączenia w Aspose.Email?**  
+Sprawdź ustawienia sieciowe i upewnij się, że dane uwierzytelniające są prawidłowe.
+
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, dostępna jest wersja próbna, ale bez licencji niektóre funkcje mogą być ograniczone.
+
+**Jakie są korzyści z używania platformy .NET w aplikacjach pocztowych?**  
+Oferuje solidne biblioteki, takie jak Aspose.Email, umożliwiające efektywny rozwój.
+
+**Jak mogę zoptymalizować wydajność podczas masowego pobierania wiadomości e-mail?**  
+Korzystaj z przetwarzania wsadowego i efektywnie zarządzaj pamięcią.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ Gotowy do wdrożenia tego rozwiązania w swoim projekcie? Wypróbuj i zobacz, ja
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

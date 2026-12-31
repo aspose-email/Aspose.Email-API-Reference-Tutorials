@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Οδηγός για τη δημιουργία και αποθήκευση εργασιών MAPI με επανάληψη χρησιμοποιώντας το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ A5: Ναι, επισκεφθείτε το φόρουμ της Aspose για βο
 - **Αγορά**: [Αγοράστε τώρα](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Email](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

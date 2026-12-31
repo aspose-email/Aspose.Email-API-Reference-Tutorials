@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استكشاف تحليل البريد العشوائي البايزي في C#
-
 
 مكافحة البريد العشوائي أمرٌ بالغ الأهمية للتواصل عبر البريد الإلكتروني. يُعدّ التحليل البايزي للبريد العشوائي تقنيةً فعّالة لتصفية رسائل البريد الإلكتروني غير المرغوب فيها. يُقدّم هذا الدليل شرحًا تعليميًا شاملًا مع شيفرة المصدر حول تطبيق التحليل البايزي للبريد العشوائي بلغة C# باستخدام Aspose.Email لـ .NET.
 
@@ -160,11 +153,3 @@ namespace BayesianSpamAnalysisDemo
 ### أين يمكنني العثور على وثائق شاملة لـ Aspose.Email لـ .NET؟
 
 للحصول على وثائق شاملة وأمثلة وموارد، قم بزيارة [مرجع Aspose.Email لـ .NET API](https://reference.aspose.com/email/net) صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

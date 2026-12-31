@@ -74,10 +74,6 @@ url: /nl/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bijlagen opslaan met Aspose Email voor Java
 
 Wanneer u **e‑mailbijlagen wilt opslaan** uit MSG‑ of EML‑bestanden, laat deze gids zien **hoe u bijlagen opslaat** met Aspose Email voor Java, waardoor de taak moeiteloos verloopt. Aan het einde van de tutorial heeft u een kant‑en‑klaar Java‑programma dat elke bijlage uit een bericht extraheert en opslaat in een map naar keuze.
@@ -162,14 +158,6 @@ Het opslaan van e‑mailbijlagen is een veelvoorkomende taak in e‑mailverwerki
 - [Inline‑bijlagen extraheren uit Msg‑bestanden Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master Msg‑bijlagen parseren](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.email.MailMessage;
 import com.aspose.email.Attachment;
@@ -187,10 +175,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

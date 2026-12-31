@@ -68,10 +68,6 @@ url: /pt/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como conectar ao Exchange e listar pastas públicas em Java
 
 ## Introdução
@@ -266,20 +262,12 @@ Agora você tem uma receita completa e pronta para produção de **como conectar
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Última atualização:** 2026-10-02  
+**Testado com:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Como conectar ao servidor Exchange usando Aspose.Email em Java: Guia passo a passo](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Como conectar e listar pastas do servidor Exchange usando Aspose.Email para Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Gerenciar pastas do servidor Exchange usando Aspose.Email para Java: Um guia abrangente](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

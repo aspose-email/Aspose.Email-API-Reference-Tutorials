@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مجلة MAPI في .NET باستخدام Aspose.Email: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,11 +165,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(
 - **منتدى الدعم:** [اطرح الأسئلة](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لإدارة مجلات MAPI بفعالية ضمن تطبيقات .NET. تعمق في الموارد المُقدمة لمزيد من التعلم والاستكشاف!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

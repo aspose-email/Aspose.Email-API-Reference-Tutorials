@@ -48,10 +48,6 @@ url: /vi/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo lịch Exchange java với Aspose.Email
 
 ## Giới thiệu
@@ -292,11 +288,3 @@ Bây giờ bạn đã có một ví dụ hoàn chỉnh, từ đầu tới cuối
 - [Hướng dẫn kết nối lịch Exchange với Aspose.Email cho Java | Tích hợp máy chủ Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Quản lý cuộc hẹn Exchange Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Quản lý quyền thư mục Exchange với Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

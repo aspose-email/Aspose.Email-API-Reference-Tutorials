@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 C#에서 SMTP 클라이언트를 설정하고 이메일을 보내는 방법
 
 ## 소개
@@ -166,16 +161,20 @@ catch (Exception ex)
 
 ## FAQ 섹션
 
-1. **차이점은 무엇입니까? `SmtpClient` 그리고 `MailMessage`?**
-   - `SmtpClient` SMTP를 통해 연결 및 전송을 처리합니다. `MailMessage` 이메일 내용을 구성합니다.
-2. **Aspose.Email을 상업적 프로젝트에 사용할 수 있나요?**
-   - 네, Aspose.Email은 무료 평가판과 상업적 사용을 위한 유료 라이선스를 모두 지원합니다.
-3. **대량 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 대량의 이메일을 관리하려면 일괄 처리 및 비동기 방식을 사용하는 것을 고려하세요.
-4. **SMTP 서버에서 2단계 인증(2FA)이 필요한 경우 어떻게 해야 하나요?**
-   - 일반 계정 비밀번호 대신 앱별 비밀번호를 생성하여 사용해야 할 수도 있습니다.
-5. **이메일 전송 실패 문제를 해결하려면 어떻게 해야 하나요?**
-   - 예외에 대한 로그를 확인하고, 네트워크 연결을 검증하고, SMTP 설정이 올바른지 확인하세요.
+**차이점은 무엇입니까? `SmtpClient` 그리고 `MailMessage`?**  
+`SmtpClient` SMTP를 통해 연결 및 전송을 처리합니다. `MailMessage` 이메일 내용을 구성합니다.
+
+**Aspose.Email을 상업적 프로젝트에 사용할 수 있나요?**  
+네, Aspose.Email은 무료 평가판과 상업적 사용을 위한 유료 라이선스를 모두 지원합니다.
+
+**대량 이메일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+대량의 이메일을 관리하려면 일괄 처리 및 비동기 방식을 사용하는 것을 고려하세요.
+
+**SMTP 서버에서 2단계 인증(2FA)이 필요한 경우 어떻게 해야 하나요?**  
+일반 계정 비밀번호 대신 앱별 비밀번호를 생성하여 사용해야 할 수도 있습니다.
+
+**이메일 전송 실패 문제를 해결하려면 어떻게 해야 하나요?**  
+예외에 대한 로그를 확인하고, 네트워크 연결을 검증하고, SMTP 설정이 올바른지 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -186,11 +185,3 @@ catch (Exception ex)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 Aspose.Email을 사용하여 .NET 애플리케이션에서 효율적인 이메일 솔루션을 구현하는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

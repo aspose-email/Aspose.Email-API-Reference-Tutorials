@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 连接和管理 Exchange 联系人
 
 ## 介绍
@@ -143,16 +138,21 @@ MapiContact[] myfolderContacts = client.listContacts(folderInfo.getUri());
 **后续步骤：** 尝试使用 Aspose.Email 发送电子邮件或管理日历事件等附加功能来提高工作效率。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for Java？**
-   - 它是一个使开发人员能够与电子邮件协议和格式（包括 Exchange Server）进行交互的库。
-2. **如何获得 Aspose.Email 的许可证？**
-   - 您可以通过他们的官方网站获得临时免费试用或购买完整许可证。
-3. **我可以使用 Aspose.Email 管理其他电子邮件服务吗？**
-   - 是的，它支持 Microsoft Exchange 之外的多种协议和格式。
-4. **在联系人中使用子文件夹有哪些好处？**
-   - 子文件夹有助于按部门或项目等类别组织联系人，从而提高可访问性和管理效率。
-5. **如何解决 Exchange Server 的连接问题？**
-   - 验证您的服务器 URL、凭据和网络设置；检查 Aspose.Email 文档以了解常见错误。
+
+**什么是 Aspose.Email for Java？**  
+它是一个使开发人员能够与电子邮件协议和格式（包括 Exchange Server）进行交互的库。
+
+**如何获得 Aspose.Email 的许可证？**  
+您可以通过他们的官方网站获得临时免费试用或购买完整许可证。
+
+**我可以使用 Aspose.Email 管理其他电子邮件服务吗？**  
+是的，它支持 Microsoft Exchange 之外的多种协议和格式。
+
+**在联系人中使用子文件夹有哪些好处？**  
+子文件夹有助于按部门或项目等类别组织联系人，从而提高可访问性和管理效率。
+
+**如何解决 Exchange Server 的连接问题？**  
+验证您的服务器 URL、凭据和网络设置；检查 Aspose.Email 文档以了解常见错误。
 
 ## 资源
 - **文档：** [Aspose Email Java 参考](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ MapiContact[] myfolderContacts = client.listContacts(folderInfo.getUri());
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 探索这些资源，扩展您对 Aspose.Email for Java 的理解和能力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

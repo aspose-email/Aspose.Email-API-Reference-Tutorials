@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signature d'e-mails avec DKIM à l'aide du code C#
-
 
 Dans le monde numérique d'aujourd'hui, garantir l'authenticité et l'intégrité des communications par e-mail est primordial. L'utilisation des signatures DKIM (DomainKeys Identified Mail) est un moyen d'y parvenir. Dans ce guide étape par étape, nous allons découvrir comment signer des e-mails avec DKIM en C# et avec la puissante bibliothèque Aspose.Email pour .NET.
 
@@ -131,11 +124,3 @@ Les en-têtes courants à inclure dans la signature DKIM sont « De », « Ob
 ### Q5 : DKIM est-il la seule méthode d’authentification des e-mails ?
 
 Non, il existe d’autres méthodes comme SPF et DMARC qui sont utilisées conjointement avec DKIM pour une sécurité de messagerie améliorée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

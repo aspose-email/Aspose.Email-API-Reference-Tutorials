@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie osadzonych załączników z plików MSG przy użyciu języka C#
-
 
 ## Wprowadzenie do osadzonych załączników
 
@@ -111,11 +104,3 @@ Tak, Aspose.Email jest biblioteką komercyjną. Szczegółowe informacje o licen
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 
 Szczegółowe przykłady i dokumentację dotyczącą korzystania z Aspose.Email dla .NET można znaleźć w [dokumentacja](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

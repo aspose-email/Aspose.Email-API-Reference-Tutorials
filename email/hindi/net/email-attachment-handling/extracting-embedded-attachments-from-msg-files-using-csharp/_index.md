@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके MSG फ़ाइलों से एम्बेडेड अनुलग्नक निकालना
-
 
 ## एम्बेडेड अटैचमेंट का परिचय
 
@@ -111,11 +104,3 @@ foreach (var attachment in embeddedMsg.Attachments)
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 
 आप .NET के लिए Aspose.Email का उपयोग करने पर विस्तृत उदाहरण और दस्तावेज़ पा सकते हैं [प्रलेखन](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

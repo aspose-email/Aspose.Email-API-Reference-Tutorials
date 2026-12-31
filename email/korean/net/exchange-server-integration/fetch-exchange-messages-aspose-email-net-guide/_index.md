@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 이메일을 효율적으로 검색하는 방법을 알아보세요. 이 가이드에서는 설정, 연결 및 메시지 검색에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 메시지를 가져오는 방법&#58; 완전한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 메시지를 가져오는 방법: 완전한 가이드"
 "url": "/ko/net/exchange-server-integration/fetch-exchange-messages-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 메시지를 가져오는 방법: 전체 가이드
 
 ## 소개
@@ -175,11 +170,3 @@ try-catch 블록 내에서 fetch 작업을 래핑하면 런타임 예외를 효�
 - **무료 체험:** [무료 체험판으로 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

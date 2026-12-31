@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان مراقبة IMAP الخاملة في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -186,11 +181,3 @@ public class SendEmails {
 - استكشاف إمكانيات التكامل مع الأنظمة أو الخدمات الأخرى.
 
 هل أنت مستعد لتطوير تطبيقات جافا لديك؟ طبّق هذه الحلول اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

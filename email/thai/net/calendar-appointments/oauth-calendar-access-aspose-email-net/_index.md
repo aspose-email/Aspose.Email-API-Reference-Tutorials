@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีนำการตรวจสอบสิทธิ์ OAuth ไปใช้และจัดการการเข้าถึง Google Calendar โดยใช้ Aspose.Email สำหรับ .NET คู่มือฉบับสมบูรณ์นี้ครอบคลุมถึงการตั้งค่า ตัวอย่างโค้ด และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "การตรวจสอบสิทธิ์ OAuth และการจัดการการเข้าถึงปฏิทินด้วย Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การตรวจสอบสิทธิ์ OAuth และการจัดการการเข้าถึงปฏิทินด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/calendar-appointments/oauth-calendar-access-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การตรวจสอบสิทธิ์ OAuth และการจัดการการเข้าถึงปฏิทินด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ A5: กำหนดกฎโดยใช้ `AccessControlRule` โดยมี�
 - **สนับสนุน:** [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะนำการตรวจสอบสิทธิ์ OAuth ไปใช้และจัดการกฎการเข้าถึงปฏิทินโดยใช้ Aspose.Email สำหรับ .NET ในโปรเจ็กต์ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

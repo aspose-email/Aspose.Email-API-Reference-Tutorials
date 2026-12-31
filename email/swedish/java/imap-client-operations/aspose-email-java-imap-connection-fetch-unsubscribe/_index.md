@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ansluter du till en IMAP-server med Aspose.Email för Java: En omfattande guide
 
 ## Introduktion
@@ -143,16 +138,21 @@ Vi har utforskat hur man ansluter till en IMAP-server med Aspose.Email för Java
 Ta nästa steg genom att tillämpa den här lösningen i ett verkligt scenario eller utforska mer avancerade funktioner som erbjuds av Aspose.Email för Java!
 
 ## FAQ-sektion
-1. **Hur ansluter jag till en IMAP-server med Aspose.Email?**
-   - Ställ in din `ImapClient` med värd, port, användarnamn och lösenord.
-2. **Vilka säkerhetsalternativ finns tillgängliga i Aspose.Email?**
-   - Använd TLS-krypteringsprotokoll och implicit SSL-säkerhet för säkra anslutningar.
-3. **Kan jag hämta e-postmeddelanden från flera mappar med den här konfigurationen?**
-   - Ja, använd metoder som `selectFolder` för att växla mellan mappar innan meddelanden hämtas.
-4. **Hur hanterar jag stora mängder e-post effektivt?**
-   - Hämta i batchar och hantera minnesanvändningen genom att kassera resurser efter bearbetning.
-5. **Var kan jag hitta mer information om Aspose.Email för Java?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/email/java/) för detaljerade guider och exempel.
+
+**Hur ansluter jag till en IMAP-server med Aspose.Email?**  
+Ställ in din `ImapClient` med värd, port, användarnamn och lösenord.
+
+**Vilka säkerhetsalternativ finns tillgängliga i Aspose.Email?**  
+Använd TLS-krypteringsprotokoll och implicit SSL-säkerhet för säkra anslutningar.
+
+**Kan jag hämta e-postmeddelanden från flera mappar med den här konfigurationen?**  
+Ja, använd metoder som `selectFolder` för att växla mellan mappar innan meddelanden hämtas.
+
+**Hur hanterar jag stora mängder e-post effektivt?**  
+Hämta i batchar och hantera minnesanvändningen genom att kassera resurser efter bearbetning.
+
+**Var kan jag hitta mer information om Aspose.Email för Java?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/email/java/) för detaljerade guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose e-postdokumentation](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Ta nästa steg genom att tillämpa den här lösningen i ett verkligt scenario e
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Ta dina kunskaper inom e-postautomation till nästa nivå genom att utnyttja Aspose.Email för Java, och tveka inte att höra av dig om du har frågor!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

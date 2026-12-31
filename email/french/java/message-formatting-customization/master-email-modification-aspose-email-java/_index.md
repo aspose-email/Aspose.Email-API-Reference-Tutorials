@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à modifier efficacement les propriétés des e-mails avec Aspose.Email pour Java. Mettez à jour les objets, les corps et les listes de destinataires dans vos applications Java."
-"title": "Maîtriser la modification des e-mails avec Aspose.Email pour Java &#58; un guide complet sur le formatage et la personnalisation des messages"
+"title": "Maîtriser la modification des e-mails avec Aspose.Email pour Java: un guide complet sur le formatage et la personnalisation des messages"
 "url": "/fr/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la modification des e-mails avec Aspose.Email pour Java
 
 ## Introduction
@@ -176,20 +171,20 @@ En suivant ce guide, vous avez appris à modifier différentes propriétés d'un
 
 ## Section FAQ (H2)
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.Email pour Java ?**
-   - Assurez-vous d’avoir JDK 16 ou une version ultérieure et d’inclure la dépendance de la bibliothèque dans votre projet.
+**Quelle est la configuration système requise pour utiliser Aspose.Email pour Java ?**  
+Assurez-vous d’avoir JDK 16 ou une version ultérieure et d’inclure la dépendance de la bibliothèque dans votre projet.
 
-2. **Comment gérer les exceptions lors du chargement d'un fichier de courrier électronique ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions IOException potentielles pendant les opérations sur les fichiers.
+**Comment gérer les exceptions lors du chargement d'un fichier de courrier électronique ?**  
+Utilisez des blocs try-catch pour gérer les exceptions IOException potentielles pendant les opérations sur les fichiers.
 
-3. **Puis-je modifier les pièces jointes avec Aspose.Email pour Java ?**
-   - Oui, vous pouvez manipuler les pièces jointes à l’aide des méthodes fournies par la bibliothèque.
+**Puis-je modifier les pièces jointes avec Aspose.Email pour Java ?**  
+Oui, vous pouvez manipuler les pièces jointes à l’aide des méthodes fournies par la bibliothèque.
 
-4. **Est-il possible d'envoyer des e-mails directement via Aspose.Email ?**
-   - Alors qu'Aspose.Email se concentre sur la manipulation et l'analyse, l'intégration avec les clients SMTP est possible pour les capacités d'envoi.
+**Est-il possible d'envoyer des e-mails directement via Aspose.Email ?**  
+Alors qu'Aspose.Email se concentre sur la manipulation et l'analyse, l'intégration avec les clients SMTP est possible pour les capacités d'envoi.
 
-5. **Comment résoudre les problèmes de mémoire lors du traitement de fichiers de courrier électronique volumineux ?**
-   - Optimisez votre code en gérant soigneusement les cycles de vie des objets et envisagez de traiter les e-mails en lots plus petits.
+**Comment résoudre les problèmes de mémoire lors du traitement de fichiers de courrier électronique volumineux ?**  
+Optimisez votre code en gérant soigneusement les cycles de vie des objets et envisagez de traiter les e-mails en lots plus petits.
 
 ## Ressources
 
@@ -199,11 +194,3 @@ En suivant ce guide, vous avez appris à modifier différentes propriétés d'un
 - **Essai gratuit :** [Démarrer l'essai gratuit](https://releases.aspose.com/email/java/)
 - **Licence temporaire :** [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

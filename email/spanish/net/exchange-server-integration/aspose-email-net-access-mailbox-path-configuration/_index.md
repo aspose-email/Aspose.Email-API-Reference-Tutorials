@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceso y configuración de rutas de buzones de correo con Aspose.Email para .NET
 
 ## Introducción
@@ -144,16 +139,21 @@ Ya ha aprendido a acceder a otro buzón mediante EWS y a configurar marcadores d
 **Llamada a la acción:** ¡Pruebe implementar estas soluciones en su próximo proyecto .NET y vea cómo pueden mejorar las capacidades de su aplicación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca completa para la gestión de correo electrónico que admite varios protocolos, incluido EWS.
-2. **¿Puedo acceder a buzones de correo distintos al mío?**
-   - Sí, mediante el uso del `EWSClient` con credenciales y permisos apropiados.
-3. **¿Cómo manejo diferentes entornos con rutas de archivos?**
-   - Utilice marcadores de posición en su código para directorios para cambiar fácilmente entre entornos.
-4. **¿Existen limitaciones para acceder al buzón de otro usuario?**
-   - El acceso está sujeto a las configuraciones del servidor Exchange y a la configuración de permisos.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Email?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca completa para la gestión de correo electrónico que admite varios protocolos, incluido EWS.
+
+**¿Puedo acceder a buzones de correo distintos al mío?**  
+Sí, mediante el uso del `EWSClient` con credenciales y permisos apropiados.
+
+**¿Cómo manejo diferentes entornos con rutas de archivos?**  
+Utilice marcadores de posición en su código para directorios para cambiar fácilmente entre entornos.
+
+**¿Existen limitaciones para acceder al buzón de otro usuario?**  
+El acceso está sujeto a las configuraciones del servidor Exchange y a la configuración de permisos.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Email?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación:** [Documentos de Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Ya ha aprendido a acceder a otro buzón mediante EWS y a configurar marcadores d
 - **Foro de soporte:** [Comunidad Aspose](https://forum.aspose.com/c/email/10)
 
 Explora estos recursos para profundizar tu comprensión e implementación de Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

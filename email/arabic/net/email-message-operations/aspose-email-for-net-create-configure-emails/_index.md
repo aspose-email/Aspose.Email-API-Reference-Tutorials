@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء رسائل البريد الإلكتروني وتكوينها باستخدام Aspose.Email لـ .NET: دليل المطور
 
 ## مقدمة
@@ -165,11 +160,3 @@ A1: إنها مكتبة تسهل إنشاء رسائل البريد الإلكت
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 يوفر هذا الدليل الشامل جميع الأدوات اللازمة لاستخدام Aspose.Email لـ .NET بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

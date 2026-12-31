@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj codzienne powtarzające się zadania dzięki Aspose.Email dla .NET
 
 ## Wstęp
@@ -194,22 +189,14 @@ Gotowy, aby to wprowadzić w życie? Spróbuj wdrożyć codzienne powtarzające 
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email dla .NET?** 
-   Służy do programistycznego tworzenia, wysyłania i zarządzania wiadomościami e-mail i zadaniami na różnych platformach.
+**Do czego służy Aspose.Email dla .NET?**  
+Służy do programistycznego tworzenia, wysyłania i zarządzania wiadomościami e-mail i zadaniami na różnych platformach.
 
-2. **Jak zainstalować Aspose.Email dla .NET?**
-   Zainstaluj go za pomocą NuGet, korzystając z udostępnionych poleceń, lub za pośrednictwem interfejsu użytkownika Menedżera pakietów programu Visual Studio.
+**Jak zainstalować Aspose.Email dla .NET?**  
+Zainstaluj go za pomocą NuGet, korzystając z udostępnionych poleceń, lub za pośrednictwem interfejsu użytkownika Menedżera pakietów programu Visual Studio.
 
-3. **Czy mogę ustawić zadanie tak, aby powtarzało się co tydzień, a nie codziennie?**
-   Tak, możesz modyfikować typ wzorca powtarzania oraz interwał według potrzeb.
+**Czy mogę ustawić zadanie tak, aby powtarzało się co tydzień, a nie codziennie?**  
+Tak, możesz modyfikować typ wzorca powtarzania oraz interwał według potrzeb.
 
-4. **Co mam zrobić, jeśli moje zadania nie zapisują się prawidłowo w programie Outlook?**
-   Upewnij się, że Twój klient Outlook obsługuje zadania MAPI i sprawdź, czy ścieżka do pliku jest prawidłowa podczas zapisywania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Co mam zrobić, jeśli moje zadania nie zapisują się prawidłowo w programie Outlook?**  
+Upewnij się, że Twój klient Outlook obsługuje zadania MAPI i sprawdź, czy ścieżka do pliku jest prawidłowa podczas zapisywania.

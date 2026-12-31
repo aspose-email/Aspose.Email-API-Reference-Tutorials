@@ -76,10 +76,6 @@ url: /ru/java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание файла ics в Java – календарь и встречи по электронной почте с Aspose.Email
 
 В этом руководстве вы узнаете, как **генерировать файл ics в Java** с помощью Aspose.Email. Независимо от того, создаёте ли вы планировщик встреч, интегрируетесь с Microsoft Exchange или просто хотите экспортировать данные календаря, мы пройдём весь процесс — от создания объекта события до сохранения стандартизированного .ics‑файла. Вы также увидите, как **создать событие календаря в Java**, которое можно отправлять, хранить или импортировать в любой клиент календаря.
@@ -185,10 +181,3 @@ weight: 5
 - [Parse ics file java – Read Calendar Events with Aspose.Email](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [How to Export ICS – Set Status – Aspose.Email Java](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [How to Create Calendar Item Java Using Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

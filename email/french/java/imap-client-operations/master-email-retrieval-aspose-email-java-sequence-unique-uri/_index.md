@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupération d'e-mails maîtres avec Aspose.Email Java : utilisation de numéros de séquence et d'URI uniques
 
 ## Introduction
@@ -172,11 +167,3 @@ La mise en œuvre de la récupération des e-mails à l'aide d'Aspose.Email Java
 2. **Migration des données**Transférez des e-mails entre des serveurs ou des plates-formes, en préservant leur structure et leurs métadonnées.
 3. **Systèmes de filtrage du spam**: Prétraitez les e-mails pour identifier et filtrer les messages indésirables avant qu'ils n'atteignent les utilisateurs.
 4. **Automatisation du support client**: Extrayez les données nécessaires des e-mails pour rationaliser les processus de support client.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

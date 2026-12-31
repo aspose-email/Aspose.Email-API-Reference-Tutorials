@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till och konfigurering av postlådesökvägar med Aspose.Email för .NET
 
 ## Introduktion
@@ -144,16 +139,21 @@ Du har nu lärt dig hur du får åtkomst till en annan postlåda med hjälp av E
 **Uppmaning till handling:** Försök att implementera dessa lösningar i ditt nästa .NET-projekt och se hur de kan förbättra din applikations funktioner!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett omfattande bibliotek för e-posthantering som stöder olika protokoll, inklusive EWS.
-2. **Kan jag komma åt andra brevlådor än mina egna?**
-   - Ja, genom att använda `EWSClient` med lämpliga inloggningsuppgifter och behörigheter.
-3. **Hur hanterar jag olika miljöer med filsökvägar?**
-   - Använd platshållare i din kod för kataloger för att enkelt växla mellan miljöer.
-4. **Finns det begränsningar för åtkomst till en annan användares postlåda?**
-   - Åtkomst är beroende av Exchange-serverkonfigurationer och behörighetsinställningar.
-5. **Var kan jag hitta fler resurser om Aspose.Email?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och exempel.
+
+**Vad är Aspose.Email för .NET?**  
+Ett omfattande bibliotek för e-posthantering som stöder olika protokoll, inklusive EWS.
+
+**Kan jag komma åt andra brevlådor än mina egna?**  
+Ja, genom att använda `EWSClient` med lämpliga inloggningsuppgifter och behörigheter.
+
+**Hur hanterar jag olika miljöer med filsökvägar?**  
+Använd platshållare i din kod för kataloger för att enkelt växla mellan miljöer.
+
+**Finns det begränsningar för åtkomst till en annan användares postlåda?**  
+Åtkomst är beroende av Exchange-serverkonfigurationer och behörighetsinställningar.
+
+**Var kan jag hitta fler resurser om Aspose.Email?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation:** [Aspose Email .NET-dokument](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Du har nu lärt dig hur du får åtkomst till en annan postlåda med hjälp av E
 - **Supportforum:** [Aspose-gemenskapen](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för att fördjupa din förståelse och implementering av Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

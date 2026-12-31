@@ -74,10 +74,6 @@ url: /vi/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý chia sẻ lịch: Hướng dẫn Aspose.Email cho Java
 
 ## Giới thiệu về quản lý chia sẻ lịch
@@ -276,11 +272,3 @@ Bây giờ bạn đã có một giải pháp hoàn chỉnh, đầu‑tới‑cu�
 - [Cách tạo mục lịch Java bằng Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java lọc cuộc hẹn Exchange theo ngày](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Tạo lịch Exchange Java với Aspose.Email – Hướng dẫn đầy đủ](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Email के साथ ईमेल कैलेंडर और अपॉइंटमेंट ट्यूटोरियल
 
 हमारे व्यापक Aspose.Email Java ट्यूटोरियल के साथ अपने अनुप्रयोगों में कैलेंडर कार्यक्षमता को प्रबंधित करने का तरीका जानें। ये चरण-दर-चरण मार्गदर्शिकाएँ आपको सिखाती हैं कि कैलेंडर आइटम कैसे बनाएँ और उनमें हेरफेर करें, मीटिंग अनुरोध उत्पन्न करें, अपॉइंटमेंट प्रतिक्रियाओं को संसाधित करें और ICS कैलेंडर फ़ाइलों के साथ काम करें। प्रत्येक ट्यूटोरियल सामान्य कैलेंडर संचालन के लिए व्यावहारिक जावा कोड उदाहरण प्रदान करता है, जिससे आपको अधिक कुशल अनुप्रयोग बनाने में मदद मिलती है जो पेशेवर परिणामों के साथ शेड्यूलिंग और अपॉइंटमेंट प्रबंधन को संभाल सकते हैं।
@@ -144,11 +139,3 @@ Aspose.Email का उपयोग करके अपने .NET अनुप�
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

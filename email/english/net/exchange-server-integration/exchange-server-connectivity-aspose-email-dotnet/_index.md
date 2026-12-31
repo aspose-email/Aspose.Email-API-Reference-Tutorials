@@ -1,5 +1,5 @@
 ---
-title: "Exchange Server Connectivity with Aspose.Email for .NET&#58; A Complete Guide"
+title: "Exchange Server Connectivity with Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to connect, list folders, and manage emails on Microsoft Exchange Server using Aspose.Email for .NET. This guide covers step-by-step instructions, code examples, and best practices."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Exchange Server Connectivity with Aspose.Email for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -82,11 +77,4 @@ public static void ConnectToExchangeServer()
 {
     // Create an instance of ExchangeClient with credentials and URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrator\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

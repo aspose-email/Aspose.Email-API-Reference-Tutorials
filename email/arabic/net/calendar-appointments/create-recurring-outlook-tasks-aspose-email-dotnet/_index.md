@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مهمة متكررة وحفظها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -197,11 +192,3 @@ task.Save(dataDir + "\TaskWithRecurrence.msg", TaskSaveFormat.Msg);
 - **منتدى الدعم**: [مجتمع Aspose](https://forum.aspose.com/c/email/10)
 
 لا تتردد في تجربة الكود وتخصيصه ليناسب احتياجاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

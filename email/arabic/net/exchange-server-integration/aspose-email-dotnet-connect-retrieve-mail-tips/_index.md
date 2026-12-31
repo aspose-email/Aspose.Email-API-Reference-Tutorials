@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل لتوصيل واسترجاع البريد الإلكتروني في Aspose.Email .NET للتكامل مع Exchange Server
 
 إدارة رسائل البريد الإلكتروني للشركات بكفاءة أمر بالغ الأهمية. استخدام Aspose.Email .NET للاتصال بخادم Exchange واستلام إشعارات البريد الإلكتروني يُحسّن كفاءة نظام البريد الإلكتروني لديك بشكل ملحوظ. سيرشدك هذا البرنامج التعليمي خلال العملية، ويُحسّن كيفية تعاملك مع إشعارات البريد الإلكتروني.
@@ -191,11 +186,3 @@ foreach (MailTips tip in tips)
 4. **كيف يمكنني تحديث حزمة Aspose.Email لـ .NET؟**
    - استخدم NuGet Package Manager أو أوامر CLI لجلب أحدث إصدار من المكتبة.
 5. **هل هناك طريقة لاستخدام نصائح البريد في n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

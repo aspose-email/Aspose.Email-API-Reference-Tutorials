@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configurando o cliente IMAP com Aspose.Email para Java: um guia completo
 
 ## Introdução
@@ -126,16 +121,21 @@ Agora você domina a configuração de um cliente IMAP usando o Aspose.Email par
 **Próximos passos**: Experimente diferentes configurações e explore funcionalidades avançadas oferecidas pelo Aspose.Email para Java.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Email para Java?**
-   - É uma biblioteca abrangente para gerenciar e-mails em aplicativos Java, suportando vários protocolos, incluindo IMAP.
-2. **Como lidar com erros de conexão no meu cliente IMAP?**
-   - Certifique-se de que os detalhes do seu servidor estejam corretos e verifique a conectividade de rede.
-3. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, há um teste gratuito disponível para testes iniciais.
-4. **Quais protocolos de criptografia o Aspose.Email suporta?**
-   - Ele suporta TLS entre outros protocolos de comunicação seguros.
-5. **Onde posso encontrar mais recursos sobre como usar o Aspose.Email?**
-   - Visite a documentação oficial e os fóruns para obter guias detalhados e suporte da comunidade.
+
+**O que é Aspose.Email para Java?**  
+É uma biblioteca abrangente para gerenciar e-mails em aplicativos Java, suportando vários protocolos, incluindo IMAP.
+
+**Como lidar com erros de conexão no meu cliente IMAP?**  
+Certifique-se de que os detalhes do seu servidor estejam corretos e verifique a conectividade de rede.
+
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, há um teste gratuito disponível para testes iniciais.
+
+**Quais protocolos de criptografia o Aspose.Email suporta?**  
+Ele suporta TLS entre outros protocolos de comunicação seguros.
+
+**Onde posso encontrar mais recursos sobre como usar o Aspose.Email?**  
+Visite a documentação oficial e os fóruns para obter guias detalhados e suporte da comunidade.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)
@@ -146,11 +146,3 @@ Agora você domina a configuração de um cliente IMAP usando o Aspose.Email par
 - [Apoiar](https://forum.aspose.com/c/email/10)
 
 Este guia fornece um passo a passo abrangente para configurar um cliente IMAP usando o Aspose.Email em Java, garantindo que você esteja equipado para lidar com tarefas de integração de e-mail com confiança e eficiência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

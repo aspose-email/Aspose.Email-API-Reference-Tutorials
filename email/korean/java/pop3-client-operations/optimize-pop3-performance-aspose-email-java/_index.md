@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 다중 연결과 단일 연결 모드를 비교하여 Java 애플리케이션의 이메일 검색 성능을 높이는 방법을 알아보세요."
-"title": "Aspose.Email을 사용하여 Java에서 POP3 성능 최적화하기&#58; 다중 연결 대 단일 연결 가이드"
+"title": "Aspose.Email을 사용하여 Java에서 POP3 성능 최적화하기: 다중 연결 대 단일 연결 가이드"
 "url": "/ko/java/pop3-client-operations/optimize-pop3-performance-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 POP3 성능 최적화: 다중 연결 대 단일 연결 가이드
 
 ## 소개
@@ -149,11 +144,21 @@ Aspose.Email for Java에서 다중 연결 모드와 단일 연결 모드의 차�
 다음 단계로는 이러한 최적화를 대규모 시스템에 통합하거나 Aspose.Email의 다른 기능을 탐색하여 성능을 더욱 향상시키는 것이 포함될 수 있습니다.
 
 ## FAQ 섹션
-1. **다중 연결 모드와 단일 연결 모드의 차이점은 무엇입니까?** 다중 연결 모드는 더 빠른 데이터 검색을 위해 여러 연결을 동시에 사용하는 반면, 단일 연결 모드는 한 번에 하나의 연결을 유지합니다.
-2. **Maven으로 Aspose.Email을 설정하려면 어떻게 해야 하나요?** 지정된 종속성을 추가하세요 `pom.xml`.
-3. **Aspose.Email을 구매하기 전에 테스트해 볼 수 있나요?** 네, 출시 페이지에서 무료 평가판을 다운로드하세요.
-4. **다중 연결 모드를 사용하면 어떤 성능 향상을 기대할 수 있나요?** 서버와 네트워크 상황에 따라 다르지만 일반적으로 데이터 액세스 속도가 더 빨라집니다.
-5. **다중 연결 모드를 사용하는 데 특별한 요구 사항이 있나요?** POP3 서버는 여러 개의 동시 연결을 지원해야 합니다.
+
+**다중 연결 모드와 단일 연결 모드의 차이점은 무엇입니까?**  
+다중 연결 모드는 더 빠른 데이터 검색을 위해 여러 연결을 동시에 사용하는 반면, 단일 연결 모드는 한 번에 하나의 연결을 유지합니다.
+
+**Maven으로 Aspose.Email을 설정하려면 어떻게 해야 하나요?**  
+지정된 종속성을 추가하세요 `pom.xml`.
+
+**Aspose.Email을 구매하기 전에 테스트해 볼 수 있나요?**  
+네, 출시 페이지에서 무료 평가판을 다운로드하세요.
+
+**다중 연결 모드를 사용하면 어떤 성능 향상을 기대할 수 있나요?**  
+서버와 네트워크 상황에 따라 다르지만 일반적으로 데이터 액세스 속도가 더 빨라집니다.
+
+**다중 연결 모드를 사용하는 데 특별한 요구 사항이 있나요?**  
+POP3 서버는 여러 개의 동시 연결을 지원해야 합니다.
 
 ## 자원
 - [Aspose.Email Java 문서](https://reference.aspose.com/email/java/)
@@ -164,11 +169,3 @@ Aspose.Email for Java에서 다중 연결 모드와 단일 연결 모드의 차�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 오늘부터 이러한 전략을 구현하여 이메일 검색 프로세스를 최적화하고 성과를 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

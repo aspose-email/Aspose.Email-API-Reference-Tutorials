@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email Java 通过 SOCKS 和 HTTP 代理发送电子邮件
 
 ## 介绍
@@ -160,20 +155,20 @@ client.send(new MailMessage(
 
 ## 常见问题解答部分
 
-1. **什么是 SOCKS 代理？**
-   - SOCKS 代理是一种在传输层路由流量的网络代理，支持 HTTP 和 FTP 等各种协议。
+**什么是 SOCKS 代理？**  
+SOCKS 代理是一种在传输层路由流量的网络代理，支持 HTTP 和 FTP 等各种协议。
 
-2. **如何获得 Aspose.Email 的临时许可证？**
-   - 访问 [此链接](https://purchase.aspose.com/temporary-license/) 申请免费临时驾照。
+**如何获得 Aspose.Email 的临时许可证？**  
+访问 [此链接](https://purchase.aspose.com/temporary-license/) 申请免费临时驾照。
 
-3. **代理会影响电子邮件传递时间吗？**
-   - 是的，使用代理可能会因为额外的路由步骤而引入延迟。
+**代理会影响电子邮件传递时间吗？**  
+是的，使用代理可能会因为额外的路由步骤而引入延迟。
 
-4. **SOCKS5 发送电子邮件比 HTTP 更好吗？**
-   - 这取决于您的用例。与 HTTP 相比，SOCKS5 支持更多协议和身份验证方法。
+**SOCKS5 发送电子邮件比 HTTP 更好吗？**  
+这取决于您的用例。与 HTTP 相比，SOCKS5 支持更多协议和身份验证方法。
 
-5. **如何解决代理的连接问题？**
-   - 确保代理设置正确，验证网络连接，并检查日志中是否有任何错误。
+**如何解决代理的连接问题？**  
+确保代理设置正确，验证网络连接，并检查日志中是否有任何错误。
 
 ## 资源
 
@@ -183,11 +178,3 @@ client.send(new MailMessage(
 - [免费试用版](https://releases.aspose.com/email/java/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件管理：使用 Aspose.Email for .NET 连接到 Exchange Web 服务
 
 您是否希望简化企业环境中的电子邮件管理？无论您是希望实现任务自动化的开发人员，还是希望增强沟通工作流程的 IT 专业人员，使用 Aspose.Email for .NET 连接到 Exchange Web 服务 (EWS) 都至关重要。本教程将指导您如何设置连接并高效地管理分发列表。
@@ -175,11 +170,3 @@ client.AddToDistributionList(client.ListDistributionLists()[listIndex], newMembe
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 有了这些资源，您就可以使用 Aspose.Email for .NET 高效地管理电子邮件分发列表。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

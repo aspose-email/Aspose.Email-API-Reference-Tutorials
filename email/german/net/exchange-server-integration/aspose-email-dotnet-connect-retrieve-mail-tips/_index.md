@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anleitung zum Verbinden und Abrufen von E-Mail-Tipps in Aspose.Email .NET für die Exchange Server-Integration
 
 Die effiziente Verwaltung von Unternehmens-E-Mails ist für Unternehmen entscheidend. Die Verwendung von Aspose.Email .NET zur Verbindung mit einem Exchange-Server und zum Abrufen von E-Mail-Tipps kann die Effizienz Ihres E-Mail-Systems deutlich verbessern. Dieses Tutorial führt Sie durch den Prozess und verbessert den Umgang mit E-Mail-Benachrichtigungen.
@@ -191,11 +186,3 @@ Die Verbindung zu einem Exchange-Server und das Abrufen von E-Mail-Tipps mit Asp
 4. **Wie kann ich mein Aspose.Email für .NET-Paket aktualisieren?**
    - Verwenden Sie den NuGet-Paket-Manager oder CLI-Befehle, um die neueste Version der Bibliothek abzurufen.
 5. **Gibt es eine Möglichkeit, E-Mail-Tipps in n zu verwenden
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

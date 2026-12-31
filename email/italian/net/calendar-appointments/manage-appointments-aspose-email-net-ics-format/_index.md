@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e gestire appuntamenti in formato ICS utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -196,11 +191,3 @@ A5: Assicurati che il percorso del file sia corretto, che il formato del file si
 - **Supporto**: [Forum Aspose - Sezione e-mail](https://forum.aspose.com/c/email/10)
 
 Con questa guida completa, sarai pronto a implementare e gestire gli appuntamenti ICS utilizzando Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

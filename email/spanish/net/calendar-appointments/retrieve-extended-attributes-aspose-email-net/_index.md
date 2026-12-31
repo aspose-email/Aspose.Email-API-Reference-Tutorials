@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar atributos extendidos en elementos de calendario con Aspose.Email para .NET | Guía de integración con EWS
 
 ## Introducción
@@ -154,11 +149,3 @@ Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) 
 - **Foro de soporte:** https://forum.aspose.com/c/email/10
 
 Explora estos recursos para comprender mejor Aspose.Email y sus funciones. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

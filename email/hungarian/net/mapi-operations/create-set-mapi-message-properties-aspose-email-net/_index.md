@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI üzenettulajdonságok elsajátítása .NET-ben az Aspose.Email segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -173,16 +168,21 @@ Most már elsajátítottad a MapiMessages tulajdonságainak létrehozását és 
 **Cselekvésre való felhívás:** Próbáld ki ezeket a technikákat a mai projektjeidben is!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek több címzettet?**
-   - Adja hozzá az egyes címzetteket a következővel: `mapiMsg.Recipients.Add()` különböző `MapiRecipientType` értékek.
-2. **Módosíthatók később az egyéni tulajdonságok?**
-   - Igen, használom `mapiMsg.SetProperty()` tulajdonságok frissítéséhez vagy újak hozzáadásához.
-3. **Mi van, ha memóriaproblémákkal szembesülök?**
-   - Gondoskodjon az objektumok megfelelő megsemmisítéséről, és fontolja meg aszinkron módszerek használatát a jobb erőforrás-kezelés érdekében.
-4. **Alkalmas az Aspose.Email nagy mennyiségű e-mail feldolgozására?**
-   - Abszolút! Hatékonyságra tervezték, de mindig figyeld a teljesítményt termelési környezetben.
-5. **Hogyan oldhatom meg a más rendszerekkel való integráció hibáit?**
-   - Ha problémákba ütközik az integráció során, tekintse meg a részletes naplókat, és használja a rendelkezésre álló támogatási forrásokat.
+
+**Hogyan kezelhetek több címzettet?**  
+Adja hozzá az egyes címzetteket a következővel: `mapiMsg.Recipients.Add()` különböző `MapiRecipientType` értékek.
+
+**Módosíthatók később az egyéni tulajdonságok?**  
+Igen, használom `mapiMsg.SetProperty()` tulajdonságok frissítéséhez vagy újak hozzáadásához.
+
+**Mi van, ha memóriaproblémákkal szembesülök?**  
+Gondoskodjon az objektumok megfelelő megsemmisítéséről, és fontolja meg aszinkron módszerek használatát a jobb erőforrás-kezelés érdekében.
+
+**Alkalmas az Aspose.Email nagy mennyiségű e-mail feldolgozására?**  
+Abszolút! Hatékonyságra tervezték, de mindig figyeld a teljesítményt termelési környezetben.
+
+**Hogyan oldhatom meg a más rendszerekkel való integráció hibáit?**  
+Ha problémákba ütközik az integráció során, tekintse meg a részletes naplókat, és használja a rendelkezésre álló támogatási forrásokat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -191,11 +191,3 @@ Most már elsajátítottad a MapiMessages tulajdonságainak létrehozását és 
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes jogosítvány beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

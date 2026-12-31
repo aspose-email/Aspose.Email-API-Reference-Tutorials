@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po implementacji Aspose.Email dla .NET: Zarządzanie kalendarzami Google za pomocą protokołu OAuth
 
 ## Wstęp
@@ -162,20 +157,20 @@ Następnie rozważ zapoznanie się z dodatkowymi funkcjami Aspose.Email lub zint
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Biblioteka udostępniająca funkcjonalności obsługi poczty e-mail, w tym uwierzytelnianie OAuth i zarządzanie Kalendarzem Google.
+**Czym jest Aspose.Email dla .NET?**  
+Biblioteka udostępniająca funkcjonalności obsługi poczty e-mail, w tym uwierzytelnianie OAuth i zarządzanie Kalendarzem Google.
 
-2. **Jak uzyskać token odświeżania?**
-   - Użyj `GoogleOAuthHelper.GetAccessToken` metoda pobierania zarówno tokenów dostępu, jak i odświeżania.
+**Jak uzyskać token odświeżania?**  
+Użyj `GoogleOAuthHelper.GetAccessToken` metoda pobierania zarówno tokenów dostępu, jak i odświeżania.
 
-3. **Czy mogę aktualizować wiele kalendarzy jednocześnie?**
-   - Chociaż Aspose.Email obsługuje jeden kalendarz na operację, można przełączać się między identyfikatorami kalendarzy w celu zbiorczych aktualizacji.
+**Czy mogę aktualizować wiele kalendarzy jednocześnie?**  
+Chociaż Aspose.Email obsługuje jeden kalendarz na operację, można przełączać się między identyfikatorami kalendarzy w celu zbiorczych aktualizacji.
 
-4. **Co powinienem zrobić, jeśli mój token dostępowy wygaśnie?**
-   - Użyj tokena odświeżania, aby uzyskać nowy token dostępu, wywołując `GoogleOAuthHelper.GetAccessToken` Ponownie.
+**Co powinienem zrobić, jeśli mój token dostępowy wygaśnie?**  
+Użyj tokena odświeżania, aby uzyskać nowy token dostępu, wywołując `GoogleOAuthHelper.GetAccessToken` Ponownie.
 
-5. **Gdzie mogę znaleźć więcej przykładów funkcji Aspose.Email?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów funkcji Aspose.Email?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 
@@ -185,11 +180,3 @@ Następnie rozważ zapoznanie się z dodatkowymi funkcjami Aspose.Email lub zint
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego [Tutaj](https://releases.aspose.com/email/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Odwiedź forum Aspose, aby uzyskać pomoc pod adresem [ten link](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

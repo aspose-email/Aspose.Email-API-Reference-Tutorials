@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกไฟล์แนบที่ฝังไว้จากไฟล์ MSG โดยใช้ C#
-
 
 ## บทนำเกี่ยวกับสิ่งที่แนบมาแบบฝัง
 
@@ -111,11 +104,3 @@ foreach (var attachment in embeddedMsg.Attachments)
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 
 คุณสามารถดูตัวอย่างโดยละเอียดและเอกสารประกอบเกี่ยวกับการใช้ Aspose.Email สำหรับ .NET ได้ใน [เอกสารประกอบ](https://reference-aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

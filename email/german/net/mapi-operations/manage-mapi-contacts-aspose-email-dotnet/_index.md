@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie MAPI-Kontakte mit Aspose.Email für .NET erstellen, füllen und speichern. Diese Anleitung deckt alles ab, von der Einrichtung bis zu erweiterten Funktionen."
-"title": "Erstellen und Verwalten von MAPI-Kontakten mit Aspose.Email für .NET&#58; Entwicklerhandbuch"
+"title": "Erstellen und Verwalten von MAPI-Kontakten mit Aspose.Email für .NET: Entwicklerhandbuch"
 "url": "/de/net/mapi-operations/manage-mapi-contacts-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Verwalten von MAPI-Kontakten mit Aspose.Email für .NET: Entwicklerhandbuch
 
 ## Einführung
@@ -204,20 +199,20 @@ Um die Erkundung weiter voranzutreiben, können Sie sich mit den erweiterten Fun
 
 ## FAQ-Bereich
 
-1. **Was ist MAPI?**
-   - MAPI (Messaging Application Programming Interface) ist ein Protokoll, das es Anwendungen ermöglicht, E-Mails zu senden und zu empfangen und Kontakte zu verwalten.
-   
-2. **Kann ich Aspose.Email für .NET in kommerziellen Projekten verwenden?**
-   - Ja, aber Sie müssen eine Lizenz von Aspose erwerben.
+**Was ist MAPI?**  
+MAPI (Messaging Application Programming Interface) ist ein Protokoll, das es Anwendungen ermöglicht, E-Mails zu senden und zu empfangen und Kontakte zu verwalten.
 
-3. **Wie gehe ich mit großen Mengen an Kontaktdaten um?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und berücksichtigen Sie asynchrone Vorgänge.
+**Kann ich Aspose.Email für .NET in kommerziellen Projekten verwenden?**  
+Ja, aber Sie müssen eine Lizenz von Aspose erwerben.
 
-4. **Gibt es Support zur Behebung von Problemen mit Aspose.Email?**
-   - Ja, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/email/10) um Hilfe.
+**Wie gehe ich mit großen Mengen an Kontaktdaten um?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und berücksichtigen Sie asynchrone Vorgänge.
 
-5. **Kann ich benutzerdefinierte Felder in einem MAPI-Kontakt anpassen?**
-   - Absolut! Sie können jedes benutzerdefinierte Feld nach Bedarf hinzufügen mit `OtherFields`.
+**Gibt es Support zur Behebung von Problemen mit Aspose.Email?**  
+Ja, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/email/10) um Hilfe.
+
+**Kann ich benutzerdefinierte Felder in einem MAPI-Kontakt anpassen?**  
+Absolut! Sie können jedes benutzerdefinierte Feld nach Bedarf hinzufügen mit `OtherFields`.
 
 ## Ressourcen
 
@@ -227,11 +222,3 @@ Um die Erkundung weiter voranzutreiben, können Sie sich mit den erweiterten Fun
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie die Funktionen kostenlos oder fordern Sie eine temporäre Lizenz an unter [Aspose Downloads](https://releases.aspose.com/email/net/). 
 
 Machen Sie noch heute den ersten Schritt,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

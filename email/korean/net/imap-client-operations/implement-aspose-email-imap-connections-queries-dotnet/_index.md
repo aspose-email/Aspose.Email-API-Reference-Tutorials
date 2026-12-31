@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP 연결 및 쿼리를 효율적으로 구현하는 방법을 알아보세요. 이 가이드에서는 설정, 연결, 쿼리 및 최적화 기술을 다룹니다."
-"title": "Aspose.Email을 사용한 .NET에서의 IMAP 연결 및 쿼리 마스터하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email을 사용한 .NET에서의 IMAP 연결 및 쿼리 마스터하기: 포괄적인 가이드"
 "url": "/ko/net/imap-client-operations/implement-aspose-email-imap-connections-queries-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 IMAP 연결 및 쿼리 마스터하기
 
 ## 소개
@@ -185,11 +180,3 @@ A: 호스트 주소와 자격 증명을 포함한 모든 연결 매개변수를 
 - **지원하다:** [Aspose 포럼 지원](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 살펴보면 Aspose.Email for .NET에 대한 이해가 깊어지고 애플리케이션 개발도 더욱 강화될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

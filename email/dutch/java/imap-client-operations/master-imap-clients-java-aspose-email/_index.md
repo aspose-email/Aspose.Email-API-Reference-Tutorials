@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u IMAP-clients in Java configureert en gebruikt met Aspose.Email. Ontdek stapsgewijze instructies voor het efficiënt instellen en beheren van e-mailprotocollen."
-"title": "IMAP-clients in Java onder de knie krijgen&#58; een uitgebreide handleiding voor het gebruik van Aspose.E-mail"
+"title": "IMAP-clients in Java onder de knie krijgen: een uitgebreide handleiding voor het gebruik van Aspose.E-mail"
 "url": "/nl/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-clients in Java onder de knie krijgen met Aspose.Email
 
 ## Invoering
@@ -198,19 +193,11 @@ Klaar om je Java e-mailautomatisering naar een hoger niveau te tillen? Begin van
 
 ## FAQ-sectie
 
-1. **Hoe stel ik Aspose.Email in een niet-Maven-project in?**
-   U kunt de JAR-bestanden handmatig downloaden van de Aspose-website en ze toevoegen aan het buildpad van uw project.
+**Hoe stel ik Aspose.Email in een niet-Maven-project in?**  
+U kunt de JAR-bestanden handmatig downloaden van de Aspose-website en ze toevoegen aan het buildpad van uw project.
 
-2. **Wat als mijn IMAP-server een andere poort gebruikt dan 993?**
-   Wijzig de `setPort` methode met het juiste poortnummer dat u van uw e-mailprovider hebt ontvangen.
+**Wat als mijn IMAP-server een andere poort gebruikt dan 993?**  
+Wijzig de `setPort` methode met het juiste poortnummer dat u van uw e-mailprovider hebt ontvangen.
 
-3. **Kan ik deze configuratie gebruiken voor Gmail-accounts?**
-   Ja, maar zorg ervoor dat u 'Minder veilige apps toestaan' inschakelt in uw Google-accountinstellingen of OAuth 2.0-verificatie gebruikt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kan ik deze configuratie gebruiken voor Gmail-accounts?**  
+Ja, maar zorg ervoor dat u 'Minder veilige apps toestaan' inschakelt in uw Google-accountinstellingen of OAuth 2.0-verificatie gebruikt.

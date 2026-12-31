@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 MAPI 訊息
 
 在當今的數位時代，有效的電子郵件管理對於企業和個人事務中的無縫溝通至關重要。您是否曾經需要以程式設計方式建立包含特定後續選項或投票按鈕的電子郵件？本教程將指導您使用強大的 **Aspose.Email** .NET 中的函式庫就可以實現這一點。
@@ -172,16 +167,21 @@ msgWithPoll.Save(dataDir + "/MapiMsgUpdated.msg");
 透過將這些解決方案整合到您的專案中或探索 Aspose.Email 中提供的更多高級功能來採取下一步！
 
 ## 常見問題部分
-1. **什麼是 MapiMessage？**
-   - MAPI 訊息是表示電子郵件的對象，它允許設定各種屬性，如標誌和投票選項。
-2. **我可以立即使用 Aspose.Email 而不購買許可證嗎？**
-   - 是的，首先從免費試用或臨時許可證開始探索其功能。
-3. **如何從訊息中刪除特定的投票按鈕？**
-   - 使用 `FollowUpManager.RemoveVotingButton()` 方法，傳遞訊息物件和按鈕文字。
-4. **可以使用這個庫建立電子郵件草稿嗎？**
-   - 是的，透過切換 `MSGFLAG_UNSENT` 適當標記。
-5. **使用 Aspose.Email 時需要考慮哪些效能因素？**
-   - 高效的記憶體管理至關重要；處理不再需要的物件並考慮非同步操作以獲得更好的應用程式回應能力。
+
+**什麼是 MapiMessage？**  
+MAPI 訊息是表示電子郵件的對象，它允許設定各種屬性，如標誌和投票選項。
+
+**我可以立即使用 Aspose.Email 而不購買許可證嗎？**  
+是的，首先從免費試用或臨時許可證開始探索其功能。
+
+**如何從訊息中刪除特定的投票按鈕？**  
+使用 `FollowUpManager.RemoveVotingButton()` 方法，傳遞訊息物件和按鈕文字。
+
+**可以使用這個庫建立電子郵件草稿嗎？**  
+是的，透過切換 `MSGFLAG_UNSENT` 適當標記。
+
+**使用 Aspose.Email 時需要考慮哪些效能因素？**  
+高效的記憶體管理至關重要；處理不再需要的物件並考慮非同步操作以獲得更好的應用程式回應能力。
 
 ## 資源
 - [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)
@@ -192,11 +192,3 @@ msgWithPoll.Save(dataDir + "/MapiMsgUpdated.msg");
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 增強您的電子郵件處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

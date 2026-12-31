@@ -58,11 +58,6 @@ url: /ko/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 EML 파일을 읽고 첨부 파일을 검사하는 방법
 
 ## 소개
@@ -195,17 +190,8 @@ EML 파일에서 **첨부 파일을 추출**해야 하는 경우, 첨부 컬렉�
 **테스트 환경:** Aspose.Email 25.4 (JDK 16)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java로 이메일 메시지 로드 방법: 단계별 가이드](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Aspose.Email for Java를 사용하여 EML 파일에서 내장 메시지 보존하기](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Java에서 EML 파일 파싱 – Aspose.Email으로 첨부 파일 추출](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

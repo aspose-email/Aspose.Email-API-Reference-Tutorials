@@ -67,11 +67,6 @@ url: /th/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลดข้อความอีเมลด้วย Aspose.Email สำหรับ Java – วิธีโหลดอีเมล
 
 ## บทนำ
@@ -219,9 +214,9 @@ A: เอกสารอย่างเป็นทางการและโ�
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-03  
+**ทดสอบด้วย:** Aspose.Email for Java 24.12  
+**ผู้เขียน:** Aspose  
 
 **Resources**
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)
@@ -236,12 +231,3 @@ A: เอกสารอย่างเป็นทางการและโ�
 - [How to Load and Save EML Files in Java with Aspose.Email: Complete Guide](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Read eml file java and inspect attachments with Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Convert EML to MSG Using Aspose.Email for Java: A Comprehensive Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật C# - Chuyển đổi nội dung HTML thành văn bản thuần túy
-
 
 Trong thời đại kỹ thuật số ngày nay, giao tiếp qua email đóng vai trò quan trọng trong cuộc sống cá nhân và nghề nghiệp của chúng ta. Email thường chứa nội dung định dạng HTML để trình bày tốt hơn. Tuy nhiên, có những trường hợp bạn có thể cần trích xuất văn bản thuần túy từ nội dung HTML của email. Bài viết này sẽ hướng dẫn bạn thực hiện nhiệm vụ này một cách hiệu quả bằng cách sử dụng C#, Aspose.Email và Aspose.Words cho .NET.
 
@@ -83,11 +76,3 @@ A4: Có, Aspose.Email cung cấp nhiều chức năng tự động hóa email, k
 A5: Bạn có thể khám phá tài liệu và tài nguyên API trên trang web Aspose tại [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) Và [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 Bây giờ bạn đã thành thạo nghệ thuật chuyển đổi nội dung email HTML thành văn bản thuần túy, bạn có thể nâng cao khả năng xử lý email của mình bằng C#. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

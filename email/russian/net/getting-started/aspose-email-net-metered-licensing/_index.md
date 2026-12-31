@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как реализовать измеренное лицензирование и загружать электронные письма с помощью Aspose.Email для .NET. Следуйте этому пошаговому руководству, чтобы эффективно управлять функциями электронной почты."
-"title": "Внедрение измеренного лицензирования в Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Внедрение измеренного лицензирования в Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация измеренного лицензирования в Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -174,11 +169,3 @@ Console.WriteLine("Email Subject: " + subject);
 - **Бесплатная пробная версия**: [Начните бесплатную пробную версию](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

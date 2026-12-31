@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontvangeradressen specificeren in C#
-
-
 
 Deze handleiding begeleidt u bij het specificeren van ontvangersadressen in C# met behulp van de Aspose.Email voor .NET-bibliotheek. Aspose.Email is een krachtige .NET API waarmee u met e-mailberichten en diverse e-mailgerelateerde taken kunt werken. In deze tutorial leggen we uit hoe u ontvangersadressen aan een e-mailbericht kunt toevoegen met behulp van de bibliotheek.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Voor meer informatie en geavanceerde functies van Aspose.Email voor .NET, raadpleeg de [Aspose API-referenties](https://reference.aspose.com/email/net/).
 
 Dit is het einde van de handleiding over het specificeren van ontvangersadressen in C# met behulp van Aspose.Email voor .NET. U hebt geleerd hoe u een e-mailbericht maakt, ontvangersadressen toevoegt en de e-mail verzendt met behulp van de functies van de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

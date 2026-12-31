@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và quản lý danh bạ VCF hiệu quả với Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, mã hóa, tích hợp và tối ưu hóa hiệu suất."
-"title": "Tải danh bạ VCF bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước để tích hợp dịch vụ Google"
+"title": "Tải danh bạ VCF bằng Aspose.Email cho .NET: Hướng dẫn từng bước để tích hợp dịch vụ Google"
 "url": "/vi/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải danh bạ VCF bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ Bạn có thể tải xuống bản dùng thử miễn phí để kiểm tra cá
 - **Dùng thử miễn phí**: Hãy thử các tính năng với bản dùng thử miễn phí có sẵn [đây](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời để truy cập mở rộng [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia cộng đồng và tìm kiếm sự giúp đỡ tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

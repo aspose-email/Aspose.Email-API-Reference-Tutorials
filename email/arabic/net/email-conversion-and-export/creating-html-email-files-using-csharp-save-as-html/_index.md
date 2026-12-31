@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملفات البريد الإلكتروني HTML باستخدام C# - الحفظ بتنسيق HTML
-
 
 ## مقدمة لإنشاء ملفات البريد الإلكتروني HTML
 
@@ -121,11 +114,3 @@ client.Send(message);
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 
 يمكنك استكشاف أمثلة شاملة ووثائق مفصلة حول [وثائق Aspose.Email](https://reference.aspose.com/email/net) صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

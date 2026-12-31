@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 通过 Exchange 服务器发送电子邮件
 
 ## 介绍
@@ -149,17 +144,12 @@ msg.HtmlBody = "<h1>This is an HTML body.</h1>";  // 或者，定义 HTML 主体
 - 探索使用 Aspose.Email 的日历管理等附加功能。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 它是一个强大的库，旨在处理电子邮件操作，包括通过各种协议发送和接收。
-2. **如何解决 Exchange 服务器的连接问题？**
-   - 确保您的网络设置允许连接到服务器 URL。验证身份验证凭据是否正确。
-3. **我可以在商业应用程序中使用 Aspose.Email for .NET 吗？**
-   - 是的，但请确保您拥有 Aspose 的适当许可证。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什么是 Aspose.Email for .NET？**  
+它是一个强大的库，旨在处理电子邮件操作，包括通过各种协议发送和接收。
 
-{{< /blocks/products/pf/main-container >}}
+**如何解决 Exchange 服务器的连接问题？**  
+确保您的网络设置允许连接到服务器 URL。验证身份验证凭据是否正确。
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**我可以在商业应用程序中使用 Aspose.Email for .NET 吗？**  
+是的，但请确保您拥有 Aspose 的适当许可证。

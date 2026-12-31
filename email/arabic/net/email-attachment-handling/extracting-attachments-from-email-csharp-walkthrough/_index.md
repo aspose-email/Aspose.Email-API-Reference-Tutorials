@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج المرفقات من البريد الإلكتروني - شرح C#
-
 
 ## مقدمة لاستخراج المرفقات من البريد الإلكتروني - شرح مفصل بلغة C# باستخدام Aspose.Email لـ .NET
 
@@ -122,11 +115,3 @@ foreach (Attachment attachment in message.Attachments)
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Email؟
 
 للحصول على توثيقات وأمثلة مفصلة، راجع [وثائق Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

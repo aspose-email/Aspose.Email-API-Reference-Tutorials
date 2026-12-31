@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả việc truy xuất email trong các ứng dụng .NET của bạn bằng thư viện Aspose.Email và giao thức POP3. Hướng dẫn này bao gồm thiết lập, cấu hình và các trường hợp sử dụng thực tế."
-"title": "Thu thập Email chính bằng Aspose.Email .NET & POP3&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Thu thập Email chính bằng Aspose.Email .NET & POP3: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/pop3-client-operations/mastering-email-retrieval-aspose-dotnet-pop3-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thu thập Email chính bằng Aspose.Email .NET & POP3: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -177,20 +172,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy bắt đầu v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực với máy chủ POP3 như thế nào?**
-   - Kiểm tra lại tên người dùng, mật khẩu và cài đặt máy chủ. Đảm bảo tài khoản của bạn cho phép các ứng dụng kém an toàn hơn nếu sử dụng Gmail.
+**Tôi phải xử lý lỗi xác thực với máy chủ POP3 như thế nào?**  
+Kiểm tra lại tên người dùng, mật khẩu và cài đặt máy chủ. Đảm bảo tài khoản của bạn cho phép các ứng dụng kém an toàn hơn nếu sử dụng Gmail.
 
-2. **Tôi có thể sử dụng Aspose.Email cho .NET trên bất kỳ nền tảng nào không?**
-   - Có, nó hỗ trợ nhiều nền tảng khác nhau bao gồm Windows, Linux và macOS.
+**Tôi có thể sử dụng Aspose.Email cho .NET trên bất kỳ nền tảng nào không?**  
+Có, nó hỗ trợ nhiều nền tảng khác nhau bao gồm Windows, Linux và macOS.
 
-3. **Sử dụng POP3 thay vì IMAP có tác động gì tới vấn đề bảo mật?**
-   - POP3 thường tải email xuống thiết bị cục bộ, kém an toàn hơn nếu không được quản lý đúng cách so với IMAP lưu trữ email trên máy chủ.
+**Sử dụng POP3 thay vì IMAP có tác động gì tới vấn đề bảo mật?**  
+POP3 thường tải email xuống thiết bị cục bộ, kém an toàn hơn nếu không được quản lý đúng cách so với IMAP lưu trữ email trên máy chủ.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
 
-5. **Một số vấn đề thường gặp khi cấu hình Pop3Client là gì?**
-   - Các vấn đề thường gặp bao gồm cài đặt máy chủ không đúng, hạn chế tường lửa hoặc sử dụng thông tin đăng nhập đã lỗi thời.
+**Một số vấn đề thường gặp khi cấu hình Pop3Client là gì?**  
+Các vấn đề thường gặp bao gồm cài đặt máy chủ không đúng, hạn chế tường lửa hoặc sử dụng thông tin đăng nhập đã lỗi thời.
 
 ## Tài nguyên
 
@@ -200,11 +195,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy bắt đầu v
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

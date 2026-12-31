@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 設定 SMTP 用戶端和轉送電子郵件的綜合指南
 
 ## 介紹
@@ -147,16 +142,21 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 準備好實施這些解決方案了嗎？首先設定您的環境，然後深入了解 Aspose.Email 的各種可能性！
 
 ## 常見問題部分
-1. **SMTP 在電子郵件設定中用於什麼？**
-   - SMTP（簡單郵件傳輸協定）用於跨網路傳送電子郵件，確保從寄件者到收件者的安全傳送。
-2. **如何解決 Aspose.Email 的身份驗證問題？**
-   - 仔細檢查您的使用者名稱和密碼是否正確。驗證伺服器是否需要特定的安全選項或連接埠。
-3. **Aspose.Email 可以處理轉送訊息中的附件嗎？**
-   - 是的，Aspose.Email 支援在轉發操作期間無縫管理電子郵件附件。
-4. **SecurityOptions.SSLExplicit 在 SMTP 設定中扮演什麼角色？**
-   - 它指定 SSL 加密應由客戶端明確啟動，以確保與伺服器的安全通訊。
-5. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 請求臨時許可證，以延長存取權限，不受評估限制。
+
+**SMTP 在電子郵件設定中用於什麼？**  
+SMTP（簡單郵件傳輸協定）用於跨網路傳送電子郵件，確保從寄件者到收件者的安全傳送。
+
+**如何解決 Aspose.Email 的身份驗證問題？**  
+仔細檢查您的使用者名稱和密碼是否正確。驗證伺服器是否需要特定的安全選項或連接埠。
+
+**Aspose.Email 可以處理轉送訊息中的附件嗎？**  
+是的，Aspose.Email 支援在轉發操作期間無縫管理電子郵件附件。
+
+**SecurityOptions.SSLExplicit 在 SMTP 設定中扮演什麼角色？**  
+它指定 SSL 加密應由客戶端明確啟動，以確保與伺服器的安全通訊。
+
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/temporary-license/) 請求臨時許可證，以延長存取權限，不受評估限制。
 
 ## 資源
 - **文件**： [Aspose Email Java 參考](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 - **免費試用**： [30天免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

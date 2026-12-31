@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Send Emails with Delivery Notifications Using Aspose.Email .NET
 
 ## Introduction
@@ -197,11 +192,3 @@ A5: There's no inherent limit within the library, but be mindful of your SMTP se
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 We hope you found this tutorial insightful. Happy coding, and don't hesitate to explore further functionalities offered by Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

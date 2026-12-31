@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何有效地将 EML 文件导入 MailMessage 对象并使用 Aspose.Email for .NET 配置 SMTP 客户端，从而简化电子邮件管理任务。"
-"title": "掌握.NET中的电子邮件管理&#58;导入EML文件并使用Aspose.Email配置SMTP"
+"title": "掌握.NET中的电子邮件管理:导入EML文件并使用Aspose.Email配置SMTP"
 "url": "/zh/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握.NET中的电子邮件管理：导入EML文件并使用Aspose.Email配置SMTP
 
 ## 介绍
@@ -161,11 +156,3 @@ A5：当然。 `MailMessage` 类提供编辑主题行、收件人、正文内容
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 本指南提供了使用 Aspose.Email for .NET 管理电子邮件文件和配置 SMTP 客户端所需的所有工具和信息。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

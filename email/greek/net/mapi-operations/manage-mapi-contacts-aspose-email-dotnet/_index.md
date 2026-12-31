@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και διαχείριση επαφών MAPI με το Aspose.Email για .NET: Οδηγός προγραμματιστή
 
 ## Εισαγωγή
@@ -227,11 +222,3 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε τις λειτουργίες δωρεάν ή ζητήστε μια προσωρινή άδεια χρήσης στη διεύθυνση [Λήψεις Aspose](https://releases.aspose.com/email/net/). 
 
 Κάνε το πρώτο βήμα σήμερα,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

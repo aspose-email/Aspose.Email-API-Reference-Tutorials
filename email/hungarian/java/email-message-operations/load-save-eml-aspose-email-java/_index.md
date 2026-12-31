@@ -75,10 +75,6 @@ url: /hu/java/email-message-operations/load-save-eml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk eml fájlokat Java-ban az Aspose.Email segítségével
 
 ## Bevezetés
@@ -261,20 +257,12 @@ A: Igen, de ügyeljen arra, hogy minden szál a saját `MailMessage` példányá
 
 Fedezze fel ezeket az erőforrásokat, és vegye fel a kapcsolatot a támogatással, ha szüksége van segítségre. Boldog kódolást!
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-21  
+**Tesztelve:** Aspose.Email 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan töltsünk be EML-t az Aspose.Email for Java segítségével: Legjobb gyakorlatok](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [EML konvertálása MSG-re az Aspose.Email for Java‑val – Lépésről lépésre útmutató](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Beágyazott üzenetek megőrzése EML fájlokban az Aspose.Email for Java segítségével](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

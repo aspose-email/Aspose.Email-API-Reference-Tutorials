@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ईमेल हेडर हेरफेर
-
 
 ## परिचय
 
@@ -41,11 +34,3 @@
 .NET के लिए Aspose.Email का उपयोग करके C# में ईमेल हेडर निकालने का तरीका जानें। कुशल ईमेल विश्लेषण के लिए स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका। 
 ### [C# में कस्टम हेडर निर्दिष्ट करना](./specifying-custom-headers-in-csharp/)
 ईमेल संचार को बेहतर बनाने के लिए Aspose.Email for .NET का उपयोग करके C# में कस्टम हेडर निर्दिष्ट करना सीखें। यह चरण-दर-चरण मार्गदर्शिका बेहतर जुड़ाव के लिए वैयक्तिकृत ईमेल हेडर बनाने में अंतर्दृष्टि प्रदान करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

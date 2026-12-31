@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 C# 中使用 Aspose.Email 和 SMTP 發送大量電子郵件
 
 有效率地大量發送郵件，對於企業、行銷人員和開發者來說都意義非凡。無論您是聯絡客戶、發送新聞通訊，或是管理大規模溝通，合適的工具都能帶來顯著的提升。本教學將引導您使用 Aspose.Email for .NET，透過 SMTP 用戶端批次傳送多封郵件。
@@ -199,11 +194,3 @@ catch (Exception ex)
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 透過學習本教程，您現在可以使用 Aspose.Email for .NET 實現強大的大量電子郵件解決方案。祝您電子郵件收發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik: wysyłanie wiadomości e-mail programowo w .NET przy użyciu Aspose.Email
 
 ## Wstęp
@@ -163,11 +158,3 @@ A5: Oczywiście! Aspose.Email jest kompatybilny z .NET Frameworks używanymi w r
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu przewodnikowi jesteś na dobrej drodze do opanowania funkcji poczty e-mail w aplikacjach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать Google OAuth и обновить контакты Gmail с помощью Aspose.Email для .NET. Это руководство охватывает аутентификацию, управление токенами и обновления контактов."
-"title": "Интеграция Google OAuth и контактов Gmail с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Интеграция Google OAuth и контактов Gmail с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/google-services-integration/google-oauth-gmail-contacts-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Интеграция Google OAuth и контактов Gmail с помощью Aspose.Email для .NET
 
 ## Введение
@@ -177,11 +172,3 @@ A5: Исследуйте [Документация Aspose](https://reference.asp
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы сможете эффективно интегрировать получение токенов OAuth и обновления контактов Gmail в свои приложения .NET с помощью Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

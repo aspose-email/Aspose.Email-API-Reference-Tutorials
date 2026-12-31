@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan pengelolaan email dengan menghubungkan ke server Exchange menggunakan Aspose.Email untuk .NET. Sederhanakan alur kerja Anda dengan membuat aturan kotak masuk dengan mudah."
-"title": "Otomatiskan Manajemen Email&#58; Hubungkan ke Exchange Server dengan Aspose.Email untuk .NET dan Buat Aturan Kotak Masuk"
+"title": "Otomatiskan Manajemen Email: Hubungkan ke Exchange Server dengan Aspose.Email untuk .NET dan Buat Aturan Kotak Masuk"
 "url": "/id/net/exchange-server-integration/connect-exchange-server-aspose-email-net-inbox-rules/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Manajemen Email: Hubungkan ke Exchange Server dengan Aspose.Email untuk .NET
 
 **Otomatisasi tugas email dengan lancar di server Exchange Anda menggunakan Aspose.Email untuk .NET dan buat aturan kotak masuk untuk meningkatkan produktivitas.**
@@ -151,16 +146,21 @@ Jelajahi lebih jauh dengan menyesuaikan aturan berdasarkan kondisi yang lebih ko
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini di lingkungan Anda untuk melihat manfaatnya secara langsung!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang memungkinkan tugas manajemen email termasuk mengirim, menerima, dan mengatur email melalui server Exchange.
-2. **Dapatkah saya terhubung ke server Exchange mana pun menggunakan metode ini?**
-   - Ya, selama Anda memiliki kredensial dan URL yang benar.
-3. **Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke server?**
-   - Periksa kembali nama pengguna, kata sandi, domain, dan konektivitas jaringan Anda.
-4. **Apa saja masalah umum saat pembuatan aturan?**
-   - Pastikan ID folder ada; verifikasi bahwa kondisi telah disiapkan dengan benar menurut konten email atau pengirim.
-5. **Apakah ada batasan jumlah aturan yang dapat saya buat?**
-   - Meskipun Aspose.Email tidak memberlakukan batasan, periksa kebijakan server Exchange Anda untuk mengetahui adanya batasan apa pun.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang memungkinkan tugas manajemen email termasuk mengirim, menerima, dan mengatur email melalui server Exchange.
+
+**Dapatkah saya terhubung ke server Exchange mana pun menggunakan metode ini?**  
+Ya, selama Anda memiliki kredensial dan URL yang benar.
+
+**Bagaimana cara menangani kesalahan autentikasi saat menghubungkan ke server?**  
+Periksa kembali nama pengguna, kata sandi, domain, dan konektivitas jaringan Anda.
+
+**Apa saja masalah umum saat pembuatan aturan?**  
+Pastikan ID folder ada; verifikasi bahwa kondisi telah disiapkan dengan benar menurut konten email atau pengirim.
+
+**Apakah ada batasan jumlah aturan yang dapat saya buat?**  
+Meskipun Aspose.Email tidak memberlakukan batasan, periksa kebijakan server Exchange Anda untuk mengetahui adanya batasan apa pun.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -171,11 +171,3 @@ Jelajahi lebih jauh dengan menyesuaikan aturan berdasarkan kondisi yang lebih ko
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Memanfaatkan Aspose.Email untuk .NET dapat mengubah cara Anda mengelola server Exchange, menjadikannya alat yang hebat dalam gudang pengembangan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

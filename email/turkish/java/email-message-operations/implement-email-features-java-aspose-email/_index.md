@@ -53,11 +53,6 @@ url: /tr/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email Kullanarak E-posta Gönderme
 
 ## Giriş
@@ -208,12 +203,3 @@ C: Ağ güvenlik duvarı kurallarını doğrulayın, SMTP port erişilebilirliğ
 - [Aspose.Email for Java'da Ustalık: E-posta Otomasyonu ve SMTP İstemci İşlemleri İçin Kapsamlı Rehber](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Aspose.Email for Java ile Exchange Server Üzerinden E-posta Gönderme: Kapsamlı Rehber](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Aspose.Email for Java ile Oylama Seçenekli E-posta Gönderme: Kapsamlı Rehber](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

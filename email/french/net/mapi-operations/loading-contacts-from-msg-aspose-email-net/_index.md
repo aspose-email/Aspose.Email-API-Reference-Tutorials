@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger des contacts à partir de fichiers MSG avec Aspose.Email pour .NET
 
 ## Introduction
@@ -121,16 +116,21 @@ Vous devriez maintenant maîtriser le chargement de contacts à partir de fichie
 Prêt à optimiser les fonctionnalités de votre application ? Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante pour gérer les messages électroniques et les éléments associés dans les applications .NET.
-2. **Puis-je utiliser Aspose.Email gratuitement ?**
-   - Vous pouvez commencer par un essai gratuit pour tester ses fonctionnalités, mais vous aurez besoin d'une licence pour une utilisation continue.
-3. **Comment gérer efficacement les fichiers MSG volumineux ?**
-   - Utilisez le traitement par lots et les opérations asynchrones pour gérer efficacement les performances.
-4. **Quels sont les problèmes courants lors du chargement de fichiers MSG ?**
-   - Assurez-vous que le chemin du fichier est correct et qu'Aspose.Email pour .NET est correctement configuré avec une licence valide.
-5. **Puis-je convertir d’autres types de fichiers de courrier électronique à l’aide d’Aspose.Email ?**
-   - Oui, Aspose.Email prend en charge divers formats tels que EML, PST, etc.
+
+**À quoi sert Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque puissante pour gérer les messages électroniques et les éléments associés dans les applications .NET.
+
+**Puis-je utiliser Aspose.Email gratuitement ?**  
+Vous pouvez commencer par un essai gratuit pour tester ses fonctionnalités, mais vous aurez besoin d'une licence pour une utilisation continue.
+
+**Comment gérer efficacement les fichiers MSG volumineux ?**  
+Utilisez le traitement par lots et les opérations asynchrones pour gérer efficacement les performances.
+
+**Quels sont les problèmes courants lors du chargement de fichiers MSG ?**  
+Assurez-vous que le chemin du fichier est correct et qu'Aspose.Email pour .NET est correctement configuré avec une licence valide.
+
+**Puis-je convertir d’autres types de fichiers de courrier électronique à l’aide d’Aspose.Email ?**  
+Oui, Aspose.Email prend en charge divers formats tels que EML, PST, etc.
 
 ## Ressources
 - [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -141,11 +141,3 @@ Prêt à optimiser les fonctionnalités de votre application ? Essayez cette so
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide complet, vous serez parfaitement équipé pour intégrer Aspose.Email pour .NET à vos applications et exploiter pleinement ses fonctionnalités. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

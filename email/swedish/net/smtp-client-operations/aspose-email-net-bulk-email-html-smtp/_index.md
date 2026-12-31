@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra massutskick av e-post med Aspose.Email för .NET: HTML- och SMTP-integration
 
 ## Introduktion
@@ -163,16 +158,20 @@ Genom att följa den här guiden har du lärt dig hur du effektivt använder Asp
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek som låter utvecklare skapa, manipulera och skicka e-postmeddelanden programmatiskt.
-2. **Kan jag använda Aspose.Email gratis?**
-   - Ja, börja med en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
-3. **Hur anpassar jag HTML-texten i ett e-postmeddelande?**
-   - Använd platshållare i ditt HTML-innehåll och sammanfoga dem dynamiskt med hjälp av Aspose.Emails mallmotor.
-4. **Vilka är vanliga SMTP-fel, och hur kan jag felsöka dem?**
-   - Problemen innefattar ofta felaktiga inloggningsuppgifter eller serverkonfigurationer. Se till att alla inställningar är korrekta och kontakta [SMTP-felsökningsguider](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Är det möjligt att skicka e-postmeddelanden asynkront?**
-   - Ja, implementera asynkrona mönster för bättre prestanda vid massutskick av e-post.
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek som låter utvecklare skapa, manipulera och skicka e-postmeddelanden programmatiskt.
+
+**Kan jag använda Aspose.Email gratis?**  
+Ja, börja med en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
+
+**Hur anpassar jag HTML-texten i ett e-postmeddelande?**  
+Använd platshållare i ditt HTML-innehåll och sammanfoga dem dynamiskt med hjälp av Aspose.Emails mallmotor.
+
+**Vilka är vanliga SMTP-fel, och hur kan jag felsöka dem?**  
+Problemen innefattar ofta felaktiga inloggningsuppgifter eller serverkonfigurationer. Se till att alla inställningar är korrekta och kontakta [SMTP-felsökningsguider](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Är det möjligt att skicka e-postmeddelanden asynkront?**  
+Ja, implementera asynkrona mönster för bättre prestanda vid massutskick av e-post.
 
 ## Resurser
 
@@ -182,11 +181,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt använder Asp
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

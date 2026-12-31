@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 매일 반복되는 MapiTask를 만드는 방법 | 단계별 가이드
 
 ## 소개
@@ -138,16 +133,21 @@ CRM 도구 등 다른 시스템과 통합하면 작업 관리 워크플로를 �
 실력을 한 단계 더 발전시킬 준비가 되셨나요? 오늘 이 개념들을 프로젝트에 직접 적용해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET은 무엇에 사용되나요?**
-   - .NET 애플리케이션에서 이메일, 일정 및 작업 관련 작업을 프로그래밍 방식으로 처리하기 위한 포괄적인 라이브러리입니다.
-2. **매일 외에 다른 반복 패턴을 설정할 수 있나요?**
-   - 예, 다음을 사용하여 주간, 월간 또는 사용자 정의 반복 패턴을 구성할 수 있습니다. `MapiCalendarRecurrencePatternType`.
-3. **.msg 이외의 형식으로 작업을 저장할 수 있나요?**
-   - Aspose.Email은 다양한 형식을 지원합니다. [작업 저장 형식](https://reference.aspose.com/email/net/) 더 많은 옵션을 보려면.
-4. **작업을 저장하는 동안 예외를 어떻게 처리합니까?**
-   - 오류를 우아하게 관리하려면 작업 저장 논리를 중심으로 try-catch 블록을 구현하세요.
-5. **Aspose.Email의 임시 라이선스는 어디서 받을 수 있나요?**
-   - 방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
+
+**Aspose.Email for .NET은 무엇에 사용되나요?**  
+.NET 애플리케이션에서 이메일, 일정 및 작업 관련 작업을 프로그래밍 방식으로 처리하기 위한 포괄적인 라이브러리입니다.
+
+**매일 외에 다른 반복 패턴을 설정할 수 있나요?**  
+예, 다음을 사용하여 주간, 월간 또는 사용자 정의 반복 패턴을 구성할 수 있습니다. `MapiCalendarRecurrencePatternType`.
+
+**.msg 이외의 형식으로 작업을 저장할 수 있나요?**  
+Aspose.Email은 다양한 형식을 지원합니다. [작업 저장 형식](https://reference.aspose.com/email/net/) 더 많은 옵션을 보려면.
+
+**작업을 저장하는 동안 예외를 어떻게 처리합니까?**  
+오류를 우아하게 관리하려면 작업 저장 논리를 중심으로 try-catch 블록을 구현하세요.
+
+**Aspose.Email의 임시 라이선스는 어디서 받을 수 있나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ CRM 도구 등 다른 시스템과 통합하면 작업 관리 워크플로를 �
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

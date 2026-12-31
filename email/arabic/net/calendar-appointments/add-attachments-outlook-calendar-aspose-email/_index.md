@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة مرفقات إلى أحداث تقويم Outlook باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -168,11 +163,3 @@ foreach (var file in Directory.GetFiles(dataDir))
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد للحصول على الدعم والمعلومات الإضافية أثناء تنفيذ هذا الحل في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

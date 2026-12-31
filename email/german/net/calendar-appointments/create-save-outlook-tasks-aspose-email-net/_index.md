@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und speichern Sie Outlook-Aufgaben mit Aspose.Email für .NET
 
 ## Einführung
@@ -152,16 +147,21 @@ In dieser Anleitung haben wir untersucht, wie Sie Outlook-Aufgaben mit Aspose.Em
 **Handlungsaufforderung:** Versuchen Sie noch heute, die Lösung in Ihrem Projekt zu implementieren und erleben Sie eine optimierte Aufgabenautomatisierung!
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit Aspose.Email für .NET?**
-   - Installieren Sie die Bibliothek über NuGet, initialisieren Sie sie in Ihrem Projekt und erkunden Sie deren [Dokumentation](https://reference.aspose.com/email/net/).
-2. **Welche Lizenzierungsoptionen gibt es für Aspose.Email?**
-   - Die Optionen reichen von kostenlosen Testversionen über temporäre Lizenzen bis hin zu Abonnements. Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) für Details.
-3. **Kann ich Aspose.Email in andere Systeme integrieren?**
-   - Ja, es bietet umfassende Unterstützung für die Integration mit verschiedenen E-Mail-Clients und -Systemen.
-4. **Wie gehe ich mit Fehlern beim Speichern von Aufgaben um?**
-   - Stellen Sie sicher, dass die Pfade korrekt sind und überprüfen Sie die Dateiberechtigungen. Weitere Informationen finden Sie im [Support-Forum](https://forum.aspose.com/c/email/10) um Hilfe.
-5. **Was muss ich für eine optimale Leistung beachten?**
-   - Verwalten Sie Ressourcen effizient, verwenden Sie asynchrone Methoden und befolgen Sie die .NET-Praktiken zur Speicherverwaltung.
+
+**Wie beginne ich mit Aspose.Email für .NET?**  
+Installieren Sie die Bibliothek über NuGet, initialisieren Sie sie in Ihrem Projekt und erkunden Sie deren [Dokumentation](https://reference.aspose.com/email/net/).
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Email?**  
+Die Optionen reichen von kostenlosen Testversionen über temporäre Lizenzen bis hin zu Abonnements. Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) für Details.
+
+**Kann ich Aspose.Email in andere Systeme integrieren?**  
+Ja, es bietet umfassende Unterstützung für die Integration mit verschiedenen E-Mail-Clients und -Systemen.
+
+**Wie gehe ich mit Fehlern beim Speichern von Aufgaben um?**  
+Stellen Sie sicher, dass die Pfade korrekt sind und überprüfen Sie die Dateiberechtigungen. Weitere Informationen finden Sie im [Support-Forum](https://forum.aspose.com/c/email/10) um Hilfe.
+
+**Was muss ich für eine optimale Leistung beachten?**  
+Verwalten Sie Ressourcen effizient, verwenden Sie asynchrone Methoden und befolgen Sie die .NET-Praktiken zur Speicherverwaltung.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Email für .NET Dokumentation](https://reference.aspose.com/email/net/)
@@ -172,11 +172,3 @@ In dieser Anleitung haben wir untersucht, wie Sie Outlook-Aufgaben mit Aspose.Em
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Mit diesen Ressourcen sind Sie bereit, die Leistungsfähigkeit von Aspose.Email für .NET in Ihren Aufgabenverwaltungs-Workflows zu nutzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

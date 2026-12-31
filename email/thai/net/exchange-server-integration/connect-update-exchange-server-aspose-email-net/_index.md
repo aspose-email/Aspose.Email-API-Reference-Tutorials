@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเชื่อมต่อและอัปเดตการกำหนดค่าผู้ใช้บน Microsoft Exchange Server โดยใช้ Aspose.Email สำหรับ .NET เพื่อเพิ่มความสามารถในการจัดการอีเมลของแอปพลิเคชันของคุณ"
-"title": "วิธีเชื่อมต่อและอัปเดตการกำหนดค่า Exchange Server โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีเชื่อมต่อและอัปเดตการกำหนดค่า Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/connect-update-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเชื่อมต่อและอัปเดตการกำหนดค่าเซิร์ฟเวอร์ Exchange ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -72,11 +67,4 @@ using System.Net;
 using Aspose.Email.Clients.Exchange.WebService;
 
 // เริ่มต้นข้อมูลรับรองเครือข่าย\NetworkCredential credentials = new NetworkCredential("username@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

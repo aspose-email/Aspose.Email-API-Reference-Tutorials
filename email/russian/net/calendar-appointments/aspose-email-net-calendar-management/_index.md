@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять календарями с помощью Aspose.Email .NET. В этом руководстве рассматривается подключение к EWS, делегирование прав доступа и отправка приглашений на совместное использование календаря."
-"title": "Мастер управления календарем с помощью Aspose.Email .NET&#58; Подключайте, делегируйте и делитесь календарями с помощью EWS"
+"title": "Мастер управления календарем с помощью Aspose.Email .NET: Подключайте, делегируйте и делитесь календарями с помощью EWS"
 "url": "/ru/net/calendar-appointments/aspose-email-net-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер управления календарем с Aspose.Email .NET: подключение, делегирование и совместное использование календарей с помощью EWS
 
 ## Введение
@@ -197,11 +192,3 @@ A: Проверьте URL-адрес службы, проверьте учетн
 - **Форум поддержки**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к оптимизации управления календарем с помощью Aspose.Email .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

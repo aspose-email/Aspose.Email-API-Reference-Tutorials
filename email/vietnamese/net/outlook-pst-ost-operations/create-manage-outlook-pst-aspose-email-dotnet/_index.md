@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, sửa đổi và quản lý tệp PST của Microsoft Outlook bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến các hoạt động nâng cao."
-"title": "Cách tạo và quản lý tệp PST của Outlook bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và quản lý tệp PST của Outlook bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/create-manage-outlook-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và quản lý tệp PST của Outlook bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -158,20 +153,20 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các côn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tệp PST là gì?**
-   - Tệp PST là Bảng lưu trữ cá nhân của Microsoft Outlook, được sử dụng để lưu trữ các bản sao của tin nhắn, sự kiện lịch và các mục khác.
+**Tệp PST là gì?**  
+Tệp PST là Bảng lưu trữ cá nhân của Microsoft Outlook, được sử dụng để lưu trữ các bản sao của tin nhắn, sự kiện lịch và các mục khác.
 
-2. **Làm thế nào tôi có thể xử lý các tệp PST lớn một cách hiệu quả bằng Aspose.Email?**
-   - Hãy cân nhắc sử dụng xử lý hàng loạt và cấu trúc dữ liệu hiệu quả để tối ưu hóa hiệu suất.
+**Làm thế nào tôi có thể xử lý các tệp PST lớn một cách hiệu quả bằng Aspose.Email?**  
+Hãy cân nhắc sử dụng xử lý hàng loạt và cấu trúc dữ liệu hiệu quả để tối ưu hóa hiệu suất.
 
-3. **Tôi có thể thêm tệp đính kèm vào email trong tệp PST không?**
-   - Có, bạn có thể sử dụng `MapiMessage` phương pháp đính kèm tệp khi thêm tin nhắn.
+**Tôi có thể thêm tệp đính kèm vào email trong tệp PST không?**  
+Có, bạn có thể sử dụng `MapiMessage` phương pháp đính kèm tệp khi thêm tin nhắn.
 
-4. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   - Tiếp tục thử nghiệm với phiên bản dùng thử miễn phí có giới hạn và cân nhắc mua giấy phép mở rộng để truy cập không bị gián đoạn.
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Tiếp tục thử nghiệm với phiên bản dùng thử miễn phí có giới hạn và cân nhắc mua giấy phép mở rộng để truy cập không bị gián đoạn.
 
-5. **Làm thế nào để di chuyển dữ liệu từ tệp PST này sang tệp PST khác?**
-   - Tải cả tệp PST nguồn và đích, sau đó chuyển các mục bằng phương pháp API của Aspose.Email.
+**Làm thế nào để di chuyển dữ liệu từ tệp PST này sang tệp PST khác?**  
+Tải cả tệp PST nguồn và đích, sau đó chuyển các mục bằng phương pháp API của Aspose.Email.
 
 ## Tài nguyên
 
@@ -183,11 +178,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các côn
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để bắt đầu tạo và quản lý tệp PST bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

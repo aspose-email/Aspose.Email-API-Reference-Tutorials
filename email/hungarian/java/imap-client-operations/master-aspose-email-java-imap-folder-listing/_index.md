@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email elsajátítása Java-ban: IMAP kapcsolatok és mappalisták
 
 **Engedd szabadjára az e-mail-kezelés teljes potenciálját az Aspose.Email for Java segítségével**
@@ -162,16 +157,20 @@ Készen állsz a kihívásra? Kezdj bele még ma!
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az IMAP-kapcsolat időtúllépéseit?**
-   - Növelje az időtúllépési beállításokat a `ImapClient` ha szükséges.
-2. **Használhatom az Aspose.Emailt nagyméretű e-mail-feldolgozáshoz?**
-   - Igen, de vegye figyelembe a teljesítményoptimalizálást és a memóriakezelési gyakorlatokat.
-3. **Van mód e-mailek szűrésére tárgy vagy feladó szerint az Aspose.Email használatával?**
-   - Használja a következőben elérhető keresési feltételeket: `ImapClient` szűréshez.
-4. **Hogyan kezeljem az SSL/TLS kézfogási hibákat?**
-   - Győződjön meg arról, hogy a szerver támogatja a szükséges protokollokat, és ellenőrizze a biztonsági tanúsítvány érvényességét.
-5. **Melyek az IMAP-kiszolgálók hitelesítési hibáinak gyakori okai?**
-   - A helytelen hitelesítő adatok vagy az alkalmazásspecifikus jelszavakat igénylő fiókbeállítások hibákat okozhatnak.
+**Hogyan kezeljem az IMAP-kapcsolat időtúllépéseit?**  
+Növelje az időtúllépési beállításokat a `ImapClient` ha szükséges.
+
+**Használhatom az Aspose.Emailt nagyméretű e-mail-feldolgozáshoz?**  
+Igen, de vegye figyelembe a teljesítményoptimalizálást és a memóriakezelési gyakorlatokat.
+
+**Van mód e-mailek szűrésére tárgy vagy feladó szerint az Aspose.Email használatával?**  
+Használja a következőben elérhető keresési feltételeket: `ImapClient` szűréshez.
+
+**Hogyan kezeljem az SSL/TLS kézfogási hibákat?**  
+Győződjön meg arról, hogy a szerver támogatja a szükséges protokollokat, és ellenőrizze a biztonsági tanúsítvány érvényességét.
+
+**Melyek az IMAP-kiszolgálók hitelesítési hibáinak gyakori okai?**  
+A helytelen hitelesítő adatok vagy az alkalmazásspecifikus jelszavakat igénylő fiókbeállítások hibákat okozhatnak.
 
 ## Erőforrás
 - [Aspose.Email Java dokumentáció](https://reference.aspose.com/email/java/)
@@ -180,11 +179,3 @@ Készen állsz a kihívásra? Kezdj bele még ma!
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

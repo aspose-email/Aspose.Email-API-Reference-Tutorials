@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 IMAP 서버에 연결하고 모니터링하는 방법을 알아보세요. 이 가이드에서는 연결, 실시간 모니터링, SMTP를 통한 이메일 전송 등에 대해 다룹니다."
-"title": "Aspose.Email for .NET&#58; IMAP 서버 연결 및 모니터링 - 종합 가이드"
+"title": "Aspose.Email for .NET: IMAP 서버 연결 및 모니터링 - 종합 가이드"
 "url": "/ko/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email: IMAP 서버 연결 및 모니터링 - 종합 가이드
 
 ## 소개
@@ -186,20 +181,20 @@ manualResetEvent.WaitOne(5000); // 모든 이벤트가 처리되었는지 확인
 
 ## FAQ 섹션
 
-**질문 1: Aspose.Email에서 연결 오류를 어떻게 처리하나요?**
-- 서버 주소와 사용자 인증 정보가 올바른지 확인하세요. 연결 로직 주변에 try-catch 블록을 구현하여 예외를 원활하게 처리하세요.
+**질문 1: Aspose.Email에서 연결 오류를 어떻게 처리하나요?**  
+서버 주소와 사용자 인증 정보가 올바른지 확인하세요. 연결 로직 주변에 try-catch 블록을 구현하여 예외를 원활하게 처리하세요.
 
-**질문 2: 여러 개의 IMAP 폴더를 동시에 모니터링할 수 있나요?**
-- 네, 전화를 걸어 다양한 폴더 모니터링을 시작할 수 있습니다. `StartMonitoring` 각 폴더마다.
+**질문 2: 여러 개의 IMAP 폴더를 동시에 모니터링할 수 있나요?**  
+네, 전화를 걸어 다양한 폴더 모니터링을 시작할 수 있습니다. `StartMonitoring` 각 폴더마다.
 
-**질문 3: 내 신청서가 즉시 이메일 알림을 받지 못하면 어떻게 되나요?**
-- 네트워크 연결을 확인하고 서버가 IDLE과 같은 실시간 알림 프로토콜을 지원하는지 확인하세요.
+**질문 3: 내 신청서가 즉시 이메일 알림을 받지 못하면 어떻게 되나요?**  
+네트워크 연결을 확인하고 서버가 IDLE과 같은 실시간 알림 프로토콜을 지원하는지 확인하세요.
 
-**질문 4: Aspose.Email을 사용하여 SMTP 연결을 보호하려면 어떻게 해야 하나요?**
-- 사용 가능한 SSL/TLS 설정을 사용하세요. `SmtpClient` 통신 보안을 위한 구성.
+**질문 4: Aspose.Email을 사용하여 SMTP 연결을 보호하려면 어떻게 해야 하나요?**  
+사용 가능한 SSL/TLS 설정을 사용하세요. `SmtpClient` 통신 보안을 위한 구성.
 
-**질문 5: 이메일 모니터링을 일시적으로 중단할 수 있는 방법이 있나요?**
-- 직접 지원되지는 않지만 필요에 따라 모니터링을 중지하고 다시 시작할 수 있습니다. `StopMonitoring` 그리고 `StartMonitoring`.
+**질문 5: 이메일 모니터링을 일시적으로 중단할 수 있는 방법이 있나요?**  
+직접 지원되지는 않지만 필요에 따라 모니터링을 중지하고 다시 시작할 수 있습니다. `StopMonitoring` 그리고 `StartMonitoring`.
 
 ## 자원
 
@@ -213,11 +208,3 @@ Aspose.Email for .NET에 대한 자세한 정보와 리소스는 다음과 같�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 다음 단계로 나아가 오늘 Aspose.Email for .NET으로 강력한 이메일 솔루션 구축을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

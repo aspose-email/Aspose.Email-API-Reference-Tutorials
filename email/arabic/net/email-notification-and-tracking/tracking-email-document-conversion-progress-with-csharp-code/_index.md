@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع تقدم تحويل مستندات البريد الإلكتروني باستخدام كود C#
-
 
 في عصرنا الرقمي، يلعب التواصل عبر البريد الإلكتروني دورًا محوريًا في المجالين الشخصي والمهني. بصفتك مبرمجًا، ربما واجهتَ الحاجة إلى التعامل مع رسائل البريد الإلكتروني وتعديلها برمجيًا. من المهام الشائعة متابعة عملية تحويل مستندات البريد الإلكتروني، وفي هذه المقالة، سنرشدك خلال العملية خطوة بخطوة باستخدام C# وAspose.Email لـ .NET.
 
@@ -90,7 +83,6 @@ msg.Save(ms, opt);
 
 لمزيد من المعلومات والوثائق التفصيلية، قم بزيارة [مرجع Aspose.Email لـ .NET API](https://reference.aspose.com/email/net/).
 
-
 ## الأسئلة الشائعة
 
 ### ما هو Aspose.Email لـ .NET؟
@@ -109,11 +101,3 @@ Aspose.Email لـ .NET مكتبة فعّالة للتعامل مع رسائل ا
 يمكنك استكشاف [مرجع Aspose.Email لـ .NET API](https://reference.aspose.com/email/net/) للحصول على دروس تعليمية وأمثلة ووثائق مفصلة.
 
 الآن، أنت جاهز تمامًا لإدارة عملية تحويل مستندات البريد الإلكتروني في تطبيقات C# بثقة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

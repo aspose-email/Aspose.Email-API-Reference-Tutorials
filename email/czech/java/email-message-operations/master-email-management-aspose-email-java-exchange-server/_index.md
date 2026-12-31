@@ -80,10 +80,6 @@ url: /cs/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mistrovská správa e‑mailů s Aspose.Email pro Java na Exchange Serveru
 
 V moderních podnikových prostředích je **exchange web services java** páteří pro programový přístup k Microsoft Exchange. Použití Aspose.Email pro Java vám umožní obejít surové SOAP volání a poskytuje čisté, typově bezpečné API pro automatizaci operací poštovní schránky, jako je vytváření, přidávání a načítání zpráv.
@@ -255,9 +251,9 @@ Podle tohoto průvodce nyní víte **jak používat exchange web services java**
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-17  
+**Testováno s:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ```xml
     <dependency>
@@ -266,18 +262,10 @@ Podle tohoto průvodce nyní víte **jak používat exchange web services java**
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## Související tutoriály
 
 - [How to Connect to Exchange Server using Aspose.Email in Java: Step-by-Step Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Efficiently Connect and List Exchange Messages Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [How to Download Emails from Exchange Server Using Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

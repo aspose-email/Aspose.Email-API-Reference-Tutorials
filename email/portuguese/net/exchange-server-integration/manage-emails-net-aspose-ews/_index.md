@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar e-mails no .NET usando Aspose.Email EWS: um guia completo para integração com o Exchange Server
 
 ## Introdução
@@ -165,20 +160,20 @@ Este tutorial guiou você na conexão com um Exchange Server, na criação e ane
 
 ## Seção de perguntas frequentes
 
-1. **O que é o Exchange Web Services (EWS)?**
-   - O EWS fornece acesso programático às funcionalidades do Exchange Server, permitindo a interação com e-mails, calendários, contatos, etc.
+**O que é o Exchange Web Services (EWS)?**  
+O EWS fornece acesso programático às funcionalidades do Exchange Server, permitindo a interação com e-mails, calendários, contatos, etc.
 
-2. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
 
-3. **Posso usar o Aspose.Email em um ambiente multithread?**
-   - Sim, mas gerencie as instâncias adequadamente para evitar conflitos entre threads.
+**Posso usar o Aspose.Email em um ambiente multithread?**  
+Sim, mas gerencie as instâncias adequadamente para evitar conflitos entre threads.
 
-4. **Quais são os problemas comuns ao conectar-se ao Exchange Server?**
-   - Problemas de conectividade de rede, credenciais incorretas ou tempo de inatividade do servidor podem causar falhas de conexão.
+**Quais são os problemas comuns ao conectar-se ao Exchange Server?**  
+Problemas de conectividade de rede, credenciais incorretas ou tempo de inatividade do servidor podem causar falhas de conexão.
 
-5. **Como posso otimizar o desempenho do processamento de e-mail com o Aspose.Email?**
-   - Use operações assíncronas e técnicas adequadas de gerenciamento de recursos para maior eficiência.
+**Como posso otimizar o desempenho do processamento de e-mail com o Aspose.Email?**  
+Use operações assíncronas e técnicas adequadas de gerenciamento de recursos para maior eficiência.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -187,11 +182,3 @@ Este tutorial guiou você na conexão com um Exchange Server, na criação e ane
 - [Versão de teste gratuita](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

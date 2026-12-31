@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat, mengubah, dan mengelola file PST Microsoft Outlook menggunakan Aspose.Email untuk .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga operasi lanjutan."
-"title": "Cara Membuat dan Mengelola File PST Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat dan Mengelola File PST Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/create-manage-outlook-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengelola File PST Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -158,20 +153,20 @@ Dengan mengikuti panduan ini, Anda kini memiliki alat untuk membuat, memodifikas
 
 ## Bagian FAQ
 
-1. **Apa itu berkas PST?**
-   - File PST adalah Tabel Penyimpanan Pribadi Microsoft Outlook yang digunakan untuk menyimpan salinan pesan, acara kalender, dan item lainnya.
+**Apa itu berkas PST?**  
+File PST adalah Tabel Penyimpanan Pribadi Microsoft Outlook yang digunakan untuk menyimpan salinan pesan, acara kalender, dan item lainnya.
 
-2. **Bagaimana saya dapat menangani file PST besar secara efisien dengan Aspose.Email?**
-   - Pertimbangkan penggunaan pemrosesan batch dan struktur data yang efisien untuk mengoptimalkan kinerja.
+**Bagaimana saya dapat menangani file PST besar secara efisien dengan Aspose.Email?**  
+Pertimbangkan penggunaan pemrosesan batch dan struktur data yang efisien untuk mengoptimalkan kinerja.
 
-3. **Bisakah saya menambahkan lampiran ke email dalam file PST?**
-   - Ya, Anda bisa menggunakannya `MapiMessage` metode untuk menyertakan lampiran saat menambahkan pesan.
+**Bisakah saya menambahkan lampiran ke email dalam file PST?**  
+Ya, Anda bisa menggunakannya `MapiMessage` metode untuk menyertakan lampiran saat menambahkan pesan.
 
-4. **Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**
-   - Lanjutkan pengujian dengan versi uji coba gratis terbatas dan pertimbangkan untuk membeli lisensi tambahan untuk akses tanpa gangguan.
+**Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**  
+Lanjutkan pengujian dengan versi uji coba gratis terbatas dan pertimbangkan untuk membeli lisensi tambahan untuk akses tanpa gangguan.
 
-5. **Bagaimana cara memindahkan data dari satu berkas PST ke berkas PST lainnya?**
-   - Muat file PST sumber dan tujuan, lalu transfer item menggunakan metode API Aspose.Email.
+**Bagaimana cara memindahkan data dari satu berkas PST ke berkas PST lainnya?**  
+Muat file PST sumber dan tujuan, lalu transfer item menggunakan metode API Aspose.Email.
 
 ## Sumber daya
 
@@ -183,11 +178,3 @@ Dengan mengikuti panduan ini, Anda kini memiliki alat untuk membuat, memodifikas
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan lengkap ini, Anda akan siap untuk mulai membuat dan mengelola file PST menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

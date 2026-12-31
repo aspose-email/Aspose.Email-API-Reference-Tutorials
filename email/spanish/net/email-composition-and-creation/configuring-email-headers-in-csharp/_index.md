@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de encabezados de correo electrónico en C#
-
 
 La comunicación por correo electrónico se ha convertido en una parte integral de las interacciones empresariales y personales modernas. Si bien el contenido de un correo electrónico es crucial, los encabezados que lo acompañan son igualmente importantes. Los encabezados proporcionan información valiosa sobre el mensaje, el remitente, el destinatario y más. Configurar encabezados de correo electrónico en C# con Aspose.Email para .NET ofrece una forma eficaz de personalizar y controlar la información integrada en los mensajes. En este artículo, exploraremos cómo configurar encabezados de correo electrónico paso a paso con la biblioteca Aspose.Email para .NET.
 
@@ -141,11 +134,3 @@ Aspose.Email ofrece funciones de validación para garantizar que los encabezados
 ### ¿Los encabezados de correo electrónico distinguen entre mayúsculas y minúsculas?
 
 Sí, los encabezados de correo electrónico no distinguen entre mayúsculas y minúsculas. Sin embargo, es recomendable mantener un uso uniforme de mayúsculas para una mejor compatibilidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ru/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать календарь Exchange Java с Aspose.Email
 
 ## Введение
@@ -293,11 +289,3 @@ public class UpdateAppointment {
 - [Руководство по подключению календаря Exchange с Aspose.Email for Java | Интеграция сервера Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Управление встречами Exchange в Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Управление разрешениями папок Exchange с Aspose.Email for Java: пошаговое руководство](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용하여 POP3 서버에서 이메일 가져오기
 
 이 포괄적인 가이드에서는 강력한 Aspose.Email for Java 라이브러리를 사용하여 POP3 서버에서 이메일을 가져오는 과정을 안내합니다. 이메일 클라이언트를 구축하거나, 이메일 처리를 자동화하거나, 단순히 POP3 서버에서 이메일을 가져와야 하는 경우, 이 단계별 튜토리얼은 필요한 지식과 소스 코드를 제공합니다.
@@ -167,11 +161,3 @@ public class EmailFetcher {
 
 ### 4. Aspose.Email for Java로 이메일 가져오기 작업을 예약할 수 있나요?
 네, Java의 스케줄링 라이브러리나 Quartz Scheduler와 같은 프레임워크를 사용하여 이메일 가져오기 작업을 스케줄링할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

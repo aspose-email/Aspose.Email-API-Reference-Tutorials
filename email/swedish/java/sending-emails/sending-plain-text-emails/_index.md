@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skicka e-postmeddelanden med vanlig text med Aspose.Email
-
 
 ## Introduktion
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Finns det några begränsningar när man skickar e-postmeddelanden i vanlig text med Aspose.Email för Java?
    - Begränsningarna kan bero på din e-postleverantör och SMTP-server. Se till att du följer eventuella sändningsgränser och policyer för e-postutskick.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida alla suddivisione dei file PST per data utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -171,16 +166,20 @@ Per ulteriori approfondimenti, si consiglia di sperimentare criteri di query agg
 
 ## Sezione FAQ
 
-1. **Posso dividere i file PST in base ad altri criteri oltre alla data?**
-   - Sì, Aspose.Email supporta diverse opzioni di filtraggio oltre alle date, come mittente e oggetto.
-2. **Come faccio a gestire gli intervalli di date sovrapposti nelle mie query?**
-   - Assicurati che gli intervalli di date siano reciprocamente esclusivi, a meno che non sia richiesta una sovrapposizione intenzionale per casi d'uso specifici.
-3. **Cosa succede se il percorso della directory di output non è corretto?**
-   - Controllare attentamente la sintassi del percorso e assicurarsi che esista oppure crearlo prima di eseguire l'operazione di suddivisione.
-4. **Esiste un limite al numero di file PST che possono essere generati da una singola suddivisione?**
-   - Il numero di file risultanti dipende dai criteri impostati; tuttavia, assicurarsi che le risorse di sistema siano sufficienti per gestire più output.
-5. **Posso applicare questo metodo ai file PST più grandi di 2 GB?**
-   - Sì, Aspose.Email gestisce in modo efficiente file PST di grandi dimensioni, ma è consigliabile dividerli in segmenti più piccoli se si verificano problemi di prestazioni.
+**Posso dividere i file PST in base ad altri criteri oltre alla data?**  
+Sì, Aspose.Email supporta diverse opzioni di filtraggio oltre alle date, come mittente e oggetto.
+
+**Come faccio a gestire gli intervalli di date sovrapposti nelle mie query?**  
+Assicurati che gli intervalli di date siano reciprocamente esclusivi, a meno che non sia richiesta una sovrapposizione intenzionale per casi d'uso specifici.
+
+**Cosa succede se il percorso della directory di output non è corretto?**  
+Controllare attentamente la sintassi del percorso e assicurarsi che esista oppure crearlo prima di eseguire l'operazione di suddivisione.
+
+**Esiste un limite al numero di file PST che possono essere generati da una singola suddivisione?**  
+Il numero di file risultanti dipende dai criteri impostati; tuttavia, assicurarsi che le risorse di sistema siano sufficienti per gestire più output.
+
+**Posso applicare questo metodo ai file PST più grandi di 2 GB?**  
+Sì, Aspose.Email gestisce in modo efficiente file PST di grandi dimensioni, ma è consigliabile dividerli in segmenti più piccoli se si verificano problemi di prestazioni.
 
 ## Risorse
 
@@ -192,11 +191,3 @@ Per ulteriori approfondimenti, si consiglia di sperimentare criteri di query agg
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo viaggio verso una gestione efficiente della posta elettronica con Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

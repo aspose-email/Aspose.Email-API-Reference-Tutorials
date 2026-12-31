@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET kullanarak Google OAuth ve Gmail Kişilerini Entegre Etme
 
 ## giriiş
@@ -177,11 +172,3 @@ A5: Keşfedin [Aspose belgeleri](https://reference.aspose.com/email/net/) Kapsam
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, Aspose.Email kullanarak OAuth token alma ve Gmail kişi güncellemelerini .NET uygulamalarınıza etkili bir şekilde entegre edebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

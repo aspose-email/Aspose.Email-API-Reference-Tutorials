@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobierać wiadomości e-mail z serwera Exchange przy użyciu Aspose.Email Java
 
 ## Wstęp
@@ -157,16 +152,21 @@ Teraz opanowałeś już sposób pobierania wiadomości z folderów serwera Excha
 Bardziej szczegółowe informacje i pomoc znajdziesz w zasobach podanych poniżej.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużą liczbą wiadomości e-mail?**
-   - Rozważ podzielenie żądań na strony lub użycie filtrów w celu efektywnego zarządzania danymi.
-2. **Czy ten skrypt może być uruchamiany według harmonogramu?**
-   - Tak, można go zintegrować z harmonogramami zadań, takimi jak zadania cron, w celu regularnego wykonywania zadań.
-3. **A co jeśli mój serwer Exchange znajduje się za siecią VPN?**
-   - Upewnij się, że konfiguracja Twojej sieci pozwala na łączność przez VPN.
-4. **Jak mogę dostosować formaty zapisywania wiadomości?**
-   - Modyfikuj `save` Parametry metody dostosowane do różnych wymagań formatu pliku.
-5. **Czy Aspose.Email Java jest darmowy w celach komercyjnych?**
-   - Wymaga licencji. Możesz jednak zacząć od wersji próbnej, a następnie zakupić pełną licencję, gdy zajdzie taka potrzeba.
+
+**Jak radzić sobie z dużą liczbą wiadomości e-mail?**  
+Rozważ podzielenie żądań na strony lub użycie filtrów w celu efektywnego zarządzania danymi.
+
+**Czy ten skrypt może być uruchamiany według harmonogramu?**  
+Tak, można go zintegrować z harmonogramami zadań, takimi jak zadania cron, w celu regularnego wykonywania zadań.
+
+**A co jeśli mój serwer Exchange znajduje się za siecią VPN?**  
+Upewnij się, że konfiguracja Twojej sieci pozwala na łączność przez VPN.
+
+**Jak mogę dostosować formaty zapisywania wiadomości?**  
+Modyfikuj `save` Parametry metody dostosowane do różnych wymagań formatu pliku.
+
+**Czy Aspose.Email Java jest darmowy w celach komercyjnych?**  
+Wymaga licencji. Możesz jednak zacząć od wersji próbnej, a następnie zakupić pełną licencję, gdy zajdzie taka potrzeba.
 
 ## Zasoby
 - [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ Bardziej szczegółowe informacje i pomoc znajdziesz w zasobach podanych poniże
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Wdróż to rozwiązanie już dziś i z łatwością usprawnij proces zarządzania pocztą e-mail!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

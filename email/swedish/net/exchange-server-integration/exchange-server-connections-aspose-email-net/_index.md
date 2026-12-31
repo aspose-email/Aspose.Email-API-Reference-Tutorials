@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Exchange Server-integration med Aspose.Email .NET
 
 Trött på besvärliga processer när du ansluter till Microsofts Exchange-servrar? Upptäck hur Aspose.Email för .NET förenklar dessa uppgifter och möjliggör sömlös integration med Microsoft Exchange Web Services (EWS). Den här handledningen guidar dig genom att ansluta till en Exchange-server och hantera e-postmeddelanden i mappen Borttaget. Lär dig effektiva tekniker med Aspose.Emails robusta verktyg.
@@ -156,11 +151,3 @@ A5: Besök [Aspose köpsida](https://purchase.aspose.com/buy) för detaljerad pr
 - **Stöd**Gå med i communityforumet för frågor och support på [Aspose-forumet](https://forum.aspose.com/c/email/10).
 
 Redo att börja hantera dina Exchange-e-postmeddelanden som ett proffs? Kasta dig in i Aspose.Email för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

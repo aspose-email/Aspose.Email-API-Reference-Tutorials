@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Gerenciamento eficiente de contatos do Exchange com Aspose.Email para .NET
 
 ## Introdução
@@ -177,20 +172,20 @@ Pronto para implementar? Explore os recursos abaixo e comece a construir hoje me
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Email for .NET?**
-   - É uma biblioteca poderosa projetada para gerenciar clientes de e-mail programaticamente, incluindo servidores Microsoft Exchange.
+**Para que é usado o Aspose.Email for .NET?**  
+É uma biblioteca poderosa projetada para gerenciar clientes de e-mail programaticamente, incluindo servidores Microsoft Exchange.
 
-2. **Como lidar com erros de conexão com o IEWSClient?**
-   - Verifique a URL e as credenciais do seu servidor; garanta a conectividade de rede; verifique as permissões do usuário no servidor Exchange.
+**Como lidar com erros de conexão com o IEWSClient?**  
+Verifique a URL e as credenciais do seu servidor; garanta a conectividade de rede; verifique as permissões do usuário no servidor Exchange.
 
-3. **O Aspose.Email pode ser usado para outros serviços de e-mail além do Exchange?**
-   - Sim, ele suporta vários protocolos, incluindo IMAP, POP3 e SMTP.
+**O Aspose.Email pode ser usado para outros serviços de e-mail além do Exchange?**  
+Sim, ele suporta vários protocolos, incluindo IMAP, POP3 e SMTP.
 
-4. **Quais são as práticas recomendadas para usar o Aspose.Email em um aplicativo .NET?**
-   - Gerencie recursos de forma eficiente descartando objetos corretamente; armazene dados em cache quando possível para reduzir solicitações do servidor.
+**Quais são as práticas recomendadas para usar o Aspose.Email em um aplicativo .NET?**  
+Gerencie recursos de forma eficiente descartando objetos corretamente; armazene dados em cache quando possível para reduzir solicitações do servidor.
 
-5. **Como posso começar a usar o Aspose.Email se sou novo no gerenciamento de clientes de e-mail?**
-   - Comece com o teste gratuito, explore a documentação e experimente com exemplos básicos como este tutorial.
+**Como posso começar a usar o Aspose.Email se sou novo no gerenciamento de clientes de e-mail?**  
+Comece com o teste gratuito, explore a documentação e experimente com exemplos básicos como este tutorial.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -199,11 +194,3 @@ Pronto para implementar? Explore os recursos abaixo e comece a construir hoje me
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,12 +15,6 @@ url: /sv/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berika e-postmetadata via rubriker med Aspose.Email
 
 ## Introduktion till att berika e-postmetadata via rubriker med Aspose.Email
@@ -124,11 +118,3 @@ Genom att lära dig **hur man lägger till rubrik** med Aspose.Email för Java f
 **Senast uppdaterad:** 2026-04-02  
 **Testad med:** Aspose.Email för Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

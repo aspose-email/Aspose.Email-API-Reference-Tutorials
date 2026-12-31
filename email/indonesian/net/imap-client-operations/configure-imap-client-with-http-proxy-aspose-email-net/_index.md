@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengonfigurasi klien IMAP dengan proxy HTTP menggunakan Aspose.Email untuk .NET. Panduan lengkap ini mencakup penyiapan, konfigurasi, dan aplikasi praktis."
-"title": "Cara Mengonfigurasi Klien IMAP dengan Proxy HTTP Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengonfigurasi Klien IMAP dengan Proxy HTTP Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonfigurasi Klien IMAP dengan Proxy HTTP Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -133,16 +128,21 @@ Pertimbangkan untuk menjelajahi fitur tambahan Aspose.Email, seperti penguraian 
 Siap menerapkan pengetahuan ini? Terapkan solusi ini dalam proyek Anda dan rasakan pengelolaan email yang lancar!
 
 ## Bagian FAQ
-1. **Apa itu proxy HTTP, dan mengapa saya memerlukannya untuk akses IMAP?**
-   - Proksi HTTP bertindak sebagai perantara antara klien dan server, memberikan keamanan tambahan dan kontrol jaringan.
-2. **Bisakah Aspose.Email menangani protokol email lain selain IMAP?**
-   - Ya, mendukung POP3, SMTP, dan lainnya, memungkinkan solusi manajemen email yang serbaguna.
-3. **Bagaimana cara memecahkan masalah koneksi dengan proksi yang dikonfigurasi?**
-   - Verifikasi apakah pengaturan proxy Anda sesuai dengan yang diberikan oleh administrator jaringan Anda dan pastikan tidak ada batasan firewall.
-4. **Apa yang harus saya lakukan jika aplikasi saya menghabiskan terlalu banyak memori?**
-   - Tinjau penggunaan sumber daya, terutama saat memproses kotak surat besar, dan optimalkan kode untuk menangani sumber daya secara efisien.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Email untuk .NET?**
-   - Kunjungi [dokumentasi resmi](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
+
+**Apa itu proxy HTTP, dan mengapa saya memerlukannya untuk akses IMAP?**  
+Proksi HTTP bertindak sebagai perantara antara klien dan server, memberikan keamanan tambahan dan kontrol jaringan.
+
+**Bisakah Aspose.Email menangani protokol email lain selain IMAP?**  
+Ya, mendukung POP3, SMTP, dan lainnya, memungkinkan solusi manajemen email yang serbaguna.
+
+**Bagaimana cara memecahkan masalah koneksi dengan proksi yang dikonfigurasi?**  
+Verifikasi apakah pengaturan proxy Anda sesuai dengan yang diberikan oleh administrator jaringan Anda dan pastikan tidak ada batasan firewall.
+
+**Apa yang harus saya lakukan jika aplikasi saya menghabiskan terlalu banyak memori?**  
+Tinjau penggunaan sumber daya, terutama saat memproses kotak surat besar, dan optimalkan kode untuk menangani sumber daya secara efisien.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Email untuk .NET?**  
+Kunjungi [dokumentasi resmi](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Siap menerapkan pengetahuan ini? Terapkan solusi ini dalam proyek Anda dan rasak
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Terjunlah ke dalam proyek email Anda dengan percaya diri, manfaatkan Aspose.Email for .NET untuk menyederhanakan alur kerja dan meningkatkan keamanan. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

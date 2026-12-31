@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение основного текста HTML как обычного текста с помощью Aspose.Email .NET для обработки данных электронной почты
 
 ## Введение
@@ -149,11 +144,3 @@ string body_without_url = mail.GetHtmlBodyText(false); // «false» для ис�
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свое путешествие с Aspose.Email .NET сегодня и оптимизируйте свои задачи по обработке электронной почты!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

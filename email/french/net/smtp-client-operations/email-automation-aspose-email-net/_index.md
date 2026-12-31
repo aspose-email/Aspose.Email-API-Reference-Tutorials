@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'automatisation des e-mails : connexion et gestion des messages avec Aspose.Email .NET
 
 ## Introduction
@@ -143,16 +138,21 @@ Dans ce tutoriel, vous avez appris à vous connecter à un serveur IMAP avec Asp
 Les prochaines étapes pourraient inclure l’exploration de fonctionnalités supplémentaires offertes par Aspose.Email, telles que la gestion des pièces jointes ou l’envoi d’e-mails via SMTP.
 
 ## Section FAQ (H2)
-1. **Quel est l’objectif principal de l’utilisation d’Aspose.Email pour .NET ?**
-   - Il est utilisé pour gérer les opérations de messagerie par programmation dans les applications .NET.
-2. **Comment gérer plusieurs serveurs IMAP avec Aspose.Email ?**
-   - Vous pouvez instancier séparément `ImapClient` objets pour chaque connexion au serveur.
-3. **Puis-je également utiliser Aspose.Email pour envoyer des e-mails ?**
-   - Oui, Aspose.Email prend également en charge SMTP pour l'envoi d'e-mails.
-4. **Que dois-je faire si ma connexion IMAP échoue ?**
-   - Vérifiez vos informations d'identification et vos paramètres réseau ; consultez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour le soutien.
-5. **Comment puis-je étendre ce tutoriel pour gérer les pièces jointes des e-mails ?**
-   - Découvrez les fonctionnalités de gestion des pièces jointes d'Aspose.Email dans leur documentation.
+
+**Quel est l’objectif principal de l’utilisation d’Aspose.Email pour .NET ?**  
+Il est utilisé pour gérer les opérations de messagerie par programmation dans les applications .NET.
+
+**Comment gérer plusieurs serveurs IMAP avec Aspose.Email ?**  
+Vous pouvez instancier séparément `ImapClient` objets pour chaque connexion au serveur.
+
+**Puis-je également utiliser Aspose.Email pour envoyer des e-mails ?**  
+Oui, Aspose.Email prend également en charge SMTP pour l'envoi d'e-mails.
+
+**Que dois-je faire si ma connexion IMAP échoue ?**  
+Vérifiez vos informations d'identification et vos paramètres réseau ; consultez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour le soutien.
+
+**Comment puis-je étendre ce tutoriel pour gérer les pièces jointes des e-mails ?**  
+Découvrez les fonctionnalités de gestion des pièces jointes d'Aspose.Email dans leur documentation.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités su
 - **Forum d'assistance**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Profitez de ces ressources pour approfondir votre compréhension et vos compétences avec Aspose.Email pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan listázhatjuk a nyilvános mappákat .NET-ben az Aspose.Email EWS kliensével
 
 ## Bevezetés
@@ -155,16 +150,21 @@ Készen áll a megoldások megvalósítására? Próbálja ki a kódot a rendsze
 ## GYIK szekció
 
 ### Gyakori kérdések
-1. **Mi az EWS, és miért érdemes használni az Aspose.Email-lel?**
-   - Az Exchange Web Services (EWS) egy SOAP-alapú protokoll, amely lehetővé teszi a fejlesztők számára, hogy kommunikáljanak a Microsoft Exchange postaládákkal.
-2. **Listázhatom az almappákat a nyilvános mappákon belül?**
-   - Igen, az egyes mappák tartalmát rekurzív metódusokkal vagy a szülőmappa URI-jának megadásával lehet felfedezni.
-3. **Mit tegyek, ha megszakad a kapcsolatom az EWS-sel?**
-   - Ellenőrizze a hitelesítő adatokat és a hálózati kapcsolatot. Ellenőrizze az Exchange szerver elérését befolyásoló tűzfalszabályokat.
-4. **Hogyan kezelhetek hatékonyan nagyszámú mappát?**
-   - A jobb erőforrás-kezelés érdekében implementáljon lapozást a visszakeresési logikába.
-5. **Vannak más módok is az e-mailekkel való interakcióra az Aspose.Email használatával?**
-   - Igen, fedezze fel az olyan funkciókat, mint az e-mail küldés, fogadás és az összetett kezelési feladatok, amelyek a könyvtáron keresztül érhetők el.
+
+**Mi az EWS, és miért érdemes használni az Aspose.Email-lel?**  
+Az Exchange Web Services (EWS) egy SOAP-alapú protokoll, amely lehetővé teszi a fejlesztők számára, hogy kommunikáljanak a Microsoft Exchange postaládákkal.
+
+**Listázhatom az almappákat a nyilvános mappákon belül?**  
+Igen, az egyes mappák tartalmát rekurzív metódusokkal vagy a szülőmappa URI-jának megadásával lehet felfedezni.
+
+**Mit tegyek, ha megszakad a kapcsolatom az EWS-sel?**  
+Ellenőrizze a hitelesítő adatokat és a hálózati kapcsolatot. Ellenőrizze az Exchange szerver elérését befolyásoló tűzfalszabályokat.
+
+**Hogyan kezelhetek hatékonyan nagyszámú mappát?**  
+A jobb erőforrás-kezelés érdekében implementáljon lapozást a visszakeresési logikába.
+
+**Vannak más módok is az e-mailekkel való interakcióra az Aspose.Email használatával?**  
+Igen, fedezze fel az olyan funkciókat, mint az e-mail küldés, fogadás és az összetett kezelési feladatok, amelyek a könyvtáron keresztül érhetők el.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -175,11 +175,3 @@ Készen áll a megoldások megvalósítására? Próbálja ki a kódot a rendsze
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el könnyedén kezelni nyilvános mappáit az Aspose.Email for .NET segítségével, és növelje termelékenységét még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

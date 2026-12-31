@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý email theo chương trình trong Java bằng Aspose.Email. Hướng dẫn này bao gồm cách tạo tệp PST, thêm danh bạ và quản lý danh sách phân phối."
-"title": "Quản lý Email trong Java&#58; Tạo Tệp PST & Danh sách Phân phối với Aspose.Email"
+"title": "Quản lý Email trong Java: Tạo Tệp PST & Danh sách Phân phối với Aspose.Email"
 "url": "/vi/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email trong Java: Tạo Tệp PST & Quản lý Danh sách Phân phối với Aspose.Email
 
 Quản lý email theo chương trình có thể là bước đột phá cho các doanh nghiệp và nhà phát triển, đặc biệt là khi xử lý khối lượng dữ liệu lớn hoặc tự động hóa các tác vụ như tạo bảng lưu trữ cá nhân (PST) và danh sách phân phối. Với **Aspose.Email cho Java**, bạn được trang bị để giải quyết những thách thức này một cách hiệu quả. Hướng dẫn toàn diện này hướng dẫn bạn cách sử dụng Aspose.Email for Java để tạo tệp PST và quản lý danh bạ trong đó.
@@ -74,11 +69,4 @@ Sau khi thiết lập, hãy khởi tạo dự án của bạn bằng cách nhậ
        public static void main(String[] args) throws Exception {
            // Tạo một tệp PST mới ở định dạng Unicode
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

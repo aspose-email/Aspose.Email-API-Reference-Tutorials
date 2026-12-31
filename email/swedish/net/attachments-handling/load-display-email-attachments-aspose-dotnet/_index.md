@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och visar e-postbilagor med Aspose.Email för .NET
 
 ## Introduktion
@@ -116,16 +111,21 @@ I den här handledningen har du lärt dig hur du laddar e-postmeddelanden och vi
 För att fortsätta utforska Aspose.Emails möjligheter, överväg att utforska mer avancerade funktioner som att skicka e-postmeddelanden med bilagor eller analysera komplexa MIME-typer. Implementera den här lösningen idag och effektivisera dina e-posthanteringsprocesser!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Email för .NET?**
-   - Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet för att lägga till biblioteket i ditt projekt.
-2. **Kan jag använda Aspose.Email utan en fullständig licens?**
-   - Ja, börja med en gratis provperiod eller begär en tillfällig licens för utvärderingsändamål.
-3. **Vilka filformat kan Aspose.Email hantera?**
-   - Den stöder olika e-postformat som EML, MSG och MHTML.
-4. **Hur felsöker jag saknade bilagor?**
-   - Verifiera att käll-e-postmeddelandena innehåller bilagor innan bearbetning.
-5. **Är Aspose.Email kompatibelt med alla .NET-versioner?**
-   - Ja, den är kompatibel med .NET Framework och .NET Core/5+.
+
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd .NET CLI, pakethanteraren eller NuGet-gränssnittet för att lägga till biblioteket i ditt projekt.
+
+**Kan jag använda Aspose.Email utan en fullständig licens?**  
+Ja, börja med en gratis provperiod eller begär en tillfällig licens för utvärderingsändamål.
+
+**Vilka filformat kan Aspose.Email hantera?**  
+Den stöder olika e-postformat som EML, MSG och MHTML.
+
+**Hur felsöker jag saknade bilagor?**  
+Verifiera att käll-e-postmeddelandena innehåller bilagor innan bearbetning.
+
+**Är Aspose.Email kompatibelt med alla .NET-versioner?**  
+Ja, den är kompatibel med .NET Framework och .NET Core/5+.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ För att fortsätta utforska Aspose.Emails möjligheter, överväg att utforska 
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för att ytterligare förbättra dina kunskaper och dina förmågor med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

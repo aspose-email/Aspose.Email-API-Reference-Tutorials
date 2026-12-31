@@ -48,11 +48,6 @@ url: /hu/java/email-message-operations/master-email-processing-java-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML fájl olvasása Java-ban – Mesteri e-mail feldolgozás az Aspose.Email segítségével
 
 ## Bevezetés
@@ -224,11 +219,3 @@ Fedezze fel az e‑mail feldolgozás lehetőségeit Java alkalmazásaiban az Asp
 - [EML fájl olvasása Java-ban és mellékletek ellenőrzése az Aspose.Email segítségével](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [EML e‑mail-ek hatékony betöltése és megjelenítése az Aspose.Email for Java segítségével](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Mesteri e‑mail fájlkezelés Java-ban: EML konvertálása MapiMessage-re az Aspose.Email segítségével](/email/java/email-message-operations/master-email-file-handling-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

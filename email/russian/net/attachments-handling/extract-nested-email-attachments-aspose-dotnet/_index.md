@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно извлекать вложенные вложения электронной почты с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как извлечь вложенные вложения электронной почты с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как извлечь вложенные вложения электронной почты с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/attachments-handling/extract-nested-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь вложенные вложения электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -188,11 +183,3 @@ mailMessage.Save(outputDir + "NestedMailMessageAttachments_out.eml");
 
 5. **Есть ли ограничение на размер писем, которые я могу обработать этим методом?**
    - Несмотря на то, что Aspose.Email надежен, для очень больших писем могут потребоваться дополнительные стратегии управления памятью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

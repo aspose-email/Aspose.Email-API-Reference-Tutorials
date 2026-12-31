@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyematkan email sebagai lampiran dengan mudah menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Sematkan Email sebagai Lampiran dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Sematkan Email sebagai Lampiran dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyematkan Email sebagai Lampiran Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -147,16 +142,20 @@ Merasa terinspirasi? Cobalah terapkan solusi ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
 
-1. **Bisakah saya menyematkan beberapa email sebagai lampiran?**
-   - Ya, Anda dapat menambahkan beberapa `MapiMessage` objek sebagai lampiran pada satu pesan utama.
-2. **Apakah Aspose.Email untuk .NET kompatibel dengan semua format email?**
-   - Mendukung banyak format email populer, termasuk MSG, EML, dan MHTML.
-3. **Bagaimana cara menangani masalah perizinan selama pengembangan?**
-   - Manfaatkan uji coba gratis atau dapatkan lisensi sementara dari Aspose untuk menguji secara menyeluruh.
-4. **Apa saja kendala umum saat menyematkan email?**
-   - Masalah umum meliputi jalur berkas yang salah dan tidak membuang objek dengan benar setelah digunakan.
-5. **Bisakah fungsi ini diintegrasikan dengan sistem lain?**
-   - Ya, dapat diintegrasikan dengan sistem CRM atau aplikasi khusus untuk manajemen email yang lebih baik.
+**Bisakah saya menyematkan beberapa email sebagai lampiran?**  
+Ya, Anda dapat menambahkan beberapa `MapiMessage` objek sebagai lampiran pada satu pesan utama.
+
+**Apakah Aspose.Email untuk .NET kompatibel dengan semua format email?**  
+Mendukung banyak format email populer, termasuk MSG, EML, dan MHTML.
+
+**Bagaimana cara menangani masalah perizinan selama pengembangan?**  
+Manfaatkan uji coba gratis atau dapatkan lisensi sementara dari Aspose untuk menguji secara menyeluruh.
+
+**Apa saja kendala umum saat menyematkan email?**  
+Masalah umum meliputi jalur berkas yang salah dan tidak membuang objek dengan benar setelah digunakan.
+
+**Bisakah fungsi ini diintegrasikan dengan sistem lain?**  
+Ya, dapat diintegrasikan dengan sistem CRM atau aplikasi khusus untuk manajemen email yang lebih baik.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -167,11 +166,3 @@ Merasa terinspirasi? Cobalah terapkan solusi ini dalam proyek Anda hari ini!
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memanfaatkannya sebaik-baiknya **Aspose.Email untuk .NET**Jika Anda memiliki pertanyaan lebih lanjut, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan.
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap menerapkan fitur penyematan email secara efektif di aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

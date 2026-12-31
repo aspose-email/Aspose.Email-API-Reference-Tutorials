@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 发送带有替代文本的电子邮件：综合指南
 
 ## 介绍
@@ -180,16 +175,20 @@ class EmailClientConfigurationFeature
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**  
-   它是一个旨在帮助开发人员在 .NET 应用程序内以编程方式创建、操作和发送电子邮件的库。
-2. **如何开始使用 Aspose.Email？**  
-   首先通过 NuGet 安装包并设置您的 SMTP 配置，如本指南所示。
-3. **我可以将 Aspose.Email 用于商业项目吗？**  
-   是的，购买许可证或使用试用版评估其功能后。
-4. **电子邮件中的替代视图是什么？**  
-   它们允许您发送 HTML 和纯文本版本的电子邮件，确保与所有电子邮件客户端兼容。
-5. **发送电子邮件时如何处理异常？**  
-   在你的 `SmtpClient.Send` 方法调用如教程中所示。
+**什么是 Aspose.Email for .NET？**  
+它是一个旨在帮助开发人员在 .NET 应用程序内以编程方式创建、操作和发送电子邮件的库。
+
+**如何开始使用 Aspose.Email？**  
+首先通过 NuGet 安装包并设置您的 SMTP 配置，如本指南所示。
+
+**我可以将 Aspose.Email 用于商业项目吗？**  
+是的，购买许可证或使用试用版评估其功能后。
+
+**电子邮件中的替代视图是什么？**  
+它们允许您发送 HTML 和纯文本版本的电子邮件，确保与所有电子邮件客户端兼容。
+
+**发送电子邮件时如何处理异常？**  
+在你的 `SmtpClient.Send` 方法调用如教程中所示。
 
 ## 资源
 
@@ -201,11 +200,3 @@ class EmailClientConfigurationFeature
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 现在您已经掌握了相关知识，可以开始尝试使用 Aspose.Email for .NET 来增强您的电子邮件功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

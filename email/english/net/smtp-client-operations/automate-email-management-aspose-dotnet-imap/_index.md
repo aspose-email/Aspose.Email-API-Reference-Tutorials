@@ -1,5 +1,5 @@
 ---
-title: "Automate Email Management with Aspose.Email .NET&#58; Connect and Search IMAP Servers Efficiently"
+title: "Automate Email Management with Aspose.Email .NET: Connect and Search IMAP Servers Efficiently"
 description: "Learn how to automate email management using Aspose.Email for .NET. Connect to IMAP servers, execute search queries, and streamline your inbox programmatically."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Email Management with Aspose.Email .NET: Connect and Search IMAP Servers Efficiently
 
 ## Introduction
@@ -139,15 +134,20 @@ By following this tutorial, you've learned how to connect to an IMAP server, sel
 Ready to take it further? Explore integrating these features into larger applications or automating more complex tasks with additional Aspose.Email functionalities.
 
 ## FAQ Section
-1. **What is the default port number for IMAP?**
+
+**What is the default port number for IMAP?**  
 The default port is 143, but secure connections typically use port 993.
-2. **How do I handle SSL/TLS with Aspose.Email?**
+
+**How do I handle SSL/TLS with Aspose.Email?**  
 Configure your `ImapClient` to enable SSL as needed: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Can I search for emails older than today?**
+
+**Can I search for emails older than today?**  
 Yes, adjust the `InternalDate.On` method or use date ranges in `ImapQueryBuilder`.
-4. **What if my IMAP server requires authentication via OAuth2?**
+
+**What if my IMAP server requires authentication via OAuth2?**  
 Aspose.Email supports OAuth2. Implement the necessary steps to authenticate using OAuth tokens.
-5. **How do I handle large volumes of emails efficiently?**
+
+**How do I handle large volumes of emails efficiently?**  
 Use batching and optimize your queries to process emails in manageable chunks.
 
 ## Resources
@@ -159,11 +159,3 @@ Use batching and optimize your queries to process emails in manageable chunks.
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Start automating your email management tasks today with Aspose.Email for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

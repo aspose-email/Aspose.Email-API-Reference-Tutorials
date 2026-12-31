@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menginisialisasi dan Mengambil Konfigurasi Unified Messaging Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -144,20 +139,21 @@ Selamat! Anda telah mempelajari cara menginisialisasi klien EWS dan mengambil ko
 Untuk mengeksplorasi lebih jauh apa yang ditawarkan Aspose.Email, pertimbangkan untuk mempelajari dokumentasinya yang luas atau bereksperimen dengan fungsionalitas tambahan seperti manajemen kalender atau sinkronisasi kontak.
 
 ## Bagian FAQ
-**Q1: Bagaimana cara menangani pengecualian saat menginisialisasi klien EWS?**
-- Gunakan blok try-catch untuk mengelola pengecualian secara efektif dan memberikan pesan kesalahan yang bermakna.
 
-**Q2: Dapatkah Aspose.Email bekerja dengan server email non-Microsoft?**
-- Terutama dirancang untuk Microsoft Exchange, tetapi ekstensi atau alternatif pihak ketiga mungkin tersedia untuk platform lain.
+**Q1: Bagaimana cara menangani pengecualian saat menginisialisasi klien EWS?**  
+Gunakan blok try-catch untuk mengelola pengecualian secara efektif dan memberikan pesan kesalahan yang bermakna.
 
-**Q3: Apa itu konfigurasi pesan terpadu?**
-- Konfigurasi Unified Messaging (UM) memungkinkan integrasi layanan suara dan email, mengaktifkan fitur seperti pesan suara ke email.
+**Q2: Dapatkah Aspose.Email bekerja dengan server email non-Microsoft?**  
+Terutama dirancang untuk Microsoft Exchange, tetapi ekstensi atau alternatif pihak ketiga mungkin tersedia untuk platform lain.
 
-**Q4: Bagaimana cara mengoptimalkan kinerja Aspose.Email dalam aplikasi berskala besar?**
-- Ikuti praktik terbaik untuk manajemen memori dan pertimbangkan pemrosesan asinkron untuk mengurangi waktu muat.
+**Q3: Apa itu konfigurasi pesan terpadu?**  
+Konfigurasi Unified Messaging (UM) memungkinkan integrasi layanan suara dan email, mengaktifkan fitur seperti pesan suara ke email.
 
-**Q5: Apa keuntungan menggunakan Aspose.Email dibandingkan pustaka lain?**
-- Menyediakan dukungan menyeluruh untuk fitur khusus Exchange, termasuk integrasi kalender dan kontak yang lancar.
+**Q4: Bagaimana cara mengoptimalkan kinerja Aspose.Email dalam aplikasi berskala besar?**  
+Ikuti praktik terbaik untuk manajemen memori dan pertimbangkan pemrosesan asinkron untuk mengurangi waktu muat.
+
+**Q5: Apa keuntungan menggunakan Aspose.Email dibandingkan pustaka lain?**  
+Menyediakan dukungan menyeluruh untuk fitur khusus Exchange, termasuk integrasi kalender dan kontak yang lancar.
 
 ## Sumber daya
 Untuk informasi dan sumber daya lebih lanjut:
@@ -169,11 +165,3 @@ Untuk informasi dan sumber daya lebih lanjut:
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah menerapkan fitur-fitur ini hari ini, dan buka potensi penuh integrasi email di aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

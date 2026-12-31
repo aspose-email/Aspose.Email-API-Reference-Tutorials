@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีจัดการอีเมลที่ตีกลับอย่างมีประสิทธิภาพและกำหนดค่าไคลเอนต์ POP3 ที่ปลอดภัยโดยใช้ Aspose.Email สำหรับ .NET เพิ่มประสิทธิภาพการดำเนินการอีเมลของคุณด้วยคู่มือที่ครอบคลุมนี้"
-"title": "จัดการอีเมลอย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET&#58; โหลดและตรวจสอบอีเมลที่ตีกลับ และกำหนดค่า POP3"
+"title": "จัดการอีเมลอย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET: โหลดและตรวจสอบอีเมลที่ตีกลับ และกำหนดค่า POP3"
 "url": "/th/net/email-message-operations/aspose-email-net-load-check-bounced-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการอีเมลด้วย Aspose.Email สำหรับ .NET: โหลดและตรวจสอบอีเมลที่ตีกลับ และกำหนดค่า POP3
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ Aspose.Email รองรับรูปแบบข้อมูลและโ�
 - **ซื้อ:** [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Email ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

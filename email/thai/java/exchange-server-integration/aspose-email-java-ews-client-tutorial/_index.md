@@ -64,11 +64,6 @@ url: /th/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง EWS Client Java – อัตโนมัติอีเมลด้วย Aspose.Email
 
 ## บทนำ
@@ -227,9 +222,9 @@ A: ขยายเงื่อนไขในลูป: `if (msg.getSubject().co
 **Q: Does Aspose.Email support large mailboxes without performance degradation?**  
 A: ใช่. ไลบรารีประมวลผลกล่องจดหมายที่มี **200,000+ ข้อความ** ด้วยการแบ่งหน้าแบบเซิร์ฟเวอร์, ทำให้การใช้หน่วยความจำของไคลเอนต์อยู่ต่ำกว่า **50 MB**.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-17  
+**ทดสอบด้วย:** Aspose.Email for Java 24.12  
+**ผู้เขียน:** Aspose  
 
 ```java
    import com.aspose.email.EWSClient;
@@ -270,15 +265,8 @@ A: ใช่. ไลบรารีประมวลผลกล่องจด
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Initialize Aspose.Email Java for Exchange Server: Retrieve Mailbox Info](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Efficiently Connect and List Exchange Messages Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [How to Connect to Exchange Server Using EWS with Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

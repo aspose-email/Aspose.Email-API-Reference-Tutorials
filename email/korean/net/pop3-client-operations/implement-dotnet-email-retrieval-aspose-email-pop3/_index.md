@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email 및 POP3 프로토콜을 사용하여 .NET 이메일 검색을 구현하는 방법
 
 ## 소개
@@ -152,11 +147,3 @@ A5: 안전한 비밀번호와 SSL 연결을 사용하고, 라이브러리를 최
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/email/10)
 
 오늘부터 이메일 검색 솔루션 구현을 시작하고 .NET 프로젝트에서 Aspose.Email의 모든 기능을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

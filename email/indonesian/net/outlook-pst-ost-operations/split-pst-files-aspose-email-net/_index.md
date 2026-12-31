@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membagi File PST Besar dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -143,16 +138,21 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan melihat bagaimana
 ## Bagian FAQ
 
 ### Pertanyaan Umum
-1. **Bagaimana cara menangani pengecualian selama proses pemisahan?**
-   - Gunakan blok try-catch untuk mengelola kesalahan tak terduga dengan baik.
-2. **Dapatkah saya menyesuaikan ukuran potongan secara dinamis berdasarkan konten file?**
-   - Ya, sesuaikan `SplitInto` parameter metode sesuai kebutuhan spesifik Anda.
-3. **Dapatkah saya melacak kemajuan saat membagi berkas PST?**
-   - Berlangganan acara seperti `StorageProcessed` Dan `ItemMoved` untuk memantau kemajuan.
-4. **Apa yang harus saya lakukan jika aplikasi saya kehabisan memori selama pemisahan?**
-   - Optimalkan kode Anda untuk penggunaan memori yang lebih baik, mungkin dengan memproses bagian-bagian yang lebih kecil secara bertahap.
-5. **Bagaimana saya dapat memastikan integritas data setelah membagi berkas PST?**
-   - Validasi setiap potongan untuk mengonfirmasi semua email dan lampiran ditransfer dengan benar.
+
+**Bagaimana cara menangani pengecualian selama proses pemisahan?**  
+Gunakan blok try-catch untuk mengelola kesalahan tak terduga dengan baik.
+
+**Dapatkah saya menyesuaikan ukuran potongan secara dinamis berdasarkan konten file?**  
+Ya, sesuaikan `SplitInto` parameter metode sesuai kebutuhan spesifik Anda.
+
+**Dapatkah saya melacak kemajuan saat membagi berkas PST?**  
+Berlangganan acara seperti `StorageProcessed` Dan `ItemMoved` untuk memantau kemajuan.
+
+**Apa yang harus saya lakukan jika aplikasi saya kehabisan memori selama pemisahan?**  
+Optimalkan kode Anda untuk penggunaan memori yang lebih baik, mungkin dengan memproses bagian-bagian yang lebih kecil secara bertahap.
+
+**Bagaimana saya dapat memastikan integritas data setelah membagi berkas PST?**  
+Validasi setiap potongan untuk mengonfirmasi semua email dan lampiran ditransfer dengan benar.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan melihat bagaimana
 - **Uji Coba Gratis**: [Coba Aspose.Email](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

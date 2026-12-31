@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 透過 HTTP 代理程式存取 POP3 信箱：逐步指南
 
 ## 介紹
@@ -144,16 +139,21 @@ fine
 為了進一步探索，請考慮深入了解 Aspose.Email 文件並嘗試其他功能，如 SMTP 或 IMAP 整合。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的庫，旨在處理 .NET 應用程式中的電子郵件協定。
-2. **如何為 Aspose.Email 設定臨時許可證？**
-   - 透過申請臨時許可證 [Aspose的網站](https://purchase。aspose.com/temporary-license/).
-3. **我可以將此設定用於不同的電子郵件伺服器嗎？**
-   - 是的，請確保相應地更新伺服器詳細資訊和憑證。
-4. **如果我的應用程式無法透過代理連接，我該怎麼辦？**
-   - 仔細檢查您的代理設定和網路權限；查閱日誌以取得詳細的錯誤訊息。
-5. **如何提高電子郵件獲取效能？**
-   - 盡可能使用非同步方法並優化代理配置。
+
+**什麼是 Aspose.Email for .NET？**  
+一個強大的庫，旨在處理 .NET 應用程式中的電子郵件協定。
+
+**如何為 Aspose.Email 設定臨時許可證？**  
+透過申請臨時許可證 [Aspose的網站](https://purchase。aspose.com/temporary-license/).
+
+**我可以將此設定用於不同的電子郵件伺服器嗎？**  
+是的，請確保相應地更新伺服器詳細資訊和憑證。
+
+**如果我的應用程式無法透過代理連接，我該怎麼辦？**  
+仔細檢查您的代理設定和網路權限；查閱日誌以取得詳細的錯誤訊息。
+
+**如何提高電子郵件獲取效能？**  
+盡可能使用非同步方法並優化代理配置。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ fine
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 透過整合本指南中的見解和程式碼片段，您可以在 .NET 應用程式中有效地透過 HTTP 代理實現 POP3 存取。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

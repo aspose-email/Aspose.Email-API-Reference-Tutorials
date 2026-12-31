@@ -56,10 +56,6 @@ url: /vi/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh vào email bằng Aspose.Email cho Java
 
 Nhúng hình ảnh trực tiếp vào email HTML không chỉ làm cho tin nhắn trông chuyên nghiệp, mà còn **giảm kích thước tệp đính kèm của email** vì hình ảnh trở thành một phần của phần thân MIME thay vì một tệp riêng biệt. Trong hướng dẫn này, bạn sẽ học cách **tạo email có hình ảnh**, nhúng hình ảnh bằng tham chiếu CID, và áp dụng các mẹo thực tiễn tốt nhất để **tối ưu hóa hình ảnh cho email** sao cho dung lượng cuối cùng luôn dưới giới hạn hộp thư thường gặp.
@@ -190,10 +186,3 @@ A: Mặc dù không có giới hạn SMTP nghiêm ngặt, hầu hết các nhà 
 - [Quản lý giới hạn kích thước tệp đính kèm email với Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Xây dựng gửi email kèm tệp đính kèm Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Cách trích xuất tệp đính kèm từ file msg bằng Aspose.Email cho Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

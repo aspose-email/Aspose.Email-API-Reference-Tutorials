@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าแฟล็กติดตามผลในร่าง MapiMessage โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ A5: โดยทั่วไปเกี่ยวข้องกับการ�
 - **ซื้อใบอนุญาต:** [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [เริ่มต้นใช้งานฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอการเข้าถึงชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

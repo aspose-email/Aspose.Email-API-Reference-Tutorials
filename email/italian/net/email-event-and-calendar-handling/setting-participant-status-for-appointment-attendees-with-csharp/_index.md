@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione dello stato del partecipante per i partecipanti all'appuntamento con C#
-
 
 ## Introduzione ad Aspose.Email per .NET
 
@@ -117,11 +110,3 @@ Sì, puoi integrare facilmente le funzionalità illustrate in questa guida nelle
 ### Dove posso trovare ulteriore documentazione e risorse?
 
 Per una documentazione e risorse più dettagliate, fare riferimento alla documentazione di Aspose.Email per .NET: [Aspose.Email per la documentazione .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

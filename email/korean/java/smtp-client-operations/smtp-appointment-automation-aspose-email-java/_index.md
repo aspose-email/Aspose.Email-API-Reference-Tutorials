@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 SMTP 및 약속 자동화를 구현하는 방법
 
 ## 소개
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **HR 소프트웨어 솔루션**: 면접이나 성과 평가를 위한 자동화된 약속 설정 기능으로 HR 도구를 강화합니다.
 
 Java용 Aspose.Email을 활용하면 애플리케이션에서 이메일 커뮤니케이션과 약속 관리를 간소화하여 워크플로의 효율성을 높이고 생산성을 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

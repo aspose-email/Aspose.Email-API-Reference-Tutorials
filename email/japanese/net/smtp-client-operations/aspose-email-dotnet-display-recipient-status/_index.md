@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して会議出席依頼の受信者ステータスを表示する方法
 
 ## 導入
@@ -120,16 +115,21 @@ Aspose.Email for .NET で電子メール データを処理する場合は、パ
 これをプロジェクトに実装する準備はできましたか? サンプル ファイルでテストを開始し、Aspose.Email が提供する追加機能を調べてみましょう。
 
 ## FAQセクション
-1. **MAPI とは何ですか?**  
-   MAPI (Messaging Application Programming Interface) は、特に Microsoft Outlook で電子メールの処理に使用されるプロトコルです。
-2. **異なる受信者ステータス値をどのように処理しますか?**  
-   チェックしてください `RecipientTrackStatus` プロパティを定義済みの列挙型と比較して、承諾、拒否、または無応答かどうかを判断します。
-3. **これを他のプラットフォームと統合できますか?**  
-   はい、Aspose.Email は CRM やプロジェクト管理ツールなどのさまざまなシステムと統合できます。
-4. **Aspose.Email を使用する場合の .NET でのメモリ管理のベスト プラクティスは何ですか?**  
-   オブジェクトを適切に破棄し、例外を処理して、リソースを効率的に使用できるようにします。
-5. **ファイル パスの問題をトラブルシューティングするにはどうすればよいですか?**  
-   指定されたディレクトリが存在し、アプリケーションに読み取り/書き込み権限があることを確認します。
+
+**MAPI とは何ですか?**  
+MAPI (Messaging Application Programming Interface) は、特に Microsoft Outlook で電子メールの処理に使用されるプロトコルです。
+
+**異なる受信者ステータス値をどのように処理しますか?**  
+チェックしてください `RecipientTrackStatus` プロパティを定義済みの列挙型と比較して、承諾、拒否、または無応答かどうかを判断します。
+
+**これを他のプラットフォームと統合できますか?**  
+はい、Aspose.Email は CRM やプロジェクト管理ツールなどのさまざまなシステムと統合できます。
+
+**Aspose.Email を使用する場合の .NET でのメモリ管理のベスト プラクティスは何ですか?**  
+オブジェクトを適切に破棄し、例外を処理して、リソースを効率的に使用できるようにします。
+
+**ファイル パスの問題をトラブルシューティングするにはどうすればよいですか?**  
+指定されたディレクトリが存在し、アプリケーションに読み取り/書き込み権限があることを確認します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -138,11 +138,3 @@ Aspose.Email for .NET で電子メール データを処理する場合は、パ
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

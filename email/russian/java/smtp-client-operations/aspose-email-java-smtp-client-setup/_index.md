@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как настроить SMTP-клиент с помощью Aspose.Email для Java, включая привязку его к определенному IP-адресу. Идеально подходит для автоматизированных систем электронной почты и защищенных приложений."
-"title": "Как настроить SMTP-клиент с помощью Aspose.Email для Java&#58; пошаговое руководство"
+"title": "Как настроить SMTP-клиент с помощью Aspose.Email для Java: пошаговое руководство"
 "url": "/ru/java/smtp-client-operations/aspose-email-java-smtp-client-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить SMTP-клиент с Aspose.Email для Java: пошаговое руководство
 
 В современном цифровом ландшафте возможность программной отправки писем имеет важное значение для различных приложений, таких как уведомления клиентов и автоматизированные системы отчетности. Это руководство упрощает настройку надежного и безопасного почтового клиента с помощью Aspose.Email для Java.
@@ -196,11 +191,3 @@ client.noop();
 - **Бесплатная пробная версия**: Начните бесплатную пробную версию здесь: [Бесплатная пробная версия Aspose](https://releases.aspose.com/email/java/)
 - **Временная лицензия**: Запросите временную лицензию у [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: Присоединяйтесь к обсуждениям на [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

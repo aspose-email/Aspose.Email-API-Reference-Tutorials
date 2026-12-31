@@ -56,11 +56,6 @@ url: /id/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mempertahankan Pesan Tertanam dalam File EML Menggunakan Aspose.Email untuk Java
 
 ## Pendahuluan
@@ -219,12 +214,3 @@ A: Pastikan aliran konten lampiran dapat diakses dan perbarui ke versi Aspose.Em
 - [Cara Memuat dan Menyimpan File EML di Java dengan Aspose.Email: Panduan Lengkap](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Mempertahankan Lampiran TNEF dalam File EML Menggunakan Aspose.Email untuk Java - Panduan Komprehensif](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Menguasai Pemrosesan Email di Java: Memuat File EML dengan Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

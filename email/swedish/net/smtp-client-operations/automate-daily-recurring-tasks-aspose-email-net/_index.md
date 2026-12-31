@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera dagliga återkommande uppgifter med Aspose.Email för .NET
 
 ## Introduktion
@@ -194,22 +189,14 @@ Redo att omsätta detta i praktiken? Försök att implementera en daglig återko
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Email för .NET till?** 
-   Den används för att skapa, skicka och hantera e-postmeddelanden och uppgifter programmatiskt på olika plattformar.
+**Vad används Aspose.Email för .NET till?**  
+Den används för att skapa, skicka och hantera e-postmeddelanden och uppgifter programmatiskt på olika plattformar.
 
-2. **Hur installerar jag Aspose.Email för .NET?**
-   Installera det via NuGet med hjälp av de angivna kommandona eller via Visual Studios pakethanterargränssnitt.
+**Hur installerar jag Aspose.Email för .NET?**  
+Installera det via NuGet med hjälp av de angivna kommandona eller via Visual Studios pakethanterargränssnitt.
 
-3. **Kan jag ställa in en uppgift så att den återkommer varje vecka istället för dagligen?**
-   Ja, du kan ändra typen och intervallet för återkommande mönster efter behov.
+**Kan jag ställa in en uppgift så att den återkommer varje vecka istället för dagligen?**  
+Ja, du kan ändra typen och intervallet för återkommande mönster efter behov.
 
-4. **Vad ska jag göra om mina uppgifter inte sparas korrekt i Outlook?**
-   Se till att din Outlook-klient stöder MAPI-uppgifter och verifiera att filsökvägen är korrekt när du sparar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Vad ska jag göra om mina uppgifter inte sparas korrekt i Outlook?**  
+Se till att din Outlook-klient stöder MAPI-uppgifter och verifiera att filsökvägen är korrekt när du sparar.

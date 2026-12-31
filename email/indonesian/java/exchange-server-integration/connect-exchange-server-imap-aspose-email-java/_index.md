@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menghubungkan server Exchange melalui IMAP menggunakan Aspose.Email untuk Java. Panduan ini mencakup penyiapan, penerapan, dan pengoptimalan kinerja untuk manajemen email."
-"title": "Menghubungkan Exchange Server ke IMAP Menggunakan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Menghubungkan Exchange Server ke IMAP Menggunakan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan Exchange Server dengan IMAP Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -181,20 +176,20 @@ Panduan ini telah membekali Anda dengan pengetahuan untuk terhubung ke Exchange 
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email Java digunakan?**
-   - Ini digunakan untuk tugas-tugas manajemen email, seperti menghubungkan ke server melalui IMAP dan memproses email.
+**Untuk apa Aspose.Email Java digunakan?**  
+Ini digunakan untuk tugas-tugas manajemen email, seperti menghubungkan ke server melalui IMAP dan memproses email.
 
-2. **Bagaimana cara menangani kesalahan selama koneksi?**
-   - Gunakan blok try-catch di sekitar kode koneksi Anda untuk mengelola pengecualian dan mencatat masalah dengan baik.
+**Bagaimana cara menangani kesalahan selama koneksi?**  
+Gunakan blok try-catch di sekitar kode koneksi Anda untuk mengelola pengecualian dan mencatat masalah dengan baik.
 
-3. **Bisakah Aspose.Email Java digunakan dengan protokol lain selain IMAP?**
-   - Ya, ia juga mendukung POP3 dan SMTP untuk berbagai tugas pengelolaan email.
+**Bisakah Aspose.Email Java digunakan dengan protokol lain selain IMAP?**  
+Ya, ia juga mendukung POP3 dan SMTP untuk berbagai tugas pengelolaan email.
 
-4. **Apakah ada batasan jumlah pesan yang dapat saya ambil sekaligus?**
-   - Meskipun tidak ada batasan yang pasti, pertimbangkan kinerja dan beban server saat mengambil email dalam jumlah besar.
+**Apakah ada batasan jumlah pesan yang dapat saya ambil sekaligus?**  
+Meskipun tidak ada batasan yang pasti, pertimbangkan kinerja dan beban server saat mengambil email dalam jumlah besar.
 
-5. **Bagaimana cara mengelola lisensi untuk Aspose.Email Java?**
-   - Dapatkan uji coba gratis atau beli lisensi dari situs web mereka, dan terapkan menggunakan `License` kelas dalam aplikasi Anda.
+**Bagaimana cara mengelola lisensi untuk Aspose.Email Java?**  
+Dapatkan uji coba gratis atau beli lisensi dari situs web mereka, dan terapkan menggunakan `License` kelas dalam aplikasi Anda.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)
@@ -203,11 +198,3 @@ Panduan ini telah membekali Anda dengan pengetahuan untuk terhubung ke Exchange 
 - [Akses Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

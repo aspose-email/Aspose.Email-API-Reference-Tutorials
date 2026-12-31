@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan manajemen kontak di Microsoft Exchange Server menggunakan Aspose.Email untuk .NET. Panduan ini mencakup strategi penghapusan, pengambilan, dan pengoptimalan untuk integrasi EWS yang efisien."
-"title": "Otomatiskan Manajemen Kontak Exchange dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Otomatiskan Manajemen Kontak Exchange dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/automate-exchange-contacts-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Manajemen Kontak Exchange dengan Aspose.Email untuk .NET
 
 ## Cara Menghapus dan Mengelola Kontak Exchange Menggunakan Aspose.Email untuk .NET
@@ -190,11 +185,3 @@ A5: Gunakan API Aspose.Email untuk mengekspor data kontak dalam format yang komp
 - **Pembelian**: [Beli Email Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Uji Coba Email Aspose Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

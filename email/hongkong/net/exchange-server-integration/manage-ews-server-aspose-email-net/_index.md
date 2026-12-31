@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 EWS 管理：連結與管理分發列表
 
 **介紹**
@@ -178,16 +173,20 @@ client.DeleteDistributionList(distributionLists[0], true); // 'true' 啟用遞�
 
 ## 常見問題部分
 
-1. **使用 Aspose.Email 連接到 EWS 伺服器的主要目的是什麼？**
-   - 以程式設計方式管理電子郵件和分發清單。
-2. **我可以列出所有電子郵件資料夾，而不僅僅是分發清單嗎？**
-   - 是的，可以使用類似的方法來列出不同類型的電子郵件資料。
-3. **可以從分發清單中刪除單一成員嗎？**
-   - 雖然本教程涵蓋刪除整個列表，但 Aspose.Email 也支援成員管理操作。
-4. **如果與 EWS 伺服器連線失敗，該怎麼辦？**
-   - 檢查您的憑證、網路連線以及任何可能幹擾存取的防火牆規則。
-5. **管理大型通訊組清單是否會影響效能？**
-   - 可以透過使用批次和非同步方法來優化效能。
+**使用 Aspose.Email 連接到 EWS 伺服器的主要目的是什麼？**  
+以程式設計方式管理電子郵件和分發清單。
+
+**我可以列出所有電子郵件資料夾，而不僅僅是分發清單嗎？**  
+是的，可以使用類似的方法來列出不同類型的電子郵件資料。
+
+**可以從分發清單中刪除單一成員嗎？**  
+雖然本教程涵蓋刪除整個列表，但 Aspose.Email 也支援成員管理操作。
+
+**如果與 EWS 伺服器連線失敗，該怎麼辦？**  
+檢查您的憑證、網路連線以及任何可能幹擾存取的防火牆規則。
+
+**管理大型通訊組清單是否會影響效能？**  
+可以透過使用批次和非同步方法來優化效能。
 
 ## 資源
 
@@ -197,11 +196,3 @@ client.DeleteDistributionList(distributionLists[0], true); // 'true' 啟用遞�
 - [免費試用版下載](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

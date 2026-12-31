@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε να φορτώνετε και να εξάγετε αποτελεσματικά μηνύματα ηλεκτρονικού ταχυδρομείου, συμπεριλαμβανομένων στοιχείων ημερολογίου, από αρχεία PST του Outlook χρησιμοποιώντας το Aspose.Email για .NET."
-"title": "Κατανόηση του Aspose.Email .NET&#58; Φόρτωση και εξαγωγή μηνυμάτων ηλεκτρονικού ταχυδρομείου από αρχεία PST"
+"title": "Κατανόηση του Aspose.Email .NET: Φόρτωση και εξαγωγή μηνυμάτων ηλεκτρονικού ταχυδρομείου από αρχεία PST"
 "url": "/el/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Φόρτωση και εξαγωγή μηνυμάτων ηλεκτρονικού ταχυδρομείου από αρχεία PST
 
 ## Εισαγωγή
@@ -152,11 +147,3 @@ foreach (var calendar in /* συλλογή ημερολογίων από το π
 - **Υποστήριξη:** [Υποστήριξη Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τη διαχείριση email με το Aspose.Email για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

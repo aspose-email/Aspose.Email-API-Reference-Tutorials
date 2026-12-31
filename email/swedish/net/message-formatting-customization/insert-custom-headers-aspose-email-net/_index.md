@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här infogar du anpassade rubriker i e-postmeddelanden med Aspose.Email för .NET: En omfattande handledning
 
 ## Introduktion
@@ -151,20 +146,20 @@ Redo att implementera den här lösningen? Testa den idag!
 
 ## FAQ-sektion
 
-1. **Vad är en anpassad e-postrubrik?**
-   - En anpassad e-postrubrik är ytterligare metadata som infogas i ett e-postmeddelande. Metadata syns inte i brödtexten men kan användas för olika ändamål, som spårning eller efterlevnad.
+**Vad är en anpassad e-postrubrik?**  
+En anpassad e-postrubrik är ytterligare metadata som infogas i ett e-postmeddelande. Metadata syns inte i brödtexten men kan användas för olika ändamål, som spårning eller efterlevnad.
 
-2. **Hur säkerställer jag kompatibilitet med olika e-postklienter?**
-   - Använd standardrubriker där det är möjligt och testa med populära e-postklienter för att säkerställa konsekvent beteende.
+**Hur säkerställer jag kompatibilitet med olika e-postklienter?**  
+Använd standardrubriker där det är möjligt och testa med populära e-postklienter för att säkerställa konsekvent beteende.
 
-3. **Kan anpassade rubriker påverka e-postleveransen?**
-   - Generellt sett nej, men undvik att använda icke-standardiserade rubriker i överdrivet hög grad, eftersom vissa spamfilter kan flagga dem.
+**Kan anpassade rubriker påverka e-postleveransen?**  
+Generellt sett nej, men undvik att använda icke-standardiserade rubriker i överdrivet hög grad, eftersom vissa spamfilter kan flagga dem.
 
-4. **Hur hanterar jag fel i Aspose.Email-åtgärder?**
-   - Implementera try-catch-block runt din kod och logga eventuella undantag för felsökning.
+**Hur hanterar jag fel i Aspose.Email-åtgärder?**  
+Implementera try-catch-block runt din kod och logga eventuella undantag för felsökning.
 
-5. **Kan jag ändra befintliga rubriker istället för att lägga till nya?**
-   - Ja, använd `Headers["header-name"] = "new-value"` syntax för att uppdatera befintliga rubriker.
+**Kan jag ändra befintliga rubriker istället för att lägga till nya?**  
+Ja, använd `Headers["header-name"] = "new-value"` syntax för att uppdatera befintliga rubriker.
 
 ## Resurser
 
@@ -176,11 +171,3 @@ Redo att implementera den här lösningen? Testa den idag!
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Den här guiden bör ge dig alla verktyg och kunskaper som behövs för att effektivt hantera anpassade rubriker i dina e-postmeddelanden med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menerapkan pola pengulangan harian menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pembuatan acara berulang, penanganan pengecualian, dan penyimpanan acara dalam file PST."
-"title": "Menerapkan Pola Pengulangan Harian dengan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menerapkan Pola Pengulangan Harian dengan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/calendar-appointments/implement-daily-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Pola Pengulangan Harian dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Antarmuka Pengguna Pengelola Paket NuGet:**
 - Buka Pengelola Paket NuGet di Visual Studio, cari "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

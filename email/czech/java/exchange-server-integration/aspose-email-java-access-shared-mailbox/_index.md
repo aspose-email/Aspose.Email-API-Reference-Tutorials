@@ -75,11 +75,6 @@ url: /cs/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup ke sdílené poštovní schránce v Javě pomocí Aspose.Email – Průvodce
 
 ## Úvod
@@ -243,15 +238,6 @@ A: Ptejte se na oficiálním [Aspose forum](https://forum.aspose.com/c/email/10)
 - [Jak se připojit k Exchange Serveru pomocí Aspose.Email v Javě: Průvodce krok za krokem](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Jak vytvořit instanci EWSClient pomocí Aspose.Email pro Java: Průvodce integrací Exchange Serveru](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Efektivní připojení a výpis zpráv Exchange pomocí Aspose.Email pro Java: Komplexní průvodce](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

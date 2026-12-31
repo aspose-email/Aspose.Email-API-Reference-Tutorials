@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email dengan teks alternatif menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan konfigurasi SMTP untuk kompatibilitas email yang lebih baik."
-"title": "Cara Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smtp-client-operations/send-emails-alternate-text-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -158,20 +153,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 
 ## Bagian FAQ
 
-1. **Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**
-   - Anda dapat membeli, mengajukan uji coba sementara, atau meminta lisensi sementara gratis melalui situs web Aspose.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Email?**  
+Anda dapat membeli, mengajukan uji coba sementara, atau meminta lisensi sementara gratis melalui situs web Aspose.
 
-2. **Bisakah saya mengirim email HTML dengan Aspose.Email?**
-   - Ya, dengan membuat sebuah `AlternateView` dengan konten HTML dan menambahkannya ke pesan email Anda.
+**Bisakah saya mengirim email HTML dengan Aspose.Email?**  
+Ya, dengan membuat sebuah `AlternateView` dengan konten HTML dan menambahkannya ke pesan email Anda.
 
-3. **Apa saja masalah umum saat mengonfigurasi SmtpClient?**
-   - Rincian server atau kredensial autentikasi yang salah sering kali menyebabkan kegagalan koneksi.
+**Apa saja masalah umum saat mengonfigurasi SmtpClient?**  
+Rincian server atau kredensial autentikasi yang salah sering kali menyebabkan kegagalan koneksi.
 
-4. **Apakah Aspose.Email cocok untuk pengiriman email bervolume tinggi?**
-   - Ya, dengan konfigurasi dan pengoptimalan yang tepat, ia dapat menangani volume besar secara efisien.
+**Apakah Aspose.Email cocok untuk pengiriman email bervolume tinggi?**  
+Ya, dengan konfigurasi dan pengoptimalan yang tepat, ia dapat menangani volume besar secara efisien.
 
-5. **Bagaimana cara men-debug pengiriman email yang gagal?**
-   - Periksa log pengecualian dan pastikan pengaturan SMTP Anda sudah benar. Sesuaikan konfigurasi sesuai kebutuhan.
+**Bagaimana cara men-debug pengiriman email yang gagal?**  
+Periksa log pengecualian dan pastikan pengaturan SMTP Anda sudah benar. Sesuaikan konfigurasi sesuai kebutuhan.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

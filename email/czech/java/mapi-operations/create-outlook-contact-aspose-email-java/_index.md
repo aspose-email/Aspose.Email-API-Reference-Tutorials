@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit kontakt v Outlooku pomocí Aspose.Email pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -160,11 +155,3 @@ A5: Použijte závislosti Maven nebo Gradle k zahrnutí Aspose.Email do vašeho 
 - **Nákup**Chcete-li si zakoupit licenci, navštivte [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si funkce s omezenou funkčností prostřednictvím [Bezplatná zkušební verze](https://releases.aspose.com/email/java/) nebo získat dočasnou licenci na [Dočasná licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

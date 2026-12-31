@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 MIME 메시지 ID를 나열하는 .NET IMAP 클라이언트를 구현하는 방법
 
 ## 소개
@@ -161,20 +156,20 @@ Aspose.Email을 사용할 때 성능을 최적화하세요.
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - 위에 설명된 대로 .NET CLI, 패키지 관리자 또는 NuGet 패키지 관리자 UI를 사용하세요.
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+위에 설명된 대로 .NET CLI, 패키지 관리자 또는 NuGet 패키지 관리자 UI를 사용하세요.
 
-2. **MIME 메시지 ID는 무엇에 사용됩니까?**
-   - 이러한 식별자는 IMAP 서버에서 각 메시지를 고유하게 식별하여 이메일 처리 작업에 유용합니다.
+**MIME 메시지 ID는 무엇에 사용됩니까?**  
+이러한 식별자는 IMAP 서버에서 각 메시지를 고유하게 식별하여 이메일 처리 작업에 유용합니다.
 
-3. **라이선스를 구매하지 않고도 Aspose.Email을 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작하거나 평가 목적으로 임시 라이선스를 받을 수 있습니다.
+**라이선스를 구매하지 않고도 Aspose.Email을 사용할 수 있나요?**  
+네, 무료 체험판으로 시작하거나 평가 목적으로 임시 라이선스를 받을 수 있습니다.
 
-4. **MIME ID를 나열할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 자격 증명이 올바르지 않거나 네트워크 오류가 있습니다. 서버 세부 정보가 정확한지 확인하세요.
+**MIME ID를 나열할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 자격 증명이 올바르지 않거나 네트워크 오류가 있습니다. 서버 세부 정보가 정확한지 확인하세요.
 
-5. **Aspose.Email은 .NET 애플리케이션의 이메일 관리를 어떻게 개선합니까?**
-   - 다양한 프로토콜을 통해 이메일을 처리하기 위한 강력하고 효율적인 도구를 제공하여 통합 및 처리 작업을 간소화합니다.
+**Aspose.Email은 .NET 애플리케이션의 이메일 관리를 어떻게 개선합니까?**  
+다양한 프로토콜을 통해 이메일을 처리하기 위한 강력하고 효율적인 도구를 제공하여 통합 및 처리 작업을 간소화합니다.
 
 ## 자원
 
@@ -184,11 +179,3 @@ Aspose.Email을 사용할 때 성능을 최적화하세요.
 - [무료 체험판 액세스](https://releases.aspose.com/email/net/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

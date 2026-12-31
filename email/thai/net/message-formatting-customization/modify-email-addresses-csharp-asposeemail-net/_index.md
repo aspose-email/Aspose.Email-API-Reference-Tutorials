@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแก้ไขที่อยู่อีเมลใน C# โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ message.Save("path/to/MessageWithFriendlyName_out.eml", SaveOptions.DefaultEml);
 - **สนับสนุน**: หากมีข้อสงสัย โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณเริ่มต้นใช้งาน Aspose.Email สำหรับ .NET ได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

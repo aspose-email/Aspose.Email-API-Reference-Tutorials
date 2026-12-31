@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μαζική αποστολή email με το Aspose.Email
-
 
 ## Εισαγωγή
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 Σε αυτόν τον οδηγό, μάθατε πώς να στέλνετε μαζικά email χρησιμοποιώντας το Aspose.Email για Java. Μπορείτε να προσαρμόσετε τα μηνύματα email σας, να προσθέσετε παραλήπτες και να τα στείλετε αποτελεσματικά σε πολλούς παραλήπτες, καθιστώντας το ένα πολύτιμο εργαλείο για το μάρκετινγκ και την επικοινωνία μέσω email.
 
-
 ## Συχνές ερωτήσεις (FAQs)
 
 ### Μπορώ να στείλω email σε μεγάλο αριθμό παραληπτών χρησιμοποιώντας το Aspose.Email για Java;
@@ -140,11 +132,3 @@ public class BulkEmailSender {
 
 ### Πώς μπορώ να χειριστώ τα email που δεν έχουν απαντηθεί ή έχουν αποτύχει σε μαζική αποστολή;
    Το Aspose.Email παρέχει λειτουργίες για τη διαχείριση ειδοποιήσεων κατάστασης παράδοσης (DSN) και την παρακολούθηση της κατάστασης παράδοσης email. Μπορείτε να εφαρμόσετε λογική για την επεξεργασία email που έχουν ανακληθεί ή έχουν αποτύχει, ανάλογα με τις ανάγκες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

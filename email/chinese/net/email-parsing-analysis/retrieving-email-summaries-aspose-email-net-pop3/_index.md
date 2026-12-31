@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 和 POP3 实现高效的电子邮件摘要检索
 
 ## 介绍
@@ -137,16 +132,21 @@ if (messageInfo != null)
 - 在您的项目中实施该解决方案以转变电子邮件处理能力！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？** 
-   一个强大的库，简化了 .NET 应用程序内的电子邮件管理，支持 POP3、IMAP、SMTP 协议。
-2. **如何获得 Aspose.Email 的临时许可证？**
-   通过申请 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 在测试期间获得更多访问权限。
-3. **我可以使用此方法检索电子邮件附件吗？**
-   不，它仅检索主题和日期等摘要信息。
-4. **如果我的 POP3 连接失败，我该怎么办？**
-   验证服务器凭证并确保服务器可从您的网络访问。
-5. **是否可以将 Aspose.Email 与其他电子邮件协议集成？**
-   是的，Aspose.Email 支持 IMAP 和 SMTP，可提供多功能电子邮件管理解决方案。
+
+**什么是 Aspose.Email for .NET？**  
+一个强大的库，简化了 .NET 应用程序内的电子邮件管理，支持 POP3、IMAP、SMTP 协议。
+
+**如何获得 Aspose.Email 的临时许可证？**  
+通过申请 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 在测试期间获得更多访问权限。
+
+**我可以使用此方法检索电子邮件附件吗？**  
+不，它仅检索主题和日期等摘要信息。
+
+**如果我的 POP3 连接失败，我该怎么办？**  
+验证服务器凭证并确保服务器可从您的网络访问。
+
+**是否可以将 Aspose.Email 与其他电子邮件协议集成？**  
+是的，Aspose.Email 支持 IMAP 和 SMTP，可提供多功能电子邮件管理解决方案。
 
 ## 资源
 - [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)
@@ -155,11 +155,3 @@ if (messageInfo != null)
 - [获取免费试用](https://releases.aspose.com/email/net/)
 - [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

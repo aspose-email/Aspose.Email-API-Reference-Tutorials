@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace šablon e-mailů pomocí Aspose.Email
-
 
 ## Zavedení
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Existují nějaké osvědčené postupy pro navrhování efektivních šablon e-mailů?
    - Ano, existují osvědčené postupy pro návrh šablon e-mailů, včetně responzivního designu, vyhýbání se nadměrnému množství obrázků a optimalizace pro různé e-mailové klienty. Při vytváření šablon je zvažte.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

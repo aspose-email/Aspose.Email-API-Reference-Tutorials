@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να διαχειρίζεστε αρχεία PST του Outlook μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την αποτελεσματική φόρτωση, πλοήγηση και τροποποίηση δομών αρχείων PST."
-"title": "Χειρισμός αρχείων PST χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Χειρισμός αρχείων PST χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Χειρισμός αρχείων PST χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ String dataDir = Utils.getSharedDataDir(ChangeAFoldersContainerClass.class) + "o
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Αξιοποιώντας τη βιβλιοθήκη Aspose.Email, μπορείτε να διαχειριστείτε αποτελεσματικά τα αρχεία PST σας σε Java. Ξεκινήστε να πειραματίζεστε και να ενσωματώνετε αυτές τις ισχυρές λειτουργίες στις εφαρμογές σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

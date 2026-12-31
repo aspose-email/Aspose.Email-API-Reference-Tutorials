@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails via SMTP usando Aspose.Email para Java
 
 ## Introdução
@@ -155,16 +150,20 @@ Para dar o próximo passo, explore mais recursos oferecidos pelo Aspose.Email pa
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com anexos em e-mails usando o Aspose.Email?**
-   - Usar `MailMessage`'s `addAttachment()` método para incluir arquivos no seu e-mail.
-2. **Posso usar o OAuth 2.0 para autenticação em vez de uma senha?**
-   - Sim, configure o cliente SMTP com credenciais OAuth seguindo as diretrizes do Gmail.
-3. **Quais são os erros comuns ao enviar e-mails pelo Aspose.Email?**
-   - Problemas comuns incluem configurações incorretas do servidor e problemas de conectividade de rede.
-4. **É possível enviar e-mails em formato HTML?**
-   - Definir `message.isBodyHtml(true);` para habilitar conteúdo HTML no corpo do seu e-mail.
-5. **Como posso lidar com grandes volumes de e-mails com eficiência?**
-   - Considere implementar um sistema de fila e enviar e-mails de forma assíncrona.
+**Como lidar com anexos em e-mails usando o Aspose.Email?**  
+Usar `MailMessage`'s `addAttachment()` método para incluir arquivos no seu e-mail.
+
+**Posso usar o OAuth 2.0 para autenticação em vez de uma senha?**  
+Sim, configure o cliente SMTP com credenciais OAuth seguindo as diretrizes do Gmail.
+
+**Quais são os erros comuns ao enviar e-mails pelo Aspose.Email?**  
+Problemas comuns incluem configurações incorretas do servidor e problemas de conectividade de rede.
+
+**É possível enviar e-mails em formato HTML?**  
+Definir `message.isBodyHtml(true);` para habilitar conteúdo HTML no corpo do seu e-mail.
+
+**Como posso lidar com grandes volumes de e-mails com eficiência?**  
+Considere implementar um sistema de fila e enviar e-mails de forma assíncrona.
 
 ## Recursos
 
@@ -174,11 +173,3 @@ Para dar o próximo passo, explore mais recursos oferecidos pelo Aspose.Email pa
 - [Download de teste gratuito](https://releases.aspose.com/email/java/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

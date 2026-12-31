@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak propojit a přidat e-maily pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -189,11 +184,3 @@ Chcete-li pokračovat v prozkoumávání funkcí Aspose.Email, zvažte ponořen�
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a maximalizovali potenciál Aspose.Email ve vašich .NET aplikacích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

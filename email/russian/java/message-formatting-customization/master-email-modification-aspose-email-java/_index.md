@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно изменять свойства электронной почты с помощью Aspose.Email для Java. Обновляйте темы, тексты и списки получателей в своих приложениях Java."
-"title": "Мастер модификации электронной почты с помощью Aspose.Email для Java&#58; Полное руководство по форматированию и настройке сообщений"
+"title": "Мастер модификации электронной почты с помощью Aspose.Email для Java: Полное руководство по форматированию и настройке сообщений"
 "url": "/ru/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение модификации электронной почты с помощью Aspose.Email для Java
 
 ## Введение
@@ -199,11 +194,3 @@ license.setLicense("path/to/your/license.lic");
 - **Бесплатная пробная версия:** [Начать бесплатную пробную версию](https://releases.aspose.com/email/java/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

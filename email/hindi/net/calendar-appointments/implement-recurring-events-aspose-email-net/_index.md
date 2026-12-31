@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ .NET में आवर्ती ईवेंट कैसे लागू करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -147,11 +142,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 इस ट्यूटोरियल के साथ, आप अपने .NET प्रोजेक्ट्स में Aspose.Email लाइब्रेरी का उपयोग करके आवर्ती ईवेंट को लागू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 以程式設計方式建立和傳送個人化大量電子郵件。透過 HTML 和 SMTP 整合簡化您的電子郵件行銷活動。"
-"title": "掌握使用 Aspose.Email for .NET&#58; HTML 和 SMTP 整合建立和傳送大量電子郵件"
+"title": "掌握使用 Aspose.Email for .NET: HTML 和 SMTP 整合建立和傳送大量電子郵件"
 "url": "/zh-hant/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Email for .NET 批次建立電子郵件：HTML 和 SMTP 集成
 
 ## 介紹
@@ -163,16 +158,20 @@ foreach (DataRow currentRow in dt.Rows)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的庫，允許開發人員以程式設計方式建立、操作和發送電子郵件。
-2. **我可以免費使用 Aspose.Email 嗎？**
-   - 是的，從臨時駕照開始 [Aspose 的網站](https://purchase。aspose.com/temporary-license/).
-3. **如何自訂電子郵件的 HTML 正文？**
-   - 在您的 HTML 內容中使用佔位符，並使用 Aspose.Email 的模板引擎動態合併它們。
-4. **常見的 SMTP 錯誤有哪些？如何解決？**
-   - 問題通常包括憑證或伺服器配置不正確。請確保所有設定準確無誤，並諮詢 [SMTP 故障排除指南](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **可以非同步發送電子郵件嗎？**
-   - 是的，實施非同步模式可以在批次電子郵件操作期間獲得更好的效能。
+**什麼是 Aspose.Email for .NET？**  
+一個強大的庫，允許開發人員以程式設計方式建立、操作和發送電子郵件。
+
+**我可以免費使用 Aspose.Email 嗎？**  
+是的，從臨時駕照開始 [Aspose 的網站](https://purchase。aspose.com/temporary-license/).
+
+**如何自訂電子郵件的 HTML 正文？**  
+在您的 HTML 內容中使用佔位符，並使用 Aspose.Email 的模板引擎動態合併它們。
+
+**常見的 SMTP 錯誤有哪些？如何解決？**  
+問題通常包括憑證或伺服器配置不正確。請確保所有設定準確無誤，並諮詢 [SMTP 故障排除指南](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**可以非同步發送電子郵件嗎？**  
+是的，實施非同步模式可以在批次電子郵件操作期間獲得更好的效能。
 
 ## 資源
 
@@ -182,11 +181,3 @@ foreach (DataRow currentRow in dt.Rows)
 - **免費試用**： [從免費試用開始](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 電子郵件支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

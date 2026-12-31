@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email para .NET: Configurando um cliente EWS para integração com o Exchange Server
 
 ## Introdução
@@ -186,16 +181,20 @@ Pronto para aprimorar suas habilidades? Experimente implementar esta solução e
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Email para .NET sem uma licença?** 
-   Sim, você pode começar com um teste gratuito, mas encontrará limitações após 30 dias.
-2. **Quais são os principais métodos de instalação do Aspose.Email?**
-   Use o .NET CLI ou o Console do Gerenciador de Pacotes para adicioná-lo ao seu projeto.
-3. **Como defino o fuso horário para meu cliente EWS?**
-   Atribuir um válido `TimezoneId` corda para o `client.TimezoneId` propriedade.
-4. **O que devo fazer se minha conexão falhar?**
-   Verifique suas credenciais de rede, URL do servidor e conectividade com a Internet.
-5. **Como posso otimizar o desempenho ao usar o Aspose.Email?**
-   Operações em lote, gerencie recursos com eficiência e filtre consultas com eficiência.
+**Posso usar o Aspose.Email para .NET sem uma licença?**  
+Sim, você pode começar com um teste gratuito, mas encontrará limitações após 30 dias.
+
+**Quais são os principais métodos de instalação do Aspose.Email?**  
+Use o .NET CLI ou o Console do Gerenciador de Pacotes para adicioná-lo ao seu projeto.
+
+**Como defino o fuso horário para meu cliente EWS?**  
+Atribuir um válido `TimezoneId` corda para o `client.TimezoneId` propriedade.
+
+**O que devo fazer se minha conexão falhar?**  
+Verifique suas credenciais de rede, URL do servidor e conectividade com a Internet.
+
+**Como posso otimizar o desempenho ao usar o Aspose.Email?**  
+Operações em lote, gerencie recursos com eficiência e filtre consultas com eficiência.
 
 ## Recursos
 
@@ -205,11 +204,3 @@ Pronto para aprimorar suas habilidades? Experimente implementar esta solução e
 - [Download de teste gratuito](https://releases.aspose.com/email/net/)
 - [Aquisição de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

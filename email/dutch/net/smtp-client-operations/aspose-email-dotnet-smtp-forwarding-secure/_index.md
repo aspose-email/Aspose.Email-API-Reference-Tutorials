@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen voor veilige SMTP-doorsturing en e-mailautomatisering
 
 ## Invoering
@@ -153,16 +148,21 @@ Klaar om te implementeren wat je hebt geleerd? Probeer vandaag nog een geautomat
 ## FAQ-sectie
 
 Hier volgen enkele veelgestelde vragen en antwoorden met betrekking tot het gebruik van Aspose.Email voor .NET:
-1. **Hoe ga ik om met uitzonderingen tijdens SMTP-bewerkingen?**
-   - Gebruik try-catch-blokken rondom `SmtpClient` Methoden om netwerkgerelateerde fouten op een elegante manier af te handelen.
-2. **Wat als mijn SMTP-server een andere poort gebruikt?**
-   - Pas de `Port` eigendom in uw `SmtpClient` configuratie dienovereenkomstig.
-3. **Kan ik e-mails met bijlagen doorsturen?**
-   - Ja, laad de e-mail met bijlagen en gebruik dezelfde doorstuurmethode als hierboven weergegeven.
-4. **Hoe beveilig ik mijn SMTP-inloggegevens?**
-   - Vermijd het rechtstreeks hardcoderen van variabelen in uw broncode; overweeg het gebruik van omgevingsvariabelen of een beveiligde kluisservice.
-5. **Wat zijn enkele alternatieven voor SSLExplicit qua beveiligingsopties?**
-   - Andere opties zijn onder meer: `Auto`, `SSLImplicit`, En `None`, afhankelijk van de mogelijkheden en vereisten van de server.
+
+**Hoe ga ik om met uitzonderingen tijdens SMTP-bewerkingen?**  
+Gebruik try-catch-blokken rondom `SmtpClient` Methoden om netwerkgerelateerde fouten op een elegante manier af te handelen.
+
+**Wat als mijn SMTP-server een andere poort gebruikt?**  
+Pas de `Port` eigendom in uw `SmtpClient` configuratie dienovereenkomstig.
+
+**Kan ik e-mails met bijlagen doorsturen?**  
+Ja, laad de e-mail met bijlagen en gebruik dezelfde doorstuurmethode als hierboven weergegeven.
+
+**Hoe beveilig ik mijn SMTP-inloggegevens?**  
+Vermijd het rechtstreeks hardcoderen van variabelen in uw broncode; overweeg het gebruik van omgevingsvariabelen of een beveiligde kluisservice.
+
+**Wat zijn enkele alternatieven voor SSLExplicit qua beveiligingsopties?**  
+Andere opties zijn onder meer: `Auto`, `SSLImplicit`, En `None`, afhankelijk van de mogelijkheden en vereisten van de server.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-referentie](https://reference.aspose.com/email/net/)
@@ -170,11 +170,3 @@ Hier volgen enkele veelgestelde vragen en antwoorden met betrekking tot het gebr
 - **Aankoop**: [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

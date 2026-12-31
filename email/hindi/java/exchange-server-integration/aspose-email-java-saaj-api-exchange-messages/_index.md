@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java का उपयोग करके Exchange संदेश प्रबंधित करें
 
 ## Exchange सर्वर एकीकरण के लिए SAAJ API के साथ Aspose.Email Java का उपयोग कैसे करें
@@ -220,11 +215,3 @@ Aspose.Email और Java के साथ काम करते समय, इ�
 इस गाइड का पालन करके, आपने सीखा है कि किसी Exchange सर्वर से कनेक्ट करने और संदेशों को कुशलतापूर्वक प्रबंधित करने के लिए SAAJ API के साथ Aspose.Email का उपयोग कैसे करें। इन तकनीकों को अपने अनुप्रयोगों में एकीकृत करके या Aspose.Email द्वारा प्रदान की जाने वाली अन्य सुविधाओं की खोज करके आगे प्रयोग करें।
 
 **अगले कदम**अधिक जटिल वर्कफ़्लो और स्वचालन के लिए अपने एकीकरण की कार्यक्षमता का विस्तार करने का प्रयास करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

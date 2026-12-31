@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 以 TNEF 格式发送电子邮件：开发人员指南
 
 ## 介绍
@@ -160,20 +155,20 @@ catch (Exception ex)
 
 ## 常见问题解答部分
 
-1. **什么是 TNEF？**
-   - TNEF 代表传输中性封装格式，Outlook 使用它来发送富内容附件。
-   
-2. **我可以将 Aspose.Email 与其他 .NET 框架一起使用吗？**
-   - 是的，确保与您的特定版本的 .NET 兼容。
+**什么是 TNEF？**  
+TNEF 代表传输中性封装格式，Outlook 使用它来发送富内容附件。
 
-3. **如何使用 TNEF 处理电子邮件加密？**
-   - 使用 `SecurityOptions` 财产 `SmtpClient` 配置安全设置。
+**我可以将 Aspose.Email 与其他 .NET 框架一起使用吗？**  
+是的，确保与您的特定版本的 .NET 兼容。
 
-4. **如果我的 SMTP 服务器不支持 TNEF 怎么办？**
-   - 您可能需要选择不同的服务器或调整应用程序的功能。
+**如何使用 TNEF 处理电子邮件加密？**  
+使用 `SecurityOptions` 财产 `SmtpClient` 配置安全设置。
 
-5. **如何解决 Aspose.Email for .NET 的常见问题？**
-   - 请参阅 [Aspose 论坛](https://forum.aspose.com/c/email/10) 获得社区支持和故障排除提示。
+**如果我的 SMTP 服务器不支持 TNEF 怎么办？**  
+您可能需要选择不同的服务器或调整应用程序的功能。
+
+**如何解决 Aspose.Email for .NET 的常见问题？**  
+请参阅 [Aspose 论坛](https://forum.aspose.com/c/email/10) 获得社区支持和故障排除提示。
 
 ## 资源
 
@@ -184,11 +179,3 @@ catch (Exception ex)
 - **临时执照**：通过以下方式获取临时许可证 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/)
 
 准备好尝试了吗？在您的项目中实施此解决方案将提升您处理电子邮件通信的方式，确保准确有效地传递丰富的内容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

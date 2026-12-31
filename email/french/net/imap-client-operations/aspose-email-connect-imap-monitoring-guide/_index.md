@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment connecter et surveiller un serveur IMAP avec Aspose.Email pour .NET. Ce guide couvre la connexion, la surveillance en temps réel, l'envoi d'e-mails via SMTP, et bien plus encore."
-"title": "Aspose.Email pour .NET &#58; Connecter et surveiller le serveur IMAP – Guide complet"
+"title": "Aspose.Email pour .NET: Connecter et surveiller le serveur IMAP – Guide complet"
 "url": "/fr/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email pour .NET : Connexion et surveillance du serveur IMAP – Guide complet
 
 ## Introduction
@@ -186,20 +181,20 @@ Pour une exploration plus approfondie, envisagez d’intégrer des fonctionnalit
 
 ## Section FAQ
 
-**Q1 : Comment gérer les erreurs de connexion avec Aspose.Email ?**
-- Assurez-vous que l'adresse et les identifiants de votre serveur sont corrects. Implémentez des blocs try-catch autour de la logique de connexion pour gérer efficacement les exceptions.
+**Q1: Comment gérer les erreurs de connexion avec Aspose.Email ?**  
+Assurez-vous que l'adresse et les identifiants de votre serveur sont corrects. Implémentez des blocs try-catch autour de la logique de connexion pour gérer efficacement les exceptions.
 
-**Q2 : Puis-je surveiller plusieurs dossiers IMAP simultanément ?**
-- Oui, vous pouvez commencer à surveiller différents dossiers en appelant `StartMonitoring` pour chaque dossier.
+**Q2: Puis-je surveiller plusieurs dossiers IMAP simultanément ?**  
+Oui, vous pouvez commencer à surveiller différents dossiers en appelant `StartMonitoring` pour chaque dossier.
 
-**Q3 : Que se passe-t-il si ma candidature ne reçoit pas immédiatement de notifications par e-mail ?**
-- Vérifiez la connectivité réseau et assurez-vous que votre serveur prend en charge les protocoles de notification en temps réel comme IDLE.
+**Q3: Que se passe-t-il si ma candidature ne reçoit pas immédiatement de notifications par e-mail ?**  
+Vérifiez la connectivité réseau et assurez-vous que votre serveur prend en charge les protocoles de notification en temps réel comme IDLE.
 
-**Q4 : Comment sécuriser les connexions SMTP avec Aspose.Email ?**
-- Utilisez les paramètres SSL/TLS disponibles dans le `SmtpClient` configuration pour sécuriser les communications.
+**Q4: Comment sécuriser les connexions SMTP avec Aspose.Email ?**  
+Utilisez les paramètres SSL/TLS disponibles dans le `SmtpClient` configuration pour sécuriser les communications.
 
-**Q5 : Existe-t-il un moyen de suspendre temporairement la surveillance des e-mails ?**
-- Bien que cela ne soit pas directement pris en charge, vous pouvez arrêter la surveillance et la redémarrer si nécessaire en utilisant `StopMonitoring` et `StartMonitoring`.
+**Q5: Existe-t-il un moyen de suspendre temporairement la surveillance des e-mails ?**  
+Bien que cela ne soit pas directement pris en charge, vous pouvez arrêter la surveillance et la redémarrer si nécessaire en utilisant `StopMonitoring` et `StartMonitoring`.
 
 ## Ressources
 
@@ -213,11 +208,3 @@ Pour plus d'informations et de ressources sur Aspose.Email pour .NET :
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Passez à l’étape suivante et commencez à créer des solutions de messagerie puissantes avec Aspose.Email pour .NET dès aujourd’hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

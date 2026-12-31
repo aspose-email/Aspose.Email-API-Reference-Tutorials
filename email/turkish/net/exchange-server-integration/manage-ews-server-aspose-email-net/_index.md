@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir Exchange Web Services (EWS) sunucusuna nasıl verimli bir şekilde bağlanacağınızı öğrenin. Bu eğitim, bağlantı kurulumunu, listelemeyi ve dağıtım listelerini silmeyi kapsar."
-"title": "Aspose.Email for .NET ile EWS Yönetiminde Ustalaşın&#58; Dağıtım Listelerini Bağlayın ve Yönetin"
+"title": "Aspose.Email for .NET ile EWS Yönetiminde Ustalaşın: Dağıtım Listelerini Bağlayın ve Yönetin"
 "url": "/tr/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile EWS Yönetiminde Ustalaşın: Dağıtım Listelerini Bağlayın ve Yönetin
 
 **giriiş**
@@ -178,16 +173,20 @@ Sonraki adımlar arasında Aspose.Email'in daha gelişmiş özelliklerini keşfe
 
 ## SSS Bölümü
 
-1. **Aspose.Email kullanarak bir EWS sunucusuna bağlanmanın temel amacı nedir?**
-   - E-postaları ve dağıtım listelerini programlı olarak yönetmek.
-2. **Sadece dağıtım listelerini değil, tüm e-posta klasörlerini listeleyebilir miyim?**
-   - Evet, farklı türdeki e-posta verilerinin listelenmesi için benzer yöntemler mevcuttur.
-3. **Dağıtım listesinden bireysel üyeleri silmek mümkün müdür?**
-   - Bu eğitimde tüm listelerin silinmesi anlatılırken, Aspose.Email üye yönetimi işlemlerini de destekliyor.
-4. **EWS sunucusuna bağlantı başarısız olursa ne yapmalıyım?**
-   - Kimlik bilgilerinizi, ağ bağlantınızı ve erişimi engelleyebilecek güvenlik duvarı kurallarını kontrol edin.
-5. **Büyük dağıtım listelerini yönetirken performansa etkileri var mı?**
-   - Performans, toplu işlem ve asenkron yöntemler kullanılarak optimize edilebilir.
+**Aspose.Email kullanarak bir EWS sunucusuna bağlanmanın temel amacı nedir?**  
+E-postaları ve dağıtım listelerini programlı olarak yönetmek.
+
+**Sadece dağıtım listelerini değil, tüm e-posta klasörlerini listeleyebilir miyim?**  
+Evet, farklı türdeki e-posta verilerinin listelenmesi için benzer yöntemler mevcuttur.
+
+**Dağıtım listesinden bireysel üyeleri silmek mümkün müdür?**  
+Bu eğitimde tüm listelerin silinmesi anlatılırken, Aspose.Email üye yönetimi işlemlerini de destekliyor.
+
+**EWS sunucusuna bağlantı başarısız olursa ne yapmalıyım?**  
+Kimlik bilgilerinizi, ağ bağlantınızı ve erişimi engelleyebilecek güvenlik duvarı kurallarını kontrol edin.
+
+**Büyük dağıtım listelerini yönetirken performansa etkileri var mı?**  
+Performans, toplu işlem ve asenkron yöntemler kullanılarak optimize edilebilir.
 
 ## Kaynaklar
 
@@ -197,11 +196,3 @@ Sonraki adımlar arasında Aspose.Email'in daha gelişmiş özelliklerini keşfe
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

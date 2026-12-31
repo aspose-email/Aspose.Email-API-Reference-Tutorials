@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como escrever e-mails no Thunderbird usando Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -146,20 +141,20 @@ Os próximos passos incluem explorar mais recursos do Aspose.Email e integrá-lo
 
 ## Seção de perguntas frequentes
 
-**P1: Como lidar com arquivos mbox grandes?**
-- Use técnicas de paginação para processar e-mails em partes em vez de carregar o arquivo inteiro de uma vez.
+**P1: Como lidar com arquivos mbox grandes?**  
+Use técnicas de paginação para processar e-mails em partes em vez de carregar o arquivo inteiro de uma vez.
 
-**P2: Posso integrar isso com outros clientes de e-mail além do Thunderbird?**
-- Sim, o Aspose.Email suporta vários formatos de armazenamento e clientes, o que o torna altamente versátil.
+**P2: Posso integrar isso com outros clientes de e-mail além do Thunderbird?**  
+Sim, o Aspose.Email suporta vários formatos de armazenamento e clientes, o que o torna altamente versátil.
 
-**P3: O que devo fazer se meu arquivo mbox estiver corrompido?**
-- Use as funcionalidades de reparo do Aspose.Email para tentar recuperar o arquivo mbox.
+**P3: O que devo fazer se meu arquivo mbox estiver corrompido?**  
+Use as funcionalidades de reparo do Aspose.Email para tentar recuperar o arquivo mbox.
 
-**P4: Existe um limite para quantos e-mails podem ser escritos de uma só vez?**
-- Não há limite específico, mas considere os impactos no desempenho ao gravar grandes volumes de uma vez.
+**P4: Existe um limite para quantos e-mails podem ser escritos de uma só vez?**  
+Não há limite específico, mas considere os impactos no desempenho ao gravar grandes volumes de uma vez.
 
-**P5: Como posso garantir a segurança dos tópicos ao escrever e-mails?**
-- Use mecanismos de sincronização, como bloqueios, para gerenciar o acesso simultâneo ao arquivo mbox.
+**P5: Como posso garantir a segurança dos tópicos ao escrever e-mails?**  
+Use mecanismos de sincronização, como bloqueios, para gerenciar o acesso simultâneo ao arquivo mbox.
 
 ## Recursos
 
@@ -172,11 +167,3 @@ Para leitura adicional e recursos:
 - **Apoiar:** [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para aprofundar seu conhecimento e aprimorar seus projetos com o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

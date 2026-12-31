@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιστοποιήστε την απόδοση του POP3 σε Java με το Aspose.Email: Οδηγός πολλαπλών συνδέσεων έναντι μίας σύνδεσης
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ pop3Client.setUseMultiConnection(MultiConnectionMode.Enable);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Δοκιμάστε να εφαρμόσετε αυτές τις στρατηγικές σήμερα για να βελτιστοποιήσετε τις διαδικασίες ανάκτησης email και να ενισχύσετε την απόδοση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

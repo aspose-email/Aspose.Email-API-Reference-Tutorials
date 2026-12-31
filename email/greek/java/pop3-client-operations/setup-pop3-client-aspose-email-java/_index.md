@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε ένα πρόγραμμα-πελάτη POP3 σε Java χρησιμοποιώντας τη βιβλιοθήκη Aspose.Email
 
 ## Εισαγωγή
@@ -160,11 +155,3 @@ for (String str : caps) {
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Με αυτούς τους πόρους, είστε άρτια εξοπλισμένοι για να ξεκινήσετε την ενσωμάτωση και τη βελτιστοποίηση του χειρισμού email στις εφαρμογές Java σας χρησιμοποιώντας το Aspose.Email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

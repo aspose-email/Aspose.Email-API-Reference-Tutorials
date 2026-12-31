@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Outlook PST dosyalarını nasıl verimli bir şekilde yöneteceğinizi öğrenin. Bu kılavuz, mesaj ayrıntılarını kolayca kurmayı, yüklemeyi, keşfetmeyi ve almayı kapsar."
-"title": "Master Aspose.Email for Java&#58; Outlook PST Dosyalarını Verimli Şekilde Yönetin"
+"title": "Master Aspose.Email for Java: Outlook PST Dosyalarını Verimli Şekilde Yönetin"
 "url": "/tr/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile Outlook PST Dosya Yönetiminde Ustalaşma
 
 ## giriiş
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Açıklama**: Bu örnek, belirli bir klasördeki mesajlar arasında yineleme yaparak her mesajın konusunu ve üst klasör bilgilerini yazdırır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

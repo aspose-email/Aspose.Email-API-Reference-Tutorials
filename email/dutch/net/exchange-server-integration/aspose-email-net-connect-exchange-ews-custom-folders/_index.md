@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailfunctionaliteiten kunt integreren in uw .NET-applicaties door verbinding te maken met Microsoft Exchange Web Service via Aspose.Email. Deze handleiding behandelt de installatie, verbinding en toegang tot aangepaste mappen."
-"title": "Verbinding maken met Exchange Web Service via Aspose.Email voor .NET&#58; toegang tot aangepaste mappen en beheer e-mails"
+"title": "Verbinding maken met Exchange Web Service via Aspose.Email voor .NET: toegang tot aangepaste mappen en beheer e-mails"
 "url": "/nl/net/exchange-server-integration/aspose-email-net-connect-exchange-ews-custom-folders/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met Exchange Web Service met Aspose.Email voor .NET: toegang tot aangepaste mappen en e-mails beheren
 
 ## Invoering
@@ -180,11 +175,3 @@ Ontdek meer functies van Aspose.Email door de uitgebreide documentatie te raadpl
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

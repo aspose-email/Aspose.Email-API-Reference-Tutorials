@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 작업을 자동화하는 방법을 알아보세요. 이 가이드에서는 설정, 주요 기능 및 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email을 사용한 .NET에서의 이메일 자동화 마스터하기&#58; SMTP 클라이언트 작업에 대한 포괄적인 가이드"
+"title": "Aspose.Email을 사용한 .NET에서의 이메일 자동화 마스터하기: SMTP 클라이언트 작업에 대한 포괄적인 가이드"
 "url": "/ko/net/smtp-client-operations/mastering-email-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 자동화 마스터하기: Aspose.Email .NET 구현
 
 ## 소개
@@ -145,16 +140,21 @@ Aspose.Email을 사용할 때 애플리케이션이 효율적으로 실행되도
 애플리케이션을 한 단계 더 발전시킬 준비가 되셨나요? 지금 바로 프로젝트에 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email .NET은 어떤 플랫폼을 지원하나요?**
-   - .NET Core 및 .NET 5+를 포함한 모든 주요 .NET 프레임워크를 지원합니다.
-2. **Aspose.Email을 대규모 이메일 작업에 사용할 수 있나요?**
-   - 네, 대량의 이메일을 효율적으로 처리하도록 설계되었습니다.
-3. **Aspose.Email을 사용하는 데 비용이 발생합니까?**
-   - 무료 체험판도 있지만, 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
-4. **SMTP 연결 문제는 어떻게 해결하나요?**
-   - 서버 세부 정보와 사용자 인증 정보가 올바른지 확인하세요. 네트워크 방화벽 설정을 확인하세요.
-5. **여러 계정의 이메일을 동시에 구문 분석할 수 있나요?**
-   - 네, 별도로 초기화하여 `ImapClient` 또는 `Pop3Client` 각 계정에 대한 인스턴스.
+
+**Aspose.Email .NET은 어떤 플랫폼을 지원하나요?**  
+.NET Core 및 .NET 5+를 포함한 모든 주요 .NET 프레임워크를 지원합니다.
+
+**Aspose.Email을 대규모 이메일 작업에 사용할 수 있나요?**  
+네, 대량의 이메일을 효율적으로 처리하도록 설계되었습니다.
+
+**Aspose.Email을 사용하는 데 비용이 발생합니까?**  
+무료 체험판도 있지만, 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
+
+**SMTP 연결 문제는 어떻게 해결하나요?**  
+서버 세부 정보와 사용자 인증 정보가 올바른지 확인하세요. 네트워크 방화벽 설정을 확인하세요.
+
+**여러 계정의 이메일을 동시에 구문 분석할 수 있나요?**  
+네, 별도로 초기화하여 `ImapClient` 또는 `Pop3Client` 각 계정에 대한 인스턴스.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Aspose.Email을 사용할 때 애플리케이션이 효율적으로 실행되도
 - [무료 체험판 다운로드](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

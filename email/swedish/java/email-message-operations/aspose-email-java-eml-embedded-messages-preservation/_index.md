@@ -55,11 +55,6 @@ url: /sv/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bevarar inbäddade meddelanden i EML-filer med Aspose.Email för Java
 
 ## Introduktion
@@ -218,12 +213,3 @@ A: Säkerställ att bilagans innehållsström är åtkomlig och uppdatera till d
 - [Hur man laddar och sparar EML‑filer i Java med Aspose.Email: Komplett guide](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Bevara TNEF‑bilagor i EML‑filer med Aspose.Email för Java – En omfattande guide](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Mästra e‑postbearbetning i Java: Ladda EML‑filer med Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

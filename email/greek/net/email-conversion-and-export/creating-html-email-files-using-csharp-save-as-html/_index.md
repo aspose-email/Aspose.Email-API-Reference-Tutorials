@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείων email HTML χρησιμοποιώντας C# - Αποθήκευση ως HTML
-
 
 ## Εισαγωγή στη δημιουργία αρχείων ηλεκτρονικού ταχυδρομείου HTML
 
@@ -121,11 +114,3 @@ client.Send(message);
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 
 Μπορείτε να εξερευνήσετε ολοκληρωμένα παραδείγματα και λεπτομερή τεκμηρίωση στο [Τεκμηρίωση Aspose.Email](https://reference.aspose.com/email/net) σελίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

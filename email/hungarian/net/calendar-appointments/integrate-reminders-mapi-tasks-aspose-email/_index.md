@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI feladat-emlékeztetők elsajátítása az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -114,20 +109,21 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá emlékeztető inform
 Fedezze fel az Aspose.Email for .NET további funkcióit, és fontolja meg más rendszerekkel való integrálását az átfogó e-mail-automatizálási megoldások érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan állíthatok be emlékeztetőt egy adott időpontra?**
-- Állítsa be a `ReminderTime` a kívánt értesítési időpontra.
 
-**2. kérdés: Letilthatom az emlékeztetőket a beállításuk után?**
-- Igen, egyszerűen beállítható `ReminderSet` hamisnak.
+**Hogyan állíthatok be emlékeztetőt egy adott időpontra?**  
+Állítsa be a `ReminderTime` a kívánt értesítési időpontra.
 
-**3. kérdés: Milyen gyakori hibák fordulnak elő az Aspose.Email használatakor?**
-- Gyakori problémák közé tartoznak a helytelen könyvtárelérési utak és az inkompatibilis függvénytár-verziók.
+**Letilthatom az emlékeztetőket a beállításuk után?**  
+Igen, egyszerűen beállítható `ReminderSet` hamisnak.
 
-**4. kérdés: Hogyan integrálhatom ezt más rendszerekkel?**
-- Használd az Aspose.Email API-ját a különféle e-mail kliensekhez és szolgáltatásokhoz való csatlakozáshoz.
+**Milyen gyakori hibák fordulnak elő az Aspose.Email használatakor?**  
+Gyakori problémák közé tartoznak a helytelen könyvtárelérési utak és az inkompatibilis függvénytár-verziók.
 
-**5. kérdés: Vannak-e korlátozások az emlékeztetők számára vonatkozóan?**
-- Nincsenek konkrét korlátozások, de biztosítsa a hatékony memóriakezelést.
+**Hogyan integrálhatom ezt más rendszerekkel?**  
+Használd az Aspose.Email API-ját a különféle e-mail kliensekhez és szolgáltatásokhoz való csatlakozáshoz.
+
+**Vannak-e korlátozások az emlékeztetők számára vonatkozóan?**  
+Nincsenek konkrét korlátozások, de biztosítsa a hatékony memóriakezelést.
 
 ## Erőforrás
 További információkért és forrásokért látogasson el ide:
@@ -139,11 +135,3 @@ További információkért és forrásokért látogasson el ide:
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el a feladatkezelés fejlesztését az Aspose.Email for .NET segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

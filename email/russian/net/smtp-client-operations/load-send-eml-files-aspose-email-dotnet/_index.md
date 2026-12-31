@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как легко загружать и отправлять файлы EML с помощью Aspose.Email для .NET. Следуйте нашему пошаговому руководству, чтобы интегрировать функции электронной почты в ваши приложения .NET."
-"title": "Как загрузить и отправить файлы EML с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как загрузить и отправить файлы EML с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить и отправить EML-файлы с помощью Aspose.Email для .NET
 
 ## Введение
@@ -191,11 +186,3 @@ catch (Exception ex)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 С этим всеобъемлющим руководством вы хорошо подготовлены к использованию Aspose.Email для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

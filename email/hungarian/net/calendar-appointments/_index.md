@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail naptár és időpontfoglalási útmutatók az Aspose.Email for Java segítségével
 
 Fedezze fel, hogyan kezelheti a naptárfunkciókat alkalmazásaiban átfogó Aspose.Email Java oktatóanyagaink segítségével. Ezek a lépésről lépésre szóló útmutatók megtanítják, hogyan hozhat létre és kezelhet naptárelemeket, generálhat értekezlet-összehívásokat, dolgozhat fel időpontokra adott válaszokat, és hogyan dolgozhat az ICS naptárfájlokkal. Minden oktatóanyag gyakorlati Java kódpéldákat tartalmaz a gyakori naptárműveletekhez, segítve Önt abban, hogy hatékonyabb alkalmazásokat építsen, amelyek professzionális eredményekkel tudják kezelni az ütemezést és az időpontkezelést.
@@ -144,11 +139,3 @@ Ismerje meg, hogyan hozhat létre robusztus heti feladatütemezőt az Aspose.Ema
 - [Aspose.Email fórum](https://forum.aspose.com/c/email)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

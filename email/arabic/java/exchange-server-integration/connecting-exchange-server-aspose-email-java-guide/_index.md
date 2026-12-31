@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بخادم Exchange باستخدام Aspose.Email لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -151,20 +146,20 @@ ExchangeFolderInfoCollection folders = client.listMailFolders();
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو استخدام Aspose.Email لـ Java؟**
-   - إنه يسهل إدارة البريد الإلكتروني ومزامنة التقويم ومعالجة جهات الاتصال من خلال خدمات Exchange Web Services (EWS).
+**ما هو استخدام Aspose.Email لـ Java؟**  
+إنه يسهل إدارة البريد الإلكتروني ومزامنة التقويم ومعالجة جهات الاتصال من خلال خدمات Exchange Web Services (EWS).
 
-2. **كيف يمكنني استكشاف مشكلات الاتصال مع EWS وإصلاحها؟**
-   - التحقق من اتصال الشبكة وعنوان URL الصحيح وبيانات اعتماد المصادقة.
+**كيف يمكنني استكشاف مشكلات الاتصال مع EWS وإصلاحها؟**  
+التحقق من اتصال الشبكة وعنوان URL الصحيح وبيانات اعتماد المصادقة.
 
-3. **هل يمكنني استخدام Aspose.Email مجانًا؟**
-   - نعم، يمكنك البدء بفترة تجريبية مجانية أو طلب ترخيص مؤقت لاستكشاف الميزات دون الحاجة إلى الشراء.
+**هل يمكنني استخدام Aspose.Email مجانًا؟**  
+نعم، يمكنك البدء بفترة تجريبية مجانية أو طلب ترخيص مؤقت لاستكشاف الميزات دون الحاجة إلى الشراء.
 
-4. **ما هي أفضل الممارسات لإدارة ذاكرة Java باستخدام Aspose.Email؟**
-   - تخلص من الكائنات على الفور وتأكد من التعامل الفعال مع البيانات لتحسين الأداء.
+**ما هي أفضل الممارسات لإدارة ذاكرة Java باستخدام Aspose.Email؟**  
+تخلص من الكائنات على الفور وتأكد من التعامل الفعال مع البيانات لتحسين الأداء.
 
-5. **كيف أقوم بتوسيع الوظائف باستخدام EWS API؟**
-   - استخدم الأساليب الواسعة التي تقدمها `IEWSClient` للتفاعل مع موارد Exchange المختلفة.
+**كيف أقوم بتوسيع الوظائف باستخدام EWS API؟**  
+استخدم الأساليب الواسعة التي تقدمها `IEWSClient` للتفاعل مع موارد Exchange المختلفة.
 
 ## موارد
 
@@ -174,11 +169,3 @@ ExchangeFolderInfoCollection folders = client.listMailFolders();
 - **نسخة تجريبية مجانية:** [ابدأ تجربتك المجانية](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة:** [تقدم هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MAPI 添付ファイルから埋め込まれた Outlook メッセージを読み取る方法
 
 ## 導入
@@ -182,20 +177,20 @@ Aspose.Email for .NET を使用して、MAPI 添付ファイルから埋め込�
 
 ## FAQセクション
 
-1. **MAPI 添付ファイルとは何ですか?**
-   - MAPI 添付ファイルは、埋め込みメッセージやドキュメントなど、さまざまな種類のデータを含めることができる電子メール メッセージの一部です。
-  
-2. **Aspose.Email を使用して大量の電子メールを効率的に処理するにはどうすればよいですか?**
-   - バッチ処理技術を使用してファイル処理を最適化し、リソースを効率的に管理します。
+**MAPI 添付ファイルとは何ですか?**  
+MAPI 添付ファイルは、埋め込みメッセージやドキュメントなど、さまざまな種類のデータを含めることができる電子メール メッセージの一部です。
 
-3. **Aspose.Email を使用して埋め込まれていない添付ファイルを読み取ることはできますか?**
-   - はい、Aspose.Email は MAPI メッセージ内のすべての種類の添付ファイルの読み取りをサポートしています。
-  
-4. **Aspose.Email の無料試用ライセンスの制限は何ですか?**
-   - 無料トライアルでは、その期間中にアクセスできる API 呼び出しと機能に使用制限が課される場合があります。
+**Aspose.Email を使用して大量の電子メールを効率的に処理するにはどうすればよいですか?**  
+バッチ処理技術を使用してファイル処理を最適化し、リソースを効率的に管理します。
 
-5. **Aspose.Email を他のシステムと統合するにはどうすればよいですか?**
-   - Aspose の強力な .NET API を使用して、既存の電子メール処理、CRM、またはデータ管理システムとの統合を構築します。
+**Aspose.Email を使用して埋め込まれていない添付ファイルを読み取ることはできますか?**  
+はい、Aspose.Email は MAPI メッセージ内のすべての種類の添付ファイルの読み取りをサポートしています。
+
+**Aspose.Email の無料試用ライセンスの制限は何ですか?**  
+無料トライアルでは、その期間中にアクセスできる API 呼び出しと機能に使用制限が課される場合があります。
+
+**Aspose.Email を他のシステムと統合するにはどうすればよいですか?**  
+Aspose の強力な .NET API を使用して、既存の電子メール処理、CRM、またはデータ管理システムとの統合を構築します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -204,11 +199,3 @@ Aspose.Email for .NET を使用して、MAPI 添付ファイルから埋め込�
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

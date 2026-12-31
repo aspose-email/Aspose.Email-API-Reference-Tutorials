@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invio di e-mail di testo normale con Aspose.Email
-
 
 ## Introduzione
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Esistono limitazioni quando si inviano e-mail in testo normale con Aspose.Email per Java?
    - Le limitazioni possono dipendere dal provider di posta elettronica e dal server SMTP. Assicurati di rispettare i limiti di invio e le policy di invio email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

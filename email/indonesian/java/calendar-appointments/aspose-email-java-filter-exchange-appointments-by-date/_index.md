@@ -65,11 +65,6 @@ url: /id/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membangun Exchange Query Java – Menyaring Janji Temu Berdasarkan Tanggal
 
 Manajemen janji temu yang efektif sangat penting dalam lingkungan bisnis saat ini, di mana penjadwalan yang efisien meningkatkan produktivitas organisasi. Dengan **menambahkan dependensi Aspose.Email Maven** dan **membangun exchange query java** yang menyaring janji temu dari server Exchange berdasarkan rentang tanggal tertentu, Anda dapat menyederhanakan operasi dan meningkatkan manajemen waktu. Tutorial ini memandu Anda melalui seluruh proses, mulai dari penyiapan lingkungan hingga mengeksekusi kueri, dan menunjukkan cara **mengambil event kalender Exchange** secara andal.
@@ -257,21 +252,12 @@ Menyaring janji temu server Exchange berdasarkan tanggal menggunakan Aspose.Emai
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-17  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Panduan Menghubungkan Kalender Exchange dengan Aspose.Email untuk Java | Integrasi Server Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Praktik Terbaik Paginasi Java – Implementasi Janji Temu Paginasi Menggunakan Aspose.Email untuk Server Exchange](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Kelola Janji Temu Exchange dengan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

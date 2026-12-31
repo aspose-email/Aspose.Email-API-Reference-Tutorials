@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các tác vụ định kỳ hàng tháng trong các ứng dụng .NET của bạn bằng Aspose.Email. Hướng dẫn này cung cấp hướng dẫn từng bước và các biện pháp thực hành tốt nhất."
-"title": "Làm chủ nhiệm vụ định kỳ hàng tháng bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ nhiệm vụ định kỳ hàng tháng bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Triển khai các tác vụ định kỳ hàng tháng
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ A5: Kiểm tra nhật ký và đảm bảo tính toán ngày chính xác. Sử d
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn toàn diện này cung cấp cho ứng dụng của bạn khả năng lập lịch nâng cao bằng cách sử dụng Aspose.Email cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

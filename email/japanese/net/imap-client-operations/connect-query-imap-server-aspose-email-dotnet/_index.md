@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した IMAP サーバーへの接続とクエリ
 
 ## 導入
@@ -213,20 +208,20 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 
 ## FAQセクション
 
-1. **IMAP サーバーのタイムアウトをどのように処理しますか?**
-   - ネットワーク設定で安定した接続が可能であることを確認し、必要に応じてタイムアウト値を調整します。
+**IMAP サーバーのタイムアウトをどのように処理しますか?**  
+ネットワーク設定で安定した接続が可能であることを確認し、必要に応じてタイムアウト値を調整します。
 
-2. **Aspose.Email は非標準の IMAP サーバーで使用できますか?**
-   - はい、標準の IMAP プロトコルをサポートしている限り可能です。
+**Aspose.Email は非標準の IMAP サーバーで使用できますか?**  
+はい、標準の IMAP プロトコルをサポートしている限り可能です。
 
-3. **ネイティブ .NET ライブラリではなく Aspose.Email を使用する利点は何ですか?**
-   - より包括的な機能セットが提供され、クエリなどの複雑なタスクへの統合が容易になります。
+**ネイティブ .NET ライブラリではなく Aspose.Email を使用する利点は何ですか?**  
+より包括的な機能セットが提供され、クエリなどの複雑なタスクへの統合が容易になります。
 
-4. **SSL/TLS 接続はサポートされていますか?**
-   - はい、設定できます `ImapClient` 安全な接続を使用します。
+**SSL/TLS 接続はサポートされていますか?**  
+はい、設定できます `ImapClient` 安全な接続を使用します。
 
-5. **大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**
-   - ページ区切りを使用し、クエリごとに処理されるメッセージの数を制限します。
+**大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**  
+ページ区切りを使用し、クエリごとに処理されるメッセージの数を制限します。
 
 ## リソース
 
@@ -238,11 +233,3 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルに従うことで、Aspose.Email を使用して IMAP 機能を .NET アプリケーションに統合する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

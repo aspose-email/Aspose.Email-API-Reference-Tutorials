@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için IMAP E-posta İstemcisi Eğitimleri
 
 IMAP istemci eğitimlerimiz, Aspose.Email for Java'da IMAP protokolünü kullanarak e-posta sunucularıyla nasıl çalışılacağını gösterir. Bu pratik kılavuzlar, IMAP sunucularına bağlanma, klasörlere göz atma, mesajları alma, posta kutusu öğelerini yönetme ve gelişmiş arama ve filtreleme işlemlerini uygulama konusunda yol gösterir. Her eğitim, IMAP e-posta sunucularıyla etkili bir şekilde etkileşim kuran güçlü e-posta istemcisi yeteneklerine sahip uygulamalar oluşturmanıza yardımcı olan yaygın IMAP senaryoları için ayrıntılı Java kod örnekleri içerir.
@@ -96,11 +91,3 @@ Aspose.Email ile Java'da güvenli bir IMAP istemcisinin nasıl kurulacağını, 
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

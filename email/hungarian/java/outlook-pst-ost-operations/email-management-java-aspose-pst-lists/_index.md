@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tanuld meg, hogyan kezelhetsz e-maileket programozottan Java nyelven az Aspose.Email segítségével. Ez az útmutató a PST fájlok létrehozását, a névjegyek hozzáadását és a terjesztési listák kezelését ismerteti."
-"title": "E-mail-kezelés Java nyelven&#58; PST fájlok és terjesztési listák létrehozása az Aspose.Email segítségével"
+"title": "E-mail-kezelés Java nyelven: PST fájlok és terjesztési listák létrehozása az Aspose.Email segítségével"
 "url": "/hu/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail-kezelés Java nyelven: PST fájlok létrehozása és terjesztési listák kezelése az Aspose.Email segítségével
 
 Az e-mailek programozott kezelése gyökeresen megváltoztathatja a vállalkozások és a fejlesztők életét, különösen nagy mennyiségű adat kezelése vagy olyan feladatok automatizálása esetén, mint a személyes tárolótáblák (PST) és a terjesztési listák létrehozása. **Aspose.Email Java-hoz**, felkészült vagy arra, hogy hatékonyan kezeld ezeket a kihívásokat. Ez az átfogó oktatóanyag végigvezet az Aspose.Email Java-ban való használatán, amellyel PST fájlokat hozhatsz létre és kezelheted a bennük lévő névjegyeket.
@@ -74,11 +69,4 @@ A beállítás után inicializáld a projektet a szükséges osztályok importá
        public static void main(String[] args) throws Exception {
            // Hozzon létre egy új PST fájlt Unicode formátumban
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

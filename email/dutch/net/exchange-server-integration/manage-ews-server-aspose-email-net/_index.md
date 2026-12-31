@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt verbinding kunt maken met een Exchange Web Services (EWS)-server met Aspose.Email voor .NET. Deze tutorial behandelt het instellen van de verbinding, het weergeven en verwijderen van distributielijsten."
-"title": "Beheer EWS-beheer met Aspose.Email voor .NET&#58; maak verbinding en beheer distributielijsten"
+"title": "Beheer EWS-beheer met Aspose.Email voor .NET: maak verbinding en beheer distributielijsten"
 "url": "/nl/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer EWS-beheer met Aspose.Email voor .NET: distributielijsten verbinden en beheren
 
 **Invoering**
@@ -178,16 +173,20 @@ De volgende stappen zijn het verkennen van geavanceerdere functies van Aspose.Em
 
 ## FAQ-sectie
 
-1. **Wat is het primaire doel van het verbinden met een EWS-server met Aspose.Email?**
-   - Om e-mails en distributielijsten programmatisch te beheren.
-2. **Kan ik alle e-mailmappen weergeven, niet alleen distributielijsten?**
-   - Ja, er zijn vergelijkbare methoden beschikbaar om verschillende soorten e-mailgegevens te vermelden.
-3. **Is het mogelijk om individuele leden van een distributielijst te verwijderen?**
-   - Hoewel deze tutorial het verwijderen van hele lijsten behandelt, ondersteunt Aspose.Email ook ledenbeheer.
-4. **Wat moet ik doen als de verbinding met de EWS-server mislukt?**
-   - Controleer uw inloggegevens, netwerkverbinding en eventuele firewallregels die de toegang kunnen belemmeren.
-5. **Heeft het beheer van grote distributielijsten invloed op de prestaties?**
-   - Prestaties kunnen worden geoptimaliseerd door batchverwerking en asynchrone methoden te gebruiken.
+**Wat is het primaire doel van het verbinden met een EWS-server met Aspose.Email?**  
+Om e-mails en distributielijsten programmatisch te beheren.
+
+**Kan ik alle e-mailmappen weergeven, niet alleen distributielijsten?**  
+Ja, er zijn vergelijkbare methoden beschikbaar om verschillende soorten e-mailgegevens te vermelden.
+
+**Is het mogelijk om individuele leden van een distributielijst te verwijderen?**  
+Hoewel deze tutorial het verwijderen van hele lijsten behandelt, ondersteunt Aspose.Email ook ledenbeheer.
+
+**Wat moet ik doen als de verbinding met de EWS-server mislukt?**  
+Controleer uw inloggegevens, netwerkverbinding en eventuele firewallregels die de toegang kunnen belemmeren.
+
+**Heeft het beheer van grote distributielijsten invloed op de prestaties?**  
+Prestaties kunnen worden geoptimaliseerd door batchverwerking en asynchrone methoden te gebruiken.
 
 ## Bronnen
 
@@ -197,11 +196,3 @@ De volgende stappen zijn het verkennen van geavanceerdere functies van Aspose.Em
 - [Gratis proefversie downloaden](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

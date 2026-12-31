@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e gerenciar compromissos de calendário MAPI com Aspose.Email para .NET
 
 ## Introdução
 
 Gerenciar calendários e compromissos com eficiência é essencial no mundo empresarial acelerado de hoje. Seja organizando reuniões, acompanhando eventos ou planejando sua agenda, ter um sistema bem organizado pode economizar tempo e evitar oportunidades perdidas. Este guia o orientará na criação de compromissos de calendário MAPI e na adição deles a novos arquivos PST usando o Aspose.Email para .NET — uma biblioteca robusta para gerenciar mensagens de e-mail e formatos de dados relacionados.
-
-**Palavras-chave:** Aspose.Email para .NET, calendário MAPI, gerenciamento de arquivos PST
 
 ### O que você aprenderá:
 - Configurando o ambiente Aspose.Email
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // Criar um compromisso no calendário MAPI
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

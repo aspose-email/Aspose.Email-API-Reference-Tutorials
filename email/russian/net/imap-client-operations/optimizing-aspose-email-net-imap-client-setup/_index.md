@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по настройке и оптимизации клиента Aspose.Email .NET IMAP
 
 ## Введение
@@ -151,11 +146,3 @@ imapClient.Dispose();
    - Проверьте настройки сети и убедитесь, что данные сервера верны. Просмотрите журналы на предмет конкретных сообщений об ошибках.
 ## Ресурсы
 - **Документация**: [Документация Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

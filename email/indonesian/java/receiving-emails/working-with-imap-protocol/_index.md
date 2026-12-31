@@ -7,17 +7,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Protokol IMAP di Aspose.Email
 
-
 Dalam panduan lengkap ini, kami akan memandu Anda melalui proses bekerja dengan IMAP (Internet Message Access Protocol) di Aspose.Email untuk Java. IMAP adalah protokol yang banyak digunakan untuk mengakses dan mengelola pesan email di server email. Dengan Aspose.Email untuk Java, Anda dapat dengan mudah mengintegrasikan fungsionalitas IMAP ke dalam aplikasi Java Anda. Mari kita mulai!
-
 
 ## 1. Pengenalan Protokol IMAP
 
@@ -190,11 +182,3 @@ Anda telah mempelajari cara bekerja dengan protokol IMAP di Aspose.Email untuk J
    Kunjungi dokumentasi API Aspose.Email untuk Java di [https://reference.aspose.com/email/java/](https://reference.aspose.com/email/java/) untuk panduan lengkap, referensi API, dan contoh kode.
 
 Sekarang setelah Anda memiliki pemahaman yang mendalam tentang cara kerja protokol IMAP di Aspose.Email untuk Java, Anda dapat membangun solusi manajemen email yang tangguh yang disesuaikan dengan kebutuhan spesifik Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

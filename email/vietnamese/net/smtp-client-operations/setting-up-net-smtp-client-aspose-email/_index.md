@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình máy khách SMTP .NET bằng Aspose.Email, bao gồm các phương thức xác thực, tùy chọn gửi và cài đặt thời gian chờ để liên lạc qua email đáng tin cậy."
-"title": "Cách thiết lập máy khách SMTP .NET với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập máy khách SMTP .NET với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/net/smtp-client-operations/setting-up-net-smtp-client-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập máy khách SMTP .NET với Aspose.Email: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A: Sử dụng `MailMessage.Attachments` bộ sưu tập để thêm tệp trư�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bây giờ bạn đã được trang bị kiến thức và công cụ, hãy bắt đầu triển khai Aspose.Email vào các dự án .NET của bạn để tích hợp email liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

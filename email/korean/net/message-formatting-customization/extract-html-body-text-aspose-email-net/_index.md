@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 이메일 데이터 처리를 위해 HTML 본문 텍스트를 일반 텍스트로 추출
 
 ## 소개
@@ -129,16 +124,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Email .NET은 무엇에 사용되나요?**
-   - 이는 읽기, 쓰기, 수정을 포함하여 이메일 파일과 메시지를 프로그래밍 방식으로 관리하기 위한 라이브러리입니다.
-2. **추출된 텍스트에 URL을 포함하려면 어떻게 해야 하나요?**
-   - 호출 시 매개변수를 true로 설정하세요. `GetHtmlBodyText`.
-3. **여러 이메일에서 일반 텍스트를 한 번에 추출할 수 있나요?**
-   - 네, 각 이메일 파일을 개별적으로 처리하거나 효율성을 위해 병렬 처리 기술을 사용합니다.
-4. **내 면허증이 유효하지 않으면 어떻게 되나요?**
-   - 유효한 라이선스가 적용될 때까지는 체험판 기능만 사용할 수 있습니다.
-5. **Aspose.Email 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose.Email GitHub 저장소](https://github.com/aspose-email/Aspose.Email-for-.NET) 코드 샘플과 튜토리얼을 확인하세요.
+**Aspose.Email .NET은 무엇에 사용되나요?**  
+이는 읽기, 쓰기, 수정을 포함하여 이메일 파일과 메시지를 프로그래밍 방식으로 관리하기 위한 라이브러리입니다.
+
+**추출된 텍스트에 URL을 포함하려면 어떻게 해야 하나요?**  
+호출 시 매개변수를 true로 설정하세요. `GetHtmlBodyText`.
+
+**여러 이메일에서 일반 텍스트를 한 번에 추출할 수 있나요?**  
+네, 각 이메일 파일을 개별적으로 처리하거나 효율성을 위해 병렬 처리 기술을 사용합니다.
+
+**내 면허증이 유효하지 않으면 어떻게 되나요?**  
+유효한 라이선스가 적용될 때까지는 체험판 기능만 사용할 수 있습니다.
+
+**Aspose.Email 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose.Email GitHub 저장소](https://github.com/aspose-email/Aspose.Email-for-.NET) 코드 샘플과 튜토리얼을 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -149,11 +148,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email .NET으로 여정을 시작하고 이메일 처리 작업을 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

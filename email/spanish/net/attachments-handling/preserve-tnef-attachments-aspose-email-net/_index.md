@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conservar archivos adjuntos TNEF al guardar correos electrónicos como EML con Aspose.Email para .NET. Esta guía ofrece instrucciones paso a paso y casos prácticos."
-"title": "Cómo conservar archivos adjuntos TNEF con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo conservar archivos adjuntos TNEF con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/preserve-tnef-attachments-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conservar archivos adjuntos TNEF con Aspose.Email para .NET: una guía completa
 
 ¿Tiene dificultades para mantener la integridad de los archivos adjuntos TNEF durante la conversión de correo electrónico? Muchos desarrolladores tienen problemas con archivos dañados o incompletos debido a la pérdida de los límites originales. Esta guía le mostrará cómo usar Aspose.Email para .NET para preservar sin problemas estos límites cruciales de los archivos adjuntos.
@@ -127,16 +122,21 @@ Siguiendo esta guía, ha aprendido a conservar archivos adjuntos TNEF al convert
 ¿Listo para ponerlo en práctica? ¡Prueba estas soluciones y descubre cómo mejoran tus procesos de gestión de correo electrónico!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es TNEF y por qué preservarlo?**
-   *TNEF significa Formato de Encapsulación Neutral de Transporte, utilizado principalmente por Microsoft Outlook. Su conservación garantiza que el contenido enriquecido de los archivos adjuntos permanezca intacto.*
-2. **¿Puedo usar Aspose.Email con .NET Core o .NET 5/6+?**
-   *Sí, Aspose.Email es compatible con las últimas versiones de .NET.*
-3. **¿Cómo puedo solucionar problemas con la conservación de archivos adjuntos TNEF?**
-   *Asegurar `PreserveTnefAttachments` se establece en verdadero y verifica que las rutas de sus archivos sean correctas.*
-4. **¿Qué debo hacer si mis archivos EML siguen dañados después de la conversión?**
-   *Busque actualizaciones en Aspose.Email, ya que las versiones más recientes podrían contener correcciones. Además, considere ajustar las opciones de carga y guardado.*
-5. **¿Hay alguna manera de automatizar este proceso para correos electrónicos masivos?**
-   *Sí, puede implementar el procesamiento por lotes iterando sobre archivos de correo electrónico dentro de la lógica de su aplicación.*
+
+**¿Qué es TNEF y por qué preservarlo?**  
+*TNEF significa Formato de Encapsulación Neutral de Transporte, utilizado principalmente por Microsoft Outlook. Su conservación garantiza que el contenido enriquecido de los archivos adjuntos permanezca intacto.*
+
+**¿Puedo usar Aspose.Email con .NET Core o .NET 5/6+?**  
+*Sí, Aspose.Email es compatible con las últimas versiones de .NET.*
+
+**¿Cómo puedo solucionar problemas con la conservación de archivos adjuntos TNEF?**  
+*Asegurar `PreserveTnefAttachments` se establece en verdadero y verifica que las rutas de sus archivos sean correctas.*
+
+**¿Qué debo hacer si mis archivos EML siguen dañados después de la conversión?**  
+*Busque actualizaciones en Aspose.Email, ya que las versiones más recientes podrían contener correcciones. Además, considere ajustar las opciones de carga y guardado.*
+
+**¿Hay alguna manera de automatizar este proceso para correos electrónicos masivos?**  
+*Sí, puede implementar el procesamiento por lotes iterando sobre archivos de correo electrónico dentro de la lógica de su aplicación.*
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -147,11 +147,3 @@ Siguiendo esta guía, ha aprendido a conservar archivos adjuntos TNEF al convert
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Esperamos que esta guía te ayude a gestionar eficazmente los archivos adjuntos TNEF en tus proyectos .NET con Aspose.Email. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

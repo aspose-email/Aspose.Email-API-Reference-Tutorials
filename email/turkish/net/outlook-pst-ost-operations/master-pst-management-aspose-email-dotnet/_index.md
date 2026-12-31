@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST Yönetiminde Ustalaşma: Aspose.Email for .NET Kullanarak Outlook Alt Klasörlerini ve Mesajlarını Taşıma
 
 ## giriiş
@@ -217,11 +212,3 @@ Aspose.Email for .NET kullanarak Outlook PST dosyalarındaki alt klasörlerin ve
 
 **S1: Aspose.Email for .NET kullanmanın temel avantajı nedir?**
 C1: Outlook PST dosyalarının işlenmesinde esneklik ve verimlilik sunarak e-posta verilerini programlı olarak yönetmek için sağlam bir işlevsellik sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /ja/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # インタラクティブなAMPメールを作成する：マスターメール管理 – Aspose.Email for Java を使用してAMPでメールを保存・読み込み
 
 ## はじめに
@@ -209,12 +204,3 @@ A: Maven の `<dependency>` エントリでバージョン番号を最新リリ�
 - [Javaでのマスターメール管理：Aspose.Emailでメールを簡単に作成・保存](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Aspose.Email for Javaでメールメッセージをロードする方法：ステップバイステップガイド](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Aspose.Email Java と MAPI メッセージでメール内インタラクティブ投票を作成する方法](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

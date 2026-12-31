@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET で論理 AND/OR 演算を用いた複雑なクエリを習得し、メール管理を自動化する方法を学びます。Exchange Web サービス (EWS) に接続し、ワークフローを最適化します。"
-"title": "Aspose.Email for .NET を使用した AND/OR ロジックによる EWS クエリのマスター&#58; メール自動化の包括的なガイド"
+"title": "Aspose.Email for .NET を使用した AND/OR ロジックによる EWS クエリのマスター: メール自動化の包括的なガイド"
 "url": "/ja/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して AND/OR ロジックを含む EWS クエリをマスターする
 
 ## 導入
@@ -157,16 +152,21 @@ Aspose.Email for .NET を使用して EWS に接続し、複雑なクエリを�
 - ソリューションを大規模なアプリケーションに統合します。
 
 ## FAQセクション
-1. **認証エラーをどのように処理すればよいですか?**
-   - 資格情報が正しいこと、および EWS にアクセスするために必要な権限があることを確認してください。
-2. **大きなメールボックスにも使えますか？**
-   - はい。ただし、パフォーマンスを向上させるためにクエリの最適化を検討してください。
-3. **クエリが結果を返さない場合はどうなりますか?**
-   - 条件を再確認し、探しているメールと一致していることを確認してください。
-4. **API レート制限を管理するにはどうすればよいですか?**
-   - 再試行ロジックを実装し、Microsoft が提供するレート制限ガイドラインを尊重します。
-5. **Aspose.Email を他のメールプロバイダーで使用できますか?**
-   - はい、Aspose.Email は EWS 以外にも複数のプロトコルをサポートしています。
+
+**認証エラーをどのように処理すればよいですか?**  
+資格情報が正しいこと、および EWS にアクセスするために必要な権限があることを確認してください。
+
+**大きなメールボックスにも使えますか？**  
+はい。ただし、パフォーマンスを向上させるためにクエリの最適化を検討してください。
+
+**クエリが結果を返さない場合はどうなりますか?**  
+条件を再確認し、探しているメールと一致していることを確認してください。
+
+**API レート制限を管理するにはどうすればよいですか?**  
+再試行ロジックを実装し、Microsoft が提供するレート制限ガイドラインを尊重します。
+
+**Aspose.Email を他のメールプロバイダーで使用できますか?**  
+はい、Aspose.Email は EWS 以外にも複数のプロトコルをサポートしています。
 
 ## リソース
 - **ドキュメント**： [Aspose Email for .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -177,11 +177,3 @@ Aspose.Email for .NET を使用して EWS に接続し、複雑なクエリを�
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、Aspose.Email for .NET のパワーをプロジェクトで活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

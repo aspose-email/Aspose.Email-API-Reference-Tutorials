@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa quản lý email bằng Aspose.Email cho .NET. Kết nối với máy chủ IMAP, thực hiện truy vấn tìm kiếm và sắp xếp hợp lý hộp thư đến của bạn theo chương trình."
-"title": "Tự động hóa quản lý email với Aspose.Email .NET&#58; Kết nối và tìm kiếm máy chủ IMAP hiệu quả"
+"title": "Tự động hóa quản lý email với Aspose.Email .NET: Kết nối và tìm kiếm máy chủ IMAP hiệu quả"
 "url": "/vi/net/smtp-client-operations/automate-email-management-aspose-dotnet-imap/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa quản lý email với Aspose.Email .NET: Kết nối và tìm kiếm máy chủ IMAP hiệu quả
 
 ## Giới thiệu
@@ -134,15 +129,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 Sẵn sàng để tiến xa hơn? Khám phá việc tích hợp các tính năng này vào các ứng dụng lớn hơn hoặc tự động hóa các tác vụ phức tạp hơn với các chức năng bổ sung của Aspose.Email.
 
 ## Phần Câu hỏi thường gặp
-1. **Số cổng mặc định cho IMAP là gì?**
+
+**Số cổng mặc định cho IMAP là gì?**  
 Cổng mặc định là 143, nhưng các kết nối an toàn thường sử dụng cổng 993.
-2. **Tôi xử lý SSL/TLS với Aspose.Email như thế nào?**
+
+**Tôi xử lý SSL/TLS với Aspose.Email như thế nào?**  
 Cấu hình của bạn `ImapClient` để bật SSL khi cần thiết: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Tôi có thể tìm kiếm những email cũ hơn ngày hôm nay không?**
+
+**Tôi có thể tìm kiếm những email cũ hơn ngày hôm nay không?**  
 Vâng, điều chỉnh `InternalDate.On` phương pháp hoặc sử dụng phạm vi ngày trong `ImapQueryBuilder`.
-4. **Nếu máy chủ IMAP của tôi yêu cầu xác thực qua OAuth2 thì sao?**
+
+**Nếu máy chủ IMAP của tôi yêu cầu xác thực qua OAuth2 thì sao?**  
 Aspose.Email hỗ trợ OAuth2. Triển khai các bước cần thiết để xác thực bằng mã thông báo OAuth.
-5. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
+
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
 Sử dụng tính năng xử lý hàng loạt và tối ưu hóa truy vấn để xử lý email thành các phần dễ quản lý.
 
 ## Tài nguyên
@@ -154,11 +154,3 @@ Sử dụng tính năng xử lý hàng loạt và tối ưu hóa truy vấn đ�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu tự động hóa các tác vụ quản lý email của bạn ngay hôm nay với Aspose.Email cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια ανάλυσης και ανάλυσης email για το Aspose.Email Java
 
 Τα σεμινάρια μας για την ανάλυση και την ανάλυση email σάς δείχνουν πώς να εξάγετε πολύτιμες πληροφορίες από μηνύματα email χρησιμοποιώντας το Aspose.Email σε Java. Αυτοί οι αναλυτικοί οδηγοί δείχνουν πώς να αναλύετε κεφαλίδες email, να εξάγετε πληροφορίες παραληπτών, να αναλύετε το περιεχόμενο του μηνύματος, να επεξεργάζεστε ειδοποιήσεις bounce και να εφαρμόζετε προηγμένη ευφυΐα email μέσω προγραμματισμού. Κάθε σεμινάριο περιλαμβάνει πρακτικά παραδείγματα κώδικα Java για συνηθισμένα σενάρια ανάλυσης email, βοηθώντας σας να δημιουργήσετε εφαρμογές που μπορούν να εξάγουν, να επεξεργάζονται και να χρησιμοποιούν αποτελεσματικά δεδομένα email.
@@ -69,11 +64,3 @@
 - [Φόρουμ Aspose.Email](https://forum.aspose.com/c/email)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

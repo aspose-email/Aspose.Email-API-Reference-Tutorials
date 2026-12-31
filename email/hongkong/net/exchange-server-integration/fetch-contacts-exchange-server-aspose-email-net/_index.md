@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 Exchange Server 取得聯絡人：綜合指南
 
 ## 介紹
@@ -138,20 +133,20 @@ Contact fetchedContact = client.GetContact(id);
 
 ## 常見問題部分
 
-1. **Aspose.Email for .NET 的主要用途是什麼？**
-   - 以程式設計方式管理 Exchange 伺服器上的電子郵件、行事曆和聯絡人。
+**Aspose.Email for .NET 的主要用途是什麼？**  
+以程式設計方式管理 Exchange 伺服器上的電子郵件、行事曆和聯絡人。
 
-2. **我可以使用 Aspose.Email 一次取得多個聯絡人嗎？**
-   - 是的，您可以檢索聯絡人清單並對其進行迭代以執行批次操作。
+**我可以使用 Aspose.Email 一次取得多個聯絡人嗎？**  
+是的，您可以檢索聯絡人清單並對其進行迭代以執行批次操作。
 
-3. **檢索過程中可以過濾聯絡人嗎？**
-   - 雖然基本 API 呼叫不支援直接過濾，但您可以在獲取所有聯絡人後在應用程式中實現邏輯。
+**檢索過程中可以過濾聯絡人嗎？**  
+雖然基本 API 呼叫不支援直接過濾，但您可以在獲取所有聯絡人後在應用程式中實現邏輯。
 
-4. **使用 Aspose.Email for .NET 時如何處理錯誤？**
-   - 使用 try-catch 區塊實現異常處理並記錄錯誤詳細資訊以進行故障排除。
+**使用 Aspose.Email for .NET 時如何處理錯誤？**  
+使用 try-catch 區塊實現異常處理並記錄錯誤詳細資訊以進行故障排除。
 
-5. **Aspose.Email 有哪些常見的效能問題？**
-   - 常見問題包括過多的 API 呼叫、不當的資源管理以及低效的資料處理方法。
+**Aspose.Email 有哪些常見的效能問題？**  
+常見問題包括過多的 API 呼叫、不當的資源管理以及低效的資料處理方法。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Contact fetchedContact = client.GetContact(id);
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 邁出下一步，開啟電子郵件管理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

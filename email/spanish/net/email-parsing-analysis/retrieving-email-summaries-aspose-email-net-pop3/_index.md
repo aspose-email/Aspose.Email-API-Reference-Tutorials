@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperación eficiente de resúmenes de correo electrónico con Aspose.Email para .NET y POP3
 
 ## Introducción
@@ -137,16 +132,21 @@ Aprendió a recuperar resúmenes de correo electrónico con el cliente POP3 de A
 - ¡Implemente la solución en su proyecto para transformar las capacidades de manejo de correo electrónico!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?** 
-   Una potente biblioteca que simplifica la gestión del correo electrónico dentro de aplicaciones .NET, compatible con los protocolos POP3, IMAP y SMTP.
-2. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   Presentar solicitud a través de [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para mayor acceso durante las pruebas.
-3. **¿Puedo recuperar archivos adjuntos de correo electrónico utilizando este método?**
-   No, solo recupera información resumida como asunto y fecha.
-4. **¿Qué debo hacer si falla mi conexión POP3?**
-   Verifique las credenciales del servidor y garantice la accesibilidad al servidor desde su red.
-5. **¿Es posible integrar Aspose.Email con otros protocolos de correo electrónico?**
-   Sí, Aspose.Email admite IMAP y SMTP para soluciones versátiles de gestión de correo electrónico.
+
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca que simplifica la gestión del correo electrónico dentro de aplicaciones .NET, compatible con los protocolos POP3, IMAP y SMTP.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Presentar solicitud a través de [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para mayor acceso durante las pruebas.
+
+**¿Puedo recuperar archivos adjuntos de correo electrónico utilizando este método?**  
+No, solo recupera información resumida como asunto y fecha.
+
+**¿Qué debo hacer si falla mi conexión POP3?**  
+Verifique las credenciales del servidor y garantice la accesibilidad al servidor desde su red.
+
+**¿Es posible integrar Aspose.Email con otros protocolos de correo electrónico?**  
+Sí, Aspose.Email admite IMAP y SMTP para soluciones versátiles de gestión de correo electrónico.
 
 ## Recursos
 - [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -155,11 +155,3 @@ Aprendió a recuperar resúmenes de correo electrónico con el cliente POP3 de A
 - [Obtenga una prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

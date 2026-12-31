@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai cấp phép theo mét và tải email bằng Aspose.Email cho .NET. Thực hiện theo hướng dẫn từng bước này để quản lý hiệu quả các chức năng email."
-"title": "Triển khai cấp phép theo mét trong Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Triển khai cấp phép theo mét trong Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai cấp phép theo mét trong Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -151,20 +146,20 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn như ch
 
 ## Phần Câu hỏi thường gặp
 
-1. **Giấy phép tính theo lưu lượng là gì?**
-   - Giấy phép tính phí cho phép bạn theo dõi và kiểm soát việc sử dụng API trong ứng dụng của mình.
+**Giấy phép tính theo lưu lượng là gì?**  
+Giấy phép tính phí cho phép bạn theo dõi và kiểm soát việc sử dụng API trong ứng dụng của mình.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Email cho .NET?**
-   - Bắt đầu bằng cách cài đặt thông qua NuGet, mua giấy phép và khởi tạo trong dự án của bạn.
+**Làm thế nào để bắt đầu sử dụng Aspose.Email cho .NET?**  
+Bắt đầu bằng cách cài đặt thông qua NuGet, mua giấy phép và khởi tạo trong dự án của bạn.
 
-3. **Tôi có thể xử lý tệp đính kèm bằng Aspose.Email không?**
-   - Có, bạn có thể truy cập và thao tác các tệp đính kèm trong email một cách dễ dàng.
+**Tôi có thể xử lý tệp đính kèm bằng Aspose.Email không?**  
+Có, bạn có thể truy cập và thao tác các tệp đính kèm trong email một cách dễ dàng.
 
-4. **Điều gì xảy ra nếu mức sử dụng API của tôi vượt quá giới hạn được đo lường?**
-   - Bạn sẽ cần phải mua thêm giấy phép hoặc điều chỉnh giới hạn sử dụng cho phù hợp.
+**Điều gì xảy ra nếu mức sử dụng API của tôi vượt quá giới hạn được đo lường?**  
+Bạn sẽ cần phải mua thêm giấy phép hoặc điều chỉnh giới hạn sử dụng cho phù hợp.
 
-5. **Tôi có thể nhận hỗ trợ cho các vấn đề liên quan đến Aspose.Email ở đâu?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ từ các chuyên gia và thành viên cộng đồng.
+**Tôi có thể nhận hỗ trợ cho các vấn đề liên quan đến Aspose.Email ở đâu?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ từ các chuyên gia và thành viên cộng đồng.
 
 ## Tài nguyên
 
@@ -174,11 +169,3 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn như ch
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

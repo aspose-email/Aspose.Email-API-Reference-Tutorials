@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión eficiente de tareas en .NET con la integración de Aspose.Email y EWS
 
 En el dinámico entorno empresarial actual, una gestión eficiente de tareas es esencial para gestionar múltiples proyectos o coordinar un equipo. Este tutorial le guiará en la integración de los Servicios Web de Exchange (EWS) para una gestión de tareas fluida con Aspose.Email .NET.
@@ -168,11 +163,3 @@ A5: Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) para obtener
 - **Compra**: Compre una licencia si es necesario a través de [Página de compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita**Pruebe Aspose.Email con una prueba gratuita en [Prueba gratuita de Aspose](https://releases.aspose.com/email/net/)
 - **Licencia temporal**:Solicite una licencia temporal en [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

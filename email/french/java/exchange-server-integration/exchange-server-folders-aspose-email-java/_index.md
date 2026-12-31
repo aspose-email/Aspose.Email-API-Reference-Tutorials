@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à gérer les dossiers sur un serveur Exchange avec Aspose.Email pour Java. Connectez-vous via EWS, répertoriez les sous-dossiers et gérez efficacement les types de dossiers."
-"title": "Gérer les dossiers Exchange Server à l'aide d'Aspose.Email pour Java &#58; un guide complet"
+"title": "Gérer les dossiers Exchange Server à l'aide d'Aspose.Email pour Java: un guide complet"
 "url": "/fr/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérer les dossiers Exchange Server avec Aspose.Email pour Java
 
 ## Introduction
@@ -154,16 +149,20 @@ Découvrez plus de fonctionnalités en visitant le [Documentation Aspose Email p
 
 ## Section FAQ
 
-1. **Qu'est-ce que l'EWS ?**
-   - Exchange Web Services (EWS) est un protocole qui permet une interaction programmatique avec les serveurs Microsoft Exchange.
-2. **Puis-je utiliser Aspose.Email pour Java sans acheter de licence ?**
-   - Oui, commencez par un essai gratuit pour explorer ses fonctionnalités.
-3. **Comment gérer les erreurs d’authentification ?**
-   - Assurez-vous que l'URL et les identifiants de votre serveur sont corrects. Vérifiez la connectivité réseau si les problèmes persistent.
-4. **Existe-t-il un support pour d’autres protocoles en plus d’EWS ?**
-   - Aspose.Email prend en charge plusieurs protocoles tels que IMAP, POP3 et SMTP en plus d'EWS.
-5. **Puis-je intégrer Aspose.Email avec d'autres frameworks Java ?**
-   - Oui, il peut être intégré de manière transparente dans les applications Spring Boot ou tout projet basé sur Java.
+**Qu'est-ce que l'EWS ?**  
+Exchange Web Services (EWS) est un protocole qui permet une interaction programmatique avec les serveurs Microsoft Exchange.
+
+**Puis-je utiliser Aspose.Email pour Java sans acheter de licence ?**  
+Oui, commencez par un essai gratuit pour explorer ses fonctionnalités.
+
+**Comment gérer les erreurs d’authentification ?**  
+Assurez-vous que l'URL et les identifiants de votre serveur sont corrects. Vérifiez la connectivité réseau si les problèmes persistent.
+
+**Existe-t-il un support pour d’autres protocoles en plus d’EWS ?**  
+Aspose.Email prend en charge plusieurs protocoles tels que IMAP, POP3 et SMTP en plus d'EWS.
+
+**Puis-je intégrer Aspose.Email avec d'autres frameworks Java ?**  
+Oui, il peut être intégré de manière transparente dans les applications Spring Boot ou tout projet basé sur Java.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose Email pour Java](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ Découvrez plus de fonctionnalités en visitant le [Documentation Aspose Email p
 - **Essai gratuit**: [Essayez Aspose Email gratuitement](https://releases.aspose.com/email/java/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose - Section e-mail](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

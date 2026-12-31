@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件自动化：实施 Aspose.Email .NET
 
 ## 介绍
@@ -145,16 +140,21 @@ Aspose.Email for .NET 功能多样。以下是一些实际用例：
 准备好将您的应用提升到新的水平了吗？立即尝试在您的项目中实施这些解决方案！
 
 ## 常见问题解答部分
-1. **Aspose.Email .NET 支持哪些平台？**
-   - 它支持所有主要的.NET 框架，包括.NET Core 和.NET 5+。
-2. **我可以使用 Aspose.Email 进行大规模电子邮件操作吗？**
-   - 是的，它旨在高效处理大量电子邮件。
-3. **使用 Aspose.Email 是否需要付费？**
-   - 有免费试用选项可用；但是，要使用完整功能则需要购买许可证。
-4. **如何解决 SMTP 连接问题？**
-   - 确保您的服务器详细信息和凭据正确无误。检查网络防火墙设置。
-5. **我可以同时解析来自多个帐户的电子邮件吗？**
-   - 是的，通过初始化单独的 `ImapClient` 或者 `Pop3Client` 每个帐户的实例。
+
+**Aspose.Email .NET 支持哪些平台？**  
+它支持所有主要的.NET 框架，包括.NET Core 和.NET 5+。
+
+**我可以使用 Aspose.Email 进行大规模电子邮件操作吗？**  
+是的，它旨在高效处理大量电子邮件。
+
+**使用 Aspose.Email 是否需要付费？**  
+有免费试用选项可用；但是，要使用完整功能则需要购买许可证。
+
+**如何解决 SMTP 连接问题？**  
+确保您的服务器详细信息和凭据正确无误。检查网络防火墙设置。
+
+**我可以同时解析来自多个帐户的电子邮件吗？**  
+是的，通过初始化单独的 `ImapClient` 或者 `Pop3Client` 每个帐户的实例。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Aspose.Email for .NET 功能多样。以下是一些实际用例：
 - [免费试用版下载](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

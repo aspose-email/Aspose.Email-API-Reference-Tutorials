@@ -63,10 +63,6 @@ url: /zh-hant/java/exchange-server-integration/aspose-email-java-exchange-server
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 aspose email java 連接 Exchange Server
 
 ## 簡介
@@ -227,10 +223,3 @@ A: 不需要。Aspose.Email 獨立於 Outlook，直接透過 EWS 與 Exchange �
 - [如何使用 Aspose.Email for Java 建立 EWSClient 實例：Exchange Server 整合指南](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)  
 - [使用 Aspose.Email for Java 高效連接與列出 Exchange 訊息：完整指南](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)  
 - [如何使用 Java 透過 Aspose.Email 連接並傳送 Exchange Server 電子郵件](/email/java/exchange-server-integration/connecting-sending-emails-exchange-server-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

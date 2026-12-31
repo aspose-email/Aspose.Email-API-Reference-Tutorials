@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stránkování podsložek Exchange pomocí Aspose.Email v Javě
 
 Efektivní správa e-mailů je v dnešním rychle se měnícím obchodním prostředí klíčová. Pokud chcete zefektivnit své e-mailové pracovní postupy a zvýšit produktivitu plynulým procházením podsložek Exchange, tento tutoriál... **Stránkování podsložek v Exchange pomocí Aspose.Email pro Javu** bude vaším průvodcem.
@@ -169,11 +164,3 @@ Další kroky? Zvažte integraci těchto možností do větších aplikací nebo
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Pusťte se do vylepšení správy e-mailů s Aspose.Email pro Javu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

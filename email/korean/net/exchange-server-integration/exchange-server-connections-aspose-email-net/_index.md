@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에 원활하게 연결하는 방법을 알아보세요. 이 튜토리얼에서는 연결, '지운 편지함'과 같은 폴더의 이메일 관리, 그리고 실제 활용 방법을 다룹니다."
-"title": "Aspose.Email .NET&#58;을 사용한 Exchange Server 통합으로 이메일을 쉽게 연결하고 관리하세요"
+"title": "Aspose.Email .NET:을 사용한 Exchange Server 통합으로 이메일을 쉽게 연결하고 관리하세요"
 "url": "/ko/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 Exchange Server 통합 마스터하기
 
 Microsoft Exchange 서버에 연결할 때 번거로운 절차에 지치셨나요? Aspose.Email for .NET이 이러한 작업을 어떻게 간소화하고 Microsoft Exchange 웹 서비스(EWS)와 원활하게 통합하는지 알아보세요. 이 튜토리얼에서는 Exchange 서버에 연결하고 지운 편지함 폴더의 이메일을 관리하는 방법을 안내합니다. Aspose.Email의 강력한 도구를 사용하여 효율적인 방법을 알아보세요.
@@ -156,11 +151,3 @@ A5: 방문 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 귀하의 
 - **지원하다**: 질문과 지원을 위해 커뮤니티 포럼에 가입하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10).
 
 전문가처럼 Exchange 이메일을 관리할 준비가 되셨나요? 지금 바로 Aspose.Email for .NET을 사용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

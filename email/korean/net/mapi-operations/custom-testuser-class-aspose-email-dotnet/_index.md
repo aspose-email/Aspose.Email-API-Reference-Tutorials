@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI 작업을 위해 Aspose.Email을 사용하여 .NET에서 사용자 지정 TestUser 클래스 만들기
 
 ## 소개
@@ -187,20 +182,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 `TestUser` 수업:
 
 ## FAQ 섹션
 
-1. **C#에서 연산자 오버로딩이란 무엇인가요?**
-   - 연산자 오버로딩을 사용하면 표준 연산자의 동작을 사용자 정의할 수 있습니다(예: `==`) 자신의 수업을 위해.
+**C#에서 연산자 오버로딩이란 무엇인가요?**  
+연산자 오버로딩을 사용하면 표준 연산자의 동작을 사용자 정의할 수 있습니다(예: `==`) 자신의 수업을 위해.
 
-2. **NuGet을 사용하여 Aspose.Email을 어떻게 설치합니까?**
-   - NuGet 패키지 관리자 UI를 열고 "Aspose.Email"을 검색한 다음 설치를 클릭합니다.
+**NuGet을 사용하여 Aspose.Email을 어떻게 설치합니까?**  
+NuGet 패키지 관리자 UI를 열고 "Aspose.Email"을 검색한 다음 설치를 클릭합니다.
 
-3. **Aspose.Email을 상업용 프로젝트에 사용할 수 있나요?**
-   - 네, 하지만 무료 체험 기간이 종료된 후에는 라이선스를 구매해야 합니다.
+**Aspose.Email을 상업용 프로젝트에 사용할 수 있나요?**  
+네, 하지만 무료 체험 기간이 종료된 후에는 라이선스를 구매해야 합니다.
 
-4. **C#에서 암시적 변환이란 무엇인가요?**
-   - 암시적 변환을 사용하면 명시적 형변환 없이도 한 유형의 객체를 다른 유형으로 사용할 수 있습니다.
+**C#에서 암시적 변환이란 무엇인가요?**  
+암시적 변환을 사용하면 명시적 형변환 없이도 한 유형의 객체를 다른 유형으로 사용할 수 있습니다.
 
-5. **사용자 비교에서 null 값을 어떻게 처리합니까?**
-   - 귀하의 것을 확인하십시오 `Equals` 이 메서드는 null 검사를 우아하게 처리하며, 두 피연산자 중 하나가 null이면 false를 반환합니다.
+**사용자 비교에서 null 값을 어떻게 처리합니까?**  
+귀하의 것을 확인하십시오 `Equals` 이 메서드는 null 검사를 우아하게 처리하며, 두 피연산자 중 하나가 null이면 false를 반환합니다.
 
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -211,11 +206,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 `TestUser` 수업:
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 단계를 구현하면 Aspose.Email의 강력한 기능을 활용하여 향상된 이메일 작업을 수행하는 동시에 .NET에서 사용자 정의 사용자 클래스를 효과적으로 만들고 관리할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

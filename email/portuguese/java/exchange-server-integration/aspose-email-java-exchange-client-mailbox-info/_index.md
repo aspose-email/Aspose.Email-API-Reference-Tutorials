@@ -63,10 +63,6 @@ url: /pt/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inicializar ExchangeClient Java e recuperar informações da caixa de correio
 
 ## Introdução
@@ -276,20 +272,12 @@ A: Visite a página de [licença temporária](https://purchase.aspose.com/tempor
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Última atualização:** 2026-09-27  
+**Testado com:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Como conectar ao Microsoft Exchange Server usando Aspose.Email para Java e EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Conectar e listar mensagens do Exchange de forma eficiente usando Aspose.Email para Java: Um guia abrangente](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Como conectar e listar pastas do Exchange Server usando Aspose.Email para Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

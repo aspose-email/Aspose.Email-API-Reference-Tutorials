@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как настроить пользовательские заголовки электронной почты, такие как ReplyTo, From, CC и BCC, используя Aspose.Email для .NET. Это руководство охватывает настройку, конфигурацию и практические приложения."
-"title": "Как настроить пользовательские заголовки электронной почты с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как настроить пользовательские заголовки электронной почты с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить пользовательские заголовки электронной почты с помощью Aspose.Email для .NET: полное руководство
 
 ## Введение
@@ -172,11 +167,3 @@ A: Конечно! Вы можете добавлять вложения с по
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы будете хорошо подготовлены к обработке пользовательских заголовков электронной почты с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

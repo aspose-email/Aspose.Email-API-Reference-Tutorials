@@ -88,10 +88,6 @@ url: /hi/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java के साथ कार्यों की सूची कैसे बनाएं
 
 ## परिचय
@@ -294,10 +290,3 @@ Aspose.Email for Java की शक्ति को अपनाएँ और �
 - [Aspose.Email for Java का उपयोग करके Microsoft Exchange में कार्य बनाएं: एक पूर्ण गाइड](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Java में Aspose.Email का उपयोग करके Exchange सर्वर से कनेक्ट कैसे करें: चरण‑दर‑चरण गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java के साथ Exchange अपॉइंटमेंट्स प्रबंधित करें: एक व्यापक गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

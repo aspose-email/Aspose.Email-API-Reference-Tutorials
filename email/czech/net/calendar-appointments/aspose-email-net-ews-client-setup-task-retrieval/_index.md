@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa hlavních úkolů s Aspose.Email pro .NET
 ## Zavedení
 Efektivní správa úloh je v dnešním dynamickém pracovním prostředí klíčová, zejména při propojení se serverem Microsoft Exchange. Tento tutoriál ukazuje, jak automatizovat načítání úloh pomocí Aspose.Email pro .NET nastavením klienta EWS a načítáním úloh na základě specifických kritérií.
@@ -195,11 +190,3 @@ Vyzkoušejte si tato řešení implementovat do svých projektů ještě dnes a 
 - [Stáhnout](https://releases.aspose.com/email/net/)
 - [Nákup](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

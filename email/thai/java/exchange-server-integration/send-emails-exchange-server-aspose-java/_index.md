@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งอีเมลโดยใช้ Aspose.Email สำหรับ Java ผ่าน Exchange Server
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ Aspose.Email สำหรับ Java มีความหลากหลาย 
 
 ## บทสรุป
 โดยทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีการเริ่มต้น `ExchangeClient`, สร้าง `MailMessage`และส่งอีเมลผ่านเซิร์ฟเวอร์ Exchange ของ Microsoft โดยใช้ Aspose.Email สำหรับ Java ความรู้ดังกล่าวช่วยให้สามารถส่งอีเมลอัตโนมัติได้อย่างน่าเชื่อถือภายในแอปพลิเคชัน Java ของคุณ ช่วยเพิ่มประสิทธิภาพการสื่อสารในกรณีการใช้งานต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

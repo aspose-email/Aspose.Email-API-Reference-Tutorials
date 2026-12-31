@@ -77,10 +77,6 @@ url: /hu/java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ics fájl generálása Java – e-mail naptár és találkozók az Aspose.Email segítségével
 
 Ebben az útmutatóban megtudja, hogyan **generate ics file java** programokat készíthet az Aspose.Email segítségével. Akár egy találkozó ütemezőt épít, akár a Microsoft Exchange‑szel integrál, vagy egyszerűen csak naptáradatokat kell exportálnia, végigvezetjük a teljes folyamaton – az eseményobjektum létrehozásától a szabványos .ics fájl mentéséig. Emellett megmutatjuk, hogyan **create calendar event java** hozható létre, amely elküldhető, tárolható vagy bármely naptárkliensbe importálható.
@@ -185,10 +181,3 @@ A: Igen. Töltse be az Outlook elemet a `MapiMessage.fromFile("appointment.msg")
 - [ICS fájl elemzése Java – Naptáresemények olvasása Aspose.Email segítségével](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Hogyan exportáljunk ICS‑t – Állapot beállítása – Aspose.Email Java](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [Hogyan hozzunk létre naptárelem Java-ban az Aspose.Email használatával](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

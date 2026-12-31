@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как программно управлять файлами Outlook PST с помощью Aspose.Email для Java. В этом руководстве рассматриваются эффективные загрузка, навигация и изменение структур файлов PST."
-"title": "Манипулируйте файлами PST с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Манипулируйте файлами PST с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Манипулируйте файлами PST с помощью Aspose.Email для Java
 
 ## Введение
@@ -177,11 +172,3 @@ A: Обрабатывайте их небольшими партиями и об
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Используя библиотеку Aspose.Email, вы можете эффективно управлять файлами PST в Java. Начните экспериментировать и интегрируйте эти мощные функции в свои приложения уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

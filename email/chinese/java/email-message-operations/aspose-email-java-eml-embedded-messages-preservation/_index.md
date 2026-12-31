@@ -54,11 +54,6 @@ url: /zh/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在使用 Aspose.Email for Java 时保留 EML 文件中的嵌入式消息
 
 ## 介绍
@@ -217,11 +212,3 @@ A: 确保附件的内容流可访问，并升级到最新的 Aspose.Email 版本
 - [如何在 Java 中使用 Aspose.Email 加载和保存 EML 文件：完整指南](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [使用 Aspose.Email for Java 在 EML 文件中保留 TNEF 附件 - 综合指南](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [掌握 Java 中的邮件处理：使用 Aspose.Email 加载 EML 文件](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

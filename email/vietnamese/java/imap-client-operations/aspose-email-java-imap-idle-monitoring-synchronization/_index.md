@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách triển khai thông báo email theo thời gian thực bằng Aspose.Email for Java. Tăng hiệu quả ứng dụng của bạn với hướng dẫn chi tiết của chúng tôi về giám sát và đồng bộ hóa IMAP nhàn rỗi."
-"title": "Làm chủ giám sát IMAP nhàn rỗi trong Java với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ giám sát IMAP nhàn rỗi trong Java với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/imap-client-operations/aspose-email-java-imap-idle-monitoring-synchronization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ giám sát IMAP nhàn rỗi trong Java với Aspose.Email
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Bây giờ bạn đã thành thạo việc thiết lập IMAP Idle Monitoring v�
 - Khám phá khả năng tích hợp với các hệ thống hoặc dịch vụ khác.
 
 Sẵn sàng đưa ứng dụng Java của bạn lên tầm cao mới? Triển khai các giải pháp này ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer un client IMAP avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -146,20 +141,21 @@ Voici quelques cas d'utilisation pour configurer un client IMAP avec Aspose.Emai
 Dans ce guide, vous avez appris à configurer un client IMAP avec Aspose.Email pour .NET et à répertorier efficacement les e-mails avec les paramètres de page. Ces compétences sont essentielles au développement d'applications robustes de gestion des e-mails. Pour explorer davantage les fonctionnalités d'Aspose.Email, consultez sa documentation complète ou testez différentes configurations.
 
 ## Section FAQ (H2)
-**1. Comment gérer les délais d’expiration de connexion ?**
-- Assurez-vous que l’adresse de votre serveur est correcte et vérifiez la connectivité réseau.
 
-**2. Que faire si mes informations d’identification sont incorrectes ?**
-- Vérifiez le nom d'utilisateur et le mot de passe pour les fautes de frappe.
+**1. Comment gérer les délais d’expiration de connexion ?**  
+Assurez-vous que l’adresse de votre serveur est correcte et vérifiez la connectivité réseau.
 
-**3. Puis-je utiliser IMAP sur des ports non standard ?**
-- Oui, mais assurez-vous que votre fournisseur de messagerie le prend en charge.
+**2. Que faire si mes informations d’identification sont incorrectes ?**  
+Vérifiez le nom d'utilisateur et le mot de passe pour les fautes de frappe.
 
-**4. Comment implémenter la pagination dans la récupération des e-mails ?**
-- Utiliser `PageSettings` pour spécifier le nombre de messages à récupérer par page.
+**3. Puis-je utiliser IMAP sur des ports non standard ?**  
+Oui, mais assurez-vous que votre fournisseur de messagerie le prend en charge.
 
-**5. Quels protocoles de cryptage sont pris en charge par Aspose.Email ?**
-- Aspose.Email prend en charge TLS/SSL pour une communication sécurisée.
+**4. Comment implémenter la pagination dans la récupération des e-mails ?**  
+Utiliser `PageSettings` pour spécifier le nombre de messages à récupérer par page.
+
+**5. Quels protocoles de cryptage sont pris en charge par Aspose.Email ?**  
+Aspose.Email prend en charge TLS/SSL pour une communication sécurisée.
 
 ## Ressources
 - **Documentation**: [Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -168,11 +164,3 @@ Dans ce guide, vous avez appris à configurer un client IMAP avec Aspose.Email p
 - **Essai gratuit**: [Essayez Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Postulez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

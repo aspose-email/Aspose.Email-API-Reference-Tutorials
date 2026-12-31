@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε εβδομαδιαίες επαναλαμβανόμενες εργασίες χρησιμοποιώντας το Aspose.Email .NET για ημερολόγιο και ραντεβού
 
 ## Εισαγωγή
@@ -196,11 +191,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - Πειραματιστείτε με διαφορετικά μοτίβα επανάληψης.
 - Εξερευνήστε άλλες δυνατότητες του Aspose.Email για πρόσθετες λειτουργίες.
 - Κοινοποιήστε αυτήν τη λύση στην ομάδα ή τον οργανισμό σας για να κλιμακώσετε τον αντίκτυπό της.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

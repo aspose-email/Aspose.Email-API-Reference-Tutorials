@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرداد إشعارات حالة التسليم باستخدام C#
-
 
 في عالم الاتصالات عبر البريد الإلكتروني سريع الخطى، يُعدّ ضمان تسليم رسائلك الإلكترونية بنجاح أمرًا بالغ الأهمية. إحدى طرق تتبع حالة تسليم رسائلك الإلكترونية هي استخدام Aspose.Email بلغة C#. في هذا الدليل الشامل، سنشرح لك عملية استرداد إشعارات حالة التسليم (DSNs) بلغة C# باستخدام مكتبة Aspose.Email القوية.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. تخصيص معالجة DSN
 
 يتيح لك Aspose.Email تخصيص معالجة DSN لتناسب احتياجات تطبيقك. يمكنك استخراج معلومات مفصلة من DSNs واتخاذ الإجراءات المناسبة.
@@ -79,11 +71,3 @@ A4: تم تصميم Aspose.Email في المقام الأول للغة C#، ول
 ### 10. الخاتمة
 
 في هذا الدليل، استكشفنا كيفية استرداد إشعارات حالة التسليم باستخدام لغة C# باستخدام Aspose.Email. يُعدّ تتبع عمليات تسليم بريدك الإلكتروني أمرًا أساسيًا للتواصل الفعال، ويُبسّط Aspose.Email هذه العملية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

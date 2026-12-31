@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il filtraggio delle email con distinzione tra maiuscole e minuscole in .NET con Aspose.Email per Exchange Server
 
 ## Introduzione
@@ -150,20 +145,20 @@ Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiunt
 
 ## Sezione FAQ
 
-**1. Come faccio a installare Aspose.Email per .NET?**
-- Utilizzare il comando .NET CLI `dotnet add package Aspose.Email`, oppure tramite Package Manager con `Install-Package Aspose.Email`.
+**1. Come faccio a installare Aspose.Email per .NET?**  
+Utilizzare il comando .NET CLI `dotnet add package Aspose.Email`, oppure tramite Package Manager con `Install-Package Aspose.Email`.
 
-**2. Che cosa si intende per filtraggio delle e-mail con distinzione tra maiuscole e minuscole?**
-- Si riferisce alla ricerca di email in cui l'esatta capitalizzazione nell'oggetto o nel contenuto corrisponde ai criteri di ricerca.
+**2. Che cosa si intende per filtraggio delle e-mail con distinzione tra maiuscole e minuscole?**  
+Si riferisce alla ricerca di email in cui l'esatta capitalizzazione nell'oggetto o nel contenuto corrisponde ai criteri di ricerca.
 
-**3. Posso usare Aspose.Email gratuitamente?**
-- Sì, puoi iniziare con una prova gratuita. Per una valutazione più estesa, richiedi una licenza temporanea.
+**3. Posso usare Aspose.Email gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita. Per una valutazione più estesa, richiedi una licenza temporanea.
 
-**4. Quali sono alcuni problemi comuni quando ci si connette a un server Exchange?**
-- Assicurati che le tue credenziali e l'URL del server siano corretti. Controlla la connettività di rete e le impostazioni del firewall che potrebbero bloccare la connessione.
+**4. Quali sono alcuni problemi comuni quando ci si connette a un server Exchange?**  
+Assicurati che le tue credenziali e l'URL del server siano corretti. Controlla la connettività di rete e le impostazioni del firewall che potrebbero bloccare la connessione.
 
-**5. Come posso gestire grandi volumi di filtraggio della posta elettronica?**
-- Ottimizza le query utilizzando condizioni specifiche e, se necessario, suddividendo le pagine dei risultati per gestire in modo efficace l'utilizzo della memoria.
+**5. Come posso gestire grandi volumi di filtraggio della posta elettronica?**  
+Ottimizza le query utilizzando condizioni specifiche e, se necessario, suddividendo le pagine dei risultati per gestire in modo efficace l'utilizzo della memoria.
 
 ## Risorse
 
@@ -173,11 +168,3 @@ Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiunt
 - **Prova gratuita**: [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

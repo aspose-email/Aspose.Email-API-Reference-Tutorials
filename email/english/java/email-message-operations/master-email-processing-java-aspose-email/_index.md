@@ -46,11 +46,6 @@ schemas:
       and community forums.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Read EML File Java – Master Email Processing with Aspose.Email
 
 ## Introduction
@@ -224,12 +219,3 @@ Unlock the potential of email processing in your Java applications with Aspose.E
 - [Read eml file java and inspect attachments with Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Load and Display EML Emails Efficiently with Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Master Email File Handling in Java: Convert EML to MapiMessage with Aspose.Email](/email/java/email-message-operations/master-email-file-handling-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email لـ .NET: تكوين خصائص البريد الإلكتروني بسهولة
 
 ## مقدمة
@@ -213,11 +208,3 @@ Aspose.Email for .NET هي مكتبة تسهل إنشاء البريد الإل�
 
 ### هل يمكنني تكوين إشعارات التسليم للبريد الإلكتروني؟
 نعم، يمكنك تفعيل خيارات إشعار التسليم مثل `OnSuccess` و `OnError` باستخدام `DeliveryNotificationOptions` ملكية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

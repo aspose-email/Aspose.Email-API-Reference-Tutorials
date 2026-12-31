@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email का उपयोग करके ईमेल में फ़ाइलें संलग्न करना
 
 ## परिचय
@@ -142,11 +136,3 @@ public class EmailWithAttachments {
 
 ### क्या ईमेल अनुलग्नकों के लिए आकार सीमाएं हैं?
    ईमेल सर्वर और क्लाइंट में अटैचमेंट आकार सीमाएँ हो सकती हैं। ईमेल भेजने या प्राप्त करने में समस्याओं से बचने के लिए सुनिश्चित करें कि आपके अटैचमेंट स्वीकार्य आकार सीमा के भीतर हों।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

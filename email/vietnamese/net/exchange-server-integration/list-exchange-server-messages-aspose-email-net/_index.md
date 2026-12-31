@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách liệt kê và quản lý tin nhắn trên máy chủ Exchange bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước để tích hợp liền mạch."
-"title": "Cách liệt kê tin nhắn Exchange Server bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách liệt kê tin nhắn Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách liệt kê tin nhắn Exchange Server với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -168,20 +163,20 @@ Bây giờ bạn đã biết cách liệt kê các tin nhắn từ máy chủ Ex
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản .NET tối thiểu cần có cho Aspose.Email là bao nhiêu?**
-   - Aspose.Email hỗ trợ .NET Framework 4.6.1 trở lên, bao gồm .NET Core và .NET Standard.
+**Phiên bản .NET tối thiểu cần có cho Aspose.Email là bao nhiêu?**  
+Aspose.Email hỗ trợ .NET Framework 4.6.1 trở lên, bao gồm .NET Core và .NET Standard.
 
-2. **Tôi phải xử lý lỗi xác thực khi kết nối với Exchange như thế nào?**
-   - Đảm bảo thông tin đăng nhập của bạn là chính xác và URI máy chủ có thể truy cập được từ mạng của bạn.
+**Tôi phải xử lý lỗi xác thực khi kết nối với Exchange như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và URI máy chủ có thể truy cập được từ mạng của bạn.
 
-3. **Tôi có thể liệt kê tin nhắn từ các hộp thư khác ngoài Hộp thư đến không?**
-   - Có, sửa đổi `MailboxInfo` với URI của thư mục mong muốn.
+**Tôi có thể liệt kê tin nhắn từ các hộp thư khác ngoài Hộp thư đến không?**  
+Có, sửa đổi `MailboxInfo` với URI của thư mục mong muốn.
 
-4. **Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý email?**
-   - Hãy cân nhắc xử lý email theo từng đợt nhỏ hơn hoặc tối ưu hóa mã của bạn để xử lý hiệu quả các tập dữ liệu lớn.
+**Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ khi xử lý email?**  
+Hãy cân nhắc xử lý email theo từng đợt nhỏ hơn hoặc tối ưu hóa mã của bạn để xử lý hiệu quả các tập dữ liệu lớn.
 
-5. **Làm thế nào tôi có thể tích hợp Aspose.Email với các dịch vụ Microsoft khác như Azure Active Directory?**
-   - Sử dụng các trình kết nối và cơ chế xác thực phù hợp do Aspose.Email cung cấp để tích hợp với các hệ sinh thái Microsoft khác.
+**Làm thế nào tôi có thể tích hợp Aspose.Email với các dịch vụ Microsoft khác như Azure Active Directory?**  
+Sử dụng các trình kết nối và cơ chế xác thực phù hợp do Aspose.Email cung cấp để tích hợp với các hệ sinh thái Microsoft khác.
 
 ## Tài nguyên
 
@@ -191,11 +186,3 @@ Bây giờ bạn đã biết cách liệt kê các tin nhắn từ máy chủ Ex
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して TGZ ファイルを読み込み、エクスポートする方法
 
 .NETの強力なAspose.Emailライブラリを使用してTGZファイルを抽出およびエクスポートするための包括的なガイドへようこそ。メールアーカイブの管理や圧縮ファイル形式の処理など、このチュートリアルではTGZファイルを効率的に処理するために必要なスキルを習得できます。
@@ -160,16 +155,20 @@ Aspose.Email for .NET を使用して TGZ ファイルを読み込み、エク�
 
 ## FAQセクション
 
-1. **TGZ ファイルとは何ですか?**
-   - TGZ ファイルは、Unix ベースのシステムでよく使用される、GZIP で圧縮された tarball です。
-2. **Aspose.Email for .NET を Windows で使用できますか?**
-   - はい、Aspose.Email は Windows 環境と完全に互換性があります。
-3. **大きなファイルを効率的に処理するにはどうすればよいですか?**
-   - メモリ使用量を最適化し、ファイルをチャンク単位で処理することを検討してください。
-4. **Aspose.Email を使用するにはライセンスが必要ですか?**
-   - 最初は無料トライアルを使用できますが、本番環境ではライセンスを購入する必要があります。
-5. **このライブラリを使用するためのシステム要件は何ですか?**
-   - 環境が .NET Framework または .NET Core をサポートしていることを確認してください。
+**TGZ ファイルとは何ですか?**  
+TGZ ファイルは、Unix ベースのシステムでよく使用される、GZIP で圧縮された tarball です。
+
+**Aspose.Email for .NET を Windows で使用できますか?**  
+はい、Aspose.Email は Windows 環境と完全に互換性があります。
+
+**大きなファイルを効率的に処理するにはどうすればよいですか?**  
+メモリ使用量を最適化し、ファイルをチャンク単位で処理することを検討してください。
+
+**Aspose.Email を使用するにはライセンスが必要ですか?**  
+最初は無料トライアルを使用できますが、本番環境ではライセンスを購入する必要があります。
+
+**このライブラリを使用するためのシステム要件は何ですか?**  
+環境が .NET Framework または .NET Core をサポートしていることを確認してください。
 
 ## リソース
 - [Aspose ドキュメント](https://reference.aspose.com/email/net/)
@@ -179,11 +178,3 @@ Aspose.Email for .NET を使用して TGZ ファイルを読み込み、エク�
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/) 
 
 Aspose.Email for .NET のパワーを活用して、今すぐファイルの処理と抽出プロセスを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

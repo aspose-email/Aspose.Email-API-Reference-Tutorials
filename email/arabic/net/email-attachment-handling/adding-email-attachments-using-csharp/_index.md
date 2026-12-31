@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مرفقات البريد الإلكتروني باستخدام C#
-
 
 ## مقدمة إلى مرفقات البريد الإلكتروني و Aspose.Email لـ .NET
 
@@ -100,11 +93,3 @@ client.Send(message);
 ### هل هناك نسخة تجريبية مجانية من Aspose.Email لـ .NET متاحة؟
 
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Email لـ .NET لاستكشاف ميزاته قبل إجراء عملية شراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

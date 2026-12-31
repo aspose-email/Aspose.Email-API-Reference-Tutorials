@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiënte opslag en opvraging van e-mailbestanden
-
 
 ## Invoering
 
@@ -35,11 +28,3 @@ Leer hoe u Zimbra TGZ-opslagberichten kunt lezen met C# en Aspose.Email voor .NE
 Leer hoe u NSF-opslagberichten kunt lezen met C# en Aspose.Email voor .NET. Een stapsgewijze handleiding met codevoorbeelden.
 ### [Berichten opslaan vanuit Zimbra TGZ-opslag met C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Leer hoe u Zimbra TGZ-e-mails kunt extraheren met Aspose.Email voor .NET. Stapsgewijze handleiding met broncode voor efficiënt e-mailbeheer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

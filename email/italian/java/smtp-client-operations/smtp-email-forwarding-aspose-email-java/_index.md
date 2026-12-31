@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come configurare i client SMTP con Aspose.Email per Java e inoltrare le email in modo efficiente. Ideale per gli sviluppatori di applicazioni aziendali."
-"title": "Inoltro di posta elettronica SMTP tramite Aspose.Email per Java&#58; una guida completa"
+"title": "Inoltro di posta elettronica SMTP tramite Aspose.Email per Java: una guida completa"
 "url": "/it/java/smtp-client-operations/smtp-email-forwarding-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Inoltro di posta elettronica SMTP tramite Aspose.Email per Java: una guida completa
 
 Nell'era digitale, la gestione delle email a livello di programmazione è essenziale per gli sviluppatori che lavorano su sistemi di comunicazione aziendali o con i clienti. Questa guida fornisce una guida dettagliata alla configurazione di un client SMTP con Aspose.Email per Java per inoltrare le email in modo efficiente senza utilizzare `MailMessage`Scopriamo come questo potente strumento può soddisfare le tue esigenze di automazione delle email.
@@ -127,11 +122,4 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Inoltra l'e-mail utilizzando l'istanza SmtpClient e la raccolta dei destinatari.
     client.forward("Sender@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

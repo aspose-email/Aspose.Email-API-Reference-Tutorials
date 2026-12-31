@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일에 서명하는 방법을 알아보세요. 이 가이드에서는 C#에서 X.509 인증서 로드, MailMessage 객체 생성 및 디지털 서명 방법을 다룹니다. 지금 바로 이메일 보안을 강화하세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일에 서명하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일에 서명하는 방법: 단계별 가이드"
 "url": "/ko/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일에 서명하는 방법: 단계별 가이드
 
 ## 소개
@@ -124,16 +119,21 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 다음이 필요합�
 **다음 단계**: SMTP를 통해 서명된 이메일을 보내거나 다른 애플리케이션과 통합하는 등 Aspose.Email의 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **디지털 서명이란 무엇인가요?**
-   - 디지털 서명은 이메일 메시지의 진위성과 무결성을 확인합니다.
-2. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 체험판으로 시작해 보세요. 기능을 확장하려면 라이선스를 구매하세요.
-3. **인증서 오류를 해결하려면 어떻게 해야 하나요?**
-   - 파일 경로와 비밀번호를 다시 한 번 확인하고 인증서가 유효한지 확인하세요.
-4. **이메일에 서명할 때 흔히 발생하는 문제는 무엇인가요?**
-   - 일반적인 문제로는 전송 중에 발생하는 잘못된 구성과 네트워크 문제 등이 있습니다.
-5. **Aspose.Email을 다른 시스템과 통합할 수 있나요?**
-   - 네, 다양한 플랫폼과 통합하여 기능을 향상시킬 수 있습니다.
+
+**디지털 서명이란 무엇인가요?**  
+디지털 서명은 이메일 메시지의 진위성과 무결성을 확인합니다.
+
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 체험판으로 시작해 보세요. 기능을 확장하려면 라이선스를 구매하세요.
+
+**인증서 오류를 해결하려면 어떻게 해야 하나요?**  
+파일 경로와 비밀번호를 다시 한 번 확인하고 인증서가 유효한지 확인하세요.
+
+**이메일에 서명할 때 흔히 발생하는 문제는 무엇인가요?**  
+일반적인 문제로는 전송 중에 발생하는 잘못된 구성과 네트워크 문제 등이 있습니다.
+
+**Aspose.Email을 다른 시스템과 통합할 수 있나요?**  
+네, 다양한 플랫폼과 통합하여 기능을 향상시킬 수 있습니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 다음이 필요합�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이메일 보안을 한 단계 더 강화할 준비가 되셨나요? Aspose.Email for .NET을 지금 바로 살펴보고 안전한 이메일 솔루션 구축을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

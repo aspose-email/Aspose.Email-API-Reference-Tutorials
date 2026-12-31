@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất email dễ dàng sang EML bằng C#
-
 
 Trong hướng dẫn này, chúng ta sẽ khám phá cách xuất tin nhắn email sang định dạng EML bằng C# với Aspose.Email cho .NET. Các tệp EML được sử dụng rộng rãi để lưu trữ và lưu trữ tin nhắn email, khiến quá trình này trở nên cần thiết cho nhiều ứng dụng khác nhau.
 
@@ -99,11 +92,3 @@ Xuất email sang định dạng EML bằng C# với Aspose.Email cho .NET rất
 
 ### 5. Tôi có thể nhận hỗ trợ cho Aspose.Email ở đâu?
    Để được hỗ trợ và giúp đỡ của cộng đồng, hãy truy cập [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email/12).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

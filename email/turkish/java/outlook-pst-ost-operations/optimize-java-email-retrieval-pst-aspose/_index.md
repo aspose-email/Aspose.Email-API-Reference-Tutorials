@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak PST dosyalarından e-postaları nasıl etkili bir şekilde alacağınızı öğrenin. Bu kapsamlı kılavuzla önem, boyut ve daha fazlasına göre filtreleyin."
-"title": "PST Dosyalarından Java E-posta Alma&#58; Aspose.Email for Java Kullanarak Optimize Etme"
+"title": "PST Dosyalarından Java E-posta Alma: Aspose.Email for Java Kullanarak Optimize Etme"
 "url": "/tr/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST Dosyalarından Java E-posta Alma: Aspose.Email Kullanarak Optimize Etme
 
 ## giriiş
@@ -179,11 +174,3 @@ PST dosyalarıyla çalışırken performansı optimize etmek hayati önem taşı
 - İşlenen e-posta sayısını azaltmak için filtreleri akıllıca kullanın.
 - Kullanımdan sonra akışları ve nesneleri kapatarak belleği yönetin.
 - Geliştirmelerden ve hata düzeltmelerinden faydalanmak için Aspose.Email for Java'yı düzenli olarak güncelleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,5 +1,5 @@
 ---
-title: "Gmail Calendar Management with Aspose.Email .NET&#58; Access Token Retrieval and Automated Deletion"
+title: "Gmail Calendar Management with Aspose.Email .NET: Access Token Retrieval and Automated Deletion"
 description: "Learn how to use Aspose.Email for .NET to efficiently manage Gmail calendars by retrieving access tokens and automating calendar deletion. Optimize your email workflow seamlessly."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Gmail Calendar Management with Aspose.Email .NET: Access Token Retrieval and Automated Deletion
 
 ## Introduction
@@ -171,11 +166,3 @@ Explore additional functionalities offered by Aspose.Email for .NET to further e
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 By following this guide, you'll be well-equipped to harness the power of Aspose.Email for .NET in optimizing your Gmail management tasks. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

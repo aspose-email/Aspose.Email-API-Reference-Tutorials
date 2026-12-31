@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć wiele plików PST w jeden za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -195,11 +190,3 @@ Sprawdź poprawność ścieżek, ważność licencji Aspose.Email i zapoznaj si�
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć implementację Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

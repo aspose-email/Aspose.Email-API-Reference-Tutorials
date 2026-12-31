@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Kuasai pembuatan dan pengelolaan email secara terprogram dengan Aspose.Email untuk .NET. Pelajari langkah demi langkah untuk meningkatkan kemampuan email aplikasi Anda."
-"title": "Cara Membuat Email Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Email menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -148,20 +143,20 @@ Cobalah dan terapkan apa yang Anda pelajari hari ini!
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**
-   - Ya, selama Anda memiliki lisensi yang sesuai dari Aspose.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**  
+Ya, selama Anda memiliki lisensi yang sesuai dari Aspose.
 
-2. **Format file apa yang dapat ditangani Aspose.Email?**
-   - Mendukung banyak format termasuk EML, MSG, dan MHTML antara lain.
+**Format file apa yang dapat ditangani Aspose.Email?**  
+Mendukung banyak format termasuk EML, MSG, dan MHTML antara lain.
 
-3. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Ya, kompatibel dengan sebagian besar kerangka kerja .NET terbaru.
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Ya, kompatibel dengan sebagian besar kerangka kerja .NET terbaru.
 
-4. **Bagaimana cara mengelola email bervolume besar?**
-   - Manfaatkan praktik manajemen memori yang efisien dan pemrosesan batch jika memungkinkan.
+**Bagaimana cara mengelola email bervolume besar?**  
+Manfaatkan praktik manajemen memori yang efisien dan pemrosesan batch jika memungkinkan.
 
-5. **Bagaimana jika saya mengalami kesalahan saat menyimpan email?**
-   - Pastikan jalur sudah benar dan izin berkas ditetapkan dengan tepat.
+**Bagaimana jika saya mengalami kesalahan saat menyimpan email?**  
+Pastikan jalur sudah benar dan izin berkas ditetapkan dengan tepat.
 
 ## Sumber daya
 
@@ -174,11 +169,3 @@ Untuk bantuan lebih lanjut dan informasi lebih mendalam, kunjungi sumber daya be
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah membangun solusi manajemen email Anda hari ini dengan Aspose.Email untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

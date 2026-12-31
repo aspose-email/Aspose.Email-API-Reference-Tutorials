@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de Manipulação de Anexos de E-mail para Aspose.Email Java
 
 Nossos tutoriais sobre gerenciamento de anexos fornecem orientações detalhadas para trabalhar com anexos de e-mail em Java. Siga estes guias práticos para aprender a adicionar, extrair, remover e salvar anexos de diversos formatos de mensagem, trabalhar com anexos em linha e regulares, manipular objetos incorporados e implementar operações avançadas com anexos. Estes tutoriais incluem exemplos completos de código Java para cenários comuns de anexos, ajudando você a criar aplicativos que podem gerenciar anexos de e-mail com eficácia.
@@ -93,11 +88,3 @@ Aprenda a preservar anexos TNEF ao salvar e-mails como EML com o Aspose.Email pa
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

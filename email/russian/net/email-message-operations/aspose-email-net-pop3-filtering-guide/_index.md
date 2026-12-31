@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать управление электронной почтой с помощью Aspose.Email для .NET, подключаясь к серверам POP3 и эффективно фильтруя электронные письма."
-"title": "Освоение управления электронной почтой&#58; подключение и фильтрация писем с помощью Aspose.Email для .NET"
+"title": "Освоение управления электронной почтой: подключение и фильтрация писем с помощью Aspose.Email для .NET"
 "url": "/ru/net/email-message-operations/aspose-email-net-pop3-filtering-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой: подключение и фильтрация писем с помощью Aspose.Email для .NET
 ## Введение
 В современном быстро меняющемся цифровом мире эффективное управление электронной почтой имеет решающее значение как для личной производительности, так и для деловых операций. Независимо от того, имеете ли вы дело с постоянным потоком информационных бюллетеней или разбираетесь с важными сообщениями клиентов, ручная фильтрация входящих сообщений может отнимать много времени. Это руководство покажет вам, как автоматизировать этот процесс с помощью Aspose.Email для .NET, обеспечивая бесперебойное подключение к серверам POP3 и сложные методы фильтрации электронной почты.
@@ -123,11 +118,3 @@ Pop3MessageInfoCollection messages = client.ListMessages(query);
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/email/net/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och hanterar Outlook PST-filer med Aspose.Email för .NET
 
 ## Introduktion
@@ -158,20 +153,20 @@ Genom att följa den här guiden har du nu verktygen för att skapa, modifiera o
 
 ## FAQ-sektion
 
-1. **Vad är en PST-fil?**
-   - En PST-fil är Microsoft Outlooks personliga lagringstabell, som används för att lagra kopior av meddelanden, kalenderhändelser och andra objekt.
+**Vad är en PST-fil?**  
+En PST-fil är Microsoft Outlooks personliga lagringstabell, som används för att lagra kopior av meddelanden, kalenderhändelser och andra objekt.
 
-2. **Hur kan jag hantera stora PST-filer effektivt med Aspose.Email?**
-   - Överväg att använda batchbehandling och effektiva datastrukturer för att optimera prestandan.
+**Hur kan jag hantera stora PST-filer effektivt med Aspose.Email?**  
+Överväg att använda batchbehandling och effektiva datastrukturer för att optimera prestandan.
 
-3. **Kan jag lägga till bilagor till e-postmeddelanden i PST-filen?**
-   - Ja, du kan använda `MapiMessage` metoder för att inkludera bilagor när du lägger till meddelanden.
+**Kan jag lägga till bilagor till e-postmeddelanden i PST-filen?**  
+Ja, du kan använda `MapiMessage` metoder för att inkludera bilagor när du lägger till meddelanden.
 
-4. **Vad händer om min licens löper ut under utvecklingen?**
-   - Fortsätt testa med en begränsad gratis provversion och överväg att köpa en utökad licens för oavbruten åtkomst.
+**Vad händer om min licens löper ut under utvecklingen?**  
+Fortsätt testa med en begränsad gratis provversion och överväg att köpa en utökad licens för oavbruten åtkomst.
 
-5. **Hur migrerar jag data från en PST-fil till en annan?**
-   - Ladda både käll- och destinations-PST-filer och överför sedan objekt med Aspose.Emails API-metoder.
+**Hur migrerar jag data från en PST-fil till en annan?**  
+Ladda både käll- och destinations-PST-filer och överför sedan objekt med Aspose.Emails API-metoder.
 
 ## Resurser
 
@@ -183,11 +178,3 @@ Genom att följa den här guiden har du nu verktygen för att skapa, modifiera o
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Med den här omfattande guiden är du väl rustad för att börja skapa och hantera PST-filer med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

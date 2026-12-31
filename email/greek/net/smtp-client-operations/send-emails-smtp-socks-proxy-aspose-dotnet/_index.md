@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να στείλετε email χρησιμοποιώντας SMTP Client και SOCKS Proxy με Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ A5: Όχι, το Aspose.Email υποστηρίζει άλλες επιλογές
 - [Δωρεάν δοκιμή του Aspose.Email](https://releases.aspose.com/email/net/)
 - [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ υποστήριξης ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca Pesan dari Penyimpanan NSF menggunakan C#
-
 
 ## Pengenalan Membaca Pesan dari Penyimpanan NSF menggunakan C#
 
@@ -26,7 +19,6 @@ Sebelum kita masuk ke proses pengkodean, pastikan Anda telah menyiapkan prasyara
 
 1. Visual Studio atau lingkungan pengembangan C# yang disukai.
 2. Pustaka Aspose.Email untuk .NET. Anda dapat mengunduhnya dari [Di Sini](https://releases.aspose.com/email/net).
-
 
 ## Impor Pustaka yang Diperlukan
 - Dalam proyek C# Anda, impor namespace Aspose.Email dan Aspose.Email.Storage.Nsf:
@@ -81,11 +73,3 @@ Ya, Aspose.Email untuk .NET kompatibel dengan Windows dan .NET Core.
 
 ### 5. Apakah ada batasan saat bekerja dengan penyimpanan Zimbra TGZ menggunakan Aspose.Email untuk .NET?
 Aspose.Email untuk .NET menyediakan kemampuan tangguh untuk bekerja dengan penyimpanan Zimbra TGZ, tetapi perlu diperhatikan batasan spesifik yang disebutkan dalam dokumentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

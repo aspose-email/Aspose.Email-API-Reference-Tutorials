@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để quản lý các cuộc hẹn trên máy chủ Exchange một cách hiệu quả, với hướng dẫn từng bước về cách tạo và liệt kê các sự kiện có hỗ trợ phân trang."
-"title": "Làm chủ Aspose.Email .NET để quản lý các cuộc hẹn trên Exchange Server&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Aspose.Email .NET để quản lý các cuộc hẹn trên Exchange Server: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/aspose-email-net-exchange-server-appointments-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET để quản lý các cuộc hẹn trên Exchange Server
 
 Quản lý các cuộc hẹn trong máy chủ Exchange thường có thể là một thách thức, đặc biệt là khi xử lý khối lượng dữ liệu lớn. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng **Aspose.Email cho .NET** để kết nối liền mạch với Exchange Server, tạo nhiều cuộc hẹn, liệt kê chúng với hỗ trợ phân trang và tối ưu hóa hiệu suất.
@@ -195,11 +190,3 @@ A: Phân trang chủ yếu được sử dụng để liệt kê các cuộc h�
 
 **H: Tôi quản lý giấy phép như thế nào khi triển khai ứng dụng của mình?**
 A: Lưu trữ tệp giấy phép một cách an toàn và tải nó khi chạy để tránh tiết lộ thông tin nhạy cảm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

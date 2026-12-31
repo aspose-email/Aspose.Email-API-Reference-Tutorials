@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメールの添付ファイルから「コンテンツの説明」を抽出する方法
 
 ## 導入
@@ -113,16 +108,21 @@ string description = message.Attachments[0].Headers["Content-Description"];
 **次のステップ**Aspose.Email の追加機能や、電子メールに埋め込まれた画像の処理などのその他の機能について説明します。
 
 ## FAQセクション
-1. **Aspose.Email とは何ですか?**
-   - .NET アプリケーションで電子メールを処理するための包括的なライブラリ。
-2. **「Content-Description」のない添付ファイルをどのように処理すればよいですか?**
-   - ログ記録や手動レビュー フラグなどのフォールバック メカニズムを実装します。
-3. **Aspose.Email を使用して他のヘッダーを抽出できますか?**
-   - はい、名前を指定してさまざまなヘッダーにアクセスします。 `Headers` コレクション。
-4. **添付ファイルが見つからない場合はどうすればいいですか?**
-   - 添付ファイルのない電子メールを適切に管理するためのエラー処理を組み込みます。
-5. **Aspose.Email は大規模なアプリケーションに適していますか?**
-   - もちろんです。ただし、パフォーマンスの最適化とリソース管理のベスト プラクティスを考慮してください。
+
+**Aspose.Email とは何ですか?**  
+.NET アプリケーションで電子メールを処理するための包括的なライブラリ。
+
+**「Content-Description」のない添付ファイルをどのように処理すればよいですか?**  
+ログ記録や手動レビュー フラグなどのフォールバック メカニズムを実装します。
+
+**Aspose.Email を使用して他のヘッダーを抽出できますか?**  
+はい、名前を指定してさまざまなヘッダーにアクセスします。 `Headers` コレクション。
+
+**添付ファイルが見つからない場合はどうすればいいですか?**  
+添付ファイルのない電子メールを適切に管理するためのエラー処理を組み込みます。
+
+**Aspose.Email は大規模なアプリケーションに適していますか?**  
+もちろんです。ただし、パフォーマンスの最適化とリソース管理のベスト プラクティスを考慮してください。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email .NET リファレンス](https://reference.aspose.com/email/net/)
@@ -131,11 +131,3 @@ string description = message.Attachments[0].Headers["Content-Description"];
 - **無料トライアル**： [Aspose.Email の無料トライアルをお試しください](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

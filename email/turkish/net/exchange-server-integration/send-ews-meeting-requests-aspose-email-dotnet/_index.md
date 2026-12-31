@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ve EWS ile toplantı isteklerini nasıl otomatikleştireceğinizi öğrenin. Planlamayı kolaylaştırın, tekrarlama kalıplarını tanımlayın ve performansı optimize edin."
-"title": "Aspose.Email .NET Kullanarak EWS Toplantı İstekleri Gönderin&#58; Exchange Server Entegrasyonu İçin Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email .NET Kullanarak EWS Toplantı İstekleri Gönderin: Exchange Server Entegrasyonu İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak EWS Toplantı İstekleri Gönderme: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -74,11 +69,4 @@ EWS üzerinden toplantı talebi oluşturma ve gönderme, bir randevu oluşturmay
 Öncelikle randevunuzu ayarlayarak başlayın:
 ```csharp
 // EWS istemcisini başlatın\IEWSClient istemci = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

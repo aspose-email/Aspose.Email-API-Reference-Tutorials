@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ وتكوين عميل EWS باستخدام Aspose.Email .NET للتكامل مع Exchange Server
 
 ## مقدمة
@@ -65,11 +60,4 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // قم بتهيئة عميل EWS باستخدام بيانات الاعتماد.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

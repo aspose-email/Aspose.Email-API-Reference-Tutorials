@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีตั้งค่าข้อความอื่นในอีเมลโดยใช้ Aspose.Email สำหรับ .NET ปรับปรุงการเข้าถึงอีเมลและความเข้ากันได้ระหว่างไคลเอนต์ต่างๆ"
-"title": "วิธีตั้งค่าข้อความทางเลือกในอีเมลโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีตั้งค่าข้อความทางเลือกในอีเมลโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าข้อความทางเลือกในอีเมลด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -143,11 +138,3 @@ message.AlternateViews.Add(alternate);
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Email ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách triển khai kết nối email Java POP3 bằng Aspose.Email. Hướng dẫn này bao gồm thiết lập máy khách, kết nối với máy chủ và truy xuất tiêu đề email hiệu quả."
-"title": "Kết nối Email Java POP3 với Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Kết nối Email Java POP3 với Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai kết nối email Java POP3 bằng Aspose.Email
 
 **Giới thiệu**
@@ -143,20 +138,20 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho Java là gì?**
-   - Đây là thư viện cung cấp khả năng xử lý email toàn diện, bao gồm hỗ trợ POP3.
+**Aspose.Email cho Java là gì?**  
+Đây là thư viện cung cấp khả năng xử lý email toàn diện, bao gồm hỗ trợ POP3.
 
-2. **Tôi phải xử lý lỗi như thế nào khi kết nối tới máy chủ POP3?**
-   - Triển khai xử lý lỗi bằng cách sử dụng khối try-catch và kiểm tra các ngoại lệ cụ thể liên quan đến sự cố mạng hoặc lỗi xác thực.
+**Tôi phải xử lý lỗi như thế nào khi kết nối tới máy chủ POP3?**  
+Triển khai xử lý lỗi bằng cách sử dụng khối try-catch và kiểm tra các ngoại lệ cụ thể liên quan đến sự cố mạng hoặc lỗi xác thực.
 
-3. **Aspose.Email có thể hoạt động với máy chủ IMAP không?**
-   - Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP, SMTP và Exchange Web Services (EWS).
+**Aspose.Email có thể hoạt động với máy chủ IMAP không?**  
+Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP, SMTP và Exchange Web Services (EWS).
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Email?**
-   - Các tùy chọn bao gồm bản dùng thử miễn phí, giấy phép tạm thời để thử nghiệm mở rộng và giấy phép mua đầy đủ để sử dụng cho mục đích sản xuất.
+**Có những tùy chọn cấp phép nào cho Aspose.Email?**  
+Các tùy chọn bao gồm bản dùng thử miễn phí, giấy phép tạm thời để thử nghiệm mở rộng và giấy phép mua đầy đủ để sử dụng cho mục đích sản xuất.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất truy xuất email bằng Aspose.Email?**
-   - Sử dụng nhóm kết nối, giới hạn kích thước tải tin nhắn và quản lý tài nguyên hiệu quả để cải thiện hiệu suất.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất truy xuất email bằng Aspose.Email?**  
+Sử dụng nhóm kết nối, giới hạn kích thước tải tin nhắn và quản lý tài nguyên hiệu quả để cải thiện hiệu suất.
 
 ## Tài nguyên
 
@@ -166,11 +161,3 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 - [Dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

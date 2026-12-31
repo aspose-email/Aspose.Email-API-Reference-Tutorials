@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pobieranie wiadomości e-mail z serwera IMAP przy użyciu Aspose.Email dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -150,16 +145,21 @@ W tym samouczku przyjrzeliśmy się sposobowi łączenia się z serwerem IMAP i 
 Rozważ zbadanie bardziej zaawansowanych funkcji Aspose.Email, takich jak obsługa załączników lub integracja z innymi protokołami e-mail, takimi jak POP3 i SMTP. Podejmij działania już teraz, wdrażając te rozwiązania, aby usprawnić zadania przetwarzania wiadomości e-mail!
 
 ## Sekcja FAQ (H2)
-1. **Jaka jest główna korzyść ze stosowania Aspose.Email dla Java?**
-   - Ułatwia nawiązywanie połączeń z serwerami pocztowymi i programowe zarządzanie wiadomościami e-mail, co zwiększa produktywność.
-2. **Jak radzić sobie z błędami podczas pobierania wiadomości e-mail?**
-   - Wdróż w kodzie mechanizmy obsługi błędów, takie jak bloki try-catch, aby sprawnie zarządzać wyjątkami.
-3. **Czy mogę używać Aspose.Email z innymi frameworkami Java, np. Spring Boot?**
-   - Tak, można go zintegrować z różnymi aplikacjami opartymi na Java, co umożliwia płynne zarządzanie pocztą e-mail.
-4. **Jakie protokoły bezpieczeństwa obsługuje Aspose.Email?**
-   - Obsługuje protokoły szyfrowania SSL/TLS w celu zapewnienia bezpieczeństwa połączeń.
-5. **Jak zoptymalizować wydajność pobierania dużej liczby wiadomości e-mail?**
-   - Wykorzystaj przetwarzanie wsadowe i efektywne techniki zarządzania pamięcią w celu zwiększenia wydajności.
+
+**Jaka jest główna korzyść ze stosowania Aspose.Email dla Java?**  
+Ułatwia nawiązywanie połączeń z serwerami pocztowymi i programowe zarządzanie wiadomościami e-mail, co zwiększa produktywność.
+
+**Jak radzić sobie z błędami podczas pobierania wiadomości e-mail?**  
+Wdróż w kodzie mechanizmy obsługi błędów, takie jak bloki try-catch, aby sprawnie zarządzać wyjątkami.
+
+**Czy mogę używać Aspose.Email z innymi frameworkami Java, np. Spring Boot?**  
+Tak, można go zintegrować z różnymi aplikacjami opartymi na Java, co umożliwia płynne zarządzanie pocztą e-mail.
+
+**Jakie protokoły bezpieczeństwa obsługuje Aspose.Email?**  
+Obsługuje protokoły szyfrowania SSL/TLS w celu zapewnienia bezpieczeństwa połączeń.
+
+**Jak zoptymalizować wydajność pobierania dużej liczby wiadomości e-mail?**  
+Wykorzystaj przetwarzanie wsadowe i efektywne techniki zarządzania pamięcią w celu zwiększenia wydajności.
 
 ## Zasoby
 - [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Rozważ zbadanie bardziej zaawansowanych funkcji Aspose.Email, takich jak obsłu
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

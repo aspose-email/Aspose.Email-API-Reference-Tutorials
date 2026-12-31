@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το προηγμένο φιλτράρισμα email EWS με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## Σύναψη
 Αυτό το σεμινάριο κάλυψε προηγμένες τεχνικές φιλτραρίσματος email χρησιμοποιώντας το Aspose.Email για .NET με EWS. Κατακτώντας αυτές τις δεξιότητες, μπορείτε να διαχειρίζεστε αποτελεσματικά τα εισερχόμενά σας, βελτιώνοντας την παραγωγικότητα στον χειρισμό μεγάλου όγκου email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

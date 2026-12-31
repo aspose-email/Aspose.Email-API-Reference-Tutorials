@@ -48,10 +48,6 @@ tags:
 title: حفظ رسائل البريد الإلكتروني دفعيًا باستخدام Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ رسائل البريد الإلكتروني دفعة واحدة باستخدام Aspose.Email للـ Java
 
 في هذا الدليل ستكتشف كيفية **حفظ رسائل البريد الإلكتروني دفعة واحدة** وتعديل محتواها باستخدام Aspose.Email للـ Java. سواء كنت بحاجة إلى أرشفة آلاف الرسائل، أو إعادة تسمية العناوين، أو تحويل ملفات البريد الإلكتروني EML، تغطي الخطوات أدناه كل شيء — من الترخيص إلى دمج Maven وحفظ الرسائل بصيغ MSG أو EML.
@@ -171,10 +167,3 @@ message.save(dataDir + "ModifiedEmail_out.eml", SaveOptions.getDefaultEml());
 - [كيفية حفظ رسائل Exchange كـ EML و MSG باستخدام Aspose.Email للـ Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [كيفية حفظ رسائل MSG باستخدام Aspose.Email للـ Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [تحويل EML إلى MSG باستخدام Aspose.Email للـ Java – دليل خطوة بخطوة](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

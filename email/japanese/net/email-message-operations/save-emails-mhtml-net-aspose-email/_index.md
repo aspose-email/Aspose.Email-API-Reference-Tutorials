@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して、高度なレンダリング オプションを使用してメールを MHTML として保存する方法
 
 ## 導入
@@ -144,20 +139,20 @@ Aspose.Email for .NET の高度なレンダリングオプションを使用し�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - .NET アプリケーションで電子メール、予定表アイテム、Outlook データ ファイルを処理するための包括的なライブラリ。
+**Aspose.Email for .NET とは何ですか?**  
+.NET アプリケーションで電子メール、予定表アイテム、Outlook データ ファイルを処理するための包括的なライブラリ。
 
-2. **Aspose.Email を使用して電子メールを PDF として保存するにはどうすればよいですか?**
-   - 使用 `SaveOptions.SaveFormat.Pdf` オプション `MailMessage.Save()` 方法。
+**Aspose.Email を使用して電子メールを PDF として保存するにはどうすればよいですか?**  
+使用 `SaveOptions.SaveFormat.Pdf` オプション `MailMessage.Save()` 方法。
 
-3. **メールのどの部分を保存するかをカスタマイズできますか?**
-   - はい、詳細な設定を通じて `MhtSaveOptions`。
+**メールのどの部分を保存するかをカスタマイズできますか?**  
+はい、詳細な設定を通じて `MhtSaveOptions`。
 
-4. **Aspose.Email で読み込むことができる電子メールの種類は何ですか?**
-   - さまざまなフォーマットをサポートしています `.msg`、 `.eml`、などなど。
+**Aspose.Email で読み込むことができる電子メールの種類は何ですか?**  
+さまざまなフォーマットをサポートしています `.msg`、 `.eml`、などなど。
 
-5. **保存できるメールのサイズに制限はありますか?**
-   - パフォーマンスはシステム リソースによって異なる場合がありますが、通常はより大きな電子メールがサポートされます。
+**保存できるメールのサイズに制限はありますか?**  
+パフォーマンスはシステム リソースによって異なる場合がありますが、通常はより大きな電子メールがサポートされます。
 
 ## リソース
 
@@ -167,11 +162,3 @@ Aspose.Email for .NET の高度なレンダリングオプションを使用し�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

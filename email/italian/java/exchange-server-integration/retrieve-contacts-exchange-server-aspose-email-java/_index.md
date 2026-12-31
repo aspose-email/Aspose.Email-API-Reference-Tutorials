@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare il recupero dei contatti dai server Microsoft Exchange utilizzando Aspose.Email per Java. Questa guida dettagliata illustra la configurazione, la connessione e le best practice."
-"title": "Come recuperare i contatti da Exchange Server utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Come recuperare i contatti da Exchange Server utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/retrieve-contacts-exchange-server-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare i contatti da un server Exchange utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -107,7 +102,7 @@ for (Contact contact : contacts) {
 Per garantire prestazioni ottimali durante il recupero dei contatti:
 - Se si gestiscono elenchi di contatti di grandi dimensioni, utilizzare la paginazione per ridurre al minimo l'utilizzo di memoria.
 - Chiudere il `IEWSClient` istanza dopo le operazioni per liberare risorse:
-  ```java
+```java
 client.dispose();
 ```
 - Monitor Java application's heap space and adjust JVM settings for better memory management.
@@ -118,27 +113,24 @@ By following this tutorial, you've learned how to use Aspose.Email for Java to c
 Consider extending your knowledge by experimenting with different features offered by Aspose.Email. Visit the [Aspose documentation](https://reference.aspose.com/email/java/) for more in-depth guidance.
 
 ## FAQ Section
-1. **How do I troubleshoot connection issues with Exchange Server?**
-   - Ensure network connectivity and validate server URL correctness.
-2. **Can I retrieve contacts from multiple mailboxes?**
-   - Yes, iterate over different mailbox URIs using `EWSClient`.
-3. **What if my application throws a 'permission denied' error?**
-   - Check that your account has the necessary permissions on the Exchange server.
-4. **How do I handle large contact lists efficiently?**
-   - Implement pagination techniques and optimize Java memory settings.
-5. **Where can I find additional resources for Aspose.Email?**
-   - Visit [Aspose's download page](https://releases.aspose.com/email/java/) for more tools and documentation.
+
+**How do I troubleshoot connection issues with Exchange Server?**  
+Ensure network connectivity and validate server URL correctness.
+
+**Can I retrieve contacts from multiple mailboxes?**  
+Yes, iterate over different mailbox URIs using `EWSClient`.
+
+**What if my application throws a 'permission denied' error?**  
+Check that your account has the necessary permissions on the Exchange server.
+
+**How do I handle large contact lists efficiently?**  
+Implement pagination techniques and optimize Java memory settings.
+
+**Where can I find additional resources for Aspose.Email?**  
+Visit [Aspose's download page](https://releases.aspose.com/email/java/) for more tools and documentation.
 
 ## Resources
 - **Documentation:** Explore the full capabilities of Aspose.Email at [their reference site](https://reference.aspose.com/email/java/).
 - **Download:** Get started with Aspose.Email by downloading from [their releases page](https://releases.aspose.com/email/java/).
 - **Purchase & Trial:** Consider purchasing a license or trying out the free trial via [Aspose's purchase portal](https://purchase.aspose.com/buy).
 - **Support:** For any queries, visit the [Aspose forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

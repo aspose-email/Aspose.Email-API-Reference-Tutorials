@@ -11,11 +11,6 @@ url: /zh/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 管理 Outlook 类别使用 Aspose.Email for Java
 
 ## 介绍
@@ -188,29 +183,20 @@ A4: 实施高效的内存管理和批处理操作以获得最佳性能。
 **Q5: 我在哪里可以找到更多关于 Aspose.Email 功能的文档？**  
 A5: 访问 [Aspose Email Documentation](https://reference.aspose.com/email/java/) 获取详细指南和 API 参考。
 
-## 其他常见问题
-**Q: Aspose.Email 是否支持其他电子邮件格式，如 EML 或 PST？**  
-A: 是的，库可以读取和写入 EML、MSG、PST 以及其他常见格式。
+**Q6: Aspose.Email 是否支持其他电子邮件格式，如 EML 或 PST？**  
+A6: 是的，库可以读取和写入 EML、MSG、PST 以及其他常见格式。
 
-**Q: 我可以以编程方式为类别分配颜色吗？**  
-A: 类别颜色由 Outlook 管理；您可以设置类别名称，Outlook 会在存在时应用相应的颜色。
+**Q7: 我可以以编程方式为类别分配颜色吗？**  
+A7: 类别颜色由 Outlook 管理；您可以设置类别名称，Outlook 会在存在时应用相应的颜色。
 
-**Q: 在多线程环境中如何使用类别？**  
-A: 为每个线程创建单独的 `MapiMessage` 实例，或同步对共享对象的访问以避免并发问题。
+**Q8: 在多线程环境中如何使用类别？**  
+A8: 为每个线程创建单独的 `MapiMessage` 实例，或同步对共享对象的访问以避免并发问题。
 
-**Q: 是否有办法列出 Outlook 配置文件中所有可用的类别？**  
-A: 您可以通过 `FollowUpManager.getAllCategories()` 方法检索默认类别列表（在较新版本中可用）。
+**Q9: 是否有办法列出 Outlook 配置文件中所有可用的类别？**  
+A9: 您可以通过 `FollowUpManager.getAllCategories()` 方法检索默认类别列表（在较新版本中可用）。
 
 ---
 
 **最后更新：** 2026-03-28  
 **测试环境：** Aspose.Email for Java 25.4 (JDK 16 classifier)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

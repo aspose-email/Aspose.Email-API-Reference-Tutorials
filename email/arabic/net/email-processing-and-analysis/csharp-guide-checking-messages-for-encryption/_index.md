@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل C# - التحقق من تشفير الرسائل
-
 
 في عصرنا الرقمي، يُعدّ ضمان أمان المعلومات الحساسة أمرًا بالغ الأهمية. يلعب التشفير دورًا محوريًا في حماية البيانات من أعين المتطفلين. إذا كنت مطورًا لـ .NET وتعمل في مجال الاتصالات عبر البريد الإلكتروني، فسيسعدك معرفة أن Aspose.Email يوفر أدوات فعّالة لتسهيل تشفير الرسائل. في هذا الدليل، سنشرح لك خطوة بخطوة عملية التحقق من تشفير الرسائل باستخدام Aspose.Email لـ .NET. هيا بنا!
 
@@ -164,11 +157,3 @@ namespace EmailEncryptionDemo
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Email لـ .NET؟
 
 لمزيد من المعلومات التفصيلية والأمثلة والوثائق، قم بزيارة [توثيق Aspose.Email لـ .NET](https://reference.aspose.com/email/net) صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

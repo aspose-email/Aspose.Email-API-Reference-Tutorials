@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak PST Klasörlerini Birleştirme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -166,11 +161,3 @@ Bu eğitim .NET'e odaklansa da, Aspose.Email Java, C++ ve diğer platformlar iç
 - **Destek Forumu**: [Aspose Topluluğu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzun Aspose.Email for .NET kullanarak PST dosyalarınızı etkili bir şekilde yönetmenizi sağlayacağını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

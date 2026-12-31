@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 提取嵌套电子邮件附件
 
 ## 介绍
@@ -174,25 +169,17 @@ mailMessage.Save(outputDir + "NestedMailMessageAttachments_out.eml");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 它是一个强大的电子邮件处理库，支持 MSG、EML 等各种格式。
-   
-2. **如何处理多个嵌套附件？**
-   - 迭代 `Attachments` 收集并对每个附件应用类似的提取逻辑。
+**什么是 Aspose.Email for .NET？**  
+它是一个强大的电子邮件处理库，支持 MSG、EML 等各种格式。
 
-3. **此解决方案可以与 Outlook 以外的其他电子邮件客户端一起使用吗？**
-   - 是的，Aspose.Email 支持多种格式，使其适用于不同的环境。
+**如何处理多个嵌套附件？**  
+迭代 `Attachments` 收集并对每个附件应用类似的提取逻辑。
 
-4. **提取附件时有哪些常见问题？**
-   - 常见的陷阱包括不正确的文件路径和不受支持的附件格式；处理之前请确保兼容性。
+**此解决方案可以与 Outlook 以外的其他电子邮件客户端一起使用吗？**  
+是的，Aspose.Email 支持多种格式，使其适用于不同的环境。
 
-5. **使用此方法处理的电子邮件大小有限制吗？**
-   - 虽然 Aspose.Email 非常强大，但非常大的电子邮件可能需要额外的内存管理策略。
+**提取附件时有哪些常见问题？**  
+常见的陷阱包括不正确的文件路径和不受支持的附件格式；处理之前请确保兼容性。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**使用此方法处理的电子邮件大小有限制吗？**  
+虽然 Aspose.Email 非常强大，但非常大的电子邮件可能需要额外的内存管理策略。

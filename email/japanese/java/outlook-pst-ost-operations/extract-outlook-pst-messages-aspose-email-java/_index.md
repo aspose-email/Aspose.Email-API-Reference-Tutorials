@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Outlook PST メッセージを抽出する方法: 完全ガイド
 
 ## 導入
@@ -180,11 +175,3 @@ A: 無料のトライアルライセンス、評価用の一時ライセンス�
 - **ドキュメント**： [リファレンスガイド](https://reference.aspose.com/email/java/)
 - **ダウンロード**： [最新リリース](https://releases.aspose.com/email/java/)
 - **購入**： [今すぐ購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

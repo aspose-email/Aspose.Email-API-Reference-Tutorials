@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email qua máy chủ Exchange của Microsoft bằng Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Gửi Email qua Exchange Server Sử dụng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Gửi Email qua Exchange Server Sử dụng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/send-emails-exchange-server-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email bằng Aspose.Email cho Java thông qua Exchange Server
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Aspose.Email for Java rất linh hoạt, cung cấp nhiều ứng dụng:
 
 ## Phần kết luận
 Bằng cách làm theo hướng dẫn này, bạn đã học được cách khởi tạo một `ExchangeClient`, tạo ra một `MailMessage`và gửi email qua máy chủ Exchange của Microsoft bằng Aspose.Email for Java. Kiến thức này cho phép tự động hóa email đáng tin cậy trong các ứng dụng Java của bạn, nâng cao hiệu quả giao tiếp trong nhiều trường hợp sử dụng khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

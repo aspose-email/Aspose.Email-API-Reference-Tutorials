@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để tự động hóa các hoạt động trộn thư, cá nhân hóa email bằng chữ ký và gửi chúng qua SMTP. Nâng cao quy trình tự động hóa email của bạn ngay hôm nay!"
-"title": "Hướng dẫn Aspose.Email .NET&#58; Triển khai Mail Merge với Chữ ký cho Email được Cá nhân hóa"
+"title": "Hướng dẫn Aspose.Email .NET: Triển khai Mail Merge với Chữ ký cho Email được Cá nhân hóa"
 "url": "/vi/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn triển khai Aspose.Email .NET Mail Merge với chữ ký
 
 Trong bối cảnh kỹ thuật số cạnh tranh, việc gửi email được cá nhân hóa ở quy mô lớn là rất quan trọng đối với các doanh nghiệp muốn thúc đẩy sự tương tác của khách hàng và hợp lý hóa giao tiếp. Với Aspose.Email cho .NET, bạn có thể tự động hóa các hoạt động trộn thư bằng công cụ mẫu chữ ký. Hướng dẫn này sẽ hướng dẫn bạn cách tạo hệ thống tự động hóa email hiệu quả, cá nhân hóa tin nhắn một cách dễ dàng.
@@ -158,20 +153,21 @@ Hướng dẫn này cung cấp hướng dẫn toàn diện về việc triển k
 Sẵn sàng đưa tự động hóa email của bạn lên một tầm cao mới? Khám phá [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/) để biết thêm thông tin chi tiết và mẹo hữu ích!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục lỗi kết nối SMTP trong Aspose.Email?**
-   - Đảm bảo cài đặt máy chủ, thông tin đăng nhập và kết nối mạng chính xác.
 
-2. **Tôi có thể sử dụng Aspose.Email để gửi email có tệp đính kèm không?**
-   - Có, bạn có thể đính kèm tệp bằng cách sử dụng `Attachments` tài sản của `MailMessage`.
+**Làm thế nào để khắc phục lỗi kết nối SMTP trong Aspose.Email?**  
+Đảm bảo cài đặt máy chủ, thông tin đăng nhập và kết nối mạng chính xác.
 
-3. **Có thể định dạng nội dung email bằng HTML trong Aspose.Email không?**
-   - Chắc chắn rồi! Sử dụng `HtmlBody` thuộc tính để bao gồm nội dung HTML.
+**Tôi có thể sử dụng Aspose.Email để gửi email có tệp đính kèm không?**  
+Có, bạn có thể đính kèm tệp bằng cách sử dụng `Attachments` tài sản của `MailMessage`.
 
-4. **Một số vấn đề thường gặp với hoạt động trộn thư là gì?**
-   - Liên kết dữ liệu hoặc cú pháp mẫu không chính xác có thể dẫn đến lỗi.
+**Có thể định dạng nội dung email bằng HTML trong Aspose.Email không?**  
+Chắc chắn rồi! Sử dụng `HtmlBody` thuộc tính để bao gồm nội dung HTML.
 
-5. **Làm thế nào để quản lý khối lượng email lớn một cách hiệu quả?**
-   - Triển khai xử lý theo lô và tối ưu hóa truy vấn nguồn dữ liệu của bạn để có hiệu suất tốt hơn.
+**Một số vấn đề thường gặp với hoạt động trộn thư là gì?**  
+Liên kết dữ liệu hoặc cú pháp mẫu không chính xác có thể dẫn đến lỗi.
+
+**Làm thế nào để quản lý khối lượng email lớn một cách hiệu quả?**  
+Triển khai xử lý theo lô và tối ưu hóa truy vấn nguồn dữ liệu của bạn để có hiệu suất tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -182,11 +178,3 @@ Sẵn sàng đưa tự động hóa email của bạn lên một tầm cao mới
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Việc triển khai chức năng trộn thư với chữ ký của Aspose.Email không chỉ tiết kiệm thời gian mà còn đảm bảo tính nhất quán và cá nhân hóa trong các giao tiếp qua email của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 코드를 사용하여 DKIM으로 이메일 서명하기
-
 
 오늘날 디지털 세상에서 이메일 커뮤니케이션의 신뢰성과 무결성을 보장하는 것은 매우 중요합니다. 이를 위한 한 가지 방법은 DKIM(DomainKeys Identified Mail) 서명을 사용하는 것입니다. 이 단계별 가이드에서는 C#과 강력한 Aspose.Email for .NET 라이브러리를 사용하여 DKIM으로 이메일에 서명하는 방법을 살펴보겠습니다.
 
@@ -131,11 +124,3 @@ DKIM 서명에 포함하는 일반적인 헤더로는 "보낸 사람", "제목" 
 ### 질문 5: DKIM이 이메일 인증의 유일한 방법인가요?
 
 아니요. DKIM과 함께 사용하여 이메일 보안을 강화하는 SPF 및 DMARC와 같은 다른 방법도 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

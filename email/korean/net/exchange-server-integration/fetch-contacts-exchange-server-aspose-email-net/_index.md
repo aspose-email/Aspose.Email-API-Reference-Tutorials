@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "강력한 Aspose.Email for .NET API를 사용하여 Exchange 서버에서 연락처를 효율적으로 가져오는 방법을 알아보세요. 원활한 통합 및 관리를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 연락처를 가져오는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 연락처를 가져오는 방법: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에서 연락처를 가져오는 방법: 포괄적인 가이드
 
 ## 소개
@@ -138,20 +133,20 @@ Aspose.Email for .NET을 사용하는 동안 최적의 성능을 보장하려면
 
 ## FAQ 섹션
 
-1. **.NET에서 Aspose.Email의 주요 용도는 무엇입니까?**
-   - Exchange 서버에서 이메일, 일정 및 연락처를 프로그래밍 방식으로 관리합니다.
+**.NET에서 Aspose.Email의 주요 용도는 무엇입니까?**  
+Exchange 서버에서 이메일, 일정 및 연락처를 프로그래밍 방식으로 관리합니다.
 
-2. **Aspose.Email을 사용하여 여러 연락처를 한 번에 가져올 수 있나요?**
-   - 네, 연락처 목록을 검색하고 이를 반복하여 대량 작업을 수행할 수 있습니다.
+**Aspose.Email을 사용하여 여러 연락처를 한 번에 가져올 수 있나요?**  
+네, 연락처 목록을 검색하고 이를 반복하여 대량 작업을 수행할 수 있습니다.
 
-3. **검색 중에 연락처를 필터링할 수 있나요?**
-   - 기본 API 호출에서는 직접 필터링이 지원되지 않지만, 모든 연락처를 가져온 후 애플리케이션에서 로직을 구현할 수 있습니다.
+**검색 중에 연락처를 필터링할 수 있나요?**  
+기본 API 호출에서는 직접 필터링이 지원되지 않지만, 모든 연락처를 가져온 후 애플리케이션에서 로직을 구현할 수 있습니다.
 
-4. **.NET에서 Aspose.Email을 사용할 때 오류를 어떻게 처리합니까?**
-   - try-catch 블록을 사용하여 예외 처리를 구현하고 문제 해결을 위해 오류 세부 정보를 기록합니다.
+**.NET에서 Aspose.Email을 사용할 때 오류를 어떻게 처리합니까?**  
+try-catch 블록을 사용하여 예외 처리를 구현하고 문제 해결을 위해 오류 세부 정보를 기록합니다.
 
-5. **Aspose.Email의 일반적인 성능 문제는 무엇입니까?**
-   - 일반적인 문제로는 과도한 API 호출, 부적절한 리소스 관리, 비효율적인 데이터 처리 방법 등이 있습니다.
+**Aspose.Email의 일반적인 성능 문제는 무엇입니까?**  
+일반적인 문제로는 과도한 API 호출, 부적절한 리소스 관리, 비효율적인 데이터 처리 방법 등이 있습니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Aspose.Email for .NET을 사용하는 동안 최적의 성능을 보장하려면
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET으로 여정의 다음 단계를 밟고 오늘 이메일 관리의 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

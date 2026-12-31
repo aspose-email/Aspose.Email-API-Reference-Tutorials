@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-kezelés elsajátítása: Outlook almappák és üzenetek áthelyezése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -215,13 +210,5 @@ Az Aspose.Email for .NET segítségével az Outlook PST fájlokban található a
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email .NET-hez való használatának fő előnye?**
-A1: Robusztus funkciókat biztosít az e-mail adatok programozott kezeléséhez, rugalmasságot és hatékonyságot kínálva az Outlook PST fájlok kezelésében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Mi az Aspose.Email .NET-hez való használatának fő előnye?**  
+A: Robusztus funkciókat biztosít az e-mail adatok programozott kezeléséhez, rugalmasságot és hatékonyságot kínálva az Outlook PST fájlok kezelésében.

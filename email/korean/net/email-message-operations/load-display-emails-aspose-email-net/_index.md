@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET 애플리케이션에서 이메일 텍스트와 RTF 본문을 효과적으로 로드하고 표시하는 방법을 알아보세요. 이 튜토리얼에서는 설정, 코드 예제, 그리고 실제 사용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 이메일 콘텐츠 로드 및 표시&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일 콘텐츠 로드 및 표시: 종합 가이드"
 "url": "/ko/net/email-message-operations/load-display-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 콘텐츠 로드 및 표시: 포괄적인 가이드
 
 ## 소개
@@ -154,11 +149,3 @@ MAPI(Messaging Application Programming Interface) 메시지는 주로 Microsoft 
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 Aspose.Email을 사용하여 .NET 애플리케이션에서 이메일 로딩 및 표시 기능을 효율적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

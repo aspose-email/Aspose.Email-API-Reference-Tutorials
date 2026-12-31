@@ -71,11 +71,6 @@ url: /hu/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mesteri Időpontkezelés Aspose.Email Java-val: Átfogó útmutató az EWS API integrációhoz
 
 ## Bevezetés
@@ -264,12 +259,3 @@ A: Teljes mértékben – vállalati környezetekre tervezték, és képes nagy 
 - [Exchange naptár létrehozása Java-val az Aspose.Email segítségével – Teljes útmutató](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [Mesteri naptári elemek létrehozása és mentése az Aspose.Email for Java-val](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Naptármegosztási meghívó létrehozása az Aspose.Email for Java-val](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

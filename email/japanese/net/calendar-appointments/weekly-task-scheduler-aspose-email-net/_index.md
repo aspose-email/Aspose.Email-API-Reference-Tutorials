@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用した週次タスク スケジューラ: カレンダーと予定の管理
 
 ## 導入
@@ -144,11 +139,3 @@ A: タイムゾーンを誤って設定したり、間違った RRULE 構文を�
 - **サポート：** ディスカッションに参加したり、サポートを求めたり [Asposeフォーラム](https://forum。aspose.com/c/email/10).
 
 Aspose.Email for .NET を活用することで、生産性を向上させ、タスク管理を効率化する強力なスケジュール管理アプリケーションを作成できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

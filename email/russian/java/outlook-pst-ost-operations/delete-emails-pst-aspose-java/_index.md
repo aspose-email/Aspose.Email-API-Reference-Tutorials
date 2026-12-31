@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно удалять электронные письма из файлов PST с помощью Aspose.Email для Java. Это руководство охватывает как одиночные, так и массовые удаления с пошаговыми инструкциями."
-"title": "Удаление писем из файлов PST с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Удаление писем из файлов PST с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/outlook-pst-ost-operations/delete-emails-pst-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать Aspose.Email для Java для удаления писем из файлов Outlook PST
 
 ## Введение
@@ -156,11 +151,3 @@ A: Посетите веб-сайт Aspose, чтобы приобрести ли
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose Email](https://releases.aspose.com/email/java/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

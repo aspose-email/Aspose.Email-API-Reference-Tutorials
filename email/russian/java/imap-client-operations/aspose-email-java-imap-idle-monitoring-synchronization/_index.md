@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как реализовать уведомления по электронной почте в реальном времени с помощью Aspose.Email для Java. Оптимизируйте эффективность своего приложения с помощью нашего подробного руководства по мониторингу простоя IMAP и синхронизации."
-"title": "Освоение мониторинга простоя IMAP в Java с помощью Aspose.Email&#58; Полное руководство"
+"title": "Освоение мониторинга простоя IMAP в Java с помощью Aspose.Email: Полное руководство"
 "url": "/ru/java/imap-client-operations/aspose-email-java-imap-idle-monitoring-synchronization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение мониторинга простоя IMAP в Java с помощью Aspose.Email
 
 ## Введение
@@ -186,11 +181,3 @@ public class SendEmails {
 - Изучите возможности интеграции с другими системами или сервисами.
 
 Готовы вывести свои Java-приложения на новый уровень? Внедрите эти решения сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

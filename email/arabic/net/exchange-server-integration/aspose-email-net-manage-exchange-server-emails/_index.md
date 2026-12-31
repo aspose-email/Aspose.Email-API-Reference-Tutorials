@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة رسائل البريد الإلكتروني على Exchange Server باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -151,20 +146,21 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 استكشف المزيد من ميزات Aspose.Email مثل تكامل التقويم أو إدارة جهات الاتصال للاستفادة الكاملة من إمكاناتها في تطبيقاتك.
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بإعداد ترخيص مؤقت لـ Aspose.Email؟**
-   - قم بزيارة [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) الصفحة واتبع الإرشادات المقدمة.
 
-2. **ما هي إصدارات .NET المتوافقة مع Aspose.Email؟**
-   - يدعم Aspose.Email .NET Framework 4.0 أو الأحدث و.NET Core.
+**كيف أقوم بإعداد ترخيص مؤقت لـ Aspose.Email؟**  
+قم بزيارة [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) الصفحة واتبع الإرشادات المقدمة.
 
-3. **هل يمكنني استخدام Aspose.Email لإدارة التقويمات على Exchange Server؟**
-   - نعم، يوفر Aspose.Email دعمًا واسع النطاق لإدارة أحداث التقويم.
+**ما هي إصدارات .NET المتوافقة مع Aspose.Email؟**  
+يدعم Aspose.Email .NET Framework 4.0 أو الأحدث و.NET Core.
 
-4. **كيف يمكنني التعامل مع الأخطاء أثناء عمليات البريد الإلكتروني باستخدام Aspose.Email؟**
-   - قم بتنفيذ كتل try-catch حول الكود الخاص بك والإشارة إلى [التوثيق](https://reference.aspose.com/email/net/) لتقنيات معالجة الأخطاء المحددة.
+**هل يمكنني استخدام Aspose.Email لإدارة التقويمات على Exchange Server؟**  
+نعم، يوفر Aspose.Email دعمًا واسع النطاق لإدارة أحداث التقويم.
 
-5. **هل من الممكن دمج Aspose.Email في تطبيق ويب؟**
-   - بالتأكيد، يمكن دمج Aspose.Email بسلاسة في تطبيقات ASP.NET.
+**كيف يمكنني التعامل مع الأخطاء أثناء عمليات البريد الإلكتروني باستخدام Aspose.Email؟**  
+قم بتنفيذ كتل try-catch حول الكود الخاص بك والإشارة إلى [التوثيق](https://reference.aspose.com/email/net/) لتقنيات معالجة الأخطاء المحددة.
+
+**هل من الممكن دمج Aspose.Email في تطبيق ويب؟**  
+بالتأكيد، يمكن دمج Aspose.Email بسلاسة في تطبيقات ASP.NET.
 
 ## موارد
 - **التوثيق:** استكشف الأدلة التفصيلية ومراجع واجهة برمجة التطبيقات على [وثائق Aspose](https://reference.aspose.com/email/net/).
@@ -172,11 +168,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **شراء التراخيص:** احصل على ترخيص دائم من خلال [صفحة الشراء](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية لتقييم الميزات في [التجارب المجانية](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة:** اطلب ترخيصًا مؤقتًا للوصول الكامل أثناء التقييم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

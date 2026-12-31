@@ -49,10 +49,6 @@ url: /tr/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile Exchange takvim java oluşturma
 
 ## Giriş
@@ -284,7 +280,7 @@ Artık Aspose.Email for Java kullanarak **create calendar folder java** uygulama
 
 ---
 
-**Last Updated:** 2026-10-07  
+**Son Güncelleme:** 2026-10-07  
 **Test Edilen:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Yazar:** Aspose
 
@@ -293,10 +289,3 @@ Artık Aspose.Email for Java kullanarak **create calendar folder java** uygulama
 - [Aspose.Email for Java ile Exchange Takvim Bağlantısı Rehberi | Exchange Server Entegrasyonu](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange Randevu Yönetimi](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Aspose.Email for Java ile Exchange Klasör İzinlerini Yönetme: Adım Adım Rehber](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

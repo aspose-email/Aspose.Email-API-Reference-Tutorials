@@ -67,10 +67,6 @@ url: /el/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε συνημμένα από το Outlook PST σε Java
 
 ## Εισαγωγή
@@ -221,18 +217,16 @@ A: Απολύτως. Πριν καλέσετε το `extractAttachments`, μπο
 **Q:** *Χρειάζομαι άδεια για ανάπτυξη;*  
 A: Μια προσωρινή άδεια είναι επαρκής για δοκιμές. Για παραγωγή, αγοράστε πλήρη άδεια για να αφαιρέσετε τους περιορισμούς αξιολόγησης.
 
-## Πρόσθετες Συχνές Ερωτήσεις (AI‑friendly)
-
-**Q:** *Πώς μπορώ να εξάγω μόνο συνημμένα PDF (java extract pdf attachments);*  
+**Q: *Πώς μπορώ να εξάγω μόνο συνημμένα PDF (java extract pdf attachments);***  
 A: Αφού ανακτήσετε κάθε `MapiAttachment`, ελέγξτε την επέκταση αρχείου με `attachment.getLongFileName().endsWith(".pdf")` πριν την αποθήκευση.
 
-**Q:** *Πού μπορώ να βρω πιο λεπτομερή παραδείγματα κώδικα για το aspose email java tutorial;*  
+**Q: *Πού μπορώ να βρω πιο λεπτομερή παραδείγματα κώδικα για το aspose email java tutorial;***  
 A: Η επίσημη τεκμηρίωση και το αποθετήριο δειγμάτων παρέχουν εκτενή παραδείγματα—δείτε τους παρακάτω συνδέσμους.
 
-**Q:** *Είναι η βιβλιοθήκη συμβατή με νεότερες εκδόσεις Java (π.χ., JDK 21);*  
+**Q: *Είναι η βιβλιοθήκη συμβατή με νεότερες εκδόσεις Java (π.χ., JDK 21);***  
 A: Ναι, το Aspose.Email for Java είναι συμβατό με μελλοντικές εκδόσεις· απλώς βεβαιωθείτε ότι χρησιμοποιείτε τον κατάλληλο classifier (π.χ., `jdk21`) όταν γίνει διαθέσιμο.
 
-**Q:** *Μπορώ να εκτελέσω αυτήν την εξαγωγή ως προγραμματισμένη εργασία σε διακομιστή Linux;*  
+**Q: *Μπορώ να εκτελέσω αυτήν την εξαγωγή ως προγραμματισμένη εργασία σε διακομιστή Linux;***  
 A: Απολύτως. Συσκευάστε τον κώδικα σε JAR, ρυθμίστε μια εργασία cron και βεβαιωθείτε ότι ο διακομιστής διαθέτει το απαιτούμενο JDK και το περιβάλλον εκτέλεσης Maven.
 
 ## Πόροι
@@ -256,11 +250,3 @@ A: Απολύτως. Συσκευάστε τον κώδικα σε JAR, ρυθμ
 - [Αποτελεσματική Φόρτωση και Επεξεργασία Αρχείων Outlook PST Χρησιμοποιώντας το Aspose.Email για Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Πώς να Εξάγετε Μηνύματα Outlook PST Χρησιμοποιώντας το Aspose.Email για Java: Ένας Πλήρης Οδηγός](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Διαχείριση Αρχείων PST Χρησιμοποιώντας το Aspose.Email για Java: Ένας Πλήρης Οδηγός](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

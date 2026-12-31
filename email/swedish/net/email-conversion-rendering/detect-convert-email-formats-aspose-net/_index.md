@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Identifiering och konvertering av e-postformat med Aspose.Email för .NET
 
 I dagens digitala landskap är effektiv e-postkommunikation avgörande för både personliga och professionella interaktioner. Att hantera olika e-postformat kan vara utmanande, särskilt när man har att göra med proprietära format som Transport Neutral Encapsulation Format (TNEF). Den här omfattande guiden visar hur man upptäcker om ett e-postmeddelande är i TNEF-format och konverterar det till andra format med Aspose.Email för .NET.
@@ -172,11 +167,3 @@ Den officiella dokumentationen och communityforum är utmärkta platser att utfo
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/email/10)
 
 Lycka till med kodningen och utforska e-posthanteringens värld med Aspose.Email för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

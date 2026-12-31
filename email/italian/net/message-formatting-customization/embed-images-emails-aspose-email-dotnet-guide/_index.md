@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come incorporare immagini nelle email utilizzando Aspose.Email per .NET con questa guida completa. Migliora il tuo email marketing integrando perfettamente contenuti visivi."
-"title": "Incorporamento di immagini nelle e-mail tramite Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Incorporamento di immagini nelle e-mail tramite Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come incorporare immagini nelle email utilizzando Aspose.Email per .NET: una guida completa passo passo
 
 L'email marketing è una componente essenziale della comunicazione aziendale moderna e rendere le email visivamente accattivanti può aumentare significativamente il tasso di coinvolgimento. Un modo per raggiungere questo obiettivo è incorporare le immagini direttamente nel contenuto delle email. Questo tutorial vi guiderà attraverso il processo di incorporamento delle immagini nelle email utilizzando Aspose.Email per .NET.
@@ -193,11 +188,3 @@ Alcuni client bloccano le immagini per impostazione predefinita. Assicurati che 
 - **Prova gratuita:** [Ottieni una prova gratuita](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

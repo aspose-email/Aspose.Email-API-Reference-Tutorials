@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek küldése az Aspose.Email for Java használatával Exchange szerveren keresztül
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Az optimális teljesítmény érdekében:
 
 ## Következtetés
 Az útmutató követésével megtanultad, hogyan kell inicializálni egy `ExchangeClient`, hozzon létre egy `MailMessage`, és küldjön e-maileket a Microsoft Exchange szerverén keresztül az Aspose.Email for Java használatával. Ez a tudás lehetővé teszi a megbízható e-mail automatizálást a Java alkalmazásokban, növelve a kommunikáció hatékonyságát különféle felhasználási esetekben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

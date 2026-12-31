@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maandelijkse terugkeerpatronen instellen in Outlook-taken met Aspose.Email .NET
 
 ## Invoering
@@ -173,16 +168,21 @@ We hebben besproken hoe u maandelijkse herhalingspatronen voor Outlook-taken ins
 Ontdek de extra functies van Aspose.Email of experimenteer met verschillende herhalingsregels om de oplossing verder aan te passen aan uw vereisten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?**
-   - Een uitgebreide bibliotheek voor e-mailverwerking in .NET-toepassingen.
-2. **Hoe stel ik een proefversie van Aspose.Email in?**
-   - Bezoek [De gratis proefpagina van Aspose](https://releases.aspose.com/email/net/) om de volledige functionaliteit zonder beperkingen te testen.
-3. **Kan ik herhalingspatronen aanpassen die verder gaan dan maandelijkse intervallen?**
-   - Ja, Aspose.Email ondersteunt verschillende herhalingsregels, waaronder dagelijkse, wekelijkse en jaarlijkse patronen.
-4. **Wat als mijn taken moeten worden aangepast nadat ik een herhaling heb ingesteld?**
-   - U kunt taakdetails rechtstreeks in Outlook wijzigen of de codelogica aanpassen om wijzigingen in uw planning door te voeren.
-5. **Hoe gaat Aspose.Email om met verschillende tijdzones?**
-   - Hiermee kunt u lokale tijdzones opgeven, zodat uw taken worden afgestemd op de regionale instellingen.
+
+**Wat is Aspose.Email voor .NET?**  
+Een uitgebreide bibliotheek voor e-mailverwerking in .NET-toepassingen.
+
+**Hoe stel ik een proefversie van Aspose.Email in?**  
+Bezoek [De gratis proefpagina van Aspose](https://releases.aspose.com/email/net/) om de volledige functionaliteit zonder beperkingen te testen.
+
+**Kan ik herhalingspatronen aanpassen die verder gaan dan maandelijkse intervallen?**  
+Ja, Aspose.Email ondersteunt verschillende herhalingsregels, waaronder dagelijkse, wekelijkse en jaarlijkse patronen.
+
+**Wat als mijn taken moeten worden aangepast nadat ik een herhaling heb ingesteld?**  
+U kunt taakdetails rechtstreeks in Outlook wijzigen of de codelogica aanpassen om wijzigingen in uw planning door te voeren.
+
+**Hoe gaat Aspose.Email om met verschillende tijdzones?**  
+Hiermee kunt u lokale tijdzones opgeven, zodat uw taken worden afgestemd op de regionale instellingen.
 
 ## Bronnen
 - **Documentatie:** [Aspose Email .NET-documentatie](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ Ontdek de extra functies van Aspose.Email of experimenteer met verschillende her
 - **Ondersteuningsforum:** [Sluit je aan bij de community voor hulp en tips](https://forum.aspose.com/c/email/10)
 
 Deze tutorial biedt een solide basis voor het implementeren van maandelijkse terugkeerpatronen in Outlook-taken met Aspose.Email .NET. Duik dieper in de documentatie om meer functies te ontdekken en de planningsmogelijkheden van uw applicatie te verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

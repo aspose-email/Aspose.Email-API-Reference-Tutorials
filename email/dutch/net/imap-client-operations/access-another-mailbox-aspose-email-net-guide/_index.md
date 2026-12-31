@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u meerdere e-mailaccounts kunt beheren met Aspose.Email .NET in uw .NET-toepassingen. Deze handleiding behandelt de installatie, toegang tot mailboxen en probleemoplossing."
-"title": "Toegang tot een andere mailbox met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Toegang tot een andere mailbox met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot een andere mailbox met Aspose.Email .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Initialiseer een ExchangeClient met referenties
 ExchangeClient client = new ExchangeClient(
     "http://MachineName/exchange/Gebruikersnaam\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να αρχικοποιείτε και να διαμορφώνετε με ασφάλεια ένα πρόγραμμα-πελάτη .NET IMAP χρησιμοποιώντας το Aspose.Email για αυτοματοποιημένη ανάκτηση email. Ιδανικό για προγραμματιστές που θέλουν να βελτιστοποιήσουν τις ροές εργασίας επικοινωνίας."
-"title": "Ασφαλής ανάκτηση email με το πρόγραμμα-πελάτη .NET IMAP χρησιμοποιώντας το Aspose.Email®&#58; Ένας πλήρης οδηγός"
+"title": "Ασφαλής ανάκτηση email με το πρόγραμμα-πελάτη .NET IMAP χρησιμοποιώντας το Aspose.Email®: Ένας πλήρης οδηγός"
 "url": "/el/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ασφαλής ανάκτηση email με το πρόγραμμα-πελάτη .NET IMAP χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Αγκαλιάστε τη δύναμη του Aspose.Email για .NET και φέρτε επανάσταση στον τρόπο που χειρίζεστε τις επικοινωνίες email στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

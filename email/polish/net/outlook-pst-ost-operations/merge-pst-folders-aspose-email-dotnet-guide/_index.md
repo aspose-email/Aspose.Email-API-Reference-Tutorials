@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak scalić foldery PST z Aspose.Email dla .NET. Ten przewodnik przedstawia podejście krok po kroku, od konfiguracji do wykonania, ulepszając zarządzanie Outlook PST i OST."
-"title": "Jak scalić foldery PST za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak scalić foldery PST za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/outlook-pst-ost-operations/merge-pst-folders-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak scalić foldery PST za pomocą Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -166,11 +161,3 @@ Chociaż ten samouczek skupia się na platformie .NET, Aspose.Email jest równie
 - **Forum wsparcia**: [Społeczność Aspose](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci skutecznie zarządzać plikami PST przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

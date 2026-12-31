@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление HTML-текста в электронные письма — пример на C#
-
 
 Электронная почта стала неотъемлемой частью современного делового и личного взаимодействия. Хотя простые текстовые письма служат своей цели, включение HTML-контента в письма может значительно улучшить их визуальную привлекательность и функциональность. В этой статье мы предоставим вам полное пошаговое руководство с примерами исходного кода на C# о том, как добавлять HTML-текст в письма с помощью Aspose.Email для .NET.
 
@@ -88,11 +81,3 @@ client.Send(message);
 
 ### Где можно найти полную документацию по Aspose.Email для .NET?
    Вы можете посетить документацию Aspose по адресу [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

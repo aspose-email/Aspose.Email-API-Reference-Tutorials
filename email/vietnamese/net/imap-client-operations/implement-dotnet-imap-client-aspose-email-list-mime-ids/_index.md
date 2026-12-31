@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai .NET IMAP Client với Aspose.Email để liệt kê ID tin nhắn MIME
 
 ## Giới thiệu
@@ -161,20 +156,20 @@ Hãy thử triển khai giải pháp này ngay hôm nay để hợp lý hóa quy
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng .NET CLI, Package Manager hoặc NuGet Package Manager UI như đã nêu ở trên.
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng .NET CLI, Package Manager hoặc NuGet Package Manager UI như đã nêu ở trên.
 
-2. **ID tin nhắn MIME được sử dụng để làm gì?**
-   - Chúng xác định duy nhất từng tin nhắn trong máy chủ IMAP, hữu ích cho các tác vụ xử lý email.
+**ID tin nhắn MIME được sử dụng để làm gì?**  
+Chúng xác định duy nhất từng tin nhắn trong máy chủ IMAP, hữu ích cho các tác vụ xử lý email.
 
-3. **Tôi có thể sử dụng Aspose.Email mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời để đánh giá.
+**Tôi có thể sử dụng Aspose.Email mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời để đánh giá.
 
-4. **Những vấn đề thường gặp khi liệt kê ID MIME là gì?**
-   - Các vấn đề thường gặp bao gồm thông tin đăng nhập không chính xác hoặc lỗi mạng; hãy đảm bảo thông tin máy chủ của bạn là chính xác.
+**Những vấn đề thường gặp khi liệt kê ID MIME là gì?**  
+Các vấn đề thường gặp bao gồm thông tin đăng nhập không chính xác hoặc lỗi mạng; hãy đảm bảo thông tin máy chủ của bạn là chính xác.
 
-5. **Aspose.Email cải thiện việc quản lý email trong các ứng dụng .NET như thế nào?**
-   - Nó cung cấp các công cụ mạnh mẽ, hiệu quả để xử lý email trên nhiều giao thức khác nhau, hợp lý hóa các tác vụ tích hợp và xử lý.
+**Aspose.Email cải thiện việc quản lý email trong các ứng dụng .NET như thế nào?**  
+Nó cung cấp các công cụ mạnh mẽ, hiệu quả để xử lý email trên nhiều giao thức khác nhau, hợp lý hóa các tác vụ tích hợp và xử lý.
 
 ## Tài nguyên
 
@@ -184,11 +179,3 @@ Hãy thử triển khai giải pháp này ngay hôm nay để hợp lý hóa quy
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

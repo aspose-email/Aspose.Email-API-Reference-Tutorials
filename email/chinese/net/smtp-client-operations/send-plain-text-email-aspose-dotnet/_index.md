@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 发送纯文本电子邮件
 
 ## 介绍
@@ -149,20 +144,20 @@ catch (Exception ex)
 
 ## 常见问题解答部分
 
-1. **如何处理 SMTP 身份验证错误？**
-   - 确保用户名、密码和主机正确。检查您的 SMTP 提供商是否有任何特殊要求。
+**如何处理 SMTP 身份验证错误？**  
+确保用户名、密码和主机正确。检查您的 SMTP 提供商是否有任何特殊要求。
 
-2. **我可以使用 Aspose.Email for .NET 异步发送电子邮件吗？**
-   - 是的，探索库提供的异步方法来增强可扩展应用程序的性能。
+**我可以使用 Aspose.Email for .NET 异步发送电子邮件吗？**  
+是的，探索库提供的异步方法来增强可扩展应用程序的性能。
 
-3. **是否可以与 Gmail 或 Outlook 等其他电子邮件提供商集成？**
-   - 当然。配置 `SmtpClient` 具有您选择的提供商所需的特定设置的实例。
+**是否可以与 Gmail 或 Outlook 等其他电子邮件提供商集成？**  
+当然。配置 `SmtpClient` 具有您选择的提供商所需的特定设置的实例。
 
-4. **如果我需要向电子邮件添加附件怎么办？**
-   - 使用 `Attachments` 收藏于 `MailMessage` 将文件包含在您的电子邮件中。
+**如果我需要向电子邮件添加附件怎么办？**  
+使用 `Attachments` 收藏于 `MailMessage` 将文件包含在您的电子邮件中。
 
-5. **当电子邮件未发送时，我该如何调试问题？**
-   - 检查日志中是否存在发送操作期间捕获的异常，并验证网络连接和 SMTP 设置。
+**当电子邮件未发送时，我该如何调试问题？**  
+检查日志中是否存在发送操作期间捕获的异常，并验证网络连接和 SMTP 设置。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ catch (Exception ex)
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

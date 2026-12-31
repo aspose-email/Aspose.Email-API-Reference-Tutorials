@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email 마스터하기: Exchange Server 연락처를 효율적으로 업데이트하세요
 
 조직의 Exchange 서버 연락처를 더욱 효율적으로 관리하고 싶으신가요? Aspose.Email for Java가 Microsoft Exchange Web Services(EWS)와의 상호 작용을 어떻게 간소화하는지 알아보세요. 이 포괄적인 가이드는 Exchange 서버 연결, 연락처 정보 검색 및 업데이트 과정을 원활하게 안내합니다. 이 튜토리얼을 마치면 Java 애플리케이션에서 Aspose.Email을 사용하여 Exchange 연락처를 관리하는 데 능숙해질 것입니다.
@@ -151,11 +146,3 @@ A5: Exchange 서버에서 부과하는 속도 제한을 인지하고 코드에�
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email for Java를 사용하여 연락처 관리를 완벽하게 익히는 여정을 시작하고, 조직에서 Exchange 서버 상호 작용을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /hi/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैलेंडर शेयरिंग प्रबंधन: Aspose.Email for Java गाइड
 
 ## कैलेंडर शेयरिंग प्रबंधन का परिचय
@@ -278,11 +274,3 @@ A: बिल्कुल – आवश्यकतानुसार `ExchangeDe
 - [Aspose.Email का उपयोग करके Java में कैलेंडर आइटम कैसे बनाएं](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java द्वारा तिथि के अनुसार Exchange अपॉइंटमेंट फ़िल्टर करना](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Aspose.Email के साथ Java में Exchange कैलेंडर बनाना – एक पूर्ण गाइड](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

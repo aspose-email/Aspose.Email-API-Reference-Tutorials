@@ -69,11 +69,6 @@ url: /ko/java/calendar-appointments/master-aspose-email-java-calendar-events/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용한 PST로 캘린더 내보내기
 
 Outlook와 일정 데이터를 공유해야 하는 Java 애플리케이션을 구축하고 있다면, 종종 **캘린더를 PST로 내보내기**가 필요합니다. 이 튜토리얼에서는 간단한 약속 생성부터 참석자 추가, 마지막으로 이벤트를 PST 파일에 기록하는 전체 과정을 Aspose.Email for Java와 함께 단계별로 안내합니다. 끝까지 진행하면 Windows, Linux, macOS에서 작동하는 프로덕션 수준 솔루션을 얻게 됩니다.
@@ -297,17 +292,8 @@ A: Unicode 형식(`FileFormatVersion.Unicode`)을 사용하면 PST 파일은 최
 **테스트 환경:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java 마스터: Outlook PST 파일 효율적으로 관리하기](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/)
 - [Aspose.Email for Java로 캘린더 항목 생성 및 저장 마스터](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose.Email를 사용해 Java에서 ICS 파일의 다중 캘린더 이벤트 읽는 방법](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

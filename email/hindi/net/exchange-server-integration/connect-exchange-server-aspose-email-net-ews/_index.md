@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange सर्वर को Aspose.Email .NET EWS के साथ एकीकृत करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -163,11 +158,3 @@ Aspose.Email .NET for EWS एकीकरण का उपयोग विभि
 - **डाउनलोड करना:** Aspose.Email का नवीनतम संस्करण यहाँ से प्राप्त करें [इस लिंक](https://releases.aspose.com/email/net/).
 - **खरीद और लाइसेंसिंग:** खरीद विकल्प तलाशें या अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/buy) और [यहाँ](https://purchase.aspose.com/temporary-license/), क्रमश।
 - **सहायता:** यदि आपको कोई समस्या आती है, तो कृपया सहायता फ़ोरम पर संपर्क करें [Aspose समर्थन](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

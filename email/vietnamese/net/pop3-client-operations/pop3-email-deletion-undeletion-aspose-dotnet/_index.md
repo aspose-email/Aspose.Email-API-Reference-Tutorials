@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa và hoàn tác việc xóa email POP3 bằng Aspose.Email cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, quản lý email hiệu quả là rất quan trọng để duy trì năng suất và bảo mật. Quản lý email có thể phức tạp, đặc biệt là khi liên quan đến việc xóa và khôi phục các tin nhắn quan trọng. Hướng dẫn này sẽ hướng dẫn bạn cách kết nối với máy chủ POP3 bằng Aspose.Email cho .NET, xóa email và sau đó hủy các lần xóa đó. Đến cuối bài viết này, bạn sẽ học được cách triển khai các chức năng này một cách liền mạch.
@@ -85,11 +80,4 @@ Kết nối với máy chủ POP3 là bước đầu tiên trong việc quản l
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 向 Thunderbird 发送邮件：分步指南
 
 ## 介绍
@@ -146,20 +141,20 @@ Aspose.Email 与 Thunderbird 集成可提供多种实用应用：
 
 ## 常见问题解答部分
 
-**问题 1：如何处理大型 mbox 文件？**
-- 使用分页技术分块处理电子邮件，而不是一次加载整个文件。
+**如何处理大型 mbox 文件？**  
+使用分页技术分块处理电子邮件，而不是一次加载整个文件。
 
-**问题 2：除了 Thunderbird 之外，我可以将其与其他电子邮件客户端集成吗？**
-- 是的，Aspose.Email 支持各种存储格式和客户端，因此用途广泛。
+**除了 Thunderbird 之外，我可以将其与其他电子邮件客户端集成吗？**  
+是的，Aspose.Email 支持各种存储格式和客户端，因此用途广泛。
 
-**Q3：如果我的mbox文件损坏了怎么办？**
-- 使用 Aspose.Email 的修复功能尝试恢复 mbox 文件。
+**如果我的mbox文件损坏了怎么办？**  
+使用 Aspose.Email 的修复功能尝试恢复 mbox 文件。
 
-**Q4：一次可以写多少封电子邮件有限制吗？**
-- 没有具体限制，但考虑一次性写入大量数据时对性能的影响。
+**一次可以写多少封电子邮件有限制吗？**  
+没有具体限制，但考虑一次性写入大量数据时对性能的影响。
 
-**Q5：写邮件时如何保证线程安全？**
-- 使用锁等同步机制来管理对 mbox 文件的并发访问。
+**写邮件时如何保证线程安全？**  
+使用锁等同步机制来管理对 mbox 文件的并发访问。
 
 ## 资源
 
@@ -172,11 +167,3 @@ Aspose.Email 与 Thunderbird 集成可提供多种实用应用：
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 探索这些资源，加深您的理解，并使用 Aspose.Email for .NET 增强您的项目。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

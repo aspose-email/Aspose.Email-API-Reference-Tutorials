@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effiziente Verwaltung von E-Mail-Ereignissen und Kalendern
-
 
 ## Einführung
 
@@ -40,11 +33,3 @@ Erfahren Sie, wie Sie den Status von Terminteilnehmern mit C# und Aspose.Email f
 Erfahren Sie, wie Sie mit Aspose.Email für .NET E-Mail-Entwürfe für Terminanfragen in C# erstellen. Verbessern Sie die Geschäftskommunikation und -effizienz.
 ### [Ändern der ProdID in ICS-Dateien mit C#](./altering-prodid-in-ics-files-with-csharp/)
 Erfahren Sie, wie Sie die Produkt-ID in ICS-Dateien mit C# und Aspose.Email für .NET ändern. Schritt-für-Schritt-Anleitung und Code. Sichern Sie Datenintegrität und -kompatibilität. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

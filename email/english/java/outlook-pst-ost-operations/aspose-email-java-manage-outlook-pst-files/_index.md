@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email for Java&#58; Efficiently Manage Outlook PST Files"
+title: "Master Aspose.Email for Java: Efficiently Manage Outlook PST Files"
 description: "Learn how to efficiently manage Outlook PST files using Aspose.Email for Java. This guide covers setup, loading, exploring, and retrieving message details with ease."
 date: "2025-05-29"
 weight: 1
@@ -12,11 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Outlook PST File Management with Aspose.Email for Java
 
 ## Introduction
@@ -201,11 +196,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Explanation**: This example iterates through messages in a specific folder, printing out each message's subject and parent folder information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

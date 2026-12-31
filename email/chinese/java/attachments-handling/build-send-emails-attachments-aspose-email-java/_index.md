@@ -72,11 +72,6 @@ url: /zh/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 发送带附件的 HTML 邮件（Java）
 
 ## 介绍
@@ -254,16 +249,14 @@ Aspose.Email for Java 在众多真实业务中表现出色：
 **问：有哪些安全最佳实践？**  
 答：验证所有邮件地址，清理文件路径，切勿直接将用户提供的数据嵌入邮件正文而不进行转义。
 
-## 其他 FAQ
+**问: 可以在没有 SMTP 服务器的情况下使用此方法吗？**  
+答: 可以——Aspose.Email 允许您创建并保存消息（如 MSG、EML），无需通过 SMTP 发送。
 
-**问：可以在没有 SMTP 服务器的情况下使用此方法吗？**  
-答：可以——Aspose.Email 允许您创建并保存消息（如 MSG、EML），无需通过 SMTP 发送。
+**问: Aspose.Email 支持加密附件吗？**  
+答: 支持，您可以使用 API 的安全特性对整封邮件或特定附件进行加密。
 
-**问：Aspose.Email 支持加密附件吗？**  
-答：支持，您可以使用 API 的安全特性对整封邮件或特定附件进行加密。
-
-**问：最多可以添加多少个附件？**  
-答：实际限制取决于内存和接收方邮件服务器的策略，而非库本身。
+**问: 最多可以添加多少个附件？**  
+答: 实际限制取决于内存和接收方邮件服务器的策略，而非库本身。
 
 ## 结论
 
@@ -288,12 +281,3 @@ Aspose.Email for Java 在众多真实业务中表现出色：
 - [如何使用 Aspose.Email 在 Java 中发送邮件：SMTP 客户端操作完整指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [精通 Aspose.Email Java：设置自定义邮件头并通过 SMTP 发送邮件](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [使用 Aspose.Email for Java 提取邮件附件的完整教程](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

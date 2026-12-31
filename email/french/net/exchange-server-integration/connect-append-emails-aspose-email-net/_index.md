@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment connecter et ajouter des e-mails avec Aspose.Email pour .NET
 
 ## Introduction
@@ -169,16 +164,21 @@ Dans ce tutoriel, vous avez appris à vous connecter à un serveur IMAP avec Asp
 Pour continuer à explorer les fonctionnalités d'Aspose.Email, pensez à vous plonger dans des fonctionnalités supplémentaires telles que la récupération et le traitement des e-mails à partir des serveurs.
 
 ## Section FAQ
-1. **Quelles sont les conditions préalables à l'utilisation d'Aspose.Email ?**
-   - Vous avez besoin d’une compréhension de base de C# et d’un environnement de développement .NET.
-2. **Comment obtenir une licence pour Aspose.Email ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour acheter ou demander une licence temporaire.
-3. **Puis-je utiliser Aspose.Email avec d'autres protocoles de messagerie comme POP3 ?**
-   - Oui, Aspose.Email prend en charge divers protocoles, notamment POP3 et SMTP.
-4. **Que dois-je faire si je rencontre des problèmes de connexion ?**
-   - Vérifiez vos paramètres réseau et assurez-vous que le serveur IMAP est accessible sur le port 993.
-5. **Comment puis-je gérer de gros volumes d'e-mails avec Aspose.Email ?**
-   - Envisagez le traitement par lots et la gestion efficace des ressources pour des performances optimales.
+
+**Quelles sont les conditions préalables à l'utilisation d'Aspose.Email ?**  
+Vous avez besoin d’une compréhension de base de C# et d’un environnement de développement .NET.
+
+**Comment obtenir une licence pour Aspose.Email ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour acheter ou demander une licence temporaire.
+
+**Puis-je utiliser Aspose.Email avec d'autres protocoles de messagerie comme POP3 ?**  
+Oui, Aspose.Email prend en charge divers protocoles, notamment POP3 et SMTP.
+
+**Que dois-je faire si je rencontre des problèmes de connexion ?**  
+Vérifiez vos paramètres réseau et assurez-vous que le serveur IMAP est accessible sur le port 993.
+
+**Comment puis-je gérer de gros volumes d'e-mails avec Aspose.Email ?**  
+Envisagez le traitement par lots et la gestion efficace des ressources pour des performances optimales.
 
 ## Ressources
 - [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -189,11 +189,3 @@ Pour continuer à explorer les fonctionnalités d'Aspose.Email, pensez à vous p
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour approfondir votre compréhension et maximiser le potentiel d'Aspose.Email dans vos applications .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

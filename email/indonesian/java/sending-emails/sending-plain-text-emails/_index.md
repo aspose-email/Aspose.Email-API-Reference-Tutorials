@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengirim Email Teks Biasa dengan Aspose.Email
-
 
 ## Perkenalan
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Apakah ada batasan saat mengirim email teks biasa dengan Aspose.Email untuk Java?
    - Batasan tersebut mungkin bergantung pada penyedia layanan email dan server SMTP Anda. Pastikan Anda mematuhi semua batasan pengiriman dan kebijakan pengiriman email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

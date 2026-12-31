@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新鮮なメールを作成する - C#実装
 
-
 現代のコミュニケーションの世界では、電子メールは依然として主要な連絡手段です。プログラムでメールを作成し送信することで、取引通知やマーケティングキャンペーンなど、様々なビジネスプロセスを大幅に効率化できます。この記事では、Aspose.Email for .NETライブラリを活用し、C#で新しいメールを作成する方法を説明します。環境設定からメール送信まで、ソースコード例も交えながら、ステップバイステップで解説します。
-
 
 ## 前提条件
 
@@ -114,11 +106,3 @@ C#とAspose.Email for .NETライブラリを使って新しいメールを作成
 ### Aspose.Email を使用して HTML 形式の電子メールを送信できますか?
 
 もちろんです！HTML形式のメールを作成して送信するには、 `HtmlBody` の財産 `MailMessage` クラス。これにより、メールにリッチコンテンツとスタイルを含めることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

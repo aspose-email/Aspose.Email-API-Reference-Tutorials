@@ -54,10 +54,6 @@ url: /tr/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Takvim randevusu oluşturma Aspose.Email for .NET & Java
 
 Bu eğitimde **takvim randevusu Aspose.Email** nesnelerini .NET ve Java SDK'larıyla oluşturacaksınız. İş akışınıza toplantı davetleri eklemeniz, Outlook ve Exchange takvimlerini senkronize tutmanız ya da sadece iCalendar (ICS) dosyalarını aşağı akış sistemlerine üretmeniz gerekse, bu kılavuz size randevu nesnesini oluşturma adımından SMTP ile gönderme ya da dosya olarak kaydetmeye kadar her adımı gösterir.
@@ -118,9 +114,8 @@ MailMessage, Aspose.Email'in bir e-posta mesajını temsil eden temel sınıfıd
 
 ### Aspose.Email for .NET: kapsamlı e-posta işleme API eğitimleri
 
-{{% alert color="primary" %}}
-**Aspose.Email for .NET**'in gücünü kapsamlı eğitimlerimizle keşfedin. Bu rehberler, sağlam e-posta yönetimi çözümleri geliştirmek için adım adım talimatlar ve pratik C# kod örnekleri sunar. E-postaları oluşturmayı, göndermeyi, almayı, dönüştürmeyi, ayrıştırmayı ve güvence altına almayı, Exchange Server ile entegrasyonu ve PST, MSG ve EML gibi çeşitli e-posta formatlarını işlemeyi öğrenin; böylece .NET uygulamalarınızı geliştirir ve e-posta odaklı görevleri kolaylaştırırsınız.
-{{% /alert %}}
+> [!NOTE]
+> **Aspose.Email for .NET**'in gücünü kapsamlı eğitimlerimizle keşfedin. Bu rehberler, sağlam e-posta yönetimi çözümleri geliştirmek için adım adım talimatlar ve pratik C# kod örnekleri sunar. E-postaları oluşturmayı, göndermeyi, almayı, dönüştürmeyi, ayrıştırmayı ve güvence altına almayı, Exchange Server ile entegrasyonu ve PST, MSG ve EML gibi çeşitli e-posta formatlarını işlemeyi öğrenin; böylece .NET uygulamalarınızı geliştirir ve e-posta odaklı görevleri kolaylaştırırsınız.
 
 Aspose.Email for .NET eğitimlerini keşfedin:
 - [Aspose.Email for .NET ile Başlarken](./net/getting-started/)
@@ -147,9 +142,8 @@ Aspose.Email for .NET eğitimlerini keşfedin:
 
 ### Aspose.Email for Java: güçlü e-posta yönetimi API eğitimleri
 
-{{% alert color="primary" %}}
-**Aspose.Email for Java**'nin tam potansiyelini kapsamlı eğitim kütüphanemizle ortaya çıkarın. Bu rehberler, güçlü e-posta yönetimi uygulamaları oluşturmak için pratik Java kod örnekleri ve net açıklamalar sunar. E-posta gönderme ve alma, SMTP sunucularını yapılandırma, ekleri işleme, iletişimi güvence altına alma ve e-posta hizmetleriyle entegrasyon gibi konuları keşfedin; böylece Java geliştirme projelerinizi sağlam e-posta işlevselliği ile güçlendirirsiniz.
-{{% /alert %}}
+> [!NOTE]
+> **Aspose.Email for Java**'nin tam potansiyelini kapsamlı eğitim kütüphanemizle ortaya çıkarın. Bu rehberler, güçlü e-posta yönetimi uygulamaları oluşturmak için pratik Java kod örnekleri ve net açıklamalar sunar. E-posta gönderme ve alma, SMTP sunucularını yapılandırma, ekleri işleme, iletişimi güvence altına alma ve e-posta hizmetleriyle entegrasyon gibi konuları keşfedin; böylece Java geliştirme projelerinizi sağlam e-posta işlevselliği ile güçlendirirsiniz.
 
 Aspose.Email for Java eğitimlerini keşfedin:
 - [Aspose.Email for Java ile Başlarken](./java/getting-started/)
@@ -205,10 +199,3 @@ C: Kesinlikle. `MailMessage.Save("output.pdf", SaveOptions.CreateSaveOptions(Sav
 **Son Güncelleme:** 2026-12-12  
 **Test Edilen Versiyon:** Aspose.Email 24.11 for .NET & Java  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

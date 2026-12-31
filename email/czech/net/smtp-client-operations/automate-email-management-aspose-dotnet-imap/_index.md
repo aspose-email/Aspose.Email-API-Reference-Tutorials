@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte správu e-mailů s Aspose.Email .NET: Efektivní připojení a vyhledávání na serverech IMAP
 
 ## Zavedení
@@ -154,11 +149,3 @@ Používejte dávkové zpracování a optimalizujte dotazy pro zpracování e-ma
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Začněte automatizovat správu e-mailů ještě dnes s Aspose.Email pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

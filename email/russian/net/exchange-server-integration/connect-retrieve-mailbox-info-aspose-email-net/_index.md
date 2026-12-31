@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и получить информацию о почтовом ящике с помощью Aspose.Email .NET
 
 ## Введение
@@ -156,11 +151,3 @@ string draftsUri = mailboxInfo.DraftsUri;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Начните внедрять решения по управлению электронной почтой с помощью Aspose.Email .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

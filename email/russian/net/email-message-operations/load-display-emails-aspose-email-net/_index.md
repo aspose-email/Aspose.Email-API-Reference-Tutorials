@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно загружать и отображать текст электронной почты и тела RTF в приложениях .NET с помощью Aspose.Email. В этом руководстве рассматриваются настройка, примеры кода и практические варианты использования."
-"title": "Загрузка и отображение содержимого электронной почты с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Загрузка и отображение содержимого электронной почты с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/email-message-operations/load-display-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Загрузка и отображение содержимого электронной почты с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -154,11 +149,3 @@ Aspose.Email для .NET может обрабатывать различные 
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы сможете эффективно реализовать функции загрузки и отображения электронной почты в своих приложениях .NET с помощью Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

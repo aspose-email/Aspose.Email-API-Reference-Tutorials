@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Outlook MSG の作成を自動化
 ## Aspose.Email for Java を使用した Outlook メッセージ ファイルの作成と管理に関する包括的なガイド
 ### 導入
@@ -142,26 +137,24 @@ Aspose.Email の使用中に最適なパフォーマンスを確保するには:
 - さらなる自動化のために、Aspose.Email のその他の機能を調べてください。
 行動を起こす準備はできましたか？今日学んだことを実践してみましょう！
 ## FAQセクション
-1. **Maven を使用して Aspose.Email for Java をインストールするにはどうすればよいですか?**
-   - 上記の依存関係スニペットを `pom。xml`.
-2. **MSG ファイルの本文圧縮とは何ですか? また、なぜそれを使用するのですか?**
-   - 本文の圧縮は、RTF コンテンツを圧縮することでファイル サイズを削減し、ストレージの効率を高めます。
-3. **任意の Outlook メッセージを MIME 形式に変換できますか?**
-   - はい、Aspose.Email は、互換性を高めるために Outlook メッセージを MIME に変換することをサポートしています。
-4. **開発中にライセンスの有効期限が切れた場合はどうなりますか?**
-   - 開発プロセスの中断を避けるには、一時ライセンスを使用します。
-5. **より詳細なドキュメントはどこで見つかりますか?**
-   - 訪問 [Aspose Email ドキュメント](https://reference.aspose.com/email/java/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+
+**Maven を使用して Aspose.Email for Java をインストールするにはどうすればよいですか?**  
+上記の依存関係スニペットを `pom。xml`.
+
+**MSG ファイルの本文圧縮とは何ですか? また、なぜそれを使用するのですか?**  
+本文の圧縮は、RTF コンテンツを圧縮することでファイル サイズを削減し、ストレージの効率を高めます。
+
+**任意の Outlook メッセージを MIME 形式に変換できますか?**  
+はい、Aspose.Email は、互換性を高めるために Outlook メッセージを MIME に変換することをサポートしています。
+
+**開発中にライセンスの有効期限が切れた場合はどうなりますか?**  
+開発プロセスの中断を避けるには、一時ライセンスを使用します。
+
+**より詳細なドキュメントはどこで見つかりますか?**  
+訪問 [Aspose Email ドキュメント](https://reference.aspose.com/email/java/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
+
 ## リソース
 - **ドキュメント:** [Aspose Email Java リファレンス](https://reference.aspose.com/email/java/)
 - **Aspose.Email をダウンロード:** [Aspose リリース](https://releases.aspose.com/email/java/)
 - **ライセンスを購入:** [今すぐ購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [無料トライアルを始める](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

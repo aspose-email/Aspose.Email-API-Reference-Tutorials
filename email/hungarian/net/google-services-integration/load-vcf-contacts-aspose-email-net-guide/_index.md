@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VCF-kapcsolatok betöltése az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -130,19 +125,20 @@ Az útmutató követésével most már rendelkeznie kell a VCF-kapcsolatok Aspos
 Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Töltsd le az ingyenes próbaverziót még ma, és kezdd el integrálni a VCF kapcsolattartási rendszert az alkalmazásaidba!
 
 ## GYIK szekció
-**1. kérdés: Mi az a VCF fájl?**
+
+**Mi az a VCF fájl?**  
 A VCF (vCard) fájl névjegyadatokat, például neveket, címeket, telefonszámokat és e-mail címeket tárol. Széles körben használják névjegyek átvitelére különböző eszközök és szoftverek között.
 
-**2. kérdés: Betölthetek több névjegyet egyetlen VCF fájlból?**
+**Betölthetek több névjegyet egyetlen VCF fájlból?**  
 Igen, az Aspose.Email támogatja az egyetlen VCF fájlban található összes névjegy betöltését.
 
-**3. kérdés: Milyen kódolásokat támogat az Aspose.Email for .NET?**
+**Milyen kódolásokat támogat az Aspose.Email for .NET?**  
 Az Aspose.Email számos karakterkészletet támogat, beleértve az UTF-8-at és az ASCII-t is. A VCF-fájlokban használt kódolás egyeztetése elengedhetetlen ahhoz, hogy az adatok helyesen legyenek beolvasva.
 
-**4. kérdés: Ingyenesen használható az Aspose.Email?**
+**Ingyenesen használható az Aspose.Email?**  
 Ingyenes próbaverziót tölthet le a funkciók teszteléséhez. A teljes hozzáféréshez licencet kell vásárolnia.
 
-**5. kérdés: Hogyan oldhatom meg a névjegyek betöltésével kapcsolatos problémákat?**
+**Hogyan oldhatom meg a névjegyek betöltésével kapcsolatos problémákat?**  
 Győződjön meg arról, hogy a fájl elérési útja és a kódolás helyes. A gyakori problémákkal kapcsolatban tekintse meg az ebben az útmutatóban található hibaelhárítási tippeket.
 
 ## Erőforrás
@@ -152,11 +148,3 @@ Győződjön meg arról, hogy a fájl elérési útja és a kódolás helyes. A 
 - **Ingyenes próbaverzió**Próbálja ki a funkciókat ingyenes próbaverzióval [itt](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**: Ideiglenes licenc igénylése meghosszabbított hozzáféréshez [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez és kérj segítséget a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

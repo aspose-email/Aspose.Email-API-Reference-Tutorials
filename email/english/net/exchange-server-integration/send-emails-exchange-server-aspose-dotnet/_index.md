@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Send Emails Using Aspose.Email for .NET via an Exchange Server
 
 ## Introduction
@@ -154,17 +149,12 @@ In this tutorial, we've explored how to send emails through an Exchange server u
 - Explore additional functionalities like calendar management using Aspose.Email.
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - It's a robust library designed to handle email operations, including sending and receiving via various protocols.
-2. **How do I troubleshoot connection issues with the Exchange server?**
-   - Ensure your network settings allow connections to the server URL. Verify authentication credentials are correct.
-3. **Can I use Aspose.Email for .NET in a commercial application?**
-   - Yes, but ensure you have an appropriate license from Aspose.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**What is Aspose.Email for .NET?**  
+It's a robust library designed to handle email operations, including sending and receiving via various protocols.
 
-{{< /blocks/products/pf/main-container >}}
+**How do I troubleshoot connection issues with the Exchange server?**  
+Ensure your network settings allow connections to the server URL. Verify authentication credentials are correct.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Can I use Aspose.Email for .NET in a commercial application?**  
+Yes, but ensure you have an appropriate license from Aspose.

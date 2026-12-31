@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Legen Sie den Terminteilnehmerstatus mit Aspose.Email für .NET fest
 ## So verwalten Sie den Teilnehmerstatus in Terminen mit Aspose.Email für .NET
 Im heutigen schnelllebigen Geschäftsumfeld ist die effiziente Organisation und Verwaltung von Meetings entscheidend. Das Festlegen von Teilnehmerstatus wie „Akzeptiert“ oder „Abgelehnt“ kann die Terminplanung erheblich vereinfachen. Diese Anleitung führt Sie durch die Implementierung dieser Funktion mit Aspose.Email für .NET.
@@ -160,11 +155,3 @@ A: Ja, Aspose.Email unterstützt mehrere Plattformen, darunter Java und Python. 
 - **Support-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren und erleben Sie die optimierte Leistung von Aspose.Email für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

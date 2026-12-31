@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování konceptů zpráv v C# - Uložení e-mailu jako konceptu
-
 
 ## Zavedení
 
@@ -111,11 +104,3 @@ Rozhodně můžete podle kroků uvedených v této příručce bez problémů in
 ### Podporuje knihovna Aspose.Email i další funkce související s e-mailem?
 
 Ano, knihovna Aspose.Email nabízí širokou škálu funkcí pro práci s e-mailovými zprávami, včetně odesílání, přijímání a manipulace s e-maily a přílohami. Další podrobnosti naleznete v dokumentaci: [zde](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

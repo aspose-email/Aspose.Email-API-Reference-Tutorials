@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 사용하여 Exchange 하위 폴더 페이지 나누기
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서는 이메일을 효율적으로 관리하는 것이 매우 중요합니다. Exchange 하위 폴더를 원활하게 탐색하여 이메일 워크플로를 간소화하고 생산성을 향상시키고 싶다면 이 튜토리얼을 참고하세요. **Java용 Aspose.Email을 사용하여 Exchange에서 하위 폴더 페이지 나누기** 당신의 든든한 가이드가 되어드리겠습니다.
@@ -169,11 +164,3 @@ Aspose.Email Java를 사용하여 Exchange 하위 폴더의 페이지 매김을 
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email for Java로 이메일 관리를 강화해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

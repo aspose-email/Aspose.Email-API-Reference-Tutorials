@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि Java के लिए Aspose.Email का उपयोग करके Outlook संपर्कों को कुशलतापूर्वक कैसे बनाया और प्रबंधित किया जाए। कोड उदाहरणों और सर्वोत्तम प्रथाओं के साथ इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "जावा के लिए Aspose.Email का उपयोग करके Outlook संपर्क कैसे बनाएं&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "जावा के लिए Aspose.Email का उपयोग करके Outlook संपर्क कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/mapi-operations/create-outlook-contact-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Email का उपयोग करके Outlook संपर्क कैसे बनाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -160,11 +155,3 @@ A5: अपने प्रोजेक्ट में Aspose.Email को श�
 - **खरीदना**: लाइसेंस खरीदने के लिए, यहां जाएं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: के माध्यम से सीमित कार्यक्षमता वाली सुविधाओं को आज़माएं [मुफ्त परीक्षण](https://releases.aspose.com/email/java/) या अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**किसी भी प्रश्न के लिए, पर जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra kommunikationen med e-postmeddelanden och spårning
-
 
 ## Introduktion
 
@@ -35,11 +28,3 @@ Lär dig att ta emot e-postmeddelanden i C# med hjälp av Aspose.Email för .NET
 Lär dig hur du använder C#-kod för att begära läskvitton för e-post med Aspose.Email för .NET, vilket förbättrar kommunikationsspårningen.
 ### [Spåra konverteringsförloppet för e-postdokument med C#-kod](./tracking-email-document-conversion-progress-with-csharp-code/)
 Lär dig hur du implementerar e-postmeddelanden och spårning med Aspose.Email för .NET. Steg-för-steg-guide med kodexempel. Förbättra din e-postkommunikation idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

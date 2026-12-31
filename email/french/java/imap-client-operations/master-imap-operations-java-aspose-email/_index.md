@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les opérations IMAP en Java grâce à la bibliothèque Aspose.Email
 
 ## Introduction
@@ -240,16 +235,3 @@ Pour des performances optimales lors de l'utilisation d'Aspose.E-mail :
 - Assurez-vous que votre connexion réseau est stable pour une communication IMAP cohérente.
 - Limitez le nombre d’opérations simultanées pour éviter la surcharge du serveur et améliorer les temps de réponse.
 - Mettez en cache les données fréquemment consultées lorsque cela est approprié, réduisant ainsi les requêtes serveur répétitives.
-
-### Recommandations de mots clés
-- « Opérations IMAP en Java »
-- « Aspose.Email pour Java »
-- « Gestion des e-mails Java »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

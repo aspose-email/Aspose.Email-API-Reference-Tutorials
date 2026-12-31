@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k jiné poštovní schránce pomocí Aspose.Email .NET: Komplexní průvodce
 
 ## Zavedení
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Inicializace klienta Exchange s přihlašovacími údaji
 ExchangeClient client = new ExchangeClient(
     "http://Název_počítače/výměna/uživatelské_jméno\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

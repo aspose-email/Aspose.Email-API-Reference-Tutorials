@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してカレンダーアイテムの拡張属性を取得する方法 | EWS 統合ガイド
 
 ## 導入
@@ -154,11 +149,3 @@ Exchange 統合を次のレベルに引き上げる準備はできましたか? 
 - **サポートフォーラム:** https://forum.aspose.com/c/email/10
 
 これらのリソースを活用して、Aspose.Email とその機能への理解を深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

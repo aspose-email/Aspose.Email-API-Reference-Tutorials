@@ -52,11 +52,6 @@ url: /th/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสอน Aspose Email Java: ดึงสรุปอีเมล
 
 ## บทนำ
@@ -207,11 +202,3 @@ A: ตรวจสอบเมตริกประสิทธิภาพ, เ
 - [การดึงอีเมลขั้นสูงด้วย Aspose.Email Java: ใช้หมายเลขลำดับและ URI ที่ไม่ซ้ำ](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [วิธีตั้งค่า POP3 Client ใน Java ด้วย Aspose.Email Library](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [บทเรียนการดำเนินการข้อความอีเมลด้วย Aspose.Email for Java](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

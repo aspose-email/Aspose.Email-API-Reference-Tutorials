@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email で Java を使用して Exchange Server 経由で接続し、メールを送信する方法
 
 今日の相互接続された世界では、あらゆる規模の企業にとって、メールワークフローの効率的な管理が不可欠です。ニュースレターの送信、顧客からの問い合わせへの対応、社内コミュニケーションなど、メールは組織のコミュニケーションにおいて重要な役割を果たしています。しかし、既存のインフラストラクチャとシームレスに統合された自動化されたメールシステムを構築するのは容易ではありません。このチュートリアルでは、Aspose.Email for Javaを使用してExchange Serverに接続し、メールを送信する手順を説明します。
@@ -169,26 +164,22 @@ Aspose.Emailが提供する、メール受信、カレンダー管理、連絡�
 
 ## FAQセクション
 
-1. **Aspose.Email for Java とは何ですか?**
-   - EWS を含むさまざまなプロトコルを使用した電子メールの送信、受信、処理をサポートする、電子メール管理用の包括的なライブラリです。
-2. **Aspose.Email の試用ライセンスを取得するにはどうすればいいですか?**
-   - 訪問 [Aspose無料トライアルページ](https://releases.aspose.com/email/java/) 一時ライセンスをダウンロードします。
-3. **このライブラリを Spring や Hibernate などの他の Java フレームワークで使用できますか?**
-   - はい、Aspose.Email を任意の Java ベースのアプリケーション フレームワークにシームレスに統合できます。
-4. **Exchange Server に接続するときによくある問題は何ですか?**
-   - 不正なサーバー URL、無効な資格情報、ネットワーク接続の問題などが、よく発生する問題です。
-5. **メール配信に失敗した場合にトラブルシューティングするにはどうすればよいですか?**
-   - ログでエラー メッセージを確認し、サーバーの状態を確認し、電子メールの内容が標準形式に準拠していることを確認します。
+**Aspose.Email for Java とは何ですか?**  
+EWS を含むさまざまなプロトコルを使用した電子メールの送信、受信、処理をサポートする、電子メール管理用の包括的なライブラリです。
+
+**Aspose.Email の試用ライセンスを取得するにはどうすればいいですか?**  
+訪問 [Aspose無料トライアルページ](https://releases.aspose.com/email/java/) 一時ライセンスをダウンロードします。
+
+**このライブラリを Spring や Hibernate などの他の Java フレームワークで使用できますか?**  
+はい、Aspose.Email を任意の Java ベースのアプリケーション フレームワークにシームレスに統合できます。
+
+**Exchange Server に接続するときによくある問題は何ですか?**  
+不正なサーバー URL、無効な資格情報、ネットワーク接続の問題などが、よく発生する問題です。
+
+**メール配信に失敗した場合にトラブルシューティングするにはどうすればよいですか?**  
+ログでエラー メッセージを確認し、サーバーの状態を確認し、電子メールの内容が標準形式に準拠していることを確認します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/java/)
 - [Aspose.Email をダウンロード](https://releases.aspose.com/email/java/)
 - [ライセンスを購入する](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Outlook PST 파일을 만들고, 보호하고, 관리하는 방법을 알아보세요. 이 튜토리얼에서는 PST 파일을 만들고, 암호로 보호하고, 암호를 제거하는 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 PST 파일 관리 마스터하기&#58; Outlook 데이터 보안"
+"title": "Aspose.Email for .NET을 사용하여 PST 파일 관리 마스터하기: Outlook 데이터 보안"
 "url": "/ko/net/outlook-pst-ost-operations/master-pst-file-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 PST 파일 관리 마스터하기: Outlook 데이터 보안
 
 오늘날의 디지털 시대에는 개인 및 업무용 이메일 데이터를 안전하게 관리하는 것이 매우 중요합니다. Outlook PST 파일을 생성하거나, 보안을 위해 비밀번호를 설정하거나, 비밀번호를 삭제하는 등 Outlook PST 파일을 관리하는 것은 어려울 수 있습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 PST 파일을 쉽고 효율적으로 관리하는 방법을 안내합니다.
@@ -142,20 +137,21 @@ Aspose.Email for .NET을 사용하여 PST 파일을 관리하는 것이 유익�
 지식을 더욱 넓히려면 Aspose.Email 문서를 살펴보거나 이러한 기능을 보다 복잡한 프로젝트에 통합해보세요.
 
 ## FAQ 섹션
-**질문 1:** Aspose.Email을 사용하여 대용량 PST 파일을 처리하려면 어떻게 해야 하나요?
-- **A1:** 청크 단위로 처리하고 충분한 시스템 리소스가 있는지 확인하세요.
 
-**질문 2:** Aspose.Email for .NET을 사용하면 새 PST 파일을 만들지 않고도 PST 파일을 읽을 수 있나요?
-- **답변2:** 예, 다음을 사용하여 기존 PST 파일을 열 수 있습니다. `FromFile` 내용을 수정하지 않고 그대로 적용하는 방식입니다.
+**질문 1: Aspose.Email을 사용하여 대용량 PST 파일을 처리하려면 어떻게 해야 하나요?**  
+청크 단위로 처리하고 충분한 시스템 리소스가 있는지 확인하세요.
 
-**질문 3:** 대량 작업에서 설정하거나 제거할 수 있는 비밀번호 수에 제한이 있습니까?
-- **A3:** 각 작업은 파일별로 개별적으로 수행됩니다. 대량 작업의 경우 파일 목록을 반복합니다.
+**질문 2: Aspose.Email for .NET을 사용하면 새 PST 파일을 만들지 않고도 PST 파일을 읽을 수 있나요?**  
+예, 다음을 사용하여 기존 PST 파일을 열 수 있습니다. `FromFile` 내용을 수정하지 않고 그대로 적용하는 방식입니다.
 
-**질문 4:** PST 파일에 비밀번호를 설정할 때 제한 사항이 있나요?
-- **A4:** 호환성 문제를 방지하려면 Aspose.Email과 .NET의 호환 버전을 사용하고 있는지 확인하세요.
+**질문 3: 대량 작업에서 설정하거나 제거할 수 있는 비밀번호 수에 제한이 있습니까?**  
+각 작업은 파일별로 개별적으로 수행됩니다. 대량 작업의 경우 파일 목록을 반복합니다.
 
-**질문 5:** 클라우드 환경에서 PST 파일의 보안을 어떻게 보장할 수 있나요?
-- **A5:** 강력하고 고유한 비밀번호를 사용하고 클라우드 스토리지 제공업체가 제공하는 추가 암호화 방법을 고려하세요.
+**질문 4: PST 파일에 비밀번호를 설정할 때 제한 사항이 있나요?**  
+호환성 문제를 방지하려면 Aspose.Email과 .NET의 호환 버전을 사용하고 있는지 확인하세요.
+
+**질문 5: 클라우드 환경에서 PST 파일의 보안을 어떻게 보장할 수 있나요?**  
+강력하고 고유한 비밀번호를 사용하고 클라우드 스토리지 제공업체가 제공하는 추가 암호화 방법을 고려하세요.
 
 ## 자원
 추가 자료와 자료를 보려면 다음을 탐색하세요.
@@ -167,11 +163,3 @@ Aspose.Email for .NET을 사용하여 PST 파일을 관리하는 것이 유익�
 - [지원 받기](https://forum.aspose.com/c/email/10)
 
 오늘부터 Aspose.Email for .NET을 사용하여 이메일 데이터 관리 역량을 강화해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

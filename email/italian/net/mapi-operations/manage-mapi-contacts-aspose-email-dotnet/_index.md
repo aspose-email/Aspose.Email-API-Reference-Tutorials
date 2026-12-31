@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare e gestire contatti MAPI con Aspose.Email per .NET: Guida per sviluppatori
 
 ## Introduzione
@@ -204,20 +199,20 @@ Per approfondire ulteriormente, valuta la possibilità di approfondire le funzio
 
 ## Sezione FAQ
 
-1. **Che cosa è MAPI?**
-   - MAPI (Messaging Application Programming Interface) è un protocollo che consente alle applicazioni di inviare e ricevere e-mail e di gestire i contatti.
-   
-2. **Posso utilizzare Aspose.Email per .NET in progetti commerciali?**
-   - Sì, ma dovrai acquistare una licenza da Aspose.
+**Che cosa è MAPI?**  
+MAPI (Messaging Application Programming Interface) è un protocollo che consente alle applicazioni di inviare e ricevere e-mail e di gestire i contatti.
 
-3. **Come posso gestire grandi volumi di dati di contatto?**
-   - Utilizzare tecniche efficienti di gestione della memoria e prendere in considerazione le operazioni asincrone.
+**Posso utilizzare Aspose.Email per .NET in progetti commerciali?**  
+Sì, ma dovrai acquistare una licenza da Aspose.
 
-4. **È disponibile supporto per la risoluzione dei problemi relativi ad Aspose.Email?**
-   - Sì, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/email/10) per chiedere aiuto.
+**Come posso gestire grandi volumi di dati di contatto?**  
+Utilizzare tecniche efficienti di gestione della memoria e prendere in considerazione le operazioni asincrone.
 
-5. **Posso personalizzare i campi definiti dall'utente in un contatto MAPI?**
-   - Assolutamente! Puoi aggiungere qualsiasi campo personalizzato a seconda delle tue esigenze utilizzando `OtherFields`.
+**È disponibile supporto per la risoluzione dei problemi relativi ad Aspose.Email?**  
+Sì, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/email/10) per chiedere aiuto.
+
+**Posso personalizzare i campi definiti dall'utente in un contatto MAPI?**  
+Assolutamente! Puoi aggiungere qualsiasi campo personalizzato a seconda delle tue esigenze utilizzando `OtherFields`.
 
 ## Risorse
 
@@ -227,11 +222,3 @@ Per approfondire ulteriormente, valuta la possibilità di approfondire le funzio
 - **Prova gratuita e licenza temporanea**: Prova gratuitamente le funzionalità o richiedi una licenza temporanea su [Download di Aspose](https://releases.aspose.com/email/net/). 
 
 Fai il primo passo oggi,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

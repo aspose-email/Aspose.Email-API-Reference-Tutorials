@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Förbättra dina .NET-applikationer med Aspose.Email. Lär dig att ange HTML-texter, konvertera e-postmeddelanden till MHTML och hantera e-postegenskaper utan ansträngning."
-"title": "Aspose.Email för .NET&#5; Master HTML, MHTML och manipulering av e-postegenskaper"
+"title": "Aspose.Email för .NET: Master HTML, MHTML och manipulering av e-postegenskaper"
 "url": "/sv/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email för .NET: Bemästra HTML, MHTML och manipulation av e-postegenskaper
 
 ## Introduktion
@@ -169,20 +164,20 @@ Du har nu en gedigen förståelse för hur du använder Aspose.Email för .NET f
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag problem med e-postformatering i HTML?**
-   - Se till att din HTML-kod är korrekt utformad och testa den med olika e-postklienter för att kontrollera kompatibiliteten.
+**Hur felsöker jag problem med e-postformatering i HTML?**  
+Se till att din HTML-kod är korrekt utformad och testa den med olika e-postklienter för att kontrollera kompatibiliteten.
 
-2. **Kan jag konvertera e-postmeddelanden från andra format än EML med hjälp av Aspose.Email?**
-   - Ja, Aspose.Email stöder olika format som MSG, MHTML, etc.
+**Kan jag konvertera e-postmeddelanden från andra format än EML med hjälp av Aspose.Email?**  
+Ja, Aspose.Email stöder olika format som MSG, MHTML, etc.
 
-3. **Vad kostar licensen för Aspose.Email?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för att kontrollera aktuella priser och alternativ.
+**Vad kostar licensen för Aspose.Email?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för att kontrollera aktuella priser och alternativ.
 
-4. **Är det möjligt att använda Aspose.Email i en webbapplikation?**
-   - Absolut! Den kan integreras sömlöst i både skrivbords- och webbapplikationer.
+**Är det möjligt att använda Aspose.Email i en webbapplikation?**  
+Absolut! Den kan integreras sömlöst i både skrivbords- och webbapplikationer.
 
-5. **Hur hanterar jag stora e-postbilagor med Aspose.Email?**
-   - Använd strömningsfunktioner för att hantera minne effektivt när du hanterar stora filer.
+**Hur hanterar jag stora e-postbilagor med Aspose.Email?**  
+Använd strömningsfunktioner för att hantera minne effektivt när du hanterar stora filer.
 
 ## Resurser
 
@@ -192,11 +187,3 @@ Du har nu en gedigen förståelse för hur du använder Aspose.Email för .NET f
 - [Gratis provversion](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

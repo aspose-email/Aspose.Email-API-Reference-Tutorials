@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP üzenetek hatékony törlése UID-k használatával az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -192,16 +187,20 @@ Most már alaposan ismered az Aspose.Email Java-alapú hatékony IMAP üzenetkez
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hitelesítési hibákat?**
-   - Ellenőrizze, hogy a hitelesítő adatok helyesek-e, és megegyeznek-e az IMAP-kiszolgáló beállításaival a `ImapClient`.
-2. **Törölhetek üzeneteket a Beérkezett üzenetek mappán kívül más mappákból is?**
-   - Igen, használom `client.selectFolder()` hogy a törlések végrehajtása előtt kiválasszon egy tetszőleges mappát.
-3. **Lehetséges a törlés visszavonása az Aspose.Email segítségével?**
-   - Törlés után az IMAP-kiszolgálók általában nem támogatják az üzenetek helyreállítását. Mindig gondoskodjon arról, hogy szükség esetén biztonsági mentéseket vagy archiválásokat készítsen.
-4. **Mi van, ha időtúllépést tapasztalok a kapcsolaton?**
-   - Növelje az időtúllépési beállításokat a `ImapClient` konfigurációt, vagy ellenőrizze a hálózat stabilitását.
-5. **Az Aspose.Email képes kezelni a titkosított e-maileket törlés céljából?**
-   - Igen, de győződjön meg róla, hogy a kliense támogatja az IMAP-kiszolgáló által használt titkosítási protokollokat.
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Ellenőrizze, hogy a hitelesítő adatok helyesek-e, és megegyeznek-e az IMAP-kiszolgáló beállításaival a `ImapClient`.
+
+**Törölhetek üzeneteket a Beérkezett üzenetek mappán kívül más mappákból is?**  
+Igen, használom `client.selectFolder()` hogy a törlések végrehajtása előtt kiválasszon egy tetszőleges mappát.
+
+**Lehetséges a törlés visszavonása az Aspose.Email segítségével?**  
+Törlés után az IMAP-kiszolgálók általában nem támogatják az üzenetek helyreállítását. Mindig gondoskodjon arról, hogy szükség esetén biztonsági mentéseket vagy archiválásokat készítsen.
+
+**Mi van, ha időtúllépést tapasztalok a kapcsolaton?**  
+Növelje az időtúllépési beállításokat a `ImapClient` konfigurációt, vagy ellenőrizze a hálózat stabilitását.
+
+**Az Aspose.Email képes kezelni a titkosított e-maileket törlés céljából?**  
+Igen, de győződjön meg róla, hogy a kliense támogatja az IMAP-kiszolgáló által használt titkosítási protokollokat.
 
 ## Erőforrás
 
@@ -211,11 +210,3 @@ Most már alaposan ismered az Aspose.Email Java-alapú hatékony IMAP üzenetkez
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/email/java/)
 
 További segítségért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) hogy más felhasználókkal és szakértőkkel kapcsolatba léphess. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

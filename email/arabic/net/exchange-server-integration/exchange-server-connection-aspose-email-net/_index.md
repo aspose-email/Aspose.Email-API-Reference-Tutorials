@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية توصيل خادم Exchange باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -159,20 +154,20 @@ ExchangeClient client = new ExchangeClient(serverUrl, username, await password);
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - إنها مكتبة تسهل أتمتة البريد الإلكتروني على خوادم Exchange باستخدام .NET.
+**ما هو Aspose.Email لـ .NET؟**  
+إنها مكتبة تسهل أتمتة البريد الإلكتروني على خوادم Exchange باستخدام .NET.
 
-2. **هل يمكنني استخدام Aspose.Email مع إصدارات مختلفة من .NET؟**
-   - نعم، فهو يدعم .NET Framework و.NET Core/5+/6+.
+**هل يمكنني استخدام Aspose.Email مع إصدارات مختلفة من .NET؟**  
+نعم، فهو يدعم .NET Framework و.NET Core/5+/6+.
 
-3. **هل أحتاج إلى اتصال بالإنترنت للاتصال بخادم Exchange المحلي الخاص بي؟**
-   - يعد الاتصال بالإنترنت ضروريًا فقط إذا كان الخادم الخاص بك يتطلب المصادقة عبر الويب.
+**هل أحتاج إلى اتصال بالإنترنت للاتصال بخادم Exchange المحلي الخاص بي؟**  
+يعد الاتصال بالإنترنت ضروريًا فقط إذا كان الخادم الخاص بك يتطلب المصادقة عبر الويب.
 
-4. **كيف أتعامل مع انتهاء صلاحية الترخيص لـ Aspose.Email؟**
-   - جدد رخصتك من خلال [صفحة شراء Aspose](https://purchase.aspose.com/buy) قبل انتهاء صلاحيتها.
+**كيف أتعامل مع انتهاء صلاحية الترخيص لـ Aspose.Email؟**  
+جدد رخصتك من خلال [صفحة شراء Aspose](https://purchase.aspose.com/buy) قبل انتهاء صلاحيتها.
 
-5. **ما هي بعض المشكلات الشائعة عند الاتصال بخادم Exchange Server؟**
-   - تتضمن المشكلات الشائعة عناوين URL الخاصة بالخادم غير الصحيحة، وبيانات الاعتماد غير الصالحة، ومشكلات الاتصال بالشبكة.
+**ما هي بعض المشكلات الشائعة عند الاتصال بخادم Exchange Server؟**  
+تتضمن المشكلات الشائعة عناوين URL الخاصة بالخادم غير الصحيحة، وبيانات الاعتماد غير الصالحة، ومشكلات الاتصال بالشبكة.
 
 ## موارد
 
@@ -184,11 +179,3 @@ ExchangeClient client = new ExchangeClient(serverUrl, username, await password);
 - **يدعم:** [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 صُمم هذا البرنامج التعليمي لمساعدتك على البدء بفعالية، ولكن ارجع دائمًا إلى الوثائق الرسمية لمزيد من الإرشادات والتحديثات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

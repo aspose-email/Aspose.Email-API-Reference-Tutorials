@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa interaktiva e-postmeddelanden med Aspose.Email .NET AMP: En omfattande guide
 
 ## Introduktion
@@ -301,11 +296,3 @@ Genom att följa den här guiden kan du skapa interaktiva och engagerande AMP-me
 - Experimentera med olika AMP-komponenter för att hitta den som bäst passar dina kampanjer.
 - Testa dina e-postmeddelanden på olika enheter och e-postklienter för att säkerställa kompatibilitet.
 - Övervaka engagemangsstatistik för att mäta effekten av dina interaktiva e-postmeddelanden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

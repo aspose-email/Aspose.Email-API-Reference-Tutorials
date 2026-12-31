@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare la gestione delle email creando e aggiornando le regole della posta in arrivo di Exchange utilizzando Aspose.Email per Java. Migliora la produttività del tuo flusso di lavoro digitale."
-"title": "Master Email Automation&#58; crea e gestisci le regole della posta in arrivo di Exchange con Aspose.Email per Java"
+"title": "Master Email Automation: crea e gestisci le regole della posta in arrivo di Exchange con Aspose.Email per Java"
 "url": "/it/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'automazione della posta elettronica: creazione e gestione delle regole della posta in arrivo di Exchange con Aspose.Email per Java
 
 Nell'attuale contesto digitale frenetico, gestire in modo efficiente le email è essenziale per mantenere la produttività. Automatizzare l'ordinamento dei messaggi in arrivo in base a criteri specifici può far risparmiare tempo e ridurre il rischio di perdere comunicazioni importanti. Questo tutorial vi guiderà nell'utilizzo di Aspose.Email per Java per connettervi a un server Exchange e gestire efficacemente le regole della posta in arrivo.
@@ -201,12 +196,3 @@ A5: Utilizzare blocchi try-catch per le chiamate e le operazioni di rete che pot
 - **Acquistare:** Scopri di più su come ottenere una licenza su [pagina di acquisto](https://purchase.aspose.com/buy).
 - **Prova gratuita:** Prova le funzionalità con una prova gratuita disponibile su [Pagina delle release di Aspose](https://releases.aspose.com/email/java/).
 - **Licenza temporanea:** Acquista una licenza temporanea per accedere a tutte le funzionalità di Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 일정 항목을 ICS 파일로 만들고 저장하는 방법
 
 ## 소개
@@ -137,20 +132,20 @@ Aspose.Email을 사용하여 일정 항목을 관리하는 것은 실제로 다�
 
 ## FAQ 섹션
 
-1. **ICS 파일이란 무엇인가요?**
-   - ICS 파일은 시작/종료 시간, 위치 등의 이벤트 세부 정보를 저장하는 데 사용되는 범용 달력 형식으로, 대부분의 달력 애플리케이션과 호환됩니다.
+**ICS 파일이란 무엇인가요?**  
+ICS 파일은 시작/종료 시간, 위치 등의 이벤트 세부 정보를 저장하는 데 사용되는 범용 달력 형식으로, 대부분의 달력 애플리케이션과 호환됩니다.
 
-2. **Aspose.Email for .NET 설치 문제를 해결하려면 어떻게 해야 하나요?**
-   - NuGet이나 패키지 관리자 콘솔을 통해 올바른 버전이 설치되었는지 확인하고 프로젝트의 종속성을 확인하세요.
+**Aspose.Email for .NET 설치 문제를 해결하려면 어떻게 해야 하나요?**  
+NuGet이나 패키지 관리자 콘솔을 통해 올바른 버전이 설치되었는지 확인하고 프로젝트의 종속성을 확인하세요.
 
-3. **상업용 프로젝트에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, 하지만 체험 기간이 끝난 후 사용하려면 유효한 라이선스를 취득해야 합니다.
+**상업용 프로젝트에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 하지만 체험 기간이 끝난 후 사용하려면 유효한 라이선스를 취득해야 합니다.
 
-4. **ICS 파일을 저장할 때 흔히 발생하는 오류는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 파일 경로나 파일을 쓸 수 있는 권한이 부족한 것 등이 있습니다.
+**ICS 파일을 저장할 때 흔히 발생하는 오류는 무엇입니까?**  
+일반적인 문제로는 잘못된 파일 경로나 파일을 쓸 수 있는 권한이 부족한 것 등이 있습니다.
 
-5. **반복 이벤트에 대한 기능을 확장하려면 어떻게 해야 하나요?**
-   - Aspose.Email의 반복되는 약속을 처리하고 라이브러리에서 제공하는 추가 메서드와 속성을 활용하는 방법에 대한 설명서를 살펴보세요.
+**반복 이벤트에 대한 기능을 확장하려면 어떻게 해야 하나요?**  
+Aspose.Email의 반복되는 약속을 처리하고 라이브러리에서 제공하는 추가 메서드와 속성을 활용하는 방법에 대한 설명서를 살펴보세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ Aspose.Email을 사용하여 일정 항목을 관리하는 것은 실제로 다�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드가 Aspose.Email for .NET을 사용하여 캘린더 관리를 더욱 효율적으로 개선하는 데 도움이 되기를 바랍니다. 이 가이드의 단계를 직접 구현하고 라이브러리의 잠재력을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

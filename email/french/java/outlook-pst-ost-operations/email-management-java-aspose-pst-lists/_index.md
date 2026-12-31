@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à gérer vos e-mails par programmation en Java avec Aspose.Email. Ce guide couvre la création de fichiers PST, l'ajout de contacts et la gestion des listes de diffusion."
-"title": "Gestion des e-mails en Java &#58; création de fichiers PST et de listes de distribution avec Aspose.Email"
+"title": "Gestion des e-mails en Java: création de fichiers PST et de listes de distribution avec Aspose.Email"
 "url": "/fr/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion des e-mails en Java : créer des fichiers PST et gérer des listes de distribution avec Aspose.Email
 
 La gestion programmatique des e-mails peut changer la donne pour les entreprises et les développeurs, notamment lorsqu'il s'agit de gérer de gros volumes de données ou d'automatiser des tâches telles que la création de tables de stockage personnelles (PST) et de listes de distribution. **Aspose.Email pour Java**, vous êtes équipé pour relever ces défis efficacement. Ce tutoriel complet vous guide dans l'utilisation d'Aspose.Email pour Java pour créer des fichiers PST et gérer les contacts qu'ils contiennent.
@@ -74,11 +69,4 @@ Une fois configuré, initialisez votre projet en important les classes nécessai
        public static void main(String[] args) throws Exception {
            // Créer un nouveau fichier PST au format Unicode
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

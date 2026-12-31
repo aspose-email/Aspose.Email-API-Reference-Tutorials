@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du automatiserar e-posthantering genom att skapa och uppdatera Exchange-inkorgsregler med Aspose.Email för Java. Öka produktiviteten i ditt digitala arbetsflöde."
-"title": "Bemästra e-postautomation &#55; Skapa och hantera Exchange-inkorgsregler med Aspose.Email för Java"
+"title": "Bemästra e-postautomation: Skapa och hantera Exchange-inkorgsregler med Aspose.Email för Java"
 "url": "/sv/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering email Automation: Skapa och hantera Exchange Inbox-regler med Aspose.Email för Java
 
 dagens snabba digitala miljö är det viktigt att hantera e-post effektivt för att upprätthålla produktiviteten. Att automatisera sorteringen av inkommande meddelanden baserat på specifika kriterier kan spara tid och minska risken för att missa viktig kommunikation. Den här handledningen guidar dig genom att använda Aspose.Email för Java för att ansluta till en Exchange-server och hantera inkorgsregler effektivt.
@@ -201,12 +196,3 @@ A5: Använd try-catch-block runt nätverksanrop och åtgärder som kan misslycka
 - **Köpa:** Läs mer om att få en licens på [köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Testa funktioner med en gratis provperiod tillgänglig på [Asposes utgivningssida](https://releases.aspose.com/email/java/).
 - **Tillfällig licens:** Skaffa en tillfällig licens för åtkomst till alla funktioner från Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

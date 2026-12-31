@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-posta Doğrulama ve Onaylama
-
 
 ## giriiş
 
@@ -31,11 +24,3 @@ E-posta doğrulama eğitimleri, geliştiricilerin Aspose.Email for .NET kullanar
 ## E-posta Doğrulama ve Onaylama Eğitimleri
 ### [C# Kodunda E-posta Doğrulama Teknikleri](./email-validation-techniques-in-csharp-code/)
 Aspose.Email for .NET kullanarak C# dilinde e-posta adreslerini etkili bir şekilde nasıl doğrulayacağınızı öğrenin. Kaynak kodu sağlanan adım adım kılavuz. Veri doğruluğunu ve kullanıcı deneyimini geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

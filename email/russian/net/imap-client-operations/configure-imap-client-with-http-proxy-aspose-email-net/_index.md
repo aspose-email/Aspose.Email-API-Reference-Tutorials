@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить клиент IMAP с HTTP-прокси с помощью Aspose.Email для .NET. Это полное руководство охватывает настройку, конфигурацию и практические приложения."
-"title": "Как настроить клиент IMAP с HTTP-прокси с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как настроить клиент IMAP с HTTP-прокси с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить IMAP-клиент с HTTP-прокси с помощью Aspose.Email для .NET: полное руководство
 
 ## Введение
@@ -153,11 +148,3 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Погрузитесь в свои проекты электронной почты с уверенностью, используя Aspose.Email для .NET для оптимизации рабочих процессов и повышения безопасности. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

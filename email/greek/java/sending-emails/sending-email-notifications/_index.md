@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποστολή ειδοποιήσεων μέσω email με το Aspose.Email
-
 
 ## Εισαγωγή
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Πώς μπορώ να διαχειριστώ την κατάσταση παράδοσης και την παρακολούθηση των ειδοποιήσεων μέσω email;
    - Μπορείτε να εφαρμόσετε λογική για τη διαχείριση ειδοποιήσεων κατάστασης παράδοσης email (DSN) και την παρακολούθηση των ανοιγομένων email και των κλικ χρησιμοποιώντας πρόσθετα εργαλεία ή υπηρεσίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

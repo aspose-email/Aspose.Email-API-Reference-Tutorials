@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد عميل IMAP باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -144,20 +139,20 @@ imapClient.restore(pst, settings);
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هي متطلبات النظام لاستخدام Aspose.Email؟**
-   - يتطلب تشغيل Aspose.Email بكفاءة استخدام Java Development Kit 16 أو إصدار أحدث.
+**ما هي متطلبات النظام لاستخدام Aspose.Email؟**  
+يتطلب تشغيل Aspose.Email بكفاءة استخدام Java Development Kit 16 أو إصدار أحدث.
 
-2. **كيف يمكنني استكشاف مشكلات الاتصال مع خادم IMAP الخاص بي وإصلاحها؟**
-   - تحقق من تفاصيل المضيف وبيانات الاعتماد الخاصة بك، وتأكد من أن المنفذ 993 مفتوح في إعدادات جدار الحماية الخاص بك.
+**كيف يمكنني استكشاف مشكلات الاتصال مع خادم IMAP الخاص بي وإصلاحها؟**  
+تحقق من تفاصيل المضيف وبيانات الاعتماد الخاصة بك، وتأكد من أن المنفذ 993 مفتوح في إعدادات جدار الحماية الخاص بك.
 
-3. **هل يمكنني استعادة المحتويات غير المتكررة من ملف PST؟**
-   - نعم، اضبط `ImapRestoreSettings` لتعطيل الاستعادة المتكررة إذا لزم الأمر.
+**هل يمكنني استعادة المحتويات غير المتكررة من ملف PST؟**  
+نعم، اضبط `ImapRestoreSettings` لتعطيل الاستعادة المتكررة إذا لزم الأمر.
 
-4. **ما هي فوائد استخدام TLS لاتصالات IMAP؟**
-   - يضمن استخدام TLS تشفير جميع البيانات المتبادلة بين العميل والخادم، مما يعزز الأمان.
+**ما هي فوائد استخدام TLS لاتصالات IMAP؟**  
+يضمن استخدام TLS تشفير جميع البيانات المتبادلة بين العميل والخادم، مما يعزز الأمان.
 
-5. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   - يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) لتقديم طلب للحصول على واحدة.
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+يزور [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) لتقديم طلب للحصول على واحدة.
 
 ## موارد
 
@@ -167,11 +162,3 @@ imapClient.restore(pst, settings);
 - **نسخة تجريبية مجانية**: [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

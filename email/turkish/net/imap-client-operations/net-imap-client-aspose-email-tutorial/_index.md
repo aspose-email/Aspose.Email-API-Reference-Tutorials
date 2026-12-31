@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email kullanarak otomatik e-posta alma için bir .NET IMAP istemcisini güvenli bir şekilde nasıl başlatacağınızı ve yapılandıracağınızı öğrenin. İletişim iş akışlarını kolaylaştırmak isteyen geliştiriciler için mükemmeldir."
-"title": "Aspose.Email Kullanarak .NET IMAP İstemcisi ile E-postaları Güvenli Şekilde Alın&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email Kullanarak .NET IMAP İstemcisi ile E-postaları Güvenli Şekilde Alın: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/net-imap-client-aspose-email-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET IMAP İstemcisi ile E-postaları Güvenli Şekilde Alın
 
 ## giriiş
@@ -146,20 +141,20 @@ Sonraki adımlar: IMAP istemci kurulumunu mevcut uygulamalarınıza entegre eder
 
 ## SSS Bölümü
 
-1. **Kimlik doğrulama hatalarını nasıl giderebilirim?**
-   - Doğru kimlik bilgilerini ve sunucunun 993 numaralı portta SSL/TLS'yi desteklediğinden emin olun.
-   
-2. **Bu kodu diğer IMAP sunucularında kullanabilir miyim?**
-   - Evet, değiştir `"imap.gmail.com"` sunucunuzun adresini girin ve ayarlarınızı buna göre yapın.
+**Kimlik doğrulama hatalarını nasıl giderebilirim?**  
+Doğru kimlik bilgilerini ve sunucunun 993 numaralı portta SSL/TLS'yi desteklediğinden emin olun.
 
-3. **Ne yapar? `SecurityOptions.Auto` Yapmak?**
-   - Mevcut en iyi güvenlik protokolünü (SSL/TLS) otomatik olarak müzakere eder.
-   
-4. **Mesajları EML dışındaki formatlarda nasıl kaydedebilirim?**
-   - Kaydedilen e-postalarınızı MSG veya PDF gibi farklı formatlara dönüştürmek için Aspose.Email'in dönüştürme yöntemlerini kullanın.
+**Bu kodu diğer IMAP sunucularında kullanabilir miyim?**  
+Evet, değiştir `"imap.gmail.com"` sunucunuzun adresini girin ve ayarlarınızı buna göre yapın.
 
-5. **Eğer ne yapmalıyım? `client.ListMessages()` boş bir koleksiyon mu döndürüyor?**
-   - Gelen kutusuna erişim haklarınız olduğunu doğrulayın ve herhangi bir ağ sorunu olup olmadığını kontrol edin.
+**Ne yapar? `SecurityOptions.Auto` Yapmak?**  
+Mevcut en iyi güvenlik protokolünü (SSL/TLS) otomatik olarak müzakere eder.
+
+**Mesajları EML dışındaki formatlarda nasıl kaydedebilirim?**  
+Kaydedilen e-postalarınızı MSG veya PDF gibi farklı formatlara dönüştürmek için Aspose.Email'in dönüştürme yöntemlerini kullanın.
+
+**Eğer ne yapmalıyım? `client.ListMessages()` boş bir koleksiyon mu döndürüyor?**  
+Gelen kutusuna erişim haklarınız olduğunu doğrulayın ve herhangi bir ağ sorunu olup olmadığını kontrol edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -170,11 +165,3 @@ Sonraki adımlar: IMAP istemci kurulumunu mevcut uygulamalarınıza entegre eder
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET'in gücünü kucaklayın ve uygulamalarınızda e-posta iletişimlerini yönetme biçiminizde devrim yaratın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

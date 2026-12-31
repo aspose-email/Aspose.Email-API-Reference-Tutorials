@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के लिए थंडरबर्ड और MBOX फ़ाइल संचालन ट्यूटोरियल
 
 हमारे थंडरबर्ड और MBOX ट्यूटोरियल जावा में Aspose.Email के साथ ओपन-सोर्स ईमेल प्रारूपों को संभालने के लिए व्यापक मार्गदर्शन प्रदान करते हैं। ये विस्तृत गाइड थंडरबर्ड मेल स्टोर तक पहुँचने, MBOX फ़ाइलों को प्रोसेस करने, अभिलेखागार से संदेश निकालने और प्रोग्रामेटिक रूप से ओपन-सोर्स ईमेल प्रारूपों के साथ काम करने का तरीका प्रदर्शित करते हैं। प्रत्येक ट्यूटोरियल में सामान्य संचालन के लिए कार्यशील जावा कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो थंडरबर्ड के साथ सहजता से एकीकृत हो सकते हैं और ईमेल सामग्री अखंडता को बनाए रखते हुए मानक MBOX फ़ाइल संग्रह को प्रोसेस कर सकते हैं।
@@ -33,11 +28,3 @@ Java के लिए Aspose.Email का उपयोग करके MBOX फ�
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

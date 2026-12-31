@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中載入 PST 檔案：全面的開發人員指南
 
 ## 介紹
@@ -125,31 +120,23 @@ PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "PersonalSt
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET，為什麼要使用它？**
-   - 它簡化了載入 PST 檔案等電子郵件處理任務，使開發人員能夠將高級電子郵件功能整合到他們的應用程式中。
+**什麼是 Aspose.Email for .NET，為什麼要使用它？**  
+它簡化了載入 PST 檔案等電子郵件處理任務，使開發人員能夠將高級電子郵件功能整合到他們的應用程式中。
 
-2. **如何在我的專案中安裝 Aspose.Email？**
-   - 使用 NuGet 套件管理器或執行以下命令新增 Aspose.Email 套件 `dotnet add package Aspose.Email` 透過 .NET CLI。
+**如何在我的專案中安裝 Aspose.Email？**  
+使用 NuGet 套件管理器或執行以下命令新增 Aspose.Email 套件 `dotnet add package Aspose.Email` 透過 .NET CLI。
 
-3. **我可以使用 Aspose.Email 來載入加密的 PST 檔案嗎？**
-   - 是的，如果您提供必要的憑證，Aspose.Email 支援載入加密的 PST 檔案。
+**我可以使用 Aspose.Email 來載入加密的 PST 檔案嗎？**  
+是的，如果您提供必要的憑證，Aspose.Email 支援載入加密的 PST 檔案。
 
-4. **載入 PST 檔案時有哪些常見問題？**
-   - 常見問題包括檔案路徑不正確或缺少依賴項。請確保您的設定符合本指南的先決條件。
+**載入 PST 檔案時有哪些常見問題？**  
+常見問題包括檔案路徑不正確或缺少依賴項。請確保您的設定符合本指南的先決條件。
 
-5. **在哪裡可以找到有關 Aspose.Email 功能的更多資訊？**
-   - 訪問 [Aspose的官方文檔](https://reference.aspose.com/email/net/) 以取得詳細指南和 API 參考。
+**在哪裡可以找到有關 Aspose.Email 功能的更多資訊？**  
+訪問 [Aspose的官方文檔](https://reference.aspose.com/email/net/) 以取得詳細指南和 API 參考。
 
 ## 資源
 - **文件**：探索綜合指南 [Aspose 文檔](https://reference。aspose.com/email/net/).
 - **下載**：從以下位置取得 Aspose.Email 的最新版本 [Aspose 版本](https://releases。aspose.com/email/net/).
 - **購買和許可**：透過以下方式取得許可證或試用版 [Aspose 購買](https://purchase.aspose.com/buy) 和 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支援**：如有疑問，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

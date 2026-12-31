@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل EML إلى MSG مع نص HTML باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -113,20 +108,21 @@ mapiMessage.Save(dataDir + "TestAppointment_out.msg");
 لمزيد من الاستكشاف، فكر في الغوص في ميزات أخرى لـ Aspose.Email أو دمجها مع أنظمتك الحالية.
 
 ## قسم الأسئلة الشائعة
-**س1: ما هو الفرق بين تنسيقي EML وMSG؟**
-- **أ:** تُستخدم ملفات EML عادةً للرسائل البريد الإلكتروني الفردية، بينما تنسيق MSG خاص بـ Microsoft Outlook ويتضمن بيانات تعريفية إضافية.
 
-**س2: كيف يمكنني التأكد من الحفاظ على تنسيق HTML أثناء التحويل؟**
-- **أ:** تعيين `ForcedRtfBodyForAppointment` إلى الكذب في الخاص بك `MapiConversionOptions`.
+**س1: ما هو الفرق بين تنسيقي EML وMSG؟**  
+تُستخدم ملفات EML عادةً للرسائل البريد الإلكتروني الفردية، بينما تنسيق MSG خاص بـ Microsoft Outlook ويتضمن بيانات تعريفية إضافية.
 
-**س3: هل يمكن لـ Aspose.Email التعامل مع المرفقات أثناء تحويل EML إلى MSG؟**
-- **أ:** نعم، فهو يدعم تحويل مرفقات البريد الإلكتروني بسلاسة.
+**س2: كيف يمكنني التأكد من الحفاظ على تنسيق HTML أثناء التحويل؟**  
+تعيين `ForcedRtfBodyForAppointment` إلى الكذب في الخاص بك `MapiConversionOptions`.
 
-**س4: ماذا لو ظهرت رسائل البريد الإلكتروني المحولة الخاصة بي تالفة؟**
-- **أ:** تأكد من أنك تستخدم مسارات الملفات الصحيحة وأنك قمت بإعداد خياراتك بشكل صحيح.
+**س3: هل يمكن لـ Aspose.Email التعامل مع المرفقات أثناء تحويل EML إلى MSG؟**  
+نعم، فهو يدعم تحويل مرفقات البريد الإلكتروني بسلاسة.
 
-**س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-- **أ:** قم بزيارة [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) الصفحة لطلب واحدة.
+**س4: ماذا لو ظهرت رسائل البريد الإلكتروني المحولة الخاصة بي تالفة؟**  
+تأكد من أنك تستخدم مسارات الملفات الصحيحة وأنك قمت بإعداد خياراتك بشكل صحيح.
+
+**س5: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+قم بزيارة [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) الصفحة لطلب واحدة.
 
 ## موارد
 - **التوثيق**: [توثيق Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -137,11 +133,3 @@ mapiMessage.Save(dataDir + "TestAppointment_out.msg");
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلة تحويل البريد الإلكتروني الخاص بك مع Aspose.Email لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

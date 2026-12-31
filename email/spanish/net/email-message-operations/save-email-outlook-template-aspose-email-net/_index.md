@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo guardar un correo electrónico como plantilla de Outlook (.OFT) con Aspose.Email para .NET
 
 ## Introducción
@@ -134,20 +129,20 @@ Ya aprendió a guardar un correo electrónico como archivo de plantilla (.OFT) c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo OFT?**
-   - Un archivo OFT es un formato de plantilla utilizado por Microsoft Outlook para guardar correos electrónicos que se pueden reutilizar.
+**¿Qué es un archivo OFT?**  
+Un archivo OFT es un formato de plantilla utilizado por Microsoft Outlook para guardar correos electrónicos que se pueden reutilizar.
 
-2. **¿Puedo guardar otros formatos usando Aspose.Email?**
-   - Sí, Aspose.Email admite varios formatos de correo electrónico como MSG y EML.
+**¿Puedo guardar otros formatos usando Aspose.Email?**  
+Sí, Aspose.Email admite varios formatos de correo electrónico como MSG y EML.
 
-3. **¿Existe un límite en el tamaño de una plantilla de correo electrónico?**
-   - Si bien Aspose.Email maneja bien archivos grandes, asegúrese siempre de que su aplicación pueda administrar la memoria de manera eficiente.
+**¿Existe un límite en el tamaño de una plantilla de correo electrónico?**  
+Si bien Aspose.Email maneja bien archivos grandes, asegúrese siempre de que su aplicación pueda administrar la memoria de manera eficiente.
 
-4. **¿Cómo puedo solucionar el problema si mi archivo OFT no se guarda correctamente?**
-   - Verifique los permisos del directorio, valide las rutas y confirme que todas las configuraciones necesarias estén en su lugar.
+**¿Cómo puedo solucionar el problema si mi archivo OFT no se guarda correctamente?**  
+Verifique los permisos del directorio, valide las rutas y confirme que todas las configuraciones necesarias estén en su lugar.
 
-5. **¿Puede esto integrarse con otros sistemas?**
-   - ¡Por supuesto! Aspose.Email funciona bien en entornos de automatización más amplios o aplicaciones que requieren la funcionalidad de correo electrónico.
+**¿Puede esto integrarse con otros sistemas?**  
+¡Por supuesto! Aspose.Email funciona bien en entornos de automatización más amplios o aplicaciones que requieren la funcionalidad de correo electrónico.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Ya aprendió a guardar un correo electrónico como archivo de plantilla (.OFT) c
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

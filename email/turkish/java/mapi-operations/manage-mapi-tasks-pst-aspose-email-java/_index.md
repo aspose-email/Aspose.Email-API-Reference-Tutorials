@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile PST'de MAPI Görevlerini Yönetin
 
 Microsoft Outlook MAPI görevlerini etkin bir şekilde yönetmek hem kişisel üretkenlik hem de kurumsal proje başarısı için çok önemlidir. Bu kapsamlı kılavuz, güçlü Aspose.Email for Java kütüphanesini kullanarak MAPI görevlerini oluşturma ve yönetme konusunda size yol gösterecektir.
@@ -156,20 +151,21 @@ Bu kılavuzu takip ederek, Aspose.Email for Java kullanarak bir PST dosyasında 
 - Bu bilgiyi meslektaşlarınızla paylaşarak ekip verimliliğini artırın.
 
 ## SSS Bölümü
-1. **MAPI Görevi Nedir?**
-   MAPI görevi, Microsoft Outlook'ta etkinlikleri ve son tarihleri izlemek için kullanılan bir öğedir.
 
-2. **Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-   Eski görevleri düzenli olarak arşivleyin, klasör yapılarını optimize edin ve bellek kullanımını izleyin.
+**MAPI Görevi Nedir?**  
+MAPI görevi, Microsoft Outlook'ta etkinlikleri ve son tarihleri izlemek için kullanılan bir öğedir.
 
-3. **Aspose.Email birden fazla dosya formatını işleyebilir mi?**
-   Evet, EML, MSG ve PST dahil olmak üzere çeşitli e-posta ve depolama formatlarını destekler.
+**Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Eski görevleri düzenli olarak arşivleyin, klasör yapılarını optimize edin ve bellek kullanımını izleyin.
 
-4. **PST'deki görev sayısının bir sınırı var mı?**
-   Limitler sistem kaynaklarınıza bağlıdır; büyük verileri etkili bir şekilde yönetmek esastır.
+**Aspose.Email birden fazla dosya formatını işleyebilir mi?**  
+Evet, EML, MSG ve PST dahil olmak üzere çeşitli e-posta ve depolama formatlarını destekler.
 
-5. **Görev özelliklerini ayarlarken sık karşılaşılan hatalar nelerdir?**
-   Yaygın sorunlar arasında yanlış tarih biçimleri veya zorunlu alanlar için boş değerler yer alır.
+**PST'deki görev sayısının bir sınırı var mı?**  
+Limitler sistem kaynaklarınıza bağlıdır; büyük verileri etkili bir şekilde yönetmek esastır.
+
+**Görev özelliklerini ayarlarken sık karşılaşılan hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış tarih biçimleri veya zorunlu alanlar için boş değerler yer alır.
 
 ## Kaynaklar
 - [Aspose.Email Java Belgeleri](https://reference.aspose.com/email/java/)
@@ -178,11 +174,3 @@ Bu kılavuzu takip ederek, Aspose.Email for Java kullanarak bir PST dosyasında 
 - [Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

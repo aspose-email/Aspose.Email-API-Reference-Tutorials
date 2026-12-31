@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a guardar y administrar mensajes PST con Aspose.Email para Java. Esta guía explica cómo guardar correos electrónicos como secuencias o archivos, optimizando así su flujo de trabajo de gestión de correo electrónico."
-"title": "Guardar mensajes PST en secuencias y archivos con Aspose.Email para Java&#58; Guía completa"
+"title": "Guardar mensajes PST en secuencias y archivos con Aspose.Email para Java: Guía completa"
 "url": "/es/java/outlook-pst-ost-operations/save-pst-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guardar mensajes PST en flujos y archivos con Aspose.Email para Java
 
 ## Introducción
@@ -185,20 +180,20 @@ Experimente con diferentes configuraciones y explore las funciones adicionales d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-   - Utilice técnicas de transmisión para procesar mensajes en lotes, reduciendo la sobrecarga de memoria.
+**¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Utilice técnicas de transmisión para procesar mensajes en lotes, reduciendo la sobrecarga de memoria.
 
-2. **¿Puedo guardar correos electrónicos de carpetas distintas a 'Mi Bandeja de entrada'?**
-   - Sí, ajuste la ruta de la carpeta en su código para acceder a diferentes subcarpetas.
+**¿Puedo guardar correos electrónicos de carpetas distintas a 'Mi Bandeja de entrada'?**  
+Sí, ajuste la ruta de la carpeta en su código para acceder a diferentes subcarpetas.
 
-3. **¿Qué pasa si el asunto de un mensaje contiene caracteres de nombre de archivo no válidos?**
-   - Implemente la lógica de desinfección para reemplazar o eliminar caracteres no válidos antes de usarlos como nombres de archivos.
+**¿Qué pasa si el asunto de un mensaje contiene caracteres de nombre de archivo no válidos?**  
+Implemente la lógica de desinfección para reemplazar o eliminar caracteres no válidos antes de usarlos como nombres de archivos.
 
-4. **¿Cómo manejo las excepciones al guardar mensajes?**
-   - Utilice bloques try-catch alrededor de operaciones de archivos y registre errores para solucionar problemas.
+**¿Cómo manejo las excepciones al guardar mensajes?**  
+Utilice bloques try-catch alrededor de operaciones de archivos y registre errores para solucionar problemas.
 
-5. **¿Es Aspose.Email adecuado para aplicaciones empresariales?**
-   - Absolutamente, su arquitectura escalable lo hace ideal para tareas de procesamiento de correo electrónico a gran escala.
+**¿Es Aspose.Email adecuado para aplicaciones empresariales?**  
+Absolutamente, su arquitectura escalable lo hace ideal para tareas de procesamiento de correo electrónico a gran escala.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)
@@ -209,11 +204,3 @@ Experimente con diferentes configuraciones y explore las funciones adicionales d
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Email para Java y agilice sus procesos de gestión de correo electrónico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

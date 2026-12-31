@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 自动发送电子邮件和管理 Exchange 收件箱。本指南内容全面，助您简化工作流程。"
-"title": "使用 Aspose.Email for .NET 掌握电子邮件自动化&#58; SMTP 客户端操作指南"
+"title": "使用 Aspose.Email for .NET 掌握电子邮件自动化: SMTP 客户端操作指南"
 "url": "/zh/net/smtp-client-operations/master-email-automation-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握电子邮件自动化
 
 ## 介绍
@@ -164,20 +159,20 @@ Console.WriteLine(result.ChangedItems.Count);
 
 ## 常见问题解答部分
 
-1. **如何使用 Aspose.Email for .NET 处理大量电子邮件？**
-   - 使用批处理和异步处理来有效地管理性能。
+**如何使用 Aspose.Email for .NET 处理大量电子邮件？**  
+使用批处理和异步处理来有效地管理性能。
 
-2. **我可以将 Aspose.Email 与其他应用程序集成吗？**
-   - 是的，它通过其全面的 API 支持与各种系统集成。
+**我可以将 Aspose.Email 与其他应用程序集成吗？**  
+是的，它通过其全面的 API 支持与各种系统集成。
 
-3. **以编程方式发送电子邮件时常见的问题有哪些？**
-   - 确保凭据和权限正确。同时验证网络连接。
+**以编程方式发送电子邮件时常见的问题有哪些？**  
+确保凭据和权限正确。同时验证网络连接。
 
-4. **有没有办法动态定制电子邮件内容？**
-   - Aspose.Email 允许使用模板和变量生成动态内容。
+**有没有办法动态定制电子邮件内容？**  
+Aspose.Email 允许使用模板和变量生成动态内容。
 
-5. **如何解决 Exchange 中的同步错误？**
-   - 检查用户权限、网络稳定性，并确保您的库版本是最新的。
+**如何解决 Exchange 中的同步错误？**  
+检查用户权限、网络稳定性，并确保您的库版本是最新的。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -188,11 +183,3 @@ Console.WriteLine(result.ChangedItems.Count);
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 有了本指南，您将能够使用 Aspose.Email for .NET 增强您的电子邮件自动化流程。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

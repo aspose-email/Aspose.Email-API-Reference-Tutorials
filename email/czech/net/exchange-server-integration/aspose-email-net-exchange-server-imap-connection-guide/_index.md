@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak používat Aspose.Email pro .NET k připojení k Exchange Serveru pomocí ImapClientu, efektivnímu načítání předmětů e-mailů a stahování příloh."
-"title": "Aspose.Email .NET&#58; Připojení k Exchange Serveru přes IMAP – Kompletní průvodce"
+"title": "Aspose.Email .NET: Připojení k Exchange Serveru přes IMAP – Kompletní průvodce"
 "url": "/cs/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Připojení k Exchange Serveru pomocí Aspose.Email .NET: Komplexní průvodce ImapClientem
 
 ## Zavedení
@@ -180,11 +175,3 @@ Zvažte integraci těchto funkcí do větších projektů pro zvýšení produkt
 ## Sekce Často kladených otázek
 **1. Co je Aspose.Email .NET a proč bych ho měl používat?**
 - *Odpověď*Aspose.Email .NET je knihovna pro programovou práci s e-mailovými úlohami v aplikacích .NET. Podporuje různé protokoly včetně IMAP pro připojení k serverům Exchange.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,15 +70,6 @@ url: /es/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Cómo comprobar el estado de rebote con Aspose.Email para Java
 
 ## Introducción
@@ -167,22 +158,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Paso a paso:**
 1. **Importar clases requeridas** – trae los espacios de nombres necesarios de Aspose.Email al alcance.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Cargar un archivo de mensaje de correo** – especifica la ruta del archivo e invoca `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Comprobar el estado de rebote** – llama a `mailMessage.checkBounced()`; si el resultado no es `null`, el correo rebotó.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Acceder a las propiedades del rebote** – lee `isBounced`, `action` y `recipient` del objeto devuelto.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -295,17 +286,8 @@ Ahora tienes un enfoque completo y listo para producción sobre **cómo comproba
 **Probado con:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
 
-
-
 ## Tutoriales relacionados
 
 - [Cómo cargar mensajes de correo con Aspose.Email para Java: Guía paso a paso](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Tutoriales de análisis y parsing de correo para Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Configuración de IMAP Aspose.Email Java: Guía segura de configuración y uso para desarrolladores](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

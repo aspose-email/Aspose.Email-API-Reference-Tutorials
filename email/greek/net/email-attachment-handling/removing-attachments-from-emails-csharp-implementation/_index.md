@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση συνημμένων από email - Υλοποίηση C#
-
 
 ## Εισαγωγή στην αφαίρεση συνημμένων από ηλεκτρονικά μηνύματα
 
@@ -105,11 +98,3 @@ message.Save("path/to/save/modified/email.eml");
 ### Μπορώ να δοκιμάσω τη βιβλιοθήκη Aspose.Email πριν την ενσωματώσω στο έργο μου;
 
 Ναι, η Aspose παρέχει δοκιμαστικές εκδόσεις των βιβλιοθηκών της που μπορείτε να κατεβάσετε και να δοκιμάσετε πριν πάρετε την απόφαση αγοράς. Επισκεφθείτε την ιστοσελίδα τους για περισσότερες πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

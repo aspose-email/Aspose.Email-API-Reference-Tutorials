@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να φορτώνετε και να διαχειρίζεστε αποτελεσματικά τις επαφές VCF με το Aspose.Email για .NET. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την κωδικοποίηση, την ενσωμάτωση και τη βελτιστοποίηση της απόδοσης."
-"title": "Φόρτωση επαφών VCF χρησιμοποιώντας το Aspose.Email για .NET&#58; Ένας οδηγός βήμα προς βήμα για την ενσωμάτωση των υπηρεσιών Google"
+"title": "Φόρτωση επαφών VCF χρησιμοποιώντας το Aspose.Email για .NET: Ένας οδηγός βήμα προς βήμα για την ενσωμάτωση των υπηρεσιών Google"
 "url": "/el/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε επαφές VCF χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -152,11 +147,3 @@ using Aspose.Email.Mapi;
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες με διαθέσιμη μια δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/email/net/).
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας για εκτεταμένη πρόσβαση [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας και ζητήστε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

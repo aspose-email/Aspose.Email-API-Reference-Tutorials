@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mesterszintű feladatkezelés az Aspose.Email for .NET segítségével
 ## Bevezetés
 A hatékony feladatkezelés kulcsfontosságú a mai gyors tempójú munkakörnyezetben, különösen a Microsoft Exchange Serverrel való kapcsolat esetén. Ez az oktatóanyag bemutatja, hogyan automatizálható a feladatok lekérése az Aspose.Email for .NET használatával egy EWS kliens beállításával és a feladatok meghatározott kritériumok szerinti lekérésével.
@@ -179,27 +174,24 @@ Most már megtanulta, hogyan állíthat be egy EWS klienst az Aspose.Email for .
 Próbálja ki ezeket a megoldásokat a projektjeiben még ma, és nézze meg, hogyan egyszerűsítik a feladatkezelési folyamatait!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**
-   - Győződjön meg arról, hogy a megadott hitelesítő adatok helyesek, és rendelkeznek a szükséges engedélyekkel az EWS eléréséhez.
-2. **Lekérhetek feladatokat több postaládából ezzel a beállítással?**
-   - Igen, a módosítással `mailboxUri` hogy különböző postaládákra mutasson.
-3. **Mi van, ha a szerverem SSL/TLS kapcsolatokat igényel?**
-   - Konfigurálja a hálózati klienst úgy, hogy szükség szerint biztonságos kapcsolatokat kényszerítsen ki.
-4. **Az Aspose.Email for .NET kompatibilis az összes Exchange verzióval?**
-   - Több verziót is támogat, de mindig ellenőrizd az adott verzió kompatibilitását a dokumentációban.
-5. **Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizze a szerver elérhetőségét és a hálózati konfigurációkat; tekintse át a naplókat a részletes hibaüzenetekért.
+
+**Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**  
+Győződjön meg arról, hogy a megadott hitelesítő adatok helyesek, és rendelkeznek a szükséges engedélyekkel az EWS eléréséhez.
+
+**Lekérhetek feladatokat több postaládából ezzel a beállítással?**  
+Igen, a módosítással `mailboxUri` hogy különböző postaládákra mutasson.
+
+**Mi van, ha a szerverem SSL/TLS kapcsolatokat igényel?**  
+Konfigurálja a hálózati klienst úgy, hogy szükség szerint biztonságos kapcsolatokat kényszerítsen ki.
+
+**Az Aspose.Email for .NET kompatibilis az összes Exchange verzióval?**  
+Több verziót is támogat, de mindig ellenőrizd az adott verzió kompatibilitását a dokumentációban.
+
+**Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizze a szerver elérhetőségét és a hálózati konfigurációkat; tekintse át a naplókat a részletes hibaüzenetekért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
 - [Letöltés](https://releases.aspose.com/email/net/)
 - [Vásárlás](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak se připojit k POP3 serveru pomocí Aspose.Email pro .NET. Tato příručka se zabývá vytvářením složitých e-mailových dotazů a praktickými aplikacemi."
-"title": "Načítání hlavních e-mailů s Aspose.Email pro .NET&#58; Komplexní průvodce integrací POP3"
+"title": "Načítání hlavních e-mailů s Aspose.Email pro .NET: Komplexní průvodce integrací POP3"
 "url": "/cs/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání hlavních e-mailů s Aspose.Email pro .NET: Komplexní průvodce integrací POP3
 
 ## Zavedení
@@ -166,11 +161,3 @@ A5: Aspose.Email také podporuje integraci IMAP; viz jejich dokumentace k [Integ
 - **Stáhnout**Získejte nejnovější verzi Aspose.Email pro .NET z [Stránka s vydáními](https://releases.aspose.com/email/net/)
 - **Nákup**Kupte si licenci nebo získejte bezplatnou zkušební verzi na [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Stáhněte si a otestujte Aspose.Email pro .NET pomocí tohoto odkazu: [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

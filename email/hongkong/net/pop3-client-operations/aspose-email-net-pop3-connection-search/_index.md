@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線和搜尋 POP3 電子郵件
 
 **使用 Aspose.Email for .NET 掌握電子郵件管理：POP3 連線與搜尋綜合指南**
@@ -200,21 +195,18 @@ namespace EmailSearchExample
 準備好實施這些解決方案了嗎？不妨在下一個專案中嘗試一下，親眼見證效率的提升！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的程式庫，可簡化 .NET 應用程式中的電子郵件操作，提供連接到 POP3 伺服器和應用程式搜尋過濾器等功能。
-2. **我需要任何特殊設定才能使用 Aspose.Email 嗎？**
-   - 確保您擁有相容的 .NET 環境並且可以存取您的 POP3 伺服器憑證。
-3. **這個圖書館能處理大量的電子郵件嗎？**
-   - 是的，它是為在小型和企業環境中有效處理電子郵件操作而設計的。
-4. **使用 Aspose.Email 處理敏感資料有多安全？**
-   - 它支援安全連接（POP3S）並遵守安全和資料保護的最佳實踐。
-5. **我可以在哪裡找到更多資源或支援？**
-   - 訪問 [Aspose 文檔](https://docs.aspose.com/email/net/) 以及社區論壇以獲得進一步的幫助。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什麼是 Aspose.Email for .NET？**  
+一個強大的程式庫，可簡化 .NET 應用程式中的電子郵件操作，提供連接到 POP3 伺服器和應用程式搜尋過濾器等功能。
 
-{{< /blocks/products/pf/main-container >}}
+**我需要任何特殊設定才能使用 Aspose.Email 嗎？**  
+確保您擁有相容的 .NET 環境並且可以存取您的 POP3 伺服器憑證。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**這個圖書館能處理大量的電子郵件嗎？**  
+是的，它是為在小型和企業環境中有效處理電子郵件操作而設計的。
 
-{{< blocks/products/products-backtop-button >}}
+**使用 Aspose.Email 處理敏感資料有多安全？**  
+它支援安全連接（POP3S）並遵守安全和資料保護的最佳實踐。
+
+**我可以在哪裡找到更多資源或支援？**  
+訪問 [Aspose 文檔](https://docs.aspose.com/email/net/) 以及社區論壇以獲得進一步的幫助。

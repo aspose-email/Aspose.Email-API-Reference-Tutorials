@@ -64,10 +64,6 @@ url: /tr/java/attachments-handling/extract-inline-attachments-msg-files-java-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # msg dosyalarını java ile okuyun ve satır içi ekleri çıkarın
 
 ## Giriş
@@ -268,20 +264,12 @@ C: Aşağıda verilen resmi Aspose dokümantasyonuna bakın.
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-02  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4 (JDK 16)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [Aspose.Email for Java Kullanarak Outlook MSG Dosyalarını Yükleme ve Ayrıştırma: Kapsamlı Rehber](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Aspose.Email for Java Kullanarak msg dosyalarından ekleri çıkarma](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Aspose Email Java Master Msg Ekleri Ayrıştırma](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

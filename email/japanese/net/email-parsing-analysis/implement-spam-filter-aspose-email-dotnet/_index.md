@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用したベイジアンスパムフィルターの実装: ステップバイステップガイド
 
 ## 導入
@@ -221,11 +216,3 @@ Aspose.Email for .NET は、.NET 環境内での電子メールの処理およ�
 
 **Q5: スパム フィルター データベースはどのくらいの頻度で更新する必要がありますか?**
 定期的な更新により、フィルターは新しい種類のスパムに適応し、長期間にわたってその有効性を維持します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

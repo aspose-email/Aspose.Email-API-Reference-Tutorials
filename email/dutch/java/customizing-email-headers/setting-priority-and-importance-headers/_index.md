@@ -38,12 +38,6 @@ url: /nl/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe prioriteit- en belangrijkheidskoppen in te stellen met Aspose.Email
 
 ## Snelle antwoorden
@@ -157,11 +151,3 @@ A: Gebruik `mailMessage.getAttachments().add(new Attachment("filePath"))`. De bi
 - [Meesterlijk aanpassen van e‑mailheaders in Java met Aspose.Email: Een volledige gids](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Meesterlijk Aspose.Email Java: Aangepaste e‑mailheaders instellen en e‑mails verzenden via SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email voor Java: Uitgebreide gids voor het maken en verzenden van e‑mails via SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

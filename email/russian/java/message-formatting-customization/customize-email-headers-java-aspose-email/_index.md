@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как устанавливать и настраивать заголовки электронной почты с помощью Aspose.Email для Java. Это руководство охватывает настройку, методы кодирования и практические приложения."
-"title": "Мастер настройки заголовков электронной почты на Java с помощью Aspose.Email&#58; Полное руководство"
+"title": "Мастер настройки заголовков электронной почты на Java с помощью Aspose.Email: Полное руководство"
 "url": "/ru/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение настройки заголовков электронной почты в Java с использованием Aspose.Email
 
 ## Введение
@@ -166,11 +161,3 @@ message.addHeader("X-Custom-Header", "HeaderValue");
 - **Бесплатная пробная версия:** [Попробуйте Aspose Email бесплатно](https://releases.aspose.com/email/java/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

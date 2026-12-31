@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализация шаблонов электронной почты с помощью Aspose.Email
-
 
 ## Введение
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Существуют ли какие-либо рекомендации по разработке эффективных шаблонов электронных писем?
    - Да, существуют лучшие практики для дизайна шаблонов электронной почты, включая адаптивный дизайн, отказ от излишних изображений и оптимизацию для различных почтовых клиентов. Учитывайте это при создании шаблонов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

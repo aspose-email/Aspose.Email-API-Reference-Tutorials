@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment initialiser un client Exchange avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -156,20 +151,20 @@ Prêt à améliorer les fonctionnalités de messagerie de votre application ? C
 
 ## Section FAQ
 
-1. **Quelles sont les conditions préalables à l'utilisation d'Aspose.Email .NET ?**
-   - Vous avez besoin d’un environnement .NET compatible et d’informations d’identification d’accès à votre serveur Exchange.
+**Quelles sont les conditions préalables à l'utilisation d'Aspose.Email .NET ?**  
+Vous avez besoin d’un environnement .NET compatible et d’informations d’identification d’accès à votre serveur Exchange.
 
-2. **Comment gérer les problèmes d’authentification avec ExchangeClient ?**
-   - Assurez-vous d'avoir saisi les informations d'identification correctes et vérifiez s'il existe une restriction réseau empêchant l'accès.
+**Comment gérer les problèmes d’authentification avec ExchangeClient ?**  
+Assurez-vous d'avoir saisi les informations d'identification correctes et vérifiez s'il existe une restriction réseau empêchant l'accès.
 
-3. **Aspose.Email peut-il gérer les e-mails de différentes versions de serveurs Exchange ?**
-   - Oui, Aspose.Email prend en charge une large gamme de versions de serveur Microsoft Exchange.
+**Aspose.Email peut-il gérer les e-mails de différentes versions de serveurs Exchange ?**  
+Oui, Aspose.Email prend en charge une large gamme de versions de serveur Microsoft Exchange.
 
-4. **Est-il possible de filtrer les messages par des critères autres que l'ID ?**
-   - Bien que ce didacticiel se concentre sur les identifiants de message, Aspose.Email propose des méthodes supplémentaires pour filtrer par date, expéditeur, etc.
+**Est-il possible de filtrer les messages par des critères autres que l'ID ?**  
+Bien que ce didacticiel se concentre sur les identifiants de message, Aspose.Email propose des méthodes supplémentaires pour filtrer par date, expéditeur, etc.
 
-5. **Que dois-je faire si la méthode ListMessagesById ne renvoie aucun résultat ?**
-   - Vérifiez que l’ID du message est correct et vérifiez la validité de l’URI de la boîte de réception.
+**Que dois-je faire si la méthode ListMessagesById ne renvoie aucun résultat ?**  
+Vérifiez que l’ID du message est correct et vérifiez la validité de l’URI de la boîte de réception.
 
 ## Ressources
 
@@ -178,11 +173,3 @@ Prêt à améliorer les fonctionnalités de messagerie de votre application ? C
 - **Achat**: Envisagez d'acheter une licence pour accéder à toutes les fonctionnalités via [Achat](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**: Tester les fonctionnalités avec [Essai gratuit](https://releases.aspose.com/email/net/) ou obtenir un permis temporaire.
 - **Soutien**: Besoin d'aide ? Visitez le [Forum Aspose](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

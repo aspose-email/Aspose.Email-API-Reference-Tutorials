@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập ImapClient của Aspose.Email cho các hoạt động IMAP, cấu hình cài đặt và khôi phục email từ tệp PST một cách hiệu quả. Nâng cao khả năng quản lý email của bạn."
-"title": "Master Aspose.Email .NET&#58; Thiết lập ImapClient và khôi phục email từ tệp PST"
+"title": "Master Aspose.Email .NET: Thiết lập ImapClient và khôi phục email từ tệp PST"
 "url": "/vi/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Thiết lập ImapClient và khôi phục email từ tệp PST
 
 ## Giới thiệu
@@ -145,16 +140,21 @@ Bây giờ, bạn đã được trang bị đầy đủ để thiết lập mộ
 Sẵn sàng nâng cao kỹ năng tự động hóa email của bạn lên một tầm cao mới? Triển khai các giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi cài đặt máy chủ IMAP trong Aspose.Email cho .NET?**
-   - Cập nhật `Host`, `Username`, `Password`, Và `Port` tính chất của `ImapClient`.
-2. **Tôi có thể khôi phục email từ nhiều tệp PST cùng lúc không?**
-   - Có, lặp lại từng tệp PST bằng vòng lặp và áp dụng phương pháp khôi phục.
-3. **Tôi phải làm gì nếu kết nối tới máy chủ IMAP không thành công?**
-   - Kiểm tra kết nối mạng, xác minh thông tin đăng nhập và đảm bảo cài đặt máy chủ chính xác.
-4. **Có thể sử dụng Aspose.Email cho .NET trong môi trường đa luồng không?**
-   - Có, nhưng phải đảm bảo tính an toàn của luồng khi truy cập tài nguyên được chia sẻ.
-5. **Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả bằng Aspose.Email?**
-   - Sử dụng các phương pháp không đồng bộ và xử lý hàng loạt khi có thể để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+
+**Làm thế nào để thay đổi cài đặt máy chủ IMAP trong Aspose.Email cho .NET?**  
+Cập nhật `Host`, `Username`, `Password`, Và `Port` tính chất của `ImapClient`.
+
+**Tôi có thể khôi phục email từ nhiều tệp PST cùng lúc không?**  
+Có, lặp lại từng tệp PST bằng vòng lặp và áp dụng phương pháp khôi phục.
+
+**Tôi phải làm gì nếu kết nối tới máy chủ IMAP không thành công?**  
+Kiểm tra kết nối mạng, xác minh thông tin đăng nhập và đảm bảo cài đặt máy chủ chính xác.
+
+**Có thể sử dụng Aspose.Email cho .NET trong môi trường đa luồng không?**  
+Có, nhưng phải đảm bảo tính an toàn của luồng khi truy cập tài nguyên được chia sẻ.
+
+**Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả bằng Aspose.Email?**  
+Sử dụng các phương pháp không đồng bộ và xử lý hàng loạt khi có thể để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Email cho .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Sẵn sàng nâng cao kỹ năng tự động hóa email của bạn lên một 
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ngay](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

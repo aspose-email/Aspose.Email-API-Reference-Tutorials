@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan manajemen email dengan membuat dan memperbarui aturan kotak masuk Exchange menggunakan Aspose.Email untuk Java. Tingkatkan produktivitas dalam alur kerja digital Anda."
-"title": "Master Email Automation&#58; Buat dan Kelola Aturan Kotak Masuk Exchange dengan Aspose.Email untuk Java"
+"title": "Master Email Automation: Buat dan Kelola Aturan Kotak Masuk Exchange dengan Aspose.Email untuk Java"
 "url": "/id/java/smtp-client-operations/master-email-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi Email: Membuat dan Mengelola Aturan Kotak Masuk Exchange dengan Aspose.Email untuk Java
 
 Dalam lingkungan digital yang serba cepat saat ini, mengelola email secara efisien sangat penting untuk menjaga produktivitas. Mengotomatiskan penyortiran pesan masuk berdasarkan kriteria tertentu dapat menghemat waktu dan mengurangi risiko kehilangan komunikasi penting. Tutorial ini akan memandu Anda menggunakan Aspose.Email untuk Java untuk terhubung ke server Exchange dan mengelola aturan kotak masuk secara efektif.
@@ -201,12 +196,3 @@ A5: Gunakan blok try-catch di sekitar panggilan dan operasi jaringan yang mungki
 - **Pembelian:** Pelajari lebih lanjut tentang mendapatkan lisensi di [halaman pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis:** Uji fitur dengan uji coba gratis yang tersedia di [Halaman rilis Aspose](https://releases.aspose.com/email/java/).
 - **Lisensi Sementara:** Dapatkan lisensi sementara untuk akses fitur lengkap dari Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

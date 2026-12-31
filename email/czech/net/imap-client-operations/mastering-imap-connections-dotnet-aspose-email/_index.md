@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí připojení k serveru IMAP v .NET s Aspose.Email
 
 ## Zavedení
@@ -132,11 +127,3 @@ Zkuste implementovat toto řešení ve svém dalším projektu a zažijte snadno
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/email/net/)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí připojení k serveru IMAP v .NET s Aspose.Email. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

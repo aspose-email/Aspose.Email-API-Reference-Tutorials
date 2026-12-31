@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Мастер получения заголовков электронной почты с помощью Aspose.Email с использованием протокола POP3 в .NET. Это руководство представляет собой пошаговое руководство для разработчиков."
-"title": "Как извлечь заголовки электронной почты с помощью Aspose.Email и POP3 в .NET&#58; Подробное руководство"
+"title": "Как извлечь заголовки электронной почты с помощью Aspose.Email и POP3 в .NET: Подробное руководство"
 "url": "/ru/net/pop3-client-operations/aspose-email-net-retrieve-email-headers-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь заголовки электронной почты с помощью Aspose.Email и POP3 в .NET: подробное руководство
 
 ## Введение
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Инициализировать экземпляр Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

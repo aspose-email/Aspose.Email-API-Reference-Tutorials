@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Email ve EWS Kullanarak Kişileri Alma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -133,16 +128,20 @@ Projelerinizde bu uygulamayı deneyerek hemen harekete geçin!
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - EWS de dahil olmak üzere çeşitli protokoller aracılığıyla Exchange gibi e-posta sunucularıyla etkileşimi kolaylaştıran bir kütüphanedir.
-2. **Exchange sunucusuna bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizi iki kez kontrol edin ve sunucu URL'sinin doğru olduğundan emin olun.
-3. **Aspose.Email çevrimdışı çalışabilir mi?**
-   - Öncelikle çevrimiçi hizmetlerle etkileşime girse de, PST veya MSG formatları gibi yerel dosyaları çevrimdışı olarak da işleyebilirsiniz.
-4. **Aynı anda geri alabileceğim kişi sayısının bir sınırı var mı?**
-   - İletişim sınırları Exchange sunucunuzun yapılandırmasına bağlıdır; gerekirse sistem yöneticinize danışın.
-5. **Aspose.Email kullanarak bir kişinin bilgilerini nasıl güncellerim?**
-   - Kullanın `UpdateContact` Birinin özelliklerini değiştirdikten sonra yöntem `MapiContact`.
+**Aspose.Email for .NET nedir?**  
+EWS de dahil olmak üzere çeşitli protokoller aracılığıyla Exchange gibi e-posta sunucularıyla etkileşimi kolaylaştıran bir kütüphanedir.
+
+**Exchange sunucusuna bağlanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizi iki kez kontrol edin ve sunucu URL'sinin doğru olduğundan emin olun.
+
+**Aspose.Email çevrimdışı çalışabilir mi?**  
+Öncelikle çevrimiçi hizmetlerle etkileşime girse de, PST veya MSG formatları gibi yerel dosyaları çevrimdışı olarak da işleyebilirsiniz.
+
+**Aynı anda geri alabileceğim kişi sayısının bir sınırı var mı?**  
+İletişim sınırları Exchange sunucunuzun yapılandırmasına bağlıdır; gerekirse sistem yöneticinize danışın.
+
+**Aspose.Email kullanarak bir kişinin bilgilerini nasıl güncellerim?**  
+Kullanın `UpdateContact` Birinin özelliklerini değiştirdikten sonra yöntem `MapiContact`.
 
 ## Kaynaklar
 
@@ -152,11 +151,3 @@ Projelerinizde bu uygulamayı deneyerek hemen harekete geçin!
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

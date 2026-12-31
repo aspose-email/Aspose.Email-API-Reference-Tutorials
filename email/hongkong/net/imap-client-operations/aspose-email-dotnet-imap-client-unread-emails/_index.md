@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：透過 IMAP 有效取得未讀郵件
 
 ## 介紹
@@ -194,22 +189,14 @@ ImapQueryBuilder 用於過濾未讀電子郵件，確保您只處理尚未閱讀
 
 ## 常見問題部分
 
-1. **TLS 和 SSL 之間有什麼區別？**
-   - 兩者都是加密協定；但是，TLS 是 SSL 的更安全版本。
+**TLS 和 SSL 之間有什麼區別？**  
+兩者都是加密協定；但是，TLS 是 SSL 的更安全版本。
 
-2. **我可以將 Aspose.Email for .NET 與其他電子郵件協定（如 POP3）一起使用嗎？**
-   - 是的，Aspose.Email 支援各種協議，包括 POP3、SMTP 和 Exchange Web Services (EWS)。
+**我可以將 Aspose.Email for .NET 與其他電子郵件協定（如 POP3）一起使用嗎？**  
+是的，Aspose.Email 支援各種協議，包括 POP3、SMTP 和 Exchange Web Services (EWS)。
 
-3. **如何處理連接到 IMAP 伺服器時出現的錯誤？**
-   - 使用 try-catch 區塊來管理異常並實現與網路相關的問題的重試邏輯。
+**如何處理連接到 IMAP 伺服器時出現的錯誤？**  
+使用 try-catch 區塊來管理異常並實現與網路相關的問題的重試邏輯。
 
-4. **可以使用 Aspose.Email .NET 下載附件嗎？**
-   - 當然！您可以使用 Aspose.Email 的 API 取得並儲存電子郵件附件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**可以使用 Aspose.Email .NET 下載附件嗎？**  
+當然！您可以使用 Aspose.Email 的 API 取得並儲存電子郵件附件。

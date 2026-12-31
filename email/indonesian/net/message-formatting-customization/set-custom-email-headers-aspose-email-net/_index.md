@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengatur header email kustom seperti ReplyTo, From, CC, dan BCC menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan, konfigurasi, dan aplikasi praktis."
-"title": "Cara Mengatur Header Email Kustom Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Header Email Kustom Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Header Email Kustom Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -172,11 +167,3 @@ A: Tentu saja! Anda dapat menambahkan lampiran menggunakan `Attachments.Add()` m
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan ini, Anda akan siap menangani header email kustom menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

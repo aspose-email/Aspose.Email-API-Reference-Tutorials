@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować klienta IMAP z Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -146,20 +141,21 @@ Oto kilka przypadków użycia konfiguracji klienta IMAP z Aspose.Email:
 W tym przewodniku dowiedziałeś się, jak skonfigurować klienta IMAP przy użyciu Aspose.Email dla .NET i jak skutecznie wyświetlać wiadomości e-mail z ustawieniami strony. Te umiejętności są kluczowe w tworzeniu solidnych aplikacji do obsługi wiadomości e-mail. Aby lepiej poznać możliwości Aspose.Email, rozważ zagłębienie się w jego obszerną dokumentację lub poeksperymentowanie z różnymi konfiguracjami.
 
 ## Sekcja FAQ (H2)
-**1. Jak sobie radzić z przekroczeniem limitu czasu połączenia?**
-- Upewnij się, że adres serwera jest poprawny i sprawdź łączność sieciową.
 
-**2. Co się stanie, jeśli moje dane uwierzytelniające będą nieprawidłowe?**
-- Sprawdź dokładnie nazwę użytkownika i hasło, czy nie ma literówek.
+**1. Jak sobie radzić z przekroczeniem limitu czasu połączenia?**  
+Upewnij się, że adres serwera jest poprawny i sprawdź łączność sieciową.
 
-**3. Czy mogę używać protokołu IMAP na niestandardowych portach?**
-- Tak, ale upewnij się, że Twój dostawca poczty e-mail obsługuje tę funkcję.
+**2. Co się stanie, jeśli moje dane uwierzytelniające będą nieprawidłowe?**  
+Sprawdź dokładnie nazwę użytkownika i hasło, czy nie ma literówek.
 
-**4. Jak wdrożyć paginację w pobieraniu wiadomości e-mail?**
-- Używać `PageSettings` aby określić liczbę wiadomości pobieranych na stronę.
+**3. Czy mogę używać protokołu IMAP na niestandardowych portach?**  
+Tak, ale upewnij się, że Twój dostawca poczty e-mail obsługuje tę funkcję.
 
-**5. Jakie protokoły szyfrowania są obsługiwane przez Aspose.Email?**
-- Aspose.Email obsługuje protokół TLS/SSL zapewniający bezpieczną komunikację.
+**4. Jak wdrożyć paginację w pobieraniu wiadomości e-mail?**  
+Używać `PageSettings` aby określić liczbę wiadomości pobieranych na stronę.
+
+**5. Jakie protokoły szyfrowania są obsługiwane przez Aspose.Email?**  
+Aspose.Email obsługuje protokół TLS/SSL zapewniający bezpieczną komunikację.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose E-mail .NET](https://reference.aspose.com/email/net/)
@@ -168,11 +164,3 @@ W tym przewodniku dowiedziałeś się, jak skonfigurować klienta IMAP przy uży
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

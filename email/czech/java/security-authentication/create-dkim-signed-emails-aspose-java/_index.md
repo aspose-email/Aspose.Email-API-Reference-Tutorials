@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit e-maily podepsané DKIM pomocí Aspose.Email pro Javu: Komplexní průvodce
 
 V dnešní digitální době je zajištění pravosti e-mailů klíčové jak pro osobní, tak pro profesní komunikaci. Jednou z účinných metod ověření legitimity e-mailu je implementace DomainKeys Identified Mail (DKIM). Tato komplexní příručka vám ukáže, jak vytvářet a odesílat e-maily podepsané pomocí DKIM pomocí Aspose.Email pro Javu.
@@ -84,11 +79,4 @@ Vytvoření podpisu DKIM zahrnuje zadání domény a selektoru spolu s hlavička
 #### Vytvoření nového objektu DKIMSignatureInfo
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

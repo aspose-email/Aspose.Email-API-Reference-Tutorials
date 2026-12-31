@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Pengambilan Email .NET Menggunakan Aspose.Email dan Protokol POP3
 
 ## Perkenalan
@@ -152,11 +147,3 @@ A5: Gunakan kata sandi yang aman, koneksi SSL, dan selalu perbarui perpustakaan 
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah menerapkan solusi pengambilan email Anda hari ini dan manfaatkan sepenuhnya kekuatan Aspose.Email dalam proyek .NET Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

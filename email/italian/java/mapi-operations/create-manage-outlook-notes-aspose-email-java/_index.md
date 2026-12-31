@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come creare e gestire note di Outlook utilizzando Aspose.Email per Java. Questa guida illustra la configurazione, la creazione di note MAPI, il loro salvataggio in formato MSG e la lettura di note esistenti."
-"title": "Come creare e gestire note di Outlook con Aspose.Email per Java&#58; una guida completa"
+"title": "Come creare e gestire note di Outlook con Aspose.Email per Java: una guida completa"
 "url": "/it/java/mapi-operations/create-manage-outlook-notes-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea e gestisci note di Outlook utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -170,20 +165,20 @@ A questo punto, dovresti avere una solida conoscenza di come creare e leggere le
 
 ## Sezione FAQ
 
-1. **Che cosa è una nota MAPI?**
-   - Una nota MAPI è un tipo di messaggio utilizzato in Microsoft Outlook per archiviare note con formattazione di testo avanzata.
+**Che cosa è una nota MAPI?**  
+Una nota MAPI è un tipo di messaggio utilizzato in Microsoft Outlook per archiviare note con formattazione di testo avanzata.
 
-2. **Come gestisco le eccezioni quando salvo una nota?**
-   - Utilizzare blocchi try-catch per gestire potenziali IOException durante le operazioni sui file.
+**Come gestisco le eccezioni quando salvo una nota?**  
+Utilizzare blocchi try-catch per gestire potenziali IOException durante le operazioni sui file.
 
-3. **Posso personalizzare ulteriormente l'aspetto delle mie note?**
-   - Sì, esplora ulteriori proprietà e metodi disponibili in `MapiNote` per la personalizzazione.
+**Posso personalizzare ulteriormente l'aspetto delle mie note?**  
+Sì, esplora ulteriori proprietà e metodi disponibili in `MapiNote` per la personalizzazione.
 
-4. **Quali sono alcuni problemi comuni con l'integrazione di Aspose.Email?**
-   - Assicurati che tutte le dipendenze siano configurate correttamente nel percorso di build per evitare errori di runtime.
+**Quali sono alcuni problemi comuni con l'integrazione di Aspose.Email?**  
+Assicurati che tutte le dipendenze siano configurate correttamente nel percorso di build per evitare errori di runtime.
 
-5. **Come posso ottenere supporto se riscontro dei problemi?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/email/10) per ricevere supporto dalla community o contattare il servizio clienti.
+**Come posso ottenere supporto se riscontro dei problemi?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/email/10) per ricevere supporto dalla community o contattare il servizio clienti.
 
 ## Risorse
 
@@ -193,11 +188,3 @@ A questo punto, dovresti avere una solida conoscenza di come creare e leggere le
 - **Prova gratuita**Scarica e prova la libreria senza limitazioni da [Prove gratuite di Aspose](https://releases.aspose.com/email/java/)
 - **Licenza temporanea**: Richiedi una licenza temporanea su [Pagina delle licenze di Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Partecipa alle discussioni o chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

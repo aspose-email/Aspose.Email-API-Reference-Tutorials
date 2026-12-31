@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Leer IMAP-bewerkingen in Java met Aspose.Email
 
 ## Invoering
@@ -203,13 +198,6 @@ Door deze IMAP-functionaliteiten onder de knie te krijgen met Aspose.Email voor 
 Probeer deze oplossingen vandaag nog te implementeren om de e-mailbeheermogelijkheden van uw applicatie te verbeteren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email?**
-   - Een bibliotheek die uitgebreide functies voor e-mailmanipulatie en -beheer biedt, inclusief IMAP-bewerkingen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Wat is Aspose.Email?**  
+Een bibliotheek die uitgebreide functies voor e-mailmanipulatie en -beheer biedt, inclusief IMAP-bewerkingen.

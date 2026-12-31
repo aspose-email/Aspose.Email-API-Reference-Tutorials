@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Outlook-agendagebeurtenis met herinnering maken en opslaan met Aspose.Email voor .NET
 
 ## Invoering
@@ -146,16 +141,21 @@ U zou nu een gedegen kennis moeten hebben van het maken van Outlook Agenda-evene
 Klaar om je vaardigheden in agendabeheer naar een hoger niveau te tillen? Probeer deze oplossing eens in je projecten!
 
 ## FAQ-sectie
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email .NET?**
-   - U hebt een .NET-omgeving (bijvoorbeeld Visual Studio) en toegang tot de Aspose.Email-bibliotheek nodig.
-2. **Hoe ga ik om met fouten bij het instellen van herinneringen?**
-   - Zorg ervoor dat de invoergegevens geldig zijn, met name datums en tijden, om veelvoorkomende fouten te voorkomen.
-3. **Kan ik op deze manier terugkerende evenementen creëren?**
-   - Ja, door het aanpassen van de `Appointment` objecteigenschappen voordat u het naar een converteert `MapiMessage`.
-4. **Is het mogelijk om deze functionaliteit in een bestaande applicatie te integreren?**
-   - Absoluut! Aspose.Email kan worden geïntegreerd met diverse .NET-applicaties.
-5. **Wat moet ik doen als ik problemen heb met de licentie?**
-   - Raadpleeg de officiële Aspose-website voor hulp bij het verkrijgen van licenties en het oplossen van problemen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email .NET?**  
+U hebt een .NET-omgeving (bijvoorbeeld Visual Studio) en toegang tot de Aspose.Email-bibliotheek nodig.
+
+**Hoe ga ik om met fouten bij het instellen van herinneringen?**  
+Zorg ervoor dat de invoergegevens geldig zijn, met name datums en tijden, om veelvoorkomende fouten te voorkomen.
+
+**Kan ik op deze manier terugkerende evenementen creëren?**  
+Ja, door het aanpassen van de `Appointment` objecteigenschappen voordat u het naar een converteert `MapiMessage`.
+
+**Is het mogelijk om deze functionaliteit in een bestaande applicatie te integreren?**  
+Absoluut! Aspose.Email kan worden geïntegreerd met diverse .NET-applicaties.
+
+**Wat moet ik doen als ik problemen heb met de licentie?**  
+Raadpleeg de officiële Aspose-website voor hulp bij het verkrijgen van licenties en het oplossen van problemen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -166,11 +166,3 @@ Klaar om je vaardigheden in agendabeheer naar een hoger niveau te tillen? Probee
 - [Steun](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog aan uw reis naar efficiënt agendabeheer met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

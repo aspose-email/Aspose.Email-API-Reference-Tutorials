@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用した Exchange Server のタスク管理の習得
 
 今日のめまぐるしく変化するビジネス環境において、生産性を維持し目標達成するには、効率的なタスク管理が不可欠です。Microsoft Exchangeなどのメールサーバーとプログラムで連携する機能を活用することで、タスク管理能力を大幅に強化できます。このチュートリアルでは、強力なAspose.Email Javaライブラリを使用して、Exchangeクライアントインスタンスの作成、タスクのタイムゾーンの設定、特定のステータスに基づくタスクの取得などを行う方法を説明します。これらの機能を活用することで、ワークフローをシームレスに自動化できます。
@@ -194,16 +189,8 @@ Aspose.Email for Java を使用する場合は、最適なパフォーマンス�
 
 ## FAQセクション
 
-1. **Aspose.Email Java とは何ですか?**  
-   Aspose.Email for Java は、Java を使用して Microsoft Exchange サーバーとの電子メール通信を容易にするライブラリです。
+**Aspose.Email Java とは何ですか?**  
+Aspose.Email for Java は、Java を使用して Microsoft Exchange サーバーとの電子メール通信を容易にするライブラリです。
 
-2. **プロジェクトで Aspose.Email を設定するにはどうすればよいですか?**  
-   Mavenの依存関係を `pom.xml` 上記の説明に従って環境を構成します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**プロジェクトで Aspose.Email を設定するにはどうすればよいですか?**  
+Mavenの依存関係を `pom.xml` 上記の説明に従って環境を構成します。

@@ -68,15 +68,6 @@ url: /ko/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Aspose.Email for Java를 사용한 반송 상태 확인 방법
 
 ## 소개
@@ -165,22 +156,22 @@ license.setLicense("path_to_your_license.lic");
 
 **단계별 진행:**
 1. **필요한 클래스 가져오기** – 필요한 Aspose.Email 네임스페이스를 스코프에 포함합니다.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **이메일 메시지 파일 로드** – 파일 경로를 지정하고 `MailMessage.load()`를 호출합니다.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **반송 상태 확인** – `mailMessage.checkBounced()`를 호출합니다; 결과가 `null`이 아니면 이메일이 반송된 것입니다.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **반송 속성 접근** – 반환된 객체에서 `isBounced`, `action`, `recipient` 등을 읽어냅니다.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -293,17 +284,8 @@ A: 네, Aspose.Email은 플랫폼에 구애받지 않으며 Java 16+가 설치
 **테스트 환경:** Aspose.Email for Java 24.12  
 **작성자:** Aspose  
 
-
-
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java로 이메일 메시지 로드하기: 단계별 가이드](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Aspose.Email Java용 이메일 파싱 및 분석 튜토리얼](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP 설정: 개발자를 위한 보안 구성 및 사용 가이드](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

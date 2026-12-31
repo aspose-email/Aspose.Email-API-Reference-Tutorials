@@ -38,12 +38,6 @@ url: /de/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Prioritäts‑ und Wichtigkeits‑Header mit Aspose.Email festlegt
 
 In diesem umfassenden Tutorial lernen Sie, **Sie lernen, wie man Priorität festlegt** und Wichtigkeits‑Header in Ihren Java‑E‑Mail‑Nachrichten mit Aspose.Email. Egal, ob Sie **E‑Mails mit hoher Priorität senden** für zeitkritische Geschäftsangebote oder einfach eine Nachricht als wichtig markieren wollen, die nachstehenden Schritte führen Sie durch den gesamten Prozess – von der Projektkonfiguration bis zum Versand der finalen Nachricht.
@@ -159,12 +153,3 @@ A: Verwenden Sie `mailMessage.getAttachments().add(new Attachment("filePath"))`.
 - [Meisterhafte Anpassung von E‑Mail‑Headern in Java mit Aspose.Email: Ein vollständiger Leitfaden](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Meisterung von Aspose.Email Java: Benutzerdefinierte E‑Mail‑Header setzen und E‑Mails per SMTP senden](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email für Java: Umfassender Leitfaden zum Erstellen und Senden von E‑Mails via SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak zabezpečit své e-maily šifrováním a dešifrováním pomocí Aspose.Email pro .NET a zajistit tak důvěrnost v digitální komunikaci."
-"title": "Zabezpečení e-mailů&#58; Šifrování a dešifrování e-mailů pomocí Aspose.Email pro .NET"
+"title": "Zabezpečení e-mailů: Šifrování a dešifrování e-mailů pomocí Aspose.Email pro .NET"
 "url": "/cs/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zabezpečení e-mailu: Šifrování a dešifrování e-mailů pomocí Aspose.Email .NET
 
 ## Zvládnutí zabezpečení e-mailů: Komplexní průvodce šifrováním a dešifrováním e-mailů pomocí Aspose.Email pro .NET
@@ -177,11 +172,3 @@ Nyní byste měli mít důkladné znalosti o tom, jak načítat, šifrovat a de�
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto průvodce si můžete zajistit, aby vaše e-mailová komunikace zůstala bezpečná a splňovala nejvyšší standardy ochrany dat. Začněte šifrovat a dešifrovat hned teď, abyste ochránili svou digitální korespondenci!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

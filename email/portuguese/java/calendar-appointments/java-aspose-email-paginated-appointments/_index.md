@@ -88,11 +88,6 @@ url: /pt/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como paginar compromissos em Java com Aspose.Email
 
 ## Introdução
@@ -353,11 +348,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Paginar subpastas do Exchange usando Aspose.Email Java: Um guia eficiente](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Gerenciar compromissos do Exchange com Aspose.Email para Java: Um guia abrangente](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Criar calendário Exchange Java com Aspose.Email – Um guia completo](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

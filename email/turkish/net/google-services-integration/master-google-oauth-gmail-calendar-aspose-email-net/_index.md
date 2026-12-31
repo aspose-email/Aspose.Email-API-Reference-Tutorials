@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Google OAuth ve Gmail Takvim Entegrasyonuna Hakim Olma
 
 ## giriiş
@@ -157,20 +152,21 @@ Google OAuth kimlik doğrulamasını nasıl uygulayacağınızı ve Aspose.Email
 **Sonraki Adımlar**: Aspose.Email'in diğer işlevlerini keşfedin veya Microsoft Outlook veya özel CRM çözümleri gibi sistemlerle entegre edin.
 
 ## SSS Bölümü
-1. **OAuth'da erişim token'ları ile yenileme token'ları arasındaki fark nedir?**
-   - Erişim belirteçleri API istekleri için kullanılırken, yenileme belirteçleri kullanıcı müdahalesi olmadan süresi dolan erişim belirteçlerini yeniler.
 
-2. **Aspose.Email'i Gmail dışındaki e-postaları yönetmek için kullanabilir miyim?**
-   - Evet, Outlook, Yahoo Mail ve daha fazlası gibi çeşitli e-posta servislerini destekler.
+**OAuth'da erişim token'ları ile yenileme token'ları arasındaki fark nedir?**  
+Erişim belirteçleri API istekleri için kullanılırken, yenileme belirteçleri kullanıcı müdahalesi olmadan süresi dolan erişim belirteçlerini yeniler.
 
-3. **Google API'lerinde OAuth hatalarını nasıl hallederim?**
-   - Kimlik bilgilerinizin geçerli olduğundan ve Google Developer Console'da gerekli izinlerin etkinleştirildiğinden emin olun.
+**Aspose.Email'i Gmail dışındaki e-postaları yönetmek için kullanabilir miyim?**  
+Evet, Outlook, Yahoo Mail ve daha fazlası gibi çeşitli e-posta servislerini destekler.
 
-4. **Aspose.Email'de performans sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Performans Hususları bölümünde anlatıldığı gibi API kullanımını optimize edin ve kaynakları verimli bir şekilde yönetin.
+**Google API'lerinde OAuth hatalarını nasıl hallederim?**  
+Kimlik bilgilerinizin geçerli olduğundan ve Google Developer Console'da gerekli izinlerin etkinleştirildiğinden emin olun.
 
-5. **Aspose.Email kullanarak tekrarlayan randevular planlamak mümkün mü?**
-   - Evet, randevu nesnesi oluştururken yineleme kurallarını tanımlayın.
+**Aspose.Email'de performans sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Performans Hususları bölümünde anlatıldığı gibi API kullanımını optimize edin ve kaynakları verimli bir şekilde yönetin.
+
+**Aspose.Email kullanarak tekrarlayan randevular planlamak mümkün mü?**  
+Evet, randevu nesnesi oluştururken yineleme kurallarını tanımlayın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -181,11 +177,3 @@ Google OAuth kimlik doğrulamasını nasıl uygulayacağınızı ve Aspose.Email
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 E-posta ve takvim işlemlerinizi kolaylaştırmak için bugün Aspose.Email for .NET ile yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

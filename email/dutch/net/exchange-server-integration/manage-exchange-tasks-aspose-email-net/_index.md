@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u taken op een Exchange-server beheert met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, het filteren van taken en het verwijderen ervan."
-"title": "Exchange-taken beheren met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Exchange-taken beheren met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor het beheren van Exchange-taken met Aspose.Email voor .NET
 
 ## Invoering
@@ -145,16 +140,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Exchange-taken efficiënt 
 Overweeg de geavanceerdere functies van Aspose.Email te verkennen of integreer het met andere bedrijfsoplossingen om uw mogelijkheden verder uit te breiden.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Installeer via NuGet met behulp van de eerder gegeven opdrachten.
-2. **Kan ik Aspose.Email gebruiken met andere e-maildiensten?**
-   - Ja, het ondersteunt meerdere protocollen, waaronder IMAP, POP3 en SMTP.
-3. **Wat zijn enkele veelvoorkomende problemen bij het verwijderen van taken?**
-   - Zorg dat u de juiste machtigingen hebt en controleer de serverconnectiviteit.
-4. **Is er een manier om taken te filteren op datumbereik?**
-   - Gebruik extra filtervoorwaarden in de `FilterAndDeleteTasks` methode voor datumcriteria.
-5. **Hoe kan ik grote hoeveelheden taken efficiënt afhandelen?**
-   - Optimaliseer uw code voor batchverwerking en overweeg paginering voor het ophalen van taken.
+
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Installeer via NuGet met behulp van de eerder gegeven opdrachten.
+
+**Kan ik Aspose.Email gebruiken met andere e-maildiensten?**  
+Ja, het ondersteunt meerdere protocollen, waaronder IMAP, POP3 en SMTP.
+
+**Wat zijn enkele veelvoorkomende problemen bij het verwijderen van taken?**  
+Zorg dat u de juiste machtigingen hebt en controleer de serverconnectiviteit.
+
+**Is er een manier om taken te filteren op datumbereik?**  
+Gebruik extra filtervoorwaarden in de `FilterAndDeleteTasks` methode voor datumcriteria.
+
+**Hoe kan ik grote hoeveelheden taken efficiënt afhandelen?**  
+Optimaliseer uw code voor batchverwerking en overweeg paginering voor het ophalen van taken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Overweeg de geavanceerdere functies van Aspose.Email te verkennen of integreer h
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog aan uw reis naar het beheersen van Exchange-taakbeheer met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

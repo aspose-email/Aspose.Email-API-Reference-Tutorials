@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 효율적으로 작업을 관리하는 방법을 알아보세요. 이 튜토리얼에서는 MapiTask 생성, 시간대별 날짜 조정, 무제한 월별 반복 설정 방법을 다룹니다."
-"title": ".NET에서 마스터 작업 관리하기&#58; Aspose.Email을 사용하여 월별 반복 기능을 갖춘 MapiTask 만들기"
+"title": ".NET에서 마스터 작업 관리하기: Aspose.Email을 사용하여 월별 반복 기능을 갖춘 MapiTask 만들기"
 "url": "/ko/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서의 마스터 작업 관리: Aspose.Email을 사용하여 월별 반복 기능을 갖춘 MapiTask 만들기
 
 ## 소개
@@ -167,16 +162,20 @@ public class Feature2
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 작업 생성 및 일정 예약 등 이메일 관련 기능을 제공하는 라이브러리입니다.
-2. **작업을 생성할 때 시간대 차이를 어떻게 처리하나요?**
-   - 사용 `TimeZone.CurrentTimeZone.GetUtcOffset` 로컬 시스템 설정에 따라 날짜를 조정합니다.
-3. **Aspose.Email을 사용하여 다양한 반복 패턴을 설정할 수 있나요?**
-   - 네, 매월 반복 외에도 매일이나 매년 패턴을 구성할 수도 있습니다.
-4. **Aspose.Email의 라이선싱 옵션은 무엇입니까?**
-   - 무료 체험판을 시작하거나, 임시 라이선스를 요청하거나, 장기 사용을 위한 구독을 구매하세요.
-5. **작업 생성과 관련된 일반적인 문제는 어떻게 해결하나요?**
-   - 시간대 설정과 반복 매개변수를 확인하여 작업이 예상대로 작동하는지 확인하세요.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 작업 생성 및 일정 예약 등 이메일 관련 기능을 제공하는 라이브러리입니다.
+
+**작업을 생성할 때 시간대 차이를 어떻게 처리하나요?**  
+사용 `TimeZone.CurrentTimeZone.GetUtcOffset` 로컬 시스템 설정에 따라 날짜를 조정합니다.
+
+**Aspose.Email을 사용하여 다양한 반복 패턴을 설정할 수 있나요?**  
+네, 매월 반복 외에도 매일이나 매년 패턴을 구성할 수도 있습니다.
+
+**Aspose.Email의 라이선싱 옵션은 무엇입니까?**  
+무료 체험판을 시작하거나, 임시 라이선스를 요청하거나, 장기 사용을 위한 구독을 구매하세요.
+
+**작업 생성과 관련된 일반적인 문제는 어떻게 해결하나요?**  
+시간대 설정과 반복 매개변수를 확인하여 작업이 예상대로 작동하는지 확인하세요.
 
 ## 자원
 
@@ -187,11 +186,3 @@ public class Feature2
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 프로젝트에 통합하면 작업 관리 프로세스를 효율적으로 간소화할 수 있습니다. 지금 바로 이 기능들을 구현하여 그 효과를 직접 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

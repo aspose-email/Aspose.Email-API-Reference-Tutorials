@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und verwalten Sie Outlook-PST-Dateien mit Aspose.Email für .NET
 
 ## Einführung
@@ -158,20 +153,20 @@ Mit dieser Anleitung verfügen Sie nun über die Tools zum Erstellen, Bearbeiten
 
 ## FAQ-Bereich
 
-1. **Was ist eine PST-Datei?**
-   - Eine PST-Datei ist die persönliche Speichertabelle von Microsoft Outlook, die zum Speichern von Kopien von Nachrichten, Kalenderereignissen und anderen Elementen verwendet wird.
+**Was ist eine PST-Datei?**  
+Eine PST-Datei ist die persönliche Speichertabelle von Microsoft Outlook, die zum Speichern von Kopien von Nachrichten, Kalenderereignissen und anderen Elementen verwendet wird.
 
-2. **Wie kann ich mit Aspose.Email große PST-Dateien effizient verarbeiten?**
-   - Erwägen Sie die Verwendung von Stapelverarbeitung und effizienten Datenstrukturen, um die Leistung zu optimieren.
+**Wie kann ich mit Aspose.Email große PST-Dateien effizient verarbeiten?**  
+Erwägen Sie die Verwendung von Stapelverarbeitung und effizienten Datenstrukturen, um die Leistung zu optimieren.
 
-3. **Kann ich in der PST-Datei E-Mails Anhänge hinzufügen?**
-   - Ja, Sie können `MapiMessage` Methoden zum Einfügen von Anhängen beim Hinzufügen von Nachrichten.
+**Kann ich in der PST-Datei E-Mails Anhänge hinzufügen?**  
+Ja, Sie können `MapiMessage` Methoden zum Einfügen von Anhängen beim Hinzufügen von Nachrichten.
 
-4. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   - Testen Sie weiter mit einer eingeschränkten kostenlosen Testversion und erwägen Sie den Kauf einer erweiterten Lizenz für unterbrechungsfreien Zugriff.
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Testen Sie weiter mit einer eingeschränkten kostenlosen Testversion und erwägen Sie den Kauf einer erweiterten Lizenz für unterbrechungsfreien Zugriff.
 
-5. **Wie migriere ich Daten von einer PST-Datei in eine andere?**
-   - Laden Sie sowohl Quell- als auch Ziel-PST-Dateien und übertragen Sie dann Elemente mit den API-Methoden von Aspose.Email.
+**Wie migriere ich Daten von einer PST-Datei in eine andere?**  
+Laden Sie sowohl Quell- als auch Ziel-PST-Dateien und übertragen Sie dann Elemente mit den API-Methoden von Aspose.Email.
 
 ## Ressourcen
 
@@ -183,11 +178,3 @@ Mit dieser Anleitung verfügen Sie nun über die Tools zum Erstellen, Bearbeiten
 - **Support-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um mit Aspose.Email für .NET PST-Dateien zu erstellen und zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

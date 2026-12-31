@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να παρακάμψετε μη έγκυρα πιστοποιητικά SSL στο .NET με το Aspose.Email
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Η εφαρμογή αυτής της λύσης με το Aspose.Email για .NET μπορεί να βελτιώσει σημαντικά τη διαδικασία ανάπτυξης, επιτρέποντάς σας να επικεντρωθείτε στη δημιουργία ισχυρών εφαρμογών χωρίς διακοπές από πιστοποιητικά SSL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

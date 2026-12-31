@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et envoyer des messages avec des options de vote à l'aide d'Aspose.Email pour .NET
 
 Bienvenue dans ce guide complet sur l'utilisation de la bibliothèque Aspose.Email pour .NET pour créer et envoyer des e-mails avec options de vote. Dans le contexte économique dynamique d'aujourd'hui, recueillir efficacement les retours est crucial. Qu'il s'agisse de mener une enquête ou de solliciter l'approbation de votre équipe, l'intégration de boutons de vote dans vos e-mails peut simplifier les processus décisionnels.
@@ -149,11 +144,3 @@ Vous savez maintenant comment créer et envoyer des e-mails avec options de vote
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

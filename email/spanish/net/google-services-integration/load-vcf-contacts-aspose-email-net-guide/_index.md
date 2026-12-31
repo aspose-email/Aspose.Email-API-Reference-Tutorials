@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a cargar y administrar eficientemente contactos VCF con Aspose.Email para .NET. Esta guía abarca la configuración, la codificación, la integración y la optimización del rendimiento."
-"title": "Cargar contactos VCF con Aspose.Email para .NET&#58; Guía paso a paso para la integración de Google Services"
+"title": "Cargar contactos VCF con Aspose.Email para .NET: Guía paso a paso para la integración de Google Services"
 "url": "/es/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar contactos VCF con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -152,11 +147,3 @@ Asegúrese de que la ruta y la codificación del archivo sean correctas. Consult
 - **Prueba gratuita**Pruebe las funciones con una prueba gratuita disponible [aquí](https://releases.aspose.com/email/net/).
 - **Licencia temporal**:Solicitar una licencia temporal para acceso extendido [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**Únase a la comunidad y busque ayuda en [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

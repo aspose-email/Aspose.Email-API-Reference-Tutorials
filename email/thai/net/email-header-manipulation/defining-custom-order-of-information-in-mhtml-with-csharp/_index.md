@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดลำดับข้อมูลแบบกำหนดเองใน MHTML ด้วย C#
-
 
 ในแวดวงการจัดการอีเมล ความสามารถในการปรับแต่งลำดับข้อมูลในอีเมล MHTML ถือเป็นฟีเจอร์ที่มีประโยชน์ Aspose.Email สำหรับ .NET นำเสนอโซลูชันที่มีประสิทธิภาพสำหรับการบรรลุสิ่งนี้ ในบทความนี้ เราจะแนะนำคุณตลอดขั้นตอนต่างๆ
 
@@ -88,12 +81,3 @@ eml.Save(dataDir + "CustomOrderOfInformationInMHTML_3.mhtml", opt);
 ### 5. ฉันสามารถค้นหาทรัพยากรเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Email สำหรับ .NET ได้จากที่ใด
 
 - คุณสามารถเข้าถึงเอกสารประกอบ ตัวอย่างโค้ด และการสนับสนุนที่ครอบคลุมได้ [เอกสารประกอบ API ของ Aspose.Email สำหรับ .NET](https://reference-aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

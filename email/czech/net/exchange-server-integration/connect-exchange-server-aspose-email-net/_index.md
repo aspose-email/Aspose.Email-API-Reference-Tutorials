@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Připojení k Exchange Serveru a vyhledávání konverzací pomocí Aspose.Email .NET: Podrobný návod
 
 ## Zavedení
@@ -173,11 +168,3 @@ Doporučujeme vám vyzkoušet implementaci tohoto řešení ve vašich projektec
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/email/net/)
 - [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

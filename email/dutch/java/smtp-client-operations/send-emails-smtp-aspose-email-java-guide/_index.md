@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mails kunt versturen via SMTP met Aspose.Email voor Java. Deze handleiding behandelt de installatie, configuratie en het veilig versturen van e-mails."
-"title": "E-mails verzenden via SMTP met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "E-mails verzenden via SMTP met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden via SMTP met Aspose.Email voor Java
 
 ## Invoering
@@ -155,16 +150,20 @@ Om de volgende stap te zetten, kunt u meer functies verkennen die Aspose.Email v
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik bijlagen in e-mails met Aspose.Email?**
-   - Gebruik `MailMessage`'S `addAttachment()` Methode om bestanden in uw e-mail op te nemen.
-2. **Kan ik OAuth 2.0 gebruiken voor authenticatie in plaats van een wachtwoord?**
-   - Ja, configureer de SMTP-client met OAuth-referenties volgens de richtlijnen van Gmail.
-3. **Wat zijn veelvoorkomende fouten bij het verzenden van e-mails via Aspose.Email?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste serverinstellingen en problemen met de netwerkconnectiviteit.
-4. **Is het mogelijk om e-mails in HTML-formaat te versturen?**
-   - Set `message.isBodyHtml(true);` om HTML-inhoud in de hoofdtekst van uw e-mail in te schakelen.
-5. **Hoe kan ik grote hoeveelheden e-mails efficiënt verwerken?**
-   - Overweeg een wachtrijsysteem te implementeren en e-mails asynchroon te versturen.
+**Hoe verwerk ik bijlagen in e-mails met Aspose.Email?**  
+Gebruik `MailMessage`'S `addAttachment()` Methode om bestanden in uw e-mail op te nemen.
+
+**Kan ik OAuth 2.0 gebruiken voor authenticatie in plaats van een wachtwoord?**  
+Ja, configureer de SMTP-client met OAuth-referenties volgens de richtlijnen van Gmail.
+
+**Wat zijn veelvoorkomende fouten bij het verzenden van e-mails via Aspose.Email?**  
+Veelvoorkomende problemen zijn onder meer onjuiste serverinstellingen en problemen met de netwerkconnectiviteit.
+
+**Is het mogelijk om e-mails in HTML-formaat te versturen?**  
+Set `message.isBodyHtml(true);` om HTML-inhoud in de hoofdtekst van uw e-mail in te schakelen.
+
+**Hoe kan ik grote hoeveelheden e-mails efficiënt verwerken?**  
+Overweeg een wachtrijsysteem te implementeren en e-mails asynchroon te versturen.
 
 ## Bronnen
 
@@ -174,11 +173,3 @@ Om de volgende stap te zetten, kunt u meer functies verkennen die Aspose.Email v
 - [Gratis proefversie downloaden](https://releases.aspose.com/email/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET のマスター: Exchange Server の会話の接続と管理
 
 ## 導入
@@ -140,16 +135,20 @@ Exchange の会話を接続および管理すると役立つ実際のシナリ�
 
 ## FAQセクション
 
-1. **認証エラーをどのように処理すればよいですか?**
-   - 資格情報が正しいことを確認し、ネットワークの問題がないか確認してください。
-2. **この方法を使用して Office 365 に接続できますか?**
-   - はい、Microsoft の Office 365 Exchange Online への接続にも同じ方法が使えます。
-3. **会話を日付でフィルタリングすることは可能ですか?**
-   - Aspose.Email の API メソッドを使用して追加のフィルターを実装します。
-4. **無料試用ライセンスにはどのような制限がありますか?**
-   - 無料トライアルには通常、機能制限があり、一定期間後に期限が切れる場合があります。
-5. **大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**
-   - ページ区切りとバッチ処理を使用して、リソースの使用量を効率的に管理します。
+**認証エラーをどのように処理すればよいですか?**  
+資格情報が正しいことを確認し、ネットワークの問題がないか確認してください。
+
+**この方法を使用して Office 365 に接続できますか?**  
+はい、Microsoft の Office 365 Exchange Online への接続にも同じ方法が使えます。
+
+**会話を日付でフィルタリングすることは可能ですか?**  
+Aspose.Email の API メソッドを使用して追加のフィルターを実装します。
+
+**無料試用ライセンスにはどのような制限がありますか?**  
+無料トライアルには通常、機能制限があり、一定期間後に期限が切れる場合があります。
+
+**大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**  
+ページ区切りとバッチ処理を使用して、リソースの使用量を効率的に管理します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -160,11 +159,3 @@ Exchange の会話を接続および管理すると役立つ実際のシナリ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルでは、Aspose.Email for .NET を使用してメール管理プロセスを強化できるようになりました。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

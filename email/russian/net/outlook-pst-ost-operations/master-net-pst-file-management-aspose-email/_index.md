@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать, управлять и искать файлы PST с помощью Aspose.Email для .NET. Автоматизируйте рабочие процессы электронной почты без проблем."
-"title": "Мастер управления файлами .NET PST с помощью Aspose.Email&#58; Полное руководство"
+"title": "Мастер управления файлами .NET PST с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/outlook-pst-ost-operations/master-net-pst-file-management-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер управления файлами .NET PST с помощью Aspose.Email
 
 ## Введение
@@ -90,11 +85,4 @@ if (File.Exists(pstFilePath))
 using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, FileFormatVersion.Unicode))
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

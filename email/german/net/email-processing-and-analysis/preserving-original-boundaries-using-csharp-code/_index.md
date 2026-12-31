@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beibehalten ursprünglicher Grenzen mit C#-Code
-
 
 ## Einführung in die Erhaltung ursprünglicher Grenzen
 
@@ -115,11 +108,3 @@ Sie können die Aspose.Email-Bibliothek verwenden, um Bildanhänge zu laden und 
 ### Wo finde ich weitere Informationen zu Aspose.Email für .NET?
 
 Ausführliche Dokumentationen und Beispiele finden Sie auf der [Aspose.Email-Dokumentation](https://reference.aspose.com/email/net/) Seite.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

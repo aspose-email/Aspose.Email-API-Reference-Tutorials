@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 在 PST 檔案之間傳輸訊息
 
 ## 介紹
@@ -169,16 +164,21 @@ public class PSTIntegration {
 我們鼓勵您在專案中實施此解決方案並探索 Aspose.Email for Java 的更多可能性！
 
 ## 常見問題部分
-1. **我可以在不同機器上的 PST 檔案之間傳輸訊息嗎？**
-   - 是的，只要可以從應用程式環境存取 PST 檔案。
-2. **訊息傳輸失敗怎麼辦？**
-   - 檢查程式碼中的錯誤並確保來源訊息未損壞。
-3. **如何有效處理大型 PST 檔案？**
-   - 使用批次並密切監視記憶體使用情況以防止資源耗盡。
-4. **傳輸訊息之前可以過濾訊息嗎？**
-   - 是的，實作自訂邏輯以根據日期或寄件者等條件過濾訊息。
-5. **我可以在商業應用程式中使用 Aspose.Email for Java 嗎？**
-   - 當然可以，但請確保從 Aspose 獲得適當的許可證。
+
+**我可以在不同機器上的 PST 檔案之間傳輸訊息嗎？**  
+是的，只要可以從應用程式環境存取 PST 檔案。
+
+**訊息傳輸失敗怎麼辦？**  
+檢查程式碼中的錯誤並確保來源訊息未損壞。
+
+**如何有效處理大型 PST 檔案？**  
+使用批次並密切監視記憶體使用情況以防止資源耗盡。
+
+**傳輸訊息之前可以過濾訊息嗎？**  
+是的，實作自訂邏輯以根據日期或寄件者等條件過濾訊息。
+
+**我可以在商業應用程式中使用 Aspose.Email for Java 嗎？**  
+當然可以，但請確保從 Aspose 獲得適當的許可證。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
@@ -187,11 +187,3 @@ public class PSTIntegration {
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

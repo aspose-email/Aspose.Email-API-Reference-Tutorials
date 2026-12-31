@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập cờ theo dõi trong bản nháp MapiMessage bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ A5: Thông thường bao gồm việc sử dụng API của Aspose.Email để t
 - **Mua giấy phép:** [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Yêu cầu truy cập tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

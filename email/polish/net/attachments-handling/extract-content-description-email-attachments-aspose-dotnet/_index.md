@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić „opis zawartości” z załączników e-mail przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -113,16 +108,21 @@ Ten samouczek poprowadził Cię przez proces wyodrębniania nagłówka „Conten
 **Następne kroki**Poznaj dodatkowe funkcje Aspose.Email i inne funkcjonalności, takie jak obsługa osadzonych obrazów w wiadomościach e-mail.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email?**
-   - Kompleksowa biblioteka do przetwarzania wiadomości e-mail w aplikacjach .NET.
-2. **Jak obsługiwać załączniki bez „Opisu zawartości”?**
-   - Wdrożyć mechanizmy zapasowe, takie jak rejestrowanie zdarzeń lub ręczne ustawianie flag przeglądu.
-3. **Czy mogę wyodrębnić inne nagłówki używając Aspose.Email?**
-   - Tak, uzyskaj dostęp do różnych nagłówków, określając ich nazwy w `Headers` kolekcja.
-4. **Co zrobić, jeśli brakuje załącznika?**
-   - Dodaj obsługę błędów, aby sprawnie zarządzać wiadomościami e-mail bez załączników.
-5. **Czy Aspose.Email nadaje się do zastosowań na dużą skalę?**
-   - Oczywiście, ale weź pod uwagę optymalizację wydajności i najlepsze praktyki zarządzania zasobami.
+
+**Czym jest Aspose.Email?**  
+Kompleksowa biblioteka do przetwarzania wiadomości e-mail w aplikacjach .NET.
+
+**Jak obsługiwać załączniki bez „Opisu zawartości”?**  
+Wdrożyć mechanizmy zapasowe, takie jak rejestrowanie zdarzeń lub ręczne ustawianie flag przeglądu.
+
+**Czy mogę wyodrębnić inne nagłówki używając Aspose.Email?**  
+Tak, uzyskaj dostęp do różnych nagłówków, określając ich nazwy w `Headers` kolekcja.
+
+**Co zrobić, jeśli brakuje załącznika?**  
+Dodaj obsługę błędów, aby sprawnie zarządzać wiadomościami e-mail bez załączników.
+
+**Czy Aspose.Email nadaje się do zastosowań na dużą skalę?**  
+Oczywiście, ale weź pod uwagę optymalizację wydajności i najlepsze praktyki zarządzania zasobami.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Email .NET Dokumentacja](https://reference.aspose.com/email/net/)
@@ -131,11 +131,3 @@ Ten samouczek poprowadził Cię przez proces wyodrębniania nagłówka „Conten
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Email Bezpłatną Wersję Próbną](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia e-mailowego Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

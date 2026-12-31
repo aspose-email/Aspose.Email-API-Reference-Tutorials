@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการรายชื่อติดต่อ Exchange Server อย่างมีประสิทธิภาพด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ catch (Exception ex)
 
 ### เรียกร้องให้ดำเนินการ
 พร้อมที่จะปรับปรุงกระบวนการจัดการข้อมูลติดต่อของคุณแล้วหรือยัง ลองใช้โซลูชันเหล่านี้วันนี้ และดูว่า Aspose.Email สำหรับ .NET สามารถเปลี่ยนเวิร์กโฟลว์ของคุณได้อย่างไร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

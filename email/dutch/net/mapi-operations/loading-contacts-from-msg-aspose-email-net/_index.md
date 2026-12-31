@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u contacten uit MSG-bestanden kunt laden en beheren met Aspose.Email voor .NET. Volg deze stapsgewijze handleiding om contactextractie te integreren in uw .NET-toepassingen."
-"title": "Contacten laden uit MSG-bestanden met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Contacten laden uit MSG-bestanden met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Contacten laden uit MSG-bestanden met Aspose.Email voor .NET
 
 ## Invoering
@@ -121,16 +116,21 @@ U zou nu een goed begrip moeten hebben van hoe u contacten uit MSG-bestanden kun
 Klaar om de mogelijkheden van uw applicatie verder te vergroten? Probeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Email voor .NET gebruikt?**
-   - Het is een krachtige bibliotheek voor het beheren van e-mailberichten en gerelateerde items in .NET-toepassingen.
-2. **Kan ik Aspose.Email gratis gebruiken?**
-   - U kunt beginnen met een gratis proefperiode om de functies te testen, maar voor doorlopend gebruik hebt u een licentie nodig.
-3. **Hoe kan ik grote MSG-bestanden efficiënt verwerken?**
-   - Gebruik batchverwerking en asynchrone bewerkingen om de prestaties effectief te beheren.
-4. **Wat zijn veelvoorkomende problemen bij het laden van MSG-bestanden?**
-   - Zorg ervoor dat het bestandspad correct is en dat Aspose.Email voor .NET correct is geconfigureerd met een geldige licentie.
-5. **Kan ik andere typen e-mailbestanden converteren met Aspose.Email?**
-   - Ja, Aspose.Email ondersteunt verschillende formaten, zoals EML, PST en meer.
+
+**Waarvoor wordt Aspose.Email voor .NET gebruikt?**  
+Het is een krachtige bibliotheek voor het beheren van e-mailberichten en gerelateerde items in .NET-toepassingen.
+
+**Kan ik Aspose.Email gratis gebruiken?**  
+U kunt beginnen met een gratis proefperiode om de functies te testen, maar voor doorlopend gebruik hebt u een licentie nodig.
+
+**Hoe kan ik grote MSG-bestanden efficiënt verwerken?**  
+Gebruik batchverwerking en asynchrone bewerkingen om de prestaties effectief te beheren.
+
+**Wat zijn veelvoorkomende problemen bij het laden van MSG-bestanden?**  
+Zorg ervoor dat het bestandspad correct is en dat Aspose.Email voor .NET correct is geconfigureerd met een geldige licentie.
+
+**Kan ik andere typen e-mailbestanden converteren met Aspose.Email?**  
+Ja, Aspose.Email ondersteunt verschillende formaten, zoals EML, PST en meer.
 
 ## Bronnen
 - [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)
@@ -141,11 +141,3 @@ Klaar om de mogelijkheden van uw applicatie verder te vergroten? Probeer deze op
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze uitgebreide handleiding te volgen, bent u goed toegerust om Aspose.Email voor .NET in uw applicaties te integreren en de robuuste functies ervan te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

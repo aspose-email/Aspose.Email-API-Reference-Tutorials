@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a nakonfigurovat klienta IMAP pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -178,11 +173,3 @@ Dodržováním tohoto návodu jste se naučili, jak se připojit k serveru IMAP 
 - Dokumentace: [Dokumentace k Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Stáhnout: [Nejnovější verze ke stažení](https://releases.aspose.com/email/net/)
 - Nákup: [Koupit Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

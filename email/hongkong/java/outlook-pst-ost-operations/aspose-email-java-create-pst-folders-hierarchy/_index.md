@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 建立具有巢狀資料夾層次結構的 PST 文件
 
 ## 介紹
@@ -133,16 +128,20 @@ personalStorage.getRootFolder().addSubFolder("Inbox\\Folder1\\Folder2");
 
 ## 常見問題部分
 
-1. **Aspose.Email 所需的最低 Java 版本是多少？**
-   - 建議使用 JDK 16 或更高版本以確保與 Aspose.Email 功能相容。
-2. **如何獲得免費試用許可證？**
-   - 訪問 [Aspose 的免費試用頁面](https://releases.aspose.com/email/java/) 下載並測試該庫。
-3. **建立 PST 檔案時有哪些常見問題？**
-   - 不正確的目錄路徑或未經許可的使用可能會導致文件建立過程中出現錯誤。
-4. **我可以創建三級以上的嵌套資料夾嗎？**
-   - 是的，Aspose.Email 支援應用程式所需的深度嵌套資料夾結構。
-5. **我如何將其與其他系統整合？**
-   - Aspose.Email 提供與各種電子郵件用戶端和平台的整合功能，實現無縫的資料交換。
+**Aspose.Email 所需的最低 Java 版本是多少？**  
+建議使用 JDK 16 或更高版本以確保與 Aspose.Email 功能相容。
+
+**如何獲得免費試用許可證？**  
+訪問 [Aspose 的免費試用頁面](https://releases.aspose.com/email/java/) 下載並測試該庫。
+
+**建立 PST 檔案時有哪些常見問題？**  
+不正確的目錄路徑或未經許可的使用可能會導致文件建立過程中出現錯誤。
+
+**我可以創建三級以上的嵌套資料夾嗎？**  
+是的，Aspose.Email 支援應用程式所需的深度嵌套資料夾結構。
+
+**我如何將其與其他系統整合？**  
+Aspose.Email 提供與各種電子郵件用戶端和平台的整合功能，實現無縫的資料交換。
 
 ## 資源
 
@@ -152,11 +151,3 @@ personalStorage.getRootFolder().addSubFolder("Inbox\\Folder1\\Folder2");
 - [免費試用](https://releases.aspose.com/email/java/)
 - [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

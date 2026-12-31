@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Découvrez comment récupérer efficacement des e-mails de manière asynchrone à l'aide d'Aspose.Email pour .NET, y compris l'utilisation du pool de threads et les meilleures pratiques."
-"title": "Récupération d'e-mails IMAP asynchrones avec Aspose.Email .NET &#58; un guide complet"
+"title": "Récupération d'e-mails IMAP asynchrones avec Aspose.Email .NET: un guide complet"
 "url": "/fr/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupération asynchrone d'e-mails IMAP avec Aspose.Email .NET : guide complet
 
 ## Introduction
@@ -206,11 +201,3 @@ R : Bien qu'il n'y ait pas de limite stricte, il est essentiel de gérer l'utili
 - **Télécharger**: [Communiqués de presse d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence d'achat**: [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

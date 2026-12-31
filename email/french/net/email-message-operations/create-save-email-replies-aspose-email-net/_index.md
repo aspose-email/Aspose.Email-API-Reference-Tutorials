@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer un message de réponse avec Aspose.Email pour .NET
 
 ## Introduction
 
 Vous souhaitez optimiser vos communications par e-mail en automatisant la création de réponses ? Avec Aspose.Email pour .NET, vous pouvez automatiser ce processus sans effort. Ce tutoriel vous guidera dans la création et l'enregistrement de messages de réponse à partir d'e-mails MAPI existants grâce aux fonctionnalités complètes d'Aspose.Email.
-
-**Mots-clés:** Aspose.Email pour .NET, automatisation des e-mails, message de réponse, MAPI
 
 ### Ce que vous apprendrez :
 - Configuration et utilisation d'Aspose.Email pour .NET
@@ -182,11 +175,3 @@ A : Utilisez n'importe quel code HTML/CSS valide pour formater le contenu de vot
 - **Essai gratuit :** [Essayez-le maintenant](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

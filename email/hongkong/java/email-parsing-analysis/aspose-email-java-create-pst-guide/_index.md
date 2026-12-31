@@ -67,11 +67,6 @@ url: /zh-hant/java/email-parsing-analysis/aspose-email-java-create-pst-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 精通使用 Aspose.Email for Java 進行電郵管理
 
 如果您需要以程式方式 **how to create pst** 檔案，您來對地方了。在本教學中，我們將逐步說明如何產生 Unicode PST 檔案、加入標準 Outlook 資料夾、匯入訊息，並執行不區分大小寫的搜尋——全部使用 Aspose.Email for Java。完成後，您將擁有可重複使用的程式碼模式，能從少量電郵擴展至多吉位元組的封存。
@@ -301,12 +296,3 @@ A: Aspose 提供專屬支援論壇、詳細文件，以及對授權客戶的電�
 - [如何使用 Aspose.Email for Java 建立與管理 Outlook PST 檔案](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-pst-files/)
 - [使用 Aspose.Email for Java 操作 PST 檔案：完整指南](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
 - [Java 提取電郵附件 - 使用 Aspose.Email 處理 PST 檔案 – 步驟指南](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer un client IMAP avec Aspose.Email pour Java
 
 ## Introduction
@@ -144,20 +139,20 @@ Les prochaines étapes incluent l’exploration des fonctionnalités avancées d
 
 ## Section FAQ
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.Email ?**
-   - Java Development Kit 16 ou version ultérieure est requis pour exécuter Aspose.Email efficacement.
+**Quelle est la configuration système requise pour utiliser Aspose.Email ?**  
+Java Development Kit 16 ou version ultérieure est requis pour exécuter Aspose.Email efficacement.
 
-2. **Comment puis-je résoudre les problèmes de connexion avec mon serveur IMAP ?**
-   - Vérifiez les détails de votre hôte, vos informations d’identification et assurez-vous que le port 993 est ouvert dans les paramètres de votre pare-feu.
+**Comment puis-je résoudre les problèmes de connexion avec mon serveur IMAP ?**  
+Vérifiez les détails de votre hôte, vos informations d’identification et assurez-vous que le port 993 est ouvert dans les paramètres de votre pare-feu.
 
-3. **Puis-je restaurer le contenu non récursif d’un fichier PST ?**
-   - Oui, ajustez le `ImapRestoreSettings` pour désactiver la restauration récursive si nécessaire.
+**Puis-je restaurer le contenu non récursif d’un fichier PST ?**  
+Oui, ajustez le `ImapRestoreSettings` pour désactiver la restauration récursive si nécessaire.
 
-4. **Quels sont les avantages de l’utilisation de TLS pour la communication IMAP ?**
-   - L'utilisation de TLS garantit que toutes les données échangées entre votre client et votre serveur sont cryptées, ce qui améliore la sécurité.
+**Quels sont les avantages de l’utilisation de TLS pour la communication IMAP ?**  
+L'utilisation de TLS garantit que toutes les données échangées entre votre client et votre serveur sont cryptées, ce qui améliore la sécurité.
 
-5. **Comment puis-je obtenir une licence temporaire pour Aspose.Email ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+**Comment puis-je obtenir une licence temporaire pour Aspose.Email ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
 ## Ressources
 
@@ -167,11 +162,3 @@ Les prochaines étapes incluent l’exploration des fonctionnalités avancées d
 - **Essai gratuit**: [Obtenez un essai gratuit](https://releases.aspose.com/email/java/)
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

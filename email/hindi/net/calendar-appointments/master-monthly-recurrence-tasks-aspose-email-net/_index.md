@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET में महारत हासिल करना: मासिक पुनरावृत्ति कार्य लागू करना
 
 ## परिचय
@@ -160,11 +155,3 @@ A5: लॉग की जाँच करें और सुनिश्चि�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 यह व्यापक गाइड .NET के लिए Aspose.Email का उपयोग करके आपके अनुप्रयोगों को उन्नत शेड्यूलिंग क्षमताओं के साथ सशक्त बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

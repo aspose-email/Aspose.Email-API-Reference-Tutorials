@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しい TNEF 添付ファイルを追加する
-
 
 ## TNEF 添付ファイルと Aspose.Email for .NET の概要
 
@@ -96,11 +89,3 @@ Aspose.Email for .NETはNuGetパッケージマネージャーを使ってイン
 ### さらに詳しいドキュメントや例はどこで見つかりますか?
 
 より詳細なドキュメントとコード例については、 [Aspose.Email for .NET ドキュメント](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

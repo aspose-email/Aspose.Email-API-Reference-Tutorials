@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF üzenetfelismerés C#-ban - Magyarázat
-
 
 Ez az útmutató részletes, lépésről lépésre bemutatja, hogyan észlelheti a TNEF (Transport Neutral Encapsulation Format) üzeneteket az Aspose.Email for .NET könyvtár segítségével. A TNEF egy olyan formátum, amelyet a Microsoft Outlook használ a szöveges üzenetek és mellékletek e-mail üzenetekben való beágyazására. Az Aspose.Email for .NET hatékony API-készletet kínál az e-mailek és mellékletek, beleértve a TNEF üzeneteket is, kezeléséhez.
 
@@ -123,14 +116,3 @@ Részletesebb információkért és API-referenciákért lásd a [Aspose.Email .
 ## Következtetés
 
 Ebben az útmutatóban megtanulta, hogyan észlelheti a TNEF (Transport Neutral Encapsulation Format) üzeneteket az Aspose.Email for .NET könyvtár segítségével. A Microsoft Outlook által gyakran használt TNEF üzenetek gazdag szöveget és mellékleteket tartalmaznak az e-mailekben. Az útmutatóban ismertetett lépéseket követve hatékonyan azonosíthatja a TNEF üzeneteket, és kinyerheti mellékleteiket további feldolgozás céljából.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

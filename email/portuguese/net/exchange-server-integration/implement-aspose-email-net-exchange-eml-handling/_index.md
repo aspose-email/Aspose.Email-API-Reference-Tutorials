@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar o Aspose.Email .NET para Exchange Server e manipulação de EML
 
 ## Introdução
@@ -170,16 +165,20 @@ Pronto para encarar o desafio? Acesse [Documentação do Aspose](https://referen
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros de autenticação ao inicializar o cliente do Exchange?**
-   - Verifique novamente o URL do seu servidor, nome de usuário, senha e credenciais de domínio.
-2. **O que devo fazer se `ListMessages` retorna uma coleção vazia?**
-   - Verifique se você tem acesso à caixa de correio especificada e verifique se há problemas de rede.
-3. **Posso salvar mensagens em formatos diferentes de EML?**
-   - Sim, o Aspose.Email suporta salvar mensagens em vários formatos, como MSG, MHTML, etc.
-4. **Como posso melhorar o desempenho ao processar um grande número de e-mails?**
-   - Implemente o processamento em lote e considere operações assíncronas para aumentar a eficiência.
-5. **Onde encontro recursos adicionais para solução de problemas?**
-   - Visite o [Fórum de suporte Aspose](https://forum.aspose.com/c/email/10) para assistência comunitária e aconselhamento especializado.
+**Como lidar com erros de autenticação ao inicializar o cliente do Exchange?**  
+Verifique novamente o URL do seu servidor, nome de usuário, senha e credenciais de domínio.
+
+**O que devo fazer se `ListMessages` retorna uma coleção vazia?**  
+Verifique se você tem acesso à caixa de correio especificada e verifique se há problemas de rede.
+
+**Posso salvar mensagens em formatos diferentes de EML?**  
+Sim, o Aspose.Email suporta salvar mensagens em vários formatos, como MSG, MHTML, etc.
+
+**Como posso melhorar o desempenho ao processar um grande número de e-mails?**  
+Implemente o processamento em lote e considere operações assíncronas para aumentar a eficiência.
+
+**Onde encontro recursos adicionais para solução de problemas?**  
+Visite o [Fórum de suporte Aspose](https://forum.aspose.com/c/email/10) para assistência comunitária e aconselhamento especializado.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -188,11 +187,3 @@ Pronto para encarar o desafio? Acesse [Documentação do Aspose](https://referen
 - **Teste gratuito:** [Iniciar teste gratuito](https://releases.aspose.com/email/net/)
 - **Licença temporária:** [Obter licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

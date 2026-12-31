@@ -71,10 +71,6 @@ url: /zh-hant/java/calendar-appointments/create-send-calendar-invitations-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理行事曆共享：Aspose.Email for Java 指南
 
 ## 管理行事曆共享的簡介
@@ -274,11 +270,3 @@ A: 當然可以 – 依需求將 `ExchangeDelegateFolderPermissionLevel.Reviewer
 - [如何使用 Aspose.Email 建立行事曆項目（Java）](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java 依日期篩選 Exchange 約會](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [使用 Aspose.Email 建立 Exchange 行事曆（Java）– 完整指南](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

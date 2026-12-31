@@ -69,15 +69,6 @@ url: /sv/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Så kontrollerar du bounce‑status med Aspose.Email för Java
 
 ## Introduktion
@@ -166,22 +157,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Steg‑för‑steg:**
 1. **Importera nödvändiga klasser** – ta in de nödvändiga Aspose.Email‑namnutrymmena.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Läs in en e‑postmeddelandefil** – ange filsökvägen och anropa `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Kontrollera bounce‑status** – anropa `mailMessage.checkBounced()`; om resultatet inte är `null` har e‑posten studsat.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Åtkomst till bounce‑egenskaper** – läs `isBounced`, `action` och `recipient` från det returnerade objektet.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -292,17 +283,8 @@ Redo att implementera? Börja med Maven‑beroendet, läs in ett exempel‑e‑p
 **Testat med:** Aspose.Email for Java 24.12  
 **Författare:** Aspose  
 
-
-
 ## Relaterade handledningar
 
 - [Hur du laddar e‑postmeddelanden med Aspose.Email för Java: Steg‑för‑steg‑guide](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [E‑postparsing‑ och analyshandledningar för Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP‑konfiguration: Säker konfiguration och användningsguide för utvecklare](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

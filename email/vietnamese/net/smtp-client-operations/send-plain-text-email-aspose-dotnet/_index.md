@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email dạng văn bản thuần túy bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -149,20 +144,20 @@ Hãy thử áp dụng các bước này vào dự án của bạn và xem Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi xác thực SMTP như thế nào?**
-   - Đảm bảo tên người dùng, mật khẩu và máy chủ là chính xác. Kiểm tra xem có yêu cầu đặc biệt nào từ nhà cung cấp SMTP của bạn không.
+**Tôi phải xử lý lỗi xác thực SMTP như thế nào?**  
+Đảm bảo tên người dùng, mật khẩu và máy chủ là chính xác. Kiểm tra xem có yêu cầu đặc biệt nào từ nhà cung cấp SMTP của bạn không.
 
-2. **Tôi có thể gửi email không đồng bộ bằng Aspose.Email cho .NET không?**
-   - Có, hãy khám phá các phương pháp không đồng bộ do thư viện cung cấp để nâng cao hiệu suất trong các ứng dụng có khả năng mở rộng.
+**Tôi có thể gửi email không đồng bộ bằng Aspose.Email cho .NET không?**  
+Có, hãy khám phá các phương pháp không đồng bộ do thư viện cung cấp để nâng cao hiệu suất trong các ứng dụng có khả năng mở rộng.
 
-3. **Có thể tích hợp với các nhà cung cấp email khác như Gmail hoặc Outlook không?**
-   - Chắc chắn rồi. Cấu hình `SmtpClient` trường hợp có cài đặt cụ thể theo yêu cầu của nhà cung cấp bạn chọn.
+**Có thể tích hợp với các nhà cung cấp email khác như Gmail hoặc Outlook không?**  
+Chắc chắn rồi. Cấu hình `SmtpClient` trường hợp có cài đặt cụ thể theo yêu cầu của nhà cung cấp bạn chọn.
 
-4. **Tôi phải làm sao nếu cần thêm tệp đính kèm vào email của mình?**
-   - Sử dụng `Attachments` bộ sưu tập trong `MailMessage` để bao gồm các tập tin vào email của bạn.
+**Tôi phải làm sao nếu cần thêm tệp đính kèm vào email của mình?**  
+Sử dụng `Attachments` bộ sưu tập trong `MailMessage` để bao gồm các tập tin vào email của bạn.
 
-5. **Tôi phải làm sao để khắc phục sự cố khi email không được gửi?**
-   - Kiểm tra nhật ký để phát hiện các ngoại lệ trong quá trình gửi và xác minh kết nối mạng và cài đặt SMTP.
+**Tôi phải làm sao để khắc phục sự cố khi email không được gửi?**  
+Kiểm tra nhật ký để phát hiện các ngoại lệ trong quá trình gửi và xác minh kết nối mạng và cài đặt SMTP.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Hãy thử áp dụng các bước này vào dự án của bạn và xem Aspose
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

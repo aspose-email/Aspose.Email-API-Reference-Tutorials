@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Học cách quản lý hiệu quả các tệp MBOX bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm cách đọc và ghi các tệp lưu trữ MBOX, tối ưu hóa hiệu suất và tích hợp vào các ứng dụng của bạn."
-"title": "Làm chủ quản lý tệp MBOX trong .NET với Aspose.Email&#58; Hướng dẫn toàn diện cho người dùng Thunderbird"
+"title": "Làm chủ quản lý tệp MBOX trong .NET với Aspose.Email: Hướng dẫn toàn diện cho người dùng Thunderbird"
 "url": "/vi/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý tệp MBOX với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ A5: Kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email
 - **Dùng thử miễn phí**: Kiểm tra tính năng bằng bản dùng thử miễn phí [đây](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để thử nghiệm toàn diện [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

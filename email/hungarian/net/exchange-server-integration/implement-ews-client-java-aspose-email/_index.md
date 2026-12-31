@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Web Services (EWS) kliens implementálása Java nyelven az Aspose.Email használatával
 
 ## Bevezetés
@@ -206,31 +201,23 @@ Az útmutató követésével megtanulta, hogyan inicializálhat egy EWS klienst,
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Email for .NET-et Java alkalmazásban?**
-V1: Igen, megfelelő interoperabilitási rétegek beállításával vagy kompatibilis könyvtárak, például a JNBridge használatával.
+**Használhatom az Aspose.Email for .NET-et Java alkalmazásban?**  
+Igen, megfelelő interoperabilitási rétegek beállításával vagy kompatibilis könyvtárak, például a JNBridge használatával.
 
-**2. kérdés: Hogyan kezeljem a hitelesítési hibákat az EWS klienssel?**
-A2: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és ellenőrizze a hálózati kapcsolatot az Exchange-kiszolgálóval.
+**Hogyan kezeljem a hitelesítési hibákat az EWS klienssel?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és ellenőrizze a hálózati kapcsolatot az Exchange-kiszolgálóval.
 
-**3. kérdés: Mit tegyek, ha egy üzenet mentése a memóriafolyamba nem sikerül?**
-A3: Kivételek ellenőrzése a következő folyamat során: `saveMessage` végrehajtás, ami az üzenet URI-jával vagy a hálózattal kapcsolatos problémákra utalhat.
+**Mit tegyek, ha egy üzenet mentése a memóriafolyamba nem sikerül?**  
+Kivételek ellenőrzése a következő folyamat során: `saveMessage` végrehajtás, ami az üzenet URI-jával vagy a hálózattal kapcsolatos problémákra utalhat.
 
-**4. kérdés: Vannak-e korlátozások az egyszerre listázható üzenetek számára vonatkozóan?**
+**Vannak-e korlátozások az egyszerre listázható üzenetek számára vonatkozóan?**  
 4. válasz: Az Exchange Server beállításai korlátozásokat írhatnak elő; szükség esetén forduljon a kiszolgáló rendszergazdájához.
 
-**5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-A5: Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) licencfájl igényléséhez és fogadásához.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) licencfájl igényléséhez és fogadásához.
 
 ## Erőforrás
 
 - **Dokumentáció:** [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
 - **Letöltés:** [Aspose.Email kiadások](https://releases.aspose.com/email/net/)
 - **Vásárlás:** [Aspose Email for .NET licenc vásárlása](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

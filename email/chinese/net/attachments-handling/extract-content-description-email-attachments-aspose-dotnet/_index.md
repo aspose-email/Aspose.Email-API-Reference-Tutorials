@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从电子邮件附件中提取“内容描述”
 
 ## 介绍
@@ -113,16 +108,21 @@ string description = message.Attachments[0].Headers["Content-Description"];
 **后续步骤**：探索 Aspose.Email 的附加功能或其他功能，如处理电子邮件中的嵌入图像。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email？**
-   - 用于 .NET 应用程序中电子邮件处理的综合库。
-2. **如何处理没有“内容描述”的附件？**
-   - 实施后备机制，例如日志记录或手动审查标志。
-3. **我可以使用 Aspose.Email 提取其他标题吗？**
-   - 是的，通过在 `Headers` 收藏。
-4. **如果附件丢失，我该怎么办？**
-   - 包括错误处理，以便优雅地管理没有附件的电子邮件。
-5. **Aspose.Email 适合大型应用吗？**
-   - 当然，但要考虑性能优化和资源管理的最佳实践。
+
+**什么是 Aspose.Email？**  
+用于 .NET 应用程序中电子邮件处理的综合库。
+
+**如何处理没有“内容描述”的附件？**  
+实施后备机制，例如日志记录或手动审查标志。
+
+**我可以使用 Aspose.Email 提取其他标题吗？**  
+是的，通过在 `Headers` 收藏。
+
+**如果附件丢失，我该怎么办？**  
+包括错误处理，以便优雅地管理没有附件的电子邮件。
+
+**Aspose.Email 适合大型应用吗？**  
+当然，但要考虑性能优化和资源管理的最佳实践。
 
 ## 资源
 - **文档**： [Aspose.Email .NET 参考](https://reference.aspose.com/email/net/)
@@ -131,11 +131,3 @@ string description = message.Attachments[0].Headers["Content-Description"];
 - **免费试用**： [试用 Aspose.Email 免费试用版](https://releases.aspose.com/email/net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

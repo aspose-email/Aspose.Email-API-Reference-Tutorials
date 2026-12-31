@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar vários anexos de e-mail usando Aspose.Email para .NET
 
 ## Introdução
 
 No mundo digital de hoje, enviar e-mails com anexos é uma tarefa comum, seja para compartilhar documentos, imagens ou planilhas. No entanto, anexar cada arquivo manualmente pode ser trabalhoso e sujeito a erros. Este guia completo mostrará como otimizar esse processo usando o Aspose.Email para .NET, uma biblioteca poderosa que simplifica o gerenciamento de e-mails.
-
-**Palavras-chave:** Aspose.Email .NET, adicionando vários anexos
 
 ### O que você aprenderá
 - Como configurar seu ambiente com Aspose.Email para .NET.
@@ -149,16 +142,21 @@ Explore outros recursos do Aspose.Email para melhorar ainda mais suas capacidade
 **Chamada para ação:** Tente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com anexos grandes com o Aspose.Email?**
-   - Considere usar APIs de streaming e compactar arquivos antes de anexá-los.
-2. **O Aspose.Email pode lidar com diferentes formatos de arquivo?**
-   - Sim, ele suporta uma ampla variedade de tipos MIME para vários formatos de arquivo.
-3. **Quais são os erros comuns de SMTP com Aspose.Email?**
-   - Problemas comuns incluem falhas de autenticação e configurações incorretas do servidor.
-4. **Existe um limite para o número de anexos que posso adicionar?**
-   - O limite depende do seu provedor de e-mail, mas geralmente é aconselhável mantê-lo abaixo de 20.
-5. **Como soluciono erros de anexo?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos, verifique se há permissões suficientes e verifique as configurações de SMTP.
+
+**Como lidar com anexos grandes com o Aspose.Email?**  
+Considere usar APIs de streaming e compactar arquivos antes de anexá-los.
+
+**O Aspose.Email pode lidar com diferentes formatos de arquivo?**  
+Sim, ele suporta uma ampla variedade de tipos MIME para vários formatos de arquivo.
+
+**Quais são os erros comuns de SMTP com Aspose.Email?**  
+Problemas comuns incluem falhas de autenticação e configurações incorretas do servidor.
+
+**Existe um limite para o número de anexos que posso adicionar?**  
+O limite depende do seu provedor de e-mail, mas geralmente é aconselhável mantê-lo abaixo de 20.
+
+**Como soluciono erros de anexo?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos, verifique se há permissões suficientes e verifique as configurações de SMTP.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -167,11 +165,3 @@ Explore outros recursos do Aspose.Email para melhorar ainda mais suas capacidade
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

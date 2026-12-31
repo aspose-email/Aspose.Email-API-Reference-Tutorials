@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Dizinle POP3 E-postaları Nasıl Silinir
 
 ## giriiş
@@ -145,11 +140,3 @@ C5: Aspose.Email verimli olsa da, sunucu kısıtlamalarını göz önünde bulun
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 E-posta gelen kutunuzu etkin bir şekilde yönetmek ve Aspose.Email for .NET'in sunduğu diğer yetenekleri keşfetmek için bu çözümü .NET projelerinize uygulayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email Java: Configurando o Cliente SMTP e Recuperando Recursos do Servidor
 
 ## Introdução
@@ -133,20 +128,20 @@ Pronto para colocar o que aprendeu em prática? Implemente estes passos no seu p
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Email para Java?**
-   - É uma biblioteca poderosa para lidar com e-mails com recursos como configuração de cliente SMTP e recuperação de recursos de servidor.
+**Para que é usado o Aspose.Email para Java?**  
+É uma biblioteca poderosa para lidar com e-mails com recursos como configuração de cliente SMTP e recuperação de recursos de servidor.
 
-2. **Como posso garantir a transmissão segura de e-mails com o Aspose.Email?**
-   - Usar `SecurityOptions.Auto` para selecionar automaticamente o melhor protocolo de segurança disponível.
+**Como posso garantir a transmissão segura de e-mails com o Aspose.Email?**  
+Usar `SecurityOptions.Auto` para selecionar automaticamente o melhor protocolo de segurança disponível.
 
-3. **Posso recuperar recursos de servidor de qualquer servidor SMTP?**
-   - Sim, desde que seu cliente SMTP esteja configurado e conectado corretamente.
+**Posso recuperar recursos de servidor de qualquer servidor SMTP?**  
+Sim, desde que seu cliente SMTP esteja configurado e conectado corretamente.
 
-4. **O que devo fazer se meu cliente SMTP não conseguir se conectar?**
-   - Verifique as configurações de rede, garanta as credenciais corretas e verifique a acessibilidade da porta.
+**O que devo fazer se meu cliente SMTP não conseguir se conectar?**  
+Verifique as configurações de rede, garanta as credenciais corretas e verifique a acessibilidade da porta.
 
-5. **Como posso otimizar o desempenho ao usar o Aspose.Email para Java?**
-   - Siga as práticas recomendadas de gerenciamento de recursos e configure seu cliente SMTP de forma eficaz.
+**Como posso otimizar o desempenho ao usar o Aspose.Email para Java?**  
+Siga as práticas recomendadas de gerenciamento de recursos e configure seu cliente SMTP de forma eficaz.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)
@@ -155,11 +150,3 @@ Pronto para colocar o que aprendeu em prática? Implemente estes passos no seu p
 - [Teste grátis](https://releases.aspose.com/email/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

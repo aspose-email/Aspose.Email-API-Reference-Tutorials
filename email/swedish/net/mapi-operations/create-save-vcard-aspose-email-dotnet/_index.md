@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en VCard-kontakt med Aspose.Email för .NET
 
 ## Introduktion
@@ -194,25 +189,17 @@ den här handledningen har vi utforskat hur man skapar och sparar en vCard-konta
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Det är ett bibliotek som erbjuder omfattande funktioner för e-postbehandling och kontakthantering.
+**Vad är Aspose.Email för .NET?**  
+Det är ett bibliotek som erbjuder omfattande funktioner för e-postbehandling och kontakthantering.
 
-2. **Kan jag spara kontakter i andra format än vCard 3.0?**
-   - Ja, Aspose.Email stöder flera versioner av vCards; justera `VCardSaveOptions` följaktligen.
+**Kan jag spara kontakter i andra format än vCard 3.0?**  
+Ja, Aspose.Email stöder flera versioner av vCards; justera `VCardSaveOptions` följaktligen.
 
-3. **Hur hanterar jag ett stort antal kontakter effektivt?**
-   - Använd batchbehandling och effektiva datastrukturer för att hantera minnesanvändningen effektivt.
+**Hur hanterar jag ett stort antal kontakter effektivt?**  
+Använd batchbehandling och effektiva datastrukturer för att hantera minnesanvändningen effektivt.
 
-4. **Är Aspose.Email för .NET kompatibelt med alla .NET-ramverk?**
-   - Ja, den är utformad för att fungera sömlöst på olika .NET-plattformar, inklusive Core- och Framework-versioner.
+**Är Aspose.Email för .NET kompatibelt med alla .NET-ramverk?**  
+Ja, den är utformad för att fungera sömlöst på olika .NET-plattformar, inklusive Core- och Framework-versioner.
 
-5. **Vad ska jag göra om jag stöter på fel under installationen?**
-   - Se till att du har rätt version av .NET installerad och att Aspose.Email är korrekt tillagd i dina projektberoenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Vad ska jag göra om jag stöter på fel under installationen?**  
+Se till att du har rätt version av .NET installerad och att Aspose.Email är korrekt tillagd i dina projektberoenden.

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 이메일 헤더를 설정하고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 설정, 코딩 방법, 그리고 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email을 사용하여 Java에서 이메일 헤더 사용자 정의 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Email을 사용하여 Java에서 이메일 헤더 사용자 정의 마스터하기: 완벽한 가이드"
 "url": "/ko/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 이메일 헤더 사용자 정의 마스터하기
 
 ## 소개
@@ -143,20 +138,20 @@ Aspose.Email을 사용할 때 다음 사항을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Email이란 무엇인가요?**
-   - Java 애플리케이션에서 이메일을 만들고, 보내고, 관리하기 위한 포괄적인 라이브러리입니다.
+**Java용 Aspose.Email이란 무엇인가요?**  
+Java 애플리케이션에서 이메일을 만들고, 보내고, 관리하기 위한 포괄적인 라이브러리입니다.
 
-2. **이메일에 사용자 정의 헤더를 설정하려면 어떻게 해야 하나요?**
-   - 사용하세요 `addHeader` 방법 `MailMessage` 추가 메타데이터를 포함하는 클래스입니다.
+**이메일에 사용자 정의 헤더를 설정하려면 어떻게 해야 하나요?**  
+사용하세요 `addHeader` 방법 `MailMessage` 추가 메타데이터를 포함하는 클래스입니다.
 
-3. **대량 이메일 작업에 Aspose.Email을 사용할 수 있나요?**
-   - 네, 하지만 성능을 최적화하고 리소스를 효과적으로 관리해야 합니다.
+**대량 이메일 작업에 Aspose.Email을 사용할 수 있나요?**  
+네, 하지만 성능을 최적화하고 리소스를 효과적으로 관리해야 합니다.
 
-4. **Aspose.Email 사용에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
+**Aspose.Email 사용에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/email/java/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
 
-5. **이메일이 제대로 전송되지 않으면 어떻게 해야 하나요?**
-   - 모든 필수 필드가 설정되어 있고 유효한 형식을 따르고 있는지 확인하세요. 특히 이메일 주소와 헤더가 정확한지 확인하세요.
+**이메일이 제대로 전송되지 않으면 어떻게 해야 하나요?**  
+모든 필수 필드가 설정되어 있고 유효한 형식을 따르고 있는지 확인하세요. 특히 이메일 주소와 헤더가 정확한지 확인하세요.
 
 ## 자원
 
@@ -166,11 +161,3 @@ Aspose.Email을 사용할 때 다음 사항을 고려하세요.
 - **무료 체험:** [Aspose Email을 무료로 사용해 보세요](https://releases.aspose.com/email/java/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：实施每月重复任务
 
 ## 介绍
@@ -160,11 +155,3 @@ A5：检查日志并确保日期计算准确。如有需要，请使用断点来
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 本综合指南使用 Aspose.Email for .NET 为您的应用程序提供高级调度功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके Exchange संदेशों को EML और MSG के रूप में कैसे सहेजें
 
 ## परिचय
@@ -182,12 +177,3 @@ Java के लिए Aspose.Email के साथ काम करते स�
 - **डाउनलोड करना**: [नवीनतम रिलीज](https://releases.aspose.com/email/java/)
 - **खरीदना**: [Aspose.Email खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

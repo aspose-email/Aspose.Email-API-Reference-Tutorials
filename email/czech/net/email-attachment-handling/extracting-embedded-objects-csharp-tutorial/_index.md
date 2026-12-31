@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrakce vložených objektů - C# tutoriál
-
 
 ## Úvod do extrakce vložených objektů - C# tutoriál
 
@@ -113,11 +106,3 @@ Rozhodně! Aspose.Email pro .NET je kompatibilní s webovými aplikacemi ASP.NET
 ### Kde najdu další dokumentaci o Aspose.Email?
 
 Podrobnou dokumentaci a příklady kódu pro Aspose.Email naleznete na [Referenční příručka k Aspose.Email pro .NET API](https://reference.aspose.com/email/net/) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

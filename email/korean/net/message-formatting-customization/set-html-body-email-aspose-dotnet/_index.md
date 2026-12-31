@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 HTML 콘텐츠로 시각적으로 매력적인 이메일을 보내는 방법을 알아보세요. 이 종합 가이드에서는 SMTP 설정, 구성 및 예외 처리 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 이메일에 HTML 본문을 설정하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일에 HTML 본문을 설정하는 방법: 완벽한 가이드"
 "url": "/ko/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일에 HTML 본문을 설정하는 방법
 
 ## 소개
@@ -168,11 +163,3 @@ A: 네, 적절한 구성을 통해 성능을 최적화하면 대량 작업을 �
 - **무료 체험**: [무료 Aspose 이메일 사용해보기](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

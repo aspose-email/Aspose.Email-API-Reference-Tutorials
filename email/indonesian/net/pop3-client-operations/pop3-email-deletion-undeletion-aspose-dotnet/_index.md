@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus dan Membatalkan Penghapusan Email POP3 Menggunakan Aspose.Email untuk .NET
 
 Di era digital saat ini, manajemen email yang efisien sangat penting untuk menjaga produktivitas dan keamanan. Mengelola email bisa jadi rumit, terutama jika melibatkan penghapusan dan pemulihan pesan penting. Tutorial ini akan memandu Anda untuk terhubung ke server POP3 menggunakan Aspose.Email untuk .NET, menghapus email, dan kemudian membatalkan penghapusan tersebut. Di akhir artikel ini, Anda akan mempelajari cara menerapkan fungsi-fungsi ini dengan lancar.
@@ -85,11 +80,4 @@ Menghubungkan ke server POP3 adalah langkah pertama dalam mengelola email Anda s
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

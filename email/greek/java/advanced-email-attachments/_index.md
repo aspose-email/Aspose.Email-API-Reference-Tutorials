@@ -76,10 +76,6 @@ url: /el/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε συνημμένα msg χρησιμοποιώντας το Aspose.Email για Java
 
 Στα σύγχρονα επιχειρηματικά ροές εργασίας, συχνά χρειάζεται να εξάγετε αρχεία από μηνύματα Outlook *.msg* αυτόματα. Η **εξαγωγή συνημμένων msg** με το Aspose.Email για Java σας επιτρέπει να το κάνετε αυτό χωρίς να γράψετε έναν προσαρμοσμένο αναλυτή MIME, είτε τα μηνύματα βρίσκονται σε τοπικό δίσκο, σε διακομιστή Exchange ή μέσα σε αρχείο PST. Αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία, εξηγεί γιατί η βιβλιοθήκη είναι η σωστή επιλογή και δείχνει πώς να χειριστείτε σχετικές μορφές όπως EML και PST.
@@ -162,12 +158,3 @@ weight: 13
 - [Εξαγωγή συνημμένων email Java με Aspose.Email – Πλήρης Οδηγός](/email/java/attachments-handling/)
 - [Εξαγωγή συνημμένων email PST Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Οδηγός συνημμένων Tnef Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-postadan Ekleri Çıkarma - C# Rehberi
-
 
 ## E-postadan Ekleri Çıkarmaya Giriş - .NET için Aspose.Email kullanarak C# Rehberi
 
@@ -122,11 +115,3 @@ Aspose.Email .NET Framework ve .NET Core'u destekler.
 ### Aspose.Email hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Ayrıntılı dokümantasyon ve örnekler için şuraya bakın: [Aspose.E-posta belgeleri](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

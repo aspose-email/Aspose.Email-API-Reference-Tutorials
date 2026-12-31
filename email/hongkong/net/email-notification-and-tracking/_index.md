@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過電子郵件通知和追蹤增強溝通
-
 
 ## 介紹
 
@@ -35,11 +28,3 @@ Aspose.Email for .NET 教學課程「電子郵件通知與追蹤」為開發人�
 了解如何使用 C# 程式碼透過 Aspose.Email for .NET 要求電子郵件閱讀回執，從而增強通訊追蹤。
 ### [使用 C# 程式碼追蹤電子郵件文件轉換進度](./tracking-email-document-conversion-progress-with-csharp-code/)
 學習如何使用 Aspose.Email for .NET 實作電子郵件通知和追蹤。循序漸進的指南和程式碼範例。立即提升您的電子郵件溝通體驗！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

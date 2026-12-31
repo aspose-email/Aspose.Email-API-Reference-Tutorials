@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menerapkan autentikasi OAuth dan mengelola akses Google Calendar menggunakan Aspose.Email untuk .NET. Panduan lengkap ini mencakup penyiapan, contoh kode, dan praktik terbaik."
-"title": "Otentikasi OAuth dan Manajemen Akses Kalender dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Otentikasi OAuth dan Manajemen Akses Kalender dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/oauth-calendar-access-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Autentikasi OAuth dan Manajemen Akses Kalender dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -178,11 +173,3 @@ A5: Tentukan aturan menggunakan `AccessControlRule` dengan cakupan spesifik yang
 - **Mendukung:** [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda sekarang akan siap untuk menerapkan autentikasi OAuth dan mengelola aturan akses kalender menggunakan Aspose.Email for .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

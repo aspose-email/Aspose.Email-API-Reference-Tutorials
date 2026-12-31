@@ -51,10 +51,6 @@ url: /de/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So senden Sie große E-Mail-Anhänge mit Aspose.Email
 
 In diesem Tutorial lernen Sie, wie Sie **große E-Mail-Anhänge** mit Aspose.Email für Java senden, während Sie innerhalb der üblichen Größenbeschränkungen für E-Mail-Anhänge bleiben. Sie sehen, wie Sie Anhang-Objekte erstellen, massive Dateien streamen, ohne den Speicher zu erschöpfen, und empfangene Anhänge sicher herunterladen. Am Ende können Sie Dateien bis zu **2 GB** verarbeiten, sie um **bis zu 70 %** komprimieren und Ihre Anwendungen reaktionsfähig halten.
@@ -227,10 +223,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

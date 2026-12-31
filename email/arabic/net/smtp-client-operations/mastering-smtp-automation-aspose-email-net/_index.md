@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة SMTP باستخدام Aspose.Email .NET: دليل شامل
 
 ## مقدمة
@@ -162,16 +157,20 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email .NET؟**
-   - مكتبة شاملة للتعامل مع عمليات البريد الإلكتروني، بما في ذلك إرسال واستقبال رسائل البريد الإلكتروني، داخل تطبيقات .NET.
-2. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   - قم بزيارة [موقع Aspose](https://purchase.aspose.com/temporary-license/) لتقديم طلب للحصول على ترخيص مؤقت.
-3. **هل يمكن استخدام Aspose.Email لإرسال رسائل البريد الإلكتروني بكميات كبيرة؟**
-   - نعم، فهو يدعم إدارة قائمة الانتظار ومعالجة الدفعات لعمليات البريد الإلكتروني المجمعة الفعالة.
-4. **ما هي بروتوكولات التشفير التي يدعمها Aspose.Email؟**
-   - يدعم بروتوكولات TLS/SSL لنقل البريد الإلكتروني بشكل آمن.
-5. **كيف أتعامل مع عمليات إرسال البريد الإلكتروني الفاشلة باستخدام Aspose.Email؟**
-   - استخدم معالجات الأحداث مثل `FailedQueueSending` لإدارة وتسجيل الأعطال بشكل فعال.
+**ما هو Aspose.Email .NET؟**  
+مكتبة شاملة للتعامل مع عمليات البريد الإلكتروني، بما في ذلك إرسال واستقبال رسائل البريد الإلكتروني، داخل تطبيقات .NET.
+
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+قم بزيارة [موقع Aspose](https://purchase.aspose.com/temporary-license/) لتقديم طلب للحصول على ترخيص مؤقت.
+
+**هل يمكن استخدام Aspose.Email لإرسال رسائل البريد الإلكتروني بكميات كبيرة؟**  
+نعم، فهو يدعم إدارة قائمة الانتظار ومعالجة الدفعات لعمليات البريد الإلكتروني المجمعة الفعالة.
+
+**ما هي بروتوكولات التشفير التي يدعمها Aspose.Email؟**  
+يدعم بروتوكولات TLS/SSL لنقل البريد الإلكتروني بشكل آمن.
+
+**كيف أتعامل مع عمليات إرسال البريد الإلكتروني الفاشلة باستخدام Aspose.Email؟**  
+استخدم معالجات الأحداث مثل `FailedQueueSending` لإدارة وتسجيل الأعطال بشكل فعال.
 
 ## موارد
 
@@ -183,11 +182,3 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل، أنت جاهز تمامًا لتطبيق أتمتة البريد الإلكتروني بكفاءة في تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

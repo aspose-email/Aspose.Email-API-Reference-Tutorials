@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить контактную информацию в виде файлов MSG с помощью Aspose.Email для Java (операции MAPI)
 
 ## Введение
@@ -158,11 +153,3 @@ for (int i = 0; i < messageInfoCollection.size(); i++) {
 - **Бесплатная пробная версия**: [Начните бесплатную пробную версию](https://releases.aspose.com/email/java/)
 - **Временная лицензия**: [Получить временный доступ](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

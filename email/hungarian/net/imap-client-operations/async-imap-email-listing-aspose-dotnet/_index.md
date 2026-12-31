@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aszinkron IMAP e-mail listázás megvalósítása Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -141,16 +136,21 @@ Mostanra már alaposan ismernie kell az aszinkron IMAP e-mail listázás megval�
 Fedezze fel az Aspose.Email által kínált további lehetőségeket, és fontolja meg integrálását összetettebb munkafolyamatokba vagy rendszerekbe. Próbálja ki ezt a megoldást a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hibákat az aszinkron művelet során?**
-   - Használj try-catch blokkokat a kivételek elkapására és a hibaüzenetek naplózására a hibaelhárítás érdekében.
-2. **Használhatom ezt más e-mail szolgáltatókkal is a Gmailen kívül?**
-   - Igen, állítsa be a `Host`, `Username`, `Password`, és `Port` beállítások ennek megfelelően.
-3. **Mit tegyek, ha időtúllépés történik a kapcsolatomban?**
-   - Ellenőrizd a hálózat stabilitását, és fontold meg az újrapróbálkozási logika megvalósítását a kódodban.
-4. **Az Aspose.Email .NET kompatibilis a .NET Core/5+ összes verziójával?**
-   - Igen, a .NET keretrendszerek és verziók széles skáláját támogatja.
-5. **Hogyan tudom a tárgy helyett dátum szerint szűrni az e-maileket?**
-   - Használd a `builder.Date` tulajdonsággal adhatja meg a dátumtartományokat a lekérdezésben.
+
+**Hogyan kezeljem a hibákat az aszinkron művelet során?**  
+Használj try-catch blokkokat a kivételek elkapására és a hibaüzenetek naplózására a hibaelhárítás érdekében.
+
+**Használhatom ezt más e-mail szolgáltatókkal is a Gmailen kívül?**  
+Igen, állítsa be a `Host`, `Username`, `Password`, és `Port` beállítások ennek megfelelően.
+
+**Mit tegyek, ha időtúllépés történik a kapcsolatomban?**  
+Ellenőrizd a hálózat stabilitását, és fontold meg az újrapróbálkozási logika megvalósítását a kódodban.
+
+**Az Aspose.Email .NET kompatibilis a .NET Core/5+ összes verziójával?**  
+Igen, a .NET keretrendszerek és verziók széles skáláját támogatja.
+
+**Hogyan tudom a tárgy helyett dátum szerint szűrni az e-maileket?**  
+Használd a `builder.Date` tulajdonsággal adhatja meg a dátumtartományokat a lekérdezésben.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ Fedezze fel az Aspose.Email által kínált további lehetőségeket, és fontol
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

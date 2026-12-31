@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握 Exchange 伺服器中的任務管理
 
 在當今快節奏的商業環境中，高效的任務管理對於維持生產力和實現目標至關重要。利用以程式設計方式與 Microsoft Exchange 等電子郵件伺服器互動的能力，可以顯著增強您的任務管理能力。本教學將引導您使用強大的 Aspose.Email Java 程式庫建立 Exchange 用戶端實例、設定任務時區、根據特定狀態擷取任務等。透過利用這些功能，您將能夠無縫地自動化您的工作流程。
@@ -194,16 +189,8 @@ ExchangeMessageInfoCollection messageInfoCol = client.listMessages(client.getMai
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email Java？**  
-   Aspose.Email for Java 是使用 Java 實作與 Microsoft Exchange 伺服器電子郵件通訊的函式庫。
+**什麼是 Aspose.Email Java？**  
+Aspose.Email for Java 是使用 Java 實作與 Microsoft Exchange 伺服器電子郵件通訊的函式庫。
 
-2. **如何在我的專案中設定 Aspose.Email？**  
-   將 Maven 依賴項新增至您的 `pom.xml` 並按照上述說明配置您的環境。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**如何在我的專案中設定 Aspose.Email？**  
+將 Maven 依賴項新增至您的 `pom.xml` 並按照上述說明配置您的環境。

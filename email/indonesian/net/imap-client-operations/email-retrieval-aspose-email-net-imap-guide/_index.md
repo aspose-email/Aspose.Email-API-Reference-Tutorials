@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengambilan Email dengan Aspose.Email untuk .NET: Klien IMAP dan Panduan Kueri Terbaik Anda
 
 ## Perkenalan
@@ -210,19 +205,15 @@ Anda kini telah menjelajahi fitur-fitur canggih Aspose.Email untuk .NET dalam me
 Jelajahi lebih jauh dengan mengintegrasikan kemampuan Aspose.Email lainnya atau pelajari teknik kueri tingkat lanjut.
 
 ## Bagian FAQ
-1. **Apa kegunaan utama Aspose.Email untuk .NET?**
-   - Memfasilitasi pengambilan dan pengelolaan email yang lancar melalui protokol IMAP, POP3, dan SMTP.
-2. **Dapatkah saya terhubung ke server IMAP aman menggunakan Aspose.Email?**
-   - Ya, konfigurasikan Anda `ImapClient` dengan opsi SSL/TLS sesuai kebutuhan.
-3. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Gunakan pemrosesan batch dan struktur kueri yang efisien untuk mengelola sumber daya secara efektif.
-4. **Apa saja alternatif Aspose.Email untuk pengambilan email dalam .NET?**
-   - Pertimbangkan pustaka seperti MailKit atau System.Net.Mail, tetapi Aspose.Email menawarkan fungsionalitas yang lebih luas.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Apa kegunaan utama Aspose.Email untuk .NET?**  
+Memfasilitasi pengambilan dan pengelolaan email yang lancar melalui protokol IMAP, POP3, dan SMTP.
 
-{{< /blocks/products/pf/main-container >}}
+**Dapatkah saya terhubung ke server IMAP aman menggunakan Aspose.Email?**  
+Ya, konfigurasikan Anda `ImapClient` dengan opsi SSL/TLS sesuai kebutuhan.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Gunakan pemrosesan batch dan struktur kueri yang efisien untuk mengelola sumber daya secara efektif.
 
-{{< blocks/products/products-backtop-button >}}
+**Apa saja alternatif Aspose.Email untuk pengambilan email dalam .NET?**  
+Pertimbangkan pustaka seperti MailKit atau System.Net.Mail, tetapi Aspose.Email menawarkan fungsionalitas yang lebih luas.

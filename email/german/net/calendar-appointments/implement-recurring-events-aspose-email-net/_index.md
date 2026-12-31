@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie wiederkehrende Ereignisse in .NET mit Aspose.Email: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -147,11 +142,3 @@ Für weitere Informationen und Unterstützung:
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit diesem Tutorial sind Sie bestens gerüstet, um wiederkehrende Ereignisse mithilfe der Aspose.Email-Bibliothek in Ihren .NET-Projekten zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

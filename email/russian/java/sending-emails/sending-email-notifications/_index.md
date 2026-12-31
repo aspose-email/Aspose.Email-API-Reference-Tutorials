@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отправка уведомлений по электронной почте с помощью Aspose.Email
-
 
 ## Введение
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Как мне управлять статусом доставки и отслеживанием уведомлений по электронной почте?
    - Вы можете реализовать логику для обработки уведомлений о статусе доставки электронной почты (DSN) и отслеживать открытия электронной почты и переходы по ссылкам, используя дополнительные инструменты или сервисы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

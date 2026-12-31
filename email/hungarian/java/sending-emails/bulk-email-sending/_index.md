@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömeges e-mail küldés az Aspose.Email segítségével
-
 
 ## Bevezetés
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 Ebben az útmutatóban megtanultad, hogyan küldhetsz tömeges e-maileket az Aspose.Email for Java használatával. Testreszabhatod az e-mail üzeneteidet, címzetteket adhatsz hozzá, és hatékonyan elküldheted azokat több címzettnek, így értékes eszközzé válik az e-mail marketing és kommunikáció számára.
 
-
 ## GYIK (Gyakran Ismételt Kérdések)
 
 ### Küldhetek e-maileket nagyszámú címzettnek az Aspose.Email for Java használatával?
@@ -140,11 +132,3 @@ Ebben az útmutatóban megtanultad, hogyan küldhetsz tömeges e-maileket az Asp
 
 ### Hogyan kezelhetem a tömeges küldés során visszapattanó vagy sikertelen e-maileket?
    Az Aspose.Email funkciókat biztosít a kézbesítési állapotértesítések (DSN) kezelésére és az e-mailek kézbesítési állapotának nyomon követésére. Szükség szerint logikát valósíthat meg a visszapattanó vagy sikertelen e-mailek feldolgozásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

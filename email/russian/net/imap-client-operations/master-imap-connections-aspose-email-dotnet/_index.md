@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "В этом пошаговом руководстве вы узнаете, как подключиться к серверу IMAP, создавать сложные запросы электронной почты и эффективно управлять электронной почтой с помощью Aspose.Email для .NET."
-"title": "Мастер подключений и запросов IMAP с Aspose.Email для .NET&#58; Полное руководство"
+"title": "Мастер подключений и запросов IMAP с Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер подключений и запросов IMAP с Aspose.Email для .NET
 
 ## Введение
@@ -233,11 +228,3 @@ A: Да, после загрузки сообщений используйте `
 - **Скачать библиотеку**: [Релизы Aspose по электронной почте](https://releases.aspose.com/email/net/)
 - **Лицензия на покупку**: [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временное лицензирование**: [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

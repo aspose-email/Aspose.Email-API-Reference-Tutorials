@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ معلومات الاتصال كملفات MSG باستخدام Aspose.Email لـ Java (عمليات MAPI)
 
 ## مقدمة
@@ -135,20 +130,20 @@ for (int i = 0; i < messageInfoCollection.size(); i++) {
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو استخدام Aspose.Email لـ Java؟**
-   - إنها مكتبة قوية للتعامل مع تنسيقات البريد الإلكتروني وإدارة معلومات الاتصال داخل تطبيقات Java.
+**ما هو استخدام Aspose.Email لـ Java؟**  
+إنها مكتبة قوية للتعامل مع تنسيقات البريد الإلكتروني وإدارة معلومات الاتصال داخل تطبيقات Java.
 
-2. **هل يمكنني استخدام Aspose.Email مع لغات برمجة أخرى؟**
-   - نعم، توفر Aspose مكتبات مماثلة لـ .NET، وC++، والمزيد.
+**هل يمكنني استخدام Aspose.Email مع لغات برمجة أخرى؟**  
+نعم، توفر Aspose مكتبات مماثلة لـ .NET، وC++، والمزيد.
 
-3. **كيف أتعامل مع ملفات PST الكبيرة بكفاءة؟**
-   - استخدم المعالجة غير المتزامنة وقم بتحسين إدارة الذاكرة للحفاظ على الأداء.
+**كيف أتعامل مع ملفات PST الكبيرة بكفاءة؟**  
+استخدم المعالجة غير المتزامنة وقم بتحسين إدارة الذاكرة للحفاظ على الأداء.
 
-4. **ما هي خيارات الترخيص لـ Aspose.Email؟**
-   - تتوفر تجارب مجانية، ورخص مؤقتة للتقييم، وخيارات شراء كاملة.
+**ما هي خيارات الترخيص لـ Aspose.Email؟**  
+تتوفر تجارب مجانية، ورخص مؤقتة للتقييم، وخيارات شراء كاملة.
 
-5. **أين يمكنني العثور على مزيد من المعلومات حول التعامل مع تنسيقات MSG؟**
-   - يزور [وثائق Aspose](https://reference.aspose.com/email/java/) للحصول على إرشادات وأمثلة مفصلة.
+**أين يمكنني العثور على مزيد من المعلومات حول التعامل مع تنسيقات MSG؟**  
+يزور [وثائق Aspose](https://reference.aspose.com/email/java/) للحصول على إرشادات وأمثلة مفصلة.
 
 ## موارد
 
@@ -158,11 +153,3 @@ for (int i = 0; i < messageInfoCollection.size(); i++) {
 - **نسخة تجريبية مجانية**: [ابدأ تجربتك المجانية](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [احصل على وصول مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

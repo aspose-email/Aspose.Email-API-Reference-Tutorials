@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for .NET：設定用於 Exchange Server 整合的 EWS 用戶端
 
 ## 介紹
@@ -186,16 +181,20 @@ IEWSClient client = EWSClient.GetEWSClient("https://您的 Exchange 伺服器/ew
 
 ## 常見問題部分
 
-1. **我可以在沒有許可證的情況下使用 Aspose.Email for .NET 嗎？** 
-   是的，您可以開始免費試用，但 30 天後會遇到限制。
-2. **安裝 Aspose.Email 的主要方法是什麼？**
-   使用 .NET CLI 或套件管理器控制台將其新增至您的專案。
-3. **如何設定我的 EWS 用戶端的時區？**
-   分配有效的 `TimezoneId` 字串 `client.TimezoneId` 財產。
-4. **如果連線失敗我該怎麼辦？**
-   驗證您的網路憑證、伺服器 URL 和網際網路連線。
-5. **使用 Aspose.Email 時如何優化效能？**
-   批次操作，高效率管理資源，有效過濾查詢。
+**我可以在沒有許可證的情況下使用 Aspose.Email for .NET 嗎？**  
+是的，您可以開始免費試用，但 30 天後會遇到限制。
+
+**安裝 Aspose.Email 的主要方法是什麼？**  
+使用 .NET CLI 或套件管理器控制台將其新增至您的專案。
+
+**如何設定我的 EWS 用戶端的時區？**  
+分配有效的 `TimezoneId` 字串 `client.TimezoneId` 財產。
+
+**如果連線失敗我該怎麼辦？**  
+驗證您的網路憑證、伺服器 URL 和網際網路連線。
+
+**使用 Aspose.Email 時如何優化效能？**  
+批次操作，高效率管理資源，有效過濾查詢。
 
 ## 資源
 
@@ -205,11 +204,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://您的 Exchange 伺服器/ew
 - [免費試用版下載](https://releases.aspose.com/email/net/)
 - [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

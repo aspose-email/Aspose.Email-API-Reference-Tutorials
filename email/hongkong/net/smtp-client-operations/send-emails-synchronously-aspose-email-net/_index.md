@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 同步傳送電子郵件：逐步指南
 
 ## 介紹
@@ -156,20 +151,21 @@ try {
 嘗試在下一個專案中運用這些技能來增強應用程式的通訊功能！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**  
-   一個強大的庫，旨在處理 .NET 應用程式中的電子郵件建立、配置和傳遞。
 
-2. **如何解決 SMTP 連線問題？**  
-   驗證伺服器設定、檢查網路連線並確保憑證正確。
+**什麼是 Aspose.Email for .NET？**  
+一個強大的庫，旨在處理 .NET 應用程式中的電子郵件建立、配置和傳遞。
 
-3. **我可以使用 Aspose.Email 發送大量電子郵件嗎？**  
-   是的，您可以設定您的應用程式以有效地處理多封電子郵件傳送。
+**如何解決 SMTP 連線問題？**  
+驗證伺服器設定、檢查網路連線並確保憑證正確。
 
-4. **Aspose.Email 可以免費使用嗎？**  
-   有試用版可用；但是，需要許可證才能使用不受限制的全部功能。
+**我可以使用 Aspose.Email 發送大量電子郵件嗎？**  
+是的，您可以設定您的應用程式以有效地處理多封電子郵件傳送。
 
-5. **我如何確保我的電子郵件是安全的？**  
-   配置時使用 SSL/TLS 設定並驗證伺服器憑證 `SmtpClient`。
+**Aspose.Email 可以免費使用嗎？**  
+有試用版可用；但是，需要許可證才能使用不受限制的全部功能。
+
+**我如何確保我的電子郵件是安全的？**  
+配置時使用 SSL/TLS 設定並驗證伺服器憑證 `SmtpClient`。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -178,11 +174,3 @@ try {
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

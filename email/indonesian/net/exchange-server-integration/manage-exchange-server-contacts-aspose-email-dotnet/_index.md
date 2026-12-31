@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Kontak Exchange Server Secara Efisien dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -187,11 +182,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara terhub
 
 ### Ajakan untuk Bertindak
 Siap untuk meningkatkan proses manajemen kontak Anda? Cobalah menerapkan solusi ini hari ini dan lihat bagaimana Aspose.Email untuk .NET dapat mengubah alur kerja Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

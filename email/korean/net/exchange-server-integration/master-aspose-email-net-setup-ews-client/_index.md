@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange Web Service(EWS) 클라이언트를 효율적으로 설정하는 방법을 알아보세요. 이메일 워크플로를 자동화하고 일정을 원활하게 관리하세요."
-"title": ".NET용 Aspose.Email 마스터하기&#58; Exchange Server 통합을 위한 EWS 클라이언트 설정"
+"title": ".NET용 Aspose.Email 마스터하기: Exchange Server 통합을 위한 EWS 클라이언트 설정"
 "url": "/ko/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email 마스터링: Exchange Server 통합을 위한 EWS 클라이언트 설정
 
 ## 소개
@@ -186,16 +181,20 @@ Aspose.Email을 Exchange 서버와 통합하는 실제 응용 프로그램은 �
 
 ## FAQ 섹션
 
-1. **라이선스 없이 Aspose.Email for .NET을 사용할 수 있나요?** 
-   네, 무료 체험으로 시작할 수 있지만 30일 이후에는 제한이 적용됩니다.
-2. **Aspose.Email을 설치하는 주요 방법은 무엇입니까?**
-   .NET CLI나 패키지 관리자 콘솔을 사용하여 프로젝트에 추가하세요.
-3. **EWS 클라이언트의 시간대를 어떻게 설정합니까?**
-   유효한 것을 할당합니다 `TimezoneId` 문자열에 `client.TimezoneId` 재산.
-4. **연결이 실패하면 어떻게 해야 하나요?**
-   네트워크 자격 증명, 서버 URL 및 인터넷 연결을 확인하세요.
-5. **Aspose.Email을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**
-   일괄 작업을 수행하고, 리소스를 효율적으로 관리하고, 쿼리를 효과적으로 필터링합니다.
+**라이선스 없이 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 무료 체험으로 시작할 수 있지만 30일 이후에는 제한이 적용됩니다.
+
+**Aspose.Email을 설치하는 주요 방법은 무엇입니까?**  
+.NET CLI나 패키지 관리자 콘솔을 사용하여 프로젝트에 추가하세요.
+
+**EWS 클라이언트의 시간대를 어떻게 설정합니까?**  
+유효한 것을 할당합니다 `TimezoneId` 문자열에 `client.TimezoneId` 재산.
+
+**연결이 실패하면 어떻게 해야 하나요?**  
+네트워크 자격 증명, 서버 URL 및 인터넷 연결을 확인하세요.
+
+**Aspose.Email을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**  
+일괄 작업을 수행하고, 리소스를 효율적으로 관리하고, 쿼리를 효과적으로 필터링합니다.
 
 ## 자원
 
@@ -205,11 +204,3 @@ Aspose.Email을 Exchange 서버와 통합하는 실제 응용 프로그램은 �
 - [무료 체험판 다운로드](https://releases.aspose.com/email/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

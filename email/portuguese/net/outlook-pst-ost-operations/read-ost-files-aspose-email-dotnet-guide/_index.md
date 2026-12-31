@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ler arquivos OST usando Aspose.Email para .NET: um guia abrangente para desenvolvedores
 
 ## Introdução
@@ -140,20 +135,20 @@ Neste guia, abordamos a configuração e o uso do Aspose.Email para .NET para le
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Email para .NET no meu projeto?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes conforme descrito anteriormente para adicioná-lo ao seu projeto.
+**Como instalo o Aspose.Email para .NET no meu projeto?**  
+Use o .NET CLI ou o Gerenciador de Pacotes conforme descrito anteriormente para adicioná-lo ao seu projeto.
 
-2. **Posso usar o Aspose.Email para .NET com outros formatos de arquivo além do OST?**
-   - Sim, o Aspose.Email suporta uma ampla variedade de formatos de e-mail e armazenamento de dados, incluindo PST e MSG.
+**Posso usar o Aspose.Email para .NET com outros formatos de arquivo além do OST?**  
+Sim, o Aspose.Email suporta uma ampla variedade de formatos de e-mail e armazenamento de dados, incluindo PST e MSG.
 
-3. **O que devo fazer se meu aplicativo travar ao ler arquivos OST grandes?**
-   - Garanta o gerenciamento adequado da memória descartando os objetos corretamente e considere o processamento em partes menores.
+**O que devo fazer se meu aplicativo travar ao ler arquivos OST grandes?**  
+Garanta o gerenciamento adequado da memória descartando os objetos corretamente e considere o processamento em partes menores.
 
-4. **Há suporte para operações assíncronas com Aspose.Email?**
-   - Sim, o Aspose.Email oferece métodos assíncronos para melhorar o desempenho.
+**Há suporte para operações assíncronas com Aspose.Email?**  
+Sim, o Aspose.Email oferece métodos assíncronos para melhorar o desempenho.
 
-5. **Onde posso encontrar mais informações sobre solução de problemas com o Aspose.Email?**
-   - Visite o [Fóruns Aspose](https://forum.aspose.com/c/email/10) para apoio comunitário e oficial.
+**Onde posso encontrar mais informações sobre solução de problemas com o Aspose.Email?**  
+Visite o [Fóruns Aspose](https://forum.aspose.com/c/email/10) para apoio comunitário e oficial.
 
 ## Recursos
 - **Documentação:** [Referência da API .NET do Aspose Email](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ Neste guia, abordamos a configuração e o uso do Aspose.Email para .NET para le
 - **Apoiar:** [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Este guia deve fornecer a você o conhecimento necessário para começar a trabalhar com arquivos OST usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

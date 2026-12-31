@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man initierar en Google-testanvändare i .NET med hjälp av Aspose.Email för sömlös e-postintegration
 
 ## Introduktion
@@ -175,20 +170,20 @@ För vidare utforskning, överväg att fördjupa dig i Aspose.Emails omfattande 
 
 ## FAQ-sektion
 
-1. **Hur får jag OAuth2-inloggningsuppgifter för en Google Test-användare?**
-   - Skapa ett projekt i [Googles utvecklarkonsol](https://console.developers.google.com/), aktivera Gmail API och skapa OAuth 2.0-inloggningsuppgifter.
+**Hur får jag OAuth2-inloggningsuppgifter för en Google Test-användare?**  
+Skapa ett projekt i [Googles utvecklarkonsol](https://console.developers.google.com/), aktivera Gmail API och skapa OAuth 2.0-inloggningsuppgifter.
 
-2. **Kan Aspose.Email användas med andra e-postleverantörer förutom Google?**
-   - Ja, den stöder olika protokoll som IMAP, POP3 och SMTP för flera e-posttjänster.
+**Kan Aspose.Email användas med andra e-postleverantörer förutom Google?**  
+Ja, den stöder olika protokoll som IMAP, POP3 och SMTP för flera e-posttjänster.
 
-3. **Vilken betydelse har en uppdateringstoken i detta sammanhang?**
-   - En uppdateringstoken gör det möjligt för din applikation att komma åt användardata utan att behöva upprepade inloggningar, vilket underlättar testmiljöer.
+**Vilken betydelse har en uppdateringstoken i detta sammanhang?**  
+En uppdateringstoken gör det möjligt för din applikation att komma åt användardata utan att behöva upprepade inloggningar, vilket underlättar testmiljöer.
 
-4. **Hur kan jag felsöka vanliga problem med Aspose.Email-initialisering?**
-   - Kontrollera din nätverksanslutning, verifiera API-nycklar och tokens och se [Aspose-dokumentation](https://reference.aspose.com/email/net/) för detaljerade felsökningssteg.
+**Hur kan jag felsöka vanliga problem med Aspose.Email-initialisering?**  
+Kontrollera din nätverksanslutning, verifiera API-nycklar och tokens och se [Aspose-dokumentation](https://reference.aspose.com/email/net/) för detaljerade felsökningssteg.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Email?**
-   - Besök [Aspose.Email GitHub-arkivet](https://github.com/aspose-email/Aspose.Email-for-.NET) och utforska olika kodexempel.
+**Var kan jag hitta fler exempel på hur man använder Aspose.Email?**  
+Besök [Aspose.Email GitHub-arkivet](https://github.com/aspose-email/Aspose.Email-for-.NET) och utforska olika kodexempel.
 
 ## Resurser
 
@@ -200,11 +195,3 @@ För vidare utforskning, överväg att fördjupa dig i Aspose.Emails omfattande 
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa med Aspose.Email för .NET idag och lås upp nya möjligheter inom e-postintegration!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

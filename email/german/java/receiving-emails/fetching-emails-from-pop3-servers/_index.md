@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrufen von E-Mails von POP3-Servern mit Aspose.Email
 
 In dieser umfassenden Anleitung führen wir Sie durch den Prozess des Abrufens von E-Mails von POP3-Servern mithilfe der leistungsstarken Aspose.Email für Java-Bibliothek. Egal, ob Sie einen E-Mail-Client erstellen, die E-Mail-Verarbeitung automatisieren oder einfach nur E-Mails von einem POP3-Server abrufen möchten – dieses Schritt-für-Schritt-Tutorial vermittelt Ihnen das nötige Wissen und den Quellcode.
@@ -167,11 +161,3 @@ Ja, Aspose.Email für Java ist mit einer Vielzahl von Java-Versionen kompatibel 
 
 ### 4. Kann ich mit Aspose.Email für Java Aufgaben zum Abrufen von E-Mails planen?
 Ja, Sie können Aufgaben zum Abrufen von E-Mails mithilfe der Planungsbibliotheken von Java oder Frameworks wie Quartz Scheduler planen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 將 OST 轉換為 PST：開發人員指南
 
 ## 介紹
@@ -142,20 +137,20 @@ ost.SaveAs(outputPath, FileFormat.Pst);
 
 ## 常見問題部分
 
-1. **OST 和 PST 檔案有什麼不同？**  
-   - OST（離線儲存表）檔案用於 Microsoft Outlook 中的離線訪問，而 PST（個人儲存表）檔案是儲存電子郵件訊息和其他項目的標準格式。
+**OST 和 PST 檔案有什麼不同？**  
+OST（離線儲存表）檔案用於 Microsoft Outlook 中的離線訪問，而 PST（個人儲存表）檔案是儲存電子郵件訊息和其他項目的標準格式。
 
-2. **我可以轉換大型 OST 檔案而不會出現效能問題嗎？**  
-   - 是的，透過適當的記憶體管理並可能分段處理文件，您可以有效地處理更大的 OST 文件。
+**我可以轉換大型 OST 檔案而不會出現效能問題嗎？**  
+是的，透過適當的記憶體管理並可能分段處理文件，您可以有效地處理更大的 OST 文件。
 
-3. **我需要許可證才能使用 Aspose.Email 嗎？**  
-   - 基本功能可免費試用；但是，要獲得完整存取權限，建議購買許可證或取得臨時許可證。
+**我需要許可證才能使用 Aspose.Email 嗎？**  
+基本功能可免費試用；但是，要獲得完整存取權限，建議購買許可證或取得臨時許可證。
 
-4. **轉換過程中常見的錯誤有哪些？**  
-   - 常見問題包括檔案損壞和權限錯誤。請務必檢查文件的完整性和目錄權限。
+**轉換過程中常見的錯誤有哪些？**  
+常見問題包括檔案損壞和權限錯誤。請務必檢查文件的完整性和目錄權限。
 
-5. **使用 Aspose.Email 時如何優化效能？**  
-   - 保持您的庫更新，有效地管理資源，並考慮分段處理大檔案以提高效能。
+**使用 Aspose.Email 時如何優化效能？**  
+保持您的庫更新，有效地管理資源，並考慮分段處理大檔案以提高效能。
 
 ## 資源
 
@@ -165,11 +160,3 @@ ost.SaveAs(outputPath, FileFormat.Pst);
 - [Aspose.Email 免費試用](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie EML-, HTML-, MHTML- und MSG-Dateien mit Aspose.Email für .NET
 
 ## Einführung
@@ -161,17 +156,20 @@ Versuchen Sie noch heute, die Lösung in Ihren Projekten zu implementieren und e
 
 ## FAQ-Bereich
 
-1. **Welche Dateiformate unterstützt Aspose.Email?**
-   - Es unterstützt EML, HTML, MHTML, MSG und mehr.
-   
-2. **Wie kann ich eine kostenlose Testlizenz erhalten?**
-   - Besuchen [Asposes Website](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
-3. **Kann ich Aspose.Email in kommerziellen Anwendungen verwenden?**
-   - Ja, nach dem Erwerb einer Lizenz kann es für kommerzielle Zwecke verwendet werden.
-4. **Welche häufigen Probleme treten beim Laden von E-Mails auf?**
-   - Häufig führen falsche Dateipfade oder fehlende Abhängigkeiten zu Problemen.
-5. **Wie integriere ich Aspose.Email mit anderen Systemen?**
-   - Nutzen Sie die umfangreiche API, um Daten zwischen verschiedenen Plattformen zu verbinden und auszutauschen.
+**Welche Dateiformate unterstützt Aspose.Email?**  
+Es unterstützt EML, HTML, MHTML, MSG und mehr.
+
+**Wie kann ich eine kostenlose Testlizenz erhalten?**  
+Besuchen [Asposes Website](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+
+**Kann ich Aspose.Email in kommerziellen Anwendungen verwenden?**  
+Ja, nach dem Erwerb einer Lizenz kann es für kommerzielle Zwecke verwendet werden.
+
+**Welche häufigen Probleme treten beim Laden von E-Mails auf?**  
+Häufig führen falsche Dateipfade oder fehlende Abhängigkeiten zu Problemen.
+
+**Wie integriere ich Aspose.Email mit anderen Systemen?**  
+Nutzen Sie die umfangreiche API, um Daten zwischen verschiedenen Plattformen zu verbinden und auszutauschen.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Versuchen Sie noch heute, die Lösung in Ihren Projekten zu implementieren und e
 - [Informationen zur kostenlosen Testversion](https://releases.aspose.com/email/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

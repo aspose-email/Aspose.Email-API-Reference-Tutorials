@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عملاء IMAP في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -198,19 +193,11 @@ String trashFolder = mailboxInfo.getTrash();
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بإعداد Aspose.Email في مشروع غير Maven؟**
-   يمكنك تنزيل ملفات JAR يدويًا من موقع Aspose وإضافتها إلى مسار بناء مشروعك.
+**كيف أقوم بإعداد Aspose.Email في مشروع غير Maven؟**  
+يمكنك تنزيل ملفات JAR يدويًا من موقع Aspose وإضافتها إلى مسار بناء مشروعك.
 
-2. **ماذا لو كان خادم IMAP الخاص بي يستخدم منفذًا مختلفًا عن 993؟**
-   تعديل `setPort` الطريقة مع رقم المنفذ المناسب الذي يوفره لك مزود خدمة البريد الإلكتروني.
+**ماذا لو كان خادم IMAP الخاص بي يستخدم منفذًا مختلفًا عن 993؟**  
+تعديل `setPort` الطريقة مع رقم المنفذ المناسب الذي يوفره لك مزود خدمة البريد الإلكتروني.
 
-3. **هل يمكنني استخدام هذا الإعداد لحسابات Gmail؟**
-   نعم، ولكن تأكد من تمكين خيار "السماح بالتطبيقات الأقل أمانًا" في إعدادات حساب Google الخاص بك أو استخدام مصادقة OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**هل يمكنني استخدام هذا الإعداد لحسابات Gmail؟**  
+نعم، ولكن تأكد من تمكين خيار "السماح بالتطبيقات الأقل أمانًا" في إعدادات حساب Google الخاص بك أو استخدام مصادقة OAuth 2.0.

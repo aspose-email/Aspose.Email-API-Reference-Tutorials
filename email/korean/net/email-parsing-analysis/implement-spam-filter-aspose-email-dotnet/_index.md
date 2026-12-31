@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 베이지안 스팸 필터 구현: 단계별 가이드
 
 ## 소개
@@ -221,11 +216,3 @@ Aspose.Email for .NET은 .NET 환경 내에서 이메일 처리 및 관리 작�
 
 **질문 5: 스팸 필터 데이터베이스는 얼마나 자주 업데이트해야 합니까?**
 정기적인 업데이트를 통해 필터가 새로운 유형의 스팸에 적응하여 시간이 지나도 그 효과를 유지합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

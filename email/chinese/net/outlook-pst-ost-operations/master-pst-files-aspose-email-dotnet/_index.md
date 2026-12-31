@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 文件管理
 ## 如何使用 Aspose.Email for .NET 加载和处理 PST 文件
 ### 介绍
@@ -156,19 +151,15 @@ Aspose.Email for .NET 可以在各种场景中使用：
 在本教程中，我们探索了如何使用 Aspose.Email for .NET 加载、浏览和处理 PST 文件。掌握这些技巧后，您可以以健壮的方式通过编程处理 Outlook 数据，为电子邮件管理和处理开辟新的可能性。
 为了进一步提高您的专业知识，请考虑探索 Aspose.Email 的更多高级功能或将其与其他业务工具集成。
 ## 常见问题解答部分
-1. **什么是 Aspose.Email？**
-   - 一个 .NET 库，提供 API 来管理电子邮件和 PST 文件，而无需安装 Microsoft Outlook。
-2. **我可以有效地处理大型 PST 文件吗？**
-   - 是的，通过仅加载文件的必要部分并仔细管理资源。
-3. **访问 PST 文件中不存在的文件夹时如何处理错误？**
-   - 使用异常处理来捕获 `FolderNotFoundException` 并在您的应用程序中优雅地管理它。
-4. **Aspose.Email 可以免费使用吗？**
-   - 它提供免费试用，但长期或商业使用则需要购买许可证。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什么是 Aspose.Email？**  
+一个 .NET 库，提供 API 来管理电子邮件和 PST 文件，而无需安装 Microsoft Outlook。
 
-{{< /blocks/products/pf/main-container >}}
+**我可以有效地处理大型 PST 文件吗？**  
+是的，通过仅加载文件的必要部分并仔细管理资源。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**访问 PST 文件中不存在的文件夹时如何处理错误？**  
+使用异常处理来捕获 `FolderNotFoundException` 并在您的应用程序中优雅地管理它。
 
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email 可以免费使用吗？**  
+它提供免费试用，但长期或商业使用则需要购买许可证。

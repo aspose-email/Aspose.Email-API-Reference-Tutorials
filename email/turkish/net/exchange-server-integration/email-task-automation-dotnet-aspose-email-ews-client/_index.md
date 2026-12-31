@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email EWS istemcisini kullanarak .NET uygulamalarınızda e-posta görevlerini verimli bir şekilde nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, bir Exchange sunucusuna bağlanmayı, görevleri programlı olarak göndermeyi ve performansı optimize etmeyi kapsar."
-"title": "Aspose.Email EWS İstemcisi ile .NET'te E-posta Görev Otomasyonunda Ustalaşın&#58; Exchange Server Entegrasyonu için Adım Adım Kılavuz"
+"title": "Aspose.Email EWS İstemcisi ile .NET'te E-posta Görev Otomasyonunda Ustalaşın: Exchange Server Entegrasyonu için Adım Adım Kılavuz"
 "url": "/tr/net/exchange-server-integration/email-task-automation-dotnet-aspose-email-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email EWS İstemcisi ile .NET'te E-posta Görev Otomasyonunda Ustalaşın: Exchange Server Entegrasyonu için Adım Adım Kılavuz
 
 ## giriiş
@@ -92,11 +87,4 @@ using System.Net;
 // Kimlik bilgilerini sağlayarak ExchangeClient sınıfının örneğini oluşturun
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

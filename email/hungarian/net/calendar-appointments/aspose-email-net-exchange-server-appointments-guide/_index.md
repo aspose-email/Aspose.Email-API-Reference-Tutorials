@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email .NET elsajátítása az Exchange Server-találkozók kezeléséhez
 
 Az Exchange-kiszolgálón történő találkozók kezelése gyakran kihívást jelenthet, különösen nagy mennyiségű adat kezelése esetén. Ez az átfogó útmutató végigvezeti Önt a használatán. **Aspose.Email .NET-hez** zökkenőmentesen csatlakozhat egy Exchange Serverhez, több találkozót hozhat létre, listázhatja őket lapozási támogatással, és optimalizálhatja a teljesítményt.
@@ -195,11 +190,3 @@ V: A lapozás elsősorban az időpontok listázására szolgál. Más műveletek
 
 **K: Hogyan kezelhetem a licenceket az alkalmazásom telepítésekor?**
 A: A licencfájlt biztonságosan tárolja, és futásidőben töltse be, hogy elkerülje az érzékeny információk nyilvánosságra kerülését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

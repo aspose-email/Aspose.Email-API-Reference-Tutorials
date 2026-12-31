@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 加载并显示电子邮件收件人
 ## 介绍
 在当今的数字世界中，有效管理电子邮件数据对于企业和开发人员至关重要。无论您是开发内部工具还是自动化电子邮件工作流程，从电子邮件中提取和显示收件人信息都可以提高工作效率。本指南将指导您如何使用 Aspose.Email for .NET 加载电子邮件并显示其收件人的详细信息。
@@ -113,16 +108,22 @@ foreach (MapiRecipient recip in message.Recipients)
 通过本教程，您学习了如何使用 Aspose.Email 加载电子邮件并显示其收件人信息。这些基础知识可以扩展，用于构建更复杂的电子邮件处理应用程序或与其他系统集成。
 接下来，您可以考虑探索 Aspose.Email for .NET 的其他功能，例如发送电子邮件或在不同电子邮件格式之间进行转换。您可以试用该库，探索它如何融入您的项目。
 ## 常见问题解答部分
-1. **什么是 MapiMessage？**
-   - 它是 Aspose.Email 中用于处理 MAPI 格式消息的类。
-2. **如何开始使用 Aspose.Email for .NET？**
-   - 通过 NuGet 安装库并设置您的许可证。
-3. **我能否处理 MSG 以外的其他格式的电子邮件？**
-   - 是的，Aspose.Email 支持各种电子邮件格式，如 EML、MBOX 等。
-4. **使用 Aspose.Email for .NET 时常见问题有哪些？**
-   - 常见问题包括文件路径错误和未经许可的功能限制；确保正确设置以避免这些问题。
-5. **如何优化大型电子邮件数据集的性能？**
-   - 使用异步处理并通过在使用后处置对象来有效地管理内存。
+
+**什么是 MapiMessage？**  
+它是 Aspose.Email 中用于处理 MAPI 格式消息的类。
+
+**如何开始使用 Aspose.Email for .NET？**  
+通过 NuGet 安装库并设置您的许可证。
+
+**我能否处理 MSG 以外的其他格式的电子邮件？**  
+是的，Aspose.Email 支持各种电子邮件格式，如 EML、MBOX 等。
+
+**使用 Aspose.Email for .NET 时常见问题有哪些？**  
+常见问题包括文件路径错误和未经许可的功能限制；确保正确设置以避免这些问题。
+
+**如何优化大型电子邮件数据集的性能？**  
+使用异步处理并通过在使用后处置对象来有效地管理内存。
+
 ## 资源
 - **文档**： [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)
 - **下载**： [Aspose Email 发布](https://releases.aspose.com/email/net/)
@@ -131,11 +132,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 希望本指南能够帮助您了解如何使用 Aspose.Email for .NET 管理电子邮件收件人信息。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST-bestanden onder de knie krijgen met Aspose.Email voor .NET
 
 ## Invoering
@@ -204,11 +199,3 @@ A5: Aspose.Email ondersteunt zowel ANSI- als Unicode PST-bestanden, maar control
 - **Gratis proefperiode:** [Aspose E-mail Gratis Proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum - Ondersteuning en communitydiscussies](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

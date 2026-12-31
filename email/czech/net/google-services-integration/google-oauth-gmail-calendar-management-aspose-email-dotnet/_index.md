@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí ověřování Google OAuth a správa kalendářů Gmailu pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -176,11 +171,3 @@ Co bude dál? Prozkoumejte další funkce v [Dokumentace Aspose](https://referen
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 S těmito znalostmi jste nyní vybaveni k tomu, abyste ve svých projektech využili Aspose.Email pro .NET naplno. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

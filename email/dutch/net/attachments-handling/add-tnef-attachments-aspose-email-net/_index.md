@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF-bijlagen toevoegen aan e-mails met Aspose.Email voor .NET
 
 ## Invoering
@@ -124,16 +119,20 @@ Ontdek meer over Aspose.Email door de website te raadplegen [uitgebreide documen
 
 ## FAQ-sectie
 
-1. **Kan ik deze bibliotheek gebruiken voor andere e-mailformaten?**
-   - Ja, Aspose.Email ondersteunt formaten zoals MSG, MHT, etc.
-2. **Wat zijn veelvoorkomende problemen bij het opslaan van e-mails met bijlagen?**
-   - Zorg ervoor dat de bestandspaden en machtigingen correct zijn om toegangsfouten te voorkomen.
-3. **Hoe kan ik grote bijlagen efficiënt verwerken?**
-   - Stream bijlagen rechtstreeks om geheugen te besparen in plaats van ze volledig in het geheugen te laden.
-4. **Is Aspose.Email compatibel met alle .NET-versies?**
-   - Het ondersteunt een breed scala aan .NET-frameworks; controleer de nieuwste compatibiliteit op hun [releasepagina](https://releases.aspose.com/email/net/).
-5. **Wat moet ik doen als mijn TNEF-bijlagen niet bewaard zijn gebleven?**
-   - Controleer uw `EmlSaveOptions` configuratie om ervoor te zorgen dat u alles hebt ingesteld `FileCompatibilityMode` correct.
+**Kan ik deze bibliotheek gebruiken voor andere e-mailformaten?**  
+Ja, Aspose.Email ondersteunt formaten zoals MSG, MHT, etc.
+
+**Wat zijn veelvoorkomende problemen bij het opslaan van e-mails met bijlagen?**  
+Zorg ervoor dat de bestandspaden en machtigingen correct zijn om toegangsfouten te voorkomen.
+
+**Hoe kan ik grote bijlagen efficiënt verwerken?**  
+Stream bijlagen rechtstreeks om geheugen te besparen in plaats van ze volledig in het geheugen te laden.
+
+**Is Aspose.Email compatibel met alle .NET-versies?**  
+Het ondersteunt een breed scala aan .NET-frameworks; controleer de nieuwste compatibiliteit op hun [releasepagina](https://releases.aspose.com/email/net/).
+
+**Wat moet ik doen als mijn TNEF-bijlagen niet bewaard zijn gebleven?**  
+Controleer uw `EmlSaveOptions` configuratie om ervoor te zorgen dat u alles hebt ingesteld `FileCompatibilityMode` correct.
 
 ## Bronnen
 
@@ -144,11 +143,3 @@ Voor verdere verkenning kunt u de volgende bronnen raadplegen:
 - [Gratis proefversie en tijdelijke licenties](https://releases.aspose.com/email/net/)
 
 Neem contact op met de gemeenschap of zoek ondersteuning op de [Aspose Forum](https://forum.aspose.com/c/email/10) Voor vragen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

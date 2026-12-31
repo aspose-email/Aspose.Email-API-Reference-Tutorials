@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý nhiều tài khoản email với Aspose.Email .NET trong các ứng dụng .NET của bạn. Hướng dẫn này bao gồm thiết lập, truy cập hộp thư và khắc phục sự cố."
-"title": "Truy cập hộp thư khác bằng Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Truy cập hộp thư khác bằng Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập hộp thư khác bằng Aspose.Email .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Khởi tạo ExchangeClient với thông tin xác thực
 ExchangeClient client = new ExchangeClient(
     "http://Tên máy/trao đổi/Tên người dùng\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

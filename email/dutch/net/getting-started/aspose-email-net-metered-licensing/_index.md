@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u gedoseerde licenties implementeert en e-mails laadt met Aspose.Email voor .NET. Volg deze stapsgewijze handleiding om e-mailfunctionaliteiten efficiënt te beheren."
-"title": "Implementatie van Metered Licensing in Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Implementatie van Metered Licensing in Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van Metered Licensing in Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -151,20 +146,20 @@ Overweeg vervolgens om meer geavanceerde functies te verkennen, zoals e-mailconv
 
 ## FAQ-sectie
 
-1. **Wat is een meterlicentie?**
-   - Met een gemeten licentie kunt u het API-gebruik binnen uw applicatie volgen en beheren.
+**Wat is een meterlicentie?**  
+Met een gemeten licentie kunt u het API-gebruik binnen uw applicatie volgen en beheren.
 
-2. **Hoe ga ik aan de slag met Aspose.Email voor .NET?**
-   - Begin met de installatie via NuGet, koop een licentie en initialiseer het in uw project.
+**Hoe ga ik aan de slag met Aspose.Email voor .NET?**  
+Begin met de installatie via NuGet, koop een licentie en initialiseer het in uw project.
 
-3. **Kan ik bijlagen verwerken met Aspose.Email?**
-   - Ja, u kunt eenvoudig toegang krijgen tot e-mailbijlagen en deze bewerken.
+**Kan ik bijlagen verwerken met Aspose.Email?**  
+Ja, u kunt eenvoudig toegang krijgen tot e-mailbijlagen en deze bewerken.
 
-4. **Wat gebeurt er als mijn API-gebruik de gemeten limiet overschrijdt?**
-   - U moet dan aanvullende licenties aanschaffen of uw gebruikslimieten aanpassen.
+**Wat gebeurt er als mijn API-gebruik de gemeten limiet overschrijdt?**  
+U moet dan aanvullende licenties aanschaffen of uw gebruikslimieten aanpassen.
 
-5. **Waar kan ik ondersteuning krijgen voor problemen met Aspose.Email?**
-   - Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp van experts en leden van de gemeenschap.
+**Waar kan ik ondersteuning krijgen voor problemen met Aspose.Email?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp van experts en leden van de gemeenschap.
 
 ## Bronnen
 
@@ -174,11 +169,3 @@ Overweeg vervolgens om meer geavanceerde functies te verkennen, zoals e-mailconv
 - **Gratis proefperiode**: [Start uw gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

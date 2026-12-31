@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 的每周任务计划程序：掌握日历和约会
 
 ## 介绍
@@ -144,11 +139,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **支持：** 加入讨论或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/email/10).
 
 利用 Aspose.Email for .NET，您可以创建功能强大的调度应用程序，从而提高生产力并简化任务管理。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

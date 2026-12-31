@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menerapkan pemberitahuan email real-time menggunakan Aspose.Email untuk Java. Sederhanakan efisiensi aplikasi Anda dengan panduan terperinci kami tentang pemantauan dan sinkronisasi IMAP yang tidak aktif."
-"title": "Menguasai Pemantauan Idle IMAP di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Menguasai Pemantauan Idle IMAP di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/imap-client-operations/aspose-email-java-imap-idle-monitoring-synchronization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemantauan Idle IMAP di Java dengan Aspose.Email
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Anda kini telah menguasai pengaturan Pemantauan Waktu Siaga IMAP dan Sinkronisas
 - Jelajahi kemungkinan integrasi dengan sistem atau layanan lain.
 
 Siap membawa aplikasi Java Anda ke tingkat berikutnya? Terapkan solusi ini hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

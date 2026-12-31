@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masterhantering av e-postbilagor med Aspose.Email för .NET
 
 ## Introduktion
@@ -54,12 +48,3 @@ Lär dig hur du extraherar inbäddade bilagor från MSG-filer med hjälp av C# o
 Lär dig hur du bevarar inbäddat MSG-format med Aspose.Email för .NET. Steg-för-steg-guide med källkod.
 ### [Bevara TNEF-bilagor vid läsning av meddelanden - C#-metoden](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Lär dig hur du bevarar TNEF-bilagor med Aspose.Email för .NET i den här steg-för-steg-guiden med källkod.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

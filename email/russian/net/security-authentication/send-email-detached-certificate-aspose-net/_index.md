@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как повысить безопасность электронной почты, отправляя письма с отсоединенными сертификатами с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как отправлять электронные письма с отсоединенными сертификатами с помощью Aspose.Email для .NET&#58; Безопасный подход"
+"title": "Как отправлять электронные письма с отсоединенными сертификатами с помощью Aspose.Email для .NET: Безопасный подход"
 "url": "/ru/net/security-authentication/send-email-detached-certificate-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправлять электронные письма с отсоединенными сертификатами с помощью Aspose.Email для .NET
 
 ## Введение
@@ -167,11 +162,3 @@ private static SmtpClient GetSmtpClient()
 - **Бесплатная пробная версия:** https://releases.aspose.com/email/net/
 - **Временная лицензия:** https://purchase.aspose.com/temporary-license/
 - **Форум поддержки:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

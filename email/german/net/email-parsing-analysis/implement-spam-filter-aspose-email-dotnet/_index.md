@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren Sie einen Bayesianischen Spamfilter mit Aspose.Email .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -221,11 +216,3 @@ Erwägen Sie, Ihren Datensatz mit vielfältigeren Stichproben zu erweitern, um d
 
 **F5: Wie oft sollte ich meine Spamfilter-Datenbank aktualisieren?**
 Regelmäßige Updates stellen sicher, dass sich der Filter an neue Spam-Typen anpasst und seine Wirksamkeit langfristig beibehält.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

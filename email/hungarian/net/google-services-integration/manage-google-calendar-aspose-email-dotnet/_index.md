@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google Naptárbeli találkozók kezelése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -173,11 +168,3 @@ További információkért tekintse meg ezeket a forrásokat:
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ennek az oktatóanyagnak a követésével most már felkészült leszel arra, hogy hatékonyan kezeld a Google Naptárban lévő találkozókat az Aspose.Email for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

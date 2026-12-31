@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí dotazů EWS s logikou AND/OR pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -177,11 +172,3 @@ Nyní jste zvládli připojení k EWS a vytváření složitých dotazů pomocí
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu budete dobře vybaveni k tomu, abyste ve svých projektech využili sílu Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

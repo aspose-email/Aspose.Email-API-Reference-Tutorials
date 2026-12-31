@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và tùy chỉnh tin nhắn MAPI bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập chi tiết người nhận, thuộc tính tùy chỉnh và cờ tin nhắn."
-"title": "Thuộc tính tin nhắn MAPI chính trong .NET bằng cách sử dụng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Thuộc tính tin nhắn MAPI chính trong .NET bằng cách sử dụng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/mapi-operations/create-set-mapi-message-properties-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Thuộc tính tin nhắn MAPI trong .NET với Aspose.Email: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -173,16 +168,21 @@ Bây giờ bạn đã thành thạo việc tạo và thiết lập thuộc tính
 **Kêu gọi hành động:** Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý nhiều người nhận như thế nào?**
-   - Thêm mỗi người nhận bằng cách sử dụng `mapiMsg.Recipients.Add()` với khác nhau `MapiRecipientType` giá trị.
-2. **Thuộc tính tùy chỉnh có thể được sửa đổi sau này không?**
-   - Có, sử dụng `mapiMsg.SetProperty()` để cập nhật hoặc thêm thuộc tính mới.
-3. **Tôi phải làm sao nếu gặp vấn đề về trí nhớ?**
-   - Đảm bảo xử lý đúng cách các đối tượng và cân nhắc sử dụng các phương pháp không đồng bộ để quản lý tài nguyên tốt hơn.
-4. **Aspose.Email có phù hợp để xử lý email khối lượng lớn không?**
-   - Chắc chắn rồi! Nó được thiết kế để mang lại hiệu quả, nhưng luôn theo dõi hiệu suất trong môi trường sản xuất.
-5. **Làm thế nào để khắc phục sự cố tích hợp với các hệ thống khác?**
-   - Tham khảo nhật ký chi tiết và sử dụng các tài nguyên hỗ trợ có sẵn nếu bạn gặp sự cố trong quá trình tích hợp.
+
+**Tôi phải xử lý nhiều người nhận như thế nào?**  
+Thêm mỗi người nhận bằng cách sử dụng `mapiMsg.Recipients.Add()` với khác nhau `MapiRecipientType` giá trị.
+
+**Thuộc tính tùy chỉnh có thể được sửa đổi sau này không?**  
+Có, sử dụng `mapiMsg.SetProperty()` để cập nhật hoặc thêm thuộc tính mới.
+
+**Tôi phải làm sao nếu gặp vấn đề về trí nhớ?**  
+Đảm bảo xử lý đúng cách các đối tượng và cân nhắc sử dụng các phương pháp không đồng bộ để quản lý tài nguyên tốt hơn.
+
+**Aspose.Email có phù hợp để xử lý email khối lượng lớn không?**  
+Chắc chắn rồi! Nó được thiết kế để mang lại hiệu quả, nhưng luôn theo dõi hiệu suất trong môi trường sản xuất.
+
+**Làm thế nào để khắc phục sự cố tích hợp với các hệ thống khác?**  
+Tham khảo nhật ký chi tiết và sử dụng các tài nguyên hỗ trợ có sẵn nếu bạn gặp sự cố trong quá trình tích hợp.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -191,11 +191,3 @@ Bây giờ bạn đã thành thạo việc tạo và thiết lập thuộc tính
 - **Dùng thử miễn phí:** [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

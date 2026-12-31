@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email for Java: Exchange Server の連絡先を効率的に更新
 
 組織のExchangeサーバーの連絡先をより効率的に管理したいとお考えですか？Aspose.Email for JavaがMicrosoft Exchange Web Services（EWS）との連携を簡素化する方法をご覧ください。この包括的なガイドでは、Exchangeサーバーへの接続、連絡先情報の取得と更新をシームレスに行う方法を順を追って説明します。このチュートリアルを完了すると、Javaアプリケーション内でAspose.Emailを使用してExchangeの連絡先を管理できるようになります。
@@ -151,11 +146,3 @@ A5: Exchange サーバーによって課されるレート制限に注意し、�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for Java を使用して連絡先管理をマスターし、組織が Exchange サーバーのやり取りを処理する方法に革命を起こしましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

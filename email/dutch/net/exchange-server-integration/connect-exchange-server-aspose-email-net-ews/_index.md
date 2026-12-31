@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u naadloos verbinding kunt maken met een Exchange-server en berichten van deze server kunt weergeven met Aspose.Email voor .NET EWS. Volg deze gedetailleerde handleiding voor efficiënt e-mailbeheer in uw .NET-toepassingen."
-"title": "Exchange Server integreren met Aspose.Email .NET EWS&#58; een stapsgewijze handleiding"
+"title": "Exchange Server integreren met Aspose.Email .NET EWS: een stapsgewijze handleiding"
 "url": "/nl/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server integreren met Aspose.Email .NET EWS: een stapsgewijze handleiding
 
 ## Invoering
@@ -163,11 +158,3 @@ A: Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor
 - **Downloaden:** Download de nieuwste versie van Aspose. E-mail van [deze link](https://releases.aspose.com/email/net/).
 - **Aankoop en licentie:** Ontdek de aankoopopties of verkrijg een tijdelijke licentie [hier](https://purchase.aspose.com/buy) En [hier](https://purchase.aspose.com/temporary-license/), respectievelijk.
 - **Steun:** Als u problemen ondervindt, kunt u contact opnemen met het ondersteuningsforum op [Aspose-ondersteuning](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Includere allegati in un'e-mail - Esempio C#
-
 
 ## Introduzione all'inclusione di allegati nelle e-mail
 
@@ -119,11 +112,3 @@ Sì, puoi configurare Aspose.Email per inviare email tramite connessioni sicure 
 ### Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Email?
 
 Per informazioni più dettagliate sulle funzionalità, le classi e i metodi di Aspose.Email, fare riferimento a [Riferimento API Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

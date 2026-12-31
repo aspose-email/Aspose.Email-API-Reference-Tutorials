@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके EML को MSG प्रारूप में परिवर्तित करना
-
 
 ## परिचय
 
@@ -92,11 +85,3 @@ class Program
 ### क्या मैं Aspose.Email का उपयोग करके MSG आउटपुट प्रारूप को अनुकूलित कर सकता हूं?
 
 निस्संदेह, .NET के लिए Aspose.Email आपकी आवश्यकताओं के आधार पर आउटपुट MSG प्रारूप को अनुकूलित करने के लिए विभिन्न विकल्प प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

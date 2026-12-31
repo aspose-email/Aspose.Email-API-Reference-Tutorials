@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση αρχικών ορίων χρησιμοποιώντας κώδικα C#
-
 
 ## Εισαγωγή στη Διατήρηση των Αρχικών Ορίων
 
@@ -115,11 +108,3 @@ message.Save("path/to/modified-email.msg", SaveOptions.DefaultMsg);
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Email για .NET;
 
 Μπορείτε να βρείτε αναλυτική τεκμηρίωση και παραδείγματα στο [Τεκμηρίωση Aspose.Email](https://reference.aspose.com/email/net/) σελίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

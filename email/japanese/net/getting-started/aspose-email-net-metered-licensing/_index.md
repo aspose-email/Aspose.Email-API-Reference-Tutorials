@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET における従量制ライセンスの実装: 包括的なガイド
 
 ## 導入
@@ -151,20 +146,20 @@ Aspose.Email for .NET を使用して従量制ライセンスを適用し、メ�
 
 ## FAQセクション
 
-1. **従量制ライセンスとは何ですか?**
-   - 従量制ライセンスを使用すると、アプリケーション内の API の使用状況を追跡および制御できます。
+**従量制ライセンスとは何ですか?**  
+従量制ライセンスを使用すると、アプリケーション内の API の使用状況を追跡および制御できます。
 
-2. **Aspose.Email for .NET を使い始めるにはどうすればよいですか?**
-   - まず、NuGet 経由でインストールし、ライセンスを取得し、プロジェクトで初期化します。
+**Aspose.Email for .NET を使い始めるにはどうすればよいですか?**  
+まず、NuGet 経由でインストールし、ライセンスを取得し、プロジェクトで初期化します。
 
-3. **Aspose.Email を使用して添付ファイルを処理できますか?**
-   - はい、電子メールの添付ファイルに簡単にアクセスして操作できます。
+**Aspose.Email を使用して添付ファイルを処理できますか?**  
+はい、電子メールの添付ファイルに簡単にアクセスして操作できます。
 
-4. **API 使用量が従量制制限を超えた場合はどうなりますか?**
-   - 追加のライセンスを取得するか、それに応じて使用制限を調整する必要があります。
+**API 使用量が従量制制限を超えた場合はどうなりますか?**  
+追加のライセンスを取得するか、それに応じて使用制限を調整する必要があります。
 
-5. **Aspose.Email の問題に関するサポートはどこで受けられますか?**
-   - 訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10) 専門家やコミュニティのメンバーからの支援を受けることができます。
+**Aspose.Email の問題に関するサポートはどこで受けられますか?**  
+訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10) 専門家やコミュニティのメンバーからの支援を受けることができます。
 
 ## リソース
 
@@ -174,11 +169,3 @@ Aspose.Email for .NET を使用して従量制ライセンスを適用し、メ�
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /th/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเชื่อมต่อ Exchange และแสดงรายการโฟลเดอร์สาธารณะใน Java
 
 ## บทนำ
@@ -267,19 +263,12 @@ A: เปิดการบันทึกในตัวของ Aspose.Email 
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-02  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีเชื่อมต่อกับเซิร์ฟเวอร์ Exchange ด้วย Aspose.Email ใน Java: คู่มือขั้นตอน](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [วิธีเชื่อมต่อและแสดงรายการโฟลเดอร์เซิร์ฟเวอร์ Exchange ด้วย Aspose.Email for Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [การจัดการโฟลเดอร์เซิร์ฟเวอร์ Exchange ด้วย Aspose.Email for Java: คู่มือครบวงจร](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

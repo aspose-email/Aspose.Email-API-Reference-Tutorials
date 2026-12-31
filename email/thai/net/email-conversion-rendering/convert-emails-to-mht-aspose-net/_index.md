@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงอีเมลเป็นไฟล์ MHT โดยใช้ Aspose.Email .NET: คู่มือฉบับสมบูรณ์
 
 หมวดหมู่บทช่วยสอน: การแปลงและการแสดงผลอีเมล
@@ -205,11 +200,3 @@ A: ยืนยันความเข้ากันได้โดยกา�
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 ทดลองใช้ฟีเจอร์เหล่านี้และดูว่าฟีเจอร์เหล่านี้จะช่วยปรับปรุงกระบวนการจัดการอีเมลของคุณได้อย่างไร ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

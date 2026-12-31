@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TLS-codering met Aspose.Email
-
 
 In deze uitgebreide handleiding leiden we u door het proces van het implementeren van TLS-encryptie (Transport Layer Security) met behulp van de veelzijdige Aspose.Email voor Java API. TLS-encryptie zorgt voor veilige en vertrouwelijke e-mailcommunicatie en beschermt uw gevoelige informatie.
 
@@ -87,11 +80,3 @@ Ja, houd uw e-mailbibliotheken en servers altijd up-to-date om ervoor te zorgen 
 ---
 
 Deze stapsgewijze handleiding, compleet met broncodefragmenten en veelgestelde vragen, helpt u moeiteloos TLS-encryptie te implementeren met Aspose.Email voor Java. Bescherm uw e-mailcommunicatie met de robuuste beveiliging van TLS-encryptie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

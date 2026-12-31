@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Exchange Server の自動化をマスター: メールを効率的に接続してアーカイブする
 
 ## 導入
@@ -206,11 +201,3 @@ A5: 訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミ�
 
 - **ドキュメント**詳細なガイドとAPIリファレンスについては、 [Aspose Email ドキュメント](https://reference。aspose.com/email/java/).
 - **ダウンロード**Aspose.Email の最新バージョンを [リリース](https://releases.aspose.com/email/java/ から入手してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

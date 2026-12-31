@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di nuovi allegati TNEF in C#
-
 
 ## Introduzione agli allegati TNEF e ad Aspose.Email per .NET
 
@@ -96,11 +89,3 @@ Sì, puoi utilizzare Aspose.Email per .NET sia in progetti personali che commerc
 ### Dove posso trovare ulteriore documentazione ed esempi?
 
 Per una documentazione più dettagliata ed esempi di codice, puoi visitare il [Aspose.Email per la documentazione .NET](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

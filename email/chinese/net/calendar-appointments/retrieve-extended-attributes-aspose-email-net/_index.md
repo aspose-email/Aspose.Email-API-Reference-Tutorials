@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 检索日历项目中的扩展属性 | EWS 集成指南
 
 ## 介绍
@@ -154,11 +149,3 @@ foreach (MapiCalendar cal in mapiCalendarList)
 - **支持论坛：** https://forum.aspose.com/c/email/10
 
 探索这些资源，加深您对 Aspose.Email 及其功能的理解。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

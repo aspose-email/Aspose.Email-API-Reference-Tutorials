@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integratie van OAuth Gmail-toegang en contactbeheer met Aspose.Email voor .NET
 
 ## Invoering
@@ -156,16 +151,21 @@ Door deze handleiding te volgen, hebt u de kennis verworven om OAuth Gmail-toega
 **Volgende stappen**Experimenteer met de extra functies van Aspose.Email en verken verdere integraties.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars met e-mails op verschillende platforms kunnen werken.
-2. **Hoe ga ik om met verlopen OAuth-tokens?**
-   - Gebruik het vernieuwingstoken om indien nodig een nieuw toegangstoken te verkrijgen.
-3. **Kan ik contacten van meerdere Gmail-accounts tegelijk ophalen?**
-   - Ja, door aparte initialisatie `IGmailClient` instanties voor elk account.
-4. **In welke formaten kan ik contacten opslaan?**
-   - MSG en VCF zijn veelgebruikte formaten die door Aspose.Email worden ondersteund.
-5. **Zit er een limiet aan het aantal contacten dat ik kan ophalen?**
-   - Voor Google API's gelden gebruikslimieten. Raadpleeg de documentatie voor meer informatie.
+
+**Wat is Aspose.Email voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars met e-mails op verschillende platforms kunnen werken.
+
+**Hoe ga ik om met verlopen OAuth-tokens?**  
+Gebruik het vernieuwingstoken om indien nodig een nieuw toegangstoken te verkrijgen.
+
+**Kan ik contacten van meerdere Gmail-accounts tegelijk ophalen?**  
+Ja, door aparte initialisatie `IGmailClient` instanties voor elk account.
+
+**In welke formaten kan ik contacten opslaan?**  
+MSG en VCF zijn veelgebruikte formaten die door Aspose.Email worden ondersteund.
+
+**Zit er een limiet aan het aantal contacten dat ik kan ophalen?**  
+Voor Google API's gelden gebruikslimieten. Raadpleeg de documentatie voor meer informatie.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Door deze handleiding te volgen, hebt u de kennis verworven om OAuth Gmail-toega
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met de implementatie van deze technieken in uw projecten en verbeter de functionaliteit van uw .NET-applicaties met veilig en efficiënt e-mailbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

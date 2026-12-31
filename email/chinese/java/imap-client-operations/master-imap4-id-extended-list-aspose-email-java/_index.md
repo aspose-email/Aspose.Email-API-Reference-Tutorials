@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for Java 中的 IMAP4 ID 和扩展列表功能
 
 ## 介绍
@@ -150,16 +145,21 @@ IMAP4 ID 扩展有助于在客户端和服务器之间建立双向通信线路�
 准备好深入研究了吗？尝试在项目中应用这些概念，或者探索 [Aspose.Email文档](https://reference.aspose.com/email/java/) 以获得更多见解。
 
 ## 常见问题解答部分
-1. **IMAP4 ID 扩展是什么？**
-   - 客户端使用它来向服务器传达其功能和身份。
-2. **如何处理 Aspose.Email 中的连接错误？**
-   - 围绕网络调用实现 try-catch 块并检查特定异常。
-3. **我可以将 Aspose.Email 与不同的电子邮件提供商一起使用吗？**
-   - 是的，它支持各种 IMAP 服务器，包括 Gmail、Yahoo 等。
-4. **在 IMAP 中使用扩展列表命令有什么好处？**
-   - 它们允许您检索除名称之外的详细文件夹属性。
-5. **Aspose.Email Java 适合企业应用吗？**
-   - 当然，其强大的功能集使其成为企业级电子邮件解决方案的理想选择。
+
+**IMAP4 ID 扩展是什么？**  
+客户端使用它来向服务器传达其功能和身份。
+
+**如何处理 Aspose.Email 中的连接错误？**  
+围绕网络调用实现 try-catch 块并检查特定异常。
+
+**我可以将 Aspose.Email 与不同的电子邮件提供商一起使用吗？**  
+是的，它支持各种 IMAP 服务器，包括 Gmail、Yahoo 等。
+
+**在 IMAP 中使用扩展列表命令有什么好处？**  
+它们允许您检索除名称之外的详细文件夹属性。
+
+**Aspose.Email Java 适合企业应用吗？**  
+当然，其强大的功能集使其成为企业级电子邮件解决方案的理想选择。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ IMAP4 ID 扩展有助于在客户端和服务器之间建立双向通信线路�
 - [免费试用](https://releases.aspose.com/email/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

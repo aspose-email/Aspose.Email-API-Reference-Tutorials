@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar ett e-postmeddelande som en Outlook-mall (.OFT) med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -134,20 +129,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt!
 
 ## FAQ-sektion
 
-1. **Vad är en OFT-fil?**
-   - En OFT-fil är ett mallformat som används av Microsoft Outlook för att spara e-postmeddelanden som kan återanvändas.
+**Vad är en OFT-fil?**  
+En OFT-fil är ett mallformat som används av Microsoft Outlook för att spara e-postmeddelanden som kan återanvändas.
 
-2. **Kan jag spara andra format med Aspose.Email?**
-   - Ja, Aspose.Email stöder olika e-postformat som MSG och EML.
+**Kan jag spara andra format med Aspose.Email?**  
+Ja, Aspose.Email stöder olika e-postformat som MSG och EML.
 
-3. **Finns det en gräns för storleken på en e-postmall?**
-   - Även om Aspose.Email hanterar stora filer bra, se alltid till att din applikation kan hantera minne effektivt.
+**Finns det en gräns för storleken på en e-postmall?**  
+Även om Aspose.Email hanterar stora filer bra, se alltid till att din applikation kan hantera minne effektivt.
 
-4. **Hur felsöker jag om min OFT-fil inte sparas korrekt?**
-   - Kontrollera katalogbehörigheter, validera sökvägar och bekräfta att alla nödvändiga konfigurationer är på plats.
+**Hur felsöker jag om min OFT-fil inte sparas korrekt?**  
+Kontrollera katalogbehörigheter, validera sökvägar och bekräfta att alla nödvändiga konfigurationer är på plats.
 
-5. **Kan detta integreras med andra system?**
-   - Absolut! Aspose.Email fungerar bra inom bredare automatiseringsramverk eller applikationer som kräver e-postfunktionalitet.
+**Kan detta integreras med andra system?**  
+Absolut! Aspose.Email fungerar bra inom bredare automatiseringsramverk eller applikationer som kräver e-postfunktionalitet.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt!
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,12 +9,6 @@ url: /ar/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة رؤوس في بريد Java باستخدام Aspose.Email
 
 رؤوس البريد الإلكتروني هي العمود الفقري غير المرئي لأي رسالة، تخبر خوادم البريد والعملاء *من أرسلها، وكيف يجب توجيهها، وكيف يجب معالجتها*. إذا كنت بحاجة إلى **كيفية إضافة رؤوس** إلى بريد Java — سواء لتحسين قابلية التسليم، أو إدراج بيانات تتبع، أو تلبية معايير الشركة — فإن Aspose.Email for Java يوفر لك طريقة برمجية نظيفة للقيام بذلك. في هذا الدرس سنستعرض أكثر السيناريوهات شيوعًا، من ضبط الحقول القياسية مثل `Priority` إلى إدراج رؤوس `X‑` مخصصة وحتى تطبيق توقيعات DKIM.
@@ -114,14 +108,6 @@ weight: 16
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**آخر تحديث:** 2026-03-31  
+**تم الاختبار مع:** Aspose.Email for Java 24.12  
+**المؤلف:** Aspose  

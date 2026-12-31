@@ -63,11 +63,6 @@ url: /ko/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange 쿼리 Java 구축 – 날짜별 약속 필터링
 
 효율적인 일정 관리는 오늘날 비즈니스 환경에서 조직 생산성을 높이는 데 필수적입니다. **Aspose.Email Maven 종속성을 추가**하고 **Exchange 서버에서 특정 날짜 범위에 따라 약속을 필터링하는 exchange query java**를 구축함으로써 작업을 간소화하고 시간 관리를 개선할 수 있습니다. 이 튜토리얼은 환경 설정부터 쿼리 실행까지 전체 과정을 안내하고 **exchange 캘린더 이벤트를 안정적으로 검색**하는 방법을 보여줍니다.
@@ -253,21 +248,12 @@ Aspose.Email for Java를 사용하여 날짜별로 Exchange 서버 약속을 필
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-17  
+**테스트 환경:** Aspose.Email for Java 25.4 (JDK 16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java와 Exchange 캘린더 연결 가이드 | Exchange Server 통합](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Java 페이지네이션 모범 사례 – Aspose.Email을 사용한 페이지화된 약속 구현](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Aspose.Email for Java로 Exchange 약속 관리: 종합 가이드](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

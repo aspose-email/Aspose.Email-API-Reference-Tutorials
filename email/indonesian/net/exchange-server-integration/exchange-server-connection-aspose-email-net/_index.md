@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan server Exchange Anda menggunakan Aspose.Email untuk .NET. Sederhanakan pengelolaan email dan otomatisasi proses dengan tutorial terperinci ini."
-"title": "Cara Menghubungkan Exchange Server dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menghubungkan Exchange Server dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/exchange-server-connection-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan Exchange Server Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -159,20 +154,20 @@ Cobalah menerapkan koneksi ini dalam proyek Anda hari ini, dan lihat bagaimana i
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang memfasilitasi otomatisasi email pada server Exchange menggunakan .NET.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang memfasilitasi otomatisasi email pada server Exchange menggunakan .NET.
 
-2. **Dapatkah saya menggunakan Aspose.Email dengan versi .NET yang berbeda?**
-   - Ya, ini mendukung .NET Framework dan .NET Core/5+/6+.
+**Dapatkah saya menggunakan Aspose.Email dengan versi .NET yang berbeda?**  
+Ya, ini mendukung .NET Framework dan .NET Core/5+/6+.
 
-3. **Apakah saya memerlukan koneksi internet untuk terhubung ke server Exchange lokal saya?**
-   - Koneksi internet diperlukan hanya jika server Anda memerlukan autentikasi melalui web.
+**Apakah saya memerlukan koneksi internet untuk terhubung ke server Exchange lokal saya?**  
+Koneksi internet diperlukan hanya jika server Anda memerlukan autentikasi melalui web.
 
-4. **Bagaimana cara menangani kedaluwarsa lisensi untuk Aspose.Email?**
-   - Perbarui lisensi Anda melalui [Halaman pembelian Aspose](https://purchase.aspose.com/buy) sebelum kedaluwarsa.
+**Bagaimana cara menangani kedaluwarsa lisensi untuk Aspose.Email?**  
+Perbarui lisensi Anda melalui [Halaman pembelian Aspose](https://purchase.aspose.com/buy) sebelum kedaluwarsa.
 
-5. **Apa saja masalah umum saat menghubungkan ke Exchange Server?**
-   - Masalah umum meliputi URL server yang salah, kredensial tidak valid, dan masalah konektivitas jaringan.
+**Apa saja masalah umum saat menghubungkan ke Exchange Server?**  
+Masalah umum meliputi URL server yang salah, kredensial tidak valid, dan masalah konektivitas jaringan.
 
 ## Sumber daya
 
@@ -184,11 +179,3 @@ Cobalah menerapkan koneksi ini dalam proyek Anda hari ini, dan lihat bagaimana i
 - **Mendukung:** [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Tutorial ini dirancang untuk membantu Anda memulai dengan efisien, tetapi selalu rujuk dokumentasi resmi untuk panduan dan pembaruan yang lebih terperinci. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Exchange Server'a Nasıl Bağlanılır ve Sorgulanır
 
 .NET için Aspose.Email kullanarak Exchange Web Service'e (EWS) bağlanmaya ilişkin kapsamlı rehberimize hoş geldiniz. Bu eğitim, e-posta görevlerini otomatikleştirmeyi amaçlayan geliştiriciler veya sunucu yeteneklerini geliştirmeyi amaçlayan sistem yöneticileri için mükemmeldir.
@@ -165,16 +160,21 @@ Bu eğitimde, .NET için Aspose.Email kullanarak Exchange Web Hizmetlerine nası
 Aspose.Email ile yolculuğunuza devam etmek için takvim entegrasyonu veya ek işleme gibi diğer özellikleri keşfedin. Bu çözümleri projelerinizde uygulamanızı ve verimliliği nasıl artırdıklarını görmenizi öneririz.
 
 ## SSS Bölümü
-1. **Aspose.Email'i kullanmak için ortamımı nasıl ayarlarım?**
-   - Daha önce gösterildiği gibi kütüphaneyi .NET CLI veya Paket Yöneticisi Konsolu aracılığıyla yükleyin ve EWS'nin etkinleştirildiği bir Exchange sunucusuna erişiminiz olduğundan emin olun.
-2. **Herhangi bir Exchange Server sürümüne bağlanabilir miyim?**
-   - Evet, ancak sunucunuzun EWS'yi desteklediğinden ve kimlik doğrulama ve bağlantı için özel gereksinimleri karşıladığından emin olun.
-3. **EWS'ye bağlanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış kimlik bilgileri veya ağ kısıtlamaları başarılı bir bağlantıyı engelleyebilir. Tüm ayrıntıların doğru olduğundan emin olun ve gerekirse BT departmanınıza danışın.
-4. **ExchangeQueryBuilder'da sorgu hatalarını nasıl giderebilirim?**
-   - Belirlenen kriterleri iki kez kontrol edin `ExchangeQueryBuilder` Beklenmeyen sonuçlara yol açabilecek herhangi bir sözdizimi hatası veya mantıksal sorun için.
-5. **Aspose.Email kullanıcıları için destek mevcut mu?**
-   - Evet, ziyaret edin [Aspose Desteği](https://forum.aspose.com/c/email/10) Belirli sorularınız veya sorun giderme konusunda yardım için.
+
+**Aspose.Email'i kullanmak için ortamımı nasıl ayarlarım?**  
+Daha önce gösterildiği gibi kütüphaneyi .NET CLI veya Paket Yöneticisi Konsolu aracılığıyla yükleyin ve EWS'nin etkinleştirildiği bir Exchange sunucusuna erişiminiz olduğundan emin olun.
+
+**Herhangi bir Exchange Server sürümüne bağlanabilir miyim?**  
+Evet, ancak sunucunuzun EWS'yi desteklediğinden ve kimlik doğrulama ve bağlantı için özel gereksinimleri karşıladığından emin olun.
+
+**EWS'ye bağlanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış kimlik bilgileri veya ağ kısıtlamaları başarılı bir bağlantıyı engelleyebilir. Tüm ayrıntıların doğru olduğundan emin olun ve gerekirse BT departmanınıza danışın.
+
+**ExchangeQueryBuilder'da sorgu hatalarını nasıl giderebilirim?**  
+Belirlenen kriterleri iki kez kontrol edin `ExchangeQueryBuilder` Beklenmeyen sonuçlara yol açabilecek herhangi bir sözdizimi hatası veya mantıksal sorun için.
+
+**Aspose.Email kullanıcıları için destek mevcut mu?**  
+Evet, ziyaret edin [Aspose Desteği](https://forum.aspose.com/c/email/10) Belirli sorularınız veya sorun giderme konusunda yardım için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -184,11 +184,3 @@ Aspose.Email ile yolculuğunuza devam etmek için takvim entegrasyonu veya ek i�
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Umarız bu rehber faydalı olmuştur. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

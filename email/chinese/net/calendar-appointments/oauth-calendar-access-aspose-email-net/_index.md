@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 OAuth 身份验证和日历访问管理
 
 ## 介绍
@@ -178,11 +173,3 @@ A5：使用定义规则 `AccessControlRule` 针对您想要限制的事件设置
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 按照本指南操作，您现在应该能够使用 Aspose.Email for .NET 在项目中实现 OAuth 身份验证并管理日历访问规则。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

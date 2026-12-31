@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar pastas do Exchange Server com Aspose.Email para Java
 
 ## Introdução
@@ -154,16 +149,20 @@ Explore mais recursos visitando o [Documentação do Aspose Email para Java](htt
 
 ## Seção de perguntas frequentes
 
-1. **O que é EWS?**
-   - O Exchange Web Services (EWS) é um protocolo que permite interação programática com servidores Microsoft Exchange.
-2. **Posso usar o Aspose.Email para Java sem comprar uma licença?**
-   - Sim, comece com um teste gratuito para explorar seus recursos.
-3. **Como lidar com erros de autenticação?**
-   - Verifique se a URL e as credenciais do seu servidor estão corretas. Se os problemas persistirem, verifique a conectividade de rede.
-4. **Há suporte para outros protocolos além do EWS?**
-   - O Aspose.Email suporta vários protocolos como IMAP, POP3 e SMTP, além do EWS.
-5. **Posso integrar o Aspose.Email com outras estruturas Java?**
-   - Sim, ele pode ser perfeitamente integrado a aplicativos Spring Boot ou a qualquer projeto baseado em Java.
+**O que é EWS?**  
+O Exchange Web Services (EWS) é um protocolo que permite interação programática com servidores Microsoft Exchange.
+
+**Posso usar o Aspose.Email para Java sem comprar uma licença?**  
+Sim, comece com um teste gratuito para explorar seus recursos.
+
+**Como lidar com erros de autenticação?**  
+Verifique se a URL e as credenciais do seu servidor estão corretas. Se os problemas persistirem, verifique a conectividade de rede.
+
+**Há suporte para outros protocolos além do EWS?**  
+O Aspose.Email suporta vários protocolos como IMAP, POP3 e SMTP, além do EWS.
+
+**Posso integrar o Aspose.Email com outras estruturas Java?**  
+Sim, ele pode ser perfeitamente integrado a aplicativos Spring Boot ou a qualquer projeto baseado em Java.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Email para Java](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ Explore mais recursos visitando o [Documentação do Aspose Email para Java](htt
 - **Teste grátis**: [Experimente o Aspose Email gratuitamente](https://releases.aspose.com/email/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose - Seção de e-mail](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

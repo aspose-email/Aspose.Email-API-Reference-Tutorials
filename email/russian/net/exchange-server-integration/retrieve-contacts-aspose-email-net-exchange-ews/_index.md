@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать управление контактами с серверами Exchange с помощью Aspose.Email для .NET через EWS. Это руководство охватывает эффективную настройку, подключение и извлечение контактов."
-"title": "Извлечение контактов с помощью Aspose.Email и EWS в .NET&#58; Подробное руководство"
+"title": "Извлечение контактов с помощью Aspose.Email и EWS в .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/retrieve-contacts-aspose-email-net-exchange-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение контактов с помощью Aspose.Email и EWS в .NET: подробное руководство
 
 ## Введение
@@ -152,11 +147,3 @@ foreach (MapiContact contact in contacts)
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

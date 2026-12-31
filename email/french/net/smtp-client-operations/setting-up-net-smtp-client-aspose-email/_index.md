@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer un client SMTP .NET avec Aspose.Email : guide complet
 
 ## Introduction
@@ -151,7 +146,7 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités pl
 
 ## Section FAQ
 **Q : Puis-je utiliser Aspose.Email sur n’importe quelle plateforme .NET ?**
-: Oui, il prend en charge divers environnements .NET, notamment .NET Framework, .NET Core et Xamarin.
+Oui, il prend en charge divers environnements .NET, notamment .NET Framework, .NET Core et Xamarin.
 
 **Q : Quelles sont les erreurs courantes lors de la configuration de SMTP ?**
 R : Les problèmes courants incluent des informations de serveur incorrectes ou des restrictions réseau. Assurez-vous que vos configurations correspondent à celles de votre fournisseur de messagerie.
@@ -167,11 +162,3 @@ A : Utilisez le `MailMessage.Attachments` collection pour ajouter des fichiers a
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Maintenant que vous disposez des connaissances et des outils nécessaires, commencez à implémenter Aspose.Email dans vos projets .NET pour une intégration transparente des e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak automatyzować zadania związane z zarządzaniem pocztą e-mail przy użyciu Aspose.Email dla platformy .NET. Połącz się z serwerami IMAP, ustaw flagi wiadomości i usprawnij przepływy pracy."
-"title": "Poznaj automatyzację poczty e-mail dzięki Aspose.Email .NET&#58; Łącz się i zarządzaj wiadomościami e-mail w sposób efektywny"
+"title": "Poznaj automatyzację poczty e-mail dzięki Aspose.Email .NET: Łącz się i zarządzaj wiadomościami e-mail w sposób efektywny"
 "url": "/pl/net/smtp-client-operations/email-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji poczty e-mail: łączenie i zarządzanie wiadomościami za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -143,16 +138,21 @@ W tym samouczku nauczyłeś się, jak połączyć się z serwerem IMAP za pomoc�
 Kolejne kroki mogą obejmować eksplorację dodatkowych funkcji oferowanych przez Aspose.Email, takich jak obsługa załączników lub wysyłanie wiadomości e-mail przez SMTP.
 
 ## Sekcja FAQ (H2)
-1. **Jaki jest główny cel korzystania z Aspose.Email dla .NET?**
-   - Służy do programowego zarządzania operacjami e-mail w aplikacjach .NET.
-2. **Jak obsługiwać wiele serwerów IMAP za pomocą Aspose.Email?**
-   - Możesz utworzyć osobne wystąpienia `ImapClient` obiekty dla każdego połączenia z serwerem.
-3. **Czy mogę używać Aspose.Email również do wysyłania wiadomości e-mail?**
-   - Tak, Aspose.Email obsługuje również protokół SMTP do wysyłania wiadomości e-mail.
-4. **Co zrobić, jeśli połączenie IMAP zostanie zerwane?**
-   - Sprawdź swoje dane uwierzytelniające i ustawienia sieciowe; zapoznaj się z [Forum Aspose](https://forum.aspose.com/c/email/10) o wsparcie.
-5. **W jaki sposób mogę rozszerzyć ten samouczek o obsługę załączników e-mail?**
-   - Zapoznaj się z dokumentacją Aspose.Email i dowiedz się więcej na temat funkcji obsługi załączników.
+
+**Jaki jest główny cel korzystania z Aspose.Email dla .NET?**  
+Służy do programowego zarządzania operacjami e-mail w aplikacjach .NET.
+
+**Jak obsługiwać wiele serwerów IMAP za pomocą Aspose.Email?**  
+Możesz utworzyć osobne wystąpienia `ImapClient` obiekty dla każdego połączenia z serwerem.
+
+**Czy mogę używać Aspose.Email również do wysyłania wiadomości e-mail?**  
+Tak, Aspose.Email obsługuje również protokół SMTP do wysyłania wiadomości e-mail.
+
+**Co zrobić, jeśli połączenie IMAP zostanie zerwane?**  
+Sprawdź swoje dane uwierzytelniające i ustawienia sieciowe; zapoznaj się z [Forum Aspose](https://forum.aspose.com/c/email/10) o wsparcie.
+
+**W jaki sposób mogę rozszerzyć ten samouczek o obsługę załączników e-mail?**  
+Zapoznaj się z dokumentacją Aspose.Email i dowiedz się więcej na temat funkcji obsługi załączników.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Kolejne kroki mogą obejmować eksplorację dodatkowych funkcji oferowanych prze
 - **Forum wsparcia**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Skorzystaj z tych zasobów, aby pogłębić swoją wiedzę i umiejętności dotyczące Aspose.Email dla platformy .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

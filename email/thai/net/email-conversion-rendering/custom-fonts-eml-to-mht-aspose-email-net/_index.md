@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แบบอักษรที่กำหนดเองในการแปลง EML เป็น MHT ด้วย Aspose.Email
 
 เมื่อแปลงอีเมลจากรูปแบบ EML เป็นรูปแบบ MHT การปรับแต่งแบบอักษรสามารถปรับปรุงการนำเสนอและรักษาความสม่ำเสมอของแบรนด์ได้ คู่มือนี้สาธิตวิธีการใช้แบบอักษรที่กำหนดเองโดยใช้ Aspose.Email สำหรับ .NET
@@ -131,11 +126,3 @@ message.Save(outputFile, mhtSaveOptions);
 - **การจัดซื้อและการออกใบอนุญาต**- [หน้าการซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/net/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

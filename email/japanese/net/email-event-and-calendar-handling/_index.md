@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 効率的なメールイベントとカレンダー処理
-
 
 ## 導入
 
@@ -40,11 +33,3 @@ C#とAspose.Email for .NETを使用して、予定の参加者のステータス
 Aspose.Email for .NET を使用して、C# で予約リクエストメールの下書きを作成する方法を学びましょう。ビジネスコミュニケーションと効率性を向上させます。
 ### [C# で ICS ファイルの ProdID を変更する](./altering-prodid-in-ics-files-with-csharp/)
 C#とAspose.Email for .NETを使用して、ICSファイルのProdIDを変更する方法を学びましょう。ステップバイステップのガイドとコードで、データの整合性と互換性を確保します。 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

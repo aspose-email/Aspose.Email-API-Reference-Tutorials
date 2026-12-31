@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно обрабатывать вложения TNEF в приложениях .NET с помощью Aspose.Email. В этом руководстве рассматривается загрузка, обновление и сохранение сообщений электронной почты с сохранением сложных вложений."
-"title": "Обработка вложений TNEF в .NET&#58; Подробное руководство с использованием Aspose.Email"
+"title": "Обработка вложений TNEF в .NET: Подробное руководство с использованием Aspose.Email"
 "url": "/ru/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Обработка вложений TNEF в .NET: подробное руководство с использованием Aspose.Email
 
 ## Введение
@@ -188,11 +183,3 @@ A5: Текущая реализация фокусируется на обнов
 - **Документация**: [Электронная почта Aspose для .NET](https://reference.aspose.com/email/net/)
 - **Скачать библиотеку**: [Релизы Aspose](https://releases.aspose.com/email/net/)
 - **Лицензия на покупку**: [Покупка Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

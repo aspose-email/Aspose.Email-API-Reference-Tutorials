@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके उन्नत रेंडरिंग विकल्पों के साथ ईमेल को MHTML के रूप में कैसे सहेजें
 
 ## परिचय
@@ -144,20 +139,20 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
-1. **.NET के लिए Aspose.Email क्या है?**
-   - .NET अनुप्रयोगों में ईमेल, कैलेंडर आइटम और आउटलुक डेटा फ़ाइलों को संभालने के लिए एक व्यापक लाइब्रेरी।
+**.NET के लिए Aspose.Email क्या है?**  
+.NET अनुप्रयोगों में ईमेल, कैलेंडर आइटम और आउटलुक डेटा फ़ाइलों को संभालने के लिए एक व्यापक लाइब्रेरी।
 
-2. **मैं Aspose.Email का उपयोग करके किसी ईमेल को PDF के रूप में कैसे सहेज सकता हूँ?**
-   - उपयोग `SaveOptions.SaveFormat.Pdf` विकल्प के साथ `MailMessage.Save()` तरीका।
+**मैं Aspose.Email का उपयोग करके किसी ईमेल को PDF के रूप में कैसे सहेज सकता हूँ?**  
+उपयोग `SaveOptions.SaveFormat.Pdf` विकल्प के साथ `MailMessage.Save()` तरीका।
 
-3. **क्या मैं यह अनुकूलित कर सकता हूँ कि ईमेल के कौन से भाग सहेजे जाएँ?**
-   - हाँ, विस्तृत कॉन्फ़िगरेशन के माध्यम से `MhtSaveOptions`.
+**क्या मैं यह अनुकूलित कर सकता हूँ कि ईमेल के कौन से भाग सहेजे जाएँ?**  
+हाँ, विस्तृत कॉन्फ़िगरेशन के माध्यम से `MhtSaveOptions`.
 
-4. **Aspose.Email के साथ किस प्रकार के ईमेल लोड किए जा सकते हैं?**
-   - यह विभिन्न प्रारूपों का समर्थन करता है जिनमें शामिल हैं `.msg`, `.eml`, और अधिक।
+**Aspose.Email के साथ किस प्रकार के ईमेल लोड किए जा सकते हैं?**  
+यह विभिन्न प्रारूपों का समर्थन करता है जिनमें शामिल हैं `.msg`, `.eml`, और अधिक।
 
-5. **क्या मेरे द्वारा सहेजे जा सकने वाले ईमेल के आकार की कोई सीमा है?**
-   - सिस्टम संसाधनों के आधार पर प्रदर्शन भिन्न हो सकता है, लेकिन बड़े ईमेल आमतौर पर समर्थित होते हैं।
+**क्या मेरे द्वारा सहेजे जा सकने वाले ईमेल के आकार की कोई सीमा है?**  
+सिस्टम संसाधनों के आधार पर प्रदर्शन भिन्न हो सकता है, लेकिन बड़े ईमेल आमतौर पर समर्थित होते हैं।
 
 ## संसाधन
 
@@ -167,11 +162,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

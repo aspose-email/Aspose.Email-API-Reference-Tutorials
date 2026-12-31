@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 自动创建 Outlook MSG
 ## 使用 Aspose.Email for Java 创建和管理 Outlook 消息文件的综合指南
 ### 介绍
@@ -142,26 +137,24 @@ MapiMessage msg = new MapiMessage("sender@test.com", "recipient@test.com",
 - 探索 Aspose.Email 的其他功能以实现进一步的自动化。
 准备好行动了吗？开始实践你今天学到的知识吧！
 ## 常见问题解答部分
-1. **如何使用 Maven 安装 Aspose.Email for Java？**
-   - 将上面提供的依赖片段添加到您的 `pom。xml`.
-2. **MSG 文件中的正文压缩是什么以及为什么要使用它？**
-   - 正文压缩通过压缩 RTF 内容来减小文件大小，从而提高存储效率。
-3. **我可以将任何 Outlook 消息转换为 MIME 格式吗？**
-   - 是的，Aspose.Email 支持将 Outlook 消息转换为 MIME，以实现更广泛的兼容性。
-4. **如果我的许可证在开发过程中过期怎么办？**
-   - 使用临时许可证以避免开发过程中断。
-5. **在哪里可以找到更详细的文档？**
-   - 访问 [Aspose 电子邮件文档](https://reference.aspose.com/email/java/) 以获得全面的指南和 API 参考。
+
+**如何使用 Maven 安装 Aspose.Email for Java？**  
+将上面提供的依赖片段添加到您的 `pom。xml`.
+
+**MSG 文件中的正文压缩是什么以及为什么要使用它？**  
+正文压缩通过压缩 RTF 内容来减小文件大小，从而提高存储效率。
+
+**我可以将任何 Outlook 消息转换为 MIME 格式吗？**  
+是的，Aspose.Email 支持将 Outlook 消息转换为 MIME，以实现更广泛的兼容性。
+
+**如果我的许可证在开发过程中过期怎么办？**  
+使用临时许可证以避免开发过程中断。
+
+**在哪里可以找到更详细的文档？**  
+访问 [Aspose 电子邮件文档](https://reference.aspose.com/email/java/) 以获得全面的指南和 API 参考。
+
 ## 资源
 - **文档：** [Aspose Email Java 参考](https://reference.aspose.com/email/java/)
 - **下载 Aspose.Email：** [Aspose 版本](https://releases.aspose.com/email/java/)
 - **购买许可证：** [立即购买](https://purchase.aspose.com/buy)
 - **免费试用：** [开始免费试用](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

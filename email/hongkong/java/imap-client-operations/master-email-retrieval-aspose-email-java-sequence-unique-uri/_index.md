@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email Java 掌握電子郵件檢索：使用序號和唯一 URI
 
 ## 介紹
@@ -172,11 +167,3 @@ for (int i = 1; i < iMessageCount; i++) {
 2. **資料遷移**：在伺服器或平台之間傳輸電子郵件，保留其結構和元資料。
 3. **垃圾郵件過濾系統**：對電子郵件進行預處理，以便在不需要的訊息到達使用者之前識別並過濾掉它們。
 4. **客戶支援自動化**：從電子郵件中提取必要的數據，以簡化客戶支援流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

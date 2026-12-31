@@ -1,20 +1,13 @@
 ---
 "description": "Aprenda a conservar archivos adjuntos TNEF usando Aspose.Email para .NET en esta guía paso a paso con código fuente."
-"linktitle": "Conservación de archivos adjuntos TNEF al leer mensajes&#58; enfoque en C#"
+"linktitle": "Conservación de archivos adjuntos TNEF al leer mensajes: enfoque en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Conservación de archivos adjuntos TNEF al leer mensajes&#58; enfoque en C#"
+"title": "Conservación de archivos adjuntos TNEF al leer mensajes: enfoque en C#"
 "url": "/es/net/email-attachment-handling/preserving-tnef-attachments-when-reading-messages-csharp-approach/"
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conservación de archivos adjuntos TNEF al leer mensajes: enfoque en C#
-
 
 ## Introducción a los archivos adjuntos de TNEF
 
@@ -140,11 +133,3 @@ Sí, Aspose.Email admite varios formatos de correo electrónico, incluidos PST, 
 ### ¿Aspose.Email se actualiza periódicamente?
 
 Sí, Aspose mantiene actualizaciones periódicas para garantizar la compatibilidad con las últimas tecnologías y plataformas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

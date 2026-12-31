@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So stellen Sie eine Verbindung zu einem Exchange-Server her und listen Nachrichten auf, indem Sie Aspose.Email für .NET verwenden
 
 ## Einführung
@@ -137,17 +132,22 @@ Sie haben gelernt, wie Sie mit Aspose.Email für .NET eine Verbindung zu einem E
 Versuchen Sie, diese Lösungen in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie behebe ich Verbindungsprobleme mit Aspose.Email?**
-   - Stellen Sie sicher, dass die Server-URLs und Anmeldeinformationen korrekt sind.
-   - Überprüfen Sie die Netzwerkverbindung zum Exchange-Server.
-2. **Kann Aspose.Email große Postfächer effizient verarbeiten?**
-   - Ja, indem Sie Paginierungs- und Filtertechniken verwenden, um Datenmengen effektiv zu verwalten.
-3. **Ist es möglich, Aspose.Email mit Nicht-Exchange-Servern zu verwenden?**
-   - In erster Linie für Exchange-Server konzipiert. Erkunden Sie jedoch alternative APIs für andere Servertypen.
-4. **Wie hoch sind die Lizenzkosten für Aspose.Email?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für detaillierte Preise und Optionen.
-5. **Wie kann ich zu den Community-Supportforen von Aspose beitragen?**
-   - Teilen Sie Ihre Erkenntnisse mit oder suchen Sie Hilfe unter [Aspose Forum](https://forum.aspose.com/c/email/10).
+
+**Wie behebe ich Verbindungsprobleme mit Aspose.Email?**  
+Stellen Sie sicher, dass die Server-URLs und Anmeldeinformationen korrekt sind.
+- Überprüfen Sie die Netzwerkverbindung zum Exchange-Server.
+
+**Kann Aspose.Email große Postfächer effizient verarbeiten?**  
+Ja, indem Sie Paginierungs- und Filtertechniken verwenden, um Datenmengen effektiv zu verwalten.
+
+**Ist es möglich, Aspose.Email mit Nicht-Exchange-Servern zu verwenden?**  
+In erster Linie für Exchange-Server konzipiert. Erkunden Sie jedoch alternative APIs für andere Servertypen.
+
+**Wie hoch sind die Lizenzkosten für Aspose.Email?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für detaillierte Preise und Optionen.
+
+**Wie kann ich zu den Community-Supportforen von Aspose beitragen?**  
+Teilen Sie Ihre Erkenntnisse mit oder suchen Sie Hilfe unter [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie ausführliche Anleitungen zu [Aspose-Dokumentation](https://reference.aspose.com/email/net/)
@@ -157,11 +157,3 @@ Versuchen Sie, diese Lösungen in Ihrem nächsten Projekt zu implementieren!
 - **Temporäre Lizenz:** Erhalten Sie eine temporäre Lizenz von [Lizenzerwerb](https://purchase.aspose.com/temporary-license/)
 
 Diese Anleitung hilft Ihnen bei der Integration von Aspose.Email in Ihre Java-Anwendungen und nutzt die leistungsstarken Funktionen zur Verwaltung und Verarbeitung von E-Mails auf Exchange-Servern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

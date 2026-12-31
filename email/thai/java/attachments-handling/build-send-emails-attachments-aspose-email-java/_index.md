@@ -72,11 +72,6 @@ url: /th/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งอีเมล HTML ด้วย Java พร้อมไฟล์แนบโดยใช้ Aspose.Email
 
 ## บทนำ
@@ -253,8 +248,6 @@ Aspose.Email สำหรับ Java มีประโยชน์ในหล�
 **ถาม: ควรปฏิบัติตามแนวทางความปลอดภัยใดบ้าง?**  
 ตอบ: ตรวจสอบความถูกต้องของที่อยู่อีเมลทั้งหมด, ทำความสะอาดเส้นทางไฟล์, และไม่ควรฝังข้อมูลที่ผู้ใช้ให้โดยตรงลงในเนื้อหาอีเมลโดยไม่ทำการ escape.
 
-## คำถามที่พบบ่อย (เพิ่มเติม)
-
 **ถาม: ฉันสามารถใช้วิธีนี้โดยไม่ต้องมีเซิร์ฟเวอร์ SMTP ได้หรือไม่?**  
 ตอบ: ใช่—Aspose.Email ให้คุณสร้างและบันทึกข้อความ (เช่น MSG, EML) โดยไม่ต้องส่งผ่าน SMTP.
 
@@ -278,20 +271,12 @@ Aspose.Email สำหรับ Java มีประโยชน์ในหล�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-22  
+**ทดสอบด้วย:** Aspose.Email 25.4 (JDK 16)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีส่งอีเมลโดยใช้ Aspose.Email ใน Java: คู่มือฉบับสมบูรณ์สำหรับการดำเนินการ SMTP Client](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [เชี่ยวชาญ Aspose.Email Java: ตั้งค่า Header อีเมลแบบกำหนดเองและส่งอีเมลโดยใช้ SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [วิธีดึงไฟล์แนบจากข้อความอีเมลโดยใช้ Aspose.Email สำหรับ Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

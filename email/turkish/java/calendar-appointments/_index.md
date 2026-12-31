@@ -75,10 +75,6 @@ url: /tr/java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ics dosyası java oluşturma – Aspose.Email ile e-posta takvimi ve randevular
 
 Bu öğreticide Aspose.Email ile **generate ics file java** programlarını nasıl oluşturacağınızı keşfedeceksiniz. İster bir toplantı planlayıcı oluşturuyor olun, Microsoft Exchange ile entegre ediyor olun ya da sadece takvim verilerini dışa aktarmanız gerekiyor olsun, sizi sürecin tamamı boyunca yönlendireceğiz—olay nesnesi oluşturulmasından standart‑uyumlu .ics dosyasının kaydedilmesine kadar. Ayrıca **create calendar event java**'nın nasıl gönderilebileceğini, saklanabileceğini veya herhangi bir takvim istemcisine içe aktarılabileceğini de göreceksiniz.
@@ -181,10 +177,3 @@ Kaydedilen .ics dosyasını bir `MailMessage` içine sarın ve alıcılara i
 - [ics dosyası java ayrıştırma – Aspose.Email ile Takvim Olaylarını Okuma](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [ICS'yi Dışa Aktarma – Durum Ayarlama – Aspose.Email Java](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [Aspose.Email Kullanarak Java'da Takvim Öğesi Oluşturma](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

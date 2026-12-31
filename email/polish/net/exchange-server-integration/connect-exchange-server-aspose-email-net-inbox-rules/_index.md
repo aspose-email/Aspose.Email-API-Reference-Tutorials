@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj zarządzanie pocztą e-mail: połącz się z serwerem Exchange za pomocą Aspose.Email dla .NET
 
 **Bezproblemowo automatyzuj zadania związane z pocztą e-mail na serwerze Exchange za pomocą Aspose.Email for .NET i twórz reguły skrzynki odbiorczej, aby zwiększyć produktywność.**
@@ -151,16 +146,21 @@ Możesz dowiedzieć się więcej, dostosowując reguły na podstawie bardziej z�
 **Wezwanie do działania:** Wypróbuj wdrożenie tych rozwiązań w swoim środowisku, aby zobaczyć korzyści na własne oczy!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Biblioteka umożliwiająca wykonywanie zadań związanych z zarządzaniem pocztą e-mail, w tym wysyłanie, odbieranie i porządkowanie wiadomości e-mail za pośrednictwem serwerów Exchange.
-2. **Czy mogę połączyć się z dowolnym serwerem Exchange za pomocą tej metody?**
-   - Tak, o ile posiadasz prawidłowe dane uwierzytelniające i adres URL.
-3. **Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z serwerem?**
-   - Sprawdź dokładnie swoją nazwę użytkownika, hasło, domenę i połączenie sieciowe.
-4. **Jakie są najczęstsze problemy przy tworzeniu reguł?**
-   - Sprawdź, czy identyfikatory folderów istnieją; zweryfikuj, czy warunki są poprawnie skonfigurowane na podstawie zawartości wiadomości e-mail lub nadawcy.
-5. **Czy liczba reguł, które mogę utworzyć, jest ograniczona?**
-   - Chociaż Aspose.Email nie nakłada żadnych ograniczeń, należy sprawdzić zasady serwera Exchange pod kątem ewentualnych ograniczeń.
+
+**Czym jest Aspose.Email dla .NET?**  
+Biblioteka umożliwiająca wykonywanie zadań związanych z zarządzaniem pocztą e-mail, w tym wysyłanie, odbieranie i porządkowanie wiadomości e-mail za pośrednictwem serwerów Exchange.
+
+**Czy mogę połączyć się z dowolnym serwerem Exchange za pomocą tej metody?**  
+Tak, o ile posiadasz prawidłowe dane uwierzytelniające i adres URL.
+
+**Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z serwerem?**  
+Sprawdź dokładnie swoją nazwę użytkownika, hasło, domenę i połączenie sieciowe.
+
+**Jakie są najczęstsze problemy przy tworzeniu reguł?**  
+Sprawdź, czy identyfikatory folderów istnieją; zweryfikuj, czy warunki są poprawnie skonfigurowane na podstawie zawartości wiadomości e-mail lub nadawcy.
+
+**Czy liczba reguł, które mogę utworzyć, jest ograniczona?**  
+Chociaż Aspose.Email nie nakłada żadnych ograniczeń, należy sprawdzić zasady serwera Exchange pod kątem ewentualnych ograniczeń.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -171,11 +171,3 @@ Możesz dowiedzieć się więcej, dostosowując reguły na podstawie bardziej z�
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Wykorzystanie Aspose.Email dla platformy .NET może zmienić sposób zarządzania serwerem Exchange, czyniąc z niego potężne narzędzie w arsenale programistów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

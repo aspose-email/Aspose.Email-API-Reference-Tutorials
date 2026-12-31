@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání e-mailů z PST souborů v Javě: Optimalizace pomocí Aspose.Email
 
 ## Zavedení
@@ -179,11 +174,3 @@ Optimalizace výkonu při práci se soubory PST je klíčová:
 - Používejte filtry moudře, abyste snížili počet zpracovaných e-mailů.
 - Spravujte paměť zavřením streamů a objektů po použití.
 - Pravidelně aktualizujte Aspose.Email pro Javu, abyste mohli využívat vylepšení a opravy chyb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

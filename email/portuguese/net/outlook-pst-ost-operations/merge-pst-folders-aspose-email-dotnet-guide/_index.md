@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como mesclar pastas PST usando Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -166,11 +161,3 @@ Embora este tutorial se concentre no .NET, o Aspose.Email também está disponí
 - **Fórum de Suporte**: [Comunidade Aspose](https://forum.aspose.com/c/email/10)
 
 Esperamos que este guia ajude você a gerenciar seus arquivos PST com eficiência usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

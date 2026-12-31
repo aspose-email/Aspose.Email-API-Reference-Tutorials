@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して下書きメールを作成・保存する: ステップバイステップガイド
 
 ## 導入
@@ -152,11 +147,3 @@ A: はい、メッセージを変換して下書きとして保存する前に�
 - **サポート：** [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ次のステップに進み、この強力な電子メール管理ソリューションを .NET アプリケーションに実装し始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar uma lista de distribuição de e-mail usando Aspose.Email para .NET
 
 ## Introdução
@@ -134,20 +129,20 @@ Para aprimorar ainda mais suas habilidades, explore recursos adicionais do Aspos
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para .NET?**
-   - É uma biblioteca abrangente projetada para funcionar com e-mails em aplicativos .NET.
+**O que é Aspose.Email para .NET?**  
+É uma biblioteca abrangente projetada para funcionar com e-mails em aplicativos .NET.
 
-2. **Posso criar listas de distribuição programaticamente?**
-   - Sim, seguindo os passos descritos acima.
+**Posso criar listas de distribuição programaticamente?**  
+Sim, seguindo os passos descritos acima.
 
-3. **Como lidar com grandes listas de e-mail?**
-   - Implementar processamento em lote e técnicas eficientes de gerenciamento de memória.
+**Como lidar com grandes listas de e-mail?**  
+Implementar processamento em lote e técnicas eficientes de gerenciamento de memória.
 
-4. **Onde posso encontrar mais recursos no Aspose.Email para .NET?**
-   - Visite o [documentação oficial](https://reference.aspose.com/email/net/).
+**Onde posso encontrar mais recursos no Aspose.Email para .NET?**  
+Visite o [documentação oficial](https://reference.aspose.com/email/net/).
 
-5. **O que devo fazer se minha licença expirar?**
-   - Considere adquirir uma nova licença ou renovar a existente através do [Site Aspose](https://purchase.aspose.com/buy).
+**O que devo fazer se minha licença expirar?**  
+Considere adquirir uma nova licença ou renovar a existente através do [Site Aspose](https://purchase.aspose.com/buy).
 
 ## Recursos
 - **Documentação**: [Saiba mais sobre o Aspose.Email para .NET](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Para aprimorar ainda mais suas habilidades, explore recursos adicionais do Aspos
 - **Teste grátis**: [Comece com um teste gratuito](https://releases.aspose.com/email/net/)
 - **Licença Temporária**: [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Discuta problemas e soluções aqui](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

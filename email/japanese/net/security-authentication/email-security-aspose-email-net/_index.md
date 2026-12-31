@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用して暗号化と復号化を行い、電子メールを保護し、デジタル通信の機密性を確保する方法を学習します。"
-"title": "メールセキュリティ&#58; Aspose.Email for .NET を使用したメールの暗号化と復号化"
+"title": "メールセキュリティ: Aspose.Email for .NET を使用したメールの暗号化と復号化"
 "url": "/ja/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メールセキュリティ: Aspose.Email .NET でメールを暗号化・復号化する
 
 ## メールセキュリティをマスターする: Aspose.Email for .NET を使用したメールの暗号化と復号化の包括的なガイド
@@ -157,16 +152,20 @@ Aspose.Email の機能は、この基本チュートリアルの範囲を超え�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - .NET アプリケーション内でのメッセージの読み込み、送信、受信など、電子メールを管理するためのライブラリ。
-2. **暗号化エラーをトラブルシューティングするにはどうすればよいですか?**
-   - 証明書が有効であり、期限切れになっていないことを確認してください。ファイルパスと権限を確認してください。
-3. **Aspose.Email を他のプログラミング言語で使用できますか?**
-   - はい、Aspose は Java や Android を含む複数のプラットフォーム用のライブラリを提供しています。
-4. **Aspose.Email を使用して暗号化できる電子メールの種類は何ですか?**
-   - MIME 準拠の電子メール メッセージを暗号化できます。
-5. **複数の電子メールを一括処理して暗号化または復号化することは可能ですか?**
-   - はい、メッセージのコレクションを反復処理し、ループ内で同じロジックを適用します。
+**Aspose.Email for .NET とは何ですか?**  
+.NET アプリケーション内でのメッセージの読み込み、送信、受信など、電子メールを管理するためのライブラリ。
+
+**暗号化エラーをトラブルシューティングするにはどうすればよいですか?**  
+証明書が有効であり、期限切れになっていないことを確認してください。ファイルパスと権限を確認してください。
+
+**Aspose.Email を他のプログラミング言語で使用できますか?**  
+はい、Aspose は Java や Android を含む複数のプラットフォーム用のライブラリを提供しています。
+
+**Aspose.Email を使用して暗号化できる電子メールの種類は何ですか?**  
+MIME 準拠の電子メール メッセージを暗号化できます。
+
+**複数の電子メールを一括処理して暗号化または復号化することは可能ですか?**  
+はい、メッセージのコレクションを反復処理し、ループ内で同じロジックを適用します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -177,11 +176,3 @@ Aspose.Email の機能は、この基本チュートリアルの範囲を超え�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、メール通信の安全性を維持し、最高水準のデータ保護基準に準拠することができます。今すぐ暗号化と復号化を始めて、デジタル通信を保護しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

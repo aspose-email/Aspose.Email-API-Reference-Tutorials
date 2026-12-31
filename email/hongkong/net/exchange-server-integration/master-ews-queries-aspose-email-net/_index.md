@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握具有 AND/OR 邏輯的 EWS 查詢
 
 ## 介紹
@@ -157,16 +152,21 @@ var messages = client.ListMessages(client.MailboxInfo.InboxUri, query);
 - 將您的解決方案整合到更大的應用程式中。
 
 ## 常見問題部分
-1. **如何處理身份驗證錯誤？**
-   - 確保您的憑證正確並且您具有存取 EWS 所需的權限。
-2. **我可以將其用於大型郵箱嗎？**
-   - 是的，但考慮優化查詢以提高效能。
-3. **如果我的查詢沒有回傳結果怎麼辦？**
-   - 仔細檢查您的條件並確保它們與您要查找的電子郵件相符。
-4. **如何管理 API 速率限制？**
-   - 實施重試邏輯並遵守 Microsoft 提供的任何速率限制指南。
-5. **我可以將 Aspose.Email 與其他電子郵件提供者一起使用嗎？**
-   - 是的，Aspose.Email 除了 EWS 之外還支援多種協定。
+
+**如何處理身份驗證錯誤？**  
+確保您的憑證正確並且您具有存取 EWS 所需的權限。
+
+**我可以將其用於大型郵箱嗎？**  
+是的，但考慮優化查詢以提高效能。
+
+**如果我的查詢沒有回傳結果怎麼辦？**  
+仔細檢查您的條件並確保它們與您要查找的電子郵件相符。
+
+**如何管理 API 速率限制？**  
+實施重試邏輯並遵守 Microsoft 提供的任何速率限制指南。
+
+**我可以將 Aspose.Email 與其他電子郵件提供者一起使用嗎？**  
+是的，Aspose.Email 除了 EWS 之外還支援多種協定。
 
 ## 資源
 - **文件**： [Aspose Email for .NET 文檔](https://reference.aspose.com/email/net/)
@@ -177,11 +177,3 @@ var messages = client.ListMessages(client.MailboxInfo.InboxUri, query);
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 遵循本指南，您將能夠在專案中充分發揮 Aspose.Email for .NET 的強大功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,5 +1,5 @@
 ---
-title: "Master Email Retrieval with Aspose.Email Java&#58; Using Sequence Numbers and Unique URIs"
+title: "Master Email Retrieval with Aspose.Email Java: Using Sequence Numbers and Unique URIs"
 description: "Learn how to efficiently retrieve emails using Aspose.Email for Java by sequence numbers or unique URIs. Follow this detailed guide on setting up, implementing, and optimizing email retrieval."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Retrieval with Aspose.Email Java: Using Sequence Numbers and Unique URIs
 
 ## Introduction
@@ -177,11 +172,3 @@ Implementing email retrieval using Aspose.Email Java has several practical appli
 2. **Data Migration**: Transfer emails between servers or platforms, preserving their structure and metadata.
 3. **Spam Filtering Systems**: Pre-process emails to identify and filter out unwanted messages before they reach users.
 4. **Customer Support Automation**: Extract necessary data from emails for streamlined customer support processes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

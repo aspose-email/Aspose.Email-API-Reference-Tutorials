@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 建立和設定 MapiTask
 
 ## 介紹
@@ -135,20 +130,21 @@ DateTime endByDate = new DateTime(2020, 12, 31).Add(ts);
 **後續步驟：** 探索 Aspose.Email 的更多高級功能，例如電子郵件附件或日曆集成，以擴展您的自動化工具包。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Email for .NET？**
-   - 依照安裝部分中的說明，使用 .NET CLI、套件管理器控制台或 NuGet UI 進行安裝。
-   
-2. **我可以在沒有許可證的情況下使用 Aspose.Email 嗎？**
-   - 是的，但有限制。請取得臨時許可證以進行完整功能測試。
 
-3. **如何根據不同的時區調整任務？**
-   - 使用 `TimeZone.CurrentTimeZone.GetUtcOffset` 將本地偏移量應用於您的任務日期。
+**如何安裝 Aspose.Email for .NET？**  
+依照安裝部分中的說明，使用 .NET CLI、套件管理器控制台或 NuGet UI 進行安裝。
 
-4. **使用 MapiTask 進行專案管理有哪些好處？**
-   - 自動執行重複計劃，確保一致的提醒和截止日期。
+**我可以在沒有許可證的情況下使用 Aspose.Email 嗎？**  
+是的，但有限制。請取得臨時許可證以進行完整功能測試。
 
-5. **Aspose.Email 是否與所有 .NET 版本相容？**
-   - 檢查其相容性 [官方文件頁面](https://reference。aspose.com/email/net/).
+**如何根據不同的時區調整任務？**  
+使用 `TimeZone.CurrentTimeZone.GetUtcOffset` 將本地偏移量應用於您的任務日期。
+
+**使用 MapiTask 進行專案管理有哪些好處？**  
+自動執行重複計劃，確保一致的提醒和截止日期。
+
+**Aspose.Email 是否與所有 .NET 版本相容？**  
+檢查其相容性 [官方文件頁面](https://reference。aspose.com/email/net/).
 
 ## 資源
 - **文件:** 探索綜合指南 [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ DateTime endByDate = new DateTime(2020, 12, 31).Add(ts);
 - **支持：** 尋求協助 [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 希望本教學能幫助您在專案中掌握 Aspose.Email for .NET 的精髓。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

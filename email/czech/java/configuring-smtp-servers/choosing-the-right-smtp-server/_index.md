@@ -10,12 +10,6 @@ url: /cs/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odesílání e‑mailů v Javě: Vyberte správný SMTP server s Aspose.Email
 
 ## Úvod
@@ -157,14 +151,6 @@ Výběr správného SMTP serveru je základem spolehlivé implementace **send em
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.11 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-03-31  
+**Testováno s:** Aspose.Email for Java 24.11 (latest)  
+**Autor:** Aspose  

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment envoyer des e-mails avec du texte alternatif à l'aide d'Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -158,20 +153,20 @@ Prêt à implémenter cette solution dans votre projet ? Essayez-la dès aujour
 
 ## Section FAQ
 
-1. **Comment obtenir une licence pour Aspose.Email ?**
-   - Vous pouvez acheter, demander un essai temporaire ou demander une licence temporaire gratuite via le site Web Aspose.
+**Comment obtenir une licence pour Aspose.Email ?**  
+Vous pouvez acheter, demander un essai temporaire ou demander une licence temporaire gratuite via le site Web Aspose.
 
-2. **Puis-je envoyer des e-mails HTML avec Aspose.Email ?**
-   - Oui, en créant un `AlternateView` avec du contenu HTML et en l'ajoutant à votre message électronique.
+**Puis-je envoyer des e-mails HTML avec Aspose.Email ?**  
+Oui, en créant un `AlternateView` avec du contenu HTML et en l'ajoutant à votre message électronique.
 
-3. **Quels sont les problèmes courants lors de la configuration de SmtpClient ?**
-   - Des informations de serveur ou des informations d'authentification incorrectes entraînent souvent des échecs de connexion.
+**Quels sont les problèmes courants lors de la configuration de SmtpClient ?**  
+Des informations de serveur ou des informations d'authentification incorrectes entraînent souvent des échecs de connexion.
 
-4. **Aspose.Email est-il adapté à l'envoi d'e-mails à volume élevé ?**
-   - Oui, avec une configuration et des optimisations appropriées, il peut gérer efficacement de gros volumes.
+**Aspose.Email est-il adapté à l'envoi d'e-mails à volume élevé ?**  
+Oui, avec une configuration et des optimisations appropriées, il peut gérer efficacement de gros volumes.
 
-5. **Comment déboguer les envois d’e-mails ayant échoué ?**
-   - Vérifiez les journaux d'exceptions et assurez-vous que vos paramètres SMTP sont corrects. Ajustez les configurations si nécessaire.
+**Comment déboguer les envois d’e-mails ayant échoué ?**  
+Vérifiez les journaux d'exceptions et assurez-vous que vos paramètres SMTP sont corrects. Ajustez les configurations si nécessaire.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ Prêt à implémenter cette solution dans votre projet ? Essayez-la dès aujour
 - [Version d'essai gratuite](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

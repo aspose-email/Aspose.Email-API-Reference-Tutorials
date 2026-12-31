@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 EML 파일 처리 마스터하기: Aspose.Email 사용에 대한 포괄적인 가이드
 
 ## 소개
@@ -203,11 +198,3 @@ A5: 무료 체험판과 유료 구독을 포함한 다양한 라이선스 옵션
 - **지원하다:** 도움이 필요하면 커뮤니티 포럼에 가입하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 Aspose.Email을 사용하여 .NET에서 EML 파일을 처리하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して MSG を TNEF マルチパートメールに変換する方法
 
 ## 導入
@@ -139,20 +134,20 @@ MailMessage message = mapiMsg.ToMailMessage(mco);
 
 ## FAQセクション
 
-1. **TNEF 形式は何に使用されますか?**
-   - TNEF は、電子メール メッセージをカプセル化して、さまざまな電子メール クライアント間でプロパティを維持し、一貫した外観を保証する形式です。
+**TNEF 形式は何に使用されますか?**  
+TNEF は、電子メール メッセージをカプセル化して、さまざまな電子メール クライアント間でプロパティを維持し、一貫した外観を保証する形式です。
 
-2. **Aspose.Email は大量の電子メールを効率的に処理できますか?**
-   - はい、適切なメモリ管理と非同期処理により、大量のデータを効率的に処理できます。
+**Aspose.Email は大量の電子メールを効率的に処理できますか?**  
+はい、適切なメモリ管理と非同期処理により、大量のデータを効率的に処理できます。
 
-3. **無料試用版はテスト目的には十分ですか?**
-   - もちろんです！無料トライアルではすべての機能にアクセスできるので、評価に最適です。
+**無料試用版はテスト目的には十分ですか?**  
+もちろんです！無料トライアルではすべての機能にアクセスできるので、評価に最適です。
 
-4. **一時ライセンスを申請するにはどうすればいいですか?**
-   - 一時ライセンスを申請するには、以下の手順に従ってください。 [Aspose ドキュメント](https://purchase。aspose.com/temporary-license/).
+**一時ライセンスを申請するにはどうすればいいですか?**  
+一時ライセンスを申請するには、以下の手順に従ってください。 [Aspose ドキュメント](https://purchase。aspose.com/temporary-license/).
 
-5. **変換中によくある落とし穴は何ですか?**
-   - ファイル パスが正しいことを確認し、例外を処理して、ファイル アクセスまたはコンテンツに関する問題を検出します。
+**変換中によくある落とし穴は何ですか?**  
+ファイル パスが正しいことを確認し、例外を処理して、ファイル アクセスまたはコンテンツに関する問題を検出します。
 
 ## リソース
 
@@ -163,11 +158,3 @@ MailMessage message = mapiMsg.ToMailMessage(mco);
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 
 今すぐ電子メール変換をマスターし、システムの相互運用性を強化する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

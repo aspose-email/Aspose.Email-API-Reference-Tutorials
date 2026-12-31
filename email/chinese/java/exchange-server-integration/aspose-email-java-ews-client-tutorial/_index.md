@@ -62,11 +62,6 @@ url: /zh/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 创建 EWS 客户端 Java – 使用 Aspose.Email 自动化电子邮件
 
 ## 介绍
@@ -268,15 +263,8 @@ A: 是的。该库使用服务器端分页处理 **200,000+ 条消息** 的邮�
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [初始化 Aspose.Email Java 用于 Exchange Server：检索邮箱信息](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [高效连接并列出 Exchange 消息使用 Aspose.Email for Java：综合指南](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [如何使用 Aspose.Email for Java 通过 EWS 连接 Exchange Server：综合指南](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

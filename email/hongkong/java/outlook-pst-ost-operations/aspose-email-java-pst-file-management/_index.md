@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "學習如何使用 Aspose.Email for Java 管理 Outlook PST 檔案。本指南涵蓋了 Java 應用程式的存取、導航、資料提取以及效能最佳化。"
-"title": "Aspose.Email Java&#58; PST 檔案管理與操作綜合指南"
+"title": "Aspose.Email Java: PST 檔案管理與操作綜合指南"
 "url": "/zh-hant/java/outlook-pst-ost-operations/aspose-email-java-pst-file-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java 的 Outlook PST 和 OST 操作
 
 在當今的數位時代，有效的電子郵件管理對於個人和專業任務都至關重要。如果您在 Java 應用程式中處理 Outlook PST 文件，本指南將指導您如何使用強大的 Aspose.Email 程式庫存取、瀏覽和提取這些檔案中的資料。無論您是經驗豐富的開發人員還是新手，都可以按照每個步驟有效地處理 PST 檔案。
@@ -101,16 +96,22 @@ MessageInfoCollection messages = contactsFolder.getContents(1, 5);
 我們已經介紹瞭如何使用 Aspose.Email for Java 存取 PST 檔案、瀏覽其子資料夾以及提取特定郵件。掌握這些知識後，您現在可以擴展這些功能以滿足各種業務需求，從簡單的資料擷取到複雜的電子郵件處理任務。
 若要進一步探索 Aspose.Email 的功能，您可以嘗試其他功能，例如郵件轉換或資料夾操作。如有任何疑問，請查看下方的常見問題部分或訪問 [Aspose 支援論壇](https://forum。aspose.com/c/email/10).
 ## 常見問題部分
-**Q：我可以免費使用 Aspose.Email 嗎？**
-答：是的，有一個試用版可供測試所有功能，但有一些限制。
-**Q：如何有效處理大型 PST 檔案？**
-答：分塊處理資料並確保適當的記憶體管理以避免效能問題。
-**Q：可以使用 Aspose.Email 將 PST 檔案轉換為其他格式嗎？**
-答：是的，Aspose.Email 支援轉換為各種格式，如 EML、MSG 等。
-**Q：哪些 Java 版本與 Aspose.Email for Java 相容？**
-答：需要 JDK 16 或更高版本。請確保您的環境符合此要求。
-**Q：我可以使用 Aspose.Email 從電子郵件中擷取附件嗎？**
-答：當然！該庫提供了輕鬆檢索和保存電子郵件附件的方法。
+
+**Q: 我可以免費使用 Aspose.Email 嗎？**  
+答: 是的，有一個試用版可供測試所有功能，但有一些限制。
+
+**Q: 如何有效處理大型 PST 檔案？**  
+答: 分塊處理資料並確保適當的記憶體管理以避免效能問題。
+
+**Q: 可以使用 Aspose.Email 將 PST 檔案轉換為其他格式嗎？**  
+答: 是的，Aspose.Email 支援轉換為各種格式，如 EML、MSG 等。
+
+**Q: 哪些 Java 版本與 Aspose.Email for Java 相容？**  
+答: 需要 JDK 16 或更高版本。請確保您的環境符合此要求。
+
+**Q: 我可以使用 Aspose.Email 從電子郵件中擷取附件嗎？**  
+答: 當然！該庫提供了輕鬆檢索和保存電子郵件附件的方法。
+
 ## 資源
 - **文件**： [Aspose Email Java 文檔](https://reference.aspose.com/email/java/)
 - **下載**： [最新發布](https://releases.aspose.com/email/java/)
@@ -118,11 +119,3 @@ MessageInfoCollection messages = contactsFolder.getContents(1, 5);
 - **免費試用**： [開始使用免費版本](https://releases.aspose.com/email/java/)
 
 按照本指南操作，您將能夠順利掌握使用 Aspose.Email 在 Java 應用程式中管理電子郵件的技巧。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

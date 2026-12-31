@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperar conversaciones de Exchange Server con Aspose.Email para Java
 
 ## Introducción
@@ -140,16 +135,20 @@ Aprendió a conectarse a un servidor Exchange mediante Aspose.Email para Java y 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Una biblioteca que simplifica el trabajo con servidores de correo electrónico en aplicaciones Java.
-2. **¿Cómo manejo grandes volúmenes de conversaciones?**
-   - Procese los datos en fragmentos manejables para evitar problemas de memoria.
-3. **¿Puedo utilizar esta función sin adquirir una licencia?**
-   - Comience con una prueba gratuita o una licencia temporal para fines de evaluación.
-4. **¿Qué pasa si falla mi conexión al servidor Exchange?**
-   - Verifique la configuración de red y verifique las credenciales del servidor.
-5. **¿Cómo integro Aspose.Email con otros frameworks Java?**
-   - Utilice su API dentro de sus proyectos existentes, garantizando la compatibilidad con su sistema de compilación como Maven.
+**¿Qué es Aspose.Email para Java?**  
+Una biblioteca que simplifica el trabajo con servidores de correo electrónico en aplicaciones Java.
+
+**¿Cómo manejo grandes volúmenes de conversaciones?**  
+Procese los datos en fragmentos manejables para evitar problemas de memoria.
+
+**¿Puedo utilizar esta función sin adquirir una licencia?**  
+Comience con una prueba gratuita o una licencia temporal para fines de evaluación.
+
+**¿Qué pasa si falla mi conexión al servidor Exchange?**  
+Verifique la configuración de red y verifique las credenciales del servidor.
+
+**¿Cómo integro Aspose.Email con otros frameworks Java?**  
+Utilice su API dentro de sus proyectos existentes, garantizando la compatibilidad con su sistema de compilación como Maven.
 
 ## Recursos
 
@@ -159,11 +158,3 @@ Aprendió a conectarse a un servidor Exchange mediante Aspose.Email para Java y 
 - [Prueba gratuita](https://releases.aspose.com/email/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

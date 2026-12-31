@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 Kullanarak Aspose.Email .NET ile E-posta Sayısını Alın: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -77,11 +72,4 @@ Bir e-posta sunucusuna bağlanıp e-posta sayımlarını almak, spam izleme veya
 Bir örnek oluşturun `Pop3Client` POP3 sunucunuzun ayrıntılarıyla:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

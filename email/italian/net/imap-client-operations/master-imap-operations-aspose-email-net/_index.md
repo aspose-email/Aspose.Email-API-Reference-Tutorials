@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente le email a livello di programmazione utilizzando Aspose.Email per .NET. Connetti, aggiungi, elenca ed elimina messaggi su un server IMAP con facilità."
-"title": "Padroneggia le operazioni IMAP con Aspose.Email per .NET&#58; una guida completa"
+"title": "Padroneggia le operazioni IMAP con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le operazioni del server IMAP con Aspose.Email per .NET
 
 ## Introduzione
@@ -247,11 +242,3 @@ R: Attualmente, le operazioni di aggiunta vengono eseguite individualmente. Si c
 
 **D: Cosa devo fare se UIDPLUS non è supportato dal mio server IMAP?**
 R: Adatta la tua implementazione per funzionare senza fare affidamento sulle funzionalità di UIDPLUS. Consulta la documentazione di Aspose per strategie alternative.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

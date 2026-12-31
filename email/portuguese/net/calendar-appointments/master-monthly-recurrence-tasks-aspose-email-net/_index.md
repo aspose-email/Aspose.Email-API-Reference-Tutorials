@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET: Implementando Tarefas de Recorrência Mensal
 
 ## Introdução
@@ -160,11 +155,3 @@ A5: Verifique os logs e garanta que os cálculos de data estejam corretos. Utili
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Este guia abrangente capacita seus aplicativos com recursos avançados de agendamento usando o Aspose.Email para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

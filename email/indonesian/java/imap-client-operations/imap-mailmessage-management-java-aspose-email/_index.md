@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap Manajemen Pesan Email IMAP di Java dengan Aspose.Email
 
 Dalam lingkungan digital saat ini, mengelola email secara efisien melalui pemrograman sangatlah penting bagi pengembang dan pebisnis. Mengotomatiskan alur kerja email atau mengintegrasikan fungsi email ke dalam aplikasi memerlukan alat yang canggih. Panduan ini menyediakan panduan menyeluruh tentang penggunaan Aspose.Email untuk Java guna membuat, mengelola, dan berinteraksi dengan folder IMAP.
@@ -206,21 +201,17 @@ Panduan ini membahas cara menggunakan Aspose.Email untuk Java guna mengelola pes
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan koneksi IMAP?**
-   - Pastikan kredensial server benar dan periksa konektivitas jaringan.
-2. **Dapatkah saya menggunakan pustaka ini dengan protokol email lain seperti SMTP?**
-   - Ya, Aspose.Email juga mendukung SMTP di antara protokol lainnya.
-3. **Bagaimana jika server saya memerlukan autentikasi OAuth?**
-   - Mengacu kepada [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk menyiapkan OAuth.
-4. **Bagaimana saya dapat mengelola email bervolume besar secara efisien?**
-   - Terapkan pemrosesan batch dan optimalkan penggunaan kembali koneksi.
-5. **Apakah Aspose.Email cocok untuk aplikasi perusahaan?**
-   - Ya, ini dirancang untuk disesuaikan dengan kebutuhan bisnis dan mendukung berbagai fitur canggih.
+**Bagaimana cara menangani kesalahan koneksi IMAP?**  
+Pastikan kredensial server benar dan periksa konektivitas jaringan.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Dapatkah saya menggunakan pustaka ini dengan protokol email lain seperti SMTP?**  
+Ya, Aspose.Email juga mendukung SMTP di antara protokol lainnya.
 
-{{< /blocks/products/pf/main-container >}}
+**Bagaimana jika server saya memerlukan autentikasi OAuth?**  
+Mengacu kepada [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk menyiapkan OAuth.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Bagaimana saya dapat mengelola email bervolume besar secara efisien?**  
+Terapkan pemrosesan batch dan optimalkan penggunaan kembali koneksi.
 
-{{< blocks/products/products-backtop-button >}}
+**Apakah Aspose.Email cocok untuk aplikasi perusahaan?**  
+Ya, ini dirancang untuk disesuaikan dengan kebutuhan bisnis dan mendukung berbagai fitur canggih.

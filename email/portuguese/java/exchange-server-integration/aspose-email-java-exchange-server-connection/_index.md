@@ -65,10 +65,6 @@ url: /pt/java/exchange-server-integration/aspose-email-java-exchange-server-conn
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como conectar ao Exchange Server com aspose email java
 
 ## Introdução
@@ -217,20 +213,12 @@ A: Não. Aspose.Email opera independentemente do Outlook; ele se comunica direta
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Última atualização:** 2026-10-02  
+**Testado com:** Aspose.Email for Java 24.10  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Como criar uma instância EWSClient usando Aspose.Email for Java: Guia de Integração do Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Conectar e listar mensagens Exchange de forma eficiente usando Aspose.Email for Java: Um Guia Abrangente](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Como conectar e enviar e‑mails via Exchange Server usando Java com Aspose.Email](/email/java/exchange-server-integration/connecting-sending-emails-exchange-server-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

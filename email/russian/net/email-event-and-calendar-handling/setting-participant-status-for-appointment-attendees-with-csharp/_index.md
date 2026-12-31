@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка статуса участника для посетителей встречи с помощью C#
-
 
 ## Введение в Aspose.Email для .NET
 
@@ -117,11 +110,3 @@ appointment.Attendees[1].ParticipantStatus = AppointmentParticipantStatus.Declin
 ### Где я могу найти дополнительную документацию и ресурсы?
 
 Более подробную документацию и ресурсы можно найти в документации Aspose.Email for .NET: [Документация Aspose.Email для .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

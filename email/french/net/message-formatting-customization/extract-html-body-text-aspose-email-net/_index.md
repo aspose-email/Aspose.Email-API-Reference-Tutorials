@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraire le texte du corps HTML en texte brut à l'aide d'Aspose.Email .NET pour le traitement des données de courrier électronique
 
 ## Introduction
@@ -129,16 +124,20 @@ Prêt à aller plus loin dans votre projet ? Explorez d'autres fonctionnalités
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Email .NET ?**
-   - Il s'agit d'une bibliothèque permettant de gérer par programmation les fichiers et les messages électroniques, y compris la lecture, l'écriture et la modification.
-2. **Comment inclure des URL dans le texte extrait ?**
-   - Définissez le paramètre sur true lors de l'appel `GetHtmlBodyText`.
-3. **Puis-je extraire du texte brut de plusieurs e-mails à la fois ?**
-   - Oui, traitez chaque fichier de courrier électronique individuellement ou utilisez des techniques de traitement parallèle pour plus d'efficacité.
-4. **Que se passe-t-il si mon permis n’est pas valide ?**
-   - Vous serez limité aux fonctionnalités d'essai jusqu'à ce qu'une licence valide soit appliquée.
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Email ?**
-   - Visitez le [Dépôt GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) pour des exemples de code et des tutoriels.
+**À quoi sert Aspose.Email .NET ?**  
+Il s'agit d'une bibliothèque permettant de gérer par programmation les fichiers et les messages électroniques, y compris la lecture, l'écriture et la modification.
+
+**Comment inclure des URL dans le texte extrait ?**  
+Définissez le paramètre sur true lors de l'appel `GetHtmlBodyText`.
+
+**Puis-je extraire du texte brut de plusieurs e-mails à la fois ?**  
+Oui, traitez chaque fichier de courrier électronique individuellement ou utilisez des techniques de traitement parallèle pour plus d'efficacité.
+
+**Que se passe-t-il si mon permis n’est pas valide ?**  
+Vous serez limité aux fonctionnalités d'essai jusqu'à ce qu'une licence valide soit appliquée.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Email ?**  
+Visitez le [Dépôt GitHub Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) pour des exemples de code et des tutoriels.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -149,11 +148,3 @@ Prêt à aller plus loin dans votre projet ? Explorez d'autres fonctionnalités
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Email .NET et rationalisez vos tâches de traitement des e-mails !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,11 +12,6 @@ url: /vi/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Danh mục Outlook với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -195,30 +190,20 @@ A4: Thực hiện quản lý bộ nhớ hiệu quả và sử dụng các thao t
 **Q5: Tôi có thể tìm tài liệu chi tiết về các tính năng của Aspose.Email ở đâu?**  
 A5: Truy cập [Tài liệu Aspose Email](https://reference.aspose.com/email/java/) để xem hướng dẫn chi tiết và tham chiếu API.
 
-## Các Câu hỏi Thường gặp Bổ sung
+**Q6: Aspose.Email có hỗ trợ các định dạng email khác như EML hoặc PST không?**  
+A6: Có, thư viện có thể đọc và ghi EML, MSG, PST và các định dạng phổ biến khác.
 
-**Q: Aspose.Email có hỗ trợ các định dạng email khác như EML hoặc PST không?**  
-A: Có, thư viện có thể đọc và ghi EML, MSG, PST và các định dạng phổ biến khác.
+**Q7: Tôi có thể lập trình gán màu cho danh mục không?**  
+A7: Màu của danh mục được Outlook quản lý; bạn chỉ cần đặt tên danh mục, Outlook sẽ áp dụng màu đã liên kết nếu có.
 
-**Q: Tôi có thể lập trình gán màu cho danh mục không?**  
-A: Màu của danh mục được Outlook quản lý; bạn chỉ cần đặt tên danh mục, Outlook sẽ áp dụng màu đã liên kết nếu có.
+**Q8: Làm sao để làm việc với danh mục trong môi trường đa luồng?**  
+A8: Tạo các thể hiện `MapiMessage` riêng cho mỗi luồng hoặc đồng bộ truy cập tới các đối tượng chia sẻ để tránh xung đột.
 
-**Q: Làm sao để làm việc với danh mục trong môi trường đa luồng?**  
-A: Tạo các thể hiện `MapiMessage` riêng cho mỗi luồng hoặc đồng bộ truy cập tới các đối tượng chia sẻ để tránh xung đột.
-
-**Q: Có cách nào liệt kê tất cả danh mục có sẵn trong hồ sơ Outlook không?**  
-A: Bạn có thể lấy danh sách danh mục mặc định qua phương thức `FollowUpManager.getAllCategories()` (có sẵn trong các phiên bản mới hơn).
+**Q9: Có cách nào liệt kê tất cả danh mục có sẵn trong hồ sơ Outlook không?**  
+A9: Bạn có thể lấy danh sách danh mục mặc định qua phương thức `FollowUpManager.getAllCategories()` (có sẵn trong các phiên bản mới hơn).
 
 ---
 
 **Cập nhật lần cuối:** 2026-03-28  
 **Kiểm tra với:** Aspose.Email cho Java 25.4 (JDK 16 classifier)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

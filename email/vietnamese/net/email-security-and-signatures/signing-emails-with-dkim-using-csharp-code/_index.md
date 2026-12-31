@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ký Email bằng DKIM sử dụng Mã C#
-
 
 Trong thế giới kỹ thuật số ngày nay, việc đảm bảo tính xác thực và toàn vẹn của các thông tin liên lạc qua email là vô cùng quan trọng. Một cách để đạt được điều này là sử dụng chữ ký DomainKeys Identified Mail (DKIM). Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách ký email bằng DKIM bằng C# và thư viện Aspose.Email mạnh mẽ cho .NET.
 
@@ -131,11 +124,3 @@ Các tiêu đề phổ biến cần đưa vào chữ ký DKIM là "Từ", "Chủ
 ### Câu hỏi 5: DKIM có phải là phương pháp duy nhất để xác thực email không?
 
 Không, còn có những phương pháp khác như SPF và DMARC được sử dụng kết hợp với DKIM để tăng cường bảo mật email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membuat tugas berulang tahunan secara efisien menggunakan Aspose.Email untuk .NET dengan panduan langkah demi langkah ini, lengkap dengan contoh kode dan aplikasi praktis."
-"title": "Membuat Tugas Berulang Tahunan Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Tugas Berulang Tahunan Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Membuat Tugas Berulang Tahunan
 
 Selamat datang di panduan lengkap tentang cara membuat tugas berulang tahunan menggunakan Aspose.Email untuk .NET. Tutorial ini dirancang untuk pengembang berpengalaman dan pemula, menyediakan petunjuk yang jelas dan contoh kode untuk membantu Anda menerapkan tugas berulang dalam aplikasi Anda.
@@ -149,16 +144,21 @@ Anda kini telah menguasai pembuatan tugas tahunan yang berulang dengan Aspose.Em
 Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani zona waktu yang berbeda untuk tugas berulang?**
-   - Sesuaikan tanggal mulai tugas dengan `TimeZone` metode untuk memastikannya selaras dengan benar di seluruh wilayah.
-2. **Bisakah saya membuat pola pengulangan bulanan menggunakan Aspose.Email?**
-   - Ya, gunakan `MapiCalendarMonthlyRecurrencePattern` untuk jadwal bulanan khusus.
-3. **Apa saja kendala umum saat menyiapkan tugas tahunan?**
-   - Penanganan zona waktu yang salah dan konfigurasi tanggal akhir atau interval yang tidak tepat.
-4. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Daftarkan melalui situs web Aspose untuk mengevaluasi kemampuan penuhnya tanpa batasan.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk .NET?**
-   - Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/email/net/) Dan [Forum Dukungan](https://forum.aspose.com/c/email/10) untuk panduan terperinci dan bantuan komunitas.
+
+**Bagaimana cara menangani zona waktu yang berbeda untuk tugas berulang?**  
+Sesuaikan tanggal mulai tugas dengan `TimeZone` metode untuk memastikannya selaras dengan benar di seluruh wilayah.
+
+**Bisakah saya membuat pola pengulangan bulanan menggunakan Aspose.Email?**  
+Ya, gunakan `MapiCalendarMonthlyRecurrencePattern` untuk jadwal bulanan khusus.
+
+**Apa saja kendala umum saat menyiapkan tugas tahunan?**  
+Penanganan zona waktu yang salah dan konfigurasi tanggal akhir atau interval yang tidak tepat.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Daftarkan melalui situs web Aspose untuk mengevaluasi kemampuan penuhnya tanpa batasan.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Email untuk .NET?**  
+Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/email/net/) Dan [Forum Dukungan](https://forum.aspose.com/c/email/10) untuk panduan terperinci dan bantuan komunitas.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi di [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya!
 - **Lisensi Sementara**: Permintaan di sini [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Manfaatkan kekuatan Aspose.Email untuk .NET untuk menyederhanakan proses manajemen tugas dan meningkatkan produktivitas dalam aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

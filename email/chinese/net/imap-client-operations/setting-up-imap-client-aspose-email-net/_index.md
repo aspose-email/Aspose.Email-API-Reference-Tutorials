@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 设置 IMAP 客户端：分步指南
 
 ## 介绍
@@ -150,16 +145,21 @@ foreach (ImapMessageInfo imapMessageInfo in messageInfoCol)
 在本指南中，我们探讨了如何使用 Aspose.Email for .NET 设置 IMAP 客户端并获取 ListUnsubscribe 标头。按照这些步骤，您可以高效、安全地增强应用程序的电子邮件管理功能。我们鼓励您探索 Aspose.Email 提供的更多功能，以便在您的项目中充分发挥其潜力。
 
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，可以免费试用。如需延长使用期限，请考虑获取临时许可证或完整许可证。
-2. **Aspose.Email 支持哪些加密协议？**
-   - 它支持 TLS 和 SSL 加密协议，以确保安全的电子邮件通信。
-3. **可以使用 Aspose.Email 管理多个邮箱吗？**
-   - 是的，您可以通过初始化单独的 `ImapClient` 每个邮箱的实例。
-4. **如何解决连接错误？**
-   - 验证您的服务器详细信息和网络设置。如果问题仍然存在，请查看文档或支持论坛。
-5. **在生产环境中使用 Aspose.Email 的一些最佳实践是什么？**
-   - 实施错误处理，优化资源使用，并遵守安全准则。
+
+**我可以免费使用 Aspose.Email 吗？**  
+是的，可以免费试用。如需延长使用期限，请考虑获取临时许可证或完整许可证。
+
+**Aspose.Email 支持哪些加密协议？**  
+它支持 TLS 和 SSL 加密协议，以确保安全的电子邮件通信。
+
+**可以使用 Aspose.Email 管理多个邮箱吗？**  
+是的，您可以通过初始化单独的 `ImapClient` 每个邮箱的实例。
+
+**如何解决连接错误？**  
+验证您的服务器详细信息和网络设置。如果问题仍然存在，请查看文档或支持论坛。
+
+**在生产环境中使用 Aspose.Email 的一些最佳实践是什么？**  
+实施错误处理，优化资源使用，并遵守安全准则。
 
 ## 资源
 - **文档：** [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)
@@ -170,11 +170,3 @@ foreach (ImapMessageInfo imapMessageInfo in messageInfoCol)
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 实施这些策略，使用 Aspose.Email 在您的 .NET 应用程序中解锁强大的电子邮件功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

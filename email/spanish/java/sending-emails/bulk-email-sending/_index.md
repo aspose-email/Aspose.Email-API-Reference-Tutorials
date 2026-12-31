@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Envío masivo de correos electrónicos con Aspose.Email
-
 
 ## Introducción
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 En esta guía, aprendiste a enviar correos electrónicos masivos con Aspose.Email para Java. Puedes personalizar tus mensajes, añadir destinatarios y enviarlos eficientemente a múltiples destinatarios, lo que lo convierte en una herramienta valiosa para el marketing y la comunicación por correo electrónico.
 
-
 ## Preguntas frecuentes
 
 ### ¿Puedo enviar correos electrónicos a una gran cantidad de destinatarios utilizando Aspose.Email para Java?
@@ -140,11 +132,3 @@ En esta guía, aprendiste a enviar correos electrónicos masivos con Aspose.Emai
 
 ### ¿Cómo puedo gestionar correos electrónicos rebotados o fallidos en envíos masivos?
    Aspose.Email ofrece funciones para gestionar las notificaciones de estado de entrega (DSN) y el seguimiento del estado de entrega de correos electrónicos. Puede implementar lógica para procesar correos electrónicos rebotados o fallidos según sea necesario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

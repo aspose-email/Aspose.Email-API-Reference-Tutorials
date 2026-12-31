@@ -67,11 +67,6 @@ url: /ko/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 관리 마스터하기: Aspose.Email Java를 사용한 EWS 클라이언트 사용자 및 위임
 
 ## 소개
@@ -243,21 +238,12 @@ A: 암호화된 구성 파일에 저장하거나 Azure Key Vault / AWS Secrets M
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 23.10  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-08  
+**테스트 환경:** Aspose.Email for Java 23.10  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java를 사용하여 EWSClient 인스턴스 생성 방법: Exchange Server 통합 가이드](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java와 EWS를 사용하여 Microsoft Exchange Server에 연결하는 방법](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Aspose.Email와 Java EWS 클라이언트로 이메일 관리 자동화: 종합 가이드](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

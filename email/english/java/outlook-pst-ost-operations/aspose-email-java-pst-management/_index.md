@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Manage PST Files Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "How to Create and Manage PST Files Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to create and manage Outlook PST files with Aspose.Email for Java. This guide covers setup, creating PST files, adding folders, and inserting documents."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Aspose.Email Java: Create and Manage PST Files
 
 ## Introduction
@@ -213,11 +208,3 @@ A: Common issues include incorrect file paths, insufficient permissions, or unma
 - **Documentation**: [Aspose.Email Java Reference](https://reference.aspose.com/email/java/)
 - **Download Aspose.Email for Java**: [Releases Page](https://releases.aspose.com/email/java/)
 - **Purchase or Trial License**: [Aspose Purchase](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

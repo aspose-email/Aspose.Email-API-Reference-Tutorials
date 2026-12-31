@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MSG 파일에서 연락처를 로드하고 관리하는 방법을 알아보세요. 이 단계별 가이드를 따라 연락처 추출 기능을 .NET 애플리케이션에 통합하세요."
-"title": "Aspose.Email for .NET을 사용하여 MSG 파일에서 연락처 로드하기&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MSG 파일에서 연락처 로드하기: 포괄적인 가이드"
 "url": "/ko/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MSG 파일에서 연락처를 로드하는 방법
 
 ## 소개
@@ -121,16 +116,21 @@ MSG 파일에서 연락처를 로드하는 방법을 이해하면 다양한 실�
 애플리케이션의 기능을 더욱 강화할 준비가 되셨나요? 지금 바로 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET은 무엇에 사용되나요?**
-   - .NET 애플리케이션에서 이메일 메시지와 관련 항목을 관리하기 위한 강력한 라이브러리입니다.
-2. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 무료 체험판을 통해 기능을 테스트해 볼 수 있지만, 지속적으로 사용하려면 라이선스가 필요합니다.
-3. **대용량 MSG 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리와 비동기 작업을 사용하여 성능을 효과적으로 관리합니다.
-4. **MSG 파일을 로딩할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 파일 경로가 올바른지 확인하고 Aspose.Email for .NET이 유효한 라이선스로 제대로 구성되었는지 확인하세요.
-5. **Aspose.Email을 사용하여 다른 유형의 이메일 파일을 변환할 수 있나요?**
-   - 네, Aspose.Email은 EML, PST 등 다양한 형식을 지원합니다.
+
+**Aspose.Email for .NET은 무엇에 사용되나요?**  
+.NET 애플리케이션에서 이메일 메시지와 관련 항목을 관리하기 위한 강력한 라이브러리입니다.
+
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+무료 체험판을 통해 기능을 테스트해 볼 수 있지만, 지속적으로 사용하려면 라이선스가 필요합니다.
+
+**대용량 MSG 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리와 비동기 작업을 사용하여 성능을 효과적으로 관리합니다.
+
+**MSG 파일을 로딩할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+파일 경로가 올바른지 확인하고 Aspose.Email for .NET이 유효한 라이선스로 제대로 구성되었는지 확인하세요.
+
+**Aspose.Email을 사용하여 다른 유형의 이메일 파일을 변환할 수 있나요?**  
+네, Aspose.Email은 EML, PST 등 다양한 형식을 지원합니다.
 
 ## 자원
 - [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -141,11 +141,3 @@ MSG 파일에서 연락처를 로드하는 방법을 이해하면 다양한 실�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Email for .NET을 애플리케이션에 통합하고 강력한 기능을 활용할 수 있는 준비가 완료됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

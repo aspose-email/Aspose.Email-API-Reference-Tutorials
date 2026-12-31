@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zobrazit seznam veřejných složek v .NET pomocí klienta EWS od Aspose.Email
 
 ## Zavedení
@@ -175,11 +170,3 @@ Jste připraveni implementovat tato řešení? Vyzkoušejte kód ve svém systé
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Začněte snadno spravovat své veřejné složky pomocí Aspose.Email pro .NET a zvyšte svou produktivitu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

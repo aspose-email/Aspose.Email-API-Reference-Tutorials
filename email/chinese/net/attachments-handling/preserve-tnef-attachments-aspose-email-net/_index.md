@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 保存 TNEF 附件：完整指南
 
 在电子邮件转换过程中，您是否面临维护 TNEF 附件完整性的挑战？许多开发人员因丢失原始边界而面临文件损坏或不完整的问题。本指南将向您展示如何使用 Aspose.Email for .NET 无缝保存这些关键的附件边界。
@@ -127,16 +122,21 @@ message.Save(emlFilePath, Aspose.Email.SaveOptions.DefaultEml);
 准备好付诸实践了吗？尝试实施这些解决方案，看看它们如何增强您的电子邮件管理流程！
 
 ## 常见问题解答部分
-1. **什么是 TNEF，为什么要保留它？**
-   *TNEF 代表传输中性封装格式，主要用于 Microsoft Outlook。保留该格式可确保附件中丰富的内容保持完整。*
-2. **我可以将 Aspose.Email 与 .NET Core 或 .NET 5/6+ 一起使用吗？**
-   *是的，Aspose.Email 支持最新版本的 .NET。*
-3. **如何解决 TNEF 附件保存问题？**
-   *确保 `PreserveTnefAttachments` 设置为 true 并验证您的文件路径是否正确。*
-4. **如果我的 EML 文件转换后仍然损坏，我该怎么办？**
-   *检查 Aspose.Email 的更新，因为新版本可能包含修复。此外，请考虑调整加载和保存选项。*
-5. **有没有办法让批量电子邮件的这一过程自动化？**
-   *是的，您可以通过在应用程序逻辑中迭代电子邮件文件来实现批处理。*
+
+**什么是 TNEF，为什么要保留它？**  
+*TNEF 代表传输中性封装格式，主要用于 Microsoft Outlook。保留该格式可确保附件中丰富的内容保持完整。*
+
+**我可以将 Aspose.Email 与 .NET Core 或 .NET 5/6+ 一起使用吗？**  
+*是的，Aspose.Email 支持最新版本的 .NET。*
+
+**如何解决 TNEF 附件保存问题？**  
+*确保 `PreserveTnefAttachments` 设置为 true 并验证您的文件路径是否正确。*
+
+**如果我的 EML 文件转换后仍然损坏，我该怎么办？**  
+*检查 Aspose.Email 的更新，因为新版本可能包含修复。此外，请考虑调整加载和保存选项。*
+
+**有没有办法让批量电子邮件的这一过程自动化？**  
+*是的，您可以通过在应用程序逻辑中迭代电子邮件文件来实现批处理。*
 
 ## 资源
 - **文档**： [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -147,11 +147,3 @@ message.Save(emlFilePath, Aspose.Email.SaveOptions.DefaultEml);
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 我们希望本指南能够帮助您使用 Aspose.Email 有效地管理 .NET 项目中的 TNEF 附件。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

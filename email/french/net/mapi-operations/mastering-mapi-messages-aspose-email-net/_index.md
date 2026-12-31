@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à charger, enregistrer et gérer efficacement les messages MAPI avec Aspose.Email pour .NET. Améliorez vos flux de traitement des e-mails grâce à ce guide complet."
-"title": "Maîtriser les messages MAPI avec Aspose.Email pour .NET &#58; un guide étape par étape"
+"title": "Maîtriser les messages MAPI avec Aspose.Email pour .NET: un guide étape par étape"
 "url": "/fr/net/mapi-operations/mastering-mapi-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les messages MAPI avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -208,11 +203,3 @@ Les prochaines étapes incluent l’expérimentation de différentes fonctionnal
 
 - **Documentation:** [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net/)
 - **Télécharger:** [Communiqués de presse d'Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

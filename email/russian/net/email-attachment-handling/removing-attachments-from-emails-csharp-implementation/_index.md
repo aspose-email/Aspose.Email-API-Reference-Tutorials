@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление вложений из писем — реализация на C#
-
 
 ## Введение в удаление вложений из электронных писем
 
@@ -105,11 +98,3 @@ message.Save("path/to/save/modified/email.eml");
 ### Могу ли я протестировать библиотеку Aspose.Email перед ее интеграцией в свой проект?
 
 Да, Aspose предоставляет пробные версии своих библиотек, которые вы можете загрузить и протестировать перед принятием решения о покупке. Посетите их веб-сайт для получения дополнительной информации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

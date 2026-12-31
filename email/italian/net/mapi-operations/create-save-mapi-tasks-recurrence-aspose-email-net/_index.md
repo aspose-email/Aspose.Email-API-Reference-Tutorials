@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida alla creazione e al salvataggio di attività MAPI con ricorrenza utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -182,11 +177,3 @@ R5: Sì, visita il forum di Aspose per assistenza o consulta la loro documentazi
 - **Acquistare**: [Acquista ora](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

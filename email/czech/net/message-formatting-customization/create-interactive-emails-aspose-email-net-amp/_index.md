@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte interaktivní e-maily s Aspose.Email .NET AMP: Komplexní průvodce
 
 ## Zavedení
@@ -301,11 +296,3 @@ Pomocí tohoto návodu můžete vytvářet interaktivní a poutavé AMP e-maily 
 - Experimentujte s různými komponentami AMP, abyste našli tu nejvhodnější pro vaše kampaně.
 - Otestujte své e-maily na různých zařízeních a v různých e-mailových klientech, abyste zajistili kompatibilitu.
 - Sledujte metriky zapojení, abyste mohli měřit dopad vašich interaktivních e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

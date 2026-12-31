@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Návody pro práci s e-mailovými přílohami v Aspose.Email v Javě
 
 Naše návody pro práci s přílohami poskytují podrobné pokyny pro práci s e-mailovými přílohami v Javě. Postupujte podle těchto praktických návodů a naučte se, jak přidávat, extrahovat, odebírat a ukládat přílohy z různých formátů zpráv, pracovat s vloženými a běžnými přílohami, zpracovávat vložené objekty a implementovat pokročilé operace s přílohami. Tyto návody obsahují kompletní příklady kódu Java pro běžné scénáře příloh, které vám pomohou vytvářet aplikace, které dokáží efektivně spravovat e-mailové přílohy.
@@ -93,11 +88,3 @@ Naučte se, jak zachovat přílohy TNEF při ukládání e-mailů ve formátu EM
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

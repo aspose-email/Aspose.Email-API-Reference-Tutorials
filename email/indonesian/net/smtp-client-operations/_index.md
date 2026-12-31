@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pengiriman Email SMTP dengan Aspose.Email Java
 
 Tutorial klien SMTP kami menunjukkan kepada Anda cara mengirim email secara terprogram menggunakan Aspose.Email di Java. Panduan langkah demi langkah ini mencakup pengiriman pesan sederhana dan kompleks, konfigurasi server SMTP, penerapan koneksi aman, penanganan notifikasi pengiriman, dan pembuatan operasi email massal. Setiap tutorial menyertakan contoh kode Java praktis untuk skenario pengiriman email umum, membantu Anda membangun aplikasi yang dapat mengirimkan pesan email dengan andal dengan fitur profesional dan konfigurasi server yang tepat.
@@ -165,11 +160,3 @@ Pelajari cara menyiapkan dan mengonfigurasi klien SMTP .NET menggunakan Aspose.E
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل C# - استخراج رؤوس البريد الإلكتروني
-
 
 هل تساءلت يومًا عن كيفية استخراج رؤوس رسائل البريد الإلكتروني باستخدام لغة C#؟ تحتوي رؤوس رسائل البريد الإلكتروني على معلومات قيّمة حول المُرسِل والمُستقبِل والموضوع وتفاصيل أخرى مُتنوعة. في هذا الدليل، سنشرح لك خطوة بخطوة عملية استخراج رؤوس رسائل البريد الإلكتروني باستخدام مكتبة Aspose.Email القوية لـ .NET. تُوفر هذه المكتبة مجموعة شاملة من الميزات للتعامل مع رسائل البريد الإلكتروني في تطبيقات .NET.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### أين يمكنني الوصول إلى وثائق Aspose.Email وتنزيل المكتبة؟
 
 يمكنك العثور على الوثائق في [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/). لتنزيل المكتبة، قم بزيارة [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

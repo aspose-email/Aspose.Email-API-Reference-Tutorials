@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で ImapClient を構成する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -160,20 +155,20 @@ Aspose.Email for .NET を使用してImapClientをセットアップし、メー
 
 ## FAQセクション
 
-1. **プロジェクトに Aspose.Email をインストールするにはどうすればよいですか?**
-   - 前述のとおり、.NET CLI、パッケージ マネージャー、または NuGet UI を使用します。
+**プロジェクトに Aspose.Email をインストールするにはどうすればよいですか?**  
+前述のとおり、.NET CLI、パッケージ マネージャー、または NuGet UI を使用します。
 
-2. **この設定はどのメールサーバーでも使用できますか?**
-   - はい。ただし、安全な接続のために、サーバーがポート 993 で SSL をサポートしていることを確認してください。
+**この設定はどのメールサーバーでも使用できますか?**  
+はい。ただし、安全な接続のために、サーバーがポート 993 で SSL をサポートしていることを確認してください。
 
-3. **マルチ接続モードとは何ですか?**
-   - 複数の同時 IMAP 接続を許可し、一括操作時のパフォーマンスを向上させる構成。
+**マルチ接続モードとは何ですか?**  
+複数の同時 IMAP 接続を許可し、一括操作時のパフォーマンスを向上させる構成。
 
-4. **接続エラーをどう処理すればいいですか?**
-   - try-catch ブロックを実装し、詳細なエラー メッセージをログに記録して、問題を効果的にトラブルシューティングします。
+**接続エラーをどう処理すればいいですか?**  
+try-catch ブロックを実装し、詳細なエラー メッセージをログに記録して、問題を効果的にトラブルシューティングします。
 
-5. **Aspose.Email は商用アプリケーションに適していますか?**
-   - はい、ただし長期使用には適切なライセンスが必要です。
+**Aspose.Email は商用アプリケーションに適していますか?**  
+はい、ただし長期使用には適切なライセンスが必要です。
 
 もっと詳しく知る [Asposeの無料トライアル](https://releases.aspose.com/email/net/) または [一時ライセンス](https://purchase.aspose.com/temporary-license/)ご質問がある場合は、 [サポートフォーラム](https://forum。aspose.com/c/email/10).
 
@@ -185,11 +180,3 @@ Aspose.Email for .NET を使用してImapClientをセットアップし、メー
 - **無料トライアル**無料トライアルで旅を始めましょう [Aspose 無料トライアル](https://releases.aspose.com/email/net/)
 
 これらの手順を実装することで、Aspose.Email を使用して .NET アプリケーションでメールを管理するための堅牢な基盤が構築されます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

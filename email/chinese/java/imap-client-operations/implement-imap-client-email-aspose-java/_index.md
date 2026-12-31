@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 实现 IMAP 客户端并创建电子邮件
 
 ## 介绍
@@ -175,11 +170,3 @@ MailMessage msg = new MailMessage("user@domain1.com",
 - **支持论坛：** [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 立即尝试使用这些工具和技术来增强您的 Java 应用程序的电子邮件功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建具有文件夹层次结构的 PST 文件
 
 ## 介绍
@@ -132,20 +127,20 @@ Aspose.Email 可以与 CRM 或 ERP 系统集成，以有效地管理客户沟通
 
 ## 常见问题解答部分
 
-1. **什么是 PST 文件？**
-   - Microsoft Outlook 使用 PST（个人存储表）文件在用户计算机本地存储电子邮件、日历事件和其他项目。
+**什么是 PST 文件？**  
+Microsoft Outlook 使用 PST（个人存储表）文件在用户计算机本地存储电子邮件、日历事件和其他项目。
 
-2. **我可以在 PST 文件中创建嵌套文件夹吗？**
-   - 是的，您可以使用字符串符号定义多级文件夹层次结构，如本教程所示。
+**我可以在 PST 文件中创建嵌套文件夹吗？**  
+是的，您可以使用字符串符号定义多级文件夹层次结构，如本教程所示。
 
-3. **Aspose.Email for .NET 免费吗？**
-   - Aspose.Email 提供功能有限的免费试用版。如需完整使用，您需要购买许可证或申请临时许可证。
+**Aspose.Email for .NET 免费吗？**  
+Aspose.Email 提供功能有限的免费试用版。如需完整使用，您需要购买许可证或申请临时许可证。
 
-4. **创建 PST 文件时如何确保数据完整性？**
-   - 始终妥善处理异常，并在操作前验证路径。使用 `Dispose()` 方法。
+**创建 PST 文件时如何确保数据完整性？**  
+始终妥善处理异常，并在操作前验证路径。使用 `Dispose()` 方法。
 
-5. **Aspose.Email 可以在 Web 应用程序中使用吗？**
-   - 是的，它旨在在包括 Web 应用程序在内的各种 .NET 环境之间无缝运行。
+**Aspose.Email 可以在 Web 应用程序中使用吗？**  
+是的，它旨在在包括 Web 应用程序在内的各种 .NET 环境之间无缝运行。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -154,11 +149,3 @@ Aspose.Email 可以与 CRM 或 ERP 系统集成，以有效地管理客户沟通
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

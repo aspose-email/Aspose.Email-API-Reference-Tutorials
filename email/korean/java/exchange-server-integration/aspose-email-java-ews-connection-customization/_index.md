@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange 사서함에 연결하고, 헤더를 사용자 지정하고, 메시지를 나열하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 이메일 관리 역량을 강화하세요."
-"title": "Java용 Aspose.Email 마스터하기&#58; EWS 요청 연결 및 사용자 지정"
+"title": "Java용 Aspose.Email 마스터하기: EWS 요청 연결 및 사용자 지정"
 "url": "/ko/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email 마스터하기: EWS 요청 연결 및 사용자 지정
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 이메일 커뮤니케이션을 효율적으로 관리하는 것은 기업과 개발자 모두에게 매우 중요합니다. Aspose.Email for Java는 Microsoft Exchange Web Services(EWS)와의 상호작용을 간소화하는 강력한 솔루션을 제공합니다. 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 EWS에 연결하고, 요청에 사용자 지정 헤더를 추가하고, 받은 편지함 메시지를 나열하는 방법을 안내합니다. 이러한 기술은 이메일 관리 역량을 향상시키고자 하는 모든 사람에게 필수적인 기술입니다.
@@ -151,11 +146,3 @@ Aspose.Email for Java를 사용하여 EWS 요청의 연결 및 사용자 지정�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email for Java로 여정을 시작하고 이메일 작업 처리 방식을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用した MapiTask の作成と構成
 
 ## 導入
@@ -135,20 +130,21 @@ Aspose.Email for .NET を使った MapiTasks の作成と設定は、ライブ�
 **次のステップ:** 電子メールの添付やカレンダーの統合など、Aspose.Email のより高度な機能を調べて、自動化ツールキットを拡張します。
 
 ## FAQセクション
-1. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - セットアップ セクションで説明されているように、.NET CLI、パッケージ マネージャー コンソール、または NuGet UI を使用してインストールします。
-   
-2. **ライセンスなしで Aspose.Email を使用できますか?**
-   - はい、ただし制限があります。全機能をテストするには、一時ライセンスを取得してください。
 
-3. **異なるタイムゾーンに合わせてタスクを調整するにはどうすればよいですか?**
-   - 使用 `TimeZone.CurrentTimeZone.GetUtcOffset` タスクの日付にローカル オフセットを適用します。
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+セットアップ セクションで説明されているように、.NET CLI、パッケージ マネージャー コンソール、または NuGet UI を使用してインストールします。
 
-4. **プロジェクト管理に MapiTask を使用する利点は何ですか?**
-   - 定期的なスケジュールを自動化し、一貫したリマインダーと期限を保証します。
+**ライセンスなしで Aspose.Email を使用できますか?**  
+はい、ただし制限があります。全機能をテストするには、一時ライセンスを取得してください。
 
-5. **Aspose.Email はすべての .NET バージョンと互換性がありますか?**
-   - 互換性を確認する [公式ドキュメントページ](https://reference。aspose.com/email/net/).
+**異なるタイムゾーンに合わせてタスクを調整するにはどうすればよいですか?**  
+使用 `TimeZone.CurrentTimeZone.GetUtcOffset` タスクの日付にローカル オフセットを適用します。
+
+**プロジェクト管理に MapiTask を使用する利点は何ですか?**  
+定期的なスケジュールを自動化し、一貫したリマインダーと期限を保証します。
+
+**Aspose.Email はすべての .NET バージョンと互換性がありますか?**  
+互換性を確認する [公式ドキュメントページ](https://reference。aspose.com/email/net/).
 
 ## リソース
 - **ドキュメント:** 包括的なガイドをご覧ください [Aspose Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ Aspose.Email for .NET を使った MapiTasks の作成と設定は、ライブ�
 - **サポート：** 助けを求める [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルが、Aspose.Email for .NET をプロジェクトで使いこなす一助になれば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

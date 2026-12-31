@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails programmatisch doorsturen in .NET met Aspose.Email SmtpClient
 
 ## Invoering
@@ -144,16 +139,21 @@ U beheerst nu hoe u SMTP-e-maildoorsturing implementeert met Aspose.Email voor .
 Klaar om je vaardigheden op het gebied van e-mailautomatisering naar een hoger niveau te tillen? Probeer deze oplossing vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?**
-   - Een uitgebreide bibliotheek die diverse e-mailbewerkingen mogelijk maakt, waaronder SMTP-doorsturen.
-2. **Hoe stel ik Aspose.Email in voor .NET?**
-   - Installeer via NuGet Package Manager of gebruik de CLI-opdrachten in het installatiegedeelte.
-3. **Kan ik e-mails asynchroon doorsturen?**
-   - Ja, overweeg om asynchrone methoden te verkennen om de applicatieprestaties te verbeteren.
-4. **Wat moet ik doen als mijn SMTP-verbinding mislukt?**
-   - Controleer de gegevens van uw server, de netwerkinstellingen en zorg ervoor dat er geen firewall is die de verbinding blokkeert.
-5. **Zijn er beperkingen aan de e-mailgrootte bij het doorsturen met Aspose.Email?**
-   - Houd rekening met de beperkingen qua grootte van uw SMTP-server. Grote e-mails moeten mogelijk anders worden verwerkt.
+
+**Wat is Aspose.Email voor .NET?**  
+Een uitgebreide bibliotheek die diverse e-mailbewerkingen mogelijk maakt, waaronder SMTP-doorsturen.
+
+**Hoe stel ik Aspose.Email in voor .NET?**  
+Installeer via NuGet Package Manager of gebruik de CLI-opdrachten in het installatiegedeelte.
+
+**Kan ik e-mails asynchroon doorsturen?**  
+Ja, overweeg om asynchrone methoden te verkennen om de applicatieprestaties te verbeteren.
+
+**Wat moet ik doen als mijn SMTP-verbinding mislukt?**  
+Controleer de gegevens van uw server, de netwerkinstellingen en zorg ervoor dat er geen firewall is die de verbinding blokkeert.
+
+**Zijn er beperkingen aan de e-mailgrootte bij het doorsturen met Aspose.Email?**  
+Houd rekening met de beperkingen qua grootte van uw SMTP-server. Grote e-mails moeten mogelijk anders worden verwerkt.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Klaar om je vaardigheden op het gebied van e-mailautomatisering naar een hoger n
 - **Gratis proefperiode:** [Gratis proefperiode starten](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose E-mail Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

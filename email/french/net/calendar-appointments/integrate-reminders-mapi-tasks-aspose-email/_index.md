@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les rappels de tâches MAPI avec Aspose.Email pour .NET : un guide complet
 
 ## Introduction
@@ -114,20 +109,21 @@ Dans ce tutoriel, vous avez appris à ajouter des informations de rappel aux tâ
 Explorez d’autres fonctionnalités d’Aspose.Email pour .NET et envisagez de l’intégrer à d’autres systèmes pour des solutions complètes d’automatisation des e-mails.
 
 ## Section FAQ
-**Q1 : Comment définir un rappel pour une heure précise ?**
-- Réglez le `ReminderTime` propriété à l'heure de notification souhaitée.
 
-**Q2 : Puis-je désactiver les rappels après les avoir définis ?**
-- Oui, il suffit de régler `ReminderSet` à faux.
+**Q1: Comment définir un rappel pour une heure précise ?**  
+Réglez le `ReminderTime` propriété à l'heure de notification souhaitée.
 
-**Q3 : Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Email ?**
-- Les problèmes courants incluent des chemins de répertoire incorrects et des versions de bibliothèque incompatibles.
+**Q2: Puis-je désactiver les rappels après les avoir définis ?**  
+Oui, il suffit de régler `ReminderSet` à faux.
 
-**Q4 : Comment puis-je intégrer cela à d’autres systèmes ?**
-- Utilisez l'API d'Aspose.Email pour vous connecter à divers clients et services de messagerie.
+**Q3: Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Email ?**  
+Les problèmes courants incluent des chemins de répertoire incorrects et des versions de bibliothèque incompatibles.
 
-**Q5 : Existe-t-il des limites quant au nombre de rappels ?**
-- Il n'y a pas de limitations spécifiques, mais assurez une gestion efficace de la mémoire.
+**Q4: Comment puis-je intégrer cela à d’autres systèmes ?**  
+Utilisez l'API d'Aspose.Email pour vous connecter à divers clients et services de messagerie.
+
+**Q5: Existe-t-il des limites quant au nombre de rappels ?**  
+Il n'y a pas de limitations spécifiques, mais assurez une gestion efficace de la mémoire.
 
 ## Ressources
 Pour plus d'informations et de ressources, visitez :
@@ -139,11 +135,3 @@ Pour plus d'informations et de ressources, visitez :
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour améliorer la gestion des tâches avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

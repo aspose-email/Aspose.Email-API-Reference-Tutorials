@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie eine neue Aufgabe in Microsoft Exchange mit Aspose.Email für Java
 
 ## Einführung
@@ -144,16 +139,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie **Aspose.Email für Java** Erstell
 Bereit, Ihr Projekt voranzutreiben? Setzen Sie diese Konzepte noch heute um und erleben Sie die Effizienzsteigerungen aus erster Hand!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Email für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, die für die Interaktion mit E-Mail-Clients wie Microsoft Exchange über EWS entwickelt wurde.
-2. **Kann ich Aspose.Email verwenden, ohne es sofort zu kaufen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine vorübergehende Lizenz erwerben.
-3. **Welche häufigen Fehler treten bei der Verbindung mit Exchange auf?**
-   - Häufige Ursachen sind falsche Anmeldeinformationen, ungültige Server-URLs und Netzwerkprobleme.
-4. **Wie behebe ich Leistungsprobleme mit Aspose.Email?**
-   - Sorgen Sie für eine effiziente Speicherverwaltung und erwägen Sie die Optimierung der Aufgabenerstellungsprozesse durch die Stapelverarbeitung von Anforderungen.
-5. **Kann Aspose.Email in andere Java-Anwendungen integriert werden?**
-   - Absolut! Es ist äußerst vielseitig und lässt sich problemlos in verschiedene Java-basierte Systeme integrieren.
+
+**Wofür wird Aspose.Email für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek, die für die Interaktion mit E-Mail-Clients wie Microsoft Exchange über EWS entwickelt wurde.
+
+**Kann ich Aspose.Email verwenden, ohne es sofort zu kaufen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine vorübergehende Lizenz erwerben.
+
+**Welche häufigen Fehler treten bei der Verbindung mit Exchange auf?**  
+Häufige Ursachen sind falsche Anmeldeinformationen, ungültige Server-URLs und Netzwerkprobleme.
+
+**Wie behebe ich Leistungsprobleme mit Aspose.Email?**  
+Sorgen Sie für eine effiziente Speicherverwaltung und erwägen Sie die Optimierung der Aufgabenerstellungsprozesse durch die Stapelverarbeitung von Anforderungen.
+
+**Kann Aspose.Email in andere Java-Anwendungen integriert werden?**  
+Absolut! Es ist äußerst vielseitig und lässt sich problemlos in verschiedene Java-basierte Systeme integrieren.
 
 ## Ressourcen
 - [Aspose.Email für Java-Dokumentation](https://reference.aspose.com/email/java/)
@@ -162,11 +162,3 @@ Bereit, Ihr Projekt voranzutreiben? Setzen Sie diese Konzepte noch heute um und 
 - [Kostenlose Testversion](https://releases.aspose.com/email/java/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отправка текстовых писем с помощью Aspose.Email
-
 
 ## Введение
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Существуют ли какие-либо ограничения при отправке текстовых писем с помощью Aspose.Email для Java?
    - Ограничения могут зависеть от вашего поставщика услуг электронной почты и сервера SMTP. Убедитесь, что вы соответствуете всем ограничениям отправки и политикам отправки электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET لإدارة Google OAuth والتقويم
 
 ## مقدمة
@@ -179,25 +174,22 @@ Appointment fetchedAppointment = client.FetchAppointment(calendarId, insertedApp
 لمزيد من الاستكشاف، فكر في الغوص بشكل أعمق في [وثائق Aspose.Email](https://reference.aspose.com/email/net/) أو استكشاف الميزات المتقدمة مثل التعامل مع المرفقات ورسائل البريد الإلكتروني.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Email؟**
-   - مكتبة .NET تعمل على تبسيط عملية إنشاء البريد الإلكتروني ومعالجته وإدارته.
-2. **كيف يمكنني الحصول على بيانات اعتماد OAuth لـ Google؟**
-   - قم بإنشاء مشروع في وحدة تحكم Google Cloud للحصول على معرف العميل والسر.
-3. **هل يمكنني إدارة تقويمات متعددة باستخدام Aspose.Email؟**
-   - نعم، يمكنك إنشاء تقويمات متعددة وجلبها وتحديثها لكل مستخدم.
-4. **ما هي المشكلات الشائعة عند استخدام Aspose.Email لـ OAuth؟**
-   - تأكد من صحة بيانات الاعتماد؛ حيث يجب تحديث الرموز بشكل دوري.
-5. **كيف أتعامل مع مرفقات البريد الإلكتروني باستخدام Aspose.Email؟**
-   - استخدم طرق معالجة المرفقات الخاصة بالمكتبة لإضافة المرفقات أو استرجاعها بكفاءة.
+
+**ما هو Aspose.Email؟**  
+مكتبة .NET تعمل على تبسيط عملية إنشاء البريد الإلكتروني ومعالجته وإدارته.
+
+**كيف يمكنني الحصول على بيانات اعتماد OAuth لـ Google؟**  
+قم بإنشاء مشروع في وحدة تحكم Google Cloud للحصول على معرف العميل والسر.
+
+**هل يمكنني إدارة تقويمات متعددة باستخدام Aspose.Email؟**  
+نعم، يمكنك إنشاء تقويمات متعددة وجلبها وتحديثها لكل مستخدم.
+
+**ما هي المشكلات الشائعة عند استخدام Aspose.Email لـ OAuth؟**  
+تأكد من صحة بيانات الاعتماد؛ حيث يجب تحديث الرموز بشكل دوري.
+
+**كيف أتعامل مع مرفقات البريد الإلكتروني باستخدام Aspose.Email؟**  
+استخدم طرق معالجة المرفقات الخاصة بالمكتبة لإضافة المرفقات أو استرجاعها بكفاءة.
 
 ## موارد
 - **التوثيق:** [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/net/)
 - **تحميل:** [ملاحظات إصدار البريد الإلكتروني Aspose](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

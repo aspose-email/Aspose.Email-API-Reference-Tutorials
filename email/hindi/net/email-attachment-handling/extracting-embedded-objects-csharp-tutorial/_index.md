@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एम्बेडेड ऑब्जेक्ट्स निकालना - C# ट्यूटोरियल
-
 
 ## एम्बेडेड ऑब्जेक्ट्स को एक्सट्रेक्ट करने का परिचय - C# ट्यूटोरियल
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### मैं Aspose.Email के बारे में अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.Email के लिए विस्तृत दस्तावेज़ और कोड उदाहरण यहाँ पा सकते हैं [.NET API संदर्भ के लिए Aspose.Email](https://reference.aspose.com/email/net/) पृष्ठ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

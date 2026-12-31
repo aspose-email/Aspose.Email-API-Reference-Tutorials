@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kiểm tra và xác thực bảo vệ mật khẩu tệp PST theo chương trình bằng Aspose.Email trong Java, đảm bảo quản lý dữ liệu email an toàn."
-"title": "Kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện để kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email Java
 
 ## Giới thiệu
@@ -171,16 +166,20 @@ Sẵn sàng triển khai giải pháp này? Hãy dùng thử và xem Aspose.Emai
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc kiểm tra xem tệp PST có được bảo vệ bằng mật khẩu hay không là gì?**
-   - Để đảm bảo an ninh dữ liệu và xác minh các biện pháp kiểm soát truy cập vào kho lưu trữ email.
-2. **Làm thế nào để xử lý nhiều tệp PST trong một thư mục?**
-   - Sử dụng khả năng xử lý tệp của Java để lặp qua các tệp và áp dụng cùng một logic cho từng tệp.
-3. **Aspose.Email có thể hoạt động với các email được mã hóa trong tệp PST không?**
-   - Có, nó có thể quản lý nhiều khía cạnh khác nhau của việc lưu trữ và mã hóa email.
-4. **Tôi nên làm gì nếu `isPasswordValid()` trả về false?**
-   - Xác minh mật khẩu đã nhập hoặc kiểm tra xem tệp PST có được bảo vệ bằng cơ chế khác không.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Email cho Java ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Mục đích của việc kiểm tra xem tệp PST có được bảo vệ bằng mật khẩu hay không là gì?**  
+Để đảm bảo an ninh dữ liệu và xác minh các biện pháp kiểm soát truy cập vào kho lưu trữ email.
+
+**Làm thế nào để xử lý nhiều tệp PST trong một thư mục?**  
+Sử dụng khả năng xử lý tệp của Java để lặp qua các tệp và áp dụng cùng một logic cho từng tệp.
+
+**Aspose.Email có thể hoạt động với các email được mã hóa trong tệp PST không?**  
+Có, nó có thể quản lý nhiều khía cạnh khác nhau của việc lưu trữ và mã hóa email.
+
+**Tôi nên làm gì nếu `isPasswordValid()` trả về false?**  
+Xác minh mật khẩu đã nhập hoặc kiểm tra xem tệp PST có được bảo vệ bằng cơ chế khác không.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Email cho Java ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 
@@ -190,11 +189,3 @@ Sẵn sàng triển khai giải pháp này? Hãy dùng thử và xem Aspose.Emai
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để khám phá các khả năng không có giới hạn [đây](https://releases.aspose.com/email/java/).
 - **Giấy phép tạm thời**: Nộp đơn xin gia hạn thời gian đánh giá thông qua đây [liên kết](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Để được hỗ trợ, hãy tham gia [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

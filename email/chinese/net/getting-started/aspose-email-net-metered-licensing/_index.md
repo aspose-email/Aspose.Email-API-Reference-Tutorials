@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Email for .NET 中实施计量许可：综合指南
 
 ## 介绍
@@ -151,20 +146,20 @@ Console.WriteLine("Email Subject: " + subject);
 
 ## 常见问题解答部分
 
-1. **什么是计量许可证？**
-   - 计量许可证允许您跟踪和控制应用程序内的 API 使用情况。
+**什么是计量许可证？**  
+计量许可证允许您跟踪和控制应用程序内的 API 使用情况。
 
-2. **如何开始使用 Aspose.Email for .NET？**
-   - 首先通过 NuGet 安装它，获取许可证，然后在您的项目中进行初始化。
+**如何开始使用 Aspose.Email for .NET？**  
+首先通过 NuGet 安装它，获取许可证，然后在您的项目中进行初始化。
 
-3. **我可以使用 Aspose.Email 处理附件吗？**
-   - 是的，您可以轻松访问和操作电子邮件附件。
+**我可以使用 Aspose.Email 处理附件吗？**  
+是的，您可以轻松访问和操作电子邮件附件。
 
-4. **如果我的 API 使用量超出计量限制，会发生什么情况？**
-   - 您需要获取额外的许可证或相应地调整您的使用限制。
+**如果我的 API 使用量超出计量限制，会发生什么情况？**  
+您需要获取额外的许可证或相应地调整您的使用限制。
 
-5. **我可以在哪里获得有关 Aspose.Email 问题的支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求专家和社区成员的帮助。
+**我可以在哪里获得有关 Aspose.Email 问题的支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/email/10) 寻求专家和社区成员的帮助。
 
 ## 资源
 
@@ -174,11 +169,3 @@ Console.WriteLine("Email Subject: " + subject);
 - **免费试用**： [开始免费试用](https://releases.aspose.com/email/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

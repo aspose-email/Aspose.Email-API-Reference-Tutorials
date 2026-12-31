@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแทรกส่วนหัวแบบกำหนดเองในอีเมลโดยใช้ Aspose.Email สำหรับ .NET: บทช่วยสอนที่ครอบคลุม
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 คู่มือนี้จะช่วยให้คุณมีเครื่องมือและความรู้ทั้งหมดที่จำเป็นในการจัดการส่วนหัวแบบกำหนดเองในอีเมลของคุณอย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

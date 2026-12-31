@@ -50,10 +50,6 @@ url: /ar/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إرسال مرفقات بريد إلكتروني كبيرة باستخدام Aspose.Email
 
 في هذا الدرس ستتعلم كيفية **إرسال مرفقات بريد إلكتروني كبيرة** باستخدام Aspose.Email للـ Java مع البقاء ضمن حدود حجم المرفقات النموذجية. ستتعرف على كيفية إنشاء كائنات المرفقات، وبث الملفات الضخمة دون استنزاف الذاكرة، وتنزيل المرفقات المستلمة بأمان. في النهاية ستتمكن من معالجة ملفات تصل إلى **2 جيجابايت**، وضغطها **حتى 70 %**، والحفاظ على استجابة تطبيقاتك.
@@ -226,10 +222,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

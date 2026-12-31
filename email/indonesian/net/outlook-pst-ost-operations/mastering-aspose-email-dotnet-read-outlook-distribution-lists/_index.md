@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara membaca dan mengelola daftar distribusi dalam file PST Outlook secara efisien menggunakan Aspose.Email untuk .NET dengan panduan terperinci ini. Tingkatkan keterampilan otomatisasi email Anda hari ini."
-"title": "Cara Membaca Daftar Distribusi Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membaca Daftar Distribusi Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Daftar Distribusi Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 Dalam lanskap dinamis manajemen dan otomatisasi email, menangani daftar distribusi secara efektif dalam Microsoft Outlook, khususnya dari file PST, dapat menjadi tantangan. Apakah Anda seorang pengembang perusahaan atau pemula dalam pengembangan .NET, menguasai tugas ini sangat penting untuk alur kerja komunikasi yang lancar. Panduan komprehensif ini memandu Anda membaca daftar distribusi dari file PST menggunakan Aspose.Email untuk .NET secara efisien.
@@ -58,11 +53,3 @@ Setelah Anda memasang Aspose.Email, inisialisasinya dalam proyek Anda menjadi mu
    - Tentukan direktori input dan output, pastikan keduanya ada:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

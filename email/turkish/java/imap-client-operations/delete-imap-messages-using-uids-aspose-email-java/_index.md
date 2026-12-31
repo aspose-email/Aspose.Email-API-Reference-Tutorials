@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile UID'leri Kullanarak IMAP Mesajlarının Etkin Bir Şekilde Silinmesi
 
 ## giriiş
@@ -192,16 +187,20 @@ Artık Aspose.Email for Java'yı verimli IMAP mesaj yönetimi için nasıl kulla
 
 ## SSS Bölümü
 
-1. **Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinin doğru olduğunu ve IMAP sunucu ayarlarınızla eşleştiğini doğrulayın. `ImapClient`.
-2. **Gelen Kutusu dışındaki klasörlerdeki mesajları silebilir miyim?**
-   - Evet, kullan `client.selectFolder()` silme işlemini gerçekleştirmeden önce herhangi bir klasörü seçmek için.
-3. **Aspose.Email ile silme işlemini geri almak mümkün müdür?**
-   - Silindikten sonra, IMAP sunucuları genellikle mesaj kurtarmayı desteklemez. Her zaman gerektiğinde yedekleriniz veya arşivleriniz olduğundan emin olun.
-4. **Bağlantı zaman aşımıyla karşılaşırsam ne olur?**
-   - Bilgisayarınızdaki zaman aşımı ayarlarını artırın `ImapClient` yapılandırma veya ağ kararlılığını kontrol edin.
-5. **Aspose.Email şifrelenmiş e-postaları silmeye hazır hale getirebilir mi?**
-   - Evet, ancak istemcinizin IMAP sunucunuzun kullandığı şifreleme protokollerini desteklediğinden emin olun.
+**Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinin doğru olduğunu ve IMAP sunucu ayarlarınızla eşleştiğini doğrulayın. `ImapClient`.
+
+**Gelen Kutusu dışındaki klasörlerdeki mesajları silebilir miyim?**  
+Evet, kullan `client.selectFolder()` silme işlemini gerçekleştirmeden önce herhangi bir klasörü seçmek için.
+
+**Aspose.Email ile silme işlemini geri almak mümkün müdür?**  
+Silindikten sonra, IMAP sunucuları genellikle mesaj kurtarmayı desteklemez. Her zaman gerektiğinde yedekleriniz veya arşivleriniz olduğundan emin olun.
+
+**Bağlantı zaman aşımıyla karşılaşırsam ne olur?**  
+Bilgisayarınızdaki zaman aşımı ayarlarını artırın `ImapClient` yapılandırma veya ağ kararlılığını kontrol edin.
+
+**Aspose.Email şifrelenmiş e-postaları silmeye hazır hale getirebilir mi?**  
+Evet, ancak istemcinizin IMAP sunucunuzun kullandığı şifreleme protokollerini desteklediğinden emin olun.
 
 ## Kaynaklar
 
@@ -211,11 +210,3 @@ Artık Aspose.Email for Java'yı verimli IMAP mesaj yönetimi için nasıl kulla
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/email/java/)
 
 Daha fazla yardım için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/email/10) diğer kullanıcılar ve uzmanlarla bağlantı kurmak için. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

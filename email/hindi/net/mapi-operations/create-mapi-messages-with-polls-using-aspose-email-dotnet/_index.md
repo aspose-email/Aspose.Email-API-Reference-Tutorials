@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके पोल के साथ इंटरैक्टिव MAPI संदेश बनाएँ
 
 पोल जैसी इंटरैक्टिव सुविधाओं के साथ पेशेवर ईमेल बनाना संगठनात्मक संचार को काफी हद तक बढ़ा सकता है। इस व्यापक गाइड में, हम .NET के लिए Aspose.Email का उपयोग करके एम्बेडेड पोलिंग विकल्पों के साथ MAPI संदेश बनाने और सहेजने का तरीका जानेंगे। यह सुविधा प्राप्तकर्ताओं को ईमेल के भीतर सीधे विशिष्ट विषयों पर वोट करने की अनुमति देकर उन्हें संलग्न करती है।
@@ -170,11 +165,3 @@ A4: Aspose.Email निःशुल्क परीक्षण प्रदा�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि यह गाइड मददगार रही होगी। अगर आपके कोई सवाल हैं या आपको और सहायता की ज़रूरत है, तो बेझिझक Aspose समुदाय फ़ोरम में संपर्क करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

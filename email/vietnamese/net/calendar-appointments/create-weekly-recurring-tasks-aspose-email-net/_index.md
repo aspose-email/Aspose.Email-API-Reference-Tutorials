@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo các tác vụ định kỳ hàng tuần bằng Aspose.Email .NET cho Lịch và Cuộc hẹn
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tự động 
 - Thử nghiệm với nhiều kiểu lặp lại khác nhau.
 - Khám phá các tính năng khác của Aspose.Email để biết thêm nhiều chức năng khác.
 - Chia sẻ giải pháp này trong nhóm hoặc tổ chức của bạn để mở rộng tác động của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

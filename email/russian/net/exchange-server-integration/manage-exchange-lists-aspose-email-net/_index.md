@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять списками рассылки Exchange с помощью Aspose.Email для .NET. Подключайте, создавайте и обновляйте списки без усилий в своих проектах .NET."
-"title": "Как управлять списками рассылки Exchange с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как управлять списками рассылки Exchange с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/manage-exchange-lists-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как управлять списками рассылки Exchange с помощью Aspose.Email для .NET
 
 В современном быстро меняющемся цифровом мире эффективное управление списками рассылки электронной почты имеет решающее значение для организаций, которые полагаются на такие инструменты коммуникации, как Microsoft Exchange Server. Независимо от того, являетесь ли вы IT-специалистом или разработчиком, стремящимся оптимизировать свой рабочий процесс, интеграция Aspose.Email для .NET может значительно упростить этот процесс. Это всеобъемлющее руководство проведет вас через подключение к серверу Exchange, создание и настройку списков рассылки и управление их участниками с помощью Aspose.Email для .NET.
@@ -187,11 +182,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **Покупка**: Рассмотрите возможность приобретения лицензии для долгосрочного использования на [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Начните с 30-дневной пробной версии от [Бесплатная пробная версия Aspose](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: Подайте заявку на временную лицензию по адресу [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

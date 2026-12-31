@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verhoog de snelheid van het ophalen van e-mails: de POP3-modus met meerdere verbindingen van Aspose.Email .NET
 
 ## Invoering
@@ -149,16 +144,9 @@ zou nu een goed begrip moeten hebben van hoe u Aspose.Email voor .NET's Pop3Clie
 Vervolgens gaat u dieper in op de geavanceerde functies van Aspose.Email of past u de POP3-clientinstellingen aan om te voldoen aan de specifieke behoeften van uw projecten.
 
 ## FAQ-sectie
-1. **Wat is de multi-verbindingsmodus in Aspose.Email voor .NET?**
-   - Met de multiverbindingsmodus kunt u meerdere, gelijktijdige verbindingen met een POP3-server maken, waardoor de snelheid en efficiëntie van het ophalen van gegevens worden verbeterd.
-   
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   - Gebruik de meegeleverde installatieopdrachten via .NET CLI of Package Manager om Aspose.Email aan uw project toe te voegen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Wat is de multi-verbindingsmodus in Aspose.Email voor .NET?**  
+Met de multiverbindingsmodus kunt u meerdere, gelijktijdige verbindingen met een POP3-server maken, waardoor de snelheid en efficiëntie van het ophalen van gegevens worden verbeterd.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de meegeleverde installatieopdrachten via .NET CLI of Package Manager om Aspose.Email aan uw project toe te voegen.

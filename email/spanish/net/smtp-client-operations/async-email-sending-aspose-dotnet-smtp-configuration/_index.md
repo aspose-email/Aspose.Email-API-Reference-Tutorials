@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar el envío de correo electrónico asincrónico con Aspose.Email .NET y configuración SMTP
 
 ## Introducción
@@ -202,11 +197,3 @@ R: Aspose.Email está diseñado para ser compatible con múltiples marcos .NET, 
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía completa, podrá implementar eficazmente el envío de correo electrónico asincrónico en sus aplicaciones .NET con Aspose.Email. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta Exchange Server-konversationer med Aspose.Email för Java
 
 ## Introduktion
@@ -140,16 +135,20 @@ Du har lärt dig hur du ansluter till en Exchange Server med Aspose.Email för J
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för Java?**
-   - Ett bibliotek som förenklar arbetet med e-postservrar i Java-applikationer.
-2. **Hur hanterar jag stora volymer samtal?**
-   - Bearbeta data i hanterbara bitar för att undvika minnesproblem.
-3. **Kan jag använda den här funktionen utan en köpt licens?**
-   - Börja med en gratis provperiod eller en tillfällig licens för utvärderingsändamål.
-4. **Vad händer om min anslutning till Exchange-servern misslyckas?**
-   - Kontrollera nätverksinställningarna och verifiera serveruppgifterna.
-5. **Hur integrerar jag Aspose.Email med andra Java-ramverk?**
-   - Använd dess API i dina befintliga projekt och säkerställ kompatibilitet med ditt byggsystem som Maven.
+**Vad är Aspose.Email för Java?**  
+Ett bibliotek som förenklar arbetet med e-postservrar i Java-applikationer.
+
+**Hur hanterar jag stora volymer samtal?**  
+Bearbeta data i hanterbara bitar för att undvika minnesproblem.
+
+**Kan jag använda den här funktionen utan en köpt licens?**  
+Börja med en gratis provperiod eller en tillfällig licens för utvärderingsändamål.
+
+**Vad händer om min anslutning till Exchange-servern misslyckas?**  
+Kontrollera nätverksinställningarna och verifiera serveruppgifterna.
+
+**Hur integrerar jag Aspose.Email med andra Java-ramverk?**  
+Använd dess API i dina befintliga projekt och säkerställ kompatibilitet med ditt byggsystem som Maven.
 
 ## Resurser
 
@@ -159,11 +158,3 @@ Du har lärt dig hur du ansluter till en Exchange Server med Aspose.Email för J
 - [Gratis provperiod](https://releases.aspose.com/email/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

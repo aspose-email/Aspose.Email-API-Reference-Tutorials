@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание нового почтового сообщения на языке C#
-
 
 Хотите улучшить свое приложение C#, добавив возможность программной отправки писем? С помощью Aspose.Email для .NET вы можете легко интегрировать функции электронной почты в свое приложение. В этом пошаговом руководстве мы проведем вас через процесс создания нового почтового сообщения с помощью Aspose.Email для .NET, с примерами исходного кода.
 
@@ -131,11 +124,3 @@ catch (Exception ex)
    Подробную документацию и примеры кода можно найти на сайте [Справочник API Aspose.Email](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt privédistributielijsten en hun leden kunt ophalen van een Exchange-server met Aspose.Email voor .NET. Stroomlijn e-mailbeheer in uw applicaties met deze stapsgewijze handleiding."
-"title": "Hoe u privédistributielijsten van Exchange Server kunt ophalen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u privédistributielijsten van Exchange Server kunt ophalen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/fetch-private-distribution-lists-exchange-server-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Privédistributielijsten ophalen van Exchange Server met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -68,11 +63,4 @@ Maak eerst een instantie van `IEWSClient` door uw server-URL en authenticatiegeg
 
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

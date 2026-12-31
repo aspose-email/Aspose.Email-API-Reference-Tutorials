@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập trạng thái người tham gia cho người tham dự cuộc hẹn bằng C#
-
 
 ## Giới thiệu về Aspose.Email cho .NET
 
@@ -117,11 +110,3 @@ Có, bạn có thể dễ dàng tích hợp chức năng được thảo luận 
 ### Tôi có thể tìm thêm tài liệu và nguồn tài nguyên ở đâu?
 
 Để biết thêm tài liệu và tài nguyên chi tiết, hãy tham khảo tài liệu Aspose.Email cho .NET: [Tài liệu Aspose.Email cho .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

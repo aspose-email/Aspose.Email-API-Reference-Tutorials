@@ -46,11 +46,6 @@ url: /zh-hant/java/email-message-operations/master-email-processing-java-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 讀取 EML 檔案（Java） – 使用 Aspose.Email 掌握電子郵件處理
 
 ## 介紹
@@ -225,11 +220,3 @@ MailMessage eml = MailMessage.load(dataDir + "messageWithAtt.eml", options);
 - [使用 Aspose.Email 讀取 Java EML 檔案並檢查附件](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [使用 Aspose.Email for Java 高效載入與顯示 EML 電子郵件](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [精通 Java 電子郵件檔案處理：使用 Aspose.Email 將 EML 轉為 MapiMessage](/email/java/email-message-operations/master-email-file-handling-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à vous connecter à un serveur IMAP et à filtrer vos e-mails avec des recherches sensibles à la casse grâce à Aspose.Email pour .NET. Améliorez vos compétences en gestion des e-mails grâce à ce guide étape par étape."
-"title": "Maîtrisez la gestion des e-mails &#58; connectez et filtrez les e-mails IMAP avec Aspose.Email pour .NET"
+"title": "Maîtrisez la gestion des e-mails: connectez et filtrez les e-mails IMAP avec Aspose.Email pour .NET"
 "url": "/fr/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e-mails avec Aspose.Email .NET : connexion et filtrage des e-mails IMAP
 
 ## Introduction
@@ -113,11 +108,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

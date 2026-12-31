@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Ismerd meg, hogyan állíthatsz be egy Aspose.Email IMAP klienst C# nyelven fokozott biztonsággal. Ez az átfogó útmutató az inicializálást, a konfigurációt és a hibaelhárítást ismerteti."
-"title": "Az Aspose.Email IMAP kliens beállítása C#-ben&#58; Teljes körű útmutató .NET fejlesztőknek"
+"title": "Az Aspose.Email IMAP kliens beállítása C#-ben: Teljes körű útmutató .NET fejlesztőknek"
 "url": "/hu/net/imap-client-operations/comprehensive-guide-setup-aspose-email-imap-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email IMAP kliens beállítása C#-ban: Teljes körű útmutató .NET fejlesztőknek
 
 ## Bevezetés
@@ -100,11 +95,4 @@ Hozzon létre és konfiguráljon egy példányt a következőből: `ImapClient`:
 static void Main()
 {
     using (ImapClient client = new ImapClient("imap.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

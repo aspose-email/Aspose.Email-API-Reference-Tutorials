@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้างรายชื่อติดต่อ Outlook โดยใช้ Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ A5: ใช้การอ้างอิง Maven หรือ Gradle เพื�
 - **ซื้อ**: หากต้องการซื้อใบอนุญาต กรุณาไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดลองใช้คุณสมบัติที่มีฟังก์ชันจำกัดผ่านทาง [ทดลองใช้งานฟรี](https://releases.aspose.com/email/java/) หรือขอรับใบอนุญาตชั่วคราวได้ที่ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: หากมีข้อสงสัยใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się i monitorować serwer IMAP za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie, monitorowanie w czasie rzeczywistym, wysyłanie wiadomości e-mail za pomocą SMTP i wiele więcej."
-"title": "Aspose.Email dla .NET&#58; Połącz i monitoruj serwer IMAP - kompleksowy przewodnik"
+"title": "Aspose.Email dla .NET: Połącz i monitoruj serwer IMAP - kompleksowy przewodnik"
 "url": "/pl/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email dla .NET: łączenie i monitorowanie serwera IMAP — kompleksowy przewodnik
 
 ## Wstęp
@@ -186,20 +181,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ integrację dodatkowych funkcji,
 
 ## Sekcja FAQ
 
-**P1: Jak poradzić sobie z błędami połączenia w Aspose.Email?**
-- Upewnij się, że adres serwera i poświadczenia są poprawne. Zaimplementuj bloki try-catch wokół logiki połączenia, aby sprawnie obsługiwać wyjątki.
+**P1: Jak poradzić sobie z błędami połączenia w Aspose.Email?**  
+Upewnij się, że adres serwera i poświadczenia są poprawne. Zaimplementuj bloki try-catch wokół logiki połączenia, aby sprawnie obsługiwać wyjątki.
 
-**P2: Czy mogę monitorować wiele folderów IMAP jednocześnie?**
-- Tak, możesz rozpocząć monitorowanie różnych folderów, dzwoniąc pod numer `StartMonitoring` dla każdego folderu.
+**P2: Czy mogę monitorować wiele folderów IMAP jednocześnie?**  
+Tak, możesz rozpocząć monitorowanie różnych folderów, dzwoniąc pod numer `StartMonitoring` dla każdego folderu.
 
-**P3: Co się stanie, jeśli moja aplikacja nie otrzyma natychmiastowych powiadomień e-mail?**
-- Sprawdź łączność sieciową i upewnij się, że Twój serwer obsługuje protokoły powiadomień w czasie rzeczywistym, takie jak IDLE.
+**P3: Co się stanie, jeśli moja aplikacja nie otrzyma natychmiastowych powiadomień e-mail?**  
+Sprawdź łączność sieciową i upewnij się, że Twój serwer obsługuje protokoły powiadomień w czasie rzeczywistym, takie jak IDLE.
 
-**P4: Jak zabezpieczyć połączenia SMTP za pomocą Aspose.Email?**
-- Użyj ustawień SSL/TLS dostępnych w `SmtpClient` konfiguracja zapewniająca bezpieczną komunikację.
+**P4: Jak zabezpieczyć połączenia SMTP za pomocą Aspose.Email?**  
+Użyj ustawień SSL/TLS dostępnych w `SmtpClient` konfiguracja zapewniająca bezpieczną komunikację.
 
-**P5: Czy istnieje sposób na tymczasowe wstrzymanie monitorowania poczty e-mail?**
-- Chociaż nie jest to bezpośrednio obsługiwane, możesz zatrzymać monitorowanie i ponownie je uruchomić w razie potrzeby, używając `StopMonitoring` I `StartMonitoring`.
+**P5: Czy istnieje sposób na tymczasowe wstrzymanie monitorowania poczty e-mail?**  
+Chociaż nie jest to bezpośrednio obsługiwane, możesz zatrzymać monitorowanie i ponownie je uruchomić w razie potrzeby, używając `StopMonitoring` I `StartMonitoring`.
 
 ## Zasoby
 
@@ -213,11 +208,3 @@ Więcej informacji i zasobów na temat Aspose.Email dla platformy .NET:
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zrób kolejny krok i zacznij tworzyć zaawansowane rozwiązania poczty e-mail z Aspose.Email dla .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

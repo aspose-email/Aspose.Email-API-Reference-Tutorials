@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enviando notificações por e-mail com Aspose.Email
-
 
 ## Introdução
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Como posso gerenciar o status de entrega e o rastreamento de notificações por e-mail?
    - Você pode implementar lógica para lidar com notificações de status de entrega de e-mail (DSNs) e rastrear aberturas e cliques de e-mail usando ferramentas ou serviços adicionais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

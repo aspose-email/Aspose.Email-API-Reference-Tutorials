@@ -52,11 +52,6 @@ url: /id/java/email-parsing-analysis/java-email-management-aspose-email-tutorial
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Maven: Memuat dan Mengurai Email di Java
 
 **Category**: Email Parsing & Analysis  
@@ -218,9 +213,9 @@ Anda kini memiliki pendekatan solid dan siap produksi untuk **memuat dan mengura
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-23  
+**Diuji Dengan:** Aspose.Email 24.10 for Java  
+**Penulis:** Aspose
 
 ```xml
 <dependency>
@@ -236,11 +231,3 @@ Anda kini memiliki pendekatan solid dan siap produksi untuk **memuat dan mengura
 - [Cara Memuat EML dengan Aspose.Email untuk Java: Praktik Terbaik](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Ekstrak lampiran dari email menggunakan Aspose.Email untuk Java](/email/java/advanced-email-attachments/)
 - [Tutorial Penguraian dan Analisis Email untuk Aspose.Email Java](/email/java/email-parsing-analysis/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

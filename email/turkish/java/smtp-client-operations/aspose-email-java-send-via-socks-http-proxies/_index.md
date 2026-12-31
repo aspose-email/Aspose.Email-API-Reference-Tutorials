@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java Kullanarak SOCKS ve HTTP Proxy'leri Üzerinden E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -160,20 +155,20 @@ Aspose.Email'in sunduğu diğer özellikleri keşfetmeyi veya ihtiyaçlarınıza
 
 ## SSS Bölümü
 
-1. **SOCKS proxy nedir?**
-   - SOCKS proxy, HTTP ve FTP gibi çeşitli protokolleri destekleyerek trafiği taşıma katmanında yönlendiren bir tür ağ proxy'sidir.
+**SOCKS proxy nedir?**  
+SOCKS proxy, HTTP ve FTP gibi çeşitli protokolleri destekleyerek trafiği taşıma katmanında yönlendiren bir tür ağ proxy'sidir.
 
-2. **Aspose.Email için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [bu bağlantı](https://purchase.aspose.com/temporary-license/) ücretsiz geçici lisans başvurusunda bulunmak.
+**Aspose.Email için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [bu bağlantı](https://purchase.aspose.com/temporary-license/) ücretsiz geçici lisans başvurusunda bulunmak.
 
-3. **Proxy'ler e-posta teslim süresini etkileyebilir mi?**
-   - Evet, proxy kullanımı ek yönlendirme adımı nedeniyle gecikmeye neden olabilir.
+**Proxy'ler e-posta teslim süresini etkileyebilir mi?**  
+Evet, proxy kullanımı ek yönlendirme adımı nedeniyle gecikmeye neden olabilir.
 
-4. **SOCKS5 e-posta göndermek için HTTP'den daha mı iyi?**
-   - Kullanım durumunuza bağlıdır. SOCKS5, HTTP'ye kıyasla daha fazla protokol ve kimlik doğrulama yöntemini destekler.
+**SOCKS5 e-posta göndermek için HTTP'den daha mı iyi?**  
+Kullanım durumunuza bağlıdır. SOCKS5, HTTP'ye kıyasla daha fazla protokol ve kimlik doğrulama yöntemini destekler.
 
-5. **Proxy'lerdeki bağlantı sorunlarını nasıl giderebilirim?**
-   - Doğru proxy ayarlarını yapın, ağ bağlantısını doğrulayın ve günlüklerde herhangi bir hata olup olmadığını kontrol edin.
+**Proxy'lerdeki bağlantı sorunlarını nasıl giderebilirim?**  
+Doğru proxy ayarlarını yapın, ağ bağlantısını doğrulayın ve günlüklerde herhangi bir hata olup olmadığını kontrol edin.
 
 ## Kaynaklar
 
@@ -183,11 +178,3 @@ Aspose.Email'in sunduğu diğer özellikleri keşfetmeyi veya ihtiyaçlarınıza
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/java/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET: Busque e-mails não lidos via IMAP com eficiência
 
 ## Introdução
@@ -194,22 +189,14 @@ Para aprimorar ainda mais suas habilidades, considere explorar os recursos adici
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre TLS e SSL?**
-   - Ambos são protocolos de criptografia; no entanto, o TLS é uma versão mais segura do SSL.
+**Qual é a diferença entre TLS e SSL?**  
+Ambos são protocolos de criptografia; no entanto, o TLS é uma versão mais segura do SSL.
 
-2. **Posso usar o Aspose.Email para .NET com outros protocolos de e-mail como POP3?**
-   - Sim, o Aspose.Email suporta vários protocolos, incluindo POP3, SMTP e Exchange Web Services (EWS).
+**Posso usar o Aspose.Email para .NET com outros protocolos de e-mail como POP3?**  
+Sim, o Aspose.Email suporta vários protocolos, incluindo POP3, SMTP e Exchange Web Services (EWS).
 
-3. **Como lidar com erros ao conectar a um servidor IMAP?**
-   - Use blocos try-catch para gerenciar exceções e implementar lógica de repetição para problemas relacionados à rede.
+**Como lidar com erros ao conectar a um servidor IMAP?**  
+Use blocos try-catch para gerenciar exceções e implementar lógica de repetição para problemas relacionados à rede.
 
-4. **É possível baixar anexos com o Aspose.Email .NET?**
-   - Com certeza! Você pode buscar e salvar anexos de e-mail usando a API do Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**É possível baixar anexos com o Aspose.Email .NET?**  
+Com certeza! Você pode buscar e salvar anexos de e-mail usando a API do Aspose.Email.

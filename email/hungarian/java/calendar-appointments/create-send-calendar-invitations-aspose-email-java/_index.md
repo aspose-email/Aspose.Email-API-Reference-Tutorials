@@ -76,10 +76,6 @@ url: /hu/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Naptármegosztás kezelése: Aspose.Email for Java útmutató
 
 ## Bevezetés a naptármegosztás kezelésébe
@@ -278,11 +274,3 @@ Most már rendelkezik egy teljes, vég‑től‑végig megoldással a **naptárm
 - [Hogyan hozzunk létre naptárelem Java-ban az Aspose.Email használatával](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java szűrés Exchange időpontok dátum szerint](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Exchange naptár létrehozása Java-val az Aspose.Email segítségével – Teljes útmutató](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

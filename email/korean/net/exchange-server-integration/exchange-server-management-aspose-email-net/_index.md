@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 Exchange Server 연결 및 대화 관리 마스터하기
 
 ## 소개
@@ -149,20 +144,20 @@ foreach (var messageInfo in messages)
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - Exchange Server 등 다양한 이메일 서비스와 원활하게 통합되어, 이메일을 관리하기 위한 강력한 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+Exchange Server 등 다양한 이메일 서비스와 원활하게 통합되어, 이메일을 관리하기 위한 강력한 라이브러리입니다.
 
-2. **서버에 연결할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명이 정확하고 Exchange 계정에 대한 권한이 올바르게 설정되었는지 확인하세요.
+**서버에 연결할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명이 정확하고 Exchange 계정에 대한 권한이 올바르게 설정되었는지 확인하세요.
 
-3. **여러 대화를 동시에 이동할 수 있나요?**
-   - 네, 메시지 컬렉션을 반복하고 일괄 작업을 적용하여 효율성을 높입니다.
+**여러 대화를 동시에 이동할 수 있나요?**  
+네, 메시지 컬렉션을 반복하고 일괄 작업을 적용하여 효율성을 높입니다.
 
-4. **어떤 성능 문제를 알고 있어야 합니까?**
-   - 대량의 이메일을 처리할 때는 네트워크 사용량과 메모리 관리에 주의하세요.
+**어떤 성능 문제를 알고 있어야 합니까?**  
+대량의 이메일을 처리할 때는 네트워크 사용량과 메모리 관리에 주의하세요.
 
-5. **Aspose.Email에 대해 더 자세히 알아볼 수 있는 자료는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 이메일 문서](https://reference.aspose.com/email/net/) 자세한 가이드와 예시를 확인하세요.
+**Aspose.Email에 대해 더 자세히 알아볼 수 있는 자료는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 이메일 문서](https://reference.aspose.com/email/net/) 자세한 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: https://reference.aspose.com/email/net/
@@ -173,11 +168,3 @@ foreach (var messageInfo in messages)
 - **지원하다**: https://forum.aspose.com/c/email/10
 
 이러한 기술을 구현하고 Aspose.Email for .NET으로 이메일 관리 역량을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

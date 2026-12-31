@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Email yang Tidak Terkirim Secara Efisien dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -172,11 +167,3 @@ A: Ya, Anda dapat mengotomatiskan proses tersebut dengan mengintegrasikan Aspose
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap tutorial ini bermanfaat bagi Anda. Mulailah menerapkan Aspose.Email untuk .NET hari ini dan kendalikan proses pengelolaan email Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

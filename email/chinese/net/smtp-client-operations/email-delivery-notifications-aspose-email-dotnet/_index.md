@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 发送带有送达通知的电子邮件
 
 ## 介绍
@@ -192,11 +187,3 @@ A5：图书馆内没有固有的限制，但要注意 SMTP 服务器的发送限
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 希望本教程对您有所帮助。祝您编程愉快，也欢迎您探索 Aspose.Email .NET 提供的更多功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie einen .NET IMAP-Client mit Aspose.Email zum Auflisten von MIME-Nachrichten-IDs
 
 ## Einführung
@@ -161,20 +156,20 @@ Versuchen Sie noch heute, diese Lösung zu implementieren, um Ihre E-Mail-Verwal
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Email für .NET?**
-   - Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Paket-Manager-Benutzeroberfläche wie oben beschrieben.
+**Wie installiere ich Aspose.Email für .NET?**  
+Verwenden Sie die .NET-CLI, den Paket-Manager oder die NuGet-Paket-Manager-Benutzeroberfläche wie oben beschrieben.
 
-2. **Wofür werden MIME-Nachrichten-IDs verwendet?**
-   - Sie identifizieren jede Nachricht auf einem IMAP-Server eindeutig und sind für die E-Mail-Verarbeitung nützlich.
+**Wofür werden MIME-Nachrichten-IDs verwendet?**  
+Sie identifizieren jede Nachricht auf einem IMAP-Server eindeutig und sind für die E-Mail-Verarbeitung nützlich.
 
-3. **Kann ich Aspose.Email verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken erwerben.
+**Kann ich Aspose.Email verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken erwerben.
 
-4. **Welche Probleme treten häufig beim Auflisten von MIME-IDs auf?**
-   - Zu den häufigsten Problemen zählen falsche Anmeldeinformationen oder Netzwerkfehler. Stellen Sie sicher, dass Ihre Serverdetails korrekt sind.
+**Welche Probleme treten häufig beim Auflisten von MIME-IDs auf?**  
+Zu den häufigsten Problemen zählen falsche Anmeldeinformationen oder Netzwerkfehler. Stellen Sie sicher, dass Ihre Serverdetails korrekt sind.
 
-5. **Wie verbessert Aspose.Email die E-Mail-Verwaltung in .NET-Anwendungen?**
-   - Es bietet robuste, effiziente Tools zur Handhabung von E-Mails über verschiedene Protokolle hinweg und optimiert Integrations- und Verarbeitungsaufgaben.
+**Wie verbessert Aspose.Email die E-Mail-Verwaltung in .NET-Anwendungen?**  
+Es bietet robuste, effiziente Tools zur Handhabung von E-Mails über verschiedene Protokolle hinweg und optimiert Integrations- und Verarbeitungsaufgaben.
 
 ## Ressourcen
 
@@ -184,11 +179,3 @@ Versuchen Sie noch heute, diese Lösung zu implementieren, um Ihre E-Mail-Verwal
 - [Kostenloser Testzugang](https://releases.aspose.com/email/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

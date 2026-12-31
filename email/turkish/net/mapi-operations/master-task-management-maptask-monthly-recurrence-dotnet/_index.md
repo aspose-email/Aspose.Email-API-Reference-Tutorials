@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak görevleri verimli bir şekilde yönetmeyi öğrenin. Bu eğitim, MapiTasks oluşturmayı, zaman dilimleri arasında tarihleri ayarlamayı ve sonsuz aylık tekrarları yapılandırmayı kapsar."
-"title": ".NET'te Ana Görev Yönetimi&#58; Aspose.Email Kullanarak Aylık Tekrarlama ile MapiTask Oluşturun"
+"title": ".NET'te Ana Görev Yönetimi: Aspose.Email Kullanarak Aylık Tekrarlama ile MapiTask Oluşturun"
 "url": "/tr/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Görev Yönetiminde Ustalaşın: Aspose.Email Kullanarak Aylık Tekrarlama ile MapiTask Oluşturun
 
 ## giriiş
@@ -167,16 +162,20 @@ Bu öğreticiyi takip ederek, Aspose.Email for .NET'i kullanarak doğru tarih ay
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında görev oluşturma ve zamanlama gibi e-postayla ilgili işlevler sağlayan bir kütüphanedir.
-2. **Görev oluştururken saat dilimi farklılıklarını nasıl hallederim?**
-   - Kullanmak `TimeZone.CurrentTimeZone.GetUtcOffset` yerel sistem ayarlarına göre tarihleri ayarlamak için.
-3. **Aspose.Email ile farklı tekrarlama desenleri ayarlayabilir miyim?**
-   - Evet, aylık tekrarların yanı sıra günlük veya yıllık desenler de yapılandırabilirsiniz.
-4. **Aspose.Email için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz denemeyle başlayın, geçici lisans talep edin veya uzun vadeli kullanım için abonelik satın alın.
-5. **Görev oluşturmayla ilgili yaygın sorunları nasıl giderebilirim?**
-   - Görevlerin beklendiği gibi davrandığından emin olmak için saat dilimi ayarlarını ve yineleme parametrelerini doğrulayın.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında görev oluşturma ve zamanlama gibi e-postayla ilgili işlevler sağlayan bir kütüphanedir.
+
+**Görev oluştururken saat dilimi farklılıklarını nasıl hallederim?**  
+Kullanmak `TimeZone.CurrentTimeZone.GetUtcOffset` yerel sistem ayarlarına göre tarihleri ayarlamak için.
+
+**Aspose.Email ile farklı tekrarlama desenleri ayarlayabilir miyim?**  
+Evet, aylık tekrarların yanı sıra günlük veya yıllık desenler de yapılandırabilirsiniz.
+
+**Aspose.Email için lisanslama seçenekleri nelerdir?**  
+Ücretsiz denemeyle başlayın, geçici lisans talep edin veya uzun vadeli kullanım için abonelik satın alın.
+
+**Görev oluşturmayla ilgili yaygın sorunları nasıl giderebilirim?**  
+Görevlerin beklendiği gibi davrandığından emin olmak için saat dilimi ayarlarını ve yineleme parametrelerini doğrulayın.
 
 ## Kaynaklar
 
@@ -187,11 +186,3 @@ Bu öğreticiyi takip ederek, Aspose.Email for .NET'i kullanarak doğru tarih ay
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET'i projenize entegre ederek görev yönetimi süreçlerini verimli bir şekilde düzenleyebilirsiniz. Avantajlarını ilk elden görmek için bu özellikleri bugün uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 將 MSG 轉換為 TNEF 多部分電子郵件
 
 ## 介紹
@@ -139,20 +134,20 @@ MailMessage message = mapiMsg.ToMailMessage(mco);
 
 ## 常見問題部分
 
-1. **TNEF 格式用於什麼？**
-   - TNEF 是一種封裝電子郵件訊息的格式，用於在不同的電子郵件用戶端之間維護屬性，確保外觀一致。
+**TNEF 格式用於什麼？**  
+TNEF 是一種封裝電子郵件訊息的格式，用於在不同的電子郵件用戶端之間維護屬性，確保外觀一致。
 
-2. **Aspose.Email 能否有效處理大量電子郵件？**
-   - 是的，透過適當的記憶體管理和非同步處理，它可以有效地處理大量資料。
+**Aspose.Email 能否有效處理大量電子郵件？**  
+是的，透過適當的記憶體管理和非同步處理，它可以有效地處理大量資料。
 
-3. **免費試用版是否足以滿足測試目的？**
-   - 當然！免費試用版提供所有功能，非常適合評估。
+**免費試用版是否足以滿足測試目的？**  
+當然！免費試用版提供所有功能，非常適合評估。
 
-4. **如何申請臨時駕照？**
-   - 請依照以下指示申請臨時駕照 [Aspose 文檔](https://purchase。aspose.com/temporary-license/).
+**如何申請臨時駕照？**  
+請依照以下指示申請臨時駕照 [Aspose 文檔](https://purchase。aspose.com/temporary-license/).
 
-5. **轉換過程中有哪些常見的陷阱？**
-   - 確保檔案路徑正確並處理異常以捕獲任何與檔案存取或內容相關的問題。
+**轉換過程中有哪些常見的陷阱？**  
+確保檔案路徑正確並處理異常以捕獲任何與檔案存取或內容相關的問題。
 
 ## 資源
 
@@ -163,11 +158,3 @@ MailMessage message = mapiMsg.ToMailMessage(mco);
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 
 立即踏上掌握電子郵件轉換的旅程並增強系統的互通性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

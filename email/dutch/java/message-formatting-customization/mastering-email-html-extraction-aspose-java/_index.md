@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-hoofdtekst uit e-mails extraheren met Aspose.Email voor Java
 
 In het huidige digitale tijdperk is het efficiënt extraheren van informatie uit e-mails cruciaal voor bedrijven die waardevolle data willen benutten. Deze tutorial begeleidt je bij het gebruik van Aspose.Email voor Java, een krachtige bibliotheek, om HTML-tekst uit e-mails met of zonder URL's te extraheren. Of het nu gaat om het opschonen van e-mailinhoud voor analyse of het filteren van onnodige links, deze vaardigheid kan je e-mailverwerkingsworkflows aanzienlijk verbeteren.
@@ -138,20 +133,20 @@ Klaar om deze oplossing in uw projecten te implementeren? Raadpleeg de onderstaa
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**
-   - Gebruik batchverwerkingstechnieken en optimaliseer de Java-geheugeninstellingen.
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt?**  
+Gebruik batchverwerkingstechnieken en optimaliseer de Java-geheugeninstellingen.
 
-2. **Kan Aspose.Email ook platte tekstbestanden extraheren?**
-   - Ja, gebruik `getHtmlBodyText(false)` om HTML om te zetten naar platte tekst zonder links.
+**Kan Aspose.Email ook platte tekstbestanden extraheren?**  
+Ja, gebruik `getHtmlBodyText(false)` om HTML om te zetten naar platte tekst zonder links.
 
-3. **Wat als de geëxtraheerde inhoud misvormde HTML bevat?**
-   - Overweeg het gebruik van aanvullende bibliotheken zoals Jsoup voor verdere HTML-opschoning.
+**Wat als de geëxtraheerde inhoud misvormde HTML bevat?**  
+Overweeg het gebruik van aanvullende bibliotheken zoals Jsoup voor verdere HTML-opschoning.
 
-4. **Is het mogelijk om het URL-extractiegedrag aan te passen?**
-   - Momenteel biedt Aspose.Email basismogelijkheden voor inclusie/exclusie via Booleaanse parameters. Voor geavanceerde aanpassingen is mogelijk nabewerking nodig.
+**Is het mogelijk om het URL-extractiegedrag aan te passen?**  
+Momenteel biedt Aspose.Email basismogelijkheden voor inclusie/exclusie via Booleaanse parameters. Voor geavanceerde aanpassingen is mogelijk nabewerking nodig.
 
-5. **Hoe los ik licentieproblemen met Aspose.Email op?**
-   - Zorg ervoor dat uw licentiebestand correct is geplaatst en geladen in de context van uw toepassing.
+**Hoe los ik licentieproblemen met Aspose.Email op?**  
+Zorg ervoor dat uw licentiebestand correct is geplaatst en geladen in de context van uw toepassing.
 
 ## Bronnen
 
@@ -163,11 +158,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Raadpleeg de onderstaa
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin uw e-mailverwerkingsreis met Aspose.Email voor Java en ontgrendel nieuwe mogelijkheden voor gegevensextractie en -analyse!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

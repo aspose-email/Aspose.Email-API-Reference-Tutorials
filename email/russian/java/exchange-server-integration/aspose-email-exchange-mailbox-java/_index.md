@@ -58,11 +58,6 @@ url: /ru/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к почтовым ящикам Exchange в Java с использованием Aspose.Email
 
 ## Введение
@@ -281,12 +276,3 @@ A: A single developer or server license covers unlimited deployments on the lice
 - [Как создать экземпляр EWSClient с использованием Aspose.Email для Java: Руководство по интеграции с Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Как подключиться к серверу Exchange с помощью Aspose.Email в Java: Пошаговое руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Как получить доступ к общим почтовым ящикам с использованием Aspose.Email для Java: Полное руководство](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

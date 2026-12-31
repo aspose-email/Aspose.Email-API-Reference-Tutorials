@@ -47,11 +47,6 @@ url: /cs/java/email-message-operations/master-email-processing-java-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Čtení souboru EML v Javě – Ovládněte zpracování e‑mailů s Aspose.Email
 
 ## Úvod
@@ -223,12 +218,3 @@ Odemkněte potenciál zpracování e‑mailů ve vašich Java aplikacích s Aspo
 - [Čtení souboru EML v Javě a kontrola příloh pomocí Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Načtení a zobrazení EML e‑mailů efektivně s Aspose.Email pro Javu](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Mistrovské zpracování e‑mailových souborů v Javě: Převod EML na MapiMessage pomocí Aspose.Email](/email/java/email-message-operations/master-email-file-handling-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

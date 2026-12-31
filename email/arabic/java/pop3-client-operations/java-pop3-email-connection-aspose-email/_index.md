@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "تعرّف على كيفية تنفيذ اتصالات بريد إلكتروني Java POP3 باستخدام Aspose.Email. يتناول هذا الدليل إعداد عميل، والاتصال بالخوادم، واسترداد عناوين البريد الإلكتروني بكفاءة."
-"title": "ربط بريد Java POP3 الإلكتروني مع Aspose.Email&#58; دليل خطوة بخطوة"
+"title": "ربط بريد Java POP3 الإلكتروني مع Aspose.Email: دليل خطوة بخطوة"
 "url": "/ar/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ اتصال البريد الإلكتروني Java POP3 باستخدام Aspose.Email
 
 **مقدمة**
@@ -143,20 +138,20 @@ public class RetrieveEmailHeaders {
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ Java؟**
-   - إنها مكتبة توفر إمكانيات شاملة لمعالجة البريد الإلكتروني، بما في ذلك دعم POP3.
+**ما هو Aspose.Email لـ Java؟**  
+إنها مكتبة توفر إمكانيات شاملة لمعالجة البريد الإلكتروني، بما في ذلك دعم POP3.
 
-2. **كيف أتعامل مع الأخطاء عند الاتصال بخادم POP3؟**
-   - تنفيذ معالجة الأخطاء باستخدام كتل try-catch والتحقق من وجود استثناءات محددة تتعلق بمشكلات الشبكة أو فشل المصادقة.
+**كيف أتعامل مع الأخطاء عند الاتصال بخادم POP3؟**  
+تنفيذ معالجة الأخطاء باستخدام كتل try-catch والتحقق من وجود استثناءات محددة تتعلق بمشكلات الشبكة أو فشل المصادقة.
 
-3. **هل يمكن لـ Aspose.Email العمل مع خوادم IMAP أيضًا؟**
-   - نعم، يدعم Aspose.Email بروتوكولات متعددة بما في ذلك IMAP وSMTP وExchange Web Services (EWS).
+**هل يمكن لـ Aspose.Email العمل مع خوادم IMAP أيضًا؟**  
+نعم، يدعم Aspose.Email بروتوكولات متعددة بما في ذلك IMAP وSMTP وExchange Web Services (EWS).
 
-4. **ما هي خيارات الترخيص لـ Aspose.Email؟**
-   - تتضمن الخيارات إصدارًا تجريبيًا مجانيًا، وتراخيص مؤقتة للاختبار الموسع، وتراخيص شراء كاملة للاستخدام في الإنتاج.
+**ما هي خيارات الترخيص لـ Aspose.Email؟**  
+تتضمن الخيارات إصدارًا تجريبيًا مجانيًا، وتراخيص مؤقتة للاختبار الموسع، وتراخيص شراء كاملة للاستخدام في الإنتاج.
 
-5. **كيف يمكنني تحسين أداء استرجاع البريد الإلكتروني باستخدام Aspose.Email؟**
-   - استخدم تجمع الاتصالات، وحدد أحجام جلب الرسائل، وقم بإدارة الموارد بكفاءة لتحسين الأداء.
+**كيف يمكنني تحسين أداء استرجاع البريد الإلكتروني باستخدام Aspose.Email؟**  
+استخدم تجمع الاتصالات، وحدد أحجام جلب الرسائل، وقم بإدارة الموارد بكفاءة لتحسين الأداء.
 
 ## موارد
 
@@ -166,11 +161,3 @@ public class RetrieveEmailHeaders {
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

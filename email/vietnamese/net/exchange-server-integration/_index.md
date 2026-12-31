@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tích hợp Exchange Server cho Aspose.Email Java
 
 Tìm hiểu cách tích hợp với Exchange Server bằng hướng dẫn Java Aspose.Email của chúng tôi. Các hướng dẫn chi tiết này trình bày cách kết nối với máy chủ Exchange, truy cập hộp thư và thư mục, quản lý tin nhắn và cuộc hẹn, và triển khai chức năng cụ thể của Exchange theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho thấy cách tận dụng Exchange Web Services (EWS) và các giao thức Exchange khác để xây dựng các giải pháp quản lý email mạnh mẽ tương tác liền mạch với Microsoft Exchange.
@@ -285,11 +280,3 @@ Tìm hiểu cách quản lý và cập nhật hiệu quả các quy tắc hộp 
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการรักษารูปแบบข้อความที่ฝังไว้เมื่อโหลดอีเมลใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -145,11 +140,3 @@ MailMessage mail = MailMessage.Load(dataDir + "/tnefWithMsgInside.eml");
 - **ทดลองใช้งานฟรี**:ทดลองใช้ Aspose.Email พร้อมดาวน์โหลดรุ่นทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/email/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อสำรวจคุณสมบัติทั้งหมด [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**หากมีคำถามหรือปัญหาใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

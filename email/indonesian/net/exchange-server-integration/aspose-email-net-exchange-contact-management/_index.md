@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Manajemen Kontak Exchange yang Efisien dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -177,20 +172,20 @@ Siap untuk menerapkannya? Pelajari sumber daya di bawah ini dan mulailah membang
 
 ## Bagian FAQ
 
-1. **Untuk apa Aspose.Email for .NET digunakan?**
-   - Ini adalah pustaka hebat yang dirancang untuk mengelola klien email secara terprogram, termasuk server Microsoft Exchange.
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Ini adalah pustaka hebat yang dirancang untuk mengelola klien email secara terprogram, termasuk server Microsoft Exchange.
 
-2. **Bagaimana cara menangani kesalahan koneksi dengan IEWSClient?**
-   - Verifikasi URL dan kredensial server Anda; pastikan konektivitas jaringan; periksa izin pengguna di server Exchange.
+**Bagaimana cara menangani kesalahan koneksi dengan IEWSClient?**  
+Verifikasi URL dan kredensial server Anda; pastikan konektivitas jaringan; periksa izin pengguna di server Exchange.
 
-3. **Bisakah Aspose.Email digunakan untuk layanan email lain selain Exchange?**
-   - Ya, ia mendukung banyak protokol termasuk IMAP, POP3, dan SMTP.
+**Bisakah Aspose.Email digunakan untuk layanan email lain selain Exchange?**  
+Ya, ia mendukung banyak protokol termasuk IMAP, POP3, dan SMTP.
 
-4. **Apa praktik terbaik untuk menggunakan Aspose.Email dalam aplikasi .NET?**
-   - Kelola sumber daya secara efisien dengan membuang objek secara tepat; simpan data dalam cache jika memungkinkan untuk mengurangi permintaan server.
+**Apa praktik terbaik untuk menggunakan Aspose.Email dalam aplikasi .NET?**  
+Kelola sumber daya secara efisien dengan membuang objek secara tepat; simpan data dalam cache jika memungkinkan untuk mengurangi permintaan server.
 
-5. **Bagaimana saya dapat memulai dengan Aspose.Email jika saya baru dalam manajemen klien email?**
-   - Mulailah dengan uji coba gratis, jelajahi dokumentasi, dan bereksperimen dengan contoh-contoh dasar seperti tutorial ini.
+**Bagaimana saya dapat memulai dengan Aspose.Email jika saya baru dalam manajemen klien email?**  
+Mulailah dengan uji coba gratis, jelajahi dokumentasi, dan bereksperimen dengan contoh-contoh dasar seperti tutorial ini.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -199,11 +194,3 @@ Siap untuk menerapkannya? Pelajari sumber daya di bawah ini dan mulailah membang
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

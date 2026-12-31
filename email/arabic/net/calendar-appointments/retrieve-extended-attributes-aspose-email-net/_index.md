@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد السمات الموسعة في عناصر التقويم باستخدام Aspose.Email لـ .NET | دليل تكامل EWS
 
 ## مقدمة
@@ -154,11 +149,3 @@ foreach (MapiCalendar cal in mapiCalendarList)
 - **منتدى الدعم:** https://forum.aspose.com/c/email/10
 
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Email وإمكاناته. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

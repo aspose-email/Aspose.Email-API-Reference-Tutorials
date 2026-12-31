@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý hiệu quả nhiều thuộc tính trong tin nhắn MAPI bằng Aspose.Email cho Java. Hướng dẫn này bao gồm thiết lập float, double, long và nhiều loại khác."
-"title": "Thiết lập nhiều thuộc tính MAPI trong Java với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Thiết lập nhiều thuộc tính MAPI trong Java với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/aspose-email-java-set-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập nhiều thuộc tính MAPI trong Java với Aspose.Email: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -294,11 +289,3 @@ Phần này đề cập đến việc thiết lập và xác thực nhiều thu�
 ## Phần kết luận
 
 Hướng dẫn này cung cấp một cách tiếp cận toàn diện để quản lý nhiều thuộc tính trong tin nhắn MAPI bằng Aspose.Email cho Java. Bằng cách làm theo các bước này, bạn có thể lưu trữ và quản lý hiệu quả nhiều loại dữ liệu khác nhau trong ứng dụng của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

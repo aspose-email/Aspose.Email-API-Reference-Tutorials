@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 连接到 EWS 并设置自定义电子邮件属性
 
 ## 介绍
@@ -172,25 +167,21 @@
 
 ## 常见问题解答部分
 
-1. **我可以使用 Aspose.Email for Java 的试用版吗？**
-   - 是的，您可以使用 Aspose 网站上提供的免费试用版访问所有功能。
-2. **自定义电子邮件属性的主要优点是什么？**
-   - 它们允许您附加额外的元数据，以便更好地管理和集成数据。
-3. **是否可以使用 Aspose.Email 异步发送电子邮件？**
-   - 虽然直接异步支持可能需要额外的处理，但您可以在非阻塞线程中管理消息处理。
-4. **如何解决 EWS 连接问题？**
-   - 验证您的服务器 URL、凭据并确保网络连接。
-5. **性能优化应该考虑什么？**
-   - 考虑连接重用、高效内存管理和异步处理技术。
+**我可以使用 Aspose.Email for Java 的试用版吗？**  
+是的，您可以使用 Aspose 网站上提供的免费试用版访问所有功能。
+
+**自定义电子邮件属性的主要优点是什么？**  
+它们允许您附加额外的元数据，以便更好地管理和集成数据。
+
+**是否可以使用 Aspose.Email 异步发送电子邮件？**  
+虽然直接异步支持可能需要额外的处理，但您可以在非阻塞线程中管理消息处理。
+
+**如何解决 EWS 连接问题？**  
+验证您的服务器 URL、凭据并确保网络连接。
+
+**性能优化应该考虑什么？**  
+考虑连接重用、高效内存管理和异步处理技术。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/java/)
 - [下载 Aspose.Email for Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

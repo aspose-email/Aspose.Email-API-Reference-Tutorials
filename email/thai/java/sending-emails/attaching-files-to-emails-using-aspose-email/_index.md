@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแนบไฟล์ไปกับอีเมล์โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -142,11 +136,3 @@ public class EmailWithAttachments {
 
 ### มีข้อจำกัดขนาดไฟล์แนบในอีเมลหรือไม่
    เซิร์ฟเวอร์อีเมลและไคลเอนต์อาจมีข้อจำกัดเรื่องขนาดไฟล์แนบ ตรวจสอบให้แน่ใจว่าไฟล์แนบของคุณมีขนาดไม่เกินขีดจำกัดที่ยอมรับได้เพื่อหลีกเลี่ยงปัญหาในการส่งหรือรับอีเมล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

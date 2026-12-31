@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aktualizace pravidel doručené pošty Exchange pomocí Aspose.Email pro .NET
 
 ## Jak se připojit a automatizovat aktualizace pravidel doručené pošty Exchange pomocí Aspose.Email pro .NET
@@ -175,11 +170,3 @@ Prozkoumejte dále integrací této funkce s jinými systémy nebo jejím rozš�
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP-e-mailverzendingshandleidingen met Aspose.Email Java
 
 Onze SMTP-clienttutorials laten zien hoe u programmatisch e-mails kunt verzenden met Aspose.Email in Java. Deze stapsgewijze handleidingen behandelen het verzenden van eenvoudige en complexe berichten, het configureren van SMTP-servers, het implementeren van beveiligde verbindingen, het verwerken van bezorgingsmeldingen en het aanmaken van bulk-e-mailbewerkingen. Elke tutorial bevat praktische Java-codevoorbeelden voor veelvoorkomende scenario's voor e-mailverzending, waarmee u applicaties kunt bouwen die e-mailberichten betrouwbaar kunnen verzenden met professionele functies en een correcte serverconfiguratie.
@@ -165,11 +160,3 @@ Leer hoe u een .NET SMTP-client instelt en configureert met Aspose.Email. Deze h
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

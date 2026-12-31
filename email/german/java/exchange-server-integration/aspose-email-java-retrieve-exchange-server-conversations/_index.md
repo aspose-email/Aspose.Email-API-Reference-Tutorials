@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Abrufen von Exchange Server-Konversationen mit Aspose.Email für Java
 
 ## Einführung
@@ -140,16 +135,20 @@ Sie haben gelernt, wie Sie mit Aspose.Email für Java eine Verbindung zu einem E
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für Java?**
-   - Eine Bibliothek, die die Arbeit mit E-Mail-Servern in Java-Anwendungen vereinfacht.
-2. **Wie gehe ich mit großen Gesprächsmengen um?**
-   - Verarbeiten Sie Daten in überschaubaren Blöcken, um Speicherprobleme zu vermeiden.
-3. **Kann ich diese Funktion ohne erworbene Lizenz nutzen?**
-   - Beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz zu Evaluierungszwecken.
-4. **Was passiert, wenn meine Verbindung zum Exchange-Server fehlschlägt?**
-   - Überprüfen Sie die Netzwerkeinstellungen und die Serveranmeldeinformationen.
-5. **Wie integriere ich Aspose.Email mit anderen Java-Frameworks?**
-   - Nutzen Sie die API in Ihren vorhandenen Projekten und stellen Sie die Kompatibilität mit Ihrem Build-System wie Maven sicher.
+**Was ist Aspose.Email für Java?**  
+Eine Bibliothek, die die Arbeit mit E-Mail-Servern in Java-Anwendungen vereinfacht.
+
+**Wie gehe ich mit großen Gesprächsmengen um?**  
+Verarbeiten Sie Daten in überschaubaren Blöcken, um Speicherprobleme zu vermeiden.
+
+**Kann ich diese Funktion ohne erworbene Lizenz nutzen?**  
+Beginnen Sie mit einer kostenlosen Testversion oder einer temporären Lizenz zu Evaluierungszwecken.
+
+**Was passiert, wenn meine Verbindung zum Exchange-Server fehlschlägt?**  
+Überprüfen Sie die Netzwerkeinstellungen und die Serveranmeldeinformationen.
+
+**Wie integriere ich Aspose.Email mit anderen Java-Frameworks?**  
+Nutzen Sie die API in Ihren vorhandenen Projekten und stellen Sie die Kompatibilität mit Ihrem Build-System wie Maven sicher.
 
 ## Ressourcen
 
@@ -159,11 +158,3 @@ Sie haben gelernt, wie Sie mit Aspose.Email für Java eine Verbindung zu einem E
 - [Kostenlose Testversion](https://releases.aspose.com/email/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ दैनिक आवर्ती MapiTask कैसे बनाएं | चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -138,16 +133,21 @@ task.Save(dataDir + "/SetDailyNeverEndRecurrence_out.msg", TaskSaveFormat.Msg);
 क्या आप अपने कौशल को और आगे ले जाने के लिए तैयार हैं? आज ही इन अवधारणाओं को किसी प्रोजेक्ट में लागू करने का प्रयास करें!
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
-1. **.NET के लिए Aspose.Email का उपयोग किस लिए किया जाता है?**
-   - यह .NET अनुप्रयोगों में ईमेल, कैलेंडर और कार्य-संबंधी संचालनों को प्रोग्रामेटिक रूप से प्रबंधित करने के लिए एक व्यापक लाइब्रेरी है।
-2. **क्या मैं दैनिक के अलावा अन्य पुनरावृत्ति पैटर्न भी निर्धारित कर सकता हूँ?**
-   - हां, आप इसका उपयोग करके साप्ताहिक, मासिक या कस्टम पुनरावृत्ति पैटर्न कॉन्फ़िगर कर सकते हैं `MapiCalendarRecurrencePatternType`.
-3. **क्या कार्यों को .msg के अलावा अन्य प्रारूप में सहेजना संभव है?**
-   - Aspose.Email विभिन्न प्रारूपों का समर्थन करता है; देखें [कार्यसहेजेंप्रारूप](https://reference.aspose.com/email/net/) अधिक विकल्पों के लिए.
-4. **कार्यों को सहेजते समय मैं अपवादों को कैसे संभालूँ?**
-   - किसी भी त्रुटि को सुचारू रूप से प्रबंधित करने के लिए अपने कार्य-बचत तर्क के आसपास try-catch ब्लॉक को क्रियान्वित करें।
-5. **मैं Aspose.Email के लिए अस्थायी लाइसेंस कहां से प्राप्त कर सकता हूं?**
-   - दौरा करना [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/) एक अनुरोध करने के लिए.
+
+**.NET के लिए Aspose.Email का उपयोग किस लिए किया जाता है?**  
+यह .NET अनुप्रयोगों में ईमेल, कैलेंडर और कार्य-संबंधी संचालनों को प्रोग्रामेटिक रूप से प्रबंधित करने के लिए एक व्यापक लाइब्रेरी है।
+
+**क्या मैं दैनिक के अलावा अन्य पुनरावृत्ति पैटर्न भी निर्धारित कर सकता हूँ?**  
+हां, आप इसका उपयोग करके साप्ताहिक, मासिक या कस्टम पुनरावृत्ति पैटर्न कॉन्फ़िगर कर सकते हैं `MapiCalendarRecurrencePatternType`.
+
+**क्या कार्यों को .msg के अलावा अन्य प्रारूप में सहेजना संभव है?**  
+Aspose.Email विभिन्न प्रारूपों का समर्थन करता है; देखें [कार्यसहेजेंप्रारूप](https://reference.aspose.com/email/net/) अधिक विकल्पों के लिए.
+
+**कार्यों को सहेजते समय मैं अपवादों को कैसे संभालूँ?**  
+किसी भी त्रुटि को सुचारू रूप से प्रबंधित करने के लिए अपने कार्य-बचत तर्क के आसपास try-catch ब्लॉक को क्रियान्वित करें।
+
+**मैं Aspose.Email के लिए अस्थायी लाइसेंस कहां से प्राप्त कर सकता हूं?**  
+दौरा करना [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/) एक अनुरोध करने के लिए.
 
 ## संसाधन
 - [प्रलेखन](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ task.Save(dataDir + "/SetDailyNeverEndRecurrence_out.msg", TaskSaveFormat.Msg);
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

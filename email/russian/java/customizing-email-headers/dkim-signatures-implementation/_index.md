@@ -16,12 +16,6 @@ url: /ru/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DKIM-аутентификация электронной почты: реализация подписей с Aspose.Email
 
 ## Как подписать электронную почту с помощью DKIM, используя Aspose.Email
@@ -145,11 +139,3 @@ client.send(message);
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.Email for Java 24.12 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

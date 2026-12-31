@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java での安全な IMAP クライアント構成
 
 ## 導入
@@ -138,20 +133,20 @@ Aspose.Email for Java を使用して、TLS暗号化とマルチ接続モード�
 
 ## FAQセクション
 
-1. **サーバーが TLS をサポートしているかどうかを確認するにはどうすればよいですか?**
-   - サポートされているプロトコルとポートについては、電子メール プロバイダーまたはサーバーのドキュメントを確認してください。
+**サーバーが TLS をサポートしているかどうかを確認するにはどうすればよいですか?**  
+サポートされているプロトコルとポートについては、電子メール プロバイダーまたはサーバーのドキュメントを確認してください。
 
-2. **認証エラーが発生した場合はどうすればよいですか?**
-   - 資格情報が正しく、Thunderbird や Outlook などの他の IMAP クライアントで使用されている資格情報と一致していることを確認します。
+**認証エラーが発生した場合はどうすればよいですか?**  
+資格情報が正しく、Thunderbird や Outlook などの他の IMAP クライアントで使用されている資格情報と一致していることを確認します。
 
-3. **セキュリティ オプションをさらにカスタマイズできますか?**
-   - はい、探検しましょう `SecurityOptions` 特定のサーバー要件に基づいて接続設定を微調整します。
+**セキュリティ オプションをさらにカスタマイズできますか?**  
+はい、探検しましょう `SecurityOptions` 特定のサーバー要件に基づいて接続設定を微調整します。
 
-4. **マルチ接続モードはパフォーマンスにとってなぜ重要ですか?**
-   - 複数の電子メールを同時に取得できるため、待機時間が短縮され、大量の電子メール データを処理するアプリケーションのスループットが向上します。
+**マルチ接続モードはパフォーマンスにとってなぜ重要ですか?**  
+複数の電子メールを同時に取得できるため、待機時間が短縮され、大量の電子メール データを処理するアプリケーションのスループットが向上します。
 
-5. **Aspose.Email の別のバージョンが必要な場合はどうすればよいですか?**
-   - 訪問 [Aspose ダウンロード](https://releases.aspose.com/email/java/) 他のバージョンを探すか、アップデートを確認してください。 [購入ページ](https://purchase。aspose.com/buy).
+**Aspose.Email の別のバージョンが必要な場合はどうすればよいですか?**  
+訪問 [Aspose ダウンロード](https://releases.aspose.com/email/java/) 他のバージョンを探すか、アップデートを確認してください。 [購入ページ](https://purchase。aspose.com/buy).
 
 ## リソース
 
@@ -161,11 +156,3 @@ Aspose.Email for Java を使用して、TLS暗号化とマルチ接続モード�
 - **無料トライアル**： [Aspose 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

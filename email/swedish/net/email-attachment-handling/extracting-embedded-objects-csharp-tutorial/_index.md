@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera inbäddade objekt - C# handledning
-
 
 ## Introduktion till att extrahera inbäddade objekt - C# handledning
 
@@ -113,11 +106,3 @@ Absolut! Aspose.Email för .NET är kompatibelt med ASP.NET webbapplikationer, s
 ### Var kan jag hitta mer dokumentation om Aspose.Email?
 
 Du hittar detaljerad dokumentation och kodexempel för Aspose.Email på [Aspose.Email för .NET API-referens](https://reference.aspose.com/email/net/) sida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

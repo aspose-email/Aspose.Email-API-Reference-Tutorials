@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OFT-Dateien aus Nachrichten generieren – C#-Tutorial
-
 
 ## Einführung in die Generierung von OFT-Dateien
 
@@ -122,11 +115,3 @@ Absolut! Sie können in der Vorlage eigene Platzhalter definieren und diese mith
 ### Wie stelle ich sicher, dass meine generierten E-Mails nicht im Spam-Ordner des Empfängers landen?
 
 Um zu verhindern, dass E-Mails als Spam markiert werden, befolgen Sie die Best Practices für die E-Mail-Zustellbarkeit. Verwenden Sie legitime Versandpraktiken, vermeiden Sie übermäßige Links und geben Sie korrekte Absenderinformationen an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

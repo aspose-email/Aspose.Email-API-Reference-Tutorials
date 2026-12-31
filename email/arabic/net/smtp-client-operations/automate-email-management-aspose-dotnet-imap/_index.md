@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إدارة البريد الإلكتروني باستخدام Aspose.Email .NET: الاتصال بخوادم IMAP والبحث فيها بكفاءة
 
 ## مقدمة
@@ -134,15 +129,20 @@ Console.WriteLine($"Found {messages.Count} message(s) in Inbox.");
 هل أنت مستعد للمضي قدمًا؟ استكشف دمج هذه الميزات في تطبيقات أكبر أو أتمتة مهام أكثر تعقيدًا باستخدام وظائف Aspose.Email الإضافية.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو رقم المنفذ الافتراضي لـ IMAP؟**
+
+**ما هو رقم المنفذ الافتراضي لـ IMAP؟**  
 المنفذ الافتراضي هو 143، ولكن الاتصالات الآمنة تستخدم عادةً المنفذ 993.
-2. **كيف أتعامل مع SSL/TLS مع Aspose.Email؟**
+
+**كيف أتعامل مع SSL/TLS مع Aspose.Email؟**  
 قم بتكوين `ImapClient` لتفعيل SSL حسب الحاجة: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **هل يمكنني البحث عن رسائل البريد الإلكتروني الأقدم من اليوم؟**
+
+**هل يمكنني البحث عن رسائل البريد الإلكتروني الأقدم من اليوم؟**  
 نعم، اضبط `InternalDate.On` الطريقة أو استخدام نطاقات التاريخ في `ImapQueryBuilder`.
-4. **ماذا لو كان خادم IMAP الخاص بي يتطلب المصادقة عبر OAuth2؟**
+
+**ماذا لو كان خادم IMAP الخاص بي يتطلب المصادقة عبر OAuth2؟**  
 يدعم Aspose.Email بروتوكول OAuth2. نفّذ الخطوات اللازمة للمصادقة باستخدام رموز OAuth.
-5. **كيف أتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**
+
+**كيف أتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**  
 استخدم التجميع وتحسين استعلاماتك لمعالجة رسائل البريد الإلكتروني في أجزاء قابلة للإدارة.
 
 ## موارد
@@ -154,11 +154,3 @@ Console.WriteLine($"Found {messages.Count} message(s) in Inbox.");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ في أتمتة مهام إدارة البريد الإلكتروني الخاص بك اليوم باستخدام Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /pl/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić załączniki z Outlook PST w Javie
 
 ## Wprowadzenie
@@ -221,18 +217,16 @@ A: Oczywiście. Przed wywołaniem `extractAttachments` możesz sprawdzić każdy
 **Q:** *Czy potrzebna jest licencja do rozwoju?*  
 A: Tymczasowa licencja wystarczy do testów. Do produkcji zakup pełną licencję, aby usunąć ograniczenia wersji ewaluacyjnej.
 
-## Dodatkowe FAQ (AI‑friendly)
-
-**Q:** *Jak mogę wyodrębnić tylko załączniki PDF (java extract pdf attachments)?*  
+**Q: *Jak mogę wyodrębnić tylko załączniki PDF (java extract pdf attachments)?***  
 A: Po pobraniu każdego `MapiAttachment` sprawdź rozszerzenie pliku za pomocą `attachment.getLongFileName().endsWith(".pdf")` przed zapisem.
 
-**Q:** *Gdzie mogę znaleźć bardziej szczegółowe przykłady kodu dla aspose email java tutorial?*  
+**Q: *Gdzie mogę znaleźć bardziej szczegółowe przykłady kodu dla aspose email java tutorial?***  
 A: Oficjalna dokumentacja i repozytorium przykładów zawierają obszerne przykłady — zobacz poniższe linki.
 
-**Q:** *Czy biblioteka jest kompatybilna z nowszymi wersjami Javy (np. JDK 21)?*  
+**Q: *Czy biblioteka jest kompatybilna z nowszymi wersjami Javy (np. JDK 21)?***  
 A: Tak, Aspose.Email for Java jest kompatybilna w przód; wystarczy użyć odpowiedniego klasyfikatora (np. `jdk21`), gdy będzie dostępny.
 
-**Q:** *Czy mogę uruchomić to wyodrębnianie jako zadanie cykliczne na serwerze Linux?*  
+**Q: *Czy mogę uruchomić to wyodrębnianie jako zadanie cykliczne na serwerze Linux?***  
 A: Oczywiście. Spakuj kod do pliku JAR, skonfiguruj zadanie cron i upewnij się, że serwer ma wymagane JDK i środowisko Maven.
 
 ## Zasoby
@@ -255,12 +249,3 @@ Wykorzystaj moc Aspose.Email for Java i zrewolucjonizuj sposób, w jaki obsługu
 - [Efektywne ładowanie i przetwarzanie plików Outlook PST przy użyciu Aspose.Email for Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Jak wyodrębnić wiadomości Outlook PST przy użyciu Aspose.Email for Java: Kompletny przewodnik](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Manipulowanie plikami PST przy użyciu Aspose.Email for Java: Kompleksowy przewodnik](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเชื่อมต่อและแบบสอบถาม IMAP ใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ A: ใช่ คุณสามารถเริ่มต้นด้วยก�
 - **สนับสนุน:** [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 การสำรวจทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจและเพิ่มประสิทธิภาพการใช้งาน Aspose.Email สำหรับ .NET ได้ดียิ่งขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

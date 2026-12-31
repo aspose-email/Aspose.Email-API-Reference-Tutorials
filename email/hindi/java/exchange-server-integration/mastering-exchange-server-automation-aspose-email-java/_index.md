@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java के साथ Exchange Server स्वचालन में महारत हासिल करें: ईमेल को कुशलतापूर्वक कनेक्ट और संग्रहित करें
 
 ## परिचय
@@ -206,11 +201,3 @@ A5: पर जाएँ [एस्पोज फोरम](https://forum.aspose.c
 
 - **प्रलेखन**: विस्तृत गाइड और API संदर्भ यहां देखें [Aspose ईमेल दस्तावेज़ीकरण](https://reference.aspose.com/email/java/).
 - **डाउनलोड करना**: [Releases](https://releases.aspose.com/email/java/ से Aspose.Email का नवीनतम संस्करण प्राप्त करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

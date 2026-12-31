@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 建立私人通訊群組列表
 
 ## 介紹
@@ -131,16 +126,21 @@ client.CreateDistributionList(distributionList, members);
 開始在您的專案中實施此解決方案，並立即增強您的電子郵件管理能力！
 
 ## 常見問題部分
-1. **Aspose.Email 在建立分發清單方面的主要用途是什麼？**
-   - 自動建立和管理 Microsoft Exchange 上的電子郵件群組。
-2. **我可以在不了解程式設計的情況下建立私人通訊群組清單嗎？**
-   - 雖然本教學需要一些 C# 編碼，但使用像 Aspose.Email 這樣的預先建置庫可以大大簡化該過程。
-3. **設定 EWS 用戶端身份驗證時常見問題有哪些？**
-   - 不正確的憑證或 URL 格式通常會導致身份驗證失敗；請仔細檢查這些設定。
-4. **如何使用 Aspose.Email 擴展我的電子郵件解決方案？**
-   - 利用批次操作功能並將其整合到更大的自動化框架中。
-5. **我可以建立的分發清單數量有限制嗎？**
-   - 您的 Exchange 伺服器設定可能會施加限制；如有需要，請諮詢您的管理員。
+
+**Aspose.Email 在建立分發清單方面的主要用途是什麼？**  
+自動建立和管理 Microsoft Exchange 上的電子郵件群組。
+
+**我可以在不了解程式設計的情況下建立私人通訊群組清單嗎？**  
+雖然本教學需要一些 C# 編碼，但使用像 Aspose.Email 這樣的預先建置庫可以大大簡化該過程。
+
+**設定 EWS 用戶端身份驗證時常見問題有哪些？**  
+不正確的憑證或 URL 格式通常會導致身份驗證失敗；請仔細檢查這些設定。
+
+**如何使用 Aspose.Email 擴展我的電子郵件解決方案？**  
+利用批次操作功能並將其整合到更大的自動化框架中。
+
+**我可以建立的分發清單數量有限制嗎？**  
+您的 Exchange 伺服器設定可能會施加限制；如有需要，請諮詢您的管理員。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -149,11 +149,3 @@ client.CreateDistributionList(distributionList, members);
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

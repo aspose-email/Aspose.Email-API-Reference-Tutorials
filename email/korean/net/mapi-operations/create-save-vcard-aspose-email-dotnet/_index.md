@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 VCard 연락처를 만들고 저장하는 방법
 
 ## 소개
@@ -194,25 +189,17 @@ vCard 연락처를 만들고 저장하는 기능은 다음과 같은 여러 가�
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - 이는 포괄적인 이메일 처리 및 연락처 관리 기능을 제공하는 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+이는 포괄적인 이메일 처리 및 연락처 관리 기능을 제공하는 라이브러리입니다.
 
-2. **vCard 3.0 이외의 형식으로 연락처를 저장할 수 있나요?**
-   - 예, Aspose.Email은 여러 버전의 vCard를 지원합니다. `VCardSaveOptions` 따라서.
+**vCard 3.0 이외의 형식으로 연락처를 저장할 수 있나요?**  
+예, Aspose.Email은 여러 버전의 vCard를 지원합니다. `VCardSaveOptions` 따라서.
 
-3. **많은 수의 연락처를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리와 효율적인 데이터 구조를 활용해 메모리 사용량을 효과적으로 관리합니다.
+**많은 수의 연락처를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리와 효율적인 데이터 구조를 활용해 메모리 사용량을 효과적으로 관리합니다.
 
-4. **Aspose.Email for .NET은 모든 .NET 프레임워크와 호환됩니까?**
-   - 네, Core 및 Framework 버전을 포함하여 다양한 .NET 플랫폼에서 원활하게 작동하도록 설계되었습니다.
+**Aspose.Email for .NET은 모든 .NET 프레임워크와 호환됩니까?**  
+네, Core 및 Framework 버전을 포함하여 다양한 .NET 플랫폼에서 원활하게 작동하도록 설계되었습니다.
 
-5. **설정 중에 오류가 발생하면 어떻게 해야 하나요?**
-   - 올바른 버전의 .NET이 설치되어 있고 Aspose.Email이 프로젝트 종속성에 제대로 추가되었는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**설정 중에 오류가 발생하면 어떻게 해야 하나요?**  
+올바른 버전의 .NET이 설치되어 있고 Aspose.Email이 프로젝트 종속성에 제대로 추가되었는지 확인하세요.

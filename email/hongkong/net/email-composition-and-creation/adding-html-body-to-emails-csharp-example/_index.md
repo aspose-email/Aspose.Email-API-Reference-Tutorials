@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在電子郵件中新增 HTML 正文 - C# 範例
-
 
 電子郵件通訊已成為現代商業和個人互動中不可或缺的一部分。雖然純文字電子郵件本身就足夠了，但將 HTML 內容融入電子郵件可以大大提升其視覺吸引力和功能性。在本文中，我們將為您提供全面的逐步指南，並附帶 C# 原始程式碼範例，講解如何使用 Aspose.Email for .NET 為電子郵件新增 HTML 正文。
 
@@ -88,11 +81,3 @@ client.Send(message);
 
 ### 在哪裡可以找到 Aspose.Email for .NET 的綜合文件？
    您可以存取 Aspose 文檔 [https://reference.aspose.com/email/net/](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

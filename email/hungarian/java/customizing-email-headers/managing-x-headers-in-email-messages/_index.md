@@ -18,12 +18,6 @@ url: /hu/java/customizing-email-headers/managing-x-headers-in-email-messages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az e‑mail EML-t és adjon hozzá fejléceket – X‑fejlécek kezelése az Aspose.Email segítségével
 
 ## Bevezetés
@@ -140,11 +134,3 @@ A: Teljes mértékben. Átfogó API‑t biztosít e‑mail üzenetek létrehozá
 **Utoljára frissítve:** 2026-04-05  
 **Tesztelve ezzel:** Aspose.Email for Java 24.11 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

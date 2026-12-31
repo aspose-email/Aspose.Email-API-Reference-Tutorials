@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение пользовательского порядка информации в MHTML с помощью C#
-
 
 В сфере управления электронной почтой возможность настраивать порядок информации в письмах MHTML является ценной функцией. Aspose.Email для .NET предлагает надежное решение для достижения этой цели. В этой статье мы проведем вас через весь процесс шаг за шагом.
 
@@ -88,12 +81,3 @@ eml.Save(dataDir + "CustomOrderOfInformationInMHTML_3.mhtml", opt);
 ### 5. Где я могу найти дополнительные ресурсы и поддержку для Aspose.Email для .NET?
 
 - Вы можете получить доступ к обширной документации, примерам кода и поддержке на [Документация API Aspose.Email для .NET](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

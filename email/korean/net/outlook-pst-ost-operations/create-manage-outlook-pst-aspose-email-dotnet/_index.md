@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Outlook PST 파일을 만들고, 수정하고, 관리하는 방법을 알아보세요. 이 가이드에서는 설정부터 고급 작업까지 모든 것을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Outlook PST 파일을 만들고 관리하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Outlook PST 파일을 만들고 관리하는 방법: 종합 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/create-manage-outlook-pst-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook PST 파일을 만들고 관리하는 방법
 
 ## 소개
@@ -158,20 +153,20 @@ license.SetLicense("Path_to_Your_License_File.lic");
 
 ## FAQ 섹션
 
-1. **PST 파일이란 무엇인가요?**
-   - PST 파일은 Microsoft Outlook의 개인 저장 테이블로, 메시지, 일정 이벤트 및 기타 항목의 사본을 저장하는 데 사용됩니다.
+**PST 파일이란 무엇인가요?**  
+PST 파일은 Microsoft Outlook의 개인 저장 테이블로, 메시지, 일정 이벤트 및 기타 항목의 사본을 저장하는 데 사용됩니다.
 
-2. **Aspose.Email을 사용하여 대용량 PST 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 성능을 최적화하려면 일괄 처리와 효율적인 데이터 구조를 사용하는 것을 고려하세요.
+**Aspose.Email을 사용하여 대용량 PST 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+성능을 최적화하려면 일괄 처리와 효율적인 데이터 구조를 사용하는 것을 고려하세요.
 
-3. **PST 파일에 이메일에 첨부 파일을 추가할 수 있나요?**
-   - 네, 사용할 수 있습니다 `MapiMessage` 메시지를 추가할 때 첨부 파일을 포함하는 방법.
+**PST 파일에 이메일에 첨부 파일을 추가할 수 있나요?**  
+네, 사용할 수 있습니다 `MapiMessage` 메시지를 추가할 때 첨부 파일을 포함하는 방법.
 
-4. **개발 중에 라이센스가 만료되면 어떻게 되나요?**
-   - 제한된 무료 체험판 버전으로 계속 테스트해 보시고, 중단 없는 액세스를 위해 확장 라이선스를 구매하는 것을 고려해 보세요.
+**개발 중에 라이센스가 만료되면 어떻게 되나요?**  
+제한된 무료 체험판 버전으로 계속 테스트해 보시고, 중단 없는 액세스를 위해 확장 라이선스를 구매하는 것을 고려해 보세요.
 
-5. **한 PST 파일에서 다른 PST 파일로 데이터를 마이그레이션하려면 어떻게 해야 하나요?**
-   - 원본 및 대상 PST 파일을 모두 로드한 다음 Aspose.Email의 API 메서드를 사용하여 항목을 전송합니다.
+**한 PST 파일에서 다른 PST 파일로 데이터를 마이그레이션하려면 어떻게 해야 하나요?**  
+원본 및 대상 PST 파일을 모두 로드한 다음 Aspose.Email의 API 메서드를 사용하여 항목을 전송합니다.
 
 ## 자원
 
@@ -183,11 +178,3 @@ license.SetLicense("Path_to_Your_License_File.lic");
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 Aspose.Email for .NET을 사용하여 PST 파일을 만들고 관리할 수 있는 준비를 마쳤습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

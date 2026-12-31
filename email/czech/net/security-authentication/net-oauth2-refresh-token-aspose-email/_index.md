@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace přístupu k tokenu obnovení v .NET s Aspose.Email
 
 ## Zavedení
@@ -210,11 +205,3 @@ Zajistěte zachycení výjimek při provádění HTTP požadavků. V případě 
 
 ### Lze Aspose.Email použít pro odesílání i přijímání e-mailů?
 Ano! Podporuje širokou škálu protokolů včetně SMTP, IMAP a POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

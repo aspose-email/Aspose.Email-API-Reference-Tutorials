@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MBOX 파일에서 메시지 크기를 효율적으로 읽는 방법을 알아보세요. 단계별 가이드를 통해 이 기술을 익히고 이메일 관리 역량을 강화하세요."
-"title": "Aspose.Email for .NET을 사용하여 MBOX 메시지 크기 읽기&#58; Thunderbird 및 MBOX 작업을 위한 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MBOX 메시지 크기 읽기: Thunderbird 및 MBOX 작업을 위한 완벽한 가이드"
 "url": "/ko/net/thunderbird-mbox-operations/aspose-email-dotnet-read-mbox-message-sizes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MBOX 메시지 크기 읽기: 완전한 가이드
 
 ## 소개
@@ -163,11 +158,3 @@ A5: 광범위한 API를 통해 플랫폼 간 원활한 데이터 교환 및 이�
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 사용하여 .NET 애플리케이션을 한 단계 업그레이드하고 오늘부터 효율적으로 이메일을 처리해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

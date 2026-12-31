@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So analysieren Sie OST-Dateien und rufen Ordnernamen mit Aspose.Email für .NET ab
 
 ## Einführung
@@ -178,16 +173,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie OST-Dateien analysieren und Ordne
 Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren Sie sie noch heute aus!
 
 ## FAQ-Bereich
-1. **Was ist eine OST-Datei?**
-   - Eine OST-Datei (Offline Storage Table) speichert eine Kopie von Exchange-E-Mails lokal auf Ihrem Gerät.
-2. **Kann ich verschachtelte Ordner innerhalb einer OST-Datei verarbeiten?**
-   - Ja, die rekursive Methode `WalkFolders` verarbeitet verschachtelte Ordnerstrukturen effektiv.
-3. **Wie gehe ich effizient mit großen OST-Dateien um?**
-   - Verwenden Sie effiziente Analysetechniken und überwachen Sie die Ressourcennutzung, um die Leistung zu optimieren.
-4. **Ist für Aspose.Email eine Lizenz erforderlich?**
-   - Eine kostenlose Testversion oder eine zeitlich begrenzte Lizenz ist zunächst ausreichend. Für eine längere Nutzung sollten Sie jedoch über einen Kauf nachdenken.
-5. **Welche häufigen Probleme treten bei der Arbeit mit Aspose.Email auf?**
-   - Zu den häufigsten Problemen zählen Dateipfadfehler und Speicherlecks. Stellen Sie eine ordnungsgemäße Ausnahmebehandlung und Ressourcenverwaltung sicher.
+
+**Was ist eine OST-Datei?**  
+Eine OST-Datei (Offline Storage Table) speichert eine Kopie von Exchange-E-Mails lokal auf Ihrem Gerät.
+
+**Kann ich verschachtelte Ordner innerhalb einer OST-Datei verarbeiten?**  
+Ja, die rekursive Methode `WalkFolders` verarbeitet verschachtelte Ordnerstrukturen effektiv.
+
+**Wie gehe ich effizient mit großen OST-Dateien um?**  
+Verwenden Sie effiziente Analysetechniken und überwachen Sie die Ressourcennutzung, um die Leistung zu optimieren.
+
+**Ist für Aspose.Email eine Lizenz erforderlich?**  
+Eine kostenlose Testversion oder eine zeitlich begrenzte Lizenz ist zunächst ausreichend. Für eine längere Nutzung sollten Sie jedoch über einen Kauf nachdenken.
+
+**Welche häufigen Probleme treten bei der Arbeit mit Aspose.Email auf?**  
+Zu den häufigsten Problemen zählen Dateipfadfehler und Speicherlecks. Stellen Sie eine ordnungsgemäße Ausnahmebehandlung und Ressourcenverwaltung sicher.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -196,11 +196,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren S
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握電子郵件擷取：POP3 整合綜合指南
 
 ## 介紹
@@ -166,11 +161,3 @@ A5：Aspose.Email 也支援 IMAP 整合；請參閱其文檔 [Aspose Email IMAP 
 - **下載**：從取得最新版本的 Aspose.Email for .NET [發布頁面](https://releases.aspose.com/email/net/)
 - **購買**：購買許可證或取得免費試用 [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用**：透過此連結下載並測試 Aspose.Email for .NET： [免費試用](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

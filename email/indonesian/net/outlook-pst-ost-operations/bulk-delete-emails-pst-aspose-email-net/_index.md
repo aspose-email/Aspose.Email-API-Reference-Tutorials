@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menghapus email secara massal dari file PST Outlook secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Cara Menghapus Email Secara Massal dari File PST Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menghapus Email Secara Massal dari File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Penghapusan Massal Email dari File PST Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -136,16 +131,21 @@ Menerapkan penghapusan email massal menggunakan Aspose.Email untuk .NET dapat se
 Jelajahi lebih banyak fitur Aspose.Email, seperti konversi email atau fungsi pencarian lanjutan untuk lebih menyempurnakan solusi manajemen email Anda.
 
 ## Bagian FAQ
-1. **Bisakah saya menghapus email dari folder selain Kotak Masuk?**
-   - Ya, cukup ganti "Kotak Masuk" dengan nama folder yang valid di `GetSubFolder`.
-2. **Bagaimana cara menangani file PST berukuran besar secara efisien?**
-   - Memproses penghapusan dalam potongan yang lebih kecil dan memantau sumber daya sistem.
-3. **Apa yang terjadi pada email yang terhapus? Apakah bisa dipulihkan?**
-   - Email yang dihapus tidak dapat dipulihkan kecuali dicadangkan terlebih dahulu.
-4. **Apakah Aspose.Email kompatibel dengan semua versi .NET Framework?**
-   - Kompatibel dengan sebagian besar versi .NET Framework modern; periksa kompatibilitas untuk kasus penggunaan tertentu.
-5. **Bagaimana cara menangani kesalahan selama proses penghapusan?**
-   - Terapkan blok try-catch untuk mengelola pengecualian dan mencatat masalah yang ditemui.
+
+**Bisakah saya menghapus email dari folder selain Kotak Masuk?**  
+Ya, cukup ganti "Kotak Masuk" dengan nama folder yang valid di `GetSubFolder`.
+
+**Bagaimana cara menangani file PST berukuran besar secara efisien?**  
+Memproses penghapusan dalam potongan yang lebih kecil dan memantau sumber daya sistem.
+
+**Apa yang terjadi pada email yang terhapus? Apakah bisa dipulihkan?**  
+Email yang dihapus tidak dapat dipulihkan kecuali dicadangkan terlebih dahulu.
+
+**Apakah Aspose.Email kompatibel dengan semua versi .NET Framework?**  
+Kompatibel dengan sebagian besar versi .NET Framework modern; periksa kompatibilitas untuk kasus penggunaan tertentu.
+
+**Bagaimana cara menangani kesalahan selama proses penghapusan?**  
+Terapkan blok try-catch untuk mengelola pengecualian dan mencatat masalah yang ditemui.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Jelajahi lebih banyak fitur Aspose.Email, seperti konversi email atau fungsi pen
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

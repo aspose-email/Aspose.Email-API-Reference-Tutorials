@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda TNEF-bilagor - C#-metoden
-
 
 ## Introduktion till skydd av TNEF-anknytningar
 
@@ -103,11 +96,3 @@ Aspose släpper ofta uppdateringar och förbättringar av sina bibliotek. Det re
 ### Kan jag använda Aspose.Email i kommersiella projekt?
 
 Ja, du kan använda Aspose.Email i kommersiella projekt. Se dock till att granska Asposes licensvillkor för att säkerställa att de följer reglerna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

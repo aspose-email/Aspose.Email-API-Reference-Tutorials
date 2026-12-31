@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggunakan Aspose.Email .NET untuk Membaca dan Menyimpan Email Thunderbird dalam Format EML/MSG
 
 ## Perkenalan
@@ -165,20 +160,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur tambahan yang ditawa
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani file MBOX berukuran besar?**
-   - Pertimbangkan pemrosesan pesan dalam kelompok yang lebih kecil dan pastikan pembuangan sumber daya yang efisien untuk mengelola penggunaan memori.
+**Bagaimana cara menangani file MBOX berukuran besar?**  
+Pertimbangkan pemrosesan pesan dalam kelompok yang lebih kecil dan pastikan pembuangan sumber daya yang efisien untuk mengelola penggunaan memori.
 
-2. **Dapatkah saya menggunakan solusi ini untuk sistem email langsung?**
-   - Ya, tetapi pastikan kepatuhan terhadap peraturan keamanan dan privasi saat mengakses dan memanipulasi email secara terprogram.
+**Dapatkah saya menggunakan solusi ini untuk sistem email langsung?**  
+Ya, tetapi pastikan kepatuhan terhadap peraturan keamanan dan privasi saat mengakses dan memanipulasi email secara terprogram.
 
-3. **Bagaimana jika baris subjek saya mengandung karakter khusus?**
-   - Gunakan `Replace` metode untuk mengganti karakter apa pun yang mungkin tidak valid dalam nama file.
+**Bagaimana jika baris subjek saya mengandung karakter khusus?**  
+Gunakan `Replace` metode untuk mengganti karakter apa pun yang mungkin tidak valid dalam nama file.
 
-4. **Bagaimana cara mengatasi kesalahan saat membaca atau menyimpan pesan?**
-   - Periksa pengecualian yang dikeluarkan oleh metode Aspose.Email dan pastikan jalur Anda telah disiapkan dengan benar.
+**Bagaimana cara mengatasi kesalahan saat membaca atau menyimpan pesan?**  
+Periksa pengecualian yang dikeluarkan oleh metode Aspose.Email dan pastikan jalur Anda telah disiapkan dengan benar.
 
-5. **Apakah mungkin untuk memfilter email sebelum menyimpan?**
-   - Ya, terapkan kondisi dalam loop untuk memproses hanya email tertentu berdasarkan kriteria seperti pengirim atau tanggal.
+**Apakah mungkin untuk memfilter email sebelum menyimpan?**  
+Ya, terapkan kondisi dalam loop untuk memproses hanya email tertentu berdasarkan kriteria seperti pengirim atau tanggal.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -189,11 +184,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur tambahan yang ditawa
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah mengintegrasikan Aspose.Email untuk .NET ke dalam proyek Anda hari ini untuk meningkatkan alur kerja pemrosesan email Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

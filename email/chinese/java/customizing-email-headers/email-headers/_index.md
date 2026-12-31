@@ -14,12 +14,6 @@ url: /zh/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何读取标题并使用 Aspose.Email 创建电子邮件自定义标题
 
 ## 电子邮件标题简介
@@ -111,11 +105,3 @@ A: 在循环中使用 Aspose.Email 的 `MailMessage.load`，或利用其 `MailMe
 **最后更新:** 2026-04-02  
 **测试环境:** Aspose.Email for Java 24.11 (2024‑2026)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

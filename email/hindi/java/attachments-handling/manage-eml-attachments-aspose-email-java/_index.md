@@ -64,10 +64,6 @@ url: /hi/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML फ़ाइल जावा पार्स करें – Aspose.Email के साथ ईमेल अटैचमेंट निकालें
 
 ## परिचय
@@ -276,10 +272,3 @@ for (int index = 0; index < attachments.size(); index++) {
 - [Aspose.Email for Java के साथ EML फ़ाइल पढ़ें और प्रदर्शित करें](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Aspose.Email for Java के साथ EML को MSG में कनवर्ट करें – चरण‑दर‑चरण गाइड](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: EML में TNEF अटैचमेंट को संरक्षित रखें (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

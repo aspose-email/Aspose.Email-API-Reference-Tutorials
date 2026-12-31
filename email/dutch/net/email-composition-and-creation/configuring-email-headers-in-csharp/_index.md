@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailheaders configureren in C#
-
 
 E-mailcommunicatie is een integraal onderdeel geworden van moderne zakelijke en persoonlijke interacties. Hoewel de inhoud van een e-mail cruciaal is, zijn de bijbehorende headers net zo belangrijk. E-mailheaders bieden waardevolle informatie over het bericht, de afzender, de ontvanger en meer. Het configureren van e-mailheaders in C# met Aspose.Email voor .NET biedt een krachtige manier om de informatie in e-mailberichten aan te passen en te beheren. In dit artikel bespreken we hoe u stap voor stap e-mailheaders kunt configureren met behulp van de Aspose.Email voor .NET-bibliotheek.
 
@@ -141,11 +134,3 @@ Aspose.Email biedt validatiefuncties om ervoor te zorgen dat e-mailheaders corre
 ### Zijn e-mailheaders hoofdlettergevoelig?
 
 Ja, e-mailheaders zijn hoofdlettergevoelig. Het is echter een goede gewoonte om consistent hoofdlettergebruik te hanteren voor betere compatibiliteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

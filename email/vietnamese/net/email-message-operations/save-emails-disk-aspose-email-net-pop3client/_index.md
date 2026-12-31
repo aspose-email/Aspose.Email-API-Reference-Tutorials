@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu email vào đĩa mà không cần phân tích cú pháp bằng Aspose.Email .NET và Pop3Client
 
 ## Giới thiệu
@@ -144,16 +139,21 @@ Trong hướng dẫn này, bạn đã học cách lưu email trực tiếp vào 
 - Khám phá các tính năng khác do Aspose.Email cung cấp cho .NET, chẳng hạn như phân tích và xử lý email.
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích của việc lưu email mà không cần phân tích cú pháp là gì?**
-   - Nó bảo toàn toàn bộ cấu trúc và siêu dữ liệu của email.
-2. **Tôi có thể lưu nhiều email cùng lúc bằng phương pháp này không?**
-   - Có, bằng cách lặp lại qua số thứ tự tin nhắn.
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình lưu email như thế nào?**
-   - Triển khai khối try-catch để quản lý lỗi hiệu quả.
-4. **Nếu máy chủ POP của tôi yêu cầu phương thức xác thực khác thì sao?**
-   - Điều chỉnh `SecurityOptions` tài sản theo đó.
-5. **Có thể lưu email sang định dạng khác ngoài .eml không?**
-   - Trong khi hướng dẫn này tập trung vào việc lưu dưới dạng `.eml`Aspose.Email hỗ trợ nhiều định dạng email khác nhau để xuất và chuyển đổi.
+
+**Lợi ích của việc lưu email mà không cần phân tích cú pháp là gì?**  
+Nó bảo toàn toàn bộ cấu trúc và siêu dữ liệu của email.
+
+**Tôi có thể lưu nhiều email cùng lúc bằng phương pháp này không?**  
+Có, bằng cách lặp lại qua số thứ tự tin nhắn.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình lưu email như thế nào?**  
+Triển khai khối try-catch để quản lý lỗi hiệu quả.
+
+**Nếu máy chủ POP của tôi yêu cầu phương thức xác thực khác thì sao?**  
+Điều chỉnh `SecurityOptions` tài sản theo đó.
+
+**Có thể lưu email sang định dạng khác ngoài .eml không?**  
+Trong khi hướng dẫn này tập trung vào việc lưu dưới dạng `.eml`Aspose.Email hỗ trợ nhiều định dạng email khác nhau để xuất và chuyển đổi.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Trong hướng dẫn này, bạn đã học cách lưu email trực tiếp vào 
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

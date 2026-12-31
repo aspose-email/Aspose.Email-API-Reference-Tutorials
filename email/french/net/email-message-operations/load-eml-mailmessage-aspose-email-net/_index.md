@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chargement d'EML dans MailMessage avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -98,11 +93,4 @@ public class LoadEmailMessage
     {
         // Définissez le chemin d'accès à votre répertoire de documents
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

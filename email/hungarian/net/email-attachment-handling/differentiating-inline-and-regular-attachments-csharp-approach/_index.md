@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott és normál mellékletek megkülönböztetése - C# megközelítés
-
 
 ## Bevezetés a beágyazott és a normál mellékletek megkülönböztetésébe - C# megközelítés
 
@@ -115,11 +108,3 @@ Egy beágyazott melléklet tartalmához az Aspose.Email könyvtár által biztos
 ### Menthetek normál mellékleteket egy adott helyre a lemezen?
 
 Természetesen! A szokásos mellékleteket a lemezen egy adott helyre mentheti a használatával `Save` a mellékletobjektum metódusa és a kívánt fájlelérési út megadása.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Aspose.Email với EWSClient & Impersonation trong .NET để tích hợp Exchange Server
 
 ## Giới thiệu
@@ -172,20 +167,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao của t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện mạnh mẽ để làm việc với email, hỗ trợ nhiều giao thức khác nhau như EWS, IMAP, POP3.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện mạnh mẽ để làm việc với email, hỗ trợ nhiều giao thức khác nhau như EWS, IMAP, POP3.
 
-2. **Tôi có thể sử dụng giấy phép tạm thời cho các dự án dài hạn không?**
-   - Giấy phép tạm thời dùng để đánh giá. Đối với các dự án dài hạn, hãy cân nhắc mua giấy phép đầy đủ.
+**Tôi có thể sử dụng giấy phép tạm thời cho các dự án dài hạn không?**  
+Giấy phép tạm thời dùng để đánh giá. Đối với các dự án dài hạn, hãy cân nhắc mua giấy phép đầy đủ.
 
-3. **Aspose.Email có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều nền tảng .NET bao gồm .NET Core và .NET Framework.
+**Aspose.Email có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều nền tảng .NET bao gồm .NET Core và .NET Framework.
 
-4. **Làm thế nào để xử lý các ngoại lệ trong hoạt động Aspose.Email?**
-   - Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách hiệu quả.
+**Làm thế nào để xử lý các ngoại lệ trong hoạt động Aspose.Email?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách hiệu quả.
 
-5. **Tôi có thể tùy chỉnh nội dung email khi thêm tin nhắn không?**
-   - Có, bạn có thể chỉ định dòng chủ đề, nội dung chính và các thuộc tính khác bằng cách sử dụng `MailMessage`.
+**Tôi có thể tùy chỉnh nội dung email khi thêm tin nhắn không?**  
+Có, bạn có thể chỉ định dòng chủ đề, nội dung chính và các thuộc tính khác bằng cách sử dụng `MailMessage`.
 
 ## Tài nguyên
 
@@ -197,11 +192,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao của t
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu tận dụng Aspose.Email cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

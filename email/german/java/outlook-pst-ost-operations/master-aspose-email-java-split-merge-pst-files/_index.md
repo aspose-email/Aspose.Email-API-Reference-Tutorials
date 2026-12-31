@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java große Outlook-PST-Dateien effizient aufteilen und mehrere zusammenführen und so Ihren E-Mail-Verwaltungsprozess verbessern."
-"title": "Aspose.Email Java beherrschen&#58; PST-Dateien für die Outlook-Verwaltung aufteilen und zusammenführen"
+"title": "Aspose.Email Java beherrschen: PST-Dateien für die Outlook-Verwaltung aufteilen und zusammenführen"
 "url": "/de/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java meistern: PST-Dateien aufteilen und zusammenführen für effizientes E-Mail-Management
 
 ## Einführung
@@ -225,11 +220,3 @@ Entdecken Sie die erweiterten Funktionen von Aspose.Email und ziehen Sie die Int
 ## FAQ-Bereich
 **F1: Wie stelle ich sicher, dass die zusammengeführte PST-Datei nicht beschädigt ist?**
 A1: Validieren Sie die PST-Quelldateien immer vor dem Zusammenführen. Verwenden Sie die Validierungstools von Aspose.Email, um nach Fehlern oder Beschädigungen zu suchen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

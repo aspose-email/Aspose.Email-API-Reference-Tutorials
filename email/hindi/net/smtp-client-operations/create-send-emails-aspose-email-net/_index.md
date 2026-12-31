@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": ".NET के लिए Aspose.Email के साथ C# में ईमेल बनाना और भेजना सीखें, जिसमें SMTP क्लाइंट संचालन और डिलीवरी नोटिफिकेशन को संभालना शामिल है।"
-"title": ".NET के लिए Aspose.Email का उपयोग करके ईमेल कैसे बनाएं और भेजें&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": ".NET के लिए Aspose.Email का उपयोग करके ईमेल कैसे बनाएं और भेजें: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/smtp-client-operations/create-send-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ईमेल कैसे बनाएं और भेजें: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -186,11 +181,3 @@ A5: पर जाएँ [एस्पोज फोरम](https://forum.aspose.c
 - **खरीद लाइसेंस**पूर्ण सुविधाओं के लिए, यहां से लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: Aspose.Email का निःशुल्क परीक्षण या अस्थायी लाइसेंस के साथ परीक्षण करें [Aspose डाउनलोड](https://releases.aspose.com/email/net/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/), क्रमश।
 - **सहायता**: अधिक सहायता के लिए, यहां जाएं [Aspose समर्थन](https://support.aspose.com) पृष्ठ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

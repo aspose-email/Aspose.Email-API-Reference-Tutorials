@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して定期的なタスクを作成し保存する方法
 
 ## 導入
@@ -197,11 +192,3 @@ Aspose.Email for .NET を使用して、Outlook の定期的なタスクを作�
 - **サポートフォーラム**： [Aspose コミュニティ](https://forum.aspose.com/c/email/10)
 
 ぜひ自由にコードを試して、ご自身のニーズに合わせてカスタマイズしてください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

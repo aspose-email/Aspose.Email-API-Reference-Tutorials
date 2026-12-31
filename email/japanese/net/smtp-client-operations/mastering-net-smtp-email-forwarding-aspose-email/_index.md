@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email SmtpClient を使用して .NET でプログラム的にメールを転送する方法
 
 ## 導入
@@ -144,16 +139,21 @@ Aspose.Email for .NETを使用してSMTPメール転送を実装する方法を�
 メール自動化スキルを次のレベルに引き上げる準備はできていますか？今すぐこのソリューションをプロジェクトに導入してみてください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - SMTP 転送を含むさまざまな電子メール関連の操作を容易にする包括的なライブラリ。
-2. **Aspose.Email for .NET をセットアップするにはどうすればよいですか?**
-   - NuGet パッケージ マネージャー経由でインストールするか、セットアップ セクションで提供されている CLI コマンドを使用します。
-3. **メールを非同期に転送できますか?**
-   - はい、アプリケーションのパフォーマンスを向上させるために非同期メソッドの検討を検討してください。
-4. **SMTP 接続に失敗した場合はどうすればいいですか?**
-   - サーバーの詳細とネットワーク設定を確認し、ファイアウォールが接続をブロックしていないことを確認してください。
-5. **Aspose.Email で転送する場合、電子メールのサイズに制限はありますか?**
-   - SMTP サーバーのサイズ制限に注意してください。大きな電子メールは別の方法で処理する必要がある場合があります。
+
+**Aspose.Email for .NET とは何ですか?**  
+SMTP 転送を含むさまざまな電子メール関連の操作を容易にする包括的なライブラリ。
+
+**Aspose.Email for .NET をセットアップするにはどうすればよいですか?**  
+NuGet パッケージ マネージャー経由でインストールするか、セットアップ セクションで提供されている CLI コマンドを使用します。
+
+**メールを非同期に転送できますか?**  
+はい、アプリケーションのパフォーマンスを向上させるために非同期メソッドの検討を検討してください。
+
+**SMTP 接続に失敗した場合はどうすればいいですか?**  
+サーバーの詳細とネットワーク設定を確認し、ファイアウォールが接続をブロックしていないことを確認してください。
+
+**Aspose.Email で転送する場合、電子メールのサイズに制限はありますか?**  
+SMTP サーバーのサイズ制限に注意してください。大きな電子メールは別の方法で処理する必要がある場合があります。
 
 ## リソース
 - **ドキュメント:** [Aspose.Email for .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Aspose.Email for .NETを使用してSMTPメール転送を実装する方法を�
 - **無料トライアル:** [無料トライアルを開始](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

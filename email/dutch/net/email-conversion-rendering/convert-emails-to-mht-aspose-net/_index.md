@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mails kunt converteren naar MHT-bestanden met Aspose.Email voor .NET met aanpasbare instellingen, inclusief optionele uitsluiting van inline afbeeldingen."
-"title": "Converteer e-mails naar MHT-bestanden met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Converteer e-mails naar MHT-bestanden met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/email-conversion-rendering/convert-emails-to-mht-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails converteren naar MHT-bestanden met Aspose.Email .NET: een uitgebreide handleiding
 
 TUTORIAL CATEGORIE: E-mailconversie en rendering
@@ -205,11 +200,3 @@ A: Aanpassen `MhtFormatOptions` om indien nodig headers uit te sluiten.
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Experimenteer met deze functies en ontdek hoe ze je e-mailverwerking kunnen stroomlijnen. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment intégrer un e-mail en pièce jointe avec Aspose.Email pour .NET
 
 ## Introduction
@@ -147,16 +142,20 @@ Inspiré(e) ? Essayez dès aujourd'hui d'appliquer ces solutions à vos projets 
 
 ## Section FAQ
 
-1. **Puis-je intégrer plusieurs e-mails en tant que pièces jointes ?**
-   - Oui, vous pouvez en ajouter plusieurs `MapiMessage` objets en tant que pièces jointes à un seul message principal.
-2. **Aspose.Email pour .NET est-il compatible avec tous les formats de courrier électronique ?**
-   - Il prend en charge de nombreux formats de courrier électronique populaires, notamment MSG, EML et MHTML.
-3. **Comment gérer les problèmes de licence pendant le développement ?**
-   - Utilisez l'essai gratuit ou obtenez une licence temporaire auprès d'Aspose pour tester en profondeur.
-4. **Quels sont les pièges courants lors de l’intégration d’e-mails ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et une mauvaise élimination des objets après utilisation.
-5. **Cette fonctionnalité peut-elle être intégrée à d’autres systèmes ?**
-   - Oui, il peut s'intégrer aux systèmes CRM ou aux applications personnalisées pour une gestion améliorée des e-mails.
+**Puis-je intégrer plusieurs e-mails en tant que pièces jointes ?**  
+Oui, vous pouvez en ajouter plusieurs `MapiMessage` objets en tant que pièces jointes à un seul message principal.
+
+**Aspose.Email pour .NET est-il compatible avec tous les formats de courrier électronique ?**  
+Il prend en charge de nombreux formats de courrier électronique populaires, notamment MSG, EML et MHTML.
+
+**Comment gérer les problèmes de licence pendant le développement ?**  
+Utilisez l'essai gratuit ou obtenez une licence temporaire auprès d'Aspose pour tester en profondeur.
+
+**Quels sont les pièges courants lors de l’intégration d’e-mails ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et une mauvaise élimination des objets après utilisation.
+
+**Cette fonctionnalité peut-elle être intégrée à d’autres systèmes ?**  
+Oui, il peut s'intégrer aux systèmes CRM ou aux applications personnalisées pour une gestion améliorée des e-mails.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -167,11 +166,3 @@ Inspiré(e) ? Essayez dès aujourd'hui d'appliquer ces solutions à vos projets 
 Explorez ces ressources pour approfondir votre compréhension et tirer le meilleur parti de **Aspose.Email pour .NET**. Si vous avez d'autres questions, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide.
 
 En suivant ce guide complet, vous serez parfaitement équipé pour implémenter efficacement des fonctionnalités d'intégration d'e-mails dans vos applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

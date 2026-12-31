@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie obiektów osadzonych z wiadomości e-mail za pomocą języka C#
-
 
 ## Wprowadzenie do obiektów osadzonych w wiadomościach e-mail
 
@@ -121,11 +114,3 @@ Tak, możesz manipulować wyodrębnionymi osadzonymi obiektami przed ich zapisan
 ### Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Email dla .NET?
 
 Więcej przykładów kodu i samouczków znajdziesz w [Odniesienie do API](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

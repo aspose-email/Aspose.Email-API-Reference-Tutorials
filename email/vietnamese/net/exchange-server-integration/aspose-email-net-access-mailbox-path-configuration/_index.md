@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập & Cấu hình Đường dẫn Hộp thư với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -144,16 +139,21 @@ Bây giờ bạn đã biết cách truy cập hộp thư khác bằng EWS và c�
 **Kêu gọi hành động:** Hãy thử triển khai các giải pháp này vào dự án .NET tiếp theo của bạn và xem chúng có thể nâng cao khả năng của ứng dụng như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý email hỗ trợ nhiều giao thức khác nhau bao gồm cả EWS.
-2. **Tôi có thể truy cập hộp thư khác ngoài hộp thư của tôi không?**
-   - Có, bằng cách sử dụng `EWSClient` có giấy tờ và quyền hạn phù hợp.
-3. **Tôi phải xử lý những môi trường khác nhau với đường dẫn tệp như thế nào?**
-   - Sử dụng trình giữ chỗ trong mã của bạn cho các thư mục để dễ dàng chuyển đổi giữa các môi trường.
-4. **Có giới hạn nào khi truy cập hộp thư của người dùng khác không?**
-   - Quyền truy cập tùy thuộc vào cấu hình máy chủ Exchange và cài đặt quyền.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện toàn diện để quản lý email hỗ trợ nhiều giao thức khác nhau bao gồm cả EWS.
+
+**Tôi có thể truy cập hộp thư khác ngoài hộp thư của tôi không?**  
+Có, bằng cách sử dụng `EWSClient` có giấy tờ và quyền hạn phù hợp.
+
+**Tôi phải xử lý những môi trường khác nhau với đường dẫn tệp như thế nào?**  
+Sử dụng trình giữ chỗ trong mã của bạn cho các thư mục để dễ dàng chuyển đổi giữa các môi trường.
+
+**Có giới hạn nào khi truy cập hộp thư của người dùng khác không?**  
+Quyền truy cập tùy thuộc vào cấu hình máy chủ Exchange và cài đặt quyền.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Bây giờ bạn đã biết cách truy cập hộp thư khác bằng EWS và c�
 - **Diễn đàn hỗ trợ:** [Cộng đồng Aspose](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và triển khai Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

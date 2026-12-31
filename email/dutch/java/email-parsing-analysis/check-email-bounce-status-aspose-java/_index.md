@@ -69,15 +69,6 @@ url: /nl/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Hoe controleer je bounce‑status met Aspose.Email voor Java
 
 ## Introductie
@@ -164,22 +155,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Stapsgewijs:**
 1. **Importeer vereiste klassen** – breng de benodigde Aspose.Email‑namespaces in scope.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Laad een e‑mailberichtbestand** – specificeer het bestandspad en roep `MailMessage.load()` aan.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Controleer bounce‑status** – roep `mailMessage.checkBounced()` aan; als het resultaat niet `null` is, is de e‑mail teruggekaatst.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Toegang tot bounce‑eigenschappen** – lees `isBounced`, `action` en `recipient` uit het geretourneerde object.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -289,17 +280,8 @@ Klaar om te implementeren? Begin met de Maven‑dependency, laad een voorbeeld�
 **Getest met:** Aspose.Email for Java 24.12  
 **Auteur:** Aspose  
 
-
-
 ## Gerelateerde tutorials
 
 - [Hoe e‑mailberichten laden met Aspose.Email voor Java: Stapsgewijze handleiding](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [E‑mailparsing‑ en analyse‑tutorials voor Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP‑configuratie: Beveiligde configuratie‑ en gebruiksgids voor ontwikkelaars](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

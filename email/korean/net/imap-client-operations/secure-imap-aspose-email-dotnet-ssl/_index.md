@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET에서 SSL을 사용하여 IMAP 서버에 안전하게 연결하는 방법을 알아보세요. 이 단계별 가이드를 따라 애플리케이션의 이메일 보안을 강화하세요."
-"title": "Aspose.Email for .NET을 사용한 보안 IMAP 연결&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용한 보안 IMAP 연결: 종합 가이드"
 "url": "/ko/net/imap-client-operations/secure-imap-aspose-email-dotnet-ssl/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 보안 IMAP 연결: 종합 가이드
 
 ## 소개
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원하다](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 IMAP 클라이언트를 구성하는 방법을 알아보세요. 이 포괄적인 가이드에서는 설정, 구성 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 IMAP 클라이언트를 구성하는 방법&#58; 완전한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 IMAP 클라이언트를 구성하는 방법: 완전한 가이드"
 "url": "/ko/net/imap-client-operations/configure-imap-client-with-http-proxy-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 IMAP 클라이언트를 구성하는 방법: 완전한 가이드
 
 ## 소개
@@ -133,16 +128,21 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 이 지식을 적용할 준비가 되셨나요? 이 솔루션을 프로젝트에 구현하고 원활한 이메일 관리를 경험해 보세요!
 
 ## FAQ 섹션
-1. **HTTP 프록시란 무엇이고, IMAP 액세스에 왜 필요한가요?**
-   - HTTP 프록시는 클라이언트와 서버 사이의 중개자 역할을 하여 추가적인 보안과 네트워크 제어를 제공합니다.
-2. **Aspose.Email은 IMAP 외에 다른 이메일 프로토콜을 처리할 수 있나요?**
-   - 네, POP3, SMTP 등을 지원하여 다양한 이메일 관리 솔루션이 가능합니다.
-3. **구성된 프록시로 인한 연결 문제는 어떻게 해결합니까?**
-   - 프록시 설정이 네트워크 관리자가 제공한 설정과 일치하는지 확인하고 방화벽 제한이 없는지 확인하세요.
-4. **내 애플리케이션이 메모리를 너무 많이 사용하는 경우 어떻게 해야 합니까?**
-   - 특히 대용량 사서함을 처리할 때 리소스 사용을 검토하고, 리소스를 효율적으로 처리하기 위해 코드를 최적화합니다.
-5. **Aspose.Email for .NET에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [공식 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**HTTP 프록시란 무엇이고, IMAP 액세스에 왜 필요한가요?**  
+HTTP 프록시는 클라이언트와 서버 사이의 중개자 역할을 하여 추가적인 보안과 네트워크 제어를 제공합니다.
+
+**Aspose.Email은 IMAP 외에 다른 이메일 프로토콜을 처리할 수 있나요?**  
+네, POP3, SMTP 등을 지원하여 다양한 이메일 관리 솔루션이 가능합니다.
+
+**구성된 프록시로 인한 연결 문제는 어떻게 해결합니까?**  
+프록시 설정이 네트워크 관리자가 제공한 설정과 일치하는지 확인하고 방화벽 제한이 없는지 확인하세요.
+
+**내 애플리케이션이 메모리를 너무 많이 사용하는 경우 어떻게 해야 합니까?**  
+특히 대용량 사서함을 처리할 때 리소스 사용을 검토하고, 리소스를 효율적으로 처리하기 위해 코드를 최적화합니다.
+
+**Aspose.Email for .NET에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 활용하여 워크플로를 간소화하고 보안을 강화하고, 자신감 있게 이메일 프로젝트에 착수하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

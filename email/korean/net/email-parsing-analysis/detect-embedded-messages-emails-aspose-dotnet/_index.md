@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일에 포함된 메시지를 감지하는 방법
 
 ## 소개
@@ -148,16 +143,20 @@ foreach (var attachment in mailMsg.Attachments)
 
 ## FAQ 섹션
 
-1. **이전 버전의 .NET Framework에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, 하지만 지원되는 프레임워크에 대한 Aspose 문서를 확인하여 호환성을 확인하세요.
-2. **이메일에 포함된 여러 개의 내장 메시지를 어떻게 처리합니까?**
-   - 첨부 파일 컬렉션을 반복하고 각 첨부 파일에 감지 논리를 적용합니다.
-3. **Aspose.Email로 처리할 수 있는 이메일 수에 제한이 있나요?**
-   - 아니요. 하지만 성능은 시스템 리소스와 이메일의 복잡성에 따라 달라질 수 있습니다.
-4. **내장된 메시지 검사에서 False가 반환되었지만 이메일이 중첩되어 있다고 의심되는 경우 어떻게 해야 합니까?**
-   - 첨부 파일의 콘텐츠 유형이 내장된 메시지에 대한 예상 표준과 일치하는지 확인하세요.
-5. **Aspose.Email을 사용하여 메시지 감지 외에도 첨부 파일을 관리할 수 있나요?**
-   - 물론입니다! Aspose.Email은 다양한 첨부 파일 유형과 이메일 기능을 처리할 수 있는 광범위한 기능을 제공합니다.
+**이전 버전의 .NET Framework에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 하지만 지원되는 프레임워크에 대한 Aspose 문서를 확인하여 호환성을 확인하세요.
+
+**이메일에 포함된 여러 개의 내장 메시지를 어떻게 처리합니까?**  
+첨부 파일 컬렉션을 반복하고 각 첨부 파일에 감지 논리를 적용합니다.
+
+**Aspose.Email로 처리할 수 있는 이메일 수에 제한이 있나요?**  
+아니요. 하지만 성능은 시스템 리소스와 이메일의 복잡성에 따라 달라질 수 있습니다.
+
+**내장된 메시지 검사에서 False가 반환되었지만 이메일이 중첩되어 있다고 의심되는 경우 어떻게 해야 합니까?**  
+첨부 파일의 콘텐츠 유형이 내장된 메시지에 대한 예상 표준과 일치하는지 확인하세요.
+
+**Aspose.Email을 사용하여 메시지 감지 외에도 첨부 파일을 관리할 수 있나요?**  
+물론입니다! Aspose.Email은 다양한 첨부 파일 유형과 이메일 기능을 처리할 수 있는 광범위한 기능을 제공합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ foreach (var attachment in mailMsg.Attachments)
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [여기서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [포럼을 방문하세요](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF mellékletek hozzáadása e-mailekhez az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -124,16 +119,20 @@ Tudjon meg többet az Aspose.Emailről a következő linken: [átfogó dokument�
 
 ## GYIK szekció
 
-1. **Használhatom ezt a könyvtárat más e-mail formátumokhoz?**
-   - Igen, az Aspose.Email támogatja az olyan formátumokat, mint az MSG, MHT stb.
-2. **Milyen gyakori problémák merülnek fel mellékletekkel rendelkező e-mailek mentésekor?**
-   - A hozzáférési hibák elkerülése érdekében győződjön meg arról, hogy a fájlelérési utak és az engedélyek helyesek.
-3. **Hogyan kezelhetem hatékonyan a nagyméretű mellékleteket?**
-   - A mellékletek közvetlen streamelése memória megtakarítása érdekében a teljes memóriába való betöltés helyett.
-4. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - Számos .NET keretrendszert támogat; ellenőrizze a legújabb kompatibilitási információkat a weboldalukon. [kiadási oldal](https://releases.aspose.com/email/net/).
-5. **Mit tegyek, ha a TNEF mellékleteim nem őrződnek meg?**
-   - Ellenőrizze kétszer a `EmlSaveOptions` konfigurációt, hogy biztosan beállította `FileCompatibilityMode` helyesen.
+**Használhatom ezt a könyvtárat más e-mail formátumokhoz?**  
+Igen, az Aspose.Email támogatja az olyan formátumokat, mint az MSG, MHT stb.
+
+**Milyen gyakori problémák merülnek fel mellékletekkel rendelkező e-mailek mentésekor?**  
+A hozzáférési hibák elkerülése érdekében győződjön meg arról, hogy a fájlelérési utak és az engedélyek helyesek.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű mellékleteket?**  
+A mellékletek közvetlen streamelése memória megtakarítása érdekében a teljes memóriába való betöltés helyett.
+
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Számos .NET keretrendszert támogat; ellenőrizze a legújabb kompatibilitási információkat a weboldalukon. [kiadási oldal](https://releases.aspose.com/email/net/).
+
+**Mit tegyek, ha a TNEF mellékleteim nem őrződnek meg?**  
+Ellenőrizze kétszer a `EmlSaveOptions` konfigurációt, hogy biztosan beállította `FileCompatibilityMode` helyesen.
 
 ## Erőforrás
 
@@ -144,11 +143,3 @@ További kutatáshoz érdemes lehet ezeket a forrásokat is figyelembe venni:
 - [Ingyenes próbaverzió és ideiglenes licencek](https://releases.aspose.com/email/net/)
 
 Lépj kapcsolatba a közösséggel, vagy kérj támogatást a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/email/10) Bármilyen kérdés esetén. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Java'da IMAP İstemci Başlatma ve Yapılandırmasında Uzmanlaşma
 
 ## giriiş
@@ -63,11 +58,4 @@ Bir tane oluştur `ImapClient` E-posta sunucunuzun ayrıntılarını ve kimlik b
 ```java
 // IMAP sunucusuna bağlantı kurun
 ImapClient client = new ImapClient("server.domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

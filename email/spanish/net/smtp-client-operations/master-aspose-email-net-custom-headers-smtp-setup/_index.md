@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a agregar encabezados de correo electrónico personalizados y a configurar un cliente SMTP usando Aspose.Email para .NET con esta guía completa."
-"title": "Domine Aspose.Email .NET&#58; agregue encabezados personalizados y configure el cliente SMTP"
+"title": "Domine Aspose.Email .NET: agregue encabezados personalizados y configure el cliente SMTP"
 "url": "/es/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email .NET: Una guía completa para encabezados de correo electrónico personalizados y configuración SMTP
 
 ## Introducción
@@ -185,11 +180,3 @@ A: Utilice bloques try-catch alrededor del método de envío de su cliente SMTP 
 - **Prueba gratuita**: [Comience con una licencia gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Solicitar acceso temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

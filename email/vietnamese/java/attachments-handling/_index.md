@@ -84,10 +84,6 @@ title: Cách trích xuất tệp đính kèm email bằng Java sử dụng Aspos
   đầy đủ
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tệp đính kèm email bằng Java với Aspose.Email – hướng dẫn đầy đủ
 
 Trong hướng dẫn này, bạn sẽ học **extract email attachments java** từ đầu đến cuối bằng cách sử dụng Aspose.Email cho Java. Dù bạn đang xây dựng dịch vụ xử lý thư, lưu trữ dữ liệu Outlook, hoặc cần lấy các tệp từ các tin nhắn MSG, EML hoặc PST, các bước dưới đây sẽ chỉ cho bạn cách thực hiện nhanh chóng, đáng tin cậy và với mức tiêu thụ bộ nhớ tối thiểu.
@@ -171,46 +167,39 @@ Khi bạn sử dụng `Attachment.save()`, thư viện tự động xử lý vi�
 
 ## Tài nguyên bổ sung
 
-- [Tài liệu Aspose.Email cho Java]({{< relref "/java/" >}})
-- [Tham chiếu API Aspose.Email cho Java]({{< relref "/java/" >}})
-- [Tải xuống Aspose.Email cho Java]({{< relref "/java/" >}})
+- [Tài liệu Aspose.Email cho Java](../)
+- [Tham chiếu API Aspose.Email cho Java](../)
+- [Tải xuống Aspose.Email cho Java](../)
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 ### Các hướng dẫn có sẵn
 
-- [Aspose.Email cho Java: Phân tích và Quản lý Tệp Đính Kèm MSG một cách Hiệu Quả]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
-- [Aspose.Email cho Java: Cách Phân Tích và Lưu Tệp Đính Kèm Email một cách Hiệu Quả]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
-- [Trích xuất Tệp Đính Kèm Email từ Tệp PST bằng Aspose.Email cho Java: Hướng Dẫn Từng Bước]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
-- [Trích xuất Tệp Đính Kèm Inline từ Tệp MSG bằng Aspose.Email trong Java]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
-- [Cách Tạo và Gửi Email có Đính Kèm bằng Aspose.Email cho Java]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
-- [Cách Tải và Kiểm Tra Tệp Đính Kèm Email bằng Aspose.Email cho Java: Hướng Dẫn cho Nhà Phát Triển]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
-- [Cách Quản Lý Tệp Đính Kèm EML bằng Aspose.Email cho Java: Hướng Dẫn Đầy Đủ]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Cách Lấy Mô Tả Nội Dung Tệp Đính Kèm Email bằng Aspose.Email cho Java]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
-- [Chèn & Thay Thế Tệp Đính Kèm MSG bằng Aspose.Email Java: Hướng Dẫn Toàn Diện]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
-- [Làm Chủ Aspose.Email Java: Xử Lý Tệp Đính Kèm TNEF và Các Kỹ Thuật Chuyển Đổi]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
-- [Làm Chủ Xử Lý Tệp EML với Tệp Đính Kèm TNEF bằng Aspose.Email cho Java]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
-- [Bảo Vệ Tệp Đính Kèm TNEF trong Tệp EML bằng Aspose.Email cho Java: Hướng Dẫn Toàn Diện]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
+- [Aspose.Email cho Java: Phân tích và Quản lý Tệp Đính Kèm MSG một cách Hiệu Quả](aspose-email-java-master-msg-attachments-parsing/)
+- [Aspose.Email cho Java: Cách Phân Tích và Lưu Tệp Đính Kèm Email một cách Hiệu Quả](aspose-email-java-parse-save-attachments/)
+- [Trích xuất Tệp Đính Kèm Email từ Tệp PST bằng Aspose.Email cho Java: Hướng Dẫn Từng Bước](extract-email-attachments-pst-aspose-java/)
+- [Trích xuất Tệp Đính Kèm Inline từ Tệp MSG bằng Aspose.Email trong Java](extract-inline-attachments-msg-files-java-aspose-email/)
+- [Cách Tạo và Gửi Email có Đính Kèm bằng Aspose.Email cho Java](build-send-emails-attachments-aspose-email-java/)
+- [Cách Tải và Kiểm Tra Tệp Đính Kèm Email bằng Aspose.Email cho Java: Hướng Dẫn cho Nhà Phát Triển](aspose-email-java-load-inspect-attachments/)
+- [Cách Quản Lý Tệp Đính Kèm EML bằng Aspose.Email cho Java: Hướng Dẫn Đầy Đủ](manage-eml-attachments-aspose-email-java/)
+- [Cách Lấy Mô Tả Nội Dung Tệp Đính Kèm Email bằng Aspose.Email cho Java](retrieve-email-attachment-content-descriptions-aspose-email-java/)
+- [Chèn & Thay Thế Tệp Đính Kèm MSG bằng Aspose.Email Java: Hướng Dẫn Toàn Diện](mastering-attachment-manipulation-aspose-email-java/)
+- [Làm Chủ Aspose.Email Java: Xử Lý Tệp Đính Kèm TNEF và Các Kỹ Thuật Chuyển Đổi](aspose-email-java-tnef-attachments-guide/)
+- [Làm Chủ Xử Lý Tệp EML với Tệp Đính Kèm TNEF bằng Aspose.Email cho Java](aspose-email-java-eml-tnef-handling/)
+- [Bảo Vệ Tệp Đính Kèm TNEF trong Tệp EML bằng Aspose.Email cho Java: Hướng Dẫn Toàn Diện](preserve-tnef-attachments-eml-aspose-email-java/)
 
 ### Các hướng dẫn liên quan
 
-- [Cách Tải và Lưu Tệp EML trong Java với Aspose.Email: Hướng Dẫn Đầy Đủ]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
-- [Cách Trích xuất Tệp Đính Kèm Email từ Tệp EML bằng Aspose.Email cho Java - Hướng Dẫn Đầy Đủ]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Trích xuất Tệp Đính Kèm Email Java - Sử dụng Aspose.Email cho Tệp PST – Hướng Dẫn Từng Bước]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [Cách Tải và Lưu Tệp EML trong Java với Aspose.Email: Hướng Dẫn Đầy Đủ](../email-message-operations/load-save-eml-aspose-email-java/)
+- [Cách Trích xuất Tệp Đính Kèm Email từ Tệp EML bằng Aspose.Email cho Java - Hướng Dẫn Đầy Đủ](manage-eml-attachments-aspose-email-java/)
+- [Trích xuất Tệp Đính Kèm Email Java - Sử dụng Aspose.Email cho Tệp PST – Hướng Dẫn Từng Bước](extract-email-attachments-pst-aspose-java/)
 
 ---
 
 **Cập nhật lần cuối:** 2026-12-17  
 **Kiểm tra với:** Aspose.Email for Java 24.9  
 **Tác giả:** Aspose
-
-
-
-
-
-
-
 
 ```java
 // Example: Extract attachments from a PST file
@@ -223,10 +212,3 @@ for (MessageInfo msgInfo : inbox.getContents()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

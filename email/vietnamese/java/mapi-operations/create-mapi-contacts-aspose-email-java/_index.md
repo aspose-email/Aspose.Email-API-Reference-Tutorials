@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tạo và quản lý danh bạ MAPI hiệu quả với Aspose.Email for Java. Hướng dẫn này bao gồm mọi thứ từ việc tạo danh bạ cơ bản đến quản lý chi tiết, bao gồm cả việc thêm thông tin chuyên nghiệp."
-"title": "Tạo danh bạ MAPI trong Java bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Tạo danh bạ MAPI trong Java bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/java/mapi-operations/create-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo danh bạ MAPI trong Java bằng Aspose.Email: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **Hệ thống CRM:** Tự động tạo liên hệ trong phần mềm quản lý quan hệ khách hàng.
 2. **Khách hàng Email:** Nâng cao chất lượng ứng dụng email bằng cách tích hợp các tính năng quản lý liên hệ mạnh mẽ.
 3. **Đồng bộ hóa sổ địa chỉ:** Sử dụng chức năng này để đồng bộ hóa danh bạ trên nhiều nền tảng và thiết bị khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

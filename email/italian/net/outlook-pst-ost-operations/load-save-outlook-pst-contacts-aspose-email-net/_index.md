@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente i contatti di Outlook PST utilizzando Aspose.Email per .NET. Questa guida illustra come caricare, estrarre e salvare i dati dei contatti in formato vCard."
-"title": "Come caricare e salvare i contatti PST di Outlook utilizzando Aspose.Email per .NET&#58; una guida passo passo"
+"title": "Come caricare e salvare i contatti PST di Outlook utilizzando Aspose.Email per .NET: una guida passo passo"
 "url": "/it/net/outlook-pst-ost-operations/load-save-outlook-pst-contacts-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare e salvare i contatti PST di Outlook utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -168,20 +163,20 @@ Pronti a mettere in pratica le vostre nuove competenze? Sperimentate con diversi
 
 ## Sezione FAQ
 
-1. **Posso caricare file PST dall'archiviazione cloud?**
-   - Sì, saranno necessari ulteriori passaggi per scaricare il file localmente prima di caricarlo.
+**Posso caricare file PST dall'archiviazione cloud?**  
+Sì, saranno necessari ulteriori passaggi per scaricare il file localmente prima di caricarlo.
 
-2. **Cosa succede se il mio file PST è crittografato?**
-   - Assicurati di aver impostato la password corretta quando accedi al file PST tramite Aspose.Email.
+**Cosa succede se il mio file PST è crittografato?**  
+Assicurati di aver impostato la password corretta quando accedi al file PST tramite Aspose.Email.
 
-3. **Come posso gestire file PST di grandi dimensioni senza esaurire la memoria?**
-   - Si consiglia di elaborare i contatti in lotti più piccoli e di smaltire tempestivamente gli oggetti.
+**Come posso gestire file PST di grandi dimensioni senza esaurire la memoria?**  
+Si consiglia di elaborare i contatti in lotti più piccoli e di smaltire tempestivamente gli oggetti.
 
-4. **Questo metodo può essere utilizzato con le versioni precedenti di Outlook?**
-   - Sì, a patto che il formato PST sia supportato da tali versioni.
+**Questo metodo può essere utilizzato con le versioni precedenti di Outlook?**  
+Sì, a patto che il formato PST sia supportato da tali versioni.
 
-5. **Quali sono gli errori più comuni che potrei riscontrare?**
-   - Cartelle mancanti o percorsi di file errati possono dare origine a eccezioni; assicurati che le strutture delle directory siano accurate.
+**Quali sono gli errori più comuni che potrei riscontrare?**  
+Cartelle mancanti o percorsi di file errati possono dare origine a eccezioni; assicurati che le strutture delle directory siano accurate.
 
 ## Risorse
 
@@ -193,11 +188,3 @@ Pronti a mettere in pratica le vostre nuove competenze? Sperimentate con diversi
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Questo tutorial è la tua guida per una gestione efficiente dei contatti email con Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación de tareas MAPI recurrentes anuales con Aspose.Email para .NET
 
 ## Introducción
@@ -127,21 +122,18 @@ Ya aprendió a crear y guardar tareas MAPI con periodicidad anual usando Aspose.
 - Explore más funcionalidades proporcionadas por Aspose.Email para .NET en la gestión de tareas y más allá.
 **Llamada a la acción**¡Pruebe implementar esta solución en su próximo proyecto para simplificar la programación de tareas!
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una potente biblioteca que permite la manipulación de mensajes de correo electrónico, calendarios y tareas dentro de aplicaciones .NET.
-2. **¿Cómo manejo los problemas de licencia con Aspose.Email?**
-   - Comience con una prueba gratuita o adquiera una licencia temporal para obtener una funcionalidad completa durante las fases de prueba.
-3. **¿Puedo usar esto en entornos que no sean Windows?**
-   - Sí, Aspose.Email es multiplataforma y funciona tanto en Linux como en Windows.
-4. **¿Qué pasa si mi patrón de recurrencia no se aplica como se esperaba?**
-   - Vuelve a comprobar tu `DayOfMonth` y `MonthOfYear` configuraciones para garantizar que coincidan con su programación prevista.
-5. **¿Dónde puedo encontrar más recursos sobre MapiTasks?**
-   - Visita el [Documentación de Aspose.Email](https://reference.aspose.com/email/net/) para guías completas y referencias API.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**¿Qué es Aspose.Email para .NET?**  
+Una potente biblioteca que permite la manipulación de mensajes de correo electrónico, calendarios y tareas dentro de aplicaciones .NET.
 
-{{< /blocks/products/pf/main-container >}}
+**¿Cómo manejo los problemas de licencia con Aspose.Email?**  
+Comience con una prueba gratuita o adquiera una licencia temporal para obtener una funcionalidad completa durante las fases de prueba.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**¿Puedo usar esto en entornos que no sean Windows?**  
+Sí, Aspose.Email es multiplataforma y funciona tanto en Linux como en Windows.
 
-{{< blocks/products/products-backtop-button >}}
+**¿Qué pasa si mi patrón de recurrencia no se aplica como se esperaba?**  
+Vuelve a comprobar tu `DayOfMonth` y `MonthOfYear` configuraciones para garantizar que coincidan con su programación prevista.
+
+**¿Dónde puedo encontrar más recursos sobre MapiTasks?**  
+Visita el [Documentación de Aspose.Email](https://reference.aspose.com/email/net/) para guías completas y referencias API.

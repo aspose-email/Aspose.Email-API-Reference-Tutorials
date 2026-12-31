@@ -16,12 +16,6 @@ url: /cs/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst hlavičku a vytvářet vlastní e‑mailové hlavičky s Aspose.Email
 
 ## Úvod do e‑mailových hlaviček
@@ -113,11 +107,3 @@ A: Použijte `MailMessage.load` z Aspose.Email v cyklu nebo využijte `MailMessa
 **Poslední aktualizace:** 2026-04-02  
 **Otestováno s:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

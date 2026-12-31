@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как освоить автоматизацию электронной почты с помощью Aspose.Email для Java. Это всеобъемлющее руководство охватывает настройку, создание писем, настройку параметров SMTP и эффективную отправку писем."
-"title": "Освойте автоматизацию электронной почты с помощью Aspose.Email для Java&#58; Полное руководство по клиенту SMTP"
+"title": "Освойте автоматизацию электронной почты с помощью Aspose.Email для Java: Полное руководство по клиенту SMTP"
 "url": "/ru/java/smtp-client-operations/aspose-email-java-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты с помощью Aspose.Email для Java: подробное руководство по отправке электронных писем
 
 ## Введение
@@ -187,11 +182,3 @@ try {
 
 ## Заключение
 Теперь вы освоили основы отправки писем с помощью Aspose.Email для Java. С этими знаниями вы можете автоматизировать различные задачи, которые включают в себя общение по электронной почте в ваших приложениях. Экспериментируйте дальше, исследуя расширенные функции, такие как вложения или интеграция с другими службами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

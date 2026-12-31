@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapsat více událostí do souboru ICS pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -151,11 +146,3 @@ Zvažte prozkoumání pokročilejších funkcí Aspose.Email nebo integraci dal�
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/email/10)
 
 S tímto komplexním průvodcem jste dobře připraveni začít využívat Aspose.Email pro .NET ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

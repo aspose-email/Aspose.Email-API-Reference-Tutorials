@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan permintaan rapat dengan Aspose.Email untuk .NET dan EWS. Sederhanakan penjadwalan, tentukan pola pengulangan, dan optimalkan kinerja."
-"title": "Kirim Permintaan Rapat EWS Menggunakan Aspose.Email .NET&#58; Panduan Lengkap untuk Integrasi Exchange Server"
+"title": "Kirim Permintaan Rapat EWS Menggunakan Aspose.Email .NET: Panduan Lengkap untuk Integrasi Exchange Server"
 "url": "/id/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kirim Permintaan Rapat EWS Menggunakan Aspose.Email .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -74,11 +69,4 @@ Membuat dan mengirim permintaan rapat melalui EWS melibatkan pembuatan janji tem
 Mulailah dengan mengatur janji temu Anda:
 ```csharp
 // Inisialisasi klien EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa informací o poštovní schránce EWS pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -151,11 +146,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Email, zvažte ponoření se do dal�
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu budete dobře vybaveni k efektivnímu využití síly Aspose.Email pro Javu k efektivní správě a automatizaci vašich e-mailových pracovních postupů. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

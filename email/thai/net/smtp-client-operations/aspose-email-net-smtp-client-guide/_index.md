@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้างและส่งอีเมลโดยใช้ Aspose.Email .NET: คู่มือไคลเอนต์ SMTP ที่ครอบคลุม
 
 ในโลกดิจิทัลทุกวันนี้ การสื่อสารทางอีเมลแบบอัตโนมัติถือเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา การจัดการอีเมลอย่างมีประสิทธิภาพสามารถประหยัดเวลาและเพิ่มผลผลิตได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างและส่งอีเมลโดยใช้ความสามารถอันทรงพลังของ Aspose.Email .NET พร้อมการตั้งค่าไคลเอนต์ SMTP
@@ -165,11 +160,3 @@ catch (Exception ex)
 - **ฟอรั่มสนับสนุน**- [Aspose.การสนับสนุนอีเมล](https://forum.aspose.com/c/email/10)
 
 ทดลองใช้ Aspose.Email สำหรับ .NET วันนี้ และปรับปรุงกระบวนการสื่อสารทางอีเมลของคุณให้มีประสิทธิภาพ สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

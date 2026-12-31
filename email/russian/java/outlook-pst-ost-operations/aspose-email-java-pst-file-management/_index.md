@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как управлять файлами Outlook PST с помощью Aspose.Email для Java. Это руководство охватывает доступ, навигацию, извлечение данных и оптимизацию производительности в ваших приложениях Java."
-"title": "Aspose.Email Java&#58; Полное руководство по управлению и работе с файлами PST"
+"title": "Aspose.Email Java: Полное руководство по управлению и работе с файлами PST"
 "url": "/ru/java/outlook-pst-ost-operations/aspose-email-java-pst-file-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email Java для операций Outlook PST и OST
 
 В сегодняшнюю цифровую эпоху эффективное управление электронной почтой имеет решающее значение как для личных, так и для профессиональных задач. Если вы работаете с файлами Outlook PST в своих приложениях Java, это всеобъемлющее руководство проведет вас через доступ, навигацию и извлечение данных из этих файлов с помощью мощной библиотеки Aspose.Email. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете, следуйте каждому шагу, чтобы эффективно обрабатывать файлы PST.
@@ -118,11 +113,3 @@ A: Конечно! Библиотека предоставляет методы 
 - **Бесплатная пробная версия**: [Начните с бесплатной версии](https://releases.aspose.com/email/java/)
 
 Следуя этому руководству, вы будете на пути к освоению управления электронной почтой в приложениях Java с использованием Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

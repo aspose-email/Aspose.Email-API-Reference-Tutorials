@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách triển khai lời nhắc cuộc hẹn bằng âm thanh, hiển thị, email và thủ tục trong các ứng dụng .NET của bạn bằng Aspose.Email."
-"title": "Triển khai nhắc nhở cuộc hẹn trong .NET với Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Triển khai nhắc nhở cuộc hẹn trong .NET với Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai nhắc nhở cuộc hẹn trong .NET với Aspose.Email: Hướng dẫn đầy đủ
 
 **Giới thiệu**
@@ -217,11 +212,3 @@ Tối ưu hóa hiệu suất là điều quan trọng khi làm việc với lờ
 ## Phần kết luận
 
 Với Aspose.Email for .NET, bạn có thể nâng cao ứng dụng của mình bằng khả năng nhắc nhở động. Cho dù đó là cảnh báo bằng âm thanh, thông báo qua email hay kích hoạt thủ tục, các tính năng này giúp đảm bảo không có cuộc hẹn nào bị bỏ lỡ. Khám phá thêm bằng cách tích hợp chúng vào các hệ thống rộng hơn để cải thiện hiệu quả và độ tin cậy của quy trình làm việc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

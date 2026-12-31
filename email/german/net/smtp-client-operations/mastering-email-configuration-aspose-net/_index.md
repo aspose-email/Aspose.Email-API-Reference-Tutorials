@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie die E-Mail-Verarbeitung in Ihren .NET-Anwendungen mit Aspose.Email optimieren. Dieses Tutorial erklärt das einfache Erstellen, Konfigurieren und Optimieren von E-Mails."
-"title": "Master Aspose.Email für .NET&#58; E-Mail-Eigenschaften mühelos konfigurieren"
+"title": "Master Aspose.Email für .NET: E-Mail-Eigenschaften mühelos konfigurieren"
 "url": "/de/net/smtp-client-operations/mastering-email-configuration-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email für .NET: E-Mail-Eigenschaften mühelos konfigurieren
 
 ## Einführung
@@ -213,11 +208,3 @@ Sie können die Priorität der E-Mail festlegen, indem Sie `MailPriority.High`, 
 
 ### Kann ich Zustellbenachrichtigungen für E-Mails konfigurieren?
 Ja, Sie können Zustellbenachrichtigungsoptionen aktivieren, wie z. B. `OnSuccess` Und `OnError` mithilfe der `DeliveryNotificationOptions` Eigentum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

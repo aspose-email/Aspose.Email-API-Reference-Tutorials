@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
-"description": "Узнайте, как оптимизировать управление задачами в Microsoft Outlook с помощью Aspose.Email для .NET. Это всеобъемлющее руководство охватывает все&#58; от настройки до программного сохранения задач."
-"title": "Как создавать и сохранять задачи Outlook с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"description": "Узнайте, как оптимизировать управление задачами в Microsoft Outlook с помощью Aspose.Email для .NET. Это всеобъемлющее руководство охватывает все: от настройки до программного сохранения задач."
+"title": "Как создавать и сохранять задачи Outlook с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и сохранять задачи Outlook с помощью Aspose.Email для .NET
 
 ## Введение
@@ -172,11 +167,3 @@ task.Save(outputPath, TaskSaveFormat.Msg);
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Благодаря этим ресурсам вы полностью готовы использовать возможности Aspose.Email для .NET в своих рабочих процессах управления задачами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

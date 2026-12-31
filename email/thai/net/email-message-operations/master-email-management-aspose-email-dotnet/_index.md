@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการนำเข้าไฟล์ EML ลงในวัตถุ MailMessage อย่างมีประสิทธิภาพและกำหนดค่าไคลเอนต์ SMTP โดยใช้ Aspose.Email สำหรับ .NET เพื่อปรับปรุงงานการจัดการอีเมลให้มีประสิทธิภาพ"
-"title": "เชี่ยวชาญการจัดการอีเมลใน .NET&#58; นำเข้าไฟล์ EML และกำหนดค่า SMTP ด้วย Aspose.Email"
+"title": "เชี่ยวชาญการจัดการอีเมลใน .NET: นำเข้าไฟล์ EML และกำหนดค่า SMTP ด้วย Aspose.Email"
 "url": "/th/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการอีเมลอย่างมืออาชีพใน .NET: นำเข้าไฟล์ EML และกำหนดค่า SMTP ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ A5: แน่นอนครับ `MailMessage` คลาสนี้ให้�
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 คู่มือนี้ประกอบด้วยเครื่องมือและข้อมูลทั้งหมดที่จำเป็นในการเริ่มจัดการไฟล์อีเมลและกำหนดค่าไคลเอนต์ SMTP โดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

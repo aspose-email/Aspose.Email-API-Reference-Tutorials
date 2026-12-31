@@ -1,5 +1,5 @@
 ---
-title: "Setting Up Aspose.Email IMAP Client in C#&#58; A Complete Guide for .NET Developers"
+title: "Setting Up Aspose.Email IMAP Client in C#: A Complete Guide for .NET Developers"
 description: "Learn how to set up an Aspose.Email IMAP client in C# with enhanced security. This comprehensive guide covers initialization, configuration, and troubleshooting."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Setting Up Aspose.Email IMAP Client in C#: A Complete Guide for .NET Developers
 
 ## Introduction
@@ -105,11 +100,4 @@ Create and configure an instance of `ImapClient`:
 static void Main()
 {
     using (ImapClient client = new ImapClient("imap.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير فئة الحاوية لمجلد Outlook PST باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -156,11 +151,3 @@ using Aspose.Email.Storage.Pst;
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك مع Aspose.Email لـ .NET اليوم، وقم بتغيير طريقة تعاملك مع ملفات Outlook PST!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

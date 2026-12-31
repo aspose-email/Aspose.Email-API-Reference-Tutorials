@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 코드를 사용하여 이메일 문서 변환 진행 상황 추적
-
 
 오늘날 디지털 시대에 이메일 커뮤니케이션은 개인적 영역과 업무적 영역 모두에서 중요한 역할을 합니다. 프로그래머라면 이메일 메시지를 프로그래밍 방식으로 처리하고 조작해야 할 필요성을 경험해 본 적이 있을 것입니다. 일반적인 작업 중 하나는 이메일 문서 변환 진행 상황을 추적하는 것입니다. 이 글에서는 C#과 Aspose.Email for .NET을 사용하여 이 과정을 단계별로 안내해 드리겠습니다.
 
@@ -90,7 +83,6 @@ msg.Save(ms, opt);
 
 자세한 정보와 자세한 설명서는 다음을 방문하세요. [.NET API 참조용 Aspose.Email](https://reference.aspose.com/email/net/).
 
-
 ## 자주 묻는 질문
 
 ### Aspose.Email for .NET이란 무엇인가요?
@@ -109,11 +101,3 @@ Aspose.Email for .NET은 .NET 애플리케이션에서 이메일 메시지를 �
 당신은 탐험할 수 있습니다 [.NET API 참조용 Aspose.Email](https://reference.aspose.com/email/net/) 튜토리얼, 예제 및 자세한 설명서를 확인하세요.
 
 이제 C# 애플리케이션에서 이메일 문서 변환 작업을 자신 있게 처리할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で UID を使用して IMAP メッセージを効率的に削除する
 
 ## 導入
@@ -192,16 +187,20 @@ Aspose.Email for Java を使って効率的な IMAP メッセージ管理を行�
 
 ## FAQセクション
 
-1. **認証エラーをどのように処理すればよいですか?**
-   - 資格情報が正しく、IMAPサーバーの設定と一致していることを確認してください。 `ImapClient`。
-2. **受信トレイ以外のフォルダーからメッセージを削除できますか?**
-   - はい、使います `client.selectFolder()` 削除を実行する前に任意のフォルダーを選択します。
-3. **Aspose.Email で削除を元に戻すことは可能ですか?**
-   - IMAPサーバーは通常、一度削除されたメッセージの復元をサポートしません。必要に応じて、必ずバックアップまたはアーカイブを作成してください。
-4. **接続タイムアウトが発生した場合はどうなりますか?**
-   - タイムアウト設定を増やす `ImapClient` 構成を変更したり、ネットワークの安定性を確認したりします。
-5. **Aspose.Email は暗号化された電子メールを削除できますか?**
-   - はい。ただし、クライアントが IMAP サーバーで使用される暗号化プロトコルをサポートしていることを確認してください。
+**認証エラーをどのように処理すればよいですか?**  
+資格情報が正しく、IMAPサーバーの設定と一致していることを確認してください。 `ImapClient`。
+
+**受信トレイ以外のフォルダーからメッセージを削除できますか?**  
+はい、使います `client.selectFolder()` 削除を実行する前に任意のフォルダーを選択します。
+
+**Aspose.Email で削除を元に戻すことは可能ですか?**  
+IMAPサーバーは通常、一度削除されたメッセージの復元をサポートしません。必要に応じて、必ずバックアップまたはアーカイブを作成してください。
+
+**接続タイムアウトが発生した場合はどうなりますか?**  
+タイムアウト設定を増やす `ImapClient` 構成を変更したり、ネットワークの安定性を確認したりします。
+
+**Aspose.Email は暗号化された電子メールを削除できますか?**  
+はい。ただし、クライアントが IMAP サーバーで使用される暗号化プロトコルをサポートしていることを確認してください。
 
 ## リソース
 
@@ -211,11 +210,3 @@ Aspose.Email for Java を使って効率的な IMAP メッセージ管理を行�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/email/java/)
 
 さらに詳しいサポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/email/10) 他のユーザーや専門家と交流しましょう。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

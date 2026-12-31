@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar och hämtar du e-postinformation med Aspose.Email .NET för IMAP-klienter
 
 ## Introduktion
@@ -174,11 +169,3 @@ A5: Använd .NET CLI- eller Package Manager-konsolkommandona som visats tidigare
 - **Gratis provperiod:** [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

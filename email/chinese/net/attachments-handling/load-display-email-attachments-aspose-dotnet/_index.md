@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 加载和显示电子邮件附件
 
 ## 介绍
@@ -116,16 +111,21 @@ foreach (Attachment attachment in message.Attachments)
 要继续探索 Aspose.Email 的功能，请考虑深入了解更多高级功能，例如发送带附件的电子邮件或解析复杂的 MIME 类型。立即实施此解决方案，简化您的电子邮件处理流程！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Email for .NET？**
-   - 使用 .NET CLI、包管理器或 NuGet UI 将库添加到您的项目。
-2. **我可以在没有完整许可证的情况下使用 Aspose.Email 吗？**
-   - 是的，从免费试用开始或申请临时许可证以用于评估目的。
-3. **Aspose.Email 可以处理哪些文件格式？**
-   - 它支持各种电子邮件格式，如 EML、MSG 和 MHTML。
-4. **如何解决附件丢失的问题？**
-   - 处理之前验证源电子邮件是否包含附件。
-5. **Aspose.Email 是否与所有 .NET 版本兼容？**
-   - 是的，它与 .NET Framework 和 .NET Core/5+ 兼容。
+
+**如何安装 Aspose.Email for .NET？**  
+使用 .NET CLI、包管理器或 NuGet UI 将库添加到您的项目。
+
+**我可以在没有完整许可证的情况下使用 Aspose.Email 吗？**  
+是的，从免费试用开始或申请临时许可证以用于评估目的。
+
+**Aspose.Email 可以处理哪些文件格式？**  
+它支持各种电子邮件格式，如 EML、MSG 和 MHTML。
+
+**如何解决附件丢失的问题？**  
+处理之前验证源电子邮件是否包含附件。
+
+**Aspose.Email 是否与所有 .NET 版本兼容？**  
+是的，它与 .NET Framework 和 .NET Core/5+ 兼容。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ foreach (Attachment attachment in message.Attachments)
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 探索这些资源，进一步提升您使用 Aspose.Email for .NET 的知识和能力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

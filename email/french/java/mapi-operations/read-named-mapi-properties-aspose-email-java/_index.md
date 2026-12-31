@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lire les propriétés MAPI nommées avec Aspose.Email en Java
 
 ## Introduction
@@ -195,17 +190,11 @@ Pourquoi ne pas l'essayer ? La mise en œuvre de cette solution peut considéra
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les e-mails volumineux avec Aspose.Email ?**
-   - Utilisez les API de streaming pour traiter les pièces jointes sans charger des fichiers entiers en mémoire.
-2. **Puis-je lire les propriétés de plusieurs pièces jointes simultanément ?**
-   - Oui, parcourez la collection de pièces jointes et appliquez une logique d’extraction de propriétés similaire pour chaque élément.
-3. **Que faire si mon application doit gérer des e-mails dans des formats autres que MSG ou EML ?**
-   - Aspose.Email prend en charge différents formats d'e-mail ; reportez-vous à [Documentation d'Aspose](https://docs.aspose.com/email/java/) pour plus de détails.
+**Comment gérer efficacement les e-mails volumineux avec Aspose.Email ?**  
+Utilisez les API de streaming pour traiter les pièces jointes sans charger des fichiers entiers en mémoire.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Puis-je lire les propriétés de plusieurs pièces jointes simultanément ?**  
+Oui, parcourez la collection de pièces jointes et appliquez une logique d’extraction de propriétés similaire pour chaque élément.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Que faire si mon application doit gérer des e-mails dans des formats autres que MSG ou EML ?**  
+Aspose.Email prend en charge différents formats d'e-mail ; reportez-vous à [Documentation d'Aspose](https://docs.aspose.com/email/java/) pour plus de détails.

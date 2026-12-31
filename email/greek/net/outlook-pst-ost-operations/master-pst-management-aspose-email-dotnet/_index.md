@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση PST: Μετακίνηση υποφακέλων και μηνυμάτων του Outlook χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -217,11 +212,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "/Ou
 
 **Ε1: Ποιο είναι το κύριο πλεονέκτημα της χρήσης του Aspose.Email για .NET;**
 A1: Παρέχει ισχυρή λειτουργικότητα για τη διαχείριση δεδομένων email μέσω προγραμματισμού, προσφέροντας ευελιξία και αποτελεσματικότητα στον χειρισμό αρχείων PST του Outlook.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

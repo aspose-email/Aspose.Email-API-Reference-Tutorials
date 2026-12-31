@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn định dạng và tùy chỉnh email cho Aspose.Email Java
 
 Làm chủ định dạng nội dung email với hướng dẫn chi tiết về Aspose.Email Java của chúng tôi. Các hướng dẫn từng bước này trình bày cách tạo email HTML được định dạng phong phú, thiết lập nội dung văn bản thay thế, thao tác tiêu đề email và tùy chỉnh giao diện tin nhắn. Mỗi hướng dẫn bao gồm các ví dụ về mã Java đang hoạt động, ghi chú triển khai và các biện pháp thực hành tốt nhất để giúp bạn xây dựng các ứng dụng tạo tin nhắn email trông chuyên nghiệp với định dạng và tùy chỉnh phù hợp.
@@ -54,11 +49,3 @@ Tìm hiểu cách lưu mẫu email hiệu quả bằng Aspose.Email for Java. H�
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

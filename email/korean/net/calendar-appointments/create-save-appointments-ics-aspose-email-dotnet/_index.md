@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 ICS 형식으로 약속 만들기 및 저장
 
 ## 소개
@@ -145,16 +140,20 @@ Aspose.Email for .NET을 사용하여 약속을 생성하고 저장하는 방법
 
 ## FAQ 섹션
 
-1. **약속을 만들 때 시간대를 어떻게 처리하나요?**
-   설정하다 `TimeZone` 속성을 사용하여 `TimeZoneInfo`.
-2. **한 번에 여러 참석자를 추가할 수 있나요?**
-   예, 루프나 컬렉션을 사용하여 여러 개를 추가합니다. `MailAddress` 사물.
-3. **ICS 파일을 저장하는 동안 파일 경로가 올바르지 않으면 어떻게 되나요?**
-   저장하기 전에 애플리케이션에 필요한 권한이 있는지 확인하고 디렉토리가 있는지 확인하세요.
-4. **다양한 캘린더 앱과의 호환성을 어떻게 보장할 수 있나요?**
-   ICS 표준을 꼼꼼히 따르고, 가능하면 여러 플랫폼에서 테스트하세요.
-5. **Aspose.Email로 반복되는 약속을 처리할 수 있나요?**
-   네, 탐험해보세요 `RecurrencePattern` 반복되는 이벤트를 설정합니다.
+**약속을 만들 때 시간대를 어떻게 처리하나요?**  
+설정하다 `TimeZone` 속성을 사용하여 `TimeZoneInfo`.
+
+**한 번에 여러 참석자를 추가할 수 있나요?**  
+예, 루프나 컬렉션을 사용하여 여러 개를 추가합니다. `MailAddress` 사물.
+
+**ICS 파일을 저장하는 동안 파일 경로가 올바르지 않으면 어떻게 되나요?**  
+저장하기 전에 애플리케이션에 필요한 권한이 있는지 확인하고 디렉토리가 있는지 확인하세요.
+
+**다양한 캘린더 앱과의 호환성을 어떻게 보장할 수 있나요?**  
+ICS 표준을 꼼꼼히 따르고, 가능하면 여러 플랫폼에서 테스트하세요.
+
+**Aspose.Email로 반복되는 약속을 처리할 수 있나요?**  
+네, 탐험해보세요 `RecurrencePattern` 반복되는 이벤트를 설정합니다.
 
 ## 자원
 - **선적 서류 비치:** [Aspose Email .NET 문서](https://reference.aspose.com/email/net/)
@@ -163,11 +162,3 @@ Aspose.Email for .NET을 사용하여 약속을 생성하고 저장하는 방법
 - **무료 체험:** [Aspose.Email을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

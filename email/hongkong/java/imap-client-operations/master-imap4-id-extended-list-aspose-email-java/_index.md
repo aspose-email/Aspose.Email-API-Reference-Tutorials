@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for Java 中的 IMAP4 ID 和擴充清單功能
 
 ## 介紹
@@ -150,16 +145,21 @@ IMAP4 ID 擴充功能有助於在客戶端和伺服器之間建立雙向通訊�
 準備好深入研究了嗎？嘗試在專案中應用這些概念，或探索 [Aspose.Email文檔](https://reference.aspose.com/email/java/) 以獲得更多見解。
 
 ## 常見問題部分
-1. **IMAP4 ID 擴充功能是什麼？**
-   - 客戶端使用它來向伺服器傳達其功能和身分。
-2. **如何處理 Aspose.Email 中的連線錯誤？**
-   - 圍繞網路呼叫實作 try-catch 區塊並檢查特定異常。
-3. **我可以將 Aspose.Email 與不同的電子郵件提供者一起使用嗎？**
-   - 是的，它支援各種 IMAP 伺服器，包括 Gmail、Yahoo 等。
-4. **在 IMAP 中使用擴充列表指令有什麼好處？**
-   - 它們允許您檢索名稱之外的詳細資料夾屬性。
-5. **Aspose.Email Java 適合企業應用程式嗎？**
-   - 當然，其強大的功能集使其成為企業級電子郵件解決方案的理想選擇。
+
+**IMAP4 ID 擴充功能是什麼？**  
+客戶端使用它來向伺服器傳達其功能和身分。
+
+**如何處理 Aspose.Email 中的連線錯誤？**  
+圍繞網路呼叫實作 try-catch 區塊並檢查特定異常。
+
+**我可以將 Aspose.Email 與不同的電子郵件提供者一起使用嗎？**  
+是的，它支援各種 IMAP 伺服器，包括 Gmail、Yahoo 等。
+
+**在 IMAP 中使用擴充列表指令有什麼好處？**  
+它們允許您檢索名稱之外的詳細資料夾屬性。
+
+**Aspose.Email Java 適合企業應用程式嗎？**  
+當然，其強大的功能集使其成為企業級電子郵件解決方案的理想選擇。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ IMAP4 ID 擴充功能有助於在客戶端和伺服器之間建立雙向通訊�
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

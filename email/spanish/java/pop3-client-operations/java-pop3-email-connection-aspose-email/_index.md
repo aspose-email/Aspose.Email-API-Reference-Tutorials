@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar conexiones de correo electrónico POP3 en Java con Aspose.Email. Esta guía explica cómo configurar un cliente, conectarse a servidores y recuperar encabezados de correo electrónico de forma eficiente."
-"title": "Conexión de correo electrónico POP3 de Java con Aspose.Email&#58; Guía paso a paso"
+"title": "Conexión de correo electrónico POP3 de Java con Aspose.Email: Guía paso a paso"
 "url": "/es/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar una conexión de correo electrónico POP3 en Java mediante Aspose.Email
 
 **Introducción**
@@ -143,20 +138,20 @@ En esta guía, exploramos cómo configurar y conectar un cliente POP3 con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Es una biblioteca que ofrece capacidades integrales de manipulación de correo electrónico, incluida compatibilidad con POP3.
+**¿Qué es Aspose.Email para Java?**  
+Es una biblioteca que ofrece capacidades integrales de manipulación de correo electrónico, incluida compatibilidad con POP3.
 
-2. **¿Cómo manejo los errores al conectarme a un servidor POP3?**
-   - Implemente el manejo de errores utilizando bloques try-catch y verifique excepciones específicas relacionadas con problemas de red o fallas de autenticación.
+**¿Cómo manejo los errores al conectarme a un servidor POP3?**  
+Implemente el manejo de errores utilizando bloques try-catch y verifique excepciones específicas relacionadas con problemas de red o fallas de autenticación.
 
-3. **¿Aspose.Email también puede funcionar con servidores IMAP?**
-   - Sí, Aspose.Email admite múltiples protocolos, incluidos IMAP, SMTP y Exchange Web Services (EWS).
+**¿Aspose.Email también puede funcionar con servidores IMAP?**  
+Sí, Aspose.Email admite múltiples protocolos, incluidos IMAP, SMTP y Exchange Web Services (EWS).
 
-4. **¿Cuáles son las opciones de licencia para Aspose.Email?**
-   - Las opciones incluyen una prueba gratuita, licencias temporales para pruebas extendidas y licencias de compra completas para uso en producción.
+**¿Cuáles son las opciones de licencia para Aspose.Email?**  
+Las opciones incluyen una prueba gratuita, licencias temporales para pruebas extendidas y licencias de compra completas para uso en producción.
 
-5. **¿Cómo puedo optimizar el rendimiento de recuperación de correo electrónico con Aspose.Email?**
-   - Utilice la agrupación de conexiones, limite el tamaño de obtención de mensajes y administre los recursos de manera eficiente para mejorar el rendimiento.
+**¿Cómo puedo optimizar el rendimiento de recuperación de correo electrónico con Aspose.Email?**  
+Utilice la agrupación de conexiones, limite el tamaño de obtención de mensajes y administre los recursos de manera eficiente para mejorar el rendimiento.
 
 ## Recursos
 
@@ -166,11 +161,3 @@ En esta guía, exploramos cómo configurar y conectar un cliente POP3 con Aspose
 - [Prueba gratuita](https://releases.aspose.com/email/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

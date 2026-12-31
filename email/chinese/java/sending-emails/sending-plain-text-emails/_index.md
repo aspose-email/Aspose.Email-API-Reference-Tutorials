@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 发送纯文本电子邮件
-
 
 ## 介绍
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. 使用 Aspose.Email for Java 发送纯文本电子邮件时有什么限制吗？
    - 这些限制可能取决于您的电子邮件服务提供商和 SMTP 服务器。请确保您遵守所有发送限制和电子邮件发送政策。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

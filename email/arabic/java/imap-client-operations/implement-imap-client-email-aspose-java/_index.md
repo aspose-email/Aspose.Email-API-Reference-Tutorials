@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ عميل IMAP وإنشاء رسائل البريد الإلكتروني باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -175,11 +170,3 @@ MailMessage msg = new MailMessage("user@domain1.com",
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 جرّب هذه الأدوات والتقنيات لتحسين وظائف البريد الإلكتروني لتطبيقات Java الخاصة بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

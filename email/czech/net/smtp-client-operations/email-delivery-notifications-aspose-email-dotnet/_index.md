@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odesílat e-maily s oznámeními o doručení pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -192,11 +187,3 @@ A5: V rámci knihovny neexistuje žádné inherentní omezení, ale mějte na pa
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Doufáme, že jste tento tutoriál shledali poučným. Přejeme vám příjemné programování a neváhejte prozkoumat další funkce, které Aspose.Email .NET nabízí!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

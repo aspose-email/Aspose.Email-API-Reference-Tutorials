@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 在 Exchange 伺服器上實現電子郵件管理自動化。本指南涵蓋初始化、郵件清單以及將電子郵件儲存到記憶體流。"
-"title": "使用 Aspose.Email for .NET 掌握電子郵件自動化&#58; SMTP 用戶端操作指南"
+"title": "使用 Aspose.Email for .NET 掌握電子郵件自動化: SMTP 用戶端操作指南"
 "url": "/zh-hant/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握電子郵件自動化：全面的 SMTP 用戶端操作指南
 
 ## 介紹
@@ -161,11 +156,3 @@ msgCollection.forEach(msgInfo => {
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 請按照本指南操作，您將順利掌握使用 Aspose.Email for .NET 實現電子郵件自動化的技能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

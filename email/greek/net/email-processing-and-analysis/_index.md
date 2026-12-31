@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελεσματική επεξεργασία και ανάλυση email με το Aspose.Email για .NET
-
 
 ## Εισαγωγή
 
@@ -51,11 +44,3 @@
 Μάθετε να μετατρέπετε εύκολα περιεχόμενο email HTML σε απλό κείμενο χρησιμοποιώντας το Aspose.Email για .NET. Λεπτομερής οδηγός και κώδικας. Εξερευνήστε τώρα!
 ### [Διατήρηση αρχικών ορίων χρησιμοποιώντας κώδικα C#](./preserving-original-boundaries-using-csharp-code/)
 Μάθετε πώς να διατηρείτε τα αρχικά όρια των συνημμένων email χρησιμοποιώντας C# και Aspose.Email για .NET. Οδηγός βήμα προς βήμα με πηγαίο κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

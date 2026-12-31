@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ مرفقات TNEF في رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -124,16 +119,21 @@ MailMessage eml = MailMessage.Load(dataDir + "EmbeddedImage1.msg");
 استكشف الميزات الإضافية التي يقدمها Aspose.Email لـ .NET وفكر في دمجها في مشاريعك لتحسين الوظائف بشكل أكبر.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو TNEF؟**
-   - TNEF هو اختصار لـ Transport Neutral Encapsulation Format، والذي يستخدم بشكل أساسي في رسائل البريد الإلكتروني في Outlook لتغليف المرفقات.
-2. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - استخدم .NET CLI أو Package Manager Console أو NuGet Package Manager UI كما هو موضح سابقًا.
-3. **هل يمكنني استخدام نسخة تجريبية مجانية من Aspose.Email؟**
-   - نعم، قم بتنزيل وتجربة نسخة تجريبية مجانية من موقع Aspose.
-4. **ماذا يجب أن أفعل إذا كانت المرفقات لا تزال مفقودة بعد تعيين PreserveTnefAttachments على true؟**
-   - تأكد من مسارات الدليل لديك وتأكد من تطبيق كافة التكوينات بشكل صحيح.
-5. **هل هناك بدائل لاستخدام Aspose.Email للحفاظ على مرفقات TNEF؟**
-   - على الرغم من أن المكتبات الأخرى قد توفر وظائف مماثلة، فإن Aspose.Email يوفر حلاً شاملاً مع دعم قوي ووثائق.
+
+**ما هو TNEF؟**  
+TNEF هو اختصار لـ Transport Neutral Encapsulation Format، والذي يستخدم بشكل أساسي في رسائل البريد الإلكتروني في Outlook لتغليف المرفقات.
+
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم .NET CLI أو Package Manager Console أو NuGet Package Manager UI كما هو موضح سابقًا.
+
+**هل يمكنني استخدام نسخة تجريبية مجانية من Aspose.Email؟**  
+نعم، قم بتنزيل وتجربة نسخة تجريبية مجانية من موقع Aspose.
+
+**ماذا يجب أن أفعل إذا كانت المرفقات لا تزال مفقودة بعد تعيين PreserveTnefAttachments على true؟**  
+تأكد من مسارات الدليل لديك وتأكد من تطبيق كافة التكوينات بشكل صحيح.
+
+**هل هناك بدائل لاستخدام Aspose.Email للحفاظ على مرفقات TNEF؟**  
+على الرغم من أن المكتبات الأخرى قد توفر وظائف مماثلة، فإن Aspose.Email يوفر حلاً شاملاً مع دعم قوي ووثائق.
 
 ## موارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ MailMessage eml = MailMessage.Load(dataDir + "EmbeddedImage1.msg");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

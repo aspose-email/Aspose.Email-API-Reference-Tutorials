@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email にカスタムヘッダーを追加する
-
 
 ## 導入
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 このガイドでは、Aspose.Email for Java を使用してメールにカスタムヘッダーを追加する方法を学習しました。さまざまなヘッダーを使用してメールメッセージをカスタマイズし、特定の要件を満たすことができます。
 
-
 ## FAQ（よくある質問）
 
 ### 電子メール メッセージのカスタム ヘッダーとは何ですか?
@@ -140,11 +132,3 @@ public class AddCustomHeadersExample {
 
 ### 受信したメールからカスタム ヘッダーを抽出するにはどうすればよいですか?
    使用することができます `getHeaders` 受信したメールの `MailMessage` カスタム ヘッダーを取得して処理するオブジェクト。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

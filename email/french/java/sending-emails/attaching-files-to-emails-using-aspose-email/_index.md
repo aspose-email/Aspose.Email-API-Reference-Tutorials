@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Joindre des fichiers à des e-mails à l'aide d'Aspose.Email
 
 ## Introduction
@@ -142,11 +136,3 @@ Si vous avez d'autres questions ou avez besoin d'aide, n'hésitez pas à nous co
 
 ### Existe-t-il des limites de taille pour les pièces jointes aux e-mails ?
    Les serveurs et clients de messagerie peuvent avoir des limites de taille pour les pièces jointes. Assurez-vous que vos pièces jointes respectent les limites de taille acceptables pour éviter tout problème d'envoi ou de réception d'e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

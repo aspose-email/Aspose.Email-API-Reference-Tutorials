@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email implementálása EWSClient és Impersonation segítségével .NET-ben Exchange Server integrációhoz
 
 ## Bevezetés
@@ -172,20 +167,20 @@ A következő lépések közé tartozik az Aspose.Email könyvtár speciális fu
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy nagy teljesítményű könyvtár az e-mailek kezeléséhez, amely különféle protokollokat támogat, mint például az EWS, IMAP és POP3.
+**Mi az Aspose.Email .NET-hez?**  
+Egy nagy teljesítményű könyvtár az e-mailek kezeléséhez, amely különféle protokollokat támogat, mint például az EWS, IMAP és POP3.
 
-2. **Használhatok ideiglenes licencet hosszú távú projektekhez?**
-   - Az ideiglenes licencek kiértékelésre szolgálnak. Hosszú távú projektek esetén érdemes lehet teljes licencet vásárolni.
+**Használhatok ideiglenes licencet hosszú távú projektekhez?**  
+Az ideiglenes licencek kiértékelésre szolgálnak. Hosszú távú projektek esetén érdemes lehet teljes licencet vásárolni.
 
-3. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - Igen, támogatja a különféle .NET keretrendszereket, beleértve a .NET Core-t és a .NET Framework-öt.
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Igen, támogatja a különféle .NET keretrendszereket, beleértve a .NET Core-t és a .NET Framework-öt.
 
-4. **Hogyan kezeljem a kivételeket az Aspose.Email műveletekben?**
-   - Használj try-catch blokkokat a kódod körül a kivételek hatékony kezeléséhez.
+**Hogyan kezeljem a kivételeket az Aspose.Email műveletekben?**  
+Használj try-catch blokkokat a kódod körül a kivételek hatékony kezeléséhez.
 
-5. **Testreszabhatom az e-mail tartalmát az üzenetek hozzáfűzésekor?**
-   - Igen, megadhatja a tárgysorokat, a szövegtörzs tartalmát és egyéb tulajdonságokat a következő használatával: `MailMessage`.
+**Testreszabhatom az e-mail tartalmát az üzenetek hozzáfűzésekor?**  
+Igen, megadhatja a tárgysorokat, a szövegtörzs tartalmát és egyéb tulajdonságokat a következő használatával: `MailMessage`.
 
 ## Erőforrás
 
@@ -197,11 +192,3 @@ A következő lépések közé tartozik az Aspose.Email könyvtár speciális fu
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy elkezdhesd használni az Aspose.Email for .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

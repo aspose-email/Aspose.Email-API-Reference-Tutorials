@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anzeigen von Outlook-PST-Dateiinformationen mit Aspose.Email für .NET
 
 ## Einführung
@@ -143,20 +138,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösungen in Ihrem nächsten P
 
 ## FAQ-Bereich
 
-1. **Was ist eine PST-Datei?** 
-   Eine PST-Datei (Personal Storage Table) wird von Microsoft Outlook verwendet, um E-Mails, Kontakte und andere Elemente lokal auf Ihrem Computer zu speichern.
+**Was ist eine PST-Datei?**  
+Eine PST-Datei (Personal Storage Table) wird von Microsoft Outlook verwendet, um E-Mails, Kontakte und andere Elemente lokal auf Ihrem Computer zu speichern.
 
-2. **Wie installiere ich Aspose.Email für .NET?**
-   Verwenden Sie die .NET-CLI oder den Paket-Manager, wie weiter oben in diesem Handbuch gezeigt.
+**Wie installiere ich Aspose.Email für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie weiter oben in diesem Handbuch gezeigt.
 
-3. **Kann ich mit Aspose.Email auf Unterordner in einer PST-Datei zugreifen?**
-   Ja, Sie können alle Unterordner in einer PST-Datei abrufen und mit ihnen interagieren, indem Sie `GetSubFolders()` Verfahren.
+**Kann ich mit Aspose.Email auf Unterordner in einer PST-Datei zugreifen?**  
+Ja, Sie können alle Unterordner in einer PST-Datei abrufen und mit ihnen interagieren, indem Sie `GetSubFolders()` Verfahren.
 
-4. **Welche Art von Informationen können aus einem PST-Ordner extrahiert werden?**
-   Sie können Details wie den Ordnernamen, die Gesamtzahl der Elemente und die Anzahl der ungelesenen Elemente extrahieren.
+**Welche Art von Informationen können aus einem PST-Ordner extrahiert werden?**  
+Sie können Details wie den Ordnernamen, die Gesamtzahl der Elemente und die Anzahl der ungelesenen Elemente extrahieren.
 
-5. **Gibt es Einschränkungen beim Zugriff auf große PST-Dateien?**
-   Große PST-Dateien erfordern möglicherweise eine effiziente Speicherverwaltung, um Leistungsprobleme zu vermeiden.
+**Gibt es Einschränkungen beim Zugriff auf große PST-Dateien?**  
+Große PST-Dateien erfordern möglicherweise eine effiziente Speicherverwaltung, um Leistungsprobleme zu vermeiden.
 
 ## Ressourcen
 - [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösungen in Ihrem nächsten P
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

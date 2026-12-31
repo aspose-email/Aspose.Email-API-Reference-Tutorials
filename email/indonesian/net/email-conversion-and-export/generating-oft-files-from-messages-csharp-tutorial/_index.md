@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat File OFT dari Pesan - Tutorial C#
-
 
 ## Pengantar Pembuatan File OFT
 
@@ -122,11 +115,3 @@ Tentu saja! Anda dapat menentukan placeholder Anda sendiri dalam template dan me
 ### Bagaimana cara memastikan email yang saya buat tidak berakhir di folder spam penerima?
 
 Untuk menghindari email ditandai sebagai spam, pastikan untuk mengikuti praktik terbaik agar email dapat terkirim. Gunakan praktik pengiriman yang sah, hindari tautan yang berlebihan, dan sertakan informasi pengirim yang benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksploracja konwersji i eksportu wiadomości e-mail
-
 
 ## Wstęp
 
@@ -47,11 +40,3 @@ Dowiedz się, jak wdrożyć obsługę wersji roboczych wiadomości e-mail w jęz
 Dowiedz się, jak tworzyć pliki wiadomości e-mail w formacie HTML za pomocą języka C# i Aspose.Email dla platformy .NET. Przewodnik krok po kroku z kodem źródłowym umożliwiający bezproblemową personalizację wiadomości e-mail.
 ### [Generowanie plików OFT z wiadomości — samouczek C#](./generating-oft-files-from-messages-csharp-tutorial/)
 Dowiedz się, jak tworzyć pliki OFT z wiadomości przy użyciu Aspose.Email dla .NET. Przewodnik krok po kroku z kodem źródłowym do wydajnego generowania szablonów wiadomości e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

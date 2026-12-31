@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer des e-mails à partir de fichiers PST vers MemoryStream dans .NET avec Aspose.Email
 ## Introduction
 Extraire des e-mails de fichiers PST sans les enregistrer sur disque peut considérablement simplifier l'archivage et le traitement des données. Ce tutoriel montre comment utiliser Aspose.Email pour .NET pour enregistrer des messages directement dans un fichier. `MemoryStream`, améliorant à la fois l’efficacité et la flexibilité.
@@ -117,16 +112,21 @@ Vous avez appris à enregistrer des e-mails à partir de fichiers PST dans `Memo
 - Envisagez d’intégrer cette fonctionnalité à vos solutions de gestion de messagerie existantes.
 
 ## Section FAQ
-1. **Puis-je enregistrer des e-mails à partir de dossiers autres que la boîte de réception ?**
-   - Oui, modifiez le chemin du dossier dans `GetSubFolder("Inbox")` vers n'importe quel nom de dossier souhaité.
-2. **Que se passe-t-il si un fichier PST est protégé par mot de passe ?**
-   - Vous devrez fournir des informations d'identification ou supprimer la protection avant d'accéder au contenu.
-3. **Comment gérer les exceptions lors de l'extraction des e-mails ?**
-   - Implémentez des blocs try-catch autour d'opérations critiques telles que `FromFile` et `SaveMessageToStream`.
-4. **Est-il possible de sauvegarder des e-mails sur le disque à partir d'un MemoryStream ?**
-   - Oui, en écrivant le `MemoryStream` contenu dans un fichier à l'aide de méthodes .NET standard.
-5. **Aspose.Email peut-il gérer efficacement les fichiers PST volumineux ?**
-   - Oui, mais pensez à optimiser votre code pour les performances et l’utilisation de la mémoire comme indiqué précédemment.
+
+**Puis-je enregistrer des e-mails à partir de dossiers autres que la boîte de réception ?**  
+Oui, modifiez le chemin du dossier dans `GetSubFolder("Inbox")` vers n'importe quel nom de dossier souhaité.
+
+**Que se passe-t-il si un fichier PST est protégé par mot de passe ?**  
+Vous devrez fournir des informations d'identification ou supprimer la protection avant d'accéder au contenu.
+
+**Comment gérer les exceptions lors de l'extraction des e-mails ?**  
+Implémentez des blocs try-catch autour d'opérations critiques telles que `FromFile` et `SaveMessageToStream`.
+
+**Est-il possible de sauvegarder des e-mails sur le disque à partir d'un MemoryStream ?**  
+Oui, en écrivant le `MemoryStream` contenu dans un fichier à l'aide de méthodes .NET standard.
+
+**Aspose.Email peut-il gérer efficacement les fichiers PST volumineux ?**  
+Oui, mais pensez à optimiser votre code pour les performances et l’utilisation de la mémoire comme indiqué précédemment.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -135,11 +135,3 @@ Vous avez appris à enregistrer des e-mails à partir de fichiers PST dans `Memo
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

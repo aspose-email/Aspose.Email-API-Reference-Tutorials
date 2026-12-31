@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Felhasználó által létrehozott PST mappák lekérése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -142,16 +137,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod hatékonyan az Aspose
 További felfedezéshez érdemes lehet az Aspose.Email fejlettebb funkcióit is megismerni, vagy integrálni más rendszerekkel, például adatbázisokkal az átfogó adatkezelési megoldások érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Email-t?**
-   - A Visual Studio NuGet csomagkezelőjével adhatja hozzá a függvénytárat.
-2. **Használhatom az Aspose.Emailt Windows és Linux rendszereken?**
-   - Igen, több, a .NET Core-ral kompatibilis platformot is támogat.
-3. **Mi a legjobb módja a memória kezelésének az Aspose.Email használatakor?**
-   - Használat után mindig megfelelően ártalmatlanítsa a tárgyakat az erőforrások felszabadítása érdekében.
-4. **Szükséges-e engedély a gyártási célú felhasználáshoz?**
-   - A próbaidőszakon túl megvásárolt vagy ideiglenes licenc szükséges.
-5. **Hogyan szűrhetem a mappákat más kritériumok alapján?**
-   - Módosítás `PersonalStorageQueryBuilder` feltételek az Ön igényei alapján.
+
+**Hogyan telepíthetem az Aspose.Email-t?**  
+A Visual Studio NuGet csomagkezelőjével adhatja hozzá a függvénytárat.
+
+**Használhatom az Aspose.Emailt Windows és Linux rendszereken?**  
+Igen, több, a .NET Core-ral kompatibilis platformot is támogat.
+
+**Mi a legjobb módja a memória kezelésének az Aspose.Email használatakor?**  
+Használat után mindig megfelelően ártalmatlanítsa a tárgyakat az erőforrások felszabadítása érdekében.
+
+**Szükséges-e engedély a gyártási célú felhasználáshoz?**  
+A próbaidőszakon túl megvásárolt vagy ideiglenes licenc szükséges.
+
+**Hogyan szűrhetem a mappákat más kritériumok alapján?**  
+Módosítás `PersonalStorageQueryBuilder` feltételek az Ön igényei alapján.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ További felfedezéshez érdemes lehet az Aspose.Email fejlettebb funkcióit is 
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Emailt ingyen](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

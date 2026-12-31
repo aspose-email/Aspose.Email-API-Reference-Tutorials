@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Różnicowanie załączników wbudowanych i zwykłych — podejście C#
-
 
 ## Wprowadzenie do różnicowania załączników wbudowanych i zwykłych — podejście C#
 
@@ -115,11 +108,3 @@ Dostęp do zawartości załącznika inline można uzyskać, używając odpowiedn
 ### Czy mogę zapisywać zwykłe załączniki w określonej lokalizacji na dysku?
 
 Oczywiście! Możesz zapisać regularne załączniki w określonej lokalizacji na dysku, korzystając z `Save` metodę obiektu załącznika i podając żądaną ścieżkę do pliku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

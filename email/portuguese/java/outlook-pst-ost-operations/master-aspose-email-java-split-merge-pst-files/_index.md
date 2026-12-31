@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email Java: Dividindo e Mesclando Arquivos PST para Gerenciamento Eficiente de E-mail
 
 ## Introdução
@@ -225,11 +220,3 @@ Explore recursos mais avançados do Aspose.Email e considere integrá-lo a outro
 ## Seção de perguntas frequentes
 **P1: Como posso garantir que o PST mesclado não esteja corrompido?**
 R1: Sempre valide os arquivos PST de origem antes de mesclar. Use as ferramentas de validação do Aspose.Email para verificar se há erros ou corrupção.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

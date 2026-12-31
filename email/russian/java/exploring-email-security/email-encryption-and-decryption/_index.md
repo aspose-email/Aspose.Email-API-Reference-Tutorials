@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шифрование и дешифрование электронной почты с помощью Aspose.Email
-
 
 ## Введение
 
@@ -103,11 +96,3 @@ Aspose.Email поддерживает различные алгоритмы ши
 Посетите документацию API [здесь](https://reference.aspose.com/email/java/) для получения подробной информации и примеров.
 
 Теперь у вас есть полное понимание шифрования и дешифрования электронной почты с помощью Aspose.Email для Java. Начните защищать свою электронную почту сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

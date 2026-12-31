@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для отображения подробной информации о папках в файле Outlook PST. Улучшите свои задачи управления электронной почтой с помощью этого простого руководства."
-"title": "Отображение информации о файле Outlook PST с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Отображение информации о файле Outlook PST с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Отображение информации о файле Outlook PST с помощью Aspose.Email для .NET
 
 ## Введение
@@ -165,11 +160,3 @@ foreach (FolderInfo folderInfo in folderInfoCollection)
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

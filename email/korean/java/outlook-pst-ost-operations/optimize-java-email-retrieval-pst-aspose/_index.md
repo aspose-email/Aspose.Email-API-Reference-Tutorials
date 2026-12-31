@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 PST 파일에서 이메일을 효율적으로 검색하는 방법을 알아보세요. 이 종합 가이드를 통해 중요도, 크기 등을 기준으로 필터링해 보세요."
-"title": "PST 파일에서 Java 이메일 검색&#58; Java용 Aspose.Email을 사용하여 최적화"
+"title": "PST 파일에서 Java 이메일 검색: Java용 Aspose.Email을 사용하여 최적화"
 "url": "/ko/java/outlook-pst-ost-operations/optimize-java-email-retrieval-pst-aspose/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST 파일에서 Java 이메일 검색: Aspose.Email을 사용하여 최적화
 
 ## 소개
@@ -179,11 +174,3 @@ PST 파일을 사용할 때 성능을 최적화하는 것이 중요합니다.
 - 필터를 현명하게 사용하여 처리되는 이메일 수를 줄이세요.
 - 사용 후 스트림과 객체를 닫아 메모리를 관리합니다.
 - 개선 사항과 버그 수정을 활용하려면 Aspose.Email for Java를 정기적으로 업데이트하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

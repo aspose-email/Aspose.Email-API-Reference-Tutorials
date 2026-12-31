@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como obter mensagens do serviço Web do Exchange usando Aspose.Email .NET
 
 ## Introdução
@@ -176,20 +171,20 @@ Seguindo este tutorial, você aprendeu como se conectar efetivamente a um servid
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros de autenticação?**  
-   Certifique-se de que suas credenciais estejam corretas e que sua conta tenha acesso ao EWS.
+**Como lidar com erros de autenticação?**  
+Certifique-se de que suas credenciais estejam corretas e que sua conta tenha acesso ao EWS.
 
-2. **Posso buscar mensagens de subpastas?**  
-   Sim, especifique o URI da pasta em `ListMessages` método.
+**Posso buscar mensagens de subpastas?**  
+Sim, especifique o URI da pasta em `ListMessages` método.
 
-3. **E se minha conexão expirar?**  
-   Verifique a conectividade de rede e considere aumentar as configurações de tempo limite.
+**E se minha conexão expirar?**  
+Verifique a conectividade de rede e considere aumentar as configurações de tempo limite.
 
-4. **Como posso filtrar e-mails por data ou remetente?**  
-   Use as opções de filtragem do EWS para restringir a lista antes de buscar mensagens.
+**Como posso filtrar e-mails por data ou remetente?**  
+Use as opções de filtragem do EWS para restringir a lista antes de buscar mensagens.
 
-5. **O Aspose.Email é compatível com todas as versões do .NET?**  
-   Sim, ele suporta uma variedade de frameworks .NET da versão 2.0 em diante.
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma variedade de frameworks .NET da versão 2.0 em diante.
 
 ## Recursos
 
@@ -201,11 +196,3 @@ Seguindo este tutorial, você aprendeu como se conectar efetivamente a um servid
 - **Fórum de suporte:** [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você estará preparado para implementar uma solução robusta para buscar mensagens de um servidor Exchange usando Aspose.Email em .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

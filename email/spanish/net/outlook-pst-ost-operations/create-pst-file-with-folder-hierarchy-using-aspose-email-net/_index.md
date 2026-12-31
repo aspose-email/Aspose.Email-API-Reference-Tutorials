@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un archivo PST con jerarquía de carpetas usando Aspose.Email para .NET
 
 ## Introducción
@@ -132,20 +127,20 @@ Ya aprendió a crear un archivo PST con una jerarquía de carpetas definida usan
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un archivo PST?**
-   - Microsoft Outlook utiliza un archivo PST (tabla de almacenamiento personal) para almacenar mensajes de correo electrónico, eventos de calendario y otros elementos localmente en la computadora de un usuario.
+**¿Qué es un archivo PST?**  
+Microsoft Outlook utiliza un archivo PST (tabla de almacenamiento personal) para almacenar mensajes de correo electrónico, eventos de calendario y otros elementos localmente en la computadora de un usuario.
 
-2. **¿Puedo crear carpetas anidadas dentro del archivo PST?**
-   - Sí, puede definir múltiples niveles de jerarquía de carpetas utilizando la notación de cadena como se muestra en este tutorial.
+**¿Puedo crear carpetas anidadas dentro del archivo PST?**  
+Sí, puede definir múltiples niveles de jerarquía de carpetas utilizando la notación de cadena como se muestra en este tutorial.
 
-3. **¿Aspose.Email para .NET es gratuito?**
-   - Aspose.Email ofrece una prueba gratuita con funcionalidad limitada. Para acceder a todo el contenido, necesita adquirir una licencia o solicitar una temporal.
+**¿Aspose.Email para .NET es gratuito?**  
+Aspose.Email ofrece una prueba gratuita con funcionalidad limitada. Para acceder a todo el contenido, necesita adquirir una licencia o solicitar una temporal.
 
-4. **¿Cómo puedo garantizar la integridad de los datos al crear archivos PST?**
-   - Siempre maneje las excepciones correctamente y valide sus rutas antes de las operaciones. Elimine recursos utilizando `Dispose()` método.
+**¿Cómo puedo garantizar la integridad de los datos al crear archivos PST?**  
+Siempre maneje las excepciones correctamente y valide sus rutas antes de las operaciones. Elimine recursos utilizando `Dispose()` método.
 
-5. **¿Se puede utilizar Aspose.Email en aplicaciones web?**
-   - Sí, está diseñado para funcionar sin problemas en varios entornos .NET, incluidas aplicaciones web.
+**¿Se puede utilizar Aspose.Email en aplicaciones web?**  
+Sí, está diseñado para funcionar sin problemas en varios entornos .NET, incluidas aplicaciones web.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -154,11 +149,3 @@ Ya aprendió a crear un archivo PST con una jerarquía de carpetas definida usan
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

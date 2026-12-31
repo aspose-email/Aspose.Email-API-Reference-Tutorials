@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt MAPI-journalen in .NET kunt maken en beheren met Aspose.Email. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Een MAPI-journaal maken in .NET met behulp van Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "Een MAPI-journaal maken in .NET met behulp van Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een MAPI-journaal maken in .NET met behulp van Aspose.Email: een stapsgewijze handleiding
 
 ## Invoering
@@ -170,11 +165,3 @@ In deze tutorial heb je geleerd hoe je MAPI-logboeken kunt maken en toevoegen aa
 - **Ondersteuningsforum:** [Stel vragen](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u nu in staat om MAPI-journalen in .NET-applicaties effectief te beheren. Duik in de beschikbare bronnen voor verdere kennis en verkenning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

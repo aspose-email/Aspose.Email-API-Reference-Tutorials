@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động tạo và cấu hình email trong Java bằng Aspose.Email. Tối ưu hóa khả năng email của ứng dụng của bạn với hướng dẫn chi tiết này."
-"title": "Làm chủ Aspose.Email cho Java&#58; Hướng dẫn toàn diện về Tự động hóa email và Hoạt động của máy khách SMTP"
+"title": "Làm chủ Aspose.Email cho Java: Hướng dẫn toàn diện về Tự động hóa email và Hoạt động của máy khách SMTP"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-automation-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email cho Java: Hướng dẫn toàn diện về Tự động hóa email và Hoạt động của máy khách SMTP
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A: Triển khai hệ thống xếp hàng hoặc xử lý theo đợt để quả
 - **Ủng hộ:** Tham gia cộng đồng và tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
 
 Bạn đã sẵn sàng bắt đầu gửi email bằng Java chưa? Hãy dùng thử Aspose.Email ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

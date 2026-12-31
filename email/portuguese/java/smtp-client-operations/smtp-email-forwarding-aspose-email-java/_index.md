@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Encaminhamento de e-mail SMTP usando Aspose.Email para Java: um guia completo
 
 Na era digital, gerenciar e-mails programaticamente é essencial para desenvolvedores que trabalham em sistemas de comunicação empresarial ou com clientes. Este guia fornece um passo a passo detalhado sobre como configurar um cliente SMTP com Aspose.Email para Java para encaminhar e-mails de forma eficiente sem usar `MailMessage`Vamos explorar como essa ferramenta poderosa pode atender às suas necessidades de automação de e-mail.
@@ -127,11 +122,4 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // Encaminhe o e-mail usando a instância do SmtpClient e a coleção de destinatários.
     client.forward("Sender@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

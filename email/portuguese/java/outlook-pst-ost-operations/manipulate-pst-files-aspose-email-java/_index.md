@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipular arquivos PST usando Aspose.Email para Java
 
 ## Introdução
@@ -157,15 +152,20 @@ Seguindo este guia, você aprendeu a manipular estruturas de arquivos PST usando
 Pronto para se aprofundar? Experimente implementar esta solução nos seus projetos!
 
 ## Seção de perguntas frequentes
-**T1: O que é Aspose.Email para Java?**
+
+**O que é Aspose.Email para Java?**  
 R: É uma biblioteca que fornece ferramentas para manipulação de e-mail, incluindo manipulação de arquivos PST.
-**P2: Como obtenho uma licença para o Aspose.Email?**
+
+**Como obtenho uma licença para o Aspose.Email?**  
 R: Você pode obter uma avaliação gratuita ou comprar uma licença completa no [Site Aspose](https://purchase.aspose.com/buy).
-**P3: Posso usar o Aspose.Email com outros IDEs Java além do IntelliJ IDEA?**
+
+**Posso usar o Aspose.Email com outros IDEs Java além do IntelliJ IDEA?**  
 R: Sim, é compatível com qualquer IDE Java que suporte dependências Maven.
-**T4: Qual é o propósito de alterar a classe de contêiner de uma pasta?**
+
+**Qual é o propósito de alterar a classe de contêiner de uma pasta?**  
 R: Ajuda a organizar e gerenciar dados de e-mail de forma mais eficaz em arquivos PST.
-**P5: Como lidar com arquivos PST grandes de forma eficiente?**
+
+**Como lidar com arquivos PST grandes de forma eficiente?**  
 R: Processe-os em lotes menores e garanta o gerenciamento adequado dos recursos para otimizar o desempenho.
 
 ## Recursos
@@ -177,11 +177,3 @@ R: Processe-os em lotes menores e garanta o gerenciamento adequado dos recursos 
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Utilizando a biblioteca Aspose.Email, você pode gerenciar seus arquivos PST em Java com eficiência. Comece a experimentar e integre esses recursos poderosos aos seus aplicativos hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

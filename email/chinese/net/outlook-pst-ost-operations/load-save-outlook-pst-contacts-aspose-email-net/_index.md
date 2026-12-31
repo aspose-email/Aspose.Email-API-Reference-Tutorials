@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 加载和保存 Outlook PST 联系人
 
 ## 介绍
@@ -168,20 +163,20 @@ foreach (MessageInfo messageInfo in messageInfoCollection)
 
 ## 常见问题解答部分
 
-1. **我可以从云存储加载 PST 文件吗？**
-   - 是的，您需要执行额外的步骤将文件下载到本地，然后再加载它。
+**我可以从云存储加载 PST 文件吗？**  
+是的，您需要执行额外的步骤将文件下载到本地，然后再加载它。
 
-2. **如果我的 PST 文件被加密了怎么办？**
-   - 确保使用 Aspose.Email 访问 PST 文件时设置了正确的密码。
+**如果我的 PST 文件被加密了怎么办？**  
+确保使用 Aspose.Email 访问 PST 文件时设置了正确的密码。
 
-3. **如何处理大型 PST 文件而不耗尽内存？**
-   - 考虑以较小的批次处理联系人并及时处置物品。
+**如何处理大型 PST 文件而不耗尽内存？**  
+考虑以较小的批次处理联系人并及时处置物品。
 
-4. **此方法可以用于旧版本的 Outlook 吗？**
-   - 是的，只要这些版本支持 PST 格式。
+**此方法可以用于旧版本的 Outlook 吗？**  
+是的，只要这些版本支持 PST 格式。
 
-5. **我可能会遇到哪些常见错误？**
-   - 缺少文件夹或不正确的文件路径可能会导致异常；请确保您的目录结构准确无误。
+**我可能会遇到哪些常见错误？**  
+缺少文件夹或不正确的文件路径可能会导致异常；请确保您的目录结构准确无误。
 
 ## 资源
 
@@ -193,11 +188,3 @@ foreach (MessageInfo messageInfo in messageInfoCollection)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 本教程将帮助您使用 Aspose.Email for .NET 高效管理电子邮件联系人。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

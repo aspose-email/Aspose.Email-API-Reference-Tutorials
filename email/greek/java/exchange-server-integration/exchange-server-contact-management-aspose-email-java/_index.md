@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε να βελτιστοποιείτε τη διαχείριση επαφών του Exchange server χρησιμοποιώντας το Aspose.Email για Java. Συνδεθείτε, ανακτήστε και διαγράψτε επαφές αποτελεσματικά."
-"title": "Διαχείριση επαφών Exchange Server με το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Διαχείριση επαφών Exchange Server με το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση επαφών Exchange Server με το Aspose.Email για Java
 
 Θέλετε να βελτιώσετε τη διαχείριση του email σας συνδέοντας και διαχειριζόμενοι απρόσκοπτα τις επαφές σε έναν διακομιστή Exchange χρησιμοποιώντας Java; Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στην αξιοποίηση της ισχυρής βιβλιοθήκης Aspose.Email για να ολοκληρώσετε αυτές τις εργασίες αποτελεσματικά.
@@ -29,7 +24,6 @@
 ### Απαιτούμενες βιβλιοθήκες και εκδόσεις
 - **Aspose.Email για Java** βιβλιοθήκη έκδοση 25.4 (ή νεότερη).
   
-
 ### Ρύθμιση περιβάλλοντος
 - Βεβαιωθείτε ότι έχει εγκατασταθεί ένα Java Development Kit (JDK), κατά προτίμηση JDK16, που να ταιριάζει με τη διαμόρφωση εξαρτήσεων.
 - Ρυθμίστε ένα έργο Maven στο IDE της προτίμησής σας.
@@ -64,11 +58,4 @@ public class Main {
     public static void main(String[] args) {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

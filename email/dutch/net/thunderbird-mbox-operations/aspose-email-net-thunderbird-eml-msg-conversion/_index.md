@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe Aspose.Email .NET te gebruiken om Thunderbird-e-mails in EML/MSG-indeling te lezen en op te slaan
 
 ## Invoering
@@ -165,20 +160,20 @@ Volgende stappen kunnen bestaan uit het verkennen van aanvullende functies die A
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote MBOX-bestanden?**
-   - Overweeg om berichten in kleinere batches te verwerken en zorg ervoor dat bronnen efficiënt worden toegewezen om het geheugengebruik te beheren.
+**Hoe ga ik om met grote MBOX-bestanden?**  
+Overweeg om berichten in kleinere batches te verwerken en zorg ervoor dat bronnen efficiënt worden toegewezen om het geheugengebruik te beheren.
 
-2. **Kan ik deze oplossing gebruiken voor actieve e-mailsystemen?**
-   - Ja, maar zorg ervoor dat u voldoet aan de veiligheids- en privacyvoorschriften wanneer u e-mails programmatisch opent en bewerkt.
+**Kan ik deze oplossing gebruiken voor actieve e-mailsystemen?**  
+Ja, maar zorg ervoor dat u voldoet aan de veiligheids- en privacyvoorschriften wanneer u e-mails programmatisch opent en bewerkt.
 
-3. **Wat als mijn onderwerpregel speciale tekens bevat?**
-   - Gebruik de `Replace` Methode om tekens te vervangen die mogelijk niet geldig zijn in bestandsnamen.
+**Wat als mijn onderwerpregel speciale tekens bevat?**  
+Gebruik de `Replace` Methode om tekens te vervangen die mogelijk niet geldig zijn in bestandsnamen.
 
-4. **Hoe los ik fouten op tijdens het lezen of opslaan van berichten?**
-   - Controleer op uitzonderingen die worden gegenereerd door Aspose.Email-methoden en zorg dat uw paden correct zijn ingesteld.
+**Hoe los ik fouten op tijdens het lezen of opslaan van berichten?**  
+Controleer op uitzonderingen die worden gegenereerd door Aspose.Email-methoden en zorg dat uw paden correct zijn ingesteld.
 
-5. **Is het mogelijk om e-mails te filteren voordat ik ze opsla?**
-   - Ja, u kunt voorwaarden binnen de lus toepassen om alleen specifieke e-mails te verwerken op basis van criteria zoals afzender of datum.
+**Is het mogelijk om e-mails te filteren voordat ik ze opsla?**  
+Ja, u kunt voorwaarden binnen de lus toepassen om alleen specifieke e-mails te verwerken op basis van criteria zoals afzender of datum.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -189,11 +184,3 @@ Volgende stappen kunnen bestaan uit het verkennen van aanvullende functies die A
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Integreer vandaag nog Aspose.Email voor .NET in uw projecten en verbeter uw e-mailverwerkingsworkflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

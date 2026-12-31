@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst distribuční seznamy Outlooku pomocí Aspose.Email pro .NET: Kompletní průvodce
 
 dynamickém prostředí správy a automatizace e-mailů může být efektivní práce s distribučními seznamy v aplikaci Microsoft Outlook, zejména ze souborů PST, náročná. Ať už jste podnikový vývojář nebo začátečník ve vývoji v .NET, zvládnutí tohoto úkolu je nezbytné pro bezproblémové komunikační pracovní postupy. Tato komplexní příručka vás provede efektivním čtením distribučních seznamů ze souborů PST pomocí Aspose.Email for .NET.
@@ -58,11 +53,3 @@ Jakmile nainstalujete Aspose.Email, jeho inicializace ve vašem projektu je jedn
    - Definujte vstupní a výstupní adresáře a ujistěte se, že existují:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

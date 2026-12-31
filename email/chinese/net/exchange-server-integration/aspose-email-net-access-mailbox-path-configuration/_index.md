@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 访问和配置邮箱路径
 
 ## 介绍
@@ -144,16 +139,21 @@ Console.WriteLine($"Output Directory: {outputDirectory}");
 **行动呼吁：** 尝试在您的下一个 .NET 项目中实施这些解决方案，看看它们如何增强您的应用程序的功能！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 一个全面的电子邮件管理库，支持包括 EWS 在内的各种协议。
-2. **我可以访问我自己以外的邮箱吗？**
-   - 是的，通过使用 `EWSClient` 具有适当的凭证和权限。
-3. **如何处理具有文件路径的不同环境？**
-   - 在代码中使用目录的占位符可以轻松地在环境之间切换。
-4. **访问其他用户的邮箱是否有限制？**
-   - 访问受 Exchange 服务器配置和权限设置约束。
-5. **在哪里可以找到有关 Aspose.Email 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得全面的指南和示例。
+
+**什么是 Aspose.Email for .NET？**  
+一个全面的电子邮件管理库，支持包括 EWS 在内的各种协议。
+
+**我可以访问我自己以外的邮箱吗？**  
+是的，通过使用 `EWSClient` 具有适当的凭证和权限。
+
+**如何处理具有文件路径的不同环境？**  
+在代码中使用目录的占位符可以轻松地在环境之间切换。
+
+**访问其他用户的邮箱是否有限制？**  
+访问受 Exchange 服务器配置和权限设置约束。
+
+**在哪里可以找到有关 Aspose.Email 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** [Aspose Email .NET 文档](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ Console.WriteLine($"Output Directory: {outputDirectory}");
 - **支持论坛：** [Aspose 社区](https://forum.aspose.com/c/email/10)
 
 探索这些资源，加深您对 Aspose.Email for .NET 的理解和实施。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

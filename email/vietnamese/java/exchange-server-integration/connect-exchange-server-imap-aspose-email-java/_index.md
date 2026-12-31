@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối máy chủ Exchange qua IMAP bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, triển khai và tối ưu hóa hiệu suất cho quản lý email."
-"title": "Kết nối Exchange Server với IMAP bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Kết nối Exchange Server với IMAP bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kết nối Exchange Server với IMAP bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -181,20 +176,20 @@ Hướng dẫn này cung cấp cho bạn kiến thức để kết nối với E
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email Java được sử dụng để làm gì?**
-   - Nó được sử dụng cho các tác vụ quản lý email, chẳng hạn như kết nối với máy chủ qua IMAP và xử lý email.
+**Aspose.Email Java được sử dụng để làm gì?**  
+Nó được sử dụng cho các tác vụ quản lý email, chẳng hạn như kết nối với máy chủ qua IMAP và xử lý email.
 
-2. **Tôi phải xử lý lỗi trong quá trình kết nối như thế nào?**
-   - Sử dụng các khối try-catch xung quanh mã kết nối của bạn để quản lý ngoại lệ và ghi nhật ký sự cố một cách hiệu quả.
+**Tôi phải xử lý lỗi trong quá trình kết nối như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã kết nối của bạn để quản lý ngoại lệ và ghi nhật ký sự cố một cách hiệu quả.
 
-3. **Aspose.Email Java có thể sử dụng với các giao thức khác ngoài IMAP không?**
-   - Có, nó cũng hỗ trợ POP3 và SMTP cho nhiều tác vụ quản lý email khác nhau.
+**Aspose.Email Java có thể sử dụng với các giao thức khác ngoài IMAP không?**  
+Có, nó cũng hỗ trợ POP3 và SMTP cho nhiều tác vụ quản lý email khác nhau.
 
-4. **Có giới hạn số lượng tin nhắn tôi có thể tải cùng một lúc không?**
-   - Mặc dù không có giới hạn cứng, hãy cân nhắc đến hiệu suất và tải của máy chủ khi tải số lượng lớn email.
+**Có giới hạn số lượng tin nhắn tôi có thể tải cùng một lúc không?**  
+Mặc dù không có giới hạn cứng, hãy cân nhắc đến hiệu suất và tải của máy chủ khi tải số lượng lớn email.
 
-5. **Làm thế nào để quản lý giấy phép cho Aspose.Email Java?**
-   - Nhận bản dùng thử miễn phí hoặc mua giấy phép từ trang web của họ và áp dụng bằng cách sử dụng `License` lớp trong ứng dụng của bạn.
+**Làm thế nào để quản lý giấy phép cho Aspose.Email Java?**  
+Nhận bản dùng thử miễn phí hoặc mua giấy phép từ trang web của họ và áp dụng bằng cách sử dụng `License` lớp trong ứng dụng của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)
@@ -203,11 +198,3 @@ Hướng dẫn này cung cấp cho bạn kiến thức để kết nối với E
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

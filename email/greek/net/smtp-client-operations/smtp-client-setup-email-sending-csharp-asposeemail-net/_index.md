@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε ένα πρόγραμμα-πελάτη SMTP και να στείλετε email σε C# χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ catch (Exception ex)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε σε καλό δρόμο για την εφαρμογή αποτελεσματικών λύσεων email στις εφαρμογές .NET σας με το Aspose.Email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

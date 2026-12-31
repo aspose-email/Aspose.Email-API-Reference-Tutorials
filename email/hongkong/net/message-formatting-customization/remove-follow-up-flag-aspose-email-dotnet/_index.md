@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 刪除 Outlook 電子郵件中的後續標記
 
 ## 介紹
@@ -154,16 +149,20 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 用於在 .NET 應用程式中以程式設計方式處理電子郵件的綜合庫。
-2. **我可以將 Aspose.Email 與其他程式語言一起使用嗎？**
-   - 是的，它適用於包括 Java 和 C++ 在內的多個平台。
-3. **使用 Aspose.Email 需要許可證嗎？**
-   - 需要全功能許可證；從免費試用或臨時許可證開始。
-4. **如何解決 Aspose.Email 的常見問題？**
-   - 諮詢 [Aspose 論壇](https://forum.aspose.com/c/email/10) 以及支援文件。
-5. **Aspose.Email 還提供哪些其他電子郵件功能？**
-   - 支援創建、閱讀、發送電子郵件等。
+**什麼是 Aspose.Email for .NET？**  
+用於在 .NET 應用程式中以程式設計方式處理電子郵件的綜合庫。
+
+**我可以將 Aspose.Email 與其他程式語言一起使用嗎？**  
+是的，它適用於包括 Java 和 C++ 在內的多個平台。
+
+**使用 Aspose.Email 需要許可證嗎？**  
+需要全功能許可證；從免費試用或臨時許可證開始。
+
+**如何解決 Aspose.Email 的常見問題？**  
+諮詢 [Aspose 論壇](https://forum.aspose.com/c/email/10) 以及支援文件。
+
+**Aspose.Email 還提供哪些其他電子郵件功能？**  
+支援創建、閱讀、發送電子郵件等。
 
 ## 資源
 - **文件**：了解更多信息 [Aspose 電子郵件文檔](https://reference。aspose.com/email/net/).
@@ -172,11 +171,3 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 - **免費試用**：從試用開始 [Aspose 免費試用](https://releases。aspose.com/email/net/).
 - **臨時執照**：在此請求： [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：參與討論 [Aspose 論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

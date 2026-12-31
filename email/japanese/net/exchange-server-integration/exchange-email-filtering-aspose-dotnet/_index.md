@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Exchange Servers を使用した .NET での大文字と小文字を区別するメール フィルタリングの習得
 
 ## 導入
@@ -150,20 +145,20 @@ Aspose.Email for .NET は、さまざまなシナリオで電子メールを管�
 
 ## FAQセクション
 
-**1. Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-- .NET CLIコマンドを使用する `dotnet add package Aspose.Email`、またはパッケージマネージャーから `Install-Package Aspose。Email`.
+**1. Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+.NET CLIコマンドを使用する `dotnet add package Aspose.Email`、またはパッケージマネージャーから `Install-Package Aspose.Email`.
 
-**2. 大文字と小文字を区別する電子メール フィルタリングとは何ですか?**
-- 件名または本文の大文字/小文字が検索条件と完全に一致するメールを検索することを意味します。
+**2. 大文字と小文字を区別する電子メール フィルタリングとは何ですか?**  
+件名または本文の大文字/小文字が検索条件と完全に一致するメールを検索することを意味します。
 
-**3. Aspose.Email は無料で使用できますか?**
-- はい、無料トライアルから始めることができます。さらに評価をご希望の場合は、一時ライセンスを取得してください。
+**3. Aspose.Email は無料で使用できますか?**  
+はい、無料トライアルから始めることができます。さらに評価をご希望の場合は、一時ライセンスを取得してください。
 
-**4. Exchange サーバーに接続するときによく発生する問題にはどのようなものがありますか?**
-- 資格情報とサーバーURLが正しいことを確認してください。ネットワーク接続とファイアウォール設定が接続をブロックしている可能性がありますので、ご確認ください。
+**4. Exchange サーバーに接続するときによく発生する問題にはどのようなものがありますか?**  
+資格情報とサーバーURLが正しいことを確認してください。ネットワーク接続とファイアウォール設定が接続をブロックしている可能性がありますので、ご確認ください。
 
-**5. 大量の電子メール フィルタリングをどのように処理しますか?**
-- 特定の条件を使用してクエリを最適化し、必要に応じて結果をページ分割して、メモリ使用量を効果的に管理します。
+**5. 大量の電子メール フィルタリングをどのように処理しますか?**  
+特定の条件を使用してクエリを最適化し、必要に応じて結果をページ分割して、メモリ使用量を効果的に管理します。
 
 ## リソース
 
@@ -173,11 +168,3 @@ Aspose.Email for .NET は、さまざまなシナリオで電子メールを管�
 - **無料トライアル**： [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

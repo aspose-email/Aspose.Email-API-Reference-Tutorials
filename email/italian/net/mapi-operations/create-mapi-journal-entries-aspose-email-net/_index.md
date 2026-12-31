@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare voci di diario MAPI con allegati in C# utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -125,16 +120,21 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 Seguendo questo tutorial, hai imparato a creare un diario MAPI utilizzando Aspose.Email .NET. Questa libreria ricca di funzionalità ti consente di gestire le attività di posta elettronica in modo efficiente, con facilità di integrazione e automazione. Scopri di più integrandoti con altri sistemi o personalizzando le voci del diario per esigenze specifiche.
 
 ## Sezione FAQ
-1. **Che cosa è un MapiJournal?**
-   - Un oggetto MapiJournal rappresenta una voce strutturata utilizzata nei sistemi di posta elettronica, simile agli eventi del calendario con informazioni aggiuntive.
-2. **Come posso gestire in modo sicuro i percorsi dei file?**
-   - Convalidare e sanificare sempre i percorsi di input per prevenire vulnerabilità di attraversamento delle directory.
-3. **Posso aggiungere più allegati?**
-   - Sì, puoi scorrere una serie di percorsi di file per allegare più file al tuo MapiJournal.
-4. **Cosa succede se il mio diario non viene salvato correttamente?**
-   - Assicurarsi che la directory di output sia scrivibile e verificare che tutti i nomi dei file siano validi.
-5. **Esistono limitazioni per le dimensioni degli allegati?**
-   - Consultare la documentazione per eventuali vincoli specifici relativi ai provider di servizi di posta elettronica o alle configurazioni di sistema.
+
+**Che cosa è un MapiJournal?**  
+Un oggetto MapiJournal rappresenta una voce strutturata utilizzata nei sistemi di posta elettronica, simile agli eventi del calendario con informazioni aggiuntive.
+
+**Come posso gestire in modo sicuro i percorsi dei file?**  
+Convalidare e sanificare sempre i percorsi di input per prevenire vulnerabilità di attraversamento delle directory.
+
+**Posso aggiungere più allegati?**  
+Sì, puoi scorrere una serie di percorsi di file per allegare più file al tuo MapiJournal.
+
+**Cosa succede se il mio diario non viene salvato correttamente?**  
+Assicurarsi che la directory di output sia scrivibile e verificare che tutti i nomi dei file siano validi.
+
+**Esistono limitazioni per le dimensioni degli allegati?**  
+Consultare la documentazione per eventuali vincoli specifici relativi ai provider di servizi di posta elettronica o alle configurazioni di sistema.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)
@@ -145,11 +145,3 @@ Seguendo questo tutorial, hai imparato a creare un diario MAPI utilizzando Aspos
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Padroneggiando Aspose.Email .NET, sarai pronto a semplificare i tuoi flussi di lavoro relativi alle email con maggiore automazione e organizzazione. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

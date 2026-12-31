@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET para encaminhamento seguro de SMTP e automação de e-mail
 
 ## Introdução
@@ -153,16 +148,21 @@ Pronto para implementar o que aprendeu? Experimente configurar um sistema automa
 ## Seção de perguntas frequentes
 
 Aqui estão algumas perguntas e respostas comuns relacionadas ao uso do Aspose.Email para .NET:
-1. **Como lidar com exceções durante operações SMTP?**
-   - Use blocos try-catch ao redor `SmtpClient` métodos para gerenciar erros relacionados à rede com elegância.
-2. **E se meu servidor SMTP usar uma porta diferente?**
-   - Ajuste o `Port` propriedade em seu `SmtpClient` configuração de acordo.
-3. **Posso encaminhar e-mails com anexos?**
-   - Sim, carregue o e-mail com anexos e use o mesmo método de encaminhamento mostrado acima.
-4. **Como posso proteger minhas credenciais SMTP?**
-   - Evite codificá-los diretamente no seu código-fonte; considere usar variáveis de ambiente ou um serviço de cofre seguro.
-5. **Quais são algumas alternativas ao SSLExplicit para opções de segurança?**
-   - Outras opções incluem `Auto`, `SSLImplicit`, e `None`, dependendo dos recursos e requisitos do servidor.
+
+**Como lidar com exceções durante operações SMTP?**  
+Use blocos try-catch ao redor `SmtpClient` métodos para gerenciar erros relacionados à rede com elegância.
+
+**E se meu servidor SMTP usar uma porta diferente?**  
+Ajuste o `Port` propriedade em seu `SmtpClient` configuração de acordo.
+
+**Posso encaminhar e-mails com anexos?**  
+Sim, carregue o e-mail com anexos e use o mesmo método de encaminhamento mostrado acima.
+
+**Como posso proteger minhas credenciais SMTP?**  
+Evite codificá-los diretamente no seu código-fonte; considere usar variáveis de ambiente ou um serviço de cofre seguro.
+
+**Quais são algumas alternativas ao SSLExplicit para opções de segurança?**  
+Outras opções incluem `Auto`, `SSLImplicit`, e `None`, dependendo dos recursos e requisitos do servidor.
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -170,11 +170,3 @@ Aqui estão algumas perguntas e respostas comuns relacionadas ao uso do Aspose.E
 - **Comprar**: [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

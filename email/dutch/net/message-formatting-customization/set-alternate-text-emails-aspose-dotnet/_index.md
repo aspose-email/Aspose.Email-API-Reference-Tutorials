@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u alternatieve tekst in e-mails kunt instellen met Aspose.Email voor .NET. Verbeter de toegankelijkheid en compatibiliteit van e-mails op verschillende clients."
-"title": "Hoe u alternatieve tekst in e-mails kunt instellen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "Hoe u alternatieve tekst in e-mails kunt instellen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alternatieve tekst instellen in e-mails met Aspose.Email voor .NET
 
 ## Invoering
@@ -143,11 +138,3 @@ U kunt meer dan één alternatieve weergave aan uw `MailMessage`, waardoor er ve
 - **Gratis proefperiode**: [Probeer Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

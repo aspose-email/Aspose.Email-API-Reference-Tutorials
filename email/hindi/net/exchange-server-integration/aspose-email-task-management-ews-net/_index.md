@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email और EWS एकीकरण के साथ .NET में कुशल कार्य प्रबंधन
 
 आज के तेज़-तर्रार कारोबारी माहौल में, कई परियोजनाओं को संभालने या एक टीम का समन्वय करने के लिए कुशल कार्य प्रबंधन आवश्यक है। यह ट्यूटोरियल आपको Aspose.Email .NET का उपयोग करके निर्बाध कार्य प्रबंधन के लिए Exchange Web Services (EWS) को एकीकृत करने के बारे में मार्गदर्शन करेगा।
@@ -168,11 +163,3 @@ A5: पर जाएँ [एस्पोज फोरम](https://forum.aspose.c
 - **खरीदना**: यदि आवश्यक हो तो लाइसेंस खरीदें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: Aspose.Email को निःशुल्क परीक्षण के साथ परखें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

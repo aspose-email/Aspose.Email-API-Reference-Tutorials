@@ -67,11 +67,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-autodiscover-ews-cal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa Email Chủ đạo: Aspose.Email Java & EWS cho Tích hợp Máy chủ Exchange
 
 Trong môi trường kỹ thuật số nhanh chóng hiện nay, **cách tự động khám phá exchange** là một kỹ năng nền tảng cho bất kỳ ai xây dựng ứng dụng Java giao tiếp với Microsoft Exchange. Bằng cách sử dụng Aspose.Email cho Java kết hợp với Exchange Web Services (EWS), bạn có thể tự động xác định endpoint EWS đúng và ghi dữ liệu lịch mà không cần mã hóa cứng URL. Hướng dẫn này sẽ dẫn bạn qua từng bước, từ cài đặt Maven đến tạo sự kiện lịch, giúp bạn tối ưu hoá quy trình email và tăng năng suất.
@@ -239,16 +234,7 @@ A: Truy cập trang mua hàng chính thức – xem [Aspose Purchase](https://pu
 **Kiểm tra với:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 - [Cách kết nối tới máy chủ Exchange bằng Aspose.Email trong Java: Hướng dẫn từng bước](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Cách tạo một thể hiện EWSClient bằng Aspose.Email cho Java: Hướng dẫn tích hợp máy chủ Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Hướng dẫn kết nối Lịch Exchange với Aspose.Email cho Java | Tích hợp máy chủ Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

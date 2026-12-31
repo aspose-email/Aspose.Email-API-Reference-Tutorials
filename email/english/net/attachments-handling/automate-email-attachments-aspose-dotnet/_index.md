@@ -1,5 +1,5 @@
 ---
-title: "Automate Email Attachments Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Automate Email Attachments Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to automate email attachments with Aspose.Email for .NET. This guide covers setup, adding multiple attachments, and saving emails efficiently."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Email Attachments with Aspose.Email for .NET
 ## How to Add Multiple Attachments to an Email Using Aspose.Email for .NET
 ### Introduction
@@ -152,11 +147,3 @@ A: The practical limit depends on your environment, but keeping it under 50 is g
 - **Free Trial**: [Download Free Version](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

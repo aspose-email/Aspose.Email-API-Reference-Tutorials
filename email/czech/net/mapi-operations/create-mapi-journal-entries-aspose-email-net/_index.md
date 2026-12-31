@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet položky deníku MAPI s přílohami v C# pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -145,11 +140,3 @@ Díky tomuto tutoriálu jste se naučili, jak vytvořit deník MAPI pomocí Aspo
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Zvládnutím Aspose.Email .NET budete připraveni zefektivnit své pracovní postupy související s e-maily pomocí vylepšené automatizace a organizace. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

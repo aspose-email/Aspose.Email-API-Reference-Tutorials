@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να ενσωματώνετε το Aspose.Email .NET με Exchange Servers, να διαχειρίζεστε email και να τα αποθηκεύετε ως αρχεία EML. Βελτιώστε τις δυνατότητες χειρισμού email σας σήμερα."
-"title": "Aspose.Email .NET για Exchange Server και χειρισμό EML&#58; Ένας πλήρης οδηγός"
+"title": "Aspose.Email .NET για Exchange Server και χειρισμό EML: Ένας πλήρης οδηγός"
 "url": "/el/net/exchange-server-integration/implement-aspose-email-net-exchange-eml-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε το Aspose.Email .NET για Exchange Server και χειρισμό EML
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **Δωρεάν δοκιμή:** [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

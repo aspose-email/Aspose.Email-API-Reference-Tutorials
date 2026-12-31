@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการงานหลักบน Exchange Server โดยใช้ Aspose.Email สำหรับ .NET
 
 การจัดการงานอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญในแวดวงธุรกิจ โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับการสื่อสารและกำหนดตารางเวลาทางอีเมลจำนวนมาก คู่มือฉบับสมบูรณ์นี้จะสาธิตวิธีการใช้ Aspose.Email สำหรับ .NET เพื่อปรับปรุงการจัดการงานบนเซิร์ฟเวอร์ Exchange
@@ -176,11 +171,3 @@ Install-Package Aspose.Email
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อประเมินคุณสมบัติต่างๆ ที่ [ลิงค์นี้](https://releases-aspose.com/email/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อการทดสอบขยายเวลาจาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**ต้องการความช่วยเหลือหรือไม่? เข้าร่วมฟอรัมชุมชน Aspose หรือติดต่อฝ่ายสนับสนุนโดยตรง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

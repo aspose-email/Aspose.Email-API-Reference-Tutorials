@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à gérer efficacement les e-mails rejetés et à configurer un client POP3 sécurisé avec Aspose.Email pour .NET. Optimisez vos opérations de messagerie grâce à ce guide complet."
-"title": "Maîtrisez la gestion des e-mails avec Aspose.Email pour .NET &#58; chargez et vérifiez les e-mails rejetés et configurez POP3"
+"title": "Maîtrisez la gestion des e-mails avec Aspose.Email pour .NET: chargez et vérifiez les e-mails rejetés et configurez POP3"
 "url": "/fr/net/email-message-operations/aspose-email-net-load-check-bounced-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e-mails avec Aspose.Email pour .NET : charger et vérifier les e-mails rejetés et configurer POP3
 
 ## Introduction
@@ -191,11 +186,3 @@ Aspose.Email prend en charge divers formats de données et protocoles, ce qui fa
 - **Achat:** [Acheter Aspose.Email](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Essayez Aspose Email gratuitement](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

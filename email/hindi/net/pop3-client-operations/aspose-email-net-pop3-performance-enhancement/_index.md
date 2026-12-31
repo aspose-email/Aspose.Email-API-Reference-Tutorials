@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "POP3 में मल्टी-कनेक्शन मोड का उपयोग करके .NET के लिए Aspose.Email के साथ ईमेल पुनर्प्राप्ति गति को बढ़ाने का तरीका जानें। यह गाइड सेटअप, कॉन्फ़िगरेशन और प्रदर्शन तुलना को कवर करता है।"
-"title": "ईमेल पुनर्प्राप्ति गति को बढ़ावा दें&#58; Aspose.Email .NET का POP3 मल्टी-कनेक्शन मोड"
+"title": "ईमेल पुनर्प्राप्ति गति को बढ़ावा दें: Aspose.Email .NET का POP3 मल्टी-कनेक्शन मोड"
 "url": "/hi/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ईमेल पुनर्प्राप्ति गति बढ़ाएँ: Aspose.Email .NET का POP3 मल्टी-कनेक्शन मोड
 
 ## परिचय
@@ -149,16 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 अगले चरणों में Aspose.Email की उन्नत सुविधाओं में गहराई से जाना या अपनी परियोजनाओं में विशिष्ट आवश्यकताओं को पूरा करने के लिए POP3 क्लाइंट सेटअप को तैयार करना शामिल है।
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
-1. **.NET के लिए Aspose.Email में बहु-कनेक्शन मोड क्या है?**
-   - मल्टी-कनेक्शन मोड एक POP3 सर्वर से एक साथ कई कनेक्शन की अनुमति देता है, जिससे डेटा पुनर्प्राप्ति की गति और दक्षता बढ़ जाती है।
-   
-2. **मैं .NET के लिए Aspose.Email कैसे स्थापित करूं?**
-   - अपने प्रोजेक्ट में Aspose.Email जोड़ने के लिए .NET CLI या पैकेज मैनेजर के माध्यम से दिए गए इंस्टॉलेशन कमांड का उपयोग करें।
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**.NET के लिए Aspose.Email में बहु-कनेक्शन मोड क्या है?**  
+मल्टी-कनेक्शन मोड एक POP3 सर्वर से एक साथ कई कनेक्शन की अनुमति देता है, जिससे डेटा पुनर्प्राप्ति की गति और दक्षता बढ़ जाती है।
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**मैं .NET के लिए Aspose.Email कैसे स्थापित करूं?**  
+अपने प्रोजेक्ट में Aspose.Email जोड़ने के लिए .NET CLI या पैकेज मैनेजर के माध्यम से दिए गए इंस्टॉलेशन कमांड का उपयोग करें।

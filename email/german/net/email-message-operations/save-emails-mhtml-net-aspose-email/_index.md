@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So speichern Sie E-Mails als MHTML mit erweiterten Rendering-Optionen mit Aspose.Email für .NET
 
 ## Einführung
@@ -144,20 +139,20 @@ Sie haben gelernt, wie Sie E-Mail-Nachrichten mit Aspose.Email für .NET als MHT
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Eine umfassende Bibliothek zur Verarbeitung von E-Mails, Kalenderelementen und Outlook-Datendateien in .NET-Anwendungen.
+**Was ist Aspose.Email für .NET?**  
+Eine umfassende Bibliothek zur Verarbeitung von E-Mails, Kalenderelementen und Outlook-Datendateien in .NET-Anwendungen.
 
-2. **Wie speichere ich mit Aspose.Email eine E-Mail als PDF?**
-   - Verwenden Sie die `SaveOptions.SaveFormat.Pdf` Option mit der `MailMessage.Save()` Verfahren.
+**Wie speichere ich mit Aspose.Email eine E-Mail als PDF?**  
+Verwenden Sie die `SaveOptions.SaveFormat.Pdf` Option mit der `MailMessage.Save()` Verfahren.
 
-3. **Kann ich anpassen, welche Teile der E-Mail gespeichert werden?**
-   - Ja, durch detaillierte Konfiguration in `MhtSaveOptions`.
+**Kann ich anpassen, welche Teile der E-Mail gespeichert werden?**  
+Ja, durch detaillierte Konfiguration in `MhtSaveOptions`.
 
-4. **Welche Arten von E-Mails können mit Aspose.Email geladen werden?**
-   - Es unterstützt verschiedene Formate, darunter `.msg`, `.eml`und mehr.
+**Welche Arten von E-Mails können mit Aspose.Email geladen werden?**  
+Es unterstützt verschiedene Formate, darunter `.msg`, `.eml`und mehr.
 
-5. **Gibt es eine Größenbeschränkung für die E-Mails, die ich speichern kann?**
-   - Die Leistung kann je nach Systemressourcen variieren, größere E-Mails werden jedoch im Allgemeinen unterstützt.
+**Gibt es eine Größenbeschränkung für die E-Mails, die ich speichern kann?**  
+Die Leistung kann je nach Systemressourcen variieren, größere E-Mails werden jedoch im Allgemeinen unterstützt.
 
 ## Ressourcen
 
@@ -167,11 +162,3 @@ Sie haben gelernt, wie Sie E-Mail-Nachrichten mit Aspose.Email für .NET als MHT
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

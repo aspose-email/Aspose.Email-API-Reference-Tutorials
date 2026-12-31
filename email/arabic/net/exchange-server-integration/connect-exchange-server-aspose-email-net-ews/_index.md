@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دمج Exchange Server مع Aspose.Email .NET EWS: دليل خطوة بخطوة
 
 ## مقدمة
@@ -163,11 +158,3 @@ int messageCount = inboxMessages.Count; // استرداد عدد الرسائل 
 - **تحميل:** احصل على أحدث إصدار من Aspose.Email من [هذا الرابط](https://releases.aspose.com/email/net/).
 - **الشراء والترخيص:** استكشف خيارات الشراء أو احصل على ترخيص مؤقت [هنا](https://purchase.aspose.com/buy) و [هنا](https://purchase.aspose.com/temporary-license/)، على التوالى.
 - **يدعم:** إذا واجهت أي مشاكل، تواصل مع منتدى الدعم على [دعم Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

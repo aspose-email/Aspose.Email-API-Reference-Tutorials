@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Exchange 电子邮件管理
 
 ## 介绍
@@ -196,11 +191,3 @@ A5：参观 [Aspose的购买页面](https://purchase.aspose.com/buy) 获得临�
 
 ## 资源
 - **文档：** 有关使用 Aspose.Email 与 Exchange 的详细指南，请参阅官方 [Aspose 文档](https://docs。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

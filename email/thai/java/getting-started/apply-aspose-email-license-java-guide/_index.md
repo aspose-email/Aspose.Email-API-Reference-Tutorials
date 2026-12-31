@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ใบอนุญาต Aspose.Email ใน Java
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose](https
 - **ทดลองใช้งานฟรี**: ทดลองใช้คุณสมบัติต่างๆ ด้วย [เวอร์ชันทดลองใช้งานฟรี](https://releases-aspose.com/email/java/).
 - **ใบอนุญาตชั่วคราว**: ขอใบอนุญาตชั่วคราวได้ที่ [เว็บไซต์ของ Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:รับความช่วยเหลือจากฟอรัมสนับสนุน Aspose หรือเอกสารหากคุณพบปัญหา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

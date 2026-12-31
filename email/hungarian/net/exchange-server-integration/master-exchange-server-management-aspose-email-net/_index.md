@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server kapcsolatok és mappakezelés elsajátítása Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -190,20 +185,20 @@ Készen áll a következő lépésre? Próbálja ki ezt a megoldást a saját k�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy olyan könyvtár, amely megkönnyíti az e-mailek kezelését különféle protokollokon, például az EWS-en keresztül.
-   
-2. **Hogyan szerezhetek licencet az Aspose.Emailhez?**
-   - Ingyenes próbaverzióval kezdhet, ideiglenes licencet igényelhet, vagy teljes licencet vásárolhat.
+**Mi az Aspose.Email .NET-hez?**  
+Egy olyan könyvtár, amely megkönnyíti az e-mailek kezelését különféle protokollokon, például az EWS-en keresztül.
 
-3. **Használhatom az Aspose.Emailt Exchange szerver nélkül?**
-   - Igen, az Exchange szervereken túl számos e-mail protokollt és szolgáltatást is támogat.
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Ingyenes próbaverzióval kezdhet, ideiglenes licencet igényelhet, vagy teljes licencet vásárolhat.
 
-4. **Milyen előnyei vannak az EWS és az Aspose.Email együttes használatának?**
-   - Részletes hozzáférést biztosít az Exchange postaláda adataihoz, lehetővé téve a fejlett kezelési lehetőségeket.
+**Használhatom az Aspose.Emailt Exchange szerver nélkül?**  
+Igen, az Exchange szervereken túl számos e-mail protokollt és szolgáltatást is támogat.
 
-5. **Hogyan oldhatom meg az Exchange-kiszolgálóval kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizze a hálózati hitelesítő adatait, a szerver elérhetőségét, és győződjön meg arról, hogy a megfelelő URI-t használja a beállításhoz.
+**Milyen előnyei vannak az EWS és az Aspose.Email együttes használatának?**  
+Részletes hozzáférést biztosít az Exchange postaláda adataihoz, lehetővé téve a fejlett kezelési lehetőségeket.
+
+**Hogyan oldhatom meg az Exchange-kiszolgálóval kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizze a hálózati hitelesítő adatait, a szerver elérhetőségét, és győződjön meg arról, hogy a megfelelő URI-t használja a beállításhoz.
 
 ## Erőforrás
 
@@ -211,11 +206,3 @@ Készen áll a következő lépésre? Próbálja ki ezt a megoldást a saját k�
 - **Letöltés**: [Aspose.Email kiadások](https://releases.aspose.com/email/net/)
 - **Vásárlás**: [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Aspose.Email ingyenes próbaverzió](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός προεπιλεγμένης κωδικοποίησης κειμένου με το Aspose.Email σε .NET: Ο πλήρης οδηγός σας
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ msg.Save(fileName + "SetDefaultTextEncoding_out.msg", SaveOptions.DefaultMsg);
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον πλήρως εξοπλισμένοι για να εφαρμόσετε και να βελτιστοποιήσετε την κωδικοποίηση κειμένου στις εφαρμογές email σας χρησιμοποιώντας το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

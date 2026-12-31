@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по работе с сообщениями электронной почты с Aspose.Email для Java
 
 Наши руководства по работе с сообщениями электронной почты предоставляют исчерпывающее руководство по программной обработке файлов электронной почты в Java. Следуйте этим пошаговым руководствам, чтобы узнать, как создавать новые сообщения электронной почты, открывать существующие файлы из различных источников, сохранять в различных форматах и конвертировать между популярными форматами электронной почты. Эти практические руководства включают полные примеры кода для преобразования сообщений, управления свойствами электронной почты и методов оптимизации для создания надежных приложений обработки электронной почты в Java.
@@ -126,11 +121,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

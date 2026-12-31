@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare la gestione della posta elettronica su un server Exchange utilizzando Aspose.Email per Java. Questa guida illustra come connettere, recuperare e archiviare le email."
-"title": "Padroneggiare l'automazione di Exchange Server con Aspose.Email per Java&#58; connetti e archivia le email in modo efficiente"
+"title": "Padroneggiare l'automazione di Exchange Server con Aspose.Email per Java: connetti e archivia le email in modo efficiente"
 "url": "/it/java/exchange-server-integration/mastering-exchange-server-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'automazione di Exchange Server con Aspose.Email per Java: connetti e archivia le email in modo efficiente
 
 ## Introduzione
@@ -206,11 +201,3 @@ A5: Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per entrare in
 
 - **Documentazione**: Esplora guide dettagliate e riferimenti API su [Documentazione e-mail di Aspose](https://reference.aspose.com/email/java/).
 - **Scaricamento**: Ottieni l'ultima versione di Aspose.Email da [Releases](https://releases.aspose.com/email/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /th/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการนัดหมาย Exchange ด้วย Java กับ Aspose.Email
 
 ## บทนำ
@@ -279,11 +275,3 @@ Aspose.Email for Java สามารถฝังลงในกระบวน�
 - [คู่มือการเชื่อมต่อปฏิทิน Exchange ด้วย Aspose.Email สำหรับ Java | การบูรณาการเซิร์ฟเวอร์ Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java กรองนัดหมาย Exchange ตามวันที่](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [วิธีสร้างอินสแตนซ์ EWSClient ด้วย Aspose.Email สำหรับ Java: คู่มือการบูรณาการเซิร์ฟเวอร์ Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

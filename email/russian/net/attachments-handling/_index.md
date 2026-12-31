@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по обработке вложений электронной почты для Aspose.Email Java
 
 Наши руководства по обработке вложений содержат подробные инструкции по работе с вложениями электронной почты в Java. Следуйте этим практическим руководствам, чтобы узнать, как добавлять, извлекать, удалять и сохранять вложения из различных форматов сообщений, работать со встроенными и обычными вложениями, обрабатывать встроенные объекты и реализовывать расширенные операции с вложениями. Эти руководства включают полные примеры кода Java для распространенных сценариев вложений, помогая вам создавать приложения, которые могут эффективно управлять вложениями электронной почты.
@@ -93,11 +88,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

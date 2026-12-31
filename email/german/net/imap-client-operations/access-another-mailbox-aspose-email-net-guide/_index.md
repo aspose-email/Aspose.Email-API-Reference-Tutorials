@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf ein anderes Postfach mit Aspose.Email .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Initialisieren eines ExchangeClients mit Anmeldeinformationen
 ExchangeClient client = new ExchangeClient(
     "http://Rechnername/Exchange/Benutzername\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

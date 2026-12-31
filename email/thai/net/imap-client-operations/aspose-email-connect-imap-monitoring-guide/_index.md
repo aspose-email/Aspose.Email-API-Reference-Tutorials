@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email สำหรับ .NET: เชื่อมต่อและตรวจสอบเซิร์ฟเวอร์ IMAP - คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ manualResetEvent.WaitOne(5000); // ให้แน่ใจว่ามีกา
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ก้าวไปสู่ขั้นตอนถัดไปและเริ่มสร้างโซลูชันอีเมลอันทรงพลังด้วย Aspose.Email สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

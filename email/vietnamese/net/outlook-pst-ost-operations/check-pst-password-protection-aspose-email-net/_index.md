@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kiểm tra xem tệp PST có được bảo vệ bằng mật khẩu hay không bằng Aspose.Email cho .NET. Bảo mật dữ liệu email của bạn bằng hướng dẫn từng bước này."
-"title": "Cách kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -125,16 +120,21 @@ Bạn đã học cách triển khai tính năng kiểm tra bảo vệ bằng m�
 Để nâng cao hơn nữa kỹ năng của bạn, hãy khám phá thêm nhiều tính năng do Aspose.Email cung cấp và tích hợp chúng vào các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp PST là gì?**
-   - Tệp Bảng lưu trữ cá nhân (PST) lưu trữ tất cả các mục trong Microsoft Outlook, bao gồm email, danh bạ và sự kiện lịch.
-2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager để thêm gói Aspose.Email vào dự án của bạn.
-3. **Tôi có thể sử dụng tính năng này trong ứng dụng thương mại không?**
-   - Có, bạn có thể sử dụng các tính năng của Aspose.Email trong các ứng dụng thương mại với giấy phép phù hợp.
-4. **Tôi phải làm gì nếu tệp PST của tôi không mở được?**
-   - Đảm bảo đường dẫn tệp là chính xác và kiểm tra xem có vấn đề nào về quyền đọc trên hệ thống của bạn không.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Truy cập diễn đàn Aspose để được cộng đồng hỗ trợ hoặc liên hệ với bộ phận dịch vụ khách hàng để được trợ giúp.
+
+**Tệp PST là gì?**  
+Tệp Bảng lưu trữ cá nhân (PST) lưu trữ tất cả các mục trong Microsoft Outlook, bao gồm email, danh bạ và sự kiện lịch.
+
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager để thêm gói Aspose.Email vào dự án của bạn.
+
+**Tôi có thể sử dụng tính năng này trong ứng dụng thương mại không?**  
+Có, bạn có thể sử dụng các tính năng của Aspose.Email trong các ứng dụng thương mại với giấy phép phù hợp.
+
+**Tôi phải làm gì nếu tệp PST của tôi không mở được?**  
+Đảm bảo đường dẫn tệp là chính xác và kiểm tra xem có vấn đề nào về quyền đọc trên hệ thống của bạn không.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Truy cập diễn đàn Aspose để được cộng đồng hỗ trợ hoặc liên hệ với bộ phận dịch vụ khách hàng để được trợ giúp.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Bạn đã học cách triển khai tính năng kiểm tra bảo vệ bằng m�
 - **Ủng hộ:** [Diễn đàn Aspose - Hỗ trợ qua email](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn toàn diện này sẽ giúp bạn quản lý và bảo mật tệp PST hiệu quả bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

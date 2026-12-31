@@ -66,11 +66,6 @@ url: /nl/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create EWS Client Java – Automate Email with Aspose.Email
 
 ## Introductie
@@ -269,15 +264,8 @@ A: Ja. De bibliotheek verwerkt mailboxen met **200.000+ berichten** via server�
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Initialize Aspose.Email Java voor Exchange Server: Mailbox‑info ophalen](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Efficiënt verbinden en Exchange‑berichten weergeven met Aspose.Email voor Java: Een uitgebreide gids](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Hoe verbinding maken met Exchange Server via EWS met Aspose.Email voor Java: Een uitgebreide gids](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

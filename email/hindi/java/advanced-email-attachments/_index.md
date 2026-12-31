@@ -76,10 +76,6 @@ url: /hi/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java का उपयोग करके msg अटैचमेंट्स निकालना
 
 आधुनिक व्यावसायिक वर्कफ़्लो में अक्सर आपको Outlook *.msg* ईमेल से फ़ाइलें स्वचालित रूप से निकालनी पड़ती हैं। Aspose.Email for Java के साथ **msg अटैचमेंट्स निकालना** आपको यह कस्टम MIME पार्सर लिखे बिना करने देता है, चाहे संदेश स्थानीय डिस्क, Exchange सर्वर, या PST आर्काइव में हों। यह गाइड आपको पूरी प्रक्रिया से परिचित कराता है, बताता है कि यह लाइब्रेरी क्यों सही विकल्प है, और EML तथा PST जैसे संबंधित फ़ॉर्मेट को कैसे संभालना है।
@@ -159,12 +155,3 @@ Aspose.Email for Java का उपयोग करके जावा ईमे
 - [Aspose.Email के साथ जावा में ईमेल अटैचमेंट्स निकालें – पूर्ण गाइड](/email/java/attachments-handling/)
 - [Aspose Java के साथ PST से ईमेल अटैचमेंट्स निकालें](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Aspose Email Java Tnef अटैचमेंट्स गाइड](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

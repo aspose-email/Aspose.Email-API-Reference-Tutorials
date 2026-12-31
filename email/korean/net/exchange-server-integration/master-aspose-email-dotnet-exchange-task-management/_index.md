@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에서 작업을 효율적으로 관리하세요. 작업을 쉽게 연결, 나열, 분석 및 삭제하는 방법을 알아보세요."
-"title": "Exchange 작업 관리를 위한 Aspose.Email .NET 마스터하기&#58; 원활한 통합 및 운영"
+"title": "Exchange 작업 관리를 위한 Aspose.Email .NET 마스터하기: 원활한 통합 및 운영"
 "url": "/ko/net/exchange-server-integration/master-aspose-email-dotnet-exchange-task-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: Exchange 작업을 쉽게 연결하고 관리하기
 
 ## 소개
@@ -227,11 +222,3 @@ Aspose.Email을 사용하여 Exchange 작업을 관리하는 것이 특히 유�
 - 네트워크 지연 시간과 서버 부하를 모니터링하여 응답 시간을 최적화합니다.
 
 이러한 관행을 구현하여 작업 관리 솔루션의 확장성과 안정성을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

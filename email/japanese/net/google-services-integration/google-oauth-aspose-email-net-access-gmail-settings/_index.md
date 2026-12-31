@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET と Google OAuth を統合して、Gmail 設定に安全にアクセスする方法を学びましょう。セットアップ、トークンの取得、そして実際の応用方法については、このガイドをご覧ください。"
-"title": ".NET で Google OAuth を実装する &#58; Aspose.Email for .NET を使用して Gmail 設定にアクセスする"
+"title": ".NET で Google OAuth を実装する: Aspose.Email for .NET を使用して Gmail 設定にアクセスする"
 "url": "/ja/net/google-services-integration/google-oauth-aspose-email-net-access-gmail-settings/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET での Google OAuth の実装: Aspose.Email を使用して Gmail 設定に安全にアクセスする
 
 ## 導入
@@ -172,19 +167,15 @@ foreach (KeyValuePair<string, string> pair in settings)
 詳しくは、 [Aspose ドキュメント](https://reference.aspose.com/email/net/) さらなる可能性と高度な機能を解き放ちましょう。これらのソリューションを今すぐプロジェクトに導入してみてください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - これは、.NET アプリケーションでの電子メール管理を簡素化し、さまざまな電子メール プロトコルおよびサービスとのシームレスな統合を提供するライブラリです。
-2. **期限切れのアクセス トークンをどのように処理すればよいですか?**
-   - リフレッシュ トークンを使用すると、ユーザーの再認証を必要とせずに新しいアクセス トークンを取得できます。
-3. **この設定は Gmail 以外のアカウントでも使用できますか?**
-   - はい。ただし、他のメールプロバイダーの OAuth 認証情報を適切に構成して互換性を確保する必要があります。
-4. **.NET での Google OAuth の一般的な問題は何ですか?**
-   - よくある課題としては、クライアント構成の誤りやトークンの有効期限の処理などが挙げられます。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email for .NET とは何ですか?**  
+これは、.NET アプリケーションでの電子メール管理を簡素化し、さまざまな電子メール プロトコルおよびサービスとのシームレスな統合を提供するライブラリです。
 
-{{< /blocks/products/pf/main-container >}}
+**期限切れのアクセス トークンをどのように処理すればよいですか?**  
+リフレッシュ トークンを使用すると、ユーザーの再認証を必要とせずに新しいアクセス トークンを取得できます。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**この設定は Gmail 以外のアカウントでも使用できますか?**  
+はい。ただし、他のメールプロバイダーの OAuth 認証情報を適切に構成して互換性を確保する必要があります。
 
-{{< blocks/products/products-backtop-button >}}
+**.NET での Google OAuth の一般的な問題は何ですか?**  
+よくある課題としては、クライアント構成の誤りやトークンの有効期限の処理などが挙げられます。

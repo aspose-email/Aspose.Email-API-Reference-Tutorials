@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรักษารูปแบบ MSG ที่ฝังไว้ในระหว่างการโหลดด้วย C#
-
 
 ในโลกดิจิทัลทุกวันนี้ การสื่อสารทางอีเมลมีบทบาทสำคัญในทั้งด้านส่วนตัวและด้านอาชีพ หลายครั้งที่เราต้องทำงานกับไฟล์อีเมลด้วยโปรแกรม และการรักษาขอบเขตเดิมของไฟล์ EML (อีเมล) ถือเป็นสิ่งสำคัญ ในคู่มือทีละขั้นตอนนี้ เราจะมาดูวิธีการบรรลุสิ่งนี้โดยใช้โค้ด C# กับ Aspose.Email สำหรับ .NET
 
@@ -82,11 +75,3 @@ Aspose.Email สำหรับ .NET ได้รับการออกแบ�
 หากต้องการเข้าถึงการอัปเดตและการเผยแพร่ล่าสุดของ Aspose.Email สำหรับ .NET โปรดไปที่หน้าการเผยแพร่: [Aspose.Email สำหรับการเปิดตัว .NET](https://releases-aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aktualisieren Sie die Exchange-Posteingangsregeln mit Aspose.Email für .NET
 
 ## So verbinden und automatisieren Sie Exchange-Posteingangsregelaktualisierungen mit Aspose.Email für .NET
@@ -175,11 +170,3 @@ Erkunden Sie die Möglichkeiten noch weiter, indem Sie diese Funktionalität in 
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

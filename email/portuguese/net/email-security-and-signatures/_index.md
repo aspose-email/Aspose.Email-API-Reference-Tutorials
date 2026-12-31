@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segurança de e-mail e assinaturas
-
 
 ## Introdução
 
@@ -28,16 +21,7 @@ Os tutoriais de segurança de e-mail exploram as complexidades da implementaçã
 
 Os tutoriais de assinatura de e-mail se concentram em capacitar desenvolvedores a criar e gerenciar assinaturas de e-mail personalizadas usando o Aspose.Email para .NET. Os desenvolvedores podem explorar técnicas para incorporar elementos de identidade visual, informações de contato e isenções de responsabilidade em assinaturas de e-mail. Estes tutoriais oferecem instruções passo a passo sobre como configurar modelos de assinatura de e-mail, incorporar imagens e links e automatizar a inserção de assinaturas. O Aspose.Email para .NET simplifica o gerenciamento de assinaturas de e-mail, permitindo que os desenvolvedores aprimorem seus aplicativos com uma identidade visual profissional e consistente.
 
-
 ## Tutoriais de segurança e assinaturas de e-mail
 
 ### [Assinando e-mails com DKIM usando código C#](./signing-emails-with-dkim-using-csharp-code/)
 Aprenda a proteger e-mails com DKIM usando C# e Aspose.Email para .NET. Guia passo a passo com código-fonte. Aumente a confiança e a autenticidade dos seus e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

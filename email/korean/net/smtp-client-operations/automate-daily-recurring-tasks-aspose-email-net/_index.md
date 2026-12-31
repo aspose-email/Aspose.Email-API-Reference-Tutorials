@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 매일 반복되는 작업을 자동화하세요
 
 ## 소개
@@ -194,22 +189,14 @@ Aspose.Email을 사용하여 일일 반복을 설정하는 것이 유용한 실�
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET은 무엇에 사용되나요?** 
-   다양한 플랫폼에서 이메일과 작업을 프로그래밍 방식으로 만들고, 보내고, 관리하는 데 사용됩니다.
+**Aspose.Email for .NET은 무엇에 사용되나요?**  
+다양한 플랫폼에서 이메일과 작업을 프로그래밍 방식으로 만들고, 보내고, 관리하는 데 사용됩니다.
 
-2. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   제공된 명령을 사용하여 NuGet을 통해 설치하거나 Visual Studio의 패키지 관리자 UI를 통해 설치합니다.
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+제공된 명령을 사용하여 NuGet을 통해 설치하거나 Visual Studio의 패키지 관리자 UI를 통해 설치합니다.
 
-3. **매일 대신 매주 반복되도록 작업을 설정할 수 있나요?**
-   네, 필요에 따라 반복 패턴 유형과 간격을 수정할 수 있습니다.
+**매일 대신 매주 반복되도록 작업을 설정할 수 있나요?**  
+네, 필요에 따라 반복 패턴 유형과 간격을 수정할 수 있습니다.
 
-4. **Outlook에서 작업이 제대로 저장되지 않으면 어떻게 해야 하나요?**
-   Outlook 클라이언트가 MAPI 작업을 지원하는지 확인하고 저장할 때 파일 경로가 올바른지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Outlook에서 작업이 제대로 저장되지 않으면 어떻게 해야 하나요?**  
+Outlook 클라이언트가 MAPI 작업을 지원하는지 확인하고 저장할 때 파일 경로가 올바른지 확인하세요.

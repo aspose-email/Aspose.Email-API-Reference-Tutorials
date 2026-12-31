@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách áp dụng giấy phép tính phí và quản lý hoạt động email với Aspose.Email for Java. Tối ưu hóa hệ thống của bạn một cách hiệu quả."
-"title": "Làm chủ Aspose.Email cho Java&#58; Giấy phép & Hướng dẫn xử lý email"
+"title": "Làm chủ Aspose.Email cho Java: Giấy phép & Hướng dẫn xử lý email"
 "url": "/vi/java/getting-started/mastering-aspose-email-java-license-email-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email trong Java: Hướng dẫn toàn diện về Giấy phép đo lường và Xử lý email
 
 Chào mừng bạn đến với hướng dẫn xác đáng về cách tận dụng Aspose.Email cho Java. Trong bối cảnh kỹ thuật số ngày nay, quản lý email hiệu quả là chìa khóa cho các doanh nghiệp muốn nâng cao quy trình giao tiếp của họ. Hướng dẫn này sẽ trình bày cách áp dụng giấy phép đo lường và xử lý nhiều hoạt động email khác nhau bằng Aspose.Email cho Java.
@@ -158,11 +153,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy áp dụng những gì bạn 
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Khám phá thế giới quản lý email với Aspose.Email for Java và mở khóa những khả năng mới trong ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

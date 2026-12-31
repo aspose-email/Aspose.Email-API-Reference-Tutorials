@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak MAPI Mesajlarında Oylama Seçenekleri Nasıl Ayarlanır
 
 ## giriiş
@@ -151,16 +146,21 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak MAPI mesajlarında o
 **Sonraki Adımlar**: Farklı yapılandırmaları deneyin ve Aspose.Email tarafından sunulan ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, temel özelliklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
-2. **Oylama seçenekleri iletişim verimliliğini nasıl artırır?**
-   - Ayrı toplantılara veya formlara ihtiyaç duymadan hızlı geri bildirim toplamaya olanak tanırlar.
-3. **Aspose.Email için lisanslama maliyetleri nelerdir?**
-   - Lisanslama detayları ve fiyatlandırma değişiklik göstermektedir; güncel teklifler için Aspose'un resmi web sitesini kontrol edin.
-4. **Aspose.Email tüm e-posta istemcileriyle uyumlu mudur?**
-   - MAPI uyumlu istemcilerin geniş bir yelpazesini destekler, ancak özellikler biraz farklılık gösterebilir.
-5. **Mesaj iletimiyle ilgili sorunları nasıl giderebilirim?**
-   - Sorunsuz mesaj işleme için ağ ayarlarınızı kontrol edin ve kodunuzda doğru yapılandırmaların olduğundan emin olun.
+
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, temel özelliklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Oylama seçenekleri iletişim verimliliğini nasıl artırır?**  
+Ayrı toplantılara veya formlara ihtiyaç duymadan hızlı geri bildirim toplamaya olanak tanırlar.
+
+**Aspose.Email için lisanslama maliyetleri nelerdir?**  
+Lisanslama detayları ve fiyatlandırma değişiklik göstermektedir; güncel teklifler için Aspose'un resmi web sitesini kontrol edin.
+
+**Aspose.Email tüm e-posta istemcileriyle uyumlu mudur?**  
+MAPI uyumlu istemcilerin geniş bir yelpazesini destekler, ancak özellikler biraz farklılık gösterebilir.
+
+**Mesaj iletimiyle ilgili sorunları nasıl giderebilirim?**  
+Sorunsuz mesaj işleme için ağ ayarlarınızı kontrol edin ve kodunuzda doğru yapılandırmaların olduğundan emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak MAPI mesajlarında o
 - **Ücretsiz Deneme**: [Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Topluluk Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

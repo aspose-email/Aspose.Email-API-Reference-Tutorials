@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 實現電子郵件管理自動化：高效連接和搜尋 IMAP 伺服器
 
 ## 介紹
@@ -134,15 +129,20 @@ Console.WriteLine($"Found {messages.Count} message(s) in Inbox.");
 準備好進一步了解嗎？探索如何將這些功能整合到更大的應用程式中，或使用 Aspose.Email 的附加功能自動執行更複雜的任務。
 
 ## 常見問題部分
-1. **IMAP 的預設連接埠號碼是多少？**
+
+**IMAP 的預設連接埠號碼是多少？**  
 預設連接埠為 143，但安全連線通常使用連接埠 993。
-2. **如何使用 Aspose.Email 處理 SSL/TLS？**
+
+**如何使用 Aspose.Email 處理 SSL/TLS？**  
 配置您的 `ImapClient` 根據需要啟用 SSL： `client.SecurityOptions = SecurityOptions.Auto;`
-3. **我可以搜尋今天之前的電子郵件嗎？**
+
+**我可以搜尋今天之前的電子郵件嗎？**  
 是的，調整 `InternalDate.On` 方法或使用日期範圍 `ImapQueryBuilder`。
-4. **如果我的 IMAP 伺服器需要透過 OAuth2 進行身份驗證怎麼辦？**
+
+**如果我的 IMAP 伺服器需要透過 OAuth2 進行身份驗證怎麼辦？**  
 Aspose.Email 支援 OAuth2。請執行必要的步驟以使用 OAuth 令牌進行身份驗證。
-5. **如何有效率地處理大量電子郵件？**
+
+**如何有效率地處理大量電子郵件？**  
 使用批次並最佳化查詢以可管理的區塊形式處理電子郵件。
 
 ## 資源
@@ -154,11 +154,3 @@ Aspose.Email 支援 OAuth2。請執行必要的步驟以使用 OAuth 令牌進�
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for .NET 自動執行您的電子郵件管理任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να εμφανίσετε ιδιότητες email χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ A5: Απολύτως! Το Aspose.Email μπορεί να χειριστεί α�
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους καθώς συνεχίζετε το ταξίδι σας με το Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

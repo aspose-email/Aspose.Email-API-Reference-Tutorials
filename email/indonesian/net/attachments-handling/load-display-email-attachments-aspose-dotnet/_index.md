@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menampilkan Lampiran Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -116,16 +111,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat pesan email dan menampilk
 Untuk terus mengeksplorasi kemampuan Aspose.Email, pertimbangkan untuk mendalami fitur yang lebih canggih seperti mengirim email dengan lampiran atau mengurai tipe MIME yang kompleks. Terapkan solusi ini hari ini dan sederhanakan proses penanganan email Anda!
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   - Gunakan .NET CLI, Manajer Paket, atau UI NuGet untuk menambahkan pustaka ke proyek Anda.
-2. **Bisakah saya menggunakan Aspose.Email tanpa lisensi penuh?**
-   - Ya, mulailah dengan uji coba gratis atau minta lisensi sementara untuk tujuan evaluasi.
-3. **Format file apa yang dapat ditangani Aspose.Email?**
-   - Mendukung berbagai format email seperti EML, MSG, dan MHTML.
-4. **Bagaimana cara mengatasi masalah lampiran yang hilang?**
-   - Verifikasi apakah email sumber berisi lampiran sebelum diproses.
-5. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Ya, ini kompatibel dengan .NET Framework dan .NET Core/5+.
+
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan .NET CLI, Manajer Paket, atau UI NuGet untuk menambahkan pustaka ke proyek Anda.
+
+**Bisakah saya menggunakan Aspose.Email tanpa lisensi penuh?**  
+Ya, mulailah dengan uji coba gratis atau minta lisensi sementara untuk tujuan evaluasi.
+
+**Format file apa yang dapat ditangani Aspose.Email?**  
+Mendukung berbagai format email seperti EML, MSG, dan MHTML.
+
+**Bagaimana cara mengatasi masalah lampiran yang hilang?**  
+Verifikasi apakah email sumber berisi lampiran sebelum diproses.
+
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Ya, ini kompatibel dengan .NET Framework dan .NET Core/5+.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ Untuk terus mengeksplorasi kemampuan Aspose.Email, pertimbangkan untuk mendalami
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk lebih meningkatkan pengetahuan dan kemampuan Anda dengan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

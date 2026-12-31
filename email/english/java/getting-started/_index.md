@@ -5,11 +5,6 @@ weight: 1
 url: "/java/getting-started/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Getting Started Tutorials for Java Developers
 
 Begin your journey with these essential Aspose.Email tutorials that walk you through installation, licensing configuration, and creating your first email applications in Java. Our beginner-friendly guides demonstrate how to set up your development environment, initialize the Aspose.Email library, and perform fundamental email operations. Follow these tutorials to quickly master the basics and prepare for more advanced email handling tasks in your Java applications.
@@ -30,11 +25,3 @@ Learn to apply a metered license and manage email operations with Aspose.Email f
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

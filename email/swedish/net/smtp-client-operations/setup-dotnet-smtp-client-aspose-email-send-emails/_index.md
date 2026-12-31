@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konfigurera .NET SMTP-klient med Aspose.Email för e-postutskick
 
 ## Introduktion
@@ -156,20 +151,20 @@ För att ytterligare förbättra din applikation, utforska ytterligare funktione
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att hantera SMTP-autentiseringsfel?**
-   - Verifiera inloggningsuppgifter och nätverksåtkomst. Använd loggning för detaljerade felinsikter.
+**Vilket är det bästa sättet att hantera SMTP-autentiseringsfel?**  
+Verifiera inloggningsuppgifter och nätverksåtkomst. Använd loggning för detaljerade felinsikter.
 
-2. **Kan Aspose.Email skicka e-postmeddelanden med bilagor?**
-   - Ja, du kan bifoga filer med `MailMessage.Attachments.Add()` metod.
+**Kan Aspose.Email skicka e-postmeddelanden med bilagor?**  
+Ja, du kan bifoga filer med `MailMessage.Attachments.Add()` metod.
 
-3. **Hur felsöker jag misslyckade e-postutskick?**
-   - Kontrollera serverkonfigurationerna, se till att SMTP-porten är öppen och granska undantagsloggarna.
+**Hur felsöker jag misslyckade e-postutskick?**  
+Kontrollera serverkonfigurationerna, se till att SMTP-porten är öppen och granska undantagsloggarna.
 
-4. **Finns det något sätt att testa att skicka e-post utan att behöva kontakta produktionsservern?**
-   - Använd Aspose.Emails testfunktioner eller konfigurera din klient för en test-SMTP-server.
+**Finns det något sätt att testa att skicka e-post utan att behöva kontakta produktionsservern?**  
+Använd Aspose.Emails testfunktioner eller konfigurera din klient för en test-SMTP-server.
 
-5. **Vilka säkerhetsprotokoll stöder Aspose.Email?**
-   - Stöder SSL/TLS genom `SecurityOptions.SSLExplicit` och andra konfigurationer.
+**Vilka säkerhetsprotokoll stöder Aspose.Email?**  
+Stöder SSL/TLS genom `SecurityOptions.SSLExplicit` och andra konfigurationer.
 
 ## Resurser
 
@@ -179,11 +174,3 @@ För att ytterligare förbättra din applikation, utforska ytterligare funktione
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

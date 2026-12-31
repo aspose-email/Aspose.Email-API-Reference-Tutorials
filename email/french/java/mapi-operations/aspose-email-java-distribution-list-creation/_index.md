@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer une liste de distribution avec Aspose.Email pour Java
 
 ## Introduction
@@ -139,16 +134,20 @@ Vous devriez maintenant comprendre comment créer et enregistrer une liste de di
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Une bibliothèque complète pour les tâches de traitement des e-mails dans les applications Java.
-2. **Comment installer Aspose.Email pour Java à l'aide de Maven ?**
-   - Ajoutez la dépendance à votre `pom.xml` comme indiqué ci-dessus.
-3. **Puis-je utiliser Aspose.Email pour la gestion des e-mails à grande échelle ?**
-   - Oui, il est conçu pour gérer efficacement les opérations en masse.
-4. **Que dois-je prendre en compte pour optimiser les performances ?**
-   - Gérez l’utilisation de la mémoire et maintenez des tailles de liste raisonnables.
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Email pour Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/email/java/) et page de téléchargement pour des guides détaillés et des mises à jour.
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Une bibliothèque complète pour les tâches de traitement des e-mails dans les applications Java.
+
+**Comment installer Aspose.Email pour Java à l'aide de Maven ?**  
+Ajoutez la dépendance à votre `pom.xml` comme indiqué ci-dessus.
+
+**Puis-je utiliser Aspose.Email pour la gestion des e-mails à grande échelle ?**  
+Oui, il est conçu pour gérer efficacement les opérations en masse.
+
+**Que dois-je prendre en compte pour optimiser les performances ?**  
+Gérez l’utilisation de la mémoire et maintenez des tailles de liste raisonnables.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Email pour Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/email/java/) et page de téléchargement pour des guides détaillés et des mises à jour.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Java sur la messagerie électronique Aspose](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ Vous devriez maintenant comprendre comment créer et enregistrer une liste de di
 - **Achat**:Envisagez d'acheter une licence complète pour une utilisation commerciale sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**:Essayez avec une licence gratuite ou temporaire disponible à partir de leurs liens respectifs.
 - **Soutien**:Rejoignez la communauté et obtenez du soutien sur le [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

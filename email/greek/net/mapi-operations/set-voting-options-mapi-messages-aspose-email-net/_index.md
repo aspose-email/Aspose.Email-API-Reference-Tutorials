@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε επιλογές ψηφοφορίας σε μηνύματα MAPI χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ private static MapiMessage CreateTestMessage(bool draft)
 - **Δωρεάν δοκιμή**: [Ξεκινήστε](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Κάντε αίτηση εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Κοινότητας](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

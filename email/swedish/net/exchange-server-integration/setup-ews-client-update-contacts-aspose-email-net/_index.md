@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du en EWS-klient och uppdaterar kontakter med Aspose.Email för .NET
 
 ## Introduktion
@@ -204,11 +199,3 @@ A5: Använd säkra anslutningar (HTTPS) och följ bästa praxis för hantering a
 - **Gratis provperiod:** [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

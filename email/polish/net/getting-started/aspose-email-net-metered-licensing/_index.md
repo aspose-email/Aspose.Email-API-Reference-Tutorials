@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wdrożyć licencjonowanie mierzone i ładować wiadomości e-mail za pomocą Aspose.Email dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby skutecznie zarządzać funkcjami poczty e-mail."
-"title": "Wdrażanie licencjonowania licznikowego w Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Wdrażanie licencjonowania licznikowego w Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/aspose-email-net-metered-licensing/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wdrażanie licencjonowania licznikowego w Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -151,20 +146,20 @@ Następnie rozważ zbadanie bardziej zaawansowanych funkcji, takich jak konwersj
 
 ## Sekcja FAQ
 
-1. **Czym jest licencja licznikowa?**
-   - Licencja licznikowa umożliwia śledzenie i kontrolowanie wykorzystania interfejsu API w aplikacji.
+**Czym jest licencja licznikowa?**  
+Licencja licznikowa umożliwia śledzenie i kontrolowanie wykorzystania interfejsu API w aplikacji.
 
-2. **Jak rozpocząć korzystanie z Aspose.Email dla platformy .NET?**
-   - Zacznij od zainstalowania go za pomocą NuGet, nabycia licencji i zainicjowania w swoim projekcie.
+**Jak rozpocząć korzystanie z Aspose.Email dla platformy .NET?**  
+Zacznij od zainstalowania go za pomocą NuGet, nabycia licencji i zainicjowania w swoim projekcie.
 
-3. **Czy mogę przetwarzać załączniki za pomocą Aspose.Email?**
-   - Tak, możesz łatwo uzyskać dostęp do załączników e-mail i nimi zarządzać.
+**Czy mogę przetwarzać załączniki za pomocą Aspose.Email?**  
+Tak, możesz łatwo uzyskać dostęp do załączników e-mail i nimi zarządzać.
 
-4. **Co się stanie, jeśli moje wykorzystanie interfejsu API przekroczy limit?**
-   - Będziesz musiał nabyć dodatkowe licencje lub odpowiednio dostosować limity użytkowania.
+**Co się stanie, jeśli moje wykorzystanie interfejsu API przekroczy limit?**  
+Będziesz musiał nabyć dodatkowe licencje lub odpowiednio dostosować limity użytkowania.
 
-5. **Gdzie mogę uzyskać pomoc w kwestiach związanych z Aspose.Email?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) aby uzyskać pomoc od ekspertów i członków społeczności.
+**Gdzie mogę uzyskać pomoc w kwestiach związanych z Aspose.Email?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) aby uzyskać pomoc od ekspertów i członków społeczności.
 
 ## Zasoby
 
@@ -174,11 +169,3 @@ Następnie rozważ zbadanie bardziej zaawansowanych funkcji, takich jak konwersj
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

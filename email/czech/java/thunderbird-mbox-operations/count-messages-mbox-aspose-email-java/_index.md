@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně počítat zprávy v souboru MBOX pomocí knihovny Aspose.Email v Javě. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
-"title": "Počítání zpráv v souboru MBOX pomocí Aspose.Email v Javě&#58; Komplexní průvodce pro operace s Thunderbirdem a MBOX"
+"title": "Počítání zpráv v souboru MBOX pomocí Aspose.Email v Javě: Komplexní průvodce pro operace s Thunderbirdem a MBOX"
 "url": "/cs/java/thunderbird-mbox-operations/count-messages-mbox-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Počítání zpráv v souboru MBOX pomocí Aspose.Email Java: Komplexní průvodce
 
 ## Zavedení
@@ -145,11 +140,3 @@ A5: Prozkoumejte další metody poskytované `MboxrdStorageReader` extrahovat a 
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze e-mailu Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Podpora fóra Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

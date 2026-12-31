@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y administrar entradas de diario MAPI con Aspose.Email para Java
 
 Gestionar tareas relacionadas con el correo electrónico mediante programación puede ser complicado, especialmente al trabajar con funciones complejas como la creación y gestión de entradas de diario en un archivo PST. Este tutorial le guiará en el uso de la biblioteca Aspose.Email en Java para crear y gestionar entradas de diario MAPI y archivos adjuntos de forma eficiente. Al utilizar Aspose.Email para Java, optimizará sus procesos de gestión de correo electrónico.
@@ -178,16 +173,21 @@ Ya aprendió a usar Aspose.Email para Java para crear entradas de diario MAPI, a
 Considere explorar otras características de Aspose.Email, como manipular eventos del calendario o integrarse con los servicios de Outlook.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo solucionar problemas con archivos adjuntos?**
-   - Asegúrese de que las rutas de los archivos sean correctas y que los archivos existan en las ubicaciones especificadas.
-2. **¿Qué pasa si mi archivo PST es grande?**
-   - Considere dividir las entradas en múltiples PST para obtener un mejor rendimiento.
-3. **¿Puedo usar esto con otros formatos de correo electrónico?**
-   - Sí, Aspose.Email admite varios formatos; consulte la documentación para obtener más detalles.
-4. **¿Existe un límite en la cantidad de archivos adjuntos?**
-   - El límite práctico depende de la capacidad de memoria de su sistema y del tamaño de los archivos.
-5. **¿Cómo manejo las excepciones en Aspose.Email?**
-   - Utilice bloques try-catch para gestionar posibles IOExceptions u otras excepciones.
+
+**¿Cómo puedo solucionar problemas con archivos adjuntos?**  
+Asegúrese de que las rutas de los archivos sean correctas y que los archivos existan en las ubicaciones especificadas.
+
+**¿Qué pasa si mi archivo PST es grande?**  
+Considere dividir las entradas en múltiples PST para obtener un mejor rendimiento.
+
+**¿Puedo usar esto con otros formatos de correo electrónico?**  
+Sí, Aspose.Email admite varios formatos; consulte la documentación para obtener más detalles.
+
+**¿Existe un límite en la cantidad de archivos adjuntos?**  
+El límite práctico depende de la capacidad de memoria de su sistema y del tamaño de los archivos.
+
+**¿Cómo manejo las excepciones en Aspose.Email?**  
+Utilice bloques try-catch para gestionar posibles IOExceptions u otras excepciones.
 
 ## Recursos
 - **Documentación**: [API de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)
@@ -195,11 +195,3 @@ Considere explorar otras características de Aspose.Email, como manipular evento
 - **Licencia de compra**: [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Licencia Temporal para Evaluación](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

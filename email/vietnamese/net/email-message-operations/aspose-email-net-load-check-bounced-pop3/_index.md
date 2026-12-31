@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Học cách quản lý email bị trả lại hiệu quả và cấu hình máy khách POP3 an toàn bằng Aspose.Email cho .NET. Nâng cao hoạt động email của bạn với hướng dẫn toàn diện này."
-"title": "Quản lý Email chuyên nghiệp với Aspose.Email cho .NET&#58; Tải và Kiểm tra Email bị trả lại & Cấu hình POP3"
+"title": "Quản lý Email chuyên nghiệp với Aspose.Email cho .NET: Tải và Kiểm tra Email bị trả lại & Cấu hình POP3"
 "url": "/vi/net/email-message-operations/aspose-email-net-load-check-bounced-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý email với Aspose.Email cho .NET: Tải và kiểm tra email bị trả lại & cấu hình POP3
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ Aspose.Email hỗ trợ nhiều định dạng dữ liệu và giao thức khác
 - **Mua:** [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Dùng thử Aspose Email miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

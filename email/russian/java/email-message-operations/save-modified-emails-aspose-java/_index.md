@@ -49,10 +49,6 @@ tags:
 title: Пакетное сохранение электронных писем с Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пакетное сохранение электронных писем с Aspose.Email для Java
 
 В этом руководстве вы узнаете, как **пакетно сохранять электронные письма** и изменять их содержимое с помощью Aspose.Email для Java. Независимо от того, нужно ли вам архивировать тысячи сообщений, переименовывать темы или конвертировать файлы EML, ниже приведены все шаги — от лицензирования до интеграции Maven и сохранения в форматах MSG или EML.
@@ -172,10 +168,3 @@ message.save(dataDir + "ModifiedEmail_out.eml", SaveOptions.getDefaultEml());
 - [Как сохранить сообщения Exchange как EML и MSG с помощью Aspose.Email для Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Как сохранять MSG‑письма с Aspose.Email для Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Конвертировать EML в MSG с Aspose.Email для Java – пошаговое руководство](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε μια επαφή VCard χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ contact.Save(YOUR_OUTPUT_DIRECTORY + "/V30.vcf", opt);
 
 5. **Τι πρέπει να κάνω εάν αντιμετωπίσω σφάλματα κατά την εγκατάσταση;**
    - Βεβαιωθείτε ότι έχετε εγκαταστήσει τη σωστή έκδοση του .NET και ότι το Aspose.Email έχει προστεθεί σωστά στις εξαρτήσεις του έργου σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST mappák egyesítése az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -142,19 +137,20 @@ A PST-fájlok egyesítése hatékony módja az e-mail-adatok hatékony rendszere
 Az Aspose.Email képességeinek további felfedezéséhez érdemes lehet áttanulmányozni a dokumentációját, vagy kipróbálni további funkciókat, például az e-mail konverziót vagy manipulációt.
 
 ## GYIK szekció
-**1. kérdés: Mi az a PST fájl?**
+
+**Mi az a PST fájl?**  
 A Microsoft Outlook egy PST (Personal Storage Table) fájlt használ e-mailek, névjegyek és egyéb adatok helyi tárolására a számítógépen.
 
-**2. kérdés: Egyesíthetek több mappát különböző forrás PST fájlokból egyetlen célhelyre?**
+**Egyesíthetek több mappát különböző forrás PST fájlokból egyetlen célhelyre?**  
 Igen, szükség szerint végrehajthat egymást követő egyesítéseket, vagy módosíthatja a kódot több forrás kezeléséhez.
 
-**3. kérdés: Vannak-e korlátozások az Aspose.Email for .NET ingyenes próbaverziójának használatában?**
+**Vannak-e korlátozások az Aspose.Email for .NET ingyenes próbaverziójának használatában?**  
 Az ingyenes próbaverzió tartalmazza az összes funkciót, de korlátozásokat tartalmazhat a fájlméretre vagy a kimeneti korlátokra vonatkozóan.
 
-**4. kérdés: Hogyan oldhatom meg az egyesítés során felmerülő problémákat?**
+**Hogyan oldhatom meg az egyesítés során felmerülő problémákat?**  
 Győződjön meg arról, hogy mind a forrás-, mind a cél PST-fájlok elérhetők és nem sérültek. Ellenőrizze a konzolon a konkrét hibákra vonatkozó kivételeket.
 
-**5. kérdés: Használható az Aspose.Email for .NET más programozási nyelvekkel?**
+**Használható az Aspose.Email for .NET más programozási nyelvekkel?**  
 Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose.Email Java, C++ és más platformokon is elérhető.
 
 ## Erőforrás
@@ -166,11 +162,3 @@ Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose.Email Java, C++ és 
 - **Támogatási fórum**: [Aspose Közösség](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató segít hatékonyan kezelni PST fájljait az Aspose.Email for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

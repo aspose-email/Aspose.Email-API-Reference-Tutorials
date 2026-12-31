@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a utilizar Aspose.Email para .NET para conectarse a un servidor Exchange, administrar conversaciones, automatizar tareas de correo electrónico y mejorar la productividad."
-"title": "Domine Aspose.Email .NET&#58; conecte y administre conversaciones de Exchange Server de manera eficiente"
+"title": "Domine Aspose.Email .NET: conecte y administre conversaciones de Exchange Server de manera eficiente"
 "url": "/es/net/exchange-server-integration/master-aspose-email-connect-exchange-conversations/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de Aspose.Email .NET: Conexión y administración de conversaciones de Exchange Server
 
 ## Introducción
@@ -140,16 +135,20 @@ En este tutorial, aprendió a usar Aspose.Email para .NET para conectarse a un s
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores de autenticación?**
-   - Asegúrese de que sus credenciales sean correctas y verifique si hay problemas de red.
-2. **¿Se puede utilizar este método para conectarse a Office 365?**
-   - Sí, el mismo enfoque funciona para conectarse a Office 365 Exchange Online de Microsoft.
-3. **¿Es posible filtrar conversaciones por fecha?**
-   - Implemente filtros adicionales utilizando los métodos de API de Aspose.Email.
-4. **¿Cuáles son las limitaciones de una licencia de prueba gratuita?**
-   - La prueba gratuita generalmente tiene restricciones de funciones y puede expirar después de un período determinado.
-5. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Utilice la paginación y el procesamiento por lotes para gestionar el uso de recursos de manera eficaz.
+**¿Cómo manejo los errores de autenticación?**  
+Asegúrese de que sus credenciales sean correctas y verifique si hay problemas de red.
+
+**¿Se puede utilizar este método para conectarse a Office 365?**  
+Sí, el mismo enfoque funciona para conectarse a Office 365 Exchange Online de Microsoft.
+
+**¿Es posible filtrar conversaciones por fecha?**  
+Implemente filtros adicionales utilizando los métodos de API de Aspose.Email.
+
+**¿Cuáles son las limitaciones de una licencia de prueba gratuita?**  
+La prueba gratuita generalmente tiene restricciones de funciones y puede expirar después de un período determinado.
+
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Utilice la paginación y el procesamiento por lotes para gestionar el uso de recursos de manera eficaz.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -160,11 +159,3 @@ En este tutorial, aprendió a usar Aspose.Email para .NET para conectarse a un s
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Con este tutorial, ya estás preparado para optimizar tu gestión de correo electrónico con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

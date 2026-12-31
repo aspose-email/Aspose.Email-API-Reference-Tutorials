@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して EML ファイルを MailMessage オブジェクトに効率的にインポートし、SMTP クライアントを構成して電子メール管理タスクを効率化する方法を学びます。"
-"title": ".NET でメール管理をマスターする&#58; Aspose.Email で EML ファイルをインポートし、SMTP を構成する"
+"title": ".NET でメール管理をマスターする: Aspose.Email で EML ファイルをインポートし、SMTP を構成する"
 "url": "/ja/net/email-message-operations/master-email-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET でメール管理をマスターする: Aspose.Email で EML ファイルをインポートし、SMTP を構成する
 
 ## 導入
@@ -161,11 +156,3 @@ A5: そうですね。 `MailMessage` クラスは、件名、受信者、本文�
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドでは、Aspose.Email for .NET を使用して電子メールファイルの管理と SMTP クライアントの設定を開始するために必要なすべてのツールと情報を提供します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

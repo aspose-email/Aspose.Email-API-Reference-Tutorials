@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जावा के लिए Aspose.Email का उपयोग करके MAPI संदेशों में कई गुणों को कुशलतापूर्वक प्रबंधित करना सीखें। यह मार्गदर्शिका फ़्लोट, डबल, लॉन्ग और अधिक प्रकार सेट करने को कवर करती है।"
-"title": "Aspose.Email&#58; के साथ Java में एकाधिक MAPI गुण सेट करें एक व्यापक गाइड"
+"title": "Aspose.Email: के साथ Java में एकाधिक MAPI गुण सेट करें एक व्यापक गाइड"
 "url": "/hi/java/mapi-operations/aspose-email-java-set-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ जावा में एकाधिक MAPI गुण सेट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -294,11 +289,3 @@ APPTIME गुण समय अवधि को कुशलतापूर्�
 ## निष्कर्ष
 
 इस गाइड में जावा के लिए Aspose.Email का उपयोग करके MAPI संदेशों में कई गुणों को प्रबंधित करने के लिए एक व्यापक दृष्टिकोण प्रदान किया गया है। इन चरणों का पालन करके, आप अपने अनुप्रयोगों के भीतर विभिन्न डेटा प्रकारों को कुशलतापूर्वक संग्रहीत और प्रबंधित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione di una classe TestUser personalizzata in .NET utilizzando Aspose.Email per le operazioni MAPI
 
 ## Introduzione
@@ -187,20 +182,20 @@ Seguendo questo tutorial, hai imparato come progettare un sito web personalizzat
 
 ## Sezione FAQ
 
-1. **Cos'è il sovraccarico degli operatori in C#?**
-   - Il sovraccarico degli operatori consente di personalizzare il comportamento degli operatori standard (ad esempio, `==`) per le tue lezioni.
+**Cos'è il sovraccarico degli operatori in C#?**  
+Il sovraccarico degli operatori consente di personalizzare il comportamento degli operatori standard (ad esempio, `==`) per le tue lezioni.
 
-2. **Come faccio a installare Aspose.Email tramite NuGet?**
-   - Aprire l'interfaccia utente di NuGet Package Manager, cercare "Aspose.Email" e fare clic su Installa.
+**Come faccio a installare Aspose.Email tramite NuGet?**  
+Aprire l'interfaccia utente di NuGet Package Manager, cercare "Aspose.Email" e fare clic su Installa.
 
-3. **Posso utilizzare Aspose.Email in un progetto commerciale?**
-   - Sì, ma al termine del periodo di prova gratuito dovrai acquistare una licenza.
+**Posso utilizzare Aspose.Email in un progetto commerciale?**  
+Sì, ma al termine del periodo di prova gratuito dovrai acquistare una licenza.
 
-4. **Cos'è la conversione implicita in C#?**
-   - La conversione implicita consente di utilizzare un oggetto di un tipo come un altro senza dover effettuare un cast esplicito.
+**Cos'è la conversione implicita in C#?**  
+La conversione implicita consente di utilizzare un oggetto di un tipo come un altro senza dover effettuare un cast esplicito.
 
-5. **Come gestire i valori nulli nei confronti tra utenti?**
-   - Assicurati il tuo `Equals` Il metodo gestisce i controlli nulli in modo elegante, restituendo false se uno degli operandi è nullo.
+**Come gestire i valori nulli nei confronti tra utenti?**  
+Assicurati il tuo `Equals` Il metodo gestisce i controlli nulli in modo elegante, restituendo false se uno degli operandi è nullo.
 
 ## Risorse
 - **Documentazione**: [Aspose.Email per la documentazione .NET](https://reference.aspose.com/email/net/)
@@ -211,11 +206,3 @@ Seguendo questo tutorial, hai imparato come progettare un sito web personalizzat
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Implementando questi passaggi, è possibile creare e gestire in modo efficace classi utente personalizzate in .NET, sfruttando al contempo le potenti funzionalità di Aspose.Email per operazioni di posta elettronica avanzate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

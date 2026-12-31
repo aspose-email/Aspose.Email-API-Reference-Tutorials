@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy souborů PST v Outlooku s Aspose.Email pro Javu
 
 ## Zavedení
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Vysvětlení**Tento příklad iteruje zprávami v určité složce a vypisuje předmět každé zprávy a informace o nadřazené složce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

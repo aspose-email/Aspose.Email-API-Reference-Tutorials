@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "เรียนรู้วิธีใช้ประโยชน์จากส่วนขยาย IMAP4 ID และการรองรับคำสั่งรายการขยายด้วย Aspose.Email สำหรับ Java ปรับปรุงการจัดการอีเมลในแอปพลิเคชัน Java ของคุณ"
-"title": "ฟีเจอร์ IMAP4 ID และรายการขยายหลักใน Aspose.Email สำหรับ Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "ฟีเจอร์ IMAP4 ID และรายการขยายหลักใน Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้คุณลักษณะ IMAP4 ID และรายการขยายใน Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ public class LicenseSetup {
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

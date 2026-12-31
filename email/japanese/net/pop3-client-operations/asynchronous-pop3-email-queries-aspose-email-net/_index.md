@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した非同期 POP3 メールクエリの実装
 
 ## 導入
@@ -151,20 +146,20 @@ Aspose.Email for .NET を使用して非同期 POP3 メールクエリ機能を�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - .NET CLI、パッケージ マネージャー コンソール、または NuGet UI を使用して、パッケージとして追加します。
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+.NET CLI、パッケージ マネージャー コンソール、または NuGet UI を使用して、パッケージとして追加します。
 
-2. **POP3 クライアントをセットアップする際によくある問題は何ですか?**
-   - サーバーの詳細と認証情報が正しいことを確認してください。SSL/TLS設定などのセキュリティ設定を確認してください。
+**POP3 クライアントをセットアップする際によくある問題は何ですか?**  
+サーバーの詳細と認証情報が正しいことを確認してください。SSL/TLS設定などのセキュリティ設定を確認してください。
 
-3. **Aspose.Email を商用目的で使用できますか?**
-   - はい、商用利用の場合は Aspose Web サイトからライセンスを購入してください。
+**Aspose.Email を商用目的で使用できますか?**  
+はい、商用利用の場合は Aspose Web サイトからライセンスを購入してください。
 
-4. **非同期クエリによってパフォーマンスはどのように向上しますか?**
-   - これにより、アプリケーションは電子メール データを待機しながら他のタスクを実行できるようになり、応答性が向上します。
+**非同期クエリによってパフォーマンスはどのように向上しますか?**  
+これにより、アプリケーションは電子メール データを待機しながら他のタスクを実行できるようになり、応答性が向上します。
 
-5. **Aspose.Email との統合にはどのような可能性がありますか?**
-   - CRM システムと統合し、ワークフローを自動化し、カスタム電子メール クライアントを強化します。
+**Aspose.Email との統合にはどのような可能性がありますか?**  
+CRM システムと統合し、ワークフローを自動化し、カスタム電子メール クライアントを強化します。
 
 ## リソース
 
@@ -174,11 +169,3 @@ Aspose.Email for .NET を使用して非同期 POP3 メールクエリ機能を�
 - **無料トライアル**： [Aspose.Email を無料でお試しください](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在電子郵件中包含附件 - C# 範例
-
 
 ## 電子郵件附件簡介
 
@@ -119,11 +112,3 @@ class Program
 ### 在哪裡可以找到有關 Aspose.Email 功能的更多資訊？
 
 有關 Aspose.Email 的功能、類別和方法的更多詳細信息，請參閱 [Aspose.Email API 參考](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

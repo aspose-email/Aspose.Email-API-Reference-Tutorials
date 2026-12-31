@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace e-mailů Master: Připojení a správa seznamů Exchange pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -148,11 +143,3 @@ Jste připraveni posunout své integrační dovednosti na další úroveň? Impl
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Ponořte se do světa automatizace e-mailů s Aspose.Email pro .NET a pozvedněte možnosti své aplikace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

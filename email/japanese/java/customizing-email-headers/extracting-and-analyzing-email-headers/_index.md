@@ -15,12 +15,6 @@ url: /ja/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用したメールヘッダーの抽出 – Java チュートリアル
 
 ## Aspose.Email を使用したメールヘッダーの抽出と分析の概要
@@ -147,11 +141,3 @@ A: もちろん可能です。ライブラリの API は完全にプログラム
 **最終更新日:** 2026-04-05  
 **テスト環境:** Aspose.Email for Java 23.12（執筆時点での最新）  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

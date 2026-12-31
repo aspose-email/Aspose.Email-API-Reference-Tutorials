@@ -49,10 +49,6 @@ tags:
 title: Masowe zapisywanie wiadomości e-mail przy użyciu Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masowe zapisywanie wiadomości e-mail przy użyciu Aspose.Email dla Javy
 
 W tym przewodniku dowiesz się, jak **masowo zapisywać wiadomości e-mail** i modyfikować ich zawartość przy użyciu Aspose.Email dla Javy. Niezależnie od tego, czy potrzebujesz archiwizować tysiące wiadomości, zmieniać tematy, czy konwertować pliki EML, poniższe kroki obejmują wszystko — od licencjonowania po integrację z Mavenem i zapisywanie w formatach MSG lub EML.
@@ -176,11 +172,3 @@ A: Iteruj po liście ścieżek plików, załaduj każdą wiadomość, zastosuj m
 - [Jak zapisać wiadomości Exchange jako EML i MSG przy użyciu Aspose.Email dla Javy](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Jak zapisać e-maile MSG przy użyciu Aspose.Email dla Javy](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Konwertuj EML na MSG przy użyciu Aspose.Email dla Javy – przewodnik krok po kroku](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

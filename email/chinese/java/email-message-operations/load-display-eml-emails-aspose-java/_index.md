@@ -50,11 +50,6 @@ url: /zh/java/email-message-operations/load-display-eml-emails-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 加载和显示 EML 电子邮件
 
 ## 介绍
@@ -260,12 +255,3 @@ System.out.println("HtmlBodyText: " + message.getHtmlBodyText());
 - [使用 Aspose.Email for Java 从电子邮件中提取 HTML 正文文本](/email/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/)
 - [读取 eml 文件并使用 Aspose.Email 检查附件](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [使用 Aspose.Email for Java 将 EML 转换为 MSG：完整指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

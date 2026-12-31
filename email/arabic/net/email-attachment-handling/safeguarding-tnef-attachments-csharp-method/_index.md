@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية مرفقات TNEF - طريقة C#
-
 
 ## مقدمة حول حماية مرفقات TNEF
 
@@ -103,11 +96,3 @@ foreach (Attachment attachment in message.Attachments)
 ### هل يمكنني استخدام Aspose.Email في المشاريع التجارية؟
 
 نعم، يمكنك استخدام Aspose.Email في المشاريع التجارية. مع ذلك، تأكد من مراجعة شروط ترخيص Aspose لضمان الامتثال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

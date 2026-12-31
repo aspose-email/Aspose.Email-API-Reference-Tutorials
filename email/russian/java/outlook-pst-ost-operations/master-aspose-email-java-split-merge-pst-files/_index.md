@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно разделять большие файлы Outlook PST и объединять несколько файлов с помощью Aspose.Email для Java, улучшая процесс управления электронной почтой."
-"title": "Освоение Aspose.Email Java&#58; Разделение и слияние PST-файлов для управления Outlook"
+"title": "Освоение Aspose.Email Java: Разделение и слияние PST-файлов для управления Outlook"
 "url": "/ru/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email Java: разделение и объединение PST-файлов для эффективного управления электронной почтой
 
 ## Введение
@@ -225,11 +220,3 @@ destFolder.mergeWith(sourceFolder);
 ## Раздел часто задаваемых вопросов
 **В1: Как гарантировать, что объединенный PST-файл не поврежден?**
 A1: Всегда проверяйте исходные PST-файлы перед слиянием. Используйте инструменты проверки Aspose.Email для проверки на наличие ошибок или повреждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

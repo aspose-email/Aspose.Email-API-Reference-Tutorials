@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come estrarre in modo efficiente le proprietà MAPI denominate da email e allegati utilizzando Aspose.Email per Java. Questa guida dettagliata include configurazione, esempi di codice e applicazioni pratiche."
-"title": "Leggi le proprietà MAPI denominate in Java con Aspose.Email&#58; una guida completa"
+"title": "Leggi le proprietà MAPI denominate in Java con Aspose.Email: una guida completa"
 "url": "/it/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come leggere le proprietà MAPI denominate utilizzando Aspose.Email in Java
 
 ## Introduzione
@@ -195,17 +190,11 @@ Perché non provarlo? L'implementazione di questa soluzione può migliorare sign
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente le email di grandi dimensioni con Aspose.Email?**
-   - Utilizzare le API di streaming per elaborare gli allegati senza caricare interi file nella memoria.
-2. **Posso leggere le proprietà di più allegati contemporaneamente?**
-   - Sì, esegui un'iterazione sulla raccolta degli allegati e applica una logica di estrazione delle proprietà simile per ciascun elemento.
-3. **Cosa succede se la mia applicazione deve gestire email in formati diversi da MSG o EML?**
-   - Aspose.Email supporta vari formati di posta elettronica; fare riferimento a [Documentazione di Aspose](https://docs.aspose.com/email/java/) per maggiori dettagli.
+**Come posso gestire in modo efficiente le email di grandi dimensioni con Aspose.Email?**  
+Utilizzare le API di streaming per elaborare gli allegati senza caricare interi file nella memoria.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Posso leggere le proprietà di più allegati contemporaneamente?**  
+Sì, esegui un'iterazione sulla raccolta degli allegati e applica una logica di estrazione delle proprietà simile per ciascun elemento.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cosa succede se la mia applicazione deve gestire email in formati diversi da MSG o EML?**  
+Aspose.Email supporta vari formati di posta elettronica; fare riferimento a [Documentazione di Aspose](https://docs.aspose.com/email/java/) per maggiori dettagli.

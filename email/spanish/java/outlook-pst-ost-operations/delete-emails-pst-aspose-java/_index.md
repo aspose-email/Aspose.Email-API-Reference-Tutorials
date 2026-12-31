@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a eliminar correos electrónicos de archivos PST de forma eficiente con Aspose.Email para Java. Esta guía abarca la eliminación individual y masiva, con instrucciones paso a paso."
-"title": "Eliminar correos electrónicos de archivos PST con Aspose.Email para Java&#58; una guía completa"
+"title": "Eliminar correos electrónicos de archivos PST con Aspose.Email para Java: una guía completa"
 "url": "/es/java/outlook-pst-ost-operations/delete-emails-pst-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar Aspose.Email para Java para eliminar correos electrónicos de archivos PST de Outlook
 
 ## Introducción
@@ -139,16 +134,22 @@ Integre Aspose.Email con otros sistemas como bases de datos o almacenamiento en 
 Siguiendo esta guía, ha aprendido a usar Aspose.Email para Java para eliminar elementos de archivos PST, tanto individualmente como en bloque. Experimente con diferentes condiciones y consultas para adaptar la solución a sus necesidades. Explore más integrando estas funciones en sistemas de gestión de correo electrónico más amplios.
 ¿Listo para llevar tus habilidades de gestión de correo electrónico al siguiente nivel? ¡Prueba esta solución hoy mismo!
 ## Sección de preguntas frecuentes
-**P: ¿Qué es Aspose.Email para Java?**
-R: Es una biblioteca que permite a los desarrolladores manipular y procesar correos electrónicos en varios formatos, incluidos archivos PST.
-**P: ¿Cómo configuro mi entorno para utilizar Aspose.Email?**
-R: Instale JDK 16 o posterior, agregue Aspose.Email como una dependencia de Maven y configure su IDE.
-**P: ¿Puedo eliminar elementos en función de otros criterios además del asunto del correo electrónico?**
-R: Sí, puede modificar las consultas para filtrar por remitente, fecha u otros atributos.
-**P: ¿Cuáles son algunos problemas comunes al eliminar correos electrónicos de archivos PST?**
-A: Asegúrese de que las definiciones de rutas sean correctas y gestione las excepciones para errores de acceso a archivos.
-**P: ¿Cómo obtengo una licencia para Aspose.Email?**
-R: Visite el sitio web de Aspose para comprar una licencia o solicitar una temporal para fines de evaluación.
+
+**P: ¿Qué es Aspose.Email para Java?**  
+Es una biblioteca que permite a los desarrolladores manipular y procesar correos electrónicos en varios formatos, incluidos archivos PST.
+
+**P: ¿Cómo configuro mi entorno para utilizar Aspose.Email?**  
+Instale JDK 16 o posterior, agregue Aspose.Email como una dependencia de Maven y configure su IDE.
+
+**P: ¿Puedo eliminar elementos en función de otros criterios además del asunto del correo electrónico?**  
+Sí, puede modificar las consultas para filtrar por remitente, fecha u otros atributos.
+
+**P: ¿Cuáles son algunos problemas comunes al eliminar correos electrónicos de archivos PST?**  
+Asegúrese de que las definiciones de rutas sean correctas y gestione las excepciones para errores de acceso a archivos.
+
+**P: ¿Cómo obtengo una licencia para Aspose.Email?**  
+Visite el sitio web de Aspose para comprar una licencia o solicitar una temporal para fines de evaluación.
+
 ## Recursos
 - **Documentación:** [Documentación de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)
 - **Descargar:** [Versiones de Java para correo electrónico de Aspose](https://releases.aspose.com/email/java/)
@@ -156,11 +157,3 @@ R: Visite el sitio web de Aspose para comprar una licencia o solicitar una tempo
 - **Prueba gratuita:** [Pruebas gratuitas de Aspose Email](https://releases.aspose.com/email/java/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何透過存取和操作 Microsoft Outlook MAPI 屬性，使用 Aspose.Email for Java 實現電子郵件管理自動化。"
-"title": "掌握電子郵件自動化&#58;使用 Aspose.Email Java 存取與操作 Outlook MAPI 屬性"
+"title": "掌握電子郵件自動化:使用 Aspose.Email Java 存取與操作 Outlook MAPI 屬性"
 "url": "/zh-hant/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握電子郵件自動化：使用 Aspose.Email Java 存取和操作 Outlook MAPI 屬性
 
 ## 介紹
@@ -194,21 +189,17 @@ System.out.println("Reloaded = " + mapi2.getAttachments().get_Item(mapi2.getAtta
 
 ## 常見問題部分
 
-1. **如何解決缺失屬性的問題？**
-   - 確保 MSG 檔案未損壞且您使用的是正確的屬性標籤。
-2. **Aspose.Email 能有效處理大型配件嗎？**
-   - 是的，但請考慮分塊處理以優化效能。
-3. **電子郵件自動化有哪些常見問題？**
-   - 處理不同的電子郵件格式並確保操作過程中的資料完整性。
-4. **是否支援非 Microsoft 電子郵件用戶端？**
-   - Aspose.Email 主要專注於 Microsoft Outlook MSG 檔案。
-5. **我如何將其整合到現有系統中？**
-   - 使用 API 連接 CRM 或其他平台，利用 Java 的整合功能。
+**如何解決缺失屬性的問題？**  
+確保 MSG 檔案未損壞且您使用的是正確的屬性標籤。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email 能有效處理大型配件嗎？**  
+是的，但請考慮分塊處理以優化效能。
 
-{{< /blocks/products/pf/main-container >}}
+**電子郵件自動化有哪些常見問題？**  
+處理不同的電子郵件格式並確保操作過程中的資料完整性。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**是否支援非 Microsoft 電子郵件用戶端？**  
+Aspose.Email 主要專注於 Microsoft Outlook MSG 檔案。
 
-{{< blocks/products/products-backtop-button >}}
+**我如何將其整合到現有系統中？**  
+使用 API 連接 CRM 或其他平台，利用 Java 的整合功能。

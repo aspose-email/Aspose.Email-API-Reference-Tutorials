@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να δημιουργείτε, να αποθηκεύετε και να διαχειρίζεστε επαφές MAPI σε Java χρησιμοποιώντας το Aspose.Email. Βελτιώστε τις δυνατότητες διαχείρισης επαφών των εφαρμογών σας."
-"title": "Κύριος έλεγχος επαφών MAPI με Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Κύριος έλεγχος επαφών MAPI με Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/mapi-operations/create-manage-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τις επαφές MAPI με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -223,11 +218,3 @@ MapiContact contactReadFromFile = MapiContact.fromVCard(dataDir + "microsoft.vcf
 
 ## Πόροι
 - **Απόδειξη με έγγραφα**Εξερευνήστε τους ολοκληρωμένους οδηγούς στην επίσημη ιστοσελίδα τεκμηρίωσης του Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

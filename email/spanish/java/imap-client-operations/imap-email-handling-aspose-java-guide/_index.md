@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a gestionar correos electrónicos eficientemente con Aspose.Email para Java. Esta guía explica cómo conectar, recuperar y mostrar correos electrónicos mediante IMAP, garantizando un procesamiento seguro y optimizado."
-"title": "Manejo eficiente de correo electrónico IMAP en Java con Aspose.Email&#58; una guía para la recuperación y visualización paginada"
+"title": "Manejo eficiente de correo electrónico IMAP en Java con Aspose.Email: una guía para la recuperación y visualización paginada"
 "url": "/es/java/imap-client-operations/imap-email-handling-aspose-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manejo eficiente de correo electrónico IMAP en Java con Aspose.Email: una guía para la recuperación y visualización paginada
 
 ## Introducción
@@ -148,16 +143,21 @@ Explore más funciones de Aspose.Email consultando su extensa documentación. Co
 ¿Listo para probarlo? ¡Implementa lo aprendido hoy en un proyecto de prueba y explora las posibilidades!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro Aspose.Email para Java si no uso Maven?**
-   - Descargue el archivo JAR desde [Descargas de Aspose](https://releases.aspose.com/email/java/) y agréguelo al classpath de su proyecto.
-2. **¿Puedo utilizar Aspose.Email para Java con otros protocolos de correo electrónico como SMTP o POP3?**
-   - Sí, Aspose.Email admite múltiples protocolos, incluidos SMTP, POP3 y más.
-3. **¿Cuál es la mejor manera de gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Utilice la paginación y optimice los parámetros de clasificación para administrar el uso de la memoria de manera eficaz.
-4. **¿Cómo puedo asegurar mi proceso de recuperación de correo electrónico?**
-   - Utilice el cifrado SSL/TLS y asegúrese de tener la configuración de seguridad actualizada en su `ImapClient`.
-5. **¿Qué pasa si encuentro problemas de rendimiento con Aspose.Email para Java?**
-   - Revise la utilización de recursos, optimice las configuraciones y consulte la [Foro de Aspose](https://forum.aspose.com/c/email/10) para soporte.
+
+**¿Cómo configuro Aspose.Email para Java si no uso Maven?**  
+Descargue el archivo JAR desde [Descargas de Aspose](https://releases.aspose.com/email/java/) y agréguelo al classpath de su proyecto.
+
+**¿Puedo utilizar Aspose.Email para Java con otros protocolos de correo electrónico como SMTP o POP3?**  
+Sí, Aspose.Email admite múltiples protocolos, incluidos SMTP, POP3 y más.
+
+**¿Cuál es la mejor manera de gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Utilice la paginación y optimice los parámetros de clasificación para administrar el uso de la memoria de manera eficaz.
+
+**¿Cómo puedo asegurar mi proceso de recuperación de correo electrónico?**  
+Utilice el cifrado SSL/TLS y asegúrese de tener la configuración de seguridad actualizada en su `ImapClient`.
+
+**¿Qué pasa si encuentro problemas de rendimiento con Aspose.Email para Java?**  
+Revise la utilización de recursos, optimice las configuraciones y consulte la [Foro de Aspose](https://forum.aspose.com/c/email/10) para soporte.
 
 ## Recursos
 - **Documentación**: [Documentación de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)
@@ -166,11 +166,3 @@ Explore más funciones de Aspose.Email consultando su extensa documentación. Co
 - **Prueba gratuita**: [Pruebas gratuitas de Aspose](https://releases.aspose.com/email/java/)
 - **Licencia temporal**: [Adquirir Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

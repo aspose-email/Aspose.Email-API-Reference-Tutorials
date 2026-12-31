@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare la gestione della posta elettronica con Aspose.Email per Java accedendo e manipolando le proprietà MAPI di Microsoft Outlook."
-"title": "Automazione della posta elettronica&#58; accesso e manipolazione delle proprietà MAPI di Outlook tramite Aspose.Email Java"
+"title": "Automazione della posta elettronica: accesso e manipolazione delle proprietà MAPI di Outlook tramite Aspose.Email Java"
 "url": "/it/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automazione della posta elettronica: accesso e manipolazione delle proprietà MAPI di Outlook tramite Aspose.Email Java
 
 ## Introduzione
@@ -194,21 +189,17 @@ Seguendo questo tutorial, hai imparato come accedere e manipolare efficacemente 
 
 ## Sezione FAQ
 
-1. **Come posso risolvere i problemi relativi alle proprietà mancanti?**
-   - Assicurati che il file MSG non sia danneggiato e che tu stia utilizzando i tag di proprietà corretti.
-2. **Aspose.Email è in grado di gestire in modo efficiente allegati di grandi dimensioni?**
-   - Sì, ma per ottimizzare le prestazioni è consigliabile elaborarli in blocchi.
-3. **Quali sono alcuni problemi comuni con l'automazione delle e-mail?**
-   - Gestire diversi formati di posta elettronica e garantire l'integrità dei dati durante la manipolazione.
-4. **Sono supportati i client di posta elettronica non Microsoft?**
-   - Aspose.Email si concentra principalmente sui file MSG di Microsoft Outlook.
-5. **Come posso integrarlo nei sistemi esistenti?**
-   - Utilizza le API per connetterti a CRM o ad altre piattaforme, sfruttando le capacità di integrazione di Java.
+**Come posso risolvere i problemi relativi alle proprietà mancanti?**  
+Assicurati che il file MSG non sia danneggiato e che tu stia utilizzando i tag di proprietà corretti.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email è in grado di gestire in modo efficiente allegati di grandi dimensioni?**  
+Sì, ma per ottimizzare le prestazioni è consigliabile elaborarli in blocchi.
 
-{{< /blocks/products/pf/main-container >}}
+**Quali sono alcuni problemi comuni con l'automazione delle e-mail?**  
+Gestire diversi formati di posta elettronica e garantire l'integrità dei dati durante la manipolazione.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Sono supportati i client di posta elettronica non Microsoft?**  
+Aspose.Email si concentra principalmente sui file MSG di Microsoft Outlook.
 
-{{< blocks/products/products-backtop-button >}}
+**Come posso integrarlo nei sistemi esistenti?**  
+Utilizza le API per connetterti a CRM o ad altre piattaforme, sfruttando le capacità di integrazione di Java.

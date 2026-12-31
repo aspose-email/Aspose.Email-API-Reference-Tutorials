@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memuat dan mengelola kontak VCF secara efisien dengan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, pengodean, integrasi, dan pengoptimalan kinerja."
-"title": "Memuat Kontak VCF Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah untuk Integrasi Layanan Google"
+"title": "Memuat Kontak VCF Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah untuk Integrasi Layanan Google"
 "url": "/id/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Kontak VCF Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -152,11 +147,3 @@ Pastikan jalur file dan pengodean sudah benar. Lihat kiat pemecahan masalah yang
 - **Uji Coba Gratis**:Coba fitur dengan uji coba gratis yang tersedia [Di Sini](https://releases.aspose.com/email/net/).
 - **Lisensi Sementara**: Minta lisensi sementara untuk akses yang diperpanjang [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dengan komunitas dan cari bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

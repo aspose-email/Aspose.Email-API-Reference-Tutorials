@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как программно отправлять электронные письма с помощью Aspose.Email для .NET. В этом руководстве рассматривается настройка среды, настройка клиентов SMTP и многое другое."
-"title": "Как отправлять электронные письма с помощью Aspose.Email для .NET с использованием SMTP&#58; Подробное руководство"
+"title": "Как отправлять электронные письма с помощью Aspose.Email для .NET с использованием SMTP: Подробное руководство"
 "url": "/ru/net/smtp-client-operations/send-emails-aspose-dotnet-smtp-features/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправлять электронные письма с помощью Aspose.Email для .NET с использованием SMTP
 
 ## Введение
@@ -186,11 +181,3 @@ A: Да, используйте `Attachments.Add()` метод на `MailMessage
 - **Бесплатная пробная версия**: [Попробуйте Aspose Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

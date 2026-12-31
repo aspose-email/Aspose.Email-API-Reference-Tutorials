@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 读取 Outlook 通讯组列表：完整指南
 
 在电子邮件管理和自动化的动态环境中，有效地在 Microsoft Outlook 中处理分发列表（尤其是来自 PST 文件的分发列表）可能颇具挑战性。无论您是企业开发人员还是 .NET 开发新手，掌握这项技能对于实现无缝的通信工作流程都至关重要。本指南将指导您使用 Aspose.Email for .NET 高效地从 PST 文件中读取分发列表。
@@ -58,11 +53,3 @@
    - 定义输入和输出目录，确保它们存在：
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

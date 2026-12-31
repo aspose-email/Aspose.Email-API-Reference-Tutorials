@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء جهات اتصال Outlook وإدارتها باستخدام Aspose.Email لـ Java: دليل شامل
 
 ## مقدمة
@@ -157,19 +152,15 @@ contact.save(dataDir + "V30.vcf", opt);
 هل أنت مستعد للبدء؟ جرّب تطبيق هذه الحلول في مشاريعك وشاهد كيف تُبسّط عمليات إدارة جهات الاتصال لديك!
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Email لـ Java باستخدام Maven؟**
-   - أضف مقتطف التبعية المقدم أعلاه إلى `pom.xml` الملف وتشغيل تحديث Maven.
-2. **هل يمكنني إنشاء جهات اتصال VCard 4.0 باستخدام هذه المكتبة؟**
-   - نعم، اضبط `VCardSaveOptions.setVersion()` طريقة الاستخدام `VCardVersion.V40`.
-3. **ماذا لو لم يتم الاعتراف برخصتي؟**
-   - تأكد من أن مسار ملف الترخيص الخاص بك صحيح وتم تطبيقه قبل إنشاء أي كائنات.
-4. **كيف أتعامل مع الاستثناءات عند حفظ جهات الاتصال؟**
-   - قم بتغليف عملية الحفظ الخاصة بك في كتلة try-catch لإدارتها `IOException` أو أي استثناءات أخرى ذات صلة.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**كيف أقوم بتثبيت Aspose.Email لـ Java باستخدام Maven؟**  
+أضف مقتطف التبعية المقدم أعلاه إلى `pom.xml` الملف وتشغيل تحديث Maven.
 
-{{< /blocks/products/pf/main-container >}}
+**هل يمكنني إنشاء جهات اتصال VCard 4.0 باستخدام هذه المكتبة؟**  
+نعم، اضبط `VCardSaveOptions.setVersion()` طريقة الاستخدام `VCardVersion.V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**ماذا لو لم يتم الاعتراف برخصتي؟**  
+تأكد من أن مسار ملف الترخيص الخاص بك صحيح وتم تطبيقه قبل إنشاء أي كائنات.
 
-{{< blocks/products/products-backtop-button >}}
+**كيف أتعامل مع الاستثناءات عند حفظ جهات الاتصال؟**  
+قم بتغليف عملية الحفظ الخاصة بك في كتلة try-catch لإدارتها `IOException` أو أي استثناءات أخرى ذات صلة.

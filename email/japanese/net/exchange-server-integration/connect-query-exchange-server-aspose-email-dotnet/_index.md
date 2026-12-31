@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server に接続し、クエリを実行する方法
 
 Aspose.Email for .NET を使用して Exchange Web サービス (EWS) に接続する方法を解説した包括的なガイドへようこそ。このチュートリアルは、メールタスクの自動化を目指す開発者や、サーバー機能の強化を目指すシステム管理者に最適です。
@@ -165,16 +160,21 @@ Aspose.Email を使用する場合は、最適なパフォーマンスを確保�
 Aspose.Email をさらに活用するには、カレンダー統合や添付ファイル処理などの他の機能もぜひお試しください。これらのソリューションをプロジェクトに導入し、効率性の向上を実感していただけます。
 
 ## FAQセクション
-1. **Aspose.Email を使用するための環境をどのように設定すればよいですか?**
-   - 前述のように、.NET CLI またはパッケージ マネージャー コンソールを使用してライブラリをインストールし、EWS が有効になっている Exchange サーバーにアクセスできることを確認します。
-2. **どのバージョンの Exchange Server にも接続できますか?**
-   - はい。ただし、サーバーが EWS をサポートし、認証と接続に関する特定の要件を満たしていることを確認してください。
-3. **EWS に接続するときによくある問題は何ですか?**
-   - 認証情報が正しくない場合やネットワーク制限がある場合、接続が失敗する可能性があります。すべての情報が正しいことを確認し、必要に応じてIT部門にご相談ください。
-4. **ExchangeQueryBuilder でのクエリ失敗をトラブルシューティングするにはどうすればよいですか?**
-   - 設定された基準を再確認する `ExchangeQueryBuilder` 予期しない結果を引き起こす可能性のある構文エラーや論理上の問題。
-5. **Aspose.Email ユーザー向けのサポートはありますか?**
-   - はい、訪問します [Aspose サポート](https://forum.aspose.com/c/email/10) 特定の質問やトラブルシューティングのサポートについては、お問い合わせください。
+
+**Aspose.Email を使用するための環境をどのように設定すればよいですか?**  
+前述のように、.NET CLI またはパッケージ マネージャー コンソールを使用してライブラリをインストールし、EWS が有効になっている Exchange サーバーにアクセスできることを確認します。
+
+**どのバージョンの Exchange Server にも接続できますか?**  
+はい。ただし、サーバーが EWS をサポートし、認証と接続に関する特定の要件を満たしていることを確認してください。
+
+**EWS に接続するときによくある問題は何ですか?**  
+認証情報が正しくない場合やネットワーク制限がある場合、接続が失敗する可能性があります。すべての情報が正しいことを確認し、必要に応じてIT部門にご相談ください。
+
+**ExchangeQueryBuilder でのクエリ失敗をトラブルシューティングするにはどうすればよいですか?**  
+設定された基準を再確認する `ExchangeQueryBuilder` 予期しない結果を引き起こす可能性のある構文エラーや論理上の問題。
+
+**Aspose.Email ユーザー向けのサポートはありますか?**  
+はい、訪問します [Aspose サポート](https://forum.aspose.com/c/email/10) 特定の質問やトラブルシューティングのサポートについては、お問い合わせください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -184,11 +184,3 @@ Aspose.Email をさらに活用するには、カレンダー統合や添付フ�
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 このガイドがお役に立てば幸いです。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

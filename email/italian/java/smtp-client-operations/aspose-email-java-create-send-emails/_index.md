@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come creare e inviare email a livello di codice utilizzando Aspose.Email per Java. Padroneggia le operazioni del client SMTP con questa guida dettagliata, con esempi di codice e suggerimenti per la configurazione."
-"title": "Aspose.Email per Java&#58; guida completa alla creazione e all'invio di email tramite SMTP"
+"title": "Aspose.Email per Java: guida completa alla creazione e all'invio di email tramite SMTP"
 "url": "/it/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida completa alla creazione e all'invio di e-mail utilizzando Aspose.Email per Java
 ## Introduzione
 L'invio di email tramite codice da un'applicazione Java è fondamentale per diverse attività, come la gestione di campagne di marketing o l'automazione delle comunicazioni con i clienti. Questo tutorial illustra l'utilizzo di **Aspose.Email per Java** per creare e inviare messaggi di posta elettronica tramite SMTP, consentendo di impostare l'ambiente, configurare le proprietà dei messaggi e gestire le operazioni di invio in modo efficiente.
@@ -152,16 +147,21 @@ In questa guida, hai imparato come creare e inviare email utilizzando Aspose.Ema
 **Invito all'azione:** Prova a implementare questi passaggi nel tuo progetto per sfruttare la potenza dell'invio di email a livello di programmazione con Java e Aspose.Email!
 
 ## Sezione FAQ
-1. **Posso inviare email in blocco utilizzando Aspose.Email?**
-   - Sì, eseguendo l'iterazione su un elenco di destinatari e configurando il client SMTP per invii di grandi volumi.
-2. **Cosa succede se riscontro errori di autenticazione con il mio server SMTP?**
-   - Controlla attentamente le impostazioni di nome utente e password e assicurati che il server SMTP sia configurato per accettare connessioni dall'indirizzo IP della tua applicazione.
-3. **Come gestire gli allegati nelle email?**
-   - Utilizzo `message.getAttachments().add()` per allegare file prima di inviare l'e-mail.
-4. **È possibile inviare messaggi in formato HTML?**
-   - Assolutamente! Imposta il corpo del messaggio usando `setHtmlBody()` e includere i tag HTML secondo necessità.
-5. **Dove posso trovare supporto se riscontro dei problemi?**
-   - Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per ricevere assistenza dalla comunità o consultare la documentazione ufficiale per avere indicazioni.
+
+**Posso inviare email in blocco utilizzando Aspose.Email?**  
+Sì, eseguendo l'iterazione su un elenco di destinatari e configurando il client SMTP per invii di grandi volumi.
+
+**Cosa succede se riscontro errori di autenticazione con il mio server SMTP?**  
+Controlla attentamente le impostazioni di nome utente e password e assicurati che il server SMTP sia configurato per accettare connessioni dall'indirizzo IP della tua applicazione.
+
+**Come gestire gli allegati nelle email?**  
+Utilizzo `message.getAttachments().add()` per allegare file prima di inviare l'e-mail.
+
+**È possibile inviare messaggi in formato HTML?**  
+Assolutamente! Imposta il corpo del messaggio usando `setHtmlBody()` e includere i tag HTML secondo necessità.
+
+**Dove posso trovare supporto se riscontro dei problemi?**  
+Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per ricevere assistenza dalla comunità o consultare la documentazione ufficiale per avere indicazioni.
 
 ## Risorse
 - **Documentazione:** [Documentazione ufficiale](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ In questa guida, hai imparato come creare e inviare email utilizzando Aspose.Ema
 - **Prova gratuita:** [Prove gratuite](https://releases.aspose.com/email/java/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

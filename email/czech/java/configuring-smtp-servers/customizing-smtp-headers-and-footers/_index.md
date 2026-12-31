@@ -76,10 +76,6 @@ url: /cs/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat patičku a přizpůsobit SMTP hlavičky v Javě
 
 ## Úvod
@@ -217,11 +213,3 @@ A: Použijte SMTP nastavení poskytnutá vaším poskytovatelem e‑mailových s
 - [Jak přidat hlavičky v Java e‑mailu pomocí Aspose.Email](/email/java/customizing-email-headers/)
 - [Jak odesílat e‑maily pomocí Aspose.Email v Javě: Kompletní průvodce operacemi SMTP klienta](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Vytvoření a konfigurace e‑mailové zprávy Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

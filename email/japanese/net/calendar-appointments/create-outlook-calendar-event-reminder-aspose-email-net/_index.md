@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook カレンダー イベントをリマインダー付きで作成および保存する方法
 
 ## 導入
@@ -146,16 +141,21 @@ Aspose.Email for .NET を使用する場合は、次の点に注意してくだ�
 カレンダー管理スキルを次のレベルに引き上げる準備はできましたか？このソリューションをプロジェクトに導入してみませんか？
 
 ## FAQセクション
-1. **Aspose.Email .NET を使用するためのシステム要件は何ですか?**
-   - .NET 環境 (Visual Studio など) と Aspose.Email ライブラリへのアクセスが必要です。
-2. **リマインダーを設定するときにエラーを処理するにはどうすればよいですか?**
-   - 一般的なエラーを回避するために、入力データ（特に日付と時刻）が有効であることを確認してください。
-3. **この方法を使用して定期的なイベントを作成できますか?**
-   - はい、 `Appointment` オブジェクトのプロパティを `MapiMessage`。
-4. **この機能を既存のアプリケーションに統合することは可能ですか?**
-   - もちろんです! Aspose.Email はさまざまな .NET アプリケーションと統合できます。
-5. **ライセンスの問題が発生した場合はどうすればよいですか?**
-   - ライセンスの取得とトラブルシューティングに関するガイダンスについては、Aspose の公式サイトを参照してください。
+
+**Aspose.Email .NET を使用するためのシステム要件は何ですか?**  
+.NET 環境 (Visual Studio など) と Aspose.Email ライブラリへのアクセスが必要です。
+
+**リマインダーを設定するときにエラーを処理するにはどうすればよいですか?**  
+一般的なエラーを回避するために、入力データ（特に日付と時刻）が有効であることを確認してください。
+
+**この方法を使用して定期的なイベントを作成できますか?**  
+はい、 `Appointment` オブジェクトのプロパティを `MapiMessage`。
+
+**この機能を既存のアプリケーションに統合することは可能ですか?**  
+もちろんです! Aspose.Email はさまざまな .NET アプリケーションと統合できます。
+
+**ライセンスの問題が発生した場合はどうすればよいですか?**  
+ライセンスの取得とトラブルシューティングに関するガイダンスについては、Aspose の公式サイトを参照してください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -166,11 +166,3 @@ Aspose.Email for .NET を使用する場合は、次の点に注意してくだ�
 - [サポート](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使用して、今すぐ効率的なカレンダー管理を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

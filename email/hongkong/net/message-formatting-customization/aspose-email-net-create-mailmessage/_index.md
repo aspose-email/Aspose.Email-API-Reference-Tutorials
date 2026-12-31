@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 建立和設定 MailMessage
 
 歡迎閱讀有關創建和配置的綜合指南 `MailMessage` 使用強大的 Aspose.Email for .NET 函式庫。無論您是透過程式設計管理電子郵件通信，還是將電子郵件功能整合到您的應用程式中，掌握如何有效率地配置電子郵件都至關重要。本教學將引導您設定包含收件者、副本和密送的完整郵件訊息，確保您的通訊流程順暢有序。
@@ -156,20 +151,20 @@ Aspose.Email for .NET 功能多樣，可整合到各種系統中。以下是一�
 
 ## 常見問題部分
 
-**Q1：設定MailMessage時如何處理異常？**
-- 在關鍵操作周圍使用 try-catch 區塊並記錄錯誤以供分析。
+**設定MailMessage時如何處理異常？**  
+在關鍵操作周圍使用 try-catch 區塊並記錄錯誤以供分析。
 
-**Q2：Aspose.Email可以在多執行緒環境中使用嗎？**
-- 是的，透過妥善管理共享資源來確保線程安全。
+**Aspose.Email可以在多執行緒環境中使用嗎？**  
+是的，透過妥善管理共享資源來確保線程安全。
 
-**Q3：如果我的電子郵件地址是動態產生的怎麼辦？**
-- 在將動態取得的位址新增至 MailMessage 屬性之前，請先進行驗證。
+**如果我的電子郵件地址是動態產生的怎麼辦？**  
+在將動態取得的位址新增至 MailMessage 屬性之前，請先進行驗證。
 
-**Q4：如何自訂電子郵件的主旨或內文？**
-- 使用 `message.Subject` 和 `message.Body` 屬性來設定自訂內容。
+**如何自訂電子郵件的主旨或內文？**  
+使用 `message.Subject` 和 `message.Body` 屬性來設定自訂內容。
 
-**問題 5：收件者、副本或密送欄位中的收件者數量是否有限制？**
-- 雖然 Aspose.Email 沒有施加硬性限制，但在發送大量電子郵件時請考慮伺服器限制。
+**收件者、副本或密送欄位中的收件者數量是否有限制？**  
+雖然 Aspose.Email 沒有施加硬性限制，但在發送大量電子郵件時請考慮伺服器限制。
 
 ## 資源
 
@@ -182,11 +177,3 @@ Aspose.Email for .NET 功能多樣，可整合到各種系統中。以下是一�
 - **支援論壇**： [Aspose.Email支持](https://forum.aspose.com/c/email/10)
 
 如果您還有其他問題，請隨時聯絡支援人員或加入 Aspose 社群討論。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

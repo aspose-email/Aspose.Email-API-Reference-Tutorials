@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать задачи управления электронной почтой с помощью Aspose.Email для .NET. Подключайтесь к серверам IMAP, устанавливайте флаги сообщений и оптимизируйте свои рабочие процессы."
-"title": "Освойте автоматизацию электронной почты с помощью Aspose.Email .NET™&#58; эффективное подключение и управление электронной почтой"
+"title": "Освойте автоматизацию электронной почты с помощью Aspose.Email .NET™: эффективное подключение и управление электронной почтой"
 "url": "/ru/net/smtp-client-operations/email-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты: подключение и управление сообщениями с помощью Aspose.Email .NET
 
 ## Введение
@@ -163,11 +158,3 @@ client.Dispose();
 - **Форум поддержки**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Воспользуйтесь этими ресурсами, чтобы углубить свои знания и навыки работы с Aspose.Email для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

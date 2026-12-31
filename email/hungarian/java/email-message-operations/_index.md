@@ -35,11 +35,6 @@ url: /hu/java/email-message-operations/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E‑mail formátum konvertálása Java-val az Aspose.Email for Java segítségével
 
 Ebben az átfogó útmutatóban megtudhatja, hogyan **convert email format java** a hatékony Aspose.Email for Java könyvtár segítségével. Akár régi MSG fájlokat kell modern EML-re migrálni, MHTML előnézeteket generálni webarchívumokhoz, vagy több ezer üzenetet kötegelt feldolgozni, ez a tutorial minden lépésen végigvezet – az üzenet betöltésétől az új formátumba mentésig.
@@ -134,11 +129,3 @@ A: Az Aspose örökös, előfizetéses és ideiglenes licenceket kínál; egy id
 - [EML konvertálása MSG-re az Aspose.Email for Java – Útmutató](/email/java/email-conversion-rendering/)
 - [Legjobb gyakorlatok e‑mail betöltéséhez az Aspose.Email for Java: Átfogó útmutató](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [E‑mail üzenet műveletek oktatóanyagok az Aspose.Email for Java‑val](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

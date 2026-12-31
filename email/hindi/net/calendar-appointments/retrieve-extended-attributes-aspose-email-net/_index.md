@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके कैलेंडर आइटम में विस्तारित विशेषताओं को कैसे प्राप्त करें | EWS एकीकरण गाइड
 
 ## परिचय
@@ -154,11 +149,3 @@ foreach (MapiCalendar cal in mapiCalendarList)
 - **सहयता मंच:** https://forum.aspose.com/c/email/10
 
 Aspose.Email और इसकी क्षमताओं के बारे में अपनी समझ को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

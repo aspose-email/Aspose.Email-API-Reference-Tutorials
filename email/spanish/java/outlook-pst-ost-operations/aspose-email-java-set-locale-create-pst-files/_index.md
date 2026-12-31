@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar la configuración regional y crear un archivo PST con Aspose.Email para Java
 
 ## Introducción
@@ -135,16 +130,21 @@ En este tutorial, aprendiste a configurar la configuración regional de tu hilo 
 ¿Listo para implementar estas soluciones? ¡Prueba los pasos descritos anteriormente e intégralos en tus proyectos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro una configuración regional específica para mi aplicación Java usando Aspose.Email?**
-   - Usar `CurrentThreadSettings.setLocale()` con la cadena de configuración regional deseada, como "en-US".
-2. **¿Puedo utilizar Aspose.Email para el procesamiento por lotes de correos electrónicos?**
-   - Sí, está diseñado para gestionar operaciones masivas de manera eficiente.
-3. **¿Qué pasa si la creación de mi archivo PST falla debido a permisos insuficientes?**
-   - Asegúrese de que su aplicación tenga acceso de escritura a la ruta de directorio especificada.
-4. **¿Cómo puedo obtener una licencia temporal para Aspose.Email Java?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
-5. **¿Dónde puedo encontrar documentación más detallada sobre las características de Aspose.Email?**
-   - Vea la información completa [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/).
+
+**¿Cómo configuro una configuración regional específica para mi aplicación Java usando Aspose.Email?**  
+Usar `CurrentThreadSettings.setLocale()` con la cadena de configuración regional deseada, como "en-US".
+
+**¿Puedo utilizar Aspose.Email para el procesamiento por lotes de correos electrónicos?**  
+Sí, está diseñado para gestionar operaciones masivas de manera eficiente.
+
+**¿Qué pasa si la creación de mi archivo PST falla debido a permisos insuficientes?**  
+Asegúrese de que su aplicación tenga acceso de escritura a la ruta de directorio especificada.
+
+**¿Cómo puedo obtener una licencia temporal para Aspose.Email Java?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
+
+**¿Dónde puedo encontrar documentación más detallada sobre las características de Aspose.Email?**  
+Vea la información completa [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/java/).
 
 ## Recursos
 - **Documentación**:Explora todas las funcionalidades [aquí](https://reference.aspose.com/email/java/).
@@ -153,11 +153,3 @@ En este tutorial, aprendiste a configurar la configuración regional de tu hilo 
 - **Prueba gratuita**:Comienza con una prueba gratuita desde [Página de prueba gratuita de Aspose](https://releases.aspose.com/email/java/).
 - **Licencia temporal**:Obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únete a la comunidad o haz preguntas en el [Foro de Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

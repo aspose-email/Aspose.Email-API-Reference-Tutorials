@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση Κύριων Εργασιών στο .NET: Δημιουργία MapiTask με Μηνιαία Επανάληψη χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ public class Feature2
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ενσωματώνοντας το Aspose.Email για .NET στο έργο σας, μπορείτε να βελτιστοποιήσετε αποτελεσματικά τις διαδικασίες διαχείρισης εργασιών. Δοκιμάστε να εφαρμόσετε αυτές τις λειτουργίες σήμερα για να δείτε τα οφέλη από πρώτο χέρι!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

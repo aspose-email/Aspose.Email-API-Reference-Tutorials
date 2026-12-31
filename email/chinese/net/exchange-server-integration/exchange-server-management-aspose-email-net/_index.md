@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Exchange Server 连接和对话管理
 
 ## 介绍
@@ -149,20 +144,20 @@ foreach (var messageInfo in messages)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 一个强大的电子邮件管理库，可与 Exchange Server 等各种电子邮件服务无缝集成。
+**什么是 Aspose.Email for .NET？**  
+一个强大的电子邮件管理库，可与 Exchange Server 等各种电子邮件服务无缝集成。
 
-2. **连接到服务器时如何处理身份验证错误？**
-   - 确保凭证准确并且您的 Exchange 帐户上的权限设置正确。
+**连接到服务器时如何处理身份验证错误？**  
+确保凭证准确并且您的 Exchange 帐户上的权限设置正确。
 
-3. **我可以一次移动多个对话吗？**
-   - 是的，遍历消息集合并应用批处理操作以提高效率。
+**我可以一次移动多个对话吗？**  
+是的，遍历消息集合并应用批处理操作以提高效率。
 
-4. **我应该注意哪些性能问题？**
-   - 处理大量电子邮件时请注意网络使用和内存管理。
+**我应该注意哪些性能问题？**  
+处理大量电子邮件时请注意网络使用和内存管理。
 
-5. **在哪里可以找到更多资源来了解 Aspose.Email？**
-   - 访问 [Aspose 电子邮件文档](https://reference.aspose.com/email/net/) 以获得详细的指南和示例。
+**在哪里可以找到更多资源来了解 Aspose.Email？**  
+访问 [Aspose 电子邮件文档](https://reference.aspose.com/email/net/) 以获得详细的指南和示例。
 
 ## 资源
 - **文档**：https://reference.aspose.com/email/net/
@@ -173,11 +168,3 @@ foreach (var messageInfo in messages)
 - **支持**：https://forum.aspose.com/c/email/10
 
 实施这些技术并使用 Aspose.Email for .NET 提升您的电子邮件管理游戏！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

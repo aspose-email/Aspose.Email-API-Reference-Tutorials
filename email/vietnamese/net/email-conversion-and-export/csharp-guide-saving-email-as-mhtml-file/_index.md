@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn C# - Lưu Email dưới dạng Tệp MHTML
-
 
 ## Giới thiệu về Lưu Email dưới dạng Tệp MHTML
 
@@ -113,11 +106,3 @@ Chắc chắn rồi! Aspose.Email được thiết kế để đáp ứng nhu c�
 ### Có bất kỳ khoản phí cấp phép nào liên quan đến việc sử dụng Aspose.Email cho .NET không?
 
 Vâng, Aspose.Email là một thư viện thương mại. Bạn có thể tìm thấy thông tin chi tiết về cấp phép và giá cả trên [Trang web Aspose.Email](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

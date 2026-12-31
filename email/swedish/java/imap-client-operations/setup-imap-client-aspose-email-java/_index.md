@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du en IMAP-klient med Aspose.Email för Java
 
 ## Introduktion
@@ -144,20 +139,20 @@ Nästa steg inkluderar att utforska avancerade funktioner i Aspose.Email eller i
 
 ## FAQ-sektion
 
-1. **Vilka är systemkraven för att använda Aspose.Email?**
-   - Java Development Kit 16 eller senare krävs för att köra Aspose.Email effektivt.
+**Vilka är systemkraven för att använda Aspose.Email?**  
+Java Development Kit 16 eller senare krävs för att köra Aspose.Email effektivt.
 
-2. **Hur kan jag felsöka anslutningsproblem med min IMAP-server?**
-   - Kontrollera dina värduppgifter och inloggningsuppgifter och se till att port 993 är öppen i dina brandväggsinställningar.
+**Hur kan jag felsöka anslutningsproblem med min IMAP-server?**  
+Kontrollera dina värduppgifter och inloggningsuppgifter och se till att port 993 är öppen i dina brandväggsinställningar.
 
-3. **Kan jag återställa icke-rekursivt innehåll från en PST-fil?**
-   - Ja, justera `ImapRestoreSettings` för att inaktivera rekursiv återställning om det behövs.
+**Kan jag återställa icke-rekursivt innehåll från en PST-fil?**  
+Ja, justera `ImapRestoreSettings` för att inaktivera rekursiv återställning om det behövs.
 
-4. **Vilka är fördelarna med att använda TLS för IMAP-kommunikation?**
-   - Att använda TLS säkerställer att all data som utväxlas mellan din klient och server är krypterad, vilket förbättrar säkerheten.
+**Vilka är fördelarna med att använda TLS för IMAP-kommunikation?**  
+Att använda TLS säkerställer att all data som utväxlas mellan din klient och server är krypterad, vilket förbättrar säkerheten.
 
-5. **Hur kan jag få en tillfällig licens för Aspose.Email?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka om en.
+**Hur kan jag få en tillfällig licens för Aspose.Email?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka om en.
 
 ## Resurser
 
@@ -167,11 +162,3 @@ Nästa steg inkluderar att utforska avancerade funktioner i Aspose.Email eller i
 - **Gratis provperiod**: [Få en gratis provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# दृष्टिकोण - डिकोड किए गए हेडर मानों को निकालना
-
 
 इस ट्यूटोरियल में, हम आपको ईमेल संदेशों से डिकोड किए गए हेडर मान निकालने के लिए Aspose.Email for .NET का उपयोग करने की प्रक्रिया के बारे में बताएंगे। Aspose.Email for .NET एक मजबूत लाइब्रेरी है जो डेवलपर्स को ईमेल संदेशों के विभिन्न पहलुओं के साथ काम करने में सक्षम बनाती है, जिसमें ईमेल हेडर को पढ़ना और उनमें हेरफेर करना शामिल है।
 
@@ -85,11 +78,3 @@ Aspose.Email for .NET एक व्यावसायिक लाइब्र�
 ## निष्कर्ष
 
 इस ट्यूटोरियल में, आपने सीखा है कि ईमेल संदेशों से डिकोड किए गए हेडर मानों को निकालने के लिए Aspose.Email for .NET का उपयोग कैसे करें। Aspose.Email for .NET टूल का एक व्यापक सेट प्रदान करता है जो डेवलपर्स को हेडर को संभालने सहित ईमेल संदेशों के साथ कुशलतापूर्वक काम करने में सक्षम बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

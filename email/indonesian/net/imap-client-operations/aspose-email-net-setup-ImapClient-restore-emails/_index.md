@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan ImapClient Aspose.Email untuk operasi IMAP, mengonfigurasi pengaturan, dan memulihkan email dari file PST secara efisien. Tingkatkan kemampuan pengelolaan email Anda."
-"title": "Master Aspose.Email .NET&#58; Menyiapkan ImapClient dan Memulihkan Email dari File PST"
+"title": "Master Aspose.Email .NET: Menyiapkan ImapClient dan Memulihkan Email dari File PST"
 "url": "/id/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Menyiapkan ImapClient dan Memulihkan Email dari File PST
 
 ## Perkenalan
@@ -145,16 +140,21 @@ Sekarang, Anda harus diperlengkapi dengan baik untuk menyiapkan `ImapClient` dan
 Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutnya? Terapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Bagaimana cara mengubah pengaturan server IMAP di Aspose.Email untuk .NET?**
-   - Memperbarui `Host`Bahasa Indonesia: `Username`Bahasa Indonesia: `Password`, Dan `Port` properti dari `ImapClient`.
-2. **Bisakah saya memulihkan email dari beberapa file PST sekaligus?**
-   - Ya, ulangi setiap file PST menggunakan loop dan terapkan metode pemulihan.
-3. **Apa yang harus saya lakukan jika koneksi saya ke server IMAP gagal?**
-   - Periksa konektivitas jaringan, verifikasi kredensial, dan pastikan pengaturan server benar.
-4. **Apakah mungkin menggunakan Aspose.Email untuk .NET dalam lingkungan multi-threaded?**
-   - Ya, tetapi pastikan keamanan utas saat mengakses sumber daya bersama.
-5. **Bagaimana saya dapat menangani email bervolume besar secara efisien dengan Aspose.Email?**
-   - Gunakan metode asinkron dan pemrosesan batch jika memungkinkan untuk mengelola penggunaan memori secara efektif.
+
+**Bagaimana cara mengubah pengaturan server IMAP di Aspose.Email untuk .NET?**  
+Memperbarui `Host`Bahasa Indonesia: `Username`Bahasa Indonesia: `Password`, Dan `Port` properti dari `ImapClient`.
+
+**Bisakah saya memulihkan email dari beberapa file PST sekaligus?**  
+Ya, ulangi setiap file PST menggunakan loop dan terapkan metode pemulihan.
+
+**Apa yang harus saya lakukan jika koneksi saya ke server IMAP gagal?**  
+Periksa konektivitas jaringan, verifikasi kredensial, dan pastikan pengaturan server benar.
+
+**Apakah mungkin menggunakan Aspose.Email untuk .NET dalam lingkungan multi-threaded?**  
+Ya, tetapi pastikan keamanan utas saat mengakses sumber daya bersama.
+
+**Bagaimana saya dapat menangani email bervolume besar secara efisien dengan Aspose.Email?**  
+Gunakan metode asinkron dan pemrosesan batch jika memungkinkan untuk mengelola penggunaan memori secara efektif.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutny
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Minta Sekarang](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

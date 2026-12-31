@@ -58,10 +58,6 @@ url: /th/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชื่อมต่อ Exchange Server Java กับ Aspose.Email
 
 ## บทนำ
@@ -146,14 +142,6 @@ A: ไลบรารีสามารถทำงานกับกล่อ�
 **ทดสอบกับ:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -174,11 +162,3 @@ public class ExchangeServerSetup {
 - [เชื่อมต่อและแสดงรายการข้อความ Exchange อย่างมีประสิทธิภาพด้วย Aspose.Email for Java: คู่มือฉบับเต็ม](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [วิธีสร้างอินสแตนซ์ EWSClient ด้วย Aspose.Email for Java: คู่มือการรวม Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [วิธีเชื่อมต่อและแสดงรายการโฟลเดอร์ Exchange Server ด้วย Aspose.Email for Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

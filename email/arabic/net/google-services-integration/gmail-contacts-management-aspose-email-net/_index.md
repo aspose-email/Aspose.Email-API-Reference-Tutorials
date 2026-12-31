@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة جهات اتصال Gmail باستخدام Aspose.Email لـ .NET
 
 في ظلّ العالم الرقميّ الحالي، تُعدّ إدارة جهات اتصال البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية، سواءً للاستخدام الشخصيّ أو للتواصل التجاريّ. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Email لـ .NET لإدارة جهات اتصال Gmail بسلاسة. بنهاية هذا البرنامج التعليمي، ستتقن تهيئة أدوات Google OAuth، واسترجاع جميع جهات اتصال Gmail، وحذف جهات اتصال مُحدّدة - كلّ ذلك ضمن بيئة .NET.
@@ -190,11 +185,3 @@ public static void DeleteGmailContact(string accessToken, string userEmail, stri
 
 **س4: ما هي الآثار الأمنية لتخزين رموز OAuth؟**
 أ4: قم بتخزين رموز الوصول والتحديث بشكل آمن، ويفضل أن تكون مشفرة، لمنع الوصول غير المصرح به.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

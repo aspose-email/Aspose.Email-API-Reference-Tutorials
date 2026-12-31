@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu des événements du calendrier à l'aide du code C#
-
-
 
 À l'ère du numérique, gérer efficacement les événements de calendrier est crucial pour les entreprises comme pour les particuliers. Aspose.Email pour .NET offre un ensemble d'outils performants pour gérer les événements de calendrier et optimiser vos besoins de planification. Dans ce guide étape par étape, nous vous expliquerons comment générer des événements de calendrier en C# avec Aspose.Email pour .NET.
 
@@ -98,11 +90,3 @@ Vous pouvez désormais exploiter la puissance d'Aspose.Email pour .NET pour gér
    Oui, Aspose.Email propose une large gamme de fonctionnalités pour la gestion des e-mails, notamment l'envoi, la réception et le traitement des e-mails.
 
 N'hésitez pas à explorer le [Documentation de l'API Aspose.Email](https://reference.aspose.com/email/net/) Pour plus de détails et des scénarios d'utilisation avancés, bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

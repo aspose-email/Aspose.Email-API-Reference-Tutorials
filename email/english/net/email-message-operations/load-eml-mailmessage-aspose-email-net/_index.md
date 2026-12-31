@@ -1,5 +1,5 @@
 ---
-title: "Loading EML into MailMessage Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Loading EML into MailMessage Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently load an EML file into a MailMessage object using Aspose.Email for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Loading EML into MailMessage Using Aspose.Email for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -103,11 +98,4 @@ public class LoadEmailMessage
     {
         // Define the path for your document directory
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 Exchange Server 获取联系人：综合指南
 
 ## 介绍
@@ -138,20 +133,20 @@ Contact fetchedContact = client.GetContact(id);
 
 ## 常见问题解答部分
 
-1. **Aspose.Email for .NET 的主要用途是什么？**
-   - 以编程方式管理 Exchange 服务器上的电子邮件、日历和联系人。
+**Aspose.Email for .NET 的主要用途是什么？**  
+以编程方式管理 Exchange 服务器上的电子邮件、日历和联系人。
 
-2. **我可以使用 Aspose.Email 一次获取多个联系人吗？**
-   - 是的，您可以检索联系人列表并对其进行迭代以执行批量操作。
+**我可以使用 Aspose.Email 一次获取多个联系人吗？**  
+是的，您可以检索联系人列表并对其进行迭代以执行批量操作。
 
-3. **检索过程中可以过滤联系人吗？**
-   - 虽然基本 API 调用不支持直接过滤，但您可以在获取所有联系人后在应用程序中实现逻辑。
+**检索过程中可以过滤联系人吗？**  
+虽然基本 API 调用不支持直接过滤，但您可以在获取所有联系人后在应用程序中实现逻辑。
 
-4. **使用 Aspose.Email for .NET 时如何处理错误？**
-   - 使用 try-catch 块实现异常处理并记录错误详细信息以进行故障排除。
+**使用 Aspose.Email for .NET 时如何处理错误？**  
+使用 try-catch 块实现异常处理并记录错误详细信息以进行故障排除。
 
-5. **Aspose.Email 有哪些常见的性能问题？**
-   - 常见问题包括过多的 API 调用、不当的资源管理以及低效的数据处理方法。
+**Aspose.Email 有哪些常见的性能问题？**  
+常见问题包括过多的 API 调用、不当的资源管理以及低效的数据处理方法。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Contact fetchedContact = client.GetContact(id);
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 迈出下一步，开启电子邮件管理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

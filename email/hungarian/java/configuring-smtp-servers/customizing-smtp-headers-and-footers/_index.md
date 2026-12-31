@@ -77,10 +77,6 @@ url: /hu/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá láblécet és testreszabja az SMTP fejléceket Java-ban
 
 ## Bevezetés
@@ -209,20 +205,12 @@ A: Használja az e‑mail szolgáltatója vagy a szervezete IT osztálya által 
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-07  
+**Tesztelve:** Aspose.Email for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Hogyan adjon hozzá fejléceket Java e‑mailben az Aspose.Email segítségével](/email/java/customizing-email-headers/)
 - [Hogyan küldjön e‑mailt az Aspose.Email használatával Java‑ban&#58; Átfogó útmutató az SMTP kliens műveletekhez](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Mail üzenet létrehozása és konfigurálása Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

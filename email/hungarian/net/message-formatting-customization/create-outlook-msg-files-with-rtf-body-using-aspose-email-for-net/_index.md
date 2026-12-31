@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre RTF törzsű Outlook MSG fájlokat az Aspose.Email for .NET használatával?
 ## Bevezetés
 Az Outlook üzenetfájlok (MSG) létrehozása HTML e-mailekből összetett feladat lehet a megfelelő eszközök nélkül. Az Aspose.Email for .NET segítségével ez a folyamat zökkenőmentessé válik, lehetővé téve HTML alapú e-mailek hatékony konvertálását Outlook-kompatibilis MSG formátumba.
@@ -114,16 +109,22 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre RTF törzsű Outloo
 Következő lépésként az Aspose.Email további funkcióit érdemes megismerni, például a meglévő MSG-fájlok olvasását és módosítását, vagy más rendszerekkel, például SharePointtel vagy adatbázisokkal való integrációt.
 Próbálja ki ezt a megoldást a projektjeiben az e-mail-kezelési folyamatok egyszerűsítése érdekében!
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, letölthet egy ideiglenes licencet, hogy korlátozás nélkül felfedezhesse a program összes funkcióját.
-2. **Hogyan kezeljem a mellékleteket MSG fájlok létrehozásakor?**
-   - Használd a `Attachments` tulajdona `MailMessage` hogy hozzáadja a szükséges mellékleteket, mielőtt átalakítaná `MapiMessage`.
-3. **Az Aspose.Email kompatibilis a .NET Core-ral és a .NET 5/6-tal?**
-   - Igen, az Aspose.Email teljes mértékben kompatibilis a modern .NET verziókkal.
-4. **Milyen fájlméret-korlátozások vonatkoznak az MSG fájlokra?**
-   - Az MSG fájlok mérete meglehetősen nagy lehet, de a gyakorlati korlátok az e-mail tartalmától és a mellékletektől függenek.
-5. **Vissza tudom konvertálni az MSG fájlokat HTML-be?**
-   - Igen, az Aspose.Email metódusaival MSG fájlokat olvashatsz, és HTML-törzstartalmukat kinyerheted.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, letölthet egy ideiglenes licencet, hogy korlátozás nélkül felfedezhesse a program összes funkcióját.
+
+**Hogyan kezeljem a mellékleteket MSG fájlok létrehozásakor?**  
+Használd a `Attachments` tulajdona `MailMessage` hogy hozzáadja a szükséges mellékleteket, mielőtt átalakítaná `MapiMessage`.
+
+**Az Aspose.Email kompatibilis a .NET Core-ral és a .NET 5/6-tal?**  
+Igen, az Aspose.Email teljes mértékben kompatibilis a modern .NET verziókkal.
+
+**Milyen fájlméret-korlátozások vonatkoznak az MSG fájlokra?**  
+Az MSG fájlok mérete meglehetősen nagy lehet, de a gyakorlati korlátok az e-mail tartalmától és a mellékletektől függenek.
+
+**Vissza tudom konvertálni az MSG fájlokat HTML-be?**  
+Igen, az Aspose.Email metódusaival MSG fájlokat olvashatsz, és HTML-törzstartalmukat kinyerheted.
+
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
 - [Aspose.Email letöltése .NET-hez](https://releases.aspose.com/email/net/)
@@ -132,11 +133,3 @@ Próbálja ki ezt a megoldást a projektjeiben az e-mail-kezelési folyamatok eg
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 Fedezze fel ezeket az erőforrásokat, hogy elmélyítse az Aspose.Email képességeinek megértését, és kezdjen el hatékony e-mail megoldásokat építeni még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

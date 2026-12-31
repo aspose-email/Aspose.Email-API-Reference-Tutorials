@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Inline-Anhänge aus MSG-Dateien mit Aspose.Email für .NET
 
 ## Einführung
@@ -179,11 +174,3 @@ A: Erwägen Sie die Verwendung asynchroner Methoden und die Optimierung Ihrer Da
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit diesem Tutorial haben Sie ein leistungsstarkes Tool zur Verwaltung von E-Mail-Daten in Ihren .NET-Anwendungen freigeschaltet. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

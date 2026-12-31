@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 高效管理 Exchange Server 聯絡人
 
 ## 介紹
@@ -187,11 +182,3 @@ catch (Exception ex)
 
 ### 行動呼籲
 準備好增強您的聯絡人管理流程了嗎？立即嘗試實施這些解決方案，看看 Aspose.Email for .NET 如何改變您的工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

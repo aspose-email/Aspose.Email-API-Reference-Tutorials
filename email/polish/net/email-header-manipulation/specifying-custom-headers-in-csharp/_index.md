@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określanie niestandardowych nagłówków w języku C#
-
-
 
 ## Wstęp
 
@@ -105,11 +97,3 @@ Zdecydowanie, Aspose.Email dla .NET zaspokaja szeroki zakres potrzeb związanych
 dynamicznym świecie komunikacji e-mailowej niestandardowe nagłówki mogą być czynnikiem zmieniającym zasady gry, umożliwiającym dostosowane i skuteczne interakcje. Dzięki Aspose.Email dla .NET proces określania niestandardowych nagłówków w C# staje się usprawniony i wydajny. Postępując zgodnie z krokami opisanymi w tym przewodniku, możesz wykorzystać moc niestandardowych nagłówków, aby ulepszyć kategoryzację, personalizację i zaangażowanie w działania związane z komunikacją e-mailową.
 
 Jeśli jesteś gotowy, aby przenieść komunikację e-mailową na wyższy poziom, zanurz się w świecie niestandardowych nagłówków, używając Aspose.Email dla .NET. Opanowując tę technikę, możesz dostarczać wiadomości e-mail, które znajdą oddźwięk u odbiorców i zapewnią płynne i angażujące doświadczenie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

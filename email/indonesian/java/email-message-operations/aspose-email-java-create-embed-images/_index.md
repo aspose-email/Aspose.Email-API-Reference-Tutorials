@@ -78,11 +78,6 @@ url: /id/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyematkan gambar email dengan Aspose.Email untuk Java – Panduan Lengkap
 
 ## Pendahuluan
@@ -257,12 +252,3 @@ A: Pastikan jalur gambar benar dan sumber daya terhubung menggunakan Content‑I
 - [Cara Memuat dan Menyimpan File EML di Java dengan Aspose.Email: Panduan Lengkap](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Mengonversi EML ke MSG Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Ekstrak Lampiran Inline Java – File MSG dengan Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

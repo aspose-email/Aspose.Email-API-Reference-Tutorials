@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια για τη λειτουργία αρχείων PST και OST του Outlook για το Aspose.Email Java
 
 Μάθετε να εργάζεστε με αρχεία αποθήκευσης του Microsoft Outlook χρησιμοποιώντας τα ολοκληρωμένα εκπαιδευτικά μας σεμινάρια Aspose.Email Java. Αυτοί οι λεπτομερείς οδηγοί δείχνουν πώς να δημιουργείτε, να φορτώνετε και να χειρίζεστε αρχεία PST και OST, να εξάγετε και να αποθηκεύετε μηνύματα, να διαχειρίζεστε φακέλους και υποφακέλους και να εκτελείτε προηγμένες λειτουργίες σε χώρους αποθήκευσης δεδομένων του Outlook μέσω προγραμματισμού. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα Java για συνηθισμένα σενάρια PST/OST, βοηθώντας σας να δημιουργήσετε εφαρμογές που μπορούν να επεξεργάζονται και να διαχειρίζονται αποτελεσματικά τα προσωπικά αρχεία αποθήκευσης του Outlook.
@@ -96,11 +91,3 @@
 - [Φόρουμ Aspose.Email](https://forum.aspose.com/c/email)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके IMAP सर्वर से कनेक्ट करना और केस-सेंसिटिव खोजों वाले ईमेल फ़िल्टर करना सीखें। इस चरण-दर-चरण मार्गदर्शिका के साथ अपने ईमेल प्रबंधन कौशल को बढ़ाएँ।"
-"title": "ईमेल प्रबंधन में महारत हासिल करें&#58; .NET के लिए Aspose.Email का उपयोग करके IMAP ईमेल कनेक्ट करें और फ़िल्टर करें"
+"title": "ईमेल प्रबंधन में महारत हासिल करें: .NET के लिए Aspose.Email का उपयोग करके IMAP ईमेल कनेक्ट करें और फ़िल्टर करें"
 "url": "/hi/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ ईमेल प्रबंधन में महारत हासिल करना: IMAP ईमेल को कनेक्ट करना और फ़िल्टर करना
 
 ## परिचय
@@ -113,11 +108,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

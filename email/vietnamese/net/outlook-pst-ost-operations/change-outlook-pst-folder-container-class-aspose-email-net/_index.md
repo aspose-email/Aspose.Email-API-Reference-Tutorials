@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi lớp chứa của thư mục Outlook PST bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ A: Xử lý dữ liệu thành các phần có thể quản lý được, sử d
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Email cho .NET ngay hôm nay và thay đổi cách bạn xử lý các tệp PST của Outlook!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

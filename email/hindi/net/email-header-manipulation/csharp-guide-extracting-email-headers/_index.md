@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# गाइड - ईमेल हेडर निकालना
-
 
 क्या आपने कभी सोचा है कि C# का उपयोग करके ईमेल हेडर कैसे निकाले जाते हैं? ईमेल हेडर में प्रेषक, प्राप्तकर्ता, विषय और कई अन्य विवरणों के बारे में बहुमूल्य जानकारी होती है। इस गाइड में, हम आपको शक्तिशाली Aspose.Email for .NET लाइब्रेरी का उपयोग करके ईमेल हेडर निकालने की चरण-दर-चरण प्रक्रिया से अवगत कराएँगे। यह लाइब्रेरी आपके .NET अनुप्रयोगों में ईमेल के साथ काम करने के लिए सुविधाओं का एक व्यापक सेट प्रदान करती है।
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### मैं Aspose.Email दस्तावेज़ कहाँ से प्राप्त कर सकता हूँ और लाइब्रेरी कहाँ से डाउनलोड कर सकता हूँ?
 
 आप दस्तावेज़ यहां पा सकते हैं [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)लाइब्रेरी डाउनलोड करने के लिए, यहां जाएं [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

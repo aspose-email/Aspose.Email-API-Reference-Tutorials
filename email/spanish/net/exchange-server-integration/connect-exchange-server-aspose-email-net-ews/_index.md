@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a conectar y listar mensajes de un servidor Exchange sin problemas con Aspose.Email para .NET EWS. Siga esta guía detallada para una gestión eficiente del correo electrónico en sus aplicaciones .NET."
-"title": "Integrar Exchange Server con Aspose.Email .NET EWS&#58; una guía paso a paso"
+"title": "Integrar Exchange Server con Aspose.Email .NET EWS: una guía paso a paso"
 "url": "/es/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integración de Exchange Server con Aspose.Email .NET EWS: guía paso a paso
 
 ## Introducción
@@ -163,11 +158,3 @@ A: Visita el [Documentación de Aspose](https://reference.aspose.com/email/net/)
 - **Descargar:** Obtenga la última versión de Aspose.Email desde [este enlace](https://releases.aspose.com/email/net/).
 - **Compra y Licencia:** Explorar opciones de compra u obtener una licencia temporal [aquí](https://purchase.aspose.com/buy) y [aquí](https://purchase.aspose.com/temporary-license/), respectivamente.
 - **Apoyo:** Si tiene algún problema, comuníquese con el foro de soporte en [Soporte de Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

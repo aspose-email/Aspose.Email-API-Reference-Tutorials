@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как легко управлять файлами Outlook PST с помощью Aspose.Email для .NET. Это руководство охватывает установку, загрузку, извлечение формата и исследование папок."
-"title": "Основные файлы Outlook PST&#58; загрузка и просмотр с помощью Aspose.Email для .NET"
+"title": "Основные файлы Outlook PST: загрузка и просмотр с помощью Aspose.Email для .NET"
 "url": "/ru/net/outlook-pst-ost-operations/load-explore-outlook-pst-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение файлов Outlook PST с помощью Aspose.Email для .NET
 
 ## Введение
@@ -204,11 +199,3 @@ A5: Aspose.Email поддерживает файлы PST как ANSI, так и 
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose — поддержка и обсуждения сообщества](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

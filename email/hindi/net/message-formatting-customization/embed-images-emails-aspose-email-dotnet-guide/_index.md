@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ईमेल में छवियाँ कैसे एम्बेड करें: एक व्यापक चरण-दर-चरण मार्गदर्शिका
 
 ईमेल मार्केटिंग आधुनिक व्यावसायिक संचार का एक अनिवार्य हिस्सा है, और अपने ईमेल को आकर्षक बनाने से जुड़ाव दर में उल्लेखनीय वृद्धि हो सकती है। इसे प्राप्त करने का एक तरीका सीधे अपनी ईमेल सामग्री में छवियों को एम्बेड करना है। यह ट्यूटोरियल आपको .NET के लिए Aspose.Email का उपयोग करके ईमेल में छवियों को एम्बेड करने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा।
@@ -193,11 +188,3 @@ Aspose.Email JPEG, PNG, और GIF जैसे सामान्य छवि 
 - **मुफ्त परीक्षण:** [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

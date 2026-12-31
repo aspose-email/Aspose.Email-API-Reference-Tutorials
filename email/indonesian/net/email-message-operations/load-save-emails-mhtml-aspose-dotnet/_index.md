@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Pesan Email sebagai MHTML dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -156,20 +151,20 @@ Untuk lebih memperluas pengetahuan Anda, jelajahi fitur-fitur tambahan yang dise
 
 ## Bagian FAQ
 
-1. **Apa itu MHTML?**
-   - MHTML (MIME HTML) adalah format arsip halaman web yang digunakan untuk menggabungkan sumber daya yang ditautkan dari halaman tersebut ke dalam satu file.
+**Apa itu MHTML?**  
+MHTML (MIME HTML) adalah format arsip halaman web yang digunakan untuk menggabungkan sumber daya yang ditautkan dari halaman tersebut ke dalam satu file.
 
-2. **Bisakah saya memuat email langsung dari server menggunakan Aspose.Email untuk .NET?**
-   - Ya, Aspose.Email mendukung pemuatan email dari berbagai sumber termasuk server IMAP dan POP3.
+**Bisakah saya memuat email langsung dari server menggunakan Aspose.Email untuk .NET?**  
+Ya, Aspose.Email mendukung pemuatan email dari berbagai sumber termasuk server IMAP dan POP3.
 
-3. **Bagaimana cara menangani lampiran email berukuran besar saat disimpan sebagai MHTML?**
-   - Pertimbangkan untuk memproses lampiran secara terpisah untuk mengelola penggunaan sumber daya secara efisien.
+**Bagaimana cara menangani lampiran email berukuran besar saat disimpan sebagai MHTML?**  
+Pertimbangkan untuk memproses lampiran secara terpisah untuk mengelola penggunaan sumber daya secara efisien.
 
-4. **Apakah mungkin untuk menyesuaikan tampilan file MHT lebih lanjut?**
-   - Ya, Anda dapat menata email Anda menggunakan CSS dalam file MHT untuk tampilan yang disesuaikan.
+**Apakah mungkin untuk menyesuaikan tampilan file MHT lebih lanjut?**  
+Ya, Anda dapat menata email Anda menggunakan CSS dalam file MHT untuk tampilan yang disesuaikan.
 
-5. **Apa saja masalah umum saat menyimpan email sebagai MHTML?**
-   - Masalah umum meliputi jalur yang salah dan izin yang tidak mencukupi; pastikan aspek ini dikonfigurasi dengan benar.
+**Apa saja masalah umum saat menyimpan email sebagai MHTML?**  
+Masalah umum meliputi jalur yang salah dan izin yang tidak mencukupi; pastikan aspek ini dikonfigurasi dengan benar.
 
 ## Sumber daya
 
@@ -181,11 +176,3 @@ Untuk lebih memperluas pengetahuan Anda, jelajahi fitur-fitur tambahan yang dise
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan meningkatkan penerapan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

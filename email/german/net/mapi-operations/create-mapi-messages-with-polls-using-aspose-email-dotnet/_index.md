@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie interaktive MAPI-Nachrichten mit Umfragen mit Aspose.Email für .NET
 
 Professionelle E-Mails mit interaktiven Funktionen wie Umfragen können die Unternehmenskommunikation deutlich verbessern. In dieser umfassenden Anleitung erfahren Sie, wie Sie MAPI-Nachrichten mit eingebetteten Umfrageoptionen mithilfe von Aspose.Email für .NET erstellen und speichern. Diese Funktion ermöglicht es den Empfängern, direkt in der E-Mail über bestimmte Themen abzustimmen und so eingebunden zu bleiben.
@@ -170,11 +165,3 @@ A5: Ja, MAPI-Nachrichten können zur Erweiterung der Funktionalität in verschie
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dieser Leitfaden war hilfreich. Wenn Sie Fragen haben oder weitere Hilfe benötigen, können Sie sich gerne an die Aspose-Community-Foren wenden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

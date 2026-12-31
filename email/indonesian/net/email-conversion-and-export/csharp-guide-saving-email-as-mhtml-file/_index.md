@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan C# - Menyimpan Email sebagai File MHTML
-
 
 ## Pengantar Menyimpan Email sebagai File MHTML
 
@@ -113,11 +106,3 @@ Tentu saja! Aspose.Email dirancang untuk memenuhi kebutuhan individu dan bisnis,
 ### Apakah ada biaya lisensi yang terkait dengan penggunaan Aspose.Email untuk .NET?
 
 Ya, Aspose.Email adalah pustaka komersial. Anda dapat menemukan informasi terperinci tentang lisensi dan harga di [Situs web Aspose.Email](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

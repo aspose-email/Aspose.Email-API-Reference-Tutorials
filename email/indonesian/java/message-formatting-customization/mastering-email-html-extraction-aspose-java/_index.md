@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengekstrak Teks HTML dari Email Menggunakan Aspose.Email untuk Java
 
 Di era digital saat ini, mengekstrak informasi dari email secara efisien sangat penting bagi bisnis yang ingin memanfaatkan data berharga. Tutorial ini akan memandu Anda menggunakan Aspose.Email for Java—pustaka yang canggih—untuk mengekstrak teks isi HTML dari email dengan atau tanpa URL. Baik itu membersihkan konten email untuk analisis atau memfilter tautan yang tidak perlu, keterampilan ini dapat meningkatkan alur kerja pemrosesan email Anda secara signifikan.
@@ -138,20 +133,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Kunjungi sumber daya di bawah ini 
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Gunakan teknik pemrosesan batch dan optimalkan pengaturan memori Java.
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Gunakan teknik pemrosesan batch dan optimalkan pengaturan memori Java.
 
-2. **Bisakah Aspose.Email mengekstrak badan teks biasa juga?**
-   - Ya, gunakan `getHtmlBodyText(false)` untuk mengubah HTML menjadi teks biasa tanpa tautan.
+**Bisakah Aspose.Email mengekstrak badan teks biasa juga?**  
+Ya, gunakan `getHtmlBodyText(false)` untuk mengubah HTML menjadi teks biasa tanpa tautan.
 
-3. **Bagaimana jika konten yang diekstrak mengandung HTML yang cacat?**
-   - Pertimbangkan untuk menggunakan pustaka tambahan seperti Jsoup untuk pembersihan HTML lebih lanjut.
+**Bagaimana jika konten yang diekstrak mengandung HTML yang cacat?**  
+Pertimbangkan untuk menggunakan pustaka tambahan seperti Jsoup untuk pembersihan HTML lebih lanjut.
 
-4. **Apakah mungkin untuk menyesuaikan perilaku ekstraksi URL?**
-   - Saat ini, Aspose.Email menyediakan penyertaan/pengecualian dasar melalui parameter boolean; penyesuaian lanjutan mungkin memerlukan pemrosesan pasca.
+**Apakah mungkin untuk menyesuaikan perilaku ekstraksi URL?**  
+Saat ini, Aspose.Email menyediakan penyertaan/pengecualian dasar melalui parameter boolean; penyesuaian lanjutan mungkin memerlukan pemrosesan pasca.
 
-5. **Bagaimana cara memecahkan masalah lisensi dengan Aspose.Email?**
-   - Pastikan berkas lisensi Anda ditempatkan dan dimuat dengan benar dalam konteks aplikasi Anda.
+**Bagaimana cara memecahkan masalah lisensi dengan Aspose.Email?**  
+Pastikan berkas lisensi Anda ditempatkan dan dimuat dengan benar dalam konteks aplikasi Anda.
 
 ## Sumber daya
 
@@ -163,11 +158,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Kunjungi sumber daya di bawah ini 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan pemrosesan email Anda dengan Aspose.Email untuk Java dan buka kemungkinan baru dalam ekstraksi dan analisis data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

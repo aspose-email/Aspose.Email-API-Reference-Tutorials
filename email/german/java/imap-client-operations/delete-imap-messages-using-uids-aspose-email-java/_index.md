@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Löschen von IMAP-Nachrichten mithilfe von UIDs mit Aspose.Email für Java
 
 ## Einführung
@@ -192,16 +187,20 @@ Sie verfügen nun über ein solides Verständnis für die Verwendung von Aspose.
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Authentifizierungsfehlern um?**
-   - Überprüfen Sie, ob die Anmeldeinformationen korrekt sind und mit den IMAP-Servereinstellungen in Ihrem `ImapClient`.
-2. **Kann ich Nachrichten aus anderen Ordnern als dem Posteingang löschen?**
-   - Ja, verwenden `client.selectFolder()` um vor dem Löschen einen beliebigen Ordner auszuwählen.
-3. **Ist es möglich, eine Löschung mit Aspose.Email rückgängig zu machen?**
-   - Nach dem Löschen unterstützen IMAP-Server in der Regel keine Wiederherstellung von Nachrichten. Stellen Sie daher sicher, dass Sie bei Bedarf Backups oder Archive haben.
-4. **Was passiert, wenn es zu Verbindungstimeouts kommt?**
-   - Erhöhen Sie die Timeout-Einstellungen in Ihrem `ImapClient` Konfiguration oder überprüfen Sie die Netzwerkstabilität.
-5. **Kann Aspose.Email verschlüsselte E-Mails zum Löschen verarbeiten?**
-   - Ja, aber stellen Sie sicher, dass Ihr Client die von Ihrem IMAP-Server verwendeten Verschlüsselungsprotokolle unterstützt.
+**Wie gehe ich mit Authentifizierungsfehlern um?**  
+Überprüfen Sie, ob die Anmeldeinformationen korrekt sind und mit den IMAP-Servereinstellungen in Ihrem `ImapClient`.
+
+**Kann ich Nachrichten aus anderen Ordnern als dem Posteingang löschen?**  
+Ja, verwenden `client.selectFolder()` um vor dem Löschen einen beliebigen Ordner auszuwählen.
+
+**Ist es möglich, eine Löschung mit Aspose.Email rückgängig zu machen?**  
+Nach dem Löschen unterstützen IMAP-Server in der Regel keine Wiederherstellung von Nachrichten. Stellen Sie daher sicher, dass Sie bei Bedarf Backups oder Archive haben.
+
+**Was passiert, wenn es zu Verbindungstimeouts kommt?**  
+Erhöhen Sie die Timeout-Einstellungen in Ihrem `ImapClient` Konfiguration oder überprüfen Sie die Netzwerkstabilität.
+
+**Kann Aspose.Email verschlüsselte E-Mails zum Löschen verarbeiten?**  
+Ja, aber stellen Sie sicher, dass Ihr Client die von Ihrem IMAP-Server verwendeten Verschlüsselungsprotokolle unterstützt.
 
 ## Ressourcen
 
@@ -211,11 +210,3 @@ Sie verfügen nun über ein solides Verständnis für die Verwendung von Aspose.
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/email/java/)
 
 Weitere Hilfe erhalten Sie auf der [Aspose Forum](https://forum.aspose.com/c/email/10) um mit anderen Benutzern und Experten in Kontakt zu treten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

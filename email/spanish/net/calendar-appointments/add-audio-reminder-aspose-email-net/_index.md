@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar recordatorios de audio a eventos del calendario usando Aspose.Email .NET
 
 ¿Se pierde reuniones o fechas límite importantes porque los calendarios digitales no son lo suficientemente efectivos? Con el auge del teletrabajo y la programación digital, es fácil pasar por alto eventos cruciales sin los recordatorios adecuados. Este tutorial le mostrará cómo mejorar los eventos de su calendario con recordatorios de audio usando Aspose.Email para .NET.
@@ -166,11 +161,3 @@ R: Comienza con una prueba gratuita. Para un uso prolongado, considera comprar u
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía, adquirirás los conocimientos necesarios para implementar recordatorios de audio en tus eventos de calendario con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

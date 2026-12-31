@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un journal MAPI dans .NET avec Aspose.Email : guide étape par étape
 
 ## Introduction
@@ -170,11 +165,3 @@ Dans ce tutoriel, vous avez appris à créer et à ajouter des journaux MAPI à 
 - **Forum d'assistance :** [Poser des questions](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous serez désormais équipé pour gérer efficacement les journaux MAPI dans les applications .NET. Explorez les ressources fournies pour approfondir vos connaissances et votre exploration !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

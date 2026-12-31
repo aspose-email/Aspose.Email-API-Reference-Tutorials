@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u toegankelijke e-mails met alternatieve tekst kunt versturen met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, SMTP-configuratie en praktische toepassingen."
-"title": "E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -180,16 +175,20 @@ Klaar om deze oplossing in uw projecten te implementeren? Ga naar de bronnensect
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**  
-   Het is een bibliotheek waarmee ontwikkelaars programmatisch e-mails kunnen maken, bewerken en verzenden in .NET-toepassingen.
-2. **Hoe ga ik aan de slag met Aspose.Email?**  
-   Begin met het installeren van het pakket via NuGet en stel uw SMTP-configuratie in zoals beschreven in deze handleiding.
-3. **Kan ik Aspose.Email gebruiken voor commerciële projecten?**  
-   Ja, nadat u een licentie hebt gekocht of een proefversie hebt gebruikt om de functies te evalueren.
-4. **Wat zijn alternatieve weergaven in e-mails?**  
-   U kunt er zowel HTML- als platte tekstversies van een e-mail mee versturen. Hierdoor zijn ze compatibel met alle e-mailclients.
-5. **Hoe ga ik om met uitzonderingen bij het verzenden van e-mails?**  
-   Implementeer try-catch-blokken rondom uw `SmtpClient.Send` methodeaanroepen zoals gedemonstreerd in de tutorial.
+**Wat is Aspose.Email voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars programmatisch e-mails kunnen maken, bewerken en verzenden in .NET-toepassingen.
+
+**Hoe ga ik aan de slag met Aspose.Email?**  
+Begin met het installeren van het pakket via NuGet en stel uw SMTP-configuratie in zoals beschreven in deze handleiding.
+
+**Kan ik Aspose.Email gebruiken voor commerciële projecten?**  
+Ja, nadat u een licentie hebt gekocht of een proefversie hebt gebruikt om de functies te evalueren.
+
+**Wat zijn alternatieve weergaven in e-mails?**  
+U kunt er zowel HTML- als platte tekstversies van een e-mail mee versturen. Hierdoor zijn ze compatibel met alle e-mailclients.
+
+**Hoe ga ik om met uitzonderingen bij het verzenden van e-mails?**  
+Implementeer try-catch-blokken rondom uw `SmtpClient.Send` methodeaanroepen zoals gedemonstreerd in de tutorial.
 
 ## Bronnen
 
@@ -201,11 +200,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Ga naar de bronnensect
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Nu je de kennis hebt, kun je beginnen met experimenteren met Aspose.Email voor .NET om je e-mailfunctionaliteit te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

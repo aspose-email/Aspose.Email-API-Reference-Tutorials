@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как управлять и разрешать контакты на сервере Exchange с помощью Aspose.Email для .NET. Оптимизируйте управление контактами с помощью бесшовной интеграции."
-"title": "Aspose.Email for .NET&#58; Эффективное управление контактами Exchange и разрешение проблем"
+"title": "Aspose.Email for .NET: Эффективное управление контактами Exchange и разрешение проблем"
 "url": "/ru/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебное пособие: эффективное управление контактами Exchange с помощью Aspose.Email для .NET
 
 ## Введение
@@ -199,11 +194,3 @@ public static void ResolveContactsUsingContactName()
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

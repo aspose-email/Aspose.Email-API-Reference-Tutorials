@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υπογράφετε email με το Aspose.Email για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -144,11 +139,3 @@ msg.Attachments.Add(new Attachment(privateCert));
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Είστε έτοιμοι να αναβαθμίσετε την ασφάλεια του email σας; Βυθιστείτε στο Aspose.Email για .NET και ξεκινήστε να εφαρμόζετε ασφαλείς λύσεις email σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

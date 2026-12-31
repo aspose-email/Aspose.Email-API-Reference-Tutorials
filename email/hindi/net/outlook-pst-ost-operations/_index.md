@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के लिए Outlook PST और OST फ़ाइल संचालन ट्यूटोरियल
 
 हमारे व्यापक Aspose.Email Java ट्यूटोरियल का उपयोग करके Microsoft Outlook संग्रहण फ़ाइलों के साथ काम करना सीखें। ये विस्तृत मार्गदर्शिकाएँ प्रदर्शित करती हैं कि PST और OST फ़ाइलों को कैसे बनाएँ, लोड करें और उनमें हेरफेर करें, संदेशों को निकालें और सहेजें, फ़ोल्डर और सबफ़ोल्डर प्रबंधित करें, और प्रोग्रामेटिक रूप से Outlook डेटा स्टोर पर उन्नत संचालन करें। प्रत्येक ट्यूटोरियल में सामान्य PST/OST परिदृश्यों के लिए कार्यशील Java कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो Outlook व्यक्तिगत संग्रहण फ़ाइलों को प्रभावी ढंग से संसाधित और प्रबंधित कर सकते हैं।
@@ -165,11 +160,3 @@ EWS से कनेक्ट करके और .NET के लिए Aspose.E
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

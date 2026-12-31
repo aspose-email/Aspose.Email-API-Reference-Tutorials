@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengekstrak lampiran email bertingkat secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Mengekstrak Lampiran Email Bertingkat Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengekstrak Lampiran Email Bertingkat Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/attachments-handling/extract-nested-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Lampiran Email Bertingkat Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -174,25 +169,17 @@ Ambil tindakan hari ini dan mulailah menerapkan solusi ini dalam aplikasi Anda!
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang hebat untuk memproses email, mendukung berbagai format seperti MSG, EML, dll.
-   
-2. **Bagaimana cara menangani beberapa lampiran bersarang?**
-   - Ulangi melalui `Attachments` koleksi dan terapkan logika ekstraksi yang serupa untuk setiap lampiran.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang hebat untuk memproses email, mendukung berbagai format seperti MSG, EML, dll.
 
-3. **Apakah solusi ini dapat berfungsi dengan klien email lain selain Outlook?**
-   - Ya, Aspose.Email mendukung berbagai format, membuatnya serbaguna untuk lingkungan yang berbeda.
+**Bagaimana cara menangani beberapa lampiran bersarang?**  
+Ulangi melalui `Attachments` koleksi dan terapkan logika ekstraksi yang serupa untuk setiap lampiran.
 
-4. **Apa saja masalah umum saat mengekstrak lampiran?**
-   - Kesalahan yang umum terjadi meliputi jalur file yang salah dan format lampiran yang tidak didukung; pastikan kompatibilitas sebelum memproses.
+**Apakah solusi ini dapat berfungsi dengan klien email lain selain Outlook?**  
+Ya, Aspose.Email mendukung berbagai format, membuatnya serbaguna untuk lingkungan yang berbeda.
 
-5. **Apakah ada batasan ukuran email yang dapat saya proses dengan metode ini?**
-   - Meskipun Aspose.Email kuat, email yang sangat besar mungkin memerlukan strategi manajemen memori tambahan.
+**Apa saja masalah umum saat mengekstrak lampiran?**  
+Kesalahan yang umum terjadi meliputi jalur file yang salah dan format lampiran yang tidak didukung; pastikan kompatibilitas sebelum memproses.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Apakah ada batasan ukuran email yang dapat saya proses dengan metode ini?**  
+Meskipun Aspose.Email kuat, email yang sangat besar mungkin memerlukan strategi manajemen memori tambahan.

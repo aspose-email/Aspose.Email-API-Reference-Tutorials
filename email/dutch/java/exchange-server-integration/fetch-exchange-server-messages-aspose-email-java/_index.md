@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Berichten ophalen en opsommen van een Exchange-server met Aspose.Email voor Java
 
 ## Invoering
@@ -160,20 +155,20 @@ Volgende stappen zijn onder meer het verkennen van andere functionaliteiten binn
 
 ## FAQ-sectie
 
-**V1: Hoe configureer ik meerdere mailboxverbindingen?**
-- Gebruik aparte instanties van `IEWSClient` voor elke mailbox, met unieke inloggegevens.
+**Hoe configureer ik meerdere mailboxverbindingen?**  
+Gebruik aparte instanties van `IEWSClient` voor elke mailbox, met unieke inloggegevens.
 
-**V2: Kan Aspose.Email bijlagen op verschillende manieren verwerken, afhankelijk van het bestandstype?**
-- Ja, herhaal de `msg.getAttachments()` verzameling en toepassingslogica op basis van bestandsextensies of MIME-typen.
+**Kan Aspose.Email bijlagen op verschillende manieren verwerken, afhankelijk van het bestandstype?**  
+Ja, herhaal de `msg.getAttachments()` verzameling en toepassingslogica op basis van bestandsextensies of MIME-typen.
 
-**Vraag 3: Hoe los ik verbindingsproblemen met EWS op?**
-- Zorg ervoor dat de URL van uw server correct is. Controleer uw inloggegevens en netwerkinstellingen.
+**Hoe los ik verbindingsproblemen met EWS op?**  
+Zorg ervoor dat de URL van uw server correct is. Controleer uw inloggegevens en netwerkinstellingen.
 
-**Vraag 4: Wat zijn enkele best practices voor het verwerken van grote datasets met paginering?**
-- Pas de `itemsPerPage` parameter om een balans te vinden tussen prestaties en geheugengebruik.
+**Wat zijn enkele best practices voor het verwerken van grote datasets met paginering?**  
+Pas de `itemsPerPage` parameter om een balans te vinden tussen prestaties en geheugengebruik.
 
-**V5: Wordt er ondersteuning geboden voor andere e-mailservers dan Exchange?**
-- Aspose.Email ondersteunt ook IMAP-, POP3- en SMTP-protocollen. Raadpleeg de documentatie hiervan voor meer informatie.
+**Wordt er ondersteuning geboden voor andere e-mailservers dan Exchange?**  
+Aspose.Email ondersteunt ook IMAP-, POP3- en SMTP-protocollen. Raadpleeg de documentatie hiervan voor meer informatie.
 
 ## Bronnen
 
@@ -183,11 +178,3 @@ Volgende stappen zijn onder meer het verkennen van andere functionaliteiten binn
 - **Gratis proefperiode:** [Begin met een gratis proefperiode](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Stel vragen en deel kennis](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

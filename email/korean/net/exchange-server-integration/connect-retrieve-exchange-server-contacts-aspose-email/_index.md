@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에서 연락처를 연결하고 검색하는 방법
 
 ## 소개
@@ -126,16 +121,21 @@ Aspose.Email과 Exchange Server를 사용할 때 다음 사항을 고려하세�
 이제 Aspose.Email for .NET을 사용하여 Exchange Server에 연결하고 연락처를 검색하는 방법을 알아보았습니다. 이 기능은 CRM 시스템이나 이메일 관리 도구와 같은 애플리케이션을 향상시킬 수 있습니다. 더 자세한 내용은 다음 링크를 참조하세요. [Aspose.Email 문서](https://reference.aspose.com/email/net/) 추가 기능을 보려면.
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - Exchange Server에 연결하는 것을 포함하여 이메일 관리를 가능하게 하는 라이브러리입니다.
-2. **인증 실패는 어떻게 처리하나요?**
-   - 자격 증명과 도메인 설정을 다시 한번 확인하세요. 필요한 권한이 부여되었는지 확인하세요.
-3. **여러 계정의 연락처를 동시에 검색할 수 있나요?**
-   - 네, 별도로 초기화합니다. `ExchangeClient` 각 계정에 대한 인스턴스.
-4. **Aspose.Email의 일반적인 성능 문제는 무엇입니까?**
-   - 대용량 데이터 처리 시 메모리 사용이 비효율적입니다. 작업을 일괄 처리하고 비동기 메서드를 사용하여 최적화하세요.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티 지원을 요청하거나 문제 해결 가이드에 대한 공식 문서를 확인하세요.
+
+**Aspose.Email for .NET이란 무엇인가요?**  
+Exchange Server에 연결하는 것을 포함하여 이메일 관리를 가능하게 하는 라이브러리입니다.
+
+**인증 실패는 어떻게 처리하나요?**  
+자격 증명과 도메인 설정을 다시 한번 확인하세요. 필요한 권한이 부여되었는지 확인하세요.
+
+**여러 계정의 연락처를 동시에 검색할 수 있나요?**  
+네, 별도로 초기화합니다. `ExchangeClient` 각 계정에 대한 인스턴스.
+
+**Aspose.Email의 일반적인 성능 문제는 무엇입니까?**  
+대용량 데이터 처리 시 메모리 사용이 비효율적입니다. 작업을 일괄 처리하고 비동기 메서드를 사용하여 최적화하세요.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티 지원을 요청하거나 문제 해결 가이드에 대한 공식 문서를 확인하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Aspose.Email과 Exchange Server를 사용할 때 다음 사항을 고려하세�
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

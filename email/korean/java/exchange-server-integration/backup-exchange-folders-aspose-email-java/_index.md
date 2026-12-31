@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Exchange Server 폴더를 연결하고 백업하는 방법
 
 ## 소개
@@ -201,11 +196,3 @@ Aspose.Email for Java는 다양한 실제 시나리오에서 사용할 수 있�
 - **라이센스 구매:** [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [무료 체험판 시작하기](https://releases.aspose.com/email/java/)
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

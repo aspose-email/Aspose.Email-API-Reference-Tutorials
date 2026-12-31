@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ Aspose.Email Java: إنشاء ملفات PST وإدارتها
 
 ## مقدمة
@@ -208,11 +203,3 @@ pst.dispose();
 - **التوثيق**: [مرجع جافا لـ Aspose.Email](https://reference.aspose.com/email/java/)
 - **تنزيل Aspose.Email لـ Java**: [صفحة الإصدارات](https://releases.aspose.com/email/java/)
 - **شراء أو ترخيص تجريبي**: [شراء Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

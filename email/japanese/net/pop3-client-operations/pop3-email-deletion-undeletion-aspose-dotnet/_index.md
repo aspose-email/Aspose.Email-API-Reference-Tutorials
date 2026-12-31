@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して POP3 メールを削除および削除取り消しする方法
 
 今日のデジタル時代において、効率的なメール管理は生産性とセキュリティの維持に不可欠です。メール管理は複雑になりやすく、特に重要なメッセージの削除と復元は複雑になります。このチュートリアルでは、Aspose.Email for .NET を使用してPOP3サーバーに接続し、メールを削除し、その後削除を取り消す方法を解説します。この記事を読み終える頃には、これらの機能をシームレスに実装する方法を習得できるでしょう。
@@ -85,11 +80,4 @@ POP3 サーバーに接続することは、電子メールをプログラムで
 using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

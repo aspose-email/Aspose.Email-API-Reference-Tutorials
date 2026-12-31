@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和儲存 VCard 聯絡人
 
 ## 介紹
@@ -194,25 +189,17 @@ contact.Save(YOUR_OUTPUT_DIRECTORY + "/V30.vcf", opt);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email for .NET？**
-   - 它是一個提供全面的電子郵件處理和聯絡人管理功能的庫。
+**什麼是 Aspose.Email for .NET？**  
+它是一個提供全面的電子郵件處理和聯絡人管理功能的庫。
 
-2. **我可以使用 vCard 3.0 以外的格式儲存聯絡人嗎？**
-   - 是的，Aspose.Email 支援多種版本的 vCards；調整 `VCardSaveOptions` 因此。
+**我可以使用 vCard 3.0 以外的格式儲存聯絡人嗎？**  
+是的，Aspose.Email 支援多種版本的 vCards；調整 `VCardSaveOptions` 因此。
 
-3. **如何有效率地處理大量聯絡人？**
-   - 使用批次和高效的資料結構來有效地管理記憶體使用。
+**如何有效率地處理大量聯絡人？**  
+使用批次和高效的資料結構來有效地管理記憶體使用。
 
-4. **Aspose.Email for .NET 是否與所有 .NET 框架相容？**
-   - 是的，它旨在跨各種 .NET 平台無縫運行，包括核心和框架版本。
+**Aspose.Email for .NET 是否與所有 .NET 框架相容？**  
+是的，它旨在跨各種 .NET 平台無縫運行，包括核心和框架版本。
 
-5. **如果我在設定過程中遇到錯誤該怎麼辦？**
-   - 確保您安裝了正確版本的.NET，並且Aspose.Email已正確新增至您的專案依賴項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**如果我在設定過程中遇到錯誤該怎麼辦？**  
+確保您安裝了正確版本的.NET，並且Aspose.Email已正確新增至您的專案依賴項。

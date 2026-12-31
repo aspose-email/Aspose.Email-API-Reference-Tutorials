@@ -66,10 +66,6 @@ url: /vi/java/email-message-operations/load-save-emails-mhtml-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải msg và lưu dưới dạng MHTML bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -307,11 +303,3 @@ A: Xử lý tệp theo từng batch, giải phóng mỗi `MailMessage` sau khi l
 - [Cách tải và phân tích tệp Outlook MSG bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Maven Aspose.Email cho Java: Lưu email dưới dạng tệp MHT](/email/java/email-message-operations/save-emails-as-mht-using-aspose-email-java/)
 - [Cách trích xuất tệp đính kèm từ tệp msg bằng Aspose.Email cho Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

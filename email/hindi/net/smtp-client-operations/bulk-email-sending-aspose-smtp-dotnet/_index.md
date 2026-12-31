@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # C# में Aspose.Email और SMTP का उपयोग करके बल्क ईमेल कैसे भेजें
 
 बल्क ईमेल को कुशलतापूर्वक भेजना व्यवसायों, विपणक और डेवलपर्स के लिए समान रूप से गेम-चेंजर हो सकता है। चाहे आप ग्राहकों तक पहुँच रहे हों, न्यूज़लेटर भेज रहे हों, या बड़े पैमाने पर संचार का प्रबंधन कर रहे हों, सही उपकरण सभी अंतर ला सकता है। यह ट्यूटोरियल आपको SMTP क्लाइंट के साथ बल्क में कई ईमेल भेजने के लिए Aspose.Email for .NET का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -199,11 +194,3 @@ Aspose.Email के साथ बल्क ईमेल भेजते सम�
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 इस ट्यूटोरियल का अनुसरण करके, अब आप .NET के लिए Aspose.Email का उपयोग करके मजबूत बल्क ईमेल समाधान लागू करने के लिए सुसज्जित हैं। ईमेल भेजने में खुशी हो!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

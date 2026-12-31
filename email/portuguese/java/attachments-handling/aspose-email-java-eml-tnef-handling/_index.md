@@ -87,10 +87,6 @@ url: /pt/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arquivar email do Outlook com TNEF em EML usando Aspose.Email
 
 ## Introdução
@@ -338,22 +334,20 @@ Comece com um teste gratuito, depois escolha uma licença temporária ou complet
 **Como solucionar problemas comuns ao manipular arquivos EML?**  
 Verifique os caminhos dos arquivos, assegure que você tem a versão correta da biblioteca e confirme que `FileCompatibilityMode` está configurado para preservar TNEF.
 
-## Perguntas frequentes
+**Como posso determinar programaticamente se um arquivo EML contém dados TNEF?**  
+Inspecione a coleção `MailMessage.getAttachments()` para um anexo cujo tipo de conteúdo seja `application/ms‑tnef`; a presença de tal anexo indica que informações específicas do Outlook estão incorporadas.
 
-**Q: Como posso determinar programaticamente se um arquivo EML contém dados TNEF?**  
-A: Inspecione a coleção `MailMessage.getAttachments()` para um anexo cujo tipo de conteúdo seja `application/ms‑tnef`; a presença de tal anexo indica que informações específicas do Outlook estão incorporadas.
+**É possível converter um EML rico em TNEF para um EML em texto simples mantendo os anexos originais?**  
+Sim — defina `FileCompatibilityMode.RemoveTnefAttachments` ao salvar para remover o TNEF, mas manter os anexos regulares.
 
-**Q: É possível converter um EML rico em TNEF para um EML em texto simples mantendo os anexos originais?**  
-A: Sim — defina `FileCompatibilityMode.RemoveTnefAttachments` ao salvar para remover o TNEF, mas manter os anexos regulares.
+**O Aspose.Email suporta operações assíncronas para carregar e salvar emails grandes?**  
+A biblioteca fornece APIs síncronas; você pode envolver chamadas em `CompletableFuture` ou usar seu próprio pool de threads para comportamento assíncrono.
 
-**Q: O Aspose.Email suporta operações assíncronas para carregar e salvar emails grandes?**  
-A: A biblioteca fornece APIs síncronas; você pode envolver chamadas em `CompletableFuture` ou usar seu próprio pool de threads para comportamento assíncrono.
+**Posso atualizar uma imagem incorporada sem alterar os limites MIME originais?**  
+Atualizar o `ContentStream` de um `LinkedResource` preserva os cabeçalhos e limites MIME originais.
 
-**Q: Posso atualizar uma imagem incorporada sem alterar os limites MIME originais?**  
-A: Atualizar o `ContentStream` de um `LinkedResource` preserva os cabeçalhos e limites MIME originais.
-
-**Q: O arquivo EML salvo será legível por clientes de email padrão como o Thunderbird?**  
-A: Sim — quando salvo com `PreserveTnefAttachments`, o Outlook pode ler a parte TNEF, e outros clientes exibirão as partes padrão corretamente.
+**O arquivo EML salvo será legível por clientes de email padrão como o Thunderbird?**  
+Sim — quando salvo com `PreserveTnefAttachments`, o Outlook pode ler a parte TNEF, e outros clientes exibirão as partes padrão corretamente.
 
 ## Recursos
 
@@ -374,10 +368,3 @@ A: Sim — quando salvo com `PreserveTnefAttachments`, o Outlook pode ler a part
 - [Preservar anexos TNEF em arquivos EML usando Aspose.Email para Java – um guia abrangente](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [converter msg para eml java – guia de anexos TNEF do Aspose.Email](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Ler arquivo eml java e inspecionar anexos com Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

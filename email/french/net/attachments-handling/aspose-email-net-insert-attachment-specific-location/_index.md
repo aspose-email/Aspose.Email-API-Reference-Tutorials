@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment insérer des pièces jointes MSG à un emplacement spécifique avec Aspose.Email pour .NET
 
 ## Introduction
@@ -183,11 +178,3 @@ Aspose.Email prend en charge différentes versions de .NET Framework et Core. As
 - **Soutien**: [Visitez le forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 En intégrant ces pratiques à vos projets, vous serez parfaitement équipé pour gérer les pièces jointes de vos e-mails avec précision et efficacité grâce à Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

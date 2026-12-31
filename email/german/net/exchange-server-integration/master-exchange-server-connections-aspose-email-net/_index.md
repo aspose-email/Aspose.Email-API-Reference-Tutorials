@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-Verbindungen mit Aspose.Email für .NET meistern: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -137,20 +132,21 @@ Um die Möglichkeiten weiter zu erkunden, können Sie sich mit den erweiterten F
 Bereit zur Umsetzung? [Laden Sie Aspose.Email herunter](https://releases.aspose.com/email/net/) und beginnen Sie noch heute mit der Verbesserung Ihrer Anwendungen!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Email für .NET mit Exchange Online (Office 365) verwenden?**
-   - Ja, es unterstützt sowohl lokale Exchange-Server als auch Office 365.
 
-2. **Welche Probleme treten häufig bei der Verbindung mit einem Exchange-Server auf?**
-   - Stellen Sie sicher, dass Ihre Anmeldeinformationen über die richtigen Berechtigungen verfügen. Überprüfen Sie, ob die URI des Postfachs korrekt ist.
+**Kann ich Aspose.Email für .NET mit Exchange Online (Office 365) verwenden?**  
+Ja, es unterstützt sowohl lokale Exchange-Server als auch Office 365.
 
-3. **Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich mit Aspose.Email für .NET gleichzeitig verarbeiten kann?**
-   - Obwohl es keine feste Grenze gibt, verbessert die Verarbeitung großer Mengen in Stapeln die Leistung und Zuverlässigkeit.
+**Welche Probleme treten häufig bei der Verbindung mit einem Exchange-Server auf?**  
+Stellen Sie sicher, dass Ihre Anmeldeinformationen über die richtigen Berechtigungen verfügen. Überprüfen Sie, ob die URI des Postfachs korrekt ist.
 
-4. **Wie gehe ich mit Ausnahmen bei der Verwendung von Aspose.Email um?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle Fehler während Vorgängen wie Verbindungs- oder Löschaufgaben zu verwalten.
+**Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich mit Aspose.Email für .NET gleichzeitig verarbeiten kann?**  
+Obwohl es keine feste Grenze gibt, verbessert die Verarbeitung großer Mengen in Stapeln die Leistung und Zuverlässigkeit.
 
-5. **Kann ich die von Aspose.Email für .NET verarbeiteten E-Mail-Formate anpassen?**
-   - Ja, es unterstützt verschiedene Formate, darunter EML, MSG und mehr, und ermöglicht eine Anpassung nach Bedarf.
+**Wie gehe ich mit Ausnahmen bei der Verwendung von Aspose.Email um?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle Fehler während Vorgängen wie Verbindungs- oder Löschaufgaben zu verwalten.
+
+**Kann ich die von Aspose.Email für .NET verarbeiteten E-Mail-Formate anpassen?**  
+Ja, es unterstützt verschiedene Formate, darunter EML, MSG und mehr, und ermöglicht eine Anpassung nach Bedarf.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ Bereit zur Umsetzung? [Laden Sie Aspose.Email herunter](https://releases.aspose.
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

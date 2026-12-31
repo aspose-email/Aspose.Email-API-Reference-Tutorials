@@ -13,12 +13,6 @@ url: /zh-hant/java/customizing-email-headers/enriching-email-metadata-through-he
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過標頭使用 Aspose.Email 豐富 Email 中繼資料
 
 ## 介紹透過標頭使用 Aspose.Email 豐富 Email 中繼資料
@@ -122,11 +116,3 @@ A: 前往官方文件 [here](https://reference.aspose.com/email/java/) 查看完
 **最後更新：** 2026-04-02  
 **測試環境：** Aspose.Email for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

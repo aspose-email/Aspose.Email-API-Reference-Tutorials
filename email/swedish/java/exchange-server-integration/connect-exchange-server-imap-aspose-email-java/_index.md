@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ansluta Exchange Server med IMAP med Aspose.Email för Java
 
 ## Introduktion
@@ -181,20 +176,20 @@ Den här guiden har utrustat dig med kunskapen för att ansluta till en Exchange
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Email Java till?**
-   - Den används för e-posthantering, som att ansluta till servrar via IMAP och bearbeta e-postmeddelanden.
+**Vad används Aspose.Email Java till?**  
+Den används för e-posthantering, som att ansluta till servrar via IMAP och bearbeta e-postmeddelanden.
 
-2. **Hur hanterar jag fel vid anslutning?**
-   - Använd try-catch-block runt din anslutningskod för att hantera undantag och logga problem på ett smidigt sätt.
+**Hur hanterar jag fel vid anslutning?**  
+Använd try-catch-block runt din anslutningskod för att hantera undantag och logga problem på ett smidigt sätt.
 
-3. **Kan Aspose.Email Java användas med andra protokoll förutom IMAP?**
-   - Ja, den stöder även POP3 och SMTP för olika e-posthanteringsuppgifter.
+**Kan Aspose.Email Java användas med andra protokoll förutom IMAP?**  
+Ja, den stöder även POP3 och SMTP för olika e-posthanteringsuppgifter.
 
-4. **Finns det en gräns för hur många meddelanden jag kan hämta samtidigt?**
-   - Även om det inte finns någon hård gräns, bör du beakta serverns prestanda och belastning när du hämtar stora mängder e-postmeddelanden.
+**Finns det en gräns för hur många meddelanden jag kan hämta samtidigt?**  
+Även om det inte finns någon hård gräns, bör du beakta serverns prestanda och belastning när du hämtar stora mängder e-postmeddelanden.
 
-5. **Hur hanterar jag licenser för Aspose.Email Java?**
-   - Skaffa en gratis provperiod eller köp en licens från deras webbplats och använd den med hjälp av `License` klass i din ansökan.
+**Hur hanterar jag licenser för Aspose.Email Java?**  
+Skaffa en gratis provperiod eller köp en licens från deras webbplats och använd den med hjälp av `License` klass i din ansökan.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)
@@ -203,11 +198,3 @@ Den här guiden har utrustat dig med kunskapen för att ansluta till en Exchange
 - [Gratis provperiod](https://releases.aspose.com/email/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Forum för samhällsstöd](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

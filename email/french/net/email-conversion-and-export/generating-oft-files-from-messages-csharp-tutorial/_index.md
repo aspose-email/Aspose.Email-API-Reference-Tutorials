@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Génération de fichiers OFT à partir de messages – Tutoriel C#
-
 
 ## Introduction à la génération de fichiers OFT
 
@@ -122,11 +115,3 @@ Absolument ! Vous pouvez définir vos propres espaces réservés dans le modèl
 ### Comment puis-je m'assurer que mes e-mails générés ne se retrouvent pas dans le dossier spam du destinataire ?
 
 Pour éviter que vos e-mails ne soient signalés comme spam, veillez à respecter les bonnes pratiques de délivrabilité. Utilisez des méthodes d'envoi légitimes, évitez les liens excessifs et indiquez les informations d'expéditeur correctes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

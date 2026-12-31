@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ .NET में आवर्ती MAPI कार्यों को कैसे कार्यान्वित और प्रबंधित करें
 
 ## परिचय
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. कार्य को सहेजें**
 इसके बाद, इस कार्य को MSG प्रारूप में एक फ़ाइल में सहेजें `Save` तरीका:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI कार्य में दैनिक पुनरावृत्ति जोड़ें
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. पुनरावृत्ति के साथ कार्य को सहेजें**
 इसे एक बुनियादी कार्य की तरह सेव करें:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI कार्य में साप्ताहिक पुनरावृत्ति जोड़ें
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. कार्य को सहेजें**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI कार्य में मासिक पुनरावृत्ति जोड़ें
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. कार्य को सहेजें**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### MAPI कार्य में वार्षिक पुनरावृत्ति जोड़ें
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. कार्य को सहेजें**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## व्यावहारिक अनुप्रयोगों
@@ -218,11 +218,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 ### अगले कदम
 - विभिन्न पुनरावृत्ति विन्यासों के साथ प्रयोग करें।
 - अधिक उन्नत सुविधाओं के लिए Aspose.Email के विस्तृत दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

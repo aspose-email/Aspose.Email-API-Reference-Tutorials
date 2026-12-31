@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak bezproblémově spravovat Kalendáře Google pomocí Aspose.Email pro .NET. Tato příručka efektivně popisuje ověřování OAuth a operace s kalendářem."
-"title": "Aspose.Email pro .NET&#58; Zvládněte správu Kalendáře Google s integrací OAuth"
+"title": "Aspose.Email pro .NET: Zvládněte správu Kalendáře Google s integrací OAuth"
 "url": "/cs/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce implementací Aspose.Email pro .NET: Správa Kalendářů Google pomocí OAuth
 
 ## Zavedení
@@ -185,11 +180,3 @@ Dále zvažte prozkoumání dalších funkcí Aspose.Email nebo jeho integraci s
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí [zde](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Získejte dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**: Navštivte fórum Aspose, kde naleznete podporu na adrese [tento odkaz](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

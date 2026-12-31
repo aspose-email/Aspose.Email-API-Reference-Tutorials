@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengambil Jumlah Email dengan Aspose.Email .NET Menggunakan POP3: Panduan Lengkap
 
 ## Perkenalan
@@ -77,11 +72,4 @@ Menghubungkan ke server email dan mengambil jumlah email dapat mengotomatiskan t
 Buat contoh dari `Pop3Client` dengan rincian server POP3 Anda:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

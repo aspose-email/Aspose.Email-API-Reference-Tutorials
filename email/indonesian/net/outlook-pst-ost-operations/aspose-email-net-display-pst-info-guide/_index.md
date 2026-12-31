@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email for .NET untuk menampilkan informasi terperinci tentang folder dalam file PST Outlook. Tingkatkan tugas pengelolaan email Anda dengan panduan yang mudah diikuti ini."
-"title": "Menampilkan Informasi File PST Outlook Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menampilkan Informasi File PST Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menampilkan Informasi File PST Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -143,20 +138,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini di proyek Anda b
 
 ## Bagian FAQ
 
-1. **Apa itu berkas PST?** 
-   File PST (Personal Storage Table) digunakan oleh Microsoft Outlook untuk menyimpan email, kontak, dan item lainnya secara lokal di komputer Anda.
+**Apa itu berkas PST?**  
+File PST (Personal Storage Table) digunakan oleh Microsoft Outlook untuk menyimpan email, kontak, dan item lainnya secara lokal di komputer Anda.
 
-2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
-   Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan sebelumnya dalam panduan ini.
+**Bagaimana cara menginstal Aspose.Email untuk .NET?**  
+Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan sebelumnya dalam panduan ini.
 
-3. **Dapatkah saya mengakses subfolder dalam berkas PST menggunakan Aspose.Email?**
-   Ya, Anda dapat mengambil dan berinteraksi dengan semua subfolder di dalam file PST menggunakan `GetSubFolders()` metode.
+**Dapatkah saya mengakses subfolder dalam berkas PST menggunakan Aspose.Email?**  
+Ya, Anda dapat mengambil dan berinteraksi dengan semua subfolder di dalam file PST menggunakan `GetSubFolders()` metode.
 
-4. **Informasi apa saja yang dapat diekstrak dari folder PST?**
-   Anda dapat mengekstrak rincian seperti nama folder, jumlah total item, dan jumlah item yang belum dibaca.
+**Informasi apa saja yang dapat diekstrak dari folder PST?**  
+Anda dapat mengekstrak rincian seperti nama folder, jumlah total item, dan jumlah item yang belum dibaca.
 
-5. **Apakah ada batasan saat mengakses file PST berukuran besar?**
-   File PST yang besar mungkin memerlukan manajemen memori yang efisien untuk mencegah masalah kinerja.
+**Apakah ada batasan saat mengakses file PST berukuran besar?**  
+File PST yang besar mungkin memerlukan manajemen memori yang efisien untuk mencegah masalah kinerja.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini di proyek Anda b
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να αποθηκεύετε αποτελεσματικά πρότυπα email χρησιμοποιώντας το Aspose.Email για Java. Αυτός ο οδηγός παρέχει οδηγίες βήμα προς βήμα, εφαρμογές από τον πραγματικό κόσμο και συμβουλές απόδοσης."
-"title": "Αποθήκευση email ως προτύπου σε Java χρησιμοποιώντας το Aspose.Email®&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Αποθήκευση email ως προτύπου σε Java χρησιμοποιώντας το Aspose.Email®: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποθήκευση email ως προτύπου σε Java με το Aspose.Email
 
 ## Εισαγωγή
@@ -154,11 +149,3 @@ eml.save("output.oft", saveOptions);
 - **Δωρεάν δοκιμή:** [Δωρεάν Λήψεις Aspose.Email](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

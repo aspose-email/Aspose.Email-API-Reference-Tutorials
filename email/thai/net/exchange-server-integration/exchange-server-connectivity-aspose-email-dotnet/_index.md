@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการเชื่อมต่อ แสดงรายการโฟลเดอร์ และจัดการอีเมลบน Microsoft Exchange Server โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมคำแนะนำทีละขั้นตอน ตัวอย่างโค้ด และแนวทางปฏิบัติที่ดีที่สุด"
-"title": "การเชื่อมต่อ Exchange Server กับ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "การเชื่อมต่อ Exchange Server กับ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเชื่อมต่อ Exchange Server ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // สร้างอินสแตนซ์ของ ExchangeClient พร้อมด้วยข้อมูลประจำตัวและ URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/ผู้ดูแลระบบ\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

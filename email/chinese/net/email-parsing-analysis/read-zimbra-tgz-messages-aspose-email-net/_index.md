@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 高效读取 Zimbra TGZ 电子邮件
 
 ## 介绍
@@ -150,16 +145,21 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 ## 常见问题解答部分
 
 ### 常见问题：
-1. **什么是 Zimbra TGZ 格式？**
-   - Zimbra 服务器用于存储电子邮件的专有存档格式。
-2. **如何有效地处理大型 TGZ 文件？**
-   - 批量处理消息或使用异步方法。
-3. **Aspose.Email 除了可以读取 Zimbra TGZ 之外的其他电子邮件格式吗？**
-   - 是的，它支持多种格式，包括 PST、OST 和 MSG。
-4. **如果我在阅读档案时遇到错误怎么办？**
-   - 验证文件路径的准确性、检查访问权限并查看异常消息以获取见解。
-5. **是否为 Aspose.Email 用户提供支持？**
-   - 是的，可以获取帮助 [Aspose 的论坛](https://forum。aspose.com/c/email/10).
+
+**什么是 Zimbra TGZ 格式？**  
+Zimbra 服务器用于存储电子邮件的专有存档格式。
+
+**如何有效地处理大型 TGZ 文件？**  
+批量处理消息或使用异步方法。
+
+**Aspose.Email 除了可以读取 Zimbra TGZ 之外的其他电子邮件格式吗？**  
+是的，它支持多种格式，包括 PST、OST 和 MSG。
+
+**如果我在阅读档案时遇到错误怎么办？**  
+验证文件路径的准确性、检查访问权限并查看异常消息以获取见解。
+
+**是否为 Aspose.Email 用户提供支持？**  
+是的，可以获取帮助 [Aspose 的论坛](https://forum。aspose.com/c/email/10).
 
 ## 资源
 
@@ -169,11 +169,3 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 - **免费试用和临时许可证**：访问试用版 [Aspose 版本](https://releases.aspose.com/email/net/)
 
 使用 Aspose.Email for .NET 深入电子邮件管理的世界，并转变您的数据处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

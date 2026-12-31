@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan untuk Memisahkan File PST Berdasarkan Tanggal Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -171,16 +166,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan kriteria
 
 ## Bagian FAQ
 
-1. **Bisakah saya membagi file PST berdasarkan kriteria lain selain tanggal?**
-   - Ya, Aspose.Email mendukung berbagai opsi pemfilteran di luar tanggal, seperti pengirim dan subjek.
-2. **Bagaimana cara menangani rentang tanggal yang tumpang tindih dalam kueri saya?**
-   - Pastikan rentang tanggal Anda saling eksklusif kecuali tumpang tindih yang disengaja diperlukan untuk kasus penggunaan tertentu.
-3. **Bagaimana jika jalur direktori keluaran salah?**
-   - Periksa ulang sintaksis jalur dan pastikan itu ada atau buat sebelum menjalankan operasi pemisahan.
-4. **Apakah ada batasan berapa banyak berkas PST yang dapat dihasilkan dari satu pemisahan?**
-   - Jumlah file yang dihasilkan bergantung pada kriteria Anda; namun, pastikan sumber daya sistem cukup untuk menangani beberapa keluaran.
-5. **Bisakah saya menerapkan metode ini ke file PST yang lebih besar dari 2GB?**
-   - Ya, Aspose.Email secara efisien menangani file PST besar, tetapi pertimbangkan untuk membaginya menjadi segmen yang lebih kecil jika muncul masalah kinerja.
+**Bisakah saya membagi file PST berdasarkan kriteria lain selain tanggal?**  
+Ya, Aspose.Email mendukung berbagai opsi pemfilteran di luar tanggal, seperti pengirim dan subjek.
+
+**Bagaimana cara menangani rentang tanggal yang tumpang tindih dalam kueri saya?**  
+Pastikan rentang tanggal Anda saling eksklusif kecuali tumpang tindih yang disengaja diperlukan untuk kasus penggunaan tertentu.
+
+**Bagaimana jika jalur direktori keluaran salah?**  
+Periksa ulang sintaksis jalur dan pastikan itu ada atau buat sebelum menjalankan operasi pemisahan.
+
+**Apakah ada batasan berapa banyak berkas PST yang dapat dihasilkan dari satu pemisahan?**  
+Jumlah file yang dihasilkan bergantung pada kriteria Anda; namun, pastikan sumber daya sistem cukup untuk menangani beberapa keluaran.
+
+**Bisakah saya menerapkan metode ini ke file PST yang lebih besar dari 2GB?**  
+Ya, Aspose.Email secara efisien menangani file PST besar, tetapi pertimbangkan untuk membaginya menjadi segmen yang lebih kecil jika muncul masalah kinerja.
 
 ## Sumber daya
 
@@ -192,11 +191,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan kriteria
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda menuju manajemen email yang efisien dengan Aspose.Email untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

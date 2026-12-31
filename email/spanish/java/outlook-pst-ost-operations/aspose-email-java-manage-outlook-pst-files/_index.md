@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar eficientemente los archivos PST de Outlook con Aspose.Email para Java. Esta guía explica cómo configurar, cargar, explorar y recuperar fácilmente los detalles de los mensajes."
-"title": "Domine Aspose.Email para Java&#58; administre eficientemente archivos PST de Outlook"
+"title": "Domine Aspose.Email para Java: administre eficientemente archivos PST de Outlook"
 "url": "/es/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de archivos PST de Outlook con Aspose.Email para Java
 
 ## Introducción
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Explicación**:Este ejemplo itera a través de los mensajes en una carpeta específica, imprimiendo el asunto de cada mensaje y la información de la carpeta principal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

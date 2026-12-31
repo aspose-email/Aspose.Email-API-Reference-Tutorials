@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "使用 Aspose.Email 增强您的 .NET 应用程序。学习如何设置 HTML 正文、将电子邮件转换为 MHTML 以及轻松管理电子邮件属性。"
-"title": "Aspose.Email for .NET&#58; 掌握 HTML、MHTML 和电子邮件属性操作"
+"title": "Aspose.Email for .NET: 掌握 HTML、MHTML 和电子邮件属性操作"
 "url": "/zh/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET：掌握 HTML、MHTML 和电子邮件属性操作
 
 ## 介绍
@@ -169,20 +164,20 @@ Aspose.Email for .NET 提供多种功能，适用于各种实际场景：
 
 ## 常见问题解答部分
 
-1. **如何解决 HTML 中的电子邮件格式问题？**
-   - 确保您的 HTML 格式正确，并在不同的电子邮件客户端上进行测试以验证兼容性。
+**如何解决 HTML 中的电子邮件格式问题？**  
+确保您的 HTML 格式正确，并在不同的电子邮件客户端上进行测试以验证兼容性。
 
-2. **我可以使用 Aspose.Email 转换 EML 以外格式的电子邮件吗？**
-   - 是的，Aspose.Email 支持各种格式，如 MSG、MHTML 等。
+**我可以使用 Aspose.Email 转换 EML 以外格式的电子邮件吗？**  
+是的，Aspose.Email 支持各种格式，如 MSG、MHTML 等。
 
-3. **Aspose.Email 的许可费用是多少？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 检查当前价格和选项。
+**Aspose.Email 的许可费用是多少？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 检查当前价格和选项。
 
-4. **是否可以在 Web 应用程序中使用 Aspose.Email？**
-   - 当然！它可以无缝集成到桌面和 Web 应用程序中。
+**是否可以在 Web 应用程序中使用 Aspose.Email？**  
+当然！它可以无缝集成到桌面和 Web 应用程序中。
 
-5. **如何使用 Aspose.Email 处理大型电子邮件附件？**
-   - 处理大文件时，利用流功能有效地管理内存。
+**如何使用 Aspose.Email 处理大型电子邮件附件？**  
+处理大文件时，利用流功能有效地管理内存。
 
 ## 资源
 
@@ -192,11 +187,3 @@ Aspose.Email for .NET 提供多种功能，适用于各种实际场景：
 - [免费试用版](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

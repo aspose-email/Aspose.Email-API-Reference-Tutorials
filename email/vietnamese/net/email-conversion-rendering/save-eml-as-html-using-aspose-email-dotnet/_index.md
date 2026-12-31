@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách chuyển đổi tệp EML sang HTML bằng Aspose.Email cho .NET với hướng dẫn chi tiết này. Khám phá các tùy chọn tùy chỉnh và nâng cao các dự án chuyển đổi email .NET của bạn."
-"title": "Chuyển đổi EML sang HTML bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi EML sang HTML bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/email-conversion-rendering/save-eml-as-html-using-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi EML sang HTML bằng Aspose.Email cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách chuyển đổi tệp EML sang định dạng HTML bằng thư viện Aspose.Email mạnh mẽ trong .NET. Hướng dẫn này sẽ giúp bạn chuyển đổi nội dung email thành các định dạng thân thiện với web trong khi vẫn duy trì cấu trúc và định dạng, giúp dữ liệu của bạn dễ truy cập và được tổ chức tốt.
@@ -192,13 +187,5 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-**1. Aspose.Email cho .NET là gì?**
-- Đây là thư viện cho phép các nhà phát triển làm việc với các định dạng email trong các ứng dụng .NET, cung cấp các tính năng như đọc, tạo và chuyển đổi email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**1. Aspose.Email cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển làm việc với các định dạng email trong các ứng dụng .NET, cung cấp các tính năng như đọc, tạo và chuyển đổi email.

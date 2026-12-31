@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการแสดงรายการและจัดการข้อความบนเซิร์ฟเวอร์ Exchange โดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ให้คำแนะนำแบบทีละขั้นตอนสำหรับการผสานรวมที่ราบรื่น"
-"title": "วิธีการแสดงรายการข้อความ Exchange Server โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการแสดงรายการข้อความ Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแสดงรายการข้อความ Exchange Server ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

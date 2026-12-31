@@ -79,10 +79,6 @@ url: /it/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padronanza dell'aggiunta di allegati a eml e della conversione di msg in eml java con Aspose.Email Java: gestione di TNEF e allegati email  
 
 Nelle moderne applicazioni incentrate sulla posta elettronica è spesso necessario **add attachment to eml**, **convert msg to eml java**, e preservare formati speciali come TNEF. Che tu stia costruendo un servizio di archiviazione, uno strumento di migrazione o un visualizzatore di posta lato client, Aspose.Email for Java ti offre un modo pulito e programmatico per farlo. In questo tutorial vedrai esattamente come **add attachment to eml**, **convert msg to eml java**, lavorare con scenari batch di msg a eml e gestire i dati TNEF usando la libreria Aspose.Email Java.
@@ -247,15 +243,13 @@ Verifica che i percorsi dei file passati all'API siano corretti, che i file esis
 **Q5: Qual è il modo migliore per gestire allegati di grandi dimensioni con Aspose.Email?**  
 Elabora gli allegati in stream o blocchi più piccoli e chiudi sempre gli stream prontamente. Questo riduce la pressione sulla memoria e previene `OutOfMemoryError`.
 
-## Domande frequenti (aggiuntive)
-
-**Q: Aspose.Email rimuove automaticamente TNEF durante la conversione in EML?**  
+**Q6: Aspose.Email rimuove automaticamente TNEF durante la conversione in EML?**  
 No. Per impostazione predefinita, i dati TNEF sono preservati. Puoi controllare questo comportamento con `MailConversionOptions.setConvertAsTnef`.
 
-**Q: Posso elencare programmaticamente tutti gli allegati in un messaggio caricato?**  
+**Q7: Posso elencare programmaticamente tutti gli allegati in un messaggio caricato?**  
 Sì — usa `mail.getAttachments()` che restituisce una collezione su cui puoi iterare.
 
-**Q: Esiste un modo per convertire batch i file msg in eml in un'unica esecuzione?**  
+**Q8: Esiste un modo per convertire batch i file msg in eml in un'unica esecuzione?**  
 Assolutamente. Scorri i file, applica i passaggi di conversione mostrati sopra e salva ogni risultato.
 
 Risorse correlate: [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Scarica una licenza temporanea dalla pagina di rilascio di Aspose.Email Java: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
@@ -280,10 +274,3 @@ Risorse correlate: [Aspose Email Java Documentation](https://reference.aspose.co
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

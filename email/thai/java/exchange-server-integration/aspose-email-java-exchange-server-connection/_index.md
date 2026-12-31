@@ -63,10 +63,6 @@ url: /th/java/exchange-server-integration/aspose-email-java-exchange-server-conn
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเชื่อมต่อกับ Exchange Server ด้วย aspose email java
 
 ## บทนำ
@@ -211,11 +207,3 @@ A: ไม่จำเป็น Aspose.Email ทำงานแยกจาก Ou
 - [วิธีสร้างอินสแตนซ์ EWSClient ด้วย Aspose.Email for Java: คู่มือการรวม Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [เชื่อมต่อและแสดงรายการข้อความ Exchange อย่างมีประสิทธิภาพด้วย Aspose.Email for Java: คู่มือฉบับสมบูรณ์](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [วิธีเชื่อมต่อและส่งอีเมลผ่าน Exchange Server ด้วย Java และ Aspose.Email](/email/java/exchange-server-integration/connecting-sending-emails-exchange-server-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

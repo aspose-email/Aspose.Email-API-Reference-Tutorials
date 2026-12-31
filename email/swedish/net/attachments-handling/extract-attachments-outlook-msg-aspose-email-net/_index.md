@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar bilagor från Outlook MSG-filer med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -146,11 +141,3 @@ A: Kolla in [Aspose-dokumentation](https://reference.aspose.com/email/net/) och 
 - **Supportforum**: [Aspose e-postgemenskap](https://forum.aspose.com/c/email/10)
 
 Ta nästa steg och implementera det du lärt dig idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

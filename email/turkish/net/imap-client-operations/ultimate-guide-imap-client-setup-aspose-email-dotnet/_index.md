@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak IMAP istemcilerini nasıl kuracağınızı ve yöneteceğinizi öğrenin. Bu kılavuz, sayfalama desteğiyle e-postaları bağlamayı, eklemeyi ve listelemeyi kapsar."
-"title": "Nihai Kılavuz&#58; .NET için Aspose.Email ile IMAP İstemcisi Kurulumu"
+"title": "Nihai Kılavuz: .NET için Aspose.Email ile IMAP İstemcisi Kurulumu"
 "url": "/tr/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nihai Kılavuz: Aspose.Email for .NET ile IMAP İstemcisi Kurma
 
 ## giriiş
@@ -198,11 +193,3 @@ C5: Evet, birden fazla e-posta servis sağlayıcısıyla etkileşime girebilen �
 - **Destek Forumu**: [Sorular Sorun](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzun Aspose.Email for .NET kullanarak e-postaları etkili bir şekilde uygulamanıza ve yönetmenize yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

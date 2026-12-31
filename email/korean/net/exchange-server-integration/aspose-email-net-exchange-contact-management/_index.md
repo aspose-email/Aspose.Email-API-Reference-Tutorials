@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 연락처를 관리하고 해결하는 방법을 알아보세요. 원활한 통합을 통해 연락처 관리를 간소화하세요."
-"title": "Aspose.Email for .NET&#58; 효율적인 Exchange 연락처 관리 및 해결"
+"title": "Aspose.Email for .NET: 효율적인 Exchange 연락처 관리 및 해결"
 "url": "/ko/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 튜토리얼: Aspose.Email for .NET을 활용한 효율적인 Exchange 연락처 관리
 
 ## 소개
@@ -177,20 +172,20 @@ Aspose.Email을 사용하는 동안 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET은 무엇에 사용되나요?**
-   - Microsoft Exchange 서버를 포함하여 이메일 클라이언트를 프로그래밍 방식으로 관리하도록 설계된 강력한 라이브러리입니다.
+**Aspose.Email for .NET은 무엇에 사용되나요?**  
+Microsoft Exchange 서버를 포함하여 이메일 클라이언트를 프로그래밍 방식으로 관리하도록 설계된 강력한 라이브러리입니다.
 
-2. **IEWSClient에서 연결 오류를 어떻게 처리하나요?**
-   - 서버 URL과 자격 증명을 확인하세요. 네트워크 연결을 확인하세요. Exchange 서버에서 사용자 권한을 확인하세요.
+**IEWSClient에서 연결 오류를 어떻게 처리하나요?**  
+서버 URL과 자격 증명을 확인하세요. 네트워크 연결을 확인하세요. Exchange 서버에서 사용자 권한을 확인하세요.
 
-3. **Aspose.Email을 Exchange 외의 다른 이메일 서비스에도 사용할 수 있나요?**
-   - 네, IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
+**Aspose.Email을 Exchange 외의 다른 이메일 서비스에도 사용할 수 있나요?**  
+네, IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
 
-4. **.NET 애플리케이션에서 Aspose.Email을 사용하는 가장 좋은 방법은 무엇입니까?**
-   - 객체를 적절히 폐기하여 리소스를 효율적으로 관리하고, 가능한 경우 데이터를 캐시하여 서버 요청을 줄입니다.
+**.NET 애플리케이션에서 Aspose.Email을 사용하는 가장 좋은 방법은 무엇입니까?**  
+객체를 적절히 폐기하여 리소스를 효율적으로 관리하고, 가능한 경우 데이터를 캐시하여 서버 요청을 줄입니다.
 
-5. **이메일 클라이언트 관리를 처음 사용하는 경우 Aspose.Email을 어떻게 시작할 수 있나요?**
-   - 무료 체험판을 시작하고, 문서를 살펴보고, 이 튜토리얼과 같은 기본 예제를 통해 실험해 보세요.
+**이메일 클라이언트 관리를 처음 사용하는 경우 Aspose.Email을 어떻게 시작할 수 있나요?**  
+무료 체험판을 시작하고, 문서를 살펴보고, 이 튜토리얼과 같은 기본 예제를 통해 실험해 보세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -199,11 +194,3 @@ Aspose.Email을 사용하는 동안 최적의 성능을 보장하려면:
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

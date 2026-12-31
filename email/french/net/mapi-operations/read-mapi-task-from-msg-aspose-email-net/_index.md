@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lire les tâches MAPI à partir de fichiers MSG avec Aspose.Email pour .NET
 
 ## Introduction
@@ -133,20 +128,20 @@ N'hésitez pas à mettre en œuvre ces étapes dans vos projets et à explorer d
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une tâche MAPI ?** 
-   Une tâche MAPI représente des tâches planifiées ou des rappels dans les clients de messagerie qui prennent en charge les protocoles MAPI, souvent stockés dans des fichiers MSG.
+**Qu'est-ce qu'une tâche MAPI ?**  
+Une tâche MAPI représente des tâches planifiées ou des rappels dans les clients de messagerie qui prennent en charge les protocoles MAPI, souvent stockés dans des fichiers MSG.
 
-2. **Aspose.Email peut-il gérer efficacement de gros volumes de fichiers .msg ?**
-   Oui, avec une gestion des ressources et des optimisations appropriées comme décrit ci-dessus.
+**Aspose.Email peut-il gérer efficacement de gros volumes de fichiers .msg ?**  
+Oui, avec une gestion des ressources et des optimisations appropriées comme décrit ci-dessus.
 
-3. **Ai-je besoin d’une licence commerciale pour utiliser Aspose.Email en production ?**
-   Une licence commerciale est requise pour les environnements de production au-delà de la période d'essai.
+**Ai-je besoin d’une licence commerciale pour utiliser Aspose.Email en production ?**  
+Une licence commerciale est requise pour les environnements de production au-delà de la période d'essai.
 
-4. **Comment résoudre le problème si mon fichier .msg ne se charge pas correctement ?**
-   Vérifiez le chemin du fichier et assurez-vous qu’il s’agit d’un fichier de message MAPI valide.
+**Comment résoudre le problème si mon fichier .msg ne se charge pas correctement ?**  
+Vérifiez le chemin du fichier et assurez-vous qu’il s’agit d’un fichier de message MAPI valide.
 
-5. **Quelles sont les intégrations courantes avec Aspose.Email ?**
-   Intégration avec des systèmes CRM, des planificateurs de tâches ou des applications personnalisées pour une automatisation améliorée du flux de travail.
+**Quelles sont les intégrations courantes avec Aspose.Email ?**  
+Intégration avec des systèmes CRM, des planificateurs de tâches ou des applications personnalisées pour une automatisation améliorée du flux de travail.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -155,11 +150,3 @@ N'hésitez pas à mettre en œuvre ces étapes dans vos projets et à explorer d
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come connetterti e recuperare le informazioni delle cassette postali dai Servizi Web di Exchange utilizzando Aspose.Email per Java. Padroneggia l'automazione del recupero delle dimensioni delle cassette postali e della gestione degli URI."
-"title": "Gestire le informazioni della casella di posta EWS utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Gestire le informazioni della casella di posta EWS utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestire le informazioni della casella di posta EWS con Aspose.Email per Java
 
 ## Introduzione
@@ -131,16 +126,20 @@ Per esplorare ulteriormente le funzionalità di Aspose.Email, valuta la possibil
 
 ## Sezione FAQ
 
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.Email per Java?**
-   - Un JDK compatibile (preferibilmente 16 o successivo) e Maven per la gestione delle dipendenze.
-2. **Come gestire gli errori di autenticazione durante la connessione a EWS?**
-   - Verifica le tue credenziali e assicurati che abbiano le autorizzazioni necessarie sul server Exchange.
-3. **Posso gestire più caselle di posta contemporaneamente?**
-   - Sì, creando separati `EWSClient` istanze per ogni casella di posta.
-4. **Cosa devo fare se la mia applicazione presenta prestazioni lente?**
-   - Ottimizza le chiamate di rete e rivedi le tue pratiche di gestione della memoria Java.
-5. **Come posso rimanere aggiornato sugli aggiornamenti di Aspose.Email per Java?**
-   - Controllate regolarmente la documentazione ufficiale e scaricate le nuove versioni dal loro sito.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Email per Java?**  
+Un JDK compatibile (preferibilmente 16 o successivo) e Maven per la gestione delle dipendenze.
+
+**Come gestire gli errori di autenticazione durante la connessione a EWS?**  
+Verifica le tue credenziali e assicurati che abbiano le autorizzazioni necessarie sul server Exchange.
+
+**Posso gestire più caselle di posta contemporaneamente?**  
+Sì, creando separati `EWSClient` istanze per ogni casella di posta.
+
+**Cosa devo fare se la mia applicazione presenta prestazioni lente?**  
+Ottimizza le chiamate di rete e rivedi le tue pratiche di gestione della memoria Java.
+
+**Come posso rimanere aggiornato sugli aggiornamenti di Aspose.Email per Java?**  
+Controllate regolarmente la documentazione ufficiale e scaricate le nuove versioni dal loro sito.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Email, valuta la possibil
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, sarai pronto a sfruttare al meglio la potenza di Aspose.Email per Java per gestire e automatizzare in modo efficiente i tuoi flussi di lavoro email. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

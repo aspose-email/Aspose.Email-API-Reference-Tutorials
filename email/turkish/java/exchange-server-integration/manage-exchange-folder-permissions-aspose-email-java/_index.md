@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Microsoft Exchange Server'da Aspose.Email for Java kullanarak klasör izinlerini nasıl yöneteceğinizi öğrenin. Bu adım adım kılavuz, kurulumu, klasörleri listelemeyi ve izinleri yönetmeyi kapsar."
-"title": "Java için Aspose.Email ile Exchange Klasör İzinlerini Yönetin&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.Email ile Exchange Klasör İzinlerini Yönetin: Adım Adım Kılavuz"
 "url": "/tr/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Exchange Klasör İzinlerini Yönetmeye Yönelik Kapsamlı Kılavuz
 
 ## giriiş
@@ -67,11 +62,4 @@ import com.aspose.email.IEWSClient;
 
 IEWSClient client = EWSClient.getEWSClient(
     "https://outlook.office365.com/exchangeews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

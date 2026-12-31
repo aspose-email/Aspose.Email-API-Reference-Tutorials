@@ -49,10 +49,6 @@ tags:
 title: Aspose.Email for Java के साथ Batch save emails
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java के साथ ईमेल बैच सहेजें
 
 ## त्वरित उत्तर
@@ -174,11 +170,3 @@ A: फ़ाइल पाथ की सूची पर लूप करें, 
 - [Aspose.Email for Java का उपयोग करके Exchange संदेशों को EML और MSG के रूप में सहेजना](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Aspose.Email for Java के साथ MSG ईमेल सहेजना](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Aspose.Email for Java – चरण‑दर‑चरण गाइड के साथ EML को MSG में बदलना](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

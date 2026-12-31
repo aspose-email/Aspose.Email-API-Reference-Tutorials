@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách đếm hiệu quả các tin nhắn trong tệp MBOX bằng thư viện Aspose.Email trong Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Đếm tin nhắn trong tệp MBOX bằng Aspose.Email Java&#58; Hướng dẫn toàn diện về hoạt động của Thunderbird & MBOX"
+"title": "Đếm tin nhắn trong tệp MBOX bằng Aspose.Email Java: Hướng dẫn toàn diện về hoạt động của Thunderbird & MBOX"
 "url": "/vi/java/thunderbird-mbox-operations/count-messages-mbox-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đếm tin nhắn trong tệp MBOX bằng Aspose.Email Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ A5: Khám phá các phương pháp bổ sung được cung cấp bởi `MboxrdSt
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose Email](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

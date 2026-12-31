@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment connecter et gérer les conversations Outlook avec Aspose.Email .NET
 
 ## Introduction
@@ -159,17 +154,21 @@ Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités d'As
 
 ## Section FAQ
 
-1. **Quels sont les avantages de l’utilisation d’Aspose.Email pour .NET ?**
-   - Fournit des capacités robustes de gestion des e-mails.
-   - S'intègre parfaitement à EWS, offrant un contrôle complet sur les boîtes aux lettres Exchange.
-2. **Puis-je utiliser cette bibliothèque pour Outlook 365 ?**
-   - Oui, Aspose.Email prend en charge la connexion à différentes versions d’Outlook, y compris Outlook 365.
-3. **Quelle est la configuration système requise pour Aspose.Email .NET ?**
-   - Compatible avec tout environnement prenant en charge .NET Framework ou .NET Core.
-4. **Comment gérer les erreurs d’authentification lors de la configuration des connexions client EWS ?**
-   - Assurez-vous que vos informations d’identification et votre domaine sont correctement configurés et vérifiez l’accès réseau à votre serveur Exchange.
-5. **Existe-t-il un support pour le traitement multithread des e-mails ?**
-   - Oui, Aspose.Email prend en charge les opérations asynchrones, permettant une gestion efficace de plusieurs tâches de messagerie simultanément.
+**Quels sont les avantages de l’utilisation d’Aspose.Email pour .NET ?**  
+Fournit des capacités robustes de gestion des e-mails.
+- S'intègre parfaitement à EWS, offrant un contrôle complet sur les boîtes aux lettres Exchange.
+
+**Puis-je utiliser cette bibliothèque pour Outlook 365 ?**  
+Oui, Aspose.Email prend en charge la connexion à différentes versions d’Outlook, y compris Outlook 365.
+
+**Quelle est la configuration système requise pour Aspose.Email .NET ?**  
+Compatible avec tout environnement prenant en charge .NET Framework ou .NET Core.
+
+**Comment gérer les erreurs d’authentification lors de la configuration des connexions client EWS ?**  
+Assurez-vous que vos informations d’identification et votre domaine sont correctement configurés et vérifiez l’accès réseau à votre serveur Exchange.
+
+**Existe-t-il un support pour le traitement multithread des e-mails ?**  
+Oui, Aspose.Email prend en charge les opérations asynchrones, permettant une gestion efficace de plusieurs tâches de messagerie simultanément.
 
 ## Ressources
 - **Documentation:** [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)
@@ -178,11 +177,3 @@ Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités d'As
 - **Essai gratuit :** [Essai gratuit d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

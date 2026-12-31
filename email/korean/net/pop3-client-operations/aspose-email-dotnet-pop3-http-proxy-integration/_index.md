@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 POP3 사서함에 액세스하기: 단계별 가이드
 
 ## 소개
@@ -144,16 +139,21 @@ HTTP 프록시를 통해 POP3 사서함에 액세스하면 다양한 가능성�
 더 자세히 알아보려면 Aspose.Email 문서를 자세히 살펴보고 SMTP나 IMAP 통합과 같은 추가 기능을 실험해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 이메일 프로토콜을 처리하도록 설계된 강력한 라이브러리입니다.
-2. **Aspose.Email에 대한 임시 라이선스를 어떻게 설정합니까?**
-   - 임시 라이센스를 요청하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/).
-3. **이 설정을 다른 이메일 서버에서도 사용할 수 있나요?**
-   - 네, 서버 세부 정보와 자격 증명을 그에 따라 업데이트하세요.
-4. **프록시를 통해 애플리케이션이 연결에 실패하면 어떻게 해야 하나요?**
-   - 프록시 설정과 네트워크 권한을 다시 한번 확인하세요. 자세한 오류 메시지는 로그를 참조하세요.
-5. **이메일 가져오기 성능을 어떻게 향상시킬 수 있나요?**
-   - 가능하면 비동기 방식을 사용하고 프록시 구성을 최적화하세요.
+
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 이메일 프로토콜을 처리하도록 설계된 강력한 라이브러리입니다.
+
+**Aspose.Email에 대한 임시 라이선스를 어떻게 설정합니까?**  
+임시 라이센스를 요청하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/).
+
+**이 설정을 다른 이메일 서버에서도 사용할 수 있나요?**  
+네, 서버 세부 정보와 자격 증명을 그에 따라 업데이트하세요.
+
+**프록시를 통해 애플리케이션이 연결에 실패하면 어떻게 해야 하나요?**  
+프록시 설정과 네트워크 권한을 다시 한번 확인하세요. 자세한 오류 메시지는 로그를 참조하세요.
+
+**이메일 가져오기 성능을 어떻게 향상시킬 수 있나요?**  
+가능하면 비동기 방식을 사용하고 프록시 구성을 최적화하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ HTTP 프록시를 통해 POP3 사서함에 액세스하면 다양한 가능성�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드의 통찰력과 코드 조각을 통합하면 .NET 애플리케이션에서 HTTP 프록시를 통한 POP3 액세스를 효과적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

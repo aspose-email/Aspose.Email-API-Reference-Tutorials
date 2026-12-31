@@ -35,11 +35,6 @@ url: /ar/java/email-message-operations/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل تنسيق البريد الإلكتروني Java باستخدام Aspose.Email for Java
 
 في هذا الدليل الشامل ستكتشف كيفية **convert email format java** باستخدام مكتبة Aspose.Email for Java القوية. سواء كنت بحاجة إلى ترحيل ملفات MSG القديمة إلى EML الحديثة، أو إنشاء معاينات MHTML لأرشيفات الويب، أو معالجة آلاف الرسائل دفعةً، فإن هذا البرنامج التعليمي يشرح لك كل خطوة — من تحميل الرسالة إلى حفظها بالتنسيق الجديد.
@@ -134,11 +129,3 @@ Aspose.Email for Java هو الحل المعياري في الصناعة الذ�
 - [تحويل EML إلى MSG باستخدام Aspose.Email for Java – دليل](/email/java/email-conversion-rendering/)
 - [أفضل الممارسات لتحميل الرسائل باستخدام Aspose.Email for Java: دليل شامل](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [دروس عمليات رسائل البريد الإلكتروني باستخدام Aspose.Email for Java](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

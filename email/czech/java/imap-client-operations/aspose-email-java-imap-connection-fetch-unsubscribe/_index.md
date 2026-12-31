@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit k serveru IMAP pomocí Aspose.Email pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -163,11 +158,3 @@ Udělejte další krok aplikací tohoto řešení v reálném světě nebo prozk
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Posuňte své dovednosti v automatizaci e-mailů na další úroveň s využitím Aspose.Email pro Javu a neváhejte se na nás obrátit, pokud máte dotazy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

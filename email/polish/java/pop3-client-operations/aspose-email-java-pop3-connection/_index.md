@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak bezpiecznie połączyć się z serwerem POP3 w Javie za pomocą Aspose.Email
 ## Wstęp
 Masz problemy z połączeniem się z serwerem POP3 za pomocą Javy? Ten przewodnik pomoże Ci bezpiecznie połączyć się z serwerami POP3 za pomocą Aspose.Email for Java, niezależnie od tego, czy wymagają one SSL, czy dostępu za pośrednictwem serwera proxy HTTP. Pod koniec tego samouczka będziesz w stanie z łatwością skonfigurować bezpieczne połączenia e-mail.
@@ -102,16 +97,22 @@ Teraz wiesz, jak łączyć się z serwerami POP3 za pomocą różnych konfigurac
 - Warto rozważyć zintegrowanie tej konfiguracji z większymi aplikacjami służącymi do automatycznego zarządzania pocztą e-mail.
 **Wezwanie do działania:** Wdróż te rozwiązania w swoich projektach już dziś i usprawnij łączność e-mailową!
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami uwierzytelniania na serwerach POP3?**
-   - Sprawdź, czy podane dane uwierzytelniające są poprawne i posiadają niezbędne uprawnienia.
-2. **Co zrobić, jeśli mój serwer używa niestandardowego portu do połączeń SSL?**
-   - Określ prawidłowy port za pomocą `client.setPort(portNumber);`.
-3. **Czy Aspose.Email można używać w aplikacjach internetowych?**
-   - Tak, można go zintegrować z serwletami lub dowolną aplikacją internetową opartą na Javie.
-4. **Jak rozwiązać problemy z uwierzytelnianiem serwera proxy w Aspose.Email?**
-   - Skonfiguruj ustawienia serwera proxy tak, aby zawierały dane uwierzytelniające, jeśli wymaga tego konfiguracja sieci.
-5. **Jakie są alternatywne sposoby obsługi wiadomości e-mail w Javie?**
-   - Rozważ użycie JavaMail API lub innych bibliotek, takich jak Apache Commons Email, chociaż Aspose.Email oferuje zaawansowane funkcje i wsparcie.
+
+**Jak radzić sobie z błędami uwierzytelniania na serwerach POP3?**  
+Sprawdź, czy podane dane uwierzytelniające są poprawne i posiadają niezbędne uprawnienia.
+
+**Co zrobić, jeśli mój serwer używa niestandardowego portu do połączeń SSL?**  
+Określ prawidłowy port za pomocą `client.setPort(portNumber);`.
+
+**Czy Aspose.Email można używać w aplikacjach internetowych?**  
+Tak, można go zintegrować z serwletami lub dowolną aplikacją internetową opartą na Javie.
+
+**Jak rozwiązać problemy z uwierzytelnianiem serwera proxy w Aspose.Email?**  
+Skonfiguruj ustawienia serwera proxy tak, aby zawierały dane uwierzytelniające, jeśli wymaga tego konfiguracja sieci.
+
+**Jakie są alternatywne sposoby obsługi wiadomości e-mail w Javie?**  
+Rozważ użycie JavaMail API lub innych bibliotek, takich jak Apache Commons Email, chociaż Aspose.Email oferuje zaawansowane funkcje i wsparcie.
+
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Email Java](https://reference.aspose.com/email/java/)
 - **Pobierać:** [Wydania Aspose.Email Java](https://releases.aspose.com/email/java/)
@@ -120,11 +121,3 @@ Teraz wiesz, jak łączyć się z serwerami POP3 za pomocą różnych konfigurac
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 Niniejszy przewodnik wyposaży Cię w wiedzę, która pozwoli Ci sprawnie wdrażać i zarządzać połączeniami z serwerem POP3 przy użyciu Aspose.Email for Java, zwiększając Twoje możliwości zarządzania pocztą e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

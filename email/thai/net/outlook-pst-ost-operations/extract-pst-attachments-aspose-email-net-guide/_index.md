@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกไฟล์แนบจากไฟล์ PST ของ Outlook โดยใช้ Aspose.Email .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ Aspose.Email นั้นแข็งแกร่ง แต่ให้แน่
 - **สนับสนุน**: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10) สำหรับการสนับสนุนและการหารือของชุมชน
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะสามารถแยกไฟล์แนบจากไฟล์ PST โดยใช้ Aspose.Email .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

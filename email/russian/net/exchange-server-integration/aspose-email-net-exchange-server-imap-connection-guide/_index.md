@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как использовать Aspose.Email для .NET для подключения к серверу Exchange с помощью ImapClient, извлечения тем писем и эффективной загрузки вложений."
-"title": "Aspose.Email .NET&#58; Подключение к Exchange Server через IMAP — Полное руководство"
+"title": "Aspose.Email .NET: Подключение к Exchange Server через IMAP — Полное руководство"
 "url": "/ru/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение к Exchange Server с помощью Aspose.Email .NET: подробное руководство по ImapClient
 
 ## Введение
@@ -180,11 +175,3 @@ imapClient.Dispose(); // Высвобождает ресурсы.
 ## Раздел часто задаваемых вопросов
 **1. Что такое Aspose.Email .NET и почему мне следует его использовать?**
 - *Отвечать*: Aspose.Email .NET — библиотека для программной обработки задач электронной почты в приложениях .NET. Поддерживает различные протоколы, включая IMAP, для подключения к серверам Exchange.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och skickar meddelanden med röstningsalternativ med Aspose.Email för .NET
 
 Välkommen till den här omfattande guiden om hur du använder Aspose.Email för .NET-biblioteket för att skapa och skicka e-postmeddelanden med röstningsalternativ. I dagens dynamiska affärsmiljö är det avgörande att effektivt samla in feedback. Oavsett om du genomför en undersökning eller söker teamets godkännande kan integrering av röstningsknappar i dina e-postmeddelanden effektivisera beslutsprocesserna.
@@ -149,11 +144,3 @@ Du har nu lärt dig hur du skapar och skickar e-postmeddelanden med röstningsal
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

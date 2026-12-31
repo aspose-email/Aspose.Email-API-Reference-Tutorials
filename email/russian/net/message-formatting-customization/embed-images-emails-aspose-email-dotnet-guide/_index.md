@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как вставлять изображения в электронные письма с помощью Aspose.Email для .NET с помощью этого всеобъемлющего руководства. Улучшите свой email-маркетинг, легко интегрируя визуальный контент."
-"title": "Встраивание изображений в электронные письма с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Встраивание изображений в электронные письма с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/message-formatting-customization/embed-images-emails-aspose-email-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как вставлять изображения в электронные письма с помощью Aspose.Email для .NET: подробное пошаговое руководство
 
 Маркетинг по электронной почте является неотъемлемой частью современной деловой коммуникации, и визуально привлекательные электронные письма могут значительно повысить уровень вовлеченности. Один из способов добиться этого — встраивать изображения непосредственно в содержимое электронных писем. Это руководство проведет вас через процесс встраивания изображений в электронные письма с помощью Aspose.Email для .NET.
@@ -193,11 +188,3 @@ Aspose.Email поддерживает распространенные форм�
 - **Бесплатная пробная версия:** [Получите бесплатную пробную версию](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

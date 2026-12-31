@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 폴더 계층 구조가 있는 PST 파일을 만드는 방법
 
 ## 소개
@@ -132,20 +127,20 @@ Aspose.Email을 사용할 때 다음과 같은 성능 팁을 고려하세요.
 
 ## FAQ 섹션
 
-1. **PST 파일이란 무엇인가요?**
-   - PST(개인 저장 테이블) 파일은 Microsoft Outlook에서 이메일 메시지, 일정 이벤트 및 기타 항목을 사용자 컴퓨터에 로컬로 저장하는 데 사용됩니다.
+**PST 파일이란 무엇인가요?**  
+PST(개인 저장 테이블) 파일은 Microsoft Outlook에서 이메일 메시지, 일정 이벤트 및 기타 항목을 사용자 컴퓨터에 로컬로 저장하는 데 사용됩니다.
 
-2. **PST 파일 내에 중첩 폴더를 만들 수 있나요?**
-   - 네, 이 튜토리얼에서 보여준 것처럼 문자열 표기법을 사용하여 여러 레벨의 폴더 계층을 정의할 수 있습니다.
+**PST 파일 내에 중첩 폴더를 만들 수 있나요?**  
+네, 이 튜토리얼에서 보여준 것처럼 문자열 표기법을 사용하여 여러 레벨의 폴더 계층을 정의할 수 있습니다.
 
-3. **Aspose.Email for .NET은 무료인가요?**
-   - Aspose.Email은 제한된 기능의 무료 체험판을 제공합니다. 모든 기능을 사용하려면 라이선스를 구매하거나 임시 라이선스를 요청해야 합니다.
+**Aspose.Email for .NET은 무료인가요?**  
+Aspose.Email은 제한된 기능의 무료 체험판을 제공합니다. 모든 기능을 사용하려면 라이선스를 구매하거나 임시 라이선스를 요청해야 합니다.
 
-4. **PST 파일을 생성할 때 데이터 무결성을 어떻게 보장합니까?**
-   - 항상 예외를 적절하게 처리하고 작업 전에 경로를 검증하십시오. 다음을 사용하여 리소스를 폐기하십시오. `Dispose()` 방법.
+**PST 파일을 생성할 때 데이터 무결성을 어떻게 보장합니까?**  
+항상 예외를 적절하게 처리하고 작업 전에 경로를 검증하십시오. 다음을 사용하여 리소스를 폐기하십시오. `Dispose()` 방법.
 
-5. **Aspose.Email을 웹 애플리케이션에서 사용할 수 있나요?**
-   - 네, 웹 애플리케이션을 포함한 다양한 .NET 환경에서 원활하게 작동하도록 설계되었습니다.
+**Aspose.Email을 웹 애플리케이션에서 사용할 수 있나요?**  
+네, 웹 애플리케이션을 포함한 다양한 .NET 환경에서 원활하게 작동하도록 설계되었습니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -154,11 +149,3 @@ Aspose.Email을 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

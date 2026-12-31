@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการไฟล์ PST ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -148,11 +143,3 @@ A5: แม้ว่าจะมีไลบรารีอื่น ๆ อย�
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/email/10)
 
 บทช่วยสอนนี้มุ่งหวังที่จะเสริมความรู้และเครื่องมือที่จำเป็นในการจัดการไฟล์ OST/PST อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

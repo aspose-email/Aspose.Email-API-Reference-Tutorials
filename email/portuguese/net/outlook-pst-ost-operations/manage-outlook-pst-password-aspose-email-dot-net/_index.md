@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como gerenciar e remover senhas de arquivos PST do Outlook usando Aspose.Email para .NET
 
 ## Introdução
@@ -149,20 +144,20 @@ Pronto para experimentar? Implemente essas soluções em seus projetos hoje mesm
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Email gratuitamente?**
-   - Sim, comece com um teste gratuito de 30 dias e solicite uma licença temporária para avaliação estendida.
+**Posso usar o Aspose.Email gratuitamente?**  
+Sim, comece com um teste gratuito de 30 dias e solicite uma licença temporária para avaliação estendida.
 
-2. **Como lidar com arquivos PST grandes de forma eficiente?**
-   - Utilize métodos assíncronos e processamento em lote para otimizar o desempenho.
+**Como lidar com arquivos PST grandes de forma eficiente?**  
+Utilize métodos assíncronos e processamento em lote para otimizar o desempenho.
 
-3. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - Suporta tanto o .NET Core quanto o .NET Framework completo. Verifique a compatibilidade com versões mais recentes no site oficial.
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Suporta tanto o .NET Core quanto o .NET Framework completo. Verifique a compatibilidade com versões mais recentes no site oficial.
 
-4. **E se eu encontrar um erro de licenciamento?**
-   - Certifique-se de que seu arquivo de licença esteja corretamente colocado no diretório do projeto e referenciado corretamente.
+**E se eu encontrar um erro de licenciamento?**  
+Certifique-se de que seu arquivo de licença esteja corretamente colocado no diretório do projeto e referenciado corretamente.
 
-5. **Posso remover senhas de arquivos PST sem o Aspose.Email?**
-   - Embora seja possível usar ferramentas de terceiros, o Aspose.Email oferece uma abordagem programática adaptada para aplicativos .NET.
+**Posso remover senhas de arquivos PST sem o Aspose.Email?**  
+Embora seja possível usar ferramentas de terceiros, o Aspose.Email oferece uma abordagem programática adaptada para aplicativos .NET.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Pronto para experimentar? Implemente essas soluções em seus projetos hoje mesm
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

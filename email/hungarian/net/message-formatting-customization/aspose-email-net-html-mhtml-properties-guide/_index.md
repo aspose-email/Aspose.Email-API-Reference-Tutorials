@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Fejleszd .NET alkalmazásaidat az Aspose.Email segítségével. Tanuld meg, hogyan állíts be HTML törzseket, hogyan konvertálj e-maileket MHTML-be, és hogyan kezeld könnyedén az e-mailek tulajdonságait."
-"title": "Aspose.Email .NET-hez&#58; HTML, MHTML és e-mail tulajdonságok mesterszintű kezelése"
+"title": "Aspose.Email .NET-hez: HTML, MHTML és e-mail tulajdonságok mesterszintű kezelése"
 "url": "/hu/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET-hez: HTML, MHTML és e-mail tulajdonságok kezelésének mesteri szintje
 
 ## Bevezetés
@@ -169,20 +164,20 @@ Most már alaposan ismered az Aspose.Email for .NET használatát az olyan e-mai
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg az e-mailek HTML-formázási problémáit?**
-   - Győződjön meg arról, hogy a HTML-kódja megfelelően van formázva, és tesztelje különböző e-mail kliensekben a kompatibilitás ellenőrzése érdekében.
+**Hogyan oldhatom meg az e-mailek HTML-formázási problémáit?**  
+Győződjön meg arról, hogy a HTML-kódja megfelelően van formázva, és tesztelje különböző e-mail kliensekben a kompatibilitás ellenőrzése érdekében.
 
-2. **Konvertálhatok EML-től eltérő formátumú e-maileket az Aspose.Email használatával?**
-   - Igen, az Aspose.Email különféle formátumokat támogat, például MSG-t, MHTML-t stb.
+**Konvertálhatok EML-től eltérő formátumú e-maileket az Aspose.Email használatával?**  
+Igen, az Aspose.Email különféle formátumokat támogat, például MSG-t, MHTML-t stb.
 
-3. **Mennyibe kerül a licencelés az Aspose.Emailhez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy ellenőrizze az aktuális árakat és a lehetőségeket.
+**Mennyibe kerül a licencelés az Aspose.Emailhez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy ellenőrizze az aktuális árakat és a lehetőségeket.
 
-4. **Lehetséges az Aspose.Email használata webes alkalmazásban?**
-   - Abszolút! Zökkenőmentesen integrálható mind asztali, mind webes alkalmazásokba.
+**Lehetséges az Aspose.Email használata webes alkalmazásban?**  
+Abszolút! Zökkenőmentesen integrálható mind asztali, mind webes alkalmazásokba.
 
-5. **Hogyan kezelhetem a nagyméretű e-mail mellékleteket az Aspose.Email segítségével?**
-   - Használja ki a streamelési képességeket a memória hatékony kezeléséhez nagy fájlok kezelésekor.
+**Hogyan kezelhetem a nagyméretű e-mail mellékleteket az Aspose.Email segítségével?**  
+Használja ki a streamelési képességeket a memória hatékony kezeléséhez nagy fájlok kezelésekor.
 
 ## Erőforrás
 
@@ -192,11 +187,3 @@ Most már alaposan ismered az Aspose.Email for .NET használatát az olyan e-mai
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

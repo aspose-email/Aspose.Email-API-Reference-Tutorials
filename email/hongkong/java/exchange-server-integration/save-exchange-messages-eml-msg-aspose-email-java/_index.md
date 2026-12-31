@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 將 Exchange 郵件儲存為 EML/MSG
 
 ## 介紹
@@ -234,11 +229,3 @@ A2：使用 `saveMessage` 方法來自 `IEWSClient` 透過指定訊息 URI 和�
 
 **問題3：我可以將 Aspose.Email 用於非 Microsoft 電子郵件伺服器嗎？**
 A3：是的，Aspose.Email 支援多種協議，包括 IMAP、POP3、SMTP 等，使其適用於各種電子郵件系統。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

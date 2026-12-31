@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u berichten op een Exchange-server kunt weergeven en beheren met Aspose.Email voor .NET. Deze handleiding biedt stapsgewijze instructies voor naadloze integratie."
-"title": "Hoe u Exchange Server-berichten kunt weergeven met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u Exchange Server-berichten kunt weergeven met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-berichten weergeven met Aspose.Email voor .NET
 
 ## Invoering
@@ -168,20 +163,20 @@ Om uw vaardigheden verder uit te breiden:
 
 ## FAQ-sectie
 
-1. **Wat is de minimale versie van .NET die vereist is voor Aspose.Email?**
-   - Aspose.Email ondersteunt .NET Framework 4.6.1 en hoger, inclusief .NET Core en .NET Standard.
+**Wat is de minimale versie van .NET die vereist is voor Aspose.Email?**  
+Aspose.Email ondersteunt .NET Framework 4.6.1 en hoger, inclusief .NET Core en .NET Standard.
 
-2. **Hoe ga ik om met authenticatiefouten bij het verbinden met Exchange?**
-   - Zorg ervoor dat uw inloggegevens juist zijn en dat de server-URI toegankelijk is vanaf uw netwerk.
+**Hoe ga ik om met authenticatiefouten bij het verbinden met Exchange?**  
+Zorg ervoor dat uw inloggegevens juist zijn en dat de server-URI toegankelijk is vanaf uw netwerk.
 
-3. **Kan ik berichten uit andere mailboxen dan de Inbox weergeven?**
-   - Ja, aanpassen `MailboxInfo` met de URI van de gewenste map.
+**Kan ik berichten uit andere mailboxen dan de Inbox weergeven?**  
+Ja, aanpassen `MailboxInfo` met de URI van de gewenste map.
 
-4. **Wat moet ik doen als mijn applicatie onvoldoende geheugen heeft tijdens het verwerken van e-mails?**
-   - Overweeg om e-mails in kleinere batches te verwerken of optimaliseer uw code om grote datasets efficiënt te verwerken.
+**Wat moet ik doen als mijn applicatie onvoldoende geheugen heeft tijdens het verwerken van e-mails?**  
+Overweeg om e-mails in kleinere batches te verwerken of optimaliseer uw code om grote datasets efficiënt te verwerken.
 
-5. **Hoe kan ik Aspose.Email integreren met andere Microsoft-services zoals Azure Active Directory?**
-   - Gebruik de juiste connectoren en authenticatiemechanismen van Aspose.Email voor integratie met andere Microsoft-ecosystemen.
+**Hoe kan ik Aspose.Email integreren met andere Microsoft-services zoals Azure Active Directory?**  
+Gebruik de juiste connectoren en authenticatiemechanismen van Aspose.Email voor integratie met andere Microsoft-ecosystemen.
 
 ## Bronnen
 
@@ -191,11 +186,3 @@ Om uw vaardigheden verder uit te breiden:
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 VCF 연락처를 효율적으로 로드하고 관리하는 방법을 알아보세요. 이 가이드에서는 설정, 인코딩, 통합 및 성능 최적화에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 VCF 연락처 로드하기&#58; Google 서비스 통합을 위한 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 VCF 연락처 로드하기: Google 서비스 통합을 위한 단계별 가이드"
 "url": "/ko/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 VCF 연락처를 로드하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -152,11 +147,3 @@ Aspose.Email은 UTF-8 및 ASCII를 포함한 다양한 문자 집합을 지원�
 - **무료 체험**: 무료 체험판을 통해 기능을 사용해 보세요 [여기](https://releases.aspose.com/email/net/).
 - **임시 면허**: 확장된 액세스를 위한 임시 라이센스를 요청하세요 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하여 도움을 요청하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

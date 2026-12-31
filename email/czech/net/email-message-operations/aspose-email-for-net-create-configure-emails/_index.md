@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak vytvářet a konfigurovat e-mailové zprávy pomocí Aspose.Email pro .NET. Tato příručka popisuje nastavení e-mailů, konfiguraci vlastností a ukládání v různých formátech."
-"title": "Aspose.Email pro .NET&#58; Jak efektivně vytvářet a konfigurovat e-maily"
+"title": "Aspose.Email pro .NET: Jak efektivně vytvářet a konfigurovat e-maily"
 "url": "/cs/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a konfigurovat e-mailové zprávy pomocí Aspose.Email pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -165,11 +160,3 @@ A5: Optimalizujte využití paměti správným odstraňováním objektů, zvažt
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Tato komplexní příručka poskytuje všechny nástroje potřebné k efektivnímu využití Aspose.Email pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

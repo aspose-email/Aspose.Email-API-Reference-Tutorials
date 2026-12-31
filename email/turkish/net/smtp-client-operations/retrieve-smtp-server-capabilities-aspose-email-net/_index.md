@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak SMTP Sunucusu Yetenekleri Nasıl Alınır: Adım Adım Kılavuz
 
 ## giriiş
@@ -171,27 +166,23 @@ Uygulamanızı geliştirmeye hazır mısınız? Bu çözümü bugün uygulamaya 
 
 ## SSS Bölümü
 
-1. **SMTP sunucusuna bağlanırken zaman aşımı hatasıyla karşılaşırsam ne olur?**
-   - Ağ ayarlarınızın belirtilen bağlantı noktasında giden bağlantılara izin verdiğinden ve herhangi bir güvenlik duvarı kısıtlaması olmadığından emin olun.
-2. **Aspose.Email for .NET ticari uygulamalarda kullanılabilir mi?**
-   - Evet, ancak ücretsiz denemeyle değerlendirdikten sonra üretim amaçlı kullanım için bir lisans satın almanız gerekecektir.
-3. **Bağlantı sırasında SSL sertifikası doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Sisteminizin tarih ve saatinin doğru olduğundan emin olun ve gerekirse özel sertifika doğrulama mantığını uygulamayı düşünün.
-4. **Aspose.Email hangi .NET Framework veya Core sürümlerini destekliyor?**
-   - Aspose.Email for .NET, çok çeşitli .NET sürümlerini destekler; bkz. [belgeleme](https://reference.aspose.com/email/net/) ayrıntılar için.
-5. **Aspose.Email for .NET ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, onların yardımını arayabilirsiniz [destek forumu](https://forum.aspose.com/c/email/10).
+**SMTP sunucusuna bağlanırken zaman aşımı hatasıyla karşılaşırsam ne olur?**  
+Ağ ayarlarınızın belirtilen bağlantı noktasında giden bağlantılara izin verdiğinden ve herhangi bir güvenlik duvarı kısıtlaması olmadığından emin olun.
+
+**Aspose.Email for .NET ticari uygulamalarda kullanılabilir mi?**  
+Evet, ancak ücretsiz denemeyle değerlendirdikten sonra üretim amaçlı kullanım için bir lisans satın almanız gerekecektir.
+
+**Bağlantı sırasında SSL sertifikası doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Sisteminizin tarih ve saatinin doğru olduğundan emin olun ve gerekirse özel sertifika doğrulama mantığını uygulamayı düşünün.
+
+**Aspose.Email hangi .NET Framework veya Core sürümlerini destekliyor?**  
+Aspose.Email for .NET, çok çeşitli .NET sürümlerini destekler; bkz. [belgeleme](https://reference.aspose.com/email/net/) ayrıntılar için.
+
+**Aspose.Email for .NET ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, onların yardımını arayabilirsiniz [destek forumu](https://forum.aspose.com/c/email/10).
 
 ## Kaynaklar
 
 - **Belgeleme**: Kapsamlı kılavuzları ve API referanslarını şu adreste keşfedin: [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/).
 - **.NET için Aspose.Email'i indirin**: En son sürüme şu adresten erişin: [Bültenler Sayfası](https://releases.aspose.com/email/net/).
 - **Lisans Satın Alın**: Lisansınızı şu şekilde alın: [Aspose Satın Alma Portalı](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

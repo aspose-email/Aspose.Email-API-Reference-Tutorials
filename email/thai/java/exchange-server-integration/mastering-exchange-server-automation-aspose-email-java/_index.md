@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การทำงานอัตโนมัติของ Exchange Server ด้วย Aspose.Email สำหรับ Java: เชื่อมต่อและเก็บถาวรอีเมลอย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -206,11 +201,3 @@ A5: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.co
 
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดและการอ้างอิง API ได้ที่ [เอกสารประกอบอีเมล์ Aspose](https://reference-aspose.com/email/java/).
 - **ดาวน์โหลด**:รับ Aspose.Email เวอร์ชันล่าสุดได้จาก [Releases](https://releases.aspose.com/email/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

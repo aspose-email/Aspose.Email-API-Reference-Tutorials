@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل البريد الإلكتروني باستخدام شهادات منفصلة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -154,11 +149,21 @@ private static SmtpClient GetSmtpClient()
 قد تشمل الخطوات التالية استكشاف ميزات إضافية لـ Aspose.Email أو دمج إمكانيات البريد الإلكتروني هذه في تطبيقات أكبر. نشجعك على التجربة والتوسع فيما تعلمته هنا.
 
 ## قسم الأسئلة الشائعة
-1. **ما هي الشهادة المنفصلة؟** يوفر توقيع الشهادة المنفصل المصداقية دون تضمين التوقيع الرقمي في محتوى البريد الإلكتروني.
-2. **كيف أتعامل مع الاستثناءات عند إرسال رسائل البريد الإلكتروني؟** استخدم كتل try-catch لالتقاط وتسجيل أي أخطاء أثناء تشغيل SMTP.
-3. **هل يمكنني استخدام Aspose.Email مع لغات برمجة أخرى؟** نعم، Aspose.Email متاح لمنصات متعددة، بما في ذلك Java وC++.
-4. **ما هي بعض المشكلات الشائعة عند تكوين إعدادات SMTP؟** غالبًا ما تؤدي بيانات الاعتماد أو تكوينات المنفذ غير الصحيحة إلى فشل الاتصال.
-5. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟** قم بزيارة [موقع Aspose](https://purchase.aspose.com/temporary-license/) وطلب ترخيص مؤقت مجاني.
+
+**ما هي الشهادة المنفصلة؟**  
+يوفر توقيع الشهادة المنفصل المصداقية دون تضمين التوقيع الرقمي في محتوى البريد الإلكتروني.
+
+**كيف أتعامل مع الاستثناءات عند إرسال رسائل البريد الإلكتروني؟**  
+استخدم كتل try-catch لالتقاط وتسجيل أي أخطاء أثناء تشغيل SMTP.
+
+**هل يمكنني استخدام Aspose.Email مع لغات برمجة أخرى؟**  
+نعم، Aspose.Email متاح لمنصات متعددة، بما في ذلك Java وC++.
+
+**ما هي بعض المشكلات الشائعة عند تكوين إعدادات SMTP؟**  
+غالبًا ما تؤدي بيانات الاعتماد أو تكوينات المنفذ غير الصحيحة إلى فشل الاتصال.
+
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+قم بزيارة [موقع Aspose](https://purchase.aspose.com/temporary-license/) وطلب ترخيص مؤقت مجاني.
 
 ## موارد
 - **التوثيق:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ private static SmtpClient GetSmtpClient()
 - **نسخة تجريبية مجانية:** https://releases.aspose.com/email/net/
 - **رخصة مؤقتة:** https://purchase.aspose.com/temporary-license/
 - **منتدى الدعم:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

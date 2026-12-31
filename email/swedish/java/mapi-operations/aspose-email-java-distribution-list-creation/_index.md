@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa en distributionslista med Aspose.Email för Java
 
 ## Introduktion
@@ -139,16 +134,20 @@ Du bör nu förstå hur man skapar och sparar en distributionslista med Aspose.E
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för Java?**
-   - Ett omfattande bibliotek för e-postbehandlingsuppgifter i Java-applikationer.
-2. **Hur installerar jag Aspose.Email för Java med hjälp av Maven?**
-   - Lägg till beroendet till din `pom.xml` som visas ovan.
-3. **Kan jag använda Aspose.Email för storskalig e-posthantering?**
-   - Ja, den är utformad för att hantera bulkoperationer effektivt.
-4. **Vad bör jag tänka på för att optimera prestandan?**
-   - Hantera minnesanvändningen och håll liststorlekarna rimliga.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Email för Java?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/email/java/) och nedladdningssida för detaljerade guider och uppdateringar.
+**Vad är Aspose.Email för Java?**  
+Ett omfattande bibliotek för e-postbehandlingsuppgifter i Java-applikationer.
+
+**Hur installerar jag Aspose.Email för Java med hjälp av Maven?**  
+Lägg till beroendet till din `pom.xml` som visas ovan.
+
+**Kan jag använda Aspose.Email för storskalig e-posthantering?**  
+Ja, den är utformad för att hantera bulkoperationer effektivt.
+
+**Vad bör jag tänka på för att optimera prestandan?**  
+Hantera minnesanvändningen och håll liststorlekarna rimliga.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.Email för Java?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/email/java/) och nedladdningssida för detaljerade guider och uppdateringar.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose Email Java-dokumentation](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ Du bör nu förstå hur man skapar och sparar en distributionslista med Aspose.E
 - **Köpa**Överväg att köpa en fullständig licens för kommersiellt bruk på [Aspose köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Testa med en gratis eller tillfällig licens som finns tillgänglig via deras respektive länkar.
 - **Stöd**Gå med i gemenskapen och få stöd på [Aspose-forumet](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

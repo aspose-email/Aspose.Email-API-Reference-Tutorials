@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como incorporar um e-mail como anexo usando Aspose.Email para .NET
 
 ## Introdução
@@ -147,16 +142,20 @@ Inspirado? Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Posso incorporar vários e-mails como anexos?**
-   - Sim, você pode adicionar vários `MapiMessage` objetos como anexos de uma única mensagem principal.
-2. **O Aspose.Email for .NET é compatível com todos os formatos de e-mail?**
-   - Ele suporta muitos formatos de e-mail populares, incluindo MSG, EML e MHTML.
-3. **Como lidar com problemas de licenciamento durante o desenvolvimento?**
-   - Utilize o teste gratuito ou obtenha uma licença temporária da Aspose para testar completamente.
-4. **Quais são algumas armadilhas comuns ao incorporar e-mails?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e descarte incorreto de objetos após o uso.
-5. **Essa funcionalidade pode ser integrada a outros sistemas?**
-   - Sim, ele pode ser integrado a sistemas de CRM ou aplicativos personalizados para melhor gerenciamento de e-mail.
+**Posso incorporar vários e-mails como anexos?**  
+Sim, você pode adicionar vários `MapiMessage` objetos como anexos de uma única mensagem principal.
+
+**O Aspose.Email for .NET é compatível com todos os formatos de e-mail?**  
+Ele suporta muitos formatos de e-mail populares, incluindo MSG, EML e MHTML.
+
+**Como lidar com problemas de licenciamento durante o desenvolvimento?**  
+Utilize o teste gratuito ou obtenha uma licença temporária da Aspose para testar completamente.
+
+**Quais são algumas armadilhas comuns ao incorporar e-mails?**  
+Problemas comuns incluem caminhos de arquivo incorretos e descarte incorreto de objetos após o uso.
+
+**Essa funcionalidade pode ser integrada a outros sistemas?**  
+Sim, ele pode ser integrado a sistemas de CRM ou aplicativos personalizados para melhor gerenciamento de e-mail.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -167,11 +166,3 @@ Inspirado? Experimente implementar essas soluções em seus projetos hoje mesmo!
 Explore esses recursos para aprofundar sua compreensão e aproveitar ao máximo **Aspose.Email para .NET**. Se você tiver mais perguntas, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10) para assistência.
 
 Seguindo este guia completo, você estará bem equipado para implementar recursos de incorporação de e-mail com eficácia em seus aplicativos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

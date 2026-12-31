@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET: Připojení a správa konverzací Exchange Serveru
 
 ## Zavedení
@@ -160,11 +155,3 @@ V tomto tutoriálu jste se naučili, jak používat Aspose.Email pro .NET k při
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 S tímto tutoriálem jste nyní vybaveni k vylepšení procesu správy e-mailů pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 캘린더 이벤트에 오디오 알림을 추가하는 방법
 
 디지털 캘린더가 효과적이지 않아 중요한 회의나 마감일을 놓치고 계신가요? 재택근무와 디지털 일정 관리가 증가하면서, 적절한 알림 없이 중요한 일정을 놓치기 쉽습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 캘린더 일정에 오디오 알림을 추가하는 방법을 보여줍니다.
@@ -166,11 +161,3 @@ A: 무료 체험판으로 시작하세요. 장기 사용을 원하시면 Aspose 
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 Aspose.Email for .NET을 사용하여 캘린더 이벤트에 오디오 알림을 구현하는 방법을 익히게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

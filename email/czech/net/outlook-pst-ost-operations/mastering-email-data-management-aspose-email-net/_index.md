@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní správa e-mailových dat: Načítání a extrahování souborů OLM pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -177,11 +172,3 @@ V této příručce jste se naučili, jak načítat a extrahovat zprávy ze soub
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Využitím Aspose.Email pro .NET můžete snadno vylepšit své pracovní postupy pro správu e-mailových dat. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

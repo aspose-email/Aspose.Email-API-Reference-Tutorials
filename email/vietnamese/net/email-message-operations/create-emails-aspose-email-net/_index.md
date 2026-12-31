@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và cấu hình tin nhắn email bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -186,20 +181,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và cấu hình email b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng NuGet Package Manager trong Visual Studio hoặc lệnh .NET CLI `dotnet add package Aspose.Email`.
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng NuGet Package Manager trong Visual Studio hoặc lệnh .NET CLI `dotnet add package Aspose.Email`.
 
-2. **Tôi có thể lưu email ở định dạng khác ngoài EML không?**
-   - Có, Aspose.Email hỗ trợ MSG và MHTML cùng nhiều định dạng khác.
+**Tôi có thể lưu email ở định dạng khác ngoài EML không?**  
+Có, Aspose.Email hỗ trợ MSG và MHTML cùng nhiều định dạng khác.
 
-3. **Định dạng tệp EML là gì?**
-   - EML là định dạng lưu trữ email, có thể đọc được bởi hầu hết các ứng dụng email.
+**Định dạng tệp EML là gì?**  
+EML là định dạng lưu trữ email, có thể đọc được bởi hầu hết các ứng dụng email.
 
-4. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Hãy xem xét xử lý hàng loạt và các biện pháp quản lý bộ nhớ hiệu quả.
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Hãy xem xét xử lý hàng loạt và các biện pháp quản lý bộ nhớ hiệu quả.
 
-5. **Có phải trả phí cấp phép cho Aspose.Email không?**
-   - Có phiên bản dùng thử miễn phí; bạn cũng có thể mua phiên bản có đầy đủ chức năng.
+**Có phải trả phí cấp phép cho Aspose.Email không?**  
+Có phiên bản dùng thử miễn phí; bạn cũng có thể mua phiên bản có đầy đủ chức năng.
 
 ## Tài nguyên
 
@@ -209,11 +204,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và cấu hình email b�
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

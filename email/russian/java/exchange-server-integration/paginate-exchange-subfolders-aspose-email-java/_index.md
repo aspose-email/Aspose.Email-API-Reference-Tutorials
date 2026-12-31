@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно разбивать на страницы подпапки в Exchange с помощью Aspose.Email для Java. В этом руководстве рассматриваются методы настройки, подключения и разбиения на страницы."
-"title": "Разбивка подпапок Exchange на страницы с помощью Aspose.Email Java&#58; Эффективное руководство"
+"title": "Разбивка подпапок Exchange на страницы с помощью Aspose.Email Java: Эффективное руководство"
 "url": "/ru/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Разбиение подпапок Exchange на страницы с помощью Aspose.Email Java
 
 Эффективное управление электронной почтой имеет решающее значение в сегодняшней быстро меняющейся бизнес-среде. Если вы хотите оптимизировать рабочие процессы электронной почты и повысить производительность, легко перемещаясь по подпапкам Exchange, это руководство по **Разбиение подпапок в Exchange на страницы с помощью Aspose.Email для Java** станет вашим надежным гидом.
@@ -169,11 +164,3 @@ public class PaginateSubFolders {
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Начните совершенствовать управление электронной почтой с помощью Aspose.Email для Java уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

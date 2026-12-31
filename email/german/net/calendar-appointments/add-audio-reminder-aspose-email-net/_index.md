@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Email .NET Audio-Erinnerungen zu Kalenderereignissen hinzu
 
 Verpassen Sie wichtige Termine oder Termine, weil digitale Kalender nicht effektiv genug sind? Mit zunehmender Telearbeit und digitaler Terminplanung übersehen Sie wichtige Termine leicht, wenn Sie nicht rechtzeitig daran erinnert werden. Dieses Tutorial zeigt Ihnen, wie Sie Ihre Kalenderereignisse mit Audio-Erinnerungen mit Aspose.Email für .NET optimieren.
@@ -166,11 +161,3 @@ A: Beginnen Sie mit einer kostenlosen Testversion. Für eine längere Nutzung k�
 - **Support-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung haben Sie sich das Wissen angeeignet, um mit Aspose.Email für .NET Audio-Erinnerungen in Ihre Kalenderereignisse zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

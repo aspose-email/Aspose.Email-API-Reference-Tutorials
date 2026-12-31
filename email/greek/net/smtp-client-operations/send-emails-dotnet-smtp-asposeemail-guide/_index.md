@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός: Αποστολή email μέσω προγραμματισμού σε .NET χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ A5: Απολύτως! Το Aspose.Email είναι συμβατό με τα .NET
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Με αυτόν τον οδηγό, είστε σε καλό δρόμο για να εξοικειωθείτε με τις λειτουργίες email σε εφαρμογές .NET χρησιμοποιώντας το Aspose.Email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

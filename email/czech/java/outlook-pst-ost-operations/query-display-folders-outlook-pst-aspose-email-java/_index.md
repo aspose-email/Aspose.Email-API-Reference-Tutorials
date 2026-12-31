@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dotazovat a zobrazovat složky vytvořené uživatelem v Outlooku PST pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -179,11 +174,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Email, zvažte ponoření se do jeji
 - Bezplatná zkušební verze: [Stáhnout zkušební verzi](https://releases.aspose.com/email/java/)
 
 Dodržováním tohoto návodu můžete využít sílu Aspose.Email pro Javu k efektivnější správě souborů PST aplikace Outlook!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

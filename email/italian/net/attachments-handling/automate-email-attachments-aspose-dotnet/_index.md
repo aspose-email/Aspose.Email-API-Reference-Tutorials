@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare gli allegati email con Aspose.Email per .NET. Questa guida illustra la configurazione, l'aggiunta di più allegati e il salvataggio efficiente delle email."
-"title": "Automatizzare gli allegati e-mail utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Automatizzare gli allegati e-mail utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza gli allegati e-mail con Aspose.Email per .NET
 ## Come aggiungere più allegati a un'e-mail utilizzando Aspose.Email per .NET
 ### Introduzione
@@ -147,11 +142,3 @@ R: Il limite pratico dipende dall'ambiente, ma in genere è consigliabile manten
 - **Prova gratuita**: [Scarica la versione gratuita](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

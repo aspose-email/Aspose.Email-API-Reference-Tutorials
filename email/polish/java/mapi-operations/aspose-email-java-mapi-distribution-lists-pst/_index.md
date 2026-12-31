@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie listami dystrybucyjnymi MAPI w plikach PST za pomocą Aspose.Email Java
 Zarządzanie listami dystrybucyjnymi e-mail jest kluczowe dla firm, które chcą usprawnić procesy komunikacji, zwłaszcza w przypadku obsługi dużych wolumenów kontaktów lub dynamicznych zespołów. Ten samouczek przeprowadzi Cię przez proces tworzenia i dodawania list dystrybucyjnych MAPI (Messaging Application Programming Interface) do pliku PST (Personal Storage Table) przy użyciu potężnej biblioteki Aspose.Email w Javie.
 
@@ -164,11 +159,3 @@ A: Wykorzystuj efektywne techniki przetwarzania danych, takie jak przetwarzanie 
 
 **P: Czy można zaimportować istniejące kontakty do nowego pliku PST?**
 A: Oczywiście. Możesz czytać kontakty z różnych źródeł i dodawać je programowo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

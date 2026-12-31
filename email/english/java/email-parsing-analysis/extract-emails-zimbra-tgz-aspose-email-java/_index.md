@@ -48,10 +48,6 @@ schemas:
       feed the files into your downstream pipelines.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Emails from Zimbra TGZ Archives with Aspose.Email for Java
 
 ## Introduction
@@ -242,15 +238,6 @@ A: Save each `MailMessage` as EML, JSON, or XML using `SaveOptions`, then feed t
 - [Extract attachments from email using Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [Load and Display EML Emails Efficiently with Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 
-
-
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -300,10 +287,3 @@ public class ExampleUtils {
 String dataDir = ExampleUtils.getSharedDataDir(ExampleUtils.class) + "email/";
 // 'dataDir' now points to a specific subdirectory for email-related operations.
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

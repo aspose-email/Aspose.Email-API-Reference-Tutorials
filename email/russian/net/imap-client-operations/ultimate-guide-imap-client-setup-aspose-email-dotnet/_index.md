@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить и управлять клиентами IMAP с помощью Aspose.Email для .NET. Это руководство охватывает подключение, добавление сообщений и список писем с поддержкой пейджинга."
-"title": "Полное руководство&#58; настройка клиента IMAP с помощью Aspose.Email для .NET"
+"title": "Полное руководство: настройка клиента IMAP с помощью Aspose.Email для .NET"
 "url": "/ru/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство: настройка клиента IMAP с Aspose.Email для .NET
 
 ## Введение
@@ -198,11 +193,3 @@ A5: Да, он поддерживает различные протоколы, �
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/email/10)
 
 Мы надеемся, что это руководство поможет вам эффективно внедрять и управлять электронной почтой с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

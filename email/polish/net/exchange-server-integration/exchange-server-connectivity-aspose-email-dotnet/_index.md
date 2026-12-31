@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak połączyć się, wyświetlić foldery i zarządzać wiadomościami e-mail na serwerze Microsoft Exchange Server przy użyciu Aspose.Email dla .NET. Ten przewodnik zawiera instrukcje krok po kroku, przykłady kodu i najlepsze praktyki."
-"title": "Łączność z serwerem Exchange z Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Łączność z serwerem Exchange z Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie łączności z serwerem Exchange za pomocą Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // Utwórz wystąpienie ExchangeClient z poświadczeniami i URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrator\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

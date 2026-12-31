@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak Java'da IMAP İşlemlerinde Ustalaşın
 
 ## giriiş
@@ -203,13 +198,6 @@ Bu IMAP işlevlerini Aspose.Email for Java ile öğrenerek, e-postaları uygulam
 Uygulamanızın e-posta yönetimi yeteneklerini geliştirmek için bu çözümleri bugün deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Email nedir?**
-   - IMAP işlemleri de dahil olmak üzere kapsamlı e-posta yönetimi ve yönetimi özellikleri sağlayan bir kütüphane.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email nedir?**  
+IMAP işlemleri de dahil olmak üzere kapsamlı e-posta yönetimi ve yönetimi özellikleri sağlayan bir kütüphane.

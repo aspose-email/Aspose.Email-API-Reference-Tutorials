@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email Java 發送電子郵件的綜合指南
 
 在當今的數位世界中，自動化電子郵件通訊對於旨在簡化使用者通知或新聞通訊等流程的企業至關重要。 Java 中的 Aspose.Email 程式庫簡化了將此功能整合到您的應用程式中的過程。本指南將指導您設定和設定 Java 版 Aspose.Email，以便使用 SMTP 發送電子郵件。
@@ -141,16 +136,21 @@ try {
 下一步可能包括探索 Aspose.Email 庫的其他功能或與其他系統（如資料庫）整合以產生動態電子郵件內容。
 
 ## 常見問題部分
-1. **如何處理電子郵件中的大附件？**
-   - 使用 Aspose.Email 的附件管理功能來有效地編碼和附加文件。
-2. **我可以傳送 HTML 格式的電子郵件嗎？**
-   - 是的，設定 `MailMessage.isBodyHtml` 財產 `true` 並包含您的 HTML 內容。
-3. **如果我的 SMTP 伺服器需要 SSL/TLS 怎麼辦？**
-   - 配置 `SmtpClient` 和 `client。setSecurityOptions(SecurityOptions.SSLExplicit);`.
-4. **如何管理電子郵件配額？**
-   - 監控您的 SMTP 使用情況並實施檢查以保持在限制範圍內，可能使用 webhook 進行警報。
-5. **Aspose.Email 可以處理電子郵件範本嗎？**
-   - 是的，在發送之前利用庫的功能加載並使用動態資料填充模板。
+
+**如何處理電子郵件中的大附件？**  
+使用 Aspose.Email 的附件管理功能來有效地編碼和附加文件。
+
+**我可以傳送 HTML 格式的電子郵件嗎？**  
+是的，設定 `MailMessage.isBodyHtml` 財產 `true` 並包含您的 HTML 內容。
+
+**如果我的 SMTP 伺服器需要 SSL/TLS 怎麼辦？**  
+配置 `SmtpClient` 和 `client。setSecurityOptions(SecurityOptions.SSLExplicit);`.
+
+**如何管理電子郵件配額？**  
+監控您的 SMTP 使用情況並實施檢查以保持在限制範圍內，可能使用 webhook 進行警報。
+
+**Aspose.Email 可以處理電子郵件範本嗎？**  
+是的，在發送之前利用庫的功能加載並使用動態資料填充模板。
 
 ## 資源
 - [Aspose.Email Java 文檔](https://reference.aspose.com/email/java/)
@@ -159,11 +159,3 @@ try {
 - [免費試用版](https://releases.aspose.com/email/java/)
 - [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

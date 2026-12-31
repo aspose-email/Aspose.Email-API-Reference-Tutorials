@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt kategoriserar e-postbilagor som inbäddade eller vanliga med hjälp av Aspose.Email .NET. Förbättra dina kunskaper inom e-posthantering med den här detaljerade guiden."
-"title": "Kategorisera e-postbilagor med Aspose.Email .NET&#5; Identifiera inbäddade och vanliga bilagor"
+"title": "Kategorisera e-postbilagor med Aspose.Email .NET: Identifiera inbäddade och vanliga bilagor"
 "url": "/sv/net/attachments-handling/categorize-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kategorisera e-postbilagor med Aspose.Email .NET: Identifiera inbäddade och vanliga bilagor
 
 ## Introduktion
@@ -133,11 +128,21 @@ Grattis! Du har nu lärt dig att identifiera och kategorisera e-postbilagor med 
 För ytterligare utforskning, överväg att fördjupa dig i andra funktioner som erbjuds av Aspose.Email eller utforska ytterligare integrationsmöjligheter med andra system för att fullt utnyttja dess möjligheter.
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan inline-bilagor och vanliga bilagor?**  Inbäddade bilagor är inbäddade i e-postmeddelandets brödtext (t.ex. bilder i HTML-e-postmeddelanden), medan vanliga bilagor är separata filer som bifogas e-postmeddelandet.
-2. **Hur hanterar jag stora volymer e-postmeddelanden effektivt med Aspose.Email?** Överväg att bearbeta e-postmeddelanden i omgångar och använda asynkrona operationer där det är möjligt.
-3. **Kan Aspose.Email fungera med andra e-postformat än MSG?** Ja, Aspose.Email stöder olika e-postformat inklusive EML, MBOX och fler.
-4. **Vad händer om jag stöter på ett fel när jag laddar meddelanden?** Se till att filsökvägarna är korrekta och att du har rätt behörighet för att komma åt filerna.
-5. **Hur kan jag optimera minnesanvändningen när jag arbetar med stora bilagor?** Kassera föremål på lämpligt sätt och använd strömningstekniker för hantering av stora mängder data.
+
+**Vad är skillnaden mellan inline-bilagor och vanliga bilagor?**  
+Inbäddade bilagor är inbäddade i e-postmeddelandets brödtext (t.ex. bilder i HTML-e-postmeddelanden), medan vanliga bilagor är separata filer som bifogas e-postmeddelandet.
+
+**Hur hanterar jag stora volymer e-postmeddelanden effektivt med Aspose.Email?**  
+Överväg att bearbeta e-postmeddelanden i omgångar och använda asynkrona operationer där det är möjligt.
+
+**Kan Aspose.Email fungera med andra e-postformat än MSG?**  
+Ja, Aspose.Email stöder olika e-postformat inklusive EML, MBOX och fler.
+
+**Vad händer om jag stöter på ett fel när jag laddar meddelanden?**  
+Se till att filsökvägarna är korrekta och att du har rätt behörighet för att komma åt filerna.
+
+**Hur kan jag optimera minnesanvändningen när jag arbetar med stora bilagor?**  
+Kassera föremål på lämpligt sätt och använd strömningstekniker för hantering av stora mängder data.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ För ytterligare utforskning, överväg att fördjupa dig i andra funktioner som
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

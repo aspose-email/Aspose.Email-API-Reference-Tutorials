@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare email con CC/CCN utilizzando Aspose.Email per .NET
 
 Nel mondo interconnesso di oggi, gestire in modo efficiente le comunicazioni via email è fondamentale. Che si tratti di coordinare un progetto o di distribuire newsletter, le email devono raggiungere più destinatari senza problemi. Grazie alla potenza di Aspose.Email per .NET, puoi semplificare questo processo inviando messaggi personalizzati con opzioni Cc e Ccn, garantendo che le tue email vengano inviate in modo sicuro e affidabile. Questo tutorial ti guiderà nella configurazione di un messaggio email e di un client SMTP utilizzando Aspose.Email per .NET.
@@ -179,11 +174,3 @@ R: Si consiglia di inviare le email in batch e di garantire una corretta gestion
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Ora tocca a te implementare questa soluzione ed esplorare le vaste potenzialità di Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเข้ารหัสและถอดรหัสอีเมลด้วย Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -228,11 +223,3 @@ if (dMsg != null && !dMsg.isEncrypted()) {
 ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีการเข้ารหัสและถอดรหัสข้อความอีเมลด้วย Aspose.Email สำหรับ Java คุณจะได้สำรวจกระบวนการตั้งค่า ขั้นตอนการใช้งานโดยละเอียด แอปพลิเคชันในทางปฏิบัติ และข้อควรพิจารณาด้านประสิทธิภาพ 
 
 เพื่อพัฒนาทักษะของคุณให้ดียิ่งขึ้น ลองผสานฟังก์ชันเหล่านี้เข้ากับแอปพลิเคชันในโลกแห่งความเป็นจริง หรือลองใช้คุณลักษณะเพิ่มเติมที่ Aspose.Email สำหรับ Java จัดทำไว้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

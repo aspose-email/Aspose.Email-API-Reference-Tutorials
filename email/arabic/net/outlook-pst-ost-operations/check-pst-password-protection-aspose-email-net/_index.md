@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التحقق من حماية كلمة مرور PST باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -125,16 +120,21 @@ private static bool IsPasswordProtected(PersonalStorage pst)
 لتعزيز مهاراتك بشكل أكبر، استكشف المزيد من الميزات التي يقدمها Aspose.Email وقم بدمجها في مشاريعك.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو ملف PST؟**
-   - يخزن ملف جدول التخزين الشخصي (PST) جميع العناصر داخل Microsoft Outlook، بما في ذلك رسائل البريد الإلكتروني وجهات الاتصال وأحداث التقويم.
-2. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - استخدم .NET CLI أو Package Manager لإضافة حزمة Aspose.Email إلى مشروعك.
-3. **هل يمكنني استخدام هذه الميزة في تطبيق تجاري؟**
-   - نعم، يمكنك الاستفادة من ميزات Aspose.Email في التطبيقات التجارية مع الترخيص المناسب.
-4. **ماذا يجب أن أفعل إذا لم يتم فتح ملف PST الخاص بي؟**
-   - تأكد من صحة مسار الملف وتحقق من وجود أي مشكلات تتعلق بأذونات القراءة على نظامك.
-5. **أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟**
-   - قم بزيارة منتدى Aspose للحصول على دعم المجتمع أو اتصل بخدمة العملاء للحصول على المساعدة.
+
+**ما هو ملف PST؟**  
+يخزن ملف جدول التخزين الشخصي (PST) جميع العناصر داخل Microsoft Outlook، بما في ذلك رسائل البريد الإلكتروني وجهات الاتصال وأحداث التقويم.
+
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم .NET CLI أو Package Manager لإضافة حزمة Aspose.Email إلى مشروعك.
+
+**هل يمكنني استخدام هذه الميزة في تطبيق تجاري؟**  
+نعم، يمكنك الاستفادة من ميزات Aspose.Email في التطبيقات التجارية مع الترخيص المناسب.
+
+**ماذا يجب أن أفعل إذا لم يتم فتح ملف PST الخاص بي؟**  
+تأكد من صحة مسار الملف وتحقق من وجود أي مشكلات تتعلق بأذونات القراءة على نظامك.
+
+**أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟**  
+قم بزيارة منتدى Aspose للحصول على دعم المجتمع أو اتصل بخدمة العملاء للحصول على المساعدة.
 
 ## موارد
 - **التوثيق:** [توثيق Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ private static bool IsPasswordProtected(PersonalStorage pst)
 - **يدعم:** [منتدى Aspose - دعم البريد الإلكتروني](https://forum.aspose.com/c/email/10)
 
 يُمكّنك هذا الدليل الشامل من إدارة ملفات PST وتأمينها بكفاءة باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

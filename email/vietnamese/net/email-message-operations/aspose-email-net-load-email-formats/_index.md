@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải tệp EML, HTML, MHTML và MSG bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -161,17 +156,20 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ EML, HTML, MHTML, MSG và nhiều định dạng khác.
-   
-2. **Làm thế nào tôi có thể nhận được giấy phép dùng thử miễn phí?**
-   - Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
-3. **Tôi có thể sử dụng Aspose.Email trong các ứng dụng thương mại không?**
-   - Có, sau khi mua giấy phép, bạn có thể sử dụng cho mục đích thương mại.
-4. **Một số vấn đề thường gặp khi tải email là gì?**
-   - Đường dẫn tệp không chính xác hoặc thiếu phụ thuộc thường gây ra sự cố.
-5. **Làm thế nào để tích hợp Aspose.Email với các hệ thống khác?**
-   - Sử dụng API mở rộng để kết nối và trao đổi dữ liệu giữa các nền tảng khác nhau.
+**Aspose.Email hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ EML, HTML, MHTML, MSG và nhiều định dạng khác.
+
+**Làm thế nào tôi có thể nhận được giấy phép dùng thử miễn phí?**  
+Thăm nom [Trang web của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
+**Tôi có thể sử dụng Aspose.Email trong các ứng dụng thương mại không?**  
+Có, sau khi mua giấy phép, bạn có thể sử dụng cho mục đích thương mại.
+
+**Một số vấn đề thường gặp khi tải email là gì?**  
+Đường dẫn tệp không chính xác hoặc thiếu phụ thuộc thường gây ra sự cố.
+
+**Làm thế nào để tích hợp Aspose.Email với các hệ thống khác?**  
+Sử dụng API mở rộng để kết nối và trao đổi dữ liệu giữa các nền tảng khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 - [Thông tin dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

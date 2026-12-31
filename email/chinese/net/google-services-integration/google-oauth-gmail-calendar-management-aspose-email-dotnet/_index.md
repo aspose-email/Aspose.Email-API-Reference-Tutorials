@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Google OAuth 身份验证并使用 Aspose.Email for .NET 管理 Gmail 日历
 
 ## 介绍
@@ -156,16 +151,21 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 接下来做什么？探索更多功能 [Aspose 文档](https://reference.aspose.com/email/net/) 或者考虑集成更高级的功能，如日历共享或事件通知。
 
 ## 常见问题解答部分
-1. **如何处理 OAuth 令牌过期？**
-   - 使用刷新令牌即可获取新的访问令牌，无需用户干预。
-2. **我可以一次更新多个约会吗？**
-   - 是的，您可以循环遍历预约 ID 并相应地应用更新，但请注意 API 速率限制。
-3. **如果我的应用程序需要处理不同的日历服务怎么办？**
-   - Aspose.Email 支持各种电子邮件客户端；有关具体实现，请参阅文档。
-4. **使用 OAuth 与 Aspose.Email 有多安全？**
-   - Google OAuth 提供了强大的安全性，而 Aspose 则确保其库方法中的安全数据处理。
-5. **集成 Gmail API 时有哪些常见问题？**
-   - 常见的陷阱包括范围定义不正确或缺少权限；确保您的 API 设置符合操作所需的范围。
+
+**如何处理 OAuth 令牌过期？**  
+使用刷新令牌即可获取新的访问令牌，无需用户干预。
+
+**我可以一次更新多个约会吗？**  
+是的，您可以循环遍历预约 ID 并相应地应用更新，但请注意 API 速率限制。
+
+**如果我的应用程序需要处理不同的日历服务怎么办？**  
+Aspose.Email 支持各种电子邮件客户端；有关具体实现，请参阅文档。
+
+**使用 OAuth 与 Aspose.Email 有多安全？**  
+Google OAuth 提供了强大的安全性，而 Aspose 则确保其库方法中的安全数据处理。
+
+**集成 Gmail API 时有哪些常见问题？**  
+常见的陷阱包括范围定义不正确或缺少权限；确保您的 API 设置符合操作所需的范围。
 
 ## 资源
 - **文档**： [Aspose 电子邮件文档](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 掌握这些知识后，您现在就可以在项目中充分发挥 Aspose.Email for .NET 的潜力了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

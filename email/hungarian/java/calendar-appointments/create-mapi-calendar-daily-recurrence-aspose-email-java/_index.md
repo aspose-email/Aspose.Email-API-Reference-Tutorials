@@ -47,10 +47,6 @@ url: /hu/java/calendar-appointments/create-mapi-calendar-daily-recurrence-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outlook naptár Java létrehozása napi ismétléssel és kivételekkel
 
 Az ismétlődő események hatékony kezelése kihívást jelenthet, különösen akkor, amikor egy **outlook calendar java**-ra van szükség, amely támogatja a napi ismétlési mintákat és alkalmankénti kivételeket. Ebben az útmutatóban megtanulja, hogyan hozhat létre Outlook calendar Java objektumokat, konfigurálja a napi ismétlést, hozzáadja a kivétel példányokat, és végül **save calendar to PST**-t használva az Aspose.Email for Java könyvtárat. A végére egy újrahasználható kódrészletet kap, amelyet bármely Java‑alapú ütemező szolgáltatásba beilleszthet.
@@ -268,11 +264,3 @@ A: Természetesen – a bemutatott lépések bármely Aspose.Email Java tutorial
 - [Outlook naptár PST exportálása Aspose.Email‑vel – Java](/email/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/)
 - [Hogyan hozzunk létre naptárelem Java‑ban az Aspose.Email használatával](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Naptármegosztási meghívó létrehozása Aspose.Email for Java‑val](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

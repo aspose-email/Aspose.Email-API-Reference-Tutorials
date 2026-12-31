@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels d'analyse et d'analyse des e-mails pour Aspose.Email Java
 
 Nos tutoriels d'analyse d'e-mails vous expliquent comment extraire des informations précieuses de vos e-mails grâce à Aspose.Email en Java. Ces guides pas à pas expliquent comment analyser les en-têtes, extraire les informations des destinataires, analyser le contenu des messages, traiter les notifications de rebond et implémenter des fonctions avancées d'intelligence d'e-mails par programmation. Chaque tutoriel inclut des exemples pratiques de code Java pour des scénarios d'analyse d'e-mails courants, vous aidant à créer des applications capables d'extraire, de traiter et d'exploiter efficacement les données d'e-mails.
@@ -69,11 +64,3 @@ Apprenez à lire et gérer efficacement les messages NSF avec Aspose.Email pour 
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

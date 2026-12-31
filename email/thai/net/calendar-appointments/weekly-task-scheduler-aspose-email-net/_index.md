@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการสร้างตัวกำหนดตารางงานประจำสัปดาห์ที่มีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่างานที่เกิดซ้ำ การกำหนดค่าการเกิดซ้ำหลายวัน และการคำนวณการเกิดซ้ำอย่างมีประสิทธิภาพ"
-"title": "โปรแกรมจัดกำหนดการงานรายสัปดาห์พร้อม Aspose.Email .NET&#58; การควบคุมปฏิทินและการนัดหมาย"
+"title": "โปรแกรมจัดกำหนดการงานรายสัปดาห์พร้อม Aspose.Email .NET: การควบคุมปฏิทินและการนัดหมาย"
 "url": "/th/net/calendar-appointments/weekly-task-scheduler-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เครื่องมือจัดกำหนดการงานรายสัปดาห์พร้อม Aspose.Email .NET: จัดการปฏิทินและการนัดหมายอย่างเชี่ยวชาญ
 
 ## การแนะนำ
@@ -144,11 +139,3 @@ A: แม้ว่า Aspose.Email จะไม่กำหนดข้อจำ
 - **สนับสนุน:** เข้าร่วมการสนทนาหรือขอความช่วยเหลือใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/email/10).
 
 การใช้ Aspose.Email สำหรับ .NET ช่วยให้คุณสร้างแอปพลิเคชันการจัดตารางงานที่มีประสิทธิภาพซึ่งช่วยเพิ่มประสิทธิภาพการทำงานและเพิ่มประสิทธิภาพการจัดการงาน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

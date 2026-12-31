@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása: SSL tanúsítvány-érvényesítés implementálása és üzenetek rekurzív letöltése az Exchange Serverről
 
 ## Bevezetés
@@ -209,11 +204,3 @@ Az Aspose.Email használatakor a teljesítmény optimalizálásához vegye figye
 
 ## Következtetés
 Az SSL-tanúsítványérvényesítési kezelés és az Exchange Serverről érkező üzenetek rekurzív letöltésének megvalósításával biztonságos kapcsolatokat és hatékony e-mail-kezelést biztosíthat .NET-alkalmazásaiban. Ezek a technikák egyszerűsítik a műveleteket és fokozzák az adatbiztonságot a Microsoft Exchange szervereket használó szervezetek számára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

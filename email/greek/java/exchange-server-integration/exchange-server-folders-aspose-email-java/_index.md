@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να διαχειρίζεστε φακέλους σε έναν διακομιστή Exchange χρησιμοποιώντας το Aspose.Email για Java. Συνδεθείτε μέσω EWS, δημιουργήστε μια λίστα με υποφακέλους και χειριστείτε αποτελεσματικά τους τύπους φακέλων."
-"title": "Διαχείριση φακέλων Exchange Server χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Διαχείριση φακέλων Exchange Server χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση φακέλων Exchange Server με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ for (ExchangeFolderInfo folderInfo : folderInfoCol) {
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose Email Δωρεάν](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose - Ενότητα Ηλεκτρονικού Ταχυδρομείου](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

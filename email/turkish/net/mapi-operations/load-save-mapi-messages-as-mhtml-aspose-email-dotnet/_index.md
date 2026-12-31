@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MAPI Mesajlarını MHTML Olarak Yükleme ve Kaydetme
 
 ## giriiş
@@ -164,19 +159,15 @@ Bu eğitimde, MAPI mesajlarını dosyalardan nasıl yükleyeceğinizi ve bunlar�
 - Aspose.Email for .NET tarafından sağlanan ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email'i ücretsiz kullanabilir miyim?**
-   - Evet, tüm yetenekleri sınırlama olmaksızın test etmek için 30 günlük ücretsiz deneme lisansıyla başlayabilirsiniz.
-2. **Aspose.Email MAPI ve MHTML dışında hangi formatları destekliyor?**
-   - EML, MSG, PST ve daha fazlası dahil olmak üzere çeşitli e-posta formatlarını destekler.
-3. **Aspose.Email'de büyük dosyaları nasıl işlerim?**
-   - Büyük dosyaları okurken/yazarken akış gibi hafızayı verimli kullanan teknikleri kullanın.
-4. **Bu özelliği bir web uygulamasına entegre edebilir miyim?**
-   - Kesinlikle! Bu işlevsellik, e-posta yönetimi özellikleri gerektiren web uygulamaları için idealdir.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email'i ücretsiz kullanabilir miyim?**  
+Evet, tüm yetenekleri sınırlama olmaksızın test etmek için 30 günlük ücretsiz deneme lisansıyla başlayabilirsiniz.
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email MAPI ve MHTML dışında hangi formatları destekliyor?**  
+EML, MSG, PST ve daha fazlası dahil olmak üzere çeşitli e-posta formatlarını destekler.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Aspose.Email'de büyük dosyaları nasıl işlerim?**  
+Büyük dosyaları okurken/yazarken akış gibi hafızayı verimli kullanan teknikleri kullanın.
 
-{{< blocks/products/products-backtop-button >}}
+**Bu özelliği bir web uygulamasına entegre edebilir miyim?**  
+Kesinlikle! Bu işlevsellik, e-posta yönetimi özellikleri gerektiren web uygulamaları için idealdir.

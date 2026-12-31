@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Útmutató a levelezés csatlakoztatásához és lekéréséhez az Aspose.Email .NET-ben az Exchange Server integrációjához
 
 vállalati e-mailek hatékony kezelése kulcsfontosságú a vállalkozások számára. Az Aspose.Email .NET használatával az Exchange szerverhez csatlakozva és a levelezési tippeket lekérve jelentősen javíthatja e-mail rendszere hatékonyságát. Ez az oktatóanyag végigvezeti Önt a folyamaton, és javítja az e-mail értesítések kezelését.
@@ -191,11 +186,3 @@ Az Exchange Serverhez való csatlakozás és a levelezési tippek lekérése az 
 4. **Hogyan frissíthetem az Aspose.Email for .NET csomagomat?**
    - kódtár legújabb verziójának lekéréséhez használja a NuGet Package Managert vagy a CLI parancsokat.
 5. Van mód arra, hogy a levelezés tippjeit n-ben használjuk?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

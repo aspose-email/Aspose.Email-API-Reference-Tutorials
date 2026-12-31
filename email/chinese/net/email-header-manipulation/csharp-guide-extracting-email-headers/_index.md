@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 指南 - 提取电子邮件标题
-
 
 您是否想过如何使用 C# 提取电子邮件标头？电子邮件标头包含有关发件人、收件人、主题以及其他各种详细信息的宝贵信息。在本指南中，我们将逐步指导您使用强大的 Aspose.Email for .NET 库提取电子邮件标头。该库提供了一套全面的功能，可用于在 .NET 应用程序中处理电子邮件。
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### 在哪里可以访问 Aspose.Email 文档并下载库？
 
 您可以在以下位置找到文档 [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)。要下载该库，请访问 [https://releases.aspose.com/email/net/](https://releases。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

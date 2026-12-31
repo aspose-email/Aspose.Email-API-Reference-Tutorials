@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie die Outlook-MSG-Erstellung mit Aspose.Email für Java
 ## Umfassender Leitfaden zum Erstellen und Verwalten von Outlook-Nachrichtendateien mit Aspose.Email für Java
 ### Einführung
@@ -142,26 +137,24 @@ In diesem Tutorial haben wir untersucht, wie Sie Outlook-MSG-Dateien mit Aspose.
 - Entdecken Sie weitere Funktionen von Aspose.Email für weitere Automatisierung.
 Bereit zum Handeln? Beginnen Sie noch heute mit der Umsetzung des Gelernten!
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Email für Java mit Maven?**
-   - Fügen Sie den oben angegebenen Abhängigkeitsausschnitt in Ihre `pom.xml`.
-2. **Was ist Textkomprimierung in MSG-Dateien und warum wird sie verwendet?**
-   - Durch die Textkomprimierung wird die Dateigröße durch Komprimieren von RTF-Inhalten verringert, wodurch die Speicherung effizienter wird.
-3. **Kann ich jede Outlook-Nachricht in das MIME-Format konvertieren?**
-   - Ja, Aspose.Email unterstützt die Konvertierung von Outlook-Nachrichten in MIME für eine breitere Kompatibilität.
-4. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   - Verwenden Sie eine temporäre Lizenz, um Unterbrechungen in Ihrem Entwicklungsprozess zu vermeiden.
-5. **Wo finde ich ausführlichere Dokumentation?**
-   - Besuchen [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/) für umfassende Anleitungen und API-Referenzen.
+
+**Wie installiere ich Aspose.Email für Java mit Maven?**  
+Fügen Sie den oben angegebenen Abhängigkeitsausschnitt in Ihre `pom.xml`.
+
+**Was ist Textkomprimierung in MSG-Dateien und warum wird sie verwendet?**  
+Durch die Textkomprimierung wird die Dateigröße durch Komprimieren von RTF-Inhalten verringert, wodurch die Speicherung effizienter wird.
+
+**Kann ich jede Outlook-Nachricht in das MIME-Format konvertieren?**  
+Ja, Aspose.Email unterstützt die Konvertierung von Outlook-Nachrichten in MIME für eine breitere Kompatibilität.
+
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Verwenden Sie eine temporäre Lizenz, um Unterbrechungen in Ihrem Entwicklungsprozess zu vermeiden.
+
+**Wo finde ich ausführlichere Dokumentation?**  
+Besuchen [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/java/) für umfassende Anleitungen und API-Referenzen.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose Email Java-Referenz](https://reference.aspose.com/email/java/)
 - **Aspose.Email herunterladen:** [Aspose-Veröffentlichungen](https://releases.aspose.com/email/java/)
 - **Kauflizenz:** [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Starten Sie Ihre kostenlose Testversion](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

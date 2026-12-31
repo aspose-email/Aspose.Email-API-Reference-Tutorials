@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 PST 파일을 로드하는 방법: 포괄적인 개발자 가이드
 
 ## 소개
@@ -125,31 +120,23 @@ PST 파일을 로딩하는 것이 유익한 몇 가지 시나리오는 다음과
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇이고, 왜 사용해야 합니까?**
-   - PST 파일 로딩 등의 이메일 처리 작업을 간소화하여 개발자가 고급 이메일 기능을 애플리케이션에 통합할 수 있도록 지원합니다.
+**Aspose.Email for .NET이란 무엇이고, 왜 사용해야 합니까?**  
+PST 파일 로딩 등의 이메일 처리 작업을 간소화하여 개발자가 고급 이메일 기능을 애플리케이션에 통합할 수 있도록 지원합니다.
 
-2. **내 프로젝트에 Aspose.Email을 어떻게 설치하나요?**
-   - NuGet 패키지 관리자를 사용하거나 다음을 실행하여 Aspose.Email 패키지를 추가합니다. `dotnet add package Aspose.Email` .NET CLI를 통해.
+**내 프로젝트에 Aspose.Email을 어떻게 설치하나요?**  
+NuGet 패키지 관리자를 사용하거나 다음을 실행하여 Aspose.Email 패키지를 추가합니다. `dotnet add package Aspose.Email` .NET CLI를 통해.
 
-3. **Aspose.Email에서 암호화된 PST 파일을 로드할 수 있나요?**
-   - 네, 필요한 자격 증명을 제공하면 Aspose.Email에서 암호화된 PST 파일 로딩을 지원합니다.
+**Aspose.Email에서 암호화된 PST 파일을 로드할 수 있나요?**  
+네, 필요한 자격 증명을 제공하면 Aspose.Email에서 암호화된 PST 파일 로딩을 지원합니다.
 
-4. **PST 파일을 로딩할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 파일 경로나 종속성 누락 등이 있습니다. 설정이 이 가이드의 전제 조건을 충족하는지 확인하세요.
+**PST 파일을 로딩할 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 파일 경로나 종속성 누락 등이 있습니다. 설정이 이 가이드의 전제 조건을 충족하는지 확인하세요.
 
-5. **Aspose.Email의 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 공식 문서](https://reference.aspose.com/email/net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
+**Aspose.Email의 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 공식 문서](https://reference.aspose.com/email/net/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드를 탐색하세요 [Aspose 문서](https://reference.aspose.com/email/net/).
 - **다운로드**: Aspose.Email의 최신 버전을 받으세요. [Aspose 릴리스](https://releases.aspose.com/email/net/).
 - **구매 및 라이센스**: 라이센스 또는 평가판을 취득합니다. [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 문의사항은 다음 사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

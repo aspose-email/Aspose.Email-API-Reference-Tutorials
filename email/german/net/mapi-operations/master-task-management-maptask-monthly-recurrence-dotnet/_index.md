@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lernen Sie, Aufgaben effizient mit Aspose.Email für .NET zu verwalten. Dieses Tutorial behandelt das Erstellen von MapiTasks, das Anpassen von Daten über Zeitzonen hinweg und das Konfigurieren endloser monatlicher Wiederholungen."
-"title": "Meistern Sie die Aufgabenverwaltung in .NET&#58; Erstellen Sie MapiTask mit monatlicher Wiederholung mithilfe von Aspose.Email"
+"title": "Meistern Sie die Aufgabenverwaltung in .NET: Erstellen Sie MapiTask mit monatlicher Wiederholung mithilfe von Aspose.Email"
 "url": "/de/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie das Aufgabenmanagement in .NET: Erstellen Sie MapiTask mit monatlicher Wiederholung mithilfe von Aspose.Email
 
 ## Einführung
@@ -167,16 +162,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Email für .NET nutzen, um 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine Bibliothek, die E-Mail-bezogene Funktionen bereitstellt, darunter die Erstellung und Planung von Aufgaben in .NET-Anwendungen.
-2. **Wie gehe ich beim Erstellen von Aufgaben mit Zeitzonenunterschieden um?**
-   - Verwenden `TimeZone.CurrentTimeZone.GetUtcOffset` um Daten basierend auf den lokalen Systemeinstellungen anzupassen.
-3. **Kann ich mit Aspose.Email verschiedene Wiederholungsmuster festlegen?**
-   - Ja, neben monatlichen Wiederholungen können Sie auch tägliche oder jährliche Muster konfigurieren.
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Email?**
-   - Beginnen Sie mit einer kostenlosen Testversion, fordern Sie eine temporäre Lizenz an oder erwerben Sie ein Abonnement für die langfristige Nutzung.
-5. **Wie behebe ich häufige Probleme bei der Aufgabenerstellung?**
-   - Überprüfen Sie die Zeitzoneneinstellungen und Wiederholungsparameter, um sicherzustellen, dass sich die Aufgaben wie erwartet verhalten.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine Bibliothek, die E-Mail-bezogene Funktionen bereitstellt, darunter die Erstellung und Planung von Aufgaben in .NET-Anwendungen.
+
+**Wie gehe ich beim Erstellen von Aufgaben mit Zeitzonenunterschieden um?**  
+Verwenden `TimeZone.CurrentTimeZone.GetUtcOffset` um Daten basierend auf den lokalen Systemeinstellungen anzupassen.
+
+**Kann ich mit Aspose.Email verschiedene Wiederholungsmuster festlegen?**  
+Ja, neben monatlichen Wiederholungen können Sie auch tägliche oder jährliche Muster konfigurieren.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Email?**  
+Beginnen Sie mit einer kostenlosen Testversion, fordern Sie eine temporäre Lizenz an oder erwerben Sie ein Abonnement für die langfristige Nutzung.
+
+**Wie behebe ich häufige Probleme bei der Aufgabenerstellung?**  
+Überprüfen Sie die Zeitzoneneinstellungen und Wiederholungsparameter, um sicherzustellen, dass sich die Aufgaben wie erwartet verhalten.
 
 ## Ressourcen
 
@@ -187,11 +186,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Email für .NET nutzen, um 
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Durch die Integration von Aspose.Email für .NET in Ihr Projekt können Sie Aufgabenverwaltungsprozesse effizient optimieren. Testen Sie die Implementierung dieser Funktionen noch heute und überzeugen Sie sich selbst von den Vorteilen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

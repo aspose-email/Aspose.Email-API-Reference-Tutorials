@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Détection d'une pièce jointe ou d'un message intégré - Guide C#
-
 
 ## Introduction à la détection des pièces jointes ou des messages intégrés – Guide C#
 
@@ -114,11 +107,3 @@ Vous devez mettre en œuvre des mécanismes de gestion des erreurs appropriés �
 ### Puis-je personnaliser le traitement des pièces jointes et des messages intégrés ?
 
 Vous pouvez parfaitement personnaliser le traitement des pièces jointes et des messages intégrés pour répondre aux besoins spécifiques de votre application. Aspose.Email propose des API flexibles à cet effet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

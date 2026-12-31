@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wysyłać wiadomości e-mail z powiadomieniami o dostarczeniu za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -192,11 +187,3 @@ A5: Biblioteka nie nakłada żadnych ograniczeń, należy jednak pamiętać o li
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten samouczek okazał się dla Ciebie przydatny. Miłego kodowania i nie wahaj się odkrywać dalszych funkcjonalności oferowanych przez Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

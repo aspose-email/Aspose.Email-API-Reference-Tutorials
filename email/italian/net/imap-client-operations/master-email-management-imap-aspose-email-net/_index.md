@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Impara a connetterti a un server IMAP e a filtrare le email con ricerche che distinguono maiuscole e minuscole utilizzando Aspose.Email per .NET. Migliora le tue competenze di gestione delle email con questa guida passo passo."
-"title": "Gestione della posta elettronica avanzata&#58; collega e filtra le email IMAP utilizzando Aspose.Email per .NET"
+"title": "Gestione della posta elettronica avanzata: collega e filtra le email IMAP utilizzando Aspose.Email per .NET"
 "url": "/it/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione della posta elettronica con Aspose.Email .NET: connessione e filtraggio delle e-mail IMAP
 
 ## Introduzione
@@ -113,11 +108,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как автоматизировать вложения электронной почты с помощью Aspose.Email для .NET. Это руководство охватывает настройку, добавление нескольких вложений и эффективное сохранение писем."
-"title": "Автоматизация вложений электронной почты с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Автоматизация вложений электронной почты с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте вложения электронной почты с помощью Aspose.Email для .NET
 ## Как добавить несколько вложений в электронное письмо с помощью Aspose.Email для .NET
 ### Введение
@@ -147,11 +142,3 @@ A: Практический предел зависит от вашей сред
 - **Бесплатная пробная версия**: [Загрузить бесплатную версию](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 的电子邮件消息操作教程
 
 我们的电子邮件操作教程提供了全面的指导，帮助您使用 Java 以编程方式处理电子邮件文件。按照这些分步指南，学习如何创建新的电子邮件、打开来自不同来源的现有文件、保存为不同的格式以及在常用的电子邮件格式之间进行转换。这些实用教程包含完整的代码示例，涵盖邮件转换、电子邮件属性管理和优化技巧，帮助您使用 Java 构建强大的电子邮件处理应用程序。
@@ -126,11 +121,3 @@
 - [Aspose.Email论坛](https://forum.aspose.com/c/email)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

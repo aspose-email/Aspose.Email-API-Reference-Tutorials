@@ -13,16 +13,6 @@ url: /fr/java/attachments-handling/aspose-email-java-parse-save-attachments/
 weight: 1
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Analyser les pièces jointes d'e‑mail Java avec Aspose.Email
 
 À l'ère numérique actuelle, **analyser les pièces jointes d'e‑mail Java** de manière efficace est essentiel pour les développeurs qui créent des flux de travail automatisés, des solutions d'archivage ou des outils de support client. Avec Aspose.Email pour Java, vous pouvez rapidement charger, inspecter et stocker chaque pièce jointe tout en conservant un code propre et maintenable. Ce tutoriel vous guide à travers le processus complet – de la configuration de la bibliothèque à la gestion des messages incorporés – afin que vous puissiez également **automatiser la sauvegarde des pièces jointes d'e‑mail** dans vos applications.
@@ -204,11 +194,3 @@ R : Après avoir extrait les octets de la pièce jointe, utilisez JDBC ou un O
 **Dernière mise à jour :** 2026-02-11  
 **Testé avec :** Aspose.Email pour Java 25.4 (classificateur jdk16)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

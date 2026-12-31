@@ -1,5 +1,5 @@
 ---
-title: "Master Email Automation with Aspose.Email for Java&#58; A Comprehensive SMTP Client Guide"
+title: "Master Email Automation with Aspose.Email for Java: A Comprehensive SMTP Client Guide"
 description: "Learn how to master email automation using Aspose.Email for Java. This comprehensive guide covers setting up, creating emails, configuring SMTP settings, and sending emails efficiently."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Email Automation with Aspose.Email for Java: A Comprehensive Send Email Tutorial
 
 ## Introduction
@@ -192,11 +187,3 @@ Adhering to best practices ensures your application remains responsive and effic
 
 ## Conclusion
 You've now mastered the basics of sending emails using Aspose.Email for Java. With this knowledge, you can automate various tasks that involve email communication in your applications. Experiment further by exploring advanced features like attachments or integrating with other services.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

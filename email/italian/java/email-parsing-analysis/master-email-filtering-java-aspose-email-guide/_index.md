@@ -59,11 +59,6 @@ url: /it/java/email-parsing-analysis/master-email-filtering-java-aspose-email-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come filtrare le email in Java con Aspere.Email – Guida per sviluppatori
 
 ## Introduzione
@@ -348,21 +343,12 @@ A: Una licenza temporanea rimuove il watermark di valutazione e i limiti; una li
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-23  
+**Testato con:** Aspose.Email for Java 24.9  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Recupera email dal server IMAP usando Aspose.Email per Java: Guida passo passo](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
 - [Padroneggia l'inizializzazione del client IMAP in Java con Aspose.Email: Guida completa](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
 - [Come eseguire il backup delle email IMAP con Aspose.Email per Java: Guida passo passo](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

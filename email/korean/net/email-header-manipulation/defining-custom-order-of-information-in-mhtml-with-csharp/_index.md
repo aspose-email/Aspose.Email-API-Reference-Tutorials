@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 MHTML에서 정보의 사용자 정의 순서 정의
-
 
 이메일 관리 분야에서 MHTML 이메일의 정보 순서를 사용자 정의하는 기능은 매우 유용합니다. Aspose.Email for .NET은 이를 위한 강력한 솔루션을 제공합니다. 이 글에서는 이 과정을 단계별로 안내해 드리겠습니다.
 
@@ -88,12 +81,3 @@ eml.Save(dataDir + "CustomOrderOfInformationInMHTML_3.mhtml", opt);
 ### 5. Aspose.Email for .NET에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 
 - 광범위한 문서, 코드 예제 및 지원에 액세스할 수 있습니다. [.NET API 문서용 Aspose.Email](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

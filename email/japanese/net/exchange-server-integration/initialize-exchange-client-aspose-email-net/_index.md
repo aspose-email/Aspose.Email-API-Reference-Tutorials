@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で ExchangeClient を初期化する方法: 完全ガイド
 
 ## 導入
@@ -156,20 +151,20 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## FAQセクション
 
-1. **Aspose.Email .NET を使用するための前提条件は何ですか?**
-   - 互換性のある .NET 環境と Exchange サーバーへのアクセス資格情報が必要です。
+**Aspose.Email .NET を使用するための前提条件は何ですか?**  
+互換性のある .NET 環境と Exchange サーバーへのアクセス資格情報が必要です。
 
-2. **ExchangeClient の認証の問題をどのように処理すればよいですか?**
-   - 正しい資格情報を入力したことを確認し、アクセスを妨げるネットワーク制限がないか確認してください。
+**ExchangeClient の認証の問題をどのように処理すればよいですか?**  
+正しい資格情報を入力したことを確認し、アクセスを妨げるネットワーク制限がないか確認してください。
 
-3. **Aspose.Email は異なるバージョンの Exchange サーバーからの電子メールを管理できますか?**
-   - はい、Aspose.Email は幅広いバージョンの Microsoft Exchange サーバーをサポートしています。
+**Aspose.Email は異なるバージョンの Exchange サーバーからの電子メールを管理できますか?**  
+はい、Aspose.Email は幅広いバージョンの Microsoft Exchange サーバーをサポートしています。
 
-4. **ID以外の基準でメッセージをフィルタリングすることは可能ですか?**
-   - このチュートリアルではメッセージ ID に焦点を当てていますが、Aspose.Email では日付や送信者などでフィルタリングするための追加のメソッドも提供しています。
+**ID以外の基準でメッセージをフィルタリングすることは可能ですか?**  
+このチュートリアルではメッセージ ID に焦点を当てていますが、Aspose.Email では日付や送信者などでフィルタリングするための追加のメソッドも提供しています。
 
-5. **ListMessagesById メソッドが結果を返さない場合はどうすればよいでしょうか?**
-   - メッセージ ID が正しいことを確認し、受信トレイ URI の有効性をチェックします。
+**ListMessagesById メソッドが結果を返さない場合はどうすればよいでしょうか?**  
+メッセージ ID が正しいことを確認し、受信トレイ URI の有効性をチェックします。
 
 ## リソース
 
@@ -178,11 +173,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **購入**フル機能アクセスのライセンスを購入することを検討してください [購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**機能をテストする [無料トライアル](https://releases.aspose.com/email/net/) または一時ライセンスを取得します。
 - **サポート**ヘルプが必要ですか？ [Asposeフォーラム](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

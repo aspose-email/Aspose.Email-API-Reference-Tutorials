@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a extraer y guardar archivos adjuntos de Outlook MSG de forma eficiente con Aspose.Email para .NET en C#. Siga esta guía paso a paso para una integración fluida."
-"title": "Cómo extraer archivos adjuntos de archivos MSG de Outlook con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo extraer archivos adjuntos de archivos MSG de Outlook con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/attachments-handling/extract-attachments-outlook-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos adjuntos de archivos MSG de Outlook con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -146,11 +141,3 @@ A: Echa un vistazo a la [Documentación de Aspose](https://reference.aspose.com/
 - **Foro de soporte**: [Comunidad de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Da el siguiente paso e implementa lo que has aprendido hoy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

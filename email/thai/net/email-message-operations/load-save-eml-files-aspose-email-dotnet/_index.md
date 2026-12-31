@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การโหลดและบันทึกไฟล์ EML อย่างมืออาชีพด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -32,7 +27,6 @@
 ### ไลบรารี เวอร์ชัน และการอ้างอิงที่จำเป็น
 - **Aspose.Email สำหรับ .NET**: จำเป็นสำหรับการจัดการการดำเนินการอีเมล ตรวจสอบให้แน่ใจว่าเข้ากันได้กับการตั้งค่าโครงการของคุณ
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - สภาพแวดล้อมการพัฒนาที่ตั้งค่าด้วย .NET (ควรเป็น .NET Core หรือ .NET Framework)
 - ความรู้พื้นฐานเกี่ยวกับ C# และความคุ้นเคยกับการดำเนินการ I/O ของไฟล์
@@ -129,11 +123,4 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 ```csharp
 // บันทึก MailMessage ที่โหลดกลับเป็นไฟล์ EML ในรูปแบบเริ่มต้น
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

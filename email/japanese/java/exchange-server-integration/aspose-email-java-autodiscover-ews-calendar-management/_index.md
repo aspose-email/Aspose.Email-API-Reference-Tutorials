@@ -66,11 +66,6 @@ url: /ja/java/exchange-server-integration/aspose-email-java-autodiscover-ews-cal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # マスター Email Automation: Aspose.Email Java と EWS を使用した Exchange Server 統合
 
 ## クイック回答
@@ -248,17 +243,8 @@ A: 公式購入ページをご覧ください – [Aspose Purchase](https://purc
 **テスト環境:** Aspose.Email for Java 23.12（執筆時点での最新）  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java で Aspose.Email を使用して Exchange Server に接続する方法: ステップバイステップガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java を使用して EWSClient インスタンスを作成する方法: Exchange Server 統合ガイド](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java で Exchange カレンダーを接続するガイド | Exchange Server 統合](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

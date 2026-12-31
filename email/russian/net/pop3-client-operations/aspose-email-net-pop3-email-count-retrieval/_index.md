@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно получать счетчики электронной почты с помощью Aspose.Email для .NET и протокола POP3. Автоматизируйте рабочие процессы и оптимизируйте управление электронной почтой."
-"title": "Получение количества электронных писем с помощью Aspose.Email .NET с использованием POP3&#58; Подробное руководство"
+"title": "Получение количества электронных писем с помощью Aspose.Email .NET с использованием POP3: Подробное руководство"
 "url": "/ru/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Получение количества электронных писем с помощью Aspose.Email .NET с использованием POP3: подробное руководство
 
 ## Введение
@@ -77,11 +72,4 @@ using Aspose.Email.Clients.Pop3;
 Создать экземпляр `Pop3Client` с данными вашего POP3-сервера:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

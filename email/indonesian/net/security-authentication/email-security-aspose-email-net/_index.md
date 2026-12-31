@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Keamanan Email: Enkripsi & Dekripsi Email dengan Aspose.Email .NET
 
 ## Menguasai Keamanan Email: Panduan Lengkap untuk Mengenkripsi dan Mendekripsi Email Menggunakan Aspose.Email untuk .NET
@@ -157,16 +152,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memuat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka untuk mengelola email, termasuk memuat, mengirim, dan menerima pesan dalam aplikasi .NET.
-2. **Bagaimana cara memecahkan masalah kesalahan enkripsi?**
-   - Pastikan sertifikatnya valid dan belum kedaluwarsa. Periksa jalur file dan izin Anda.
-3. **Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk berbagai platform termasuk Java dan Android.
-4. **Jenis email apa yang dapat saya enkripsi menggunakan Aspose.Email?**
-   - Anda dapat mengenkripsi pesan email apa pun yang sesuai MIME.
-5. **Apakah mungkin untuk memproses beberapa email secara batch untuk enkripsi atau dekripsi?**
-   - Ya, ulangi kumpulan pesan dan terapkan logika yang sama dalam satu lingkaran.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka untuk mengelola email, termasuk memuat, mengirim, dan menerima pesan dalam aplikasi .NET.
+
+**Bagaimana cara memecahkan masalah kesalahan enkripsi?**  
+Pastikan sertifikatnya valid dan belum kedaluwarsa. Periksa jalur file dan izin Anda.
+
+**Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk berbagai platform termasuk Java dan Android.
+
+**Jenis email apa yang dapat saya enkripsi menggunakan Aspose.Email?**  
+Anda dapat mengenkripsi pesan email apa pun yang sesuai MIME.
+
+**Apakah mungkin untuk memproses beberapa email secara batch untuk enkripsi atau dekripsi?**  
+Ya, ulangi kumpulan pesan dan terapkan logika yang sama dalam satu lingkaran.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -177,11 +176,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memuat
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda dapat memastikan bahwa komunikasi email Anda tetap aman dan mematuhi standar perlindungan data tertinggi. Mulailah mengenkripsi dan mendekripsi sekarang untuk melindungi korespondensi digital Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du använder Aspose.Email för .NET för att säkert hämta e-postmeddelanden via IMAP. Den här steg-för-steg-guiden täcker installation, initialisering och meddelandehämtning."
-"title": "Bemästra IMAP-e-posthämtning med Aspose.Email .NET &#5; En omfattande guide"
+"title": "Bemästra IMAP-e-posthämtning med Aspose.Email .NET: En omfattande guide"
 "url": "/sv/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra IMAP-e-posthämtning med Aspose.Email .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -171,11 +166,3 @@ A5: Hämta endast nödvändig data, använd filter för att begränsa resultaten
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10) 
 
 Med dessa resurser är du väl rustad att börja använda Aspose.Email för dina .NET-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

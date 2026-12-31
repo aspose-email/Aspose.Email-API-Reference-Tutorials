@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java에서 IMAP 클라이언트를 구성하고 활용하는 방법을 알아보세요. 이메일 프로토콜을 효율적으로 설정하고 관리하는 단계별 가이드를 살펴보세요."
-"title": "Java로 IMAP 클라이언트 마스터하기&#58; Aspose.Email을 사용한 포괄적인 가이드"
+"title": "Java로 IMAP 클라이언트 마스터하기: Aspose.Email을 사용한 포괄적인 가이드"
 "url": "/ko/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 IMAP 클라이언트 마스터하기
 
 ## 소개
@@ -198,19 +193,11 @@ Java 이메일 자동화를 한 단계 더 발전시킬 준비가 되셨나요? 
 
 ## FAQ 섹션
 
-1. **Maven이 아닌 프로젝트에서 Aspose.Email을 어떻게 설정합니까?**
-   Aspose 웹사이트에서 JAR 파일을 수동으로 다운로드하여 프로젝트의 빌드 경로에 추가할 수 있습니다.
+**Maven이 아닌 프로젝트에서 Aspose.Email을 어떻게 설정합니까?**  
+Aspose 웹사이트에서 JAR 파일을 수동으로 다운로드하여 프로젝트의 빌드 경로에 추가할 수 있습니다.
 
-2. **내 IMAP 서버가 993이 아닌 다른 포트를 사용하는 경우는 어떻게 되나요?**
-   수정하다 `setPort` 이메일 서비스 제공자가 제공한 적절한 포트 번호를 사용하는 방법입니다.
+**내 IMAP 서버가 993이 아닌 다른 포트를 사용하는 경우는 어떻게 되나요?**  
+수정하다 `setPort` 이메일 서비스 제공자가 제공한 적절한 포트 번호를 사용하는 방법입니다.
 
-3. **이 설정을 Gmail 계정에도 사용할 수 있나요?**
-   네, 하지만 Google 계정 설정에서 '보안 수준이 낮은 앱 허용'을 활성화하거나 OAuth 2.0 인증을 사용해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**이 설정을 Gmail 계정에도 사용할 수 있나요?**  
+네, 하지만 Google 계정 설정에서 '보안 수준이 낮은 앱 허용'을 활성화하거나 OAuth 2.0 인증을 사용해야 합니다.

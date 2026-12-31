@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować pliki EML, HTML, MHTML i MSG przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -161,17 +156,20 @@ Wypróbuj już dziś wdrożenie tego rozwiązania w swoich projektach i przekona
 
 ## Sekcja FAQ
 
-1. **Jakie formaty plików obsługuje Aspose.Email?**
-   - Obsługuje formaty EML, HTML, MHTML, MSG i inne.
-   
-2. **Jak mogę uzyskać bezpłatną licencję próbną?**
-   - Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
-3. **Czy mogę używać Aspose.Email w aplikacjach komercyjnych?**
-   - Tak, po zakupieniu licencji można używać jej w celach komercyjnych.
-4. **Jakie są najczęstsze problemy występujące podczas ładowania wiadomości e-mail?**
-   - Nieprawidłowe ścieżki plików lub brakujące zależności często powodują problemy.
-5. **Jak zintegrować Aspose.Email z innymi systemami?**
-   - Wykorzystaj rozbudowane API do łączenia się i wymiany danych między różnymi platformami.
+**Jakie formaty plików obsługuje Aspose.Email?**  
+Obsługuje formaty EML, HTML, MHTML, MSG i inne.
+
+**Jak mogę uzyskać bezpłatną licencję próbną?**  
+Odwiedzać [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+
+**Czy mogę używać Aspose.Email w aplikacjach komercyjnych?**  
+Tak, po zakupieniu licencji można używać jej w celach komercyjnych.
+
+**Jakie są najczęstsze problemy występujące podczas ładowania wiadomości e-mail?**  
+Nieprawidłowe ścieżki plików lub brakujące zależności często powodują problemy.
+
+**Jak zintegrować Aspose.Email z innymi systemami?**  
+Wykorzystaj rozbudowane API do łączenia się i wymiany danych między różnymi platformami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Wypróbuj już dziś wdrożenie tego rozwiązania w swoich projektach i przekona
 - [Informacje o bezpłatnej wersji próbnej](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して IMAP フォルダーに接続および削除する方法
 
 ## 導入
@@ -142,20 +137,21 @@ Aspose.Email を使用して IMAP 操作を行う場合:
 - このソリューションを大規模なアプリケーションに統合して、ワークフローを自動化します。
 
 ## FAQセクション
-**Q1: Gmail以外のIMAPサーバーに接続できますか？**
-- はい、できます。 `Host` パラメータの `ImapClient` 構成。
 
-**Q2: ネットワークの問題により接続が失敗した場合はどうなりますか?**
-- インターネット接続が安定していることを確認してください。問題が解決しない場合は、サーバーの可用性を確認してください。
+**Q1: Gmail以外のIMAPサーバーに接続できますか？**  
+はい、できます。 `Host` パラメータの `ImapClient` 構成。
 
-**Q3: SSL/TLS 接続を手動で処理するにはどうすればよいですか?**
-- 使用 `SecurityOptions.SSLImplicit` または `SecurityOptions.SSLOnConnect` セキュリティ設定を手動で制御します。
+**Q2: ネットワークの問題により接続が失敗した場合はどうなりますか?**  
+インターネット接続が安定していることを確認してください。問題が解決しない場合は、サーバーの可用性を確認してください。
 
-**Q4: 一度に削除できるフォルダの数に制限はありますか?**
-- 具体的な制限はありませんが、一括操作を実行する場合はサーバーの負荷と応答時間を考慮してください。
+**Q3: SSL/TLS 接続を手動で処理するにはどうすればよいですか?**  
+使用 `SecurityOptions.SSLImplicit` または `SecurityOptions.SSLOnConnect` セキュリティ設定を手動で制御します。
 
-**Q5: Aspose.Email を商用プロジェクトで使用できますか?**
-- はい。適切なライセンスを取得してください。 [Asposeの購入ページ](https://purchase。aspose.com/buy).
+**Q4: 一度に削除できるフォルダの数に制限はありますか?**  
+具体的な制限はありませんが、一括操作を実行する場合はサーバーの負荷と応答時間を考慮してください。
+
+**Q5: Aspose.Email を商用プロジェクトで使用できますか?**  
+はい。適切なライセンスを取得してください。 [Asposeの購入ページ](https://purchase。aspose.com/buy).
 
 ## リソース
 - **ドキュメント**： [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -164,11 +160,3 @@ Aspose.Email を使用して IMAP 操作を行う場合:
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server との統合のために .NET で EWSClient と偽装を使用して Aspose.Email を実装する
 
 ## 導入
@@ -172,20 +167,20 @@ catch (Exception ex)
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - EWS、IMAP、POP3 などのさまざまなプロトコルをサポートする、電子メールを操作するための強力なライブラリです。
+**Aspose.Email for .NET とは何ですか?**  
+EWS、IMAP、POP3 などのさまざまなプロトコルをサポートする、電子メールを操作するための強力なライブラリです。
 
-2. **長期プロジェクトに一時ライセンスを使用できますか?**
-   - 一時ライセンスは評価用です。長期プロジェクトの場合は、フルライセンスのご購入をご検討ください。
+**長期プロジェクトに一時ライセンスを使用できますか?**  
+一時ライセンスは評価用です。長期プロジェクトの場合は、フルライセンスのご購入をご検討ください。
 
-3. **Aspose.Email はすべての .NET バージョンと互換性がありますか?**
-   - はい、.NET Core や .NET Framework を含むさまざまな .NET フレームワークをサポートしています。
+**Aspose.Email はすべての .NET バージョンと互換性がありますか?**  
+はい、.NET Core や .NET Framework を含むさまざまな .NET フレームワークをサポートしています。
 
-4. **Aspose.Email 操作で例外を処理するにはどうすればよいですか?**
-   - 例外を効果的に管理するには、コードの周囲に try-catch ブロックを使用します。
+**Aspose.Email 操作で例外を処理するにはどうすればよいですか?**  
+例外を効果的に管理するには、コードの周囲に try-catch ブロックを使用します。
 
-5. **メッセージを追加するときに電子メールの内容をカスタマイズできますか?**
-   - はい、件名、本文、その他のプロパティを指定できます。 `MailMessage`。
+**メッセージを追加するときに電子メールの内容をカスタマイズできますか?**  
+はい、件名、本文、その他のプロパティを指定できます。 `MailMessage`。
 
 ## リソース
 
@@ -197,11 +192,3 @@ catch (Exception ex)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドを読めば、Aspose.Email for .NET をプロジェクトで活用するための準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

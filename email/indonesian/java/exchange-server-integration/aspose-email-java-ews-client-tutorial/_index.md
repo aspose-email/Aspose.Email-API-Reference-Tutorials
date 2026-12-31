@@ -66,11 +66,6 @@ url: /id/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Klien EWS Java – Mengotomatiskan Email dengan Aspose.Email
 
 ## Pendahuluan
@@ -278,15 +273,8 @@ J: Ya. Perpustakaan memproses kotak surat dengan **200.000+ pesan** menggunakan 
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Inisialisasi Aspose.Email Java untuk Server Exchange: Mengambil Info Kotak Surat](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Menghubungkan dan Menampilkan Pesan Exchange Secara Efisien Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Cara Menghubungkan ke Server Exchange Menggunakan EWS dengan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

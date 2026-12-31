@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer botones de votación de MapiMessage con Aspose.Email para .NET
 
 ## Introducción
@@ -197,11 +192,3 @@ R: Sí, puedes acceder al soporte a través de sus foros o contactar al servicio
 - **Apoyo**: [Foro de soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Al aprovechar estos recursos, tendrá todo lo necesario para dominar Aspose.Email para .NET y optimizar sus flujos de trabajo de procesamiento de correo electrónico. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

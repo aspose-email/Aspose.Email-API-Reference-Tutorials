@@ -52,11 +52,6 @@ url: /ja/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Java チュートリアル: メール要約の取得
 
 ## はじめに
@@ -208,11 +203,3 @@ A: パフォーマンス指標を監視し、接続プーリングを有効に�
 - [メール取得のマスター: Aspose.Email Java を使用したシーケンス番号とユニーク URI](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [Java で Aspose.Email ライブラリを使用した POP3 クライアントの設定方法](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Aspose.Email for Java のメールメッセージ操作チュートリアル](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

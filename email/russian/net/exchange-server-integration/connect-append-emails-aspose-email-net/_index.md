@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как легко подключать и добавлять электронные письма с помощью Aspose.Email для .NET. В этом руководстве рассматривается подключение к серверам IMAP, создание сообщений электронной почты и практические приложения."
-"title": "Как подключать и добавлять электронные письма с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Как подключать и добавлять электронные письма с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/exchange-server-integration/connect-append-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключать и добавлять электронные письма с помощью Aspose.Email для .NET
 
 ## Введение
@@ -189,11 +184,3 @@ finally
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и максимально раскрыть потенциал Aspose.Email в ваших приложениях .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

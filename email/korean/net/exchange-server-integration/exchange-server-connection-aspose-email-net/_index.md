@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버를 연결하는 방법을 알아보세요. 이 자세한 튜토리얼을 통해 이메일 관리를 간소화하고 프로세스를 자동화하세요."
-"title": "Aspose.Email for .NET을 사용하여 Exchange Server를 연결하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange Server를 연결하는 방법: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/exchange-server-connection-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에 연결하는 방법
 
 ## 소개
@@ -159,20 +154,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET을 사용하여 Exchange 서버에서 이메일 자동화를 용이하게 해주는 라이브러리입니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET을 사용하여 Exchange 서버에서 이메일 자동화를 용이하게 해주는 라이브러리입니다.
 
-2. **Aspose.Email을 다른 버전의 .NET과 함께 사용할 수 있나요?**
-   - 네, .NET Framework와 .NET Core/5+/6+를 지원합니다.
+**Aspose.Email을 다른 버전의 .NET과 함께 사용할 수 있나요?**  
+네, .NET Framework와 .NET Core/5+/6+를 지원합니다.
 
-3. **로컬 Exchange 서버에 연결하려면 인터넷 연결이 필요합니까?**
-   - 서버에 웹을 통한 인증이 필요한 경우에만 인터넷 연결이 필요합니다.
+**로컬 Exchange 서버에 연결하려면 인터넷 연결이 필요합니까?**  
+서버에 웹을 통한 인증이 필요한 경우에만 인터넷 연결이 필요합니다.
 
-4. **Aspose.Email의 라이선스 만료를 어떻게 처리하나요?**
-   - 다음을 통해 라이센스를 갱신하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 만료되기 전에.
+**Aspose.Email의 라이선스 만료를 어떻게 처리하나요?**  
+다음을 통해 라이센스를 갱신하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 만료되기 전에.
 
-5. **Exchange Server에 연결할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 서버 URL, 잘못된 자격 증명, 네트워크 연결 문제 등이 있습니다.
+**Exchange Server에 연결할 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 서버 URL, 잘못된 자격 증명, 네트워크 연결 문제 등이 있습니다.
 
 ## 자원
 
@@ -184,11 +179,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼은 여러분이 효율적으로 시작할 수 있도록 설계되었지만, 더 자세한 안내와 업데이트는 공식 문서를 참조하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 實作非同步 POP3 電子郵件查詢
 
 ## 介紹
@@ -151,20 +146,20 @@ client.Password = "password";
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Email for .NET？**
-   - 使用 .NET CLI、套件管理器控制台或 NuGet UI 將其新增為套件。
+**如何安裝 Aspose.Email for .NET？**  
+使用 .NET CLI、套件管理器控制台或 NuGet UI 將其新增為套件。
 
-2. **設定 POP3 客戶端時常見問題有哪些？**
-   - 確保伺服器詳細資訊和憑證正確。驗證 SSL/TLS 設定等安全設定。
+**設定 POP3 客戶端時常見問題有哪些？**  
+確保伺服器詳細資訊和憑證正確。驗證 SSL/TLS 設定等安全設定。
 
-3. **我可以將 Aspose.Email 用於商業用途嗎？**
-   - 是的，請從 Aspose 網站購買許可證以供商業使用。
+**我可以將 Aspose.Email 用於商業用途嗎？**  
+是的，請從 Aspose 網站購買許可證以供商業使用。
 
-4. **非同步查詢如何提高效能？**
-   - 它允許您的應用程式在等待電子郵件資料時執行其他任務，從而增強回應能力。
+**非同步查詢如何提高效能？**  
+它允許您的應用程式在等待電子郵件資料時執行其他任務，從而增強回應能力。
 
-5. **與 Aspose.Email 有哪些整合可能性？**
-   - 與 CRM 系統整合、自動化工作流程或增強自訂電子郵件用戶端。
+**與 Aspose.Email 有哪些整合可能性？**  
+與 CRM 系統整合、自動化工作流程或增強自訂電子郵件用戶端。
 
 ## 資源
 
@@ -174,11 +169,3 @@ client.Password = "password";
 - **免費試用**： [免費試用 Aspose.Email](https://releases.aspose.com/email/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 電子郵件支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

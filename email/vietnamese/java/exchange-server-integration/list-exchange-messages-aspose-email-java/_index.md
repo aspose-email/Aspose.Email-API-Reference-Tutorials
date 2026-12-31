@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách liệt kê email hiệu quả từ máy chủ Exchange bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, liệt kê tin nhắn trong nhiều thư mục khác nhau và các ứng dụng thực tế."
-"title": "Cách liệt kê tin nhắn trao đổi bằng Aspose.Email cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách liệt kê tin nhắn trao đổi bằng Aspose.Email cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/exchange-server-integration/list-exchange-messages-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách liệt kê tin nhắn Exchange bằng Aspose.Email cho Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Chắc chắn rồi. Đảm bảo URL máy chủ của bạn được cập nh�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bắt đầu hành trình của bạn với Aspose.Email for Java để đơn giản hóa việc quản lý email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu email dưới dạng MHTML với các tùy chọn kết xuất nâng cao bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -144,20 +139,20 @@ Bạn đã học cách tải và lưu email dưới dạng tệp MHT bằng Aspo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện toàn diện để xử lý email, mục lịch và tệp dữ liệu Outlook trong các ứng dụng .NET.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện toàn diện để xử lý email, mục lịch và tệp dữ liệu Outlook trong các ứng dụng .NET.
 
-2. **Làm thế nào để lưu email dưới dạng PDF bằng Aspose.Email?**
-   - Sử dụng `SaveOptions.SaveFormat.Pdf` tùy chọn với `MailMessage.Save()` phương pháp.
+**Làm thế nào để lưu email dưới dạng PDF bằng Aspose.Email?**  
+Sử dụng `SaveOptions.SaveFormat.Pdf` tùy chọn với `MailMessage.Save()` phương pháp.
 
-3. **Tôi có thể tùy chỉnh những phần nào của email được lưu không?**
-   - Có, thông qua cấu hình chi tiết trong `MhtSaveOptions`.
+**Tôi có thể tùy chỉnh những phần nào của email được lưu không?**  
+Có, thông qua cấu hình chi tiết trong `MhtSaveOptions`.
 
-4. **Aspose.Email có thể tải những loại email nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm `.msg`, `.eml`và nhiều hơn nữa.
+**Aspose.Email có thể tải những loại email nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm `.msg`, `.eml`và nhiều hơn nữa.
 
-5. **Có giới hạn về kích thước email tôi có thể lưu không?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống, nhưng nhìn chung vẫn được hỗ trợ cho các email có dung lượng lớn.
+**Có giới hạn về kích thước email tôi có thể lưu không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống, nhưng nhìn chung vẫn được hỗ trợ cho các email có dung lượng lớn.
 
 ## Tài nguyên
 
@@ -167,11 +162,3 @@ Bạn đã học cách tải và lưu email dưới dạng tệp MHT bằng Aspo
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,5 +1,5 @@
 ---
-title: "Paginate Exchange Subfolders Using Aspose.Email Java&#58; An Efficient Guide"
+title: "Paginate Exchange Subfolders Using Aspose.Email Java: An Efficient Guide"
 description: "Learn how to efficiently paginate subfolders in Exchange using Aspose.Email for Java. This guide covers setup, connection, and pagination techniques."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Paginating Exchange Subfolders with Aspose.Email Java
 
 Managing emails efficiently is crucial in today's fast-paced business environment. If you're looking to streamline your email workflows and improve productivity by navigating through Exchange subfolders seamlessly, this tutorial on **Paginating Subfolders in Exchange using Aspose.Email for Java** will be your go-to guide.
@@ -174,11 +169,3 @@ Next steps? Consider integrating these capabilities into larger applications or 
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Embark on enhancing your email management with Aspose.Email for Java today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật Email và Chữ ký
-
 
 ## Giới thiệu
 
@@ -28,16 +21,7 @@ Các hướng dẫn bảo mật email đi sâu vào sự phức tạp của vi�
 
 Hướng dẫn về chữ ký email tập trung vào việc cho phép các nhà phát triển tạo và quản lý chữ ký email được cá nhân hóa bằng Aspose.Email cho .NET. Các nhà phát triển có thể khám phá các kỹ thuật để kết hợp các yếu tố thương hiệu, thông tin liên hệ và tuyên bố từ chối trách nhiệm trong chữ ký email. Các hướng dẫn này cung cấp hướng dẫn từng bước về cách thiết lập mẫu chữ ký email, nhúng hình ảnh và liên kết và tự động chèn chữ ký. Aspose.Email cho .NET đơn giản hóa việc quản lý chữ ký email, cho phép các nhà phát triển nâng cao ứng dụng của họ bằng thương hiệu email chuyên nghiệp và nhất quán.
 
-
 ## Hướng dẫn về bảo mật và chữ ký email
 
 ### [Ký Email bằng DKIM sử dụng Mã C#](./signing-emails-with-dkim-using-csharp-code/)
 Học cách bảo mật email bằng DKIM bằng C# & Aspose.Email cho .NET. Hướng dẫn từng bước với mã nguồn. Tăng cường độ tin cậy và tính xác thực của email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

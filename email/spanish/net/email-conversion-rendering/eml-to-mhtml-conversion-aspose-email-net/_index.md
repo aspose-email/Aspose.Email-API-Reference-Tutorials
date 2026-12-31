@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a convertir archivos EML a formato MHTML con Aspose.Email para .NET, garantizando la conservación completa de correos electrónicos con archivos adjuntos. Mejore sus capacidades de archivado y compartición de correo electrónico."
-"title": "Conversión de EML a MHTML con Aspose.Email para .NET&#58; una guía completa"
+"title": "Conversión de EML a MHTML con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-conversion-rendering/eml-to-mhtml-conversion-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación de la conversión de EML a MHTML con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -123,16 +118,21 @@ Siguiendo esta guía, ha aprendido a convertir archivos EML a MHTML con Aspose.E
 ¿Próximos pasos? Explora más funciones de Aspose.Email, como la creación de nuevos mensajes de correo electrónico o la integración con sistemas como Outlook y Exchange.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir varios archivos EML a la vez?** 
-   Sí, puede iterar sobre un directorio de archivos EML y aplicar el proceso de conversión a cada uno.
-2. **¿Qué pasa si mis correos electrónicos contienen archivos adjuntos?**
-   El formato MHTML conserva los archivos adjuntos como parte del contenido HTML, por lo que se incluirán en el archivo de salida.
-3. **¿Existe algún costo asociado con el uso de Aspose.Email para .NET?**
-   Si bien hay una prueba gratuita disponible, para continuar usándola es necesario comprar una licencia.
-4. **¿Puedo convertir EML a otros formatos además de MHTML?**
-   Sí, Aspose.Email admite varios formatos de correo electrónico, incluidos MSG y EMLX.
-5. **¿Qué plataformas admite Aspose.Email?**
-   Es compatible con .NET Framework y .NET Core en múltiples sistemas operativos.
+
+**¿Puedo convertir varios archivos EML a la vez?**  
+Sí, puede iterar sobre un directorio de archivos EML y aplicar el proceso de conversión a cada uno.
+
+**¿Qué pasa si mis correos electrónicos contienen archivos adjuntos?**  
+El formato MHTML conserva los archivos adjuntos como parte del contenido HTML, por lo que se incluirán en el archivo de salida.
+
+**¿Existe algún costo asociado con el uso de Aspose.Email para .NET?**  
+Si bien hay una prueba gratuita disponible, para continuar usándola es necesario comprar una licencia.
+
+**¿Puedo convertir EML a otros formatos además de MHTML?**  
+Sí, Aspose.Email admite varios formatos de correo electrónico, incluidos MSG y EMLX.
+
+**¿Qué plataformas admite Aspose.Email?**  
+Es compatible con .NET Framework y .NET Core en múltiples sistemas operativos.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose Email para .NET](https://reference.aspose.com/email/net/)
@@ -143,11 +143,3 @@ Siguiendo esta guía, ha aprendido a convertir archivos EML a MHTML con Aspose.E
 - **Foro de soporte:** [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Comience a experimentar con Aspose.Email hoy mismo y agilice sus procesos de manejo de correo electrónico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

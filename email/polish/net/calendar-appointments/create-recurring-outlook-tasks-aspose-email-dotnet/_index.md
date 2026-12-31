@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak tworzyć i automatyzować powtarzające się zadania w programie Microsoft Outlook przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje instalację, konfigurację i praktyczne zastosowania."
-"title": "Tworzenie cyklicznych zadań programu Outlook za pomocą Aspose.Email dla platformy .NET&#58; Kompletny przewodnik"
+"title": "Tworzenie cyklicznych zadań programu Outlook za pomocą Aspose.Email dla platformy .NET: Kompletny przewodnik"
 "url": "/pl/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać zadanie cykliczne za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -197,11 +192,3 @@ Następne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji, t
 - **Forum wsparcia**: [Społeczność Aspose](https://forum.aspose.com/c/email/10)
 
 Możesz swobodnie eksperymentować z kodem i dostosowywać go do swoich konkretnych potrzeb. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

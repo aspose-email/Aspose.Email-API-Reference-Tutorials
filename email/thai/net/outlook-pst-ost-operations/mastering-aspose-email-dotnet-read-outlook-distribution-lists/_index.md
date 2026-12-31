@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการอ่านและจัดการรายชื่อการแจกจ่ายในไฟล์ PST ของ Outlook อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ด้วยคู่มือโดยละเอียดนี้ พัฒนาทักษะการจัดการอัตโนมัติของอีเมลของคุณวันนี้"
-"title": "วิธีการอ่านรายชื่อการแจกจ่าย Outlook โดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการอ่านรายชื่อการแจกจ่าย Outlook โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/outlook-pst-ost-operations/mastering-aspose-email-dotnet-read-outlook-distribution-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านรายชื่อการแจกจ่าย Outlook โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ในภูมิทัศน์แบบไดนามิกของการจัดการและการทำงานอัตโนมัติของอีเมล การจัดการรายชื่อการแจกจ่ายอย่างมีประสิทธิภาพภายใน Microsoft Outlook โดยเฉพาะจากไฟล์ PST อาจเป็นเรื่องท้าทาย ไม่ว่าคุณจะเป็นนักพัฒนาองค์กรหรือมือใหม่ในการพัฒนา .NET การเชี่ยวชาญงานนี้ถือเป็นสิ่งสำคัญสำหรับเวิร์กโฟลว์การสื่อสารที่ราบรื่น คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการอ่านรายชื่อการแจกจ่ายจากไฟล์ PST โดยใช้ Aspose.Email สำหรับ .NET อย่างมีประสิทธิภาพ
@@ -58,11 +53,3 @@
    - กำหนดไดเรกทอรีอินพุตและเอาต์พุต ให้แน่ใจว่ามีอยู่:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

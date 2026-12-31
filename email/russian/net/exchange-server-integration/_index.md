@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по интеграции Exchange Server для Aspose.Email Java
 
 Узнайте, как интегрироваться с Exchange Server, используя наши руководства Aspose.Email Java. Эти подробные руководства показывают, как подключаться к серверам Exchange, получать доступ к почтовым ящикам и папкам, управлять сообщениями и встречами, а также программно реализовывать специфичные для Exchange функции. Каждое руководство включает рабочие примеры кода Java, которые показывают, как использовать веб-службы Exchange (EWS) и другие протоколы Exchange для создания надежных решений по управлению электронной почтой, которые бесперебойно взаимодействуют с Microsoft Exchange.
@@ -285,11 +280,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

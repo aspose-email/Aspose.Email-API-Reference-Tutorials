@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u verbinding kunt maken met en mailboxinformatie kunt ophalen met Aspose.Email .NET
 
 ## Invoering
@@ -136,16 +131,21 @@ U hebt geleerd hoe u verbinding kunt maken met een Exchange-webservice met Aspos
 Voor meer informatie kunt u de aanvullende functies van Aspose.Email bekijken, zoals het versturen van e-mails of het werken met agenda-items.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?**
-   - Een bibliotheek voor het beheren van e-mailfunctionaliteiten, inclusief verbinding maken met EWS in C#-toepassingen.
-2. **Kan ik dit op Windows en Linux gebruiken?**
-   - Ja, Aspose.Email ondersteunt beide platforms omdat het met .NET werkt.
-3. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Email?**
-   - Een compatibele versie van .NET Framework of Core is vereist, samen met toegang tot een ondersteunde IDE zoals Visual Studio.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Email?**
-   - Begin met een gratis proefperiode, maar voor blijvend gebruik is het noodzakelijk een licentie aan te schaffen.
-5. **Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**
-   - Zorg ervoor dat uw inloggegevens juist zijn en dat het account voldoende machtigingen op de Exchange-server heeft.
+
+**Wat is Aspose.Email voor .NET?**  
+Een bibliotheek voor het beheren van e-mailfunctionaliteiten, inclusief verbinding maken met EWS in C#-toepassingen.
+
+**Kan ik dit op Windows en Linux gebruiken?**  
+Ja, Aspose.Email ondersteunt beide platforms omdat het met .NET werkt.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Email?**  
+Een compatibele versie van .NET Framework of Core is vereist, samen met toegang tot een ondersteunde IDE zoals Visual Studio.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Email?**  
+Begin met een gratis proefperiode, maar voor blijvend gebruik is het noodzakelijk een licentie aan te schaffen.
+
+**Hoe ga ik om met authenticatiefouten wanneer ik verbinding maak met EWS?**  
+Zorg ervoor dat uw inloggegevens juist zijn en dat het account voldoende machtigingen op de Exchange-server heeft.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Voor meer informatie kunt u de aanvullende functies van Aspose.Email bekijken, z
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met de implementatie van uw e-mailbeheeroplossingen met Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

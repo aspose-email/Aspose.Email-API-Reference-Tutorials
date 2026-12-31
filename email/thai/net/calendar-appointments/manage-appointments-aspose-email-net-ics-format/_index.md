@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดการการนัดหมายในรูปแบบ ICS โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ A5: ตรวจสอบให้แน่ใจว่าเส้นทาง�
 - **สนับสนุน**- [ฟอรั่ม Aspose - ส่วนอีเมล](https://forum.aspose.com/c/email/10)
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณจัดการนัดหมาย ICS ได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

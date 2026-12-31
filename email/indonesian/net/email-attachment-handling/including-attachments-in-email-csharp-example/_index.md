@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyertakan Lampiran dalam Email - Contoh C#
-
 
 ## Pengantar tentang Menyertakan Lampiran dalam Email
 
@@ -119,11 +112,3 @@ Ya, Anda dapat mengonfigurasi Aspose.Email untuk mengirim email melalui koneksi 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang kemampuan Aspose.Email?
 
 Untuk informasi lebih rinci tentang fitur, kelas, dan metode Aspose.Email, lihat [Referensi API Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

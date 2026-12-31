@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 MAPI 附件讀取嵌入式 Outlook 訊息
 
 ## 介紹
@@ -182,20 +177,20 @@ message.Dispose();
 
 ## 常見問題部分
 
-1. **什麼是 MAPI 附件？**
-   - MAPI 附件是電子郵件的一部分，可以包含各種類型的數據，包括嵌入的訊息或文件。
-  
-2. **如何使用 Aspose.Email 有效處理大量電子郵件？**
-   - 使用批次技術並優化文件處理以有效地管理資源。
+**什麼是 MAPI 附件？**  
+MAPI 附件是電子郵件的一部分，可以包含各種類型的數據，包括嵌入的訊息或文件。
 
-3. **我可以使用 Aspose.Email 讀取非嵌入式附件嗎？**
-   - 是的，Aspose.Email 支援讀取 MAPI 訊息中的所有類型的附件。
-  
-4. **Aspose.Email 免費試用許可證有哪些限制？**
-   - 免費試用可能會對該期間內可存取的 API 呼叫和功能施加使用限制。
+**如何使用 Aspose.Email 有效處理大量電子郵件？**  
+使用批次技術並優化文件處理以有效地管理資源。
 
-5. **如何將 Aspose.Email 與其他系統整合？**
-   - 使用 Aspose 強大的 .NET API 來建立與現有電子郵件處理、CRM 或資料管理系統的整合。
+**我可以使用 Aspose.Email 讀取非嵌入式附件嗎？**  
+是的，Aspose.Email 支援讀取 MAPI 訊息中的所有類型的附件。
+
+**Aspose.Email 免費試用許可證有哪些限制？**  
+免費試用可能會對該期間內可存取的 API 呼叫和功能施加使用限制。
+
+**如何將 Aspose.Email 與其他系統整合？**  
+使用 Aspose 強大的 .NET API 來建立與現有電子郵件處理、CRM 或資料管理系統的整合。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -204,11 +199,3 @@ message.Dispose();
 - [免費試用版](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

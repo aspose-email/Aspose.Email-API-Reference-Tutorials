@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して IMAP サーバーからメールを取得する: ステップバイステップガイド
 
 ## 導入
@@ -150,16 +145,21 @@ Aspose.Email for Java は、さまざまなユース ケースに対応する多
 添付ファイルの処理や、POP3やSMTPといった他のメールプロトコルとの連携など、Aspose.Emailのより高度な機能もぜひご検討ください。これらのソリューションを今すぐ導入して、メール処理タスクを効率化しましょう。
 
 ## FAQセクション（H2）
-1. **Aspose.Email for Java を使用する主な利点は何ですか?**
-   - 電子メール サーバーへの接続とプログラムによる電子メールの管理が簡素化され、生産性が向上します。
-2. **メールを取得するときにエラーを処理するにはどうすればよいですか?**
-   - 例外を適切に管理するには、コードの周囲に try-catch ブロックなどのエラー処理メカニズムを実装します。
-3. **Aspose.Email を Spring Boot などの他の Java フレームワークと一緒に使用できますか?**
-   - はい、シームレスな電子メール管理のために、さまざまな Java ベースのアプリケーションに統合できます。
-4. **Aspose.Email でサポートされているセキュリティ プロトコルは何ですか?**
-   - 安全な接続を確保するために SSL/TLS 暗号化プロトコルをサポートしています。
-5. **大量のメールを取得するときにパフォーマンスを最適化するにはどうすればよいですか?**
-   - バッチ処理と効率的なメモリ管理技術を活用してパフォーマンスを向上させます。
+
+**Aspose.Email for Java を使用する主な利点は何ですか?**  
+電子メール サーバーへの接続とプログラムによる電子メールの管理が簡素化され、生産性が向上します。
+
+**メールを取得するときにエラーを処理するにはどうすればよいですか?**  
+例外を適切に管理するには、コードの周囲に try-catch ブロックなどのエラー処理メカニズムを実装します。
+
+**Aspose.Email を Spring Boot などの他の Java フレームワークと一緒に使用できますか?**  
+はい、シームレスな電子メール管理のために、さまざまな Java ベースのアプリケーションに統合できます。
+
+**Aspose.Email でサポートされているセキュリティ プロトコルは何ですか?**  
+安全な接続を確保するために SSL/TLS 暗号化プロトコルをサポートしています。
+
+**大量のメールを取得するときにパフォーマンスを最適化するにはどうすればよいですか?**  
+バッチ処理と効率的なメモリ管理技術を活用してパフォーマンスを向上させます。
 
 ## リソース
 - [Aspose Email ドキュメント](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Aspose.Email for Java は、さまざまなユース ケースに対応する多
 - [無料トライアル](https://releases.aspose.com/email/java/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

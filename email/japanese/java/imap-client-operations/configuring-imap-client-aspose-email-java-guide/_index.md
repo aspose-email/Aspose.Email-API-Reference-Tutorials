@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用した IMAP クライアントの設定: 包括的なガイド
 
 ## 導入
@@ -126,16 +121,21 @@ Aspose.Email for Java を使用した IMAP クライアントの設定方法を�
 **次のステップ**さまざまな構成を試して、Aspose.Email for Java が提供する高度な機能を調べます。
 
 ## FAQセクション
-1. **Aspose.Email for Java とは何ですか?**
-   - これは、IMAP を含むさまざまなプロトコルをサポートする、Java アプリケーションで電子メールを管理するための包括的なライブラリです。
-2. **IMAP クライアントで接続エラーを処理するにはどうすればよいですか?**
-   - サーバーの詳細が正しいことを確認し、ネットワーク接続をチェックしてください。
-3. **Aspose.Email を無料で使用できますか?**
-   - はい、初期テスト用に無料トライアルをご利用いただけます。
-4. **Aspose.Email はどのような暗号化プロトコルをサポートしていますか?**
-   - 他の安全な通信プロトコルの中でも TLS をサポートしています。
-5. **Aspose.Email の使用に関する詳細なリソースはどこで入手できますか?**
-   - 詳細なガイドとコミュニティ サポートについては、公式ドキュメントとフォーラムをご覧ください。
+
+**Aspose.Email for Java とは何ですか?**  
+これは、IMAP を含むさまざまなプロトコルをサポートする、Java アプリケーションで電子メールを管理するための包括的なライブラリです。
+
+**IMAP クライアントで接続エラーを処理するにはどうすればよいですか?**  
+サーバーの詳細が正しいことを確認し、ネットワーク接続をチェックしてください。
+
+**Aspose.Email を無料で使用できますか?**  
+はい、初期テスト用に無料トライアルをご利用いただけます。
+
+**Aspose.Email はどのような暗号化プロトコルをサポートしていますか?**  
+他の安全な通信プロトコルの中でも TLS をサポートしています。
+
+**Aspose.Email の使用に関する詳細なリソースはどこで入手できますか?**  
+詳細なガイドとコミュニティ サポートについては、公式ドキュメントとフォーラムをご覧ください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/java/)
@@ -146,11 +146,3 @@ Aspose.Email for Java を使用した IMAP クライアントの設定方法を�
 - [サポート](https://forum.aspose.com/c/email/10)
 
 このガイドでは、Java で Aspose.Email を使用して IMAP クライアントを構成するための包括的なチュートリアルを提供し、電子メール統合タスクを自信を持って効率的に処理できるようにします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

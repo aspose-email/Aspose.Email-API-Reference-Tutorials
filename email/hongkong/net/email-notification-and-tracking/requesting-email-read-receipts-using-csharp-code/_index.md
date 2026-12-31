@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 程式碼請求電子郵件閱讀回執
-
 
 在當今的數位時代，透過電子郵件進行交流已成為我們個人和職業生活中不可或缺的一部分。通常，在發送重要電子郵件時，我們希望確保收件人已閱讀並確認收到我們的訊息。這時，電子郵件已讀回執就派上用場了。在本逐步教學中，我們將引導您使用 C# 和 Aspose.Email for .NET 要求電子郵件已讀回執的過程。
 
@@ -141,11 +134,3 @@ catch (Exception ex)
 
 5. ### 使用電子郵件閱讀回執時是否需要考慮隱私問題？
    是的，電子郵件追蹤存在隱私問題。有些收件者可能會認為這屬於侵犯隱私的行為，因此請務必負責任地使用此功能並尊重他們的隱私偏好。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

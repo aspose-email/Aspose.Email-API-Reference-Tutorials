@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić flagi follow-up w wersjach roboczych MapiMessage przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -162,11 +157,3 @@ A5: Zazwyczaj wiąże się to z wykorzystaniem interfejsu API Aspose.Email do tw
 - **Kup licencję:** [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Zacznij za darmo](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Poproś o dostęp tymczasowy](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

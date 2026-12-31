@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة وتحليل البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET
-
 
 ## مقدمة
 
@@ -51,11 +44,3 @@
 تعلم كيفية تحويل محتوى البريد الإلكتروني بتنسيق HTML إلى نص عادي بسهولة باستخدام Aspose.Email لـ .NET. دليل مُفصّل وبرمجة. استكشف الآن!
 ### [الحفاظ على الحدود الأصلية باستخدام كود C#](./preserving-original-boundaries-using-csharp-code/)
 تعرّف على كيفية الحفاظ على الحدود الأصلية لمرفقات البريد الإلكتروني باستخدام C# وAspose.Email لـ .NET. دليل خطوة بخطوة مع الكود المصدر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

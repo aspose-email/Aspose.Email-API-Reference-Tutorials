@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý thư mục trên máy chủ Exchange bằng Aspose.Email for Java. Kết nối qua EWS, liệt kê các thư mục con và xử lý các loại thư mục một cách hiệu quả."
-"title": "Quản lý thư mục Exchange Server bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Quản lý thư mục Exchange Server bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/exchange-server-integration/exchange-server-folders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý thư mục Exchange Server với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -154,16 +149,20 @@ Khám phá thêm nhiều tính năng bằng cách truy cập [Tài liệu Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **EWS là gì?**
-   - Dịch vụ Web Exchange (EWS) là một giao thức cho phép tương tác theo chương trình với máy chủ Microsoft Exchange.
-2. **Tôi có thể sử dụng Aspose.Email cho Java mà không cần mua giấy phép không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-3. **Tôi phải xử lý lỗi xác thực như thế nào?**
-   - Đảm bảo URL máy chủ và thông tin đăng nhập của bạn là chính xác. Kiểm tra kết nối mạng nếu sự cố vẫn tiếp diễn.
-4. **Có hỗ trợ các giao thức khác ngoài EWS không?**
-   - Ngoài EWS, Aspose.Email còn hỗ trợ nhiều giao thức như IMAP, POP3 và SMTP.
-5. **Tôi có thể tích hợp Aspose.Email với các framework Java khác không?**
-   - Có, nó có thể được tích hợp liền mạch vào các ứng dụng Spring Boot hoặc bất kỳ dự án nào dựa trên Java.
+**EWS là gì?**  
+Dịch vụ Web Exchange (EWS) là một giao thức cho phép tương tác theo chương trình với máy chủ Microsoft Exchange.
+
+**Tôi có thể sử dụng Aspose.Email cho Java mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Đảm bảo URL máy chủ và thông tin đăng nhập của bạn là chính xác. Kiểm tra kết nối mạng nếu sự cố vẫn tiếp diễn.
+
+**Có hỗ trợ các giao thức khác ngoài EWS không?**  
+Ngoài EWS, Aspose.Email còn hỗ trợ nhiều giao thức như IMAP, POP3 và SMTP.
+
+**Tôi có thể tích hợp Aspose.Email với các framework Java khác không?**  
+Có, nó có thể được tích hợp liền mạch vào các ứng dụng Spring Boot hoặc bất kỳ dự án nào dựa trên Java.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose Email cho Java](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ Khám phá thêm nhiều tính năng bằng cách truy cập [Tài liệu Aspose
 - **Dùng thử miễn phí**: [Hãy thử Aspose Email miễn phí](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose - Phần Email](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как обрабатывать истечение срока действия токена OAuth2 и внедрять токены обновления с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и практические приложения."
-"title": "Реализация доступа к токену обновления в .NET с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Реализация доступа к токену обновления в .NET с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/net/security-authentication/net-oauth2-refresh-token-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация доступа к токену обновления в .NET с помощью Aspose.Email
 
 ## Введение
@@ -210,11 +205,3 @@ public static string GetAccessToken(string clientId, string clientSecret, string
 
 ### Можно ли использовать Aspose.Email как для отправки, так и для получения электронных писем?
 Да! Он поддерживает широкий спектр протоколов, включая SMTP, IMAP и POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

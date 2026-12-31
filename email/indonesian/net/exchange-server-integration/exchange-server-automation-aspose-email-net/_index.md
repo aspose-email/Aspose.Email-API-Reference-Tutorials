@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatisasi Server Exchange dengan Aspose.Email untuk .NET: Aturan Koneksi dan Pengambilan
 
 ## Perkenalan
@@ -154,16 +149,21 @@ Dalam tutorial ini, Anda telah mempelajari cara terhubung ke server Exchange men
 **Langkah Berikutnya**: Jelajahi fitur lain yang disediakan oleh Aspose.Email, seperti mengirim email atau mengelola kalender, untuk lebih meningkatkan kemampuan aplikasi Anda.
 
 ## Bagian FAQ
-1. **Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**
-   - Pastikan kredensial benar dan memiliki izin yang diperlukan.
-2. **Bisakah Aspose.Email digunakan secara gratis di lingkungan produksi?**
-   - Uji coba gratis tersedia, tetapi lisensi harus dibeli untuk penggunaan produksi penuh.
-3. **Apa persyaratan sistem untuk menggunakan Aspose.Email dengan .NET?**
-   - Memerlukan .NET 4.5 atau lebih tinggi dan server Exchange dengan EWS diaktifkan.
-4. **Bagaimana cara mengelola sekumpulan besar aturan kotak masuk secara efisien?**
-   - Gunakan pemrosesan batch dan teknik kueri yang efisien untuk meminimalkan konsumsi sumber daya.
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Email dengan klien email lain selain Exchange?**
-   - Ya, Aspose.Email mendukung beberapa protokol termasuk IMAP, POP3, dan SMTP.
+
+**Bagaimana cara menangani kesalahan autentikasi dengan Aspose.Email?**  
+Pastikan kredensial benar dan memiliki izin yang diperlukan.
+
+**Bisakah Aspose.Email digunakan secara gratis di lingkungan produksi?**  
+Uji coba gratis tersedia, tetapi lisensi harus dibeli untuk penggunaan produksi penuh.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Email dengan .NET?**  
+Memerlukan .NET 4.5 atau lebih tinggi dan server Exchange dengan EWS diaktifkan.
+
+**Bagaimana cara mengelola sekumpulan besar aturan kotak masuk secara efisien?**  
+Gunakan pemrosesan batch dan teknik kueri yang efisien untuk meminimalkan konsumsi sumber daya.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Email dengan klien email lain selain Exchange?**  
+Ya, Aspose.Email mendukung beberapa protokol termasuk IMAP, POP3, dan SMTP.
 
 ## Sumber daya
 - [Dokumentasi Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -174,11 +174,3 @@ Dalam tutorial ini, Anda telah mempelajari cara terhubung ke server Exchange men
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menyederhanakan otomatisasi dan pengelolaan email dengan Aspose.Email untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

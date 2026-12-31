@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea messaggi MAPI interattivi con sondaggi utilizzando Aspose.Email per .NET
 
 Creare email professionali con funzionalità interattive come i sondaggi può migliorare significativamente la comunicazione aziendale. In questa guida completa, esploreremo come creare e salvare messaggi MAPI con opzioni di sondaggio integrate utilizzando Aspose.Email per .NET. Questa funzionalità coinvolge i destinatari consentendo loro di votare su argomenti specifici direttamente all'interno dell'email.
@@ -170,11 +165,3 @@ R5: Sì, i messaggi MAPI possono essere integrati in vari sistemi come CRM o str
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Speriamo che questa guida ti sia stata utile. Per qualsiasi domanda o ulteriore assistenza, non esitare a contattarci tramite i forum della community di Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

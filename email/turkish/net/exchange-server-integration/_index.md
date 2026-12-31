@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için Exchange Server Entegrasyon Eğitimleri
 
 Aspose.Email Java eğitimlerimizi kullanarak Exchange Server ile nasıl entegre olacağınızı öğrenin. Bu ayrıntılı kılavuzlar, Exchange sunucularına nasıl bağlanacağınızı, posta kutularına ve klasörlere nasıl erişeceğinizi, mesajları ve randevuları nasıl yöneteceğinizi ve Exchange'e özgü işlevselliği programatik olarak nasıl uygulayacağınızı gösterir. Her eğitim, Microsoft Exchange ile sorunsuz bir şekilde etkileşim kuran sağlam e-posta yönetim çözümleri oluşturmak için Exchange Web Services'ı (EWS) ve diğer Exchange protokollerini nasıl kullanacağınızı gösteren çalışan Java kod örnekleri içerir.
@@ -285,11 +280,3 @@ Aspose.Email for .NET kullanarak Exchange Server gelen kutusu kurallarını etki
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

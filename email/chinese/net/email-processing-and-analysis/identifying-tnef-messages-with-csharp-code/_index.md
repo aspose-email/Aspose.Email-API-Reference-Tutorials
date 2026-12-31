@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 代码识别 TNEF 消息
-
 
 Aspose.Email for .NET 是一个功能强大的库，它全面支持使用 C# 处理各种电子邮件格式和协议。在本分步指南中，我们将探索如何使用 C# 代码和 Aspose.Email 库识别 TNEF（传输中性封装格式）邮件。TNEF 是 Microsoft Outlook 使用的专有电子邮件格式，用于在电子邮件中封装富文本和附件。
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## 处理 TNEF 邮件中的附件
 
 TNEF 邮件通常包含附件。要提取并保存这些附件，可以使用以下代码：
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 在本指南中，我们探索了如何使用 C# 代码和 Aspose.Email for .NET 库识别 TNEF 邮件。我们学习了如何加载电子邮件、判断邮件是否为 TNEF 邮件、提取文本和附件，甚至将 TNEF 转换为标准格式。遵循这些步骤，您可以有效地处理 TNEF 邮件，并确保不同电子邮件客户端之间的兼容性。
 
-
 ## 常见问题解答
 
 ### 如何安装 Aspose.Email for .NET 库？
@@ -112,11 +103,3 @@ if (message.IsTnef)
 ### Aspose.Email 可以在不同平台上处理电子邮件吗？
 
 当然，Aspose.Email 是一个跨平台库，可用于在各种平台上开发应用程序，包括 Windows、macOS 和 Linux。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีฝังรูปภาพในอีเมลโดยใช้ Aspose.Email สำหรับ .NET: คู่มือทีละขั้นตอนที่ครอบคลุม
 
 การตลาดผ่านอีเมลถือเป็นส่วนสำคัญของการสื่อสารทางธุรกิจในยุคใหม่ และการทำให้อีเมลของคุณดูน่าสนใจจะช่วยเพิ่มอัตราการมีส่วนร่วมได้อย่างมาก วิธีหนึ่งในการบรรลุเป้าหมายนี้คือการฝังรูปภาพลงในเนื้อหาอีเมลของคุณโดยตรง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับกระบวนการฝังรูปภาพในอีเมลโดยใช้ Aspose.Email สำหรับ .NET
@@ -193,11 +188,3 @@ Aspose.Email รองรับรูปแบบภาพทั่วไป เ
 - **ทดลองใช้งานฟรี:** [รับทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

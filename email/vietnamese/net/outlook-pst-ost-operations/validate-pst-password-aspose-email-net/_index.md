@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kiểm tra và xác thực mật khẩu trên các tệp PST được bảo vệ bằng mật khẩu bằng Aspose.Email cho .NET, đảm bảo quản lý email an toàn."
-"title": "Cách xác thực mật khẩu PST bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách xác thực mật khẩu PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác thực mật khẩu PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -141,16 +136,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách kiểm tra xem tệ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu đường dẫn tệp PST không đúng thì sao?**
-   - Đảm bảo `dataDir` trỏ đến thư mục chính xác nơi lưu trữ các tệp PST của bạn.
-2. **Làm thế nào để khắc phục lỗi xác thực mật khẩu?**
-   - Kiểm tra lại mật khẩu được cung cấp và đảm bảo nó trùng khớp với mật khẩu được đặt trên tệp PST.
-3. **Phương pháp này có thể xử lý hiệu quả các tệp PST lớn không?**
-   - Có, Aspose.Email được tối ưu hóa để xử lý các tệp lớn; tuy nhiên, hãy theo dõi mức sử dụng bộ nhớ trong các ứng dụng quan trọng về hiệu suất.
-4. **Có phiên bản miễn phí của Aspose.Email không?**
-   - Có phiên bản dùng thử để kiểm tra khả năng của thư viện trước khi mua.
-5. **Tôi có thể tìm thêm thông tin về quản lý email .NET bằng Aspose ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn và ví dụ toàn diện.
+**Nếu đường dẫn tệp PST không đúng thì sao?**  
+Đảm bảo `dataDir` trỏ đến thư mục chính xác nơi lưu trữ các tệp PST của bạn.
+
+**Làm thế nào để khắc phục lỗi xác thực mật khẩu?**  
+Kiểm tra lại mật khẩu được cung cấp và đảm bảo nó trùng khớp với mật khẩu được đặt trên tệp PST.
+
+**Phương pháp này có thể xử lý hiệu quả các tệp PST lớn không?**  
+Có, Aspose.Email được tối ưu hóa để xử lý các tệp lớn; tuy nhiên, hãy theo dõi mức sử dụng bộ nhớ trong các ứng dụng quan trọng về hiệu suất.
+
+**Có phiên bản miễn phí của Aspose.Email không?**  
+Có phiên bản dùng thử để kiểm tra khả năng của thư viện trước khi mua.
+
+**Tôi có thể tìm thêm thông tin về quản lý email .NET bằng Aspose ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 
@@ -160,11 +159,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách kiểm tra xem tệ
 - **Dùng thử miễn phí:** [Dùng thử Aspose.Email miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

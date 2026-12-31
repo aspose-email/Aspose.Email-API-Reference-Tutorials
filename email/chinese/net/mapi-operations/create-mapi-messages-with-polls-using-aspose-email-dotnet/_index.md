@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 创建带有投票功能的交互式 MAPI 消息
 
 创建具有投票等互动功能的专业电子邮件可以显著增强组织沟通。在本指南中，我们将探讨如何使用 Aspose.Email for .NET 创建和保存带有嵌入式投票选项的 MAPI 邮件。此功能允许收件人直接在电子邮件中对特定主题进行投票，从而提高他们的参与度。
@@ -170,11 +165,3 @@ A5：是的，MAPI 消息可以集成到各种系统（如 CRM 或项目管理�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 我们希望本指南对您有所帮助。如果您有任何疑问或需要进一步的帮助，欢迎随时访问 Aspose 社区论坛！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

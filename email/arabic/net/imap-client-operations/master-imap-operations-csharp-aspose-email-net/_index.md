@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عمليات IMAP في C# باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -163,11 +158,3 @@ Console.WriteLine($"Moved message with unique ID '{uniqueId}' to '{folderName}'.
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة لإتقان عمليات IMAP باستخدام Aspose.Email لـ .NET، يمكنك المضي قدمًا وأتمتة مهام إدارة البريد الإلكتروني لديك مثل المحترفين!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-contacten maken en beheren met Aspose.Email voor .NET: handleiding voor ontwikkelaars
 
 ## Invoering
@@ -204,20 +199,20 @@ Als u zich er verder in wilt verdiepen, kunt u de geavanceerdere functionaliteit
 
 ## FAQ-sectie
 
-1. **Wat is MAPI?**
-   - MAPI (Messaging Application Programming Interface) is een protocol waarmee applicaties e-mails kunnen verzenden en ontvangen en contacten kunnen beheren.
-   
-2. **Kan ik Aspose.Email voor .NET gebruiken in commerciële projecten?**
-   - Ja, maar u hebt een licentie van Aspose nodig.
+**Wat is MAPI?**  
+MAPI (Messaging Application Programming Interface) is een protocol waarmee applicaties e-mails kunnen verzenden en ontvangen en contacten kunnen beheren.
 
-3. **Hoe ga ik om met grote hoeveelheden contactgegevens?**
-   - Gebruik efficiënte geheugenbeheertechnieken en overweeg asynchrone bewerkingen.
+**Kan ik Aspose.Email voor .NET gebruiken in commerciële projecten?**  
+Ja, maar u hebt een licentie van Aspose nodig.
 
-4. **Is er ondersteuning beschikbaar voor het oplossen van problemen met Aspose.Email?**
-   - Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) om hulp.
+**Hoe ga ik om met grote hoeveelheden contactgegevens?**  
+Gebruik efficiënte geheugenbeheertechnieken en overweeg asynchrone bewerkingen.
 
-5. **Kan ik door de gebruiker gedefinieerde velden in een MAPI-contact aanpassen?**
-   - Absoluut! U kunt elk gewenst aangepast veld toevoegen met `OtherFields`.
+**Is er ondersteuning beschikbaar voor het oplossen van problemen met Aspose.Email?**  
+Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) om hulp.
+
+**Kan ik door de gebruiker gedefinieerde velden in een MAPI-contact aanpassen?**  
+Absoluut! U kunt elk gewenst aangepast veld toevoegen met `OtherFields`.
 
 ## Bronnen
 
@@ -227,11 +222,3 @@ Als u zich er verder in wilt verdiepen, kunt u de geavanceerdere functionaliteit
 - **Gratis proefversie en tijdelijke licentie**: Probeer de functies gratis uit of vraag een tijdelijke licentie aan op [Aspose-downloads](https://releases.aspose.com/email/net/). 
 
 Zet vandaag de eerste stap,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

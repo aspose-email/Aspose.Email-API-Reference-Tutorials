@@ -69,12 +69,6 @@ url: /zh-hant/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email for Java 將 EML 轉換為 MSG
 
 將電子郵件檔案從 **EML**（RFC 822 標準）轉換為 **MSG**（Microsoft Outlook 的專有格式）是將 Java 後端與基於 Outlook 的工作流程整合時的常見任務。在本指南中，您將學習 **如何使用 Aspose** 快速、可靠且大規模地執行此轉換。我們將逐步說明環境設定、Maven 依賴配置、授權、載入 EML 檔案、套用自訂轉換選項，最後儲存乾淨的 MSG 檔案。完成後，您即可僅用幾行 Java 程式碼處理單一訊息或批次轉換數千個 EML 檔案。
@@ -258,8 +252,6 @@ A: 完全會保留。Aspose.Email 會自動將所有附件從 EML 複製至 MSG 
 **測試環境：** Aspose.Email for Java 25.4 (JDK 16 classifier)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -328,10 +320,3 @@ try {
 - [如何使用 Aspose.Email for Java 保留 EML 檔案中的嵌入訊息](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [如何使用 Aspose.Email for Java 將 MSG 轉換為 MHT – 完整指南](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 從 EML 檔案提取電子郵件附件 – 完整指南](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg e-mailek tömeges törlését PST fájlból az Aspose.Email for .NET használatával?
 
 ## Bevezetés
@@ -136,16 +131,21 @@ Az Aspose.Email for .NET használatával történő tömeges e-mail-törlés jel
 Fedezze fel az Aspose.Email további funkcióit, például az e-mail konverziót vagy a speciális keresési funkciókat, hogy továbbfejlessze e-mail-kezelési megoldásait.
 
 ## GYIK szekció
-1. **Törölhetek e-maileket a Beérkezett üzenetek mappán kívül más mappákból is?**
-   - Igen, egyszerűen cserélje ki a „Beérkezett üzenetek” részt egy érvényes mappanévre a `GetSubFolder`.
-2. **Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**
-   - A törléseket kisebb darabokban dolgozza fel, és figyelje a rendszer erőforrásait.
-3. **Mi történik a törölt e-mailekkel? Visszaállíthatók?**
-   - A törölt e-mailek nem állíthatók vissza, hacsak előtte nem készül róluk biztonsági mentés.
-4. **Az Aspose.Email kompatibilis a .NET Framework összes verziójával?**
-   - Kompatibilis a legtöbb modern .NET-keretrendszer verzióval; ellenőrizze a kompatibilitást az egyes felhasználási esetekhez.
-5. **Hogyan kezeljem a törlési folyamat során felmerülő hibákat?**
-   - Implementáljon try-catch blokkokat a kivételek kezelésére és a felmerült problémák naplózására.
+
+**Törölhetek e-maileket a Beérkezett üzenetek mappán kívül más mappákból is?**  
+Igen, egyszerűen cserélje ki a „Beérkezett üzenetek” részt egy érvényes mappanévre a `GetSubFolder`.
+
+**Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**  
+A törléseket kisebb darabokban dolgozza fel, és figyelje a rendszer erőforrásait.
+
+**Mi történik a törölt e-mailekkel? Visszaállíthatók?**  
+A törölt e-mailek nem állíthatók vissza, hacsak előtte nem készül róluk biztonsági mentés.
+
+**Az Aspose.Email kompatibilis a .NET Framework összes verziójával?**  
+Kompatibilis a legtöbb modern .NET-keretrendszer verzióval; ellenőrizze a kompatibilitást az egyes felhasználási esetekhez.
+
+**Hogyan kezeljem a törlési folyamat során felmerülő hibákat?**  
+Implementáljon try-catch blokkokat a kivételek kezelésére és a felmerült problémák naplózására.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Fedezze fel az Aspose.Email további funkcióit, például az e-mail konverziót
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

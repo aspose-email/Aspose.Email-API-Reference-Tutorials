@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET で Exchange Server 上のメール管理をマスターしましょう。メールを効率的に作成、検証、取得する方法を学びます。"
-"title": "Aspose.Email .NET&#58; Exchange Server 上での効率的な電子メール管理"
+"title": "Aspose.Email .NET: Exchange Server 上での効率的な電子メール管理"
 "url": "/ja/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用した Exchange Server 上のメール管理
 
 ## 導入
@@ -151,20 +146,21 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 カレンダー統合や連絡先管理などの Aspose.Email のさらなる機能を調べて、アプリケーションでその可能性を最大限に活用してください。
 
 ## FAQセクション
-1. **Aspose.Email の一時ライセンスを設定するにはどうすればよいですか?**
-   - 訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) ページにアクセスし、表示される指示に従ってください。
 
-2. **Aspose.Email と互換性のある .NET のバージョンは何ですか?**
-   - Aspose.Email は、.NET Framework 4.0 以降および .NET Core をサポートしています。
+**Aspose.Email の一時ライセンスを設定するにはどうすればよいですか?**  
+訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) ページにアクセスし、表示される指示に従ってください。
 
-3. **Aspose.Email を使用して Exchange Server 上のカレンダーを管理できますか?**
-   - はい、Aspose.Email はカレンダー イベントの管理を幅広くサポートしています。
+**Aspose.Email と互換性のある .NET のバージョンは何ですか?**  
+Aspose.Email は、.NET Framework 4.0 以降および .NET Core をサポートしています。
 
-4. **Aspose.Email で電子メール操作中にエラーを処理するにはどうすればよいですか?**
-   - コードの周囲にtry-catchブロックを実装し、 [ドキュメント](https://reference.aspose.com/email/net/) 特定のエラー処理手法について。
+**Aspose.Email を使用して Exchange Server 上のカレンダーを管理できますか?**  
+はい、Aspose.Email はカレンダー イベントの管理を幅広くサポートしています。
 
-5. **Aspose.Email を Web アプリケーションに統合することは可能ですか?**
-   - はい、Aspose.Email は ASP.NET アプリケーションにシームレスに統合できます。
+**Aspose.Email で電子メール操作中にエラーを処理するにはどうすればよいですか?**  
+コードの周囲にtry-catchブロックを実装し、 [ドキュメント](https://reference.aspose.com/email/net/) 特定のエラー処理手法について。
+
+**Aspose.Email を Web アプリケーションに統合することは可能ですか?**  
+はい、Aspose.Email は ASP.NET アプリケーションにシームレスに統合できます。
 
 ## リソース
 - **ドキュメント:** 詳細なガイドとAPIリファレンスについては、 [Aspose ドキュメント](https://reference。aspose.com/email/net/).
@@ -172,11 +168,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **ライセンスを購入:** 永久ライセンスを取得するには [購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル:** まずは無料トライアルで機能を評価してください [無料トライアル](https://releases。aspose.com/email/net/).
 - **一時ライセンス:** 評価期間中にフルアクセスするには一時ライセンスをリクエストしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

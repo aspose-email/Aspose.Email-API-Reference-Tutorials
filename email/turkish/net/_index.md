@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for .NET Eğitimleri: E-posta Oluşturma, Dönüştürme ve İşlemede Uzmanlaşın
 
 The **Aspose.Email for .NET eğitimleri** e-posta yeteneklerini geliştirmek isteyen C# geliştiricileri için kapsamlı ve paha biçilmez bir kaynak sunar. Bu eğitimler gelişmiş e-posta yönetiminin üç önemli yönünü kapsar: **kompozisyon**, **dönüşüm**, Ve **işleme**Açık, adım adım talimatlar ve pratik C# kod örnekleriyle geliştiriciler, Aspose.Email for .NET'i uygulamalarına sorunsuz bir şekilde entegre edebilir, e-posta mesajlarını oluşturmak, dönüştürmek ve verimli bir şekilde işlemek için güçlü işlevlerin kilidini açabilirler.
@@ -107,11 +101,3 @@ Başlamanıza ve daha ileri seviyelere geçmenize yardımcı olacak en popüler 
 
 * ### [.NET'te E-posta Güvenliği ve İmzalar](./email-security-and-signatures/)
     Güçlü e-posta güvenlik önlemlerini uygulayın ve imzaları kişiselleştirin **.NET için Aspose.Email** Eğitimler. Güvenli iletişimi sağlayın, gönderenleri doğrulayın ve profesyonel bir marka oluşturun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

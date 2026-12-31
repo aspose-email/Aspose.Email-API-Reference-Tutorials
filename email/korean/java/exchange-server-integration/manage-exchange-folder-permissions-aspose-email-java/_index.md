@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Microsoft Exchange Server에서 폴더 권한을 관리하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 폴더 목록 작성 및 권한 관리 방법을 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Exchange 폴더 권한 관리하기&#58; 단계별 가이드"
+"title": "Aspose.Email for Java를 사용하여 Exchange 폴더 권한 관리하기: 단계별 가이드"
 "url": "/ko/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Exchange 폴더 권한을 관리하는 포괄적인 가이드
 
 ## 소개
@@ -67,11 +62,4 @@ import com.aspose.email.IEWSClient;
 
 IEWSClient client = EWSClient.getEWSClient(
     "https://outlook.office365.com/exchangeews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 MAPI 消息
 
 在当今的数字时代，有效的电子邮件管理对于企业和个人事务中的无缝沟通至关重要。您是否曾经需要以编程方式创建包含特定后续选项或投票按钮的电子邮件？本教程将指导您使用强大的 **Aspose.Email** .NET 中的库就可以实现这一点。
@@ -172,16 +167,21 @@ msgWithPoll.Save(dataDir + "/MapiMsgUpdated.msg");
 通过将这些解决方案集成到您的项目中或探索 Aspose.Email 中提供的更多高级功能来采取下一步！
 
 ## 常见问题解答部分
-1. **什么是 MapiMessage？**
-   - MAPI 消息是表示电子邮件的对象，它允许设置各种属性，如标志和投票选项。
-2. **我可以立即使用 Aspose.Email 而不购买许可证吗？**
-   - 是的，首先从免费试用或临时许可证开始探索其功能。
-3. **如何从消息中删除特定的投票按钮？**
-   - 使用 `FollowUpManager.RemoveVotingButton()` 方法，传递消息对象和按钮文本。
-4. **可以使用这个库创建电子邮件草稿吗？**
-   - 是的，通过切换 `MSGFLAG_UNSENT` 适当标记。
-5. **使用 Aspose.Email 时需要考虑哪些性能因素？**
-   - 高效的内存管理至关重要；处理不再需要的对象并考虑异步操作以获得更好的应用程序响应能力。
+
+**什么是 MapiMessage？**  
+MAPI 消息是表示电子邮件的对象，它允许设置各种属性，如标志和投票选项。
+
+**我可以立即使用 Aspose.Email 而不购买许可证吗？**  
+是的，首先从免费试用或临时许可证开始探索其功能。
+
+**如何从消息中删除特定的投票按钮？**  
+使用 `FollowUpManager.RemoveVotingButton()` 方法，传递消息对象和按钮文本。
+
+**可以使用这个库创建电子邮件草稿吗？**  
+是的，通过切换 `MSGFLAG_UNSENT` 适当标记。
+
+**使用 Aspose.Email 时需要考虑哪些性能因素？**  
+高效的内存管理至关重要；处理不再需要的对象并考虑异步操作以获得更好的应用程序响应能力。
 
 ## 资源
 - [Aspose 电子邮件文档](https://reference.aspose.com/email/net/)
@@ -192,11 +192,3 @@ msgWithPoll.Save(dataDir + "/MapiMsgUpdated.msg");
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 增强您的电子邮件处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

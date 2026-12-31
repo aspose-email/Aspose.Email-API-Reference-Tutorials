@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar e-postmeddelanden med Aspose.Email i Java via SOCKS och HTTP-proxyer
 
 ## Introduktion
@@ -160,20 +155,20 @@ Vid det här laget bör du ha goda kunskaper om hur man skickar e-post via SOCKS
 
 ## FAQ-sektion
 
-1. **Vad är en SOCKS-proxy?**
-   - En SOCKS-proxy är en typ av nätverksproxy som dirigerar trafik på transportlagret och stöder olika protokoll som HTTP och FTP.
+**Vad är en SOCKS-proxy?**  
+En SOCKS-proxy är en typ av nätverksproxy som dirigerar trafik på transportlagret och stöder olika protokoll som HTTP och FTP.
 
-2. **Hur får jag en tillfällig licens för Aspose.Email?**
-   - Besök [den här länken](https://purchase.aspose.com/temporary-license/) att ansöka om en kostnadsfri tillfällig licens.
+**Hur får jag en tillfällig licens för Aspose.Email?**  
+Besök [den här länken](https://purchase.aspose.com/temporary-license/) att ansöka om en kostnadsfri tillfällig licens.
 
-3. **Kan proxyservrar påverka leveranstiden för e-post?**
-   - Ja, att använda en proxy kan introducera latens på grund av det extra routningssteget.
+**Kan proxyservrar påverka leveranstiden för e-post?**  
+Ja, att använda en proxy kan introducera latens på grund av det extra routningssteget.
 
-4. **Är SOCKS5 bättre än HTTP för att skicka e-post?**
-   - Det beror på ditt användningsfall. SOCKS5 stöder fler protokoll och autentiseringsmetoder jämfört med HTTP.
+**Är SOCKS5 bättre än HTTP för att skicka e-post?**  
+Det beror på ditt användningsfall. SOCKS5 stöder fler protokoll och autentiseringsmetoder jämfört med HTTP.
 
-5. **Hur felsöker jag anslutningsproblem med proxyservrar?**
-   - Säkerställ korrekta proxyinställningar, verifiera nätverksanslutningen och kontrollera loggarna för eventuella fel.
+**Hur felsöker jag anslutningsproblem med proxyservrar?**  
+Säkerställ korrekta proxyinställningar, verifiera nätverksanslutningen och kontrollera loggarna för eventuella fel.
 
 ## Resurser
 
@@ -183,11 +178,3 @@ Vid det här laget bör du ha goda kunskaper om hur man skickar e-post via SOCKS
 - [Gratis provversion](https://releases.aspose.com/email/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

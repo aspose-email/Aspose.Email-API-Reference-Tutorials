@@ -14,12 +14,6 @@ url: /id/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otentikasi Email DKIM: Implementasi Tanda Tangan dengan Aspose.Email
 
 ## Cara Menandatangani Email dengan DKIM menggunakan Aspose.Email
@@ -157,11 +151,3 @@ Anda sekarang tahu **cara menandatangani email** dengan DKIM menggunakan Aspose.
 **Terakhir Diperbarui:** 2026-04-05  
 **Diuji Dengan:** Aspose.Email for Java 24.12 (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

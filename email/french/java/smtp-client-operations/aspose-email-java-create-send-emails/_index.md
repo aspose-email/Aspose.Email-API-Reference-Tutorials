@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour la création et l'envoi d'e-mails avec Aspose.Email pour Java
 ## Introduction
 L'envoi d'e-mails par programmation depuis une application Java est essentiel pour diverses tâches, comme la gestion de campagnes marketing ou l'automatisation des communications clients. Ce tutoriel explique comment l'utiliser. **Aspose.Email pour Java** pour créer et envoyer des messages électroniques via SMTP, vous permettant de configurer votre environnement, de configurer les propriétés des messages et de gérer efficacement les opérations d'envoi.
@@ -152,16 +147,21 @@ Tout au long de ce guide, vous avez appris à créer et envoyer des e-mails avec
 **Appel à l'action :** Essayez d'implémenter ces étapes dans votre projet pour exploiter la puissance de l'envoi programmatique d'e-mails avec Java et Aspose.Email !
 
 ## Section FAQ
-1. **Puis-je envoyer des e-mails en masse à l'aide d'Aspose.Email ?**
-   - Oui, en parcourant une liste de destinataires et en configurant votre client SMTP pour les envois à volume élevé.
-2. **Que faire si je rencontre des erreurs d’authentification avec mon serveur SMTP ?**
-   - Vérifiez vos paramètres de nom d'utilisateur et de mot de passe et assurez-vous que votre serveur SMTP est configuré pour accepter les connexions à partir de l'adresse IP de votre application.
-3. **Comment gérer les pièces jointes dans les e-mails ?**
-   - Utiliser `message.getAttachments().add()` pour joindre des fichiers avant d'envoyer l'email.
-4. **Est-il possible d'envoyer des messages au format HTML ?**
-   - Absolument ! Définissez le corps de votre message en utilisant `setHtmlBody()` et inclure des balises HTML si nécessaire.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide auprès de la communauté ou consultez la documentation officielle pour obtenir des conseils.
+
+**Puis-je envoyer des e-mails en masse à l'aide d'Aspose.Email ?**  
+Oui, en parcourant une liste de destinataires et en configurant votre client SMTP pour les envois à volume élevé.
+
+**Que faire si je rencontre des erreurs d’authentification avec mon serveur SMTP ?**  
+Vérifiez vos paramètres de nom d'utilisateur et de mot de passe et assurez-vous que votre serveur SMTP est configuré pour accepter les connexions à partir de l'adresse IP de votre application.
+
+**Comment gérer les pièces jointes dans les e-mails ?**  
+Utiliser `message.getAttachments().add()` pour joindre des fichiers avant d'envoyer l'email.
+
+**Est-il possible d'envoyer des messages au format HTML ?**  
+Absolument ! Définissez le corps de votre message en utilisant `setHtmlBody()` et inclure des balises HTML si nécessaire.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide auprès de la communauté ou consultez la documentation officielle pour obtenir des conseils.
 
 ## Ressources
 - **Documentation:** [Documentation officielle](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ Tout au long de ce guide, vous avez appris à créer et envoyer des e-mails avec
 - **Essai gratuit :** [Essais gratuits](https://releases.aspose.com/email/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

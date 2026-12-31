@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail mentése sablonként Java-ban az Aspose.Email segítségével
 
 ## Bevezetés
@@ -154,11 +149,3 @@ Az Aspose.Email kiterjedt funkciókat kínál, beleértve az e-mail formátumok 
 - **Ingyenes próbaverzió:** [Aspose.Email ingyenes letöltések](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

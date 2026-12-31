@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni fejlécek hozzáadása az Aspose.Emailben
-
 
 ## Bevezetés
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 Ebben az útmutatóban megtanultad, hogyan adhatsz hozzá egyéni fejléceket egy e-mailhez az Aspose.Email for Java használatával. Testreszabhatod az e-mail üzeneteidet különféle fejlécekkel, hogy megfeleljenek az igényeidnek.
 
-
 ## GYIK (Gyakran Ismételt Kérdések)
 
 ### Mik azok az egyéni fejlécek az e-mail üzenetekben?
@@ -140,11 +132,3 @@ Ebben az útmutatóban megtanultad, hogyan adhatsz hozzá egyéni fejléceket eg
 
 ### Hogyan tudok egyéni fejléceket kinyerni a beérkezett e-mailekből?
    Használhatod a `getHeaders` módszer a fogadott e-maileken `MailMessage` objektum az egyéni fejlécek lekéréséhez és feldolgozásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

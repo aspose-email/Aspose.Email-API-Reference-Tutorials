@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung dengan lancar ke server Exchange menggunakan Aspose.Email untuk .NET. Tutorial ini mencakup cara menghubungkan, mengelola email dalam folder seperti Item Terhapus, dan aplikasi praktis."
-"title": "Integrasi Exchange Server dengan Aspose.Email .NET&#58; Hubungkan dan Kelola Email dengan Mudah"
+"title": "Integrasi Exchange Server dengan Aspose.Email .NET: Hubungkan dan Kelola Email dengan Mudah"
 "url": "/id/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Integrasi Exchange Server dengan Aspose.Email .NET
 
 Bosan dengan proses yang rumit saat menghubungkan ke server Exchange Microsoft? Temukan bagaimana Aspose.Email untuk .NET menyederhanakan tugas-tugas ini, memungkinkan integrasi yang lancar dengan Microsoft Exchange Web Services (EWS). Tutorial ini akan memandu Anda melalui proses menghubungkan ke server Exchange dan mengelola email di folder Deleted Items. Pelajari teknik yang efisien menggunakan alat-alat canggih Aspose.Email.
@@ -156,11 +151,3 @@ A5: Kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk i
 - **Mendukung**: Bergabunglah dengan forum komunitas untuk pertanyaan dan dukungan di [Forum Aspose](https://forum.aspose.com/c/email/10).
 
 Siap untuk mulai mengelola email Exchange Anda seperti seorang profesional? Pelajari Aspose.Email untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

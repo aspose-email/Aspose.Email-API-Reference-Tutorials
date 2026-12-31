@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在 MAPI 消息中设置投票选项
 
 ## 介绍
@@ -151,16 +146,21 @@ private static MapiMessage CreateTestMessage(bool draft)
 **后续步骤**：尝试不同的配置并探索 Aspose.Email 提供的其他功能。
 
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，您可以先免费试用，测试其基本功能。
-2. **投票选项如何提高沟通效率？**
-   - 它们可以快速收集反馈，而无需单独的会议或表格。
-3. **Aspose.Email 的许可费用是多少？**
-   - 许可细节和定价各不相同；请查看 Aspose 的官方网站了解当前优惠。
-4. **Aspose.Email 是否与所有电子邮件客户端兼容？**
-   - 它支持广泛的 MAPI 兼容客户端，但功能可能略有不同。
-5. **如何解决消息传递问题？**
-   - 检查网络设置并确保代码中的配置正确，以实现无缝消息处理。
+
+**我可以免费使用 Aspose.Email 吗？**  
+是的，您可以先免费试用，测试其基本功能。
+
+**投票选项如何提高沟通效率？**  
+它们可以快速收集反馈，而无需单独的会议或表格。
+
+**Aspose.Email 的许可费用是多少？**  
+许可细节和定价各不相同；请查看 Aspose 的官方网站了解当前优惠。
+
+**Aspose.Email 是否与所有电子邮件客户端兼容？**  
+它支持广泛的 MAPI 兼容客户端，但功能可能略有不同。
+
+**如何解决消息传递问题？**  
+检查网络设置并确保代码中的配置正确，以实现无缝消息处理。
 
 ## 资源
 - **文档**： [Aspose.Email .NET文档](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ private static MapiMessage CreateTestMessage(bool draft)
 - **免费试用**： [开始](https://releases.aspose.com/email/net/)
 - **临时执照**： [在此申请](https://purchase.aspose.com/temporary-license/)
 - **支持**： [社区论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa e-mailů na Exchange Serveru pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ Prozkoumejte další funkce Aspose.Email, jako je integrace kalendáře nebo spr
 - **Zakoupení licencí:** Získejte trvalou licenci prostřednictvím [Stránka nákupu](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte si funkce na [Bezplatné zkušební verze](https://releases.aspose.com/email/net/).
 - **Dočasná licence:** Požádejte o dočasnou licenci pro plný přístup během vyhodnocování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

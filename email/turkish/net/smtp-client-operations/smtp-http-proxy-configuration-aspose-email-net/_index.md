@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Kısıtlayıcı ağlar arasında kesintisiz e-posta iletişimini sağlamak için .NET uygulamaları için Aspose.Email ile bir HTTP proxy'sinin nasıl yapılandırılacağını öğrenin."
-"title": "Aspose.Email Kullanarak .NET'te SMTP için HTTP Proxy Nasıl Kurulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email Kullanarak .NET'te SMTP için HTTP Proxy Nasıl Kurulur: Adım Adım Kılavuz"
 "url": "/tr/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email kullanarak .NET'te SMTP için HTTP Proxy Nasıl Kurulur
 ## giriiş
 E-postaları programatik olarak göndermek, özellikle ağ kısıtlamaları proxy kullanımını gerektirdiğinde, işletmeler ve geliştiriciler için önemlidir. Bu kılavuz, .NET uygulamalarınızda Aspose.Email kitaplığıyla bir HTTP proxy'si kurma konusunda size yol gösterecek ve kısıtlayıcı ağların arkasında bile sorunsuz e-posta iletişimi sağlayacaktır.
@@ -131,16 +126,22 @@ mailMessage.Dispose();
 Bu kılavuzu izleyerek, .NET'te Aspose.Email kullanarak SMTP iletişimi için bir HTTP proxy'sini başarıyla yapılandırdınız. Bu kurulum, uygulamalarınızın kısıtlayıcı ağlar üzerinden bile güvenilir bir şekilde e-posta göndermesini sağlar.
 Becerilerinizi daha da geliştirmek için Aspose.Email kütüphanesinin ek özelliklerini keşfetmeyi ve bunları daha karmaşık e-posta iş akışlarına entegre etmeyi düşünün.
 ## SSS Bölümü (H2)
-1. **Proxy kimlik doğrulamasını nasıl yaparım?**
-   - Proxy'niz kimlik doğrulaması gerektiriyorsa, proxy'yi oluştururken kullanıcı kimlik bilgilerini belirtin. `HttpProxy` misal.
-2. **E-postalar gönderilmiyorsa ne yapmalıyım?**
-   - SMTP sunucusu ayrıntılarını doğrulayın, ağ bağlantısını kontrol edin ve proxy ayarlarının doğru olduğundan emin olun.
-3. **Aspose.Email e-postalardaki ekleri işleyebilir mi?**
-   - Evet, dosyalarınıza ekler ekleyebilirsiniz. `MailMessage` Göndermeden önce örnekleri inceleyin.
-4. **Toplu e-postaları etkili bir şekilde göndermenin bir yolu var mı?**
-   - En iyi performans için toplu işlem tekniklerini göz önünde bulundurun ve ağ kullanımını izleyin.
-5. **Aspose.Email'de hangi lisanslama seçenekleri mevcuttur?**
-   - İhtiyaçlarınıza göre ücretsiz denemeyle başlayabilir, geçici lisans alabilir veya tam lisans satın alabilirsiniz.
+
+**Proxy kimlik doğrulamasını nasıl yaparım?**  
+Proxy'niz kimlik doğrulaması gerektiriyorsa, proxy'yi oluştururken kullanıcı kimlik bilgilerini belirtin. `HttpProxy` misal.
+
+**E-postalar gönderilmiyorsa ne yapmalıyım?**  
+SMTP sunucusu ayrıntılarını doğrulayın, ağ bağlantısını kontrol edin ve proxy ayarlarının doğru olduğundan emin olun.
+
+**Aspose.Email e-postalardaki ekleri işleyebilir mi?**  
+Evet, dosyalarınıza ekler ekleyebilirsiniz. `MailMessage` Göndermeden önce örnekleri inceleyin.
+
+**Toplu e-postaları etkili bir şekilde göndermenin bir yolu var mı?**  
+En iyi performans için toplu işlem tekniklerini göz önünde bulundurun ve ağ kullanımını izleyin.
+
+**Aspose.Email'de hangi lisanslama seçenekleri mevcuttur?**  
+İhtiyaçlarınıza göre ücretsiz denemeyle başlayabilir, geçici lisans alabilir veya tam lisans satın alabilirsiniz.
+
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
 - [En Son Sürümü İndirin](https://releases.aspose.com/email/net/)
@@ -148,11 +149,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Email kütüphanesinin ek özel
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Topluluk Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

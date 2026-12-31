@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Google OAuth och Gmail Kalender-integration med Aspose.Email för .NET
 
 ## Introduktion
@@ -157,20 +152,21 @@ Du har lärt dig hur du implementerar Google OAuth-autentisering och utför kale
 **Nästa steg**Utforska ytterligare funktioner i Aspose.Email eller integrera det med system som Microsoft Outlook eller anpassade CRM-lösningar.
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan åtkomsttokens och uppdateringstokens i OAuth?**
-   - Åtkomsttokens används för API-förfrågningar, medan uppdateringstokens förnyar utgångna åtkomsttokens utan användarintervention.
 
-2. **Kan jag använda Aspose.Email för att hantera andra e-postmeddelanden än Gmail?**
-   - Ja, den stöder olika e-posttjänster som Outlook, Yahoo Mail och mer.
+**Vad är skillnaden mellan åtkomsttokens och uppdateringstokens i OAuth?**  
+Åtkomsttokens används för API-förfrågningar, medan uppdateringstokens förnyar utgångna åtkomsttokens utan användarintervention.
 
-3. **Hur hanterar jag OAuth-fel med Googles API:er?**
-   - Se till att dina inloggningsuppgifter är giltiga och att nödvändiga behörigheter är aktiverade i Google Developer Console.
+**Kan jag använda Aspose.Email för att hantera andra e-postmeddelanden än Gmail?**  
+Ja, den stöder olika e-posttjänster som Outlook, Yahoo Mail och mer.
 
-4. **Vad ska jag göra om jag stöter på prestandaproblem med Aspose.Email?**
-   - Optimera API-användningen och hantera resurser effektivt enligt beskrivningen i avsnittet Prestandaöverväganden.
+**Hur hanterar jag OAuth-fel med Googles API:er?**  
+Se till att dina inloggningsuppgifter är giltiga och att nödvändiga behörigheter är aktiverade i Google Developer Console.
 
-5. **Är det möjligt att schemalägga återkommande möten med Aspose.Email?**
-   - Ja, definiera återkommande regler när du skapar ett mötesobjekt.
+**Vad ska jag göra om jag stöter på prestandaproblem med Aspose.Email?**  
+Optimera API-användningen och hantera resurser effektivt enligt beskrivningen i avsnittet Prestandaöverväganden.
+
+**Är det möjligt att schemalägga återkommande möten med Aspose.Email?**  
+Ja, definiera återkommande regler när du skapar ett mötesobjekt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -181,11 +177,3 @@ Du har lärt dig hur du implementerar Google OAuth-autentisering och utför kale
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Börja din resa med Aspose.Email för .NET idag för att effektivisera din e-post- och kalenderhantering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

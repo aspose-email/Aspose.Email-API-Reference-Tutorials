@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET pro Google OAuth a správu kalendářů
 
 ## Zavedení
@@ -193,11 +188,3 @@ Pro další zkoumání zvažte ponoření se hlouběji do [Dokumentace k Aspose.
 ## Zdroje
 - **Dokumentace:** [Dokumentace e-mailu Aspose](https://reference.aspose.com/email/net/)
 - **Stáhnout:** [Poznámky k vydání e-mailu Aspose](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

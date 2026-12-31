@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for .NET による効率的な電子メール処理と分析
-
 
 ## 導入
 
@@ -51,11 +44,3 @@ C# と Aspose.Email for .NET を使用して電子メールの配信状態通知
 Aspose.Email for .NET を使って、HTML メールのコンテンツを簡単にプレーンテキストに変換する方法を学びましょう。詳細なガイドとコードをご覧ください。今すぐお試しください！
 ### [C# コードを使用して元の境界を保持する](./preserving-original-boundaries-using-csharp-code/)
 C#とAspose.Email for .NETを使用して、メール添付ファイルの元の境界を保持する方法を学びます。ソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

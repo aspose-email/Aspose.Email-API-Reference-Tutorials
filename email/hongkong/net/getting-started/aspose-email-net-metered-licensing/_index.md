@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Email for .NET 中實作計量許可：綜合指南
 
 ## 介紹
@@ -151,20 +146,20 @@ Console.WriteLine("Email Subject: " + subject);
 
 ## 常見問題部分
 
-1. **什麼是計量許可證？**
-   - 計量許可證可讓您追蹤和控制應用程式內的 API 使用情況。
+**什麼是計量許可證？**  
+計量許可證可讓您追蹤和控制應用程式內的 API 使用情況。
 
-2. **如何開始使用 Aspose.Email for .NET？**
-   - 首先透過 NuGet 安裝它，取得許可證，然後在您的專案中進行初始化。
+**如何開始使用 Aspose.Email for .NET？**  
+首先透過 NuGet 安裝它，取得許可證，然後在您的專案中進行初始化。
 
-3. **我可以使用 Aspose.Email 處理附件嗎？**
-   - 是的，您可以輕鬆存取和操作電子郵件附件。
+**我可以使用 Aspose.Email 處理附件嗎？**  
+是的，您可以輕鬆存取和操作電子郵件附件。
 
-4. **如果我的 API 使用量超出計量限制，會發生什麼事？**
-   - 您需要取得額外的許可證或相應地調整您的使用限制。
+**如果我的 API 使用量超出計量限制，會發生什麼事？**  
+您需要取得額外的許可證或相應地調整您的使用限制。
 
-5. **我可以在哪裡獲得有關 Aspose.Email 問題的支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email/10) 尋求專家和社區成員的協助。
+**我可以在哪裡獲得有關 Aspose.Email 問題的支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email/10) 尋求專家和社區成員的協助。
 
 ## 資源
 
@@ -174,11 +169,3 @@ Console.WriteLine("Email Subject: " + subject);
 - **免費試用**： [開始免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

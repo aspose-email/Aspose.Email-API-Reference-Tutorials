@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile MAPI Takvim Randevuları Nasıl Oluşturulur ve Yönetilir
 
 ## giriiş
 
 Takvimleri ve randevuları etkin bir şekilde yönetmek, günümüzün hızlı tempolu iş dünyasında olmazsa olmazdır. İster toplantılar düzenliyor, ister etkinlikleri takip ediyor veya programınızı planlıyor olun, iyi organize edilmiş bir sisteme sahip olmak zamandan tasarruf sağlayabilir ve kaçırılan fırsatları önleyebilir. Bu kılavuz, e-posta mesajlarını ve ilgili veri biçimlerini yönetmek için sağlam bir kütüphane olan Aspose.Email for .NET kullanarak MAPI takvim randevuları oluşturma ve bunları yeni PST dosyalarına ekleme konusunda size yol gösterecektir.
-
-**Anahtar kelimeler:** Aspose.Email for .NET, MAPI Takvimi, PST Dosya Yönetimi
 
 ### Ne Öğreneceksiniz:
 - Aspose.Email ortamının kurulumu
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // Bir MAPI takvim randevusu oluşturun
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

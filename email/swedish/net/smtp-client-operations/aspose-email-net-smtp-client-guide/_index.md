@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och skickar e-postmeddelanden med Aspose.Email .NET: En omfattande SMTP-klientguide
 
 I dagens digitala värld är automatisering av e-postkommunikation avgörande för företag och utvecklare. Effektiv e-posthantering kan spara tid och öka produktiviteten. Den här handledningen guidar dig genom att skapa och skicka e-postmeddelanden med hjälp av de kraftfulla funktionerna i Aspose.Email.NET med en SMTP-klientkonfiguration.
@@ -165,11 +160,3 @@ Absolut. Använd `message.To.Add()` för varje mottagaradress.
 - **Supportforum**: [Aspose.E-postsupport](https://forum.aspose.com/c/email/10)
 
 Dyk ner i Aspose.Email för .NET idag och effektivisera dina e-postkommunikationsprocesser. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập máy khách POP3 trong Java bằng thư viện Aspose.Email
 
 ## Giới thiệu
@@ -141,16 +136,21 @@ Thử nghiệm các tính năng khác do Aspose.Email cung cấp để nâng cao
 Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay và khám phá toàn bộ tiềm năng của Aspose.Email cho Java!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố kết nối?**
-   - Xác minh tính chính xác của địa chỉ máy chủ, tên người dùng và mật khẩu.
-2. **Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**
-   - Có bản dùng thử miễn phí để đánh giá.
-3. **Lợi ích của việc lấy lại khả năng của máy chủ là gì?**
-   - Nó cho phép bạn hiểu và sử dụng các tính năng có sẵn một cách hiệu quả.
-4. **Aspose.Email có tương thích với tất cả các phiên bản Java không?**
-   - Có, nó hỗ trợ nhiều phiên bản JDK khác nhau; đảm bảo khả năng tương thích theo môi trường của bạn.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng và chính quyền hỗ trợ.
+
+**Làm thế nào để khắc phục sự cố kết nối?**  
+Xác minh tính chính xác của địa chỉ máy chủ, tên người dùng và mật khẩu.
+
+**Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**  
+Có bản dùng thử miễn phí để đánh giá.
+
+**Lợi ích của việc lấy lại khả năng của máy chủ là gì?**  
+Nó cho phép bạn hiểu và sử dụng các tính năng có sẵn một cách hiệu quả.
+
+**Aspose.Email có tương thích với tất cả các phiên bản Java không?**  
+Có, nó hỗ trợ nhiều phiên bản JDK khác nhau; đảm bảo khả năng tương thích theo môi trường của bạn.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Email Aspose](https://reference.aspose.com/email/java/)
@@ -160,11 +160,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Với các tài nguyên này, bạn đã được trang bị đầy đủ để bắt đầu tích hợp và tối ưu hóa việc xử lý email trong các ứng dụng Java của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách phân trang hiệu quả các thư mục con trong Exchange bằng Aspose.Email for Java. Hướng dẫn này bao gồm các kỹ thuật thiết lập, kết nối và phân trang."
-"title": "Phân trang các thư mục con trao đổi bằng Aspose.Email Java&#58; Hướng dẫn hiệu quả"
+"title": "Phân trang các thư mục con trao đổi bằng Aspose.Email Java: Hướng dẫn hiệu quả"
 "url": "/vi/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phân trang các thư mục con Exchange với Aspose.Email Java
 
 Quản lý email hiệu quả là rất quan trọng trong môi trường kinh doanh phát triển nhanh như hiện nay. Nếu bạn đang tìm cách sắp xếp hợp lý quy trình làm việc email và cải thiện năng suất bằng cách điều hướng qua các thư mục con của Exchange một cách liền mạch, hướng dẫn này về **Phân trang các thư mục con trong Exchange bằng Aspose.Email cho Java** sẽ là hướng dẫn hữu ích cho bạn.
@@ -169,11 +164,3 @@ Bước tiếp theo? Hãy cân nhắc tích hợp các khả năng này vào cá
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu nâng cao khả năng quản lý email của bạn với Aspose.Email for Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

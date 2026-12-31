@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและส่งคำขอประชุมโดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -206,11 +201,3 @@ catch (Exception ex)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10) 
 
 เริ่มสำรวจ Aspose.Email วันนี้ เพื่อเปลี่ยนแปลงวิธีการจัดการประชุมและการสื่อสารในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

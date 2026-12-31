@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet nagy PST fájlokat felosztani az Aspose.Email for .NET segítségével?
 
 ## Bevezetés
@@ -143,16 +138,21 @@ Javasoljuk, hogy próbálja ki ennek a megoldásnak a megvalósítását, és n�
 ## GYIK szekció
 
 ### Gyakori kérdések
-1. **Hogyan kezeljem a kivételeket a szétválasztási folyamat során?**
-   - A váratlan hibák szabályos kezeléséhez használd a try-catch blokkokat.
-2. **Dinamikusan testreszabhatom a fájlméretet a fájl tartalma alapján?**
-   - Igen, állítsa be a `SplitInto` method paramétert az Ön konkrét igényei szerint.
-3. **Lehetséges nyomon követni a folyamat előrehaladását egy PST fájl felosztása közben?**
-   - Iratkozzon fel olyan eseményekre, mint például `StorageProcessed` és `ItemMoved` a haladás nyomon követésére.
-4. **Mit tegyek, ha az alkalmazásom elfogy a memóriából a felosztás során?**
-   - Optimalizáld a kódodat a jobb memóriahasználat érdekében, potenciálisan kisebb részek fokozatos feldolgozásával.
-5. **Hogyan biztosíthatom az adatok integritását egy PST fájl felosztása után?**
-   - Ellenőrizd az egyes adatcsomagokat, hogy minden e-mail és melléklet megfelelően átkerült-e.
+
+**Hogyan kezeljem a kivételeket a szétválasztási folyamat során?**  
+A váratlan hibák szabályos kezeléséhez használd a try-catch blokkokat.
+
+**Dinamikusan testreszabhatom a fájlméretet a fájl tartalma alapján?**  
+Igen, állítsa be a `SplitInto` method paramétert az Ön konkrét igényei szerint.
+
+**Lehetséges nyomon követni a folyamat előrehaladását egy PST fájl felosztása közben?**  
+Iratkozzon fel olyan eseményekre, mint például `StorageProcessed` és `ItemMoved` a haladás nyomon követésére.
+
+**Mit tegyek, ha az alkalmazásom elfogy a memóriából a felosztás során?**  
+Optimalizáld a kódodat a jobb memóriahasználat érdekében, potenciálisan kisebb részek fokozatos feldolgozásával.
+
+**Hogyan biztosíthatom az adatok integritását egy PST fájl felosztása után?**  
+Ellenőrizd az egyes adatcsomagokat, hogy minden e-mail és melléklet megfelelően átkerült-e.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -161,11 +161,3 @@ Javasoljuk, hogy próbálja ki ennek a megoldásnak a megvalósítását, és n�
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Email-t](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

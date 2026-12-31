@@ -80,10 +80,6 @@ url: /fr/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion principale des e‑mails avec Aspose.Email pour Java sur Exchange Server
 
 Dans les environnements d'entreprise modernes, **exchange web services java** est l'épine dorsale de l'accès programmatique à Microsoft Exchange. Utiliser Aspose.Email pour Java vous permet de contourner les appels SOAP bruts, vous offrant une API propre et typée pour automatiser les opérations de boîte aux lettres telles que la création, l'ajout et la récupération de messages.
@@ -266,18 +262,10 @@ En suivant ce guide, vous savez maintenant **how to use exchange web services ja
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## Tutoriels associés
 
 - [Comment se connecter à un serveur Exchange avec Aspose.Email en Java : guide étape par étape](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Se connecter efficacement et lister les messages Exchange avec Aspose.Email pour Java : guide complet](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Comment télécharger des e‑mails depuis un serveur Exchange avec Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

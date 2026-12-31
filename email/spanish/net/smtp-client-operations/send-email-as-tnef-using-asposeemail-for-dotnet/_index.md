@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a enviar correos electrónicos con archivos adjuntos enriquecidos con Aspose.Email para .NET. Esta guía abarca la configuración, la configuración SMTP y aplicaciones prácticas."
-"title": "Cómo enviar correos electrónicos como TNEF usando Aspose.Email para .NET&#58; Guía para desarrolladores"
+"title": "Cómo enviar correos electrónicos como TNEF usando Aspose.Email para .NET: Guía para desarrolladores"
 "url": "/es/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correos electrónicos como TNEF con Aspose.Email para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -160,20 +155,20 @@ Ya domina el envío de correos electrónicos como TNEF con Aspose.Email para .NE
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es TNEF?**
-   - TNEF significa Formato de encapsulación neutral de transporte, utilizado por Outlook para enviar archivos adjuntos con contenido enriquecido.
-   
-2. **¿Puedo utilizar Aspose.Email con otros marcos .NET?**
-   - Sí, asegúrese de la compatibilidad con su versión específica de .NET.
+**¿Qué es TNEF?**  
+TNEF significa Formato de encapsulación neutral de transporte, utilizado por Outlook para enviar archivos adjuntos con contenido enriquecido.
 
-3. **¿Cómo manejo el cifrado de correo electrónico con TNEF?**
-   - Utilice el `SecurityOptions` propiedad en el `SmtpClient` para configurar los ajustes de seguridad.
+**¿Puedo utilizar Aspose.Email con otros marcos .NET?**  
+Sí, asegúrese de la compatibilidad con su versión específica de .NET.
 
-4. **¿Qué pasa si mi servidor SMTP no admite TNEF?**
-   - Es posible que necesite elegir un servidor diferente o ajustar la funcionalidad de su aplicación.
+**¿Cómo manejo el cifrado de correo electrónico con TNEF?**  
+Utilice el `SecurityOptions` propiedad en el `SmtpClient` para configurar los ajustes de seguridad.
 
-5. **¿Cómo puedo solucionar problemas comunes con Aspose.Email para .NET?**
-   - Consulte la [Foro de Aspose](https://forum.aspose.com/c/email/10) para obtener soporte de la comunidad y sugerencias para la solución de problemas.
+**¿Qué pasa si mi servidor SMTP no admite TNEF?**  
+Es posible que necesite elegir un servidor diferente o ajustar la funcionalidad de su aplicación.
+
+**¿Cómo puedo solucionar problemas comunes con Aspose.Email para .NET?**  
+Consulte la [Foro de Aspose](https://forum.aspose.com/c/email/10) para obtener soporte de la comunidad y sugerencias para la solución de problemas.
 
 ## Recursos
 
@@ -184,11 +179,3 @@ Ya domina el envío de correos electrónicos como TNEF con Aspose.Email para .NE
 - **Licencia temporal**:Obtener una licencia temporal a través de [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 
 ¿Listo para probarlo? Implementar esta solución en tus proyectos optimizará la gestión de tus comunicaciones por correo electrónico, garantizando una entrega precisa y eficaz de contenido de calidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

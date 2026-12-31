@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Acara Kalender Outlook dengan Pengingat Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -146,16 +141,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang baik tentang cara membua
 Siap untuk meningkatkan keterampilan manajemen kalender Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Email .NET?**
-   - Anda memerlukan lingkungan .NET (misalnya, Visual Studio) dan akses ke pustaka Aspose.Email.
-2. **Bagaimana cara menangani kesalahan saat mengatur pengingat?**
-   - Pastikan data masukan Anda valid, terutama tanggal dan waktu, untuk menghindari kesalahan umum.
-3. **Bisakah saya membuat acara berulang menggunakan pendekatan ini?**
-   - Ya, dengan memodifikasi `Appointment` properti objek sebelum mengubahnya menjadi `MapiMessage`.
-4. **Apakah mungkin untuk mengintegrasikan fitur ini ke aplikasi yang sudah ada?**
-   - Tentu saja! Aspose.Email dapat diintegrasikan dengan berbagai aplikasi .NET.
-5. **Bagaimana jika saya mengalami masalah perizinan?**
-   - Lihat situs resmi Aspose untuk panduan tentang cara mendapatkan dan memecahkan masalah lisensi.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Email .NET?**  
+Anda memerlukan lingkungan .NET (misalnya, Visual Studio) dan akses ke pustaka Aspose.Email.
+
+**Bagaimana cara menangani kesalahan saat mengatur pengingat?**  
+Pastikan data masukan Anda valid, terutama tanggal dan waktu, untuk menghindari kesalahan umum.
+
+**Bisakah saya membuat acara berulang menggunakan pendekatan ini?**  
+Ya, dengan memodifikasi `Appointment` properti objek sebelum mengubahnya menjadi `MapiMessage`.
+
+**Apakah mungkin untuk mengintegrasikan fitur ini ke aplikasi yang sudah ada?**  
+Tentu saja! Aspose.Email dapat diintegrasikan dengan berbagai aplikasi .NET.
+
+**Bagaimana jika saya mengalami masalah perizinan?**  
+Lihat situs resmi Aspose untuk panduan tentang cara mendapatkan dan memecahkan masalah lisensi.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -166,11 +166,3 @@ Siap untuk meningkatkan keterampilan manajemen kalender Anda ke tingkat berikutn
 - [Mendukung](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda menuju manajemen kalender yang efisien hari ini dengan Aspose.Email untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

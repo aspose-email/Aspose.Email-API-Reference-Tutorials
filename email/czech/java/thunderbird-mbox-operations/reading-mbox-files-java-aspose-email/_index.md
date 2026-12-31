@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst soubory MBOX v Javě pomocí Aspose.Email
 
 dnešním digitálním světě je správa e-mailových dat pro firmy i vývojáře klíčová. Častou výzvou je přístup k e-mailům uloženým v souborech MBOX – oblíbeném formátu pro archivaci zpráv. Tato komplexní příručka vám ukáže, jak číst soubory MBOX pomocí výkonného **Aspose.Email pro Javu** knihovna.
@@ -137,11 +132,3 @@ Zvažte prozkoumání pokročilejších funkcí Aspose.Email, jako je převod e-
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

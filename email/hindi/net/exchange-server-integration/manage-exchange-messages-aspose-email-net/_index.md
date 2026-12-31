@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ Exchange ईमेल प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -196,11 +191,3 @@ A5: विजिट करें [Aspose का खरीद पृष्ठ](ht
 
 ## संसाधन
 - **दस्तावेज़ीकरण:** एक्सचेंज के साथ Aspose.Email का उपयोग करने के बारे में विस्तृत मार्गदर्शन के लिए, आधिकारिक देखें [Aspose दस्तावेज़ीकरण](https://docs.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

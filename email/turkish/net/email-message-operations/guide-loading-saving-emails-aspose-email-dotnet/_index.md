@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak EML dosyalarını nasıl yükleyeceğinizi ve orijinal zaman damgalarını koruyarak bunları MSG olarak nasıl kaydedeceğinizi öğrenin. E-posta yönetimi becerilerinizi bugün geliştirin."
-"title": "Master E-posta İşleme&#58; Aspose.Email .NET ile E-postaları Yükleyin ve Kaydedin"
+"title": "Master E-posta İşleme: Aspose.Email .NET ile E-postaları Yükleyin ve Kaydedin"
 "url": "/tr/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ana E-posta İşleme: Aspose.Email .NET ile E-postaları Yükleyin ve Kaydedin
 
 ## giriiş
@@ -180,11 +175,3 @@ C5: Paket sürümlerini doğrulayın, doğru proje referanslarını sağlayın v
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzun Aspose.Email for .NET ile e-posta işleme konusunda ustalaşmanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

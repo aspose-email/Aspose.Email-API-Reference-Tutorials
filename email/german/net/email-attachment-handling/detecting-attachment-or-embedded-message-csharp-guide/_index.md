@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkennen von Anhängen oder eingebetteten Nachrichten – C#-Handbuch
-
 
 ## Einführung in das Erkennen von Anhängen oder eingebetteten Nachrichten – C#-Handbuch
 
@@ -114,11 +107,3 @@ Sie sollten geeignete Fehlerbehandlungsmechanismen mithilfe von Try-Catch-Blöck
 ### Kann ich die Verarbeitung von Anhängen und eingebetteten Nachrichten anpassen?
 
 Sie können die Verarbeitung von Anhängen und eingebetteten Nachrichten selbstverständlich an die Anforderungen Ihrer spezifischen Anwendung anpassen. Aspose.Email bietet hierfür flexible APIs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

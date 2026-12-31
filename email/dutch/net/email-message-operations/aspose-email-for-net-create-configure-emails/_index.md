@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailberichten maakt en configureert met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van e-mails, het configureren van eigenschappen en het opslaan in verschillende formaten."
-"title": "Aspose.Email voor .NET&#58; Efficiënt e-mails maken en configureren"
+"title": "Aspose.Email voor .NET: Efficiënt e-mails maken en configureren"
 "url": "/nl/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailberichten maken en configureren met Aspose.Email voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -165,11 +160,3 @@ A5: Optimaliseer het geheugengebruik door objecten op de juiste manier te verwij
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Deze uitgebreide handleiding biedt alle hulpmiddelen die u nodig hebt om Aspose.Email voor .NET effectief te gebruiken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

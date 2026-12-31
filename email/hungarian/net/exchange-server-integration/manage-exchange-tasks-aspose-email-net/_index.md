@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az Exchange-feladatok kezeléséhez az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -145,16 +140,21 @@ Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan az Excha
 Fontolja meg az Aspose.Email által kínált fejlettebb funkciók felfedezését, vagy integrálja azt más vállalati megoldásokkal a képességei további bővítése érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
-   - Telepítse a NuGet-en keresztül a korábban megadott parancsok használatával.
-2. **Használhatom az Aspose.Email-t más e-mail szolgáltatásokkal?**
-   - Igen, több protokollt is támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t.
-3. **Milyen gyakori problémák merülhetnek fel a feladatok törlésével kapcsolatban?**
-   - Győződjön meg arról, hogy rendelkezik a megfelelő engedélyekkel; ellenőrizze a szerverkapcsolatot.
-4. **Van mód a feladatok dátumtartomány szerinti szűrésére?**
-   - Használjon további szűrési feltételeket a `FilterAndDeleteTasks` dátumkritériumokhoz használt módszer.
-5. **Hogyan tudok hatékonyan kezelni nagy mennyiségű feladatot?**
-   - Optimalizáld a kódodat kötegelt feldolgozásra, és vedd fontolóra a lapozást a feladatok lekéréséhez.
+
+**Hogyan telepíthetem az Aspose.Emailt .NET-hez?**  
+Telepítse a NuGet-en keresztül a korábban megadott parancsok használatával.
+
+**Használhatom az Aspose.Email-t más e-mail szolgáltatásokkal?**  
+Igen, több protokollt is támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t.
+
+**Milyen gyakori problémák merülhetnek fel a feladatok törlésével kapcsolatban?**  
+Győződjön meg arról, hogy rendelkezik a megfelelő engedélyekkel; ellenőrizze a szerverkapcsolatot.
+
+**Van mód a feladatok dátumtartomány szerinti szűrésére?**  
+Használjon további szűrési feltételeket a `FilterAndDeleteTasks` dátumkritériumokhoz használt módszer.
+
+**Hogyan tudok hatékonyan kezelni nagy mennyiségű feladatot?**  
+Optimalizáld a kódodat kötegelt feldolgozásra, és vedd fontolóra a lapozást a feladatok lekéréséhez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Fontolja meg az Aspose.Email által kínált fejlettebb funkciók felfedezését
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el az Exchange feladatkezelés elsajátításának útját még ma az Aspose.Email for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

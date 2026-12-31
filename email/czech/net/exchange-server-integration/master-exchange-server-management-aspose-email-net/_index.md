@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak zvládnout správu serverů Exchange pomocí Aspose.Email pro .NET. Tato příručka se zabývá připojením přes EWS, zobrazením podsložek a optimalizací e-mailových pracovních postupů."
-"title": "Správa Exchange Serveru pomocí Aspose.Email .NET&#58; Komplexní průvodce integrací EWS a manipulací se složkami"
+"title": "Správa Exchange Serveru pomocí Aspose.Email .NET: Komplexní průvodce integrací EWS a manipulací se složkami"
 "url": "/cs/net/exchange-server-integration/master-exchange-server-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí připojení k Exchange Serveru a správy složek pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -211,11 +206,3 @@ Jste připraveni udělat další krok? Zkuste implementovat toto řešení ve sv
 - **Stáhnout**: [Aspose.Emailové zprávy](https://releases.aspose.com/email/net/)
 - **Nákup**: [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

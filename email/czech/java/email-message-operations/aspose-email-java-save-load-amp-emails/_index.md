@@ -67,11 +67,6 @@ url: /cs/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte interaktivní amp e‑mail: správa hlavních e‑mailů – ukládání a načítání e‑mailů s amp pomocí Aspose.Email pro Java
 
 ## Úvod
@@ -215,12 +210,3 @@ A: Změňte číslo verze ve vašem Maven `<dependency>` záznamu na nejnovějš
 - [Mistrovská správa e‑mailů v Javě s Aspose.Email: Vytváření a ukládání e‑mailů bez námahy](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Jak načíst e‑mailové zprávy pomocí Aspose.Email pro Java: Průvodce krok za krokem](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Jak vytvořit interaktivní ankety v e‑mailu pomocí Aspose.Email Java a MAPI zpráv](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

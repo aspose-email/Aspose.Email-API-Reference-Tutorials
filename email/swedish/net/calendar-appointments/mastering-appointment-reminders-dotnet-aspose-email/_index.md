@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera mötespåminnelser i .NET med Aspose.Email: En komplett guide
 
 **Introduktion**
@@ -217,11 +212,3 @@ Att optimera prestanda är avgörande när man arbetar med påminnelser i .NET:
 ## Slutsats
 
 Med Aspose.Email för .NET kan du förbättra dina applikationer med dynamiska påminnelsefunktioner. Oavsett om det är ljudaviseringar, e-postmeddelanden eller procedurutlösare, hjälper dessa funktioner till att säkerställa att inga möten missas. Utforska vidare genom att integrera dem i bredare system för att förbättra arbetsflödets effektivitet och tillförlitlighet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

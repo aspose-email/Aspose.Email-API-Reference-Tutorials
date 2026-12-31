@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar archivos EML, HTML, MHTML y MSG usando Aspose.Email para .NET
 
 ## Introducción
@@ -161,17 +156,20 @@ Explore capacidades adicionales de Aspose.Email, como enviar correos electrónic
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué formatos de archivos admite Aspose.Email?**
-   - Es compatible con EML, HTML, MHTML, MSG y más.
-   
-2. **¿Cómo puedo obtener una licencia de prueba gratuita?**
-   - Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
-3. **¿Puedo utilizar Aspose.Email en aplicaciones comerciales?**
-   - Sí, después de comprar una licencia, se puede utilizar para fines comerciales.
-4. **¿Cuáles son algunos problemas comunes al cargar correos electrónicos?**
-   - Las rutas de archivos incorrectas o las dependencias faltantes suelen causar problemas.
-5. **¿Cómo integro Aspose.Email con otros sistemas?**
-   - Utilice su extensa API para conectarse e intercambiar datos entre diferentes plataformas.
+**¿Qué formatos de archivos admite Aspose.Email?**  
+Es compatible con EML, HTML, MHTML, MSG y más.
+
+**¿Cómo puedo obtener una licencia de prueba gratuita?**  
+Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
+**¿Puedo utilizar Aspose.Email en aplicaciones comerciales?**  
+Sí, después de comprar una licencia, se puede utilizar para fines comerciales.
+
+**¿Cuáles son algunos problemas comunes al cargar correos electrónicos?**  
+Las rutas de archivos incorrectas o las dependencias faltantes suelen causar problemas.
+
+**¿Cómo integro Aspose.Email con otros sistemas?**  
+Utilice su extensa API para conectarse e intercambiar datos entre diferentes plataformas.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Explore capacidades adicionales de Aspose.Email, como enviar correos electrónic
 - [Información de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

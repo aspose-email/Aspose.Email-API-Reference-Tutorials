@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten Sie EWS-Postfachinformationen mit Aspose.Email für Java
 
 ## Einführung
@@ -131,16 +126,20 @@ Um die Möglichkeiten von Aspose.Email weiter zu erkunden, sollten Sie in zusät
 
 ## FAQ-Bereich
 
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Email für Java?**
-   - Ein kompatibles JDK (vorzugsweise 16 oder höher) und Maven für die Abhängigkeitsverwaltung.
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**
-   - Überprüfen Sie Ihre Anmeldeinformationen und stellen Sie sicher, dass sie über die erforderlichen Berechtigungen auf dem Exchange-Server verfügen.
-3. **Kann ich mehrere Postfächer gleichzeitig verwalten?**
-   - Ja, durch die Schaffung separater `EWSClient` Instanzen für jedes Postfach.
-4. **Was sollte ich tun, wenn die Leistung meiner Anwendung langsam ist?**
-   - Optimieren Sie Netzwerkaufrufe und überprüfen Sie Ihre Java-Speicherverwaltungspraktiken.
-5. **Wie kann ich über Updates für Aspose.Email für Java auf dem Laufenden bleiben?**
-   - Überprüfen Sie regelmäßig die offizielle Dokumentation und laden Sie neue Versionen von deren Site herunter.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Email für Java?**  
+Ein kompatibles JDK (vorzugsweise 16 oder höher) und Maven für die Abhängigkeitsverwaltung.
+
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit EWS um?**  
+Überprüfen Sie Ihre Anmeldeinformationen und stellen Sie sicher, dass sie über die erforderlichen Berechtigungen auf dem Exchange-Server verfügen.
+
+**Kann ich mehrere Postfächer gleichzeitig verwalten?**  
+Ja, durch die Schaffung separater `EWSClient` Instanzen für jedes Postfach.
+
+**Was sollte ich tun, wenn die Leistung meiner Anwendung langsam ist?**  
+Optimieren Sie Netzwerkaufrufe und überprüfen Sie Ihre Java-Speicherverwaltungspraktiken.
+
+**Wie kann ich über Updates für Aspose.Email für Java auf dem Laufenden bleiben?**  
+Überprüfen Sie regelmäßig die offizielle Dokumentation und laden Sie neue Versionen von deren Site herunter.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Um die Möglichkeiten von Aspose.Email weiter zu erkunden, sollten Sie in zusät
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, die Leistungsfähigkeit von Aspose.Email für Java zu nutzen, um Ihre E-Mail-Workflows effizient zu verwalten und zu automatisieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

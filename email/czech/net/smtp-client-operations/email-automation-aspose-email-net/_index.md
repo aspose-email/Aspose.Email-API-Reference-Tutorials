@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace e-mailů: Propojení a správa zpráv pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -163,11 +158,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších funkcí nabízených sl
 - **Fórum podpory**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Využijte tyto zdroje k prohloubení svých znalostí a dovedností s Aspose.Email pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

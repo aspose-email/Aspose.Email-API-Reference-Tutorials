@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, điền và lưu danh bạ MAPI bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến các tính năng nâng cao."
-"title": "Tạo và quản lý danh bạ MAPI với Aspose.Email cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tạo và quản lý danh bạ MAPI với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/mapi-operations/manage-mapi-contacts-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và quản lý danh bạ MAPI với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -204,20 +199,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và quản lý danh bạ
 
 ## Phần Câu hỏi thường gặp
 
-1. **MAPI là gì?**
-   - MAPI (Giao diện lập trình ứng dụng nhắn tin) là một giao thức cho phép các ứng dụng gửi và nhận email cũng như quản lý danh bạ.
-   
-2. **Tôi có thể sử dụng Aspose.Email cho .NET trong các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép từ Aspose.
+**MAPI là gì?**  
+MAPI (Giao diện lập trình ứng dụng nhắn tin) là một giao thức cho phép các ứng dụng gửi và nhận email cũng như quản lý danh bạ.
 
-3. **Tôi phải xử lý khối lượng lớn dữ liệu liên lạc như thế nào?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc các hoạt động không đồng bộ.
+**Tôi có thể sử dụng Aspose.Email cho .NET trong các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép từ Aspose.
 
-4. **Có hỗ trợ nào để khắc phục sự cố liên quan đến Aspose.Email không?**
-   - Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được giúp đỡ.
+**Tôi phải xử lý khối lượng lớn dữ liệu liên lạc như thế nào?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc các hoạt động không đồng bộ.
 
-5. **Tôi có thể tùy chỉnh các trường do người dùng xác định trong liên hệ MAPI không?**
-   - Chắc chắn rồi! Bạn có thể thêm bất kỳ trường tùy chỉnh nào khi cần bằng cách sử dụng `OtherFields`.
+**Có hỗ trợ nào để khắc phục sự cố liên quan đến Aspose.Email không?**  
+Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được giúp đỡ.
+
+**Tôi có thể tùy chỉnh các trường do người dùng xác định trong liên hệ MAPI không?**  
+Chắc chắn rồi! Bạn có thể thêm bất kỳ trường tùy chỉnh nào khi cần bằng cách sử dụng `OtherFields`.
 
 ## Tài nguyên
 
@@ -227,11 +222,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và quản lý danh bạ
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Dùng thử các tính năng miễn phí hoặc yêu cầu giấy phép tạm thời tại [Tải xuống Aspose](https://releases.aspose.com/email/net/). 
 
 Hãy thực hiện bước đầu tiên ngay hôm nay,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

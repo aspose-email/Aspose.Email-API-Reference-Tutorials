@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengimplementasikan koneksi email Java POP3 menggunakan Aspose.Email. Panduan ini mencakup pengaturan klien, koneksi ke server, dan pengambilan header email secara efisien."
-"title": "Koneksi Email Java POP3 dengan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Koneksi Email Java POP3 dengan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Koneksi Email Java POP3 Menggunakan Aspose.Email
 
 **Perkenalan**
@@ -143,20 +138,20 @@ Siap untuk meningkatkan keterampilan Anda ke tingkat berikutnya? Cobalah menerap
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Ini adalah pustaka yang menyediakan kemampuan manipulasi email yang komprehensif, termasuk dukungan POP3.
+**Apa itu Aspose.Email untuk Java?**  
+Ini adalah pustaka yang menyediakan kemampuan manipulasi email yang komprehensif, termasuk dukungan POP3.
 
-2. **Bagaimana cara menangani kesalahan saat menghubungkan ke server POP3?**
-   - Terapkan penanganan kesalahan menggunakan blok try-catch dan periksa pengecualian spesifik yang terkait dengan masalah jaringan atau kegagalan autentikasi.
+**Bagaimana cara menangani kesalahan saat menghubungkan ke server POP3?**  
+Terapkan penanganan kesalahan menggunakan blok try-catch dan periksa pengecualian spesifik yang terkait dengan masalah jaringan atau kegagalan autentikasi.
 
-3. **Bisakah Aspose.Email bekerja dengan server IMAP juga?**
-   - Ya, Aspose.Email mendukung beberapa protokol termasuk IMAP, SMTP, dan Exchange Web Services (EWS).
+**Bisakah Aspose.Email bekerja dengan server IMAP juga?**  
+Ya, Aspose.Email mendukung beberapa protokol termasuk IMAP, SMTP, dan Exchange Web Services (EWS).
 
-4. **Apa saja pilihan lisensi untuk Aspose.Email?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara untuk pengujian lanjutan, dan lisensi pembelian penuh untuk penggunaan produksi.
+**Apa saja pilihan lisensi untuk Aspose.Email?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara untuk pengujian lanjutan, dan lisensi pembelian penuh untuk penggunaan produksi.
 
-5. **Bagaimana saya dapat mengoptimalkan kinerja pengambilan email dengan Aspose.Email?**
-   - Gunakan pengumpulan koneksi, batasi ukuran pengambilan pesan, dan kelola sumber daya secara efisien untuk meningkatkan kinerja.
+**Bagaimana saya dapat mengoptimalkan kinerja pengambilan email dengan Aspose.Email?**  
+Gunakan pengumpulan koneksi, batasi ukuran pengambilan pesan, dan kelola sumber daya secara efisien untuk meningkatkan kinerja.
 
 ## Sumber daya
 
@@ -166,11 +161,3 @@ Siap untuk meningkatkan keterampilan Anda ke tingkat berikutnya? Cobalah menerap
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

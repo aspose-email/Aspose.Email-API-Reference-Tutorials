@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как настроить HTTP-прокси с помощью Aspose.Email для приложений .NET, чтобы обеспечить бесперебойную передачу электронной почты в сетях с ограничениями."
-"title": "Как настроить HTTP-прокси для SMTP в .NET с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Как настроить HTTP-прокси для SMTP в .NET с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить HTTP-прокси для SMTP в .NET с помощью Aspose.Email
 ## Введение
 Отправка электронных писем программным способом имеет важное значение для предприятий и разработчиков, особенно когда сетевые ограничения требуют использования прокси-серверов. Это руководство проведет вас через настройку HTTP-прокси с библиотекой Aspose.Email в ваших .NET-приложениях, обеспечивая бесперебойную связь по электронной почте даже за пределами сетей с ограничениями.
@@ -148,11 +143,3 @@ mailMessage.Dispose();
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Поддержка сообщества](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

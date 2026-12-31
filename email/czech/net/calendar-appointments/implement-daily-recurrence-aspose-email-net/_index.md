@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat denní opakovací vzorce s Aspose.Email pro .NET
 
 ## Zavedení
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Uživatelské rozhraní Správce balíčků NuGet:**
 - Otevřete Správce balíčků NuGet ve Visual Studiu a vyhledejte „Aspose.Email\“.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

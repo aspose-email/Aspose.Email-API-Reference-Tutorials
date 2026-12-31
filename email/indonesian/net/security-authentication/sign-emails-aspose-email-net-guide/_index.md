@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menandatangani email menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pemuatan sertifikat X.509, pembuatan, dan penandatanganan objek MailMessage secara digital dalam C#. Tingkatkan keamanan email hari ini."
-"title": "Cara Menandatangani Email dengan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menandatangani Email dengan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menandatangani Email dengan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -124,16 +119,21 @@ Dalam tutorial ini, kami membahas cara memuat sertifikat X.509 dan menandatangan
 **Langkah Berikutnya**: Jelajahi fitur tambahan Aspose.Email, seperti mengirim email yang ditandatangani melalui SMTP atau integrasi dengan aplikasi lain.
 
 ## Bagian FAQ
-1. **Apa itu tanda tangan digital?**
-   - Tanda tangan digital memverifikasi keaslian dan integritas pesan email.
-2. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat memulai dengan versi uji coba; membeli lisensi untuk fitur yang diperluas.
-3. **Bagaimana cara memecahkan masalah kesalahan sertifikat?**
-   - Periksa ulang jalur berkas, kata sandi, dan pastikan sertifikat valid.
-4. **Apa saja masalah umum saat menandatangani email?**
-   - Masalah umum meliputi konfigurasi yang salah dan masalah jaringan selama pengiriman.
-5. **Bisakah Aspose.Email terintegrasi dengan sistem lain?**
-   - Ya, dapat diintegrasikan dengan berbagai platform untuk meningkatkan fungsionalitas.
+
+**Apa itu tanda tangan digital?**  
+Tanda tangan digital memverifikasi keaslian dan integritas pesan email.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan versi uji coba; membeli lisensi untuk fitur yang diperluas.
+
+**Bagaimana cara memecahkan masalah kesalahan sertifikat?**  
+Periksa ulang jalur berkas, kata sandi, dan pastikan sertifikat valid.
+
+**Apa saja masalah umum saat menandatangani email?**  
+Masalah umum meliputi konfigurasi yang salah dan masalah jaringan selama pengiriman.
+
+**Bisakah Aspose.Email terintegrasi dengan sistem lain?**  
+Ya, dapat diintegrasikan dengan berbagai platform untuk meningkatkan fungsionalitas.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Dalam tutorial ini, kami membahas cara memuat sertifikat X.509 dan menandatangan
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Siap meningkatkan keamanan email Anda ke tingkat berikutnya? Pelajari Aspose.Email untuk .NET dan mulailah menerapkan solusi email aman hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

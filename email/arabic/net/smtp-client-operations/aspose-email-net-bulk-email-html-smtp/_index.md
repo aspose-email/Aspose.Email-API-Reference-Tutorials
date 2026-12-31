@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء رسائل البريد الإلكتروني الجماعية باستخدام Aspose.Email لـ .NET: تكامل HTML وSMTP
 
 ## مقدمة
@@ -163,16 +158,20 @@ foreach (DataRow currentRow in dt.Rows)
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - مكتبة قوية تسمح للمطورين بإنشاء رسائل البريد الإلكتروني ومعالجتها وإرسالها برمجيًا.
-2. **هل يمكنني استخدام Aspose.Email مجانًا؟**
-   - نعم، ابدأ برخصة مؤقتة من [موقع Aspose](https://purchase.aspose.com/temporary-license/).
-3. **كيف أقوم بتخصيص نص HTML للبريد الإلكتروني؟**
-   - استخدم العناصر النائبة داخل محتوى HTML الخاص بك وقم بدمجها بشكل ديناميكي باستخدام محرك قالب Aspose.Email.
-4. **ما هي أخطاء SMTP الشائعة، وكيف يمكنني إصلاحها؟**
-   - غالبًا ما تتضمن المشكلات بيانات اعتماد أو إعدادات خادم غير صحيحة. تأكد من دقة جميع الإعدادات واستشر [أدلة استكشاف أخطاء SMTP وإصلاحها](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **هل من الممكن إرسال رسائل البريد الإلكتروني بشكل غير متزامن؟**
-   - نعم، قم بتنفيذ أنماط غير متزامنة لتحقيق أداء أفضل أثناء عمليات البريد الإلكتروني بالجملة.
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة قوية تسمح للمطورين بإنشاء رسائل البريد الإلكتروني ومعالجتها وإرسالها برمجيًا.
+
+**هل يمكنني استخدام Aspose.Email مجانًا؟**  
+نعم، ابدأ برخصة مؤقتة من [موقع Aspose](https://purchase.aspose.com/temporary-license/).
+
+**كيف أقوم بتخصيص نص HTML للبريد الإلكتروني؟**  
+استخدم العناصر النائبة داخل محتوى HTML الخاص بك وقم بدمجها بشكل ديناميكي باستخدام محرك قالب Aspose.Email.
+
+**ما هي أخطاء SMTP الشائعة، وكيف يمكنني إصلاحها؟**  
+غالبًا ما تتضمن المشكلات بيانات اعتماد أو إعدادات خادم غير صحيحة. تأكد من دقة جميع الإعدادات واستشر [أدلة استكشاف أخطاء SMTP وإصلاحها](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**هل من الممكن إرسال رسائل البريد الإلكتروني بشكل غير متزامن؟**  
+نعم، قم بتنفيذ أنماط غير متزامنة لتحقيق أداء أفضل أثناء عمليات البريد الإلكتروني بالجملة.
 
 ## موارد
 
@@ -182,11 +181,3 @@ foreach (DataRow currentRow in dt.Rows)
 - **نسخة تجريبية مجانية**: [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

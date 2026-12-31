@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erkennen Sie eingebettete Nachrichten in E-Mails mit Aspose.Email für .NET
 
 ## Einführung
@@ -148,16 +143,20 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösung noch heute 
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Email für .NET mit älteren Versionen von .NET Frameworks verwenden?**
-   - Ja, stellen Sie jedoch die Kompatibilität sicher, indem Sie in der Dokumentation von Aspose nach unterstützten Frameworks suchen.
-2. **Wie gehe ich mit mehreren eingebetteten Nachrichten in einer E-Mail um?**
-   - Durchlaufen Sie die Anhangssammlung und wenden Sie die Erkennungslogik auf jeden Anhang an.
-3. **Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich mit Aspose.Email verarbeiten kann?**
-   - Nein, aber die Leistung kann je nach Systemressourcen und Komplexität der E-Mails variieren.
-4. **Was soll ich tun, wenn die Prüfung auf eingebettete Nachrichten „Falsch“ zurückgibt, ich aber den Verdacht habe, dass eine E-Mail verschachtelt ist?**
-   - Überprüfen Sie, ob der Inhaltstyp des Anhangs den erwarteten Standards für eingebettete Nachrichten entspricht.
-5. **Kann ich Aspose.Email zum Verwalten von Anhängen verwenden, anstatt Nachrichten zu erkennen?**
-   - Absolut! Aspose.Email bietet eine breite Palette an Funktionen für die Handhabung verschiedener Anhangstypen und E-Mail-Funktionalitäten.
+**Kann ich Aspose.Email für .NET mit älteren Versionen von .NET Frameworks verwenden?**  
+Ja, stellen Sie jedoch die Kompatibilität sicher, indem Sie in der Dokumentation von Aspose nach unterstützten Frameworks suchen.
+
+**Wie gehe ich mit mehreren eingebetteten Nachrichten in einer E-Mail um?**  
+Durchlaufen Sie die Anhangssammlung und wenden Sie die Erkennungslogik auf jeden Anhang an.
+
+**Gibt es eine Begrenzung für die Anzahl der E-Mails, die ich mit Aspose.Email verarbeiten kann?**  
+Nein, aber die Leistung kann je nach Systemressourcen und Komplexität der E-Mails variieren.
+
+**Was soll ich tun, wenn die Prüfung auf eingebettete Nachrichten „Falsch“ zurückgibt, ich aber den Verdacht habe, dass eine E-Mail verschachtelt ist?**  
+Überprüfen Sie, ob der Inhaltstyp des Anhangs den erwarteten Standards für eingebettete Nachrichten entspricht.
+
+**Kann ich Aspose.Email zum Verwalten von Anhängen verwenden, anstatt Nachrichten zu erkennen?**  
+Absolut! Aspose.Email bietet eine breite Palette an Funktionen für die Handhabung verschiedener Anhangstypen und E-Mail-Funktionalitäten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose E-Mail-Dokumentation](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösung noch heute 
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Besuchen Sie das Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

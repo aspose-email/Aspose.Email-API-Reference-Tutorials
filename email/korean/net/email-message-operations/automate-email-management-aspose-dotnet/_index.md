@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 관리를 자동화하는 방법을 알아보세요. 이 가이드에서는 Exchange 클라이언트 초기화, 사서함 정보 검색, 이메일 필터링, 메시지 원활한 이동 방법을 다룹니다."
-"title": "Aspose.Email을 사용하여 .NET에서 이메일 관리 자동화&#58; Exchange Server 통합을 위한 포괄적인 가이드"
+"title": "Aspose.Email을 사용하여 .NET에서 이메일 관리 자동화: Exchange Server 통합을 위한 포괄적인 가이드"
 "url": "/ko/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 이메일 관리 자동화: Exchange Server 통합을 위한 포괄적인 가이드
 
 ## 소개
@@ -173,20 +168,20 @@ public static void MoveMessageToFolder(IEWSClient client, ExchangeMailboxInfo ma
 
 ## FAQ 섹션
 
-**질문 1: 내 자격증명이 올바르지 않으면 어떻게 인증합니까?**
-- 사용자 이름과 비밀번호가 올바른지 확인하세요. 안전한 방법을 사용하여 자격 증명을 저장하고 가져오세요.
+**내 자격증명이 올바르지 않으면 어떻게 인증합니까?**  
+사용자 이름과 비밀번호가 올바른지 확인하세요. 안전한 방법을 사용하여 자격 증명을 저장하고 가져오세요.
 
-**Q2: 어떻게 해야 하나요? `MoveMessageToFolder` 실패?**
-- 소스 URI와 대상 URI가 모두 유효한지 확인하고, 충분한 권한이 있는지 확인하세요.
+**어떻게 해야 하나요? `MoveMessageToFolder` 실패?**  
+소스 URI와 대상 URI가 모두 유효한지 확인하고, 충분한 권한이 있는지 확인하세요.
 
-**질문 3: Aspose.Email을 사용하여 날짜별로 이메일을 필터링할 수 있나요?**
-- 네, 다음과 같은 속성을 사용하세요. `ReceivedTime` 받은 날짜를 기준으로 메시지를 필터링합니다.
+**Aspose.Email을 사용하여 날짜별로 이메일을 필터링할 수 있나요?**  
+네, 다음과 같은 속성을 사용하세요. `ReceivedTime` 받은 날짜를 기준으로 메시지를 필터링합니다.
 
-**질문 4: 한 번에 처리할 수 있는 이메일 수에 제한이 있나요?**
-- 확실한 제한은 없지만, 배치 크기를 최적화하면 성능을 효과적으로 관리하는 데 도움이 됩니다.
+**한 번에 처리할 수 있는 이메일 수에 제한이 있나요?**  
+확실한 제한은 없지만, 배치 크기를 최적화하면 성능을 효과적으로 관리하는 데 도움이 됩니다.
 
-**질문 5: Aspose.Email 기능에 대한 더 많은 예를 어디에서 볼 수 있나요?**
-- 방문하다 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+**Aspose.Email 기능에 대한 더 많은 예를 어디에서 볼 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 Aspose.Email의 기능을 더 자세히 알아보려면 다음 리소스를 살펴보세요.
@@ -194,11 +189,3 @@ Aspose.Email의 기능을 더 자세히 알아보려면 다음 리소스를 살�
 - **다운로드**: 최신 버전을 받으세요 [Aspose 다운로드](https://releases.aspose.com/email/net/)
 - **구입**: 라이센스 구매를 고려하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose Free Release](https://releases.aspose.com/email/ne)를 통해 무료 체험판을 시작하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

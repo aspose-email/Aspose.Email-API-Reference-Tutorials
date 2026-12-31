@@ -73,10 +73,6 @@ url: /zh/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理日历共享：Aspose.Email for Java 指南
 
 ## 管理日历共享简介
@@ -91,7 +87,7 @@ weight: 1
 
 在深入之前，让我们确保您拥有所有必需的东西。
 
-## 常见问题快速解答
+## 快速答案
 - **本指南的主要目的是什么？** 展示如何使用 Aspose.Email for Java **创建日历共享邀请**。  
 - **需要哪个库版本？** Aspose.Email for Java 25.4（JDK 16 分类器）。  
 - **我需要许可证吗？** 是的——在生产环境中需要试用版或正式许可证。  
@@ -275,11 +271,3 @@ client.delegateAccess(delegateUser, "sharingfrom@domain.com");
 - [如何使用 Aspose.Email 在 Java 中创建日历项](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java 按日期过滤 Exchange 约会](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [使用 Aspose.Email 创建 Exchange 日历 Java – 完整指南](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

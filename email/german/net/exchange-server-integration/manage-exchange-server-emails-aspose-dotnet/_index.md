@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verbinden und verwalten Sie E-Mails auf einem Exchange-Server mit Aspose.Email .NET
 
 Im heutigen schnelllebigen Geschäftsumfeld ist die effektive Verwaltung von E-Mails über einen Exchange-Server entscheidend für optimierte Kommunikation und Produktivität. Dieses Tutorial führt Sie Schritt für Schritt durch die Verbindung mit einem Exchange-Server mithilfe der Aspose.Email .NET-Bibliothek. Wir konzentrieren uns insbesondere auf das Verschieben von E-Mails in Ihrem Posteingang nach bestimmten Kriterien.
@@ -194,11 +189,3 @@ Sie haben gelernt, wie Sie mit Aspose.Email für .NET E-Mails auf einem Exchange
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/email/10)
 
 Übernehmen Sie diese Konzepte und passen Sie sie an Ihre individuelle Umgebung an. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

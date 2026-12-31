@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer une instance ExchangeClient avec Aspose.Email pour Java : guide étape par étape
 
 ## Introduction
@@ -142,20 +137,20 @@ Prêt à mettre en œuvre cette solution ? Essayez-la et découvrez comment ell
 
 ## Section FAQ (H2)
 
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Il s'agit d'une bibliothèque qui permet aux applications Java d'interagir avec divers serveurs de messagerie, notamment Microsoft Exchange.
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Il s'agit d'une bibliothèque qui permet aux applications Java d'interagir avec divers serveurs de messagerie, notamment Microsoft Exchange.
 
-2. **Comment gérer les erreurs d'authentification lors de la création d'un `ExchangeClient` exemple?**
-   - Vérifiez vos informations d’identification et assurez-vous que l’URL du serveur est correcte.
+**Comment gérer les erreurs d'authentification lors de la création d'un `ExchangeClient` exemple?**  
+Vérifiez vos informations d’identification et assurez-vous que l’URL du serveur est correcte.
 
-3. **Puis-je utiliser Aspose.Email pour Java dans des projets commerciaux ?**
-   - Oui, mais vous avez besoin d'une licence valide. Vous pouvez commencer par un essai gratuit ou acheter une licence.
+**Puis-je utiliser Aspose.Email pour Java dans des projets commerciaux ?**  
+Oui, mais vous avez besoin d'une licence valide. Vous pouvez commencer par un essai gratuit ou acheter une licence.
 
-4. **Quels sont les problèmes de performances courants lors de l’utilisation d’Aspose.Email ?**
-   - La latence du réseau et l'utilisation inefficace de la mémoire sont des préoccupations courantes. Optimisez vos opérations en regroupant les opérations et en gérant efficacement les ressources.
+**Quels sont les problèmes de performances courants lors de l’utilisation d’Aspose.Email ?**  
+La latence du réseau et l'utilisation inefficace de la mémoire sont des préoccupations courantes. Optimisez vos opérations en regroupant les opérations et en gérant efficacement les ressources.
 
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour le soutien de la communauté ou contactez Aspose directement.
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour le soutien de la communauté ou contactez Aspose directement.
 
 ## Ressources (H2)
 
@@ -165,11 +160,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la et découvrez comment ell
 - **Essai gratuit :** [Essayez Aspose.Email pour Java](https://releases.aspose.com/email/java/)
 - **Licence temporaire :** [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

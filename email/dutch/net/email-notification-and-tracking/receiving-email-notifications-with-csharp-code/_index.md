@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailmeldingen ontvangen met C#-code
-
-
 
 In het digitale tijdperk is communicatie essentieel en blijft e-mail een van de populairste manieren om informatie uit te wisselen. Als ontwikkelaar moet u mogelijk e-mailmeldingen verzenden en ontvangen in uw applicaties. In deze stapsgewijze tutorial laten we zien hoe u e-mailmeldingen kunt ontvangen met C# met behulp van Aspose.Email voor .NET.
 
@@ -96,11 +88,3 @@ Door deze stappen te volgen, kunt u e-mailmeldingen naadloos integreren in uw C#
    Aspose.Email stelt geen strikte beperkingen aan het aantal e-mails dat u kunt verzenden of ontvangen. De beperkingen kunnen echter wel afhankelijk zijn van de beperkingen van uw e-mailserver.
 
 Dit is het einde van onze tutorial over het ontvangen van e-mailmeldingen met C# met behulp van Aspose.Email voor .NET. We hopen dat u deze handleiding nuttig vond bij het implementeren van e-mailmeldingen in uw applicaties. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和儲存 Outlook MSG 文件
 
 ## 介紹
@@ -158,11 +153,3 @@ outlookMsg.Save(dst);
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 試驗程式碼並進一步探索如何利用 Aspose.Email for .NET 所提供的一切！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET : Guide complet sur les en-têtes d'e-mail personnalisés et la configuration SMTP
 
 ## Introduction
@@ -185,11 +180,3 @@ R : Utilisez des blocs try-catch autour de la méthode d’envoi de votre clien
 - **Essai gratuit**: [Commencez avec une licence gratuite](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demander un accès temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

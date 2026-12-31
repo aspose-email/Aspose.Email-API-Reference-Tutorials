@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 CC/BCC를 포함한 이메일을 보내는 방법
 
 오늘날처럼 상호 연결된 세상에서 이메일 커뮤니케이션을 효율적으로 관리하는 것은 매우 중요합니다. 프로젝트 진행이나 뉴스레터 배포 등 어떤 업무든 이메일은 여러 수신자에게 원활하게 전달되어야 합니다. Aspose.Email for .NET을 사용하면 참조(CC) 및 숨은 참조(BCC) 옵션을 사용하여 개인화된 메시지를 발송하여 이 과정을 간소화하고, 안전하고 안정적으로 이메일을 전송할 수 있습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 이메일 메시지를 설정하고 SMTP 클라이언트를 구성하는 방법을 안내합니다.
@@ -179,11 +174,3 @@ A: 애플리케이션에서 예외가 발생하는데, 이는 적절히 처리�
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이제 이 솔루션을 구현하고 Aspose.Email for .NET의 방대한 기능을 직접 체험해 볼 차례입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

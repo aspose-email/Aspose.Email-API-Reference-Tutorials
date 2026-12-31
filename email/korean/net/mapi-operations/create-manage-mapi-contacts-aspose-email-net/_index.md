@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET 애플리케이션에서 MAPI 연락처를 만들고 관리하는 방법을 알아보세요. 이 포괄적인 가이드에서는 설정, 구현 및 실제 사용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 MAPI 연락처를 만들고 관리하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MAPI 연락처를 만들고 관리하는 방법: 단계별 가이드"
 "url": "/ko/net/mapi-operations/create-manage-mapi-contacts-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 연락처를 만들고 관리하는 방법: 단계별 가이드
 
 ## 소개
@@ -143,20 +138,20 @@ Microsoft Outlook이나 Google Workspace 등 다른 플랫폼과 통합하면 �
 
 ## FAQ 섹션
 
-1. **MAPI란 무엇인가요?**
-   - MAPI는 메시징 애플리케이션 프로그래밍 인터페이스(Messaging Application Programming Interface)의 약자로, 메시징 애플리케이션을 다른 서비스와 통합하는 데 도움이 됩니다.
+**MAPI란 무엇인가요?**  
+MAPI는 메시징 애플리케이션 프로그래밍 인터페이스(Messaging Application Programming Interface)의 약자로, 메시징 애플리케이션을 다른 서비스와 통합하는 데 도움이 됩니다.
 
-2. **대용량 연락처 데이터 세트를 어떻게 처리하나요?**
-   - 효율적인 메모리 관리 기술을 사용하고 I/O 작업을 최적화하여 대규모 데이터 세트를 효과적으로 관리합니다.
+**대용량 연락처 데이터 세트를 어떻게 처리하나요?**  
+효율적인 메모리 관리 기술을 사용하고 I/O 작업을 최적화하여 대규모 데이터 세트를 효과적으로 관리합니다.
 
-3. **Aspose.Email 연락처를 Outlook과 통합할 수 있나요?**
-   - 네, Aspose.Email은 Microsoft Outlook과 호환되는 형식으로 연락처를 내보내는 기능을 지원하여 원활한 통합이 가능합니다.
+**Aspose.Email 연락처를 Outlook과 통합할 수 있나요?**  
+네, Aspose.Email은 Microsoft Outlook과 호환되는 형식으로 연락처를 내보내는 기능을 지원하여 원활한 통합이 가능합니다.
 
-4. **MAPI 연락처를 만들 때 흔히 발생하는 문제는 무엇입니까?**
-   - 잘못된 경로와 누락된 라이브러리 참조는 빈번한 문제입니다. 환경이 올바르게 설정되었는지 확인하세요.
+**MAPI 연락처를 만들 때 흔히 발생하는 문제는 무엇입니까?**  
+잘못된 경로와 누락된 라이브러리 참조는 빈번한 문제입니다. 환경이 올바르게 설정되었는지 확인하세요.
 
-5. **연락처 업데이트에 대한 지원이 있나요?**
-   - 예, 기존 연락처를 로드하여 수정할 수 있습니다. `MapiContact` 객체를 만들고 저장하기 전에 속성을 업데이트합니다.
+**연락처 업데이트에 대한 지원이 있나요?**  
+예, 기존 연락처를 로드하여 수정할 수 있습니다. `MapiContact` 객체를 만들고 저장하기 전에 속성을 업데이트합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -167,11 +162,3 @@ Microsoft Outlook이나 Google Workspace 등 다른 플랫폼과 통합하면 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 활용하여 MAPI 연락처 관리에 대한 Aspose.Email for .NET 구현에 대한 이해를 높이고 더욱 향상된 기능을 경험해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyświetlić status odbiorcy w żądaniach spotkań przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -120,16 +115,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak odczytywać i wyświetlać stat
 Gotowy do wdrożenia tego w swoich projektach? Zacznij od testowania z plikiem przykładowym i zbadaj dodatkowe możliwości oferowane przez Aspose.Email.
 
 ## Sekcja FAQ
-1. **Czym jest MAPI?**  
-   MAPI (Messaging Application Programming Interface) to protokół używany do obsługi poczty elektronicznej, szczególnie w programie Microsoft Outlook.
-2. **Jak obsługiwać różne wartości statusu odbiorcy?**  
-   Sprawdź `RecipientTrackStatus` właściwość w stosunku do zdefiniowanych wyliczeń, aby określić, czy zaakceptowali, odrzucili, czy nie odpowiedzieli.
-3. **Czy można to zintegrować z innymi platformami?**  
-   Tak, Aspose.Email można zintegrować z różnymi systemami, w tym z narzędziami CRM i zarządzania projektami.
-4. **Jakie są najlepsze praktyki zarządzania pamięcią w środowisku .NET w przypadku korzystania z Aspose.Email?**  
-   Prawidłowo usuwaj obiekty i obsługuj wyjątki, aby zapewnić efektywne wykorzystanie zasobów.
-5. **Jak rozwiązywać problemy ze ścieżką pliku?**  
-   Sprawdź, czy wskazany katalog istnieje i czy Twoja aplikacja ma uprawnienia do odczytu/zapisu.
+
+**Czym jest MAPI?**  
+MAPI (Messaging Application Programming Interface) to protokół używany do obsługi poczty elektronicznej, szczególnie w programie Microsoft Outlook.
+
+**Jak obsługiwać różne wartości statusu odbiorcy?**  
+Sprawdź `RecipientTrackStatus` właściwość w stosunku do zdefiniowanych wyliczeń, aby określić, czy zaakceptowali, odrzucili, czy nie odpowiedzieli.
+
+**Czy można to zintegrować z innymi platformami?**  
+Tak, Aspose.Email można zintegrować z różnymi systemami, w tym z narzędziami CRM i zarządzania projektami.
+
+**Jakie są najlepsze praktyki zarządzania pamięcią w środowisku .NET w przypadku korzystania z Aspose.Email?**  
+Prawidłowo usuwaj obiekty i obsługuj wyjątki, aby zapewnić efektywne wykorzystanie zasobów.
+
+**Jak rozwiązywać problemy ze ścieżką pliku?**  
+Sprawdź, czy wskazany katalog istnieje i czy Twoja aplikacja ma uprawnienia do odczytu/zapisu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -138,11 +138,3 @@ Gotowy do wdrożenia tego w swoich projektach? Zacznij od testowania z plikiem p
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

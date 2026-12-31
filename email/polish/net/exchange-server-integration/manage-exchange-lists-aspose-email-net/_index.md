@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zarządzać listami dystrybucyjnymi programu Exchange za pomocą Aspose.Email dla platformy .NET
 
 W dzisiejszym szybko zmieniającym się cyfrowym świecie skuteczne zarządzanie listami dystrybucyjnymi e-mail jest kluczowe dla organizacji, które polegają na narzędziach komunikacyjnych, takich jak Microsoft Exchange Server. Niezależnie od tego, czy jesteś specjalistą IT, czy deweloperem, który chce usprawnić swój przepływ pracy, integracja Aspose.Email dla .NET może znacznie uprościć ten proces. Ten kompleksowy przewodnik przeprowadzi Cię przez proces łączenia się z serwerem Exchange, tworzenia i konfigurowania list dystrybucyjnych oraz zarządzania ich członkami za pomocą Aspose.Email dla .NET.
@@ -160,25 +155,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie w środowisku
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email dla .NET?**
-   
-   Aspose.Email for .NET udostępnia zaawansowane narzędzia do przetwarzania i zarządzania wiadomościami e-mail, w tym do łączenia się z serwerami Microsoft Exchange.
+**Do czego służy Aspose.Email dla .NET?**  
+Aspose.Email for .NET udostępnia zaawansowane narzędzia do przetwarzania i zarządzania wiadomościami e-mail, w tym do łączenia się z serwerami Microsoft Exchange.
 
-2. **Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z EWS?**
-   
-   Sprawdź, czy Twoje dane uwierzytelniające są poprawne i czy adres URL serwera odpowiada ustawieniom środowiska.
+**Jak poradzić sobie z błędami uwierzytelniania podczas łączenia się z EWS?**  
+Sprawdź, czy Twoje dane uwierzytelniające są poprawne i czy adres URL serwera odpowiada ustawieniom środowiska.
 
-3. **Czy mogę używać tego samouczka w dowolnej wersji .NET?**
-   
-   Tak, o ile używasz zgodnej wersji (np. .NET Framework 4.x lub nowszej, .NET Core/5+/6+).
+**Czy mogę używać tego samouczka w dowolnej wersji .NET?**  
+Tak, o ile używasz zgodnej wersji (np. .NET Framework 4.x lub nowszej, .NET Core/5+/6+).
 
-4. **Co zrobić, jeśli aktualizacja listy dystrybucyjnej się nie powiedzie?**
-   
-   Sprawdź, czy `ChangeKey` jest aktualna i ważna przed wprowadzeniem zmian.
+**Co zrobić, jeśli aktualizacja listy dystrybucyjnej się nie powiedzie?**  
+Sprawdź, czy `ChangeKey` jest aktualna i ważna przed wprowadzeniem zmian.
 
-5. **Gdzie mogę uzyskać pomoc w rozwiązywaniu problemów z Aspose.Email?**
-   
-   Odwiedź ich [forum wsparcia](https://forum.aspose.com/c/email/10) aby uzyskać pomoc w rozwiązaniu jakichkolwiek problemów.
+**Gdzie mogę uzyskać pomoc w rozwiązywaniu problemów z Aspose.Email?**  
+Odwiedź ich [forum wsparcia](https://forum.aspose.com/c/email/10) aby uzyskać pomoc w rozwiązaniu jakichkolwiek problemów.
 
 ## Zasoby
 
@@ -187,11 +177,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie w środowisku
 - **Zakup**:Rozważ zakup licencji na użytkowanie długoterminowe [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij 30-dniowy okres próbny od [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję w [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

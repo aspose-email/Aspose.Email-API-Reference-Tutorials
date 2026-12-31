@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET ImapClient 实现和重命名文件夹
 
 ## 介绍
@@ -129,20 +124,21 @@ client.Dispose();
 接下来，考虑探索 Aspose.Email 库的更多高级功能或将这些功能集成到更大的应用程序中。
 
 ## 常见问题解答部分
-**问题1：Aspose.Email for .NET是什么？**
-- **一个**：它是一个综合性的库，可简化在 .NET 环境中使用电子邮件协议的工作。
 
-**Q2：重命名文件夹时出现异常如何处理？**
-- **一个**：使用 try-catch 块来优雅地捕获并解决文件夹操作期间的任何问题。
+**Aspose.Email for .NET是什么？**  
+**一个**：它是一个综合性的库，可简化在 .NET 环境中使用电子邮件协议的工作。
 
-**问题 3：Aspose.Email for .NET 可以与 Gmail 以外的其他电子邮件提供商合作吗？**
-- **一个**：是的，它支持各种 IMAP 服务器；只需确保您提供正确的服务器详细信息。
+**重命名文件夹时出现异常如何处理？**  
+**一个**：使用 try-catch 块来优雅地捕获并解决文件夹操作期间的任何问题。
 
-**Q4：重命名时出现“找不到文件夹”错误怎么办？**
-- **一个**：在尝试重命名文件夹之前，请验证文件夹名称拼写是否正确并且是否存在于您的邮箱中。
+**Aspose.Email for .NET 可以与 Gmail 以外的其他电子邮件提供商合作吗？**  
+**一个**：是的，它支持各种 IMAP 服务器；只需确保您提供正确的服务器详细信息。
 
-**问题 5：有没有办法在不使用我的实际电子邮件凭证的情况下测试这些功能？**
-- **一个**：考虑在您的 IMAP 服务器上设置专用测试帐户或使用模拟服务进行开发。
+**重命名时出现“找不到文件夹”错误怎么办？**  
+**一个**：在尝试重命名文件夹之前，请验证文件夹名称拼写是否正确并且是否存在于您的邮箱中。
+
+**有没有办法在不使用我的实际电子邮件凭证的情况下测试这些功能？**  
+**一个**：考虑在您的 IMAP 服务器上设置专用测试帐户或使用模拟服务进行开发。
 
 ## 资源
 如需进一步阅读和获取资源，请查看以下链接：
@@ -152,11 +148,3 @@ client.Dispose();
 - [免费试用版下载](https://releases.aspose.com/email/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

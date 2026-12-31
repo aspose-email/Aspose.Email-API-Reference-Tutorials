@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับปฏิทินอีเมลและการนัดหมายด้วย Aspose.Email สำหรับ Java
 
 ค้นพบวิธีจัดการฟังก์ชันปฏิทินในแอปพลิเคชันของคุณด้วยบทช่วยสอน Aspose.Email Java ที่ครอบคลุมของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะสอนคุณถึงวิธีการสร้างและจัดการรายการปฏิทิน สร้างคำขอประชุม ประมวลผลการตอบรับการนัดหมาย และทำงานกับไฟล์ปฏิทิน ICS บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java ในทางปฏิบัติสำหรับการดำเนินการปฏิทินทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีประสิทธิภาพมากขึ้นซึ่งสามารถจัดการการจัดกำหนดการและการจัดการการนัดหมายด้วยผลลัพธ์ระดับมืออาชีพ
@@ -144,11 +139,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

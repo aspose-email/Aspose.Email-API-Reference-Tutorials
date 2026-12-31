@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Bir Exchange Sunucusuna Nasıl Bağlanılır ve Kişiler Nasıl Alınır
 
 ## giriiş
@@ -126,16 +121,21 @@ Aspose.Email ve Exchange Server ile çalışırken şunları göz önünde bulun
 Artık Aspose.Email for .NET kullanarak bir Exchange Server'a nasıl bağlanacağınızı ve kişileri nasıl alacağınızı öğrendiniz. Bu işlevsellik, CRM sistemleri veya e-posta yönetim araçları gibi uygulamaları geliştirebilir. Daha fazla bilgi edinmek için şurayı kontrol edin: [Aspose.E-posta belgeleri](https://reference.aspose.com/email/net/) ek özellikler için.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - Exchange Server'lara bağlanmayı da içeren e-posta yönetimini sağlayan bir kütüphane.
-2. **Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizi ve alan adı ayarlarınızı iki kez kontrol edin. Gerekli izinlerin verildiğinden emin olun.
-3. **Birden fazla hesaptan aynı anda kişileri alabilir miyim?**
-   - Evet, ayrı başlat `ExchangeClient` Her hesap için örnekler.
-4. **Aspose.Email'de yaygın performans sorunları nelerdir?**
-   - Büyük veri hacimlerini işlerken verimsiz bellek kullanımı. İşlemleri toplu olarak yaparak ve asenkron yöntemleri kullanarak optimize edin.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk desteği için veya sorun giderme kılavuzları için resmi belgeleri kontrol edin.
+
+**Aspose.Email for .NET nedir?**  
+Exchange Server'lara bağlanmayı da içeren e-posta yönetimini sağlayan bir kütüphane.
+
+**Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizi ve alan adı ayarlarınızı iki kez kontrol edin. Gerekli izinlerin verildiğinden emin olun.
+
+**Birden fazla hesaptan aynı anda kişileri alabilir miyim?**  
+Evet, ayrı başlat `ExchangeClient` Her hesap için örnekler.
+
+**Aspose.Email'de yaygın performans sorunları nelerdir?**  
+Büyük veri hacimlerini işlerken verimsiz bellek kullanımı. İşlemleri toplu olarak yaparak ve asenkron yöntemleri kullanarak optimize edin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk desteği için veya sorun giderme kılavuzları için resmi belgeleri kontrol edin.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Artık Aspose.Email for .NET kullanarak bir Exchange Server'a nasıl bağlanaca�
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

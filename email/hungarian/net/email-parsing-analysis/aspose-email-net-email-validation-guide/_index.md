@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail címek validálása az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -137,20 +132,20 @@ Készen állsz a gyakorlatba ültetni? Kezdd egy egyszerű megvalósítás kipr�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Átfogó könyvtár az e-mail műveletek kezeléséhez, beleértve az érvényesítést is, .NET alkalmazásokon belül.
+**Mi az Aspose.Email .NET-hez?**  
+Átfogó könyvtár az e-mail műveletek kezeléséhez, beleértve az érvényesítést is, .NET alkalmazásokon belül.
 
-2. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, van egy ingyenes próbaverzió, amellyel a vásárlás vagy az ideiglenes licenc megszerzése előtt tesztelheti a funkciókat.
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, van egy ingyenes próbaverzió, amellyel a vásárlás vagy az ideiglenes licenc megszerzése előtt tesztelheti a funkciókat.
 
-3. **Hogyan kezeljem az érvénytelen e-mail címeket?**
-   - Használd a `ValidationResult` objektum részletes hibaüzeneteket kapjon, és ennek megfelelően kezelje a problémákat.
+**Hogyan kezeljem az érvénytelen e-mail címeket?**  
+Használd a `ValidationResult` objektum részletes hibaüzeneteket kapjon, és ennek megfelelően kezelje a problémákat.
 
-4. **Szükséges a DNS-keresés az ellenőrzés során?**
-   - Az alapos ellenőrzés érdekében opcionális lépésként DNS-kereséseket is végezhet a domain létezésének ellenőrzésére.
+**Szükséges a DNS-keresés az ellenőrzés során?**  
+Az alapos ellenőrzés érdekében opcionális lépésként DNS-kereséseket is végezhet a domain létezésének ellenőrzésére.
 
-5. **Milyen gyakori buktatók vannak az e-mail-érvényesítés során?**
-   - nemzetközi domainek figyelmen kívül hagyása vagy az eldobható e-mail címek ellenőrzésének elmaradása tipikus hibák.
+**Milyen gyakori buktatók vannak az e-mail-érvényesítés során?**  
+nemzetközi domainek figyelmen kívül hagyása vagy az eldobható e-mail címek ellenőrzésének elmaradása tipikus hibák.
 
 ## Erőforrás
 
@@ -162,11 +157,3 @@ Készen állsz a gyakorlatba ültetni? Kezdd egy egyszerű megvalósítás kipr�
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ez az útmutató eszközöket biztosít az e-mail-érvényesítés hatékony megvalósításához és kihasználásához .NET-alkalmazásaiban az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

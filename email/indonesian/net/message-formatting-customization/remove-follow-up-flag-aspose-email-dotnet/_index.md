@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Tanda Tindak Lanjut di Email Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -154,16 +149,20 @@ Sebagai langkah berikutnya, integrasikan keterampilan ini ke dalam proyek Anda a
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka lengkap untuk menangani email secara terprogram dalam aplikasi .NET.
-2. **Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**
-   - Ya, tersedia untuk berbagai platform termasuk Java dan C++.
-3. **Apakah diperlukan lisensi untuk menggunakan Aspose.Email?**
-   - Lisensi berfitur lengkap diperlukan; mulailah dengan uji coba gratis atau lisensi sementara.
-4. **Bagaimana cara memecahkan masalah umum di Aspose.Email?**
-   - Konsultasikan dengan [Forum Aspose](https://forum.aspose.com/c/email/10) dan dokumentasi untuk dukungan.
-5. **Apa saja fitur email lain yang ditawarkan oleh Aspose.Email?**
-   - Mendukung pembuatan, pembacaan, pengiriman email, dan lain-lain.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap untuk menangani email secara terprogram dalam aplikasi .NET.
+
+**Bisakah saya menggunakan Aspose.Email dengan bahasa pemrograman lain?**  
+Ya, tersedia untuk berbagai platform termasuk Java dan C++.
+
+**Apakah diperlukan lisensi untuk menggunakan Aspose.Email?**  
+Lisensi berfitur lengkap diperlukan; mulailah dengan uji coba gratis atau lisensi sementara.
+
+**Bagaimana cara memecahkan masalah umum di Aspose.Email?**  
+Konsultasikan dengan [Forum Aspose](https://forum.aspose.com/c/email/10) dan dokumentasi untuk dukungan.
+
+**Apa saja fitur email lain yang ditawarkan oleh Aspose.Email?**  
+Mendukung pembuatan, pembacaan, pengiriman email, dan lain-lain.
 
 ## Sumber daya
 - **Dokumentasi**:Pelajari lebih lanjut di [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/).
@@ -172,11 +171,3 @@ Sebagai langkah berikutnya, integrasikan keterampilan ini ke dalam proyek Anda a
 - **Uji Coba Gratis**: Mulailah dengan uji coba di [Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/).
 - **Lisensi Sementara**:Permintaan di sini: [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dalam diskusi di [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

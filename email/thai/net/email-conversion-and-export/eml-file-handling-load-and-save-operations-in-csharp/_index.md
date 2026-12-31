@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการไฟล์ EML - การโหลดและบันทึกการดำเนินการใน C#
-
 
 ## บทนำสู่ไฟล์ EML
 
@@ -158,11 +151,3 @@ Aspose.Email สำหรับ .NET ช่วยให้การจัดก�
 ### Aspose.Email เหมาะกับโครงการเชิงพาณิชย์หรือไม่?
 
 ใช่ Aspose.Email เป็นไลบรารีอเนกประสงค์ที่เหมาะสำหรับทั้งโครงการส่วนตัวและเชิงพาณิชย์ ซึ่งมีฟีเจอร์อันทรงพลังสำหรับการจัดการอีเมล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

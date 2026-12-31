@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt extraherar namngivna MAPI-egenskaper från e-postmeddelanden och bilagor med Aspose.Email för Java. Den här steg-för-steg-guiden täcker installation, kodexempel och praktiska tillämpningar."
-"title": "Läs namngivna MAPI-egenskaper i Java med Aspose.Email &#5; En omfattande guide"
+"title": "Läs namngivna MAPI-egenskaper i Java med Aspose.Email: En omfattande guide"
 "url": "/sv/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man läser namngivna MAPI-egenskaper med hjälp av Aspose.Email i Java
 
 ## Introduktion
@@ -195,17 +190,11 @@ Varför inte prova det? Implementeringen av den här lösningen kan avsevärt f�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora e-postmeddelanden effektivt med Aspose.Email?**
-   - Använd strömmande API:er för att bearbeta bilagor utan att ladda hela filer i minnet.
-2. **Kan jag läsa egenskaper från flera bilagor samtidigt?**
-   - Ja, iterera över samlingen av bilagor och tillämpa liknande logik för egenskapsextrahering för varje objekt.
-3. **Vad händer om mitt program behöver hantera e-postmeddelanden i andra format än MSG eller EML?**
-   - Aspose.Email stöder olika e-postformat; se [Asposes dokumentation](https://docs.aspose.com/email/java/) för detaljer.
+**Hur hanterar jag stora e-postmeddelanden effektivt med Aspose.Email?**  
+Använd strömmande API:er för att bearbeta bilagor utan att ladda hela filer i minnet.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Kan jag läsa egenskaper från flera bilagor samtidigt?**  
+Ja, iterera över samlingen av bilagor och tillämpa liknande logik för egenskapsextrahering för varje objekt.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Vad händer om mitt program behöver hantera e-postmeddelanden i andra format än MSG eller EML?**  
+Aspose.Email stöder olika e-postformat; se [Asposes dokumentation](https://docs.aspose.com/email/java/) för detaljer.

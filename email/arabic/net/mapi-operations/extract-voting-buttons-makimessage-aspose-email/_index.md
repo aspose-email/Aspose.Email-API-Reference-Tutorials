@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج أزرار التصويت من MapiMessage باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -197,11 +192,3 @@ catch (IOException e)
 - **يدعم**: [منتدى دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 بالاستفادة من هذه الموارد، ستحصل على كل ما تحتاجه لإتقان Aspose.Email لـ .NET وتحسين سير عمل معالجة بريدك الإلكتروني. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

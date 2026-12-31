@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Muat File PST Outlook Secara Efisien dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -179,20 +174,20 @@ Siap untuk mengintegrasikan pemuatan berkas PST ke dalam proyek Anda? Cobalah da
 
 ## Bagian FAQ
 
-1. **Bagaimana jika saya menemui "FileNotFoundException"?**
-   - Pastikan jalur ke berkas PST Anda benar dan dapat diakses.
+**Bagaimana jika saya menemui "FileNotFoundException"?**  
+Pastikan jalur ke berkas PST Anda benar dan dapat diakses.
 
-2. **Bisakah saya memuat beberapa berkas PST secara bersamaan?**
-   - Ya, dengan membuat yang terpisah `PersonalStorage` contoh untuk setiap berkas.
+**Bisakah saya memuat beberapa berkas PST secara bersamaan?**  
+Ya, dengan membuat yang terpisah `PersonalStorage` contoh untuk setiap berkas.
 
-3. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Periksa dokumentasi resmi untuk detail kompatibilitas dengan versi .NET tertentu.
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Periksa dokumentasi resmi untuk detail kompatibilitas dengan versi .NET tertentu.
 
-4. **Bagaimana cara menangani file PST besar tanpa kehabisan memori?**
-   - Pertimbangkan untuk memproses email dalam kelompok yang lebih kecil dan menggunakan metode asinkron.
+**Bagaimana cara menangani file PST besar tanpa kehabisan memori?**  
+Pertimbangkan untuk memproses email dalam kelompok yang lebih kecil dan menggunakan metode asinkron.
 
-5. **Apa saja kesalahan umum saat memuat file PST, dan bagaimana cara mengatasinya?**
-   - Masalah umum meliputi jalur file atau izin yang salah; pastikan jalurnya benar dan dapat diakses.
+**Apa saja kesalahan umum saat memuat file PST, dan bagaimana cara mengatasinya?**  
+Masalah umum meliputi jalur file atau izin yang salah; pastikan jalurnya benar dan dapat diakses.
 
 ## Sumber daya
 
@@ -202,11 +197,3 @@ Siap untuk mengintegrasikan pemuatan berkas PST ke dalam proyek Anda? Cobalah da
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

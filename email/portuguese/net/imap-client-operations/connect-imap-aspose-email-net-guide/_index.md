@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conectar-se ao servidor IMAP usando Aspose.Email para .NET: um guia para desenvolvedores
 
 ## Introdução
@@ -143,16 +138,20 @@ Os próximos passos incluem explorar outros recursos oferecidos pelo Aspose.Emai
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email?**
-   Uma biblioteca que fornece uma ampla gama de funcionalidades para processamento de e-mail e integração em aplicativos .NET.
-2. **Como lidar com erros de conexão com servidores IMAP?**
-   Verifique os detalhes do servidor, a conectividade de rede e as credenciais de autenticação.
-3. **Posso usar isso para enviar e-mails também?**
-   Sim, o Aspose.Email também suporta o envio de e-mails via SMTP.
-4. **O que devo fazer se a lista de mensagens estiver vazia?**
-   Verifique se você selecionou a pasta correta e se ela contém mensagens.
-5. **Há suporte para outros protocolos de e-mail?**
-   Além de IMAP, o Aspose.Email também suporta POP3 e SMTP.
+**O que é Aspose.Email?**  
+Uma biblioteca que fornece uma ampla gama de funcionalidades para processamento de e-mail e integração em aplicativos .NET.
+
+**Como lidar com erros de conexão com servidores IMAP?**  
+Verifique os detalhes do servidor, a conectividade de rede e as credenciais de autenticação.
+
+**Posso usar isso para enviar e-mails também?**  
+Sim, o Aspose.Email também suporta o envio de e-mails via SMTP.
+
+**O que devo fazer se a lista de mensagens estiver vazia?**  
+Verifique se você selecionou a pasta correta e se ela contém mensagens.
+
+**Há suporte para outros protocolos de e-mail?**  
+Além de IMAP, o Aspose.Email também suporta POP3 e SMTP.
 
 ## Recursos
 
@@ -163,11 +162,3 @@ Os próximos passos incluem explorar outros recursos oferecidos pelo Aspose.Emai
 - **Fórum de suporte:** [Faça perguntas no Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Com este guia completo, você está pronto para aproveitar o poder do Aspose.Email para .NET em seus aplicativos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

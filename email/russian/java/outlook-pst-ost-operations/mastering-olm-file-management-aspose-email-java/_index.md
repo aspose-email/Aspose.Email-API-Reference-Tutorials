@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как легко управлять файлами Outlook Offline Storage Files (OLM) с помощью Aspose.Email for Java. В этом руководстве рассматриваются загрузка, извлечение иерархий папок и передовые практики."
-"title": "Освоение управления файлами OLM с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Освоение управления файлами OLM с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/outlook-pst-ost-operations/mastering-olm-file-management-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления файлами OLM с помощью Aspose.Email для Java: подробное руководство
 
 Откройте для себя бесперебойный процесс управления файлами автономного хранилища Outlook (OLM) с помощью Aspose.Email для Java — мощного инструмента для управления электронной почтой в приложениях Java.
@@ -193,11 +188,3 @@ for (OlmFolder folder : folders) {
 - [Бесплатная пробная версия](https://releases.aspose.com/email/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

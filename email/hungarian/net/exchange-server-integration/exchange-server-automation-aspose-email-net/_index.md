@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server automatizálás az Aspose.Email segítségével .NET-hez: Kapcsolódási és lekérési szabályok
 
 ## Bevezetés
@@ -154,16 +149,21 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz egy Exchange szerver
 **Következő lépések**Fedezze fel az Aspose.Email által biztosított egyéb funkciókat, például az e-mailek küldését vagy a naptárak kezelését, hogy tovább bővítse alkalmazása képességeit.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**
-   - Győződjön meg arról, hogy a hitelesítő adatok helyesek, és rendelkeznek a szükséges engedélyekkel.
-2. **Ingyenesen használható az Aspose.Email termelési környezetben?**
-   - Ingyenes próbaverzió érhető el, de a teljes körű éles használathoz licencet kell vásárolni.
-3. **Milyen rendszerkövetelmények vannak az Aspose.Email .NET-tel való használatához?**
-   - .NET 4.5-ös vagy újabb verziót, valamint EWS-t támogató Exchange-kiszolgálót igényel.
-4. **Hogyan kezelhetem hatékonyan a beérkezett üzenetekre vonatkozó nagyszámú szabályt?**
-   - Kötegelt feldolgozás és hatékony lekérdezési technikák használata az erőforrás-felhasználás minimalizálása érdekében.
-5. **Lehetséges az Aspose.Email integrálása más e-mail kliensekkel az Exchange-en kívül?**
-   - Igen, az Aspose.Email több protokollt is támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t.
+
+**Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**  
+Győződjön meg arról, hogy a hitelesítő adatok helyesek, és rendelkeznek a szükséges engedélyekkel.
+
+**Ingyenesen használható az Aspose.Email termelési környezetben?**  
+Ingyenes próbaverzió érhető el, de a teljes körű éles használathoz licencet kell vásárolni.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Email .NET-tel való használatához?**  
+.NET 4.5-ös vagy újabb verziót, valamint EWS-t támogató Exchange-kiszolgálót igényel.
+
+**Hogyan kezelhetem hatékonyan a beérkezett üzenetekre vonatkozó nagyszámú szabályt?**  
+Kötegelt feldolgozás és hatékony lekérdezési technikák használata az erőforrás-felhasználás minimalizálása érdekében.
+
+**Lehetséges az Aspose.Email integrálása más e-mail kliensekkel az Exchange-en kívül?**  
+Igen, az Aspose.Email több protokollt is támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t.
 
 ## Erőforrás
 - [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -174,11 +174,3 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz egy Exchange szerver
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el az e-mail automatizálás és -kezelés egyszerűsítését az Aspose.Email for .NET segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

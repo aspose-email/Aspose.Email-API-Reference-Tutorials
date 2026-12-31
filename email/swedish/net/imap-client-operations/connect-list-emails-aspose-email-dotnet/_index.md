@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anslut och lista e-postmeddelanden med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -133,16 +128,21 @@ För att säkerställa optimal prestanda när du använder Aspose.Email:
 Den här guiden behandlade hur man ansluter till Microsoft Exchange Server och listar inkorgsmeddelanden med Aspose.Email för .NET. Vi gick igenom hur man konfigurerar biblioteket, ansluter till servern och hämtar e-postinformation programmatiskt. Utforska ytterligare funktioner som att skicka e-postmeddelanden eller hantera kalenderhändelser med Aspose.Email för att fördjupa din förståelse.
 
 ## FAQ-sektion
-1. **Hur hanterar jag autentiseringsfel?**
-   - Säkerställ att inloggningsuppgifterna är korrekta och att användaren har nödvändiga behörigheter.
-2. **Vad händer om jag inte kan ansluta till Exchange-servern?**
-   - Kontrollera din nätverksanslutning och verifiera att serverns URL är tillgänglig.
-3. **Kan Aspose.Email användas för andra e-posttjänster förutom Exchange?**
-   - Ja, den stöder POP3, IMAP, SMTP och mer.
-4. **Finns det en gräns för hur många e-postmeddelanden jag kan hämta samtidigt?**
-   - Biblioteket hämtar meddelanden i hanterbara omgångar för att undvika prestandaproblem.
-5. **Hur felsöker jag anslutningsproblem med Aspose.Email?**
-   - Aktivera detaljerad loggning i din applikation för att samla in felinformation för felsökning.
+
+**Hur hanterar jag autentiseringsfel?**  
+Säkerställ att inloggningsuppgifterna är korrekta och att användaren har nödvändiga behörigheter.
+
+**Vad händer om jag inte kan ansluta till Exchange-servern?**  
+Kontrollera din nätverksanslutning och verifiera att serverns URL är tillgänglig.
+
+**Kan Aspose.Email användas för andra e-posttjänster förutom Exchange?**  
+Ja, den stöder POP3, IMAP, SMTP och mer.
+
+**Finns det en gräns för hur många e-postmeddelanden jag kan hämta samtidigt?**  
+Biblioteket hämtar meddelanden i hanterbara omgångar för att undvika prestandaproblem.
+
+**Hur felsöker jag anslutningsproblem med Aspose.Email?**  
+Aktivera detaljerad loggning i din applikation för att samla in felinformation för felsökning.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Den här guiden behandlade hur man ansluter till Microsoft Exchange Server och l
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa för att automatisera e-posthantering i .NET-applikationer idag genom att utnyttja det kraftfulla Aspose.Email-biblioteket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

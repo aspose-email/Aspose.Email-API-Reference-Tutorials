@@ -65,11 +65,6 @@ url: /cs/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření dotazu Exchange v Javě – Filtrování schůzek podle data
 
 Efektivní správa schůzek je v dnešním obchodním prostředí klíčová, kde efektivní plánování zvyšuje produktivitu organizace. Přidáním **Aspose.Email Maven závislosti** a **vytvořením dotazu exchange java**, který filtruje schůzky ze serveru Exchange na základě konkrétních časových intervalů, můžete zjednodušit operace a zlepšit řízení času. Tento tutoriál vás provede celým procesem, od nastavení prostředí až po provedení dotazu, a ukáže vám, jak **spolehlivě získat události kalendáře Exchange**.
@@ -267,12 +262,3 @@ Filtrování schůzek na serveru Exchange podle data pomocí Aspose.Email pro Ja
 - [Průvodce připojením kalendáře Exchange pomocí Aspose.Email pro Javu \| Integrace serveru Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Nejlepší postupy stránkování v Javě – Implementace stránkovaných schůzek pomocí Aspose.Email pro servery Exchange](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Správa schůzek Exchange pomocí Aspose.Email pro Javu: Komplexní průvodce](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

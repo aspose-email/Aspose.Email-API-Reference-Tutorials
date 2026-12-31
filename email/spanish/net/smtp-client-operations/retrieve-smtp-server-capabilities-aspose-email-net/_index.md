@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a usar Aspose.Email para .NET para conectarse de forma segura y acceder a las funciones de un servidor SMTP. Siga esta guía paso a paso para una automatización eficiente del correo electrónico."
-"title": "Cómo recuperar las capacidades del servidor SMTP con Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo recuperar las capacidades del servidor SMTP con Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/smtp-client-operations/retrieve-smtp-server-capabilities-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar las capacidades del servidor SMTP con Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -171,27 +166,23 @@ En este tutorial, explicamos cómo conectarse a un servidor SMTP mediante Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si encuentro un error de tiempo de espera al conectarme al servidor SMTP?**
-   - Asegúrese de que la configuración de red permita conexiones salientes en el puerto especificado y que no haya restricciones de firewall.
-2. **¿Se puede utilizar Aspose.Email para .NET en aplicaciones comerciales?**
-   - Sí, pero necesitarás comprar una licencia para uso en producción después de evaluarlo con una prueba gratuita.
-3. **¿Cómo manejo los errores de validación del certificado SSL al conectarme?**
-   - Asegúrese de que la fecha y la hora de su sistema sean precisas y considere implementar una lógica de validación de certificados personalizada si es necesario.
-4. **¿Qué versiones de .NET Framework o Core admite Aspose.Email?**
-   - Aspose.Email para .NET admite una amplia gama de versiones .NET; consulte la [documentación](https://reference.aspose.com/email/net/) Para más detalles.
-5. **¿Hay soporte disponible si encuentro problemas con Aspose.Email para .NET?**
-   - Sí, puedes buscar ayuda en su [foro de soporte](https://forum.aspose.com/c/email/10).
+**¿Qué pasa si encuentro un error de tiempo de espera al conectarme al servidor SMTP?**  
+Asegúrese de que la configuración de red permita conexiones salientes en el puerto especificado y que no haya restricciones de firewall.
+
+**¿Se puede utilizar Aspose.Email para .NET en aplicaciones comerciales?**  
+Sí, pero necesitarás comprar una licencia para uso en producción después de evaluarlo con una prueba gratuita.
+
+**¿Cómo manejo los errores de validación del certificado SSL al conectarme?**  
+Asegúrese de que la fecha y la hora de su sistema sean precisas y considere implementar una lógica de validación de certificados personalizada si es necesario.
+
+**¿Qué versiones de .NET Framework o Core admite Aspose.Email?**  
+Aspose.Email para .NET admite una amplia gama de versiones .NET; consulte la [documentación](https://reference.aspose.com/email/net/) Para más detalles.
+
+**¿Hay soporte disponible si encuentro problemas con Aspose.Email para .NET?**  
+Sí, puedes buscar ayuda en su [foro de soporte](https://forum.aspose.com/c/email/10).
 
 ## Recursos
 
 - **Documentación**:Explore guías completas y referencias de API en [Documentación de Aspose.Email](https://reference.aspose.com/email/net/).
 - **Descargar Aspose.Email para .NET**:Acceda a la última versión desde [Página de lanzamientos](https://releases.aspose.com/email/net/).
 - **Comprar una licencia**:Obtenga su licencia a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

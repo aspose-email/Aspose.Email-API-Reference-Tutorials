@@ -74,10 +74,6 @@ url: /hu/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a csatolmányokat az Aspose Email for Java segítségével
 
 Amikor **email csatolmányokat** kell menteni MSG vagy EML fájlokból, ez az útmutató megmutatja, **hogyan mentse el a csatolmányokat** az Aspose Email for Java használatával, így a feladat egyszerűvé válik. A tutorial végére egy kész‑Java programmal rendelkezik, amely kinyeri az összes csatolmányt egy üzenetből, és egy Ön által választott mappába helyezi őket.
@@ -152,23 +148,15 @@ Az email csatolmányok mentése gyakori feladat az email‑feldolgozó alkalmaz�
 
 ---
 
-**Last Updated:** 2026-12-28  
-**Tested With:** Aspose.Email for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-12-28  
+**Tesztelve:** Aspose.Email for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Email csatolmányok kinyerése Java-val az Aspose.Email – Teljes útmutató](/email/java/attachments-handling/)
 - [Beágyazott csatolmányok kinyerése Msg fájlokból Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master Msg csatolmányok elemzése](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-
-
-
-
-
-
 
 ```java
 import com.aspose.email.MailMessage;
@@ -187,10 +175,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

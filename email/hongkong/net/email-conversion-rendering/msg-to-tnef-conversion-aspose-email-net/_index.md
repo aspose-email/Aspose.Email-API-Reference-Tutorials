@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 將 MSG 轉換為 TNEF：綜合指南
 
 ## 介紹
@@ -136,26 +131,23 @@ loadedEmail.Save(outputDir + "/ConvertedEmail.msg", SaveOptions.DefaultMsgUnicod
 **準備嘗試嗎？** 在您的專案中實施這些解決方案並體驗無縫的電子郵件轉換。
 
 ## 常見問題部分
-1. **什麼是 TNEF？為什麼要使用它？**
-   - TNEF（傳輸中性封裝格式）將所有豐富的內容封裝在電子郵件中，確保傳輸過程中不會遺失資料。
-2. **轉換為 TNEF 時如何處理大型附件？**
-   - 確保您的系統有足夠的內存，並透過正確處理物件來有效地管理資源。
-3. **Aspose.Email 可以轉換 MSG 以外格式的電子郵件嗎？**
-   - 是的，它支援多種電子郵件格式的載入和儲存操作。
-4. **Aspose.Email 有哪些授權選項？**
-   - 從免費試用或臨時許可證開始；購買完整許可證以延長使用期限。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10) 獲得社區支持和故障排除提示。
+
+**什麼是 TNEF？為什麼要使用它？**  
+TNEF（傳輸中性封裝格式）將所有豐富的內容封裝在電子郵件中，確保傳輸過程中不會遺失資料。
+
+**轉換為 TNEF 時如何處理大型附件？**  
+確保您的系統有足夠的內存，並透過正確處理物件來有效地管理資源。
+
+**Aspose.Email 可以轉換 MSG 以外格式的電子郵件嗎？**  
+是的，它支援多種電子郵件格式的載入和儲存操作。
+
+**Aspose.Email 有哪些授權選項？**  
+從免費試用或臨時許可證開始；購買完整許可證以延長使用期限。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10) 獲得社區支持和故障排除提示。
 
 ## 資源
 - **文件:** 詳細指南請見 [Aspose.Email文檔](https://reference。aspose.com/email/net/).
 - **下載：** 取得最新版本 [Aspose 版本](https://releases。aspose.com/email/net/).
 - **購買和試用：** 了解有關許可選項的更多信息 [Aspose 購買](https://purchase.aspose.com/buy) 和 [免費試用](https://releases。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

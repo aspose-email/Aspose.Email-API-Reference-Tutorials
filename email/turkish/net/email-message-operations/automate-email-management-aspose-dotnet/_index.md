@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, bir Exchange istemcisini başlatmayı, posta kutusu bilgilerini almayı, e-postaları filtrelemeyi ve mesajları sorunsuz bir şekilde taşımayı kapsar."
-"title": "Aspose.Email ile .NET'te E-posta Yönetimini Otomatikleştirin&#58; Exchange Server Entegrasyonu için Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile .NET'te E-posta Yönetimini Otomatikleştirin: Exchange Server Entegrasyonu için Kapsamlı Bir Kılavuz"
 "url": "/tr/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te E-posta Yönetimini Otomatikleştirin: Exchange Server Entegrasyonu için Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -173,20 +168,20 @@ Daha detaylı araştırma için bu işlevleri CRM sistemleriyle entegre etmeyi v
 
 ## SSS Bölümü
 
-**S1: Kimlik bilgilerim yanlışsa kimlik doğrulamasını nasıl yapabilirim?**
-- Doğru kullanıcı adı ve parolaya sahip olduğunuzdan emin olun. Kimlik bilgilerini depolamak ve almak için güvenli bir yöntem kullanın.
+**S1: Kimlik bilgilerim yanlışsa kimlik doğrulamasını nasıl yapabilirim?**  
+Doğru kullanıcı adı ve parolaya sahip olduğunuzdan emin olun. Kimlik bilgilerini depolamak ve almak için güvenli bir yöntem kullanın.
 
-**S2: Eğer ne yapmalıyım? `MoveMessageToFolder` başarısız mı?**
-- Hem kaynak hem de hedef URI'lerinin geçerli olduğunu doğrulayın ve yeterli izinleri kontrol edin.
+**S2: Eğer ne yapmalıyım? `MoveMessageToFolder` başarısız mı?**  
+Hem kaynak hem de hedef URI'lerinin geçerli olduğunu doğrulayın ve yeterli izinleri kontrol edin.
 
-**S3: Aspose.Email kullanarak e-postaları tarihe göre filtreleyebilir miyim?**
-- Evet, şu gibi özellikleri kullanın: `ReceivedTime` Alınan tarihe göre mesajları filtrelemek için.
+**S3: Aspose.Email kullanarak e-postaları tarihe göre filtreleyebilir miyim?**  
+Evet, şu gibi özellikleri kullanın: `ReceivedTime` Alınan tarihe göre mesajları filtrelemek için.
 
-**S4: Aynı anda işleyebileceğim e-posta sayısının bir sınırı var mı?**
-- Kesin bir sınır olmamakla birlikte, parti büyüklüklerinin optimize edilmesi performansın etkili bir şekilde yönetilmesine yardımcı olur.
+**S4: Aynı anda işleyebileceğim e-posta sayısının bir sınırı var mı?**  
+Kesin bir sınır olmamakla birlikte, parti büyüklüklerinin optimize edilmesi performansın etkili bir şekilde yönetilmesine yardımcı olur.
 
-**S5: Aspose.Email özelliklerine ilişkin daha fazla örneği nerede bulabilirim?**
-- Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**S5: Aspose.Email özelliklerine ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/email/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 Aspose.Email'in işlevlerini daha derinlemesine incelemek için aşağıdaki kaynakları inceleyin:
@@ -194,11 +189,3 @@ Aspose.Email'in işlevlerini daha derinlemesine incelemek için aşağıdaki kay
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose İndirmeleri](https://releases.aspose.com/email/net/)
 - **Satın almak**: Lisans satın almayı düşünün [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Sürüm](https://releases.aspose.com/email/ne) üzerinden ücretsiz denemeye başlayın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

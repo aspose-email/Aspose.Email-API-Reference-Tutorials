@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI kapcsolatok elsajátítása Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -223,11 +218,3 @@ Cselekedjen most! Próbálja ki a bemutatott példákat, és nézze meg, hogyan 
 
 ## Erőforrás
 - **Dokumentáció**Tekintse meg az Aspose hivatalos dokumentációs oldalán található átfogó útmutatókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

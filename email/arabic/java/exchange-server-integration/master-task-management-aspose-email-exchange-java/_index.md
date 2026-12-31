@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة المهام في خوادم Exchange باستخدام Aspose.Email لـ Java
 
 في بيئة الأعمال المتسارعة اليوم، تُعدّ إدارة المهام بكفاءة أمرًا بالغ الأهمية للحفاظ على الإنتاجية وتحقيق الأهداف. إن الاستفادة من إمكانية التفاعل البرمجي مع خوادم البريد الإلكتروني مثل Microsoft Exchange يُمكن أن تُحسّن بشكل كبير من قدرات إدارة المهام لديك. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام مكتبة Aspose.Email Java القوية لإنشاء مثيل عميل Exchange، وتحديد المناطق الزمنية للمهام، واسترجاع المهام بناءً على حالات مُحددة، والمزيد. باستخدام هذه الوظائف، ستتمكن من أتمتة سير عملك بسلاسة.
@@ -194,16 +189,8 @@ ExchangeMessageInfoCollection messageInfoCol = client.listMessages(client.getMai
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email Java؟**  
-   Aspose.Email for Java هي مكتبة تسهل الاتصال عبر البريد الإلكتروني مع خوادم Microsoft Exchange باستخدام Java.
+**ما هو Aspose.Email Java؟**  
+Aspose.Email for Java هي مكتبة تسهل الاتصال عبر البريد الإلكتروني مع خوادم Microsoft Exchange باستخدام Java.
 
-2. **كيف أقوم بإعداد Aspose.Email في مشروعي؟**  
-   أضف تبعية Maven إلى `pom.xml` وقم بتكوين بيئتك كما هو موضح أعلاه.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**كيف أقوم بإعداد Aspose.Email في مشروعي؟**  
+أضف تبعية Maven إلى `pom.xml` وقم بتكوين بيئتك كما هو موضح أعلاه.

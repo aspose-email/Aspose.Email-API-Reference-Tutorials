@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a odesílat žádosti o schůzku pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -206,11 +201,3 @@ Jste připraveni implementovat toto řešení do svých projektů? Vyzkoušejte 
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10) 
 
 Začněte s Aspose.Email ještě dnes a transformujte způsob, jakým spravujete schůzky a komunikaci ve svých aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

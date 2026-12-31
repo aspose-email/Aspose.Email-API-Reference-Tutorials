@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して EML を HTML に変換する
 
 .NETの強力なAspose.Emailライブラリを使用してEMLファイルをHTML形式に変換する包括的なチュートリアルへようこそ。このガイドは、メールの内容を構造と書式を維持しながらWeb対応形式に変換し、データのアクセス性と整理性を高めるのに役立ちます。
@@ -192,13 +187,5 @@ EML を HTML に変換すると有益なシナリオをいくつか示します�
 
 ## FAQセクション
 
-**1. Aspose.Email for .NET とは何ですか?**
-- これは、開発者が .NET アプリケーションで電子メール形式を操作できるようにするライブラリであり、電子メールの読み取り、作成、変換などの機能を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**1. Aspose.Email for .NET とは何ですか?**  
+これは、開発者が .NET アプリケーションで電子メール形式を操作できるようにするライブラリであり、電子メールの読み取り、作成、変換などの機能を提供します。

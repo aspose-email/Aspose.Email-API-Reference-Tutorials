@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 개인화된 이메일 생성을 자동화하는 방법을 알아보세요. 이 종합 가이드에서는 메일 병합 템플릿, 데이터 준비 및 효율적인 통합에 대해 다룹니다."
-"title": "Aspose.Email을 사용하여 Java로 메일 병합 마스터하기&#58; 개인화된 이메일 작성하기"
+"title": "Aspose.Email을 사용하여 Java로 메일 병합 마스터하기: 개인화된 이메일 작성하기"
 "url": "/ko/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java로 메일 병합 마스터하기: Aspose.Email로 개인화된 이메일 만들기
 
 ## 소개
@@ -205,16 +200,20 @@ CRM 시스템과 통합하면 데이터베이스에서 수신자 데이터를 �
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Email이란 무엇인가요?**
-   - Java 애플리케이션 내에서 이메일을 처리하기 위한 강력한 라이브러리입니다.
-2. **메일 병합에서 대용량 데이터 세트를 어떻게 처리하나요?**
-   - 스트리밍 API를 사용하고 데이터 구조를 최적화하는 것을 고려하세요.
-3. **템플릿에서 텍스트 이외의 플레이스홀더를 사용할 수 있나요?**
-   - 네, 사용자 정의 루틴을 사용하여 동적 콘텐츠를 생성할 수 있습니다.
-4. **메일 병합 설정 중에 흔히 발생하는 문제는 무엇입니까?**
-   - 잘못된 플레이스홀더 이름이나 일치하지 않는 데이터 소스 열이 있는지 확인하세요.
-5. **문제가 발생하면 어떻게 지원을 받을 수 있나요?**
-   - Aspose 포럼이나 공식 지원 채널을 방문하세요.
+**Java용 Aspose.Email이란 무엇인가요?**  
+Java 애플리케이션 내에서 이메일을 처리하기 위한 강력한 라이브러리입니다.
+
+**메일 병합에서 대용량 데이터 세트를 어떻게 처리하나요?**  
+스트리밍 API를 사용하고 데이터 구조를 최적화하는 것을 고려하세요.
+
+**템플릿에서 텍스트 이외의 플레이스홀더를 사용할 수 있나요?**  
+네, 사용자 정의 루틴을 사용하여 동적 콘텐츠를 생성할 수 있습니다.
+
+**메일 병합 설정 중에 흔히 발생하는 문제는 무엇입니까?**  
+잘못된 플레이스홀더 이름이나 일치하지 않는 데이터 소스 열이 있는지 확인하세요.
+
+**문제가 발생하면 어떻게 지원을 받을 수 있나요?**  
+Aspose 포럼이나 공식 지원 채널을 방문하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/java/)
@@ -225,11 +224,3 @@ CRM 시스템과 통합하면 데이터베이스에서 수신자 데이터를 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 다음 단계로 나아가 오늘 Aspose.Email for Java를 사용하여 개인화된 이메일 솔루션 구현을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

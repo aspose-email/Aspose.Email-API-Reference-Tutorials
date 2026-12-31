@@ -15,12 +15,6 @@ url: /nl/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Header Lezen en Aangepaste E-mail Headers Maken met Aspose.Email
 
 ## Introductie tot e-mailheaders
@@ -112,11 +106,3 @@ A: Gebruik Aspose.Email’s `MailMessage.load` in een lus of maak gebruik van `M
 **Laatst bijgewerkt:** 2026-04-02  
 **Getest met:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

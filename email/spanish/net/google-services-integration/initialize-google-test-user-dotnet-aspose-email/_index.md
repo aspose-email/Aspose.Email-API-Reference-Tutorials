@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo inicializar un usuario de prueba de Google en .NET con Aspose.Email para una integración perfecta del correo electrónico
 
 ## Introducción
@@ -175,20 +170,20 @@ Para explorar más a fondo, considere profundizar en las funciones integrales de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo las credenciales OAuth2 para un usuario de prueba de Google?**
-   - Crea un proyecto en el [Consola para desarrolladores de Google](https://console.developers.google.com/), habilite la API de Gmail y cree credenciales OAuth 2.0.
+**¿Cómo obtengo las credenciales OAuth2 para un usuario de prueba de Google?**  
+Crea un proyecto en el [Consola para desarrolladores de Google](https://console.developers.google.com/), habilite la API de Gmail y cree credenciales OAuth 2.0.
 
-2. **¿Se puede utilizar Aspose.Email con otros proveedores de correo electrónico además de Google?**
-   - Sí, admite varios protocolos como IMAP, POP3, SMTP para múltiples servicios de correo electrónico.
+**¿Se puede utilizar Aspose.Email con otros proveedores de correo electrónico además de Google?**  
+Sí, admite varios protocolos como IMAP, POP3, SMTP para múltiples servicios de correo electrónico.
 
-3. **¿Cuál es el significado de un token de actualización en este contexto?**
-   - Un token de actualización permite que su aplicación acceda a los datos del usuario sin necesidad de inicios de sesión repetidos, lo que facilita entornos de prueba más fluidos.
+**¿Cuál es el significado de un token de actualización en este contexto?**  
+Un token de actualización permite que su aplicación acceda a los datos del usuario sin necesidad de inicios de sesión repetidos, lo que facilita entornos de prueba más fluidos.
 
-4. **¿Cómo puedo solucionar problemas comunes con la inicialización de Aspose.Email?**
-   - Verifique su conexión de red, verifique las claves API y los tokens y consulte la [Documentación de Aspose](https://reference.aspose.com/email/net/) para obtener pasos detallados de solución de problemas.
+**¿Cómo puedo solucionar problemas comunes con la inicialización de Aspose.Email?**  
+Verifique su conexión de red, verifique las claves API y los tokens y consulte la [Documentación de Aspose](https://reference.aspose.com/email/net/) para obtener pasos detallados de solución de problemas.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email?**
-   - Visita el [Repositorio de GitHub de Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) y explorar varios ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Email?**  
+Visita el [Repositorio de GitHub de Aspose.Email](https://github.com/aspose-email/Aspose.Email-for-.NET) y explorar varios ejemplos de código.
 
 ## Recursos
 
@@ -200,11 +195,3 @@ Para explorar más a fondo, considere profundizar en las funciones integrales de
 - Apoyo: [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Email para .NET y descubra nuevas posibilidades en la integración de correo electrónico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

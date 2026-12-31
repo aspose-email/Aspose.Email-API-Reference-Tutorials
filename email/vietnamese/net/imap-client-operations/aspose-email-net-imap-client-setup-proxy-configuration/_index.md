@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập máy khách IMAP với Aspose.Email cho .NET, cấu hình proxy SOCKS và quản lý thư mục email một cách an toàn."
-"title": "Aspose.Email cho .NET&#58; Thiết lập IMAP Client và Cấu hình Proxy"
+"title": "Aspose.Email cho .NET: Thiết lập IMAP Client và Cấu hình Proxy"
 "url": "/vi/net/imap-client-operations/aspose-email-net-imap-client-setup-proxy-configuration/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và cấu hình máy khách IMAP bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -159,30 +154,23 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 - Khám phá khả năng xử lý và tự động hóa email của Aspose.Email.
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc sử dụng proxy SOCKS với Aspose.Email là gì?**  
-   Proxy SOCKS cho phép truy cập gián tiếp và an toàn vào máy chủ email, tăng cường quyền riêng tư và bảo mật trên nhiều mạng khác nhau.
 
-2. **Tôi phải xử lý ngoại lệ như thế nào khi truy cập thư mục thông qua proxy?**  
-   Sử dụng khối try-catch để quản lý các lỗi như sự cố mạng hoặc lỗi xác thực một cách hiệu quả.
+**Lợi ích chính của việc sử dụng proxy SOCKS với Aspose.Email là gì?**  
+Proxy SOCKS cho phép truy cập gián tiếp và an toàn vào máy chủ email, tăng cường quyền riêng tư và bảo mật trên nhiều mạng khác nhau.
 
-3. **Aspose.Email có thể được sử dụng cho các tác vụ tự động hóa email không?**  
-   Có, nó rất phù hợp để tự động hóa các tác vụ như gửi email, quản lý tệp đính kèm và sắp xếp nội dung hộp thư đến.
+**Tôi phải xử lý ngoại lệ như thế nào khi truy cập thư mục thông qua proxy?**  
+Sử dụng khối try-catch để quản lý các lỗi như sự cố mạng hoặc lỗi xác thực một cách hiệu quả.
 
-4. **Điều kiện tiên quyết để sử dụng Aspose.Email với .NET là gì?**  
-   Bạn sẽ cần có hiểu biết cơ bản về C# và .NET, cùng với khả năng truy cập vào máy chủ IMAP và môi trường phát triển.
+**Aspose.Email có thể được sử dụng cho các tác vụ tự động hóa email không?**  
+Có, nó rất phù hợp để tự động hóa các tác vụ như gửi email, quản lý tệp đính kèm và sắp xếp nội dung hộp thư đến.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**  
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Điều kiện tiên quyết để sử dụng Aspose.Email với .NET là gì?**  
+Bạn sẽ cần có hiểu biết cơ bản về C# và .NET, cùng với khả năng truy cập vào máy chủ IMAP và môi trường phát triển.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Email ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Tải xuống: [Tải xuống bản phát hành mới nhất](https://releases.aspose.com/email/net/)
 - Mua: [Mua Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

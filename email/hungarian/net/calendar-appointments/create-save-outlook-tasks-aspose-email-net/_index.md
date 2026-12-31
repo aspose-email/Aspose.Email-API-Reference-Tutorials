@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-feladatok létrehozása és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -152,16 +147,21 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan hozhat létre és menthet Out
 **Cselekvésre ösztönzés:** Próbálja ki a megoldás bevezetését a projektjében még ma, és tapasztalja meg a gördülékeny feladatautomatizálást!
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.Email használatát .NET-hez?**
-   - Telepítsd a könyvtárat NuGet segítségével, inicializáld a projektedben, és fedezd fel a benne rejlő lehetőségeket. [dokumentáció](https://reference.aspose.com/email/net/).
-2. **Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**
-   - A lehetőségek az ingyenes próbaverzióktól az ideiglenes licencekig és előfizetésekig terjednek. Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) a részletekért.
-3. **Integrálhatom az Aspose.Emailt más rendszerekkel?**
-   - Igen, széleskörű támogatást nyújt a különféle e-mail kliensekkel és rendszerekkel való integrációhoz.
-4. **Hogyan kezeljem a hibákat a feladatok mentésekor?**
-   - Győződjön meg arról, hogy a elérési utak helyesek, és ellenőrizze a fájlengedélyeket. Lásd a [támogatási fórum](https://forum.aspose.com/c/email/10) segítségért.
-5. **Mit kell figyelembe vennem az optimális teljesítmény érdekében?**
-   - Hatékonyan kezelje az erőforrásokat, használjon aszinkron metódusokat, és kövesse a .NET memóriakezelési gyakorlatokat.
+
+**Hogyan kezdhetem el az Aspose.Email használatát .NET-hez?**  
+Telepítsd a könyvtárat NuGet segítségével, inicializáld a projektedben, és fedezd fel a benne rejlő lehetőségeket. [dokumentáció](https://reference.aspose.com/email/net/).
+
+**Milyen licencelési lehetőségek vannak az Aspose.Emailhez?**  
+A lehetőségek az ingyenes próbaverzióktól az ideiglenes licencekig és előfizetésekig terjednek. Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) a részletekért.
+
+**Integrálhatom az Aspose.Emailt más rendszerekkel?**  
+Igen, széleskörű támogatást nyújt a különféle e-mail kliensekkel és rendszerekkel való integrációhoz.
+
+**Hogyan kezeljem a hibákat a feladatok mentésekor?**  
+Győződjön meg arról, hogy a elérési utak helyesek, és ellenőrizze a fájlengedélyeket. Lásd a [támogatási fórum](https://forum.aspose.com/c/email/10) segítségért.
+
+**Mit kell figyelembe vennem az optimális teljesítmény érdekében?**  
+Hatékonyan kezelje az erőforrásokat, használjon aszinkron metódusokat, és kövesse a .NET memóriakezelési gyakorlatokat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)
@@ -172,11 +172,3 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan hozhat létre és menthet Out
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ezekkel az anyagokkal készen állsz arra, hogy kihasználd az Aspose.Email for .NET erejét a feladatkezelési munkafolyamataidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

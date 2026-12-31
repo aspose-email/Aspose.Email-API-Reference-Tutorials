@@ -51,11 +51,6 @@ url: /ko/java/email-message-operations/load-display-eml-emails-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 EML 이메일 로드 및 표시하는 방법
 
 ## 소개
@@ -252,21 +247,12 @@ Aspose.Email를 사용할 때 다음 최적화 팁을 기억하세요:
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-03  
+**테스트 환경:** Aspose.Email for Java 25.4  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java를 사용하여 이메일에서 HTML 본문 텍스트 추출](/email/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/)
 - [Aspose.Email로 Java에서 eml 파일을 읽고 첨부 파일 검사](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Aspose.Email for Java를 사용하여 EML을 MSG로 변환: 종합 가이드](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

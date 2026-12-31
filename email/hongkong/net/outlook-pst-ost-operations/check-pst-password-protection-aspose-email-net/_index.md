@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 檢查 PST 密碼保護
 
 ## 介紹
@@ -125,16 +120,21 @@ private static bool IsPasswordProtected(PersonalStorage pst)
 為了進一步提高您的技能，請探索 Aspose.Email 提供的更多功能並將其整合到您的專案中。
 
 ## 常見問題部分
-1. **什麼是 PST 檔案？**
-   - 個人儲存表 (PST) 檔案儲存 Microsoft Outlook 中的所有項目，包括電子郵件、聯絡人和行事曆事件。
-2. **如何安裝 Aspose.Email for .NET？**
-   - 使用 .NET CLI 或套件管理器將 Aspose.Email 套件新增至您的專案。
-3. **我可以在商業應用程式中使用此功能嗎？**
-   - 是的，您可以在獲得適當許可的情況下在商業應用程式中使用 Aspose.Email 的功能。
-4. **如果我的 PST 檔案無法打開，我該怎麼辦？**
-   - 確保檔案路徑正確並檢查系統上是否有任何讀取權限問題。
-5. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 請造訪 Aspose 的論壇以獲得社群支援或聯絡他們的客戶服務尋求協助。
+
+**什麼是 PST 檔案？**  
+個人儲存表 (PST) 檔案儲存 Microsoft Outlook 中的所有項目，包括電子郵件、聯絡人和行事曆事件。
+
+**如何安裝 Aspose.Email for .NET？**  
+使用 .NET CLI 或套件管理器將 Aspose.Email 套件新增至您的專案。
+
+**我可以在商業應用程式中使用此功能嗎？**  
+是的，您可以在獲得適當許可的情況下在商業應用程式中使用 Aspose.Email 的功能。
+
+**如果我的 PST 檔案無法打開，我該怎麼辦？**  
+確保檔案路徑正確並檢查系統上是否有任何讀取權限問題。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+請造訪 Aspose 的論壇以獲得社群支援或聯絡他們的客戶服務尋求協助。
 
 ## 資源
 - **文件:** [Aspose.Email .NET文檔](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ private static bool IsPasswordProtected(PersonalStorage pst)
 - **支持：** [Aspose 論壇 - 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 本指南全面易懂，幫助您使用 Aspose.Email for .NET 高效管理和保護 PST 檔案。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和儲存 Exchange 任務
 
 ## 介紹
@@ -149,20 +144,20 @@ task.Subject = taskSubject;
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Email for .NET？**
-   - 使用 .NET CLI、套件管理器或 NuGet UI 將其新增至您的專案。
+**如何安裝 Aspose.Email for .NET？**  
+使用 .NET CLI、套件管理器或 NuGet UI 將其新增至您的專案。
 
-2. **什麼是臨時駕照？**
-   - 臨時許可證允許完全訪問功能而無需購買，非常適合評估。
+**什麼是臨時駕照？**  
+臨時許可證允許完全訪問功能而無需購買，非常適合評估。
 
-3. **我可以在商業項目中使用 Aspose.Email 嗎？**
-   - 是的，但您必須從 Aspose 獲得適當的許可證。
+**我可以在商業項目中使用 Aspose.Email 嗎？**  
+是的，但您必須從 Aspose 獲得適當的許可證。
 
-4. **如何將任務儲存為 .msg 檔案？**
-   - 使用 `Save` 方法並使用系統上的有效檔案路徑。
+**如何將任務儲存為 .msg 檔案？**  
+使用 `Save` 方法並使用系統上的有效檔案路徑。
 
-5. **使用 Aspose.Email 時常見問題有哪些？**
-   - 檢查許可證是否正確，確保存在保存檔案的路徑，並驗證 API 相容性。
+**使用 Aspose.Email 時常見問題有哪些？**  
+檢查許可證是否正確，確保存在保存檔案的路徑，並驗證 API 相容性。
 
 ## 資源
 
@@ -172,11 +167,3 @@ task.Subject = taskSubject;
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

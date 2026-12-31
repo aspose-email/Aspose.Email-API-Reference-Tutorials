@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 從 MSG 檔案中擷取 MAPI 屬性：完整指南
 
 ## 介紹
@@ -123,11 +118,21 @@ if (prop == null)
 到目前為止，您應該已經對如何使用 Aspose.Email for .NET 從 MSG 檔案中擷取 MAPI 屬性有了深入的了解。這個強大的庫可以簡化複雜的任務，並提供豐富的功能，可根據您的特定需求進行客製化。為了持續提升您的技能，您可以探索更多功能 [Aspose.Email文檔](https://reference.aspose.com/email/net/).考慮根據應用程式的需求整合其他功能或進一步優化效能。
 
 ## 常見問題部分
-1. **如果我沒有執照怎麼辦？** 在購買許可證之前，您可以先免費試用以評估 Aspose.Email 的功能。
-2. **如何有效處理大型 MSG 檔案？** 使用批次和非同步方法有效地管理資源。
-3. **除了主題之外，我還能提取其他屬性嗎？** 是的，您可以透過引用各自的 `MapiPropertyTag`。
-4. **Aspose.Email .NET 支援哪些作業系統？** 它支援 Windows、Linux 和 MacOS 環境。
-5. **如果我遇到問題，可以在哪裡找到支援？** 這 [Aspose 論壇](https://forum.aspose.com/c/email/10) 是提出問題並獲得社區或官方支持的好地方。
+
+**如果我沒有執照怎麼辦？**  
+在購買許可證之前，您可以先免費試用以評估 Aspose.Email 的功能。
+
+**如何有效處理大型 MSG 檔案？**  
+使用批次和非同步方法有效地管理資源。
+
+**除了主題之外，我還能提取其他屬性嗎？**  
+是的，您可以透過引用各自的 `MapiPropertyTag`。
+
+**Aspose.Email .NET 支援哪些作業系統？**  
+它支援 Windows、Linux 和 MacOS 環境。
+
+**如果我遇到問題，可以在哪裡找到支援？**  
+這 [Aspose 論壇](https://forum.aspose.com/c/email/10) 是提出問題並獲得社區或官方支持的好地方。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -138,11 +143,3 @@ if (prop == null)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 準備好在您的專案中實施此解決方案了嗎？立即閱讀文件並開始編寫程式碼！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

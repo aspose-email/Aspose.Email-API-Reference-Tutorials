@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как подключиться к серверу Exchange через IMAP с помощью Aspose.Email для Java. Это руководство охватывает настройку, реализацию и оптимизацию производительности для управления электронной почтой."
-"title": "Подключение Exchange Server к IMAP с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Подключение Exchange Server к IMAP с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/exchange-server-integration/connect-exchange-server-imap-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение Exchange Server по протоколу IMAP с использованием Aspose.Email для Java
 
 ## Введение
@@ -203,11 +198,3 @@ try {
 - [Бесплатный пробный доступ](https://releases.aspose.com/email/java/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки сообщества](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

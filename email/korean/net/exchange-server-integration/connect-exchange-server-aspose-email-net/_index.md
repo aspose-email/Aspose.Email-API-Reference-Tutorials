@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Exchange Server에 연결하고 대화 찾기: 단계별 가이드
 
 ## 소개
@@ -155,16 +150,20 @@ Aspose.Email for .NET은 이메일 관리 작업을 위해 다양한 시스템�
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?** 
-   .NET 환경 내에서 이메일을 처리하고 관리하기 위한 강력한 라이브러리입니다.
-2. **내 프로젝트에 Aspose.Email을 어떻게 설치하나요?**
-   이전에 설명한 대로 NuGet 패키지 관리자나 CLI 명령을 사용합니다.
-3. **모든 버전의 Exchange Server에서 Aspose.Email을 사용할 수 있나요?**
-   네, 다양한 버전을 지원하지만 특정 기능에 대한 호환성을 항상 확인하세요.
-4. **서버에 연결하는 동안 인증 오류가 발생하면 어떻게 되나요?**
-   자격 증명을 확인하고 사용자 계정에 충분한 권한이 있는지 확인하세요.
-5. **대량의 이메일을 효율적으로 관리하려면 어떻게 해야 하나요?**
-   일괄 처리, 비동기 작업, 효과적인 메모리 관리 기술을 고려해 보세요.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 환경 내에서 이메일을 처리하고 관리하기 위한 강력한 라이브러리입니다.
+
+**내 프로젝트에 Aspose.Email을 어떻게 설치하나요?**  
+이전에 설명한 대로 NuGet 패키지 관리자나 CLI 명령을 사용합니다.
+
+**모든 버전의 Exchange Server에서 Aspose.Email을 사용할 수 있나요?**  
+네, 다양한 버전을 지원하지만 특정 기능에 대한 호환성을 항상 확인하세요.
+
+**서버에 연결하는 동안 인증 오류가 발생하면 어떻게 되나요?**  
+자격 증명을 확인하고 사용자 계정에 충분한 권한이 있는지 확인하세요.
+
+**대량의 이메일을 효율적으로 관리하려면 어떻게 해야 하나요?**  
+일괄 처리, 비동기 작업, 효과적인 메모리 관리 기술을 고려해 보세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -173,11 +172,3 @@ Aspose.Email for .NET은 이메일 관리 작업을 위해 다양한 시스템�
 - [무료 체험판 다운로드](https://releases.aspose.com/email/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

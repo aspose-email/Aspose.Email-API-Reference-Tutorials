@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握 Exchange Server 自动化：高效连接和存档电子邮件
 
 ## 介绍
@@ -206,11 +201,3 @@ A5：访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 与社区专家
 
 - **文档**：查看详细指南和 API 参考 [Aspose 电子邮件文档](https://reference。aspose.com/email/java/).
 - **下载**：从 [Releases](https://releases.aspose.com/email/java/) 获取 Aspose.Email 的最新版本
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

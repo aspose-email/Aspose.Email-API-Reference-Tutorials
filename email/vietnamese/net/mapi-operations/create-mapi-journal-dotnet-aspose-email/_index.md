@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và quản lý hiệu quả các tạp chí MAPI trong .NET với Aspose.Email. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách tạo Nhật ký MAPI trong .NET bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Cách tạo Nhật ký MAPI trong .NET bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/mapi-operations/create-mapi-journal-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo Nhật ký MAPI trong .NET bằng Aspose.Email: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và thêm nhật ký MAP
 - **Diễn đàn hỗ trợ:** [Đặt câu hỏi](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã được trang bị để quản lý nhật ký MAPI trong các ứng dụng .NET một cách hiệu quả. Khám phá các tài nguyên được cung cấp để học hỏi và khám phá thêm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

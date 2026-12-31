@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a filtrar correos electrónicos eficientemente en aplicaciones .NET con la guía IMAP de Aspose.Email. Este completo tutorial abarca la configuración, la conexión y las consultas complejas."
-"title": "Domine el filtrado de correo electrónico .NET con Aspose.Email&#58; Guía completa de IMAP para desarrolladores"
+"title": "Domine el filtrado de correo electrónico .NET con Aspose.Email: Guía completa de IMAP para desarrolladores"
 "url": "/es/net/imap-client-operations/net-email-filtering-aspose-email-imap-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar el filtrado de correo electrónico .NET con Aspose.Email: una guía completa de IMAP para desarrolladores
 
 ## Introducción
@@ -168,20 +163,15 @@ Para explorar más a fondo las capacidades de Aspose.Email, considere sumergirse
 ¿Listo para probarlo? ¡Implementa estas técnicas en tu próximo proyecto y optimiza tus procesos de gestión de correo electrónico!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es IMAP y en qué se diferencia de POP3?**
-   - IMAP (Protocolo de Acceso a Mensajes de Internet) permite acceder a los correos electrónicos directamente en el servidor, lo que permite que varios dispositivos accedan a la misma cuenta. POP3 (Protocolo de Oficina Postal 3), en cambio, descarga los mensajes para su almacenamiento local y, por lo general, los elimina del servidor.
-2. **¿Cómo puedo filtrar correos electrónicos según el remitente usando Aspose.Email?**
-   - Utilizar `builder.From.Contains("sender@example.com")` En tu `ImapQueryBuilder` para filtrar correos electrónicos enviados desde una dirección específica.
-3. **¿Qué debo hacer si mi conexión IMAP falla repetidamente?**
-   - Verifique la conectividad de la red, verifique los detalles y las credenciales del servidor y asegúrese de que no haya restricciones de firewall que bloqueen el puerto (normalmente 143 para IMAP).
-4. **¿Puede Aspose.Email gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Sí, mediante técnicas eficientes de creación de consultas y gestión de recursos.
 
+**¿Qué es IMAP y en qué se diferencia de POP3?**  
+IMAP (Protocolo de Acceso a Mensajes de Internet) permite acceder a los correos electrónicos directamente en el servidor, lo que permite que varios dispositivos accedan a la misma cuenta. POP3 (Protocolo de Oficina Postal 3), en cambio, descarga los mensajes para su almacenamiento local y, por lo general, los elimina del servidor.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**¿Cómo puedo filtrar correos electrónicos según el remitente usando Aspose.Email?**  
+Utilizar `builder.From.Contains("sender@example.com")` En tu `ImapQueryBuilder` para filtrar correos electrónicos enviados desde una dirección específica.
 
-{{< /blocks/products/pf/main-container >}}
+**¿Qué debo hacer si mi conexión IMAP falla repetidamente?**  
+Verifique la conectividad de la red, verifique los detalles y las credenciales del servidor y asegúrese de que no haya restricciones de firewall que bloqueen el puerto (normalmente 143 para IMAP).
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**¿Puede Aspose.Email gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Sí, mediante técnicas eficientes de creación de consultas y gestión de recursos.

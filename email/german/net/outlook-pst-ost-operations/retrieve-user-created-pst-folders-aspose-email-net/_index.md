@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie benutzererstellte PST-Ordner mit Aspose.Email für .NET ab
 
 ## Einführung
@@ -142,16 +137,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Email für .NET effektiv nu
 Um die Funktionen von Aspose.Email noch weiter zu vertiefen, können Sie es auch in andere Systeme wie Datenbanken integrieren, um umfassende Datenverwaltungslösungen zu erhalten.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Email?**
-   - Verwenden Sie den NuGet-Paket-Manager in Visual Studio, um die Bibliothek hinzuzufügen.
-2. **Kann ich Aspose.Email unter Windows und Linux verwenden?**
-   - Ja, es unterstützt mehrere mit .NET Core kompatible Plattformen.
-3. **Wie lässt sich der Speicher bei der Verwendung von Aspose.Email am besten verwalten?**
-   - Entsorgen Sie Gegenstände nach Gebrauch immer ordnungsgemäß, um Ressourcen freizugeben.
-4. **Ist für den Produktionseinsatz eine Lizenz erforderlich?**
-   - Nach Ablauf der Testphase ist eine kostenpflichtige oder temporäre Lizenz erforderlich.
-5. **Wie kann ich Ordner nach anderen Kriterien filtern?**
-   - Ändern `PersonalStorageQueryBuilder` Konditionen nach Ihren Bedürfnissen.
+
+**Wie installiere ich Aspose.Email?**  
+Verwenden Sie den NuGet-Paket-Manager in Visual Studio, um die Bibliothek hinzuzufügen.
+
+**Kann ich Aspose.Email unter Windows und Linux verwenden?**  
+Ja, es unterstützt mehrere mit .NET Core kompatible Plattformen.
+
+**Wie lässt sich der Speicher bei der Verwendung von Aspose.Email am besten verwalten?**  
+Entsorgen Sie Gegenstände nach Gebrauch immer ordnungsgemäß, um Ressourcen freizugeben.
+
+**Ist für den Produktionseinsatz eine Lizenz erforderlich?**  
+Nach Ablauf der Testphase ist eine kostenpflichtige oder temporäre Lizenz erforderlich.
+
+**Wie kann ich Ordner nach anderen Kriterien filtern?**  
+Ändern `PersonalStorageQueryBuilder` Konditionen nach Ihren Bedürfnissen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Email .NET Dokumentation](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Um die Funktionen von Aspose.Email noch weiter zu vertiefen, können Sie es auch
 - **Kostenlose Testversion**: [Testen Sie Aspose.Email kostenlos](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

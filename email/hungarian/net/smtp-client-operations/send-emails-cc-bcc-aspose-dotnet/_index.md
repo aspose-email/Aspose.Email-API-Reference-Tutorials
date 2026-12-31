@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk e-maileket CC/BCC használatával az Aspose.Email for .NET használatával
 
 mai összekapcsolódó világban az e-mailes kommunikáció hatékony kezelése kulcsfontosságú. Akár egy projekt koordinálásáról, akár hírlevelek terjesztéséről van szó, az e-maileknek zökkenőmentesen kell eljutniuk több címzetthez. Az Aspose.Email for .NET erejével egyszerűsítheti ezt a folyamatot személyre szabott üzenetek küldésével CC és BCC opciókkal, biztosítva, hogy e-mailjei biztonságosan és megbízhatóan kerüljenek elküldésre. Ez az oktatóanyag végigvezeti Önt egy e-mail üzenet beállításán és egy SMTP kliens konfigurálásán az Aspose.Email for .NET használatával.
@@ -179,11 +174,3 @@ V: Fontolja meg az e-mailek kötegelt feldolgozását és a megfelelő hibakezel
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Most rajtad a sor, hogy megvalósítsd ezt a megoldást, és felfedezd az Aspose.Email for .NET hatalmas lehetőségeit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

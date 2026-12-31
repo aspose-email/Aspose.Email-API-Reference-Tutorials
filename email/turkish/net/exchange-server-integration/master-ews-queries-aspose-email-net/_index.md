@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET'te mantıksal VE/VEYA işlemlerini kullanarak karmaşık sorgularda ustalaşarak e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Exchange Web Service'e (EWS) bağlanın ve iş akışınızı optimize edin."
-"title": "Aspose.Email for .NET Kullanarak AND/OR Mantığıyla EWS Sorgularında Ustalaşın&#58; E-posta Otomasyonuna Yönelik Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak AND/OR Mantığıyla EWS Sorgularında Ustalaşın: E-posta Otomasyonuna Yönelik Kapsamlı Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak AND/OR Mantığıyla EWS Sorgularında Ustalaşma
 
 ## giriiş
@@ -157,16 +152,21 @@ Artık EWS'ye bağlanma ve Aspose.Email for .NET kullanarak karmaşık sorgular 
 - Çözümünüzü daha büyük uygulamalara entegre edin.
 
 ## SSS Bölümü
-1. **Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizin doğru olduğundan ve EWS'ye erişmek için gerekli izinlere sahip olduğunuzdan emin olun.
-2. **Bunu büyük posta kutuları için kullanabilir miyim?**
-   - Evet, ancak performansı artırmak için sorguları optimize etmeyi düşünün.
-3. **Sorgulamam sonuç vermezse ne yapmalıyım?**
-   - Koşullarınızı iki kez kontrol edin ve aradığınız e-postalarla eşleştiğinden emin olun.
-4. **API oran limitlerini nasıl yönetebilirim?**
-   - Yeniden deneme mantığını uygulayın ve Microsoft tarafından sağlanan hız sınırı yönergelerine uyun.
-5. **Aspose.Email'i diğer e-posta sağlayıcılarıyla kullanabilir miyim?**
-   - Evet, Aspose.Email EWS'nin ötesinde birden fazla protokolü destekler.
+
+**Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin doğru olduğundan ve EWS'ye erişmek için gerekli izinlere sahip olduğunuzdan emin olun.
+
+**Bunu büyük posta kutuları için kullanabilir miyim?**  
+Evet, ancak performansı artırmak için sorguları optimize etmeyi düşünün.
+
+**Sorgulamam sonuç vermezse ne yapmalıyım?**  
+Koşullarınızı iki kez kontrol edin ve aradığınız e-postalarla eşleştiğinden emin olun.
+
+**API oran limitlerini nasıl yönetebilirim?**  
+Yeniden deneme mantığını uygulayın ve Microsoft tarafından sağlanan hız sınırı yönergelerine uyun.
+
+**Aspose.Email'i diğer e-posta sağlayıcılarıyla kullanabilir miyim?**  
+Evet, Aspose.Email EWS'nin ötesinde birden fazla protokolü destekler.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Email for .NET Belgeleri](https://reference.aspose.com/email/net/)
@@ -177,11 +177,3 @@ Artık EWS'ye bağlanma ve Aspose.Email for .NET kullanarak karmaşık sorgular 
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, projelerinizde Aspose.Email for .NET'in gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

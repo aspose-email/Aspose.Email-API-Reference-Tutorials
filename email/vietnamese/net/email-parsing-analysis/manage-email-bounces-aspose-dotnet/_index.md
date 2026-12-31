@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email Bounces hiệu quả với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ A: Có, bạn có thể tự động hóa quy trình bằng cách tích hợp As
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích. Hãy bắt đầu triển khai Aspose.Email cho .NET ngay hôm nay và kiểm soát quy trình quản lý email của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

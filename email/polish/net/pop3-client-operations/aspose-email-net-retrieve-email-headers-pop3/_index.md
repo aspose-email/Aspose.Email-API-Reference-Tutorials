@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj pobieranie nagłówków wiadomości e-mail za pomocą Aspose.Email przy użyciu protokołu POP3 w .NET. Ten przewodnik zawiera samouczek krok po kroku dla programistów."
-"title": "Jak pobrać nagłówki wiadomości e-mail za pomocą Aspose.Email i POP3 w .NET&#58; Kompleksowy przewodnik"
+"title": "Jak pobrać nagłówki wiadomości e-mail za pomocą Aspose.Email i POP3 w .NET: Kompleksowy przewodnik"
 "url": "/pl/net/pop3-client-operations/aspose-email-net-retrieve-email-headers-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać nagłówki wiadomości e-mail za pomocą Aspose.Email i POP3 w .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Zainicjuj instancję Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

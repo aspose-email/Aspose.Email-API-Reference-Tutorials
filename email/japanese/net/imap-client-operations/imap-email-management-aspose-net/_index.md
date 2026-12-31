@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET による IMAP メール管理の習得: メールボックス情報の接続と取得
 
 ## 導入
@@ -142,20 +137,21 @@ Aspose.Email を使用する際のパフォーマンスの最適化には次の�
 さらに進んでみませんか？これらのソリューションをプロジェクトに実装し、メール管理プロセスがどのように効率化されるかをご確認ください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - IMAP、SMTP、POP3 などのさまざまなプロトコルをサポートする、電子メールを管理するための包括的なライブラリです。
 
-2. **Aspose.Email はどのプログラミング言語でも使用できますか?**
-   - このガイドでは C# に重点を置いていますが、Aspose.Email はそれぞれの API を通じて Java やその他の言語もサポートしています。
+**Aspose.Email for .NET とは何ですか?**  
+IMAP、SMTP、POP3 などのさまざまなプロトコルをサポートする、電子メールを管理するための包括的なライブラリです。
 
-3. **IMAP サーバーへの接続の問題をトラブルシューティングするにはどうすればよいですか?**
-   - 資格情報を確認し、ポート 993 が開いていることを確認し、TLS 暗号化設定が正しく構成されているかどうかを確認します。
+**Aspose.Email はどのプログラミング言語でも使用できますか?**  
+このガイドでは C# に重点を置いていますが、Aspose.Email はそれぞれの API を通じて Java やその他の言語もサポートしています。
 
-4. **Aspose.Email を使用して、受信トレイ以外のフォルダーからメールを取得することは可能ですか?**
-   - はい、IMAP サーバー上で利用可能な任意のメールボックス フォルダー内の電子メールにアクセスして管理できます。
+**IMAP サーバーへの接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+資格情報を確認し、ポート 993 が開いていることを確認し、TLS 暗号化設定が正しく構成されているかどうかを確認します。
 
-5. **Aspose.Email は、IMAP サーバーに接続するときにセキュリティをどのように処理しますか?**
-   - TLS 暗号化をサポートし、安全な電子メール通信のためにさまざまなセキュリティ オプションを構成できます。
+**Aspose.Email を使用して、受信トレイ以外のフォルダーからメールを取得することは可能ですか?**  
+はい、IMAP サーバー上で利用可能な任意のメールボックス フォルダー内の電子メールにアクセスして管理できます。
+
+**Aspose.Email は、IMAP サーバーに接続するときにセキュリティをどのように処理しますか?**  
+TLS 暗号化をサポートし、安全な電子メール通信のためにさまざまなセキュリティ オプションを構成できます。
 
 ## リソース
 - [Aspose Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -166,11 +162,3 @@ Aspose.Email を使用する際のパフォーマンスの最適化には次の�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを調べることで、Aspose.Email の機能を詳しく理解し、電子メール管理ソリューションでその潜在能力を最大限に活用できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preservare i confini originali utilizzando il codice C#
-
 
 ## Introduzione alla conservazione dei confini originali
 
@@ -115,11 +108,3 @@ Sì, puoi scaricare una versione di prova gratuita di Aspose.Email per .NET dal 
 ### Dove posso trovare maggiori informazioni su Aspose.Email per .NET?
 
 Puoi trovare documentazione completa ed esempi su [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

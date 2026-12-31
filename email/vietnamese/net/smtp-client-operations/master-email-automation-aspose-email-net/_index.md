@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các hoạt động email với Aspose.Email cho .NET. Làm chủ kết nối với EWS, mở rộng danh sách phân phối và quản lý email hiệu quả."
-"title": "Tự động hóa Email chính&#58; Kết nối và quản lý danh sách trao đổi bằng Aspose.Email cho .NET"
+"title": "Tự động hóa Email chính: Kết nối và quản lý danh sách trao đổi bằng Aspose.Email cho .NET"
 "url": "/vi/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa Email chính: Kết nối và quản lý danh sách trao đổi bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -124,20 +119,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 Sẵn sàng nâng cao kỹ năng tích hợp của bạn lên một tầm cao mới? Triển khai giải pháp này vào các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để khắc phục sự cố kết nối với EWS bằng Aspose.Email?**
-   - Đảm bảo thông tin xác thực và URI là chính xác và kiểm tra kết nối mạng.
 
-2. **Tôi có thể mở rộng danh sách phân phối riêng tư không?**
-   - Có, sử dụng `ExpandDistributionList` cho cả danh sách công khai và riêng tư nếu bạn có đủ quyền cần thiết.
+**Làm thế nào để khắc phục sự cố kết nối với EWS bằng Aspose.Email?**  
+Đảm bảo thông tin xác thực và URI là chính xác và kiểm tra kết nối mạng.
 
-3. **Một số lỗi thường gặp khi mở rộng danh sách là gì?**
-   - Các vấn đề thường gặp bao gồm thông tin đăng nhập không chính xác hoặc không đủ quyền để truy cập danh sách.
+**Tôi có thể mở rộng danh sách phân phối riêng tư không?**  
+Có, sử dụng `ExpandDistributionList` cho cả danh sách công khai và riêng tư nếu bạn có đủ quyền cần thiết.
 
-4. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi xử lý danh sách phân phối lớn?**
-   - Sử dụng cấu trúc dữ liệu hiệu quả, yêu cầu hàng loạt và loại bỏ các đối tượng kịp thời để quản lý tài nguyên hiệu quả.
+**Một số lỗi thường gặp khi mở rộng danh sách là gì?**  
+Các vấn đề thường gặp bao gồm thông tin đăng nhập không chính xác hoặc không đủ quyền để truy cập danh sách.
 
-5. **Aspose.Email for .NET có tương thích với các máy chủ email khác ngoài Exchange không?**
-   - Mặc dù chủ yếu được thiết kế cho EWS, Aspose.Email hỗ trợ nhiều giao thức khác nhau như IMAP và POP3 để có khả năng tương thích rộng hơn.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi xử lý danh sách phân phối lớn?**  
+Sử dụng cấu trúc dữ liệu hiệu quả, yêu cầu hàng loạt và loại bỏ các đối tượng kịp thời để quản lý tài nguyên hiệu quả.
+
+**Aspose.Email for .NET có tương thích với các máy chủ email khác ngoài Exchange không?**  
+Mặc dù chủ yếu được thiết kế cho EWS, Aspose.Email hỗ trợ nhiều giao thức khác nhau như IMAP và POP3 để có khả năng tương thích rộng hơn.
 
 ## Tài nguyên
 - [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)
@@ -148,11 +144,3 @@ Sẵn sàng nâng cao kỹ năng tích hợp của bạn lên một tầm cao m�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Khám phá thế giới tự động hóa email với Aspose.Email cho .NET và nâng cao khả năng của ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

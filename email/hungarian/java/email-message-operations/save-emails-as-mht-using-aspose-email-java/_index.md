@@ -66,10 +66,6 @@ url: /hu/java/email-message-operations/save-emails-as-mht-using-aspose-email-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk Aspose.Email licencet az e-mailek MHT formátumban történő mentéséhez
 
 ## Bevezetés
@@ -277,10 +273,3 @@ Fedezze fel, valósítsa meg, és alakítsa át e-mail kezelését az Aspose.Ema
 - [Az Aspose.Email for Java elsajátítása: Licenc és e-mail kezelés útmutató](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [Hogyan konvertáljunk MSG-t MHT-re az Aspose.Email for Java segítségével – Lépésről‑lépésre útmutató](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Hogyan mentsünk MSG e-maileket az Aspose.Email for Java-val](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suppression des pièces jointes des e-mails – Implémentation C#
-
 
 ## Introduction à la suppression des pièces jointes des e-mails
 
@@ -105,11 +98,3 @@ Pour des informations plus détaillées et de la documentation sur Aspose.Email 
 ### Puis-je tester la bibliothèque Aspose.Email avant de l'intégrer à mon projet ?
 
 Oui, Aspose propose des versions d'essai de ses bibliothèques que vous pouvez télécharger et tester avant de prendre votre décision d'achat. Consultez leur site web pour plus d'informations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

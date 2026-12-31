@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí přizpůsobení záhlaví e-mailů v Javě pomocí Aspose.Email
 
 ## Zavedení
@@ -166,11 +161,3 @@ Nyní byste měli mít solidní znalosti o tom, jak nastavit a přizpůsobit zá
 - **Bezplatná zkušební verze:** [Vyzkoušejte si Aspose Email zdarma](https://releases.aspose.com/email/java/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

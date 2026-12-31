@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und speichern Sie MAPI-Nachrichten als MHTML mit Aspose.Email für .NET
 
 ## Einführung
@@ -164,19 +159,15 @@ In diesem Tutorial haben Sie gelernt, wie Sie MAPI-Nachrichten aus Dateien laden
 - Entdecken Sie zusätzliche Funktionen von Aspose.Email für .NET.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Ja, Sie können mit einer 30-tägigen kostenlosen Testlizenz beginnen, um alle Funktionen ohne Einschränkungen zu testen.
-2. **Welche Formate unterstützt Aspose.Email außer MAPI und MHTML?**
-   - Es unterstützt verschiedene E-Mail-Formate, darunter EML, MSG, PST und mehr.
-3. **Wie gehe ich mit großen Dateien in Aspose.Email um?**
-   - Verwenden Sie speichereffiziente Techniken wie Streaming zum Lesen/Schreiben großer Dateien.
-4. **Kann ich diese Funktion in eine Webanwendung integrieren?**
-   - Absolut! Diese Funktion ist ideal für Webanwendungen, die E-Mail-Verwaltungsfunktionen benötigen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, Sie können mit einer 30-tägigen kostenlosen Testlizenz beginnen, um alle Funktionen ohne Einschränkungen zu testen.
 
-{{< /blocks/products/pf/main-container >}}
+**Welche Formate unterstützt Aspose.Email außer MAPI und MHTML?**  
+Es unterstützt verschiedene E-Mail-Formate, darunter EML, MSG, PST und mehr.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Wie gehe ich mit großen Dateien in Aspose.Email um?**  
+Verwenden Sie speichereffiziente Techniken wie Streaming zum Lesen/Schreiben großer Dateien.
 
-{{< blocks/products/products-backtop-button >}}
+**Kann ich diese Funktion in eine Webanwendung integrieren?**  
+Absolut! Diese Funktion ist ideal für Webanwendungen, die E-Mail-Verwaltungsfunktionen benötigen.

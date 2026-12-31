@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email لـ .NET: إعداد عميل EWS للتكامل مع Exchange Server
 
 ## مقدمة
@@ -186,16 +181,20 @@ IEWSClient client = EWSClient.GetEWSClient("https://your_exchange_server/ews/exc
 
 ## قسم الأسئلة الشائعة
 
-1. **هل يمكنني استخدام Aspose.Email لـ .NET بدون ترخيص؟** 
-   نعم، يمكنك البدء بفترة تجريبية مجانية ولكنك ستواجه بعض القيود بعد 30 يومًا.
-2. **ما هي الطرق الأساسية لتثبيت Aspose.Email؟**
-   استخدم إما .NET CLI أو Package Manager Console لإضافته إلى مشروعك.
-3. **كيف أقوم بتعيين المنطقة الزمنية لعميل EWS الخاص بي؟**
-   تعيين صالح `TimezoneId` سلسلة إلى `client.TimezoneId` ملكية.
-4. **ماذا يجب أن أفعل إذا فشل الاتصال الخاص بي؟**
-   قم بالتحقق من بيانات اعتماد الشبكة وعنوان URL الخاص بالخادم واتصالك بالإنترنت.
-5. **كيف يمكنني تحسين الأداء عند استخدام Aspose.Email؟**
-   إجراء عمليات الدفعات وإدارة الموارد بكفاءة وتصفية الاستعلامات بشكل فعال.
+**هل يمكنني استخدام Aspose.Email لـ .NET بدون ترخيص؟**  
+نعم، يمكنك البدء بفترة تجريبية مجانية ولكنك ستواجه بعض القيود بعد 30 يومًا.
+
+**ما هي الطرق الأساسية لتثبيت Aspose.Email؟**  
+استخدم إما .NET CLI أو Package Manager Console لإضافته إلى مشروعك.
+
+**كيف أقوم بتعيين المنطقة الزمنية لعميل EWS الخاص بي؟**  
+تعيين صالح `TimezoneId` سلسلة إلى `client.TimezoneId` ملكية.
+
+**ماذا يجب أن أفعل إذا فشل الاتصال الخاص بي؟**  
+قم بالتحقق من بيانات اعتماد الشبكة وعنوان URL الخاص بالخادم واتصالك بالإنترنت.
+
+**كيف يمكنني تحسين الأداء عند استخدام Aspose.Email؟**  
+إجراء عمليات الدفعات وإدارة الموارد بكفاءة وتصفية الاستعلامات بشكل فعال.
 
 ## موارد
 
@@ -205,11 +204,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://your_exchange_server/ews/exc
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/email/net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

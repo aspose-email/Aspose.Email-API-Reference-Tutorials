@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Privát terjesztési lista létrehozása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -131,16 +126,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre privát terjesztés
 Kezdje el bevezetni ezt a megoldást a projektjeiben, és fejlessze e-mail-kezelési képességeit még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Email elsődleges felhasználási módja a terjesztési listák létrehozásában?**
-   - E-mail csoportok létrehozásának és kezelésének automatizálása a Microsoft Exchange-en.
-2. **Létrehozhatok privát terjesztési listát programozási ismeretek nélkül?**
-   - Bár ez az oktatóanyag némi C# kódolást igényel, az előre elkészített könyvtárak, mint például az Aspose.Email, használata jelentősen leegyszerűsíti a folyamatot.
-3. **Milyen gyakori problémák merülnek fel az EWS klienshitelesítés beállításakor?**
-   - A helytelen hitelesítő adatok vagy URL-formátumok gyakran hitelesítési hibákat okoznak; ellenőrizze ezeket a beállításokat.
-4. **Hogyan skálázhatom az e-mail megoldásaimat az Aspose.Email segítségével?**
-   - Használja ki a tömeges műveletekhez szükséges funkciókat, és integrálja azokat nagyobb automatizálási keretrendszerekbe.
-5. **Van-e korlátozás a létrehozható terjesztési listák számára?**
-   - Az Exchange-kiszolgáló konfigurációja korlátozásokat szabhat meg; szükség esetén forduljon a rendszergazdához.
+
+**Mi az Aspose.Email elsődleges felhasználási módja a terjesztési listák létrehozásában?**  
+E-mail csoportok létrehozásának és kezelésének automatizálása a Microsoft Exchange-en.
+
+**Létrehozhatok privát terjesztési listát programozási ismeretek nélkül?**  
+Bár ez az oktatóanyag némi C# kódolást igényel, az előre elkészített könyvtárak, mint például az Aspose.Email, használata jelentősen leegyszerűsíti a folyamatot.
+
+**Milyen gyakori problémák merülnek fel az EWS klienshitelesítés beállításakor?**  
+A helytelen hitelesítő adatok vagy URL-formátumok gyakran hitelesítési hibákat okoznak; ellenőrizze ezeket a beállításokat.
+
+**Hogyan skálázhatom az e-mail megoldásaimat az Aspose.Email segítségével?**  
+Használja ki a tömeges műveletekhez szükséges funkciókat, és integrálja azokat nagyobb automatizálási keretrendszerekbe.
+
+**Van-e korlátozás a létrehozható terjesztési listák számára?**  
+Az Exchange-kiszolgáló konfigurációja korlátozásokat szabhat meg; szükség esetén forduljon a rendszergazdához.
 
 ## Erőforrás
 - [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -149,11 +149,3 @@ Kezdje el bevezetni ezt a megoldást a projektjeiben, és fejlessze e-mail-kezel
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

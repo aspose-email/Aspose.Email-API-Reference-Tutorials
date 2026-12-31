@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 프로그래밍 방식으로 이메일을 만들고 관리하는 방법을 익혀보세요. 애플리케이션의 이메일 기능을 향상시키는 방법을 단계별로 학습하세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일을 만드는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 이메일을 만드는 방법: 종합 가이드"
 "url": "/ko/net/email-message-operations/create-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일을 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -148,20 +143,20 @@ Aspose.Email for .NET을 사용하여 이메일 메시지를 생성하고 구성
 
 ## FAQ 섹션
 
-1. **상업용 애플리케이션에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, Aspose의 적절한 라이선스가 있다면 가능합니다.
+**상업용 애플리케이션에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, Aspose의 적절한 라이선스가 있다면 가능합니다.
 
-2. **Aspose.Email은 어떤 파일 형식을 처리할 수 있나요?**
-   - 여기에는 EML, MSG, MHTML 등 다양한 형식이 지원됩니다.
+**Aspose.Email은 어떤 파일 형식을 처리할 수 있나요?**  
+여기에는 EML, MSG, MHTML 등 다양한 형식이 지원됩니다.
 
-3. **Aspose.Email은 모든 버전의 .NET과 호환됩니까?**
-   - 네, 최신 .NET 프레임워크와 호환됩니다.
+**Aspose.Email은 모든 버전의 .NET과 호환됩니까?**  
+네, 최신 .NET 프레임워크와 호환됩니다.
 
-4. **대량의 이메일을 어떻게 관리하나요?**
-   - 가능하면 효율적인 메모리 관리 방식과 일괄 처리를 활용하세요.
+**대량의 이메일을 어떻게 관리하나요?**  
+가능하면 효율적인 메모리 관리 방식과 일괄 처리를 활용하세요.
 
-5. **이메일을 저장할 때 오류가 발생하면 어떻게 해야 하나요?**
-   - 경로가 올바른지, 파일 권한이 적절하게 설정되었는지 확인하세요.
+**이메일을 저장할 때 오류가 발생하면 어떻게 해야 하나요?**  
+경로가 올바른지, 파일 권한이 적절하게 설정되었는지 확인하세요.
 
 ## 자원
 
@@ -174,11 +169,3 @@ Aspose.Email for .NET을 사용하여 이메일 메시지를 생성하고 구성
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 오늘부터 Aspose.Email for .NET으로 이메일 관리 솔루션 구축을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

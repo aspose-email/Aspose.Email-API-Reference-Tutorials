@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skonfigurować i zarządzać klientami IMAP przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje łączenie, dołączanie wiadomości i wyświetlanie wiadomości e-mail z obsługą stronicowania."
-"title": "Przewodnik Ultimate Guide&#58; Konfigurowanie klienta IMAP z Aspose.Email dla .NET"
+"title": "Przewodnik Ultimate Guide: Konfigurowanie klienta IMAP z Aspose.Email dla .NET"
 "url": "/pl/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompletny przewodnik: Konfigurowanie klienta IMAP z Aspose.Email dla .NET
 
 ## Wstęp
@@ -198,11 +193,3 @@ A5: Tak, obsługuje różne protokoły, które mogą współpracować z wieloma 
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci wdrożyć i zarządzać wiadomościami e-mail efektywnie, używając Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

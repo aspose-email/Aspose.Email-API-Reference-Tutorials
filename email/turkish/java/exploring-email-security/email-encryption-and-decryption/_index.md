@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile E-posta Şifreleme ve Şifre Çözme
-
 
 ## giriiş
 
@@ -103,11 +96,3 @@ Evet, ölçeklenebilirlik için tasarlanmıştır ve bu sayede hem küçük öl�
 API belgelerini ziyaret edin [Burada](https://reference.aspose.com/email/java/) Detaylı bilgi ve örnekler için.
 
 Artık Aspose.Email for Java kullanarak E-posta Şifreleme ve Şifre Çözme konusunda kapsamlı bir anlayışa sahipsiniz. E-postalarınızı bugünden itibaren güvenceye almaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

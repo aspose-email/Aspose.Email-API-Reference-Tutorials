@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Massen-E-Mail-Erstellung meistern mit Aspose.Email für .NET: HTML- und SMTP-Integration
 
 ## Einführung
@@ -163,16 +158,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Email für .NET effizient 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, E-Mails programmgesteuert zu erstellen, zu bearbeiten und zu senden.
-2. **Kann ich Aspose.Email kostenlos nutzen?**
-   - Ja, beginnen Sie mit einer temporären Lizenz von [Asposes Website](https://purchase.aspose.com/temporary-license/).
-3. **Wie passe ich den HTML-Text einer E-Mail an?**
-   - Verwenden Sie Platzhalter in Ihrem HTML-Inhalt und führen Sie sie dynamisch mithilfe der Vorlagen-Engine von Aspose.Email zusammen.
-4. **Was sind häufige SMTP-Fehler und wie kann ich sie beheben?**
-   - Probleme entstehen oft durch falsche Anmeldeinformationen oder Serverkonfigurationen. Stellen Sie sicher, dass alle Einstellungen korrekt sind und konsultieren Sie [Anleitungen zur SMTP-Fehlerbehebung](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **Ist es möglich, E-Mails asynchron zu versenden?**
-   - Ja, implementieren Sie asynchrone Muster für eine bessere Leistung bei Massen-E-Mail-Vorgängen.
+**Was ist Aspose.Email für .NET?**  
+Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, E-Mails programmgesteuert zu erstellen, zu bearbeiten und zu senden.
+
+**Kann ich Aspose.Email kostenlos nutzen?**  
+Ja, beginnen Sie mit einer temporären Lizenz von [Asposes Website](https://purchase.aspose.com/temporary-license/).
+
+**Wie passe ich den HTML-Text einer E-Mail an?**  
+Verwenden Sie Platzhalter in Ihrem HTML-Inhalt und führen Sie sie dynamisch mithilfe der Vorlagen-Engine von Aspose.Email zusammen.
+
+**Was sind häufige SMTP-Fehler und wie kann ich sie beheben?**  
+Probleme entstehen oft durch falsche Anmeldeinformationen oder Serverkonfigurationen. Stellen Sie sicher, dass alle Einstellungen korrekt sind und konsultieren Sie [Anleitungen zur SMTP-Fehlerbehebung](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**Ist es möglich, E-Mails asynchron zu versenden?**  
+Ja, implementieren Sie asynchrone Muster für eine bessere Leistung bei Massen-E-Mail-Vorgängen.
 
 ## Ressourcen
 
@@ -182,11 +181,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Email für .NET effizient 
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose E-Mail-Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

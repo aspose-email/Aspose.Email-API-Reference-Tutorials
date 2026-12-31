@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memproses File OST dan Mendapatkan Nama Folder Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -178,16 +173,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengurai file OST dan 
 Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 
 ## Bagian FAQ
-1. **Apa itu berkas OST?**
-   - File OST (Tabel Penyimpanan Offline) menyimpan salinan email Exchange secara lokal di perangkat Anda.
-2. **Bisakah saya memproses folder bersarang dalam file OST?**
-   - Ya, metode rekursif `WalkFolders` menangani struktur folder bersarang secara efektif.
-3. **Bagaimana cara menangani file OST berukuran besar secara efisien?**
-   - Gunakan teknik penguraian yang efisien dan pantau penggunaan sumber daya untuk mengoptimalkan kinerja.
-4. **Apakah Aspose.Email memerlukan lisensi?**
-   - Uji coba gratis atau lisensi sementara sudah cukup pada awalnya, tetapi pertimbangkan untuk membeli untuk penggunaan jangka panjang.
-5. **Apa saja masalah umum saat bekerja dengan Aspose.Email?**
-   - Masalah umum meliputi kesalahan jalur berkas dan kebocoran memori; pastikan penanganan pengecualian dan manajemen sumber daya yang tepat.
+
+**Apa itu berkas OST?**  
+File OST (Tabel Penyimpanan Offline) menyimpan salinan email Exchange secara lokal di perangkat Anda.
+
+**Bisakah saya memproses folder bersarang dalam file OST?**  
+Ya, metode rekursif `WalkFolders` menangani struktur folder bersarang secara efektif.
+
+**Bagaimana cara menangani file OST berukuran besar secara efisien?**  
+Gunakan teknik penguraian yang efisien dan pantau penggunaan sumber daya untuk mengoptimalkan kinerja.
+
+**Apakah Aspose.Email memerlukan lisensi?**  
+Uji coba gratis atau lisensi sementara sudah cukup pada awalnya, tetapi pertimbangkan untuk membeli untuk penggunaan jangka panjang.
+
+**Apa saja masalah umum saat bekerja dengan Aspose.Email?**  
+Masalah umum meliputi kesalahan jalur berkas dan kebocoran memori; pastikan penanganan pengecualian dan manajemen sumber daya yang tepat.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -196,11 +196,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 메시지를 MHTML로 로드하고 저장하는 방법
 
 ## 소개
@@ -164,19 +159,15 @@ dynamic msg.Save(outputFile, opt);
 - .NET용 Aspose.Email이 제공하는 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 30일 무료 체험판 라이선스로 시작하여 제한 없이 모든 기능을 테스트해 볼 수 있습니다.
-2. **Aspose.Email은 MAPI와 MHTML 외에 어떤 형식을 지원합니까?**
-   - EML, MSG, PST 등 다양한 이메일 형식을 지원합니다.
-3. **Aspose.Email에서 대용량 파일을 어떻게 처리하나요?**
-   - 대용량 파일을 읽고 쓸 때는 스트리밍과 같은 메모리 효율적인 기술을 사용하세요.
-4. **이 기능을 웹 애플리케이션에 통합할 수 있나요?**
-   - 물론입니다! 이 기능은 이메일 관리 기능이 필요한 웹 애플리케이션에 이상적입니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 30일 무료 체험판 라이선스로 시작하여 제한 없이 모든 기능을 테스트해 볼 수 있습니다.
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email은 MAPI와 MHTML 외에 어떤 형식을 지원합니까?**  
+EML, MSG, PST 등 다양한 이메일 형식을 지원합니다.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Aspose.Email에서 대용량 파일을 어떻게 처리하나요?**  
+대용량 파일을 읽고 쓸 때는 스트리밍과 같은 메모리 효율적인 기술을 사용하세요.
 
-{{< blocks/products/products-backtop-button >}}
+**이 기능을 웹 애플리케이션에 통합할 수 있나요?**  
+물론입니다! 이 기능은 이메일 관리 기능이 필요한 웹 애플리케이션에 이상적입니다.

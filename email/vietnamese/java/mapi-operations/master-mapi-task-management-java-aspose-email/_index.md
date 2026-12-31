@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý tác vụ MAPI trong Java với Aspose.Email. Tạo, đọc và cải thiện tác vụ theo phong cách Outlook một cách hiệu quả."
-"title": "Làm chủ quản lý tác vụ MAPI trong Java bằng Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ quản lý tác vụ MAPI trong Java bằng Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/master-mapi-task-management-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý tác vụ MAPI trong Java với Aspose.Email
 
 Quản lý tác vụ hiệu quả là điều cần thiết cho năng suất và tổ chức. Với các công cụ phù hợp, bạn có thể hợp lý hóa quy trình này một cách liền mạch. Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá cách tạo, lưu, đọc và thao tác các tác vụ MAPI theo phong cách Microsoft Outlook bằng Aspose.Email cho Java. Bằng cách tận dụng Aspose.Email, bạn có thể tự động hóa quản lý tác vụ trong các ứng dụng của mình một cách dễ dàng. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu, hướng dẫn này sẽ trang bị cho bạn các kỹ năng cần thiết để thành thạo quản lý tác vụ MAPI.
@@ -113,7 +108,7 @@ task.setBilling("Kiểm tra thông tin thanh toán");
 
 3. **Save the Task:**
 
-   ```java
+```java
 task.save(YOUR_OUTPUT_DIRECTORY + "MapiTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -153,7 +148,7 @@ Phần này trình bày cách đọc và chuyển đổi tệp ICS thành tác v
 
 2. **Chuyển đổi và lưu tác vụ:**
 
-   ```java
+```java
 task.save(THƯ MỤC_ĐẦU_XUẤT_CỦA BẠN + "Test_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -164,7 +159,7 @@ Add reminders to your tasks to ensure they don't slip through the cracks.
 **Steps:**
 1. **Set Up Calendar for Reminder Date:**
 
-   ```java
+```java
    import java.util.Calendar;
    import java.util.Date;
    import java.util.TimeZone;
@@ -176,7 +171,7 @@ Date date = calendar.getTime();
 
 2. **Tạo nhiệm vụ có lời nhắc:**
 
-   ```java
+```java
    MapiTask testTask = new MapiTask("task with reminder", "this is a body", date, date);
 testTask.setReminderSet(true);
 testTask.setReminderTime(ngày);
@@ -185,7 +180,7 @@ testTask.setReminderFileParameter(THƯ MỤC TÀI LIỆU CỦA BẠN + "Alarm01.
 
 3. **Save the Task:**
 
-   ```java
+```java
 testTask.save(YOUR_OUTPUT_DIRECTORY + "OutputTask_out.msg", TaskSaveFormat.Msg);
 ```
 
@@ -215,7 +210,7 @@ Bổ sung thêm thông tin và ngữ cảnh cho nhiệm vụ của bạn bằng 
 
 3. **Lưu tác vụ với tệp đính kèm:**
 
-   ```java
+```java
 task.save(THƯ MỤC ĐẦU RA CỦA BẠN + "MapiTask_with_Attachment.msg", TaskSaveFormat.Msg);
 ```
 
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

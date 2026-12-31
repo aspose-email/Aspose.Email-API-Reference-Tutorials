@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola operasi email secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan, menghapus, dan mengganti nama folder IMAP dengan aman."
-"title": "Kuasai Operasi Klien IMAP di .NET dengan Aspose.Email&#58; Hubungkan, Hapus, dan Ganti Nama Folder"
+"title": "Kuasai Operasi Klien IMAP di .NET dengan Aspose.Email: Hubungkan, Hapus, dan Ganti Nama Folder"
 "url": "/id/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Operasi Klien IMAP di .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -187,16 +182,20 @@ Anda kini telah mempelajari cara menghubungkan, menghapus, dan mengganti nama fo
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi server IMAP?**
-   - Pastikan kredensial benar dan periksa izin jaringan.
-2. **Apa yang harus saya lakukan jika suatu folder tidak ada saat mengganti namanya?**
-   - Konfirmasikan keberadaan nama folder sebelum mencoba mengganti namanya.
-3. **Bisakah Aspose.Email digunakan dengan protokol email lainnya?**
-   - Ya, Aspose.Email juga mendukung POP3 dan SMTP.
-4. **Bagaimana saya dapat mengoptimalkan kinerja Aspose.Email dalam aplikasi berskala besar?**
-   - Gunakan pengaturan koneksi yang efisien dan kelola sumber daya dengan benar.
-5. **Apa sajakah kata kunci ekor panjang yang terkait dengan Aspose.Email .NET?**
-   - "Operasi klien Aspose.Email .NET IMAP," "Koneksi IMAP aman dengan Aspose.Email"
+**Bagaimana cara menangani kesalahan autentikasi server IMAP?**  
+Pastikan kredensial benar dan periksa izin jaringan.
+
+**Apa yang harus saya lakukan jika suatu folder tidak ada saat mengganti namanya?**  
+Konfirmasikan keberadaan nama folder sebelum mencoba mengganti namanya.
+
+**Bisakah Aspose.Email digunakan dengan protokol email lainnya?**  
+Ya, Aspose.Email juga mendukung POP3 dan SMTP.
+
+**Bagaimana saya dapat mengoptimalkan kinerja Aspose.Email dalam aplikasi berskala besar?**  
+Gunakan pengaturan koneksi yang efisien dan kelola sumber daya dengan benar.
+
+**Apa sajakah kata kunci ekor panjang yang terkait dengan Aspose.Email .NET?**  
+"Operasi klien Aspose.Email .NET IMAP," "Koneksi IMAP aman dengan Aspose.Email"
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ Anda kini telah mempelajari cara menghubungkan, menghapus, dan mengganti nama fo
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda kini siap menangani operasi klien IMAP dengan percaya diri menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

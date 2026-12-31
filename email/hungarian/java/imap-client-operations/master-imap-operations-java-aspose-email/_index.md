@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP műveletek elsajátítása Java nyelven az Aspose.Email könyvtár használatával
 
 ## Bevezetés
@@ -240,16 +235,3 @@ Az Aspose.Email használata közbeni optimális teljesítmény érdekében:
 - Győződjön meg arról, hogy a hálózati kapcsolata stabil a folyamatos IMAP-kommunikáció érdekében.
 - Korlátozza az egyidejű műveletek számát a szerver túlterhelésének elkerülése és a válaszidők javítása érdekében.
 - gyorsítótár gyakran használt adatokat, amikor szükséges volt, így csökkentve az ismétlődő szerverkéréseket.
-
-### Kulcsszóajánlások
-- "IMAP műveletek Java nyelven"
-- "Aspose.Email Java-hoz"
-- "Java e-mail kezelés"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

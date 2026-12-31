@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 讀取和列印 Outlook OLM 資料夾路徑
 
 ## 介紹
@@ -147,17 +142,21 @@ public static void PrintPath(OlmStorage storage, List<OlmFolder> folders)
 準備好在您的專案中實施此解決方案了嗎？首先嘗試提供的程式碼片段，並根據需求進行調整。祝您編碼愉快！
 
 ## 常見問題部分
-1. **如何有效處理大型 OLM 檔案？**
-   - 使用緩衝讀取技術並仔細管理記憶體使用，以防止效能瓶頸。
-   
-2. **Aspose.Email 可以用於 OLM 以外的格式嗎？**
-   - 是的，它支援多種電子郵件文件格式，例如 PST、MSG、EML 等。
-3. **使用臨時駕照有什麼好處？**
-   - 臨時許可證可讓您在評估期間無限制地評估所有功能。
-4. **如何將此功能與其他系統整合？**
-   - 利用 API 端點或資料匯出機制將資料夾結構資訊與 CRM 或資料庫系統連接。
-5. **使用 Aspose.Email 的系統需求是什麼？**
-   - 確保您已在開發機器上安裝了 .NET Core SDK 並設定了 Visual Studio。
+
+**如何有效處理大型 OLM 檔案？**  
+使用緩衝讀取技術並仔細管理記憶體使用，以防止效能瓶頸。
+
+**Aspose.Email 可以用於 OLM 以外的格式嗎？**  
+是的，它支援多種電子郵件文件格式，例如 PST、MSG、EML 等。
+
+**使用臨時駕照有什麼好處？**  
+臨時許可證可讓您在評估期間無限制地評估所有功能。
+
+**如何將此功能與其他系統整合？**  
+利用 API 端點或資料匯出機制將資料夾結構資訊與 CRM 或資料庫系統連接。
+
+**使用 Aspose.Email 的系統需求是什麼？**  
+確保您已在開發機器上安裝了 .NET Core SDK 並設定了 Visual Studio。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ public static void PrintPath(OlmStorage storage, List<OlmFolder> folders)
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

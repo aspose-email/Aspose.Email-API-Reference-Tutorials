@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando cabeçalhos personalizados no Aspose.Email
-
 
 ## Introdução
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 Neste guia, você aprendeu a adicionar cabeçalhos personalizados a um e-mail usando o Aspose.Email para Java. Você pode personalizar suas mensagens de e-mail com diversos cabeçalhos para atender às suas necessidades específicas.
 
-
 ## FAQs (Perguntas Frequentes)
 
 ### que são cabeçalhos personalizados em mensagens de e-mail?
@@ -140,11 +132,3 @@ Neste guia, você aprendeu a adicionar cabeçalhos personalizados a um e-mail us
 
 ### Como posso extrair cabeçalhos personalizados de e-mails recebidos?
    Você pode usar o `getHeaders` método no e-mail recebido `MailMessage` objeto para recuperar e processar cabeçalhos personalizados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

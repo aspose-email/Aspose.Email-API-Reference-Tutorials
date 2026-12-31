@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Impara a gestire le attività in modo efficiente utilizzando Aspose.Email per .NET. Questo tutorial illustra la creazione di MapiTask, la modifica delle date in base al fuso orario e la configurazione di ricorrenze mensili infinite."
-"title": "Gestione delle attività principali in .NET&#58; creazione di MapiTask con ricorrenza mensile tramite Aspose.Email"
+"title": "Gestione delle attività principali in .NET: creazione di MapiTask con ricorrenza mensile tramite Aspose.Email"
 "url": "/it/net/mapi-operations/master-task-management-maptask-monthly-recurrence-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestione delle attività principali in .NET: creazione di MapiTask con ricorrenza mensile tramite Aspose.Email
 
 ## Introduzione
@@ -167,16 +162,20 @@ Seguendo questo tutorial, hai imparato come sfruttare Aspose.Email per .NET per 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Si tratta di una libreria che fornisce funzionalità correlate alla posta elettronica, tra cui la creazione e la pianificazione di attività nelle applicazioni .NET.
-2. **Come posso gestire le differenze di fuso orario quando creo delle attività?**
-   - Utilizzo `TimeZone.CurrentTimeZone.GetUtcOffset` per adattare le date in base alle impostazioni del sistema locale.
-3. **Posso impostare diversi modelli di ricorrenza con Aspose.Email?**
-   - Sì, oltre alle ricorrenze mensili, puoi configurare anche schemi giornalieri o annuali.
-4. **Quali sono le opzioni di licenza per Aspose.Email?**
-   - Inizia con una prova gratuita, richiedi una licenza temporanea o acquista un abbonamento per un utilizzo a lungo termine.
-5. **Come posso risolvere i problemi più comuni relativi alla creazione delle attività?**
-   - Verificare le impostazioni del fuso orario e i parametri di ricorrenza per garantire che le attività si comportino come previsto.
+**Che cos'è Aspose.Email per .NET?**  
+Si tratta di una libreria che fornisce funzionalità correlate alla posta elettronica, tra cui la creazione e la pianificazione di attività nelle applicazioni .NET.
+
+**Come posso gestire le differenze di fuso orario quando creo delle attività?**  
+Utilizzo `TimeZone.CurrentTimeZone.GetUtcOffset` per adattare le date in base alle impostazioni del sistema locale.
+
+**Posso impostare diversi modelli di ricorrenza con Aspose.Email?**  
+Sì, oltre alle ricorrenze mensili, puoi configurare anche schemi giornalieri o annuali.
+
+**Quali sono le opzioni di licenza per Aspose.Email?**  
+Inizia con una prova gratuita, richiedi una licenza temporanea o acquista un abbonamento per un utilizzo a lungo termine.
+
+**Come posso risolvere i problemi più comuni relativi alla creazione delle attività?**  
+Verificare le impostazioni del fuso orario e i parametri di ricorrenza per garantire che le attività si comportino come previsto.
 
 ## Risorse
 
@@ -187,11 +186,3 @@ Seguendo questo tutorial, hai imparato come sfruttare Aspose.Email per .NET per 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Integrando Aspose.Email per .NET nel tuo progetto, puoi semplificare i processi di gestione delle attività in modo efficiente. Prova a implementare queste funzionalità oggi stesso per scoprirne i vantaggi in prima persona!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

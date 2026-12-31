@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý Google Calendars một cách liền mạch bằng Aspose.Email cho .NET. Hướng dẫn này đề cập đến xác thực OAuth và hoạt động lịch một cách hiệu quả."
-"title": "Aspose.Email cho .NET&#58; Quản lý Lịch Google Master với Tích hợp OAuth"
+"title": "Aspose.Email cho .NET: Quản lý Lịch Google Master với Tích hợp OAuth"
 "url": "/vi/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về việc triển khai Aspose.Email cho .NET: Quản lý Google Calendars bằng OAuth
 
 ## Giới thiệu
@@ -162,20 +157,20 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Thư viện cung cấp các chức năng xử lý email, bao gồm xác thực OAuth và quản lý Lịch Google.
+**Aspose.Email cho .NET là gì?**  
+Thư viện cung cấp các chức năng xử lý email, bao gồm xác thực OAuth và quản lý Lịch Google.
 
-2. **Làm thế nào để tôi có thể nhận được mã thông báo làm mới?**
-   - Sử dụng `GoogleOAuthHelper.GetAccessToken` phương pháp để lấy cả mã thông báo truy cập và làm mới.
+**Làm thế nào để tôi có thể nhận được mã thông báo làm mới?**  
+Sử dụng `GoogleOAuthHelper.GetAccessToken` phương pháp để lấy cả mã thông báo truy cập và làm mới.
 
-3. **Tôi có thể cập nhật nhiều lịch cùng lúc không?**
-   - Trong khi Aspose.Email xử lý một lịch cho mỗi thao tác, bạn có thể lặp qua các ID lịch để cập nhật hàng loạt.
+**Tôi có thể cập nhật nhiều lịch cùng lúc không?**  
+Trong khi Aspose.Email xử lý một lịch cho mỗi thao tác, bạn có thể lặp qua các ID lịch để cập nhật hàng loạt.
 
-4. **Tôi phải làm gì nếu mã truy cập của tôi hết hạn?**
-   - Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới bằng cách gọi `GoogleOAuthHelper.GetAccessToken` lại.
+**Tôi phải làm gì nếu mã truy cập của tôi hết hạn?**  
+Sử dụng mã thông báo làm mới để lấy mã thông báo truy cập mới bằng cách gọi `GoogleOAuthHelper.GetAccessToken` lại.
 
-5. **Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Email ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Email ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 
@@ -185,11 +180,3 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí [đây](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Truy cập diễn đàn Aspose để được hỗ trợ tại [liên kết này](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

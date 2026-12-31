@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "使用 Aspose.Email for .NET 掌握 Exchange Server 上的電子郵件管理。學習如何有效地建立、驗證和檢索電子郵件。"
-"title": "Aspose.Email .NET&#58; Exchange Server 上的高效率電子郵件管理"
+"title": "Aspose.Email .NET: Exchange Server 上的高效率電子郵件管理"
 "url": "/zh-hant/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 管理 Exchange Server 上的電子郵件
 
 ## 介紹
@@ -151,20 +146,21 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 探索 Aspose.Email 的更多功能，例如日曆整合或聯絡人管理，以充分利用其在您的應用程式中的潛力。
 
 ## 常見問題部分
-1. **如何為 Aspose.Email 設定臨時許可證？**
-   - 訪問 [臨時執照](https://purchase.aspose.com/temporary-license/) 頁面並按照提供的說明進行操作。
 
-2. **哪些版本的 .NET 與 Aspose.Email 相容？**
-   - Aspose.Email 支援 .NET Framework 4.0 或更高版本和 .NET Core。
+**如何為 Aspose.Email 設定臨時許可證？**  
+訪問 [臨時執照](https://purchase.aspose.com/temporary-license/) 頁面並按照提供的說明進行操作。
 
-3. **我可以使用 Aspose.Email 管理 Exchange Server 上的行事曆嗎？**
-   - 是的，Aspose.Email 為管理日曆事件提供了廣泛的支援。
+**哪些版本的 .NET 與 Aspose.Email 相容？**  
+Aspose.Email 支援 .NET Framework 4.0 或更高版本和 .NET Core。
 
-4. **如何使用 Aspose.Email 處理電子郵件操作期間的錯誤？**
-   - 在程式碼周圍實作 try-catch 區塊並參考 [文件](https://reference.aspose.com/email/net/) 以獲得特定的錯誤處理技術。
+**我可以使用 Aspose.Email 管理 Exchange Server 上的行事曆嗎？**  
+是的，Aspose.Email 為管理日曆事件提供了廣泛的支援。
 
-5. **是否可以將 Aspose.Email 整合到 Web 應用程式中？**
-   - 當然，Aspose.Email 可以無縫整合到 ASP.NET 應用程式中。
+**如何使用 Aspose.Email 處理電子郵件操作期間的錯誤？**  
+在程式碼周圍實作 try-catch 區塊並參考 [文件](https://reference.aspose.com/email/net/) 以獲得特定的錯誤處理技術。
+
+**是否可以將 Aspose.Email 整合到 Web 應用程式中？**  
+當然，Aspose.Email 可以無縫整合到 ASP.NET 應用程式中。
 
 ## 資源
 - **文件:** 探索詳細指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/email/net/).
@@ -172,11 +168,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **購買許可證：** 透過以下方式獲得永久許可證 [購買頁面](https://purchase。aspose.com/buy).
 - **免費試用：** 開始免費試用，評估功能 [免費試用](https://releases。aspose.com/email/net/).
 - **臨時執照：** 在評估期間申請臨時許可證以獲得完全存取權。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

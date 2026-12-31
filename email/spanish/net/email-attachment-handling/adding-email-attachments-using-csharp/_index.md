@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar archivos adjuntos de correo electrónico mediante C#
-
 
 ## Introducción a los archivos adjuntos de correo electrónico y Aspose.Email para .NET
 
@@ -100,11 +93,3 @@ Sí, Aspose.Email para .NET admite varios protocolos de correo electrónico, inc
 ### ¿Hay una versión de prueba gratuita de Aspose.Email para .NET disponible?
 
 Sí, puede descargar una versión de prueba gratuita de Aspose.Email para .NET para explorar sus características antes de realizar una compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

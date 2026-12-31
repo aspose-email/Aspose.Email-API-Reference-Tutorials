@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Güvenli protokollerle bir IMAP istemcisi kurarak, sorgular oluşturarak ve salt okunur modunu kullanarak Java için Aspose.Email'de ustalaşın. Java uygulamalarında e-posta görevlerini otomatikleştirmek için idealdir."
-"title": "Aspose.Email Java IMAP Kurulumu&#58; Geliştiriciler için Güvenli Yapılandırma ve Kullanım Kılavuzu"
+"title": "Aspose.Email Java IMAP Kurulumu: Geliştiriciler için Güvenli Yapılandırma ve Kullanım Kılavuzu"
 "url": "/tr/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java IMAP Kurulumu: Geliştiriciler için Güvenli Yapılandırma ve Kullanım Kılavuzu
 
 **giriiş**
@@ -203,11 +198,3 @@ Daha fazla araştırma için, mesaj manipülasyonu veya diğer sistemlerle enteg
 **Kaynaklar**
 - Belgeler: [Aspose.E-posta Java Referansı](https://reference.aspose.com/email/java/)
 - İndirmek:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

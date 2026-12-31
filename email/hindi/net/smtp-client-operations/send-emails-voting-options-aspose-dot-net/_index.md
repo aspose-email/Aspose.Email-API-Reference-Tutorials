@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके वोटिंग विकल्पों के साथ संदेश कैसे बनाएं और भेजें
 
 वोटिंग विकल्पों के साथ ईमेल बनाने और भेजने के लिए Aspose.Email for .NET लाइब्रेरी का लाभ उठाने पर इस व्यापक गाइड में आपका स्वागत है। आज के गतिशील व्यावसायिक वातावरण में, प्रभावी रूप से प्रतिक्रिया एकत्र करना महत्वपूर्ण है। चाहे सर्वेक्षण आयोजित करना हो या टीम की स्वीकृति प्राप्त करना हो, अपने ईमेल में वोटिंग बटन को एकीकृत करना निर्णय लेने की प्रक्रियाओं को सुव्यवस्थित कर सकता है।
@@ -149,11 +144,3 @@ Aspose.Email कार्यक्षमताओं को लागू कर�
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

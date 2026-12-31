@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مهمة جديدة في Microsoft Exchange باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -144,16 +139,21 @@ client.createTask("Tasks", task);
 هل أنت مستعد لتطوير مشروعك؟ طبّق هذه المفاهيم اليوم وشاهد بنفسك نتائج الكفاءة!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو استخدام Aspose.Email لـ Java؟**
-   - إنها مكتبة قوية مصممة للتفاعل مع عملاء البريد الإلكتروني مثل Microsoft Exchange من خلال EWS.
-2. **هل يمكنني استخدام Aspose.Email دون شرائه فورًا؟**
-   - نعم، يمكنك البدء بفترة تجريبية مجانية أو الحصول على ترخيص مؤقت.
-3. **ما هي بعض الأخطاء الشائعة عند الاتصال بـ Exchange؟**
-   - تعتبر بيانات الاعتماد غير الصحيحة وعناوين الخادم غير الصالحة ومشكلات الشبكة من الأسباب الشائعة.
-4. **كيف يمكنني استكشاف مشكلات الأداء وإصلاحها مع Aspose.Email؟**
-   - تأكد من إدارة الذاكرة بكفاءة وفكر في تحسين عمليات إنشاء المهام من خلال تجميع الطلبات.
-5. **هل يمكن دمج Aspose.Email مع تطبيقات Java الأخرى؟**
-   - بالتأكيد! إنه متعدد الاستخدامات ويمكن دمجه بسهولة مع مختلف أنظمة جافا.
+
+**ما هو استخدام Aspose.Email لـ Java؟**  
+إنها مكتبة قوية مصممة للتفاعل مع عملاء البريد الإلكتروني مثل Microsoft Exchange من خلال EWS.
+
+**هل يمكنني استخدام Aspose.Email دون شرائه فورًا؟**  
+نعم، يمكنك البدء بفترة تجريبية مجانية أو الحصول على ترخيص مؤقت.
+
+**ما هي بعض الأخطاء الشائعة عند الاتصال بـ Exchange؟**  
+تعتبر بيانات الاعتماد غير الصحيحة وعناوين الخادم غير الصالحة ومشكلات الشبكة من الأسباب الشائعة.
+
+**كيف يمكنني استكشاف مشكلات الأداء وإصلاحها مع Aspose.Email؟**  
+تأكد من إدارة الذاكرة بكفاءة وفكر في تحسين عمليات إنشاء المهام من خلال تجميع الطلبات.
+
+**هل يمكن دمج Aspose.Email مع تطبيقات Java الأخرى؟**  
+بالتأكيد! إنه متعدد الاستخدامات ويمكن دمجه بسهولة مع مختلف أنظمة جافا.
 
 ## موارد
 - [توثيق Aspose.Email لـ Java](https://reference.aspose.com/email/java/)
@@ -162,11 +162,3 @@ client.createTask("Tasks", task);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /ru/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отправить email java с настройкой SMTP‑сервера Aspose.Email
 
 Отправка email из Java‑приложения ранее требовала низкоуровневой работы с сокетами, пользовательского кода аутентификации и множества попыток и ошибок. **Aspose.Email for Java** устраняет эти сложности. В этом руководстве вы узнаете **как отправлять email java** путем настройки SMTP‑сервера, включения TLS/STARTTLS и применения лучших практик массовой рассылки. Независимо от того, создаёте ли вы транзакционные оповещения, рассылки новостей или системные уведомления, надёжная конфигурация SMTP является основой гарантированной доставки.
@@ -176,17 +172,8 @@ Aspose.Email предоставляет пошаговые руководств�
 **Тестировано с:** Aspose.Email for Java 24.12  
 **Автор:** Aspose  
 
-
 ## Связанные руководства
 
 - [Отправка Email Java — Выбор правильного SMTP‑сервера с Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Как настроить SMTP‑клиент с Aspose.Email for Java: пошаговое руководство](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Освоение Aspose.Email Java: настройка пользовательских заголовков email и отправка писем через SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

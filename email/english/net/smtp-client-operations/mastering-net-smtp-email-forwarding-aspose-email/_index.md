@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Forward Emails Programmatically in .NET Using Aspose.Email SmtpClient
 
 ## Introduction
@@ -149,16 +144,21 @@ You've now mastered how to implement SMTP Email Forwarding using Aspose.Email fo
 Ready to take your email automation skills to the next level? Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - A comprehensive library that facilitates various email-related operations, including SMTP forwarding.
-2. **How do I set up Aspose.Email for .NET?**
-   - Install via NuGet Package Manager or use the CLI commands provided in the setup section.
-3. **Can I forward emails asynchronously?**
-   - Yes, consider exploring asynchronous methods to improve application performance.
-4. **What should I do if my SMTP connection fails?**
-   - Check your server details, network settings, and ensure no firewall is blocking the connection.
-5. **Are there limitations on email sizes when forwarding with Aspose.Email?**
-   - Be mindful of your SMTP server’s size restrictions; large emails may need to be handled differently.
+
+**What is Aspose.Email for .NET?**  
+A comprehensive library that facilitates various email-related operations, including SMTP forwarding.
+
+**How do I set up Aspose.Email for .NET?**  
+Install via NuGet Package Manager or use the CLI commands provided in the setup section.
+
+**Can I forward emails asynchronously?**  
+Yes, consider exploring asynchronous methods to improve application performance.
+
+**What should I do if my SMTP connection fails?**  
+Check your server details, network settings, and ensure no firewall is blocking the connection.
+
+**Are there limitations on email sizes when forwarding with Aspose.Email?**  
+Be mindful of your SMTP server’s size restrictions; large emails may need to be handled differently.
 
 ## Resources
 - **Documentation:** [Aspose.Email for .NET Documentation](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ Ready to take your email automation skills to the next level? Try implementing t
 - **Free Trial:** [Start Free Trial](https://releases.aspose.com/email/net/)
 - **Temporary License:** [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Email Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

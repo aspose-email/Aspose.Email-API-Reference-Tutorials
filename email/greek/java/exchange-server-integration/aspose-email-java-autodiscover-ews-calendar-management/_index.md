@@ -68,11 +68,6 @@ url: /el/java/exchange-server-integration/aspose-email-java-autodiscover-ews-cal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια Αυτοματοποίηση Email: Aspose.Email Java & EWS για Ενσωμάτωση με Exchange Server
 
 ## Γρήγορες Απαντήσεις
@@ -235,16 +230,7 @@ A: Επισκεφθείτε τη σελίδα αγοράς – δείτε [Aspos
 **Δοκιμή με:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 - [Πώς να συνδεθείτε σε Exchange Server χρησιμοποιώντας Aspose.Email σε Java: Οδηγός βήμα-βήμα](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Πώς να δημιουργήσετε ένα στιγμιότυπο EWSClient χρησιμοποιώντας Aspose.Email για Java: Οδηγός Ενσωμάτωσης Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Οδηγός Σύνδεσης Ημερολογίου Exchange με Aspose.Email για Java | Ενσωμάτωση Exchange Server](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

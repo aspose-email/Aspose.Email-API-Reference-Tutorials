@@ -58,10 +58,6 @@ url: /ru/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подключить exchange server java к Aspose.Email
 
 ## Введение
@@ -147,14 +143,6 @@ public class ConnectToExchangeServer {
 **Тестировано с:** Aspose.Email for Java 25.4 (классификатор jdk16)  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -175,11 +163,3 @@ public class ExchangeServerSetup {
 - [Эффективное подключение и вывод сообщений Exchange с помощью Aspose.Email для Java: Полное руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Как создать экземпляр EWSClient с помощью Aspose.Email для Java: Руководство по интеграции с сервером Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Как подключиться и вывести список папок Exchange Server с помощью Aspose.Email для Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-Clients in Java mit Aspose.Email meistern
 
 ## Einführung
@@ -198,19 +193,11 @@ Sind Sie bereit, Ihre Java-E-Mail-Automatisierung auf die nächste Stufe zu hebe
 
 ## FAQ-Bereich
 
-1. **Wie richte ich Aspose.Email in einem Nicht-Maven-Projekt ein?**
-   Sie können die JAR-Dateien manuell von der Aspose-Website herunterladen und sie dem Build-Pfad Ihres Projekts hinzufügen.
+**Wie richte ich Aspose.Email in einem Nicht-Maven-Projekt ein?**  
+Sie können die JAR-Dateien manuell von der Aspose-Website herunterladen und sie dem Build-Pfad Ihres Projekts hinzufügen.
 
-2. **Was passiert, wenn mein IMAP-Server einen anderen Port als 993 verwendet?**
-   Ändern Sie die `setPort` Methode mit der entsprechenden Portnummer, die Sie von Ihrem E-Mail-Dienstanbieter erhalten haben.
+**Was passiert, wenn mein IMAP-Server einen anderen Port als 993 verwendet?**  
+Ändern Sie die `setPort` Methode mit der entsprechenden Portnummer, die Sie von Ihrem E-Mail-Dienstanbieter erhalten haben.
 
-3. **Kann ich dieses Setup für Gmail-Konten verwenden?**
-   Ja, aber stellen Sie sicher, dass Sie in Ihren Google-Kontoeinstellungen „Weniger sichere Apps zulassen“ aktivieren oder die OAuth 2.0-Authentifizierung verwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kann ich dieses Setup für Gmail-Konten verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie in Ihren Google-Kontoeinstellungen „Weniger sichere Apps zulassen“ aktivieren oder die OAuth 2.0-Authentifizierung verwenden.

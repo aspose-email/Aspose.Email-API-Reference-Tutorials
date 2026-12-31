@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して埋め込まれた MSG 添付ファイルを置き換える方法
 
 ## 導入
@@ -144,20 +139,20 @@ Aspose.Email ライブラリのさらなる機能を調べたり、C# プログ�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?** 
-   - .NET アプリケーション内での電子メール メッセージの操作を容易にする包括的なライブラリ。
+**Aspose.Email for .NET とは何ですか?**  
+.NET アプリケーション内での電子メール メッセージの操作を容易にする包括的なライブラリ。
 
-2. **Aspose.Email を無料で使用できますか?**
-   - まずは無料トライアルから始めて、一時ライセンスを取得し、その全機能を試してみましょう。
+**Aspose.Email を無料で使用できますか?**  
+まずは無料トライアルから始めて、一時ライセンスを取得し、その全機能を試してみましょう。
 
-3. **Aspose.Email を使用してさまざまなファイル形式を処理することは可能ですか?**
-   - はい、ライブラリは EML、MSG、MHTML などのさまざまな電子メール形式をサポートしています。
+**Aspose.Email を使用してさまざまなファイル形式を処理することは可能ですか?**  
+はい、ライブラリは EML、MSG、MHTML などのさまざまな電子メール形式をサポートしています。
 
-4. **電子メール メッセージの添付ファイルを管理するにはどうすればよいですか?**
-   - 使用 `MapiMessage.Attachments` メッセージ内の添付ファイルを追加、削除、または置換するためのコレクション。
+**電子メール メッセージの添付ファイルを管理するにはどうすればよいですか?**  
+使用 `MapiMessage.Attachments` メッセージ内の添付ファイルを追加、削除、または置換するためのコレクション。
 
-5. **.NET で Aspose.Email を使用する場合のベスト プラクティスは何ですか?**
-   - ストリームとメモリ オブジェクトを適切に破棄することで、適切なリソース管理を確保します。
+**.NET で Aspose.Email を使用する場合のベスト プラクティスは何ですか?**  
+ストリームとメモリ オブジェクトを適切に破棄することで、適切なリソース管理を確保します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -168,11 +163,3 @@ Aspose.Email ライブラリのさらなる機能を調べたり、C# プログ�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email を使用して .NET での電子メール処理をマスターし、アプリケーション開発スキルを次のレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

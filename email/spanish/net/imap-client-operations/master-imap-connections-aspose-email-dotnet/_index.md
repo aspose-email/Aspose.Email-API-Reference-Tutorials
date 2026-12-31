@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectarse a un servidor IMAP, crear consultas de correo electrónico complejas y administrar correos electrónicos de manera eficiente utilizando Aspose.Email para .NET en esta guía paso a paso."
-"title": "Domine las conexiones y consultas IMAP con Aspose.Email para .NET&#58; una guía completa"
+"title": "Domine las conexiones y consultas IMAP con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine las conexiones y consultas IMAP con Aspose.Email para .NET
 
 ## Introducción
@@ -233,11 +228,3 @@ A: Sí, después de obtener los mensajes, utilice el `DownloadAttachment()` mét
 - **Descargar biblioteca**: [Comunicados de prensa por correo electrónico de Aspose](https://releases.aspose.com/email/net/)
 - **Licencia de compra**: [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal**: [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

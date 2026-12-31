@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обнаружение сообщений TNEF в C# — пояснения
-
 
 Это руководство предоставит вам подробное пошаговое объяснение того, как обнаружить сообщения TNEF (Transport Neutral Encapsulation Format) с помощью библиотеки Aspose.Email for .NET. TNEF — это формат, используемый Microsoft Outlook для инкапсуляции форматированного текста и вложений в сообщения электронной почты. Aspose.Email for .NET предлагает мощный набор API для работы с электронными письмами и вложениями, включая сообщения TNEF.
 
@@ -123,14 +116,3 @@ foreach (var attachment in message.Attachments)
 ## Заключение
 
 В этом руководстве вы узнали, как обнаруживать сообщения TNEF (Transport Neutral Encapsulation Format) с помощью библиотеки Aspose.Email for .NET. Сообщения TNEF, часто используемые Microsoft Outlook, инкапсулируют форматированный текст и вложения в электронные письма. Выполняя шаги, описанные в этом руководстве, вы сможете эффективно идентифицировать сообщения TNEF и извлекать их вложения для дальнейшей обработки.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

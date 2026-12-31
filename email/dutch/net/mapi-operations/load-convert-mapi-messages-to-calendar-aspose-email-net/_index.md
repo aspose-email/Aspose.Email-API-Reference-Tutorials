@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer MAPI-berichten naar agenda-evenementen met Aspose.Email voor .NET
 
 ## Invoering
@@ -165,11 +160,3 @@ A: De [Aspose-forums](https://forum.aspose.com/c/email/10) zijn een geweldige pl
 - **Gratis proefperiode**: Download een proefversie van [Aspose gratis proefversies](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Vraag er een aan via [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum**: Betrek de gemeenschap bij [Aspose Forums](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

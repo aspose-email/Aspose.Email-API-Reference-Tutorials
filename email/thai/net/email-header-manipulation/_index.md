@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการส่วนหัวอีเมล
-
 
 ## การแนะนำ
 
@@ -41,11 +34,3 @@
 เรียนรู้วิธีแยกส่วนหัวอีเมลใน C# โดยใช้ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการวิเคราะห์อีเมลอย่างมีประสิทธิภาพ 
 ### [การระบุส่วนหัวแบบกำหนดเองใน C#](./specifying-custom-headers-in-csharp/)
 เรียนรู้วิธีระบุส่วนหัวแบบกำหนดเองใน C# โดยใช้ Aspose.Email สำหรับ .NET เพื่อปรับปรุงการสื่อสารทางอีเมล คำแนะนำทีละขั้นตอนนี้จะให้ข้อมูลเชิงลึกเกี่ยวกับการสร้างส่วนหัวอีเมลส่วนบุคคลเพื่อการมีส่วนร่วมที่ดีขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

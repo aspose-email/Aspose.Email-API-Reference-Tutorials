@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε πρότυπα του Outlook με το Aspose.Email για .NET
 
 Η αποτελεσματική διαχείριση προτύπων email μπορεί να εξοικονομήσει χρόνο και να διατηρήσει τη συνέπεια στην επικοινωνία. Αυτοματοποιήστε τη διαδικασία δημιουργίας και τροποποίησης προτύπων email στο Outlook χρησιμοποιώντας το Aspose.Email για .NET.
@@ -151,11 +146,3 @@ using Aspose.Email.Mapi;
 - [Δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

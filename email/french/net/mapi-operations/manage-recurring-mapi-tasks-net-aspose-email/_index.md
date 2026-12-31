@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter et gérer des tâches MAPI récurrentes dans .NET avec Aspose.Email
 
 ## Introduction
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Enregistrez la tâche**
 Ensuite, enregistrez cette tâche dans un fichier au format MSG en utilisant le `Save` méthode:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Ajouter une récurrence quotidienne à une tâche MAPI
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. Enregistrez la tâche avec récurrence**
 Enregistrez-le comme une tâche de base :
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Ajouter une récurrence hebdomadaire à une tâche MAPI
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Enregistrez la tâche**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Ajouter une récurrence mensuelle à une tâche MAPI
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Enregistrez la tâche**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Ajouter une récurrence annuelle à une tâche MAPI
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Enregistrez la tâche**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Applications pratiques
@@ -218,11 +218,3 @@ Vous maîtrisez désormais la création de tâches MAPI avec différents modèle
 ### Prochaines étapes
 - Expérimentez différentes configurations de récurrence.
 - Explorez la documentation complète d'Aspose.Email pour des fonctionnalités plus avancées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

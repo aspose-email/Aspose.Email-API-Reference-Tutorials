@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ bộ lọc email EWS nâng cao với Aspose.Email .NET
 
 ## Giới thiệu
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## Phần kết luận
 Hướng dẫn này đề cập đến các kỹ thuật lọc email nâng cao sử dụng Aspose.Email cho .NET với EWS. Bằng cách thành thạo các kỹ năng này, bạn có thể quản lý hộp thư đến của mình một cách hiệu quả, cải thiện năng suất khi xử lý khối lượng lớn email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

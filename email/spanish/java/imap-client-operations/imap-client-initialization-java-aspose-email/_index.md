@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a inicializar y configurar eficientemente un cliente IMAP con Aspose.Email para Java. Descubra técnicas de paginación para un procesamiento óptimo del correo electrónico."
-"title": "Domine la inicialización del cliente IMAP en Java con Aspose.Email&#58; una guía completa"
+"title": "Domine la inicialización del cliente IMAP en Java con Aspose.Email: una guía completa"
 "url": "/es/java/imap-client-operations/imap-client-initialization-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar la inicialización y configuración del cliente IMAP en Java con Aspose.Email
 
 ## Introducción
@@ -63,11 +58,4 @@ Crear un `ImapClient` objeto, especificando los detalles y credenciales de su se
 ```java
 // Establecer conexión con el servidor IMAP
 ImapClient client = new ImapClient("server.domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

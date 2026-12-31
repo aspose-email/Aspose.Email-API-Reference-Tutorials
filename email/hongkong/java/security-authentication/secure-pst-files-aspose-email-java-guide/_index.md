@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 保護 PST 檔案：開發人員指南
 
 ## 介紹
@@ -214,11 +209,3 @@ public class SetPSTPassword {
 3. **用戶隱私**：允許使用者在其個人 PST 檔案上設定密碼可增強隱私和安全性，防止未經授權的存取。
 
 本指南為您提供使用 Aspose.Email for Java 有效管理 PST 檔案安全所需的工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

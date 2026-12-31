@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter en Exchange-server med Aspose.Email för .NET
 
 ## Introduktion
@@ -159,20 +154,20 @@ Försök att implementera den här kopplingen i ditt projekt idag och se hur den
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Det är ett bibliotek som underlättar e-postautomation på Exchange-servrar med hjälp av .NET.
+**Vad är Aspose.Email för .NET?**  
+Det är ett bibliotek som underlättar e-postautomation på Exchange-servrar med hjälp av .NET.
 
-2. **Kan jag använda Aspose.Email med olika versioner av .NET?**
-   - Ja, den stöder .NET Framework och .NET Core/5+/6+.
+**Kan jag använda Aspose.Email med olika versioner av .NET?**  
+Ja, den stöder .NET Framework och .NET Core/5+/6+.
 
-3. **Behöver jag en internetanslutning för att ansluta till min lokala Exchange-server?**
-   - En internetanslutning är endast nödvändig om din server kräver autentisering via webben.
+**Behöver jag en internetanslutning för att ansluta till min lokala Exchange-server?**  
+En internetanslutning är endast nödvändig om din server kräver autentisering via webben.
 
-4. **Hur hanterar jag licensutgång för Aspose.Email?**
-   - Förnya din licens via [Aspose köpsida](https://purchase.aspose.com/buy) innan den löper ut.
+**Hur hanterar jag licensutgång för Aspose.Email?**  
+Förnya din licens via [Aspose köpsida](https://purchase.aspose.com/buy) innan den löper ut.
 
-5. **Vilka är några vanliga problem när man ansluter till Exchange Server?**
-   - Vanliga problem inkluderar felaktiga server-URL:er, ogiltiga inloggningsuppgifter och problem med nätverksanslutningen.
+**Vilka är några vanliga problem när man ansluter till Exchange Server?**  
+Vanliga problem inkluderar felaktiga server-URL:er, ogiltiga inloggningsuppgifter och problem med nätverksanslutningen.
 
 ## Resurser
 
@@ -184,11 +179,3 @@ Försök att implementera den här kopplingen i ditt projekt idag och se hur den
 - **Stöd:** [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Den här handledningen är utformad för att du ska komma igång effektivt, men hänvisa alltid till den officiella dokumentationen för mer detaljerad vägledning och uppdateringar. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

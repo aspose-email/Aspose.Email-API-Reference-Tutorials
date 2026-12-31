@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupérer des contacts avec Aspose.Email et EWS dans .NET : guide complet
 
 ## Introduction
@@ -133,16 +128,20 @@ Agissez dès aujourd’hui en essayant cette implémentation dans vos projets !
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Il s'agit d'une bibliothèque qui facilite l'interaction avec les serveurs de messagerie comme Exchange via divers protocoles, notamment EWS.
-2. **Comment gérer les erreurs d’authentification lors de la connexion à un serveur Exchange ?**
-   - Vérifiez vos informations d’identification et assurez-vous que l’URL du serveur est correcte.
-3. **Aspose.Email peut-il fonctionner hors ligne ?**
-   - Bien qu'il interagisse principalement avec les services en ligne, vous pouvez manipuler des fichiers locaux tels que les formats PST ou MSG hors ligne.
-4. **Y a-t-il une limite au nombre de contacts que je peux récupérer à la fois ?**
-   - Les limites de contact dépendent de la configuration de votre serveur Exchange ; consultez votre administrateur système si nécessaire.
-5. **Comment mettre à jour les informations d'un contact à l'aide d'Aspose.Email ?**
-   - Utilisez le `UpdateContact` méthode après modification des propriétés d'un `MapiContact`.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Il s'agit d'une bibliothèque qui facilite l'interaction avec les serveurs de messagerie comme Exchange via divers protocoles, notamment EWS.
+
+**Comment gérer les erreurs d’authentification lors de la connexion à un serveur Exchange ?**  
+Vérifiez vos informations d’identification et assurez-vous que l’URL du serveur est correcte.
+
+**Aspose.Email peut-il fonctionner hors ligne ?**  
+Bien qu'il interagisse principalement avec les services en ligne, vous pouvez manipuler des fichiers locaux tels que les formats PST ou MSG hors ligne.
+
+**Y a-t-il une limite au nombre de contacts que je peux récupérer à la fois ?**  
+Les limites de contact dépendent de la configuration de votre serveur Exchange ; consultez votre administrateur système si nécessaire.
+
+**Comment mettre à jour les informations d'un contact à l'aide d'Aspose.Email ?**  
+Utilisez le `UpdateContact` méthode après modification des propriétés d'un `MapiContact`.
 
 ## Ressources
 
@@ -152,11 +151,3 @@ Agissez dès aujourd’hui en essayant cette implémentation dans vos projets !
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

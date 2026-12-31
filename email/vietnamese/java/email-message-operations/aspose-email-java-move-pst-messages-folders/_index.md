@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -61,11 +53,6 @@ url: /vi/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách di chuyển thư mục và tin nhắn pst với Aspose.Email Java
 
 Quản lý email hiệu quả là rất quan trọng khi bạn cần tổ chức lại các tệp Outlook PST lớn. Trong hướng dẫn này, bạn sẽ học **cách di chuyển pst** các thư mục và tin nhắn một cách lập trình với Aspose.Email cho Java, cho phép tự động dọn dẹp, di chuyển và lưu trữ mà không cần khởi chạy Outlook. Để biết chi tiết API đầy đủ, xem [Aspose Email Java Reference](https://reference.aspose.com/email/java/).
@@ -129,7 +116,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
 #### Bước 1: Tải tệp PST
 ```java
     FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
-    ```
+```
 
 #### Bước 2: Truy cập các thư mục đã định nghĩa trước
 - **Thư mục Hộp đến**:  
@@ -137,7 +124,7 @@ PersonalStorage pst = PersonalStorage.fromFile("YOUR_DOCUMENT_DIRECTORY/test.pst
     FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
     ```  
 - **Thư mục Mục đã xóa**:  
-  ```java
+```java
 FolderInfo inbox = pst.getPredefinedFolder(StandardIpmFolder.Inbox);
 FolderInfo deletedItems = pst.getPredefinedFolder(StandardIpmFolder.DeletedItems);
 ```  
@@ -197,21 +184,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Bước 2: Move all subfolders
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Di chuyển toàn bộ nội dung của một thư mục con sang thư mục khác trong PST
 `moveAllContents` (một vòng lặp tùy chỉnh sử dụng `moveItem`) có thể di chuyển mọi tin nhắn bên trong một thư mục con.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Bước 1: Truy cập thư mục nguồn và đích
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Bước 2: Lấy một thư mục con cụ thể từ Hộp đến
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Bước 3: Di chuyển toàn bộ nội dung của thư mục con
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Ứng dụng thực tiễn
 Moving pst folders and messages is useful for:
@@ -264,17 +245,8 @@ A: Sau khi gọi `moveItem` hoặc `moveSubfolders`, truy vấn thư mục đíc
 **Được kiểm tra với:** Aspose.Email for Java 25.4 (JDK 16)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cập nhật hàng loạt tin nhắn PST với Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [Cách trích xuất tin nhắn Outlook PST bằng Aspose.Email cho Java: Hướng dẫn đầy đủ](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Chuyển tin nhắn giữa các tệp PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

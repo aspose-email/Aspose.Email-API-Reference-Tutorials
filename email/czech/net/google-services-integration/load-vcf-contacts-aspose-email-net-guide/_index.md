@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst VCF kontakty pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -152,11 +147,3 @@ Ujistěte se, že cesta k souboru a kódování jsou správné. Pro řešení b�
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí [zde](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci pro prodloužený přístup [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se ke komunitě a vyhledejte pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

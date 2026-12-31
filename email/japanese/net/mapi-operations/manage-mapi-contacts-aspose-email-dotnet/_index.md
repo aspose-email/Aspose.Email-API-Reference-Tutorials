@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で MAPI 連絡先を作成および管理する: 開発者ガイド
 
 ## 導入
@@ -204,20 +199,20 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 
 ## FAQセクション
 
-1. **MAPI とは何ですか?**
-   - MAPI (Messaging Application Programming Interface) は、アプリケーションが電子メールを送受信したり、連絡先を管理したりできるようにするプロトコルです。
-   
-2. **Aspose.Email for .NET を商用プロジェクトで使用できますか?**
-   - はい、ただし Aspose からライセンスを取得する必要があります。
+**MAPI とは何ですか?**  
+MAPI (Messaging Application Programming Interface) は、アプリケーションが電子メールを送受信したり、連絡先を管理したりできるようにするプロトコルです。
 
-3. **大量の連絡先データをどのように処理すればよいですか?**
-   - 効率的なメモリ管理技術を使用し、非同期操作を検討してください。
+**Aspose.Email for .NET を商用プロジェクトで使用できますか?**  
+はい、ただし Aspose からライセンスを取得する必要があります。
 
-4. **Aspose.Email の問題のトラブルシューティングに利用できるサポートはありますか?**
-   - はい、 [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10) 助けを求めて。
+**大量の連絡先データをどのように処理すればよいですか?**  
+効率的なメモリ管理技術を使用し、非同期操作を検討してください。
 
-5. **MAPI 連絡先のユーザー定義フィールドをカスタマイズできますか?**
-   - もちろんです！必要に応じてカスタムフィールドを追加できます。 `OtherFields`。
+**Aspose.Email の問題のトラブルシューティングに利用できるサポートはありますか?**  
+はい、 [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10) 助けを求めて。
+
+**MAPI 連絡先のユーザー定義フィールドをカスタマイズできますか?**  
+もちろんです！必要に応じてカスタムフィールドを追加できます。 `OtherFields`。
 
 ## リソース
 
@@ -227,11 +222,3 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 - **無料トライアルと一時ライセンス**機能を無料で試すか、一時ライセンスをリクエストしてください。 [Aspose ダウンロード](https://releases。aspose.com/email/net/). 
 
 今日最初の一歩を踏み出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

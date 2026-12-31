@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το φιλτράρισμα email .NET με το Aspose.Email: Ένας ολοκληρωμένος οδηγός IMAP για προγραμματιστές
 
 ## Εισαγωγή
@@ -176,12 +171,3 @@ client.Dispose();
    - Ελέγξτε τη συνδεσιμότητα δικτύου, επαληθεύστε τα στοιχεία και τα διαπιστευτήρια του διακομιστή και βεβαιωθείτε ότι δεν υπάρχουν περιορισμοί τείχους προστασίας που να εμποδίζουν τη θύρα (συνήθως 143 για IMAP).
 4. **Μπορεί το Aspose.Email να χειριστεί αποτελεσματικά μεγάλους όγκους email;**
    - Ναι, χρησιμοποιώντας αποτελεσματικές τεχνικές δημιουργίας ερωτημάτων και διαχείρισης πόρων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

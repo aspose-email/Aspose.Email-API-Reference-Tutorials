@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi dan Verifikasi Email
-
 
 ## Perkenalan
 
@@ -31,11 +24,3 @@ Tutorial verifikasi email berfokus pada upaya pengembang untuk memverifikasi keb
 ## Tutorial Validasi dan Verifikasi Email
 ### [Teknik Validasi Email dalam Kode C#](./email-validation-techniques-in-csharp-code/)
 Pelajari cara memvalidasi alamat email secara efektif dalam C# menggunakan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan kode sumber yang disediakan. Meningkatkan akurasi data dan pengalaman pengguna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

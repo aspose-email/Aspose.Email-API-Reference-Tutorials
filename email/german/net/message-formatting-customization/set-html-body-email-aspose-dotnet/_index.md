@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET optisch ansprechende E-Mails mit HTML-Inhalten versenden. Diese umfassende Anleitung behandelt die Einrichtung, Konfiguration von SMTP und die Behandlung von Ausnahmen."
-"title": "So legen Sie mit Aspose.Email für .NET den HTML-Text in einer E-Mail fest&#58; Eine vollständige Anleitung"
+"title": "So legen Sie mit Aspose.Email für .NET den HTML-Text in einer E-Mail fest: Eine vollständige Anleitung"
 "url": "/de/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie den HTML-Text in einer E-Mail mit Aspose.Email für .NET fest
 
 ## Einführung
@@ -168,11 +163,3 @@ A: Ja, es kann Massenvorgänge mit der richtigen Konfiguration effizient verwalt
 - **Kostenlose Testversion**: [Testen Sie Aspose Email kostenlos](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum-Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

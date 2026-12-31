@@ -1,5 +1,5 @@
 ---
-title: "How to Send Emails Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Send Emails Using Aspose.Email for .NET: A Complete Guide"
 description: "Master sending emails with Aspose.Email in .NET using this comprehensive guide. Learn setup, configuration, and implementation."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Send Emails Using Aspose.Email for .NET: A Complete Guide
 
 ## Introduction
@@ -183,11 +178,3 @@ A5: Yes, visit the [Aspose forum](https://forum.aspose.com/c/email/10) for commu
 - **Free Trial:** [Try Aspose Email](https://releases.aspose.com/email/net/)
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Kontak VCard Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -194,25 +189,17 @@ Sepanjang tutorial ini, kami telah mempelajari cara membuat dan menyimpan kontak
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Ini adalah pustaka yang menyediakan kemampuan pemrosesan email dan manajemen kontak yang komprehensif.
+**Apa itu Aspose.Email untuk .NET?**  
+Ini adalah pustaka yang menyediakan kemampuan pemrosesan email dan manajemen kontak yang komprehensif.
 
-2. **Bisakah saya menyimpan kontak dalam format selain vCard 3.0?**
-   - Ya, Aspose.Email mendukung beberapa versi vCard; sesuaikan `VCardSaveOptions` demikian.
+**Bisakah saya menyimpan kontak dalam format selain vCard 3.0?**  
+Ya, Aspose.Email mendukung beberapa versi vCard; sesuaikan `VCardSaveOptions` demikian.
 
-3. **Bagaimana cara menangani sejumlah besar kontak secara efisien?**
-   - Gunakan pemrosesan batch dan struktur data yang efisien untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani sejumlah besar kontak secara efisien?**  
+Gunakan pemrosesan batch dan struktur data yang efisien untuk mengelola penggunaan memori secara efektif.
 
-4. **Apakah Aspose.Email untuk .NET kompatibel dengan semua kerangka kerja .NET?**
-   - Ya, ini dirancang untuk bekerja lancar di berbagai platform .NET, termasuk versi Core dan Framework.
+**Apakah Aspose.Email untuk .NET kompatibel dengan semua kerangka kerja .NET?**  
+Ya, ini dirancang untuk bekerja lancar di berbagai platform .NET, termasuk versi Core dan Framework.
 
-5. **Apa yang harus saya lakukan jika saya menemukan kesalahan selama pengaturan?**
-   - Pastikan Anda telah menginstal versi .NET yang benar dan Aspose.Email telah ditambahkan dengan benar ke dependensi proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Apa yang harus saya lakukan jika saya menemukan kesalahan selama pengaturan?**  
+Pastikan Anda telah menginstal versi .NET yang benar dan Aspose.Email telah ditambahkan dengan benar ke dependensi proyek Anda.

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：创建年度重复任务
 
 欢迎阅读使用 Aspose.Email for .NET 创建年度重复任务的综合指南。本教程面向经验丰富的开发人员和初学者，提供清晰的说明和代码示例，帮助您在应用程序中实现重复任务。
@@ -149,16 +144,21 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 准备好实施这个解决方案了吗？快在下一个项目中尝试一下吧！
 
 ## 常见问题解答部分
-1. **我如何处理重复任务的不同时区？**
-   - 调整任务开始日期 `TimeZone` 方法来确保它们在各个区域之间正确对齐。
-2. **我可以使用 Aspose.Email 创建每月重复模式吗？**
-   - 是的，使用 `MapiCalendarMonthlyRecurrencePattern` 用于自定义每月计划。
-3. **制定年度任务时常见的陷阱有哪些？**
-   - 时区处理不正确，结束日期或间隔配置不当。
-4. **如何获得 Aspose.Email 的临时许可证？**
-   - 通过 Aspose 网站申请以评估其全部功能，不受限制。
-5. **在哪里可以找到有关使用 Aspose.Email for .NET 的更多资源？**
-   - 访问官方 [Aspose 文档](https://reference.aspose.com/email/net/) 和 [支持论坛](https://forum.aspose.com/c/email/10) 以获得详细指南和社区帮助。
+
+**我如何处理重复任务的不同时区？**  
+调整任务开始日期 `TimeZone` 方法来确保它们在各个区域之间正确对齐。
+
+**我可以使用 Aspose.Email 创建每月重复模式吗？**  
+是的，使用 `MapiCalendarMonthlyRecurrencePattern` 用于自定义每月计划。
+
+**制定年度任务时常见的陷阱有哪些？**  
+时区处理不正确，结束日期或间隔配置不当。
+
+**如何获得 Aspose.Email 的临时许可证？**  
+通过 Aspose 网站申请以评估其全部功能，不受限制。
+
+**在哪里可以找到有关使用 Aspose.Email for .NET 的更多资源？**  
+访问官方 [Aspose 文档](https://reference.aspose.com/email/net/) 和 [支持论坛](https://forum.aspose.com/c/email/10) 以获得详细指南和社区帮助。
 
 ## 资源
 - **文档**：探索 [Aspose 电子邮件文档](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **临时执照**点击此处请求 [临时执照](https://purchase.aspose.com/temporary-license/)
 
 利用 Aspose.Email for .NET 的强大功能，简化您的任务管理流程，提高应用程序的生产力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniky ověřování e-mailů v kódu C#
 
-
 Ověřování e-mailů je klíčovým aspektem vývoje softwaru, který zajišťuje, aby e-mailové adresy zadané uživateli byly přesné a správně formátované. Aspose.Email pro .NET poskytuje výkonné nástroje pro implementaci efektivních technik ověřování e-mailů v kódu C#. V tomto článku vás krok za krokem provedeme procesem pomocí úryvků kódu a příkladů.
-
 
 ## Úvod do ověřování e-mailů
 
@@ -230,11 +222,3 @@ I když je validace syntaxe
 ### Jak mohu zabránit zneužití funkce ověřování e-mailů?
 
 Implementujte mechanismy omezení rychlosti a CAPTCHA, abyste zabránili zneužití vaší služby ověřování e-mailů a zajistili legitimní použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering email Automation med Aspose.Email för Java: En omfattande handledning för att skicka e-post
 
 ## Introduktion
@@ -187,11 +182,3 @@ Att följa bästa praxis säkerställer att din applikation förblir responsiv o
 
 ## Slutsats
 Du har nu bemästrat grunderna i att skicka e-post med Aspose.Email för Java. Med denna kunskap kan du automatisera olika uppgifter som involverar e-postkommunikation i dina applikationer. Experimentera vidare genom att utforska avancerade funktioner som bilagor eller integrera med andra tjänster.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

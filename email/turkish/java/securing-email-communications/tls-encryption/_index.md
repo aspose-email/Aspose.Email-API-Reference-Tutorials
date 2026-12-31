@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile TLS Şifrelemesi
-
 
 Bu kapsamlı kılavuzda, çok yönlü Aspose.Email for Java API'sini kullanarak TLS (Aktarım Katmanı Güvenliği) şifrelemesini uygulama sürecinde size yol göstereceğiz. TLS şifrelemesi, hassas bilgilerinizi koruyarak güvenli ve özel e-posta iletişimini garanti eder.
 
@@ -87,11 +80,3 @@ Evet, en son güvenlik yamalarının uygulandığından emin olmak için e-posta
 ---
 
 Kaynak kod parçacıkları ve SSS'lerle tamamlanan bu adım adım kılavuz, TLS şifrelemesini Aspose.Email for Java ile zahmetsizce uygulamanıza yardımcı olmalıdır. E-posta iletişiminizi TLS şifrelemesinin sağladığı sağlam güvenlikle koruyun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

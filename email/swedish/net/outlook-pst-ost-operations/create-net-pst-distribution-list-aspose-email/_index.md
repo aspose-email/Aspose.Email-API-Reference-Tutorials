@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar en .NET PST-distributionslista med Aspose.Email: En steg-för-steg-guide
 
 ## Introduktion
@@ -150,11 +145,3 @@ A: Se till att ditt system uppfyller kraven för .NET Framework-versionen som an
 - **Stöd**Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för mer hjälp.
 
 Med den här guiden bör du vara väl rustad för att implementera PST-distributionslistor med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

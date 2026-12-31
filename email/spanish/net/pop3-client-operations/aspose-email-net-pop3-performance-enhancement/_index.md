@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a optimizar la velocidad de recuperación de correo electrónico con Aspose.Email para .NET mediante el modo multiconexión en POP3. Esta guía abarca la configuración y la comparación de rendimiento."
-"title": "Aumente la velocidad de recuperación de correo electrónico&#58; modo de conexión múltiple POP3 de Aspose.Email .NET"
+"title": "Aumente la velocidad de recuperación de correo electrónico: modo de conexión múltiple POP3 de Aspose.Email .NET"
 "url": "/es/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aumente la velocidad de recuperación de correo electrónico: modo de conexión múltiple POP3 de Aspose.Email .NET
 
 ## Introducción
@@ -149,16 +144,9 @@ estas alturas, ya debería tener una comprensión clara de cómo configurar Aspo
 Los próximos pasos incluyen profundizar en las funciones avanzadas de Aspose.Email o adaptar la configuración del cliente POP3 para satisfacer las necesidades específicas de sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es el modo de conexión múltiple en Aspose.Email para .NET?**
-   - El modo de conexión múltiple permite múltiples conexiones simultáneas a un servidor POP3, lo que mejora la velocidad y la eficiencia de la recuperación de datos.
-   
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice los comandos de instalación proporcionados a través de .NET CLI o el Administrador de paquetes para agregar Aspose.Email a su proyecto.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**¿Qué es el modo de conexión múltiple en Aspose.Email para .NET?**  
+El modo de conexión múltiple permite múltiples conexiones simultáneas a un servidor POP3, lo que mejora la velocidad y la eficiencia de la recuperación de datos.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice los comandos de instalación proporcionados a través de .NET CLI o el Administrador de paquetes para agregar Aspose.Email a su proyecto.

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải, lưu và quản lý hiệu quả các tin nhắn MAPI bằng Aspose.Email cho .NET. Nâng cao quy trình xử lý email của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ tin nhắn MAPI với Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Làm chủ tin nhắn MAPI với Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/mapi-operations/mastering-mapi-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tin nhắn MAPI với Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ Các bước tiếp theo bao gồm thử nghiệm các chức năng khác nhau c
 
 - **Tài liệu:** [Tài liệu Aspose.Email cho .NET](https://reference.aspose.com/email/net/)
 - **Tải xuống:** [Bản phát hành Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

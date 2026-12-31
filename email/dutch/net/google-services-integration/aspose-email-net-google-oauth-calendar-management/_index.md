@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Google Agenda naadloos kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt OAuth-authenticatie en efficiënte agendabewerkingen."
-"title": "Aspose.Email voor .NET&#58; beheer van Google Agenda met OAuth-integratie"
+"title": "Aspose.Email voor .NET: beheer van Google Agenda met OAuth-integratie"
 "url": "/nl/net/google-services-integration/aspose-email-net-google-oauth-calendar-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor de implementatie van Aspose.Email voor .NET: Google Agenda's beheren met OAuth
 
 ## Invoering
@@ -162,20 +157,20 @@ Overweeg vervolgens om de aanvullende functies van Aspose.Email te verkennen of 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor .NET?**
-   - Een bibliotheek met functionaliteiten voor e-mailverwerking, waaronder OAuth-verificatie en Google Agenda-beheer.
+**Wat is Aspose.Email voor .NET?**  
+Een bibliotheek met functionaliteiten voor e-mailverwerking, waaronder OAuth-verificatie en Google Agenda-beheer.
 
-2. **Hoe krijg ik een vernieuwingstoken?**
-   - Gebruik de `GoogleOAuthHelper.GetAccessToken` Methode om zowel toegang- als vernieuwingstokens op te halen.
+**Hoe krijg ik een vernieuwingstoken?**  
+Gebruik de `GoogleOAuthHelper.GetAccessToken` Methode om zowel toegang- als vernieuwingstokens op te halen.
 
-3. **Kan ik meerdere agenda's tegelijk bijwerken?**
-   - Hoewel Aspose.Email één agenda per bewerking verwerkt, kunt u via agenda-ID's een lus maken voor batchupdates.
+**Kan ik meerdere agenda's tegelijk bijwerken?**  
+Hoewel Aspose.Email één agenda per bewerking verwerkt, kunt u via agenda-ID's een lus maken voor batchupdates.
 
-4. **Wat moet ik doen als mijn toegangstoken verloopt?**
-   - Gebruik het vernieuwingstoken om een nieuw toegangstoken te verkrijgen door `GoogleOAuthHelper.GetAccessToken` opnieuw.
+**Wat moet ik doen als mijn toegangstoken verloopt?**  
+Gebruik het vernieuwingstoken om een nieuw toegangstoken te verkrijgen door `GoogleOAuthHelper.GetAccessToken` opnieuw.
 
-5. **Waar kan ik meer voorbeelden van Aspose.Email-functies vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden van Aspose.Email-functies vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 
@@ -185,11 +180,3 @@ Overweeg vervolgens om de aanvullende functies van Aspose.Email te verkennen of 
 - **Gratis proefperiode**: Begin met een gratis proefperiode [hier](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Bezoek het Aspose-forum voor ondersteuning op [deze link](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

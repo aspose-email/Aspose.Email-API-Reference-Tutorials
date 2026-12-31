@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 약속 생성 및 구성: 단계별 가이드
 
 ## 소개
@@ -134,16 +129,20 @@ app.Save(directory + "Appointment.ics", AppointmentSaveFormat.Ics);
 
 ## FAQ 섹션
 
-1. **Aspose.Email을 사용해 정기적인 약속을 예약할 수 있나요?**
-   - 예, 반복 패턴을 설정하여 `Appointment` 물체.
-2. **이것을 타사 캘린더와 통합하는 것이 가능합니까?**
-   - 물론입니다! 호환성을 위해 저장된 ICS 파일 형식을 사용하세요.
-3. **프로그래밍 방식으로 약속을 생성할 때 흔히 저지르는 함정은 무엇인가요?**
-   - 시스템 전반에서 시간대와 날짜 형식이 일관성을 유지하도록 하세요.
-4. **다중 사용자 환경에서 약속 업데이트를 어떻게 처리하나요?**
-   - 새 약속을 업데이트하거나 만들기 전에 기존 약속을 확인하는 논리를 구현합니다.
-5. **Aspose.Email은 캘린더 이벤트의 첨부 파일을 처리할 수 있나요?**
-   - 첨부 파일은 관리할 수 있지만 추가 처리가 필요합니다. `Appointment` 물체.
+**Aspose.Email을 사용해 정기적인 약속을 예약할 수 있나요?**  
+예, 반복 패턴을 설정하여 `Appointment` 물체.
+
+**이것을 타사 캘린더와 통합하는 것이 가능합니까?**  
+물론입니다! 호환성을 위해 저장된 ICS 파일 형식을 사용하세요.
+
+**프로그래밍 방식으로 약속을 생성할 때 흔히 저지르는 함정은 무엇인가요?**  
+시스템 전반에서 시간대와 날짜 형식이 일관성을 유지하도록 하세요.
+
+**다중 사용자 환경에서 약속 업데이트를 어떻게 처리하나요?**  
+새 약속을 업데이트하거나 만들기 전에 기존 약속을 확인하는 논리를 구현합니다.
+
+**Aspose.Email은 캘린더 이벤트의 첨부 파일을 처리할 수 있나요?**  
+첨부 파일은 관리할 수 있지만 추가 처리가 필요합니다. `Appointment` 물체.
 
 ## 자원
 
@@ -154,11 +153,3 @@ app.Save(directory + "Appointment.ics", AppointmentSaveFormat.Ics);
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 이제 애플리케이션에서 Aspose.Email for .NET의 강력한 기능을 활용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

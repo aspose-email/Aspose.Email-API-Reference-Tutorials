@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar tarefas do Exchange usando Aspose.Email para .NET e cliente EWS
 
 ## Introdução
@@ -143,20 +138,20 @@ Como próximos passos, explore mais funcionalidades do Aspose.Email ou integre e
 
 ## Seção de perguntas frequentes
 
-1. **O que é EWSClient?**
-   - O `EWSClient` é uma classe em Aspose.Email que facilita a interação com o Microsoft Exchange Web Service.
+**O que é EWSClient?**  
+O `EWSClient` é uma classe em Aspose.Email que facilita a interação com o Microsoft Exchange Web Service.
 
-2. **Posso usar esse método para atualizar tarefas existentes?**
-   - Sim, você pode modificar e atualizar tarefas de forma semelhante, recuperando-as primeiro e depois aplicando as alterações.
+**Posso usar esse método para atualizar tarefas existentes?**  
+Sim, você pode modificar e atualizar tarefas de forma semelhante, recuperando-as primeiro e depois aplicando as alterações.
 
-3. **Quais são os status de tarefas suportados no Exchange?**
-   - Os status de tarefas comuns incluem `NotStarted`, `InProgress`, e `Completed`.
+**Quais são os status de tarefas suportados no Exchange?**  
+Os status de tarefas comuns incluem `NotStarted`, `InProgress`, e `Completed`.
 
-4. **Como lidar com erros de autenticação?**
-   - Certifique-se de que suas credenciais estejam corretas, verifique as permissões de rede e verifique a precisão do URL do servidor.
+**Como lidar com erros de autenticação?**  
+Certifique-se de que suas credenciais estejam corretas, verifique as permissões de rede e verifique a precisão do URL do servidor.
 
-5. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - O Aspose.Email suporta versões do .NET Framework e do .NET Core, portanto a compatibilidade deve ser ampla.
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+O Aspose.Email suporta versões do .NET Framework e do .NET Core, portanto a compatibilidade deve ser ampla.
 
 ## Recursos
 
@@ -166,11 +161,3 @@ Como próximos passos, explore mais funcionalidades do Aspose.Email ou integre e
 - [Versão de teste gratuita](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء قائمة توزيع باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -139,16 +134,20 @@ dlist.save(outputDir + "/distlist_out.msg");
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ Java؟**
-   - مكتبة شاملة لمهام معالجة البريد الإلكتروني في تطبيقات Java.
-2. **كيف أقوم بتثبيت Aspose.Email لـ Java باستخدام Maven؟**
-   - أضف التبعية إلى `pom.xml` كما هو موضح أعلاه.
-3. **هل يمكنني استخدام Aspose.Email لإدارة البريد الإلكتروني على نطاق واسع؟**
-   - نعم، تم تصميمه للتعامل مع العمليات الضخمة بكفاءة.
-4. **ما الذي يجب أن أفكر فيه لتحسين الأداء؟**
-   - إدارة استخدام الذاكرة والحفاظ على أحجام القائمة معقولة.
-5. **أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Email لـ Java؟**
-   - قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/java/) وصفحة التنزيل للحصول على أدلة مفصلة وتحديثات.
+**ما هو Aspose.Email لـ Java؟**  
+مكتبة شاملة لمهام معالجة البريد الإلكتروني في تطبيقات Java.
+
+**كيف أقوم بتثبيت Aspose.Email لـ Java باستخدام Maven؟**  
+أضف التبعية إلى `pom.xml` كما هو موضح أعلاه.
+
+**هل يمكنني استخدام Aspose.Email لإدارة البريد الإلكتروني على نطاق واسع؟**  
+نعم، تم تصميمه للتعامل مع العمليات الضخمة بكفاءة.
+
+**ما الذي يجب أن أفكر فيه لتحسين الأداء؟**  
+إدارة استخدام الذاكرة والحفاظ على أحجام القائمة معقولة.
+
+**أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Email لـ Java؟**  
+قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/java/) وصفحة التنزيل للحصول على أدلة مفصلة وتحديثات.
 
 ## موارد
 - **التوثيق**:استكشف الأدلة الشاملة في [توثيق البريد الإلكتروني لـ Aspose Java](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **شراء**:فكر في شراء ترخيص كامل للاستخدام التجاري في [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:جربه باستخدام ترخيص مجاني أو مؤقت متوفر من الروابط الخاصة به.
 - **يدعم**:انضم إلى المجتمع واحصل على الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

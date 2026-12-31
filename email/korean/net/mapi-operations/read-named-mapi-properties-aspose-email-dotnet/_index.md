@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email을 사용하여 .NET에서 명명된 MAPI 속성을 읽는 방법을 단계별 가이드로 익혀 보세요. 지금 바로 이메일 처리 역량을 강화하세요."
-"title": "Aspose.Email for .NET을 사용하여 명명된 MAPI 속성을 읽는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 명명된 MAPI 속성을 읽는 방법: 종합 가이드"
 "url": "/ko/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 명명된 MAPI 속성을 읽는 방법
 
 ## 소개
@@ -138,16 +133,21 @@ emailLicense.SetLicense("Aspose.Total.lic");
 이 기술을 실제로 활용할 준비가 되셨나요? 다음 프로젝트에서 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 기능을 평가해 보실 수 있습니다.
-2. **MAPI 속성을 읽을 때 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 파일 경로와 누락된 속성 식별자가 있습니다.
-3. **대량의 이메일 메시지를 어떻게 처리하나요?**
-   - 메시지를 일괄적으로 처리하고 효율적인 메모리 관리 기술을 사용합니다.
-4. **Aspose.Email은 모든 .NET 버전과 호환됩니까?**
-   - 다양한 .NET 환경을 지원하므로 항상 최신 호환성 정보를 확인하세요.
-5. **Aspose.Email을 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 공식 문서에는 포괄적인 예제와 가이드가 제공됩니다.
+
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기능을 평가해 보실 수 있습니다.
+
+**MAPI 속성을 읽을 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 파일 경로와 누락된 속성 식별자가 있습니다.
+
+**대량의 이메일 메시지를 어떻게 처리하나요?**  
+메시지를 일괄적으로 처리하고 효율적인 메모리 관리 기술을 사용합니다.
+
+**Aspose.Email은 모든 .NET 버전과 호환됩니까?**  
+다양한 .NET 환경을 지원하므로 항상 최신 호환성 정보를 확인하세요.
+
+**Aspose.Email을 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+공식 문서에는 포괄적인 예제와 가이드가 제공됩니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -158,11 +158,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 명명된 MAPI 속성을 읽는 기술을 익혔으니, 이제 복잡한 이메일 처리 작업을 효율적으로 처리할 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

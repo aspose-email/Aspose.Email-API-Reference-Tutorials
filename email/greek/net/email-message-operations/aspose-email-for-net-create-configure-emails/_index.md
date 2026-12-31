@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να ρυθμίσετε μηνύματα ηλεκτρονικού ταχυδρομείου με το Aspose.Email για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ A5: Βελτιστοποιήστε τη χρήση μνήμης απορρίπτ
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Αυτός ο ολοκληρωμένος οδηγός παρέχει όλα τα εργαλεία που απαιτούνται για την αποτελεσματική αξιοποίηση του Aspose.Email για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

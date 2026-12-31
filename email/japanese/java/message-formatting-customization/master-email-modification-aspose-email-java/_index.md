@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使ってメールのプロパティを効率的に変更する方法を学びましょう。Java アプリケーションで件名、本文、受信者リストを更新します。"
-"title": "Aspose.Email for Java を使用したメール編集のマスター&#58; メッセージのフォーマットとカスタマイズの包括的なガイド"
+"title": "Aspose.Email for Java を使用したメール編集のマスター: メッセージのフォーマットとカスタマイズの包括的なガイド"
 "url": "/ja/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java でメール編集をマスターする
 
 ## 導入
@@ -176,20 +171,20 @@ license.setLicense("path/to/your/license.lic");
 
 ## FAQセクション（H2）
 
-1. **Aspose.Email for Java を使用するためのシステム要件は何ですか?**
-   - JDK 16 以降があることを確認し、プロジェクトにライブラリ依存関係を含めます。
+**Aspose.Email for Java を使用するためのシステム要件は何ですか?**  
+JDK 16 以降があることを確認し、プロジェクトにライブラリ依存関係を含めます。
 
-2. **電子メール ファイルを読み込むときに例外を処理するにはどうすればよいですか?**
-   - ファイル操作中に発生する可能性のある IOException を管理するには、try-catch ブロックを使用します。
+**電子メール ファイルを読み込むときに例外を処理するにはどうすればよいですか?**  
+ファイル操作中に発生する可能性のある IOException を管理するには、try-catch ブロックを使用します。
 
-3. **Aspose.Email for Java で添付ファイルを変更できますか?**
-   - はい、ライブラリが提供するメソッドを使用して添付ファイルを操作できます。
+**Aspose.Email for Java で添付ファイルを変更できますか?**  
+はい、ライブラリが提供するメソッドを使用して添付ファイルを操作できます。
 
-4. **Aspose.Email から直接メールを送信することは可能ですか?**
-   - Aspose.Email は操作と解析に重点を置いていますが、送信機能については SMTP クライアントとの統合が可能です。
+**Aspose.Email から直接メールを送信することは可能ですか?**  
+Aspose.Email は操作と解析に重点を置いていますが、送信機能については SMTP クライアントとの統合が可能です。
 
-5. **大きな電子メール ファイルを処理するときにメモリの問題を解決するにはどうすればよいですか?**
-   - オブジェクトのライフサイクルを慎重に管理してコードを最適化し、電子メールを小さなバッチで処理することを検討してください。
+**大きな電子メール ファイルを処理するときにメモリの問題を解決するにはどうすればよいですか?**  
+オブジェクトのライフサイクルを慎重に管理してコードを最適化し、電子メールを小さなバッチで処理することを検討してください。
 
 ## リソース
 
@@ -199,11 +194,3 @@ license.setLicense("path/to/your/license.lic");
 - **無料トライアル:** [無料トライアルを開始](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

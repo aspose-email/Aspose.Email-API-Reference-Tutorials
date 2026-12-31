@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật xác thực email trong mã C#
 
-
 Xác thực email là một khía cạnh quan trọng của phát triển phần mềm, đảm bảo rằng các địa chỉ email do người dùng nhập là chính xác và được định dạng đúng. Aspose.Email for .NET cung cấp các công cụ mạnh mẽ để triển khai các kỹ thuật xác thực email hiệu quả trong mã C#. Trong bài viết này, chúng tôi sẽ hướng dẫn bạn từng bước thực hiện quy trình, sử dụng các đoạn mã và ví dụ.
-
 
 ## Giới thiệu về Xác thực Email
 
@@ -230,11 +222,3 @@ Trong khi xác thực cú pháp là một
 ### Làm thế nào để ngăn chặn việc sử dụng sai tính năng xác thực email?
 
 Triển khai cơ chế giới hạn tỷ lệ và CAPTCHA để ngăn chặn việc lạm dụng dịch vụ xác thực email của bạn và đảm bảo việc sử dụng hợp pháp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

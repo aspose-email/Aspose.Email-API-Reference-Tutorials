@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a spravovat soubory PST aplikace Outlook pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -177,11 +172,3 @@ Zvládnutím těchto technik můžete vylepšit možnosti správy e-mailů ve va
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence**: [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

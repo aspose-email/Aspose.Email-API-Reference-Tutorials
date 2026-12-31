@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して EWS リクエストにカスタム ヘッダーを追加する方法
 
 ## 導入
@@ -156,20 +151,20 @@ Aspose.Email for .NET を使用して EWS リクエストにカスタムヘッ�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET を使用するための前提条件は何ですか?**
-   - C# の基本的な知識と Exchange Web サービス (EWS) に関する知識。
+**Aspose.Email for .NET を使用するための前提条件は何ですか?**  
+C# の基本的な知識と Exchange Web サービス (EWS) に関する知識。
 
-2. **プロジェクトに Aspose.Email をインストールするにはどうすればよいですか?**
-   - 上記のように、NuGet、.NET CLI、またはパッケージ マネージャー コンソールを使用します。
+**プロジェクトに Aspose.Email をインストールするにはどうすればよいですか?**  
+上記のように、NuGet、.NET CLI、またはパッケージ マネージャー コンソールを使用します。
 
-3. **1 つのリクエストに複数のカスタム ヘッダーを追加できますか?**
-   - はい、リクエストを送信する前に各ヘッダーをコレクションに追加するだけです。
+**1 つのリクエストに複数のカスタム ヘッダーを追加できますか?**  
+はい、リクエストを送信する前に各ヘッダーをコレクションに追加するだけです。
 
-4. **認証の問題が発生した場合はどうすればよいですか?**
-   - 資格情報が正しく、EWS サーバーにアクセスするための適切な権限があることを確認します。
+**認証の問題が発生した場合はどうすればよいですか?**  
+資格情報が正しく、EWS サーバーにアクセスするための適切な権限があることを確認します。
 
-5. **Aspose.Email を使用する際にパフォーマンスを最適化するにはどうすればよいですか?**
-   - 非同期メソッドを使用し、メモリを効率的に管理し、不要なリクエストを制限します。
+**Aspose.Email を使用する際にパフォーマンスを最適化するにはどうすればよいですか?**  
+非同期メソッドを使用し、メモリを効率的に管理し、不要なリクエストを制限します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ Aspose.Email for .NET を使用して EWS リクエストにカスタムヘッ�
 - [無料トライアルダウンロード](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

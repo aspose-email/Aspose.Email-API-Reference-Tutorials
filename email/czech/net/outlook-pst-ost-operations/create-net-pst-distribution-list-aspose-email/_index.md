@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit distribuční seznam .NET PST pomocí Aspose.Email: Podrobný návod
 
 ## Zavedení
@@ -150,11 +145,3 @@ A: Ujistěte se, že váš systém splňuje požadavky na verzi rozhraní .NET F
 - **Podpora**Navštivte [Fórum Aspose](https://forum.aspose.com/c/email/10) pro další pomoc.
 
 S touto příručkou byste měli být dobře vybaveni k implementaci distribučních seznamů PST pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

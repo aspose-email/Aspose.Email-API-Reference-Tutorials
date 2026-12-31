@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić przyciski głosowania z MapiMessage przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -197,11 +192,3 @@ O: Tak, możesz uzyskać dostęp do pomocy poprzez fora lub skontaktować się z
 - **Wsparcie**: [Forum wsparcia e-mailowego Aspose](https://forum.aspose.com/c/email/10)
 
 Wykorzystując te zasoby, będziesz mieć wszystko, czego potrzebujesz, aby opanować Aspose.Email dla .NET i ulepszyć swoje przepływy pracy przetwarzania wiadomości e-mail. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

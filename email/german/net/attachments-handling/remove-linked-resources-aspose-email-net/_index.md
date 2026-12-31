@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie verknüpfte Ressourcen aus dem E-Mail-Nachrichtentext mit Aspose.Email .NET
 
 ## Einführung
@@ -34,7 +29,6 @@ Bevor wir beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 ### Erforderliche Bibliotheken und Versionen
 - **Aspose.Email für .NET**: Version 21.11 oder höher wird empfohlen.
   
-
 ### Anforderungen für die Umgebungseinrichtung
 - Eine Entwicklungsumgebung mit installiertem .NET (z. B. Visual Studio).
 - Grundkenntnisse der C#-Programmierung.
@@ -126,16 +120,21 @@ Erwägen Sie für weitere Untersuchungen die Integration dieser Vorgehensweisen 
 - Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für fortgeschrittenere Anwendungsfälle.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?**
-   - Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, E-Mail-Formate in .NET-Anwendungen zu verarbeiten und zu bearbeiten.
-2. **Kann ich nur bestimmte Arten von Anhängen entfernen?**
-   - Ja, Sie können Anhänge nach Typ filtern, bevor Sie sie entfernen.
-3. **Wie gehe ich mit E-Mails ohne verknüpfte Ressourcen um?**
-   - Der Code wird ohne Probleme ausgeführt. Es werden lediglich keine zu entfernenden Ressourcen gefunden.
-4. **Ist die Nutzung von Aspose.Email für kommerzielle Zwecke kostenlos?**
-   - Eine Testversion ist verfügbar, für die kommerzielle Nutzung muss jedoch eine Lizenz erworben werden.
-5. **Was sind die Systemanforderungen für die Verwendung von Aspose.Email auf .NET?**
-   - Jede .NET-Umgebung, die NuGet-Pakete unterstützt, kann Aspose.Email verwenden.
+
+**Was ist Aspose.Email für .NET?**  
+Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, E-Mail-Formate in .NET-Anwendungen zu verarbeiten und zu bearbeiten.
+
+**Kann ich nur bestimmte Arten von Anhängen entfernen?**  
+Ja, Sie können Anhänge nach Typ filtern, bevor Sie sie entfernen.
+
+**Wie gehe ich mit E-Mails ohne verknüpfte Ressourcen um?**  
+Der Code wird ohne Probleme ausgeführt. Es werden lediglich keine zu entfernenden Ressourcen gefunden.
+
+**Ist die Nutzung von Aspose.Email für kommerzielle Zwecke kostenlos?**  
+Eine Testversion ist verfügbar, für die kommerzielle Nutzung muss jedoch eine Lizenz erworben werden.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Email auf .NET?**  
+Jede .NET-Umgebung, die NuGet-Pakete unterstützt, kann Aspose.Email verwenden.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ Erwägen Sie für weitere Untersuchungen die Integration dieser Vorgehensweisen 
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dieses Tutorial war hilfreich. Lesen Sie die Ressourcen und die Dokumentation, um detailliertere Anleitungen zur Verwendung von Aspose.Email mit .NET zu erhalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come integrare e visualizzare i colori del calendario di Gmail nella tua applicazione utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione, l'autenticazione OAuth2 e casi d'uso pratici."
-"title": "Accedi ai colori del calendario di Gmail con Aspose.Email per .NET&#58; una guida completa"
+"title": "Accedi ai colori del calendario di Gmail con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/google-services-integration/access-gmail-calendar-colors-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accedi ai colori del calendario di Gmail con Aspose.Email per .NET: una guida completa
 
 Integra e gestisci senza problemi i dati sui colori del calendario dall'account Gmail di un utente utilizzando Aspose.Email per .NET.
@@ -175,11 +170,3 @@ Per ulteriori approfondimenti e supporto:
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia oggi stesso il tuo viaggio per integrare i colori del calendario di Gmail nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

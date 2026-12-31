@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak EML dosyalarını Outlook'un MSG formatına sorunsuz bir şekilde nasıl dönüştüreceğinizi öğrenin. Bu kapsamlı kılavuz kurulum, dönüştürme adımları ve sorun giderme ipuçlarını kapsar."
-"title": "Aspose.Email .NET&#58;i Kullanarak EML'yi MSG'ye Dönüştürme Adım Adım Kılavuz"
+"title": "Aspose.Email .NET:i Kullanarak EML'yi MSG'ye Dönüştürme Adım Adım Kılavuz"
 "url": "/tr/net/email-message-operations/convert-eml-to-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak EML'yi MSG'ye Nasıl Dönüştürebilirsiniz: Adım Adım Kılavuz
 
 ## giriiş
@@ -183,11 +178,3 @@ C5: Unicode gibi kodlama seçeneklerini belirleyerek Aspose.Email, dönüştürm
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, EML'den MSG'ye dönüşümleri güvenle halletmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

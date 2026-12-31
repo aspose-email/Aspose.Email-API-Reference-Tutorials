@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать и управлять задачами MAPI с ежемесячным повторением с помощью Aspose.Email для .NET. В этом руководстве рассматриваются установка, создание задач и настройка шаблонов повторения."
-"title": "Освойте задачи MAPI с ежемесячным повторением с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Освойте задачи MAPI с ежемесячным повторением с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/mapi-operations/master-mapi-tasks-monthly-recurrence-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте задачи MAPI с ежемесячным повторением с помощью Aspose.Email для .NET
 
 ## Введение
@@ -162,11 +157,3 @@ A5: Вы можете получить доступ к форумам сообщ
 - **Покупка:** [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Попробуйте Aspose.Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

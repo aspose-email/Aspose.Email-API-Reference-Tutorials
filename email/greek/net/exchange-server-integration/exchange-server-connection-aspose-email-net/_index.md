@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε έναν Exchange Server χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ ExchangeClient client = new ExchangeClient(serverUrl, username, await password);
 - **Υποστήριξη:** [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Αυτό το σεμινάριο έχει σχεδιαστεί για να σας βοηθήσει να ξεκινήσετε αποτελεσματικά, αλλά πάντα να ανατρέχετε στην επίσημη τεκμηρίωση για πιο λεπτομερείς οδηγίες και ενημερώσεις. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

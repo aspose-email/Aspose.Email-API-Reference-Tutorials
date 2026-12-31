@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно подключаться и управлять конфигурациями пользователей на сервере Exchange с помощью Aspose.Email для .NET. Это всеобъемлющее руководство охватывает настройку, реализацию и лучшие практики."
-"title": "Подключения к главному серверу Exchange с использованием Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Подключения к главному серверу Exchange с использованием Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/exchange-server-integration/master-exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение подключений к серверу Exchange с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -159,11 +154,3 @@ client.DeleteUserConfiguration(userConfigName);
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

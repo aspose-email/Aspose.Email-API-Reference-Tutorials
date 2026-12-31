@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie zapisywać szablony wiadomości e-mail za pomocą Aspose.Email dla Java. Ten przewodnik zawiera instrukcje krok po kroku, rzeczywiste aplikacje i wskazówki dotyczące wydajności."
-"title": "Zapisz wiadomość e-mail jako szablon w Javie za pomocą Aspose.Email&#58; Przewodnik krok po kroku"
+"title": "Zapisz wiadomość e-mail jako szablon w Javie za pomocą Aspose.Email: Przewodnik krok po kroku"
 "url": "/pl/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zapisz wiadomość e-mail jako szablon w Javie za pomocą Aspose.Email
 
 ## Wstęp
@@ -154,11 +149,3 @@ Aspose.Email oferuje rozbudowaną funkcjonalność, w tym czytanie, pisanie i ko
 - **Bezpłatna wersja próbna:** [Aspose.Email Darmowe Pobieranie](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nâng cao khả năng giao tiếp với thông báo qua email và theo dõi
-
 
 ## Giới thiệu
 
@@ -35,11 +28,3 @@ Học cách nhận thông báo qua email bằng C# bằng Aspose.Email cho .NET.
 Tìm hiểu cách sử dụng mã C# để yêu cầu xác nhận đã đọc email bằng Aspose.Email cho .NET, nâng cao khả năng theo dõi liên lạc.
 ### [Theo dõi tiến trình chuyển đổi tài liệu email bằng mã C#](./tracking-email-document-conversion-progress-with-csharp-code/)
 Tìm hiểu cách triển khai thông báo và theo dõi email bằng Aspose.Email cho .NET. Hướng dẫn từng bước với các ví dụ về mã. Nâng cao khả năng giao tiếp qua email của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

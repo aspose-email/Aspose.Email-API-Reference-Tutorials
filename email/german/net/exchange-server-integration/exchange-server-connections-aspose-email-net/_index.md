@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET eine nahtlose Verbindung zu einem Exchange-Server herstellen. Dieses Tutorial behandelt das Verbinden, die Verwaltung von E-Mails in Ordnern wie „Gelöschte Elemente“ und praktische Anwendungen."
-"title": "Exchange Server-Integration mit Aspose.Email .NET&#58; Einfaches Verbinden und Verwalten von E-Mails"
+"title": "Exchange Server-Integration mit Aspose.Email .NET: Einfaches Verbinden und Verwalten von E-Mails"
 "url": "/de/net/exchange-server-integration/exchange-server-connections-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung der Exchange Server-Integration mit Aspose.Email .NET
 
 Sind Sie die umständlichen Prozesse bei der Verbindung mit Microsoft Exchange-Servern leid? Entdecken Sie, wie Aspose.Email für .NET diese Aufgaben vereinfacht und eine nahtlose Integration mit Microsoft Exchange Web Services (EWS) ermöglicht. Dieses Tutorial führt Sie durch die Verbindung mit einem Exchange-Server und die Verwaltung von E-Mails im Ordner „Gelöschte Objekte“. Lernen Sie effiziente Techniken mit den leistungsstarken Tools von Aspose.Email.
@@ -156,11 +151,3 @@ A5: Besuch [Aspose-Kaufseite](https://purchase.aspose.com/buy) für detaillierte
 - **Unterstützung**: Treten Sie dem Community-Forum bei, um Fragen zu stellen und Unterstützung zu erhalten unter [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 Sind Sie bereit, Ihre Exchange-E-Mails wie ein Profi zu verwalten? Tauchen Sie noch heute in Aspose.Email für .NET ein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email SmtpClient를 사용하여 .NET에서 프로그래밍 방식으로 이메일을 전달하는 방법
 
 ## 소개
@@ -144,16 +139,21 @@ Aspose.Email을 사용한 SMTP 이메일 전달은 다양한 시나리오에 적
 이메일 자동화 기술을 한 단계 업그레이드할 준비가 되셨나요? 지금 바로 프로젝트에 이 솔루션을 도입해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - SMTP 전달을 포함한 다양한 이메일 관련 작업을 용이하게 해주는 포괄적인 라이브러리입니다.
-2. **.NET에 Aspose.Email을 설정하려면 어떻게 해야 하나요?**
-   - NuGet 패키지 관리자를 통해 설치하거나 설정 섹션에 제공된 CLI 명령을 사용하세요.
-3. **이메일을 비동기적으로 전달할 수 있나요?**
-   - 네, 애플리케이션 성능을 개선하기 위해 비동기 방식을 살펴보는 것을 고려해 보세요.
-4. **SMTP 연결이 실패하면 어떻게 해야 하나요?**
-   - 서버 세부 정보, 네트워크 설정을 확인하고 방화벽이 연결을 차단하지 않는지 확인하세요.
-5. **Aspose.Email을 사용하여 전달할 때 이메일 크기에 제한이 있나요?**
-   - SMTP 서버의 크기 제한을 염두에 두십시오. 대용량 이메일은 다르게 처리해야 할 수도 있습니다.
+
+**Aspose.Email for .NET이란 무엇인가요?**  
+SMTP 전달을 포함한 다양한 이메일 관련 작업을 용이하게 해주는 포괄적인 라이브러리입니다.
+
+**.NET에 Aspose.Email을 설정하려면 어떻게 해야 하나요?**  
+NuGet 패키지 관리자를 통해 설치하거나 설정 섹션에 제공된 CLI 명령을 사용하세요.
+
+**이메일을 비동기적으로 전달할 수 있나요?**  
+네, 애플리케이션 성능을 개선하기 위해 비동기 방식을 살펴보는 것을 고려해 보세요.
+
+**SMTP 연결이 실패하면 어떻게 해야 하나요?**  
+서버 세부 정보, 네트워크 설정을 확인하고 방화벽이 연결을 차단하지 않는지 확인하세요.
+
+**Aspose.Email을 사용하여 전달할 때 이메일 크기에 제한이 있나요?**  
+SMTP 서버의 크기 제한을 염두에 두십시오. 대용량 이메일은 다르게 처리해야 할 수도 있습니다.
 
 ## 자원
 - **선적 서류 비치:** [.NET용 Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Aspose.Email을 사용한 SMTP 이메일 전달은 다양한 시나리오에 적
 - **무료 체험:** [무료 체험판 시작하기](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

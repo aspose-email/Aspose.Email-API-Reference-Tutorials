@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 检索递送状态通知
-
 
 在快节奏的电子邮件通信世界中，确保已发送的电子邮件成功送达至关重要。跟踪电子邮件送达状态的一种方法是使用 Aspose.Email for C#。在本指南中，我们将引导您使用强大的 Aspose.Email 库，通过 C# 检索送达状态通知 (DSN)。
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8.自定义DSN处理
 
 Aspose.Email 允许您自定义 DSN 处理以满足您的应用程序需求。您可以从 DSN 中提取详细信息并采取适当的操作。
@@ -79,11 +71,3 @@ A5：访问 [Aspose.Email for C# API 文档](https://reference.aspose.com/email/
 ### 10. 结论
 
 在本指南中，我们探讨了如何使用 Aspose.Email for C# 检索邮件投递状态通知。跟踪邮件投递情况对于有效沟通至关重要，而 Aspose.Email 简化了这一流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

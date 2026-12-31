@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Opanuj pobieranie wiadomości e-mail za pomocą Aspose.Email dla .NET. Naucz się łączyć i wysyłać zapytania do serwera IMAP, filtrować wiadomości e-mail według daty, nadawcy lub domeny i optymalizować wydajność."
-"title": "Przewodnik Ultimate Guide&#58; Odzyskiwanie poczty e-mail przy użyciu Aspose.Email dla .NET z operacjami klienta IMAP"
+"title": "Przewodnik Ultimate Guide: Odzyskiwanie poczty e-mail przy użyciu Aspose.Email dla .NET z operacjami klienta IMAP"
 "url": "/pl/net/imap-client-operations/email-retrieval-aspose-email-net-imap-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie odzyskiwania poczty e-mail za pomocą Aspose.Email dla .NET: Twój kompletny przewodnik po kliencie IMAP i zapytaniach
 
 ## Wstęp
@@ -210,19 +205,15 @@ Poznałeś już solidne funkcje Aspose.Email dla .NET w zakresie pobierania i za
 Poznaj więcej możliwości pakietu Aspose.Email, integrując inne funkcje lub korzystając z zaawansowanych technik zapytań.
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Email w środowisku .NET?**
-   - Umożliwia bezproblemowe pobieranie i zarządzanie pocztą elektroniczną za pośrednictwem protokołów IMAP, POP3 i SMTP.
-2. **Czy mogę połączyć się z zabezpieczonym serwerem IMAP za pomocą Aspose.Email?**
-   - Tak, skonfiguruj swoje `ImapClient` z opcjami SSL/TLS w razie potrzeby.
-3. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Wykorzystuj przetwarzanie wsadowe i wydajne struktury zapytań, aby efektywnie zarządzać zasobami.
-4. **Jakie są alternatywy dla Aspose.Email do pobierania wiadomości e-mail w środowisku .NET?**
-   - Rozważ biblioteki takie jak MailKit lub System.Net.Mail, ale Aspose.Email oferuje szerszą funkcjonalność.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Jakie jest główne zastosowanie Aspose.Email w środowisku .NET?**  
+Umożliwia bezproblemowe pobieranie i zarządzanie pocztą elektroniczną za pośrednictwem protokołów IMAP, POP3 i SMTP.
 
-{{< /blocks/products/pf/main-container >}}
+**Czy mogę połączyć się z zabezpieczonym serwerem IMAP za pomocą Aspose.Email?**  
+Tak, skonfiguruj swoje `ImapClient` z opcjami SSL/TLS w razie potrzeby.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Wykorzystuj przetwarzanie wsadowe i wydajne struktury zapytań, aby efektywnie zarządzać zasobami.
 
-{{< blocks/products/products-backtop-button >}}
+**Jakie są alternatywy dla Aspose.Email do pobierania wiadomości e-mail w środowisku .NET?**  
+Rozważ biblioteki takie jak MailKit lub System.Net.Mail, ale Aspose.Email oferuje szerszą funkcjonalność.

@@ -51,11 +51,6 @@ url: /th/java/email-message-operations/load-display-eml-emails-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลดและแสดงอีเมล EML ด้วย Aspose.Email สำหรับ Java
 
 ## บทนำ
@@ -259,12 +254,3 @@ System.out.println("HtmlBodyText: " + message.getHtmlBodyText());
 - [การสกัดข้อความเนื้อหา HTML จากอีเมลด้วย Aspose.Email for Java](/email/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/)
 - [อ่านไฟล์ eml ด้วย Java และตรวจสอบไฟล์แนบด้วย Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [แปลง EML เป็น MSG ด้วย Aspose.Email for Java: คู่มือฉบับสมบูรณ์](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

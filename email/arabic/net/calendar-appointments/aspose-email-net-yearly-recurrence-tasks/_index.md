@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: إنشاء مهام متكررة سنويًا
 
 أهلاً بكم في الدليل الشامل لإنشاء مهام متكررة سنوياً باستخدام Aspose.Email لـ .NET. صُمم هذا البرنامج التعليمي للمطورين المحترفين والمبتدئين على حد سواء، حيث يوفر تعليمات واضحة وأمثلة برمجية لمساعدتك على تنفيذ المهام المتكررة في تطبيقاتك.
@@ -149,16 +144,21 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 هل أنت مستعد لتطبيق هذا الحل؟ جرّبه في مشروعك القادم!
 
 ## قسم الأسئلة الشائعة
-1. **كيف أتعامل مع المناطق الزمنية المختلفة للمهام المتكررة؟**
-   - ضبط تواريخ بدء المهام باستخدام `TimeZone` طرق لضمان محاذاتها بشكل صحيح عبر المناطق.
-2. **هل يمكنني إنشاء أنماط تكرار شهرية باستخدام Aspose.Email؟**
-   - نعم استخدم `MapiCalendarMonthlyRecurrencePattern` للحصول على جداول شهرية مخصصة.
-3. **ما هي الأخطاء الشائعة عند إعداد المهام السنوية؟**
-   - التعامل غير الصحيح مع المناطق الزمنية والتكوين غير الصحيح لتاريخ الانتهاء أو الفواصل الزمنية.
-4. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   - قم بالتقديم عبر موقع Aspose لتقييم كامل إمكانياته دون قيود.
-5. **أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Email لـ .NET؟**
-   - قم بزيارة الموقع الرسمي [وثائق Aspose](https://reference.aspose.com/email/net/) و [منتدى الدعم](https://forum.aspose.com/c/email/10) للحصول على إرشادات مفصلة ومساعدة المجتمع.
+
+**كيف أتعامل مع المناطق الزمنية المختلفة للمهام المتكررة؟**  
+ضبط تواريخ بدء المهام باستخدام `TimeZone` طرق لضمان محاذاتها بشكل صحيح عبر المناطق.
+
+**هل يمكنني إنشاء أنماط تكرار شهرية باستخدام Aspose.Email؟**  
+نعم استخدم `MapiCalendarMonthlyRecurrencePattern` للحصول على جداول شهرية مخصصة.
+
+**ما هي الأخطاء الشائعة عند إعداد المهام السنوية؟**  
+التعامل غير الصحيح مع المناطق الزمنية والتكوين غير الصحيح لتاريخ الانتهاء أو الفواصل الزمنية.
+
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+قم بالتقديم عبر موقع Aspose لتقييم كامل إمكانياته دون قيود.
+
+**أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Email لـ .NET؟**  
+قم بزيارة الموقع الرسمي [وثائق Aspose](https://reference.aspose.com/email/net/) و [منتدى الدعم](https://forum.aspose.com/c/email/10) للحصول على إرشادات مفصلة ومساعدة المجتمع.
 
 ## موارد
 - **التوثيق**:استكشف في [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **رخصة مؤقتة**: اطلب هنا [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 استفد من قوة Aspose.Email لـ .NET لتبسيط عمليات إدارة المهام وتعزيز إنتاجية تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

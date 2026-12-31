@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u een Aspose.Email IMAP-client in C# instelt met verbeterde beveiliging. Deze uitgebreide handleiding behandelt initialisatie, configuratie en probleemoplossing."
-"title": "Aspose.Email IMAP-client instellen in C#&#58; een complete handleiding voor .NET-ontwikkelaars"
+"title": "Aspose.Email IMAP-client instellen in C#: een complete handleiding voor .NET-ontwikkelaars"
 "url": "/nl/net/imap-client-operations/comprehensive-guide-setup-aspose-email-imap-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email IMAP-client instellen in C#: een complete handleiding voor .NET-ontwikkelaars
 
 ## Invoering
@@ -100,11 +95,4 @@ Een exemplaar van maken en configureren `ImapClient`:
 static void Main()
 {
     using (ImapClient client = new ImapClient("imap.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

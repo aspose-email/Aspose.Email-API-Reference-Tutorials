@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαβάσετε ιδιότητες MAPI με όνομα χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Κατακτώντας την τεχνική ανάγνωσης ιδιοτήτων MAPI με όνομα, είστε πλέον εξοπλισμένοι για να χειρίζεστε αποτελεσματικά σύνθετες εργασίες επεξεργασίας email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

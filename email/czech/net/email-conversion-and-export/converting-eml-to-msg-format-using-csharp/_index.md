@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod EML do formátu MSG pomocí C#
-
 
 ## Zavedení
 
@@ -92,11 +85,3 @@ Ano, poskytnutý kód zachovává přílohy při převodu EML do formátu MSG.
 ### Mohu si přizpůsobit výstupní formát MSG pomocí Aspose.Email?
 
 Aspose.Email pro .NET jistě nabízí různé možnosti pro přizpůsobení výstupního formátu MSG na základě vašich požadavků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

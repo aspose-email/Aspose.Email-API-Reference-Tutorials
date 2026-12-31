@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e listar mensagens de um servidor Exchange usando Aspose.Email para .NET
 
 ## Introdução
@@ -137,17 +132,22 @@ Você aprendeu como se conectar a um servidor Exchange e listar mensagens de vá
 Tente implementar essas soluções em seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como soluciono problemas de conexão com o Aspose.Email?**
-   - Garanta URLs e credenciais de servidor corretas.
-   - Verifique a conectividade de rede com o servidor Exchange.
-2. **O Aspose.Email pode gerenciar caixas de correio grandes com eficiência?**
-   - Sim, usando técnicas de paginação e filtragem para gerenciar cargas de dados de forma eficaz.
-3. **É possível usar o Aspose.Email com servidores que não sejam Exchange?**
-   - Projetado principalmente para servidores Exchange; no entanto, explore APIs alternativas para outros tipos de servidores.
-4. **Quais são os custos de licenciamento do Aspose.Email?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para preços e opções detalhados.
-5. **Como posso contribuir para os fóruns de suporte da comunidade do Aspose?**
-   - Compartilhe suas ideias ou busque ajuda em [Fórum Aspose](https://forum.aspose.com/c/email/10).
+
+**Como soluciono problemas de conexão com o Aspose.Email?**  
+Garanta URLs e credenciais de servidor corretas.
+- Verifique a conectividade de rede com o servidor Exchange.
+
+**O Aspose.Email pode gerenciar caixas de correio grandes com eficiência?**  
+Sim, usando técnicas de paginação e filtragem para gerenciar cargas de dados de forma eficaz.
+
+**É possível usar o Aspose.Email com servidores que não sejam Exchange?**  
+Projetado principalmente para servidores Exchange; no entanto, explore APIs alternativas para outros tipos de servidores.
+
+**Quais são os custos de licenciamento do Aspose.Email?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para preços e opções detalhados.
+
+**Como posso contribuir para os fóruns de suporte da comunidade do Aspose?**  
+Compartilhe suas ideias ou busque ajuda em [Fórum Aspose](https://forum.aspose.com/c/email/10).
 
 ## Recursos
 - **Documentação:** Explore guias detalhados sobre [Documentação Aspose](https://reference.aspose.com/email/net/)
@@ -157,11 +157,3 @@ Tente implementar essas soluções em seu próximo projeto!
 - **Licença temporária:** Obtenha uma licença temporária de [Aquisição de Licença](https://purchase.aspose.com/temporary-license/)
 
 Este guia ajuda a integrar o Aspose.Email aos seus aplicativos Java, aproveitando seus poderosos recursos para gerenciar e processar e-mails em servidores Exchange. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

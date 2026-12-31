@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và truy xuất danh bạ từ máy chủ Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -126,16 +121,21 @@ Khi làm việc với Aspose.Email và Exchange Server, hãy cân nhắc:
 Bây giờ bạn đã học cách kết nối với Exchange Server bằng Aspose.Email cho .NET và lấy danh bạ. Chức năng này có thể nâng cao các ứng dụng như hệ thống CRM hoặc công cụ quản lý email. Khám phá thêm bằng cách kiểm tra [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/) để có thêm các tính năng bổ sung.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện cho phép quản lý email, bao gồm kết nối với Máy chủ Exchange.
-2. **Tôi phải xử lý lỗi xác thực như thế nào?**
-   - Kiểm tra lại thông tin đăng nhập và cài đặt tên miền của bạn. Đảm bảo các quyền cần thiết được cấp.
-3. **Tôi có thể lấy danh bạ từ nhiều tài khoản cùng lúc không?**
-   - Có, khởi tạo riêng biệt `ExchangeClient` trường hợp cho mỗi tài khoản.
-4. **Những vấn đề hiệu suất phổ biến với Aspose.Email là gì?**
-   - Sử dụng bộ nhớ không hiệu quả khi xử lý khối lượng dữ liệu lớn. Tối ưu hóa bằng cách xử lý hàng loạt và sử dụng các phương pháp không đồng bộ.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc kiểm tra tài liệu chính thức để biết hướng dẫn khắc phục sự cố.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện cho phép quản lý email, bao gồm kết nối với Máy chủ Exchange.
+
+**Tôi phải xử lý lỗi xác thực như thế nào?**  
+Kiểm tra lại thông tin đăng nhập và cài đặt tên miền của bạn. Đảm bảo các quyền cần thiết được cấp.
+
+**Tôi có thể lấy danh bạ từ nhiều tài khoản cùng lúc không?**  
+Có, khởi tạo riêng biệt `ExchangeClient` trường hợp cho mỗi tài khoản.
+
+**Những vấn đề hiệu suất phổ biến với Aspose.Email là gì?**  
+Sử dụng bộ nhớ không hiệu quả khi xử lý khối lượng dữ liệu lớn. Tối ưu hóa bằng cách xử lý hàng loạt và sử dụng các phương pháp không đồng bộ.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được cộng đồng hỗ trợ hoặc kiểm tra tài liệu chính thức để biết hướng dẫn khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Bây giờ bạn đã học cách kết nối với Exchange Server bằng Aspos
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

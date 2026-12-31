@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak ustawić niestandardowe nagłówki wiadomości e-mail, takie jak ReplyTo, From, CC i BCC, używając Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, ustawienia i praktyczne zastosowania."
-"title": "Jak ustawić niestandardowe nagłówki wiadomości e-mail za pomocą Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Jak ustawić niestandardowe nagłówki wiadomości e-mail za pomocą Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić niestandardowe nagłówki wiadomości e-mail za pomocą Aspose.Email dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -172,11 +167,3 @@ A: Oczywiście! Możesz dodać załączniki za pomocą `Attachments.Add()` metod
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony do obsługi niestandardowych nagłówków wiadomości e-mail przy użyciu Aspose.Email dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

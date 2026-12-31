@@ -1,20 +1,13 @@
 ---
 "description": "Apprenez à convertir facilement du contenu HTML en texte brut avec Aspose.Email pour .NET. Guide détaillé et code. Découvrez-le dès maintenant !"
-"linktitle": "Technique C# &#58; Conversion du corps HTML en texte brut"
+"linktitle": "Technique C#: Conversion du corps HTML en texte brut"
 "second_title": "API de traitement des e-mails Aspose.Email .NET"
-"title": "Technique C# &#58; Conversion du corps HTML en texte brut"
+"title": "Technique C#: Conversion du corps HTML en texte brut"
 "url": "/fr/net/email-processing-and-analysis/csharp-technique-converting-html-body-to-plain-text/"
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Technique C# : Conversion du corps HTML en texte brut
-
 
 À l'ère du numérique, la communication par e-mail joue un rôle crucial dans nos vies personnelles et professionnelles. Souvent, les e-mails contiennent du contenu au format HTML pour une meilleure présentation. Cependant, il peut arriver que vous ayez besoin d'extraire le texte brut du corps HTML d'un e-mail. Cet article vous guidera dans cette tâche efficacement grâce à C#, Aspose.Email et Aspose.Words pour .NET.
 
@@ -83,11 +76,3 @@ A4 : Oui, Aspose.Email offre des fonctionnalités étendues pour l’automatisa
 A5 : Vous pouvez explorer la documentation et les ressources de l'API sur le site Web d'Aspose à l'adresse [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) et [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 Maintenant que vous maîtrisez la conversion de contenu HTML en texte brut, vous pouvez améliorer vos capacités de traitement d'e-mails en C#. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

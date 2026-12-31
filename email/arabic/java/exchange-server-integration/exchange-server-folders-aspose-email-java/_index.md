@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة مجلدات Exchange Server باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -154,16 +149,20 @@ for (ExchangeFolderInfo folderInfo : folderInfoCol) {
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو EWS؟**
-   - Exchange Web Services (EWS) هو بروتوكول يسمح بالتفاعل البرمجي مع خوادم Microsoft Exchange.
-2. **هل يمكنني استخدام Aspose.Email لـ Java دون شراء ترخيص؟**
-   - نعم، ابدأ بالتجربة المجانية لاستكشاف ميزاته.
-3. **كيف أتعامل مع أخطاء المصادقة؟**
-   - تأكد من صحة عنوان URL الخاص بخادمك وبيانات اعتماده. تحقق من اتصال الشبكة في حال استمرار المشاكل.
-4. **هل هناك دعم لبروتوكولات أخرى غير EWS؟**
-   - يدعم Aspose.Email بروتوكولات متعددة مثل IMAP وPOP3 وSMTP بالإضافة إلى EWS.
-5. **هل يمكنني دمج Aspose.Email مع أطر عمل Java الأخرى؟**
-   - نعم، يمكن دمجه بسلاسة في تطبيقات Spring Boot أو أي مشروع يعتمد على Java.
+**ما هو EWS؟**  
+Exchange Web Services (EWS) هو بروتوكول يسمح بالتفاعل البرمجي مع خوادم Microsoft Exchange.
+
+**هل يمكنني استخدام Aspose.Email لـ Java دون شراء ترخيص؟**  
+نعم، ابدأ بالتجربة المجانية لاستكشاف ميزاته.
+
+**كيف أتعامل مع أخطاء المصادقة؟**  
+تأكد من صحة عنوان URL الخاص بخادمك وبيانات اعتماده. تحقق من اتصال الشبكة في حال استمرار المشاكل.
+
+**هل هناك دعم لبروتوكولات أخرى غير EWS؟**  
+يدعم Aspose.Email بروتوكولات متعددة مثل IMAP وPOP3 وSMTP بالإضافة إلى EWS.
+
+**هل يمكنني دمج Aspose.Email مع أطر عمل Java الأخرى؟**  
+نعم، يمكن دمجه بسلاسة في تطبيقات Spring Boot أو أي مشروع يعتمد على Java.
 
 ## موارد
 - **التوثيق**: [توثيق Aspose Email لـ Java](https://reference.aspose.com/email/java/)
@@ -172,11 +171,3 @@ for (ExchangeFolderInfo folderInfo : folderInfoCol) {
 - **نسخة تجريبية مجانية**: [جرب Aspose Email مجانًا](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose - قسم البريد الإلكتروني](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

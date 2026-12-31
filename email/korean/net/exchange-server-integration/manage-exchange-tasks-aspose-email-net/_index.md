@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 작업을 관리하는 방법을 알아보세요. 이 가이드에서는 설정, 작업 필터링 및 삭제에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange 작업을 관리하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange 작업을 관리하는 방법: 완벽한 가이드"
 "url": "/ko/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 Exchange 작업 관리에 대한 포괄적인 가이드
 
 ## 소개
@@ -145,16 +140,21 @@ Aspose.Email for .NET은 다양한 시나리오에서 활용될 수 있습니다
 Aspose.Email이 제공하는 고급 기능을 살펴보거나 다른 엔터프라이즈 솔루션과 통합하여 역량을 더욱 강화해 보세요.
 
 ## FAQ 섹션
-1. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - 이전에 제공된 명령을 사용하여 NuGet을 통해 설치합니다.
-2. **Aspose.Email을 다른 이메일 서비스와 함께 사용할 수 있나요?**
-   - 네, IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
-3. **작업 삭제와 관련된 일반적인 문제는 무엇입니까?**
-   - 적절한 권한이 있는지 확인하세요. 서버 연결을 확인하세요.
-4. **날짜 범위별로 작업을 필터링할 수 있는 방법이 있나요?**
-   - 추가 필터링 조건을 사용하세요. `FilterAndDeleteTasks` 날짜 기준에 대한 방법.
-5. **어떻게 하면 많은 양의 작업을 효율적으로 처리할 수 있나요?**
-   - 일괄 처리를 위해 코드를 최적화하고 작업 검색을 위해 페이지 나누기를 고려하세요.
+
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+이전에 제공된 명령을 사용하여 NuGet을 통해 설치합니다.
+
+**Aspose.Email을 다른 이메일 서비스와 함께 사용할 수 있나요?**  
+네, IMAP, POP3, SMTP 등 다양한 프로토콜을 지원합니다.
+
+**작업 삭제와 관련된 일반적인 문제는 무엇입니까?**  
+적절한 권한이 있는지 확인하세요. 서버 연결을 확인하세요.
+
+**날짜 범위별로 작업을 필터링할 수 있는 방법이 있나요?**  
+추가 필터링 조건을 사용하세요. `FilterAndDeleteTasks` 날짜 기준에 대한 방법.
+
+**어떻게 하면 많은 양의 작업을 효율적으로 처리할 수 있나요?**  
+일괄 처리를 위해 코드를 최적화하고 작업 검색을 위해 페이지 나누기를 고려하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Aspose.Email이 제공하는 고급 기능을 살펴보거나 다른 엔터프�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email for .NET을 사용하여 Exchange 작업 관리를 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

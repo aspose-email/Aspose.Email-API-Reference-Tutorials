@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan olvassuk el a nevesített MAPI tulajdonságokat az Aspose.Email for .NET használatával?
 
 ## Bevezetés
@@ -138,16 +133,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan olvashatsz hatékonyan elnevezett M
 Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, ingyenes próbaverzióval is elkezdheted, hogy felmérd a képességeit.
-2. **Milyen gyakori problémák merülhetnek fel a MAPI tulajdonságok olvasása során?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a hiányzó tulajdonságazonosítók.
-3. **Hogyan kezeljem a nagy mennyiségű e-mailt?**
-   - Az üzenetek kötegelt feldolgozása és hatékony memóriakezelési technikák alkalmazása.
-4. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - Számos .NET környezetet támogat; mindig ellenőrizze a legfrissebb kompatibilitási megjegyzéseket.
-5. **Hol találok további példákat az Aspose.Email használatára?**
-   - A hivatalos dokumentáció átfogó példákat és útmutatókat tartalmaz.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, ingyenes próbaverzióval is elkezdheted, hogy felmérd a képességeit.
+
+**Milyen gyakori problémák merülhetnek fel a MAPI tulajdonságok olvasása során?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a hiányzó tulajdonságazonosítók.
+
+**Hogyan kezeljem a nagy mennyiségű e-mailt?**  
+Az üzenetek kötegelt feldolgozása és hatékony memóriakezelési technikák alkalmazása.
+
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Számos .NET környezetet támogat; mindig ellenőrizze a legfrissebb kompatibilitási megjegyzéseket.
+
+**Hol találok további példákat az Aspose.Email használatára?**  
+A hivatalos dokumentáció átfogó példákat és útmutatókat tartalmaz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -158,11 +158,3 @@ Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Pr
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 nevesített MAPI-tulajdonságok olvasásának technikájának elsajátításával most már képes leszel hatékonyan kezelni az összetett e-mail-feldolgozási feladatokat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

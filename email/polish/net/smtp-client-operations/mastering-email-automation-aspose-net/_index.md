@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie pocztą e-mail na serwerze Exchange przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje inicjalizację, wyświetlanie wiadomości i zapisywanie wiadomości e-mail w strumieniach pamięci."
-"title": "Opanowanie automatyzacji poczty e-mail za pomocą Aspose.Email for .NET&#58; Podręcznik dotyczący operacji klienta SMTP"
+"title": "Opanowanie automatyzacji poczty e-mail za pomocą Aspose.Email for .NET: Podręcznik dotyczący operacji klienta SMTP"
 "url": "/pl/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji poczty e-mail za pomocą Aspose.Email dla .NET: kompleksowy przewodnik po operacjach klienta SMTP
 
 ## Wstęp
@@ -161,11 +156,3 @@ W tym samouczku omówiono podstawy korzystania z Aspose.Email dla .NET do zarzą
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do opanowania automatyzacji poczty e-mail z Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

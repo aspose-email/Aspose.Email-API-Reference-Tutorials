@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Kuasai pembacaan properti MAPI bernama di .NET dengan panduan langkah demi langkah ini menggunakan Aspose.Email. Tingkatkan kemampuan pemrosesan email Anda hari ini."
-"title": "Cara Membaca Properti MAPI Bernama Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membaca Properti MAPI Bernama Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/read-named-mapi-properties-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Properti MAPI Bernama Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -138,16 +133,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membaca properti MAPI
 Siap untuk mempraktikkan keterampilan ini? Cobalah menerapkan solusi ini dalam proyek Anda berikutnya!
 
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuannya.
-2. **Apa saja masalah umum saat membaca properti MAPI?**
-   - Masalah umum meliputi jalur file yang salah dan pengenal properti yang hilang.
-3. **Bagaimana cara menangani pesan email dalam jumlah besar?**
-   - Memproses pesan secara berkelompok dan menggunakan teknik manajemen memori yang efisien.
-4. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Mendukung berbagai lingkungan .NET; selalu periksa catatan kompatibilitas terbaru.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**
-   - Dokumentasi resmi menyediakan contoh dan panduan yang komprehensif.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuannya.
+
+**Apa saja masalah umum saat membaca properti MAPI?**  
+Masalah umum meliputi jalur file yang salah dan pengenal properti yang hilang.
+
+**Bagaimana cara menangani pesan email dalam jumlah besar?**  
+Memproses pesan secara berkelompok dan menggunakan teknik manajemen memori yang efisien.
+
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Mendukung berbagai lingkungan .NET; selalu periksa catatan kompatibilitas terbaru.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Email?**  
+Dokumentasi resmi menyediakan contoh dan panduan yang komprehensif.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -158,11 +158,3 @@ Siap untuk mempraktikkan keterampilan ini? Cobalah menerapkan solusi ini dalam p
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan menguasai teknik membaca properti MAPI yang diberi nama, Anda kini siap menangani tugas pemrosesan email yang rumit secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

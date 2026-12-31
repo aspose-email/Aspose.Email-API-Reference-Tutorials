@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 모임 요청에서 수신자 상태를 표시하는 방법
 
 ## 소개
@@ -120,16 +115,21 @@ Aspose.Email for .NET을 사용하여 이메일 데이터를 처리할 때 성�
 프로젝트에 이 기능을 구현할 준비가 되셨나요? 샘플 파일로 테스트를 시작하고 Aspose.Email이 제공하는 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **MAPI란 무엇인가요?**  
-   MAPI(Messaging Application Programming Interface)는 특히 Microsoft Outlook에서 이메일 처리에 사용되는 프로토콜입니다.
-2. **다양한 수신자 상태 값을 어떻게 처리합니까?**  
-   확인하세요 `RecipientTrackStatus` 정의된 열거형에 대한 속성을 사용하여 수락, 거부 또는 응답하지 않는지 확인합니다.
-3. **다른 플랫폼과 통합이 가능합니까?**  
-   네, Aspose.Email은 CRM, 프로젝트 관리 도구 등 다양한 시스템과 통합될 수 있습니다.
-4. **Aspose.Email을 사용할 때 .NET에서 메모리를 관리하는 가장 좋은 방법은 무엇입니까?**  
-   객체를 적절하게 폐기하고 예외를 처리하여 리소스의 효율적인 사용을 보장합니다.
-5. **파일 경로 문제는 어떻게 해결하나요?**  
-   지정된 디렉토리가 있는지, 그리고 애플리케이션에 읽기/쓰기 권한이 있는지 확인하세요.
+
+**MAPI란 무엇인가요?**  
+MAPI(Messaging Application Programming Interface)는 특히 Microsoft Outlook에서 이메일 처리에 사용되는 프로토콜입니다.
+
+**다양한 수신자 상태 값을 어떻게 처리합니까?**  
+확인하세요 `RecipientTrackStatus` 정의된 열거형에 대한 속성을 사용하여 수락, 거부 또는 응답하지 않는지 확인합니다.
+
+**다른 플랫폼과 통합이 가능합니까?**  
+네, Aspose.Email은 CRM, 프로젝트 관리 도구 등 다양한 시스템과 통합될 수 있습니다.
+
+**Aspose.Email을 사용할 때 .NET에서 메모리를 관리하는 가장 좋은 방법은 무엇입니까?**  
+객체를 적절하게 폐기하고 예외를 처리하여 리소스의 효율적인 사용을 보장합니다.
+
+**파일 경로 문제는 어떻게 해결하나요?**  
+지정된 디렉토리가 있는지, 그리고 애플리케이션에 읽기/쓰기 권한이 있는지 확인하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -138,11 +138,3 @@ Aspose.Email for .NET을 사용하여 이메일 데이터를 처리할 때 성�
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Menggunakan Klien SMTP dan Proxy SOCKS dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -197,11 +192,3 @@ A5: Tidak, Aspose.Email mendukung opsi keamanan lain seperti SSL/TLS. Pilih berd
 - [Uji Coba Aspose.Email Gratis](https://releases.aspose.com/email/net/)
 - [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

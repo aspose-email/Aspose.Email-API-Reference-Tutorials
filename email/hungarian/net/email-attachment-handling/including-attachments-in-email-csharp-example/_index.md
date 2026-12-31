@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mellékletek beillesztése e-mailbe - C# példa
-
 
 ## Bevezetés a mellékletek e-mailbe való beillesztéséhez
 
@@ -119,11 +112,3 @@ Igen, az Aspose.Email beállítható úgy, hogy biztonságos kapcsolatokon keres
 ### Hol találok további információt az Aspose.Email képességeiről?
 
 Az Aspose.Email funkcióival, osztályaival és metódusaival kapcsolatos részletesebb információkért lásd a [Aspose.Email API referencia](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

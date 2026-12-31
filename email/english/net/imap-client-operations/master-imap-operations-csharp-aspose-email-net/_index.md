@@ -1,5 +1,5 @@
 ---
-title: "Master IMAP Operations in C# Using Aspose.Email for .NET&#58; A Comprehensive Guide"
+title: "Master IMAP Operations in C# Using Aspose.Email for .NET: A Comprehensive Guide"
 description: "Learn how to automate email management tasks such as connecting, creating folders, and moving messages using Aspose.Email with C#. Perfect for developers looking to streamline their email operations."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master IMAP Operations in C# Using Aspose.Email for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -168,11 +163,3 @@ A5: Common issues include incorrect server settings and improper exception handl
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Now that you’re equipped with the knowledge to master IMAP operations using Aspose.Email for .NET, go ahead and automate your email management tasks like a pro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

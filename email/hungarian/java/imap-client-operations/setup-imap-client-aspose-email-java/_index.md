@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens beállítása Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -144,20 +139,20 @@ A következő lépések közé tartozik az Aspose.Email speciális funkcióinak 
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**
-   - Az Aspose.Email hatékony futtatásához Java Development Kit 16-os vagy újabb verzió szükséges.
+**Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**  
+Az Aspose.Email hatékony futtatásához Java Development Kit 16-os vagy újabb verzió szükséges.
 
-2. **Hogyan oldhatom meg az IMAP-kiszolgálómmal kapcsolatos kapcsolódási problémákat?**
-   - Ellenőrizd a host adatait, hitelesítő adatait, és győződj meg arról, hogy a 993-as port nyitva van a tűzfal beállításaiban.
+**Hogyan oldhatom meg az IMAP-kiszolgálómmal kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizd a host adatait, hitelesítő adatait, és győződj meg arról, hogy a 993-as port nyitva van a tűzfal beállításaiban.
 
-3. **Visszaállíthatok nem rekurzív tartalmat egy PST fájlból?**
-   - Igen, állítsa be a `ImapRestoreSettings` szükség esetén letilthatja a rekurzív visszaállítást.
+**Visszaállíthatok nem rekurzív tartalmat egy PST fájlból?**  
+Igen, állítsa be a `ImapRestoreSettings` szükség esetén letilthatja a rekurzív visszaállítást.
 
-4. **Milyen előnyei vannak a TLS használatának IMAP kommunikációhoz?**
-   - A TLS használata biztosítja, hogy az ügyfél és a szerver között kicserélt összes adat titkosítva legyen, ami fokozza a biztonságot.
+**Milyen előnyei vannak a TLS használatának IMAP kommunikációhoz?**  
+A TLS használata biztosítja, hogy az ügyfél és a szerver között kicserélt összes adat titkosítva legyen, ami fokozza a biztonságot.
 
-5. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy jelentkezzen egyre.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy jelentkezzen egyre.
 
 ## Erőforrás
 
@@ -167,11 +162,3 @@ A következő lépések közé tartozik az Aspose.Email speciális funkcióinak 
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió igénylése](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

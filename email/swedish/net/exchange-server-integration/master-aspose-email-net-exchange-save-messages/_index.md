@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar Exchange-e-postmeddelanden som MSG med Aspose.Email .NET: En komplett guide
 
 ## Introduktion
@@ -150,16 +145,21 @@ I den här handledningen utforskade vi hur man konfigurerar en Exchange-klient m
 Redo att ta dina kunskaper om e-postautomation till nästa nivå? Försök att implementera dessa funktioner i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Email för .NET till?**
-   - Det är ett bibliotek utformat för att underlätta e-posthantering och bearbetning inom .NET-applikationer.
-2. **Hur hanterar jag autentiseringsfel med Aspose.Email?**
-   - Se till att inloggningsuppgifterna är korrekta; kontrollera serveranslutningen och brandväggsinställningarna.
-3. **Kan jag använda Aspose.Email för storskaliga distributioner?**
-   - Ja, det är skalbart, men se till att din infrastruktur kan hantera belastningen.
-4. **I vilka format kan e-postmeddelanden sparas med Aspose.Email?**
-   - Främst MSG-filer, med alternativ för att konvertera till andra format som EML eller PST.
-5. **Hur får jag en tillfällig licens för utökad provkörning?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) för detaljer om hur man får ett tillfälligt körkort.
+
+**Vad används Aspose.Email för .NET till?**  
+Det är ett bibliotek utformat för att underlätta e-posthantering och bearbetning inom .NET-applikationer.
+
+**Hur hanterar jag autentiseringsfel med Aspose.Email?**  
+Se till att inloggningsuppgifterna är korrekta; kontrollera serveranslutningen och brandväggsinställningarna.
+
+**Kan jag använda Aspose.Email för storskaliga distributioner?**  
+Ja, det är skalbart, men se till att din infrastruktur kan hantera belastningen.
+
+**I vilka format kan e-postmeddelanden sparas med Aspose.Email?**  
+Främst MSG-filer, med alternativ för att konvertera till andra format som EML eller PST.
+
+**Hur får jag en tillfällig licens för utökad provkörning?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) för detaljer om hur man får ett tillfälligt körkort.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose-dokumentation](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ Redo att ta dina kunskaper om e-postautomation till nästa nivå? Försök att i
 - **Köpa**Köp licenser direkt via [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/email/net/)
 - **Stöd**Sök hjälp och dela insikter om [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

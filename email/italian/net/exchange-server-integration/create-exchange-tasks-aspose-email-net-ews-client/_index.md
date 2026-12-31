@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare attività di Exchange utilizzando Aspose.Email per client .NET ed EWS
 
 ## Introduzione
@@ -143,20 +138,20 @@ Come passaggi successivi, esplora ulteriori funzionalità di Aspose.Email o inte
 
 ## Sezione FAQ
 
-1. **Che cos'è EWSClient?**
-   - IL `EWSClient` è una classe in Aspose.Email che facilita l'interazione con Microsoft Exchange Web Service.
+**Che cos'è EWSClient?**  
+IL `EWSClient` è una classe in Aspose.Email che facilita l'interazione con Microsoft Exchange Web Service.
 
-2. **Posso usare questo metodo per aggiornare le attività esistenti?**
-   - Sì, puoi modificare e aggiornare le attività in modo simile, recuperandole prima e applicando poi le modifiche.
+**Posso usare questo metodo per aggiornare le attività esistenti?**  
+Sì, puoi modificare e aggiornare le attività in modo simile, recuperandole prima e applicando poi le modifiche.
 
-3. **Quali sono gli stati delle attività supportati in Exchange?**
-   - Gli stati comuni delle attività includono `NotStarted`, `InProgress`, E `Completed`.
+**Quali sono gli stati delle attività supportati in Exchange?**  
+Gli stati comuni delle attività includono `NotStarted`, `InProgress`, E `Completed`.
 
-4. **Come gestisco gli errori di autenticazione?**
-   - Assicurati che le tue credenziali siano corrette, controlla le autorizzazioni di rete e verifica l'accuratezza dell'URL del server.
+**Come gestisco gli errori di autenticazione?**  
+Assicurati che le tue credenziali siano corrette, controlla le autorizzazioni di rete e verifica l'accuratezza dell'URL del server.
 
-5. **Aspose.Email è compatibile con tutte le versioni di .NET?**
-   - Aspose.Email supporta sia la versione .NET Framework che .NET Core, pertanto la compatibilità dovrebbe essere ampia.
+**Aspose.Email è compatibile con tutte le versioni di .NET?**  
+Aspose.Email supporta sia la versione .NET Framework che .NET Core, pertanto la compatibilità dovrebbe essere ampia.
 
 ## Risorse
 
@@ -166,11 +161,3 @@ Come passaggi successivi, esplora ulteriori funzionalità di Aspose.Email o inte
 - [Versione di prova gratuita](https://releases.aspose.com/email/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto della comunità](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

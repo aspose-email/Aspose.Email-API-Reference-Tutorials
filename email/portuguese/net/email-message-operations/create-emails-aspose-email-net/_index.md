@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e configurar mensagens de e-mail usando Aspose.Email para .NET
 
 ## Introdução
@@ -186,20 +181,20 @@ Neste tutorial, você aprendeu a criar e configurar mensagens de e-mail usando o
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Email para .NET?**
-   - Use o Gerenciador de Pacotes NuGet no Visual Studio ou o comando .NET CLI `dotnet add package Aspose.Email`.
+**Como instalo o Aspose.Email para .NET?**  
+Use o Gerenciador de Pacotes NuGet no Visual Studio ou o comando .NET CLI `dotnet add package Aspose.Email`.
 
-2. **Posso salvar e-mails em formatos diferentes de EML?**
-   - Sim, o Aspose.Email suporta MSG e MHTML, entre outros.
+**Posso salvar e-mails em formatos diferentes de EML?**  
+Sim, o Aspose.Email suporta MSG e MHTML, entre outros.
 
-3. **O que é um formato de arquivo EML?**
-   - EML é um formato para armazenar mensagens de e-mail, legível pela maioria dos clientes de e-mail.
+**O que é um formato de arquivo EML?**  
+EML é um formato para armazenar mensagens de e-mail, legível pela maioria dos clientes de e-mail.
 
-4. **Como lidar com grandes volumes de e-mails de forma eficiente?**
-   - Considere o processamento em lote e práticas eficientes de gerenciamento de memória.
+**Como lidar com grandes volumes de e-mails de forma eficiente?**  
+Considere o processamento em lote e práticas eficientes de gerenciamento de memória.
 
-5. **Há taxas de licenciamento para o Aspose.Email?**
-   - Uma versão de teste gratuita está disponível; opções de compra também são fornecidas para funcionalidade completa.
+**Há taxas de licenciamento para o Aspose.Email?**  
+Uma versão de teste gratuita está disponível; opções de compra também são fornecidas para funcionalidade completa.
 
 ## Recursos
 
@@ -209,11 +204,3 @@ Neste tutorial, você aprendeu a criar e configurar mensagens de e-mail usando o
 - [Download de teste gratuito](https://releases.aspose.com/email/net/)
 - [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

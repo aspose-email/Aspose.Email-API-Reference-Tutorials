@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet IMAP-kiszolgálóról e-maileket csatlakozni és listázni az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -168,19 +163,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet IMAP-kiszolgálóhoz 
 Készen állsz kipróbálni? Látogass el a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) és töltse le a könyvtárat tőlük [hivatalos oldal](https://releases.aspose.com/email/net/).
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Emailt más e-mail szolgáltatókkal is a Gmailen kívül?**
-V1: Igen, bármelyik IMAP-kiszolgálóhoz csatlakozhat a gazdagép címének és a portszámnak a megfelelő módosításával.
 
-**2. kérdés: Hogyan kezeljem a hitelesítési hibákat IMAP-kiszolgálóhoz való csatlakozáskor?**
+**Használhatom az Aspose.Emailt más e-mail szolgáltatókkal is a Gmailen kívül?**  
+Igen, bármelyik IMAP-kiszolgálóhoz csatlakozhat a gazdagép címének és a portszámnak a megfelelő módosításával.
+
+**Hogyan kezeljem a hitelesítési hibákat IMAP-kiszolgálóhoz való csatlakozáskor?**  
 2. válasz: Győződjön meg arról, hogy a felhasználóneve, jelszava és biztonsági beállításai helyesek. Ellenőrizze, hogy a kétfaktoros hitelesítés engedélyezve van-e az e-mail fiókjában, és szükség esetén hozzon létre egy alkalmazásspecifikus jelszót.
 
-**3. kérdés: Mit tegyek, ha nem sikerül csatlakozni az IMAP-kiszolgálóhoz?**
+**Mit tegyek, ha nem sikerül csatlakozni az IMAP-kiszolgálóhoz?**  
 3. válasz: Ellenőrizze a hálózati kapcsolatot, győződjön meg arról, hogy az IMAP szolgáltatás engedélyezve van az e-mail-szolgáltatójánál, és ellenőrizze, hogy nincsenek-e olyan tűzfalkorlátozások, amelyek blokkolhatják a kapcsolatot.
 
-**4. kérdés: Van mód az e-mailek szűrésére adott kritériumok alapján az Aspose.Email használatával?**
-A4: Igen, használhat keresési szűrőket a következővel: `ListMessages()` vagy a könyvtár által biztosított egyéb módszerek üzenetek lekérésére különböző kritériumok, például dátumtartományok vagy feladó címei alapján.
+**Van mód az e-mailek szűrésére adott kritériumok alapján az Aspose.Email használatával?**  
+Igen, használhat keresési szűrőket a következővel: `ListMessages()` vagy a könyvtár által biztosított egyéb módszerek üzenetek lekérésére különböző kritériumok, például dátumtartományok vagy feladó címei alapján.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mail adatot?**
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mail adatot?**  
 5. válasz: Használjon lapozási vagy kötegelt feldolgozási technikákat nagy adathalmazok kezelésére és feldolgozására anélkül, hogy túlterhelné az alkalmazás memória-erőforrásait.
 
 ## Erőforrás
@@ -190,11 +186,3 @@ A4: Igen, használhat keresési szűrőket a következővel: `ListMessages()` va
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

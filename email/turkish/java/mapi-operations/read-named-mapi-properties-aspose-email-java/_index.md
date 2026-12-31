@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak e-postalardan ve eklerden adlandırılmış MAPI özelliklerini etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu adım adım kılavuz, kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Email ile Java'da Adlandırılmış MAPI Özelliklerini Okuyun&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email ile Java'da Adlandırılmış MAPI Özelliklerini Okuyun: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email Kullanarak Adlandırılmış MAPI Özellikleri Nasıl Okunur
 
 ## giriiş
@@ -195,17 +190,11 @@ Neden denemiyorsunuz? Bu çözümü uygulamak, Java'da e-posta verilerini yönet
 
 ## SSS Bölümü
 
-1. **Aspose.Email ile büyük e-postaları nasıl verimli bir şekilde yönetebilirim?**
-   - Tüm dosyaları belleğe yüklemeden ekleri işlemek için akış API'lerini kullanın.
-2. **Birden fazla ekteki özellikleri aynı anda okuyabilir miyim?**
-   - Evet, ek koleksiyonu üzerinde yineleme yapın ve her bir öğe için benzer özellik çıkarma mantığını uygulayın.
-3. **Uygulamamın MSG veya EML dışındaki formatlardaki e-postaları işlemesi gerekirse ne olur?**
-   - Aspose.Email çeşitli e-posta biçimlerini destekler; bkz. [Aspose'un belgeleri](https://docs.aspose.com/email/java/) Ayrıntılar için.
+**Aspose.Email ile büyük e-postaları nasıl verimli bir şekilde yönetebilirim?**  
+Tüm dosyaları belleğe yüklemeden ekleri işlemek için akış API'lerini kullanın.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Birden fazla ekteki özellikleri aynı anda okuyabilir miyim?**  
+Evet, ek koleksiyonu üzerinde yineleme yapın ve her bir öğe için benzer özellik çıkarma mantığını uygulayın.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Uygulamamın MSG veya EML dışındaki formatlardaki e-postaları işlemesi gerekirse ne olur?**  
+Aspose.Email çeşitli e-posta biçimlerini destekler; bkz. [Aspose'un belgeleri](https://docs.aspose.com/email/java/) Ayrıntılar için.

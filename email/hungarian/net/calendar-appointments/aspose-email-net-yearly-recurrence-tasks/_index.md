@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása: Évente ismétlődő feladatok létrehozása
 
 Üdvözlünk az Aspose.Email for .NET használatával évente ismétlődő feladatok létrehozásáról szóló átfogó útmutatóban. Ez az oktatóanyag tapasztalt fejlesztők és kezdők számára egyaránt készült, világos utasításokat és kódpéldákat tartalmaz, amelyek segítenek az ismétlődő feladatok alkalmazásaiban történő megvalósításában.
@@ -149,16 +144,21 @@ Most már elsajátítottad az éves ismétlődő feladatok létrehozásának mó
 Készen állsz a megoldás megvalósítására? Próbáld ki a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a különböző időzónákat az ismétlődő feladatokhoz?**
-   - A feladat kezdési dátumának módosítása `TimeZone` módszerek annak biztosítására, hogy a régiók között megfelelően illeszkedjenek.
-2. **Létrehozhatok havi ismétlődési mintákat az Aspose.Email használatával?**
-   - Igen, használom `MapiCalendarMonthlyRecurrencePattern` egyedi havi ütemtervekért.
-3. **Milyen gyakori buktatók vannak az éves feladatok kitűzésekor?**
-   - Az időzónák helytelen kezelése és a befejezési dátumok vagy intervallumok nem megfelelő konfigurációja.
-4. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-   - Jelentkezz az Aspose weboldalán keresztül, hogy korlátozások nélkül kipróbálhasd a program összes funkcióját.
-5. **Hol találok további forrásokat az Aspose.Email .NET-hez való használatáról?**
-   - Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/email/net/) és [Támogatási fórum](https://forum.aspose.com/c/email/10) részletes útmutatókért és közösségi segítségért.
+
+**Hogyan kezelhetem a különböző időzónákat az ismétlődő feladatokhoz?**  
+A feladat kezdési dátumának módosítása `TimeZone` módszerek annak biztosítására, hogy a régiók között megfelelően illeszkedjenek.
+
+**Létrehozhatok havi ismétlődési mintákat az Aspose.Email használatával?**  
+Igen, használom `MapiCalendarMonthlyRecurrencePattern` egyedi havi ütemtervekért.
+
+**Milyen gyakori buktatók vannak az éves feladatok kitűzésekor?**  
+Az időzónák helytelen kezelése és a befejezési dátumok vagy intervallumok nem megfelelő konfigurációja.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Jelentkezz az Aspose weboldalán keresztül, hogy korlátozások nélkül kipróbálhasd a program összes funkcióját.
+
+**Hol találok további forrásokat az Aspose.Email .NET-hez való használatáról?**  
+Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/email/net/) és [Támogatási fórum](https://forum.aspose.com/c/email/10) részletes útmutatókért és közösségi segítségért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel itt: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ Készen állsz a megoldás megvalósítására? Próbáld ki a következő proje
 - **Ideiglenes engedély**Kérelem itt [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Használja ki az Aspose.Email for .NET erejét, hogy egyszerűsítse feladatkezelési folyamatait és növelje alkalmazásai termelékenységét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

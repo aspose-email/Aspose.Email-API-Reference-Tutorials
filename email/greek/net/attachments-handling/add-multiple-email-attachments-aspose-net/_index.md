@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε πολλά συνημμένα ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
 
 Στον σημερινό ψηφιακό κόσμο, η αποστολή email με συνημμένα είναι μια συνηθισμένη εργασία—είτε πρόκειται για κοινή χρήση εγγράφων, εικόνων ή υπολογιστικών φύλλων. Ωστόσο, η χειροκίνητη επισύναψη κάθε αρχείου μπορεί να είναι περίπλοκη και επιρρεπής σε σφάλματα. Αυτός ο περιεκτικός οδηγός θα σας δείξει πώς να βελτιστοποιήσετε αυτήν τη διαδικασία χρησιμοποιώντας το Aspose.Email για .NET, μια ισχυρή βιβλιοθήκη που απλοποιεί τη διαχείριση των email.
-
-**Λέξεις-κλειδιά:** Aspose.Email .NET, προσθέτοντας πολλά συνημμένα
 
 ### Τι θα μάθετε
 - Πώς να ρυθμίσετε το περιβάλλον σας με το Aspose.Email για .NET.
@@ -167,11 +160,3 @@ client.Send(message);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

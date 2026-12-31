@@ -38,12 +38,6 @@ url: /zh/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-ema
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for Java 将 msg 转换为 mht：全面指南
 
 将 **msg to mht** 转换为 ... 是一种常见任务，当您需要以浏览器能够渲染且无需任何客户端依赖的格式归档 Outlook 邮件时。在本指南中，您将看到 Aspose.Email for Java 如何简化转换过程：加载 MAPI（MSG）文件，可选地使用自定义模板调整 HTML 输出，并将其保存为单文件 MHT，以便在网页上显示或长期存储。
@@ -261,11 +255,3 @@ A: 该库可处理高达数百兆字节的文件，但您应监控 JVM 堆大小
 - [如何使用 Aspose.Email for Java 加载和解析 Outlook MSG 文件：全面指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [使用 Aspose.Email for Java 将 EML 转换为 MHT/MHTML：全面指南](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [使用 Aspose.Email Java 将 msg eml 转换 – TNEF 附件指南](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

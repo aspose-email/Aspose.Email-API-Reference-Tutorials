@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "ปรับปรุงแอปพลิเคชัน .NET ของคุณด้วย Aspose.Email เรียนรู้วิธีตั้งค่าเนื้อหา HTML แปลงอีเมลเป็น MHTML และจัดการคุณสมบัติอีเมลได้อย่างง่ายดาย"
-"title": "Aspose.Email สำหรับ .NET&#58; จัดการคุณสมบัติ HTML, MHTML และอีเมลอย่างเชี่ยวชาญ"
+"title": "Aspose.Email สำหรับ .NET: จัดการคุณสมบัติ HTML, MHTML และอีเมลอย่างเชี่ยวชาญ"
 "url": "/th/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email สำหรับ .NET: เชี่ยวชาญ HTML, MHTML และการจัดการคุณสมบัติอีเมล
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ Aspose.Email สำหรับ .NET นำเสนอฟังก์ชัน�
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

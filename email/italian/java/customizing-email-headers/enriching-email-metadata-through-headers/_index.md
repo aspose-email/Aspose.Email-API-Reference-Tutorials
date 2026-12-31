@@ -16,12 +16,6 @@ url: /it/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arricchire i Metadati Email tramite Intestazioni con Aspose.Email
 
 ## Introduzione all'Arricchimento dei Metadati Email tramite Intestazioni con Aspose.Email
@@ -125,11 +119,3 @@ Imparando **come aggiungere un'intestazione** con Aspose.Email per Java, sblocch
 **Ultimo aggiornamento:** 2026-04-02  
 **Testato con:** Aspose.Email per Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

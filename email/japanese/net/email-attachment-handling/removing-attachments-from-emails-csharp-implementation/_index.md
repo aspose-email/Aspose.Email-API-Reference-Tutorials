@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メールから添付ファイルを削除する - C# 実装
-
 
 ## メールから添付ファイルを削除する方法の紹介
 
@@ -105,11 +98,3 @@ Aspose.Email for .NET の詳細情報とドキュメントについては、 [As
 ### Aspose.Email ライブラリをプロジェクトに統合する前にテストできますか?
 
 はい、Aspose はライブラリの試用版を提供しており、ご購入前にダウンロードしてテストすることができます。詳しくは、Aspose の Web サイトをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

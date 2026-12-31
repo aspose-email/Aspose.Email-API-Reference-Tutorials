@@ -13,12 +13,6 @@ url: /ja/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用したヘッダーによるメールメタデータの強化
 
 ## Aspose.Email を使用したヘッダーによるメールメタデータの強化の紹介
@@ -122,11 +116,3 @@ Aspose.Email for Java を使って **ヘッダーを追加する方法** を習�
 **最終更新日:** 2026-04-02  
 **テスト環境:** Aspose.Email for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và truy vấn máy chủ IMAP bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, kết nối, kỹ thuật truy vấn và các biện pháp thực hành tốt nhất."
-"title": "Kết nối và truy vấn máy chủ IMAP với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Kết nối và truy vấn máy chủ IMAP với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kết nối và truy vấn máy chủ IMAP với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -213,20 +208,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý thời gian chờ của máy chủ IMAP như thế nào?**
-   - Đảm bảo rằng cài đặt mạng cho phép kết nối ổn định; điều chỉnh giá trị thời gian chờ nếu cần.
+**Tôi phải xử lý thời gian chờ của máy chủ IMAP như thế nào?**  
+Đảm bảo rằng cài đặt mạng cho phép kết nối ổn định; điều chỉnh giá trị thời gian chờ nếu cần.
 
-2. **Aspose.Email có thể sử dụng với máy chủ IMAP không chuẩn không?**
-   - Có, miễn là chúng hỗ trợ giao thức IMAP chuẩn.
+**Aspose.Email có thể sử dụng với máy chủ IMAP không chuẩn không?**  
+Có, miễn là chúng hỗ trợ giao thức IMAP chuẩn.
 
-3. **Lợi ích của việc sử dụng Aspose.Email so với thư viện .NET gốc là gì?**
-   - Nó cung cấp một bộ tính năng toàn diện hơn và dễ tích hợp hơn cho các tác vụ phức tạp như truy vấn.
+**Lợi ích của việc sử dụng Aspose.Email so với thư viện .NET gốc là gì?**  
+Nó cung cấp một bộ tính năng toàn diện hơn và dễ tích hợp hơn cho các tác vụ phức tạp như truy vấn.
 
-4. **Có hỗ trợ kết nối SSL/TLS không?**
-   - Có, bạn có thể cấu hình `ImapClient` để sử dụng kết nối an toàn.
+**Có hỗ trợ kết nối SSL/TLS không?**  
+Có, bạn có thể cấu hình `ImapClient` để sử dụng kết nối an toàn.
 
-5. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Sử dụng phân trang và giới hạn số lượng tin nhắn được xử lý cho mỗi truy vấn.
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Sử dụng phân trang và giới hạn số lượng tin nhắn được xử lý cho mỗi truy vấn.
 
 ## Tài nguyên
 
@@ -238,11 +233,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu tích hợp các chức năng IMAP vào các ứng dụng .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Penguraian dan Analisis Email untuk Aspose.Email Java
 
 Tutorial penguraian dan analisis email kami menunjukkan kepada Anda cara mengekstrak informasi berharga dari pesan email menggunakan Aspose.Email di Java. Panduan langkah demi langkah ini menunjukkan cara mengurai tajuk email, mengekstrak informasi penerima, menganalisis konten pesan, memproses pemberitahuan pantulan, dan menerapkan kecerdasan email tingkat lanjut secara terprogram. Setiap tutorial menyertakan contoh kode Java praktis untuk skenario analisis email umum, membantu Anda membangun aplikasi yang dapat mengekstrak, memproses, dan memanfaatkan data email secara efektif.
@@ -69,11 +64,3 @@ Pelajari cara membaca dan mengelola pesan NSF secara efisien menggunakan Aspose.
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

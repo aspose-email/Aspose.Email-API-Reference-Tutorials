@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować plik PST w .NET za pomocą Aspose.Email: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -125,31 +120,23 @@ Gotowy, aby to wypróbować? Zacznij wdrażać te rozwiązania w swoich projekta
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla platformy .NET i dlaczego warto z niego korzystać?**
-   - Ułatwia zadania związane z przetwarzaniem wiadomości e-mail, takie jak ładowanie plików PST, umożliwiając programistom integrację zaawansowanych funkcji poczty e-mail ze swoimi aplikacjami.
+**Czym jest Aspose.Email dla platformy .NET i dlaczego warto z niego korzystać?**  
+Ułatwia zadania związane z przetwarzaniem wiadomości e-mail, takie jak ładowanie plików PST, umożliwiając programistom integrację zaawansowanych funkcji poczty e-mail ze swoimi aplikacjami.
 
-2. **Jak zainstalować Aspose.Email w moim projekcie?**
-   - Dodaj pakiet Aspose.Email za pomocą Menedżera pakietów NuGet lub uruchamiając `dotnet add package Aspose.Email` poprzez .NET CLI.
+**Jak zainstalować Aspose.Email w moim projekcie?**  
+Dodaj pakiet Aspose.Email za pomocą Menedżera pakietów NuGet lub uruchamiając `dotnet add package Aspose.Email` poprzez .NET CLI.
 
-3. **Czy mogę ładować zaszyfrowane pliki PST za pomocą Aspose.Email?**
-   - Tak, Aspose.Email obsługuje ładowanie zaszyfrowanych plików PST, jeśli podasz wymagane dane uwierzytelniające.
+**Czy mogę ładować zaszyfrowane pliki PST za pomocą Aspose.Email?**  
+Tak, Aspose.Email obsługuje ładowanie zaszyfrowanych plików PST, jeśli podasz wymagane dane uwierzytelniające.
 
-4. **Jakie są najczęstsze problemy występujące przy wczytywaniu pliku PST?**
-   - Typowe problemy obejmują nieprawidłowe ścieżki plików lub brakujące zależności. Upewnij się, że Twoja konfiguracja spełnia wymagania wstępne tego przewodnika.
+**Jakie są najczęstsze problemy występujące przy wczytywaniu pliku PST?**  
+Typowe problemy obejmują nieprawidłowe ścieżki plików lub brakujące zależności. Upewnij się, że Twoja konfiguracja spełnia wymagania wstępne tego przewodnika.
 
-5. **Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Email?**
-   - Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/email/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Email?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/email/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/email/net/).
 - **Pobierać**:Pobierz najnowszą wersję Aspose.Email z [Wydania Aspose](https://releases.aspose.com/email/net/).
 - **Zakup i licencjonowanie**:Uzyskaj licencję lub wersję próbną za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:W przypadku pytań odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

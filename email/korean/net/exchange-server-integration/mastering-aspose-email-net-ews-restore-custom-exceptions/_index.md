@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: 사용자 정의 예외를 사용하여 EWS 복원 구현
 
 ## 소개
@@ -192,17 +187,12 @@ catch (CustomAbortRestoreException)
 다음 단계로 나아갈 준비가 되셨나요? 이 전략을 프로젝트에 적용하여 간소화된 이메일 관리를 경험해 보세요!
 
 ## FAQ 섹션
-1. **.NET의 사용자 정의 예외란 무엇인가요?**
-   - 특정 시나리오에 맞춰 사용자 정의 오류 처리 메커니즘입니다.
-2. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - NuGet 패키지 관리자나 .NET CLI를 사용하여 프로젝트에 패키지를 추가합니다.
-3. **Aspose.Email을 이전 버전의 .NET Framework와 함께 사용할 수 있나요?**
-   - 네, 하지만 라이브러리 문서를 확인하여 호환성을 확인하세요.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**.NET의 사용자 정의 예외란 무엇인가요?**  
+특정 시나리오에 맞춰 사용자 정의 오류 처리 메커니즘입니다.
 
-{{< /blocks/products/pf/main-container >}}
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+NuGet 패키지 관리자나 .NET CLI를 사용하여 프로젝트에 패키지를 추가합니다.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email을 이전 버전의 .NET Framework와 함께 사용할 수 있나요?**  
+네, 하지만 라이브러리 문서를 확인하여 호환성을 확인하세요.

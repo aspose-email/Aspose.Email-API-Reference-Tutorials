@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail konvertálás és exportálás feltárása
-
 
 ## Bevezetés
 
@@ -47,11 +40,3 @@ Tanuld meg, hogyan valósíthatsz meg vázlatok e-mail kezelését C#-ban az Asp
 Tanuld meg, hogyan hozhatsz létre HTML e-mail fájlokat C# és Aspose.Email for .NET használatával. Lépésről lépésre útmutató forráskóddal a zökkenőmentes e-mail testreszabáshoz.
 ### [OFT fájlok generálása üzenetekből - C# oktatóanyag](./generating-oft-files-from-messages-csharp-tutorial/)
 Tanuld meg, hogyan hozhatsz létre OFT fájlokat üzenetekből az Aspose.Email for .NET használatával. Lépésről lépésre útmutató forráskóddal a hatékony e-mail sablonok létrehozásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

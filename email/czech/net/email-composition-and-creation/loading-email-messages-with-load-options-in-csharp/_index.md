@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načítání e-mailových zpráv s možnostmi načítání v C#
-
 
 ## Úvod do Aspose.Email pro .NET
 
@@ -165,11 +158,3 @@ Rozhodně! Aspose.Email pro .NET podporuje načítání a zpracování e-mailů 
 ### Co mám dělat, když se při načítání e-mailů setkám s chybami?
 
 Pokud se během načítání e-mailů setkáte s chybami, nezapomeňte kód pro načítání obalit blokem try-catch pro zpracování výjimek. To vám pomůže identifikovat a řešit případné problémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

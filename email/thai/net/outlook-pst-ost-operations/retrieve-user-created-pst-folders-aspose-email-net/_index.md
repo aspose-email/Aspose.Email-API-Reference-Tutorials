@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงโฟลเดอร์ PST ที่ผู้ใช้สร้างโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -142,16 +137,21 @@ foreach (FolderInfo folder in subfolders)
 หากต้องการสำรวจเพิ่มเติม โปรดพิจารณาเจาะลึกฟีเจอร์ขั้นสูงของ Aspose.Email หรือบูรณาการกับระบบอื่นๆ เช่น ฐานข้อมูล เพื่อให้ได้โซลูชันการจัดการข้อมูลที่ครอบคลุม
 
 ## ส่วนคำถามที่พบบ่อย
-1. **ฉันจะติดตั้ง Aspose.Email ได้อย่างไร?**
-   - ใช้ตัวจัดการแพ็กเกจ NuGet ใน Visual Studio เพื่อเพิ่มไลบรารี
-2. **ฉันสามารถใช้ Aspose.Email บน Windows และ Linux ได้หรือไม่?**
-   - ใช่ รองรับหลายแพลตฟอร์มที่เข้ากันได้กับ .NET Core
-3. **วิธีที่ดีที่สุดในการจัดการหน่วยความจำเมื่อใช้ Aspose.Email คืออะไร?**
-   - ควรกำจัดสิ่งของต่างๆ อย่างถูกวิธีหลังการใช้งานเสมอ เพื่อปลดปล่อยทรัพยากร
-4. **การใช้ในการผลิตจำเป็นต้องมีใบอนุญาตหรือไม่?**
-   - จำเป็นต้องซื้อใบอนุญาตหรือใบอนุญาตชั่วคราวหลังจากช่วงทดลองใช้งาน
-5. **ฉันจะกรองโฟลเดอร์ตามเกณฑ์อื่นได้อย่างไร**
-   - แก้ไข `PersonalStorageQueryBuilder` เงื่อนไขตามความต้องการของคุณ
+
+**ฉันจะติดตั้ง Aspose.Email ได้อย่างไร?**  
+ใช้ตัวจัดการแพ็กเกจ NuGet ใน Visual Studio เพื่อเพิ่มไลบรารี
+
+**ฉันสามารถใช้ Aspose.Email บน Windows และ Linux ได้หรือไม่?**  
+ใช่ รองรับหลายแพลตฟอร์มที่เข้ากันได้กับ .NET Core
+
+**วิธีที่ดีที่สุดในการจัดการหน่วยความจำเมื่อใช้ Aspose.Email คืออะไร?**  
+ควรกำจัดสิ่งของต่างๆ อย่างถูกวิธีหลังการใช้งานเสมอ เพื่อปลดปล่อยทรัพยากร
+
+**การใช้ในการผลิตจำเป็นต้องมีใบอนุญาตหรือไม่?**  
+จำเป็นต้องซื้อใบอนุญาตหรือใบอนุญาตชั่วคราวหลังจากช่วงทดลองใช้งาน
+
+**ฉันจะกรองโฟลเดอร์ตามเกณฑ์อื่นได้อย่างไร**  
+แก้ไข `PersonalStorageQueryBuilder` เงื่อนไขตามความต้องการของคุณ
 
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสารประกอบ Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ foreach (FolderInfo folder in subfolders)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Email ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

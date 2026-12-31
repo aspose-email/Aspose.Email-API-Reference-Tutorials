@@ -53,10 +53,6 @@ url: /zh/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建日历约会 Aspose.Email for .NET & Java
 
 在本教程中，您将使用 .NET 和 Java SDK **创建日历约会 Aspose.Email** 对象。无论您是需要向企业工作流添加会议邀请、保持 Outlook 和 Exchange 日历同步，还是仅仅为下游系统生成 iCalendar（ICS）文件，本指南都会展示每一步——从构建约会对象到通过 SMTP 发送或保存为文件。
@@ -116,9 +112,8 @@ Aspose.Email 支持 **50+** 种电子邮件和日历格式，在典型服务器�
 
 ### Aspose.Email for .NET：全面的电子邮件处理 API 教程
 
-{{% alert color="primary" %}}
-通过我们的深入教程，探索 **Aspose.Email for .NET** 的强大功能。这些指南提供分步说明和实用的 C# 代码示例，帮助您开发强大的电子邮件管理解决方案。学习如何撰写、发送、接收、转换、解析和保护电子邮件，集成 Exchange Server，并处理诸如 PST、MSG、EML 等各种电子邮件格式，最终提升您的 .NET 应用程序并简化以电子邮件为中心的任务。
-{{% /alert %}}
+> [!NOTE]
+> 通过我们的深入教程，探索 **Aspose.Email for .NET** 的强大功能。这些指南提供分步说明和实用的 C# 代码示例，帮助您开发强大的电子邮件管理解决方案。学习如何撰写、发送、接收、转换、解析和保护电子邮件，集成 Exchange Server，并处理诸如 PST、MSG、EML 等各种电子邮件格式，最终提升您的 .NET 应用程序并简化以电子邮件为中心的任务。
 
 探索我们的 Aspose.Email for .NET 教程：
 - [Aspose.Email for .NET 入门指南](./net/getting-started/)
@@ -145,9 +140,8 @@ Aspose.Email 支持 **50+** 种电子邮件和日历格式，在典型服务器�
 
 ### Aspose.Email for Java：强大的电子邮件管理 API 教程
 
-{{% alert color="primary" %}}
-通过我们的完整教程库，释放 **Aspose.Email for Java** 的全部潜能。这些指南提供实用的 Java 代码示例和清晰的解释，帮助您构建强大的电子邮件管理应用程序。探索发送和接收电子邮件、配置 SMTP 服务器、处理附件、保护通信以及与电子邮件服务集成等主题，为您的 Java 开发项目提供强大的电子邮件功能。
-{{% /alert %}}
+> [!NOTE]
+> 通过我们的完整教程库，释放 **Aspose.Email for Java** 的全部潜能。这些指南提供实用的 Java 代码示例和清晰的解释，帮助您构建强大的电子邮件管理应用程序。探索发送和接收电子邮件、配置 SMTP 服务器、处理附件、保护通信以及与电子邮件服务集成等主题，为您的 Java 开发项目提供强大的电子邮件功能。
 
 探索我们的 Aspose.Email for Java 教程：
 - [Aspose.Email for Java 入门指南](./java/getting-started/)
@@ -203,10 +197,3 @@ A: 完全可以。使用 `MailMessage.Save("output.pdf", SaveOptions.CreateSaveO
 **最后更新：** 2026-12-12  
 **测试环境：** Aspose.Email 24.11 for .NET & Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

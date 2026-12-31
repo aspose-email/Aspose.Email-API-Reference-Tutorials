@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 读取 MAPI 注释
 
 ## 介绍
@@ -137,20 +132,20 @@ MapiNote note2 = (MapiNote)note.ToMapiMessageItem();
 
 ## 常见问题解答部分
 
-1. **什么是 MAPI 注释？**  
-   MAPI 注释是电子邮件的一部分，以 Microsoft Outlook 使用的格式存储用户定义的信息。
+**什么是 MAPI 注释？**  
+MAPI 注释是电子邮件的一部分，以 Microsoft Outlook 使用的格式存储用户定义的信息。
 
-2. **读取 MAPI 注释时如何处理错误？**  
-   使用 try-catch 块来管理异常并确保您的应用程序能够正常处理文件访问问题。
+**读取 MAPI 注释时如何处理错误？**  
+使用 try-catch 块来管理异常并确保您的应用程序能够正常处理文件访问问题。
 
-3. **Aspose.Email 除了读取笔记之外还能读取其他类型的消息吗？**  
-   是的，它支持各种消息类型，如电子邮件、附件、日历条目等。
+**Aspose.Email 除了读取笔记之外还能读取其他类型的消息吗？**  
+是的，它支持各种消息类型，如电子邮件、附件、日历条目等。
 
-4. **在 .NET 中使用 Aspose.Email 的系统要求是什么？**  
-   您需要一个兼容的.NET 环境并确保所有依赖项都已正确安装。
+**在 .NET 中使用 Aspose.Email 的系统要求是什么？**  
+您需要一个兼容的.NET 环境并确保所有依赖项都已正确安装。
 
-5. **如果我遇到 Aspose.Email 问题，可以获得支持吗？**  
-   是的，您可以通过 Aspose 论坛获得支持或直接联系他们的支持团队。
+**如果我遇到 Aspose.Email 问题，可以获得支持吗？**  
+是的，您可以通过 Aspose 论坛获得支持或直接联系他们的支持团队。
 
 ## 资源
 
@@ -162,11 +157,3 @@ MapiNote note2 = (MapiNote)note.ToMapiMessageItem();
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 本指南将帮助您有效地实现并扩展使用 Aspose.Email for .NET 读取 MAPI 笔记的功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zabezpieczyć komunikację e-mailową za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, procesy szyfrowania i najlepsze praktyki."
-"title": "Szyfrowanie poczty e-mail w .NET z Aspose.Email&#58; Kompleksowy przewodnik dla programistów"
+"title": "Szyfrowanie poczty e-mail w .NET z Aspose.Email: Kompleksowy przewodnik dla programistów"
 "url": "/pl/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szyfrowanie poczty e-mail w .NET z Aspose.Email: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -149,20 +144,20 @@ Gotowy, aby zabezpieczyć swoje e-maile? Spróbuj wdrożyć rozwiązanie już dz
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email dla .NET?**
-   - Jest to kompleksowa biblioteka umożliwiająca zarządzanie operacjami związanymi z pocztą e-mail, w tym wysyłaniem, odbieraniem i szyfrowaniem wiadomości e-mail w aplikacjach .NET.
+**Do czego służy Aspose.Email dla .NET?**  
+Jest to kompleksowa biblioteka umożliwiająca zarządzanie operacjami związanymi z pocztą e-mail, w tym wysyłaniem, odbieraniem i szyfrowaniem wiadomości e-mail w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Email zarówno w systemie Windows, jak i Linux?**
-   - Tak, Aspose.Email obsługuje tworzenie aplikacji międzyplatformowych z wykorzystaniem platformy .NET Core.
+**Czy mogę używać Aspose.Email zarówno w systemie Windows, jak i Linux?**  
+Tak, Aspose.Email obsługuje tworzenie aplikacji międzyplatformowych z wykorzystaniem platformy .NET Core.
 
-3. **Jak radzić sobie z błędami podczas szyfrowania?**
-   - Sprawdź, czy nie występują wyjątki związane z ładowaniem certyfikatu lub problemami z formatowaniem wiadomości.
+**Jak radzić sobie z błędami podczas szyfrowania?**  
+Sprawdź, czy nie występują wyjątki związane z ładowaniem certyfikatu lub problemami z formatowaniem wiadomości.
 
-4. **Czy korzystanie z Aspose.Email wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna; po jej upływie może być konieczny zakup licencji.
+**Czy korzystanie z Aspose.Email wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna; po jej upływie może być konieczny zakup licencji.
 
-5. **Gdzie mogę znaleźć więcej informacji o standardach szyfrowania wiadomości e-mail?**
-   - Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/email/net/) Aby uzyskać szczegółowe wskazówki i specyfikacje.
+**Gdzie mogę znaleźć więcej informacji o standardach szyfrowania wiadomości e-mail?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/email/net/) Aby uzyskać szczegółowe wskazówki i specyfikacje.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Email .NET Dokumentacja](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Gotowy, aby zabezpieczyć swoje e-maile? Spróbuj wdrożyć rozwiązanie już dz
 - **Bezpłatna wersja próbna:** [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

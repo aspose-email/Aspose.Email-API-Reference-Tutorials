@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách bảo mật tệp PST bằng Aspose.Email for Java, bao gồm bảo vệ và quản lý mật khẩu. Hướng dẫn này bao gồm kiểm tra mật khẩu, thiết lập mật khẩu mới và nhiều hơn nữa."
-"title": "Bảo mật tệp PST bằng Aspose.Email cho Java&#58; Hướng dẫn bảo mật và xác thực dành cho nhà phát triển"
+"title": "Bảo mật tệp PST bằng Aspose.Email cho Java: Hướng dẫn bảo mật và xác thực dành cho nhà phát triển"
 "url": "/vi/java/security-authentication/secure-pst-files-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bảo mật tệp PST bằng Aspose.Email cho Java: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ Sau đây là một số tình huống thực tế có thể áp dụng các tí
 3. **Quyền riêng tư của người dùng**: Cho phép người dùng đặt mật khẩu cho các tệp PST cá nhân của họ giúp tăng cường quyền riêng tư và bảo mật chống lại truy cập trái phép.
 
 Hướng dẫn này trang bị cho bạn những công cụ cần thiết để quản lý bảo mật tệp PST bằng Aspose.Email for Java một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

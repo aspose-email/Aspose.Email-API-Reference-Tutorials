@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Java için Aspose.Email kullanarak Exchange'de alt klasörleri verimli bir şekilde sayfalandırmayı öğrenin. Bu kılavuz kurulum, bağlantı ve sayfalandırma tekniklerini kapsar."
-"title": "Aspose.Email Java Kullanarak Exchange Alt Klasörlerini Sayfalandırma&#58; Verimli Bir Kılavuz"
+"title": "Aspose.Email Java Kullanarak Exchange Alt Klasörlerini Sayfalandırma: Verimli Bir Kılavuz"
 "url": "/tr/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ile Exchange Alt Klasörlerini Sayfalandırma
 
 Günümüzün hızlı tempolu iş ortamında e-postaları etkin bir şekilde yönetmek hayati önem taşır. Exchange alt klasörlerinde sorunsuz bir şekilde gezinerek e-posta iş akışlarınızı kolaylaştırmak ve üretkenliği artırmak istiyorsanız, bu öğretici **Java için Aspose.Email kullanarak Exchange'de Alt Klasörleri Sayfalandırma** sizin başvuru rehberiniz olacak.
@@ -169,11 +164,3 @@ Sonraki adımlar? Bu yetenekleri daha büyük uygulamalara entegre etmeyi veya A
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 E-posta yönetiminizi bugün Aspose.Email for Java ile geliştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

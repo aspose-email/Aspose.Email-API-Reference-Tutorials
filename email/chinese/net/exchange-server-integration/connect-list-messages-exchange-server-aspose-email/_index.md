@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 连接并列出来自 Exchange 服务器的消息
 
 ## 介绍
@@ -137,17 +132,22 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 尝试在您的下一个项目中实施这些解决方案！
 
 ## 常见问题解答部分
-1. **如何解决 Aspose.Email 的连接问题？**
-   - 确保服务器 URL 和凭据正确。
-   - 检查与 Exchange 服务器的网络连接。
-2. **Aspose.Email 能有效处理大型邮箱吗？**
-   - 是的，通过使用分页和过滤技术来有效地管理数据负载。
-3. **是否可以将 Aspose.Email 与非 Exchange 服务器一起使用？**
-   - 主要为 Exchange 服务器设计；但是，探索其他服务器类型的替代 API。
-4. **Aspose.Email 的许可费用是多少？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解详细的价格和选项。
-5. **我如何为 Aspose 的社区支持论坛做出贡献？**
-   - 分享您的见解或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/email/10).
+
+**如何解决 Aspose.Email 的连接问题？**  
+确保服务器 URL 和凭据正确。
+- 检查与 Exchange 服务器的网络连接。
+
+**Aspose.Email 能有效处理大型邮箱吗？**  
+是的，通过使用分页和过滤技术来有效地管理数据负载。
+
+**是否可以将 Aspose.Email 与非 Exchange 服务器一起使用？**  
+主要为 Exchange 服务器设计；但是，探索其他服务器类型的替代 API。
+
+**Aspose.Email 的许可费用是多少？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解详细的价格和选项。
+
+**我如何为 Aspose 的社区支持论坛做出贡献？**  
+分享您的见解或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/email/10).
 
 ## 资源
 - **文档：** 探索深入指南 [Aspose 文档](https://reference.aspose.com/email/net/)
@@ -157,11 +157,3 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 - **临时执照：** 获取临时执照 [许可证获取](https://purchase.aspose.com/temporary-license/)
 
 本指南将帮助您将 Aspose.Email 集成到您的 Java 应用程序中，并利用其强大的功能在 Exchange 服务器上管理和处理电子邮件。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

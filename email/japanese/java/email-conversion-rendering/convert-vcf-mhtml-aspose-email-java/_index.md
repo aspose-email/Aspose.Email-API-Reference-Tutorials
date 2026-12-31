@@ -60,11 +60,6 @@ url: /ja/java/email-conversion-rendering/convert-vcf-mhtml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用した VCF 連絡先の MHTML への変換方法
 
 ## はじめに
@@ -217,14 +212,6 @@ A: 連絡先をバッチで処理し、非同期 I/O を使用し、`License` �
 - [Aspose.Email for Java を使用した EML から MHT/MHTML への変換：包括的ガイド](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Aspose.Email for Java を使用したメールの MHTML へのロードと保存：包括的ガイド](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
 - [Aspose.Email for Java で Exchange Server の連絡先を管理する完全ガイド](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

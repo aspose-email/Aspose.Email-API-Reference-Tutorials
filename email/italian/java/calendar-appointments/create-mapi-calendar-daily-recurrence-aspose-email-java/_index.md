@@ -47,10 +47,6 @@ url: /it/java/calendar-appointments/create-mapi-calendar-daily-recurrence-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Outlook calendar Java con ricorrenza giornaliera ed eccezioni
 
 Gestire eventi ricorrenti in modo efficiente può essere difficile, soprattutto quando hai bisogno di un **outlook calendar java** che supporti modelli di ricorrenza giornaliera ed eccezioni occasionali. In questo tutorial imparerai a creare oggetti Outlook calendar Java, configurare la ricorrenza giornaliera, aggiungere istanze di eccezione e infine **save calendar to PST** usando Aspose.Email per Java. Alla fine avrai uno snippet di codice riutilizzabile da inserire in qualsiasi servizio di pianificazione basato su Java.
@@ -268,10 +264,3 @@ R: Assolutamente – i passaggi mostrati qui sono una parte fondamentale di qual
 - [Esporta PST del calendario Outlook con Aspose.Email – Java](/email/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/)
 - [Come creare un elemento calendario Java usando Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Crea invito di condivisione calendario con Aspose.Email per Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

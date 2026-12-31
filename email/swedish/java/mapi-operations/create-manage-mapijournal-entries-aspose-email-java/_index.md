@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och hanterar MAPI-journalposter med Aspose.Email för Java
 
 Att hantera e-postrelaterade uppgifter programmatiskt kan vara utmanande, särskilt när man hanterar komplexa funktioner som att skapa och hantera journalposter i en PST-fil. Den här handledningen guidar dig genom att använda Aspose.Email-biblioteket i Java för att effektivt skapa och hantera MAPI-journalposter och bilagor. Genom att använda Aspose.Email för Java effektiviserar du dina e-posthanteringsprocesser.
@@ -178,16 +173,21 @@ Du har nu lärt dig hur du använder Aspose.Email för Java för att skapa MAPI-
 Överväg att utforska andra funktioner i Aspose.Email, som att manipulera kalenderhändelser eller integrera med Outlook-tjänster.
 
 ## FAQ-sektion
-1. **Hur felsöker jag problem med bilagor?**
-   - Se till att filsökvägarna är korrekta och att filerna finns på angivna platser.
-2. **Vad händer om min PST-fil är stor?**
-   - Överväg att dela upp poster i flera PST-filer för bättre prestanda.
-3. **Kan jag använda detta med andra e-postformat?**
-   - Ja, Aspose.Email stöder olika format; se dokumentationen för mer information.
-4. **Finns det en gräns för antalet bilagor?**
-   - Den praktiska gränsen beror på systemets minneskapacitet och filstorlekar.
-5. **Hur hanterar jag undantag i Aspose.Email?**
-   - Använd try-catch-block för att hantera potentiella IOExceptions eller andra undantag.
+
+**Hur felsöker jag problem med bilagor?**  
+Se till att filsökvägarna är korrekta och att filerna finns på angivna platser.
+
+**Vad händer om min PST-fil är stor?**  
+Överväg att dela upp poster i flera PST-filer för bättre prestanda.
+
+**Kan jag använda detta med andra e-postformat?**  
+Ja, Aspose.Email stöder olika format; se dokumentationen för mer information.
+
+**Finns det en gräns för antalet bilagor?**  
+Den praktiska gränsen beror på systemets minneskapacitet och filstorlekar.
+
+**Hur hanterar jag undantag i Aspose.Email?**  
+Använd try-catch-block för att hantera potentiella IOExceptions eller andra undantag.
 
 ## Resurser
 - **Dokumentation**: [Aspose Email Java API](https://reference.aspose.com/email/java/)
@@ -195,11 +195,3 @@ Du har nu lärt dig hur du använder Aspose.Email för Java för att skapa MAPI-
 - **Köplicens**: [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Tillfällig licens för utvärdering](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

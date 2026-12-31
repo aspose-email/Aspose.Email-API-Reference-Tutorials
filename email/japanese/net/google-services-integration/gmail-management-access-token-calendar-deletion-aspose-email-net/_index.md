@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で Gmail カレンダー管理をマスター: アクセストークンの取得と自動削除
 
 ## 導入
@@ -166,11 +161,3 @@ Aspose.Email for .NET が提供する追加機能を調べて、電子メール�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、Aspose.Email for .NET のパワーを最大限に活用し、Gmail 管理タスクを最適化できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 EWS 요청에 사용자 지정 헤더를 추가하는 방법
 
 ## 소개
@@ -156,20 +151,20 @@ Aspose.Email을 사용할 때 성능을 최적화하는 것은 효율적인 리�
 
 ## FAQ 섹션
 
-1. **.NET에서 Aspose.Email을 사용하기 위한 전제 조건은 무엇입니까?**
-   - C#에 대한 기본 지식과 Exchange Web Services(EWS)에 대한 익숙함이 필요합니다.
+**.NET에서 Aspose.Email을 사용하기 위한 전제 조건은 무엇입니까?**  
+C#에 대한 기본 지식과 Exchange Web Services(EWS)에 대한 익숙함이 필요합니다.
 
-2. **내 프로젝트에 Aspose.Email을 어떻게 설치하나요?**
-   - 위에서 설명한 대로 NuGet, .NET CLI 또는 패키지 관리자 콘솔을 사용하세요.
+**내 프로젝트에 Aspose.Email을 어떻게 설치하나요?**  
+위에서 설명한 대로 NuGet, .NET CLI 또는 패키지 관리자 콘솔을 사용하세요.
 
-3. **단일 요청에 여러 개의 사용자 정의 헤더를 추가할 수 있나요?**
-   - 네, 요청을 보내기 전에 각 헤더를 컬렉션에 추가하기만 하면 됩니다.
+**단일 요청에 여러 개의 사용자 정의 헤더를 추가할 수 있나요?**  
+네, 요청을 보내기 전에 각 헤더를 컬렉션에 추가하기만 하면 됩니다.
 
-4. **인증 문제가 발생하면 어떻게 해야 하나요?**
-   - 자격 증명이 올바르고 EWS 서버에 액세스하는 데 필요한 적절한 권한이 있는지 확인하세요.
+**인증 문제가 발생하면 어떻게 해야 하나요?**  
+자격 증명이 올바르고 EWS 서버에 액세스하는 데 필요한 적절한 권한이 있는지 확인하세요.
 
-5. **Aspose.Email을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 비동기 메서드를 사용하고, 메모리를 효율적으로 관리하며, 불필요한 요청을 제한하세요.
+**Aspose.Email을 사용할 때 성능을 최적화하려면 어떻게 해야 하나요?**  
+비동기 메서드를 사용하고, 메모리를 효율적으로 관리하며, 불필요한 요청을 제한하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ Aspose.Email을 사용할 때 성능을 최적화하는 것은 효율적인 리�
 - [무료 체험판 다운로드](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

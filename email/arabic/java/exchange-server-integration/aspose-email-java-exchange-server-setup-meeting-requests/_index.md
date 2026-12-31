@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد Aspose.Email واستخدامه لـ Java مع Microsoft Exchange Server
 
 ## مقدمة
@@ -179,16 +174,21 @@ import com.aspose.email.Appointment;
 لقد نجحتَ في إعداد Aspose.Email لجافا، والاتصال بخادم Exchange، وإنشاء طلبات اجتماعات. تتيح لك هذه المهارات إمكانياتٍ عديدة لتحسين كفاءة اتصالات مؤسستك. واصل استكشاف الميزات الأخرى لـ Aspose.Email بالرجوع إلى [التوثيق](https://reference.aspose.com/email/java/).
 
 ## قسم الأسئلة الشائعة (H2)
-1. **ما هو Aspose.Email لـ Java؟**
-   - مكتبة تعمل على تبسيط أتمتة البريد الإلكتروني والتكامل مع بروتوكولات الخادم مثل Exchange.
-2. **كيف يمكنني الحصول على ترخيص لـ Aspose.Email؟**
-   - يزور [موقع شراء Aspose](https://purchase.aspose.com/buy) أو الحصول على ترخيص مؤقت من نفس الصفحة.
-3. **هل يمكنني استخدام Aspose.Email بدون Exchange Server؟**
-   - نعم، فهو يدعم بروتوكولات البريد الإلكتروني المختلفة بما في ذلك SMTP و IMAP.
-4. **ما هي المشكلات الشائعة عند الإعداد `ExchangeClient`؟**
-   - غالبًا ما تنشأ أخطاء الاتصال بسبب عناوين URL الخاصة بالخادم أو بيانات الاعتماد غير الصحيحة.
-5. **كيف يمكنني تحسين الأداء باستخدام Aspose.Email؟**
-   - تساعد التحديثات المنتظمة وممارسات الترميز الفعالة في الحفاظ على الأداء الأمثل.
+
+**ما هو Aspose.Email لـ Java؟**  
+مكتبة تعمل على تبسيط أتمتة البريد الإلكتروني والتكامل مع بروتوكولات الخادم مثل Exchange.
+
+**كيف يمكنني الحصول على ترخيص لـ Aspose.Email؟**  
+يزور [موقع شراء Aspose](https://purchase.aspose.com/buy) أو الحصول على ترخيص مؤقت من نفس الصفحة.
+
+**هل يمكنني استخدام Aspose.Email بدون Exchange Server؟**  
+نعم، فهو يدعم بروتوكولات البريد الإلكتروني المختلفة بما في ذلك SMTP و IMAP.
+
+**ما هي المشكلات الشائعة عند الإعداد `ExchangeClient`؟**  
+غالبًا ما تنشأ أخطاء الاتصال بسبب عناوين URL الخاصة بالخادم أو بيانات الاعتماد غير الصحيحة.
+
+**كيف يمكنني تحسين الأداء باستخدام Aspose.Email؟**  
+تساعد التحديثات المنتظمة وممارسات الترميز الفعالة في الحفاظ على الأداء الأمثل.
 
 ## موارد
 - [التوثيق](https://reference.aspose.com/email/java/)
@@ -199,11 +199,3 @@ import com.aspose.email.Appointment;
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك لإتقان أتمتة البريد الإلكتروني باستخدام Aspose.Email لـ Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar un cliente SMTP y a reenviar correos electrónicos con Aspose.Email para Java. Esta guía completa abarca la configuración, las opciones de seguridad y sus aplicaciones prácticas."
-"title": "Cómo configurar un cliente SMTP y reenviar correos electrónicos con Aspose.Email para Java&#58; guía paso a paso"
+"title": "Cómo configurar un cliente SMTP y reenviar correos electrónicos con Aspose.Email para Java: guía paso a paso"
 "url": "/es/java/smtp-client-operations/smtp-client-email-forwarding-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa para configurar un cliente SMTP y reenviar correos electrónicos con Aspose.Email para Java
 
 ## Introducción
@@ -147,16 +142,21 @@ Ahora domina la configuración de un cliente SMTP y el reenvío de correos elect
 ¿Listo para implementar estas soluciones? ¡Empieza por configurar tu entorno y explora las posibilidades de Aspose.Email!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza SMTP en las configuraciones de correo electrónico?**
-   - SMTP (Protocolo simple de transferencia de correo) se utiliza para enviar correos electrónicos a través de redes, lo que garantiza una entrega segura del remitente al receptor.
-2. **¿Cómo puedo solucionar problemas de autenticación con Aspose.Email?**
-   - Verifique que su nombre de usuario y contraseña sean correctos. Verifique si el servidor requiere opciones de seguridad o puertos específicos.
-3. **¿Puede Aspose.Email gestionar archivos adjuntos en mensajes reenviados?**
-   - Sí, Aspose.Email admite la gestión de archivos adjuntos de correo electrónico sin problemas durante las operaciones de reenvío.
-4. **¿Cuál es el papel de SecurityOptions.SSLExplicit en la configuración SMTP?**
-   - Especifica que el cifrado SSL debe ser iniciado explícitamente por el cliente, lo que garantiza una comunicación segura con el servidor.
-5. **¿Cómo obtengo una licencia temporal para Aspose.Email?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal de acceso extendido sin limitaciones de evaluación.
+
+**¿Para qué se utiliza SMTP en las configuraciones de correo electrónico?**  
+SMTP (Protocolo simple de transferencia de correo) se utiliza para enviar correos electrónicos a través de redes, lo que garantiza una entrega segura del remitente al receptor.
+
+**¿Cómo puedo solucionar problemas de autenticación con Aspose.Email?**  
+Verifique que su nombre de usuario y contraseña sean correctos. Verifique si el servidor requiere opciones de seguridad o puertos específicos.
+
+**¿Puede Aspose.Email gestionar archivos adjuntos en mensajes reenviados?**  
+Sí, Aspose.Email admite la gestión de archivos adjuntos de correo electrónico sin problemas durante las operaciones de reenvío.
+
+**¿Cuál es el papel de SecurityOptions.SSLExplicit en la configuración SMTP?**  
+Especifica que el cifrado SSL debe ser iniciado explícitamente por el cliente, lo que garantiza una comunicación segura con el servidor.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Email?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal de acceso extendido sin limitaciones de evaluación.
 
 ## Recursos
 - **Documentación**: [Referencia de Java para correo electrónico de Aspose](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ Ahora domina la configuración de un cliente SMTP y el reenvío de correos elect
 - **Prueba gratuita**: [Prueba gratuita de 30 días](https://releases.aspose.com/email/java/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

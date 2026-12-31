@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come automatizzare e gestire le caselle di posta di Microsoft Exchange Server con Aspose.Email per Java. Semplifica l'elaborazione delle email, recupera le informazioni sulle caselle di posta, elenca i messaggi ed elimina le email senza sforzo."
-"title": "Gestire le caselle di posta di Exchange in modo efficiente utilizzando Aspose.Email per Java&#58; una guida completa"
+"title": "Gestire le caselle di posta di Exchange in modo efficiente utilizzando Aspose.Email per Java: una guida completa"
 "url": "/it/java/exchange-server-integration/manage-exchange-mailboxes-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestire le caselle di posta di Exchange in modo efficiente utilizzando Aspose.Email per Java: una guida completa
 
 ## Introduzione
@@ -201,11 +196,3 @@ A5: Importa Aspose.Email come dipendenza, configuralo con la tua licenza e usa l
 - **Acquistare:** [Acquista Aspose.Email](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Prove gratuite di Aspose Email](https://releases.aspose.com/email/java/)
 - **Licenza temporanea:** [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

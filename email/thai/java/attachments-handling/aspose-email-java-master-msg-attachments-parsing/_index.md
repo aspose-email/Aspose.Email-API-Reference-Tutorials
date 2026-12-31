@@ -81,10 +81,6 @@ url: /th/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังอีเมลในอีเมล – แปลง MSG เป็น EML ด้วย Aspose.Email for Java
 
 ## บทนำ
@@ -272,19 +268,6 @@ outer.save("outer_with_embedded.msg");
 - **Problem:** การแปลง MSG เป็น EML ทำให้รูปแบบหาย.  
   **Solution:** ใช้เวอร์ชันล่าสุดของ Aspose.Email และหลีกเลี่ยงการแก้ไขอ็อบเจ็กต์ข้อความก่อนเรียก `save`.
 
-## ส่วนคำถามที่พบบ่อย
-
-1. **Aspose.Email for Java คืออะไร?**  
-   - ไลบรารีที่ช่วยให้คุณทำงานกับรูปแบบอีเมลเช่น MSG และ EML ในแอปพลิเคชัน Java.  
-2. **ฉันจะติดตั้ง Aspose.Email ด้วย Maven อย่างไร?**  
-   - เพิ่ม dependency ที่ระบุลงในไฟล์ `pom.xml` ของคุณ.  
-3. **ฉันสามารถแยกไฟล์แนบจากอีเมลโดยไม่บันทึกลงเครื่องได้หรือไม่?**  
-   - ได้, คุณสามารถประมวลผลไฟล์แนบโดยตรงในหน่วยความจำ.  
-4. **สามารถฝังหลายข้อความในอีเมลเดียวได้หรือไม่?**  
-   - แน่นอน! คุณสามารถเพิ่มข้อความที่ฝังได้ตามต้องการ.  
-5. **ควรทำอย่างไรหากข้อความที่ฝังไม่แสดงอย่างถูกต้อง?**  
-   - ตรวจสอบว่าการเพิ่มไฟล์แนบทำอย่างถูกต้องและตรวจสอบปัญหารูปแบบใด ๆ.
-
 ## คำถามที่พบบ่อย
 
 **Q: ฉันจะโหลดไฟล์ MSG ด้วย Aspose.Email for Java อย่างไร?**  
@@ -302,6 +285,21 @@ A: จำเป็นต้องมีไลเซนส์ที่ถูก�
 **Q: มีข้อผิดพลาดทั่วไปใดบ้างเมื่ออ่านข้อความที่ฝัง?**  
 A: ตรวจสอบว่าคุณอ้างอิงดัชนีไฟล์แนบที่ถูกต้องและยืนยันว่าข้อมูลที่ฝังเป็นไฟล์ MSG ที่ถูกต้อง.
 
+**Q: Aspose.Email for Java คืออะไร?**  
+A: ไลบรารีที่ช่วยให้คุณทำงานกับรูปแบบอีเมลเช่น MSG และ EML ในแอปพลิเคชัน Java.  
+
+**Q: ฉันจะติดตั้ง Aspose.Email ด้วย Maven อย่างไร?**  
+A: เพิ่ม dependency ที่ระบุลงในไฟล์ `pom.xml` ของคุณ.  
+
+**Q: ฉันสามารถแยกไฟล์แนบจากอีเมลโดยไม่บันทึกลงเครื่องได้หรือไม่?**  
+A: ได้, คุณสามารถประมวลผลไฟล์แนบโดยตรงในหน่วยความจำ.  
+
+**Q: สามารถฝังหลายข้อความในอีเมลเดียวได้หรือไม่?**  
+A: แน่นอน! คุณสามารถเพิ่มข้อความที่ฝังได้ตามต้องการ.  
+
+**Q: ควรทำอย่างไรหากข้อความที่ฝังไม่แสดงอย่างถูกต้อง?**  
+A: ตรวจสอบว่าการเพิ่มไฟล์แนบทำอย่างถูกต้องและตรวจสอบปัญหารูปแบบใด ๆ.
+
 ## แหล่งข้อมูล
 - [เอกสาร Aspose.Email](https://reference.aspose.com/email/java/)  
 - [ดาวน์โหลด Aspose.Email](https://releases.aspose.com/email/java/)  
@@ -312,11 +310,9 @@ A: ตรวจสอบว่าคุณอ้างอิงดัชนี�
 
 ---
 
-**Last Updated:** 2026-10-28  
+**อัปเดตล่าสุด:** 2026-10-28  
 **ทดสอบด้วย:** Aspose.Email 25.4 for Java (JDK 16)  
 **ผู้เขียน:** Aspose
-
-
 
 ## บทแนะนำที่เกี่ยวข้อง
 
@@ -334,10 +330,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u audioherinneringen aan agenda-evenementen kunt toevoegen met Aspose.Email .NET
 
 Mis je belangrijke vergaderingen of deadlines omdat digitale agenda's niet effectief genoeg zijn? Met de opkomst van thuiswerken en digitale planning is het gemakkelijk om belangrijke gebeurtenissen over het hoofd te zien zonder goede herinneringen. Deze tutorial laat je zien hoe je je agenda-afspraken kunt verrijken met audioherinneringen met Aspose.Email voor .NET.
@@ -166,11 +161,3 @@ A: Begin met een gratis proefperiode. Voor langdurig gebruik kunt u overwegen ee
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, beschikt u over de kennis om audioherinneringen in uw agenda-afspraken te implementeren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

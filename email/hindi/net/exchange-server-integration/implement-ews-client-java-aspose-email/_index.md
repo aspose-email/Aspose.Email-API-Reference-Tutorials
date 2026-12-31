@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके Java में Exchange Web Services (EWS) क्लाइंट को क्रियान्वित करें
 
 ## परिचय
@@ -226,11 +221,3 @@ A5: विजिट करें [Aspose का अस्थायी लाइ�
 - **दस्तावेज़ीकरण:** [Aspose.Email .NET दस्तावेज़ीकरण](https://reference.aspose.com/email/net/)
 - **डाउनलोड करना:** [Aspose.Email विज्ञप्तियाँ](https://releases.aspose.com/email/net/)
 - **खरीदना:** [.NET लाइसेंस के लिए Aspose ईमेल खरीदें](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

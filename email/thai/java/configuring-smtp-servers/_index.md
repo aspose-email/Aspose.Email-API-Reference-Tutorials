@@ -67,10 +67,6 @@ url: /th/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งอีเมลด้วย Java และการตั้งค่าเซิร์ฟเวอร์ SMTP ของ Aspose.Email
 
 การส่งอีเมลจากแอปพลิเคชัน Java เคยต้องจัดการกับซ็อกเก็ตระดับต่ำ โค้ดการตรวจสอบสิทธิ์ที่กำหนดเอง และการลอง‑ผิด‑ลอง‑ถูกหลายครั้ง **Aspose.Email for Java** ขจัดความยุ่งยากนี้ออกไป ในบทแนะนำนี้คุณจะได้เรียนรู้ **how to send email java** ด้วยการกำหนดค่าเซิร์ฟเวอร์ SMTP เปิดใช้งาน TLS/STARTTLS และนำแนวปฏิบัติการส่งอีเมลจำนวนมากมาใช้ ไม่ว่าคุณจะสร้างการแจ้งเตือนเชิงธุรกรรม แคมเปญจดหมายข่าว หรือการแจ้งเตือนการตรวจสอบระบบ การกำหนดค่า SMTP ที่มั่นคงเป็นพื้นฐานของการส่งที่เชื่อถือได้
@@ -172,21 +168,12 @@ A: ไลบรารีไม่มีขีดจำกัดขนาดไ�
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
-
+**อัปเดตล่าสุด:** 2026-08-27  
+**ทดสอบด้วย:** Aspose.Email for Java 24.12  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ส่งอีเมล Java - เลือกเซิร์ฟเวอร์ SMTP ที่เหมาะสมกับ Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [วิธีตั้งค่า SMTP Client ด้วย Aspose.Email for Java: คู่มือขั้นตอนโดยละเอียด](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [เชี่ยวชาญ Aspose.Email Java: ตั้งค่า Header อีเมลแบบกำหนดเองและส่งอีเมลโดยใช้ SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

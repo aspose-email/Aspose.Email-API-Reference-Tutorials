@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение встроенного формата MSG во время загрузки с помощью C#
-
 
 В современном цифровом мире электронная почта играет ключевую роль как в личной, так и в профессиональной сфере. Часто нам нужно работать с файлами электронной почты программно, и сохранение исходных границ файла EML (Email) может быть критически важным. В этом пошаговом руководстве мы рассмотрим, как добиться этого с помощью кода C# с Aspose.Email для .NET.
 
@@ -82,11 +75,3 @@ Aspose.Email для .NET в первую очередь разработан д�
 Чтобы получить доступ к последним обновлениям и выпускам Aspose.Email для .NET, посетите страницу выпуска: [Aspose.Email для релизов .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

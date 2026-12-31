@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címzett címének megadása C#-ban
-
-
 
 Ez az útmutató végigvezet a címzettek címeinek C#-ban történő megadásának folyamatán az Aspose.Email for .NET könyvtár használatával. Az Aspose.Email egy hatékony .NET API, amely lehetővé teszi az e-mailek kezelését és a különféle e-maillel kapcsolatos feladatok elvégzését. Ebben az oktatóanyagban bemutatjuk, hogyan adhatsz hozzá címzettek címeit egy e-mail üzenethez a könyvtár segítségével.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Az Aspose.Email for .NET további információiért és speciális funkcióiért lásd a következőt: [Aspose API referenciák](https://reference.aspose.com/email/net/).
 
 Ezzel lezárjuk az útmutatót a címzettek címeinek C#-ban történő megadásáról az Aspose.Email for .NET használatával. Megtanultad, hogyan hozhatsz létre e-mail üzenetet, hogyan adhatsz hozzá címzetteket, és hogyan küldheted el az e-mailt a könyvtár funkcióinak használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 일반 텍스트 이메일을 보내는 방법
 
 ## 소개
@@ -149,20 +144,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **SMTP 인증 오류는 어떻게 처리하나요?**
-   - 사용자 이름, 비밀번호, 호스트가 올바른지 확인하세요. SMTP 제공업체의 특별 요구 사항이 있는지 확인하세요.
+**SMTP 인증 오류는 어떻게 처리하나요?**  
+사용자 이름, 비밀번호, 호스트가 올바른지 확인하세요. SMTP 제공업체의 특별 요구 사항이 있는지 확인하세요.
 
-2. **Aspose.Email for .NET을 사용하여 비동기적으로 이메일을 보낼 수 있나요?**
-   - 네, 확장 가능한 애플리케이션의 성능을 향상시키기 위해 라이브러리가 제공하는 비동기 메서드를 살펴보세요.
+**Aspose.Email for .NET을 사용하여 비동기적으로 이메일을 보낼 수 있나요?**  
+네, 확장 가능한 애플리케이션의 성능을 향상시키기 위해 라이브러리가 제공하는 비동기 메서드를 살펴보세요.
 
-3. **Gmail이나 Outlook 등 다른 이메일 제공자와 통합하는 것이 가능합니까?**
-   - 물론입니다. 구성하세요 `SmtpClient` 선택한 공급업체에서 요구하는 특정 설정이 있는 인스턴스입니다.
+**Gmail이나 Outlook 등 다른 이메일 제공자와 통합하는 것이 가능합니까?**  
+물론입니다. 구성하세요 `SmtpClient` 선택한 공급업체에서 요구하는 특정 설정이 있는 인스턴스입니다.
 
-4. **이메일에 첨부 파일을 추가해야 하는 경우는 어떻게 되나요?**
-   - 사용하세요 `Attachments` 컬렉션에서 `MailMessage` 이메일에 파일을 포함시키세요.
+**이메일에 첨부 파일을 추가해야 하는 경우는 어떻게 되나요?**  
+사용하세요 `Attachments` 컬렉션에서 `MailMessage` 이메일에 파일을 포함시키세요.
 
-5. **이메일이 전송되지 않을 때 문제를 어떻게 디버깅하나요?**
-   - 전송 작업 중에 발생한 예외에 대한 로그를 확인하고 네트워크 연결 및 SMTP 설정을 확인하세요.
+**이메일이 전송되지 않을 때 문제를 어떻게 디버깅하나요?**  
+전송 작업 중에 발생한 예외에 대한 로그를 확인하고 네트워크 연결 및 SMTP 설정을 확인하세요.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

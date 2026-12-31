@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pobieranie konwersacji z serwera Exchange przy użyciu Aspose.Email dla języka Java
 
 ## Wstęp
@@ -140,16 +135,20 @@ Nauczyłeś się, jak połączyć się z serwerem Exchange przy użyciu Aspose.E
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla Java?**
-   - Biblioteka ułatwiająca pracę z serwerami pocztowymi w aplikacjach Java.
-2. **Jak radzić sobie z dużą liczbą rozmów?**
-   - Przetwarzaj dane w łatwych do opanowania blokach, aby uniknąć problemów z pamięcią.
-3. **Czy mogę korzystać z tej funkcji bez zakupionej licencji?**
-   - Zacznij od bezpłatnego okresu próbnego lub licencji tymczasowej w celach ewaluacyjnych.
-4. **Co się stanie, jeśli połączenie z serwerem Exchange zostanie zerwane?**
-   - Sprawdź ustawienia sieciowe i zweryfikuj dane uwierzytelniające serwera.
-5. **Jak zintegrować Aspose.Email z innymi frameworkami Java?**
-   - Wykorzystaj jego API w istniejących projektach, zapewniając kompatybilność z systemem kompilacji, np. Maven.
+**Czym jest Aspose.Email dla Java?**  
+Biblioteka ułatwiająca pracę z serwerami pocztowymi w aplikacjach Java.
+
+**Jak radzić sobie z dużą liczbą rozmów?**  
+Przetwarzaj dane w łatwych do opanowania blokach, aby uniknąć problemów z pamięcią.
+
+**Czy mogę korzystać z tej funkcji bez zakupionej licencji?**  
+Zacznij od bezpłatnego okresu próbnego lub licencji tymczasowej w celach ewaluacyjnych.
+
+**Co się stanie, jeśli połączenie z serwerem Exchange zostanie zerwane?**  
+Sprawdź ustawienia sieciowe i zweryfikuj dane uwierzytelniające serwera.
+
+**Jak zintegrować Aspose.Email z innymi frameworkami Java?**  
+Wykorzystaj jego API w istniejących projektach, zapewniając kompatybilność z systemem kompilacji, np. Maven.
 
 ## Zasoby
 
@@ -159,11 +158,3 @@ Nauczyłeś się, jak połączyć się z serwerem Exchange przy użyciu Aspose.E
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

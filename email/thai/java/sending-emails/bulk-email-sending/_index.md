@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งอีเมลจำนวนมากด้วย Aspose.Email
-
 
 ## การแนะนำ
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 ในคู่มือนี้ คุณจะได้เรียนรู้วิธีการส่งอีเมลจำนวนมากโดยใช้ Aspose.Email สำหรับ Java คุณสามารถปรับแต่งข้อความอีเมล เพิ่มผู้รับ และส่งอีเมลไปยังผู้รับหลายรายอย่างมีประสิทธิภาพ ทำให้เป็นเครื่องมือที่มีประโยชน์สำหรับการตลาดและการสื่อสารทางอีเมล
 
-
 ## คำถามที่พบบ่อย (FAQs)
 
 ### ฉันสามารถส่งอีเมลถึงผู้รับจำนวนมากโดยใช้ Aspose.Email สำหรับ Java ได้หรือไม่
@@ -140,11 +132,3 @@ public class BulkEmailSender {
 
 ### ฉันจะจัดการกับอีเมลที่ตีกลับหรือส่งล้มเหลวเป็นกลุ่มได้อย่างไร
    Aspose.Email มีคุณสมบัติสำหรับการจัดการการแจ้งเตือนสถานะการจัดส่ง (DSN) และการติดตามสถานะการจัดส่งอีเมล คุณสามารถใช้ตรรกะในการประมวลผลอีเมลที่ตีกลับหรือล้มเหลวตามต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

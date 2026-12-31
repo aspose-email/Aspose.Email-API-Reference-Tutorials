@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tải tệp EML và lưu chúng dưới dạng MSG bằng Aspose.Email cho .NET trong khi vẫn giữ nguyên dấu thời gian gốc. Nâng cao kỹ năng quản lý email của bạn ngay hôm nay."
-"title": "Xử lý Email chuyên nghiệp&#58; Tải và Lưu Email với Aspose.Email .NET"
+"title": "Xử lý Email chuyên nghiệp: Tải và Lưu Email với Aspose.Email .NET"
 "url": "/vi/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xử lý Email chuyên nghiệp: Tải và Lưu Email với Aspose.Email .NET
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A5: Xác minh phiên bản gói, đảm bảo tham chiếu dự án chính xác 
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn thành thạo việc xử lý email với Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

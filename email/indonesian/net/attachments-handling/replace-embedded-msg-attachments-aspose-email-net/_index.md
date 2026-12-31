@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengganti Lampiran MSG yang Tertanam Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -144,20 +139,20 @@ Siap menerapkan solusi ini? Kunjungi bagian sumber daya kami, dan mulailah berek
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk .NET?** 
-   - Pustaka lengkap yang memfasilitasi manipulasi pesan email dalam aplikasi .NET.
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka lengkap yang memfasilitasi manipulasi pesan email dalam aplikasi .NET.
 
-2. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Mulailah dengan uji coba gratis dan dapatkan lisensi sementara untuk mengeksplorasi kemampuan penuhnya.
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Mulailah dengan uji coba gratis dan dapatkan lisensi sementara untuk mengeksplorasi kemampuan penuhnya.
 
-3. **Apakah mungkin untuk menangani format file yang berbeda menggunakan Aspose.Email?**
-   - Ya, perpustakaan mendukung berbagai format email termasuk EML, MSG, MHTML, dll.
+**Apakah mungkin untuk menangani format file yang berbeda menggunakan Aspose.Email?**  
+Ya, perpustakaan mendukung berbagai format email termasuk EML, MSG, MHTML, dll.
 
-4. **Bagaimana cara mengelola lampiran dalam pesan email?**
-   - Gunakan `MapiMessage.Attachments` koleksi untuk menambah, menghapus, atau mengganti lampiran dalam sebuah pesan.
+**Bagaimana cara mengelola lampiran dalam pesan email?**  
+Gunakan `MapiMessage.Attachments` koleksi untuk menambah, menghapus, atau mengganti lampiran dalam sebuah pesan.
 
-5. **Apa saja praktik terbaik untuk menggunakan Aspose.Email dengan .NET?**
-   - Pastikan manajemen sumber daya yang tepat dengan membuang aliran dan objek memori secara tepat.
+**Apa saja praktik terbaik untuk menggunakan Aspose.Email dengan .NET?**  
+Pastikan manajemen sumber daya yang tepat dengan membuang aliran dan objek memori secara tepat.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -168,11 +163,3 @@ Siap menerapkan solusi ini? Kunjungi bagian sumber daya kami, dan mulailah berek
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menguasai pemrosesan email dalam .NET dengan Aspose.Email, dan tingkatkan keterampilan pengembangan aplikasi Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

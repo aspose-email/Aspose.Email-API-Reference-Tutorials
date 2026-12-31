@@ -61,11 +61,6 @@ url: /th/java/email-message-operations/aspose-email-java-create-save-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการอีเมลขั้นสูงใน Java ด้วย Aspose.Email: สร้างและบันทึกอีเมลได้อย่างง่ายดาย
 
 ## คำนำ
@@ -256,9 +251,9 @@ A: Aspose.Email for Java รองรับ JDK 8 ถึง JDK 21; แน�
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.Email for Java v25.4  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-28  
+**ทดสอบด้วย:** Aspose.Email for Java v25.4  
+**ผู้เขียน:** Aspose  
 
 ## Resources
 - **Documentation**: [Aspose Email Java Documentation](https://reference.aspose.com/email/java/)
@@ -273,12 +268,3 @@ A: Aspose.Email for Java รองรับ JDK 8 ถึง JDK 21; แน�
 - [Creating and Configuring Email Messages with Aspose.Email for Java: A Comprehensive Guide](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [How to Load and Save EML Files in Java with Aspose.Email: Complete Guide](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Convert EML to MSG Using Aspose.Email for Java: A Comprehensive Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

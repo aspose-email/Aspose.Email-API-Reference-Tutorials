@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inserire allegati MSG in una posizione specifica utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -183,11 +178,3 @@ Valuta la portata del tuo progetto, incluso il numero di utenti e il volume di e
 - **Supporto**: [Visita il forum di supporto di Aspose](https://forum.aspose.com/c/email/10)
 
 Integrando queste pratiche nei tuoi progetti, sarai pronto a gestire gli allegati email con precisione ed efficienza utilizzando Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

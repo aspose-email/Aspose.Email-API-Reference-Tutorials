@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize o gerenciamento de e-mail com Aspose.Email .NET: conecte e pesquise servidores IMAP com eficiência
 
 ## Introdução
@@ -134,15 +129,20 @@ Seguindo este tutorial, você aprendeu a se conectar a um servidor IMAP, selecio
 Pronto para ir mais longe? Explore a integração desses recursos em aplicativos maiores ou a automação de tarefas mais complexas com funcionalidades adicionais do Aspose.Email.
 
 ## Seção de perguntas frequentes
-1. **Qual é o número da porta padrão para IMAP?**
+
+**Qual é o número da porta padrão para IMAP?**  
 A porta padrão é 143, mas conexões seguras normalmente usam a porta 993.
-2. **Como lidar com SSL/TLS com Aspose.Email?**
+
+**Como lidar com SSL/TLS com Aspose.Email?**  
 Configure seu `ImapClient` para habilitar SSL conforme necessário: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Posso pesquisar e-mails mais antigos que os atuais?**
+
+**Posso pesquisar e-mails mais antigos que os atuais?**  
 Sim, ajuste o `InternalDate.On` método ou usar intervalos de datas em `ImapQueryBuilder`.
-4. **E se meu servidor IMAP exigir autenticação via OAuth2?**
+
+**E se meu servidor IMAP exigir autenticação via OAuth2?**  
 O Aspose.Email suporta OAuth2. Implemente as etapas necessárias para autenticação usando tokens OAuth.
-5. **Como lidar com grandes volumes de e-mails de forma eficiente?**
+
+**Como lidar com grandes volumes de e-mails de forma eficiente?**  
 Use o processamento em lote e otimize suas consultas para processar e-mails em partes gerenciáveis.
 
 ## Recursos
@@ -154,11 +154,3 @@ Use o processamento em lote e otimize suas consultas para processar e-mails em p
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Comece a automatizar suas tarefas de gerenciamento de e-mail hoje mesmo com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

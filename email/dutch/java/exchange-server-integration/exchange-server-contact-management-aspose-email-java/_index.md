@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u contactbeheer in Exchange Server kunt stroomlijnen met Aspose.Email voor Java. Verbind, haal op en verwijder contacten efficiënt."
-"title": "Beheer Exchange Server-contacten met Aspose.Email voor Java&#58; een complete gids"
+"title": "Beheer Exchange Server-contacten met Aspose.Email voor Java: een complete gids"
 "url": "/nl/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer Exchange Server-contacten met Aspose.Email voor Java
 
 Wilt u uw e-mailbeheer verbeteren door naadloos verbinding te maken met en contacten te beheren op een Exchange-server met behulp van Java? Deze uitgebreide handleiding begeleidt u bij het gebruik van de krachtige Aspose.Email-bibliotheek om deze taken effectief uit te voeren.
@@ -29,7 +24,6 @@ Voordat u met de implementatie begint, moet u ervoor zorgen dat u het volgende h
 ### Vereiste bibliotheken en versies
 - **Aspose.Email voor Java** bibliotheekversie 25.4 (of later).
   
-
 ### Omgevingsinstelling
 - Zorg ervoor dat er een Java Development Kit (JDK) is geïnstalleerd, bij voorkeur JDK16, zodat deze overeenkomt met onze afhankelijkheidsconfiguratie.
 - Stel een Maven-project in uw favoriete IDE in.
@@ -64,11 +58,4 @@ public class Main {
     public static void main(String[] args) {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domein.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lettura efficiente delle email Zimbra TGZ con Aspose.Email per .NET
 
 ## Introduzione
@@ -150,16 +145,21 @@ Pronti per l'implementazione? Iniziate a migliorare le vostre soluzioni di gesti
 ## Sezione FAQ
 
 ### Domande frequenti:
-1. **Che cos'è il formato Zimbra TGZ?**
-   - Formato di archivio proprietario utilizzato dai server Zimbra per archiviare le email.
-2. **Come posso gestire in modo efficiente i file TGZ di grandi dimensioni?**
-   - Elaborare i messaggi in batch o utilizzare metodi asincroni.
-3. **Aspose.Email può leggere altri formati di posta elettronica oltre a Zimbra TGZ?**
-   - Sì, supporta un'ampia gamma di formati, tra cui PST, OST e MSG.
-4. **Cosa succede se riscontro degli errori durante la lettura dell'archivio?**
-   - Verificare l'accuratezza del percorso del file, controllare le autorizzazioni di accesso ed esaminare i messaggi di eccezione per approfondimenti.
-5. **È disponibile supporto per gli utenti di Aspose.Email?**
-   - Sì, l'assistenza è disponibile su [Forum di Aspose](https://forum.aspose.com/c/email/10).
+
+**Che cos'è il formato Zimbra TGZ?**  
+Formato di archivio proprietario utilizzato dai server Zimbra per archiviare le email.
+
+**Come posso gestire in modo efficiente i file TGZ di grandi dimensioni?**  
+Elaborare i messaggi in batch o utilizzare metodi asincroni.
+
+**Aspose.Email può leggere altri formati di posta elettronica oltre a Zimbra TGZ?**  
+Sì, supporta un'ampia gamma di formati, tra cui PST, OST e MSG.
+
+**Cosa succede se riscontro degli errori durante la lettura dell'archivio?**  
+Verificare l'accuratezza del percorso del file, controllare le autorizzazioni di accesso ed esaminare i messaggi di eccezione per approfondimenti.
+
+**È disponibile supporto per gli utenti di Aspose.Email?**  
+Sì, l'assistenza è disponibile su [Forum di Aspose](https://forum.aspose.com/c/email/10).
 
 ## Risorse
 
@@ -169,11 +169,3 @@ Pronti per l'implementazione? Iniziate a migliorare le vostre soluzioni di gesti
 - **Prova gratuita e licenza temporanea**: Accedi alle versioni di prova su [Rilasci di Aspose](https://releases.aspose.com/email/net/)
 
 Immergiti nel mondo della gestione della posta elettronica con Aspose.Email per .NET e trasforma le tue capacità di gestione dei dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

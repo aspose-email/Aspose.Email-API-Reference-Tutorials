@@ -74,10 +74,6 @@ url: /es/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar archivos adjuntos con Aspose Email for Java
 
 Cuando necesites **guardar archivos adjuntos de correo electrónico** desde archivos MSG o EML, esta guía muestra **cómo guardar los adjuntos** usando Aspose Email for Java, haciendo la tarea sencilla. Al final del tutorial tendrás un programa Java listo‑para‑ejecutar que extrae cada adjunto de un mensaje y lo almacena en una carpeta de tu elección.
@@ -179,10 +175,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

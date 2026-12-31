@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 설문 조사와 대화형 MAPI 메시지 만들기
 
 설문조사와 같은 인터랙티브 기능을 갖춘 전문적인 이메일을 작성하면 조직 내 소통을 크게 향상시킬 수 있습니다. 이 종합 가이드에서는 Aspose.Email for .NET을 사용하여 설문조사 옵션이 포함된 MAPI 메시지를 만들고 저장하는 방법을 살펴보겠습니다. 이 기능을 사용하면 수신자가 이메일 내에서 특정 주제에 대해 직접 투표할 수 있어 참여도를 높일 수 있습니다.
@@ -170,11 +165,3 @@ A5: 네, MAPI 메시지는 향상된 기능을 위해 CRM이나 프로젝트 관
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드가 도움이 되었기를 바랍니다. 궁금한 점이 있거나 추가 도움이 필요하시면 Aspose 커뮤니티 포럼에 문의해 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

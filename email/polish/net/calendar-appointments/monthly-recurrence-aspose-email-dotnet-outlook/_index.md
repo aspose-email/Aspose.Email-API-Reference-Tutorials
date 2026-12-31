@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować miesięczne wzorce powtarzania zadań w programie Outlook przy użyciu Aspose.Email .NET
 
 ## Wstęp
@@ -173,16 +168,21 @@ Omówiliśmy, jak skonfigurować miesięczne wzorce powtarzania dla zadań progr
 Poznaj dodatkowe funkcje Aspose.Email lub poeksperymentuj z różnymi regułami powtarzania, aby dopasować rozwiązanie do swoich potrzeb.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Kompleksowa biblioteka służąca do przetwarzania wiadomości e-mail w aplikacjach .NET.
-2. **Jak skonfigurować wersję próbną Aspose.Email?**
-   - Odwiedzać [Strona z bezpłatną wersją próbną Aspose](https://releases.aspose.com/email/net/) aby rozpocząć testowanie pełnego zakresu funkcji bez ograniczeń.
-3. **Czy mogę dostosować wzorce powtarzania poza miesięcznymi odstępami?**
-   - Tak, Aspose.Email obsługuje różne reguły powtarzania, w tym wzorce dzienne, tygodniowe i roczne.
-4. **Co zrobić, jeśli po ustawieniu powtarzania moje zadania wymagają korekty?**
-   - Szczegóły zadania możesz modyfikować bezpośrednio w programie Outlook lub dostosować logikę kodu tak, aby odzwierciedlała zmiany w harmonogramie.
-5. **Jak Aspose.Email radzi sobie z różnymi strefami czasowymi?**
-   - Umożliwia określenie przesunięcia lokalnej strefy czasowej, zapewniając zgodność zadań z ustawieniami regionalnymi.
+
+**Czym jest Aspose.Email dla .NET?**  
+Kompleksowa biblioteka służąca do przetwarzania wiadomości e-mail w aplikacjach .NET.
+
+**Jak skonfigurować wersję próbną Aspose.Email?**  
+Odwiedzać [Strona z bezpłatną wersją próbną Aspose](https://releases.aspose.com/email/net/) aby rozpocząć testowanie pełnego zakresu funkcji bez ograniczeń.
+
+**Czy mogę dostosować wzorce powtarzania poza miesięcznymi odstępami?**  
+Tak, Aspose.Email obsługuje różne reguły powtarzania, w tym wzorce dzienne, tygodniowe i roczne.
+
+**Co zrobić, jeśli po ustawieniu powtarzania moje zadania wymagają korekty?**  
+Szczegóły zadania możesz modyfikować bezpośrednio w programie Outlook lub dostosować logikę kodu tak, aby odzwierciedlała zmiany w harmonogramie.
+
+**Jak Aspose.Email radzi sobie z różnymi strefami czasowymi?**  
+Umożliwia określenie przesunięcia lokalnej strefy czasowej, zapewniając zgodność zadań z ustawieniami regionalnymi.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ Poznaj dodatkowe funkcje Aspose.Email lub poeksperymentuj z różnymi regułami 
 - **Forum wsparcia:** [Dołącz do społeczności, aby uzyskać pomoc i wskazówki](https://forum.aspose.com/c/email/10)
 
 Ten samouczek zapewnia solidne podstawy do implementacji miesięcznych wzorców powtarzania w zadaniach programu Outlook przy użyciu Aspose.Email .NET. Zanurz się głębiej w dokumentację, aby odkryć więcej funkcji i ulepszyć możliwości planowania swojej aplikacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

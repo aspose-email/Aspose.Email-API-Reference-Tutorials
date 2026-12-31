@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerencie caixas de correio do Exchange com eficiência usando Aspose.Email para Java: um guia completo
 
 ## Introdução
@@ -201,11 +196,3 @@ A5: Importe Aspose.Email como uma dependência, configure-o com sua licença e u
 - **Comprar:** [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Testes gratuitos do Aspose Email](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

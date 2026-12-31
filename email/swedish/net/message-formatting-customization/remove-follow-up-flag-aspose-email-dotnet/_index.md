@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort uppföljningsflaggan i Outlook-e-postmeddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -154,16 +149,20 @@ Som nästa steg, integrera dessa färdigheter i dina projekt eller automatisera 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett omfattande bibliotek för att hantera e-postmeddelanden programmatiskt i .NET-applikationer.
-2. **Kan jag använda Aspose.Email med andra programmeringsspråk?**
-   - Ja, det är tillgängligt för flera plattformar, inklusive Java och C++.
-3. **Krävs en licens för att använda Aspose.Email?**
-   - En fullständig licens krävs; börja med en gratis provperiod eller en tillfällig licens.
-4. **Hur felsöker jag vanliga problem i Aspose.Email?**
-   - Konsultera [Aspose-forum](https://forum.aspose.com/c/email/10) och dokumentation för stöd.
-5. **Vilka andra e-postfunktioner erbjuder Aspose.Email?**
-   - Stöder bland annat att skapa, läsa och skicka e-postmeddelanden.
+**Vad är Aspose.Email för .NET?**  
+Ett omfattande bibliotek för att hantera e-postmeddelanden programmatiskt i .NET-applikationer.
+
+**Kan jag använda Aspose.Email med andra programmeringsspråk?**  
+Ja, det är tillgängligt för flera plattformar, inklusive Java och C++.
+
+**Krävs en licens för att använda Aspose.Email?**  
+En fullständig licens krävs; börja med en gratis provperiod eller en tillfällig licens.
+
+**Hur felsöker jag vanliga problem i Aspose.Email?**  
+Konsultera [Aspose-forum](https://forum.aspose.com/c/email/10) och dokumentation för stöd.
+
+**Vilka andra e-postfunktioner erbjuder Aspose.Email?**  
+Stöder bland annat att skapa, läsa och skicka e-postmeddelanden.
 
 ## Resurser
 - **Dokumentation**Läs mer på [Aspose e-postdokumentation](https://reference.aspose.com/email/net/).
@@ -172,11 +171,3 @@ Som nästa steg, integrera dessa färdigheter i dina projekt eller automatisera 
 - **Gratis provperiod**Börja med en provperiod på [Aspose Gratis Testperioder](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**Begäran här: [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner om [Aspose-forumet](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

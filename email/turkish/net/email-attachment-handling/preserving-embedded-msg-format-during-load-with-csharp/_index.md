@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Yükleme Sırasında Gömülü MSG Formatının Korunması
-
 
 Günümüzün dijital dünyasında, e-posta iletişimi hem kişisel hem de profesyonel alanlarda önemli bir rol oynar. Çoğu zaman, e-posta dosyalarıyla programatik olarak çalışmamız gerekir ve bir EML (E-posta) dosyasının orijinal sınırlarını korumak çok önemli olabilir. Bu adım adım kılavuzda, bunu .NET için Aspose.Email ile C# kodunu kullanarak nasıl başaracağımızı keşfedeceğiz.
 
@@ -82,11 +75,3 @@ API Aspose.Email for .NET belgelerinde çeşitli öğreticileri ve örnekleri in
 Aspose.Email for .NET'in en son güncellemelerine ve sürümlerine erişmek için sürüm sayfasını ziyaret edin: [.NET Sürümleri için Aspose.Email](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

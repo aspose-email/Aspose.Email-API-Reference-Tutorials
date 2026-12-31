@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a acceder y recuperar propiedades MAPI con nombre de archivos adjuntos de correo electrónico con Aspose.Email para .NET. Esta guía simplifica el proceso, haciéndolo accesible para desarrolladores de todos los niveles."
-"title": "Acceda a las propiedades MAPI en .NET con Aspose.Email&#58; una guía completa"
+"title": "Acceda a las propiedades MAPI en .NET con Aspose.Email: una guía completa"
 "url": "/es/net/mapi-operations/access-mapi-properties-net-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceder a las propiedades MAPI en .NET con Aspose.Email: una guía completa
 
 ## Introducción
@@ -195,11 +190,3 @@ Sí, administre las operaciones de archivos de manera eficiente y utilice técni
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email para .NET](https://reference.aspose.com/email/net/)
 - **Descargar**: [Comunicados de Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

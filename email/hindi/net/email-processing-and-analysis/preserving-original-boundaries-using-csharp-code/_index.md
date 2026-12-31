@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# कोड का उपयोग करके मूल सीमाओं को संरक्षित करना
-
 
 ## मूल सीमाओं को संरक्षित करने का परिचय
 
@@ -115,11 +108,3 @@ message.Save("path/to/modified-email.msg", SaveOptions.DefaultMsg);
 ### मैं .NET के लिए Aspose.Email के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 आप यहाँ पर विस्तृत दस्तावेज और उदाहरण पा सकते हैं। [Aspose.Email दस्तावेज़ीकरण](https://reference.aspose.com/email/net/) पृष्ठ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

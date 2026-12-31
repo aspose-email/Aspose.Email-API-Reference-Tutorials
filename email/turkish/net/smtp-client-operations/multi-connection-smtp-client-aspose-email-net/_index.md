@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak çoklu bağlantı yeteneklerine sahip bir SMTP istemcisini nasıl yapılandıracağınızı ve optimize edeceğinizi öğrenin; böylece e-posta gönderme verimliliğini artırın."
-"title": "Aspose.Email for .NET&#58; Çoklu Bağlantı SMTP İstemcisi Kurulum Kılavuzu"
+"title": "Aspose.Email for .NET: Çoklu Bağlantı SMTP İstemcisi Kurulum Kılavuzu"
 "url": "/tr/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Çoklu Bağlantı E-posta Gönderimi için Bir SMTP İstemcisini Yapılandırma
 
 ## giriiş
@@ -185,15 +180,8 @@ Yeni bilgilerinizi pratiğe dökmeye hazır mısınız? Daha karmaşık senaryol
 
 ## SSS Bölümü
 
-1. **Birden fazla SMTP bağlantısı kullanmanın faydası nedir?**
-   - Birden fazla bağlantı, eş zamanlı gönderimlere izin vererek büyük miktarda e-posta göndermek için gereken süreyi azaltabilir.
-2. **Aspose.Email'i .NET dışındaki uygulamalar için kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve diğer platformlar için benzer özelliklere sahip kütüphaneler sunuyor.
+**Birden fazla SMTP bağlantısı kullanmanın faydası nedir?**  
+Birden fazla bağlantı, eş zamanlı gönderimlere izin vererek büyük miktarda e-posta göndermek için gereken süreyi azaltabilir.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email'i .NET dışındaki uygulamalar için kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve diğer platformlar için benzer özelliklere sahip kütüphaneler sunuyor.

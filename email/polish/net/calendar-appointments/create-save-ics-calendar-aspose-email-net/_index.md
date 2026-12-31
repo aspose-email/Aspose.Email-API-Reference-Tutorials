@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zapisywać elementy kalendarza jako pliki ICS przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -137,20 +132,20 @@ W tym samouczku dowiedziałeś się, jak tworzyć i zapisywać spotkania w kalen
 
 ## Sekcja FAQ
 
-1. **Czym jest plik ICS?**
-   - Plik ICS to uniwersalny format kalendarza służący do przechowywania szczegółów wydarzeń, takich jak godzina rozpoczęcia/zakończenia i lokalizacja, zgodny z większością aplikacji kalendarzowych.
+**Czym jest plik ICS?**  
+Plik ICS to uniwersalny format kalendarza służący do przechowywania szczegółów wydarzeń, takich jak godzina rozpoczęcia/zakończenia i lokalizacja, zgodny z większością aplikacji kalendarzowych.
 
-2. **Jak rozwiązywać problemy z instalacją Aspose.Email dla .NET?**
-   - Upewnij się, że masz zainstalowaną właściwą wersję za pomocą NuGet lub konsoli Menedżera pakietów i sprawdź zależności swojego projektu.
+**Jak rozwiązywać problemy z instalacją Aspose.Email dla .NET?**  
+Upewnij się, że masz zainstalowaną właściwą wersję za pomocą NuGet lub konsoli Menedżera pakietów i sprawdź zależności swojego projektu.
 
-3. **Czy mogę używać Aspose.Email dla .NET w projektach komercyjnych?**
-   - Tak, ale upewnij się, że posiadasz ważną licencję, jeśli zamierzasz korzystać z aplikacji po zakończeniu okresu próbnego.
+**Czy mogę używać Aspose.Email dla .NET w projektach komercyjnych?**  
+Tak, ale upewnij się, że posiadasz ważną licencję, jeśli zamierzasz korzystać z aplikacji po zakończeniu okresu próbnego.
 
-4. **Jakie są najczęstsze błędy występujące przy zapisywaniu pliku ICS?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające uprawnienia do zapisu plików.
+**Jakie są najczęstsze błędy występujące przy zapisywaniu pliku ICS?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików i niewystarczające uprawnienia do zapisu plików.
 
-5. **Jak rozszerzyć funkcjonalność o wydarzenia cykliczne?**
-   - Zapoznaj się z dokumentacją Aspose.Email dotyczącą obsługi cyklicznych spotkań, wykorzystując dodatkowe metody i właściwości udostępniane przez bibliotekę.
+**Jak rozszerzyć funkcjonalność o wydarzenia cykliczne?**  
+Zapoznaj się z dokumentacją Aspose.Email dotyczącą obsługi cyklicznych spotkań, wykorzystując dodatkowe metody i właściwości udostępniane przez bibliotekę.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -161,11 +156,3 @@ W tym samouczku dowiedziałeś się, jak tworzyć i zapisywać spotkania w kalen
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci udoskonalić zarządzanie kalendarzem za pomocą Aspose.Email dla .NET. Spróbuj wdrożyć te kroki i odkryj pełny potencjał biblioteki!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

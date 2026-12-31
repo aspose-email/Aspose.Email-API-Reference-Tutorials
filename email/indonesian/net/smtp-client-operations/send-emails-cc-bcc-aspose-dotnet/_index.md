@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email dengan CC/BCC Menggunakan Aspose.Email untuk .NET
 
 Dalam dunia yang saling terhubung saat ini, mengelola komunikasi email secara efisien sangatlah penting. Baik itu mengoordinasikan proyek atau mendistribusikan buletin, email harus menjangkau banyak penerima dengan lancar. Dengan kekuatan Aspose.Email untuk .NET, Anda dapat menyederhanakan proses ini dengan mengirimkan pesan yang dipersonalisasi dengan opsi CC dan BCC, memastikan email Anda terkirim dengan aman dan andal. Tutorial ini akan memandu Anda dalam menyiapkan pesan email dan mengonfigurasi klien SMTP menggunakan Aspose.Email untuk .NET.
@@ -179,11 +174,3 @@ A: Pertimbangkan untuk mengelompokkan email dan memastikan penanganan kesalahan 
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Sekarang, giliran Anda untuk menerapkan solusi ini dan menjelajahi berbagai kemampuan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

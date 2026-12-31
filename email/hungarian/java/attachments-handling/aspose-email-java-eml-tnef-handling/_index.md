@@ -87,10 +87,6 @@ url: /hu/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outlook e-mail archiválása TNEF-fel EML-ben az Aspose.Email használatával
 
 ## Bevezetés
@@ -342,22 +338,20 @@ Kezdje egy ingyenes próba verzióval, majd válasszon ideiglenes vagy teljes ke
 **Hogyan hibakeressem az EML fájlkezelés gyakori problémáit?**  
 Ellenőrizze a fájl útvonalakat, győződjön meg a megfelelő könyvtár verzióról, és ellenőrizze, hogy a `FileCompatibilityMode` TNEF megőrzésre van‑e állítva.
 
-## Gyakran ismételt kérdések
+**Hogyan határozhatom meg programozottan, hogy egy EML fájl TNEF adatot tartalmaz‑e?**  
+Ellenőrizze a `MailMessage.getAttachments()` gyűjteményt, hogy van‑e olyan melléklet, amelynek a tartalom típusa `application/ms‑tnef`; egy ilyen melléklet jelenléte azt jelzi, hogy Outlook‑specifikus információ van beágyazva.
 
-**K: Hogyan határozhatom meg programozottan, hogy egy EML fájl TNEF adatot tartalmaz‑e?**  
-A: Ellenőrizze a `MailMessage.getAttachments()` gyűjteményt, hogy van‑e olyan melléklet, amelynek a tartalom típusa `application/ms‑tnef`; egy ilyen melléklet jelenléte azt jelzi, hogy Outlook‑specifikus információ van beágyazva.
+**Lehet-e egy TNEF‑gazdag EML‑t egyszerű szöveges EML‑re konvertálni, miközben az eredeti mellékletek megmaradnak?**  
+Igen—állítsa be a `FileCompatibilityMode.RemoveTnefAttachments`‑t mentéskor, hogy eltávolítsa a TNEF‑et, de megtartsa a normál mellékleteket.
 
-**K: Lehet-e egy TNEF‑gazdag EML‑t egyszerű szöveges EML‑re konvertálni, miközben az eredeti mellékletek megmaradnak?**  
-A: Igen—állítsa be a `FileCompatibilityMode.RemoveTnefAttachments`‑t mentéskor, hogy eltávolítsa a TNEF‑et, de megtartsa a normál mellékleteket.
+**Támogatja az Aspose.Email az aszinkron műveleteket nagy e‑mailok betöltéséhez és mentéséhez?**  
+A könyvtár szinkron API‑kat biztosít; a hívásokat `CompletableFuture`‑be csomagolhatja vagy saját szálkészlettel valósíthatja meg az aszinkron viselkedést.
 
-**K: Támogatja az Aspose.Email az aszinkron műveleteket nagy e‑mailok betöltéséhez és mentéséhez?**  
-A: A könyvtár szinkron API‑kat biztosít; a hívásokat `CompletableFuture`‑be csomagolhatja vagy saját szálkészlettel valósíthatja meg az aszinkron viselkedést.
+**Frissíthetek beágyazott képet anélkül, hogy módosítanám az eredeti MIME határolókat?**  
+A `LinkedResource` `ContentStream`‑jének frissítése megőrzi az eredeti MIME fejléceket és határolókat.
 
-**K: Frissíthetek beágyazott képet anélkül, hogy módosítanám az eredeti MIME határolókat?**  
-A: A `LinkedResource` `ContentStream`‑jének frissítése megőrzi az eredeti MIME fejléceket és határolókat.
-
-**K: A mentett EML fájl olvasható lesz-e szabványos e‑mail kliensekkel, például a Thunderbird‑dal?**  
-A: Igen—ha `PreserveTnefAttachments`‑kel menti, az Outlook képes olvasni a TNEF részt, és más kliensek helyesen jelenítik meg a szabványos részeket.
+**A mentett EML fájl olvasható lesz-e szabványos e‑mail kliensekkel, például a Thunderbird‑dal?**  
+Igen—ha `PreserveTnefAttachments`‑kel menti, az Outlook képes olvasni a TNEF részt, és más kliensek helyesen jelenítik meg a szabványos részeket.
 
 ## Források
 
@@ -378,10 +372,3 @@ A: Igen—ha `PreserveTnefAttachments`‑kel menti, az Outlook képes olvasni a 
 - [TNEF mellékletek megőrzése EML fájlokban az Aspose.Email for Java használatával – átfogó útmutató](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [msg konvertálása eml-re java – Aspose.Email TNEF mellékletek útmutató](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [EML fájl olvasása java-ban és mellékletek ellenőrzése az Aspose.Email segítségével](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

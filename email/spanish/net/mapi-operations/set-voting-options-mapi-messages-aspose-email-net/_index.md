@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar opciones de votación en mensajes MAPI usando Aspose.Email para .NET
 
 ## Introducción
@@ -151,16 +146,21 @@ Siguiendo esta guía, ha aprendido a configurar opciones de votación en mensaje
 **Próximos pasos**:Experimente con diferentes configuraciones y explore las funcionalidades adicionales que ofrece Aspose.Email.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, puedes comenzar con una prueba gratuita para probar sus funciones básicas.
-2. **¿Cómo las opciones de votación mejoran la eficiencia de la comunicación?**
-   - Permiten recopilar feedback de forma rápida y sin necesidad de reuniones o formularios aparte.
-3. **¿Cuáles son los costos de licencia para Aspose.Email?**
-   - Los detalles de la licencia y los precios varían; consulte el sitio web oficial de Aspose para conocer las ofertas actuales.
-4. **¿Aspose.Email es compatible con todos los clientes de correo electrónico?**
-   - Admite una amplia gama de clientes compatibles con MAPI, aunque las características pueden variar levemente.
-5. **¿Cómo puedo solucionar problemas con la entrega de mensajes?**
-   - Verifique la configuración de red y asegúrese de que las configuraciones dentro de su código sean correctas para un procesamiento de mensajes sin problemas.
+
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, puedes comenzar con una prueba gratuita para probar sus funciones básicas.
+
+**¿Cómo las opciones de votación mejoran la eficiencia de la comunicación?**  
+Permiten recopilar feedback de forma rápida y sin necesidad de reuniones o formularios aparte.
+
+**¿Cuáles son los costos de licencia para Aspose.Email?**  
+Los detalles de la licencia y los precios varían; consulte el sitio web oficial de Aspose para conocer las ofertas actuales.
+
+**¿Aspose.Email es compatible con todos los clientes de correo electrónico?**  
+Admite una amplia gama de clientes compatibles con MAPI, aunque las características pueden variar levemente.
+
+**¿Cómo puedo solucionar problemas con la entrega de mensajes?**  
+Verifique la configuración de red y asegúrese de que las configuraciones dentro de su código sean correctas para un procesamiento de mensajes sin problemas.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -169,11 +169,3 @@ Siguiendo esta guía, ha aprendido a configurar opciones de votación en mensaje
 - **Prueba gratuita**: [Empezar](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Aplicar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

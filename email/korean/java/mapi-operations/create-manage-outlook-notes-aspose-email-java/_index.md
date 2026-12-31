@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook 메모를 만들고 관리하는 방법을 알아보세요. 이 가이드에서는 설정, MAPI 메모 생성, MSG 형식으로 저장, 기존 메모 읽기 등의 방법을 다룹니다."
-"title": "Aspose.Email for Java를 사용하여 Outlook 메모를 만들고 관리하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for Java를 사용하여 Outlook 메모를 만들고 관리하는 방법: 포괄적인 가이드"
 "url": "/ko/java/mapi-operations/create-manage-outlook-notes-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Outlook 메모 만들기 및 관리
 
 ## 소개
@@ -170,20 +165,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 다음 팁을 고려�
 
 ## FAQ 섹션
 
-1. **MAPI 노트란 무엇인가요?**
-   - MAPI 메모는 Microsoft Outlook에서 서식 있는 텍스트로 메모를 저장하는 데 사용되는 메시지 유형입니다.
+**MAPI 노트란 무엇인가요?**  
+MAPI 메모는 Microsoft Outlook에서 서식 있는 텍스트로 메모를 저장하는 데 사용되는 메시지 유형입니다.
 
-2. **메모를 저장할 때 예외가 발생하면 어떻게 처리하나요?**
-   - 파일 작업 중에 발생할 수 있는 IOException을 관리하려면 try-catch 블록을 사용합니다.
+**메모를 저장할 때 예외가 발생하면 어떻게 처리하나요?**  
+파일 작업 중에 발생할 수 있는 IOException을 관리하려면 try-catch 블록을 사용합니다.
 
-3. **내 노트의 모양을 추가로 사용자 지정할 수 있나요?**
-   - 예, 추가 속성과 사용 가능한 메서드를 탐색하세요. `MapiNote` 맞춤형으로 제작 가능.
+**내 노트의 모양을 추가로 사용자 지정할 수 있나요?**  
+예, 추가 속성과 사용 가능한 메서드를 탐색하세요. `MapiNote` 맞춤형으로 제작 가능.
 
-4. **Aspose.Email 통합과 관련된 일반적인 문제는 무엇입니까?**
-   - 런타임 오류를 방지하려면 빌드 경로에서 모든 종속성이 올바르게 구성되었는지 확인하세요.
+**Aspose.Email 통합과 관련된 일반적인 문제는 무엇입니까?**  
+런타임 오류를 방지하려면 빌드 경로에서 모든 종속성이 올바르게 구성되었는지 확인하세요.
 
-5. **문제가 발생하면 어떻게 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티 지원을 원하시면 고객 서비스에 문의하세요.
+**문제가 발생하면 어떻게 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 커뮤니티 지원을 원하시면 고객 서비스에 문의하세요.
 
 ## 자원
 
@@ -193,11 +188,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 다음 팁을 고려�
 - **무료 체험**제한 없이 라이브러리를 다운로드하고 테스트하세요. [Aspose 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허**: 임시 면허 신청 [Aspose의 라이선스 페이지](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

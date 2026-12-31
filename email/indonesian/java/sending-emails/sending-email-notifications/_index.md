@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengirim Pemberitahuan Email dengan Aspose.Email
-
 
 ## Perkenalan
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Bagaimana saya dapat menangani status pengiriman dan pelacakan pemberitahuan email?
    - Anda dapat menerapkan logika untuk menangani pemberitahuan status pengiriman email (DSN) dan melacak pembukaan dan klik email menggunakan alat atau layanan tambahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

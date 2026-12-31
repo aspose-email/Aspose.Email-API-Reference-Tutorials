@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak PST Dosyalarını İşleyin
 
 ## giriiş
@@ -157,16 +152,21 @@ Bu kılavuzu takip ederek, Aspose.Email for Java kullanarak PST dosya yapıları
 Daha derine dalmaya hazır mısınız? Bu çözümü projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-**S1: Java için Aspose.Email nedir?**
-A: PST dosyalarının işlenmesi de dahil olmak üzere e-posta yönetimi için araçlar sağlayan bir kütüphanedir.
-**S2: Aspose.Email için lisansı nasıl alabilirim?**
-A: Ücretsiz deneme sürümünü edinebilir veya tam lisansı satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
-**S3: Aspose.Email'i IntelliJ IDEA dışında diğer Java IDE'leriyle de kullanabilir miyim?**
-C: Evet, Maven bağımlılıklarını destekleyen herhangi bir Java IDE'siyle uyumludur.
-**S4: Bir klasörün kapsayıcı sınıfını değiştirmenin amacı nedir?**
-A: PST dosyaları içerisinde e-posta verilerinin daha etkili bir şekilde düzenlenmesine ve yönetilmesine yardımcı olur.
-**S5: Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**
-A: Bunları daha küçük partiler halinde işleyin ve performansı optimize etmek için uygun kaynak yönetimini sağlayın.
+
+**S1: Java için Aspose.Email nedir?**  
+PST dosyalarının işlenmesi de dahil olmak üzere e-posta yönetimi için araçlar sağlayan bir kütüphanedir.
+
+**S2: Aspose.Email için lisansı nasıl alabilirim?**  
+Ücretsiz deneme sürümünü edinebilir veya tam lisansı satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
+
+**S3: Aspose.Email'i IntelliJ IDEA dışında diğer Java IDE'leriyle de kullanabilir miyim?**  
+Evet, Maven bağımlılıklarını destekleyen herhangi bir Java IDE'siyle uyumludur.
+
+**S4: Bir klasörün kapsayıcı sınıfını değiştirmenin amacı nedir?**  
+PST dosyaları içerisinde e-posta verilerinin daha etkili bir şekilde düzenlenmesine ve yönetilmesine yardımcı olur.
+
+**S5: Büyük PST dosyalarını nasıl etkili bir şekilde yönetebilirim?**  
+Bunları daha küçük partiler halinde işleyin ve performansı optimize etmek için uygun kaynak yönetimini sağlayın.
 
 ## Kaynaklar
 - **Belgeleme**: [Java için Aspose.E-posta](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ A: Bunları daha küçük partiler halinde işleyin ve performansı optimize etm
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Aspose.Email kütüphanesinden yararlanarak, PST dosyalarınızı Java'da verimli bir şekilde yönetebilirsiniz. Denemeye başlayın ve bu güçlü özellikleri bugün uygulamalarınıza entegre edin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

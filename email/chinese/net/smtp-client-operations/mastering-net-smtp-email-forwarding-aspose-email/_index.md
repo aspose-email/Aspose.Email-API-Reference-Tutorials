@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email SmtpClient 在 .NET 中以编程方式转发电子邮件
 
 ## 介绍
@@ -144,16 +139,21 @@ using (SmtpClient client = new SmtpClient(host, smtpPort, username, password, Se
 准备好将您的电子邮件自动化技能提升到新的水平了吗？立即尝试在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 一个综合库，可促进各种与电子邮件相关的操作，包括 SMTP 转发。
-2. **如何设置 Aspose.Email for .NET？**
-   - 通过 NuGet 包管理器安装或使用安装部分提供的 CLI 命令。
-3. **我可以异步转发电子邮件吗？**
-   - 是的，考虑探索异步方法来提高应用程序性能。
-4. **如果我的 SMTP 连接失败，我该怎么办？**
-   - 检查您的服务器详细信息、网络设置，并确保没有防火墙阻止连接。
-5. **使用 Aspose.Email 转发电子邮件时，电子邮件大小是否有限制？**
-   - 注意您的 SMTP 服务器的大小限制；大电子邮件可能需要以不同的方式处理。
+
+**什么是 Aspose.Email for .NET？**  
+一个综合库，可促进各种与电子邮件相关的操作，包括 SMTP 转发。
+
+**如何设置 Aspose.Email for .NET？**  
+通过 NuGet 包管理器安装或使用安装部分提供的 CLI 命令。
+
+**我可以异步转发电子邮件吗？**  
+是的，考虑探索异步方法来提高应用程序性能。
+
+**如果我的 SMTP 连接失败，我该怎么办？**  
+检查您的服务器详细信息、网络设置，并确保没有防火墙阻止连接。
+
+**使用 Aspose.Email 转发电子邮件时，电子邮件大小是否有限制？**  
+注意您的 SMTP 服务器的大小限制；大电子邮件可能需要以不同的方式处理。
 
 ## 资源
 - **文档：** [Aspose.Email for .NET 文档](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ using (SmtpClient client = new SmtpClient(host, smtpPort, username, password, Se
 - **免费试用：** [开始免费试用](https://releases.aspose.com/email/net/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

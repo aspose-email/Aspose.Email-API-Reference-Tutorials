@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หลักการจัดการไฟล์แนบอีเมลด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -54,12 +48,3 @@
 เรียนรู้วิธีการรักษารูปแบบ MSG ที่ฝังไว้โดยใช้ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
 ### [การรักษาไฟล์แนบ TNEF เมื่ออ่านข้อความ - แนวทาง C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 เรียนรู้วิธีการรักษาไฟล์แนบ TNEF โดยใช้ Aspose.Email สำหรับ .NET ในคู่มือทีละขั้นตอนพร้อมโค้ดต้นฉบับนี้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulando anexos TNEF no .NET: um guia abrangente usando Aspose.Email
 
 ## Introdução
@@ -188,11 +183,3 @@ R5: A implementação atual concentra-se em atualizações de imagens. Você pod
 - **Documentação**: [Aspose Email para .NET](https://reference.aspose.com/email/net/)
 - **Baixar Biblioteca**: [Lançamentos Aspose](https://releases.aspose.com/email/net/)
 - **Licença de compra**: [Aspose Compra](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

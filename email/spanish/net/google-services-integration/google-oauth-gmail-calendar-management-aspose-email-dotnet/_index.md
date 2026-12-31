@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar la autenticación OAuth de Google y a administrar calendarios de Gmail con Aspose.Email para .NET. Optimice la gestión de calendarios y la autenticación de usuarios."
-"title": "Administración de calendarios de Google OAuth y Gmail con Aspose.Email para .NET&#58; una guía completa"
+"title": "Administración de calendarios de Google OAuth y Gmail con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar la autenticación OAuth de Google y administrar calendarios de Gmail con Aspose.Email para .NET
 
 ## Introducción
@@ -156,16 +151,21 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo autenticar 
 ¿Qué sigue? Explora más funciones en [Documentación de Aspose](https://reference.aspose.com/email/net/) o considere integrar funcionalidades más avanzadas como compartir calendario o notificaciones de eventos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo la expiración del token OAuth?**
-   - Utilice el token de actualización para obtener un nuevo token de acceso sin intervención del usuario.
-2. **¿Puedo actualizar varias citas a la vez?**
-   - Sí, puedes recorrer las identificaciones de citas y aplicar actualizaciones según corresponda, aunque ten en cuenta los límites de velocidad de la API.
-3. **¿Qué pasa si mi aplicación necesita gestionar diferentes servicios de calendario?**
-   - Aspose.Email admite varios clientes de correo electrónico; consulte la documentación para implementaciones específicas.
-4. **¿Qué tan seguro es utilizar OAuth con Aspose.Email?**
-   - Google OAuth proporciona una seguridad sólida y Aspose garantiza el manejo seguro de los datos en sus métodos de biblioteca.
-5. **¿Cuáles son algunos problemas comunes al integrar las API de Gmail?**
-   - Los errores más comunes incluyen definiciones de alcance incorrectas o permisos faltantes; asegúrese de que la configuración de su API se alinee con los alcances requeridos para las operaciones.
+
+**¿Cómo manejo la expiración del token OAuth?**  
+Utilice el token de actualización para obtener un nuevo token de acceso sin intervención del usuario.
+
+**¿Puedo actualizar varias citas a la vez?**  
+Sí, puedes recorrer las identificaciones de citas y aplicar actualizaciones según corresponda, aunque ten en cuenta los límites de velocidad de la API.
+
+**¿Qué pasa si mi aplicación necesita gestionar diferentes servicios de calendario?**  
+Aspose.Email admite varios clientes de correo electrónico; consulte la documentación para implementaciones específicas.
+
+**¿Qué tan seguro es utilizar OAuth con Aspose.Email?**  
+Google OAuth proporciona una seguridad sólida y Aspose garantiza el manejo seguro de los datos en sus métodos de biblioteca.
+
+**¿Cuáles son algunos problemas comunes al integrar las API de Gmail?**  
+Los errores más comunes incluyen definiciones de alcance incorrectas o permisos faltantes; asegúrese de que la configuración de su API se alinee con los alcances requeridos para las operaciones.
 
 ## Recursos
 - **Documentación**: [Documentación de correo electrónico de Aspose](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo autenticar 
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Con este conocimiento, ya estás preparado para aprovechar al máximo Aspose.Email para .NET en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

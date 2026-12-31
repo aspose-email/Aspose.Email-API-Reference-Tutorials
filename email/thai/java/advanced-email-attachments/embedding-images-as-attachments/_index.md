@@ -54,10 +54,6 @@ url: /th/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพในอีเมลด้วย Aspose.Email สำหรับ Java
 
 การฝังรูปภาพโดยตรงลงในอีเมล HTML ไม่เพียงทำให้ข้อความดูเรียบหรูเท่านั้น แต่ยัง **ลดขนาดไฟล์แนบของอีเมล** เพราะรูปภาพกลายเป็นส่วนหนึ่งของเนื้อหา MIME แทนที่จะเป็นไฟล์แยกต่างหาก ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **สร้างอีเมลพร้อมรูปภาพ**, ฝังรูปภาพด้วยการอ้างอิง CID, และนำเคล็ดลับการปฏิบัติที่ดีที่สุดไปใช้เพื่อ **ปรับขนาดรูปภาพสำหรับอีเมล** เพื่อให้ปริมาณข้อมูลสุดท้ายอยู่ต่ำกว่าขีดจำกัดกล่องจดหมายทั่วไปอย่างมาก
@@ -188,10 +184,3 @@ client.send(message);
 - [การจัดการขนาดไฟล์แนบของอีเมลด้วย Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [สร้างและส่งอีเมลพร้อมไฟล์แนบด้วย Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [วิธีดึงไฟล์แนบจากไฟล์ msg ด้วย Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

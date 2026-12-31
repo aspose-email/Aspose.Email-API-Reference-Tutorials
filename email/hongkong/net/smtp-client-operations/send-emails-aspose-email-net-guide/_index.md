@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 發送電子郵件：完整指南
 
 ## 介紹
@@ -151,20 +146,20 @@ private static void ItemSentHandler(object sender, SentItemEventArgs e)
 
 ## 常見問題部分
 
-1. **Aspose.Email 中的發送和提交有什麼區別？**
-   - *傳送* 立即透過伺服器發送電子郵件； *提交* 發送之前在本地排隊。
-   
-2. **使用 EWSClient 時如何處理身分驗證錯誤？**
-   - 確保憑證正確，並檢查與 Exchange 伺服器的網路連線。
+**Aspose.Email 中的發送和提交有什麼區別？**  
+*傳送* 立即透過伺服器發送電子郵件； *提交* 發送之前在本地排隊。
 
-3. **我可以使用 Aspose.Email 發送 HTML 電子郵件嗎？**
-   - 是的，你可以構建 `MailMessage` 主體中包含 HTML 內容的物件。
+**使用 EWSClient 時如何處理身分驗證錯誤？**  
+確保憑證正確，並檢查與 Exchange 伺服器的網路連線。
 
-4. **如何解決事件處理問題？**
-   - 檢查事件註冊代碼是否有錯誤並確保處理程序定義正確。
+**我可以使用 Aspose.Email 發送 HTML 電子郵件嗎？**  
+是的，你可以構建 `MailMessage` 主體中包含 HTML 內容的物件。
 
-5. **使用 Aspose.Email 發送的電子郵件數量有限制嗎？**
-   - 使用限制取決於您的伺服器配置；如有需要，請諮詢您的提供者。
+**如何解決事件處理問題？**  
+檢查事件註冊代碼是否有錯誤並確保處理程序定義正確。
+
+**使用 Aspose.Email 發送的電子郵件數量有限制嗎？**  
+使用限制取決於您的伺服器配置；如有需要，請諮詢您的提供者。
 
 ## 資源
 
@@ -174,11 +169,3 @@ private static void ItemSentHandler(object sender, SentItemEventArgs e)
 - **免費試用：** [嘗試 Aspose Email .NET](https://releases.aspose.com/email/net/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

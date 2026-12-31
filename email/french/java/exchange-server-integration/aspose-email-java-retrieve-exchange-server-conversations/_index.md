@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupérer les conversations Exchange Server à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -140,16 +135,20 @@ Vous avez appris à vous connecter à un serveur Exchange avec Aspose.Email pour
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour Java ?**
-   - Une bibliothèque qui simplifie le travail avec les serveurs de messagerie dans les applications Java.
-2. **Comment gérer de gros volumes de conversations ?**
-   - Traitez les données en blocs gérables pour éviter les problèmes de mémoire.
-3. **Puis-je utiliser cette fonctionnalité sans licence achetée ?**
-   - Commencez par un essai gratuit ou une licence temporaire à des fins d’évaluation.
-4. **Que se passe-t-il si ma connexion au serveur Exchange échoue ?**
-   - Vérifiez les paramètres réseau et vérifiez les informations d’identification du serveur.
-5. **Comment intégrer Aspose.Email avec d'autres frameworks Java ?**
-   - Utilisez son API dans vos projets existants, garantissant la compatibilité avec votre système de build comme Maven.
+**Qu'est-ce qu'Aspose.Email pour Java ?**  
+Une bibliothèque qui simplifie le travail avec les serveurs de messagerie dans les applications Java.
+
+**Comment gérer de gros volumes de conversations ?**  
+Traitez les données en blocs gérables pour éviter les problèmes de mémoire.
+
+**Puis-je utiliser cette fonctionnalité sans licence achetée ?**  
+Commencez par un essai gratuit ou une licence temporaire à des fins d’évaluation.
+
+**Que se passe-t-il si ma connexion au serveur Exchange échoue ?**  
+Vérifiez les paramètres réseau et vérifiez les informations d’identification du serveur.
+
+**Comment intégrer Aspose.Email avec d'autres frameworks Java ?**  
+Utilisez son API dans vos projets existants, garantissant la compatibilité avec votre système de build comme Maven.
 
 ## Ressources
 
@@ -159,11 +158,3 @@ Vous avez appris à vous connecter à un serveur Exchange avec Aspose.Email pour
 - [Essai gratuit](https://releases.aspose.com/email/java/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

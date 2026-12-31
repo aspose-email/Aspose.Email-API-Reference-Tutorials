@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение встроенных объектов — учебник по C#
-
 
 ## Введение в извлечение встроенных объектов — учебник по C#
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### Где я могу найти дополнительную документацию по Aspose.Email?
 
 Подробную документацию и примеры кода для Aspose.Email вы можете найти на [Справочник API Aspose.Email для .NET](https://reference.aspose.com/email/net/) страница.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

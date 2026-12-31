@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for .NET：轻松配置电子邮件属性
 
 ## 介绍
@@ -213,11 +208,3 @@ Aspose.Email for .NET 是一个库，有助于在 .NET 应用程序中创建、�
 
 ### 我可以配置电子邮件的送达通知吗？
 是的，您可以启用递送通知选项，例如 `OnSuccess` 和 `OnError` 使用 `DeliveryNotificationOptions` 财产。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

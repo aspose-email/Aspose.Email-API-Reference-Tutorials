@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zintegrować Google OAuth z Aspose.Email dla .NET, aby bezpiecznie uzyskać dostęp do ustawień Gmaila. Postępuj zgodnie z tym przewodnikiem, aby uzyskać informacje o konfiguracji, pobieraniu tokenów i praktycznych zastosowaniach."
-"title": "Implementacja Google OAuth w .NET&nbsp; Dostęp do ustawień Gmaila przy użyciu Aspose.Email dla .NET"
+"title": "Implementacja Google OAuth w .NET  Dostęp do ustawień Gmaila przy użyciu Aspose.Email dla .NET"
 "url": "/pl/net/google-services-integration/google-oauth-aspose-email-net-access-gmail-settings/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja Google OAuth w .NET: bezpieczny dostęp do ustawień Gmaila przy użyciu Aspose.Email
 
 ## Wstęp
@@ -172,19 +167,15 @@ tym samouczku sprawdziliśmy, jak wdrożyć Google OAuth w .NET przy użyciu Asp
 Zanurz się głębiej, odwiedzając [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby odblokować więcej potencjalnych zastosowań i zaawansowanych funkcji. Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Jest to biblioteka upraszczająca zarządzanie pocztą e-mail w aplikacjach .NET, oferująca bezproblemową integrację z różnymi protokołami i usługami pocztowymi.
-2. **Jak postępować z wygasłymi tokenami dostępowymi?**
-   - Użyj tokena odświeżania, aby uzyskać nowe tokeny dostępu bez konieczności ponownego uwierzytelniania użytkownika.
-3. **Czy tę konfigurację można stosować na kontach innych niż Gmail?**
-   - Tak, musisz jednak zapewnić kompatybilność, odpowiednio konfigurując dane uwierzytelniające OAuth dla innych dostawców poczty e-mail.
-4. **Jakie są typowe problemy z Google OAuth w .NET?**
-   - Do typowych problemów zalicza się nieprawidłową konfigurację klienta i obsługę wygasania tokenów.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Czym jest Aspose.Email dla .NET?**  
+Jest to biblioteka upraszczająca zarządzanie pocztą e-mail w aplikacjach .NET, oferująca bezproblemową integrację z różnymi protokołami i usługami pocztowymi.
 
-{{< /blocks/products/pf/main-container >}}
+**Jak postępować z wygasłymi tokenami dostępowymi?**  
+Użyj tokena odświeżania, aby uzyskać nowe tokeny dostępu bez konieczności ponownego uwierzytelniania użytkownika.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Czy tę konfigurację można stosować na kontach innych niż Gmail?**  
+Tak, musisz jednak zapewnić kompatybilność, odpowiednio konfigurując dane uwierzytelniające OAuth dla innych dostawców poczty e-mail.
 
-{{< blocks/products/products-backtop-button >}}
+**Jakie są typowe problemy z Google OAuth w .NET?**  
+Do typowych problemów zalicza się nieprawidłową konfigurację klienta i obsługę wygasania tokenów.

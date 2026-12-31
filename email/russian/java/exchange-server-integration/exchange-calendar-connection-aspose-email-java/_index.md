@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключить календарь Exchange с помощью Aspose.Email для Java
 
 ## Введение
@@ -213,11 +208,3 @@ for (MapiCalendar cal : mapiCalendarList) {
 
 ## Заключение
 В этом руководстве мы рассмотрели, как подключиться к серверу Exchange и управлять элементами календаря с помощью Aspose.Email для Java. Выполнив эти шаги, вы сможете эффективно интегрировать функции календаря Exchange в свои приложения Java, повышая производительность и возможности автоматизации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

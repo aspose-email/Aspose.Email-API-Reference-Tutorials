@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar SMTP e automação de compromissos em Java usando Aspose.Email
 
 ## Introdução
@@ -234,11 +229,3 @@ Aqui estão alguns casos de uso do mundo real onde você pode aplicar esses recu
 3. **Soluções de software de RH**: Aprimore as ferramentas de RH com agendamento automatizado de compromissos para entrevistas ou avaliações de desempenho.
 
 Ao utilizar o Aspose.Email para Java, você pode otimizar a comunicação por e-mail e o gerenciamento de compromissos em seus aplicativos, resultando em fluxos de trabalho mais eficientes e maior produtividade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

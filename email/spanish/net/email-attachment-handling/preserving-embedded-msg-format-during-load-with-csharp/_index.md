@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo conservar el formato MSG incrustado durante la carga con C#
-
 
 En el mundo digital actual, la comunicación por correo electrónico desempeña un papel fundamental tanto en el ámbito personal como en el profesional. A menudo, necesitamos trabajar con archivos de correo electrónico mediante programación, y preservar los límites originales de un archivo EML (correo electrónico) puede ser crucial. En esta guía paso a paso, exploraremos cómo lograrlo usando código C# con Aspose.Email para .NET.
 
@@ -82,11 +75,3 @@ Puede explorar una variedad de tutoriales y ejemplos en la documentación de API
 Para acceder a las últimas actualizaciones y versiones de Aspose.Email para .NET, visite la página de versiones: [Aspose.Email para versiones .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

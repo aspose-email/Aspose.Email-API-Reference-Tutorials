@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange szerverről érkező üzenetek csatlakoztatása és listázása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -137,17 +132,22 @@ Megtanultad, hogyan csatlakozhatsz egy Exchange szerverhez, és hogyan listázha
 Próbáld meg ezeket a megoldásokat megvalósítani a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan oldhatom meg az Aspose.Email kapcsolódási problémáit?**
-   - Győződjön meg a helyes szerver URL-ekről és hitelesítő adatokról.
-   - Ellenőrizze a hálózati kapcsolatot az Exchange-kiszolgálóval.
-2. **Az Aspose.Email hatékonyan tudja kezelni a nagy postaládákat?**
-   - Igen, a lapozási és szűrési technikák hatékony használatával az adatterhelések kezelése érdekében.
-3. **Lehetséges az Aspose.Email használata nem Exchange szerverekkel?**
-   - Elsősorban Exchange szerverekhez tervezték; azonban más szervertípusokhoz is érdemes lehet alternatív API-kat keresni.
-4. **Mennyibe kerül a licencelés az Aspose.Emailhez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) részletes árakért és opciókért.
-5. **Hogyan járulhatok hozzá az Aspose közösségi támogató fórumaihoz?**
-   - Oszd meg a meglátásaidat, vagy kérj segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/email/10).
+
+**Hogyan oldhatom meg az Aspose.Email kapcsolódási problémáit?**  
+Győződjön meg a helyes szerver URL-ekről és hitelesítő adatokról.
+- Ellenőrizze a hálózati kapcsolatot az Exchange-kiszolgálóval.
+
+**Az Aspose.Email hatékonyan tudja kezelni a nagy postaládákat?**  
+Igen, a lapozási és szűrési technikák hatékony használatával az adatterhelések kezelése érdekében.
+
+**Lehetséges az Aspose.Email használata nem Exchange szerverekkel?**  
+Elsősorban Exchange szerverekhez tervezték; azonban más szervertípusokhoz is érdemes lehet alternatív API-kat keresni.
+
+**Mennyibe kerül a licencelés az Aspose.Emailhez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) részletes árakért és opciókért.
+
+**Hogyan járulhatok hozzá az Aspose közösségi támogató fórumaihoz?**  
+Oszd meg a meglátásaidat, vagy kérj segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/email/10).
 
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel a részletes útmutatókat a következő oldalon: [Aspose dokumentáció](https://reference.aspose.com/email/net/)
@@ -157,11 +157,3 @@ Próbáld meg ezeket a megoldásokat megvalósítani a következő projektedben!
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt [Licencbeszerzés](https://purchase.aspose.com/temporary-license/)
 
 Ez az útmutató segít az Aspose.Email integrálásában a Java-alkalmazásokba, kihasználva annak hatékony funkcióit az e-mailek Exchange-szervereken történő kezeléséhez és feldolgozásához. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

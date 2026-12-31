@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a eliminar correos electrónicos de forma masiva y eficiente desde archivos PST de Outlook con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo eliminar correos electrónicos de forma masiva desde archivos PST con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo eliminar correos electrónicos de forma masiva desde archivos PST con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar la eliminación masiva de correos electrónicos de un archivo PST con Aspose.Email para .NET
 
 ## Introducción
@@ -136,16 +131,21 @@ Implementar la eliminación masiva de correos electrónicos con Aspose.Email par
 Explore más funciones de Aspose.Email, como la conversión de correo electrónico o las funcionalidades de búsqueda avanzada para mejorar aún más sus soluciones de gestión de correo electrónico.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo eliminar correos electrónicos de carpetas distintas de la Bandeja de entrada?**
-   - Sí, simplemente reemplace "Bandeja de entrada" con cualquier nombre de carpeta válido en `GetSubFolder`.
-2. **¿Cómo puedo manejar archivos PST grandes de manera eficiente?**
-   - Procese las eliminaciones en fragmentos más pequeños y monitoree los recursos del sistema.
-3. **¿Qué pasa con los correos electrónicos eliminados? ¿Se pueden recuperar?**
-   - Los correos electrónicos eliminados son irrecuperables a menos que se haga una copia de seguridad previa.
-4. **¿Aspose.Email es compatible con todas las versiones de .NET Framework?**
-   - Es compatible con la mayoría de las versiones modernas de .NET Framework; verifique la compatibilidad para casos de uso específicos.
-5. **¿Cómo manejo los errores durante el proceso de eliminación?**
-   - Implemente bloques try-catch para administrar excepciones y registrar cualquier problema encontrado.
+
+**¿Puedo eliminar correos electrónicos de carpetas distintas de la Bandeja de entrada?**  
+Sí, simplemente reemplace "Bandeja de entrada" con cualquier nombre de carpeta válido en `GetSubFolder`.
+
+**¿Cómo puedo manejar archivos PST grandes de manera eficiente?**  
+Procese las eliminaciones en fragmentos más pequeños y monitoree los recursos del sistema.
+
+**¿Qué pasa con los correos electrónicos eliminados? ¿Se pueden recuperar?**  
+Los correos electrónicos eliminados son irrecuperables a menos que se haga una copia de seguridad previa.
+
+**¿Aspose.Email es compatible con todas las versiones de .NET Framework?**  
+Es compatible con la mayoría de las versiones modernas de .NET Framework; verifique la compatibilidad para casos de uso específicos.
+
+**¿Cómo manejo los errores durante el proceso de eliminación?**  
+Implemente bloques try-catch para administrar excepciones y registrar cualquier problema encontrado.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Explore más funciones de Aspose.Email, como la conversión de correo electróni
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan klien Exchange Web Service (EWS) secara efisien menggunakan Aspose.Email untuk .NET. Otomatiskan alur kerja email dan kelola kalender dengan mudah."
-"title": "Master Aspose.Email untuk .NET&#58; Menyiapkan Klien EWS untuk Integrasi Exchange Server"
+"title": "Master Aspose.Email untuk .NET: Menyiapkan Klien EWS untuk Integrasi Exchange Server"
 "url": "/id/net/exchange-server-integration/master-aspose-email-net-setup-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email untuk .NET: Menyiapkan Klien EWS untuk Integrasi Exchange Server
 
 ## Perkenalan
@@ -186,16 +181,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 
 ## Bagian FAQ
 
-1. **Bisakah saya menggunakan Aspose.Email untuk .NET tanpa lisensi?** 
-   Ya, Anda dapat memulai dengan uji coba gratis tetapi akan menemui batasan setelah 30 hari.
-2. **Apa metode utama untuk menginstal Aspose.Email?**
-   Gunakan .NET CLI atau Konsol Manajer Paket untuk menambahkannya ke proyek Anda.
-3. **Bagaimana cara mengatur zona waktu untuk klien EWS saya?**
-   Tetapkan yang valid `TimezoneId` tali ke `client.TimezoneId` milik.
-4. **Apa yang harus saya lakukan jika koneksi saya terputus?**
-   Verifikasi kredensial jaringan, URL server, dan konektivitas internet Anda.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email?**
-   Operasi batch, kelola sumber daya secara efisien, dan saring kueri secara efektif.
+**Bisakah saya menggunakan Aspose.Email untuk .NET tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis tetapi akan menemui batasan setelah 30 hari.
+
+**Apa metode utama untuk menginstal Aspose.Email?**  
+Gunakan .NET CLI atau Konsol Manajer Paket untuk menambahkannya ke proyek Anda.
+
+**Bagaimana cara mengatur zona waktu untuk klien EWS saya?**  
+Tetapkan yang valid `TimezoneId` tali ke `client.TimezoneId` milik.
+
+**Apa yang harus saya lakukan jika koneksi saya terputus?**  
+Verifikasi kredensial jaringan, URL server, dan konektivitas internet Anda.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat menggunakan Aspose.Email?**  
+Operasi batch, kelola sumber daya secara efisien, dan saring kueri secara efektif.
 
 ## Sumber daya
 
@@ -205,11 +204,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Akuisisi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

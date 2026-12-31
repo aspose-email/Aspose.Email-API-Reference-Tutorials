@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메시지에서 OFT 파일 생성 - C# 튜토리얼
-
 
 ## OFT 파일 생성 소개
 
@@ -122,11 +115,3 @@ OFT 파일은 주로 Microsoft Outlook에서 사용하도록 설계되었습니�
 ### 내가 생성한 이메일이 수신자의 스팸 폴더로 가지 않도록 하려면 어떻게 해야 하나요?
 
 이메일이 스팸으로 분류되는 것을 방지하려면 이메일 전달 모범 사례를 준수하세요. 합법적인 발송 방식을 사용하고, 과도한 링크는 지양하며, 발신자 정보를 정확하게 포함하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

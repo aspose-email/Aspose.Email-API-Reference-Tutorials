@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailbijlagen kunt automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, het toevoegen van meerdere bijlagen en het efficiënt opslaan van e-mails."
-"title": "Automatiseer e-mailbijlagen met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer e-mailbijlagen met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/attachments-handling/automate-email-attachments-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer e-mailbijlagen met Aspose.Email voor .NET
 ## Meerdere bijlagen toevoegen aan een e-mail met Aspose.Email voor .NET
 ### Invoering
@@ -147,11 +142,3 @@ A: De praktische limiet is afhankelijk van uw omgeving, maar vanwege prestatieov
 - **Gratis proefperiode**: [Download gratis versie](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và quản lý cuộc hẹn theo định dạng ICS bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ A5: Đảm bảo đường dẫn tệp là chính xác, định dạng tệp h�
 - **Ủng hộ**: [Diễn đàn Aspose - Phần Email](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để triển khai và quản lý các cuộc hẹn ICS bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

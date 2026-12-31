@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งอีเมลโดยใช้โปรแกรม Aspose.Email ใน .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // เริ่มต้นด้วยรายละเอียดเซิร์ฟเวอร์ SMTP ของ Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,5 +1,5 @@
 ---
-title: "Set Default Text Encoding in .NET Using Aspose.Email&#58; A Complete Guide"
+title: "Set Default Text Encoding in .NET Using Aspose.Email: A Complete Guide"
 description: "Learn how to ensure consistent text encoding for emails in .NET using Aspose.Email. This guide covers installation, configuration, and implementation."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Set Default Text Encoding with Aspose.Email in .NET: Your Complete Guide
 
 ## Introduction
@@ -185,11 +180,3 @@ Ensure that the encoding you've selected supports all characters in your content
 - **Temporary License:** [Acquire a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this guide, you’re now well-equipped to implement and optimize text encoding in your email applications using Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

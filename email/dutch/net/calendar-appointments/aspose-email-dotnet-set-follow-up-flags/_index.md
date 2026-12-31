@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u vervolgvlaggen in MapiMessage-concepten instelt met Aspose.Email voor .NET
 
 ## Invoering
@@ -162,11 +157,3 @@ A5: Meestal wordt hierbij de API van Aspose.Email gebruikt om e-mails te maken e
 - **Licentie kopen:** [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Gratis aan de slag](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Tijdelijke toegang aanvragen](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

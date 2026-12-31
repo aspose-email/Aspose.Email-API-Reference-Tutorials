@@ -59,10 +59,6 @@ url: /ko/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExchangeClient Java 초기화 및 사서함 정보 가져오기
 
 ## 소개
@@ -281,11 +277,3 @@ A: [temporary license](https://purchase.aspose.com/temporary-license/) 페이지
 - [Aspose.Email for Java와 EWS를 사용하여 Microsoft Exchange Server에 연결하는 방법](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Aspose.Email for Java를 사용하여 Exchange 메시지를 효율적으로 연결하고 나열하는 포괄적인 가이드](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java를 사용하여 Exchange Server 폴더에 연결하고 나열하는 방법](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

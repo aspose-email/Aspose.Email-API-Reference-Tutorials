@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ProdID módosítása ICS fájlokban C#-val
-
 
 Ha C# alkalmazásban naptáreseményekkel dolgozik, előfordulhat, hogy szükség volt a termékazonosító (ProdID) módosítására az ICS (iCalendar) fájlokban. A ProdID az ICS fájl kritikus fontosságú összetevője, mivel azonosítja a naptáradatok forrását. Ebben a cikkben végigvezetjük Önt a ProdID módosításának folyamatán az ICS fájlokban C# használatával az Aspose.Email for .NET segítségével.
 
@@ -94,11 +87,3 @@ Nincsenek jelentős korlátozások az ICS fájlokban található ProdID módosí
 ### 4. Hol találok további információt az Aspose.Email for .NET-ről?
 
 Az Aspose.Email for .NET átfogó dokumentációjáért, erőforrásaiért és részleteiért látogassa meg az Aspose weboldalát. Részletes információkért az API-referenciát is elérheti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

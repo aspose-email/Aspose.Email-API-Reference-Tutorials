@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Văn bản thay thế cho Hình ảnh - Hướng dẫn C#
-
 
 Hướng dẫn này sẽ hướng dẫn bạn quy trình thiết lập văn bản thay thế cho hình ảnh trong email bằng Aspose.Email cho .NET. Văn bản thay thế, còn được gọi là "văn bản alt", được sử dụng để cung cấp mô tả văn bản của hình ảnh trong trường hợp hình ảnh không thể hiển thị. Aspose.Email cho .NET là một thư viện mạnh mẽ cho phép bạn làm việc với email và tệp đính kèm ở nhiều định dạng khác nhau. Trong hướng dẫn này, chúng tôi sẽ tập trung vào việc thiết lập văn bản thay thế cho hình ảnh trong tin nhắn email bằng C#.
 
@@ -89,11 +82,3 @@ Bạn có thể tải xuống thư viện Aspose.Email từ Bản phát hành As
 ### Tôi có thể tìm thêm tài liệu về Aspose.Email cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu, hướng dẫn và ví dụ chi tiết hơn về cách làm việc với Aspose.Email cho .NET trong [Tài liệu tham khảo API](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

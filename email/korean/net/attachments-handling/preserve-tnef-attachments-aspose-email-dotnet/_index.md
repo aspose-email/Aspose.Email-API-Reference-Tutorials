@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 메시지에 TNEF 첨부 파일을 보존하는 방법
 
 ## 소개
@@ -124,16 +119,21 @@ Outlook 이메일을 처리하는 개발자에게는 이메일 메시지에 TNEF
 Aspose.Email for .NET이 제공하는 추가 기능을 살펴보고, 기능을 더욱 향상시키기 위해 프로젝트에 통합하는 것을 고려해보세요.
 
 ## FAQ 섹션
-1. **TNEF란 무엇인가요?**
-   - TNEF는 Transport Neutral Encapsulation Format의 약자로, 주로 Outlook 이메일에서 첨부 파일을 캡슐화하는 데 사용됩니다.
-2. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - 이전에 설명한 대로 .NET CLI, 패키지 관리자 콘솔 또는 NuGet 패키지 관리자 UI를 사용합니다.
-3. **Aspose.Email 무료 체험판을 사용할 수 있나요?**
-   - 네, Aspose 웹사이트에서 무료 평가판을 다운로드하여 테스트해 보세요.
-4. **PreserveTnefAttachments를 true로 설정한 후에도 첨부 파일이 여전히 누락된 경우 어떻게 해야 합니까?**
-   - 디렉토리 경로를 다시 한번 확인하고 모든 구성이 올바르게 적용되었는지 확인하세요.
-5. **TNEF 첨부 파일을 보존하기 위해 Aspose.Email을 사용하는 것 외에 다른 방법이 있나요?**
-   - 다른 라이브러리도 비슷한 기능을 제공하지만, Aspose.Email은 견고한 지원과 설명서를 갖춘 포괄적인 솔루션을 제공합니다.
+
+**TNEF란 무엇인가요?**  
+TNEF는 Transport Neutral Encapsulation Format의 약자로, 주로 Outlook 이메일에서 첨부 파일을 캡슐화하는 데 사용됩니다.
+
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+이전에 설명한 대로 .NET CLI, 패키지 관리자 콘솔 또는 NuGet 패키지 관리자 UI를 사용합니다.
+
+**Aspose.Email 무료 체험판을 사용할 수 있나요?**  
+네, Aspose 웹사이트에서 무료 평가판을 다운로드하여 테스트해 보세요.
+
+**PreserveTnefAttachments를 true로 설정한 후에도 첨부 파일이 여전히 누락된 경우 어떻게 해야 합니까?**  
+디렉토리 경로를 다시 한번 확인하고 모든 구성이 올바르게 적용되었는지 확인하세요.
+
+**TNEF 첨부 파일을 보존하기 위해 Aspose.Email을 사용하는 것 외에 다른 방법이 있나요?**  
+다른 라이브러리도 비슷한 기능을 제공하지만, Aspose.Email은 견고한 지원과 설명서를 갖춘 포괄적인 솔루션을 제공합니다.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ Aspose.Email for .NET이 제공하는 추가 기능을 살펴보고, 기능을 �
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

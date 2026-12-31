@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して IMAP サーバーに接続する方法: 包括的なガイド
 
 ## 導入
@@ -143,16 +138,21 @@ Aspose.Email for Java を使用して IMAP サーバーに接続し、メール�
 このソリューションを実際のシナリオに適用するか、Aspose.Email for Java が提供するより高度な機能を調べて、次のステップに進みましょう。
 
 ## FAQセクション
-1. **Aspose.Email を使用して IMAP サーバーに接続するにはどうすればよいですか?**
-   - 設定する `ImapClient` ホスト、ポート、ユーザー名、パスワードを入力します。
-2. **Aspose.Email で利用できるセキュリティ オプションは何ですか?**
-   - 安全な接続のために、TLS 暗号化プロトコルと SSL 暗黙的セキュリティを使用します。
-3. **この設定を使用して複数のフォルダーからメールを取得できますか?**
-   - はい、次のような方法を使用します `selectFolder` メッセージを取得する前にフォルダーを切り替えます。
-4. **大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**
-   - バッチでフェッチし、処理後にリソースを破棄することでメモリ使用量を管理します。
-5. **Aspose.Email for Java の詳細情報はどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/) 詳細なガイドと例については、こちらをご覧ください。
+
+**Aspose.Email を使用して IMAP サーバーに接続するにはどうすればよいですか?**  
+設定する `ImapClient` ホスト、ポート、ユーザー名、パスワードを入力します。
+
+**Aspose.Email で利用できるセキュリティ オプションは何ですか?**  
+安全な接続のために、TLS 暗号化プロトコルと SSL 暗黙的セキュリティを使用します。
+
+**この設定を使用して複数のフォルダーからメールを取得できますか?**  
+はい、次のような方法を使用します `selectFolder` メッセージを取得する前にフォルダーを切り替えます。
+
+**大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**  
+バッチでフェッチし、処理後にリソースを破棄することでメモリ使用量を管理します。
+
+**Aspose.Email for Java の詳細情報はどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/) 詳細なガイドと例については、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose Email ドキュメント](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Aspose.Email for Java を使用して IMAP サーバーに接続し、メール�
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java を活用して、電子メール自動化スキルを次のレベルに引き上げましょう。ご質問がある場合は、遠慮なくお問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

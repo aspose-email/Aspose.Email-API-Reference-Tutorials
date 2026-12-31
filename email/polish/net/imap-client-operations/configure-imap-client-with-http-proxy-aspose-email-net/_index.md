@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować klienta IMAP z serwerem proxy HTTP przy użyciu Aspose.Email dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -133,16 +128,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjami Aspose.Email, takimi jak analiza
 Gotowy do zastosowania tej wiedzy? Wdróż te rozwiązania w swoich projektach i doświadcz płynnego zarządzania pocztą e-mail!
 
 ## Sekcja FAQ
-1. **Czym jest serwer proxy HTTP i dlaczego potrzebuję go w celu uzyskania dostępu IMAP?**
-   - Serwer proxy HTTP działa jako pośrednik między klientem a serwerem, zapewniając dodatkowe bezpieczeństwo i kontrolę sieci.
-2. **Czy Aspose.Email obsługuje inne protokoły pocztowe poza IMAP?**
-   - Tak, obsługuje protokoły POP3, SMTP i inne, co pozwala na wszechstronne zarządzanie pocztą e-mail.
-3. **Jak rozwiązywać problemy z połączeniem za pomocą skonfigurowanego serwera proxy?**
-   - Sprawdź, czy ustawienia serwera proxy są zgodne z ustawieniami podanymi przez administratora sieci i upewnij się, że nie ma żadnych ograniczeń narzuconych przez zaporę sieciową.
-4. **Co powinienem zrobić, jeśli moja aplikacja zużywa zbyt dużo pamięci?**
-   - Przeanalizuj wykorzystanie zasobów, zwłaszcza podczas przetwarzania dużych skrzynek pocztowych, i zoptymalizuj kod, aby wydajnie zarządzać zasobami.
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Email dla platformy .NET?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Czym jest serwer proxy HTTP i dlaczego potrzebuję go w celu uzyskania dostępu IMAP?**  
+Serwer proxy HTTP działa jako pośrednik między klientem a serwerem, zapewniając dodatkowe bezpieczeństwo i kontrolę sieci.
+
+**Czy Aspose.Email obsługuje inne protokoły pocztowe poza IMAP?**  
+Tak, obsługuje protokoły POP3, SMTP i inne, co pozwala na wszechstronne zarządzanie pocztą e-mail.
+
+**Jak rozwiązywać problemy z połączeniem za pomocą skonfigurowanego serwera proxy?**  
+Sprawdź, czy ustawienia serwera proxy są zgodne z ustawieniami podanymi przez administratora sieci i upewnij się, że nie ma żadnych ograniczeń narzuconych przez zaporę sieciową.
+
+**Co powinienem zrobić, jeśli moja aplikacja zużywa zbyt dużo pamięci?**  
+Przeanalizuj wykorzystanie zasobów, zwłaszcza podczas przetwarzania dużych skrzynek pocztowych, i zoptymalizuj kod, aby wydajnie zarządzać zasobami.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Email dla platformy .NET?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -153,11 +153,3 @@ Gotowy do zastosowania tej wiedzy? Wdróż te rozwiązania w swoich projektach i
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Zanurz się w swoich projektach e-mailowych z pewnością siebie, wykorzystując Aspose.Email dla .NET, aby usprawnić przepływy pracy i zwiększyć bezpieczeństwo. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

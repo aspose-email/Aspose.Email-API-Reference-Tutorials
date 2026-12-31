@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e exibir anexos de e-mail usando Aspose.Email para .NET
 
 ## Introdução
@@ -116,16 +111,21 @@ Neste tutorial, você aprendeu a carregar mensagens de e-mail e exibir seus anex
 Para continuar explorando os recursos do Aspose.Email, considere explorar recursos mais avançados, como enviar e-mails com anexos ou analisar tipos MIME complexos. Implemente esta solução hoje mesmo e simplifique seus processos de gerenciamento de e-mails!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Email para .NET?**
-   - Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet para adicionar a biblioteca ao seu projeto.
-2. **Posso usar o Aspose.Email sem uma licença completa?**
-   - Sim, comece com um teste gratuito ou solicite uma licença temporária para fins de avaliação.
-3. **Quais formatos de arquivo o Aspose.Email pode manipular?**
-   - Ele suporta vários formatos de e-mail, como EML, MSG e MHTML.
-4. **Como posso solucionar problemas de anexos ausentes?**
-   - Verifique se os e-mails de origem contêm anexos antes do processamento.
-5. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - Sim, é compatível com .NET Framework e .NET Core/5+.
+
+**Como instalo o Aspose.Email para .NET?**  
+Use o .NET CLI, o Gerenciador de Pacotes ou a interface do usuário do NuGet para adicionar a biblioteca ao seu projeto.
+
+**Posso usar o Aspose.Email sem uma licença completa?**  
+Sim, comece com um teste gratuito ou solicite uma licença temporária para fins de avaliação.
+
+**Quais formatos de arquivo o Aspose.Email pode manipular?**  
+Ele suporta vários formatos de e-mail, como EML, MSG e MHTML.
+
+**Como posso solucionar problemas de anexos ausentes?**  
+Verifique se os e-mails de origem contêm anexos antes do processamento.
+
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Sim, é compatível com .NET Framework e .NET Core/5+.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ Para continuar explorando os recursos do Aspose.Email, considere explorar recurs
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para aprimorar ainda mais seus conhecimentos e capacidades com o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

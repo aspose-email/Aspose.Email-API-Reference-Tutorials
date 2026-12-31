@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать и сохранить ответное сообщение с помощью Aspose.Email для .NET
 
 ## Введение
 
 Хотите ли вы оптимизировать свои электронные сообщения, автоматизировав создание ответов? С Aspose.Email для .NET вы можете автоматизировать этот процесс без усилий. Это руководство проведет вас через создание и сохранение ответных сообщений из существующих писем MAPI с использованием комплексных функций Aspose.Email.
-
-**Ключевые слова:** Aspose.Email для .NET, Автоматизация электронной почты, Ответное сообщение, MAPI
 
 ### Что вы узнаете:
 - Настройка и использование Aspose.Email для .NET
@@ -182,11 +175,3 @@ A: Используйте любой допустимый HTML/CSS для фор
 - **Бесплатная пробная версия:** [Попробуйте сейчас](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

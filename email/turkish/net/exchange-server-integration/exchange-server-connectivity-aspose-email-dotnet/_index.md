@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Microsoft Exchange Server'da e-postaları nasıl bağlayacağınızı, klasörleri nasıl listeleyeceğinizi ve yöneteceğinizi öğrenin. Bu kılavuz adım adım talimatları, kod örneklerini ve en iyi uygulamaları kapsar."
-"title": "Aspose.Email for .NET ile Exchange Server Bağlantısı&#58; Tam Bir Kılavuz"
+"title": "Aspose.Email for .NET ile Exchange Server Bağlantısı: Tam Bir Kılavuz"
 "url": "/tr/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Server Bağlantısında Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // Kimlik bilgileri ve URI ile bir ExchangeClient örneği oluşturun
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Yönetici\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

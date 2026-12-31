@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till flera e-postbilagor med Aspose.Email för .NET
 
 ## Introduktion
 
 I dagens digitala värld är det vanligt att skicka e-postmeddelanden med bilagor – oavsett om det handlar om att dela dokument, bilder eller kalkylblad. Att manuellt bifoga varje fil kan dock vara besvärligt och felbenäget. Den här omfattande guiden visar dig hur du effektiviserar processen med Aspose.Email för .NET, ett kraftfullt bibliotek som förenklar e-posthanteringen.
-
-**Nyckelord:** Aspose.Email .NET, lägga till flera bilagor
 
 ### Vad du kommer att lära dig
 - Så här konfigurerar du din miljö med Aspose.Email för .NET.
@@ -149,16 +142,21 @@ Utforska andra funktioner i Aspose.Email för att ytterligare förbättra dina e
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora bilagor med Aspose.Email?**
-   - Överväg att använda streaming-API:er och komprimera filer innan du bifogar.
-2. **Kan Aspose.Email hantera olika filformat?**
-   - Ja, den stöder ett brett utbud av MIME-typer för olika filformat.
-3. **Vilka är vanliga SMTP-fel med Aspose.Email?**
-   - Vanliga problem inkluderar autentiseringsfel och felaktiga serverkonfigurationer.
-4. **Finns det en gräns för hur många bilagor jag kan lägga till?**
-   - Gränsen beror på din e-postleverantör, men det är generellt lämpligt att hålla den under 20.
-5. **Hur felsöker jag fel med bilagor?**
-   - Kontrollera att filsökvägarna är korrekta, kontrollera att behörigheterna är tillräckliga och verifiera SMTP-inställningarna.
+
+**Hur hanterar jag stora bilagor med Aspose.Email?**  
+Överväg att använda streaming-API:er och komprimera filer innan du bifogar.
+
+**Kan Aspose.Email hantera olika filformat?**  
+Ja, den stöder ett brett utbud av MIME-typer för olika filformat.
+
+**Vilka är vanliga SMTP-fel med Aspose.Email?**  
+Vanliga problem inkluderar autentiseringsfel och felaktiga serverkonfigurationer.
+
+**Finns det en gräns för hur många bilagor jag kan lägga till?**  
+Gränsen beror på din e-postleverantör, men det är generellt lämpligt att hålla den under 20.
+
+**Hur felsöker jag fel med bilagor?**  
+Kontrollera att filsökvägarna är korrekta, kontrollera att behörigheterna är tillräckliga och verifiera SMTP-inställningarna.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -167,11 +165,3 @@ Utforska andra funktioner i Aspose.Email för att ytterligare förbättra dina e
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

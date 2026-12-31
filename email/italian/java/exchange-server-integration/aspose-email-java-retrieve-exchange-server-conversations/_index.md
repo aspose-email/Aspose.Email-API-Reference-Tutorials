@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperare le conversazioni di Exchange Server utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -140,16 +135,20 @@ Hai imparato come connetterti a un server Exchange utilizzando Aspose.Email per 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per Java?**
-   - Una libreria che semplifica l'utilizzo dei server di posta elettronica nelle applicazioni Java.
-2. **Come posso gestire grandi volumi di conversazioni?**
-   - Elaborare i dati in blocchi gestibili per evitare problemi di memoria.
-3. **Posso utilizzare questa funzionalità senza aver acquistato una licenza?**
-   - Inizia con una prova gratuita o una licenza temporanea per scopi di valutazione.
-4. **Cosa succede se la connessione al server Exchange non funziona?**
-   - Controllare le impostazioni di rete e verificare le credenziali del server.
-5. **Come posso integrare Aspose.Email con altri framework Java?**
-   - Utilizza la sua API nei tuoi progetti esistenti, assicurando la compatibilità con il tuo sistema di build come Maven.
+**Che cos'è Aspose.Email per Java?**  
+Una libreria che semplifica l'utilizzo dei server di posta elettronica nelle applicazioni Java.
+
+**Come posso gestire grandi volumi di conversazioni?**  
+Elaborare i dati in blocchi gestibili per evitare problemi di memoria.
+
+**Posso utilizzare questa funzionalità senza aver acquistato una licenza?**  
+Inizia con una prova gratuita o una licenza temporanea per scopi di valutazione.
+
+**Cosa succede se la connessione al server Exchange non funziona?**  
+Controllare le impostazioni di rete e verificare le credenziali del server.
+
+**Come posso integrare Aspose.Email con altri framework Java?**  
+Utilizza la sua API nei tuoi progetti esistenti, assicurando la compatibilità con il tuo sistema di build come Maven.
 
 ## Risorse
 
@@ -159,11 +158,3 @@ Hai imparato come connetterti a un server Exchange utilizzando Aspose.Email per 
 - [Prova gratuita](https://releases.aspose.com/email/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

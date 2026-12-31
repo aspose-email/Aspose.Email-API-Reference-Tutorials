@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recupera il conteggio delle email con Aspose.Email .NET tramite POP3: una guida completa
 
 ## Introduzione
@@ -77,11 +72,4 @@ Connettersi a un server di posta elettronica e recuperare i conteggi delle email
 Crea un'istanza di `Pop3Client` con i dettagli del tuo server POP3:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

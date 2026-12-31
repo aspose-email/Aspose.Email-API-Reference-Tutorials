@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した Exchange タスク管理の総合ガイド
 
 ## 導入
@@ -145,16 +140,21 @@ Aspose.Email for .NET はさまざまなシナリオで活用できます。
 Aspose.Email が提供するより高度な機能を調べたり、他のエンタープライズ ソリューションと統合して機能をさらに強化することを検討してください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - 先ほど提供したコマンドを使用して NuGet 経由でインストールします。
-2. **Aspose.Email を他の電子メール サービスで使用できますか?**
-   - はい、IMAP、POP3、SMTP を含む複数のプロトコルをサポートしています。
-3. **タスクの削除に関する一般的な問題は何ですか?**
-   - 適切な権限があることを確認し、サーバー接続をチェックしてください。
-4. **日付範囲でタスクをフィルタリングする方法はありますか?**
-   - 追加のフィルタリング条件を使用する `FilterAndDeleteTasks` 日付基準の方法。
-5. **大量のタスクを効率的に処理するにはどうすればよいでしょうか?**
-   - バッチ処理用にコードを最適化し、タスク取得のページ分割を検討してください。
+
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+先ほど提供したコマンドを使用して NuGet 経由でインストールします。
+
+**Aspose.Email を他の電子メール サービスで使用できますか?**  
+はい、IMAP、POP3、SMTP を含む複数のプロトコルをサポートしています。
+
+**タスクの削除に関する一般的な問題は何ですか?**  
+適切な権限があることを確認し、サーバー接続をチェックしてください。
+
+**日付範囲でタスクをフィルタリングする方法はありますか?**  
+追加のフィルタリング条件を使用する `FilterAndDeleteTasks` 日付基準の方法。
+
+**大量のタスクを効率的に処理するにはどうすればよいでしょうか?**  
+バッチ処理用にコードを最適化し、タスク取得のページ分割を検討してください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Aspose.Email が提供するより高度な機能を調べたり、他のエン�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET を使用して、Exchange タスク管理をマスターする旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

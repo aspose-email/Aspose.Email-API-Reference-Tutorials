@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulace s PST soubory pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -177,11 +172,3 @@ A: Zpracovávejte je v menších dávkách a zajistěte řádné hospodaření s
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Využitím knihovny Aspose.Email můžete efektivně spravovat své PST soubory v Javě. Začněte experimentovat a integrujte tyto výkonné funkce do svých aplikací ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

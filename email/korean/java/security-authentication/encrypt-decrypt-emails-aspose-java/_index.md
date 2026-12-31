@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 이메일을 암호화하고 복호화하는 방법
 
 ## 소개
@@ -228,11 +223,3 @@ Aspose.Email을 CRM 시스템, 자동화된 워크플로, 보안 문서 저장�
 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 이메일 메시지를 암호화하고 복호화하는 방법을 알아보았습니다. 설정 과정, 세부적인 구현 단계, 실제 적용 사례, 그리고 성능 고려 사항을 살펴보았습니다. 
 
 기술을 더욱 향상시키려면 이러한 기능을 실제 애플리케이션에 통합하거나 Java용 Aspose.Email이 제공하는 추가 기능을 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

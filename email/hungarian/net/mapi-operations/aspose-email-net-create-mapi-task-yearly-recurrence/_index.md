@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Évente ismétlődő MAPI feladatok létrehozása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -127,21 +122,18 @@ Most már megtanulta, hogyan hozhat létre és menthet éves ismétlődésű MAP
 - Fedezze fel az Aspose.Email for .NET által kínált további funkciókat a feladatkezelésben és azon túl.
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezt a megoldást a következő projektedben a feladatütemezés egyszerűsítése érdekében!
 ## GYIK szekció
-1. **Mi az Aspose.Email .NET-hez?**
-   - Egy hatékony függvénykönyvtár, amely lehetővé teszi az e-mailek, naptárak és feladatok kezelését .NET alkalmazásokon belül.
-2. **Hogyan kezelhetem a licencproblémákat az Aspose.Email használatával?**
-   - Kezdje ingyenes próbaverzióval, vagy vásároljon ideiglenes licencet a teljes funkcionalitás eléréséhez a tesztelési fázisok alatt.
-3. **Használhatom ezt nem Windows környezetben?**
-   - Igen, az Aspose.Email több platformon is elérhető, és Linuxon, valamint Windowson is működik.
-4. **Mi van, ha az ismétlődési mintázatom nem a várt módon érvényesül?**
-   - Ellenőrizze kétszer a `DayOfMonth` és `MonthOfYear` beállításokat, hogy azok biztosan megfeleljenek a kívánt ütemtervnek.
-5. **Hol találok további forrásokat a MapiTasks-szal kapcsolatban?**
-   - Látogassa meg a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Mi az Aspose.Email .NET-hez?**  
+Egy hatékony függvénykönyvtár, amely lehetővé teszi az e-mailek, naptárak és feladatok kezelését .NET alkalmazásokon belül.
 
-{{< /blocks/products/pf/main-container >}}
+**Hogyan kezelhetem a licencproblémákat az Aspose.Email használatával?**  
+Kezdje ingyenes próbaverzióval, vagy vásároljon ideiglenes licencet a teljes funkcionalitás eléréséhez a tesztelési fázisok alatt.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Használhatom ezt nem Windows környezetben?**  
+Igen, az Aspose.Email több platformon is elérhető, és Linuxon, valamint Windowson is működik.
 
-{{< blocks/products/products-backtop-button >}}
+**Mi van, ha az ismétlődési mintázatom nem a várt módon érvényesül?**  
+Ellenőrizze kétszer a `DayOfMonth` és `MonthOfYear` beállításokat, hogy azok biztosan megfeleljenek a kívánt ütemtervnek.
+
+**Hol találok további forrásokat a MapiTasks-szal kapcsolatban?**  
+Látogassa meg a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.

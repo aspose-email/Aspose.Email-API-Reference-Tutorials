@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server를 통해 모임 요청을 만들고 보내는 방법
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서는 효율적인 소통이 매우 중요합니다. Exchange 서버를 통해 회의를 관리하면 업무 흐름을 크게 간소화할 수 있습니다. 이 튜토리얼에서는 WebDAV 프로토콜을 사용하여 Exchange 서버에 연결하고 Aspose.Email for .NET을 사용하여 회의 요청을 생성하고 전송하는 방법을 안내합니다.
@@ -183,20 +178,20 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 체험판을 통해 기능을 체험해 볼 수 있습니다.
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 체험판을 통해 기능을 체험해 볼 수 있습니다.
 
-2. **Exchange Server에 연결할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명이 올바른지 확인하고 서버가 네트워크에서 연결을 허용하는지 확인하세요.
+**Exchange Server에 연결할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명이 올바른지 확인하고 서버가 네트워크에서 연결을 허용하는지 확인하세요.
 
-3. **내 약속이 수신자 일정에 나타나지 않으면 어떻게 해야 하나요?**
-   - 이메일에 대체 보기로 유효한 일정 초대가 포함되어 있는지 확인하세요.
+**내 약속이 수신자 일정에 나타나지 않으면 어떻게 해야 하나요?**  
+이메일에 대체 보기로 유효한 일정 초대가 포함되어 있는지 확인하세요.
 
-4. **이 방법을 다양한 유형의 서버에 사용할 수 있나요?**
-   - 이 튜토리얼은 Exchange Server에 초점을 맞추지만 Aspose.Email은 다양한 프로토콜을 지원합니다.
+**이 방법을 다양한 유형의 서버에 사용할 수 있나요?**  
+이 튜토리얼은 Exchange Server에 초점을 맞추지만 Aspose.Email은 다양한 프로토콜을 지원합니다.
 
-5. **코드를 통해 회의 취소를 어떻게 관리할 수 있나요?**
-   - 약속 세부 정보를 수정하고 업데이트된 정보를 다시 보내 참석자에게 알립니다.
+**코드를 통해 회의 취소를 어떻게 관리할 수 있나요?**  
+약속 세부 정보를 수정하고 업데이트된 정보를 다시 보내 참석자에게 알립니다.
 
 ## 자원
 
@@ -208,11 +203,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - [지원하다](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 활용하여 Aspose.Email의 기능을 더 자세히 살펴보고 프로젝트에 구현해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

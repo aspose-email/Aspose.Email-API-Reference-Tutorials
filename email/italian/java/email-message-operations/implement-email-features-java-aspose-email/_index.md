@@ -53,11 +53,6 @@ url: /it/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare email in Java usando Aspose.Email
 
 ## Introduzione
@@ -209,12 +204,3 @@ A: Verifica le regole del firewall di rete, conferma l'accessibilità della port
 - [Padroneggiare Aspose.Email per Java: Guida completa all'automazione email e alle operazioni del client SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Inviare email tramite Exchange Server usando Aspose.Email per Java: Guida completa](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Inviare email con opzioni di voto usando Aspose.Email per Java: Guida completa](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

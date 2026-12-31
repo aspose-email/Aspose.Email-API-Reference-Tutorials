@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-aanpak - Gedecodeerde headerwaarden extraheren
-
 
 In deze tutorial begeleiden we je door het proces van het gebruik van Aspose.Email voor .NET om gedecodeerde headerwaarden uit e-mailberichten te extraheren. Aspose.Email voor .NET is een robuuste bibliotheek waarmee ontwikkelaars met verschillende aspecten van e-mailberichten kunnen werken, waaronder het lezen en bewerken van e-mailheaders.
 
@@ -85,11 +78,3 @@ Aspose.Email voor .NET is een commerciële bibliotheek. U kunt de functies ervan
 ## Conclusie
 
 In deze tutorial heb je geleerd hoe je Aspose.Email voor .NET kunt gebruiken om gedecodeerde headerwaarden uit e-mailberichten te halen. Aspose.Email voor .NET biedt een uitgebreide set tools waarmee ontwikkelaars efficiënt met e-mailberichten kunnen werken, inclusief het verwerken van headers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odesílat e-maily s polemi CC/BCC pomocí Aspose.Email pro .NET
 
 dnešním propojeném světě je efektivní správa e-mailové komunikace klíčová. Ať už jde o koordinaci projektu nebo distribuci newsletterů, e-maily se musí bez problémů dostat k více příjemcům. Díky síle Aspose.Email pro .NET můžete tento proces zefektivnit odesíláním personalizovaných zpráv s možnostmi Kopie a Skrytá kopie, což zajistí bezpečné a spolehlivé odesílání vašich e-mailů. Tento tutoriál vás provede nastavením e-mailových zpráv a konfigurací SMTP klienta pomocí Aspose.Email pro .NET.
@@ -179,11 +174,3 @@ A: Zvažte dávkové slučování e-mailů a zajištění správného ošetřen�
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Nyní je řada na vás, abyste toto řešení implementovali a prozkoumali rozsáhlé možnosti Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

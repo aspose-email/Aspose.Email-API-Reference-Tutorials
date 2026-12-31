@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien IMAP Aman dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -171,25 +166,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menginisialisasi klien
 Sebagai langkah selanjutnya, pertimbangkan untuk mengeksplorasi lebih jauh fitur-fitur pustaka Aspose.Email atau mengintegrasikannya dengan sistem lain seperti CRM atau platform tiket. Jika Anda sudah siap, mengapa tidak mencoba menerapkan solusi ini dalam proyek Anda?
 
 ## Bagian FAQ
-1. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Email?**
-   - Mengunjungi [Rilis Aspose](https://releases.aspose.com/email/java/) untuk mengunduh perpustakaan dan memulai uji coba gratis.
-2. **Protokol enkripsi apa yang didukung Aspose.Email?**
-   - Mendukung TLS dan SSLImplicit, antara lain, memastikan komunikasi email aman.
-3. **Dapatkah saya mengintegrasikan Aspose.Email dengan pustaka atau kerangka kerja Java lainnya?**
-   - Ya, ini terintegrasi secara mulus dengan kerangka kerja Java populer seperti Spring Boot untuk pengembangan aplikasi yang tangguh.
-4. **Bagaimana saya dapat memecahkan masalah koneksi dengan klien IMAP?**
-   - Periksa pengaturan jaringan Anda, verifikasi detail server, dan pastikan konfigurasi SSL benar.
-5. **Apa sajakah kasus penggunaan umum untuk membuat beberapa pesan email secara terprogram?**
-   - Pemberitahuan massal, kampanye pemasaran, otomatisasi dukungan pelanggan, dan personalisasi email berbasis data.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Email?**  
+Mengunjungi [Rilis Aspose](https://releases.aspose.com/email/java/) untuk mengunduh perpustakaan dan memulai uji coba gratis.
+
+**Protokol enkripsi apa yang didukung Aspose.Email?**  
+Mendukung TLS dan SSLImplicit, antara lain, memastikan komunikasi email aman.
+
+**Dapatkah saya mengintegrasikan Aspose.Email dengan pustaka atau kerangka kerja Java lainnya?**  
+Ya, ini terintegrasi secara mulus dengan kerangka kerja Java populer seperti Spring Boot untuk pengembangan aplikasi yang tangguh.
+
+**Bagaimana saya dapat memecahkan masalah koneksi dengan klien IMAP?**  
+Periksa pengaturan jaringan Anda, verifikasi detail server, dan pastikan konfigurasi SSL benar.
+
+**Apa sajakah kasus penggunaan umum untuk membuat beberapa pesan email secara terprogram?**  
+Pemberitahuan massal, kampanye pemasaran, otomatisasi dukungan pelanggan, dan personalisasi email berbasis data.
 
 ## Sumber daya
 Untuk bantuan lebih lanjut dan informasi lebih rinci:
 - **Dokumentasi**: [Dokumentasi Java Aspose.Email](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

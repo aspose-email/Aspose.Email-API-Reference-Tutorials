@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till e-postbilagor med C#
-
 
 ## Introduktion till e-postbilagor och Aspose.Email för .NET
 
@@ -100,11 +93,3 @@ Absolut! Du kan ställa in olika egenskaper för MailMessage-klassen, till exemp
 ### Finns det en gratis testversion av Aspose.Email för .NET?
 
 Ja, du kan ladda ner en gratis testversion av Aspose.Email för .NET för att utforska dess funktioner innan du gör ett köp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

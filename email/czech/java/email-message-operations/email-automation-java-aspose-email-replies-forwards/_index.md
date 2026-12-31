@@ -51,11 +51,6 @@ url: /cs/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zpracování souboru MSG v Javě – Automatizace e‑mailů s Aspose.Email
 
 ## Úvod
@@ -236,16 +231,20 @@ Vyzkoušejte implementaci těchto řešení ve svých projektech ještě dnes a 
 
 ## Sekce FAQ
 
-1. **What is Aspose.Email for Java?**  
-   - Co je Aspose.Email pro Javu? – Výkonná knihovna, která umožňuje vývojářům programově spravovat e‑mailové zprávy, včetně jejich vytváření, úprav a odesílání.
-2. **How do I handle attachments when replying or forwarding messages?**  
-   - Jak zacházet s přílohami při odpovídání nebo přeposílání zpráv? – Třída `MapiMessage` poskytuje metody pro přístup a manipulaci s přílohami zprávy. Použijte tyto metody k zahrnutí nebo úpravě příloh podle potřeby.
-3. **Can I customize the reply text further?**  
-   - Mohu dále přizpůsobit text odpovědi? – Ano, můžete v metodě `setResponseText` použít HTML značky pro kreativní formátování odpovědí.
-4. **What if my Java version is different from JDK 16?**  
-   - Co když je má verze Javy odlišná od JDK 16? – Ujistěte se, že ve své Maven závislosti uvedete správný `<classifier>` nebo si stáhněte kompatibilní JAR soubor pro vaši verzi Javy.
-5. **Are there any limitations with the free trial license?**  
-   - Existují nějaká omezení u bezplatné zkušební licence? – Bezplatná zkušební verze poskytuje plný přístup ke všem funkcím, ale může obsahovat vodoznaky nebo časová omezení bez zakoupení licence.
+**What is Aspose.Email for Java?**  
+Co je Aspose.Email pro Javu? – Výkonná knihovna, která umožňuje vývojářům programově spravovat e‑mailové zprávy, včetně jejich vytváření, úprav a odesílání.
+
+**How do I handle attachments when replying or forwarding messages?**  
+Jak zacházet s přílohami při odpovídání nebo přeposílání zpráv? – Třída `MapiMessage` poskytuje metody pro přístup a manipulaci s přílohami zprávy. Použijte tyto metody k zahrnutí nebo úpravě příloh podle potřeby.
+
+**Can I customize the reply text further?**  
+Mohu dále přizpůsobit text odpovědi? – Ano, můžete v metodě `setResponseText` použít HTML značky pro kreativní formátování odpovědí.
+
+**What if my Java version is different from JDK 16?**  
+Co když je má verze Javy odlišná od JDK 16? – Ujistěte se, že ve své Maven závislosti uvedete správný `<classifier>` nebo si stáhněte kompatibilní JAR soubor pro vaši verzi Javy.
+
+**Are there any limitations with the free trial license?**  
+Existují nějaká omezení u bezplatné zkušební licence? – Bezplatná zkušební verze poskytuje plný přístup ke všem funkcím, ale může obsahovat vodoznaky nebo časová omezení bez zakoupení licence.
 
 ## Často kladené otázky
 
@@ -269,21 +268,12 @@ A: Obalte sekvenci načtení‑zpracování‑uložení pomocí `System.nanoTime
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-03  
+**Testováno s:** Aspose.Email for Java 24.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Jak načíst a zpracovat Outlook MSG soubory pomocí Aspose.Email pro Javu: Kompletní průvodce](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Extrahování vložených příloh v Javě – MSG soubory s Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Automatizace vytváření Outlook MSG v Javě s Aspose.Email: Kompletní průvodce](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

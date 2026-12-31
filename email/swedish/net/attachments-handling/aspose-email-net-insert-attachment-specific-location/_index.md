@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här infogar du MSG-bilagor på en specifik plats med Aspose.Email för .NET
 
 ## Introduktion
@@ -183,11 +178,3 @@ Utvärdera projektets omfattning, inklusive antalet användare och volymen av e-
 - **Stöd**: [Besök Aspose supportforum](https://forum.aspose.com/c/email/10)
 
 Genom att integrera dessa metoder i dina projekt kommer du att vara väl rustad att hantera e-postbilagor med precision och effektivitet med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

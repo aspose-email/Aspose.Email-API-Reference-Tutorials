@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات التحقق من صحة البريد الإلكتروني في كود C#
 
-
 يُعدّ التحقق من صحة البريد الإلكتروني جانبًا أساسيًا في تطوير البرمجيات، إذ يضمن دقة عناوين البريد الإلكتروني التي يُدخلها المستخدمون وتنسيقها الصحيح. يُوفّر Aspose.Email لـ .NET أدوات فعّالة لتطبيق تقنيات فعّالة للتحقق من صحة البريد الإلكتروني باستخدام لغة C#. في هذه المقالة، سنرشدك خلال العملية خطوة بخطوة، باستخدام مقتطفات من التعليمات البرمجية وأمثلة.
-
 
 ## مقدمة حول التحقق من صحة البريد الإلكتروني
 
@@ -230,11 +222,3 @@ protected void ValidateButton_Click(object sender, EventArgs e)
 ### كيف يمكنني منع الاستخدام الخاطئ لميزة التحقق من صحة البريد الإلكتروني؟
 
 قم بتنفيذ آليات الحد من المعدلات وCAPTCHA لمنع إساءة استخدام خدمة التحقق من صحة البريد الإلكتروني لديك وضمان الاستخدام المشروع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

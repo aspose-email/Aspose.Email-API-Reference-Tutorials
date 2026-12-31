@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie die E-Mail-Verwaltung mit Aspose.Email .NET: Verbinden und durchsuchen Sie IMAP-Server effizient
 
 ## Einführung
@@ -134,15 +129,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET eine Ve
 Bereit für den nächsten Schritt? Integrieren Sie diese Funktionen in größere Anwendungen oder automatisieren Sie komplexere Aufgaben mit zusätzlichen Aspose.Email-Funktionen.
 
 ## FAQ-Bereich
-1. **Was ist die Standard-Portnummer für IMAP?**
+
+**Was ist die Standard-Portnummer für IMAP?**  
 Der Standardport ist 143, für sichere Verbindungen wird jedoch normalerweise Port 993 verwendet.
-2. **Wie handhabe ich SSL/TLS mit Aspose.Email?**
+
+**Wie handhabe ich SSL/TLS mit Aspose.Email?**  
 Konfigurieren Sie Ihre `ImapClient` So aktivieren Sie SSL nach Bedarf: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Kann ich nach E-Mails suchen, die älter sind als heute?**
+
+**Kann ich nach E-Mails suchen, die älter sind als heute?**  
 Ja, passen Sie die `InternalDate.On` Methode oder verwenden Sie Datumsbereiche in `ImapQueryBuilder`.
-4. **Was ist, wenn mein IMAP-Server eine Authentifizierung über OAuth2 erfordert?**
+
+**Was ist, wenn mein IMAP-Server eine Authentifizierung über OAuth2 erfordert?**  
 Aspose.Email unterstützt OAuth2. Implementieren Sie die notwendigen Schritte zur Authentifizierung mit OAuth-Token.
-5. **Wie bewältige ich große Mengen an E-Mails effizient?**
+
+**Wie bewältige ich große Mengen an E-Mails effizient?**  
 Verwenden Sie Batchverarbeitung und optimieren Sie Ihre Abfragen, um E-Mails in überschaubaren Blöcken zu verarbeiten.
 
 ## Ressourcen
@@ -154,11 +154,3 @@ Verwenden Sie Batchverarbeitung und optimieren Sie Ihre Abfragen, um E-Mails in 
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Beginnen Sie noch heute mit der Automatisierung Ihrer E-Mail-Verwaltungsaufgaben mit Aspose.Email für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

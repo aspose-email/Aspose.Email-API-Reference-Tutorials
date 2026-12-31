@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Système de messagerie efficace en Java avec Aspose.Email
 ## Opérations du client SMTP
 **URL SEO actuelle :** système de messagerie efficace, Java, configuration SMTP d'Aspose
@@ -151,7 +146,7 @@ R : Oui, mais assurez-vous que la mémoire et la bande passante de votre serveur
 A : Surveillez attentivement l'utilisation de la mémoire. Utilisez les options de réglage du ramasse-miettes Java pour optimiser la gestion des ressources lors du traitement de volumes importants d'e-mails.
 
 **Q : Existe-t-il des protocoles de cryptage alternatifs pris en charge par Aspose.Email ?**
-: Outre TLS, vous pouvez configurer le client pour SSL ou des paramètres de cryptage personnalisés selon vos besoins.
+Outre TLS, vous pouvez configurer le client pour SSL ou des paramètres de cryptage personnalisés selon vos besoins.
 ## Ressources
 - **Documentation:** [Documentation par e-mail Aspose](https://reference.aspose.com/email/java/)
 - **Télécharger:** [Communiqués de presse d'Aspose](https://releases.aspose.com/email/java/)
@@ -161,11 +156,3 @@ A : Surveillez attentivement l'utilisation de la mémoire. Utilisez les options
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Maintenant que vous êtes équipé de connaissances et d'outils, commencez dès aujourd'hui à optimiser vos processus d'envoi d'e-mails Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как настроить пользовательские заголовки электронной почты и отправлять электронные письма с помощью SMTP с Aspose.Email для Java. Улучшите функциональность и доставляемость электронной почты."
-"title": "Освоение Aspose.Email Java&#58; Установка пользовательских заголовков электронной почты и отправка писем с использованием SMTP"
+"title": "Освоение Aspose.Email Java: Установка пользовательских заголовков электронной почты и отправка писем с использованием SMTP"
 "url": "/ru/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email Java: настройка пользовательских заголовков электронной почты и отправка писем через SMTP
 
 ## Введение
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // Добавить пользовательский заголовок
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

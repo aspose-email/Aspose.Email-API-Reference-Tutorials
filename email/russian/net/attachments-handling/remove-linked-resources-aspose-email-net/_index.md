@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить связанные ресурсы из текста сообщения электронной почты с помощью Aspose.Email .NET
 
 ## Введение
@@ -34,7 +29,6 @@
 ### Требуемые библиотеки и версии
 - **Aspose.Email для .NET**: Рекомендуется версия 21.11 или более поздняя.
   
-
 ### Требования к настройке среды
 - Среда разработки с установленной .NET (например, Visual Studio).
 - Базовые знания программирования на C#.
@@ -146,11 +140,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Надеемся, этот урок был полезен. Не стесняйтесь изучать ресурсы и документацию для получения более подробных рекомендаций по использованию Aspose.Email с .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

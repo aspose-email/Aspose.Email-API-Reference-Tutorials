@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer e-mails versturen met Aspose.Email in .NET met behulp van deze uitgebreide handleiding. Leer hoe u deze kunt installeren, configureren en implementeren."
-"title": "E-mails verzenden met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "E-mails verzenden met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/smtp-client-operations/send-emails-aspose-email-net-comprehensive-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met Aspose.Email voor .NET: een complete handleiding
 
 ## Invoering
@@ -178,11 +173,3 @@ A5: Ja, bezoek de [Aspose-forum](https://forum.aspose.com/c/email/10) voor commu
 - **Gratis proefperiode:** [Probeer Aspose Email](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

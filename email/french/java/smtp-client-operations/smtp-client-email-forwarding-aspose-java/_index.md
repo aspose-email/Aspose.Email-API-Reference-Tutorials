@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour la configuration d'un client SMTP et la redirection d'e-mails avec Aspose.Email pour Java
 
 ## Introduction
@@ -147,16 +142,21 @@ Vous maîtrisez désormais la configuration d'un client SMTP et la redirection d
 Prêt à mettre en œuvre ces solutions ? Commencez par configurer votre environnement et explorez les possibilités offertes par Aspose.Email !
 
 ## Section FAQ
-1. **À quoi sert SMTP dans les configurations de messagerie ?**
-   - SMTP (Simple Mail Transfer Protocol) est utilisé pour envoyer des e-mails sur les réseaux, garantissant une livraison sécurisée de l'expéditeur au destinataire.
-2. **Comment résoudre les problèmes d’authentification avec Aspose.Email ?**
-   - Vérifiez l'exactitude de votre nom d'utilisateur et de votre mot de passe. Vérifiez si le serveur requiert des options de sécurité ou des ports spécifiques.
-3. **Aspose.Email peut-il gérer les pièces jointes dans les messages transférés ?**
-   - Oui, Aspose.Email prend en charge la gestion transparente des pièces jointes aux e-mails pendant les opérations de transfert.
-4. **Quel est le rôle de SecurityOptions.SSLExplicit dans la configuration SMTP ?**
-   - Il spécifie que le cryptage SSL doit être initié explicitement par le client, garantissant une communication sécurisée avec le serveur.
-5. **Comment obtenir une licence temporaire pour Aspose.Email ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence temporaire pour un accès étendu sans limitations d'évaluation.
+
+**À quoi sert SMTP dans les configurations de messagerie ?**  
+SMTP (Simple Mail Transfer Protocol) est utilisé pour envoyer des e-mails sur les réseaux, garantissant une livraison sécurisée de l'expéditeur au destinataire.
+
+**Comment résoudre les problèmes d’authentification avec Aspose.Email ?**  
+Vérifiez l'exactitude de votre nom d'utilisateur et de votre mot de passe. Vérifiez si le serveur requiert des options de sécurité ou des ports spécifiques.
+
+**Aspose.Email peut-il gérer les pièces jointes dans les messages transférés ?**  
+Oui, Aspose.Email prend en charge la gestion transparente des pièces jointes aux e-mails pendant les opérations de transfert.
+
+**Quel est le rôle de SecurityOptions.SSLExplicit dans la configuration SMTP ?**  
+Il spécifie que le cryptage SSL doit être initié explicitement par le client, garantissant une communication sécurisée avec le serveur.
+
+**Comment obtenir une licence temporaire pour Aspose.Email ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une licence temporaire pour un accès étendu sans limitations d'évaluation.
 
 ## Ressources
 - **Documentation**: [Référence Java pour la messagerie Aspose](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ Prêt à mettre en œuvre ces solutions ? Commencez par configurer votre enviro
 - **Essai gratuit**: [Essai gratuit de 30 jours](https://releases.aspose.com/email/java/)
 - **Licence temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

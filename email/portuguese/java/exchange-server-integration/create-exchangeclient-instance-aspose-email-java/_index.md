@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar uma instância do ExchangeClient usando Aspose.Email para Java: um guia passo a passo
 
 ## Introdução
@@ -142,20 +137,20 @@ Pronto para implementar esta solução? Experimente e veja como ela pode agiliza
 
 ## Seção de perguntas frequentes (H2)
 
-1. **O que é Aspose.Email para Java?**
-   - É uma biblioteca que permite que aplicativos Java interajam com vários servidores de e-mail, incluindo o Microsoft Exchange.
+**O que é Aspose.Email para Java?**  
+É uma biblioteca que permite que aplicativos Java interajam com vários servidores de e-mail, incluindo o Microsoft Exchange.
 
-2. **Como lidar com erros de autenticação ao criar um `ExchangeClient` exemplo?**
-   - Verifique suas credenciais e certifique-se de que a URL do servidor esteja correta.
+**Como lidar com erros de autenticação ao criar um `ExchangeClient` exemplo?**  
+Verifique suas credenciais e certifique-se de que a URL do servidor esteja correta.
 
-3. **Posso usar o Aspose.Email para Java em projetos comerciais?**
-   - Sim, mas você precisa de uma licença válida. Você pode começar com um teste gratuito ou comprar uma licença.
+**Posso usar o Aspose.Email para Java em projetos comerciais?**  
+Sim, mas você precisa de uma licença válida. Você pode começar com um teste gratuito ou comprar uma licença.
 
-4. **Quais são alguns problemas comuns de desempenho ao usar o Aspose.Email?**
-   - Latência de rede e uso ineficiente de memória são preocupações comuns. Otimize agrupando operações e gerenciando recursos de forma eficaz.
+**Quais são alguns problemas comuns de desempenho ao usar o Aspose.Email?**  
+Latência de rede e uso ineficiente de memória são preocupações comuns. Otimize agrupando operações e gerenciando recursos de forma eficaz.
 
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para obter suporte da comunidade ou entre em contato diretamente com a Aspose.
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para obter suporte da comunidade ou entre em contato diretamente com a Aspose.
 
 ## Recursos (H2)
 
@@ -165,11 +160,3 @@ Pronto para implementar esta solução? Experimente e veja como ela pode agiliza
 - **Teste gratuito:** [Experimente o Aspose.Email para Java](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

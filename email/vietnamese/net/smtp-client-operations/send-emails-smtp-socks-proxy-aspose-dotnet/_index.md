@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email bằng SMTP Client và SOCKS Proxy với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ A5: Không, Aspose.Email hỗ trợ các tùy chọn bảo mật khác như SSL/
 - [Dùng thử miễn phí Aspose.Email](https://releases.aspose.com/email/net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός διευθύνσεων παραληπτών σε C#
-
-
 
 Αυτός ο οδηγός θα σας καθοδηγήσει στη διαδικασία καθορισμού διευθύνσεων παραληπτών σε C# χρησιμοποιώντας τη βιβλιοθήκη Aspose.Email για .NET. Το Aspose.Email είναι ένα ισχυρό .NET API που σας επιτρέπει να εργάζεστε με μηνύματα email και διάφορες εργασίες που σχετίζονται με email. Σε αυτό το σεμινάριο, θα καλύψουμε τον τρόπο προσθήκης διευθύνσεων παραληπτών σε ένα μήνυμα email χρησιμοποιώντας τη βιβλιοθήκη.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Για περισσότερες πληροφορίες και προηγμένες λειτουργίες του Aspose.Email για .NET, ανατρέξτε στο [Αναφορές Aspose API](https://reference.aspose.com/email/net/).
 
 Αυτό ολοκληρώνει τον οδηγό σχετικά με τον καθορισμό διευθύνσεων παραληπτών σε C# χρησιμοποιώντας το Aspose.Email για .NET. Μάθατε πώς να δημιουργείτε ένα μήνυμα email, να προσθέτετε διευθύνσεις παραληπτών και να στέλνετε το email χρησιμοποιώντας τις λειτουργίες της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Lampiran Email menggunakan C#
-
 
 ## Pengantar Lampiran Email dan Aspose.Email untuk .NET
 
@@ -100,11 +93,3 @@ Tentu saja! Anda dapat mengatur berbagai properti kelas MailMessage, seperti Bod
 ### Apakah ada versi uji coba gratis Aspose.Email untuk .NET yang tersedia?
 
 Ya, Anda dapat mengunduh versi uji coba gratis Aspose.Email untuk .NET untuk menjelajahi fitur-fiturnya sebelum melakukan pembelian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

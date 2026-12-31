@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách nhúng email dưới dạng tệp đính kèm một cách liền mạch bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Nhúng Email dưới dạng Tệp đính kèm với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Nhúng Email dưới dạng Tệp đính kèm với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/attachments-handling/embed-email-attachment-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng email dưới dạng tệp đính kèm bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -147,16 +142,20 @@ Bạn có cảm thấy hứng thú không? Hãy thử áp dụng các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể nhúng nhiều email dưới dạng tệp đính kèm không?**
-   - Có, bạn có thể thêm nhiều `MapiMessage` các đối tượng như phần đính kèm vào một tin nhắn chính duy nhất.
-2. **Aspose.Email for .NET có tương thích với mọi định dạng email không?**
-   - Nó hỗ trợ nhiều định dạng email phổ biến, bao gồm MSG, EML và MHTML.
-3. **Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**
-   - Sử dụng bản dùng thử miễn phí hoặc mua giấy phép tạm thời từ Aspose để kiểm tra kỹ lưỡng.
-4. **Một số sai lầm thường gặp khi nhúng email là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và không xử lý các đối tượng đúng cách sau khi sử dụng.
-5. **Chức năng này có thể tích hợp với các hệ thống khác không?**
-   - Có, nó có thể tích hợp với hệ thống CRM hoặc các ứng dụng tùy chỉnh để nâng cao khả năng quản lý email.
+**Tôi có thể nhúng nhiều email dưới dạng tệp đính kèm không?**  
+Có, bạn có thể thêm nhiều `MapiMessage` các đối tượng như phần đính kèm vào một tin nhắn chính duy nhất.
+
+**Aspose.Email for .NET có tương thích với mọi định dạng email không?**  
+Nó hỗ trợ nhiều định dạng email phổ biến, bao gồm MSG, EML và MHTML.
+
+**Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**  
+Sử dụng bản dùng thử miễn phí hoặc mua giấy phép tạm thời từ Aspose để kiểm tra kỹ lưỡng.
+
+**Một số sai lầm thường gặp khi nhúng email là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và không xử lý các đối tượng đúng cách sau khi sử dụng.
+
+**Chức năng này có thể tích hợp với các hệ thống khác không?**  
+Có, nó có thể tích hợp với hệ thống CRM hoặc các ứng dụng tùy chỉnh để nâng cao khả năng quản lý email.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -167,11 +166,3 @@ Bạn có cảm thấy hứng thú không? Hãy thử áp dụng các giải ph�
 Khám phá các nguồn tài nguyên này để hiểu sâu hơn và tận dụng tối đa **Aspose.Email cho .NET**. Nếu bạn có thêm câu hỏi, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ.
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để triển khai các tính năng nhúng email hiệu quả trong ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

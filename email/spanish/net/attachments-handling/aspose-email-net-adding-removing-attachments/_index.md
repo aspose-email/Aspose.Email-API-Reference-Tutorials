@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email .NET: Cómo agregar y eliminar archivos adjuntos de correo electrónico
 
 ## Introducción
@@ -184,11 +179,3 @@ A5: Sí, se puede implementar en cualquier plataforma que admita aplicaciones .N
 - **Prueba gratuita:** [Comience con una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Foro de la comunidad de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

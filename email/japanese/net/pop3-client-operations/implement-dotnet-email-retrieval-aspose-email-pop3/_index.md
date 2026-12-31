@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email と POP3 プロトコルを使用して .NET 電子メール取得を実装する方法
 
 ## 導入
@@ -152,11 +147,3 @@ A5: 脆弱性から保護するために、安全なパスワード、SSL 接続
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/email/10)
 
 今すぐ電子メール取得ソリューションの実装を開始し、.NET プロジェクトで Aspose.Email のパワーを最大限に活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

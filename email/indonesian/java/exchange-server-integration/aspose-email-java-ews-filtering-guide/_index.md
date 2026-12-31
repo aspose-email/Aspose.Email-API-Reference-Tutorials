@@ -48,11 +48,6 @@ url: /id/java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penyaringan Email dengan Aspose.Email Java & EWS: Panduan Lengkap
 
 ## Pendahuluan
@@ -221,24 +216,15 @@ A: Yes—pass a `SortDirection` and the property you want to sort on (e.g., `Dat
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-17  
+**Diuji Dengan:** Aspose.Email for Java 24.10  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Cara Membuat Instance EWSClient Menggunakan Aspose.Email untuk Java: Panduan Integrasi Server Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Cara Mengunduh Email dari Server Exchange Menggunakan Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [Mengelola Informasi Mailbox EWS Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.email.MailQueryBuilder;

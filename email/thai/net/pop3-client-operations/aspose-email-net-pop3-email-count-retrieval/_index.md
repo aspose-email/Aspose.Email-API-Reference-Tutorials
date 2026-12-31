@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงข้อมูลจำนวนอีเมลด้วย Aspose.Email .NET โดยใช้ POP3: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -77,11 +72,4 @@ using Aspose.Email.Clients.Pop3;
 สร้างอินสแตนซ์ของ `Pop3Client` พร้อมรายละเอียดเซิร์ฟเวอร์ POP3 ของคุณ:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan manajemen email menggunakan Aspose.Email untuk .NET. Panduan ini mencakup inisialisasi klien Exchange, pengambilan info kotak surat, pemfilteran email, dan pemindahan pesan dengan mudah."
-"title": "Otomatiskan Manajemen Email di .NET dengan Aspose.Email&#58; Panduan Lengkap untuk Integrasi Exchange Server"
+"title": "Otomatiskan Manajemen Email di .NET dengan Aspose.Email: Panduan Lengkap untuk Integrasi Exchange Server"
 "url": "/id/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Manajemen Email di .NET dengan Aspose.Email: Panduan Lengkap untuk Integrasi Exchange Server
 
 ## Perkenalan
@@ -173,20 +168,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsi-fungs
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara mengautentikasi jika kredensial saya salah?**
-- Pastikan Anda memiliki nama pengguna dan kata sandi yang benar. Gunakan metode yang aman untuk menyimpan dan mengambil kredensial.
+**Q1: Bagaimana cara mengautentikasi jika kredensial saya salah?**  
+Pastikan Anda memiliki nama pengguna dan kata sandi yang benar. Gunakan metode yang aman untuk menyimpan dan mengambil kredensial.
 
-**Q2: Apa yang harus saya lakukan jika `MoveMessageToFolder` gagal?**
-- Verifikasi bahwa URI sumber dan tujuan valid, dan periksa apakah izin memadai.
+**Q2: Apa yang harus saya lakukan jika `MoveMessageToFolder` gagal?**  
+Verifikasi bahwa URI sumber dan tujuan valid, dan periksa apakah izin memadai.
 
-**Q3: Dapatkah saya memfilter email berdasarkan tanggal menggunakan Aspose.Email?**
-- Ya, gunakan properti seperti `ReceivedTime` untuk memfilter pesan berdasarkan tanggal diterima.
+**Q3: Dapatkah saya memfilter email berdasarkan tanggal menggunakan Aspose.Email?**  
+Ya, gunakan properti seperti `ReceivedTime` untuk memfilter pesan berdasarkan tanggal diterima.
 
-**Q4: Apakah ada batasan berapa banyak email yang dapat saya proses sekaligus?**
-- Meskipun tidak ada batasan yang tegas, mengoptimalkan ukuran batch membantu dalam mengelola kinerja secara efektif.
+**Q4: Apakah ada batasan berapa banyak email yang dapat saya proses sekaligus?**  
+Meskipun tidak ada batasan yang tegas, mengoptimalkan ukuran batch membantu dalam mengelola kinerja secara efektif.
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh kemampuan Aspose.Email?**
-- Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
+**Q5: Di mana saya dapat menemukan lebih banyak contoh kemampuan Aspose.Email?**  
+Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk panduan lengkap dan contoh kode.
 
 ## Sumber daya
 Untuk mempelajari lebih dalam fungsionalitas Aspose.Email, jelajahi sumber daya berikut:
@@ -194,11 +189,3 @@ Untuk mempelajari lebih dalam fungsionalitas Aspose.Email, jelajahi sumber daya 
 - **Unduh**:Dapatkan versi terbaru dari [Unduhan Aspose](https://releases.aspose.com/email/net/)
 - **Pembelian**: Pertimbangkan untuk membeli lisensi di [Halaman Pembelian Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis melalui [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

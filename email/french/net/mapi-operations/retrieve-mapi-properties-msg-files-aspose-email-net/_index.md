@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraire les propriétés MAPI des fichiers MSG à l'aide d'Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -123,11 +118,21 @@ Lorsque vous travaillez avec Aspose.Email pour .NET, tenez compte de ces conseil
 Vous devriez maintenant maîtriser parfaitement la récupération des propriétés MAPI des fichiers MSG avec Aspose.Email pour .NET. Cette puissante bibliothèque simplifie les tâches complexes et offre des fonctionnalités étendues adaptables à vos besoins spécifiques. Pour approfondir vos compétences, explorez d'autres fonctionnalités dans le [Documentation Aspose.Email](https://reference.aspose.com/email/net/)Envisagez d'intégrer d'autres fonctionnalités ou d'optimiser davantage les performances en fonction des exigences de votre application.
 
 ## Section FAQ
-1. **Que faire si je n’ai pas de permis ?** Vous pouvez commencer par un essai gratuit pour évaluer les capacités d'Aspose.Email avant d'acheter une licence.
-2. **Comment gérer efficacement les fichiers MSG volumineux ?** Utilisez le traitement par lots et les méthodes asynchrones pour gérer efficacement les ressources.
-3. **Puis-je extraire d’autres propriétés en plus du sujet ?** Oui, vous pouvez récupérer diverses propriétés MAPI en référençant leurs propriétés respectives. `MapiPropertyTag`.
-4. **Quels systèmes d'exploitation sont pris en charge pour Aspose.Email .NET ?** Il prend en charge les environnements Windows, Linux et MacOS.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?** Le [Forum Aspose](https://forum.aspose.com/c/email/10) est un endroit idéal pour poser des questions et obtenir un soutien communautaire ou officiel.
+
+**Que faire si je n’ai pas de permis ?**  
+Vous pouvez commencer par un essai gratuit pour évaluer les capacités d'Aspose.Email avant d'acheter une licence.
+
+**Comment gérer efficacement les fichiers MSG volumineux ?**  
+Utilisez le traitement par lots et les méthodes asynchrones pour gérer efficacement les ressources.
+
+**Puis-je extraire d’autres propriétés en plus du sujet ?**  
+Oui, vous pouvez récupérer diverses propriétés MAPI en référençant leurs propriétés respectives. `MapiPropertyTag`.
+
+**Quels systèmes d'exploitation sont pris en charge pour Aspose.Email .NET ?**  
+Il prend en charge les environnements Windows, Linux et MacOS.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Le [Forum Aspose](https://forum.aspose.com/c/email/10) est un endroit idéal pour poser des questions et obtenir un soutien communautaire ou officiel.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -138,11 +143,3 @@ Vous devriez maintenant maîtriser parfaitement la récupération des propriét�
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Prêt à implémenter cette solution dans vos projets ? Plongez dans la documentation et commencez à coder dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

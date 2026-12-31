@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace e-mailů: Vytváření a správa pravidel doručené pošty Exchange pomocí Aspose.Email pro Javu
 
 dnešním rychle se měnícím digitálním prostředí je efektivní správa e-mailů nezbytná pro udržení produktivity. Automatizace třídění příchozích zpráv na základě specifických kritérií může ušetřit čas a snížit riziko promeškání důležité komunikace. Tento tutoriál vás provede používáním Aspose.Email pro Javu k připojení k serveru Exchange a efektivní správě pravidel doručené pošty.
@@ -201,12 +196,3 @@ A5: Používejte bloky try-catch kolem síťových volání a operací, které m
 - **Nákup:** Více informací o získání licence naleznete na [stránka nákupu](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze:** Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na [Stránka s vydáními Aspose](https://releases.aspose.com/email/java/).
 - **Dočasná licence:** Získejte dočasnou licenci pro přístup k plným funkcím od Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

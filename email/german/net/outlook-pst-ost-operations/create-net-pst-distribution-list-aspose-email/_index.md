@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie eine .NET PST-Verteilerliste mit Aspose.Email: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -150,11 +145,3 @@ A: Stellen Sie sicher, dass Ihr System die von Aspose.Email angegebenen Versions
 - **Unterstützung**: Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für weitere Hilfe.
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um PST-Verteilerlisten mit Aspose.Email für .NET zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

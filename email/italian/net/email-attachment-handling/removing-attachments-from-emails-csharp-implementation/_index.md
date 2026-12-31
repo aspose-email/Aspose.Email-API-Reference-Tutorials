@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimozione degli allegati dalle email - Implementazione C#
-
 
 ## Introduzione alla rimozione degli allegati dalle email
 
@@ -105,11 +98,3 @@ Per informazioni più dettagliate e documentazione su Aspose.Email per .NET, vis
 ### Posso testare la libreria Aspose.Email prima di integrarla nel mio progetto?
 
 Sì, Aspose offre versioni di prova delle sue librerie, che puoi scaricare e testare prima di decidere se acquistarle. Visita il loro sito web per maggiori informazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

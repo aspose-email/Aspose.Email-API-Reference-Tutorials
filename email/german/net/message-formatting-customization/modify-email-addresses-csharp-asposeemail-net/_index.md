@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie E-Mail-Adressen in C# mit Aspose.Email für .NET
 
 ## Einführung
@@ -143,20 +138,20 @@ Um dies weiter zu vertiefen, erkunden Sie zusätzliche Funktionen von Aspose.Ema
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptvorteil der Verwendung von Aspose.Email für .NET?**
-   - Es vereinfacht komplexe E-Mail-Vorgänge mit seiner robusten API und macht Aufgaben wie die Adressänderung unkompliziert und effizient.
+**Was ist der Hauptvorteil der Verwendung von Aspose.Email für .NET?**  
+Es vereinfacht komplexe E-Mail-Vorgänge mit seiner robusten API und macht Aufgaben wie die Adressänderung unkompliziert und effizient.
 
-2. **Kann ich Aspose.Email für .NET in einer kommerziellen Anwendung verwenden?**
-   - Ja, Sie können eine Lizenz für die kommerzielle Nutzung erwerben. Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) für Details.
+**Kann ich Aspose.Email für .NET in einer kommerziellen Anwendung verwenden?**  
+Ja, Sie können eine Lizenz für die kommerzielle Nutzung erwerben. Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) für Details.
 
-3. **Wie gehe ich mit Fehlern beim Ändern von E-Mail-Adressen um?**
-   - Implementieren Sie eine Ausnahmebehandlung für Ihre Codeblöcke und prüfen Sie die Aspose.Email-Dokumentation auf spezifische Fehlercodes.
+**Wie gehe ich mit Fehlern beim Ändern von E-Mail-Adressen um?**  
+Implementieren Sie eine Ausnahmebehandlung für Ihre Codeblöcke und prüfen Sie die Aspose.Email-Dokumentation auf spezifische Fehlercodes.
 
-4. **Werden nicht-englische Zeichen in Anzeigenamen unterstützt?**
-   - Ja, Aspose.Email unterstützt die UTF-8-Kodierung und ermöglicht die Verwendung internationaler Zeichen in E-Mail-Headern.
+**Werden nicht-englische Zeichen in Anzeigenamen unterstützt?**  
+Ja, Aspose.Email unterstützt die UTF-8-Kodierung und ermöglicht die Verwendung internationaler Zeichen in E-Mail-Headern.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Email .NET?**
-   - Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Codebeispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Email .NET?**  
+Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 - **Dokumentation**: Mehr erfahren unter [Aspose-Dokumentation](https://reference.aspose.com/email/net/)
@@ -166,11 +161,3 @@ Um dies weiter zu vertiefen, erkunden Sie zusätzliche Funktionen von Aspose.Ema
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dieses Tutorial hat Ihnen den Einstieg in Aspose.Email für .NET erleichtert. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

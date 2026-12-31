@@ -1,5 +1,5 @@
 ---
-title: "Implement Daily Recurrence Patterns with Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "Implement Daily Recurrence Patterns with Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to implement daily recurrence patterns using Aspose.Email for .NET. This guide covers creating recurring events, handling exceptions, and storing events in PST files."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Daily Recurrence Patterns with Aspose.Email for .NET
 
 ## Introduction
@@ -59,11 +54,3 @@ Install-Package Aspose.Email
 
 **NuGet Package Manager UI:**
 - Open the NuGet Package Manager in Visual Studio, search for "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

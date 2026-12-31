@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-bestanden met geneste maphiërarchieën maken met Aspose.Email voor Java
 
 ## Invoering
@@ -133,16 +128,20 @@ Voor verdere verkenning kunt u overwegen om aanvullende Aspose.Email-functionali
 
 ## FAQ-sectie
 
-1. **Wat is de minimale versie van Java die vereist is voor Aspose.Email?**
-   - JDK 16 of hoger wordt aanbevolen om compatibiliteit met Aspose.Email-functies te garanderen.
-2. **Hoe kan ik een gratis proeflicentie krijgen?**
-   - Bezoek [De gratis proefpagina van Aspose](https://releases.aspose.com/email/java/) om de bibliotheek te downloaden en te testen.
-3. **Wat zijn enkele veelvoorkomende problemen bij het maken van PST-bestanden?**
-   - Onjuiste directorypaden of gebruik zonder licentie kunnen leiden tot fouten bij het aanmaken van bestanden.
-4. **Kan ik geneste mappen aanmaken die dieper zijn dan drie niveaus?**
-   - Ja, Aspose.Email ondersteunt diep geneste mapstructuren indien nodig door uw toepassing.
-5. **Hoe integreer ik dit met andere systemen?**
-   - Aspose.Email biedt integratiemogelijkheden met verschillende e-mailclients en platforms, waardoor naadloze gegevensuitwisseling mogelijk is.
+**Wat is de minimale versie van Java die vereist is voor Aspose.Email?**  
+JDK 16 of hoger wordt aanbevolen om compatibiliteit met Aspose.Email-functies te garanderen.
+
+**Hoe kan ik een gratis proeflicentie krijgen?**  
+Bezoek [De gratis proefpagina van Aspose](https://releases.aspose.com/email/java/) om de bibliotheek te downloaden en te testen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het maken van PST-bestanden?**  
+Onjuiste directorypaden of gebruik zonder licentie kunnen leiden tot fouten bij het aanmaken van bestanden.
+
+**Kan ik geneste mappen aanmaken die dieper zijn dan drie niveaus?**  
+Ja, Aspose.Email ondersteunt diep geneste mapstructuren indien nodig door uw toepassing.
+
+**Hoe integreer ik dit met andere systemen?**  
+Aspose.Email biedt integratiemogelijkheden met verschillende e-mailclients en platforms, waardoor naadloze gegevensuitwisseling mogelijk is.
 
 ## Bronnen
 
@@ -152,11 +151,3 @@ Voor verdere verkenning kunt u overwegen om aanvullende Aspose.Email-functionali
 - [Gratis proeftoegang](https://releases.aspose.com/email/java/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

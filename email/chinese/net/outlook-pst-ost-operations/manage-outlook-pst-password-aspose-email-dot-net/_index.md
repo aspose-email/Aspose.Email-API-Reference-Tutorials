@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 管理和删除 Outlook PST 文件的密码
 
 ## 介绍
@@ -149,20 +144,20 @@ Console.WriteLine("Total Size in Bytes: " + personalStorage.RootFolder.SizeInByt
 
 ## 常见问题解答部分
 
-1. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，从 30 天的免费试用开始，并申请临时许可证以进行延长评估。
+**我可以免费使用 Aspose.Email 吗？**  
+是的，从 30 天的免费试用开始，并申请临时许可证以进行延长评估。
 
-2. **如何有效地处理大型 PST 文件？**
-   - 利用异步方法和批处理来优化性能。
+**如何有效地处理大型 PST 文件？**  
+利用异步方法和批处理来优化性能。
 
-3. **Aspose.Email 是否与所有 .NET 版本兼容？**
-   - 它支持 .NET Core 和完整的 .NET Framework。请在官方网站上检查与较新版本的兼容性。
+**Aspose.Email 是否与所有 .NET 版本兼容？**  
+它支持 .NET Core 和完整的 .NET Framework。请在官方网站上检查与较新版本的兼容性。
 
-4. **如果我遇到许可错误怎么办？**
-   - 确保您的许可证文件正确放置在您的项目目录中并被正确引用。
+**如果我遇到许可错误怎么办？**  
+确保您的许可证文件正确放置在您的项目目录中并被正确引用。
 
-5. **我可以不使用 Aspose.Email 从 PST 文件中删除密码吗？**
-   - 虽然可以使用第三方工具，但 Aspose.Email 提供了针对 .NET 应用程序量身定制的编程方法。
+**我可以不使用 Aspose.Email 从 PST 文件中删除密码吗？**  
+虽然可以使用第三方工具，但 Aspose.Email 提供了针对 .NET 应用程序量身定制的编程方法。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Console.WriteLine("Total Size in Bytes: " + personalStorage.RootFolder.SizeInByt
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

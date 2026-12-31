@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook PST ファイルを作成および管理する方法
 
 ## 導入
@@ -158,20 +153,20 @@ license.SetLicense("Path_to_Your_License_File.lic");
 
 ## FAQセクション
 
-1. **PST ファイルとは何ですか?**
-   - PST ファイルは、Microsoft Outlook の個人用ストレージ テーブルであり、メッセージ、カレンダー イベント、およびその他のアイテムのコピーを保存するために使用されます。
+**PST ファイルとは何ですか?**  
+PST ファイルは、Microsoft Outlook の個人用ストレージ テーブルであり、メッセージ、カレンダー イベント、およびその他のアイテムのコピーを保存するために使用されます。
 
-2. **Aspose.Email を使用して大きな PST ファイルを効率的に処理するにはどうすればよいですか?**
-   - パフォーマンスを最適化するには、バッチ処理と効率的なデータ構造の使用を検討してください。
+**Aspose.Email を使用して大きな PST ファイルを効率的に処理するにはどうすればよいですか?**  
+パフォーマンスを最適化するには、バッチ処理と効率的なデータ構造の使用を検討してください。
 
-3. **PST ファイル内の電子メールに添付ファイルを追加できますか?**
-   - はい、使えます `MapiMessage` メッセージを追加するときに添付ファイルを含める方法。
+**PST ファイル内の電子メールに添付ファイルを追加できますか?**  
+はい、使えます `MapiMessage` メッセージを追加するときに添付ファイルを含める方法。
 
-4. **開発中にライセンスの有効期限が切れた場合はどうなりますか?**
-   - 制限付きの無料試用版でテストを継続し、中断のないアクセスのために拡張ライセンスの購入を検討してください。
+**開発中にライセンスの有効期限が切れた場合はどうなりますか?**  
+制限付きの無料試用版でテストを継続し、中断のないアクセスのために拡張ライセンスの購入を検討してください。
 
-5. **ある PST ファイルから別の PST ファイルにデータを移行するにはどうすればよいですか?**
-   - ソース PST ファイルと宛先 PST ファイルの両方を読み込み、Aspose.Email の API メソッドを使用してアイテムを転送します。
+**ある PST ファイルから別の PST ファイルにデータを移行するにはどうすればよいですか?**  
+ソース PST ファイルと宛先 PST ファイルの両方を読み込み、Aspose.Email の API メソッドを使用してアイテムを転送します。
 
 ## リソース
 
@@ -183,11 +178,3 @@ license.SetLicense("Path_to_Your_License_File.lic");
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドを読めば、Aspose.Email for .NET を使って PST ファイルの作成と管理を始める準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

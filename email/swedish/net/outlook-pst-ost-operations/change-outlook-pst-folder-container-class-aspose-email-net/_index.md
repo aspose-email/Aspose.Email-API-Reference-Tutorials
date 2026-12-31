@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ändrar du containerklassen för en Outlook PST-mapp med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -156,11 +151,3 @@ A: Bearbeta data i hanterbara bitar, använd effektiva minneshanteringsmetoder o
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Börja din resa med Aspose.Email för .NET idag och förändra hur du hanterar Outlook PST-filer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

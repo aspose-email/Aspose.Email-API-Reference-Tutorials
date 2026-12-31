@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menandatangani Email dengan DKIM menggunakan Kode C#
-
 
 Di dunia digital saat ini, memastikan keaslian dan integritas komunikasi email merupakan hal yang sangat penting. Salah satu cara untuk mencapainya adalah dengan menggunakan tanda tangan DomainKeys Identified Mail (DKIM). Dalam panduan langkah demi langkah ini, kita akan mempelajari cara menandatangani email dengan DKIM menggunakan C# dan pustaka Aspose.Email for .NET yang canggih.
 
@@ -131,11 +124,3 @@ Header umum yang disertakan dalam tanda tangan DKIM adalah "Dari", "Subjek", dan
 ### Q5: Apakah DKIM satu-satunya metode untuk autentikasi email?
 
 Tidak, ada metode lain seperti SPF dan DMARC yang digunakan bersama DKIM untuk meningkatkan keamanan email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

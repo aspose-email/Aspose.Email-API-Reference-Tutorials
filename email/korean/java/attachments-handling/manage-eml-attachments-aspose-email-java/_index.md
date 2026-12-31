@@ -63,10 +63,6 @@ url: /ko/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML 파일 파싱 Java – Aspose.Email으로 이메일 첨부 파일 추출
 
 ## 소개
@@ -263,10 +259,3 @@ A: 전체 라이선스를 구매하려면 [Aspose 구매 페이지](https://purc
 - [Aspose.Email for Java로 EML 파일을 읽고 표시하기](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Aspose.Email for Java로 EML을 MSG로 변환 – 단계별 가이드](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: EML에서 TNEF 첨부 파일 보존 (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

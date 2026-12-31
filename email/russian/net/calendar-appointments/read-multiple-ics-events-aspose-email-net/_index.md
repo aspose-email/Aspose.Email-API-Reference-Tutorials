@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно читать несколько событий календаря из файла ICS с помощью Aspose.Email для .NET. В этом руководстве рассматриваются советы по настройке, внедрению и производительности."
-"title": "Как прочитать несколько событий из файла ICS с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как прочитать несколько событий из файла ICS с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/calendar-appointments/read-multiple-ics-events-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как прочитать несколько событий из файла ICS с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -146,11 +141,3 @@ do {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Начните внедрять эти решения сегодня и оптимизируйте процесс управления мероприятиями с помощью Aspose.Email для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

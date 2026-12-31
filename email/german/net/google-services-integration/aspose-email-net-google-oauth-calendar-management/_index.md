@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassender Leitfaden zur Implementierung von Aspose.Email für .NET: Verwalten von Google-Kalendern mit OAuth
 
 ## Einführung
@@ -162,20 +157,20 @@ Erwägen Sie als Nächstes, zusätzliche Funktionen von Aspose.Email zu erkunden
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Eine Bibliothek mit Funktionen zur E-Mail-Verarbeitung, einschließlich OAuth-Authentifizierung und Google Kalender-Verwaltung.
+**Was ist Aspose.Email für .NET?**  
+Eine Bibliothek mit Funktionen zur E-Mail-Verarbeitung, einschließlich OAuth-Authentifizierung und Google Kalender-Verwaltung.
 
-2. **Wie erhalte ich ein Aktualisierungstoken?**
-   - Verwenden Sie die `GoogleOAuthHelper.GetAccessToken` Methode zum Abrufen von Zugriffs- und Aktualisierungstoken.
+**Wie erhalte ich ein Aktualisierungstoken?**  
+Verwenden Sie die `GoogleOAuthHelper.GetAccessToken` Methode zum Abrufen von Zugriffs- und Aktualisierungstoken.
 
-3. **Kann ich mehrere Kalender gleichzeitig aktualisieren?**
-   - Während Aspose.Email einen Kalender pro Vorgang verarbeitet, können Sie für Stapelaktualisierungen Kalender-IDs durchlaufen.
+**Kann ich mehrere Kalender gleichzeitig aktualisieren?**  
+Während Aspose.Email einen Kalender pro Vorgang verarbeitet, können Sie für Stapelaktualisierungen Kalender-IDs durchlaufen.
 
-4. **Was soll ich tun, wenn mein Zugriffstoken abläuft?**
-   - Verwenden Sie das Aktualisierungstoken, um ein neues Zugriffstoken zu erhalten, indem Sie aufrufen `GoogleOAuthHelper.GetAccessToken` wieder.
+**Was soll ich tun, wenn mein Zugriffstoken abläuft?**  
+Verwenden Sie das Aktualisierungstoken, um ein neues Zugriffstoken zu erhalten, indem Sie aufrufen `GoogleOAuthHelper.GetAccessToken` wieder.
 
-5. **Wo finde ich weitere Beispiele für Aspose.Email-Funktionen?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Codebeispiele.
+**Wo finde ich weitere Beispiele für Aspose.Email-Funktionen?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 
@@ -185,11 +180,3 @@ Erwägen Sie als Nächstes, zusätzliche Funktionen von Aspose.Email zu erkunden
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion [Hier](https://releases.aspose.com/email/net/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Besuchen Sie das Aspose-Forum für Support unter [dieser Link](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

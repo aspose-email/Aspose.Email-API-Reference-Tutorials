@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a modificação de e-mail com Aspose.Email para Java
 
 ## Introdução
@@ -176,20 +171,20 @@ Seguindo este guia, você aprendeu a modificar diversas propriedades de um e-mai
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Quais são os requisitos de sistema para usar o Aspose.Email para Java?**
-   - Certifique-se de ter o JDK 16 ou posterior e inclua a dependência da biblioteca no seu projeto.
+**Quais são os requisitos de sistema para usar o Aspose.Email para Java?**  
+Certifique-se de ter o JDK 16 ou posterior e inclua a dependência da biblioteca no seu projeto.
 
-2. **Como lidar com exceções ao carregar um arquivo de e-mail?**
-   - Use blocos try-catch para gerenciar possíveis IOExceptions durante operações de arquivo.
+**Como lidar com exceções ao carregar um arquivo de e-mail?**  
+Use blocos try-catch para gerenciar possíveis IOExceptions durante operações de arquivo.
 
-3. **Posso modificar anexos com o Aspose.Email para Java?**
-   - Sim, você pode manipular anexos usando métodos fornecidos pela biblioteca.
+**Posso modificar anexos com o Aspose.Email para Java?**  
+Sim, você pode manipular anexos usando métodos fornecidos pela biblioteca.
 
-4. **É possível enviar e-mails diretamente pelo Aspose.Email?**
-   - Embora o Aspose.Email se concentre na manipulação e análise, a integração com clientes SMTP é possível para recursos de envio.
+**É possível enviar e-mails diretamente pelo Aspose.Email?**  
+Embora o Aspose.Email se concentre na manipulação e análise, a integração com clientes SMTP é possível para recursos de envio.
 
-5. **Como resolvo problemas de memória ao processar arquivos de e-mail grandes?**
-   - Otimize seu código gerenciando cuidadosamente os ciclos de vida dos objetos e considere processar e-mails em lotes menores.
+**Como resolvo problemas de memória ao processar arquivos de e-mail grandes?**  
+Otimize seu código gerenciando cuidadosamente os ciclos de vida dos objetos e considere processar e-mails em lotes menores.
 
 ## Recursos
 
@@ -199,11 +194,3 @@ Seguindo este guia, você aprendeu a modificar diversas propriedades de um e-mai
 - **Teste gratuito:** [Iniciar teste gratuito](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

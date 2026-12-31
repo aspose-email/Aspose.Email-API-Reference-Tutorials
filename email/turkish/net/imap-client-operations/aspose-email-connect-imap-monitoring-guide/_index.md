@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir IMAP sunucusuna nasıl bağlanacağınızı ve izleyeceğinizi öğrenin. Bu kılavuz bağlanmayı, gerçek zamanlı izlemeyi, SMTP ile e-posta göndermeyi ve daha fazlasını kapsar."
-"title": "Aspose.Email for .NET&#58; IMAP Sunucusunu Bağlayın ve İzleyin - Kapsamlı Kılavuz"
+"title": "Aspose.Email for .NET: IMAP Sunucusunu Bağlayın ve İzleyin - Kapsamlı Kılavuz"
 "url": "/tr/net/imap-client-operations/aspose-email-connect-imap-monitoring-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET: IMAP Sunucusuna Bağlanma ve İzleme - Kapsamlı Kılavuz
 
 ## giriiş
@@ -186,20 +181,20 @@ Daha detaylı araştırma için ek yönetimi veya gelişmiş filtreleme seçenek
 
 ## SSS Bölümü
 
-**S1: Aspose.Email ile bağlantı hatalarını nasıl çözerim?**
-- Sunucu adresinizin ve kimlik bilgilerinizin doğru olduğundan emin olun. Bağlantı mantığının etrafına try-catch bloklarını uygulayarak istisnaları zarif bir şekilde işleyin.
+**S1: Aspose.Email ile bağlantı hatalarını nasıl çözerim?**  
+Sunucu adresinizin ve kimlik bilgilerinizin doğru olduğundan emin olun. Bağlantı mantığının etrafına try-catch bloklarını uygulayarak istisnaları zarif bir şekilde işleyin.
 
-**S2: Birden fazla IMAP klasörünü aynı anda izleyebilir miyim?**
-- Evet, farklı klasörleri izlemeye başlamak için şunu çağırabilirsiniz: `StartMonitoring` her klasör için.
+**S2: Birden fazla IMAP klasörünü aynı anda izleyebilir miyim?**  
+Evet, farklı klasörleri izlemeye başlamak için şunu çağırabilirsiniz: `StartMonitoring` her klasör için.
 
-**S3: Başvurum e-posta bildirimlerini hemen almazsa ne olur?**
-- Ağ bağlantınızı kontrol edin ve sunucunuzun IDLE gibi gerçek zamanlı bildirim protokollerini desteklediğinden emin olun.
+**S3: Başvurum e-posta bildirimlerini hemen almazsa ne olur?**  
+Ağ bağlantınızı kontrol edin ve sunucunuzun IDLE gibi gerçek zamanlı bildirim protokollerini desteklediğinden emin olun.
 
-**S4: Aspose.Email ile SMTP bağlantılarını nasıl güvenli hale getirebilirim?**
-- SSL/TLS ayarlarını kullanın `SmtpClient` İletişimin güvenliğini sağlamak için yapılandırma.
+**S4: Aspose.Email ile SMTP bağlantılarını nasıl güvenli hale getirebilirim?**  
+SSL/TLS ayarlarını kullanın `SmtpClient` İletişimin güvenliğini sağlamak için yapılandırma.
 
-**S5: E-posta izlemeyi geçici olarak duraklatmanın bir yolu var mı?**
-- Doğrudan desteklenmese de, gerektiğinde izlemeyi durdurabilir ve yeniden başlatabilirsiniz. `StopMonitoring` Ve `StartMonitoring`.
+**S5: E-posta izlemeyi geçici olarak duraklatmanın bir yolu var mı?**  
+Doğrudan desteklenmese de, gerektiğinde izlemeyi durdurabilir ve yeniden başlatabilirsiniz. `StopMonitoring` Ve `StartMonitoring`.
 
 ## Kaynaklar
 
@@ -213,11 +208,3 @@ Aspose.Email for .NET hakkında daha fazla bilgi ve kaynak için:
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bir sonraki adımı atın ve bugün Aspose.Email for .NET ile güçlü e-posta çözümleri oluşturmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

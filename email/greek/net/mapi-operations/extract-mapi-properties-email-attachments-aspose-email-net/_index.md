@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε επώνυμες ιδιότητες MAPI από συνημμένα ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ foreach (MapiNamedProperty namedProperty in mapi.Attachments[0].NamedProperties.
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να αξιοποιήσετε στο έπακρο το Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

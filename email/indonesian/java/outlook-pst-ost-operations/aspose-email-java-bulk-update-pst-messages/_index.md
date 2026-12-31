@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memperbarui pesan PST Outlook secara massal secara efisien menggunakan Aspose.Email untuk Java. Panduan ini mencakup pembaruan subjek, tingkat kepentingan, dan properti kustom."
-"title": "Pembaruan Massal Pesan PST dengan Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Pembaruan Massal Pesan PST dengan Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pembaruan Massal Pesan PST dengan Aspose.Email untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -119,11 +114,4 @@ newProperties.add(MapiPropertyTag.PR_ORG_EMAIL_ADDR_W,
 
 long itemIdTag = generateNamedPropertyTag((long) 0, (int) MapiPropertyType.PT_LONG);
 MapiProperty namedProperty1 = new MapiNamedProperty(itemIdTag, "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать ежемесячные повторяющиеся задачи в ваших приложениях .NET с помощью Aspose.Email. Это руководство содержит пошаговые инструкции и лучшие практики."
-"title": "Мастер ежемесячных повторяющихся задач с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Мастер ежемесячных повторяющихся задач с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: реализация ежемесячных повторяющихся задач
 
 ## Введение
@@ -160,11 +155,3 @@ A5: Проверьте журналы и убедитесь, что расчет
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Это подробное руководство расширяет возможности ваших приложений с помощью расширенных возможностей планирования с помощью Aspose.Email для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

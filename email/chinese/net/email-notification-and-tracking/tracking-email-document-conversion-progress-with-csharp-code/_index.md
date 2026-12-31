@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 代码跟踪电子邮件文档转换进度
-
 
 在当今的数字时代，电子邮件通信在个人和职业领域都扮演着至关重要的角色。作为一名程序员，您可能遇到过以编程方式处理和操作电子邮件的需求。一项常见的任务是跟踪电子邮件文档转换的进度，在本文中，我们将使用 C# 和 Aspose.Email for .NET 逐步指导您完成该过程。
 
@@ -90,7 +83,6 @@ msg.Save(ms, opt);
 
 欲了解更多信息和详细文档，请访问 [Aspose.Email for .NET API 参考](https://reference。aspose.com/email/net/).
 
-
 ## 常见问题解答
 
 ### 什么是 Aspose.Email for .NET？
@@ -109,11 +101,3 @@ Aspose.Email for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 您可以探索 [Aspose.Email for .NET API 参考](https://reference.aspose.com/email/net/) 提供教程、示例和详细文档。
 
 现在，您已经能够自信地在 C# 应用程序中处理电子邮件文档转换了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak usunąć listę dystrybucyjną programu Exchange za pomocą Aspose.Email dla platformy .NET bez konieczności wyświetlania listy jej członków, zapewniając w ten sposób prywatność i wydajność."
-"title": "Usuwanie listy dystrybucyjnej programu Exchange przy użyciu Aspose.Email dla .NET&#58; Kompletny przewodnik"
+"title": "Usuwanie listy dystrybucyjnej programu Exchange przy użyciu Aspose.Email dla .NET: Kompletny przewodnik"
 "url": "/pl/net/exchange-server-integration/delete-exchange-distribution-list-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Usuwanie list dystrybucyjnych programu Exchange za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -142,16 +137,21 @@ Teraz wiesz, jak usunąć listę dystrybucyjną Exchange za pomocą Aspose.Email
 Gotowy do wdrożenia tego rozwiązania? Wypróbuj je już dziś i usprawnij swoje zadania zarządzania Exchange!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email .NET?**
-   - Potężna biblioteka umożliwiająca bezproblemową interakcję z serwerami pocztowymi, w tym Microsoft Exchange.
-2. **Jak obsługiwać wyjątki podczas usuwania listy?**
-   - Użyj bloków try-catch, aby zarządzać potencjalnymi błędami podczas procesu usuwania.
-3. **Czy tę metodę można stosować do innych typów list?**
-   - Choć skupiamy się na listach dystrybucyjnych, podobne metody stosujemy w przypadku grup kontaktowych i list zasobów.
-4. **Jakie są najczęstsze pułapki w korzystaniu z Aspose.Email .NET?**
-   - Do typowych problemów zaliczają się nieprawidłowe dane uwierzytelniające i problemy z łącznością sieciową.
-5. **Czy istnieje sposób na wyświetlenie listy wszystkich list dystrybucyjnych przed usunięciem?**
-   - Tak, możesz użyć `client.ListDistributionLists()` aby pobrać wszystkie dostępne listy do przeglądu.
+
+**Czym jest Aspose.Email .NET?**  
+Potężna biblioteka umożliwiająca bezproblemową interakcję z serwerami pocztowymi, w tym Microsoft Exchange.
+
+**Jak obsługiwać wyjątki podczas usuwania listy?**  
+Użyj bloków try-catch, aby zarządzać potencjalnymi błędami podczas procesu usuwania.
+
+**Czy tę metodę można stosować do innych typów list?**  
+Choć skupiamy się na listach dystrybucyjnych, podobne metody stosujemy w przypadku grup kontaktowych i list zasobów.
+
+**Jakie są najczęstsze pułapki w korzystaniu z Aspose.Email .NET?**  
+Do typowych problemów zaliczają się nieprawidłowe dane uwierzytelniające i problemy z łącznością sieciową.
+
+**Czy istnieje sposób na wyświetlenie listy wszystkich list dystrybucyjnych przed usunięciem?**  
+Tak, możesz użyć `client.ListDistributionLists()` aby pobrać wszystkie dostępne listy do przeglądu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je już dziś i usprawnij swoj
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Aby uzyskać bardziej szczegółowe informacje i pomoc dotyczącą korzystania z tych zasobów, zapoznaj się z tymi zasobami **Aspose.Email .NET** faktycznie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как интегрировать аутентификацию Google OAuth и управлять календарями Gmail с помощью Aspose.Email для .NET. Эффективно оптимизируйте управление календарем и процессы аутентификации пользователей."
-"title": "Google OAuth и управление календарем Gmail с помощью Aspose.Email для .NET&#58; Полное руководство"
+"title": "Google OAuth и управление календарем Gmail с помощью Aspose.Email для .NET: Полное руководство"
 "url": "/ru/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение аутентификации Google OAuth и управление календарями Gmail с помощью Aspose.Email для .NET
 
 ## Введение
@@ -176,11 +171,3 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 С этими знаниями вы теперь готовы использовать весь потенциал Aspose.Email for .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

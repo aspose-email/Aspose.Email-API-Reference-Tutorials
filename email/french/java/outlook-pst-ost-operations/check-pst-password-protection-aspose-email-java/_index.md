@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour vérifier la protection des mots de passe PST avec Aspose.Email Java
 
 ## Introduction
@@ -171,16 +166,20 @@ Prêt à mettre en œuvre cette solution ? Essayez-la et découvrez comment Asp
 
 ## Section FAQ
 
-1. **Quel est le but de vérifier si un fichier PST est protégé par mot de passe ?**
-   - Pour assurer la sécurité des données et vérifier les mesures de contrôle d’accès aux archives de courrier électronique.
-2. **Comment gérer plusieurs fichiers PST dans un répertoire ?**
-   - Utilisez les capacités de gestion de fichiers de Java pour parcourir les fichiers et appliquer la même logique pour chacun d'eux.
-3. **Aspose.Email peut-il fonctionner avec des e-mails cryptés dans des fichiers PST ?**
-   - Oui, il peut gérer divers aspects du stockage et du cryptage des e-mails.
-4. **Que dois-je faire si `isPasswordValid()` renvoie faux ?**
-   - Vérifiez le mot de passe saisi ou vérifiez si le fichier PST est protégé par un mécanisme différent.
-5. **Où puis-je trouver plus de documentation sur Aspose.Email pour Java ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/email/java/) pour des guides détaillés et des références API.
+**Quel est le but de vérifier si un fichier PST est protégé par mot de passe ?**  
+Pour assurer la sécurité des données et vérifier les mesures de contrôle d’accès aux archives de courrier électronique.
+
+**Comment gérer plusieurs fichiers PST dans un répertoire ?**  
+Utilisez les capacités de gestion de fichiers de Java pour parcourir les fichiers et appliquer la même logique pour chacun d'eux.
+
+**Aspose.Email peut-il fonctionner avec des e-mails cryptés dans des fichiers PST ?**  
+Oui, il peut gérer divers aspects du stockage et du cryptage des e-mails.
+
+**Que dois-je faire si `isPasswordValid()` renvoie faux ?**  
+Vérifiez le mot de passe saisi ou vérifiez si le fichier PST est protégé par un mécanisme différent.
+
+**Où puis-je trouver plus de documentation sur Aspose.Email pour Java ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/email/java/) pour des guides détaillés et des références API.
 
 ## Ressources
 
@@ -190,11 +189,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la et découvrez comment Asp
 - **Essai gratuit**: Commencez par un essai gratuit pour explorer les fonctionnalités sans limitations [ici](https://releases.aspose.com/email/java/).
 - **Licence temporaire**:Postulez une période d'évaluation prolongée via ce [lien](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Pour obtenir de l'aide, rejoignez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

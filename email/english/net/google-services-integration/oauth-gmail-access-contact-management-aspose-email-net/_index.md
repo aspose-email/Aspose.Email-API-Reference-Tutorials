@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrating OAuth Gmail Access & Contact Management with Aspose.Email for .NET
 
 ## Introduction
@@ -161,16 +156,21 @@ By following this guide, you've gained the knowledge to integrate OAuth Gmail ac
 **Next Steps**: Experiment with additional features provided by Aspose.Email and explore further integrations.
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - A powerful library that allows developers to work with emails across various platforms.
-2. **How do I handle expired OAuth tokens?**
-   - Use the refresh token to obtain a new access token when necessary.
-3. **Can I fetch contacts from multiple Gmail accounts simultaneously?**
-   - Yes, by initializing separate `IGmailClient` instances for each account.
-4. **What formats can I save contacts in?**
-   - MSG and VCF are commonly used formats supported by Aspose.Email.
-5. **Is there a limit to the number of contacts I can fetch?**
-   - Google APIs have usage limits; refer to their documentation for specifics.
+
+**What is Aspose.Email for .NET?**  
+A powerful library that allows developers to work with emails across various platforms.
+
+**How do I handle expired OAuth tokens?**  
+Use the refresh token to obtain a new access token when necessary.
+
+**Can I fetch contacts from multiple Gmail accounts simultaneously?**  
+Yes, by initializing separate `IGmailClient` instances for each account.
+
+**What formats can I save contacts in?**  
+MSG and VCF are commonly used formats supported by Aspose.Email.
+
+**Is there a limit to the number of contacts I can fetch?**  
+Google APIs have usage limits; refer to their documentation for specifics.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)
@@ -181,11 +181,3 @@ By following this guide, you've gained the knowledge to integrate OAuth Gmail ac
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Start implementing these techniques in your projects today and enhance the functionality of your .NET applications with secure, efficient email management!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

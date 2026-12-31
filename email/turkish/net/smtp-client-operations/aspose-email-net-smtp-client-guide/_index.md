@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET'in SMTP istemcisini kullanarak e-postaları nasıl etkili bir şekilde oluşturacağınızı ve göndereceğinizi öğrenin. Bu kılavuz, gelişmiş üretkenlik için e-posta oluşturma, yapılandırma ve sorun gidermeyi kapsar."
-"title": "Aspose.Email .NET SMTP İstemcisi&#58; Aspose.Email ile C# dilinde e-postalar oluşturun ve gönderin"
+"title": "Aspose.Email .NET SMTP İstemcisi: Aspose.Email ile C# dilinde e-postalar oluşturun ve gönderin"
 "url": "/tr/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak E-postalar Nasıl Oluşturulur ve Gönderilir: Kapsamlı Bir SMTP İstemcisi Kılavuzu
 
 Günümüzün dijital dünyasında, e-posta iletişimini otomatikleştirmek işletmeler ve geliştiriciler için olmazsa olmazdır. Verimli e-posta yönetimi zamandan tasarruf sağlayabilir ve üretkenliği artırabilir. Bu eğitim, SMTP istemci kurulumuyla Aspose.Email .NET'in güçlü yeteneklerini kullanarak e-postalar oluşturma ve gönderme konusunda size rehberlik eder.
@@ -165,11 +160,3 @@ Kesinlikle. Kullan `message.To.Add()` her alıcı adresi için.
 - **Destek Forumu**: [Aspose.E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bugün Aspose.Email for .NET'e dalın ve e-posta iletişim süreçlerinizi kolaylaştırın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

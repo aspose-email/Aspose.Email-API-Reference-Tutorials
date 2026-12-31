@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar e-postmeddelanden som MHTML med avancerade renderingsalternativ med Aspose.Email för .NET
 
 ## Introduktion
@@ -144,20 +139,20 @@ Du har lärt dig hur du laddar och sparar e-postmeddelanden som MHT-filer med hj
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Ett omfattande bibliotek för att hantera e-postmeddelanden, kalenderobjekt och Outlook-datafiler i .NET-applikationer.
+**Vad är Aspose.Email för .NET?**  
+Ett omfattande bibliotek för att hantera e-postmeddelanden, kalenderobjekt och Outlook-datafiler i .NET-applikationer.
 
-2. **Hur sparar jag ett e-postmeddelande som en PDF med Aspose.Email?**
-   - Använd `SaveOptions.SaveFormat.Pdf` alternativet med `MailMessage.Save()` metod.
+**Hur sparar jag ett e-postmeddelande som en PDF med Aspose.Email?**  
+Använd `SaveOptions.SaveFormat.Pdf` alternativet med `MailMessage.Save()` metod.
 
-3. **Kan jag anpassa vilka delar av e-postmeddelandet som sparas?**
-   - Ja, genom detaljerad konfiguration i `MhtSaveOptions`.
+**Kan jag anpassa vilka delar av e-postmeddelandet som sparas?**  
+Ja, genom detaljerad konfiguration i `MhtSaveOptions`.
 
-4. **Vilka typer av e-postmeddelanden kan laddas med Aspose.Email?**
-   - Den stöder olika format inklusive `.msg`, `.eml`, och mer.
+**Vilka typer av e-postmeddelanden kan laddas med Aspose.Email?**  
+Den stöder olika format inklusive `.msg`, `.eml`, och mer.
 
-5. **Finns det en gräns för hur stora e-postmeddelanden jag kan spara?**
-   - Prestandan kan variera beroende på systemresurser, men större e-postmeddelanden stöds generellt.
+**Finns det en gräns för hur stora e-postmeddelanden jag kan spara?**  
+Prestandan kan variera beroende på systemresurser, men större e-postmeddelanden stöds generellt.
 
 ## Resurser
 
@@ -167,11 +162,3 @@ Du har lärt dig hur du laddar och sparar e-postmeddelanden som MHT-filer med hj
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ رسائل البريد الإلكتروني بتنسيق MHTML باستخدام خيارات العرض المتقدمة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -144,20 +139,20 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET؟**
-   - مكتبة شاملة للتعامل مع رسائل البريد الإلكتروني وعناصر التقويم وملفات بيانات Outlook في تطبيقات .NET.
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة شاملة للتعامل مع رسائل البريد الإلكتروني وعناصر التقويم وملفات بيانات Outlook في تطبيقات .NET.
 
-2. **كيف يمكنني حفظ البريد الإلكتروني بتنسيق PDF باستخدام Aspose.Email؟**
-   - استخدم `SaveOptions.SaveFormat.Pdf` الخيار مع `MailMessage.Save()` طريقة.
+**كيف يمكنني حفظ البريد الإلكتروني بتنسيق PDF باستخدام Aspose.Email؟**  
+استخدم `SaveOptions.SaveFormat.Pdf` الخيار مع `MailMessage.Save()` طريقة.
 
-3. **هل يمكنني تخصيص الأجزاء التي يتم حفظها من البريد الإلكتروني؟**
-   - نعم، من خلال التكوين التفصيلي في `MhtSaveOptions`.
+**هل يمكنني تخصيص الأجزاء التي يتم حفظها من البريد الإلكتروني؟**  
+نعم، من خلال التكوين التفصيلي في `MhtSaveOptions`.
 
-4. **ما هي أنواع رسائل البريد الإلكتروني التي يمكن تحميلها باستخدام Aspose.Email؟**
-   - يدعم تنسيقات مختلفة بما في ذلك `.msg`، `.eml`، وأكثر.
+**ما هي أنواع رسائل البريد الإلكتروني التي يمكن تحميلها باستخدام Aspose.Email؟**  
+يدعم تنسيقات مختلفة بما في ذلك `.msg`، `.eml`، وأكثر.
 
-5. **هل هناك حد لحجم رسائل البريد الإلكتروني التي يمكنني حفظها؟**
-   - قد يختلف الأداء وفقًا لموارد النظام، ولكن عادةً ما يتم دعم رسائل البريد الإلكتروني الأكبر حجمًا.
+**هل هناك حد لحجم رسائل البريد الإلكتروني التي يمكنني حفظها؟**  
+قد يختلف الأداء وفقًا لموارد النظام، ولكن عادةً ما يتم دعم رسائل البريد الإلكتروني الأكبر حجمًا.
 
 ## موارد
 
@@ -167,11 +162,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

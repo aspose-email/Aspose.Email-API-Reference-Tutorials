@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifikace zpráv TNEF pomocí kódu C#
-
 
 Aspose.Email pro .NET je výkonná knihovna, která poskytuje komplexní podporu pro práci s různými e-mailovými formáty a protokoly v jazyce C#. V tomto podrobném návodu se podíváme na to, jak identifikovat zprávy TNEF (Transport Neutral Encapsulation Format) pomocí kódu C# a knihovny Aspose.Email. TNEF je proprietární e-mailový formát používaný aplikací Microsoft Outlook k zapouzdření formátovaného textu a příloh v e-mailových zprávách.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Zpracování příloh ve zprávách TNEF
 
 Zprávy TNEF často obsahují přílohy. Chcete-li tyto přílohy extrahovat a uložit, můžete použít následující kód:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 této příručce jsme prozkoumali, jak identifikovat zprávy TNEF pomocí kódu C# a knihovny Aspose.Email pro .NET. Naučili jsme se, jak načítat e-mailové zprávy, určovat, zda se jedná o zprávy TNEF, extrahovat text a přílohy a dokonce převádět TNEF do standardních formátů. Dodržováním těchto kroků můžete efektivně pracovat se zprávami TNEF a zajistit kompatibilitu mezi různými e-mailovými klienty.
 
-
 ## Často kladené otázky
 
 ### Jak mohu nainstalovat knihovnu Aspose.Email pro .NET?
@@ -112,11 +103,3 @@ Ano, podrobnou dokumentaci a ukázky kódu o tom, jak používat Aspose.Email pr
 ### Dokáže Aspose.Email zpracovat e-maily na různých platformách?
 
 Aspose.Email je multiplatformní knihovna, kterou lze použít k vývoji aplikací na různých platformách, včetně Windows, macOS a Linuxu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل البريد الإلكتروني مع إشعارات التسليم باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -192,11 +187,3 @@ client.SecurityOptions = SecurityOptions.Auto;
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. نتمنى لك برمجة ممتعة، ولا تتردد في استكشاف المزيد من الوظائف التي يقدمها Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

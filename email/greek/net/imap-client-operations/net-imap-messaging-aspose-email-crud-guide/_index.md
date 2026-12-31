@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ανταλλαγή μηνυμάτων .NET IMAP με το Aspose.Email: Πλήρης οδηγός λειτουργίας CRUD
 
 ## Εισαγωγή
@@ -217,11 +212,3 @@ try {
 ## Σύναψη
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να εφαρμόσετε αποτελεσματικά λειτουργίες CRUD χρησιμοποιώντας το Aspose.Email για .NET στις εφαρμογές σας που βασίζονται σε IMAP. Αυτό όχι μόνο βελτιώνει τη λειτουργικότητα αλλά διασφαλίζει και την αποτελεσματική διαχείριση email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

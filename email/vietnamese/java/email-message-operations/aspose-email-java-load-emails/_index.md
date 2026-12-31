@@ -45,11 +45,6 @@ url: /vi/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất tiêu đề email khi tải EML với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -265,17 +260,8 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **Đã kiểm tra với:** Aspose.Email for Java 25.4 (JDK 16)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tải và hiển thị email EML hiệu quả với Aspose.Email cho Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Thành thạo xử lý email trong Java: Tải tệp EML với Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [Chuyển đổi EML sang MSG bằng Aspose.Email cho Java – Hướng dẫn toàn diện](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

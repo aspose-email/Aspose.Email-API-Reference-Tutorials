@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 MAPI 任务提醒：综合指南
 
 ## 介绍
@@ -114,20 +109,21 @@ testTask.ReminderTime = DateTime.Now.AddMinutes(30); // 设置提醒时间
 探索 Aspose.Email for .NET 的更多功能，并考虑将其与其他系统集成以获得全面的电子邮件自动化解决方案。
 
 ## 常见问题解答部分
-**Q1：如何设置特定时间的提醒？**
-- 设置 `ReminderTime` 属性到您想要的通知时间。
 
-**Q2：设置提醒后可以禁用吗？**
-- 是的，只需设置 `ReminderSet` 为假。
+**Q1: 如何设置特定时间的提醒？**  
+设置 `ReminderTime` 属性到您想要的通知时间。
 
-**Q3：使用Aspose.Email时常见错误有哪些？**
-- 常见问题包括目录路径不正确和库版本不兼容。
+**Q2: 设置提醒后可以禁用吗？**  
+是的，只需设置 `ReminderSet` 为假。
 
-**Q4：如何将其与其他系统集成？**
-- 使用 Aspose.Email 的 API 连接各种电子邮件客户端和服务。
+**Q3: 使用Aspose.Email时常见错误有哪些？**  
+常见问题包括目录路径不正确和库版本不兼容。
 
-**Q5：提醒次数有限制吗？**
-- 没有具体的限制，但要确保高效的内存管理。
+**Q4: 如何将其与其他系统集成？**  
+使用 Aspose.Email 的 API 连接各种电子邮件客户端和服务。
+
+**Q5: 提醒次数有限制吗？**  
+没有具体的限制，但要确保高效的内存管理。
 
 ## 资源
 欲了解更多信息和资源，请访问：
@@ -139,11 +135,3 @@ testTask.ReminderTime = DateTime.Now.AddMinutes(30); // 设置提醒时间
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 立即踏上使用 Aspose.Email for .NET 增强任务管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

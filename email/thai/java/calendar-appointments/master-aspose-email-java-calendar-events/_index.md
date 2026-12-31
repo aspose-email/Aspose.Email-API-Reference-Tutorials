@@ -69,11 +69,6 @@ url: /th/java/calendar-appointments/master-aspose-email-java-calendar-events/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งออกปฏิทินเป็น PST ด้วย Aspose.Email for Java
 
 หากคุณกำลังพัฒนาแอปพลิเคชัน Java ที่ต้องการแชร์ข้อมูลการกำหนดเวลากับ Outlook คุณมักจะต้อง **export calendar to PST**. ในบทแนะนำนี้เราจะอธิบายทุกขั้นตอนที่คุณต้องการ—ตั้งแต่การสร้างการนัดหมายง่าย ๆ การเพิ่มผู้เข้าร่วม และสุดท้ายการบันทึกเหตุการณ์ลงในไฟล์ PST ทั้งหมดด้วย Aspose.Email for Java. เมื่อเสร็จสิ้นคุณจะได้โซลูชันพร้อมใช้งานในระดับผลิตที่ทำงานบน Windows, Linux, และ macOS.
@@ -291,21 +286,12 @@ A: ใช่, คุณสามารถส่งออกเป็น iCalenda
 A: ด้วยรูปแบบ Unicode (`FileFormatVersion.Unicode`), ไฟล์ PST สามารถขยายได้ถึง 2 TB, จำกัดเพียงโดยพื้นที่ดิสก์ที่มีอยู่.
 
 ---
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**อัปเดตล่าสุด:** 2026-08-01  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **ผู้เขียน:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เชี่ยวชาญ Aspose.Email for Java: จัดการไฟล์ Outlook PST อย่างมีประสิทธิภาพ](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/)
 - [เชี่ยวชาญการสร้างและบันทึกรายการปฏิทินด้วย Aspose.Email for Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [วิธีอ่านหลายเหตุการณ์ปฏิทินจากไฟล์ ICS ด้วย Aspose.Email ใน Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

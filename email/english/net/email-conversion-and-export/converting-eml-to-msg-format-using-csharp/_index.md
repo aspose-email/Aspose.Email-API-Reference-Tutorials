@@ -7,14 +7,7 @@ weight: 14
 url: /net/email-conversion-and-export/converting-eml-to-msg-format-using-csharp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting EML to MSG Format using C#
-
 
 ## Introduction
 
@@ -92,11 +85,3 @@ Yes, the provided code retains attachments while converting EML to MSG format.
 ### Can I customize the MSG output format using Aspose.Email?
 
 Certainly, Aspose.Email for .NET provides various options for customizing the output MSG format based on your requirements.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

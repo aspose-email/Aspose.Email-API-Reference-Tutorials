@@ -69,11 +69,6 @@ url: /fr/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger des messages électroniques avec Aspose.Email pour Java – comment charger des e‑mails
 
 ## Introduction
@@ -217,9 +212,9 @@ Vous savez maintenant **comment charger des messages électroniques** avec Aspos
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-03  
+**Testé avec :** Aspose.Email for Java 24.12  
+**Auteur :** Aspose  
 
 **Ressources**
 - **Documentation** : [Aspose Email Documentation](https://reference.aspose.com/email/java/)
@@ -234,12 +229,3 @@ Vous savez maintenant **comment charger des messages électroniques** avec Aspos
 - [Comment charger et enregistrer des fichiers EML en Java avec Aspose.Email : guide complet](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Lire un fichier eml en Java et inspecter les pièces jointes avec Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Convertir EML en MSG avec Aspose.Email pour Java : guide complet](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

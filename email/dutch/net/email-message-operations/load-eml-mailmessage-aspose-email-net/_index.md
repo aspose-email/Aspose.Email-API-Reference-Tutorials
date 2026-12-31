@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt een EML-bestand in een MailMessage-object laadt met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "EML laden in MailMessage met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "EML laden in MailMessage met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/email-message-operations/load-eml-mailmessage-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML laden in MailMessage met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -98,11 +93,4 @@ public class LoadEmailMessage
     {
         // Definieer het pad voor uw documentenmap
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

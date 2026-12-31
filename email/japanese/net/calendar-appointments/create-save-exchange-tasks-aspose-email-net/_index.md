@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange タスクを作成し保存する方法
 
 ## 導入
@@ -149,20 +144,20 @@ Aspose.Email を使用する際のパフォーマンスを最適化するには:
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - .NET CLI、パッケージ マネージャー、または NuGet UI を使用してプロジェクトに追加します。
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+.NET CLI、パッケージ マネージャー、または NuGet UI を使用してプロジェクトに追加します。
 
-2. **一時ライセンスとは何ですか?**
-   - 一時ライセンスでは、購入しなくてもすべての機能にアクセスできるため、評価に最適です。
+**一時ライセンスとは何ですか?**  
+一時ライセンスでは、購入しなくてもすべての機能にアクセスできるため、評価に最適です。
 
-3. **Aspose.Email を商用プロジェクトで使用できますか?**
-   - はい、ただし Aspose から適切なライセンスを取得する必要があります。
+**Aspose.Email を商用プロジェクトで使用できますか?**  
+はい、ただし Aspose から適切なライセンスを取得する必要があります。
 
-4. **タスクを .msg ファイルとして保存するにはどうすればよいですか?**
-   - 使用 `Save` システム上の有効なファイル パスを使用してメソッドを実行します。
+**タスクを .msg ファイルとして保存するにはどうすればよいですか?**  
+使用 `Save` システム上の有効なファイル パスを使用してメソッドを実行します。
 
-5. **Aspose.Email を使用する際によくある問題は何ですか?**
-   - ライセンスが正しいかどうかを確認し、ファイルを保存するためのパスが存在することを確認し、API の互換性を検証します。
+**Aspose.Email を使用する際によくある問題は何ですか?**  
+ライセンスが正しいかどうかを確認し、ファイルを保存するためのパスが存在することを確認し、API の互換性を検証します。
 
 ## リソース
 
@@ -172,11 +167,3 @@ Aspose.Email を使用する際のパフォーマンスを最適化するには:
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u distributielijsten kunt maken en beheren met Aspose.Email voor Java. Stroomlijn e-mailcommunicatie met deze stapsgewijze handleiding."
-"title": "Een distributielijst maken met Aspose.Email voor Java&#58; MAPI-bewerkingshandleiding"
+"title": "Een distributielijst maken met Aspose.Email voor Java: MAPI-bewerkingshandleiding"
 "url": "/nl/java/mapi-operations/aspose-email-java-distribution-list-creation/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een distributielijst maken met Aspose.Email voor Java
 
 ## Invoering
@@ -139,16 +134,20 @@ begrijpt nu hoe u een distributielijst kunt maken en opslaan met Aspose.Email vo
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Email voor Java?**
-   - Een uitgebreide bibliotheek voor e-mailverwerkingstaken in Java-toepassingen.
-2. **Hoe installeer ik Aspose.Email voor Java met Maven?**
-   - Voeg de afhankelijkheid toe aan uw `pom.xml` zoals hierboven weergegeven.
-3. **Kan ik Aspose.Email gebruiken voor grootschalig e-mailbeheer?**
-   - Ja, het is ontworpen om grote hoeveelheden bewerkingen efficiënt uit te voeren.
-4. **Waar moet ik op letten om de prestaties te optimaliseren?**
-   - Beheer het geheugengebruik en houd de lijstgroottes redelijk.
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Email voor Java?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/java/) en downloadpagina voor gedetailleerde handleidingen en updates.
+**Wat is Aspose.Email voor Java?**  
+Een uitgebreide bibliotheek voor e-mailverwerkingstaken in Java-toepassingen.
+
+**Hoe installeer ik Aspose.Email voor Java met Maven?**  
+Voeg de afhankelijkheid toe aan uw `pom.xml` zoals hierboven weergegeven.
+
+**Kan ik Aspose.Email gebruiken voor grootschalig e-mailbeheer?**  
+Ja, het is ontworpen om grote hoeveelheden bewerkingen efficiënt uit te voeren.
+
+**Waar moet ik op letten om de prestaties te optimaliseren?**  
+Beheer het geheugengebruik en houd de lijstgroottes redelijk.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Email voor Java?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/java/) en downloadpagina voor gedetailleerde handleidingen en updates.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose Email Java-documentatie](https://reference.aspose.com/email/java/).
@@ -156,11 +155,3 @@ begrijpt nu hoe u een distributielijst kunt maken en opslaan met Aspose.Email vo
 - **Aankoop**: Overweeg de aanschaf van een volledige licentie voor commercieel gebruik op [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Probeer het uit met een gratis of tijdelijke licentie die beschikbaar is via de betreffende links.
 - **Steun**: Word lid van de community en ontvang ondersteuning op de [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

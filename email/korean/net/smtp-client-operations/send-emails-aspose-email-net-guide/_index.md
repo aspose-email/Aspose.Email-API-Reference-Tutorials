@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email .NET을 사용하여 이메일 전송을 자동화하는 방법, 이벤트 처리 및 EWS 클라이언트 기능 통합 방법을 알아보세요."
-"title": "Aspose.Email .NET을 사용하여 이메일을 보내는 방법&#58; SMTP 클라이언트 작업을 위한 완벽한 가이드"
+"title": "Aspose.Email .NET을 사용하여 이메일을 보내는 방법: SMTP 클라이언트 작업을 위한 완벽한 가이드"
 "url": "/ko/net/smtp-client-operations/send-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 이메일을 보내는 방법: 완전 가이드
 
 ## 소개
@@ -151,20 +146,20 @@ Aspose.Email 기능을 통합하면 CRM이나 ERP 시스템과 같은 다른 시
 
 ## FAQ 섹션
 
-1. **Aspose.Email에서 Send와 Submit의 차이점은 무엇인가요?**
-   - *보내다* 서버를 통해 즉시 이메일을 보냅니다. *제출하다* 보내기 전에 로컬로 대기시킵니다.
-   
-2. **EWSClient를 사용할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명이 올바른지 확인하고 Exchange 서버에 대한 네트워크 연결을 확인하세요.
+**Aspose.Email에서 Send와 Submit의 차이점은 무엇인가요?**  
+*보내다* 서버를 통해 즉시 이메일을 보냅니다. *제출하다* 보내기 전에 로컬로 대기시킵니다.
 
-3. **Aspose.Email을 사용하여 HTML 이메일을 보낼 수 있나요?**
-   - 네, 구성할 수 있습니다 `MailMessage` 본문에 HTML 콘텐츠가 있는 객체.
+**EWSClient를 사용할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명이 올바른지 확인하고 Exchange 서버에 대한 네트워크 연결을 확인하세요.
 
-4. **이벤트 처리와 관련된 문제는 어떻게 해결하나요?**
-   - 이벤트 등록 코드에 오류가 있는지 확인하고 핸들러가 올바르게 정의되어 있는지 확인하세요.
+**Aspose.Email을 사용하여 HTML 이메일을 보낼 수 있나요?**  
+네, 구성할 수 있습니다 `MailMessage` 본문에 HTML 콘텐츠가 있는 객체.
 
-5. **Aspose.Email을 사용하여 보낼 수 있는 이메일 수에 제한이 있나요?**
-   - 사용 한도는 서버 구성에 따라 다르므로 필요한 경우 공급업체에 문의하세요.
+**이벤트 처리와 관련된 문제는 어떻게 해결하나요?**  
+이벤트 등록 코드에 오류가 있는지 확인하고 핸들러가 올바르게 정의되어 있는지 확인하세요.
+
+**Aspose.Email을 사용하여 보낼 수 있는 이메일 수에 제한이 있나요?**  
+사용 한도는 서버 구성에 따라 다르므로 필요한 경우 공급업체에 문의하세요.
 
 ## 자원
 
@@ -174,11 +169,3 @@ Aspose.Email 기능을 통합하면 CRM이나 ERP 시스템과 같은 다른 시
 - **무료 체험:** [Aspose Email .NET을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

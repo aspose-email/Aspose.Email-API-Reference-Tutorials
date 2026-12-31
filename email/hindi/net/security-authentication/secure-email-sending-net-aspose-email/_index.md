@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "जानें कि .NET में Aspose.Email के साथ सुरक्षित ईमेल भेजने को कैसे लागू किया जाए, SSL/TLS-सक्षम SMTP क्लाइंट सेट अप करने पर ध्यान केंद्रित करें। यह गाइड कॉन्फ़िगरेशन, सुरक्षित रूप से ईमेल बनाने और प्रदर्शन के लिए अनुकूलन को कवर करती है।"
-"title": "Aspose.Email का उपयोग करके .NET में सुरक्षित ईमेल कैसे भेजें&#58; एक SSL SMTP क्लाइंट गाइड"
+"title": "Aspose.Email का उपयोग करके .NET में सुरक्षित ईमेल कैसे भेजें: एक SSL SMTP क्लाइंट गाइड"
 "url": "/hi/net/security-authentication/secure-email-sending-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET में सुरक्षित ईमेल कैसे भेजें: एक SSL SMTP क्लाइंट गाइड
 
 ## परिचय
@@ -188,11 +183,3 @@ catch (Exception ex)
 - **सहयता मंच:** [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 आज ही .NET के लिए Aspose.Email के साथ अपनी सुरक्षित ईमेल यात्रा शुरू करें और अपने अनुप्रयोगों की सुरक्षा बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

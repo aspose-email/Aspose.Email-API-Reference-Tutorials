@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez l'automatisation des tâches de messagerie dans .NET avec le client EWS Aspose.Email : guide étape par étape pour l'intégration avec Exchange Server
 
 ## Introduction
@@ -92,11 +87,4 @@ using System.Net;
 // Créer une instance de la classe ExchangeClient en fournissant des informations d'identification
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

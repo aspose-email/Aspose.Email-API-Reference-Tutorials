@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de calendarios y citas por correo electrónico con Aspose.Email para Java
 
 Descubra cómo gestionar la funcionalidad del calendario en sus aplicaciones con nuestros completos tutoriales de Java para Aspose.Email. Estas guías paso a paso le enseñan a crear y manipular elementos del calendario, generar solicitudes de reunión, procesar respuestas a citas y trabajar con archivos de calendario ICS. Cada tutorial proporciona ejemplos prácticos de código Java para operaciones comunes de calendario, lo que le ayudará a crear aplicaciones más eficientes que puedan gestionar la programación y la gestión de citas con resultados profesionales.
@@ -144,11 +139,3 @@ Aprenda a crear un programador de tareas semanal robusto con Aspose.Email para .
 - [Foro de Aspose.Email](https://forum.aspose.com/c/email)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

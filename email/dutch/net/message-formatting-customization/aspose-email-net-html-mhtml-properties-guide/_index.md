@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email voor .NET: Beheers HTML, MHTML en manipulatie van e-maileigenschappen
 
 ## Invoering
@@ -169,20 +164,20 @@ begrijpt nu goed hoe u Aspose.Email voor .NET kunt gebruiken om e-mailfunctional
 
 ## FAQ-sectie
 
-1. **Hoe los ik problemen op met de opmaak van e-mails in HTML?**
-   - Zorg ervoor dat uw HTML goed is opgemaakt en test deze in verschillende e-mailclients om de compatibiliteit te controleren.
+**Hoe los ik problemen op met de opmaak van e-mails in HTML?**  
+Zorg ervoor dat uw HTML goed is opgemaakt en test deze in verschillende e-mailclients om de compatibiliteit te controleren.
 
-2. **Kan ik e-mails van andere formaten dan EML converteren met Aspose.Email?**
-   - Ja, Aspose.Email ondersteunt verschillende formaten zoals MSG, MHTML, etc.
+**Kan ik e-mails van andere formaten dan EML converteren met Aspose.Email?**  
+Ja, Aspose.Email ondersteunt verschillende formaten zoals MSG, MHTML, etc.
 
-3. **Wat zijn de licentiekosten voor Aspose.Email?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om de huidige prijzen en opties te bekijken.
+**Wat zijn de licentiekosten voor Aspose.Email?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om de huidige prijzen en opties te bekijken.
 
-4. **Is het mogelijk om Aspose.Email te gebruiken in een webapplicatie?**
-   - Absoluut! Het kan naadloos worden geïntegreerd in zowel desktop- als webapplicaties.
+**Is het mogelijk om Aspose.Email te gebruiken in een webapplicatie?**  
+Absoluut! Het kan naadloos worden geïntegreerd in zowel desktop- als webapplicaties.
 
-5. **Hoe verwerk ik grote e-mailbijlagen met Aspose.Email?**
-   - Maak gebruik van streamingmogelijkheden om het geheugen efficiënt te beheren bij het werken met grote bestanden.
+**Hoe verwerk ik grote e-mailbijlagen met Aspose.Email?**  
+Maak gebruik van streamingmogelijkheden om het geheugen efficiënt te beheren bij het werken met grote bestanden.
 
 ## Bronnen
 
@@ -192,11 +187,3 @@ begrijpt nu goed hoe u Aspose.Email voor .NET kunt gebruiken om e-mailfunctional
 - [Gratis proefversie](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

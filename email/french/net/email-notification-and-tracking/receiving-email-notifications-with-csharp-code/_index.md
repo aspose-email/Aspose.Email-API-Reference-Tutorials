@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Réception de notifications par e-mail avec du code C#
-
-
 
 À l'ère du numérique, la communication est essentielle, et l'e-mail reste l'un des moyens d'échange d'informations les plus populaires. En tant que développeur, vous pourriez avoir besoin d'envoyer et de recevoir des notifications par e-mail dans vos applications. Dans ce tutoriel pas à pas, nous allons découvrir comment recevoir des notifications par e-mail en C# grâce à Aspose.Email pour .NET.
 
@@ -96,11 +88,3 @@ En suivant ces étapes, vous pouvez intégrer de manière transparente les notif
    Aspose.Email n'impose pas de limitations strictes sur le nombre d'e-mails que vous pouvez envoyer ou recevoir, mais il peut être soumis aux limitations de votre serveur de messagerie.
 
 Ceci conclut notre tutoriel sur la réception de notifications par e-mail en C# avec Aspose.Email pour .NET. Nous espérons que ce guide vous a été utile pour implémenter les notifications par e-mail dans vos applications. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

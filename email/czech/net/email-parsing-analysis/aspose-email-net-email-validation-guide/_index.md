@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ověřit e-mailové adresy pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -162,11 +157,3 @@ Jste připraveni to uvést do praxe? Začněte tím, že si ještě dnes vyzkou�
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Tato příručka vám poskytne nástroje pro efektivní implementaci a využití ověřování e-mailů ve vašich .NET aplikacích s využitím Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

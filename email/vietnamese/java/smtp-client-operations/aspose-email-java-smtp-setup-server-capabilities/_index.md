@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Làm chủ Aspose.Email cho Java với hướng dẫn chi tiết này về cách thiết lập máy khách SMTP và truy xuất khả năng của máy chủ. Tăng cường giao tiếp email an toàn trong ứng dụng của bạn."
-"title": "Aspose.Email Java&#58; Hướng dẫn toàn diện về thiết lập máy khách SMTP và khả năng truy xuất máy chủ"
+"title": "Aspose.Email Java: Hướng dẫn toàn diện về thiết lập máy khách SMTP và khả năng truy xuất máy chủ"
 "url": "/vi/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java: Thiết lập SMTP Client & Truy xuất Khả năng của Server
 
 ## Giới thiệu
@@ -133,20 +128,20 @@ Sẵn sàng áp dụng những gì bạn đã học vào thực tế? Hãy tri�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để xử lý email với các tính năng như thiết lập máy khách SMTP và truy xuất khả năng của máy chủ.
+**Aspose.Email for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để xử lý email với các tính năng như thiết lập máy khách SMTP và truy xuất khả năng của máy chủ.
 
-2. **Làm thế nào để đảm bảo truyền email an toàn bằng Aspose.Email?**
-   - Sử dụng `SecurityOptions.Auto` để tự động chọn giao thức bảo mật tốt nhất hiện có.
+**Làm thế nào để đảm bảo truyền email an toàn bằng Aspose.Email?**  
+Sử dụng `SecurityOptions.Auto` để tự động chọn giao thức bảo mật tốt nhất hiện có.
 
-3. **Tôi có thể lấy các chức năng của máy chủ từ bất kỳ máy chủ SMTP nào không?**
-   - Có, miễn là máy khách SMTP của bạn được cấu hình và kết nối đúng cách.
+**Tôi có thể lấy các chức năng của máy chủ từ bất kỳ máy chủ SMTP nào không?**  
+Có, miễn là máy khách SMTP của bạn được cấu hình và kết nối đúng cách.
 
-4. **Tôi phải làm gì nếu máy khách SMTP của tôi không kết nối được?**
-   - Kiểm tra cài đặt mạng, đảm bảo thông tin đăng nhập chính xác và xác minh khả năng truy cập cổng.
+**Tôi phải làm gì nếu máy khách SMTP của tôi không kết nối được?**  
+Kiểm tra cài đặt mạng, đảm bảo thông tin đăng nhập chính xác và xác minh khả năng truy cập cổng.
 
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email cho Java?**
-   - Thực hiện các biện pháp quản lý tài nguyên tốt nhất và cấu hình máy khách SMTP của bạn một cách hiệu quả.
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email cho Java?**  
+Thực hiện các biện pháp quản lý tài nguyên tốt nhất và cấu hình máy khách SMTP của bạn một cách hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)
@@ -155,11 +150,3 @@ Sẵn sàng áp dụng những gì bạn đã học vào thực tế? Hãy tri�
 - [Dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 的 MAPI 消息和属性教程
 
 通过我们为 Java 开发人员提供的详细 Aspose.Email 教程，掌握 MAPI 消息操作。这些分步指南演示了如何使用 MAPI 属性、创建和修改 Outlook 兼容项目（例如联系人、任务和便笺），以及如何使用 MAPI 属性实现高级消息自定义。每个教程都提供了实用的 Java 代码示例，用于处理 Outlook 项目的基础消息格式，帮助您构建需要直接访问消息属性的专用电子邮件应用程序。
@@ -69,11 +64,3 @@
 - [Aspose.Email论坛](https://forum.aspose.com/c/email)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

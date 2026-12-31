@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно асинхронно получать электронные письма с помощью Aspose.Email для .NET, включая использование пула потоков и передовые практики."
-"title": "Асинхронная загрузка электронной почты IMAP с помощью Aspose.Email .NET&#58; Полное руководство"
+"title": "Асинхронная загрузка электронной почты IMAP с помощью Aspose.Email .NET: Полное руководство"
 "url": "/ru/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Асинхронная загрузка электронной почты IMAP с помощью Aspose.Email .NET: подробное руководство
 
 ## Введение
@@ -206,11 +201,3 @@ A: Хотя жестких ограничений нет, крайне важн�
 - **Скачать**: [Релизы Aspose по электронной почте](https://releases.aspose.com/email/net/)
 - **Лицензия на покупку**: [Страница покупки Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

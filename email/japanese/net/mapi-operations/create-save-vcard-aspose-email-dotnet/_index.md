@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して VCard 連絡先を作成し保存する方法
 
 ## 導入
@@ -194,25 +189,17 @@ Aspose.Email for .NET を使用する場合は、パフォーマンスを最適�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - これは、包括的な電子メール処理および連絡先管理機能を提供するライブラリです。
+**Aspose.Email for .NET とは何ですか?**  
+これは、包括的な電子メール処理および連絡先管理機能を提供するライブラリです。
 
-2. **連絡先を vCard 3.0 以外の形式で保存できますか?**
-   - はい、Aspose.EmailはvCardの複数のバージョンをサポートしています。 `VCardSaveOptions` それに応じて。
+**連絡先を vCard 3.0 以外の形式で保存できますか?**  
+はい、Aspose.EmailはvCardの複数のバージョンをサポートしています。 `VCardSaveOptions` それに応じて。
 
-3. **大量の連絡先を効率的に処理するにはどうすればよいでしょうか?**
-   - バッチ処理と効率的なデータ構造を使用して、メモリ使用量を効果的に管理します。
+**大量の連絡先を効率的に処理するにはどうすればよいでしょうか?**  
+バッチ処理と効率的なデータ構造を使用して、メモリ使用量を効果的に管理します。
 
-4. **Aspose.Email for .NET はすべての .NET フレームワークと互換性がありますか?**
-   - はい、Core および Framework バージョンを含むさまざまな .NET プラットフォーム間でシームレスに動作するように設計されています。
+**Aspose.Email for .NET はすべての .NET フレームワークと互換性がありますか?**  
+はい、Core および Framework バージョンを含むさまざまな .NET プラットフォーム間でシームレスに動作するように設計されています。
 
-5. **セットアップ中にエラーが発生した場合はどうすればよいですか?**
-   - 正しいバージョンの .NET がインストールされており、Aspose.Email がプロジェクトの依存関係に適切に追加されていることを確認します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**セットアップ中にエラーが発生した場合はどうすればよいですか?**  
+正しいバージョンの .NET がインストールされており、Aspose.Email がプロジェクトの依存関係に適切に追加されていることを確認します。

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come configurare un proxy HTTP con Aspose.Email per le applicazioni .NET per garantire comunicazioni e-mail fluide anche su reti con restrizioni."
-"title": "Come impostare un proxy HTTP per SMTP in .NET utilizzando Aspose.Email&#58; una guida passo passo"
+"title": "Come impostare un proxy HTTP per SMTP in .NET utilizzando Aspose.Email: una guida passo passo"
 "url": "/it/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare un proxy HTTP per SMTP in .NET utilizzando Aspose.Email
 ## Introduzione
 L'invio di email tramite codice è essenziale per aziende e sviluppatori, soprattutto quando le restrizioni di rete richiedono l'uso di proxy. Questa guida ti guiderà nella configurazione di un proxy HTTP con la libreria Aspose.Email nelle tue applicazioni .NET, garantendo comunicazioni email fluide anche in presenza di reti con restrizioni.
@@ -131,16 +126,22 @@ mailMessage.Dispose();
 Seguendo questa guida, hai configurato correttamente un proxy HTTP per la comunicazione SMTP utilizzando Aspose.Email in .NET. Questa configurazione consente alle tue applicazioni di inviare email in modo affidabile anche attraverso reti con restrizioni.
 Per migliorare ulteriormente le tue competenze, valuta la possibilità di esplorare funzionalità aggiuntive della libreria Aspose.Email e di integrarle in flussi di lavoro e-mail più complessi.
 ## Sezione FAQ (H2)
-1. **Come gestire l'autenticazione proxy?**
-   - Se il proxy richiede l'autenticazione, specificare le credenziali utente durante la creazione `HttpProxy` esempio.
-2. **Cosa devo fare se le email non vengono inviate?**
-   - Verificare i dettagli del server SMTP, controllare la connettività di rete e assicurarsi che le impostazioni proxy siano corrette.
-3. **Aspose.Email può gestire gli allegati nelle e-mail?**
-   - Sì, puoi aggiungere allegati al tuo `MailMessage` istanze prima di inviarle.
-4. **Esiste un modo efficiente per inviare e-mail in blocco?**
-   - Prendi in considerazione tecniche di elaborazione batch e monitora l'utilizzo della rete per ottenere prestazioni ottimali.
-5. **Quali sono le opzioni di licenza disponibili con Aspose.Email?**
-   - Puoi iniziare con una prova gratuita, ottenere una licenza temporanea o acquistare una licenza completa in base alle tue esigenze.
+
+**Come gestire l'autenticazione proxy?**  
+Se il proxy richiede l'autenticazione, specificare le credenziali utente durante la creazione `HttpProxy` esempio.
+
+**Cosa devo fare se le email non vengono inviate?**  
+Verificare i dettagli del server SMTP, controllare la connettività di rete e assicurarsi che le impostazioni proxy siano corrette.
+
+**Aspose.Email può gestire gli allegati nelle e-mail?**  
+Sì, puoi aggiungere allegati al tuo `MailMessage` istanze prima di inviarle.
+
+**Esiste un modo efficiente per inviare e-mail in blocco?**  
+Prendi in considerazione tecniche di elaborazione batch e monitora l'utilizzo della rete per ottenere prestazioni ottimali.
+
+**Quali sono le opzioni di licenza disponibili con Aspose.Email?**  
+Puoi iniziare con una prova gratuita, ottenere una licenza temporanea o acquistare una licenza completa in base alle tue esigenze.
+
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)
 - [Scarica l'ultima versione](https://releases.aspose.com/email/net/)
@@ -148,11 +149,3 @@ Per migliorare ulteriormente le tue competenze, valuta la possibilità di esplor
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Supporto alla comunità](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

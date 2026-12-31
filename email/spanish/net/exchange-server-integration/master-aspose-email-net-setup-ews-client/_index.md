@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de Aspose.Email para .NET: configuración de un cliente EWS para la integración con Exchange Server
 
 ## Introducción
@@ -186,16 +181,20 @@ Ya domina la configuración de un cliente de servicio web de Exchange con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.Email para .NET sin una licencia?** 
-   Sí, puedes comenzar con una prueba gratuita, pero encontrarás limitaciones después de 30 días.
-2. **¿Cuáles son los métodos principales para instalar Aspose.Email?**
-   Utilice la CLI de .NET o la Consola del Administrador de paquetes para agregarlo a su proyecto.
-3. **¿Cómo configuro la zona horaria para mi cliente EWS?**
-   Asignar un válido `TimezoneId` cuerda a la `client.TimezoneId` propiedad.
-4. **¿Qué debo hacer si falla mi conexión?**
-   Verifique sus credenciales de red, la URL del servidor y la conectividad a Internet.
-5. **¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Email?**
-   Realice operaciones por lotes, administre recursos de manera eficiente y filtre consultas de forma eficaz.
+**¿Puedo usar Aspose.Email para .NET sin una licencia?**  
+Sí, puedes comenzar con una prueba gratuita, pero encontrarás limitaciones después de 30 días.
+
+**¿Cuáles son los métodos principales para instalar Aspose.Email?**  
+Utilice la CLI de .NET o la Consola del Administrador de paquetes para agregarlo a su proyecto.
+
+**¿Cómo configuro la zona horaria para mi cliente EWS?**  
+Asignar un válido `TimezoneId` cuerda a la `client.TimezoneId` propiedad.
+
+**¿Qué debo hacer si falla mi conexión?**  
+Verifique sus credenciales de red, la URL del servidor y la conectividad a Internet.
+
+**¿Cómo puedo optimizar el rendimiento al utilizar Aspose.Email?**  
+Realice operaciones por lotes, administre recursos de manera eficiente y filtre consultas de forma eficaz.
 
 ## Recursos
 
@@ -205,11 +204,3 @@ Ya domina la configuración de un cliente de servicio web de Exchange con Aspose
 - [Descarga de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Adquisición de Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

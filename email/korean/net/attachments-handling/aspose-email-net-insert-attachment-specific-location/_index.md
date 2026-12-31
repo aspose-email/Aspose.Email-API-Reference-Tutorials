@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 특정 위치에 MSG 첨부 파일을 삽입하는 방법
 
 ## 소개
@@ -183,11 +178,3 @@ Aspose가 제공하는 다양한 라이선스 옵션 중에서 선택하려면 �
 - **지원하다**: [Aspose 지원 포럼 방문](https://forum.aspose.com/c/email/10)
 
 이러한 방법을 프로젝트에 통합하면 Aspose.Email for .NET을 사용하여 정확하고 효율적으로 이메일 첨부 파일을 관리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách khởi tạo và cấu hình hiệu quả máy khách IMAP bằng Aspose.Email cho Java. Khám phá các kỹ thuật phân trang để xử lý email tối ưu."
-"title": "Khởi tạo máy khách IMAP thành thạo trong Java với Aspose.Email&#58; Hướng dẫn toàn diện"
+"title": "Khởi tạo máy khách IMAP thành thạo trong Java với Aspose.Email: Hướng dẫn toàn diện"
 "url": "/vi/java/imap-client-operations/imap-client-initialization-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc khởi tạo và cấu hình máy khách IMAP trong Java với Aspose.Email
 
 ## Giới thiệu
@@ -63,11 +58,4 @@ Tạo một `ImapClient` đối tượng, chỉ định thông tin chi tiết v�
 ```java
 // Thiết lập kết nối tới máy chủ IMAP
 ImapClient client = new ImapClient("server.domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

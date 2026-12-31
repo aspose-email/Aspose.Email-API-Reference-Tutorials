@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere intestazioni personalizzate alle richieste EWS utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -156,20 +151,20 @@ Pronti a metterlo in pratica? Provate a implementare una soluzione di intestazio
 
 ## Sezione FAQ
 
-1. **Quali sono i prerequisiti per utilizzare Aspose.Email per .NET?**
-   - Conoscenza di base di C# e familiarità con Exchange Web Services (EWS).
+**Quali sono i prerequisiti per utilizzare Aspose.Email per .NET?**  
+Conoscenza di base di C# e familiarità con Exchange Web Services (EWS).
 
-2. **Come faccio a installare Aspose.Email nel mio progetto?**
-   - Utilizzare NuGet, .NET CLI o la console di gestione pacchetti come illustrato sopra.
+**Come faccio a installare Aspose.Email nel mio progetto?**  
+Utilizzare NuGet, .NET CLI o la console di gestione pacchetti come illustrato sopra.
 
-3. **Posso aggiungere più intestazioni personalizzate a una singola richiesta?**
-   - Sì, basta aggiungere ogni intestazione alla raccolta prima di inviare la richiesta.
+**Posso aggiungere più intestazioni personalizzate a una singola richiesta?**  
+Sì, basta aggiungere ogni intestazione alla raccolta prima di inviare la richiesta.
 
-4. **Cosa devo fare se riscontro problemi di autenticazione?**
-   - Verificare che le credenziali siano corrette e dispongano delle autorizzazioni appropriate per accedere al server EWS.
+**Cosa devo fare se riscontro problemi di autenticazione?**  
+Verificare che le credenziali siano corrette e dispongano delle autorizzazioni appropriate per accedere al server EWS.
 
-5. **Come posso ottimizzare le prestazioni quando utilizzo Aspose.Email?**
-   - Utilizzare metodi asincroni, gestire la memoria in modo efficiente e limitare le richieste non necessarie.
+**Come posso ottimizzare le prestazioni quando utilizzo Aspose.Email?**  
+Utilizzare metodi asincroni, gestire la memoria in modo efficiente e limitare le richieste non necessarie.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ Pronti a metterlo in pratica? Provate a implementare una soluzione di intestazio
 - [Download di prova gratuito](https://releases.aspose.com/email/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

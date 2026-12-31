@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om veilig verbinding te maken en de mogelijkheden van een SMTP-server te benutten. Volg deze stapsgewijze handleiding voor efficiënte e-mailautomatisering."
-"title": "SMTP-servercapaciteiten ophalen met Aspose.Email voor .NET&#58; een stapsgewijze handleiding"
+"title": "SMTP-servercapaciteiten ophalen met Aspose.Email voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/smtp-client-operations/retrieve-smtp-server-capabilities-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP-servercapaciteiten ophalen met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -171,27 +166,23 @@ Klaar om uw applicatie te verbeteren? Probeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als er een time-outfout optreedt bij het verbinden met de SMTP-server?**
-   - Zorg ervoor dat de netwerkinstellingen uitgaande verbindingen op de opgegeven poort toestaan en dat er geen firewallbeperkingen zijn.
-2. **Kan Aspose.Email voor .NET gebruikt worden in commerciële applicaties?**
-   - Ja, maar u moet een licentie voor productiegebruik aanschaffen nadat u de gratis proefversie hebt geëvalueerd.
-3. **Hoe ga ik om met SSL-certificaatvalidatiefouten bij het verbinden?**
-   - Zorg ervoor dat de datum en tijd van uw systeem correct zijn en overweeg indien nodig om aangepaste logica voor certificaatvalidatie te implementeren.
-4. **Welke versies van .NET Framework of Core ondersteunt Aspose.Email?**
-   - Aspose.Email voor .NET ondersteunt een breed scala aan .NET-versies; raadpleeg de [documentatie](https://reference.aspose.com/email/net/) voor details.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Email voor .NET?**
-   - Ja, u kunt op hun website hulp zoeken [ondersteuningsforum](https://forum.aspose.com/c/email/10).
+**Wat moet ik doen als er een time-outfout optreedt bij het verbinden met de SMTP-server?**  
+Zorg ervoor dat de netwerkinstellingen uitgaande verbindingen op de opgegeven poort toestaan en dat er geen firewallbeperkingen zijn.
+
+**Kan Aspose.Email voor .NET gebruikt worden in commerciële applicaties?**  
+Ja, maar u moet een licentie voor productiegebruik aanschaffen nadat u de gratis proefversie hebt geëvalueerd.
+
+**Hoe ga ik om met SSL-certificaatvalidatiefouten bij het verbinden?**  
+Zorg ervoor dat de datum en tijd van uw systeem correct zijn en overweeg indien nodig om aangepaste logica voor certificaatvalidatie te implementeren.
+
+**Welke versies van .NET Framework of Core ondersteunt Aspose.Email?**  
+Aspose.Email voor .NET ondersteunt een breed scala aan .NET-versies; raadpleeg de [documentatie](https://reference.aspose.com/email/net/) voor details.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Email voor .NET?**  
+Ja, u kunt op hun website hulp zoeken [ondersteuningsforum](https://forum.aspose.com/c/email/10).
 
 ## Bronnen
 
 - **Documentatie**: Ontdek uitgebreide handleidingen en API-referenties op [Aspose.Email Documentatie](https://reference.aspose.com/email/net/).
 - **Download Aspose.Email voor .NET**: Krijg toegang tot de nieuwste versie van [Releases-pagina](https://releases.aspose.com/email/net/).
 - **Koop een licentie**: Haal uw licentie via de [Aspose Aankoopportaal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

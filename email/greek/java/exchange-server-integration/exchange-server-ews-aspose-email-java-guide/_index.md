@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να συνδεθείτε σε έναν διακομιστή Exchange χρησιμοποιώντας EWS με Aspose.Email για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τη διαμόρφωση και τις πρακτικές εφαρμογές."
-"title": "Πώς να συνδεθείτε στον Exchange Server χρησιμοποιώντας EWS με Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να συνδεθείτε στον Exchange Server χρησιμοποιώντας EWS με Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδεθείτε στον Exchange Server χρησιμοποιώντας EWS με Aspose.Email για Java
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ A5: Το Aspose.Email προσφέρει ένα ευρύ φάσμα λειτου
 - [Γίνετε μέλος του Φόρουμ Κοινότητας για Υποστήριξη](https://forum.aspose.com/c/email/10)
 
 Βυθιστείτε στην υλοποίηση της σύνδεσης του Exchange server σας με σιγουριά και σκεφτείτε να συμμετάσχετε στο φόρουμ κοινότητας του Aspose εάν έχετε περαιτέρω ερωτήσεις. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

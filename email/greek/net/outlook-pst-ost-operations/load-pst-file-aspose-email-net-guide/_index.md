@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να φορτώνετε αποτελεσματικά αρχεία PST του Outlook στις εφαρμογές .NET χρησιμοποιώντας το Aspose.Email για .NET. Αυτός ο οδηγός παρέχει οδηγίες βήμα προς βήμα και συμβουλές απόδοσης."
-"title": "Πώς να φορτώσετε ένα αρχείο PST σε .NET χρησιμοποιώντας το Aspose.Email®&#58; Οδηγός για προγραμματιστές"
+"title": "Πώς να φορτώσετε ένα αρχείο PST σε .NET χρησιμοποιώντας το Aspose.Email®: Οδηγός για προγραμματιστές"
 "url": "/el/net/outlook-pst-ost-operations/load-pst-file-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε ένα αρχείο PST στο .NET χρησιμοποιώντας το Aspose.Email: Ένας πλήρης οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -145,11 +140,3 @@ PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "PersonalSt
 - **Λήψη**Αποκτήστε την τελευταία έκδοση του Aspose.Email από [Aspose Κυκλοφορίες](https://releases.aspose.com/email/net/).
 - **Αγορά & Άδεια Χρήσης**Αποκτήστε άδεια ή δοκιμαστική περίοδο μέσω [Αγορά Aspose](https://purchase.aspose.com/buy) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Για ερωτήσεις, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

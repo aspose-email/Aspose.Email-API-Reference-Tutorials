@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à automatiser la gestion des e-mails en maîtrisant les requêtes complexes à l'aide d'opérations logiques ET/OU dans Aspose.Email pour .NET. Connectez-vous à Exchange Web Service (EWS) et optimisez votre flux de travail."
-"title": "Maîtrisez les requêtes EWS avec la logique ET/OU à l'aide d'Aspose.Email pour .NET &#58; un guide complet sur l'automatisation des e-mails"
+"title": "Maîtrisez les requêtes EWS avec la logique ET/OU à l'aide d'Aspose.Email pour .NET: un guide complet sur l'automatisation des e-mails"
 "url": "/fr/net/exchange-server-integration/master-ews-queries-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les requêtes EWS avec la logique ET/OU avec Aspose.Email pour .NET
 
 ## Introduction
@@ -157,16 +152,21 @@ Vous maîtrisez désormais la connexion à EWS et la création de requêtes comp
 - Intégrez votre solution dans des applications plus vastes.
 
 ## Section FAQ
-1. **Comment gérer les erreurs d’authentification ?**
-   - Assurez-vous que vos informations d’identification sont correctes et que vous disposez des autorisations nécessaires pour accéder à EWS.
-2. **Puis-je l'utiliser pour les grandes boîtes aux lettres ?**
-   - Oui, mais pensez à optimiser les requêtes pour améliorer les performances.
-3. **Que faire si ma requête ne renvoie aucun résultat ?**
-   - Vérifiez vos conditions et assurez-vous qu'elles correspondent aux e-mails que vous recherchez.
-4. **Comment gérer les limites de débit API ?**
-   - Implémentez la logique de nouvelle tentative et respectez toutes les directives de limite de débit fournies par Microsoft.
-5. **Puis-je utiliser Aspose.Email avec d'autres fournisseurs de messagerie ?**
-   - Oui, Aspose.Email prend en charge plusieurs protocoles au-delà d'EWS.
+
+**Comment gérer les erreurs d’authentification ?**  
+Assurez-vous que vos informations d’identification sont correctes et que vous disposez des autorisations nécessaires pour accéder à EWS.
+
+**Puis-je l'utiliser pour les grandes boîtes aux lettres ?**  
+Oui, mais pensez à optimiser les requêtes pour améliorer les performances.
+
+**Que faire si ma requête ne renvoie aucun résultat ?**  
+Vérifiez vos conditions et assurez-vous qu'elles correspondent aux e-mails que vous recherchez.
+
+**Comment gérer les limites de débit API ?**  
+Implémentez la logique de nouvelle tentative et respectez toutes les directives de limite de débit fournies par Microsoft.
+
+**Puis-je utiliser Aspose.Email avec d'autres fournisseurs de messagerie ?**  
+Oui, Aspose.Email prend en charge plusieurs protocoles au-delà d'EWS.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose Email pour .NET](https://reference.aspose.com/email/net/)
@@ -177,11 +177,3 @@ Vous maîtrisez désormais la connexion à EWS et la création de requêtes comp
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous serez bien équipé pour exploiter la puissance d'Aspose.Email pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

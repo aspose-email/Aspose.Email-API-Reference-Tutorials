@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 连接到 Exchange 服务器
 ## 介绍
 您是否希望将您的 Java 应用程序与 Microsoft 强大的 Exchange Server 无缝集成？本指南将帮助您使用 Aspose.Email for Java（一个专为电子邮件管理而设计的强大库）轻松连接并与服务器交互。在本教程中，我们将讲解如何建立连接、配置身份验证详细信息以及优化应用程序与 Exchange 交互时的性能。
@@ -133,11 +128,3 @@ ExchangeClient client = new ExchangeClient(
 - **下载：** 访问最新版本 [Aspose Email 下载](https://releases。aspose.com/email/java/).
 - **购买或免费试用：** 通过访问之前提供的相应链接来确定您的使用需求。
 - **支持：** 如有其他疑问，请访问 Aspose 论坛或直接联系他们的支持人员。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i zarządzanie notatkami programu Outlook przy użyciu Aspose.Email dla języka Java
 
 ## Wstęp
@@ -170,20 +165,20 @@ Teraz powinieneś mieć solidne zrozumienie, jak tworzyć i czytać notatki prog
 
 ## Sekcja FAQ
 
-1. **Czym jest notatka MAPI?**
-   - Notatka MAPI to typ wiadomości używany w programie Microsoft Outlook do przechowywania notatek z sformatowanym tekstem.
+**Czym jest notatka MAPI?**  
+Notatka MAPI to typ wiadomości używany w programie Microsoft Outlook do przechowywania notatek z sformatowanym tekstem.
 
-2. **Jak radzić sobie z wyjątkami podczas zapisywania notatki?**
-   - Użyj bloków try-catch do zarządzania potencjalnymi wyjątkami IOException podczas operacji na plikach.
+**Jak radzić sobie z wyjątkami podczas zapisywania notatki?**  
+Użyj bloków try-catch do zarządzania potencjalnymi wyjątkami IOException podczas operacji na plikach.
 
-3. **Czy mogę dodatkowo dostosować wygląd notatek?**
-   - Tak, zapoznaj się z dodatkowymi właściwościami i metodami dostępnymi w `MapiNote` w celu personalizacji.
+**Czy mogę dodatkowo dostosować wygląd notatek?**  
+Tak, zapoznaj się z dodatkowymi właściwościami i metodami dostępnymi w `MapiNote` w celu personalizacji.
 
-4. **Jakie są najczęstsze problemy związane z integracją Aspose.Email?**
-   - Upewnij się, że wszystkie zależności są poprawnie skonfigurowane w ścieżce kompilacji, aby uniknąć błędów w czasie wykonywania.
+**Jakie są najczęstsze problemy związane z integracją Aspose.Email?**  
+Upewnij się, że wszystkie zależności są poprawnie skonfigurowane w ścieżce kompilacji, aby uniknąć błędów w czasie wykonywania.
 
-5. **Jak mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) Jeśli potrzebujesz wsparcia ze strony społeczności lub skontaktuj się z działem obsługi klienta.
+**Jak mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) Jeśli potrzebujesz wsparcia ze strony społeczności lub skontaktuj się z działem obsługi klienta.
 
 ## Zasoby
 
@@ -193,11 +188,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak tworzyć i czytać notatki prog
 - **Bezpłatna wersja próbna**:Pobierz i przetestuj bibliotekę bez ograniczeń z [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję na [Strona licencyjna Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji lub poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

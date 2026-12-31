@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server Üzerinden Java İçin Aspose.Email Kullanarak E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -190,11 +185,3 @@ En iyi performans için:
 
 ## Çözüm
 Bu kılavuzu takip ederek, bir `ExchangeClient`, bir tane yarat `MailMessage`ve Microsoft'un Exchange sunucusu üzerinden Aspose.Email for Java kullanarak e-postalar gönderin. Bu bilgi, Java uygulamalarınızda güvenilir e-posta otomasyonunu mümkün kılarak çeşitli kullanım durumlarında iletişim verimliliğini artırır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

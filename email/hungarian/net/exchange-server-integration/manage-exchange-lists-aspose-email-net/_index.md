@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Exchange terjesztési listák kezelése az Aspose.Email for .NET segítségével
 
 A mai gyorsan változó digitális világban az e-mail terjesztési listák hatékony kezelése kulcsfontosságú azoknak a szervezeteknek, amelyek olyan kommunikációs eszközökre támaszkodnak, mint a Microsoft Exchange Server. Akár informatikai szakember, akár fejlesztő, aki egyszerűsíteni szeretné a munkafolyamatát, az Aspose.Email for .NET integrálása jelentősen leegyszerűsítheti ezt a folyamatot. Ez az átfogó útmutató végigvezeti Önt az Exchange szerverhez való csatlakozáson, a terjesztési listák létrehozásán és konfigurálásán, valamint a tagok kezelésén az Aspose.Email for .NET segítségével.
@@ -160,25 +155,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást egy tes
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Email for .NET-et?**
-   
-   Az Aspose.Email for .NET robusztus eszközöket biztosít az e-mailek feldolgozásához és kezeléséhez, beleértve a Microsoft Exchange szerverekhez való csatlakozást is.
+**Mire használják az Aspose.Email for .NET-et?**  
+Az Aspose.Email for .NET robusztus eszközöket biztosít az e-mailek feldolgozásához és kezeléséhez, beleértve a Microsoft Exchange szerverekhez való csatlakozást is.
 
-2. **Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**
-   
-   Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a kiszolgáló URL-címe megegyezik a környezeti beállításokkal.
+**Hogyan kezeljem a hitelesítési hibákat az EWS-hez való csatlakozáskor?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a kiszolgáló URL-címe megegyezik a környezeti beállításokkal.
 
-3. **Használhatom ezt az oktatóanyagot a .NET bármely verziójával?**
-   
-   Igen, amennyiben kompatibilis verziót használ (pl. .NET Framework 4.x vagy újabb, .NET Core/5+/6+).
+**Használhatom ezt az oktatóanyagot a .NET bármely verziójával?**  
+Igen, amennyiben kompatibilis verziót használ (pl. .NET Framework 4.x vagy újabb, .NET Core/5+/6+).
 
-4. **Mit tegyek, ha a terjesztési lista frissítése sikertelen?**
-   
-   Ellenőrizd, hogy a `ChangeKey` aktuális és érvényes a változtatások elvégzése előtt.
+**Mit tegyek, ha a terjesztési lista frissítése sikertelen?**  
+Ellenőrizd, hogy a `ChangeKey` aktuális és érvényes a változtatások elvégzése előtt.
 
-5. **Hogyan kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**
-   
-   Látogassa meg a [támogatási fórum](https://forum.aspose.com/c/email/10) segítségért bármilyen felmerülő problémával kapcsolatban.
+**Hogyan kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**  
+Látogassa meg a [támogatási fórum](https://forum.aspose.com/c/email/10) segítségért bármilyen felmerülő problémával kapcsolatban.
 
 ## Erőforrás
 
@@ -187,11 +177,3 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást egy tes
 - **Vásárlás**Fontolja meg egy hosszú távú használatra szóló licenc megvásárlását a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Kezdje egy 30 napos próbaverzióval innen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**Ideiglenes jogosítvány igénylése a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

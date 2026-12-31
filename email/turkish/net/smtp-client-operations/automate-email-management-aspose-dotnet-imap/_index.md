@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile E-posta Yönetimini Otomatikleştirin: IMAP Sunucularını Verimli Şekilde Bağlayın ve Arayın
 
 ## giriiş
@@ -134,15 +129,20 @@ Bu öğreticiyi takip ederek, Aspose.Email for .NET kullanarak bir IMAP sunucusu
 Daha ileri götürmeye hazır mısınız? Bu özellikleri daha büyük uygulamalara entegre etmeyi veya ek Aspose.Email işlevleriyle daha karmaşık görevleri otomatikleştirmeyi keşfedin.
 
 ## SSS Bölümü
-1. **IMAP için varsayılan port numarası nedir?**
+
+**IMAP için varsayılan port numarası nedir?**  
 Varsayılan port 143'tür, ancak güvenli bağlantılar genellikle 993 portunu kullanır.
-2. **Aspose.Email ile SSL/TLS'yi nasıl yönetirim?**
+
+**Aspose.Email ile SSL/TLS'yi nasıl yönetirim?**  
 Yapılandırın `ImapClient` Gerektiğinde SSL'yi etkinleştirmek için: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Bugünden daha eski e-postaları arayabilir miyim?**
+
+**Bugünden daha eski e-postaları arayabilir miyim?**  
 Evet, ayarlayın `InternalDate.On` yöntem veya tarih aralıklarını kullanın `ImapQueryBuilder`.
-4. **IMAP sunucum OAuth2 üzerinden kimlik doğrulaması gerektiriyorsa ne yapmalıyım?**
+
+**IMAP sunucum OAuth2 üzerinden kimlik doğrulaması gerektiriyorsa ne yapmalıyım?**  
 Aspose.Email OAuth2'yi destekler. OAuth token'larını kullanarak kimlik doğrulaması yapmak için gerekli adımları uygulayın.
-5. **Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**
+
+**Büyük miktardaki e-postaları etkili bir şekilde nasıl yönetebilirim?**  
 Toplu işlemeyi kullanın ve e-postaları yönetilebilir parçalar halinde işlemek için sorgularınızı optimize edin.
 
 ## Kaynaklar
@@ -154,11 +154,3 @@ Toplu işlemeyi kullanın ve e-postaları yönetilebilir parçalar halinde işle
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile e-posta yönetimi görevlerinizi bugün otomatikleştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

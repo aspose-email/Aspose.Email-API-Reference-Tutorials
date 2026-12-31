@@ -65,10 +65,6 @@ url: /hu/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML fájl elemzése Java – e-mail mellékletek kinyerése az Aspose.Email segítségével
 
 ## Bevezetés
@@ -266,19 +262,12 @@ A: Látogassa meg az [Aspose vásárlási oldalát](https://purchase.aspose.com/
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-02  
+**Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 
 - [EML fájl olvasása és megjelenítése az Aspose.Email for Java segítségével](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [EML konvertálása MSG‑re az Aspose.Email for Java‑val – Lépésről‑lépésre útmutató](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: TNEF mellékletek megőrzése EML-ben (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

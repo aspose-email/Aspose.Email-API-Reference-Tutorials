@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이메일에 HTML 본문 추가 - C# 예제
-
 
 이메일 커뮤니케이션은 현대 비즈니스 및 개인 간 소통에 필수적인 요소가 되었습니다. 일반 텍스트 이메일도 그 목적에 부합하지만, HTML 콘텐츠를 이메일에 통합하면 시각적인 매력과 기능성을 크게 향상시킬 수 있습니다. 이 글에서는 Aspose.Email for .NET을 사용하여 이메일에 HTML 본문을 추가하는 방법에 대한 포괄적인 단계별 가이드를 C# 소스 코드 예제와 함께 제공합니다.
 
@@ -88,11 +81,3 @@ Aspose.Email for .NET을 사용하여 HTML 콘텐츠를 이메일 메시지에 �
 
 ### Aspose.Email for .NET에 대한 포괄적인 문서는 어디에서 찾을 수 있나요?
    Aspose 설명서는 다음에서 확인할 수 있습니다. [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

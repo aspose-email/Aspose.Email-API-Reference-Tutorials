@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania plikami PST za pomocą Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -146,20 +141,20 @@ Teraz powinieneś mieć solidne zrozumienie, jak zarządzać plikami PST za pomo
 
 ## Sekcja FAQ
 
-1. **Czym jest plik PST?**
-   - Plik PST (Personal Storage Table) przechowuje wiadomości e-mail, kontakty i wydarzenia w kalendarzu programu Microsoft Outlook.
+**Czym jest plik PST?**  
+Plik PST (Personal Storage Table) przechowuje wiadomości e-mail, kontakty i wydarzenia w kalendarzu programu Microsoft Outlook.
 
-2. **Czy Aspose.Email obsługuje duże pliki PST?**
-   - Tak, efektywnie zarządza dużymi plikami, optymalizując wykorzystanie pamięci.
+**Czy Aspose.Email obsługuje duże pliki PST?**  
+Tak, efektywnie zarządza dużymi plikami, optymalizując wykorzystanie pamięci.
 
-3. **Czy są obsługiwane inne formaty wiadomości e-mail?**
-   - Oczywiście! Aspose.Email obsługuje różne formaty, takie jak EML, MSG i inne.
+**Czy są obsługiwane inne formaty wiadomości e-mail?**  
+Oczywiście! Aspose.Email obsługuje różne formaty, takie jak EML, MSG i inne.
 
-4. **Jak rozwiązywać problemy występujące podczas ładowania pliku PST?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy system ma wystarczające uprawnienia dostępu do pliku.
+**Jak rozwiązywać problemy występujące podczas ładowania pliku PST?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy system ma wystarczające uprawnienia dostępu do pliku.
 
-5. **Czy aktualizacje można cofnąć?**
-   - Choć aktualizacje są zazwyczaj trwałe, utworzenie kopii zapasowej przed wprowadzeniem zmian może ułatwić cofnięcie zmian, jeśli zajdzie taka potrzeba.
+**Czy aktualizacje można cofnąć?**  
+Choć aktualizacje są zazwyczaj trwałe, utworzenie kopii zapasowej przed wprowadzeniem zmian może ułatwić cofnięcie zmian, jeśli zajdzie taka potrzeba.
 
 ## Zasoby
 
@@ -171,11 +166,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak zarządzać plikami PST za pomo
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu przewodnikowi jesteś na dobrej drodze do opanowania zarządzania plikami PST za pomocą Aspose.Email dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

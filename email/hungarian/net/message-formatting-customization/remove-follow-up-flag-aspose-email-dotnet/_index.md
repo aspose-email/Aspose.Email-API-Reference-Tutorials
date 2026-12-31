@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsuk el a nyomon követési jelzőt az Outlook e-mailekből az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -154,16 +149,20 @@ Következő lépésként integrálja ezeket a készségeket a projektjeibe, vagy
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Átfogó könyvtár e-mailek programozott kezeléséhez .NET alkalmazásokban.
-2. **Használhatom az Aspose.Emailt más programozási nyelvekkel?**
-   - Igen, több platformon is elérhető, beleértve a Java-t és a C++-t is.
-3. **Szükséges licenc az Aspose.Email használatához?**
-   - Teljes funkcionalitású licencre van szükség; kezdj egy ingyenes próbaverzióval vagy ideiglenes licenccel.
-4. **Hogyan oldhatom meg az Aspose.Email gyakori problémáit?**
-   - Forduljon a [Aspose fórumok](https://forum.aspose.com/c/email/10) és a támogatáshoz szükséges dokumentációt.
-5. **Milyen egyéb e-mail funkciókat kínál az Aspose.Email?**
-   - Támogatja az e-mailek létrehozását, olvasását, küldését és egyebeket.
+**Mi az Aspose.Email .NET-hez?**  
+Átfogó könyvtár e-mailek programozott kezeléséhez .NET alkalmazásokban.
+
+**Használhatom az Aspose.Emailt más programozási nyelvekkel?**  
+Igen, több platformon is elérhető, beleértve a Java-t és a C++-t is.
+
+**Szükséges licenc az Aspose.Email használatához?**  
+Teljes funkcionalitású licencre van szükség; kezdj egy ingyenes próbaverzióval vagy ideiglenes licenccel.
+
+**Hogyan oldhatom meg az Aspose.Email gyakori problémáit?**  
+Forduljon a [Aspose fórumok](https://forum.aspose.com/c/email/10) és a támogatáshoz szükséges dokumentációt.
+
+**Milyen egyéb e-mail funkciókat kínál az Aspose.Email?**  
+Támogatja az e-mailek létrehozását, olvasását, küldését és egyebeket.
 
 ## Erőforrás
 - **Dokumentáció**További információért látogasson el a következő oldalra: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/).
@@ -172,11 +171,3 @@ Következő lépésként integrálja ezeket a készségeket a projektjeibe, vagy
 - **Ingyenes próbaverzió**Kezdje egy próbaverzióval itt: [Aspose ingyenes próbaverziók](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**Kérelem itt: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a beszélgetésekhez a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

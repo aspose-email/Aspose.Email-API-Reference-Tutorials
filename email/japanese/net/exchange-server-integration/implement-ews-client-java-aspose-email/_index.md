@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して Java で Exchange Web Services (EWS) クライアントを実装する
 
 ## 導入
@@ -226,11 +221,3 @@ A5: 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.co
 - **ドキュメント:** [Aspose.Email .NET ドキュメント](https://reference.aspose.com/email/net/)
 - **ダウンロード：** [Aspose.Email リリース](https://releases.aspose.com/email/net/)
 - **購入：** [Aspose Email for .NET ライセンスを購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan pengingat ke dalam tugas MAPI menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Menguasai Pengingat Tugas MAPI dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Pengingat Tugas MAPI dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengingat Tugas MAPI dengan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -114,20 +109,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan informasi pengingat 
 Jelajahi lebih jauh fitur Aspose.Email untuk .NET dan pertimbangkan untuk mengintegrasikannya dengan sistem lain untuk solusi otomatisasi email yang komprehensif.
 
 ## Bagian FAQ
-**Q1: Bagaimana cara mengatur pengingat untuk waktu tertentu?**
-- Mengatur `ReminderTime` properti ke waktu pemberitahuan yang Anda inginkan.
 
-**Q2: Dapatkah saya menonaktifkan pengingat setelah mengaturnya?**
-- Ya, cukup atur saja `ReminderSet` menjadi salah.
+**Q1: Bagaimana cara mengatur pengingat untuk waktu tertentu?**  
+Mengatur `ReminderTime` properti ke waktu pemberitahuan yang Anda inginkan.
 
-**Q3: Apa saja kesalahan umum saat menggunakan Aspose.Email?**
-- Masalah umum meliputi jalur direktori yang salah dan versi pustaka yang tidak kompatibel.
+**Q2: Dapatkah saya menonaktifkan pengingat setelah mengaturnya?**  
+Ya, cukup atur saja `ReminderSet` menjadi salah.
 
-**Q4: Bagaimana cara mengintegrasikan ini dengan sistem lain?**
-- Gunakan API Aspose.Email untuk terhubung dengan berbagai klien dan layanan email.
+**Q3: Apa saja kesalahan umum saat menggunakan Aspose.Email?**  
+Masalah umum meliputi jalur direktori yang salah dan versi pustaka yang tidak kompatibel.
 
-**Q5: Apakah ada batasan jumlah pengingat?**
-- Tidak ada batasan khusus, tetapi memastikan manajemen memori yang efisien.
+**Q4: Bagaimana cara mengintegrasikan ini dengan sistem lain?**  
+Gunakan API Aspose.Email untuk terhubung dengan berbagai klien dan layanan email.
+
+**Q5: Apakah ada batasan jumlah pengingat?**  
+Tidak ada batasan khusus, tetapi memastikan manajemen memori yang efisien.
 
 ## Sumber daya
 Untuk informasi dan sumber daya lebih lanjut, kunjungi:
@@ -139,11 +135,3 @@ Untuk informasi dan sumber daya lebih lanjut, kunjungi:
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk meningkatkan manajemen tugas dengan Aspose.Email untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

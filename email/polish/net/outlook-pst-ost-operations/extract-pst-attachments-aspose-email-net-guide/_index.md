@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić załączniki z plików PST programu Outlook za pomocą Aspose.Email .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -173,11 +168,3 @@ Odkryj [Dokumentacja Aspose](https://reference.aspose.com/email/net/) oraz fora 
 - **Wsparcie**:Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) w celu uzyskania wsparcia i udziału w dyskusjach społecznościowych.
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony w narzędzia do wydajnego wyodrębniania załączników z plików PST przy użyciu Aspose.Email .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

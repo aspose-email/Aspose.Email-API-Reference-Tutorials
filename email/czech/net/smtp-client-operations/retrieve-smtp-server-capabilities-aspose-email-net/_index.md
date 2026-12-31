@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak získat funkce SMTP serveru pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -187,11 +182,3 @@ Jste připraveni vylepšit svou aplikaci? Zkuste toto řešení implementovat je
 - **Dokumentace**Prozkoumejte komplexní průvodce a reference API na adrese [Dokumentace k Aspose.Email](https://reference.aspose.com/email/net/).
 - **Stáhněte si Aspose.Email pro .NET**: Získejte přístup k nejnovější verzi z [Stránka s vydáními](https://releases.aspose.com/email/net/).
 - **Zakoupit licenci**Získejte licenci prostřednictvím [Nákupní portál Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

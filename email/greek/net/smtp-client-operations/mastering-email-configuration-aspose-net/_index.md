@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email για .NET: Ρύθμιση παραμέτρων ιδιοτήτων email χωρίς κόπο
 
 ## Εισαγωγή
@@ -213,11 +208,3 @@ message.Save(outputDir + "/EmailMessageDeliveryNotification_out.eml", SaveOption
 
 ### Μπορώ να ρυθμίσω τις ειδοποιήσεις παράδοσης για τα email;
 Ναι, μπορείτε να ενεργοποιήσετε επιλογές ειδοποίησης παράδοσης, όπως `OnSuccess` και `OnError` χρησιμοποιώντας το `DeliveryNotificationOptions` ιδιοκτησία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

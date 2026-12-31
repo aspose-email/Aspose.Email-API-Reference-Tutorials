@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir des en-têtes d'e-mail personnalisés avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -172,11 +167,3 @@ R : Absolument ! Vous pouvez ajouter des pièces jointes en utilisant le `Attach
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide, vous serez parfaitement équipé pour gérer les en-têtes d'e-mails personnalisés avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

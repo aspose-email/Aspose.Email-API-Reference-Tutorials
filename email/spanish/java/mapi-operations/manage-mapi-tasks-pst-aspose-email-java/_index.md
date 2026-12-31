@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y administrar tareas MAPI en un archivo PST con Aspose.Email para Java. Siga esta guía paso a paso para optimizar su gestión de tareas."
-"title": "Administrar tareas MAPI en PST con Aspose.Email para Java&#58; una guía completa"
+"title": "Administrar tareas MAPI en PST con Aspose.Email para Java: una guía completa"
 "url": "/es/java/mapi-operations/manage-mapi-tasks-pst-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administrar tareas MAPI en PST con Aspose.Email para Java
 
 Gestionar eficientemente las tareas MAPI de Microsoft Outlook es crucial tanto para la productividad personal como para el éxito de los proyectos corporativos. Esta guía completa le guiará en la creación y gestión de tareas MAPI con la potente biblioteca Aspose.Email para Java.
@@ -156,20 +151,21 @@ Siguiendo esta guía, ha aprendido a crear y administrar tareas MAPI en un archi
 - Comparta este conocimiento con sus colegas para aumentar la eficiencia del equipo.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una tarea MAPI?**
-   Una tarea MAPI es un elemento de Microsoft Outlook que se utiliza para realizar un seguimiento de actividades y plazos.
 
-2. **¿Cómo puedo administrar archivos PST grandes de manera eficiente?**
-   Archive periódicamente tareas antiguas, optimice las estructuras de carpetas y monitoree el uso de la memoria.
+**¿Qué es una tarea MAPI?**  
+Una tarea MAPI es un elemento de Microsoft Outlook que se utiliza para realizar un seguimiento de actividades y plazos.
 
-3. **¿Puede Aspose.Email manejar múltiples formatos de archivos?**
-   Sí, admite varios formatos de correo electrónico y almacenamiento, incluidos EML, MSG y PST.
+**¿Cómo puedo administrar archivos PST grandes de manera eficiente?**  
+Archive periódicamente tareas antiguas, optimice las estructuras de carpetas y monitoree el uso de la memoria.
 
-4. **¿Existe un límite en la cantidad de tareas en un PST?**
-   Los límites dependen de los recursos de su sistema; administrar datos grandes de manera eficaz es clave.
+**¿Puede Aspose.Email manejar múltiples formatos de archivos?**  
+Sí, admite varios formatos de correo electrónico y almacenamiento, incluidos EML, MSG y PST.
 
-5. **¿Cuáles son los errores comunes al configurar las propiedades de una tarea?**
-   Los problemas comunes incluyen formatos de fecha incorrectos o valores nulos para los campos obligatorios.
+**¿Existe un límite en la cantidad de tareas en un PST?**  
+Los límites dependen de los recursos de su sistema; administrar datos grandes de manera eficaz es clave.
+
+**¿Cuáles son los errores comunes al configurar las propiedades de una tarea?**  
+Los problemas comunes incluyen formatos de fecha incorrectos o valores nulos para los campos obligatorios.
 
 ## Recursos
 - [Documentación de Java de Aspose.Email](https://reference.aspose.com/email/java/)
@@ -178,11 +174,3 @@ Siguiendo esta guía, ha aprendido a crear y administrar tareas MAPI en un archi
 - [Prueba gratuita](https://releases.aspose.com/email/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

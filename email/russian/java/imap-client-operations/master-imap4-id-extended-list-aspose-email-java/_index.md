@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как использовать расширение IMAP4 ID и поддержку расширенных команд списка с Aspose.Email для Java. Оптимизируйте управление электронной почтой в своих приложениях Java."
-"title": "Основные функции идентификатора IMAP4 и расширенного списка в Aspose.Email для Java&#58; Полное руководство"
+"title": "Основные функции идентификатора IMAP4 и расширенного списка в Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение функций IMAP4 ID и расширенного списка в Aspose.Email для Java
 
 ## Введение
@@ -168,11 +163,3 @@ public class LicenseSetup {
 - [Бесплатная пробная версия](https://releases.aspose.com/email/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

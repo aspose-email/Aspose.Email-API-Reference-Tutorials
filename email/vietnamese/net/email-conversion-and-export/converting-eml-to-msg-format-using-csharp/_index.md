@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi định dạng EML sang MSG bằng C#
-
 
 ## Giới thiệu
 
@@ -92,11 +85,3 @@ Có, mã được cung cấp sẽ giữ nguyên tệp đính kèm khi chuyển �
 ### Tôi có thể tùy chỉnh định dạng đầu ra MSG bằng Aspose.Email không?
 
 Chắc chắn, Aspose.Email for .NET cung cấp nhiều tùy chọn khác nhau để tùy chỉnh định dạng MSG đầu ra dựa trên yêu cầu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подписывать электронные письма с помощью Aspose.Email для .NET. В этом руководстве рассматривается загрузка сертификатов X.509, создание и цифровая подпись объектов MailMessage в C#. Повысьте безопасность электронной почты сегодня."
-"title": "Как подписывать электронные письма с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Как подписывать электронные письма с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/security-authentication/sign-emails-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подписывать электронные письма с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -144,11 +139,3 @@ msg.Attachments.Add(new Attachment(privateCert));
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Готовы вывести безопасность своей электронной почты на новый уровень? Погрузитесь в Aspose.Email для .NET и начните внедрять безопасные решения для электронной почты уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

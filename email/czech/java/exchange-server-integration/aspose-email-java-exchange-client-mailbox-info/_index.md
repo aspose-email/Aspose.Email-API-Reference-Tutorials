@@ -61,10 +61,6 @@ url: /cs/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inicializace ExchangeClient Java a získání informací o poštovní schránce
 
 ## Úvod
@@ -283,11 +279,3 @@ A: Navštivte stránku [temporary license](https://purchase.aspose.com/temporary
 - [Jak se připojit k Microsoft Exchange Server pomocí Aspose.Email pro Java a EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Efektivně se připojit a vypsat zprávy Exchange pomocí Aspose.Email pro Java: Kompletní průvodce](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Jak se připojit a vypsat složky Exchange Server pomocí Aspose.Email pro Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat více e-mailových příloh pomocí Aspose.Email pro .NET
 
 ## Zavedení
 
 V dnešním digitálním světě je odesílání e-mailů s přílohami běžným úkolem – ať už se jedná o sdílení dokumentů, obrázků nebo tabulek. Ruční připojování jednotlivých souborů však může být těžkopádné a náchylné k chybám. Tato komplexní příručka vám ukáže, jak tento proces zefektivnit pomocí Aspose.Email pro .NET, výkonné knihovny, která zjednodušuje práci s e-maily.
-
-**Klíčová slova:** Aspose.Email .NET, přidání více příloh
 
 ### Co se naučíte
 - Jak nastavit prostředí s Aspose.Email pro .NET.
@@ -167,11 +160,3 @@ Prozkoumejte další funkce Aspose.Email a vylepšete si tak své možnosti prá
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

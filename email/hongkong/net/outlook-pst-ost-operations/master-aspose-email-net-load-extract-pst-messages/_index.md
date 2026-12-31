@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "學習使用 Aspose.Email for .NET 從 Outlook PST 檔案中有效地載入和提取電子郵件（包括行事曆項目）。"
-"title": "掌握 Aspose.Email .NET&#58; 從 PST 檔案載入並擷取電子郵件"
+"title": "掌握 Aspose.Email .NET: 從 PST 檔案載入並擷取電子郵件"
 "url": "/zh-hant/net/outlook-pst-ost-operations/master-aspose-email-net-load-extract-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：從 PST 檔案載入並提取電子郵件
 
 ## 介紹
@@ -152,11 +147,3 @@ foreach (var calendar in /* 上一步收集的日曆 */)
 - **支持：** [Aspose 論壇支持](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for .NET 掌握電子郵件管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

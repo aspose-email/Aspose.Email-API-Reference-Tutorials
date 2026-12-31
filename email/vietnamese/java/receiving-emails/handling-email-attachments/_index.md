@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tệp đính kèm email trong Aspose.Email
-
 
 Nếu bạn đang làm việc với email trong Java, việc xử lý tệp đính kèm hiệu quả là rất quan trọng. Aspose.Email for Java cung cấp các công cụ mạnh mẽ để quản lý tệp đính kèm email một cách liền mạch. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước trong quy trình xử lý tệp đính kèm email, hoàn chỉnh với các ví dụ về mã nguồn và Câu hỏi thường gặp để đảm bảo bạn nắm bắt khái niệm một cách kỹ lưỡng.
 
@@ -100,11 +93,3 @@ Giới hạn kích thước tệp đính kèm phụ thuộc vào máy chủ emai
 Xử lý hiệu quả các tệp đính kèm email là điều quan trọng đối với nhiều ứng dụng. Aspose.Email for Java đơn giản hóa nhiệm vụ này và cung cấp nhiều khả năng để quản lý tệp đính kèm. Với hướng dẫn này, bạn có thể tự tin làm việc với các tệp đính kèm email trong các dự án Java của mình.
 
 Tóm lại, việc thành thạo xử lý tệp đính kèm trong Aspose.Email for Java mở ra một thế giới khả năng cho nhu cầu xử lý email của bạn. Bắt đầu tích hợp các tính năng này vào các dự án của bạn và tận hưởng quản lý tệp đính kèm liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

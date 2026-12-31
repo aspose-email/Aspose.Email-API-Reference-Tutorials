@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a mala direta em Java: crie e-mails personalizados com Aspose.Email
 
 ## Introdução
@@ -205,16 +200,20 @@ Seguindo este tutorial, você aprendeu a configurar o Aspose.Email para Java e r
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Email para Java?**
-   - Uma biblioteca poderosa para manipular e-mails em aplicativos Java.
-2. **Como lidar com grandes conjuntos de dados na mala direta?**
-   - Considere usar APIs de streaming e otimizar sua estrutura de dados.
-3. **Posso usar outros espaços reservados além de texto no modelo?**
-   - Sim, você pode usar rotinas personalizadas para gerar conteúdo dinâmico.
-4. **Quais são os problemas comuns durante a configuração da mala direta?**
-   - Verifique se há nomes de espaços reservados incorretos ou colunas de fonte de dados incompatíveis.
-5. **Como obtenho suporte se tiver problemas?**
-   - Visite os fóruns do Aspose ou seus canais de suporte oficiais.
+**O que é Aspose.Email para Java?**  
+Uma biblioteca poderosa para manipular e-mails em aplicativos Java.
+
+**Como lidar com grandes conjuntos de dados na mala direta?**  
+Considere usar APIs de streaming e otimizar sua estrutura de dados.
+
+**Posso usar outros espaços reservados além de texto no modelo?**  
+Sim, você pode usar rotinas personalizadas para gerar conteúdo dinâmico.
+
+**Quais são os problemas comuns durante a configuração da mala direta?**  
+Verifique se há nomes de espaços reservados incorretos ou colunas de fonte de dados incompatíveis.
+
+**Como obtenho suporte se tiver problemas?**  
+Visite os fóruns do Aspose ou seus canais de suporte oficiais.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/java/)
@@ -225,11 +224,3 @@ Seguindo este tutorial, você aprendeu a configurar o Aspose.Email para Java e r
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Dê o próximo passo e comece a implementar soluções de e-mail personalizadas com o Aspose.Email para Java hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

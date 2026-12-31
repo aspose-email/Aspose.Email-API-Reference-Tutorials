@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołączanie załączników do wiadomości e-mail — przykład w języku C#
-
 
 ## Wprowadzenie do dołączania załączników do wiadomości e-mail
 
@@ -119,11 +112,3 @@ Tak, możesz skonfigurować Aspose.Email do wysyłania wiadomości e-mail przez 
 ### Gdzie mogę znaleźć więcej informacji o możliwościach Aspose.Email?
 
 Aby uzyskać bardziej szczegółowe informacje na temat funkcji, klas i metod Aspose.Email, zapoznaj się z [Aspose.Email API Referencyjne](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

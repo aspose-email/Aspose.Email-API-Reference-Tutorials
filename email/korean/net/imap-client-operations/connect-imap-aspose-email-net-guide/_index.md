@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 IMAP 서버에 연결: 개발자 가이드
 
 ## 소개
@@ -143,16 +138,20 @@ Aspose.Email을 사용하는 동안 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Email이란 무엇인가요?**
-   .NET 애플리케이션에서 이메일 처리 및 통합을 위한 광범위한 기능을 제공하는 라이브러리입니다.
-2. **IMAP 서버에서 연결 오류를 어떻게 처리하나요?**
-   서버 세부 정보, 네트워크 연결 및 인증 자격 증명을 확인하세요.
-3. **이걸로 이메일을 보낼 수도 있나요?**
-   네, Aspose.Email은 SMTP를 통한 이메일 전송도 지원합니다.
-4. **메시지 목록이 비어 있으면 어떻게 해야 하나요?**
-   올바른 폴더를 선택했는지, 그리고 그 안에 메시지가 있는지 확인하세요.
-5. **다른 이메일 프로토콜도 지원되나요?**
-   IMAP 외에도 Aspose.Email은 POP3와 SMTP도 지원합니다.
+**Aspose.Email이란 무엇인가요?**  
+.NET 애플리케이션에서 이메일 처리 및 통합을 위한 광범위한 기능을 제공하는 라이브러리입니다.
+
+**IMAP 서버에서 연결 오류를 어떻게 처리하나요?**  
+서버 세부 정보, 네트워크 연결 및 인증 자격 증명을 확인하세요.
+
+**이걸로 이메일을 보낼 수도 있나요?**  
+네, Aspose.Email은 SMTP를 통한 이메일 전송도 지원합니다.
+
+**메시지 목록이 비어 있으면 어떻게 해야 하나요?**  
+올바른 폴더를 선택했는지, 그리고 그 안에 메시지가 있는지 확인하세요.
+
+**다른 이메일 프로토콜도 지원되나요?**  
+IMAP 외에도 Aspose.Email은 POP3와 SMTP도 지원합니다.
 
 ## 자원
 
@@ -163,11 +162,3 @@ Aspose.Email을 사용하는 동안 성능을 최적화하려면:
 - **지원 포럼:** [Aspose 포럼에 질문하세요](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 Aspose.Email for .NET의 강력한 기능을 애플리케이션에 활용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

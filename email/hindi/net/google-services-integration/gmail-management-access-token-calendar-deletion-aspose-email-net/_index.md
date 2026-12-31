@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ Gmail कैलेंडर प्रबंधन में महारत हासिल करें: एक्सेस टोकन रिट्रीवल और स्वचालित विलोपन
 
 ## परिचय
@@ -166,11 +161,3 @@ foreach (ExtendedCalendar calendar in calendars)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 इस गाइड का पालन करके, आप अपने Gmail प्रबंधन कार्यों को अनुकूलित करने में .NET के लिए Aspose.Email की शक्ति का उपयोग करने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

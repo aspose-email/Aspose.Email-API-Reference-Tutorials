@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter et récupérer des contacts depuis un serveur Exchange à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -126,16 +121,21 @@ Lorsque vous travaillez avec Aspose.Email et Exchange Server, tenez compte des p
 Vous savez maintenant comment vous connecter à un serveur Exchange avec Aspose.Email pour .NET et récupérer vos contacts. Cette fonctionnalité peut améliorer des applications telles que les systèmes CRM ou les outils de gestion des e-mails. Pour en savoir plus, consultez la section [Documentation Aspose.Email](https://reference.aspose.com/email/net/) pour des fonctionnalités supplémentaires.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque permettant la gestion des e-mails, y compris la connexion aux serveurs Exchange.
-2. **Comment gérer les échecs d’authentification ?**
-   - Vérifiez vos identifiants et les paramètres de votre domaine. Assurez-vous que les autorisations nécessaires sont accordées.
-3. **Puis-je récupérer des contacts de plusieurs comptes simultanément ?**
-   - Oui, initialiser séparément `ExchangeClient` instances pour chaque compte.
-4. **Quels sont les problèmes de performances courants avec Aspose.Email ?**
-   - Utilisation inefficace de la mémoire lors du traitement de gros volumes de données. Optimisez les opérations par lots et en utilisant des méthodes asynchrones.
-5. **Où puis-je trouver de l'aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide auprès de la communauté ou consultez la documentation officielle pour obtenir des guides de dépannage.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque permettant la gestion des e-mails, y compris la connexion aux serveurs Exchange.
+
+**Comment gérer les échecs d’authentification ?**  
+Vérifiez vos identifiants et les paramètres de votre domaine. Assurez-vous que les autorisations nécessaires sont accordées.
+
+**Puis-je récupérer des contacts de plusieurs comptes simultanément ?**  
+Oui, initialiser séparément `ExchangeClient` instances pour chaque compte.
+
+**Quels sont les problèmes de performances courants avec Aspose.Email ?**  
+Utilisation inefficace de la mémoire lors du traitement de gros volumes de données. Optimisez les opérations par lots et en utilisant des méthodes asynchrones.
+
+**Où puis-je trouver de l'aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide auprès de la communauté ou consultez la documentation officielle pour obtenir des guides de dépannage.
 
 ## Ressources
 - [Documentation Aspose.Email](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Vous savez maintenant comment vous connecter à un serveur Exchange avec Aspose.
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

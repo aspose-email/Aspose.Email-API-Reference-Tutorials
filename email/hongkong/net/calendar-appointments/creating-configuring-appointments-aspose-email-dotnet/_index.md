@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 建立和設定預約：逐步指南
 
 ## 介紹
@@ -134,16 +129,20 @@ app.Save(directory + "Appointment.ics", AppointmentSaveFormat.Ics);
 
 ## 常見問題部分
 
-1. **我可以使用 Aspose.Email 安排重複預約嗎？**
-   - 是的，透過在 `Appointment` 目的。
-2. **是否可以將其與第三方日曆整合？**
-   - 當然！為了相容，請使用已儲存的 ICS 檔案格式。
-3. **以程式設計方式建立約會時有哪些常見的陷阱？**
-   - 確保時區和日期格式在各系統之間一致。
-4. **如何在多用戶環境中處理預約更新？**
-   - 在更新或建立新的約會之前，實施邏輯來檢查現有的約會。
-5. **Aspose.Email 可以處理日曆事件中的附件嗎？**
-   - 附件可以管理，但需要在 `Appointment` 目的。
+**我可以使用 Aspose.Email 安排重複預約嗎？**  
+是的，透過在 `Appointment` 目的。
+
+**是否可以將其與第三方日曆整合？**  
+當然！為了相容，請使用已儲存的 ICS 檔案格式。
+
+**以程式設計方式建立約會時有哪些常見的陷阱？**  
+確保時區和日期格式在各系統之間一致。
+
+**如何在多用戶環境中處理預約更新？**  
+在更新或建立新的約會之前，實施邏輯來檢查現有的約會。
+
+**Aspose.Email 可以處理日曆事件中的附件嗎？**  
+附件可以管理，但需要在 `Appointment` 目的。
 
 ## 資源
 
@@ -154,11 +153,3 @@ app.Save(directory + "Appointment.ics", AppointmentSaveFormat.Ics);
 - **支援論壇：** [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 有了這份全面的指南，您現在可以在應用程式中充分發揮 Aspose.Email for .NET 的強大功能了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

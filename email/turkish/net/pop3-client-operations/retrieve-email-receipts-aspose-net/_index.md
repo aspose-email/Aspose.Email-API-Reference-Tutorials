@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta okundu ve teslim alındılarını etkili bir şekilde nasıl alacağınızı öğrenin. Bu ayrıntılı kılavuzla e-posta iletişim stratejilerinizi geliştirin."
-"title": "Aspose.Email for .NET ile E-posta Makbuzlarını Alın&#58; POP3 İstemci İşlemlerine İlişkin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Email for .NET ile E-posta Makbuzlarını Alın: POP3 İstemci İşlemlerine İlişkin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/pop3-client-operations/retrieve-email-receipts-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile E-posta Makbuzlarını Alın: POP3 İstemci İşlemlerine Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -173,11 +168,3 @@ Evet, ancak Aspose.Email kapsamlı özellik seti ve .NET ekosisteminde kullanım
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

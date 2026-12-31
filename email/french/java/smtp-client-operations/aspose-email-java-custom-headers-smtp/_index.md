@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Apprenez à personnaliser vos en-têtes d'e-mail et à envoyer des e-mails via SMTP avec Aspose.Email pour Java. Améliorez les fonctionnalités et la délivrabilité de vos e-mails."
-"title": "Maîtriser Aspose.Email Java &#58; définir des en-têtes d'e-mail personnalisés et envoyer des e-mails via SMTP"
+"title": "Maîtriser Aspose.Email Java: définir des en-têtes d'e-mail personnalisés et envoyer des e-mails via SMTP"
 "url": "/fr/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email Java : définition d'en-têtes d'e-mail personnalisés et envoi d'e-mails via SMTP
 
 ## Introduction
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // Ajouter un en-tête personnalisé
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "تعرف على كيفية إدارة استعادة البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET، مع ميزة معالجة الاستثناءات المخصصة وتكامل خدمات Exchange Web Services."
-"title": "Master Aspose.Email .NET&#58; تنفيذ استعادة EWS مع استثناءات مخصصة"
+"title": "Master Aspose.Email .NET: تنفيذ استعادة EWS مع استثناءات مخصصة"
 "url": "/ar/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: تنفيذ استعادة EWS مع استثناءات مخصصة
 
 ## مقدمة
@@ -192,17 +187,12 @@ catch (CustomAbortRestoreException)
 هل أنت مستعد للخطوة التالية؟ طبّق هذه الاستراتيجيات في مشاريعك واستمتع بإدارة بريد إلكتروني سلسة!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو الاستثناء المخصص في .NET؟**
-   - آلية معالجة الأخطاء المحددة من قبل المستخدم والمصممة خصيصًا للسيناريوهات المحددة.
-2. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - استخدم NuGet Package Manager أو .NET CLI لإضافة الحزمة إلى مشروعك.
-3. **هل يمكنني استخدام Aspose.Email مع الإصدارات الأقدم من .NET Framework؟**
-   - نعم، ولكن تأكد من التوافق من خلال التحقق من وثائق المكتبة.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**ما هو الاستثناء المخصص في .NET؟**  
+آلية معالجة الأخطاء المحددة من قبل المستخدم والمصممة خصيصًا للسيناريوهات المحددة.
 
-{{< /blocks/products/pf/main-container >}}
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم NuGet Package Manager أو .NET CLI لإضافة الحزمة إلى مشروعك.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**هل يمكنني استخدام Aspose.Email مع الإصدارات الأقدم من .NET Framework؟**  
+نعم، ولكن تأكد من التوافق من خلال التحقق من وثائق المكتبة.

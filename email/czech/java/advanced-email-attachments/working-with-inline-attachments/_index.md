@@ -51,10 +51,6 @@ url: /cs/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázek do HTML e‑mailu pomocí Aspose.Email pro Java
 
 Vkládání obrázku přímo do e‑mailu dává vašim zprávám profesionální vzhled a zajišťuje, že příjemce uvidí grafiku bez nutnosti stahovat samostatné soubory. **Jak vložit obrázek** do HTML e‑mailu je běžná požadavek pro branding, marketing a transakční komunikaci. V tomto tutoriálu se naučíte, jak vložit obrázek do html e‑mailu pomocí Aspose.Email pro Java, od nastavení knihovny po vytvoření HTML e‑mailu, přidání inline zdrojů a nakonec odeslání zprávy přes SMTP.
@@ -142,14 +138,6 @@ Nyní máte kompletní, připravený recept pro **vkládání obrázku** do HTML
 **Testováno s:** Aspose.Email pro Java 24.12 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -203,11 +191,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Extrahovat inline přílohy Msg soubory Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Jak odeslat e‑mail v Javě s přílohami pomocí Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Jak odesílat e‑maily pomocí Aspose.Email v Javě: Kompletní průvodce operacemi SMTP klienta](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να ρυθμίζετε και να χρησιμοποιείτε προγράμματα-πελάτες IMAP σε Java με το Aspose.Email. Ανακαλύψτε αναλυτικές οδηγίες για την αποτελεσματική ρύθμιση και διαχείριση πρωτοκόλλων email."
-"title": "Εξοικείωση με τους πελάτες IMAP σε Java&#58; Ένας πλήρης οδηγός χρήσης του Aspose.Email"
+"title": "Εξοικείωση με τους πελάτες IMAP σε Java: Ένας πλήρης οδηγός χρήσης του Aspose.Email"
 "url": "/el/java/imap-client-operations/master-imap-clients-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τους πελάτες IMAP σε Java με το Aspose.Email
 
 ## Εισαγωγή
@@ -206,11 +201,3 @@ String trashFolder = mailboxInfo.getTrash();
 
 3. **Μπορώ να χρησιμοποιήσω αυτήν τη ρύθμιση για λογαριασμούς Gmail;**
    Ναι, αλλά βεβαιωθείτε ότι έχετε ενεργοποιήσει την επιλογή "Να επιτρέπονται λιγότερο ασφαλείς εφαρμογές" στις ρυθμίσεις του Λογαριασμού σας Google ή ότι έχετε χρησιμοποιήσει τον έλεγχο ταυτότητας OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

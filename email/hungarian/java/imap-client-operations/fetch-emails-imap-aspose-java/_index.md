@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek lekérése IMAP-kiszolgálóról az Aspose.Email for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -150,16 +145,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet IMAP-kiszolgálóhoz 
 Fontolja meg az Aspose.Email fejlettebb funkcióinak felfedezését, például a mellékletek kezelését vagy más e-mail protokollokkal, például a POP3-mal és az SMTP-vel való integrációt. Cselekedjen most, és valósítsa meg ezeket a megoldásokat az e-mail-feldolgozási feladatok egyszerűsítése érdekében!
 
 ## GYIK szekció (H2)
-1. **Mi az Aspose.Email Java-ban való használatának fő előnye?**
-   - Leegyszerűsíti az e-mail szerverekhez való csatlakozást és az e-mailek programozott kezelését, növelve a termelékenységet.
-2. **Hogyan kezeljem a hibákat e-mailek lekérésekor?**
-   - Implementálj hibakezelési mechanizmusokat, például try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
-3. **Használhatom az Aspose.Emailt más Java keretrendszerekkel, például a Spring Boot-tal?**
-   - Igen, integrálható különféle Java-alapú alkalmazásokba a zökkenőmentes e-mail-kezelés érdekében.
-4. **Milyen biztonsági protokollokat támogat az Aspose.Email?**
-   - Támogatja az SSL/TLS titkosítási protokollokat a biztonságos kapcsolatok biztosítása érdekében.
-5. **Hogyan optimalizálhatom a teljesítményt nagyszámú e-mail letöltésekor?**
-   - Használja a kötegelt feldolgozást és a hatékony memóriakezelési technikákat a teljesítmény növelése érdekében.
+
+**Mi az Aspose.Email Java-ban való használatának fő előnye?**  
+Leegyszerűsíti az e-mail szerverekhez való csatlakozást és az e-mailek programozott kezelését, növelve a termelékenységet.
+
+**Hogyan kezeljem a hibákat e-mailek lekérésekor?**  
+Implementálj hibakezelési mechanizmusokat, például try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
+
+**Használhatom az Aspose.Emailt más Java keretrendszerekkel, például a Spring Boot-tal?**  
+Igen, integrálható különféle Java-alapú alkalmazásokba a zökkenőmentes e-mail-kezelés érdekében.
+
+**Milyen biztonsági protokollokat támogat az Aspose.Email?**  
+Támogatja az SSL/TLS titkosítási protokollokat a biztonságos kapcsolatok biztosítása érdekében.
+
+**Hogyan optimalizálhatom a teljesítményt nagyszámú e-mail letöltésekor?**  
+Használja a kötegelt feldolgozást és a hatékony memóriakezelési technikákat a teljesítmény növelése érdekében.
 
 ## Erőforrás
 - [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Fontolja meg az Aspose.Email fejlettebb funkcióinak felfedezését, például a
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

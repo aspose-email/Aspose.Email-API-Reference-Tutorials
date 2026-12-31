@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Haftalık Görev Zamanlayıcı: Takvim ve Randevularda Ustalaşma
 
 ## giriiş
@@ -144,11 +139,3 @@ A: Zaman dilimlerinin yanlış yapılandırılması veya yanlış RRULE sözdizi
 - **Destek:** Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 Aspose.Email for .NET'i kullanarak üretkenliği artıran ve görev yönetimini kolaylaştıran güçlü zamanlama uygulamaları oluşturabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

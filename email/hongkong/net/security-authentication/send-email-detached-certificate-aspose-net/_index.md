@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 發送帶有分離憑證的電子郵件
 
 ## 介紹
@@ -154,11 +149,21 @@ private static SmtpClient GetSmtpClient()
 下一步可以包括探索 Aspose.Email 的其他功能，或將這些電子郵件功能整合到更大的應用程式中。我們鼓勵您進行實驗，並擴展您在這裡學到的知識。
 
 ## 常見問題部分
-1. **什麼是分離憑證？** 分離的憑證簽章無需在電子郵件內容中嵌入數位簽章即可提供真實性。
-2. **發送電子郵件時如何處理異常？** 使用 try-catch 區塊擷取並記錄 SMTP 操作期間的任何錯誤。
-3. **我可以將 Aspose.Email 與其他程式語言一起使用嗎？** 是的，Aspose.Email 適用於多個平台，包括 Java 和 C++。
-4. **配置 SMTP 設定時有哪些常見問題？** 不正確的憑證或連接埠配置通常會導致連線失敗。
-5. **如何獲得 Aspose.Email 的臨時許可證？** 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 並申請免費的臨時許可證。
+
+**什麼是分離憑證？**  
+分離的憑證簽章無需在電子郵件內容中嵌入數位簽章即可提供真實性。
+
+**發送電子郵件時如何處理異常？**  
+使用 try-catch 區塊擷取並記錄 SMTP 操作期間的任何錯誤。
+
+**我可以將 Aspose.Email 與其他程式語言一起使用嗎？**  
+是的，Aspose.Email 適用於多個平台，包括 Java 和 C++。
+
+**配置 SMTP 設定時有哪些常見問題？**  
+不正確的憑證或連接埠配置通常會導致連線失敗。
+
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 並申請免費的臨時許可證。
 
 ## 資源
 - **文件:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ private static SmtpClient GetSmtpClient()
 - **免費試用：** https://releases.aspose.com/email/net/
 - **臨時執照：** https://purchase.aspose.com/temporary-license/
 - **支援論壇：** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

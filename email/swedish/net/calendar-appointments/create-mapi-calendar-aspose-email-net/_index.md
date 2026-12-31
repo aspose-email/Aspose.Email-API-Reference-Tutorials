@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och hanterar MAPI-kalenderavtal med Aspose.Email för .NET
 
 ## Introduktion
 
 Att effektivt hantera kalendrar och möten är avgörande i dagens snabba affärsvärld. Oavsett om du organiserar möten, spårar evenemang eller planerar ditt schema kan ett välorganiserat system spara tid och förhindra missade möjligheter. Den här guiden guidar dig genom att skapa MAPI-kalendermöten och lägga till dem i nya PST-filer med Aspose.Email för .NET – ett robust bibliotek för att hantera e-postmeddelanden och relaterade dataformat.
-
-**Nyckelord:** Aspose.Email för .NET, MAPI-kalender, PST-filhantering
 
 ### Vad du kommer att lära dig:
 - Konfigurera Aspose.Email-miljön
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // Skapa en MAPI-kalenderavtale
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

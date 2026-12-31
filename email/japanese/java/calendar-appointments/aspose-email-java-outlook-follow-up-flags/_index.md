@@ -85,11 +85,6 @@ url: /ja/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用した Outlook フラグの設定 (Java)
 
 ## はじめに
@@ -313,17 +308,8 @@ A: メッセージコレクションをループし、各 `MapiMessage` に対�
 **テスト環境:** Aspose.Email for Java 25.4 (JDK 16)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Email for Java で Outlook カテゴリを管理する完全ガイド](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Aspose.Email で Outlook ノートを作成する完全ガイド (Java)](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Aspose.Email for Java を使用した Microsoft Exchange でのタスク作成完全ガイド](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

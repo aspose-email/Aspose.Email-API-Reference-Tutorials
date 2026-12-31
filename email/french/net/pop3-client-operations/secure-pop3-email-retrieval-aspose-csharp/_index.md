@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémenter la récupération sécurisée des e-mails POP3 en C# avec Aspose.Email pour .NET
 
 ## Introduction
@@ -144,20 +139,20 @@ Dans ce tutoriel, nous avons découvert comment utiliser Aspose.Email pour .NET 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un serveur POP3 ?**
-   - Un serveur Post Office Protocol 3 (POP3) gère la récupération des e-mails auprès d'un fournisseur de services de messagerie.
+**Qu'est-ce qu'un serveur POP3 ?**  
+Un serveur Post Office Protocol 3 (POP3) gère la récupération des e-mails auprès d'un fournisseur de services de messagerie.
 
-2. **Comment gérer les connexions SSL dans Aspose.Email pour .NET ?**
-   - Utiliser `SecurityOptions.Auto` pour permettre la sélection automatique des protocoles de sécurité, ou spécifier `SecurityOptions.SSLExplicit`.
+**Comment gérer les connexions SSL dans Aspose.Email pour .NET ?**  
+Utiliser `SecurityOptions.Auto` pour permettre la sélection automatique des protocoles de sécurité, ou spécifier `SecurityOptions.SSLExplicit`.
 
-3. **Puis-je télécharger des pièces jointes avec des e-mails ?**
-   - Oui, utilisez le `SaveMessage` méthode et extraire les pièces jointes des éléments de courrier électronique.
+**Puis-je télécharger des pièces jointes avec des e-mails ?**  
+Oui, utilisez le `SaveMessage` méthode et extraire les pièces jointes des éléments de courrier électronique.
 
-4. **Que faire si ma connexion échoue en raison d’informations d’identification incorrectes ?**
-   - Assurez-vous que votre nom d’utilisateur et votre mot de passe sont corrects et correspondent à ceux fournis par votre fournisseur de services de messagerie.
+**Que faire si ma connexion échoue en raison d’informations d’identification incorrectes ?**  
+Assurez-vous que votre nom d’utilisateur et votre mot de passe sont corrects et correspondent à ceux fournis par votre fournisseur de services de messagerie.
 
-5. **Comment gérer efficacement de gros volumes d’e-mails ?**
-   - Implémentez des techniques de pagination ou de traitement par lots lors de la récupération des messages.
+**Comment gérer efficacement de gros volumes d’e-mails ?**  
+Implémentez des techniques de pagination ou de traitement par lots lors de la récupération des messages.
 
 ## Ressources
 
@@ -169,11 +164,3 @@ Dans ce tutoriel, nous avons découvert comment utiliser Aspose.Email pour .NET 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide complet, vous êtes désormais prêt à implémenter et optimiser une connexion client POP3 avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

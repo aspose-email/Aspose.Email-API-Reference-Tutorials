@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ingesloten berichten in e-mails detecteren met Aspose.Email voor .NET
 
 ## Invoering
@@ -148,16 +143,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing vandaag n
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Email voor .NET gebruiken met oudere versies van .NET Frameworks?**
-   - Ja, maar controleer de compatibiliteit door de documentatie van Aspose te raadplegen voor ondersteunde frameworks.
-2. **Hoe ga ik om met meerdere ingesloten berichten in een e-mail?**
-   - Doorloop de bijlagenverzameling en pas de detectielogica toe op elke bijlage.
-3. **Zit er een limiet aan het aantal e-mails dat ik met Aspose.Email kan verwerken?**
-   - Nee, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de complexiteit van de e-mails.
-4. **Wat moet ik doen als de controle op ingesloten berichten 'false' oplevert, maar ik vermoed dat een e-mailbericht genest is?**
-   - Controleer of het inhoudstype van de bijlage overeenkomt met de verwachte normen voor ingesloten berichten.
-5. **Kan ik Aspose.Email gebruiken voor het beheren van bijlagen op andere manieren dan alleen voor het detecteren van berichten?**
-   - Absoluut! Aspose.Email biedt een breed scala aan functies voor het verwerken van verschillende bijlagetypen en e-mailfunctionaliteiten.
+**Kan ik Aspose.Email voor .NET gebruiken met oudere versies van .NET Frameworks?**  
+Ja, maar controleer de compatibiliteit door de documentatie van Aspose te raadplegen voor ondersteunde frameworks.
+
+**Hoe ga ik om met meerdere ingesloten berichten in een e-mail?**  
+Doorloop de bijlagenverzameling en pas de detectielogica toe op elke bijlage.
+
+**Zit er een limiet aan het aantal e-mails dat ik met Aspose.Email kan verwerken?**  
+Nee, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de complexiteit van de e-mails.
+
+**Wat moet ik doen als de controle op ingesloten berichten 'false' oplevert, maar ik vermoed dat een e-mailbericht genest is?**  
+Controleer of het inhoudstype van de bijlage overeenkomt met de verwachte normen voor ingesloten berichten.
+
+**Kan ik Aspose.Email gebruiken voor het beheren van bijlagen op andere manieren dan alleen voor het detecteren van berichten?**  
+Absoluut! Aspose.Email biedt een breed scala aan functies voor het verwerken van verschillende bijlagetypen en e-mailfunctionaliteiten.
 
 ## Bronnen
 - **Documentatie**: [Aspose E-maildocumentatie](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing vandaag n
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Bezoek het forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

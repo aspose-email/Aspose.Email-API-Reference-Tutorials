@@ -51,10 +51,6 @@ url: /vi/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh vào email html với Aspose.Email cho Java
 
 Việc nhúng hình ảnh trực tiếp vào email giúp tin nhắn của bạn trông chuyên nghiệp và đảm bảo người nhận thấy đồ họa mà không cần tải xuống các tệp riêng biệt. **Cách nhúng hình ảnh** trong email HTML là một yêu cầu phổ biến cho thương hiệu, tiếp thị và giao tiếp giao dịch. Trong hướng dẫn này, bạn sẽ học cách nhúng hình ảnh vào email html bằng Aspose.Email cho Java, bao gồm mọi thứ từ cài đặt thư viện đến tạo email HTML, thêm tài nguyên nội tuyến, và cuối cùng gửi tin nhắn qua SMTP.
@@ -142,14 +138,6 @@ Bạn đã có một công thức hoàn chỉnh, sẵn sàng cho môi trường 
 **Kiểm tra với:** Aspose.Email for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -203,11 +191,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Trích xuất tệp đính kèm nội tuyến Msg Files Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Cách gửi email Java với tệp đính kèm bằng Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Cách gửi email bằng Aspose.Email trong Java: Hướng dẫn toàn diện cho hoạt động SMTP Client](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

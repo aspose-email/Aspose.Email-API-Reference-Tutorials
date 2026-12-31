@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何將 Aspose.Email 與您的 Java 應用程式集成，以便在 Microsoft Exchange Server 上自動發送會議請求。請遵循我們全面的指南，以了解設定、配置和最佳實踐。"
-"title": "Aspose.Email for Java&#58; 在 Exchange Server 上設定和會議請求"
+"title": "Aspose.Email for Java: 在 Exchange Server 上設定和會議請求"
 "url": "/zh-hant/java/exchange-server-integration/aspose-email-java-exchange-server-setup-meeting-requests/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Microsoft Exchange Server 中設定和使用 Aspose.Email for Java
 
 ## 介紹
@@ -179,16 +174,21 @@ import com.aspose.email.Appointment;
 您已成功設定 Aspose.Email for Java，連接到 Exchange 伺服器，並建立了會議請求。這些技能將為您提升組織的溝通效率帶來無限可能。繼續探索 Aspose.Email 的其他功能，請參閱 [文件](https://reference。aspose.com/email/java/).
 
 ## 常見問題部分（H2）
-1. **什麼是 Aspose.Email for Java？**
-   - 簡化電子郵件自動化和與 Exchange 等伺服器協定整合的程式庫。
-2. **如何取得 Aspose.Email 的許可證？**
-   - 訪問 [Aspose的購買網站](https://purchase.aspose.com/buy) 或從同一頁取得臨時許可證。
-3. **我可以在沒有 Exchange Server 的情況下使用 Aspose.Email 嗎？**
-   - 是的，它支援各種電子郵件協議，包括 SMTP 和 IMAP。
-4. **設定時常見問題有哪些 `ExchangeClient`？**
-   - 連線錯誤通常是由於伺服器 URL 或憑證不正確而引起的。
-5. **如何使用 Aspose.Email 優化效能？**
-   - 定期更新和高效的編碼實踐有助於保持最佳效能。
+
+**什麼是 Aspose.Email for Java？**  
+簡化電子郵件自動化和與 Exchange 等伺服器協定整合的程式庫。
+
+**如何取得 Aspose.Email 的許可證？**  
+訪問 [Aspose的購買網站](https://purchase.aspose.com/buy) 或從同一頁取得臨時許可證。
+
+**我可以在沒有 Exchange Server 的情況下使用 Aspose.Email 嗎？**  
+是的，它支援各種電子郵件協議，包括 SMTP 和 IMAP。
+
+**設定時常見問題有哪些 `ExchangeClient`？**  
+連線錯誤通常是由於伺服器 URL 或憑證不正確而引起的。
+
+**如何使用 Aspose.Email 優化效能？**  
+定期更新和高效的編碼實踐有助於保持最佳效能。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
@@ -199,11 +199,3 @@ import com.aspose.email.Appointment;
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for Java 掌握電子郵件自動化的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

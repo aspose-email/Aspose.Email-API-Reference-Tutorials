@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevara inbäddat MSG-format under inläsning med C#
-
 
 dagens digitala värld spelar e-postkommunikation en avgörande roll både i den personliga och professionella sfären. Många gånger behöver vi arbeta med e-postfiler programmatiskt, och att bevara de ursprungliga gränserna för en EML-fil (e-postfil) kan vara avgörande. I den här steg-för-steg-guiden kommer vi att utforska hur man uppnår detta med hjälp av C#-kod med Aspose.Email för .NET.
 
@@ -82,11 +75,3 @@ Du kan utforska en mängd olika handledningar och exempel i API Aspose.Email fö
 För att få tillgång till de senaste uppdateringarna och utgåvorna av Aspose.Email för .NET, besök utgivningssidan: [Aspose.Email för .NET-utgåvor](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

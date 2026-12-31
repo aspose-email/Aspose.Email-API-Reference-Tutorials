@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengekstrak properti MAPI bernama dari email dan lampiran menggunakan Aspose.Email untuk Java secara efisien. Panduan langkah demi langkah ini mencakup penyiapan, contoh kode, dan aplikasi praktis."
-"title": "Membaca Properti MAPI Bernama di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Membaca Properti MAPI Bernama di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/mapi-operations/read-named-mapi-properties-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Properti MAPI Bernama Menggunakan Aspose.Email di Java
 
 ## Perkenalan
@@ -195,17 +190,11 @@ Mengapa tidak mencobanya? Menerapkan solusi ini dapat meningkatkan cara Anda men
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani email besar secara efisien dengan Aspose.Email?**
-   - Memanfaatkan API streaming untuk memproses lampiran tanpa memuat seluruh file ke dalam memori.
-2. **Bisakah saya membaca properti dari beberapa lampiran secara bersamaan?**
-   - Ya, ulangi koleksi lampiran dan terapkan logika ekstraksi properti yang serupa untuk setiap item.
-3. **Bagaimana jika aplikasi saya perlu menangani email dalam format selain MSG atau EML?**
-   - Aspose.Email mendukung berbagai format email; lihat [Dokumentasi Aspose](https://docs.aspose.com/email/java/) untuk rinciannya.
+**Bagaimana cara menangani email besar secara efisien dengan Aspose.Email?**  
+Memanfaatkan API streaming untuk memproses lampiran tanpa memuat seluruh file ke dalam memori.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Bisakah saya membaca properti dari beberapa lampiran secara bersamaan?**  
+Ya, ulangi koleksi lampiran dan terapkan logika ekstraksi properti yang serupa untuk setiap item.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Bagaimana jika aplikasi saya perlu menangani email dalam format selain MSG atau EML?**  
+Aspose.Email mendukung berbagai format email; lihat [Dokumentasi Aspose](https://docs.aspose.com/email/java/) untuk rinciannya.

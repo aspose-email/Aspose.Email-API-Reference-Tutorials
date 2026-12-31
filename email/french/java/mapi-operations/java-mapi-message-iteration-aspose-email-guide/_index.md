@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Découvrez comment itérer efficacement sur les messages MAPI en Java avec Aspose.Email. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques de l'automatisation des e-mails."
-"title": "Itération de messages Java MAPI avec Aspose.Email &#58; un guide complet"
+"title": "Itération de messages Java MAPI avec Aspose.Email: un guide complet"
 "url": "/fr/java/mapi-operations/java-mapi-message-iteration-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Itération des messages Java MAPI avec Aspose.Email : guide complet
 
 ## Introduction
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### Conclusion
 
 Ce guide propose une présentation complète de la configuration d'Aspose.Email pour Java et de l'implémentation d'une collection itérable de messages MAPI. En suivant ces étapes, vous pouvez optimiser efficacement vos processus d'automatisation des e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

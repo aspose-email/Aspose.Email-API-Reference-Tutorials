@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение уведомлений о статусе доставки с помощью C#
-
 
 В быстро меняющемся мире электронной почты обеспечение успешной доставки отправленных писем имеет решающее значение. Один из способов отслеживать статус доставки писем — использовать Aspose.Email для C#. В этом подробном руководстве мы проведем вас через процесс получения уведомлений о статусе доставки (DSN) с помощью C#, используя мощную библиотеку Aspose.Email.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. Настройка обработки DSN
 
 Aspose.Email позволяет вам настраивать обработку DSN в соответствии с потребностями вашего приложения. Вы можете извлекать подробную информацию из DSN и предпринимать соответствующие действия.
@@ -79,11 +71,3 @@ A5: Посетите [Документация по API Aspose.Email для C#](
 ### 10. Заключение
 
 В этом руководстве мы рассмотрели, как получать уведомления о статусе доставки с помощью C#, используя Aspose.Email для C#. Отслеживание доставки электронной почты имеет важное значение для эффективной коммуникации, и Aspose.Email упрощает этот процесс.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

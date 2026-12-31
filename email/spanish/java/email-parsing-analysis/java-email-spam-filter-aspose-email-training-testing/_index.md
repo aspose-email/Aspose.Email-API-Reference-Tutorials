@@ -76,11 +76,6 @@ url: /es/java/email-parsing-analysis/java-email-spam-filter-aspose-email-trainin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Construir un filtro de spam en Java usando Aspose.Email: Guía completa de entrenamiento y pruebas
 
 ## Introducción
@@ -328,12 +323,3 @@ Aspose.Email soporta **más de 30 formatos de correo** (incluyendo EML, MSG, MBO
 - [Tutoriales de análisis y parseo de correo para Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Configuración IMAP de Aspose.Email Java: Guía segura de configuración y uso para desarrolladores](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
 - [Aspose.Email Java: Guía completa de configuración del cliente SMTP y recuperación de capacidades del servidor](/email/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

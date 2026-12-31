@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как управлять вложениями электронной почты с помощью Aspose.Email для .NET. В этом руководстве рассматривается загрузка, извлечение и отображение вложений EML в C#."
-"title": "Эффективная обработка вложений EML с помощью Aspose.Email .NET&#58; Подробное руководство"
+"title": "Эффективная обработка вложений EML с помощью Aspose.Email .NET: Подробное руководство"
 "url": "/ru/net/attachments-handling/aspose-email-net-master-eml-attachments/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление электронной почтой с помощью Aspose.Email .NET: загрузка и отображение вложений EML
 
 ## Введение
@@ -158,11 +153,3 @@ foreach (Attachment attachment in mailMsg.Attachments)
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии на [Страница бесплатной пробной версии Aspose](https://releases.aspose.com/email/net/).
 - **Временная лицензия**: Получите временный доступ к полным функциям через [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - **Форум поддержки**: Присоединяйтесь к сообществу на [Форум поддержки электронной почты Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

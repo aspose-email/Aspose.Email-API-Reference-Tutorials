@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till POP3-postlådor via HTTP-proxy med Aspose.Email för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -144,16 +139,21 @@ Genom att följa den här guiden har du nu en solid grund för att komma åt POP
 För ytterligare utforskning, överväg att fördjupa dig i Aspose.Email-dokumentationen och experimentera med ytterligare funktioner som SMTP- eller IMAP-integration.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek utformat för att hantera e-postprotokoll i .NET-applikationer.
-2. **Hur konfigurerar jag en tillfällig licens för Aspose.Email?**
-   - Ansök om en tillfällig licens via [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
-3. **Kan jag använda den här konfigurationen med olika e-postservrar?**
-   - Ja, se till att du uppdaterar serverinformationen och inloggningsuppgifterna därefter.
-4. **Vad ska jag göra om min applikation inte kan ansluta via proxy?**
-   - Dubbelkolla dina proxyinställningar och nätverksbehörigheter; se loggarna för detaljerade felmeddelanden.
-5. **Hur kan jag förbättra prestandan för att hämta e-post?**
-   - Använd asynkrona metoder där det är möjligt och optimera din proxykonfiguration.
+
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek utformat för att hantera e-postprotokoll i .NET-applikationer.
+
+**Hur konfigurerar jag en tillfällig licens för Aspose.Email?**  
+Ansök om en tillfällig licens via [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
+
+**Kan jag använda den här konfigurationen med olika e-postservrar?**  
+Ja, se till att du uppdaterar serverinformationen och inloggningsuppgifterna därefter.
+
+**Vad ska jag göra om min applikation inte kan ansluta via proxy?**  
+Dubbelkolla dina proxyinställningar och nätverksbehörigheter; se loggarna för detaljerade felmeddelanden.
+
+**Hur kan jag förbättra prestandan för att hämta e-post?**  
+Använd asynkrona metoder där det är möjligt och optimera din proxykonfiguration.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ För ytterligare utforskning, överväg att fördjupa dig i Aspose.Email-dokumen
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Genom att integrera insikterna och kodavsnitten från den här guiden kan du effektivt implementera POP3-åtkomst via HTTP-proxy i dina .NET-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

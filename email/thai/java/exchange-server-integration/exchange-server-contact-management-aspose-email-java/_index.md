@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการรายชื่อติดต่อ Exchange Server ด้วย Aspose.Email สำหรับ Java
 
 ต้องการปรับปรุงการจัดการอีเมลของคุณโดยเชื่อมต่อและจัดการรายชื่อติดต่อบนเซิร์ฟเวอร์ Exchange โดยใช้ Java ได้อย่างราบรื่นหรือไม่ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ประโยชน์จากไลบรารี Aspose.Email ที่มีประสิทธิภาพเพื่อทำงานเหล่านี้ได้อย่างมีประสิทธิภาพ
@@ -29,7 +24,6 @@
 ### ไลบรารีและเวอร์ชันที่จำเป็น
 - **Aspose.อีเมลสำหรับ Java** ไลบรารีเวอร์ชัน 25.4 (หรือใหม่กว่า)
   
-
 ### การตั้งค่าสภาพแวดล้อม
 - ตรวจสอบให้แน่ใจว่าได้ติดตั้ง Java Development Kit (JDK) โดยควรเป็น JDK16 เพื่อให้ตรงกับการกำหนดค่าการอ้างอิงของเรา
 - ตั้งค่าโครงการ Maven ใน IDE ที่คุณต้องการ
@@ -64,11 +58,4 @@ public class Main {
     public static void main(String[] args) {
         IEWSClient client = EWSClient.getEWSClient(
             "https://แลกเปลี่ยน.โดเมน.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

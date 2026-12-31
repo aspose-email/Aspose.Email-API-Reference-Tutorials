@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e configurare messaggi di posta elettronica utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -186,20 +181,20 @@ In questo tutorial, hai imparato a creare e configurare messaggi email utilizzan
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Email per .NET?**
-   - Utilizzare NuGet Package Manager in Visual Studio o il comando .NET CLI `dotnet add package Aspose.Email`.
+**Come faccio a installare Aspose.Email per .NET?**  
+Utilizzare NuGet Package Manager in Visual Studio o il comando .NET CLI `dotnet add package Aspose.Email`.
 
-2. **Posso salvare le email in formati diversi da EML?**
-   - Sì, Aspose.Email supporta, tra gli altri, MSG e MHTML.
+**Posso salvare le email in formati diversi da EML?**  
+Sì, Aspose.Email supporta, tra gli altri, MSG e MHTML.
 
-3. **Che cos'è il formato file EML?**
-   - EML è un formato per l'archiviazione dei messaggi di posta elettronica, leggibile dalla maggior parte dei client di posta elettronica.
+**Che cos'è il formato file EML?**  
+EML è un formato per l'archiviazione dei messaggi di posta elettronica, leggibile dalla maggior parte dei client di posta elettronica.
 
-4. **Come posso gestire in modo efficiente grandi volumi di email?**
-   - Prendiamo in considerazione l'elaborazione in batch e pratiche efficienti di gestione della memoria.
+**Come posso gestire in modo efficiente grandi volumi di email?**  
+Prendiamo in considerazione l'elaborazione in batch e pratiche efficienti di gestione della memoria.
 
-5. **Ci sono costi di licenza per Aspose.Email?**
-   - È disponibile una versione di prova gratuita; per usufruire di tutte le funzionalità sono previste anche opzioni di acquisto.
+**Ci sono costi di licenza per Aspose.Email?**  
+È disponibile una versione di prova gratuita; per usufruire di tutte le funzionalità sono previste anche opzioni di acquisto.
 
 ## Risorse
 
@@ -209,11 +204,3 @@ In questo tutorial, hai imparato a creare e configurare messaggi email utilizzan
 - [Download di prova gratuito](https://releases.aspose.com/email/net/)
 - [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

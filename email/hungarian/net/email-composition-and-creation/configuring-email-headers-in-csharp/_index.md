@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail fejlécek konfigurálása C#-ban
-
 
 Az e-mailes kommunikáció a modern üzleti és személyes interakciók szerves részévé vált. Míg az e-mail tartalma kulcsfontosságú, az e-mailt kísérő fejlécek ugyanolyan jelentősek. Az e-mail fejlécek értékes információkat tartalmaznak az üzenetről, a feladóról, a címzettről és egyebekről. Az e-mail fejlécek C#-ban történő konfigurálása az Aspose.Email for .NET használatával hatékony módot kínál az e-mail üzenetekbe ágyazott információk testreszabására és szabályozására. Ebben a cikkben lépésről lépésre megvizsgáljuk, hogyan konfigurálhatók az e-mail fejlécek az Aspose.Email for .NET könyvtár segítségével.
 
@@ -141,11 +134,3 @@ Az Aspose.Email érvényesítési funkciókat kínál annak biztosítására, ho
 ### Az e-mail fejlécek megkülönböztetik a kis- és nagybetűket?
 
 Igen, az e-mail fejlécek nem megkülönböztetik a kis- és nagybetűket. A jobb kompatibilitás érdekében azonban ajánlott az egységes nagybetűhasználatot fenntartani.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

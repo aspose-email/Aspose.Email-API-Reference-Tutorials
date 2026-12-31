@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji poczty e-mail za pomocą Aspose.Email dla Java: kompleksowy samouczek wysyłania wiadomości e-mail
 
 ## Wstęp
@@ -187,11 +182,3 @@ Przestrzeganie najlepszych praktyk gwarantuje, że Twoja aplikacja będzie respo
 
 ## Wniosek
 Opanowałeś już podstawy wysyłania wiadomości e-mail za pomocą Aspose.Email for Java. Dzięki tej wiedzy możesz zautomatyzować różne zadania związane z komunikacją e-mailową w swoich aplikacjach. Eksperymentuj dalej, eksplorując zaawansowane funkcje, takie jak załączniki lub integrując się z innymi usługami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como analisar arquivos OST e recuperar nomes de pastas usando Aspose.Email para .NET
 
 ## Introdução
@@ -178,16 +173,21 @@ Seguindo este guia, você aprendeu a analisar arquivos OST e recuperar nomes de 
 Pronto para implementar esta solução em seus projetos? Experimente hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é um arquivo OST?**
-   - Um arquivo OST (Offline Storage Table) armazena uma cópia dos e-mails do Exchange localmente no seu dispositivo.
-2. **Posso processar pastas aninhadas dentro de um arquivo OST?**
-   - Sim, o método recursivo `WalkFolders` manipula estruturas de pastas aninhadas de forma eficaz.
-3. **Como lidar com arquivos OST grandes de forma eficiente?**
-   - Use técnicas de análise eficientes e monitore o uso de recursos para otimizar o desempenho.
-4. **É necessária uma licença para o Aspose.Email?**
-   - Uma avaliação gratuita ou uma licença temporária são suficientes inicialmente, mas considere comprá-la para uso prolongado.
-5. **Quais são alguns problemas comuns ao trabalhar com o Aspose.Email?**
-   - Problemas comuns incluem erros de caminho de arquivo e vazamentos de memória; garanta o tratamento adequado de exceções e o gerenciamento de recursos.
+
+**O que é um arquivo OST?**  
+Um arquivo OST (Offline Storage Table) armazena uma cópia dos e-mails do Exchange localmente no seu dispositivo.
+
+**Posso processar pastas aninhadas dentro de um arquivo OST?**  
+Sim, o método recursivo `WalkFolders` manipula estruturas de pastas aninhadas de forma eficaz.
+
+**Como lidar com arquivos OST grandes de forma eficiente?**  
+Use técnicas de análise eficientes e monitore o uso de recursos para otimizar o desempenho.
+
+**É necessária uma licença para o Aspose.Email?**  
+Uma avaliação gratuita ou uma licença temporária são suficientes inicialmente, mas considere comprá-la para uso prolongado.
+
+**Quais são alguns problemas comuns ao trabalhar com o Aspose.Email?**  
+Problemas comuns incluem erros de caminho de arquivo e vazamentos de memória; garanta o tratamento adequado de exceções e o gerenciamento de recursos.
 
 ## Recursos
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
@@ -196,11 +196,3 @@ Pronto para implementar esta solução em seus projetos? Experimente hoje mesmo!
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan Google OAuth dan memperbarui kontak Gmail dengan Aspose.Email untuk .NET. Panduan ini mencakup autentikasi, manajemen token, dan pembaruan kontak."
-"title": "Mengintegrasikan Google OAuth & Kontak Gmail menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Mengintegrasikan Google OAuth & Kontak Gmail menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/google-services-integration/google-oauth-gmail-contacts-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengintegrasikan Google OAuth & Kontak Gmail menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -177,11 +172,3 @@ A5: Jelajahi [Dokumentasi Aspose](https://reference.aspose.com/email/net/) untuk
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda dapat secara efektif mengintegrasikan pengambilan token OAuth dan pembaruan kontak Gmail ke dalam aplikasi .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

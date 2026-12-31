@@ -67,11 +67,6 @@ url: /zh/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java 的约会管理：EWS API 集成完整指南
 
 ## 介绍
@@ -270,11 +265,3 @@ client.cancelAppointment(app);
 - [使用 Aspose.Email 创建 Exchange 日历 Java – 完整指南](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [精通使用 Aspose.Email for Java 创建和保存日历项](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [使用 Aspose.Email for Java 创建日历共享邀请](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

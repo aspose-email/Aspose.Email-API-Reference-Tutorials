@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление списками рассылки MAPI в файлах PST с помощью Aspose.Email Java
 Управление списками рассылки электронной почты жизненно важно для компаний, стремящихся оптимизировать процессы коммуникации, особенно при работе с большими объемами контактов или динамическими командами. Это руководство проведет вас через создание и добавление списков рассылки MAPI (Messaging Application Programming Interface) в файл PST (Personal Storage Table) с помощью мощной библиотеки Aspose.Email в Java.
 
@@ -164,11 +159,3 @@ A: Используйте эффективные методы обработки
 
 **В: Можно ли импортировать существующие контакты в новый PST?**
 A: Конечно. Вы можете считывать контакты из разных источников и добавлять их программно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

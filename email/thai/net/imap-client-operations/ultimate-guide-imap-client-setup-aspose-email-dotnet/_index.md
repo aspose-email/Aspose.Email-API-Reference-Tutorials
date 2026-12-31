@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือฉบับสมบูรณ์: การตั้งค่าไคลเอนต์ IMAP ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -198,11 +193,3 @@ A5: ใช่ รองรับโปรโตคอลต่างๆ ที�
 - **ฟอรั่มสนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณใช้งานและจัดการอีเมลได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

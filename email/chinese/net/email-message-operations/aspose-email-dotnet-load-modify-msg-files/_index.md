@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 加载和修改 MSG 文件
 
 ## 介绍
@@ -167,20 +162,20 @@ mapiMsg.Save(dataDir + "SavingMessageInDraftStatus_out.msg");
 
 ## 常见问题解答部分
 
-1. **如何处理加载 MSG 文件时出现的错误？**
-   - 确保文件路径正确且文件未损坏。使用 try-catch 块优雅地处理异常。
-   
-2. **Aspose.Email 可以以批处理模式处理电子邮件吗？**
-   - 是的，您可以通过遍历消息文件集合来自动处理多封电子邮件。
+**如何处理加载 MSG 文件时出现的错误？**  
+确保文件路径正确且文件未损坏。使用 try-catch 块优雅地处理异常。
 
-3. **Aspose.Email 的许可模式是什么？**
-   - Aspose 提供试用版和商业许可证，可根据您的使用需求灵活使用。
+**Aspose.Email 可以以批处理模式处理电子邮件吗？**  
+是的，您可以通过遍历消息文件集合来自动处理多封电子邮件。
 
-4. **Aspose.Email 与其他编程语言兼容吗？**
-   - 虽然本教程重点介绍 .NET，但 Aspose 也提供了 Java、C++ 等库。
+**Aspose.Email 的许可模式是什么？**  
+Aspose 提供试用版和商业许可证，可根据您的使用需求灵活使用。
 
-5. **我如何为 Aspose 的开发社区做出贡献？**
-   - 参与论坛，例如 [Aspose 论坛](https://forum.aspose.com/c/email/10) 或探索他们的 GitHub 存储库以获取贡献。
+**Aspose.Email 与其他编程语言兼容吗？**  
+虽然本教程重点介绍 .NET，但 Aspose 也提供了 Java、C++ 等库。
+
+**我如何为 Aspose 的开发社区做出贡献？**  
+参与论坛，例如 [Aspose 论坛](https://forum.aspose.com/c/email/10) 或探索他们的 GitHub 存储库以获取贡献。
 
 ## 资源
 - **文档**： [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -189,11 +184,3 @@ mapiMsg.Save(dataDir + "SavingMessageInDraftStatus_out.msg");
 - **免费试用**： [开始免费试用](https://releases.aspose.com/email/net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

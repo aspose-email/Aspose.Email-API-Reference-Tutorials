@@ -67,16 +67,6 @@ schemas:
       running Java 16+.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
-
 # How to Check Bounce Status with Aspose.Email for Java
 
 ## Introduction
@@ -165,22 +155,22 @@ license.setLicense("path_to_your_license.lic");
 
 **Step‑by‑step:**
 1. **Import Required Classes** – bring the necessary Aspose.Email namespaces into scope.  
-   ```java
+```java
 import com.aspose.email.BounceResult;
 import com.aspose.email.MailMessage;
 ```  
 2. **Load an Email Message File** – specify the file path and invoke `MailMessage.load()`.  
-   ```java
+```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/";
 String fileName = "failed.msg";
 MailMessage mail = MailMessage.load(dataDir + fileName);
 ```  
 3. **Check Bounce Status** – call `mailMessage.checkBounced()`; if the result is not `null`, the email bounced.  
-   ```java
+```java
 BounceResult result = mail.checkBounced();
 ```  
 4. **Access Bounce Properties** – read `isBounced`, `action`, and `recipient` from the returned object.  
-   ```java
+```java
 System.out.println("IsBounced : " + result.isBounced());
 System.out.println("Action : " + result.getAction());
 System.out.println("Recipient : " + result.getRecipient());
@@ -293,17 +283,8 @@ Ready to implement? Start with the Maven dependency, load a sample email, and wa
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [How to Load Email Messages with Aspose.Email for Java: Step-by-Step Guide](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Email Parsing and Analysis Tutorials for Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP Setup: Secure Configuration and Usage Guide for Developers](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

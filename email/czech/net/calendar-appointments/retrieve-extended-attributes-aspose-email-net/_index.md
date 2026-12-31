@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst rozšířené atributy v položkách kalendáře pomocí Aspose.Email pro .NET | Průvodce integrací EWS
 
 ## Zavedení
@@ -154,11 +149,3 @@ Návštěva [Webové stránky společnosti Aspose](https://purchase.aspose.com/t
 - **Fórum podpory:** https://forum.aspose.com/c/email/10
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti o Aspose.Email a jeho možnostech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

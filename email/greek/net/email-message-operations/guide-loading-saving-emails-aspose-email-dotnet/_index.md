@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να φορτώνετε αρχεία EML και να τα αποθηκεύετε ως MSG χρησιμοποιώντας το Aspose.Email για .NET, διατηρώντας παράλληλα τις αρχικές χρονικές σημάνσεις. Βελτιώστε τις δεξιότητές σας στη διαχείριση email σήμερα."
-"title": "Κύριος χειρισμός email&#58; Φόρτωση και αποθήκευση email με Aspose.Email .NET"
+"title": "Κύριος χειρισμός email: Φόρτωση και αποθήκευση email με Aspose.Email .NET"
 "url": "/el/net/email-message-operations/guide-loading-saving-emails-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύριος χειρισμός email: Φόρτωση και αποθήκευση email με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ A5: Επαληθεύστε τις εκδόσεις πακέτων, βεβαιω�
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να κατανοήσετε τον χειρισμό email με το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

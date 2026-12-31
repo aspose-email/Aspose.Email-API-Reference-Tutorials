@@ -61,11 +61,6 @@ url: /ko/java/email-message-operations/aspose-email-java-create-save-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Email으로 마스터 이메일 관리: 이메일을 손쉽게 생성하고 저장하기
 
 ## 소개
@@ -273,12 +268,3 @@ A: Aspose.Email for Java는 JDK 8부터 JDK 21까지 지원하며, 최상의
 - [Aspose.Email for Java로 이메일 메시지 생성 및 구성: 종합 가이드](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [Aspose.Email을 사용하여 Java에서 EML 파일 로드 및 저장 방법: 완전 가이드](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java를 사용하여 EML을 MSG로 변환: 종합 가이드](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

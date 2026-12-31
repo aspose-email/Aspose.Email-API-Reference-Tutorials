@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jelszavak kezelése és eltávolítása az Outlook PST fájlokból az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -149,20 +144,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a megoldásokat a projektjeidben m
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Emailt?**
-   - Igen, kezdje egy 30 napos ingyenes próbaidőszakkal, és kérjen ideiglenes licencet a hosszabbított értékeléshez.
+**Ingyenesen használhatom az Aspose.Emailt?**  
+Igen, kezdje egy 30 napos ingyenes próbaidőszakkal, és kérjen ideiglenes licencet a hosszabbított értékeléshez.
 
-2. **Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**
-   - Használjon aszinkron módszereket és kötegelt feldolgozást a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetem hatékonyan a nagy PST fájlokat?**  
+Használjon aszinkron módszereket és kötegelt feldolgozást a teljesítmény optimalizálása érdekében.
 
-3. **Az Aspose.Email kompatibilis az összes .NET verzióval?**
-   - Támogatja mind a .NET Core-t, mind a teljes .NET keretrendszert. Az újabb verziókkal való kompatibilitást a hivatalos oldalon ellenőrizheti.
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Támogatja mind a .NET Core-t, mind a teljes .NET keretrendszert. Az újabb verziókkal való kompatibilitást a hivatalos oldalon ellenőrizheti.
 
-4. **Mi van, ha licencelési hibába ütközöm?**
-   - Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve a projektkönyvtárában, és megfelelően van rá hivatkozva.
+**Mi van, ha licencelési hibába ütközöm?**  
+Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve a projektkönyvtárában, és megfelelően van rá hivatkozva.
 
-5. **Eltávolíthatom a jelszavakat a PST fájlokból az Aspose.Email nélkül?**
-   - Bár lehetséges külső eszközök használata, az Aspose.Email egy programozott megközelítést kínál, amely a .NET alkalmazásokhoz van szabva.
+**Eltávolíthatom a jelszavakat a PST fájlokból az Aspose.Email nélkül?**  
+Bár lehetséges külső eszközök használata, az Aspose.Email egy programozott megközelítést kínál, amely a .NET alkalmazásokhoz van szabva.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a megoldásokat a projektjeidben m
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

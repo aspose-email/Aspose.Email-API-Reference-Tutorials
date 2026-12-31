@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ईमेल से अनुलग्नक हटाना - C# कार्यान्वयन
-
 
 ## ईमेल से अनुलग्नक हटाने का परिचय
 
@@ -105,11 +98,3 @@ Aspose.Email NuGet पैकेज स्थापित करने के ल
 ### क्या मैं Aspose.Email लाइब्रेरी को अपने प्रोजेक्ट में एकीकृत करने से पहले उसका परीक्षण कर सकता हूँ?
 
 हां, Aspose अपनी लाइब्रेरी के ट्रायल वर्शन उपलब्ध कराता है, जिन्हें आप खरीदने का फैसला लेने से पहले डाउनलोड करके टेस्ट कर सकते हैं। ज़्यादा जानकारी के लिए उनकी वेबसाइट पर जाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

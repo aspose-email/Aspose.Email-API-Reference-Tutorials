@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in status för mötesdeltagare med Aspose.Email för .NET
 ## Hur man hanterar deltagarstatus i möten med hjälp av Aspose.Email för .NET
 dagens snabba affärsmiljö är det avgörande att effektivt organisera och hantera möten. Att ställa in deltagarstatusar som "Accepterad" eller "Avböjd" kan avsevärt effektivisera mötesschemaläggningsprocessen. Den här guiden guidar dig genom implementeringen av den här funktionen med Aspose.Email för .NET.
@@ -160,11 +155,3 @@ A: Ja, Aspose.Email stöder flera plattformar, inklusive Java och Python. Se der
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Försök att implementera dessa lösningar i dina projekt och upplev den effektiva kraften hos Aspose.Email för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

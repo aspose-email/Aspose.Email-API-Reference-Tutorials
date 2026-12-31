@@ -47,10 +47,6 @@ tags:
 title: Aspose.Email for Java를 사용한 이메일 일괄 저장
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java를 사용한 이메일 일괄 저장
 
 이 가이드에서는 Aspose.Email for Java를 사용하여 **이메일을 일괄 저장**하고 내용을 수정하는 방법을 알아봅니다. 수천 개의 메시지를 보관하거나, 제목을 바꾸거나, EML 파일을 변환해야 할 경우, 아래 단계에서는 라이선스 설정부터 Maven 통합 및 MSG 또는 EML 형식으로 저장하는 전체 과정을 다룹니다.
@@ -164,20 +160,12 @@ A: 파일 경로 목록을 반복하면서 각 메시지를 로드하고 수정�
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-22  
+**테스트 환경:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java를 사용하여 Exchange 메시지를 EML 및 MSG로 저장하는 방법](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Aspose.Email for Java로 MSG 이메일 저장하는 방법](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Aspose.Email for Java로 EML을 MSG로 변환 – 단계별 가이드](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

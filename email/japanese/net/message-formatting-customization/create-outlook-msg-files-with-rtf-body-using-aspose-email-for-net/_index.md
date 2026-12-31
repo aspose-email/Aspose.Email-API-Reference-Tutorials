@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して RTF 本文を含む Outlook MSG ファイルを作成する方法
 ## 導入
 HTMLメールからOutlookメッセージ（MSG）ファイルを作成するのは、適切なツールがないと複雑な作業になりがちです。Aspose.Email for .NETを使えば、このプロセスがシームレスになり、HTMLベースのメールをOutlook互換のMSG形式に効率的に変換できます。
@@ -114,16 +109,22 @@ Aspose.Email を使用する場合は、パフォーマンスを最適化する�
 次のステップとして、既存の MSG ファイルの読み取りと変更、SharePoint やデータベースなどの他のシステムとの統合など、Aspose.Email の追加機能を調べます。
 このソリューションをプロジェクトに実装して、電子メール処理プロセスを効率化してみましょう。
 ## FAQセクション
-1. **Aspose.Email を無料で使用できますか?**
-   - はい、一時ライセンスをダウンロードして、制限なくすべての機能を試すことができます。
-2. **MSG ファイルを作成するときに添付ファイルをどのように処理すればよいですか?**
-   - 使用 `Attachments` の所有物 `MailMessage` 変換する前に必要な添付ファイルを追加してください `MapiMessage`。
-3. **Aspose.Email は .NET Core および .NET 5/6 と互換性がありますか?**
-   - はい、Aspose.Email は最新の .NET バージョンと完全に互換性があります。
-4. **MSG ファイルのファイルサイズ制限は何ですか?**
-   - MSG ファイルは非常に大きくなる可能性がありますが、実際の制限は電子メールの内容と添付ファイルによって異なります。
-5. **MSG ファイルを HTML に戻すことはできますか?**
-   - はい、Aspose.Email のメソッドを使用して MSG ファイルを読み取り、HTML 本文の内容を抽出できます。
+
+**Aspose.Email を無料で使用できますか?**  
+はい、一時ライセンスをダウンロードして、制限なくすべての機能を試すことができます。
+
+**MSG ファイルを作成するときに添付ファイルをどのように処理すればよいですか?**  
+使用 `Attachments` の所有物 `MailMessage` 変換する前に必要な添付ファイルを追加してください `MapiMessage`。
+
+**Aspose.Email は .NET Core および .NET 5/6 と互換性がありますか?**  
+はい、Aspose.Email は最新の .NET バージョンと完全に互換性があります。
+
+**MSG ファイルのファイルサイズ制限は何ですか?**  
+MSG ファイルは非常に大きくなる可能性がありますが、実際の制限は電子メールの内容と添付ファイルによって異なります。
+
+**MSG ファイルを HTML に戻すことはできますか?**  
+はい、Aspose.Email のメソッドを使用して MSG ファイルを読み取り、HTML 本文の内容を抽出できます。
+
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
 - [Aspose.Email for .NET をダウンロード](https://releases.aspose.com/email/net/)
@@ -132,11 +133,3 @@ Aspose.Email を使用する場合は、パフォーマンスを最適化する�
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 これらのリソースを参照して Aspose.Email の機能についての理解を深め、今すぐ強力な電子メール ソリューションの構築を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

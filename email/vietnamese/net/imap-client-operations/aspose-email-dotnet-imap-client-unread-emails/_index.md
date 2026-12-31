@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập máy khách IMAP bằng Aspose.Email cho .NET để quản lý hiệu quả các email chưa đọc với hướng dẫn toàn diện này."
-"title": "Master Aspose.Email .NET&#58; Lấy email chưa đọc hiệu quả qua IMAP"
+"title": "Master Aspose.Email .NET: Lấy email chưa đọc hiệu quả qua IMAP"
 "url": "/vi/net/imap-client-operations/aspose-email-dotnet-imap-client-unread-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Lấy email chưa đọc hiệu quả qua IMAP
 
 ## Giới thiệu
@@ -194,22 +189,14 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thiết lập máy 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa TLS và SSL là gì?**
-   - Cả hai đều là giao thức mã hóa; tuy nhiên, TLS là phiên bản an toàn hơn của SSL.
+**Sự khác biệt giữa TLS và SSL là gì?**  
+Cả hai đều là giao thức mã hóa; tuy nhiên, TLS là phiên bản an toàn hơn của SSL.
 
-2. **Tôi có thể sử dụng Aspose.Email cho .NET với các giao thức email khác như POP3 không?**
-   - Có, Aspose.Email hỗ trợ nhiều giao thức khác nhau bao gồm POP3, SMTP và Exchange Web Services (EWS).
+**Tôi có thể sử dụng Aspose.Email cho .NET với các giao thức email khác như POP3 không?**  
+Có, Aspose.Email hỗ trợ nhiều giao thức khác nhau bao gồm POP3, SMTP và Exchange Web Services (EWS).
 
-3. **Tôi phải xử lý lỗi như thế nào khi kết nối với máy chủ IMAP?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ và triển khai logic thử lại cho các sự cố liên quan đến mạng.
+**Tôi phải xử lý lỗi như thế nào khi kết nối với máy chủ IMAP?**  
+Sử dụng khối try-catch để quản lý ngoại lệ và triển khai logic thử lại cho các sự cố liên quan đến mạng.
 
-4. **Có thể tải xuống tệp đính kèm bằng Aspose.Email .NET không?**
-   - Hoàn toàn được! Bạn có thể tải và lưu tệp đính kèm email bằng API của Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Có thể tải xuống tệp đính kèm bằng Aspose.Email .NET không?**  
+Hoàn toàn được! Bạn có thể tải và lưu tệp đính kèm email bằng API của Aspose.Email.

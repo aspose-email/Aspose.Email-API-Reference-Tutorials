@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 建立和發送電子郵件的綜合指南
 ## 介紹
 以程式設計方式從 Java 應用程式發送電子郵件對於管理行銷活動或自動化客戶溝通等各種任務至關重要。本教學介紹如何使用 **Aspose.Email for Java** 透過 SMTP 建立和傳送電子郵件訊息，讓您設定環境、設定訊息屬性並有效地處理傳送操作。
@@ -152,16 +147,21 @@ try {
 **號召性用語：** 嘗試在您的專案中實施這些步驟，以利用 Java 和 Aspose.Email 以程式設計方式發送電子郵件的功能！
 
 ## 常見問題部分
-1. **我可以使用 Aspose.Email 發送大量電子郵件嗎？**
-   - 是的，透過遍歷收件者清單並設定您的 SMTP 用戶端以進行大容量調度。
-2. **如果我的 SMTP 伺服器遇到身份驗證錯誤怎麼辦？**
-   - 仔細檢查您的使用者名稱和密碼設置，並確保您的 SMTP 伺服器配置為接受來自應用程式 IP 位址的連接。
-3. **如何處理電子郵件中的附件？**
-   - 使用 `message.getAttachments().add()` 在發送電子郵件之前附加文件。
-4. **可以傳送 HTML 格式的訊息嗎？**
-   - 當然！使用以下方式設定郵件正文 `setHtmlBody()` 並根據需要包含 HTML 標籤。
-5. **如果我遇到問題，可以在哪裡找到支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 尋求社群協助或查閱官方文件以獲取指導。
+
+**我可以使用 Aspose.Email 發送大量電子郵件嗎？**  
+是的，透過遍歷收件者清單並設定您的 SMTP 用戶端以進行大容量調度。
+
+**如果我的 SMTP 伺服器遇到身份驗證錯誤怎麼辦？**  
+仔細檢查您的使用者名稱和密碼設置，並確保您的 SMTP 伺服器配置為接受來自應用程式 IP 位址的連接。
+
+**如何處理電子郵件中的附件？**  
+使用 `message.getAttachments().add()` 在發送電子郵件之前附加文件。
+
+**可以傳送 HTML 格式的訊息嗎？**  
+當然！使用以下方式設定郵件正文 `setHtmlBody()` 並根據需要包含 HTML 標籤。
+
+**如果我遇到問題，可以在哪裡找到支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 尋求社群協助或查閱官方文件以獲取指導。
 
 ## 資源
 - **文件:** [官方文檔](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ try {
 - **免費試用：** [免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

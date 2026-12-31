@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan titkosítsuk és dekódoljuk az e-maileket az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -228,11 +223,3 @@ Ezen ajánlott gyakorlatok követése segíthet az optimális teljesítmény fen
 Ebben az oktatóanyagban megtanultad, hogyan titkosíthatod és dekódolhatod az e-mail üzeneteket az Aspose.Email for Java segítségével. Bemutattuk a beállítási folyamatot, a részletes megvalósítási lépéseket, a gyakorlati alkalmazásokat és a teljesítménnyel kapcsolatos szempontokat. 
 
 Készségeid további fejlesztéséhez próbáld meg integrálni ezeket a funkciókat egy valós alkalmazásba, vagy fedezd fel az Aspose.Email for Java által kínált további lehetőségeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Kalender Email dan Janji Temu dengan Aspose.Email untuk Java
 
 Temukan cara mengelola fungsi kalender di aplikasi Anda dengan tutorial Java Aspose.Email kami yang komprehensif. Panduan langkah demi langkah ini mengajarkan Anda cara membuat dan memanipulasi item kalender, membuat permintaan rapat, memproses respons janji temu, dan bekerja dengan file kalender ICS. Setiap tutorial menyediakan contoh kode Java praktis untuk operasi kalender umum, membantu Anda membangun aplikasi yang lebih efisien yang dapat menangani penjadwalan dan manajemen janji temu dengan hasil yang profesional.
@@ -144,11 +139,3 @@ Pelajari cara membuat penjadwal tugas mingguan yang tangguh menggunakan Aspose.E
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

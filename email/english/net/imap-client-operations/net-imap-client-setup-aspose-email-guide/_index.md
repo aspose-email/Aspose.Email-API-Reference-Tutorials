@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Implementing .NET IMAP Client Setup with Aspose.Email for Efficient Email Management
 
 In the digital age, managing emails efficiently is crucial for both personal and professional communication. Setting up an email client to interact seamlessly with your email server can be daunting. This tutorial simplifies this process by demonstrating how to set up a .NET IMAP client using the powerful Aspose.Email library.
@@ -183,11 +178,3 @@ A5: Ensure you are disposing of objects appropriately and consider optimizing yo
 - **Support Forum**: [Aspose Email Support](https://forum.aspose.com/c/email/10)
 
 Ready to take the next step? Try implementing these solutions in your own .NET applications and explore the full potential of email management with Aspose.Email for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

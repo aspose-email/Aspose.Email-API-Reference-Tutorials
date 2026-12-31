@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para configurar um cliente SMTP e encaminhar e-mails com Aspose.Email para Java
 
 ## Introdução
@@ -147,16 +142,21 @@ Agora você domina a configuração de um cliente SMTP e o encaminhamento de e-m
 Pronto para implementar essas soluções? Comece configurando seu ambiente e explore as possibilidades com o Aspose.Email!
 
 ## Seção de perguntas frequentes
-1. **Para que o SMTP é usado nas configurações de e-mail?**
-   - O SMTP (Simple Mail Transfer Protocol) é usado para enviar e-mails através de redes, garantindo a entrega segura do remetente ao destinatário.
-2. **Como soluciono problemas de autenticação com o Aspose.Email?**
-   - Verifique novamente a exatidão do seu nome de usuário e senha. Verifique se o servidor exige portas ou opções de segurança específicas.
-3. **O Aspose.Email pode manipular anexos em mensagens encaminhadas?**
-   - Sim, o Aspose.Email suporta o gerenciamento de anexos de e-mail perfeitamente durante as operações de encaminhamento.
-4. **Qual é a função de SecurityOptions.SSLExplicit na configuração SMTP?**
-   - Ele especifica que a criptografia SSL deve ser iniciada explicitamente pelo cliente, garantindo uma comunicação segura com o servidor.
-5. **Como obtenho uma licença temporária para o Aspose.Email?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária para acesso estendido sem limitações de avaliação.
+
+**Para que o SMTP é usado nas configurações de e-mail?**  
+O SMTP (Simple Mail Transfer Protocol) é usado para enviar e-mails através de redes, garantindo a entrega segura do remetente ao destinatário.
+
+**Como soluciono problemas de autenticação com o Aspose.Email?**  
+Verifique novamente a exatidão do seu nome de usuário e senha. Verifique se o servidor exige portas ou opções de segurança específicas.
+
+**O Aspose.Email pode manipular anexos em mensagens encaminhadas?**  
+Sim, o Aspose.Email suporta o gerenciamento de anexos de e-mail perfeitamente durante as operações de encaminhamento.
+
+**Qual é a função de SecurityOptions.SSLExplicit na configuração SMTP?**  
+Ele especifica que a criptografia SSL deve ser iniciada explicitamente pelo cliente, garantindo uma comunicação segura com o servidor.
+
+**Como obtenho uma licença temporária para o Aspose.Email?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária para acesso estendido sem limitações de avaliação.
 
 ## Recursos
 - **Documentação**: [Referência Java do Aspose Email](https://reference.aspose.com/email/java/)
@@ -165,11 +165,3 @@ Pronto para implementar essas soluções? Comece configurando seu ambiente e exp
 - **Teste grátis**: [Teste gratuito de 30 dias](https://releases.aspose.com/email/java/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

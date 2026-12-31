@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for .NET 掌握電子郵件附件處理
 
 ## 介紹
@@ -54,12 +48,3 @@ Aspose.Email for .NET 教學「電子郵件附件和附件處理」為開發人�
 了解如何使用 Aspose.Email for .NET 儲存嵌入式 MSG 格式。提供包含原始程式碼的逐步指南。
 ### [讀取郵件時保留 TNEF 附件 - C# 方法](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 透過本逐步指南和原始程式碼了解如何使用 Aspose.Email for .NET 儲存 TNEF 附件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

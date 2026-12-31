@@ -73,10 +73,6 @@ url: /nl/java/calendar-appointments/aspose-email-java-set-participant-status-wri
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe iCalendar-bestand maken in Java – exporteer ICS met Aspose.Email
 
 Het beheren van vergaderroosters over verschillende tijdzones kan een hoofdpijn zijn, vooral wanneer je uitnodigingen moet delen met tientallen deelnemers. In deze tutorial leer je **hoe iCalendar-bestand te maken in Java** met Aspose.Email voor Java, de status van deelnemers in te stellen, en meerdere agenda‑evenementen naar één `.ics`‑bestand te schrijven. De stap‑voor‑stap code‑fragmenten zijn klaar om te kopiëren in je project, en de uitleg laat zien waarom elk onderdeel belangrijk is.
@@ -300,11 +296,3 @@ Je weet nu **hoe iCalendar‑bestand te maken in Java**, deelnemersstatus in te 
 - [Genereer .ics‑bestand Java – Maak agenda‑uitnodiging met Aspose.Email voor Java – Volledige tutorial](/email/java/)
 - [Parse ics‑bestand java – Lees agenda‑evenementen met Aspose.Email](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Maak agenda‑deeluitnodiging met Aspose.Email voor Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

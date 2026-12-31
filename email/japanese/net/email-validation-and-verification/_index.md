@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メールの検証と確認
-
 
 ## 導入
 
@@ -31,11 +24,3 @@ Aspose.Email for .NET の「メールの検証と確認」チュートリアル�
 ## メール検証と確認のチュートリアル
 ### [C# コードでのメール検証テクニック](./email-validation-techniques-in-csharp-code/)
 Aspose.Email for .NETを使用して、C#でメールアドレスを効果的に検証する方法を学びましょう。ソースコード付きのステップバイステップガイドで、データの精度とユーザーエクスペリエンスを向上させます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

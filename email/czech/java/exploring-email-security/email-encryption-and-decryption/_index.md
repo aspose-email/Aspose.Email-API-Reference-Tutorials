@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šifrování a dešifrování e-mailů pomocí Aspose.Email
-
 
 ## Zavedení
 
@@ -103,11 +96,3 @@ Ano, je navržen pro škálovatelnost, takže je vhodný pro zpracování e-mail
 Navštivte dokumentaci k API [zde](https://reference.aspose.com/email/java/) pro podrobné informace a příklady.
 
 Nyní máte komplexní znalosti o šifrování a dešifrování e-mailů pomocí Aspose.Email pro Javu. Začněte zabezpečovat své e-maily ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

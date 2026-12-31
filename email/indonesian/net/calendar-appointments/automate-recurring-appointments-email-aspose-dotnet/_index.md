@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan dan Kirim Janji Temu Berulang melalui Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -162,16 +157,21 @@ Tutorial ini menunjukkan cara membuat dan mengirim pesan email dengan janji temu
 Jelajahi lebih banyak fitur Aspose.Email dengan memeriksa [dokumentasi](https://reference.aspose.com/email/net/)Integrasikan solusi ini ke dalam proyek Anda untuk menyederhanakan proses penjadwalan secara efektif.
 
 ## Bagian FAQ (H2)
-1. **Bagaimana cara menangani masalah autentikasi dengan SMTP?**
-   - Verifikasi kredensial dan pastikan akses aplikasi yang kurang aman diaktifkan untuk akun Gmail.
-2. **Bisakah saya menyesuaikan konten email lebih lanjut?**
-   - Ya, gunakan badan atau lampiran HTML untuk menyempurnakan email Anda.
-3. **Bagaimana jika janji temu saya perlu diulang setiap hari, bukan mingguan?**
-   - Menggunakan `DailyRecurrencePattern` dengan parameter yang mirip dengan `WeeklyRecurrencePattern`.
-4. **Bagaimana cara memecahkan masalah pengiriman email yang gagal?**
-   - Periksa konektivitas jaringan, pengaturan server SMTP, dan filter spam penerima.
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Email dengan sistem CRM?**
-   - Ya, gunakan API Aspose.Email untuk mengambil detail kontak dari CRM Anda sebelum mengirim email.
+
+**Bagaimana cara menangani masalah autentikasi dengan SMTP?**  
+Verifikasi kredensial dan pastikan akses aplikasi yang kurang aman diaktifkan untuk akun Gmail.
+
+**Bisakah saya menyesuaikan konten email lebih lanjut?**  
+Ya, gunakan badan atau lampiran HTML untuk menyempurnakan email Anda.
+
+**Bagaimana jika janji temu saya perlu diulang setiap hari, bukan mingguan?**  
+Menggunakan `DailyRecurrencePattern` dengan parameter yang mirip dengan `WeeklyRecurrencePattern`.
+
+**Bagaimana cara memecahkan masalah pengiriman email yang gagal?**  
+Periksa konektivitas jaringan, pengaturan server SMTP, dan filter spam penerima.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Email dengan sistem CRM?**  
+Ya, gunakan API Aspose.Email untuk mengambil detail kontak dari CRM Anda sebelum mengirim email.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +180,3 @@ Jelajahi lebih banyak fitur Aspose.Email dengan memeriksa [dokumentasi](https://
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

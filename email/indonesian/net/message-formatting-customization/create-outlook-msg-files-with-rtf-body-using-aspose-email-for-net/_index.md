@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat File MSG Outlook dengan Isi RTF Menggunakan Aspose.Email untuk .NET
 ## Perkenalan
 Membuat file pesan Outlook (MSG) dari email HTML dapat menjadi tugas yang rumit tanpa alat yang tepat. Dengan Aspose.Email untuk .NET, proses ini menjadi lancar, memungkinkan Anda mengonversi email berbasis HTML ke format MSG yang kompatibel dengan Outlook secara efisien.
@@ -114,16 +109,22 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat file MSG Outlook dengan 
 Sebagai langkah selanjutnya, jelajahi fitur-fitur tambahan Aspose.Email, seperti membaca dan memodifikasi file MSG yang ada atau mengintegrasikan dengan sistem lain seperti SharePoint atau database.
 Cobalah menerapkan solusi ini dalam proyek Anda untuk menyederhanakan proses penanganan email!
 ## Bagian FAQ
-1. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Ya, Anda dapat mengunduh lisensi sementara untuk menjelajahi fitur lengkapnya tanpa batasan.
-2. **Bagaimana cara menangani lampiran saat membuat file MSG?**
-   - Gunakan `Attachments` milik `MailMessage` untuk menambahkan lampiran yang diperlukan sebelum mengonversinya ke `MapiMessage`.
-3. **Apakah Aspose.Email kompatibel dengan .NET Core dan .NET 5/6?**
-   - Ya, Aspose.Email sepenuhnya kompatibel dengan versi .NET modern.
-4. **Apa batasan ukuran file untuk file MSG?**
-   - File MSG bisa berukuran cukup besar, tetapi batasan praktisnya bergantung pada konten email dan lampirannya.
-5. **Bisakah saya mengonversi kembali file MSG ke HTML?**
-   - Ya, Anda dapat menggunakan metode Aspose.Email untuk membaca berkas MSG dan mengekstrak konten HTML-nya.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Ya, Anda dapat mengunduh lisensi sementara untuk menjelajahi fitur lengkapnya tanpa batasan.
+
+**Bagaimana cara menangani lampiran saat membuat file MSG?**  
+Gunakan `Attachments` milik `MailMessage` untuk menambahkan lampiran yang diperlukan sebelum mengonversinya ke `MapiMessage`.
+
+**Apakah Aspose.Email kompatibel dengan .NET Core dan .NET 5/6?**  
+Ya, Aspose.Email sepenuhnya kompatibel dengan versi .NET modern.
+
+**Apa batasan ukuran file untuk file MSG?**  
+File MSG bisa berukuran cukup besar, tetapi batasan praktisnya bergantung pada konten email dan lampirannya.
+
+**Bisakah saya mengonversi kembali file MSG ke HTML?**  
+Ya, Anda dapat menggunakan metode Aspose.Email untuk membaca berkas MSG dan mengekstrak konten HTML-nya.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
 - [Unduh Aspose.Email untuk .NET](https://releases.aspose.com/email/net/)
@@ -132,11 +133,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda untuk menyederhanakan proses pen
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang kemampuan Aspose.Email dan mulailah membangun solusi email yang hebat hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

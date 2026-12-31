@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Domina la gestión de contactos de Gmail con Aspose.Email para .NET. Aprende a automatizar la autenticación OAuth y a gestionar tus contactos de forma eficiente."
-"title": "Gestión de contactos de Gmail con Aspose.Email para .NET&#58; autenticación OAuth e integración con IGmailClient"
+"title": "Gestión de contactos de Gmail con Aspose.Email para .NET: autenticación OAuth e integración con IGmailClient"
 "url": "/es/net/google-services-integration/mastering-gmail-contact-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión de contactos de Gmail con Aspose.Email para .NET: autenticación OAuth e integración con IGmailClient
 
 ## Introducción
@@ -171,16 +166,20 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.Email para .NET para aute
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo la expiración del token?**
-   - Utilice el token de actualización para obtener nuevos tokens de acceso según sea necesario.
-2. **¿Puedo crear contactos con campos personalizados?**
-   - Sí, Aspose.Email admite una amplia gama de atributos de contacto.
-3. **¿Qué pasa si mis llamadas API fallan intermitentemente?**
-   - Implemente la lógica de reintento y garantice la estabilidad de la red antes de ejecutar solicitudes.
-4. **¿Hay soporte para entornos multilingües?**
-   - Aspose.Email está diseñado para ser versátil en diferentes plataformas de desarrollo.
-5. **¿Cómo puedo proteger las credenciales del cliente?**
-   - Guárdelos de forma segura utilizando variables de entorno o un sistema de bóveda seguro.
+**¿Cómo manejo la expiración del token?**  
+Utilice el token de actualización para obtener nuevos tokens de acceso según sea necesario.
+
+**¿Puedo crear contactos con campos personalizados?**  
+Sí, Aspose.Email admite una amplia gama de atributos de contacto.
+
+**¿Qué pasa si mis llamadas API fallan intermitentemente?**  
+Implemente la lógica de reintento y garantice la estabilidad de la red antes de ejecutar solicitudes.
+
+**¿Hay soporte para entornos multilingües?**  
+Aspose.Email está diseñado para ser versátil en diferentes plataformas de desarrollo.
+
+**¿Cómo puedo proteger las credenciales del cliente?**  
+Guárdelos de forma segura utilizando variables de entorno o un sistema de bóveda seguro.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -189,11 +188,3 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.Email para .NET para aute
 - [Acceso de prueba gratuito](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

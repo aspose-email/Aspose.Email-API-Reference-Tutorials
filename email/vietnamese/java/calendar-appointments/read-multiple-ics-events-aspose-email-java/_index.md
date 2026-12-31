@@ -43,11 +43,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Aspose.Email for Java
-    question: "Parse ics file java** by reading multiple calendar events from an ICS
-      file using the `CalendarReader` class  \n- Store and manipulate the extracted
-      event data  \n- Apply common configurations, licensing tips, and troubleshooting
-      tricks  \n\nReady to boost your calendar‑handling capabilities? Let’s dive in.\n\n##
-      Quick Answers\n- **What library handles multiple calendar events?"
+    question: What library handles multiple calendar events?
   - answer: '`com.aspose:aspose-email:25.4` with `jdk16` classifier'
     question: Which Maven coordinates do I need?
   - answer: Yes, a license unlocks full functionality (see **aspose email license
@@ -68,10 +64,6 @@ title: Đọc nhiều sự kiện lịch từ tệp ics bằng aspose email java
 url: /vi/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/
 weight: 1
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Đọc nhiều sự kiện lịch từ tệp ics với aspose email java ics
 
@@ -256,10 +248,3 @@ Bây giờ bạn đã có một phương pháp vững chắc, sẵn sàng cho s�
 - [Tạo tệp .ics Java – Tạo lời mời lịch với Aspose.Email for Java – Hướng dẫn đầy đủ](/email/java/)
 - [Làm chủ các sự kiện lịch Aspose Email Java](/email/java/calendar-appointments/master-aspose-email-java-calendar-events/)
 - [Aspose Email Java Đặt trạng thái người tham gia và ghi Ics](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

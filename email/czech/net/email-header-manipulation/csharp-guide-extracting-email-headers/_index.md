@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Průvodce C# - Extrakce záhlaví e-mailů
-
 
 Přemýšleli jste někdy, jak extrahovat záhlaví e-mailů pomocí C#? Záhlaví e-mailů obsahují cenné informace o odesílateli, příjemci, předmětu a různé další podrobnosti. V této příručce vás krok za krokem provedeme procesem extrakce záhlaví e-mailů pomocí výkonné knihovny Aspose.Email pro .NET. Tato knihovna poskytuje komplexní sadu funkcí pro práci s e-maily ve vašich .NET aplikacích.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Kde mohu získat přístup k dokumentaci k Aspose.Email a stáhnout si knihovnu?
 
 Dokumentaci naleznete na adrese [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Chcete-li si knihovnu stáhnout, navštivte [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

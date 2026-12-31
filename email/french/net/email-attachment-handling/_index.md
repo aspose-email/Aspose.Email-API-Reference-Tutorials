@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtrisez la gestion des pièces jointes des e-mails avec Aspose.Email pour .NET
 
 ## Introduction
@@ -54,12 +48,3 @@ Apprenez à extraire les pièces jointes intégrées de fichiers MSG avec C# et 
 Découvrez comment conserver le format MSG intégré avec Aspose.Email pour .NET. Guide étape par étape avec code source.
 ### [Préserver les pièces jointes TNEF lors de la lecture des messages – Approche C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Découvrez comment conserver les pièces jointes TNEF à l’aide d’Aspose.Email pour .NET dans ce guide étape par étape avec code source.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

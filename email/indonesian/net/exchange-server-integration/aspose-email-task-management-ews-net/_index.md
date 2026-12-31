@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manajemen Tugas yang Efisien di .NET dengan Integrasi Aspose.Email dan EWS
 
 Dalam lingkungan bisnis yang serba cepat saat ini, manajemen tugas yang efisien sangat penting untuk menangani banyak proyek atau mengoordinasikan tim. Tutorial ini akan memandu Anda dalam mengintegrasikan Exchange Web Services (EWS) untuk manajemen tugas yang lancar menggunakan Aspose.Email .NET.
@@ -168,11 +163,3 @@ A5: Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan 
 - **Pembelian**: Beli lisensi jika diperlukan melalui [Halaman Pembelian Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Uji coba Aspose.Email dengan uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

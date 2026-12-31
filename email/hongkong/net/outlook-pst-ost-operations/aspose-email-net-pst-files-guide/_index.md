@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 檔案：載入和存取 Outlook 資料的綜合指南
 
 ## 介紹
@@ -117,16 +112,21 @@ license.SetLicense("Aspose.Total.lic");
 **後續步驟**：試驗 Aspose.Email 提供的不同功能並將其整合到您的應用程式中以解決複雜的業務需求。
 
 ## 常見問題部分
-1. **如何解決文件存取問題？**
-   - 驗證 PST 檔案路徑、權限並確保其未損壞。
-2. **Aspose.Email 能有效處理大型 PST 檔案嗎？**
-   - 是的，透過適當的資源管理，您甚至可以處理大型 PST 檔案。
-3. **從 PST 檔案存取電子郵件時，有沒有辦法按日期過濾電子郵件？**
-   - 使用實作自訂邏輯 `MailMessage` 根據日期進行過濾的屬性。
-4. **如果我在安裝過程中遇到錯誤怎麼辦？**
-   - 確保您的環境滿足先決條件並檢查網路問題或套件衝突。
-5. **如果我在使用 Aspose.Email 時遇到困難，該如何獲得支援？**
-   - 利用 [Aspose 論壇](https://forum.aspose.com/c/email/10) 尋求社群支援或直接聯繫他們的技術團隊。
+
+**如何解決文件存取問題？**  
+驗證 PST 檔案路徑、權限並確保其未損壞。
+
+**Aspose.Email 能有效處理大型 PST 檔案嗎？**  
+是的，透過適當的資源管理，您甚至可以處理大型 PST 檔案。
+
+**從 PST 檔案存取電子郵件時，有沒有辦法按日期過濾電子郵件？**  
+使用實作自訂邏輯 `MailMessage` 根據日期進行過濾的屬性。
+
+**如果我在安裝過程中遇到錯誤怎麼辦？**  
+確保您的環境滿足先決條件並檢查網路問題或套件衝突。
+
+**如果我在使用 Aspose.Email 時遇到困難，該如何獲得支援？**  
+利用 [Aspose 論壇](https://forum.aspose.com/c/email/10) 尋求社群支援或直接聯繫他們的技術團隊。
 
 ## 資源
 - **文件**： [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -134,11 +134,3 @@ license.SetLicense("Aspose.Total.lic");
 - **購買**： [購買 Aspose.Email](https://purchase.aspose.com/buy)
 - **免費試用**： [Aspose Email 免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

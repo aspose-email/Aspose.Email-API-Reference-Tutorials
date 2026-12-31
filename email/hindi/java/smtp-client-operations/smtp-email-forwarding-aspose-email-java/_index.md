@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके SMTP ईमेल अग्रेषण: एक व्यापक गाइड
 
 डिजिटल युग में, एंटरप्राइज़ या ग्राहक संचार प्रणालियों पर काम करने वाले डेवलपर्स के लिए ईमेल को प्रोग्रामेटिक रूप से प्रबंधित करना आवश्यक है। यह गाइड जावा के लिए Aspose.Email के साथ SMTP क्लाइंट को सेट अप करने का विस्तृत विवरण प्रदान करता है ताकि ईमेल को बिना किसी उपयोग के कुशलतापूर्वक अग्रेषित किया जा सके। `MailMessage`आइए जानें कि यह शक्तिशाली टूल आपकी ईमेल स्वचालन आवश्यकताओं को कैसे पूरा कर सकता है।
@@ -127,11 +122,4 @@ FileInputStream fos = new FileInputStream(fileName);
 try {
     // SmtpClient इंस्टैंस और प्राप्तकर्ता संग्रह का उपयोग करके ईमेल अग्रेषित करें।
     client.forward("Sender@domain.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

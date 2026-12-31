@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a configurar encabezados de correo electrónico personalizados y a enviar correos electrónicos mediante SMTP con Aspose.Email para Java. Mejore la funcionalidad y la capacidad de entrega de su correo electrónico."
-"title": "Dominando Aspose.Email Java&#58; Configurar encabezados de correo electrónico personalizados y enviar correos electrónicos mediante SMTP"
+"title": "Dominando Aspose.Email Java: Configurar encabezados de correo electrónico personalizados y enviar correos electrónicos mediante SMTP"
 "url": "/es/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email en Java: Configuración de encabezados de correo electrónico personalizados y envío de correos electrónicos a través de SMTP
 
 ## Introducción
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // Agregar un encabezado personalizado
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u verbinding kunt maken met een Exchange-mailbox, headers kunt aanpassen en berichten kunt weergeven met Aspose.Email voor Java. Verbeter uw e-mailbeheermogelijkheden met deze uitgebreide handleiding."
-"title": "Aspose.Email voor Java onder de knie krijgen&#58; EWS-verzoeken verbinden en aanpassen"
+"title": "Aspose.Email voor Java onder de knie krijgen: EWS-verzoeken verbinden en aanpassen"
 "url": "/nl/java/exchange-server-integration/aspose-email-java-ews-connection-customization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email voor Java onder de knie krijgen: EWS-verzoeken verbinden en aanpassen
 
 In de snelle digitale wereld van vandaag is het efficiënt beheren van e-mailcommunicatie cruciaal voor zowel bedrijven als ontwikkelaars. Aspose.Email voor Java biedt een robuuste oplossing om interacties met Microsoft Exchange Web Services (EWS) te stroomlijnen. Deze tutorial begeleidt je bij het verbinden met EWS via Aspose.Email voor Java, het toevoegen van aangepaste headers aan je verzoeken en het weergeven van berichten in je inbox – essentiële vaardigheden voor iedereen die zijn of haar e-mailbeheer wil verbeteren.
@@ -151,11 +146,3 @@ Door de verbinding en aanpassing van EWS-verzoeken met Aspose.Email voor Java on
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met Aspose.Email voor Java en verander de manier waarop u e-mailbewerkingen uitvoert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

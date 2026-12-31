@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Java के लिए Aspose.Email का उपयोग करके SMTP क्लाइंट को कॉन्फ़िगर करना सीखें, जिसमें इसे किसी विशिष्ट IP पते से जोड़ना भी शामिल है। स्वचालित ईमेल सिस्टम और सुरक्षित अनुप्रयोगों के लिए बिल्कुल सही।"
-"title": "Aspose.Email for Java के साथ SMTP क्लाइंट कैसे सेट करें&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Email for Java के साथ SMTP क्लाइंट कैसे सेट करें: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/smtp-client-operations/aspose-email-java-smtp-client-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ SMTP क्लाइंट कैसे सेट करें: चरण-दर-चरण मार्गदर्शिका
 
 आज के डिजिटल परिदृश्य में, ग्राहक सूचनाओं और स्वचालित रिपोर्टिंग सिस्टम जैसे विभिन्न अनुप्रयोगों के लिए प्रोग्रामेटिक रूप से ईमेल भेजने की क्षमता आवश्यक है। यह मार्गदर्शिका Java के लिए Aspose.Email का उपयोग करके एक विश्वसनीय और सुरक्षित ईमेल क्लाइंट सेट अप करना आसान बनाती है।
@@ -196,11 +191,3 @@ client.noop();
 - **मुफ्त परीक्षण**अपना निःशुल्क परीक्षण यहां से शुरू करें: [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस**: से एक अस्थायी लाइसेंस का अनुरोध करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: चर्चा में शामिल हों [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

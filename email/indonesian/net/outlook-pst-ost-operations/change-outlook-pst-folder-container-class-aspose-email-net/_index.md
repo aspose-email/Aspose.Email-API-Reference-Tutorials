@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Kelas Wadah Folder PST Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -156,11 +151,3 @@ A: Memproses data dalam potongan-potongan yang dapat dikelola, menggunakan prakt
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda dengan Aspose.Email untuk .NET hari ini, dan ubah cara Anda menangani file Outlook PST!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

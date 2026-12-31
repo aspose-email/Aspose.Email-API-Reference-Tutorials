@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके Outlook PST फ़ाइलों से अनुलग्नक कैसे निकालें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -173,11 +168,3 @@ Aspose.Email मजबूत है, लेकिन सुनिश्चित
 - **सहायता**: दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/email/10) समर्थन और सामुदायिक चर्चा के लिए।
 
 इस व्यापक गाइड के साथ, अब आप Aspose.Email .NET का उपयोग करके कुशलतापूर्वक PST फ़ाइलों से अनुलग्नक निकालने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 高效加载和保存联系人
 
 ## 介绍
@@ -139,16 +134,20 @@ Aspose.Email 为实际场景提供了多种解决方案：
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Email 处理大型 VCF 文件的最佳方法是什么？**
-   - 以较小的批次进行处理并及时处置资源。
-2. **我可以直接将 VCF 联系人转换为 MSG 而无需中间步骤吗？**
-   - 是的，通过加载 VCF 并立即将其保存为 MSG。
-3. **如果我的许可证在使用过程中过期了怎么办？**
-   - 确保您的应用程序在操作开始之前检查许可证的有效性。
-4. **如何解决联系人转换问题？**
-   - 查看 Aspose 文档或论坛以了解常见问题和解决方案。
-5. **Aspose.Email 可以处理多种 VCF 格式吗？**
-   - 是的，它支持各种版本的 vCard 规范。
+**使用 Aspose.Email 处理大型 VCF 文件的最佳方法是什么？**  
+以较小的批次进行处理并及时处置资源。
+
+**我可以直接将 VCF 联系人转换为 MSG 而无需中间步骤吗？**  
+是的，通过加载 VCF 并立即将其保存为 MSG。
+
+**如果我的许可证在使用过程中过期了怎么办？**  
+确保您的应用程序在操作开始之前检查许可证的有效性。
+
+**如何解决联系人转换问题？**  
+查看 Aspose 文档或论坛以了解常见问题和解决方案。
+
+**Aspose.Email 可以处理多种 VCF 格式吗？**  
+是的，它支持各种版本的 vCard 规范。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -159,11 +158,3 @@ Aspose.Email 为实际场景提供了多种解决方案：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 开始探索 Aspose.Email for .NET 的强大功能，看看它如何改变您的联系人管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

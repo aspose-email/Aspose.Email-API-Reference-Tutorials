@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "जानें कि शक्तिशाली Aspose.Email लाइब्रेरी का उपयोग करके जावा में SMTP को कैसे लागू किया जाए और अपॉइंटमेंट कैसे बनाए जाएँ। यह गाइड SMTP क्लाइंट को आरंभ करने, मेल संदेश बनाने, मीटिंग शेड्यूल करने और ईमेल अनुरोध भेजने के बारे में बताती है।"
-"title": "जावा में SMTP और अपॉइंटमेंट ऑटोमेशन&#58; Aspose.Email ट्यूटोरियल"
+"title": "जावा में SMTP और अपॉइंटमेंट ऑटोमेशन: Aspose.Email ट्यूटोरियल"
 "url": "/hi/java/smtp-client-operations/smtp-appointment-automation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके जावा में SMTP और अपॉइंटमेंट ऑटोमेशन को कैसे लागू करें
 
 ## परिचय
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **एचआर सॉफ्टवेयर समाधान**साक्षात्कार या प्रदर्शन समीक्षा के लिए स्वचालित नियुक्ति सेटिंग के साथ मानव संसाधन उपकरणों को बेहतर बनाएं।
 
 Java के लिए Aspose.Email का लाभ उठाकर, आप अपने अनुप्रयोगों में ईमेल संचार और अपॉइंटमेंट प्रबंधन को सुव्यवस्थित कर सकते हैं, जिससे अधिक कुशल वर्कफ़्लो और बढ़ी हुई उत्पादकता प्राप्त हो सकती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

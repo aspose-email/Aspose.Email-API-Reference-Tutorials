@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Exchange 電子郵件管理
 
 ## 介紹
@@ -133,16 +128,21 @@ Aspose.Email可以整合到各種實際場景中：
 準備好踏出下一步了嗎？立即在您的專案中實施這些策略！
 
 ## 常見問題部分
-1. **如何解決 Exchange 伺服器的驗證問題？**
-   - 確保憑證和伺服器 URL 正確。
-2. **Aspose.Email 能有效處理大型電子郵件附件嗎？**
-   - 是的，使用串流處理來處理大檔案。
-3. **使用 Aspose.Email 時常見的效能瓶頸有哪些？**
-   - 不適當的記憶體管理和大型附件處理會影響效能。
-4. **Aspose.Email 是否與所有 .NET 版本相容？**
-   - 它支援廣泛的.NET環境，包括Core和Framework。
-5. **如何進一步自訂電子郵件載入選項？**
-   - 探索其他參數 `EmlLoadOptions` 進行微調。
+
+**如何解決 Exchange 伺服器的驗證問題？**  
+確保憑證和伺服器 URL 正確。
+
+**Aspose.Email 能有效處理大型電子郵件附件嗎？**  
+是的，使用串流處理來處理大檔案。
+
+**使用 Aspose.Email 時常見的效能瓶頸有哪些？**  
+不適當的記憶體管理和大型附件處理會影響效能。
+
+**Aspose.Email 是否與所有 .NET 版本相容？**  
+它支援廣泛的.NET環境，包括Core和Framework。
+
+**如何進一步自訂電子郵件載入選項？**  
+探索其他參數 `EmlLoadOptions` 進行微調。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -151,11 +151,3 @@ Aspose.Email可以整合到各種實際場景中：
 - [免費試用和臨時許可證](https://releases.aspose.com/email/net/)
 
 有了這些資源，您就可以充分發揮 Aspose.Email for .NET 的潛力，管理 Exchange 伺服器上的電子郵件。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

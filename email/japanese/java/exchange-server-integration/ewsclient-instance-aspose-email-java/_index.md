@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して EWSClient インスタンスを作成する方法
 ## 導入
 メール自動化の世界は、特にExchange Web Services（EWS）を扱う場合は、容易ではありません。大規模企業のメールを管理する場合でも、サードパーティのサービスを統合する場合でも、堅牢な接続を確立することが不可欠です。このチュートリアルでは、Aspose.Email for Javaを使用してEWSClientインスタンスを設定し、シームレスな統合と高度な機能を実現する方法について説明します。
@@ -88,16 +83,22 @@ Aspose.Email および EWSClient を使用する場合は、次のヒントを�
 **次のステップ:**
 Aspose.Email ライブラリには、カレンダーイベントの管理や添付ファイルの処理など、さまざまな追加機能があります。これらの機能をプロジェクトに統合して、アプリケーションの機能をさらに拡張することを検討してください。
 ## FAQセクション
-1. **EWSとは何ですか?**
-   - Exchange Web サービス (EWS) を使用すると、Microsoft Exchange メールボックスおよび関連サービスにプログラムでアクセスできます。
-2. **Aspose.Email for Java を商用プロジェクトで使用できますか?**
-   - はい、ただし適切なライセンスを取得する必要があります。
-3. **EWS に接続するときによくある問題は何ですか?**
-   - 資格情報やサーバーの URL が正しくないことが、よくある原因です。
-4. **コード内で例外を処理するにはどうすればよいですか?**
-   - 例外を適切に管理するには、ネットワーク操作の周囲に try-catch ブロックを使用します。
-5. **Aspose.Email はすべての Java バージョンと互換性がありますか?**
-   - 最新のライブラリ機能との互換性を確保するには、JDK 16 以降を使用することをお勧めします。
+
+**EWSとは何ですか?**  
+Exchange Web サービス (EWS) を使用すると、Microsoft Exchange メールボックスおよび関連サービスにプログラムでアクセスできます。
+
+**Aspose.Email for Java を商用プロジェクトで使用できますか?**  
+はい、ただし適切なライセンスを取得する必要があります。
+
+**EWS に接続するときによくある問題は何ですか?**  
+資格情報やサーバーの URL が正しくないことが、よくある原因です。
+
+**コード内で例外を処理するにはどうすればよいですか?**  
+例外を適切に管理するには、ネットワーク操作の周囲に try-catch ブロックを使用します。
+
+**Aspose.Email はすべての Java バージョンと互換性がありますか?**  
+最新のライブラリ機能との互換性を確保するには、JDK 16 以降を使用することをお勧めします。
+
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/java/)
 - [Aspose.Email for Java をダウンロード](https://releases.aspose.com/email/java/)
@@ -105,11 +106,3 @@ Aspose.Email ライブラリには、カレンダーイベントの管理や添�
 - [無料トライアルオファー](https://releases.aspose.com/email/java/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose コミュニティ サポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

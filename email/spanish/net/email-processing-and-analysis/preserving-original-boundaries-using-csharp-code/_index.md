@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preservación de límites originales mediante código C#
-
 
 ## Introducción a la preservación de los límites originales
 
@@ -115,11 +108,3 @@ Puede utilizar la biblioteca Aspose.Email para cargar y manipular archivos adjun
 ### ¿Dónde puedo encontrar más información sobre Aspose.Email para .NET?
 
 Puede encontrar documentación completa y ejemplos en [Documentación de Aspose.Email](https://reference.aspose.com/email/net/) página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

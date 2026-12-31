@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối với Microsoft Exchange Web Services bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập máy khách EWS, đọc cấu hình người dùng và tối ưu hóa hiệu suất."
-"title": "Cách kết nối và đọc cấu hình từ EWS bằng Aspose.Email cho .NET&#58; Hướng dẫn tích hợp Exchange Server"
+"title": "Cách kết nối và đọc cấu hình từ EWS bằng Aspose.Email cho .NET: Hướng dẫn tích hợp Exchange Server"
 "url": "/vi/net/exchange-server-integration/connect-read-config-ews-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và đọc cấu hình từ dịch vụ web Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -178,16 +173,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Đây là thư viện được thiết kế để hoạt động với các giao thức email như EWS, POP3 và IMAP.
-2. **Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**
-   - Kiểm tra lại thông tin đăng nhập của bạn và đảm bảo chúng có các quyền cần thiết.
-3. **Aspose.Email có thể sử dụng với máy chủ Exchange tại chỗ không?**
-   - Có, nhưng hãy đảm bảo rằng máy chủ hỗ trợ EWS và bạn cung cấp thông tin URI chính xác.
-4. **Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.Email là gì?**
-   - Độ trễ mạng, phân bổ tài nguyên không hợp lý và xử lý dữ liệu không hiệu quả có thể ảnh hưởng đến hiệu suất.
-5. **Tôi có thể tìm thấy hỗ trợ cho Aspose.Email ở đâu?**
-   - Ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) hoặc tham khảo tài liệu chính thức.
+**Aspose.Email cho .NET là gì?**  
+Đây là thư viện được thiết kế để hoạt động với các giao thức email như EWS, POP3 và IMAP.
+
+**Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**  
+Kiểm tra lại thông tin đăng nhập của bạn và đảm bảo chúng có các quyền cần thiết.
+
+**Aspose.Email có thể sử dụng với máy chủ Exchange tại chỗ không?**  
+Có, nhưng hãy đảm bảo rằng máy chủ hỗ trợ EWS và bạn cung cấp thông tin URI chính xác.
+
+**Một số vấn đề hiệu suất phổ biến khi sử dụng Aspose.Email là gì?**  
+Độ trễ mạng, phân bổ tài nguyên không hợp lý và xử lý dữ liệu không hiệu quả có thể ảnh hưởng đến hiệu suất.
+
+**Tôi có thể tìm thấy hỗ trợ cho Aspose.Email ở đâu?**  
+Ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) hoặc tham khảo tài liệu chính thức.
 
 ## Tài nguyên
 
@@ -196,11 +195,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 - **Mua**: Mua giấy phép cho đầy đủ tính năng trên [trang mua hàng](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu thử nghiệm với bản dùng thử miễn phí có sẵn tại [Tải xuống Aspose](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**Lấy một cái để thử nghiệm rộng rãi hơn từ trang web Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

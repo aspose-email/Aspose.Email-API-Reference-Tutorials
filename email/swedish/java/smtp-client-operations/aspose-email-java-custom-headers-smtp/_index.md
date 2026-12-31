@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du ställer in anpassade e-postrubriker och skickar e-postmeddelanden med SMTP med Aspose.Email för Java. Förbättra din e-postfunktionalitet och leveransbarhet."
-"title": "Mastering Aspose.Email Java &#50; Ställ in anpassade e-postrubriker och skicka e-postmeddelanden med SMTP"
+"title": "Mastering Aspose.Email Java: Ställ in anpassade e-postrubriker och skicka e-postmeddelanden med SMTP"
 "url": "/sv/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email Java: Ställa in anpassade e-postrubriker och skicka e-postmeddelanden via SMTP
 
 ## Introduktion
@@ -101,11 +96,4 @@ message.setSubject("test mail");
 
 // Lägg till en anpassad rubrik
 message.getHeaders().add("secret-header\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

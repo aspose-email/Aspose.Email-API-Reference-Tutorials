@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ansluter du och läser konfigurationer från Exchange Web Services med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -178,16 +173,20 @@ Genom att följa den här guiden har du lärt dig hur du ansluter till Microsoft
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?**
-   - Det är ett bibliotek som är utformat för att fungera med e-postprotokoll som EWS, POP3 och IMAP.
-2. **Hur hanterar jag autentiseringsfel när jag ansluter till EWS?**
-   - Dubbelkolla dina inloggningsuppgifter och se till att de har nödvändiga behörigheter.
-3. **Kan Aspose.Email användas med lokala Exchange-servrar?**
-   - Ja, men se till att servern stöder EWS och att du anger korrekta URI-uppgifter.
-4. **Vilka är några vanliga prestandaproblem när man använder Aspose.Email?**
-   - Nätverkslatens, felaktig resurshantering och ineffektiv datahantering kan påverka prestandan.
-5. **Var kan jag hitta support för Aspose.Email?**
-   - Besök deras [supportforum](https://forum.aspose.com/c/email/10) eller konsultera den officiella dokumentationen.
+**Vad är Aspose.Email för .NET?**  
+Det är ett bibliotek som är utformat för att fungera med e-postprotokoll som EWS, POP3 och IMAP.
+
+**Hur hanterar jag autentiseringsfel när jag ansluter till EWS?**  
+Dubbelkolla dina inloggningsuppgifter och se till att de har nödvändiga behörigheter.
+
+**Kan Aspose.Email användas med lokala Exchange-servrar?**  
+Ja, men se till att servern stöder EWS och att du anger korrekta URI-uppgifter.
+
+**Vilka är några vanliga prestandaproblem när man använder Aspose.Email?**  
+Nätverkslatens, felaktig resurshantering och ineffektiv datahantering kan påverka prestandan.
+
+**Var kan jag hitta support för Aspose.Email?**  
+Besök deras [supportforum](https://forum.aspose.com/c/email/10) eller konsultera den officiella dokumentationen.
 
 ## Resurser
 
@@ -196,11 +195,3 @@ Genom att följa den här guiden har du lärt dig hur du ansluter till Microsoft
 - **Köpa**Köp en licens för alla funktioner på deras [köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja experimentera med en gratis provperiod tillgänglig på [Aspose-nedladdningar](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**Skaffa en för mer omfattande tester från Asposes webbplats
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

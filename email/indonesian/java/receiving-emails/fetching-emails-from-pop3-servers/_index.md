@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil Email dari Server POP3 dengan Aspose.Email
 
 Dalam panduan lengkap ini, kami akan memandu Anda melalui proses pengambilan email dari server POP3 menggunakan pustaka Aspose.Email for Java yang canggih. Baik Anda sedang membangun klien email, mengotomatiskan pemrosesan email, atau sekadar perlu mengambil email dari server POP3, tutorial langkah demi langkah ini akan memberi Anda pengetahuan dan kode sumber yang Anda butuhkan.
@@ -167,11 +161,3 @@ Ya, Aspose.Email untuk Java kompatibel dengan berbagai versi Java, membuatnya se
 
 ### 4. Dapatkah saya menjadwalkan tugas pengambilan email dengan Aspose.Email untuk Java?
 Ya, Anda dapat menjadwalkan tugas pengambilan email menggunakan pustaka penjadwalan Java atau kerangka kerja seperti Quartz Scheduler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du en SMTP-klient för att skicka e-post med flera anslutningar med Aspose.Email för .NET
 
 ## Introduktion
@@ -185,15 +180,8 @@ Redo att omsätta dina nya kunskaper i praktiken? Fördjupa dig i mer komplexa s
 
 ## FAQ-sektion
 
-1. **Vad är fördelen med att använda flera SMTP-anslutningar?**
-   - Flera anslutningar kan minska tiden det tar att skicka stora volymer e-postmeddelanden genom att tillåta samtidiga utskick.
-2. **Kan jag använda Aspose.Email för applikationer bortom .NET?**
-   - Ja, Aspose erbjuder bibliotek för Java, C++ och andra plattformar, alla med liknande funktioner.
+**Vad är fördelen med att använda flera SMTP-anslutningar?**  
+Flera anslutningar kan minska tiden det tar att skicka stora volymer e-postmeddelanden genom att tillåta samtidiga utskick.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kan jag använda Aspose.Email för applikationer bortom .NET?**  
+Ja, Aspose erbjuder bibliotek för Java, C++ och andra plattformar, alla med liknande funktioner.

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST ファイルからメールを削除するために Aspose.Email for Java を実装する方法
 
 ## 導入
@@ -139,16 +134,22 @@ Aspose.Email をデータベースやクラウド ストレージなどの他の
 このガイドでは、Aspose.Email for Java を使用して PST ファイルからアイテムを個別または一括で削除する方法を学習しました。さまざまな条件とクエリを試して、ニーズに合ったソリューションをカスタマイズしてください。これらの機能を大規模なメール管理システムに統合することで、さらに詳しく検討することができます。
 メール管理スキルを次のレベルに引き上げる準備はできていますか？今すぐこのソリューションを実装してみませんか？
 ## FAQセクション
-**Q: Aspose.Email for Java とは何ですか?**
+
+**Q: Aspose.Email for Java とは何ですか?**  
 A: 開発者が PST ファイルを含むさまざまな形式の電子メールを操作および処理できるようにするライブラリです。
-**Q: Aspose.Email を使用するための環境をどのように設定すればよいですか?**
+
+**Q: Aspose.Email を使用するための環境をどのように設定すればよいですか?**  
 A: JDK 16 以降をインストールし、Aspose.Email を Maven 依存関係として追加し、IDE を構成します。
-**Q: メールの件名以外の基準でアイテムを削除できますか?**
+
+**Q: メールの件名以外の基準でアイテムを削除できますか?**  
 A: はい、クエリを変更して、送信者、日付、その他の属性でフィルタリングできます。
-**Q: PST ファイルから電子メールを削除するときによくある問題は何ですか?**
+
+**Q: PST ファイルから電子メールを削除するときによくある問題は何ですか?**  
 A: 正しいパス定義を確認し、ファイル アクセス エラーの例外を処理します。
-**Q: Aspose.Email のライセンスを取得するにはどうすればよいですか?**
+
+**Q: Aspose.Email のライセンスを取得するにはどうすればよいですか?**  
 A: ライセンスを購入するか、評価目的で一時的なライセンスをリクエストするには、Aspose Web サイトにアクセスしてください。
+
 ## リソース
 - **ドキュメント:** [Aspose Email Java ドキュメント](https://reference.aspose.com/email/java/)
 - **ダウンロード：** [Aspose Email Java リリース](https://releases.aspose.com/email/java/)
@@ -156,11 +157,3 @@ A: ライセンスを購入するか、評価目的で一時的なライセン�
 - **無料トライアル:** [Aspose Email 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

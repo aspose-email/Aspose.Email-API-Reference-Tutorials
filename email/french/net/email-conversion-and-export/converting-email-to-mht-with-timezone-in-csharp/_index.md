@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion d'e-mails en MHT avec fuseau horaire en C#
-
 
 ## Introduction à la conversion par e-mail : e-mail vers MHT avec fuseau horaire
 
@@ -113,11 +106,3 @@ Vous pouvez vous référer à la documentation pour des informations complètes 
 ### Comment puis-je télécharger la dernière version d'Aspose.Email pour .NET ?
 
 Vous pouvez télécharger la dernière version à partir de la page des versions : [Télécharger Aspose.Email pour .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

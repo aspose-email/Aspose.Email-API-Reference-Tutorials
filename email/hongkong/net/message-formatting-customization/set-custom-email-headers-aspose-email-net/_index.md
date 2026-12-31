@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 設定自訂電子郵件標頭：完整指南
 
 ## 介紹
@@ -172,11 +167,3 @@ mailMessage.Save($"{outputDir}/EmailOutput.eml");
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 有了本指南，您就能使用 Aspose.Email for .NET 處理自訂郵件標頭了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

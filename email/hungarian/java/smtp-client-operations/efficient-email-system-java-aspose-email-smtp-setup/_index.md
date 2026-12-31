@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony levelezőrendszer Java nyelven az Aspose.Email használatával
 ## SMTP kliens műveletek
 **Jelenlegi SEO URL:** hatékony e-mail rendszer-java-aspose-email-smtp-beállítás
@@ -161,11 +156,3 @@ V: A TLS mellett szükség szerint konfigurálhatja a klienst SSL vagy egyéni t
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Most, hogy felvértezve a szükséges tudással és eszközökkel, kezdje el optimalizálni Java e-mail küldési folyamatait még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

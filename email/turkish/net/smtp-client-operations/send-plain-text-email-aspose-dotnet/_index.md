@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Düz Metin E-postası Nasıl Gönderilir
 
 ## giriiş
@@ -149,20 +144,20 @@ Bu adımları projelerinize uygulamayı deneyin ve Aspose.Email'in e-postayla il
 
 ## SSS Bölümü
 
-1. **SMTP kimlik doğrulama hatalarını nasıl halledebilirim?**
-   - Kullanıcı adı, parola ve ana bilgisayarın doğru olduğundan emin olun. SMTP sağlayıcınızdan herhangi bir özel gereksinim olup olmadığını kontrol edin.
+**SMTP kimlik doğrulama hatalarını nasıl halledebilirim?**  
+Kullanıcı adı, parola ve ana bilgisayarın doğru olduğundan emin olun. SMTP sağlayıcınızdan herhangi bir özel gereksinim olup olmadığını kontrol edin.
 
-2. **Aspose.Email for .NET kullanarak e-postaları eşzamansız olarak gönderebilir miyim?**
-   - Evet, ölçeklenebilir uygulamalarda performansı artırmak için kütüphanenin sağladığı asenkron yöntemleri keşfedin.
+**Aspose.Email for .NET kullanarak e-postaları eşzamansız olarak gönderebilir miyim?**  
+Evet, ölçeklenebilir uygulamalarda performansı artırmak için kütüphanenin sağladığı asenkron yöntemleri keşfedin.
 
-3. **Gmail veya Outlook gibi diğer e-posta sağlayıcılarıyla entegrasyon mümkün mü?**
-   - Kesinlikle. Şunu yapılandırın: `SmtpClient` Seçtiğiniz sağlayıcının gerektirdiği özel ayarlara sahip örnek.
+**Gmail veya Outlook gibi diğer e-posta sağlayıcılarıyla entegrasyon mümkün mü?**  
+Kesinlikle. Şunu yapılandırın: `SmtpClient` Seçtiğiniz sağlayıcının gerektirdiği özel ayarlara sahip örnek.
 
-4. **E-postalarıma ek dosya eklemem gerekirse ne olur?**
-   - Kullanın `Attachments` koleksiyonda `MailMessage` e-postanıza dosyaları eklemek için.
+**E-postalarıma ek dosya eklemem gerekirse ne olur?**  
+Kullanın `Attachments` koleksiyonda `MailMessage` e-postanıza dosyaları eklemek için.
 
-5. **E-postalar gönderilmediğinde sorunları nasıl giderebilirim?**
-   - Gönderme işlemi sırasında yakalanan istisnalar için günlükleri kontrol edin ve ağ bağlantısını ve SMTP ayarlarını doğrulayın.
+**E-postalar gönderilmediğinde sorunları nasıl giderebilirim?**  
+Gönderme işlemi sırasında yakalanan istisnalar için günlükleri kontrol edin ve ağ bağlantısını ve SMTP ayarlarını doğrulayın.
 
 ## Kaynaklar
 - [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Bu adımları projelerinize uygulamayı deneyin ve Aspose.Email'in e-postayla il
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

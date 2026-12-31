@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل بريد إلكتروني بكميات كبيرة باستخدام Aspose.Email وSMTP في C#
 
 إرسال رسائل بريد إلكتروني جماعية بكفاءة يُحدث نقلة نوعية للشركات والمسوّقين والمطوّرين على حد سواء. سواءً كنت تتواصل مع العملاء، أو ترسل رسائل إخبارية، أو تُدير اتصالاتك على نطاق واسع، فإن الأداة المناسبة تُحدث فرقًا كبيرًا. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Email لـ .NET لإرسال رسائل بريد إلكتروني متعددة جماعيًا باستخدام عميل SMTP.
@@ -199,11 +194,3 @@ catch (Exception ex)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا لتطبيق حلول بريد إلكتروني جماعي فعّالة باستخدام Aspose.Email لـ .NET. نتمنى لك بريدًا إلكترونيًا سعيدًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

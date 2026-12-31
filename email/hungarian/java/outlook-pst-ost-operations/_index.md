@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST és OST fájlműveletek oktatóanyagok Aspose.Email Java-hoz
 
 Tanulja meg a Microsoft Outlook tárolófájlok használatát átfogó Aspose.Email Java oktatóanyagaink segítségével. Ezek a részletes útmutatók bemutatják, hogyan hozhat létre, tölthet be és kezelhet PST és OST fájlokat, hogyan kinyerhet és menthet üzeneteket, kezelhet mappákat és almappákat, valamint hogyan végezhet speciális műveleteket az Outlook adattárain programozott módon. Minden oktatóanyag működő Java kódpéldákat tartalmaz a gyakori PST/OST forgatókönyvekhez, segítve olyan alkalmazások létrehozásában, amelyek hatékonyan képesek feldolgozni és kezelni az Outlook személyes tárolófájljait.
@@ -96,11 +91,3 @@ Ismerje meg, hogyan vihet zökkenőmentesen üzeneteket az Outlook PST fájlok k
 - [Aspose.Email fórum](https://forum.aspose.com/c/email)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak používat Aspose.Email pro Javu ke čtení a převodu souborů OST do formátu PST, což vám usnadní správu e-mailů."
-"title": "Aspose.Email Java&#58; Efektivní čtení a převod souborů OST pro správu Outlooku"
+"title": "Aspose.Email Java: Efektivní čtení a převod souborů OST pro správu Outlooku"
 "url": "/cs/java/outlook-pst-ost-operations/aspose-email-java-read-convert-ost-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email v Javě: Jak číst a převádět soubory OST
 
 ## Zavedení
@@ -210,11 +205,3 @@ A2: Ujistěte se, že je nainstalován JDK 16 nebo vyšší spolu s kompatibiln�
 
 **Q3: Jak efektivně zpracuji velké soubory OST?**
 A3: Zpracovávejte dávkově, pečlivě spravujte využití paměti a v případě potřeby zvažte asynchronní operace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,11 +52,6 @@ url: /id/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Aspose Email Java: Mengambil Ringkasan Email
 
 ## Pendahuluan
@@ -209,12 +204,3 @@ A: Pantau metrik kinerja, aktifkan connection pooling, dan pertahankan pustaka t
 - [Menguasai Pengambilan Email dengan Aspose.Email Java: Menggunakan Nomor Urut dan URI Unik](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [Cara Menyiapkan Klien POP3 di Java Menggunakan Pustaka Aspose.Email](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Tutorial Operasi Pesan Email dengan Aspose.Email untuk Java](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

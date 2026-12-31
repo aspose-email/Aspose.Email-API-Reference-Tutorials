@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET でのメールファイル管理の習得
 
 ## 導入
@@ -177,16 +172,20 @@ Aspose.Email for .NET を使用してメールファイルを読み込み、添�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET はどのような形式を処理できますか?**
-   - EML、MSG、MHTML など、幅広い電子メール形式をサポートしています。
-2. **暗号化された電子メールから添付ファイルを抽出できますか?**
-   - はい。ただし、Aspose.Email で処理する前に、まず電子メールを復号化する必要があります。
-3. **添付ファイルを保存する前に電子メールを変更することは可能ですか?**
-   - もちろんです！ `MailMessage` 必要に応じて電子メールを編集または更新します。
-4. **大きな電子メールファイルを効率的に処理するにはどうすればよいですか?**
-   - ファイルをチャンク単位で処理し、使用後にストリームを破棄するなどのメモリ管理テクニックを使用します。
-5. **Aspose.Email は電子メールの送信に使用できますか?**
-   - はい、プログラムで電子メールを送信するための SMTP を含むさまざまなプロトコルをサポートしています。
+**Aspose.Email for .NET はどのような形式を処理できますか?**  
+EML、MSG、MHTML など、幅広い電子メール形式をサポートしています。
+
+**暗号化された電子メールから添付ファイルを抽出できますか?**  
+はい。ただし、Aspose.Email で処理する前に、まず電子メールを復号化する必要があります。
+
+**添付ファイルを保存する前に電子メールを変更することは可能ですか?**  
+もちろんです！ `MailMessage` 必要に応じて電子メールを編集または更新します。
+
+**大きな電子メールファイルを効率的に処理するにはどうすればよいですか?**  
+ファイルをチャンク単位で処理し、使用後にストリームを破棄するなどのメモリ管理テクニックを使用します。
+
+**Aspose.Email は電子メールの送信に使用できますか?**  
+はい、プログラムで電子メールを送信するための SMTP を含むさまざまなプロトコルをサポートしています。
 
 ## リソース
 
@@ -196,11 +195,3 @@ Aspose.Email for .NET を使用してメールファイルを読み込み、添�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

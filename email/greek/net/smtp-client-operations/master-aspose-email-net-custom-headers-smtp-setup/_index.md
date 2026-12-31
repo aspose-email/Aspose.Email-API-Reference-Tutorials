@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email .NET: Ένας πλήρης οδηγός για προσαρμοσμένες κεφαλίδες email και διαμόρφωση SMTP
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ client.Port = 25;
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με μια Δωρεάν Άδεια Χρήσης](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Πρόσβαση](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulowanie plikami PST za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -157,16 +152,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się manipulować struktur
 Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie w swoich projektach!
 
 ## Sekcja FAQ
-**P1: Czym jest Aspose.Email dla Java?**
-A: Jest to biblioteka udostępniająca narzędzia do manipulowania wiadomościami e-mail, w tym do obsługi plików PST.
-**P2: Jak uzyskać licencję na Aspose.Email?**
-A: Możesz otrzymać bezpłatną wersję próbną lub kupić pełną licencję na stronie [Strona internetowa Aspose](https://purchase.aspose.com/buy).
-**P3: Czy mogę używać Aspose.Email z innymi środowiskami IDE Java poza IntelliJ IDEA?**
-O: Tak, jest kompatybilny z każdym środowiskiem IDE Java, które obsługuje zależności Maven.
-**P4: Jaki jest cel zmiany klasy kontenera folderu?**
-A: Pomaga w skuteczniejszym organizowaniu i zarządzaniu danymi e-mail w plikach PST.
-**P5: Jak wydajnie obsługiwać duże pliki PST?**
-A: Przetwarzaj je w mniejszych partiach i zapewnij odpowiednie zarządzanie zasobami, aby zoptymalizować wydajność.
+
+**P1: Czym jest Aspose.Email dla Java?**  
+Jest to biblioteka udostępniająca narzędzia do manipulowania wiadomościami e-mail, w tym do obsługi plików PST.
+
+**P2: Jak uzyskać licencję na Aspose.Email?**  
+Możesz otrzymać bezpłatną wersję próbną lub kupić pełną licencję na stronie [Strona internetowa Aspose](https://purchase.aspose.com/buy).
+
+**P3: Czy mogę używać Aspose.Email z innymi środowiskami IDE Java poza IntelliJ IDEA?**  
+Tak, jest kompatybilny z każdym środowiskiem IDE Java, które obsługuje zależności Maven.
+
+**P4: Jaki jest cel zmiany klasy kontenera folderu?**  
+Pomaga w skuteczniejszym organizowaniu i zarządzaniu danymi e-mail w plikach PST.
+
+**P5: Jak wydajnie obsługiwać duże pliki PST?**  
+Przetwarzaj je w mniejszych partiach i zapewnij odpowiednie zarządzanie zasobami, aby zoptymalizować wydajność.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Email dla Java](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ A: Przetwarzaj je w mniejszych partiach i zapewnij odpowiednie zarządzanie zaso
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Wykorzystując bibliotekę Aspose.Email, możesz wydajnie zarządzać plikami PST w Javie. Zacznij eksperymentować i integrować te potężne funkcje ze swoimi aplikacjami już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

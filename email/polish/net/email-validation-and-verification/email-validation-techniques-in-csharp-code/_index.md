@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniki walidacji poczty e-mail w kodzie C#
 
-
 Walidacja poczty e-mail jest kluczowym aspektem rozwoju oprogramowania, zapewniającym, że adresy e-mail wprowadzane przez użytkowników są dokładne i prawidłowo sformatowane. Aspose.Email dla .NET zapewnia potężne narzędzia do implementacji skutecznych technik walidacji poczty e-mail w kodzie C#. W tym artykule przeprowadzimy Cię przez proces krok po kroku, używając fragmentów kodu i przykładów.
-
 
 ## Wprowadzenie do walidacji poczty e-mail
 
@@ -230,11 +222,3 @@ Chociaż walidacja składni jest
 ### Jak mogę zapobiec niewłaściwemu wykorzystaniu funkcji weryfikacji adresu e-mail?
 
 Wprowadź mechanizmy ograniczania przepustowości i CAPTCHA, aby zapobiec nadużyciom usługi weryfikacji adresu e-mail i zapewnić legalne korzystanie z niej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

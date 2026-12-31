@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment envoyer des e-mails sécurisés dans .NET avec Aspose.Email : Guide client SMTP SSL
 
 ## Introduction
@@ -188,11 +183,3 @@ Bien sûr ! Vous pouvez configurer et parcourir une liste de destinataires ou d
 - **Forum d'assistance :** [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre parcours de messagerie sécurisée avec Aspose.Email pour .NET et améliorez la sécurité de vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

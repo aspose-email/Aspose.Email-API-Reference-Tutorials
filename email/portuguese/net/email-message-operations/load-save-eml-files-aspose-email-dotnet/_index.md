@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o carregamento e salvamento de arquivos EML com Aspose.Email para .NET
 
 ## Introdução
@@ -32,7 +27,6 @@ Antes de começar, certifique-se de ter o seguinte:
 ### Bibliotecas, versões e dependências necessárias
 - **Aspose.Email para .NET**: Essencial para lidar com operações de e-mail. Garanta a compatibilidade com a configuração do seu projeto.
   
-
 ### Requisitos de configuração do ambiente
 - Um ambiente de desenvolvimento configurado com .NET (de preferência .NET Core ou .NET Framework).
 - Conhecimento básico de C# e familiaridade com operações de E/S de arquivos.
@@ -129,11 +123,4 @@ Usar `MailMessage.Save` com `SaveOptions.DefaultEml` para escrever de volta em u
 ```csharp
 // Salve a MailMessage carregada de volta em um arquivo EML no formato padrão
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

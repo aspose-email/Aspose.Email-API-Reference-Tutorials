@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här lägger du till bilagor till händelser i Outlook-kalendern med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -168,11 +163,3 @@ Aspose.Email stöder olika e-postklienter, men specifika funktioner kan variera.
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för ytterligare support och information när du implementerar den här lösningen i dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

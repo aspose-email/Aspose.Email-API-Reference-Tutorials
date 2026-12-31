@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benoemde MAPI-eigenschappen uit e-mailbijlagen extraheren met Aspose.Email voor .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ A: Ze worden vaak gebruikt voor aangepaste metagegevens in bijlagen, ter onderst
 - **Ondersteuningsforum**: [Aspose.E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Ontdek deze bronnen om uw begrip te verdiepen en het maximale uit Aspose.Email voor .NET te halen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

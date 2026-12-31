@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar las citas del calendario de Exchange con Aspose.Email para .NET, incluyendo la creación, actualización y eliminación de reuniones. Ideal para desarrolladores .NET que se integran con Microsoft Exchange."
-"title": "Administración del calendario de Exchange con Aspose.Email .NET&#58; una guía completa"
+"title": "Administración del calendario de Exchange con Aspose.Email .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/exchange-calendar-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administración del calendario de Exchange con Aspose.Email .NET: una guía completa
 
 Gestionar eficientemente el calendario en un entorno empresarial es crucial, especialmente al utilizar herramientas como Exchange Server de Microsoft. Esta guía le muestra cómo usar la biblioteca Aspose.Email .NET para gestionar fácilmente las citas del calendario en un servidor Exchange.
@@ -157,11 +152,3 @@ R: Sí, Aspose.Email permite crear y gestionar citas recurrentes. Consulte la do
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Sumérjase en el mundo de la gestión de calendarios con Aspose.Email para .NET y optimice sus procesos comerciales hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

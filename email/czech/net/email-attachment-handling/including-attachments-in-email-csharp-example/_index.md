@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení příloh do e-mailu - příklad v C#
-
 
 ## Úvod do vkládání příloh do e-mailů
 
@@ -119,11 +112,3 @@ Ano, Aspose.Email můžete nakonfigurovat tak, aby odesílal e-maily přes zabez
 ### Kde najdu více informací o možnostech Aspose.Email?
 
 Podrobnější informace o funkcích, třídách a metodách Aspose.Email naleznete v [Referenční informace k API Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

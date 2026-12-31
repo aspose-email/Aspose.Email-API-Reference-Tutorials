@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 암호로 보호된 PST 파일의 암호를 확인하고 검증하는 방법을 알아보고 안전한 이메일 관리를 확보하세요."
-"title": "Aspose.Email for .NET을 사용하여 PST 비밀번호를 확인하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 PST 비밀번호를 확인하는 방법: 종합 가이드"
 "url": "/ko/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 PST 비밀번호를 확인하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -141,16 +136,20 @@ Console.WriteLine($"Password {testPassword} is valid - {isValid}");
 
 ## FAQ 섹션
 
-1. **PST 파일 경로가 올바르지 않으면 어떻게 되나요?**
-   - 보장하다 `dataDir` PST 파일이 저장된 올바른 디렉토리를 가리킵니다.
-2. **비밀번호 검증 실패 문제를 해결하려면 어떻게 해야 하나요?**
-   - 제공된 비밀번호를 다시 한번 확인하고 PST 파일에 설정된 비밀번호와 일치하는지 확인하세요.
-3. **이 방법으로 대용량 PST 파일을 효율적으로 처리할 수 있나요?**
-   - 네, Aspose.Email은 대용량 파일을 처리하는 데 최적화되어 있습니다. 그러나 성능이 중요한 애플리케이션에서는 메모리 사용량을 모니터링하세요.
-4. **Aspose.Email의 무료 버전이 있나요?**
-   - 구매하기 전에 라이브러리의 기능을 테스트해 볼 수 있는 체험판이 제공됩니다.
-5. **Aspose를 사용한 .NET 이메일 관리에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 예시를 확인하세요.
+**PST 파일 경로가 올바르지 않으면 어떻게 되나요?**  
+보장하다 `dataDir` PST 파일이 저장된 올바른 디렉토리를 가리킵니다.
+
+**비밀번호 검증 실패 문제를 해결하려면 어떻게 해야 하나요?**  
+제공된 비밀번호를 다시 한번 확인하고 PST 파일에 설정된 비밀번호와 일치하는지 확인하세요.
+
+**이 방법으로 대용량 PST 파일을 효율적으로 처리할 수 있나요?**  
+네, Aspose.Email은 대용량 파일을 처리하는 데 최적화되어 있습니다. 그러나 성능이 중요한 애플리케이션에서는 메모리 사용량을 모니터링하세요.
+
+**Aspose.Email의 무료 버전이 있나요?**  
+구매하기 전에 라이브러리의 기능을 테스트해 볼 수 있는 체험판이 제공됩니다.
+
+**Aspose를 사용한 .NET 이메일 관리에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 
@@ -160,11 +159,3 @@ Console.WriteLine($"Password {testPassword} is valid - {isValid}");
 - **무료 체험:** [Aspose.Email을 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

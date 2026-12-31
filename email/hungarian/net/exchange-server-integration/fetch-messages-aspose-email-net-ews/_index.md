@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Üzenetek lekérése az Exchange webszolgáltatásból az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -176,20 +171,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan csatlakozhatsz hatékonyan egy Exch
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hitelesítési hibákat?**  
-   Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy fiókja hozzáfér az EWS-hez.
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy fiókja hozzáfér az EWS-hez.
 
-2. **Letölthetek üzeneteket az almappákból?**  
-   Igen, adja meg a mappa URI-ját `ListMessages` módszer.
+**Letölthetek üzeneteket az almappákból?**  
+Igen, adja meg a mappa URI-ját `ListMessages` módszer.
 
-3. **Mi van, ha időtúllépés történik a kapcsolatomban?**  
-   Ellenőrizze a hálózati kapcsolatot, és fontolja meg az időtúllépési beállítások növelését.
+**Mi van, ha időtúllépés történik a kapcsolatomban?**  
+Ellenőrizze a hálózati kapcsolatot, és fontolja meg az időtúllépési beállítások növelését.
 
-4. **Hogyan szűrhetem az e-maileket dátum vagy feladó szerint?**  
-   Az EWS szűrési beállításainak használatával szűkítheti a listát az üzenetek lekérése előtt.
+**Hogyan szűrhetem az e-maileket dátum vagy feladó szerint?**  
+Az EWS szűrési beállításainak használatával szűkítheti a listát az üzenetek lekérése előtt.
 
-5. **Az Aspose.Email kompatibilis az összes .NET verzióval?**  
-   Igen, számos .NET keretrendszert támogat a 2.0-s verziótól kezdődően.
+**Az Aspose.Email kompatibilis az összes .NET verzióval?**  
+Igen, számos .NET keretrendszert támogat a 2.0-s verziótól kezdődően.
 
 ## Erőforrás
 
@@ -201,11 +196,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan csatlakozhatsz hatékonyan egy Exch
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével most már fel leszel készülve arra, hogy egy robusztus megoldást valósíts meg üzenetek Exchange szerverről történő lekérésére az Aspose.Email használatával .NET-ben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

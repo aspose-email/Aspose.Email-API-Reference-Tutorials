@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üzenetek olvasása NSF tárolóból C#-ban
-
 
 ## Bevezetés az NSF tárolóból származó üzenetek olvasásába C#-ban
 
@@ -26,7 +19,6 @@ Mielőtt belevágnánk a kódolási folyamatba, győződjünk meg arról, hogy a
 
 1. Visual Studio vagy bármely előnyben részesített C# fejlesztői környezet.
 2. Aspose.Email .NET könyvtárhoz. Letöltheti innen: [itt](https://releases.aspose.com/email/net).
-
 
 ## Szükséges könyvtárak importálása
 - A C# projektedben importáld az Aspose.Email és az Aspose.Email.Storage.Nsf névtereket:
@@ -81,11 +73,3 @@ Igen, az Aspose.Email for .NET kompatibilis mind a Windows, mind a .NET Core ren
 
 ### 5. Vannak-e korlátozások a Zimbra TGZ tárolóeszközzel való munkavégzés során az Aspose.Email for .NET használatával?
 Az Aspose.Email for .NET robusztus képességeket biztosít a Zimbra TGZ tárolókkal való munkához, de vegye figyelembe a dokumentációban említett konkrét korlátozásokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

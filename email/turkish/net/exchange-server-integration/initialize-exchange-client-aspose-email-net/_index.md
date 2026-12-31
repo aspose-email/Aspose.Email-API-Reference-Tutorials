@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email ile ExchangeClient Nasıl Başlatılır: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -156,20 +151,20 @@ Uygulamanızın e-posta yeteneklerini bir üst seviyeye taşımaya hazır mısı
 
 ## SSS Bölümü
 
-1. **Aspose.Email .NET'i kullanmak için ön koşullar nelerdir?**
-   - Uyumlu bir .NET ortamına ve Exchange sunucunuza erişim kimlik bilgilerine ihtiyacınız var.
+**Aspose.Email .NET'i kullanmak için ön koşullar nelerdir?**  
+Uyumlu bir .NET ortamına ve Exchange sunucunuza erişim kimlik bilgilerine ihtiyacınız var.
 
-2. **ExchangeClient ile kimlik doğrulama sorunlarını nasıl çözebilirim?**
-   - Doğru kimlik bilgilerini girdiğinizden emin olun ve erişimi engelleyen herhangi bir ağ kısıtlaması olup olmadığını kontrol edin.
+**ExchangeClient ile kimlik doğrulama sorunlarını nasıl çözebilirim?**  
+Doğru kimlik bilgilerini girdiğinizden emin olun ve erişimi engelleyen herhangi bir ağ kısıtlaması olup olmadığını kontrol edin.
 
-3. **Aspose.Email farklı Exchange sunucu sürümlerinden gelen e-postaları yönetebilir mi?**
-   - Evet, Aspose.Email çok çeşitli Microsoft Exchange sunucu sürümlerini destekler.
+**Aspose.Email farklı Exchange sunucu sürümlerinden gelen e-postaları yönetebilir mi?**  
+Evet, Aspose.Email çok çeşitli Microsoft Exchange sunucu sürümlerini destekler.
 
-4. **Mesajları ID dışındaki kriterlere göre filtrelemek mümkün mü?**
-   - Bu eğitim mesaj kimliklerine odaklanırken, Aspose.Email tarihe, gönderene ve daha fazlasına göre filtreleme için ek yöntemler sunar.
+**Mesajları ID dışındaki kriterlere göre filtrelemek mümkün mü?**  
+Bu eğitim mesaj kimliklerine odaklanırken, Aspose.Email tarihe, gönderene ve daha fazlasına göre filtreleme için ek yöntemler sunar.
 
-5. **ListMessagesById yöntemi hiçbir sonuç döndürmezse ne yapmalıyım?**
-   - Mesaj kimliğinin doğru olduğunu doğrulayın ve gelen kutusu URI'sinin geçerliliğini kontrol edin.
+**ListMessagesById yöntemi hiçbir sonuç döndürmezse ne yapmalıyım?**  
+Mesaj kimliğinin doğru olduğunu doğrulayın ve gelen kutusu URI'sinin geçerliliğini kontrol edin.
 
 ## Kaynaklar
 
@@ -178,11 +173,3 @@ Uygulamanızın e-posta yeteneklerini bir üst seviyeye taşımaya hazır mısı
 - **Satın almak**: Tam özellik erişimi için bir lisans satın almayı düşünün [Satın almak](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Özellikleri test edin [Ücretsiz Deneme](https://releases.aspose.com/email/net/) veya geçici bir lisans alın.
 - **Destek**: Yardıma mı ihtiyacınız var? Ziyaret edin [Aspose Forum](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

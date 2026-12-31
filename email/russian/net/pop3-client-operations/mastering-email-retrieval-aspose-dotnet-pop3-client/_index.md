@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять получением электронной почты в ваших приложениях .NET с помощью библиотеки Aspose.Email и протокола POP3. В этом руководстве рассматриваются настройка, конфигурация и практические примеры использования."
-"title": "Мастер извлечения электронной почты с помощью Aspose.Email .NET и POP3&#58; Руководство разработчика"
+"title": "Мастер извлечения электронной почты с помощью Aspose.Email .NET и POP3: Руководство разработчика"
 "url": "/ru/net/pop3-client-operations/mastering-email-retrieval-aspose-dotnet-pop3-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер извлечения электронной почты с помощью Aspose.Email .NET и POP3: руководство разработчика
 
 ## Введение
@@ -200,11 +195,3 @@ long nOccupiedSize = info.OccupiedSize;
 - **Бесплатная пробная версия:** [Попробуйте Aspose.Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt räknar meddelanden i en MBOX-fil med hjälp av Aspose.Email-biblioteket i Java. Den här guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Räkna meddelanden i MBOX-filen med Aspose.Email Java&#50; En omfattande guide för Thunderbird- och MBOX-operationer"
+"title": "Räkna meddelanden i MBOX-filen med Aspose.Email Java: En omfattande guide för Thunderbird- och MBOX-operationer"
 "url": "/sv/java/thunderbird-mbox-operations/count-messages-mbox-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Räkna meddelanden i MBOX-filen med Aspose.Email Java: En omfattande guide
 
 ## Introduktion
@@ -145,11 +140,3 @@ A5: Utforska ytterligare metoder som tillhandahålls av `MboxrdStorageReader` at
 - **Gratis provperiod**: [Aspose Email Gratis provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Forum Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

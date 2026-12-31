@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Yıllık Tekrarlayan MAPI Görevleri Oluşturma
 
 ## giriiş
@@ -127,21 +122,18 @@ Artık Aspose.Email for .NET kullanarak yıllık tekrarlamayla MAPI görevlerini
 - Aspose.Email for .NET'in görev yönetimi ve daha fazlası alanında sunduğu diğer işlevleri keşfedin.
 **Eyleme Çağrı**: Görev planlamasını basitleştirmek için bir sonraki projenizde bu çözümü uygulamaya çalışın!
 ## SSS Bölümü
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamaları içerisinde e-posta mesajlarının, takvimlerin ve görevlerin düzenlenmesine olanak sağlayan güçlü bir kütüphane.
-2. **Aspose.Email ile ilgili lisans sorunlarını nasıl çözebilirim?**
-   - Ücretsiz denemeyle başlayın veya test aşamalarında tam işlevsellik için geçici bir lisans edinin.
-3. **Bunu Windows dışındaki ortamlarda kullanabilir miyim?**
-   - Evet, Aspose.Email platformlar arasıdır ve Linux'un yanı sıra Windows'ta da çalışır.
-4. **Ya tekrarlama düzenim beklendiği gibi uygulanmazsa?**
-   - İki kez kontrol edin `DayOfMonth` Ve `MonthOfYear` Planladığınız programa uygun olduğundan emin olmak için ayarlarınızı yapın.
-5. **MapiTasks hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email for .NET nedir?**  
+.NET uygulamaları içerisinde e-posta mesajlarının, takvimlerin ve görevlerin düzenlenmesine olanak sağlayan güçlü bir kütüphane.
 
-{{< /blocks/products/pf/main-container >}}
+**Aspose.Email ile ilgili lisans sorunlarını nasıl çözebilirim?**  
+Ücretsiz denemeyle başlayın veya test aşamalarında tam işlevsellik için geçici bir lisans edinin.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Bunu Windows dışındaki ortamlarda kullanabilir miyim?**  
+Evet, Aspose.Email platformlar arasıdır ve Linux'un yanı sıra Windows'ta da çalışır.
 
-{{< blocks/products/products-backtop-button >}}
+**Ya tekrarlama düzenim beklendiği gibi uygulanmazsa?**  
+İki kez kontrol edin `DayOfMonth` Ve `MonthOfYear` Planladığınız programa uygun olduğundan emin olmak için ayarlarınızı yapın.
+
+**MapiTasks hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.

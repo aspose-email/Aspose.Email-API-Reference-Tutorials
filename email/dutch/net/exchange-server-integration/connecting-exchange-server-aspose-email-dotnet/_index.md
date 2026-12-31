@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding maakt met een Microsoft Exchange-server met Aspose.Email voor .NET. Deze handleiding behandelt installatie, authenticatie en praktische toepassingen."
-"title": "Verbinding maken met Microsoft Exchange Server met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Verbinding maken met Microsoft Exchange Server met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/connecting-exchange-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met Microsoft Exchange Server met Aspose.Email voor .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ A5: Ja, Aspose.Email ondersteunt meerdere protocollen, zoals IMAP, POP3 en SMTP,
 - **Gratis proefperiode**: [Aspose E-mail Gratis Proefversies](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum - E-mailsectie](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

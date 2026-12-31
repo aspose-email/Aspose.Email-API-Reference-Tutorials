@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 IMAP 폴더를 연결하고 삭제하는 방법
 
 ## 소개
@@ -142,20 +137,21 @@ Aspose.Email을 사용하여 IMAP 작업을 수행하는 경우:
 - 이 솔루션을 대규모 애플리케이션에 통합하여 워크플로를 자동화하세요.
 
 ## FAQ 섹션
-**질문 1: Gmail 이외의 IMAP 서버에 연결할 수 있나요?**
-- 네, 가능합니다. 변경하기만 하면 됩니다. `Host` 매개변수 `ImapClient` 구성.
 
-**질문 2: 네트워크 문제로 인해 연결이 끊어지면 어떻게 되나요?**
-- 인터넷 연결이 안정적인지 확인하세요. 문제가 지속되면 서버 가용성을 확인하세요.
+**Gmail 이외의 IMAP 서버에 연결할 수 있나요?**  
+네, 가능합니다. 변경하기만 하면 됩니다. `Host` 매개변수 `ImapClient` 구성.
 
-**질문 3: SSL/TLS 연결을 수동으로 처리하려면 어떻게 해야 합니까?**
-- 사용 `SecurityOptions.SSLImplicit` 또는 `SecurityOptions.SSLOnConnect` 보안 설정을 수동으로 제어합니다.
+**네트워크 문제로 인해 연결이 끊어지면 어떻게 되나요?**  
+인터넷 연결이 안정적인지 확인하세요. 문제가 지속되면 서버 가용성을 확인하세요.
 
-**질문 4: 한 번에 삭제할 수 있는 폴더 수에 제한이 있나요?**
-- 특별한 제한은 없지만 대량 작업을 수행할 때는 서버 부하와 응답 시간을 고려하세요.
+**SSL/TLS 연결을 수동으로 처리하려면 어떻게 해야 합니까?**  
+사용 `SecurityOptions.SSLImplicit` 또는 `SecurityOptions.SSLOnConnect` 보안 설정을 수동으로 제어합니다.
 
-**Q5: Aspose.Email을 상업 프로젝트에서 사용할 수 있나요?**
-- 네. 적절한 라이센스를 취득하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
+**한 번에 삭제할 수 있는 폴더 수에 제한이 있나요?**  
+특별한 제한은 없지만 대량 작업을 수행할 때는 서버 부하와 응답 시간을 고려하세요.
+
+**Aspose.Email을 상업 프로젝트에서 사용할 수 있나요?**  
+네. 적절한 라이센스를 취득하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -164,11 +160,3 @@ Aspose.Email을 사용하여 IMAP 작업을 수행하는 경우:
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email의 ImapClient를 사용하여 IMAP 작업을 설정하고, 설정을 구성하고, PST 파일에서 이메일을 효율적으로 복원하는 방법을 알아보세요. 이메일 관리 역량을 강화하세요."
-"title": "Aspose.Email .NET&#58; 설치 ImapClient 마스터하고 PST 파일에서 이메일 복원"
+"title": "Aspose.Email .NET: 설치 ImapClient 마스터하고 PST 파일에서 이메일 복원"
 "url": "/ko/net/imap-client-operations/aspose-email-net-setup-ImapClient-restore-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: ImapClient 설정 및 PST 파일에서 이메일 복원
 
 ## 소개
@@ -145,16 +140,21 @@ ImapClient를 설정하고 이메일을 복원하는 것이 매우 중요한 실
 이메일 자동화 기술을 한 단계 업그레이드할 준비가 되셨나요? 지금 바로 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET에서 IMAP 서버 설정을 어떻게 변경합니까?**
-   - 업데이트 `Host`, `Username`, `Password`, 그리고 `Port` 의 속성 `ImapClient`.
-2. **여러 PST 파일에서 이메일을 한 번에 복원할 수 있나요?**
-   - 네, 루프를 사용하여 각 PST 파일을 반복하고 복원 방법을 적용합니다.
-3. **IMAP 서버 연결에 실패하면 어떻게 해야 하나요?**
-   - 네트워크 연결을 확인하고, 자격 증명을 검증하고, 서버 설정이 올바른지 확인하세요.
-4. **멀티스레드 환경에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, 하지만 공유 리소스에 접근할 때는 스레드 안전성을 보장해야 합니다.
-5. **Aspose.Email을 사용하여 대량의 이메일을 효율적으로 처리하려면 어떻게 해야 합니까?**
-   - 가능하면 비동기 방식과 일괄 처리를 사용하여 메모리 사용량을 효과적으로 관리하세요.
+
+**Aspose.Email for .NET에서 IMAP 서버 설정을 어떻게 변경합니까?**  
+업데이트 `Host`, `Username`, `Password`, 그리고 `Port` 의 속성 `ImapClient`.
+
+**여러 PST 파일에서 이메일을 한 번에 복원할 수 있나요?**  
+네, 루프를 사용하여 각 PST 파일을 반복하고 복원 방법을 적용합니다.
+
+**IMAP 서버 연결에 실패하면 어떻게 해야 하나요?**  
+네트워크 연결을 확인하고, 자격 증명을 검증하고, 서버 설정이 올바른지 확인하세요.
+
+**멀티스레드 환경에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 하지만 공유 리소스에 접근할 때는 스레드 안전성을 보장해야 합니다.
+
+**Aspose.Email을 사용하여 대량의 이메일을 효율적으로 처리하려면 어떻게 해야 합니까?**  
+가능하면 비동기 방식과 일괄 처리를 사용하여 메모리 사용량을 효과적으로 관리하세요.
 
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose.Email](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ ImapClient를 설정하고 이메일을 복원하는 것이 매우 중요한 실
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/email/net/)
 - **임시 면허**: [지금 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

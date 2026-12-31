@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak sprawdzać i weryfikować hasła w zabezpieczonych hasłem plikach PST przy użyciu Aspose.Email dla platformy .NET, zapewniając bezpieczne zarządzanie pocztą e-mail."
-"title": "Jak weryfikować hasła PST za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak weryfikować hasła PST za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/outlook-pst-ost-operations/validate-pst-password-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak walidować hasła PST za pomocą Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -141,16 +136,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli ścieżka do pliku PST jest nieprawidłowa?**
-   - Zapewnić `dataDir` wskazuje właściwy katalog, w którym przechowywane są pliki PST.
-2. **Jak rozwiązywać problemy z weryfikacją hasła?**
-   - Sprawdź jeszcze raz podane hasło i upewnij się, że jest takie samo jak hasło ustawione w pliku PST.
-3. **Czy ta metoda pozwala wydajnie obsługiwać duże pliki PST?**
-   - Tak, Aspose.Email jest zoptymalizowany pod kątem obsługi dużych plików, jednak w przypadku aplikacji wymagających dużej wydajności należy monitorować wykorzystanie pamięci.
-4. **Czy jest dostępna bezpłatna wersja Aspose.Email?**
-   - Przed zakupem można skorzystać z wersji próbnej, aby sprawdzić możliwości biblioteki.
-5. **Gdzie mogę znaleźć więcej informacji na temat zarządzania pocztą elektroniczną .NET za pomocą Aspose?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Co zrobić, jeśli ścieżka do pliku PST jest nieprawidłowa?**  
+Zapewnić `dataDir` wskazuje właściwy katalog, w którym przechowywane są pliki PST.
+
+**Jak rozwiązywać problemy z weryfikacją hasła?**  
+Sprawdź jeszcze raz podane hasło i upewnij się, że jest takie samo jak hasło ustawione w pliku PST.
+
+**Czy ta metoda pozwala wydajnie obsługiwać duże pliki PST?**  
+Tak, Aspose.Email jest zoptymalizowany pod kątem obsługi dużych plików, jednak w przypadku aplikacji wymagających dużej wydajności należy monitorować wykorzystanie pamięci.
+
+**Czy jest dostępna bezpłatna wersja Aspose.Email?**  
+Przed zakupem można skorzystać z wersji próbnej, aby sprawdzić możliwości biblioteki.
+
+**Gdzie mogę znaleźć więcej informacji na temat zarządzania pocztą elektroniczną .NET za pomocą Aspose?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 
@@ -160,11 +159,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Email za darmo](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

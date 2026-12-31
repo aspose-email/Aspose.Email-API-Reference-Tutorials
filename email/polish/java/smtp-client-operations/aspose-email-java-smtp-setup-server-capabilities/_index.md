@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Opanuj Aspose.Email for Java dzięki temu szczegółowemu przewodnikowi na temat konfiguracji klienta SMTP i pobierania możliwości serwera. Ulepsz bezpieczną komunikację e-mail w swoich aplikacjach."
-"title": "Aspose.Email Java&#58; Kompleksowy przewodnik po konfiguracji klienta SMTP i pobieraniu możliwości serwera"
+"title": "Aspose.Email Java: Kompleksowy przewodnik po konfiguracji klienta SMTP i pobieraniu możliwości serwera"
 "url": "/pl/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email Java: Konfigurowanie klienta SMTP i pobieranie możliwości serwera
 
 ## Wstęp
@@ -133,20 +128,20 @@ Gotowy, aby zastosować zdobytą wiedzę w praktyce? Wdróż te kroki w swoim ko
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Email for Java?**
-   - To potężna biblioteka do obsługi poczty elektronicznej, wyposażona w funkcje takie jak konfiguracja klienta SMTP i pobieranie danych z serwera.
+**Do czego służy Aspose.Email for Java?**  
+To potężna biblioteka do obsługi poczty elektronicznej, wyposażona w funkcje takie jak konfiguracja klienta SMTP i pobieranie danych z serwera.
 
-2. **Jak zagwarantować bezpieczeństwo przesyłania wiadomości e-mail za pomocą Aspose.Email?**
-   - Używać `SecurityOptions.Auto` aby automatycznie wybrać najlepszy dostępny protokół bezpieczeństwa.
+**Jak zagwarantować bezpieczeństwo przesyłania wiadomości e-mail za pomocą Aspose.Email?**  
+Używać `SecurityOptions.Auto` aby automatycznie wybrać najlepszy dostępny protokół bezpieczeństwa.
 
-3. **Czy mogę pobrać dane o możliwościach serwera z dowolnego serwera SMTP?**
-   - Tak, pod warunkiem, że Twój klient SMTP jest prawidłowo skonfigurowany i połączony.
+**Czy mogę pobrać dane o możliwościach serwera z dowolnego serwera SMTP?**  
+Tak, pod warunkiem, że Twój klient SMTP jest prawidłowo skonfigurowany i połączony.
 
-4. **Co powinienem zrobić, jeśli mój klient SMTP nie może nawiązać połączenia?**
-   - Sprawdź ustawienia sieciowe, upewnij się, że dane uwierzytelniające są prawidłowe i weryfikuj dostępność portów.
+**Co powinienem zrobić, jeśli mój klient SMTP nie może nawiązać połączenia?**  
+Sprawdź ustawienia sieciowe, upewnij się, że dane uwierzytelniające są prawidłowe i weryfikuj dostępność portów.
 
-5. **Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email dla Java?**
-   - Postępuj zgodnie z najlepszymi praktykami zarządzania zasobami i skutecznie skonfiguruj swojego klienta SMTP.
+**Jak mogę zoptymalizować wydajność podczas korzystania z Aspose.Email dla Java?**  
+Postępuj zgodnie z najlepszymi praktykami zarządzania zasobami i skutecznie skonfiguruj swojego klienta SMTP.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)
@@ -155,11 +150,3 @@ Gotowy, aby zastosować zdobytą wiedzę w praktyce? Wdróż te kroki w swoim ko
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

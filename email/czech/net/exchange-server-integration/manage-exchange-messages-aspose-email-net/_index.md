@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy e-mailů na Exchange s Aspose.Email .NET
 
 ## Zavedení
@@ -196,11 +191,3 @@ A5: Návštěva [Nákupní stránka Aspose](https://purchase.aspose.com/buy) zí
 
 ## Zdroje
 - **Dokumentace:** Podrobný návod k používání Aspose.Email s Exchange naleznete na oficiálních stránkách. [Dokumentace Aspose](https://docs.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

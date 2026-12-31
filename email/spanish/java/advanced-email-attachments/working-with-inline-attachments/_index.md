@@ -53,10 +53,6 @@ url: /es/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar una imagen en un correo electrónico HTML con Aspose.Email para Java
 
 Incrustar una imagen directamente dentro de un correo electrónico hace que tus mensajes se vean pulidos y garantiza que el destinatario vea los gráficos sin necesidad de descargar archivos separados. **Cómo incrustar una imagen** en un correo electrónico HTML es un requisito común para la marca, el marketing y las comunicaciones transaccionales. En este tutorial aprenderás a incrustar una imagen en un correo electrónico HTML usando Aspose.Email para Java, cubriendo todo desde la configuración de la biblioteca hasta la creación de un correo electrónico HTML, la adición de recursos en línea y, finalmente, el envío del mensaje a través de SMTP.
@@ -144,14 +140,6 @@ Ahora tienes una receta completa y lista para producción sobre **cómo incrusta
 **Probado con:** Aspose.Email for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -205,11 +193,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Extraer archivos adjuntos en línea (Msg) Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Cómo enviar correo electrónico Java con adjuntos usando Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Cómo enviar correos electrónicos usando Aspose.Email en Java: Guía completa para operaciones del cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

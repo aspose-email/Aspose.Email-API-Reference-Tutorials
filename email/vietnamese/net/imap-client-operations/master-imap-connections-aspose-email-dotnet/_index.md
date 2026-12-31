@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối với máy chủ IMAP, xây dựng các truy vấn email phức tạp và quản lý email hiệu quả bằng Aspose.Email cho .NET trong hướng dẫn từng bước này."
-"title": "Làm chủ kết nối và truy vấn IMAP với Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ kết nối và truy vấn IMAP với Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/imap-client-operations/master-imap-connections-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ kết nối và truy vấn IMAP với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -233,11 +228,3 @@ A: Có, sau khi lấy tin nhắn, hãy sử dụng `DownloadAttachment()` phươ
 - **Tải xuống Thư viện**: [Bản phát hành Email Aspose](https://releases.aspose.com/email/net/)
 - **Mua giấy phép**: [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và cấp phép tạm thời**: [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

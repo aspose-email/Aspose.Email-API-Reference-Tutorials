@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Dağıtım Listesi Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -134,20 +129,20 @@ Becerilerinizi daha da geliştirmek için Aspose.Email for .NET'in ek özellikle
 
 ## SSS Bölümü
 
-1. **Aspose.Email for .NET nedir?**
-   - .NET uygulamalarında e-postalarla çalışmak üzere tasarlanmış kapsamlı bir kütüphanedir.
+**Aspose.Email for .NET nedir?**  
+.NET uygulamalarında e-postalarla çalışmak üzere tasarlanmış kapsamlı bir kütüphanedir.
 
-2. **Program aracılığıyla dağıtım listeleri oluşturabilir miyim?**
-   - Evet, yukarıda belirtilen adımları takip ederek.
+**Program aracılığıyla dağıtım listeleri oluşturabilir miyim?**  
+Evet, yukarıda belirtilen adımları takip ederek.
 
-3. **Büyük e-posta listelerini nasıl yönetirim?**
-   - Toplu işleme ve verimli bellek yönetimi tekniklerini uygulayın.
+**Büyük e-posta listelerini nasıl yönetirim?**  
+Toplu işleme ve verimli bellek yönetimi tekniklerini uygulayın.
 
-4. **Aspose.Email for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/email/net/).
+**Aspose.Email for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/email/net/).
 
-5. **Lisansımın süresi dolarsa ne yapmalıyım?**
-   - Yeni bir lisans satın almayı veya mevcut lisansınızı yenilemeyi düşünün. [Aspose sitesi](https://purchase.aspose.com/buy).
+**Lisansımın süresi dolarsa ne yapmalıyım?**  
+Yeni bir lisans satın almayı veya mevcut lisansınızı yenilemeyi düşünün. [Aspose sitesi](https://purchase.aspose.com/buy).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email for .NET hakkında daha fazla bilgi edinin](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Email for .NET'in ek özellikle
 - **Ücretsiz Deneme**: [Ücretsiz denemeyle başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici lisans başvurusunda bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Sorunları ve çözümleri burada tartışın](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

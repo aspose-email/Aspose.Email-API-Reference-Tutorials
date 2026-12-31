@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 教程：如何使用 Aspose.Email 在 .NET 中加载 Outlook 模板文件
 
 ## 介绍
@@ -127,16 +122,20 @@ MailMessage message = MailMessage.Load(dataDir + "sample.oft");
 
 ## 常见问题解答部分
 
-1. **什么是 OFT 文件？**
-   - 用于创建标准化电子邮件模板的 Outlook 模板文件。
-2. **我可以通过编程修改已加载的模板吗？**
-   - 是的，一旦装入 `MailMessage`，您可以根据需要编辑字段和属性。
-3. **如何处理加载模板时的错误？**
-   - 使用 try-catch 块来管理与文件访问或格式问题相关的异常。
-4. **Aspose.Email for .NET 是否与所有 Outlook 版本兼容？**
-   - 它支持各种电子邮件格式，但兼容性可能因 OFT 文件中使用的特定功能而异。
-5. **在哪里可以找到有关 Aspose.Email 的更多资源？**
-   - 参观他们的 [文档页面](https://reference.aspose.com/email/net/) 以获得全面的指南和 API 参考。
+**什么是 OFT 文件？**  
+用于创建标准化电子邮件模板的 Outlook 模板文件。
+
+**我可以通过编程修改已加载的模板吗？**  
+是的，一旦装入 `MailMessage`，您可以根据需要编辑字段和属性。
+
+**如何处理加载模板时的错误？**  
+使用 try-catch 块来管理与文件访问或格式问题相关的异常。
+
+**Aspose.Email for .NET 是否与所有 Outlook 版本兼容？**  
+它支持各种电子邮件格式，但兼容性可能因 OFT 文件中使用的特定功能而异。
+
+**在哪里可以找到有关 Aspose.Email 的更多资源？**  
+参观他们的 [文档页面](https://reference.aspose.com/email/net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 
@@ -148,11 +147,3 @@ MailMessage message = MailMessage.Load(dataDir + "sample.oft");
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 掌握这些知识后，您现在就可以使用 Aspose.Email 在 .NET 应用程序中高效地加载和管理 Outlook 模板了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

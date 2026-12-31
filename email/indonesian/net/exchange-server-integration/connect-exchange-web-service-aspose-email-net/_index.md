@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan aplikasi Anda dengan Layanan Web Exchange Microsoft menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, koneksi, dan pengambilan pesan."
-"title": "Menghubungkan ke Layanan Web Exchange Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menghubungkan ke Layanan Web Exchange Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan ke Layanan Web Exchange dengan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -188,17 +183,12 @@ Anda kini telah mempelajari cara terhubung ke Exchange Web Service menggunakan A
 Siap menerapkan konsep ini? Cobalah dan lihat bagaimana Aspose.Email dapat menyempurnakan aplikasi Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang menyediakan fungsionalitas untuk berinteraksi dengan protokol email seperti EWS, IMAP, SMTP, dll.
-2. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Memanfaatkan pemrosesan batch dan operasi asinkron.
-3. **Dapatkah saya terhubung ke versi Exchange Server yang berbeda?**
-   - Ya, Aspose.Email mendukung berbagai versi server Exchange melalui EWS.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang menyediakan fungsionalitas untuk berinteraksi dengan protokol email seperti EWS, IMAP, SMTP, dll.
 
-{{< /blocks/products/pf/main-container >}}
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Memanfaatkan pemrosesan batch dan operasi asinkron.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Dapatkah saya terhubung ke versi Exchange Server yang berbeda?**  
+Ya, Aspose.Email mendukung berbagai versi server Exchange melalui EWS.

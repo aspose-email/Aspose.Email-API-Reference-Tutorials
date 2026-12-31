@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "이 포괄적인 가이드를 통해 Aspose.Email을 .NET의 IMAP 클라이언트로 설정하는 방법, 이메일 폴더를 효율적으로 관리하는 방법, .NET 애플리케이션을 최적화하는 방법을 알아보세요."
-"title": "Aspose.Email .NET&#58; IMAP 클라이언트 및 폴더 관리 설정을 위한 단계별 가이드"
+"title": "Aspose.Email .NET: IMAP 클라이언트 및 폴더 관리 설정을 위한 단계별 가이드"
 "url": "/ko/net/imap-client-operations/guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 구현을 위한 종합 가이드: IMAP 클라이언트 설정 및 이메일 폴더 관리
 
 ## 소개
@@ -168,11 +163,3 @@ A: 일반적인 문제로는 잘못된 서버 구성, 인증 문제, 리소스 �
 - **무료 체험**: [Aspose.Email을 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

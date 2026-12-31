@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criação e modificação eficientes de arquivos PST do Outlook com Aspose.Email para .NET
 
 ## Introdução
@@ -163,11 +158,3 @@ R5: Explore a documentação do Aspose.Email para encontrar configurações e m�
 - **Apoiar**: [Fórum Aspose - Seção de e-mail](https://forum.aspose.com/c/email/10)
 
 Embarque em sua jornada para dominar a manipulação de arquivos PST com o Aspose.Email .NET e aprimore seus recursos de gerenciamento de e-mail hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

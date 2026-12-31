@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange 서버에서 메시지를 나열하고 관리하는 방법을 알아보세요. 이 가이드에서는 원활한 통합을 위한 단계별 지침을 제공합니다."
-"title": "Aspose.Email for .NET을 사용하여 Exchange Server 메시지를 나열하는 방법&#58; 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Exchange Server 메시지를 나열하는 방법: 포괄적인 가이드"
 "url": "/ko/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server 메시지를 나열하는 방법
 
 ## 소개
@@ -168,20 +163,20 @@ Aspose.Email을 프로젝트에 통합하면 수많은 가능성이 열립니다
 
 ## FAQ 섹션
 
-1. **Aspose.Email에 필요한 최소 .NET 버전은 무엇입니까?**
-   - Aspose.Email은 .NET Core 및 .NET Standard를 포함하여 .NET Framework 4.6.1 이상을 지원합니다.
+**Aspose.Email에 필요한 최소 .NET 버전은 무엇입니까?**  
+Aspose.Email은 .NET Core 및 .NET Standard를 포함하여 .NET Framework 4.6.1 이상을 지원합니다.
 
-2. **Exchange에 연결할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명이 올바른지 확인하고 네트워크에서 서버 URI에 액세스할 수 있는지 확인하세요.
+**Exchange에 연결할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명이 올바른지 확인하고 네트워크에서 서버 URI에 액세스할 수 있는지 확인하세요.
 
-3. **받은 편지함 외의 다른 편지함의 메시지를 나열할 수 있나요?**
-   - 네, 수정합니다 `MailboxInfo` 원하는 폴더의 URI를 사용합니다.
+**받은 편지함 외의 다른 편지함의 메시지를 나열할 수 있나요?**  
+네, 수정합니다 `MailboxInfo` 원하는 폴더의 URI를 사용합니다.
 
-4. **이메일을 처리할 때 애플리케이션의 메모리가 부족하면 어떻게 해야 하나요?**
-   - 이메일을 더 작은 단위로 나누어 처리하거나 코드를 최적화하여 대용량 데이터 세트를 효율적으로 처리하는 것을 고려하세요.
+**이메일을 처리할 때 애플리케이션의 메모리가 부족하면 어떻게 해야 하나요?**  
+이메일을 더 작은 단위로 나누어 처리하거나 코드를 최적화하여 대용량 데이터 세트를 효율적으로 처리하는 것을 고려하세요.
 
-5. **Aspose.Email을 Azure Active Directory와 같은 다른 Microsoft 서비스와 통합하려면 어떻게 해야 하나요?**
-   - 다른 Microsoft 생태계와 통합하려면 Aspose.Email에서 제공하는 적절한 커넥터와 인증 메커니즘을 사용하세요.
+**Aspose.Email을 Azure Active Directory와 같은 다른 Microsoft 서비스와 통합하려면 어떻게 해야 하나요?**  
+다른 Microsoft 생태계와 통합하려면 Aspose.Email에서 제공하는 적절한 커넥터와 인증 메커니즘을 사용하세요.
 
 ## 자원
 
@@ -191,11 +186,3 @@ Aspose.Email을 프로젝트에 통합하면 수많은 가능성이 열립니다
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

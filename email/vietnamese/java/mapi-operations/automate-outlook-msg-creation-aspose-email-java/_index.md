@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tự động tạo và quản lý tệp MSG của Outlook bằng Aspose.Email cho Java. Nắm vững các kỹ thuật như nén nội dung và chuyển đổi định dạng."
-"title": "Tự động tạo MSG Outlook trong Java với Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Tự động tạo MSG Outlook trong Java với Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo MSG Outlook bằng Aspose.Email cho Java
 ## Hướng dẫn toàn diện về cách tạo và quản lý tệp tin nhắn Outlook bằng Aspose.Email cho Java
 ### Giới thiệu
@@ -142,26 +137,24 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và quản l�
 - Khám phá các khả năng khác của Aspose.Email để tự động hóa hơn nữa.
 Sẵn sàng hành động chưa? Hãy bắt đầu thực hiện những gì bạn đã học được ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Email cho Java bằng Maven?**
-   - Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
-2. **Nén cơ thể trong tệp MSG là gì và tại sao lại sử dụng nó?**
-   - Nén nội dung làm giảm kích thước tệp bằng cách nén nội dung RTF, giúp lưu trữ hiệu quả hơn.
-3. **Tôi có thể chuyển đổi bất kỳ tin nhắn Outlook nào sang định dạng MIME không?**
-   - Có, Aspose.Email hỗ trợ chuyển đổi tin nhắn Outlook sang MIME để có khả năng tương thích rộng hơn.
-4. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   - Sử dụng giấy phép tạm thời để tránh gián đoạn quá trình phát triển của bạn.
-5. **Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**
-   - Thăm nom [Tài liệu Email Aspose](https://reference.aspose.com/email/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Làm thế nào để cài đặt Aspose.Email cho Java bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
+
+**Nén cơ thể trong tệp MSG là gì và tại sao lại sử dụng nó?**  
+Nén nội dung làm giảm kích thước tệp bằng cách nén nội dung RTF, giúp lưu trữ hiệu quả hơn.
+
+**Tôi có thể chuyển đổi bất kỳ tin nhắn Outlook nào sang định dạng MIME không?**  
+Có, Aspose.Email hỗ trợ chuyển đổi tin nhắn Outlook sang MIME để có khả năng tương thích rộng hơn.
+
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Sử dụng giấy phép tạm thời để tránh gián đoạn quá trình phát triển của bạn.
+
+**Tôi có thể tìm tài liệu chi tiết hơn ở đâu?**  
+Thăm nom [Tài liệu Email Aspose](https://reference.aspose.com/email/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Email Aspose](https://reference.aspose.com/email/java/)
 - **Tải xuống Aspose.Email:** [Aspose phát hành](https://releases.aspose.com/email/java/)
 - **Mua giấy phép:** [Mua ngay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

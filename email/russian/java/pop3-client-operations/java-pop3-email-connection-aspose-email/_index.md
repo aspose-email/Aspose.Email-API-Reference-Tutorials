@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как реализовать почтовые соединения Java POP3 с помощью Aspose.Email. В этом руководстве рассматривается настройка клиента, подключение к серверам и эффективное извлечение заголовков электронной почты."
-"title": "Подключение электронной почты Java POP3 с помощью Aspose.Email&#58; Пошаговое руководство"
+"title": "Подключение электронной почты Java POP3 с помощью Aspose.Email: Пошаговое руководство"
 "url": "/ru/java/pop3-client-operations/java-pop3-email-connection-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать соединение с электронной почтой Java POP3 с помощью Aspose.Email
 
 **Введение**
@@ -166,11 +161,3 @@ public class RetrieveEmailHeaders {
 - [Бесплатная пробная версия](https://releases.aspose.com/email/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

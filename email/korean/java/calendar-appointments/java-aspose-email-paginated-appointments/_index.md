@@ -87,11 +87,6 @@ url: /ko/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.Email을 사용하여 약속 페이지 매김하는 방법
 
 ## 소개
@@ -351,11 +346,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Aspose.Email Java를 사용한 Exchange 하위 폴더 페이지 매김: 효율적인 가이드](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Aspose.Email for Java로 Exchange 약속 관리: 포괄적인 가이드](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Aspose.Email로 Exchange 캘린더 Java 생성 – 완전 가이드](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

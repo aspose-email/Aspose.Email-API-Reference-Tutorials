@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "C# 기반 Aspose.Email을 사용하여 연결, 폴더 생성, 메시지 이동 등의 이메일 관리 작업을 자동화하는 방법을 알아보세요. 이메일 운영을 간소화하려는 개발자에게 적합합니다."
-"title": "Aspose.Email for .NET을 사용하여 C#에서 IMAP 작업 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 C#에서 IMAP 작업 마스터하기: 종합 가이드"
 "url": "/ko/net/imap-client-operations/master-imap-operations-csharp-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 C#에서 IMAP 작업 마스터하기: 종합 가이드
 
 ## 소개
@@ -163,11 +158,3 @@ A5: 일반적인 문제로는 잘못된 서버 설정과 부적절한 예외 처
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이제 Aspose.Email for .NET을 사용하여 IMAP 작업을 완벽하게 수행하는 방법을 익혔으니, 전문가처럼 이메일 관리 작업을 자동화해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

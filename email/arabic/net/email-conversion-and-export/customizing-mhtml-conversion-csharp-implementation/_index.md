@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص تحويل MHTML - تنفيذ C#
-
 
 ## مقدمة لتخصيص تحويل MHTML
 
@@ -75,11 +68,3 @@ MHTML (MIME HTML) هو تنسيق أرشيف ويب يجمع محتوى HTML و�
 ### هل Aspose.Email لـ .NET مناسب للمشاريع الصغيرة والكبيرة؟
 
 نعم، صُمم Aspose.Email لـ .NET ليكون قابلاً للتوسع، مما يجعله مناسبًا للمشاريع بمختلف أحجامها. ويُستخدم على نطاق واسع في التطبيقات الصغيرة والحلول الكبيرة على مستوى المؤسسات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

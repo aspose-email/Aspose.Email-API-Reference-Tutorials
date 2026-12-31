@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة Exchange Server باستخدام Aspose.Email لـ .NET: الاتصال واسترداد القواعد
 
 ## مقدمة
@@ -154,16 +149,21 @@ foreach (InboxRule inboxRule in inboxRules)
 **الخطوات التالية**:استكشف الميزات الأخرى التي يوفرها Aspose.Email، مثل إرسال رسائل البريد الإلكتروني أو إدارة التقويمات، لتعزيز قدرات تطبيقك بشكل أكبر.
 
 ## قسم الأسئلة الشائعة
-1. **كيف أتعامل مع أخطاء المصادقة مع Aspose.Email؟**
-   - تأكد من صحة بيانات الاعتماد والحصول على الأذونات اللازمة.
-2. **هل يمكن استخدام Aspose.Email مجانًا في بيئات الإنتاج؟**
-   - تتوفر نسخة تجريبية مجانية، ولكن يجب شراء ترخيص للاستخدام الإنتاجي الكامل.
-3. **ما هي متطلبات النظام لاستخدام Aspose.Email مع .NET؟**
-   - يتطلب .NET 4.5 أو أعلى وخادم Exchange مع تمكين EWS.
-4. **كيف يمكنني إدارة مجموعات كبيرة من قواعد البريد الوارد بكفاءة؟**
-   - استخدم معالجة الدفعات وتقنيات الاستعلام الفعالة لتقليل استهلاك الموارد.
-5. **هل من الممكن دمج Aspose.Email مع عملاء البريد الإلكتروني الآخرين بالإضافة إلى Exchange؟**
-   - نعم، يدعم Aspose.Email بروتوكولات متعددة بما في ذلك IMAP وPOP3 وSMTP.
+
+**كيف أتعامل مع أخطاء المصادقة مع Aspose.Email؟**  
+تأكد من صحة بيانات الاعتماد والحصول على الأذونات اللازمة.
+
+**هل يمكن استخدام Aspose.Email مجانًا في بيئات الإنتاج؟**  
+تتوفر نسخة تجريبية مجانية، ولكن يجب شراء ترخيص للاستخدام الإنتاجي الكامل.
+
+**ما هي متطلبات النظام لاستخدام Aspose.Email مع .NET؟**  
+يتطلب .NET 4.5 أو أعلى وخادم Exchange مع تمكين EWS.
+
+**كيف يمكنني إدارة مجموعات كبيرة من قواعد البريد الوارد بكفاءة؟**  
+استخدم معالجة الدفعات وتقنيات الاستعلام الفعالة لتقليل استهلاك الموارد.
+
+**هل من الممكن دمج Aspose.Email مع عملاء البريد الإلكتروني الآخرين بالإضافة إلى Exchange؟**  
+نعم، يدعم Aspose.Email بروتوكولات متعددة بما في ذلك IMAP وPOP3 وSMTP.
 
 ## موارد
 - [توثيق Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -174,11 +174,3 @@ foreach (InboxRule inboxRule in inboxRules)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك لتبسيط أتمتة البريد الإلكتروني وإدارته باستخدام Aspose.Email لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

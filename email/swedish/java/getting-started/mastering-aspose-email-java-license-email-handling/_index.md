@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email i Java: En omfattande guide till mätlicenser och e-posthantering
 
 Välkommen till den definitiva guiden om hur du använder Aspose.Email för Java. I dagens digitala landskap är effektiv e-posthantering nyckeln för företag som strävar efter att förbättra sina kommunikationsprocesser. Den här handledningen visar hur man tillämpar en uppmätt licens och hanterar olika e-poståtgärder med Aspose.Email för Java.
@@ -158,11 +153,3 @@ Redo att utveckla dina kunskaper ytterligare? Använd det du lärt dig idag och 
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Dyk ner i e-posthanteringens värld med Aspose.Email för Java och lås upp nya möjligheter i dina applikationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar una tarea de Exchange usando Aspose.Email para .NET
 
 ## Introducción
@@ -149,20 +144,20 @@ Siguiendo esta guía, ha aprendido a crear y guardar tareas de Exchange con Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet para agregarlo a su proyecto.
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice la CLI de .NET, el Administrador de paquetes o la interfaz de usuario de NuGet para agregarlo a su proyecto.
 
-2. **¿Qué es una licencia temporal?**
-   - Una licencia temporal permite acceso completo a las funciones sin necesidad de compra, ideal para evaluación.
+**¿Qué es una licencia temporal?**  
+Una licencia temporal permite acceso completo a las funciones sin necesidad de compra, ideal para evaluación.
 
-3. **¿Puedo utilizar Aspose.Email en proyectos comerciales?**
-   - Sí, pero debes adquirir una licencia adecuada de Aspose.
+**¿Puedo utilizar Aspose.Email en proyectos comerciales?**  
+Sí, pero debes adquirir una licencia adecuada de Aspose.
 
-4. **¿Cómo guardo tareas como archivos .msg?**
-   - Utilice el `Save` método con una ruta de archivo válida en su sistema.
+**¿Cómo guardo tareas como archivos .msg?**  
+Utilice el `Save` método con una ruta de archivo válida en su sistema.
 
-5. **¿Cuáles son los problemas comunes al utilizar Aspose.Email?**
-   - Verifique la licencia correcta, asegúrese de que existan rutas para guardar archivos y verifique la compatibilidad de la API.
+**¿Cuáles son los problemas comunes al utilizar Aspose.Email?**  
+Verifique la licencia correcta, asegúrese de que existan rutas para guardar archivos y verifique la compatibilidad de la API.
 
 ## Recursos
 
@@ -172,11 +167,3 @@ Siguiendo esta guía, ha aprendido a crear y guardar tareas de Exchange con Aspo
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

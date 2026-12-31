@@ -11,11 +11,6 @@ url: /zh/java/email-parsing-analysis/aspose-email-java-advanced-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 按主题过滤电子邮件（使用 Aspose.Email for Java）
 
 ## 介绍
@@ -79,19 +74,25 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 此功能根据特定主题关键字和内部日期过滤 Exchange 邮箱中的电子邮件。
 
 #### 步骤实现：
-1. **初始化查询构建器：** ```java
+1. **初始化查询构建器：**
+
+```java
    SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
    ExchangeQueryBuilder builder = new ExchangeQueryBuilder();
    builder.getSubject().contains("Newsletter");
    ```
-2. **设置日期过滤器：** ```java
+2. **设置日期过滤器：**
+
+```java
    try {
        builder.getInternalDate().on(sdf.parse("10/05/2016 10:00:00"));
    } catch (ParseException e) {
        e.printStackTrace(); // Handle parsing errors gracefully
    }
    ```
-3. **执行查询：** ```java
+3. **执行查询：**
+
+```java
    MailQuery query = builder.getQuery();
    ExchangeMessageInfoCollection messages = client.listMessages(client.getMailboxInfo().getInboxUri(), query, false);
    ```
@@ -101,7 +102,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 检索今天收到的电子邮件。
 
 #### 实现：
-1. **构建查询：** ```java
+1. **构建查询：**
+
+```java
    MailQueryBuilder builderToday = new MailQueryBuilder();
    builderToday.getInternalDate().on(new Date());
    ```
@@ -113,7 +116,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 过滤今天之前且自一天前收到的电子邮件。
 
 #### 实现：
-1. **配置日期范围：** ```java
+1. **配置日期范围：**
+
+```java
    MailQueryBuilder builderDateRange = new MailQueryBuilder();
    builderDateRange.getInternalDate().beforeOrEqual(new Date());
    builderDateRange.getInternalDate().since(new Date(System.currentTimeMillis() - TimeUnit.DAYS.toMillis(1)));
@@ -124,7 +129,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 获取来自特定发件人的电子邮件。
 
 #### 实现：
-1. **设置查询：** ```java
+1. **设置查询：**
+
+```java
    MailQueryBuilder builderSender = new MailQueryBuilder();
    builderSender.getFrom().contains("saqib.razzaq@127.0.0.1");
    ```
@@ -134,7 +141,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 检索来自特定域的电子邮件。
 
 #### 实现：
-1. **基于域的过滤：** ```java
+1. **基于域的过滤：**
+
+```java
    MailQueryBuilder builderDomain = new MailQueryBuilder();
    builderDomain.getFrom().contains("SpecificHost.com");
    ```
@@ -144,7 +153,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 获取发送给特定收件人的电子邮件。
 
 #### 实现：
-1. **收件人查询设置：** ```java
+1. **收件人查询设置：**
+
+```java
    MailQueryBuilder builderRecipient = new MailQueryBuilder();
    builderRecipient.getTo().contains("recipient@example.com");
    ```
@@ -154,7 +165,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 使用逻辑 AND 操作组合多个条件。
 
 #### 实现：
-1. **设置组合条件：** ```java
+1. **设置组合条件：**
+
+```java
    MailQueryBuilder builderAnd = new MailQueryBuilder();
    builderAnd.getFrom().contains("SpecificHost.com");
    builderAnd.getInternalDate().before(new Date());
@@ -166,7 +179,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 使用逻辑 OR 条件检索电子邮件。
 
 #### 实现：
-1. **OR 条件设置：** ```java
+1. **OR 条件设置：**
+
+```java
    MailQueryBuilder builderOr = new MailQueryBuilder();
    builderOr.or(builderOr.getSubject().contains("test"), builderOr.getFrom().contains("noreply@host.com"));
    ```
@@ -176,7 +191,9 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **概述：** 为电子邮件地址使用大小写敏感过滤。
 
 #### 实现：
-1. **大小写敏感过滤：** ```java
+1. **大小写敏感过滤：**
+
+```java
    MailQueryBuilder builderCaseSensitive = new MailQueryBuilder();
    builderCaseSensitive.getFrom().contains("tesT", true);
    ```
@@ -207,37 +224,29 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 
 ## 常见问答
 
-**Q1：在日期过滤器中处理 ParseException 的最佳方法是什么？**  
-- **A：** 始终在 try‑catch 块中包装 `sdf.parse()` 调用，以优雅地处理解析异常。
+**Q1: 在日期过滤器中处理 ParseException 的最佳方法是什么？**  
+始终在 try‑catch 块中包装 `sdf.parse()` 调用，以优雅地处理解析异常。
 
-**Q2：我可以将 Aspose.Email for Java 与除 Exchange 之外的其他电子邮件协议一起使用吗？**  
-- **A：** 可以，Aspose.Email 支持包括 IMAP 和 POP3 在内的多种协议。详情请参阅文档。
+**Q2: 我可以将 Aspose.Email for Java 与除 Exchange 之外的其他电子邮件协议一起使用吗？**  
+可以，Aspose.Email 支持包括 IMAP 和 POP3 在内的多种协议。详情请参阅文档。
 
-**Q3：如何在大型邮箱中优化查询性能？**  
-- **A：** 尽可能缩小过滤条件范围，并考虑使用分页机制。
+**Q3: 如何在大型邮箱中优化查询性能？**  
+尽可能缩小过滤条件范围，并考虑使用分页机制。
 
-**Q4：在试用免费版后是否必须立即购买许可证？**  
-- **A：** 虽然免费试用非常适合评估，但购买许可证可解锁所有功能且无限制。
+**Q4: 在试用免费版后是否必须立即购买许可证？**  
+虽然免费试用非常适合评估，但购买许可证可解锁所有功能且无限制。
 
-**Q5：如何将 Aspose.Email 与其他 Java 应用程序集成？**  
-- **A：** 在 Java 项目中将 Aspose.Email 作为库使用，提供了直接的集成方式。
+**Q5: 如何将 Aspose.Email 与其他 Java 应用程序集成？**  
+在 Java 项目中将 Aspose.Email 作为库使用，提供了直接的集成方式。
 
-**Q6：我可以使用 AND/OR 逻辑组合超过两个条件吗？**  
-- **A：** 可以——在同一个 `MailQueryBuilder` 上链式添加更多条件，或根据需要嵌套 OR 调用。
+**Q6: 我可以使用 AND/OR 逻辑组合超过两个条件吗？**  
+可以——在同一个 `MailQueryBuilder` 上链式添加更多条件，或根据需要嵌套 OR 调用。
 
-**Q7：大小写敏感过滤也适用于主题行吗？**  
-- **A：** 当然。对任何需要大小写敏感匹配的字段，将 `true` 传入 `contains` 方法。
+**Q7: 大小写敏感过滤也适用于主题行吗？**  
+当然。对任何需要大小写敏感匹配的字段，将 `true` 传入 `contains` 方法。
 
 ---
 
 **最后更新：** 2026-04-11  
 **测试环境：** Aspose.Email for Java 25.4 (JDK 16)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

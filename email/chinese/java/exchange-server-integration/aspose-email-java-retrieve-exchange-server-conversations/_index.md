@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 检索 Exchange Server 对话
 
 ## 介绍
@@ -140,16 +135,20 @@ for (ExchangeConversation conversation : conversations) {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for Java？**
-   - 简化 Java 应用程序中电子邮件服务器操作的库。
-2. **我如何处理大量对话？**
-   - 以可管理的块处理数据以避免内存问题。
-3. **我可以在没有购买许可证的情况下使用此功能吗？**
-   - 从免费试用或临时许可证开始，以用于评估目的。
-4. **如果我与 Exchange 服务器的连接失败怎么办？**
-   - 检查网络设置并验证服务器凭据。
-5. **如何将 Aspose.Email 与其他 Java 框架集成？**
-   - 在您现有的项目中利用其 API，确保与 Maven 等构建系统兼容。
+**什么是 Aspose.Email for Java？**  
+简化 Java 应用程序中电子邮件服务器操作的库。
+
+**我如何处理大量对话？**  
+以可管理的块处理数据以避免内存问题。
+
+**我可以在没有购买许可证的情况下使用此功能吗？**  
+从免费试用或临时许可证开始，以用于评估目的。
+
+**如果我与 Exchange 服务器的连接失败怎么办？**  
+检查网络设置并验证服务器凭据。
+
+**如何将 Aspose.Email 与其他 Java 框架集成？**  
+在您现有的项目中利用其 API，确保与 Maven 等构建系统兼容。
 
 ## 资源
 
@@ -159,11 +158,3 @@ for (ExchangeConversation conversation : conversations) {
 - [免费试用](https://releases.aspose.com/email/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

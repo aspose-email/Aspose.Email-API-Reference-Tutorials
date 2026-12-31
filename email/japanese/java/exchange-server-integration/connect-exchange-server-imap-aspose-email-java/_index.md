@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange Server を IMAP に接続する
 
 ## 導入
@@ -181,20 +176,20 @@ try {
 
 ## FAQセクション
 
-1. **Aspose.Email Java は何に使用されますか?**
-   - IMAP 経由でサーバーに接続し、電子メールを処理するなどの電子メール管理タスクに利用されます。
+**Aspose.Email Java は何に使用されますか?**  
+IMAP 経由でサーバーに接続し、電子メールを処理するなどの電子メール管理タスクに利用されます。
 
-2. **接続中にエラーが発生した場合、どうすれば処理できますか?**
-   - 例外を適切に管理し、問題をログに記録するには、接続コードの周囲に try-catch ブロックを使用します。
+**接続中にエラーが発生した場合、どうすれば処理できますか?**  
+例外を適切に管理し、問題をログに記録するには、接続コードの周囲に try-catch ブロックを使用します。
 
-3. **Aspose.Email Java は IMAP 以外のプロトコルでも使用できますか?**
-   - はい、さまざまな電子メール管理タスクのために POP3 と SMTP もサポートしています。
+**Aspose.Email Java は IMAP 以外のプロトコルでも使用できますか?**  
+はい、さまざまな電子メール管理タスクのために POP3 と SMTP もサポートしています。
 
-4. **一度に取得できるメッセージの数に制限はありますか?**
-   - 厳密な制限はありませんが、大量のメールを取得する場合はサーバーのパフォーマンスと負荷を考慮してください。
+**一度に取得できるメッセージの数に制限はありますか?**  
+厳密な制限はありませんが、大量のメールを取得する場合はサーバーのパフォーマンスと負荷を考慮してください。
 
-5. **Aspose.Email Java のライセンスを管理するにはどうすればよいですか?**
-   - 無料トライアルを入手するか、ウェブサイトからライセンスを購入し、 `License` アプリケーションのクラス。
+**Aspose.Email Java のライセンスを管理するにはどうすればよいですか?**  
+無料トライアルを入手するか、ウェブサイトからライセンスを購入し、 `License` アプリケーションのクラス。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/java/)
@@ -203,11 +198,3 @@ try {
 - [無料トライアルアクセス](https://releases.aspose.com/email/java/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

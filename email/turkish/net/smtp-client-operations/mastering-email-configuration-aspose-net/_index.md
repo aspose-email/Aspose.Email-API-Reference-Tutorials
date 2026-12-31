@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email kullanarak .NET uygulamalarınızda e-posta işlemeyi nasıl kolaylaştıracağınızı öğrenin. Bu eğitim, e-postaları kolaylıkla oluşturmayı, yapılandırmayı ve optimize etmeyi kapsar."
-"title": ".NET için Aspose.Email'i Ustalaştırın&#58; E-posta Özelliklerini Zahmetsizce Yapılandırın"
+"title": ".NET için Aspose.Email'i Ustalaştırın: E-posta Özelliklerini Zahmetsizce Yapılandırın"
 "url": "/tr/net/smtp-client-operations/mastering-email-configuration-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email'i Ustalaştırın: E-posta Özelliklerini Zahmetsizce Yapılandırın
 
 ## giriiş
@@ -213,11 +208,3 @@ E-postanın önceliğini atayarak ayarlayabilirsiniz. `MailPriority.High`, `Mail
 
 ### E-postalar için teslimat bildirimlerini yapılandırabilir miyim?
 Evet, teslimat bildirimi seçeneklerini etkinleştirebilirsiniz. `OnSuccess` Ve `OnError` kullanarak `DeliveryNotificationOptions` mülk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

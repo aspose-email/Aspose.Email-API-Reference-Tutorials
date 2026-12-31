@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 建立並儲存 MAPI 註解到 PST 檔案：綜合指南
 
 ## 介紹
@@ -148,20 +143,21 @@ notesFolder.AddMapiMessageItem(note3);
 準備好進一步提升你的技能了嗎？在小型專案中實施此解決方案，並即時見證其優勢！
 
 ## 常見問題部分
-**問題1：我可以在Linux上使用Aspose.Email for .NET嗎？**
-- 是的，Aspose.Email 與 .NET Core 等跨平台環境相容。
 
-**Q2：是否可以根據內容動態變更筆記顏色？**
-- 當然！您可以實現邏輯，根據筆記內容或其他條件設定其顏色屬性。
+**我可以在Linux上使用Aspose.Email for .NET嗎？**  
+是的，Aspose.Email 與 .NET Core 等跨平台環境相容。
 
-**Q3：如何有效處理大型 PST 檔案？**
-- 考慮分塊操作並使用流技術來有效管理記憶體使用。
+**是否可以根據內容動態變更筆記顏色？**  
+當然！您可以實現邏輯，根據筆記內容或其他條件設定其顏色屬性。
 
-**Q4：Aspose.Email 可以同時建立多個 PST 檔案嗎？**
-- 是的，但建議為每個檔案使用單獨的執行緒或進程，以防止資源爭用。
+**如何有效處理大型 PST 檔案？**  
+考慮分塊操作並使用流技術來有效管理記憶體使用。
 
-**問題5：在哪裡可以找到更多有關 Aspose.Email 的資源？**
-- 探索 [Aspose 文檔](https://reference.aspose.com/email/net/) 和 [社群論壇](https://forum.aspose.com/c/email/10) 提供廣泛的指導和支持。
+**Aspose.Email 可以同時建立多個 PST 檔案嗎？**  
+是的，但建議為每個檔案使用單獨的執行緒或進程，以防止資源爭用。
+
+**在哪裡可以找到更多有關 Aspose.Email 的資源？**  
+探索 [Aspose 文檔](https://reference.aspose.com/email/net/) 和 [社群論壇](https://forum.aspose.com/c/email/10) 提供廣泛的指導和支持。
 
 ## 資源
 - **文件**： [訪問這裡](https://reference.aspose.com/email/net/)
@@ -172,11 +168,3 @@ notesFolder.AddMapiMessageItem(note3);
 - **支援論壇**： [參與討論](https://forum.aspose.com/c/email/10)
 
 現在，您已經掌握了利用 Aspose.Email for .NET 管理 PST 檔案中的 MAPI 註解的知識。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

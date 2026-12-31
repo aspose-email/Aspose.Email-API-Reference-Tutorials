@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tối ưu hóa việc quản lý email trong môi trường Microsoft Exchange với Aspose.Email .NET. Học cách kết nối, liệt kê và lưu tin nhắn hiệu quả."
-"title": "Làm chủ quản lý email Exchange&#58; Sử dụng Aspose.Email .NET để tích hợp liền mạch"
+"title": "Làm chủ quản lý email Exchange: Sử dụng Aspose.Email .NET để tích hợp liền mạch"
 "url": "/vi/net/exchange-server-integration/manage-exchange-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý email Exchange với Aspose.Email .NET
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ A5: Ghé thăm [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) �
 
 ## Tài nguyên
 - **Tài liệu:** Để biết hướng dẫn chi tiết về cách sử dụng Aspose.Email với Exchange, hãy tham khảo trang web chính thức [Tài liệu Aspose](https://docs.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

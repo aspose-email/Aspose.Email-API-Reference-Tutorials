@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation des rappels de rendez-vous dans .NET avec Aspose.Email : guide complet
 
 **Introduction**
@@ -217,11 +212,3 @@ L'optimisation des performances est cruciale lorsque vous travaillez avec des ra
 ## Conclusion
 
 Avec Aspose.Email pour .NET, vous pouvez enrichir vos applications avec des fonctionnalités de rappel dynamique. Alertes audio, notifications par e-mail ou déclencheurs de procédure : ces fonctionnalités vous permettent de ne manquer aucun rendez-vous. Explorez davantage en les intégrant à des systèmes plus vastes pour améliorer l'efficacité et la fiabilité de vos flux de travail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

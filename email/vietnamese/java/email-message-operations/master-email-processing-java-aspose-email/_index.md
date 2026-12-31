@@ -47,11 +47,6 @@ url: /vi/java/email-message-operations/master-email-processing-java-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đọc Tệp EML Java – Thành thạo Xử lý Email với Aspose.Email
 
 ## Giới thiệu
@@ -210,12 +205,3 @@ Khám phá tiềm năng xử lý email trong các ứng dụng Java của bạn 
 - [Đọc tệp eml java và kiểm tra tệp đính kèm với Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Tải và hiển thị email EML hiệu quả với Aspose.Email cho Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Thành thạo xử lý tệp email trong Java: Chuyển đổi EML sang MapiMessage với Aspose.Email](/email/java/email-message-operations/master-email-file-handling-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

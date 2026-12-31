@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här hämtar du utökade attribut i kalenderobjekt med Aspose.Email för .NET | EWS-integrationsguide
 
 ## Introduktion
@@ -154,11 +149,3 @@ Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) att b
 - **Supportforum:** https://forum.aspose.com/c/email/10
 
 Utforska dessa resurser för att fördjupa din förståelse av Aspose.Email och dess funktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

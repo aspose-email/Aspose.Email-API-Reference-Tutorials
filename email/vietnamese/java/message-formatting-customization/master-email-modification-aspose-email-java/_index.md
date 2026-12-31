@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sửa đổi thuộc tính email hiệu quả với Aspose.Email for Java. Cập nhật chủ đề, nội dung và danh sách người nhận trong ứng dụng Java của bạn."
-"title": "Sửa đổi Email chính bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện về định dạng và tùy chỉnh tin nhắn"
+"title": "Sửa đổi Email chính bằng Aspose.Email cho Java: Hướng dẫn toàn diện về định dạng và tùy chỉnh tin nhắn"
 "url": "/vi/java/message-formatting-customization/master-email-modification-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc sửa đổi email với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -176,20 +171,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sửa đổi 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Email cho Java là gì?**
-   - Đảm bảo bạn có JDK 16 trở lên và bao gồm thư viện phụ thuộc vào dự án của bạn.
+**Yêu cầu hệ thống để sử dụng Aspose.Email cho Java là gì?**  
+Đảm bảo bạn có JDK 16 trở lên và bao gồm thư viện phụ thuộc vào dự án của bạn.
 
-2. **Tôi phải xử lý ngoại lệ như thế nào khi tải tệp email?**
-   - Sử dụng khối try-catch để quản lý các lỗi IOException tiềm ẩn trong quá trình xử lý tệp.
+**Tôi phải xử lý ngoại lệ như thế nào khi tải tệp email?**  
+Sử dụng khối try-catch để quản lý các lỗi IOException tiềm ẩn trong quá trình xử lý tệp.
 
-3. **Tôi có thể chỉnh sửa tệp đính kèm bằng Aspose.Email for Java không?**
-   - Có, bạn có thể thao tác các tệp đính kèm bằng các phương pháp do thư viện cung cấp.
+**Tôi có thể chỉnh sửa tệp đính kèm bằng Aspose.Email for Java không?**  
+Có, bạn có thể thao tác các tệp đính kèm bằng các phương pháp do thư viện cung cấp.
 
-4. **Có thể gửi email trực tiếp qua Aspose.Email không?**
-   - Trong khi Aspose.Email tập trung vào việc thao tác và phân tích cú pháp thì vẫn có thể tích hợp với các máy khách SMTP để có khả năng gửi.
+**Có thể gửi email trực tiếp qua Aspose.Email không?**  
+Trong khi Aspose.Email tập trung vào việc thao tác và phân tích cú pháp thì vẫn có thể tích hợp với các máy khách SMTP để có khả năng gửi.
 
-5. **Làm thế nào để giải quyết vấn đề bộ nhớ khi xử lý các tệp email lớn?**
-   - Tối ưu hóa mã của bạn bằng cách quản lý vòng đời đối tượng một cách cẩn thận và cân nhắc xử lý email theo từng đợt nhỏ hơn.
+**Làm thế nào để giải quyết vấn đề bộ nhớ khi xử lý các tệp email lớn?**  
+Tối ưu hóa mã của bạn bằng cách quản lý vòng đời đối tượng một cách cẩn thận và cân nhắc xử lý email theo từng đợt nhỏ hơn.
 
 ## Tài nguyên
 
@@ -199,11 +194,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sửa đổi 
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

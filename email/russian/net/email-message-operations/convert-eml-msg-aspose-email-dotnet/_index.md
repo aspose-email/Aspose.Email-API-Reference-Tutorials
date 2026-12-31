@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как преобразовать файлы EML в формат MSG с помощью Aspose.Email для .NET. Это пошаговое руководство охватывает эффективную настройку, загрузку и сохранение писем."
-"title": "Легко конвертируйте EML в MSG с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Легко конвертируйте EML в MSG с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/email-message-operations/convert-eml-msg-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Легко конвертируйте EML в MSG с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -171,11 +166,3 @@ eml.Save(outputPath, SaveOptions.DefaultMsgUnicode);
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы будете хорошо подготовлены к эффективному управлению и конвертации файлов электронной почты с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

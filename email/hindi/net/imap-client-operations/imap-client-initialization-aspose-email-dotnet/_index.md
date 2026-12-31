@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ IMAP क्लाइंट आरंभीकरण और कॉन्फ़िगरेशन में महारत हासिल करना
 
 ## परिचय
@@ -35,7 +30,6 @@
 - IMAP सर्वर का चालू इंस्टेंस (जैसे, जीमेल, आउटलुक).
 - उस ईमेल खाते के लिए उचित पहुँच क्रेडेंशियल्स जिसका उपयोग आप Aspose.Email के साथ करेंगे।
   
-
 ### ज्ञान पूर्वापेक्षाएँ
 - C# और .NET प्रोग्रामिंग की बुनियादी समझ।
 - ईमेल प्रोटोकॉल, विशेषकर IMAP से परिचित होना।
@@ -158,11 +152,3 @@ A5: सामान्य उपयोगों में ईमेल फ़ि
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

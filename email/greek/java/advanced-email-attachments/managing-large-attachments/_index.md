@@ -51,10 +51,6 @@ url: /el/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να στείλετε μεγάλες συνημμένες σε email με το Aspose.Email
 
 Σε αυτό το σεμινάριο θα μάθετε πώς να **στέλνετε μεγάλες συνημμένες σε email** χρησιμοποιώντας το Aspose.Email για Java, παραμένοντας εντός των τυπικών ορίων μεγέθους συνημμένων. Θα δείτε πώς να δημιουργείτε αντικείμενα συνημμένων, να μεταδίδετε τεράστια αρχεία χωρίς να εξαντλείται η μνήμη, και να κατεβάζετε με ασφάλεια τα ληφθέντα συνημμένα. Στο τέλος θα μπορείτε να διαχειρίζεστε αρχεία έως **2 GB**, να τα συμπιέζετε **μέχρι 70 %**, και να διατηρείτε τις εφαρμογές σας ανταποκριτικές.
@@ -227,10 +223,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

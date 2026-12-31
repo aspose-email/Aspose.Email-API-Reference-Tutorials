@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 將 ICS 任務轉換為 MSG 格式：逐步指南
 
 ## 介紹
@@ -153,11 +148,3 @@ A5：實作 try-catch 區塊來優雅地管理錯誤，確保您的應用程式�
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/email/10)
 
 踏上掌握 Aspose.Email for .NET 的旅程，簡化您的任務管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

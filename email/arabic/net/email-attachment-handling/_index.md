@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان التعامل مع مرفقات البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -54,12 +48,3 @@
 تعرّف على كيفية حفظ تنسيق الرسائل المُضمّنة باستخدام Aspose.Email لـ .NET. دليل خطوة بخطوة مع الكود المصدر.
 ### [الحفاظ على مرفقات TNEF عند قراءة الرسائل - نهج C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 تعرف على كيفية الحفاظ على مرفقات TNEF باستخدام Aspose.Email لـ .NET في هذا الدليل خطوة بخطوة مع الكود المصدر.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

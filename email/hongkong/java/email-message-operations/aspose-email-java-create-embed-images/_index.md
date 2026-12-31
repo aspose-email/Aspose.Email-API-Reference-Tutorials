@@ -77,11 +77,6 @@ url: /zh-hant/java/email-message-operations/aspose-email-java-create-embed-image
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 嵌入圖片的電子郵件（使用 Aspose.Email for Java） – 完整指南
 
 ## 介紹
@@ -256,12 +251,3 @@ A: 確保圖片路徑正確，且資源以與 HTML 參照相符的 Content‑ID�
 - [如何在 Java 中載入與儲存 EML 檔案（使用 Aspose.Email）：完整指南](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [使用 Aspose.Email for Java 將 EML 轉換為 MSG：完整指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [在 Java 中擷取內嵌附件（MSG 檔案）使用 Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

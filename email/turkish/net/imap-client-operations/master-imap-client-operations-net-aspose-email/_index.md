@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta işlemlerini verimli bir şekilde nasıl yöneteceğinizi öğrenin. Bu kılavuz, IMAP klasörlerini güvenli bir şekilde bağlamayı, silmeyi ve yeniden adlandırmayı kapsar."
-"title": "Aspose.Email ile .NET'te IMAP İstemci İşlemlerinde Ustalaşın&#58; Klasörleri Bağlayın, Silin ve Yeniden Adlandırın"
+"title": "Aspose.Email ile .NET'te IMAP İstemci İşlemlerinde Ustalaşın: Klasörleri Bağlayın, Silin ve Yeniden Adlandırın"
 "url": "/tr/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te IMAP İstemci İşlemlerinde Ustalaşma
 
 ## giriiş
@@ -187,16 +182,20 @@ Artık Aspose.Email .NET kitaplığını kullanarak klasörleri nasıl bağlayac
 
 ## SSS Bölümü
 
-1. **IMAP sunucusu kimlik doğrulama hatalarını nasıl halledebilirim?**
-   - Kimlik bilgilerinizin doğru olduğundan emin olun ve ağ izinlerini kontrol edin.
-2. **Yeniden adlandırdığımda bir klasör mevcut değilse ne yapmalıyım?**
-   - Yeniden adlandırmayı denemeden önce klasör adının mevcut olduğundan emin olun.
-3. **Aspose.Email diğer e-posta protokolleriyle birlikte kullanılabilir mi?**
-   - Evet, Aspose.Email POP3 ve SMTP'yi de destekliyor.
-4. **Büyük ölçekli uygulamalarda Aspose.Email performansını nasıl optimize edebilirim?**
-   - Verimli bağlantı ayarlarını kullanın ve kaynakları doğru şekilde yönetin.
-5. **Aspose.Email .NET ile ilgili bazı uzun kuyruklu anahtar kelimeler nelerdir?**
-   - "Aspose.Email .NET IMAP istemci işlemleri", "Aspose.Email ile güvenli IMAP bağlantıları"
+**IMAP sunucusu kimlik doğrulama hatalarını nasıl halledebilirim?**  
+Kimlik bilgilerinizin doğru olduğundan emin olun ve ağ izinlerini kontrol edin.
+
+**Yeniden adlandırdığımda bir klasör mevcut değilse ne yapmalıyım?**  
+Yeniden adlandırmayı denemeden önce klasör adının mevcut olduğundan emin olun.
+
+**Aspose.Email diğer e-posta protokolleriyle birlikte kullanılabilir mi?**  
+Evet, Aspose.Email POP3 ve SMTP'yi de destekliyor.
+
+**Büyük ölçekli uygulamalarda Aspose.Email performansını nasıl optimize edebilirim?**  
+Verimli bağlantı ayarlarını kullanın ve kaynakları doğru şekilde yönetin.
+
+**Aspose.Email .NET ile ilgili bazı uzun kuyruklu anahtar kelimeler nelerdir?**  
+"Aspose.Email .NET IMAP istemci işlemleri", "Aspose.Email ile güvenli IMAP bağlantıları"
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ Artık Aspose.Email .NET kitaplığını kullanarak klasörleri nasıl bağlayac
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, artık Aspose.Email for .NET kullanarak IMAP istemci işlemlerini güvenle yapabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

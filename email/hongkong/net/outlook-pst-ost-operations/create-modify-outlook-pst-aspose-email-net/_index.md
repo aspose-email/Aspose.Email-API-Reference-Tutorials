@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 有效地建立和修改 Outlook PST 文件
 
 ## 介紹
@@ -163,11 +158,3 @@ A5：探索 Aspose.Email 的文檔，找到除基本操作之外的自訂 PST �
 - **支援**： [Aspose 論壇 - 電子郵件部分](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email .NET 掌握 PST 檔案操作並增強您的電子郵件管理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

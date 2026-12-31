@@ -67,11 +67,6 @@ url: /th/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้างรายการปฏิทินใน Java ด้วย Aspose.Email
 
 ในแอปพลิเคชันองค์กรสมัยใหม่ การอัตโนมัติการเชิญประชุมและรายการปฏิทินช่วยประหยัดเวลานับไม่ถ้วน บทเรียนนี้แสดง **วิธีสร้างรายการปฏิทินใน Java** ด้วย Aspose.Email ครอบคลุมตั้งแต่การเริ่มต้นอ็อบเจกต์จนถึงการบันทึกการนัดหมายเป็นไฟล์ *.ics* การเพิ่มการเตือนแบบภาพและเสียง และการสกัดสถานะผู้รับจากข้อความ MAPI เมื่อเสร็จสิ้นคุณจะสามารถฝังฟังก์ชันปฏิทินที่เต็มรูปแบบลงในบริการ Java ของคุณได้
@@ -210,21 +205,12 @@ A: Up to **2 GB** per file without performance degradation, thanks to streamin
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-18  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [จัดการการแชร์ปฏิทิน - คู่มือ Aspose.Email สำหรับ Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [วิธีสกัดรายการปฏิทิน Outlook ไปยัง ICS ด้วย Aspose.Email สำหรับ Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [วิธีอ่านหลายเหตุการณ์ปฏิทินจากไฟล์ ICS ด้วย Aspose.Email ใน Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

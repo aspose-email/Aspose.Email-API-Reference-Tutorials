@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET ImapClient 實作和重新命名資料夾
 
 ## 介紹
@@ -129,20 +124,21 @@ client.Dispose();
 接下來，考慮探索 Aspose.Email 庫的更多高級功能或將這些功能整合到更大的應用程式中。
 
 ## 常見問題部分
-**問題1：Aspose.Email for .NET是什麼？**
-- **一個**：它是一個綜合性的函式庫，可簡化在 .NET 環境中使用電子郵件協定的工作。
 
-**Q2：重命名資料夾時出現異常如何處理？**
-- **一個**：使用 try-catch 區塊來優雅地捕獲並解決資料夾操作期間的任何問題。
+**Aspose.Email for .NET是什麼？**  
+**一個**：它是一個綜合性的函式庫，可簡化在 .NET 環境中使用電子郵件協定的工作。
 
-**問題 3：Aspose.Email for .NET 可以與 Gmail 以外的其他電子郵件提供者合作嗎？**
-- **一個**：是的，它支援各種 IMAP 伺服器；只需確保您提供正確的伺服器詳細資訊。
+**重命名資料夾時出現異常如何處理？**  
+**一個**：使用 try-catch 區塊來優雅地捕獲並解決資料夾操作期間的任何問題。
 
-**Q4：重命名時出現「找不到資料夾」錯誤怎麼辦？**
-- **一個**：在嘗試重新命名資料夾之前，請先驗證資料夾名稱拼字是否正確並且是否存在於您的信箱中。
+**Aspose.Email for .NET 可以與 Gmail 以外的其他電子郵件提供者合作嗎？**  
+**一個**：是的，它支援各種 IMAP 伺服器；只需確保您提供正確的伺服器詳細資訊。
 
-**問題 5：有沒有辦法在不使用我的實際電子郵件憑證的情況下測試這些功能？**
-- **一個**：考慮在您的 IMAP 伺服器上設定專用測試帳戶或使用模擬服務進行開發。
+**重命名時出現「找不到資料夾」錯誤怎麼辦？**  
+**一個**：在嘗試重新命名資料夾之前，請先驗證資料夾名稱拼字是否正確並且是否存在於您的信箱中。
+
+**有沒有辦法在不使用我的實際電子郵件憑證的情況下測試這些功能？**  
+**一個**：考慮在您的 IMAP 伺服器上設定專用測試帳戶或使用模擬服務進行開發。
 
 ## 資源
 如需進一步閱讀和獲取資源，請查看以下連結：
@@ -152,11 +148,3 @@ client.Dispose();
 - [免費試用版下載](https://releases.aspose.com/email/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

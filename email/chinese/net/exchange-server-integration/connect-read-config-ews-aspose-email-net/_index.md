@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 连接 Exchange Web 服务并读取配置
 
 ## 介绍
@@ -178,16 +173,20 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 它是一个旨在与 EWS、POP3 和 IMAP 等电子邮件协议协同工作的库。
-2. **连接到 EWS 时如何处理身份验证错误？**
-   - 仔细检查您的凭证并确保它们具有必要的权限。
-3. **Aspose.Email 可以与本地 Exchange 服务器一起使用吗？**
-   - 是的，但请确保服务器支持 EWS 并且您提供正确的 URI 详细信息。
-4. **使用 Aspose.Email 时有哪些常见的性能问题？**
-   - 网络延迟、不当的资源处置以及低效的数据处理都会影响性能。
-5. **在哪里可以找到对 Aspose.Email 的支持？**
-   - 参观他们的 [支持论坛](https://forum.aspose.com/c/email/10) 或者查阅官方文档。
+**什么是 Aspose.Email for .NET？**  
+它是一个旨在与 EWS、POP3 和 IMAP 等电子邮件协议协同工作的库。
+
+**连接到 EWS 时如何处理身份验证错误？**  
+仔细检查您的凭证并确保它们具有必要的权限。
+
+**Aspose.Email 可以与本地 Exchange 服务器一起使用吗？**  
+是的，但请确保服务器支持 EWS 并且您提供正确的 URI 详细信息。
+
+**使用 Aspose.Email 时有哪些常见的性能问题？**  
+网络延迟、不当的资源处置以及低效的数据处理都会影响性能。
+
+**在哪里可以找到对 Aspose.Email 的支持？**  
+参观他们的 [支持论坛](https://forum.aspose.com/c/email/10) 或者查阅官方文档。
 
 ## 资源
 
@@ -196,11 +195,3 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 - **购买**：购买许可证以获取其全部功能 [购买页面](https://purchase.aspose.com/buy)
 - **免费试用**：开始尝试免费试用，网址为 [Aspose 下载](https://releases.aspose.com/email/net/)
 - **临时执照**：从 Aspose 网站获取一个进行更广泛的测试
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

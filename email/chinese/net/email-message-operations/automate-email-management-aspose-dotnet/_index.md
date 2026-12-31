@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 .NET 中实现电子邮件管理自动化：Exchange Server 集成综合指南
 
 ## 介绍
@@ -173,20 +168,20 @@ public static void MoveMessageToFolder(IEWSClient client, ExchangeMailboxInfo ma
 
 ## 常见问题解答部分
 
-**问题 1：如果我的凭证不正确，该如何进行身份验证？**
-- 确保您拥有正确的用户名和密码。使用安全的方法存储和检索凭据。
+**问题 1: 如果我的凭证不正确，该如何进行身份验证？**  
+确保您拥有正确的用户名和密码。使用安全的方法存储和检索凭据。
 
-**问题2：如果出现以下情况我该怎么办？ `MoveMessageToFolder` 失败了？**
-- 验证源 URI 和目标 URI 是否有效，并检查是否有足够的权限。
+**问题 2: 如果出现以下情况我该怎么办？ `MoveMessageToFolder` 失败了？**  
+验证源 URI 和目标 URI 是否有效，并检查是否有足够的权限。
 
-**问题 3：我可以使用 Aspose.Email 按日期过滤电子邮件吗？**
-- 是的，使用类似属性 `ReceivedTime` 根据接收日期过滤消息。
+**问题 3: 我可以使用 Aspose.Email 按日期过滤电子邮件吗？**  
+是的，使用类似属性 `ReceivedTime` 根据接收日期过滤消息。
 
-**问题 4：我一次可以处理的电子邮件数量有限制吗？**
-- 虽然没有硬性限制，但优化批量大小有助于有效地管理性能。
+**问题 4: 我一次可以处理的电子邮件数量有限制吗？**  
+虽然没有硬性限制，但优化批量大小有助于有效地管理性能。
 
-**问题5：在哪里可以找到更多 Aspose.Email 功能的示例？**
-- 访问 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得全面的指南和代码示例。
+**问题 5: 在哪里可以找到更多 Aspose.Email 功能的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/email/net/) 以获得全面的指南和代码示例。
 
 ## 资源
 要深入了解 Aspose.Email 的功能，请浏览以下资源：
@@ -194,11 +189,3 @@ public static void MoveMessageToFolder(IEWSClient client, ExchangeMailboxInfo ma
 - **下载**：从获取最新版本 [Aspose 下载](https://releases.aspose.com/email/net/)
 - **购买**：考虑购买许可证 [Aspose 购买页面](https://purchase.aspose.com/buy)
 - **免费试用**：通过 [Aspose Free Release](https://releases.aspose.com/email/ne) 开始免费试用
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

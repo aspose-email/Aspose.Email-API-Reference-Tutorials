@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj zarządzanie zadaniami w .NET: Utwórz MapiTask z miesięczną powtarzalnością przy użyciu Aspose.Email
 
 ## Wstęp
@@ -167,16 +162,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak wykorzystać Aspose.Email dla .NE
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Jest to biblioteka udostępniająca funkcjonalności związane z pocztą e-mail, w tym tworzenie zadań i planowanie w aplikacjach .NET.
-2. **Jak poradzić sobie z różnicami stref czasowych podczas tworzenia zadań?**
-   - Używać `TimeZone.CurrentTimeZone.GetUtcOffset` aby dostosować daty na podstawie lokalnych ustawień systemowych.
-3. **Czy mogę ustawić różne wzorce powtarzania za pomocą Aspose.Email?**
-   - Tak, oprócz powtarzalności miesięcznej można również skonfigurować wzorce dzienne lub roczne.
-4. **Jakie są opcje licencjonowania dla Aspose.Email?**
-   - Zacznij od bezpłatnego okresu próbnego, poproś o tymczasową licencję lub wykup subskrypcję, aby korzystać z niej długoterminowo.
-5. **Jak rozwiązywać typowe problemy z tworzeniem zadań?**
-   - Sprawdź ustawienia strefy czasowej i parametry powtarzania, aby mieć pewność, że zadania zachowują się zgodnie z oczekiwaniami.
+**Czym jest Aspose.Email dla .NET?**  
+Jest to biblioteka udostępniająca funkcjonalności związane z pocztą e-mail, w tym tworzenie zadań i planowanie w aplikacjach .NET.
+
+**Jak poradzić sobie z różnicami stref czasowych podczas tworzenia zadań?**  
+Używać `TimeZone.CurrentTimeZone.GetUtcOffset` aby dostosować daty na podstawie lokalnych ustawień systemowych.
+
+**Czy mogę ustawić różne wzorce powtarzania za pomocą Aspose.Email?**  
+Tak, oprócz powtarzalności miesięcznej można również skonfigurować wzorce dzienne lub roczne.
+
+**Jakie są opcje licencjonowania dla Aspose.Email?**  
+Zacznij od bezpłatnego okresu próbnego, poproś o tymczasową licencję lub wykup subskrypcję, aby korzystać z niej długoterminowo.
+
+**Jak rozwiązywać typowe problemy z tworzeniem zadań?**  
+Sprawdź ustawienia strefy czasowej i parametry powtarzania, aby mieć pewność, że zadania zachowują się zgodnie z oczekiwaniami.
 
 ## Zasoby
 
@@ -187,11 +186,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak wykorzystać Aspose.Email dla .NE
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Integrując Aspose.Email dla .NET ze swoim projektem, możesz usprawnić procesy zarządzania zadaniami. Spróbuj wdrożyć te funkcje już dziś, aby zobaczyć korzyści z pierwszej ręki!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

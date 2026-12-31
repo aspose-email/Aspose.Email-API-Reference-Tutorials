@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Categorizza gli allegati di posta elettronica con Aspose.Email .NET: identifica gli allegati in linea e regolari
 
 ## Introduzione
@@ -133,11 +128,21 @@ Congratulazioni! Hai imparato a identificare e categorizzare gli allegati email 
 Per ulteriori approfondimenti, ti consigliamo di approfondire altre funzionalità offerte da Aspose.Email o di esplorare ulteriori possibilità di integrazione con altri sistemi per sfruttarne appieno le potenzialità.
 
 ## Sezione FAQ
-1. **Qual è la differenza tra allegati in linea e normali?**  Gli allegati in linea sono incorporati nel corpo dell'e-mail (ad esempio, le immagini nelle e-mail HTML), mentre gli allegati normali sono file separati allegati all'e-mail.
-2. **Come posso gestire in modo efficiente grandi volumi di email con Aspose.Email?** Si consiglia di elaborare le e-mail in batch e di utilizzare operazioni asincrone ove possibile.
-3. **Aspose.Email può funzionare con formati email diversi da MSG?** Sì, Aspose.Email supporta vari formati di posta elettronica, tra cui EML, MBOX e altri.
-4. **Cosa succede se riscontro un errore durante il caricamento dei messaggi?** Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni appropriate per accedervi.
-5. **Come posso ottimizzare l'utilizzo della memoria quando lavoro con allegati di grandi dimensioni?** Smaltire gli oggetti in modo appropriato e utilizzare tecniche di streaming per gestire grandi quantità di dati.
+
+**Qual è la differenza tra allegati in linea e normali?**  
+Gli allegati in linea sono incorporati nel corpo dell'e-mail (ad esempio, le immagini nelle e-mail HTML), mentre gli allegati normali sono file separati allegati all'e-mail.
+
+**Come posso gestire in modo efficiente grandi volumi di email con Aspose.Email?**  
+Si consiglia di elaborare le e-mail in batch e di utilizzare operazioni asincrone ove possibile.
+
+**Aspose.Email può funzionare con formati email diversi da MSG?**  
+Sì, Aspose.Email supporta vari formati di posta elettronica, tra cui EML, MBOX e altri.
+
+**Cosa succede se riscontro un errore durante il caricamento dei messaggi?**  
+Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni appropriate per accedervi.
+
+**Come posso ottimizzare l'utilizzo della memoria quando lavoro con allegati di grandi dimensioni?**  
+Smaltire gli oggetti in modo appropriato e utilizzare tecniche di streaming per gestire grandi quantità di dati.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ Per ulteriori approfondimenti, ti consigliamo di approfondire altre funzionalit�
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

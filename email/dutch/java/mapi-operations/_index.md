@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-bericht- en eigenschapstutorials voor Aspose.Email Java
 
 Leer MAPI-berichtmanipulatie met onze gedetailleerde Aspose.Email-tutorials voor Java-ontwikkelaars. Deze stapsgewijze handleidingen laten zien hoe u met MAPI-eigenschappen kunt werken, Outlook-compatibele items zoals contactpersonen, taken en notities kunt maken en wijzigen, en geavanceerde berichtaanpassingen kunt implementeren met MAPI-kenmerken. Elke tutorial biedt praktische Java-codevoorbeelden voor het werken met de onderliggende berichtindeling van Outlook-items, zodat u gespecialiseerde e-mailtoepassingen kunt bouwen die directe toegang tot berichteigenschappen vereisen.
@@ -69,11 +64,3 @@ Leer hoe u meerdere eigenschappen in MAPI-berichten efficiënt kunt beheren met 
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

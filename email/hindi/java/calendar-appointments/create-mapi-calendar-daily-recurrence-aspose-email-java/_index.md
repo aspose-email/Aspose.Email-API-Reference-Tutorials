@@ -47,10 +47,6 @@ url: /hi/java/calendar-appointments/create-mapi-calendar-daily-recurrence-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outlook कैलेंडर जावा को दैनिक पुनरावृत्ति और अपवादों के साथ बनाएं
 
 पुनरावर्ती घटनाओं का प्रभावी प्रबंधन चुनौतीपूर्ण हो सकता है, विशेष रूप से जब आपको एक **outlook calendar java** की आवश्यकता हो जो दैनिक पुनरावृत्ति पैटर्न और कभी‑कभी अपवादों का समर्थन करता हो। इस ट्यूटोरियल में आप सीखेंगे कि Outlook calendar Java ऑब्जेक्ट्स कैसे बनाएं, दैनिक पुनरावृत्ति को कॉन्फ़िगर करें, अपवाद उदाहरण जोड़ें, और अंत में Aspose.Email for Java का उपयोग करके **save calendar to PST** करें। अंत तक आपके पास एक पुन: उपयोग योग्य कोड स्निपेट होगा जिसे आप किसी भी Java‑आधारित शेड्यूलिंग सेवा में डाल सकते हैं।
@@ -259,20 +255,12 @@ A: बिल्कुल – यहाँ दिखाए गए कदम क�
 
 ---
 
-**Last updated:** 2026-09-17  
-**Tested with:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-17  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (JDK 16)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Email – Java के साथ Outlook कैलेंडर PST निर्यात करें](/email/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/)
 - [Aspose.Email का उपयोग करके Java में कैलेंडर आइटम बनाना](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose.Email for Java के साथ कैलेंडर शेयरिंग निमंत्रण बनाना](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

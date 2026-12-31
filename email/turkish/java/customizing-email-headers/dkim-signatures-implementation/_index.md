@@ -14,12 +14,6 @@ url: /tr/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DKIM E-posta Kimlik Doğrulama: Aspose.Email ile İmzaların Uygulanması
 
 ## Aspose.Email kullanarak DKIM ile E-posta Nasıl İmzalanır
@@ -143,11 +137,3 @@ Artık **e-posta nasıl imzalanır** sorusunun cevabını Aspose.Email for Java 
 **Son Güncelleme:** 2026-04-05  
 **Test Edilen:** Aspose.Email for Java 24.12 (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งอีเมลด้วย Aspose.Email สำหรับ Java
-
-
 
 ## เริ่มต้นใช้งาน Aspose.Email สำหรับ Java
 
@@ -46,11 +38,3 @@
 เรียนรู้วิธีปรับปรุงข้อความอีเมลของคุณโดยเพิ่มส่วนหัวแบบกำหนดเองโดยใช้ Aspose.Email สำหรับ Java ปรับปรุงข้อมูลเมตาและการจัดระเบียบอีเมล
 ### [การส่งการแจ้งเตือนทางอีเมล์ด้วย Aspose.Email](./sending-email-notifications/)
 เรียนรู้การส่งการแจ้งเตือนทางอีเมลอย่างมีประสิทธิภาพด้วย Aspose.Email สำหรับ Java คำแนะนำที่ครอบคลุมพร้อมตัวอย่างโค้ดและคำถามที่พบบ่อยเพื่อการสื่อสารที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

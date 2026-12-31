@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server의 이메일을 MSG 파일로 저장하는 방법을 알아보세요. 이 가이드에서는 설정, 메시지 목록 작성 및 저장 방법을 실제 예제와 함께 설명합니다."
-"title": "Aspose.Email .NET을 사용하여 Exchange 이메일을 MSG로 저장하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Email .NET을 사용하여 Exchange 이메일을 MSG로 저장하는 방법: 완벽한 가이드"
 "url": "/ko/net/exchange-server-integration/master-aspose-email-net-exchange-save-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Exchange 이메일을 MSG로 저장하는 방법: 완전한 가이드
 
 ## 소개
@@ -150,16 +145,21 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 이메일 자동화 기술을 한 단계 업그레이드할 준비가 되셨나요? 지금 바로 프로젝트에 이 기능들을 적용해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET은 무엇에 사용되나요?**
-   - .NET 애플리케이션 내에서 이메일 처리와 처리를 용이하게 하기 위해 설계된 라이브러리입니다.
-2. **Aspose.Email에서 인증 오류를 어떻게 처리하나요?**
-   - 자격 증명이 올바른지 확인하세요. 서버 연결 및 방화벽 설정을 확인하세요.
-3. **대규모 배포에 Aspose.Email을 사용할 수 있나요?**
-   - 네, 확장 가능합니다. 하지만 인프라가 부하를 감당할 수 있는지 확인하세요.
-4. **Aspose.Email을 사용하면 어떤 형식으로 이메일을 저장할 수 있나요?**
-   - 주로 MSG 파일이지만 EML이나 PST 등 다른 형식으로 변환하는 옵션이 있습니다.
-5. **장기 시험을 위한 임시 면허는 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 임시 면허 취득에 대한 자세한 내용은 여기를 참조하세요.
+
+**Aspose.Email for .NET은 무엇에 사용되나요?**  
+.NET 애플리케이션 내에서 이메일 처리와 처리를 용이하게 하기 위해 설계된 라이브러리입니다.
+
+**Aspose.Email에서 인증 오류를 어떻게 처리하나요?**  
+자격 증명이 올바른지 확인하세요. 서버 연결 및 방화벽 설정을 확인하세요.
+
+**대규모 배포에 Aspose.Email을 사용할 수 있나요?**  
+네, 확장 가능합니다. 하지만 인프라가 부하를 감당할 수 있는지 확인하세요.
+
+**Aspose.Email을 사용하면 어떤 형식으로 이메일을 저장할 수 있나요?**  
+주로 MSG 파일이지만 EML이나 PST 등 다른 형식으로 변환하는 옵션이 있습니다.
+
+**장기 시험을 위한 임시 면허는 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 임시 면허 취득에 대한 자세한 내용은 여기를 참조하세요.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드를 탐색하세요 [Aspose 문서](https://reference.aspose.com/email/net/)
@@ -167,11 +167,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **구입**: 라이센스를 직접 구매하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/email/net/)
 - **지원하다**: 도움을 요청하고 통찰력을 공유하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

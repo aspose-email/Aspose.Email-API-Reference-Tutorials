@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用して電子メールにファイルを添付する
 
 ## 導入
@@ -142,11 +136,3 @@ public class EmailWithAttachments {
 
 ### メールの添付ファイルにはサイズ制限がありますか?
    メールサーバーやクライアントには添付ファイルのサイズ制限がある場合があります。メールの送受信で問題が発生しないように、添付ファイルのサイズが許容範囲内であることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

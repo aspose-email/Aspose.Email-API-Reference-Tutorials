@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدراج مرفقات الرسائل في موقع محدد باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -183,11 +178,3 @@ message.Save(outputFileName);
 - **يدعم**: [قم بزيارة منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 بدمج هذه الممارسات في مشاريعك، ستكون مؤهلاً لإدارة مرفقات البريد الإلكتروني بدقة وكفاءة باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

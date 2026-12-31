@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 連線和查詢 IMAP 伺服器
 
 ## 介紹
@@ -213,20 +208,20 @@ Aspose.Email for .NET 提供了許多實際用例，例如：
 
 ## 常見問題部分
 
-1. **如何處理 IMAP 伺服器逾時？**
-   - 確保網路設定允許穩定的連線；如有必要，調整逾時值。
+**如何處理 IMAP 伺服器逾時？**  
+確保網路設定允許穩定的連線；如有必要，調整逾時值。
 
-2. **Aspose.Email 可以與非標準 IMAP 伺服器一起使用嗎？**
-   - 是的，只要它們支援標準 IMAP 協定。
+**Aspose.Email 可以與非標準 IMAP 伺服器一起使用嗎？**  
+是的，只要它們支援標準 IMAP 協定。
 
-3. **與原生 .NET 函式庫相比，使用 Aspose.Email 有哪些好處？**
-   - 它提供了更全面的功能，並且更易於整合查詢等複雜任務。
+**與原生 .NET 函式庫相比，使用 Aspose.Email 有哪些好處？**  
+它提供了更全面的功能，並且更易於整合查詢等複雜任務。
 
-4. **是否支援 SSL/TLS 連線？**
-   - 是的，您可以配置 `ImapClient` 使用安全連線。
+**是否支援 SSL/TLS 連線？**  
+是的，您可以配置 `ImapClient` 使用安全連線。
 
-5. **如何有效率地處理大量電子郵件？**
-   - 使用分頁並限制每個查詢處理的訊息數。
+**如何有效率地處理大量電子郵件？**  
+使用分頁並限制每個查詢處理的訊息數。
 
 ## 資源
 
@@ -238,11 +233,3 @@ Aspose.Email for .NET 提供了許多實際用例，例如：
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 透過學習本教學課程，您將能夠使用 Aspose.Email 將 IMAP 功能整合到您的 .NET 應用程式中。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

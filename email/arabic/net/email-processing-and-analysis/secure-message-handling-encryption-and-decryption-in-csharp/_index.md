@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل الآمن مع الرسائل - التشفير وفك التشفير في C#
-
 
 في عصرنا الرقمي، يُعدّ ضمان أمن المعلومات الحساسة أثناء التواصل أمرًا بالغ الأهمية. تتطور التهديدات السيبرانية باستمرار، مما يجعل من الضروري تطبيق آليات تشفير وفك تشفير فعّالة لحماية بياناتنا. سترشدك هذه المقالة خلال عملية التعامل الآمن مع الرسائل باستخدام التشفير وفك التشفير بلغة C# بمساعدة Aspose.Email لـ .NET.
 
@@ -106,11 +99,3 @@ string decryptedBody = encryptedMessage.Body;
 ### أين يمكنني العثور على مزيد من المعلومات حول استخدام Aspose.Email لـ .NET؟
 
 يمكنك العثور على وثائق وأمثلة شاملة حول استخدام Aspose.Email لـ .NET على [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

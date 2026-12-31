@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как реализовать звуковые, визуальные, электронные и процедурные напоминания в приложениях .NET с помощью Aspose.Email."
-"title": "Реализация напоминаний о встречах в .NET с помощью Aspose.Email&#58; Полное руководство"
+"title": "Реализация напоминаний о встречах в .NET с помощью Aspose.Email: Полное руководство"
 "url": "/ru/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация напоминаний о встречах в .NET с помощью Aspose.Email: полное руководство
 
 **Введение**
@@ -217,11 +212,3 @@ target.Save(@"YOUR_OUTPUT_DIRECTORY\savedFile_out.ics");
 ## Заключение
 
 С Aspose.Email для .NET вы можете улучшить свои приложения с помощью динамических возможностей напоминаний. Будь то звуковые оповещения, уведомления по электронной почте или процедурные триггеры, эти функции помогают гарантировать, что ни одна встреча не будет пропущена. Исследуйте дальше, интегрируя их в более широкие системы для повышения эффективности и надежности рабочего процесса.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

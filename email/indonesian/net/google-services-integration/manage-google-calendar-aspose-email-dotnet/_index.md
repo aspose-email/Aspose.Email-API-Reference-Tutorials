@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola janji temu di Google Calendar dengan mudah menggunakan Aspose.Email untuk .NET. Panduan ini mencakup autentikasi, pencantuman kalender, dan pengelolaan janji temu."
-"title": "Kelola Janji Temu Google Calendar dengan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Kelola Janji Temu Google Calendar dengan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/google-services-integration/manage-google-calendar-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Janji Temu di Kalender Google Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -173,11 +168,3 @@ Untuk eksplorasi lebih lanjut, konsultasikan sumber daya berikut:
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti tutorial ini, Anda kini siap mengelola janji temu Google Calendar menggunakan Aspose.Email for .NET secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po zarządzaniu zadaniami programu Exchange za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -145,16 +140,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać zadaniam
 Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami oferowanymi przez Aspose.Email lub zintegrowanie go z innymi rozwiązaniami dla przedsiębiorstw w celu dalszego zwiększenia możliwości.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Email dla .NET?**
-   - Zainstaluj za pomocą NuGet, korzystając z poleceń podanych wcześniej.
-2. **Czy mogę używać Aspose.Email z innymi usługami pocztowymi?**
-   - Tak, obsługuje wiele protokołów, w tym IMAP, POP3 i SMTP.
-3. **Jakie są najczęstsze problemy związane z usuwaniem zadań?**
-   - Upewnij się, że masz odpowiednie uprawnienia i sprawdź łączność z serwerem.
-4. **Czy istnieje możliwość filtrowania zadań według zakresu dat?**
-   - Użyj dodatkowych warunków filtrowania w `FilterAndDeleteTasks` metoda dla kryteriów daty.
-5. **Jak mogę wydajnie obsługiwać dużą liczbę zadań?**
-   - Zoptymalizuj swój kod pod kątem przetwarzania wsadowego i rozważ zastosowanie paginacji w celu pobierania zadań.
+
+**Jak zainstalować Aspose.Email dla .NET?**  
+Zainstaluj za pomocą NuGet, korzystając z poleceń podanych wcześniej.
+
+**Czy mogę używać Aspose.Email z innymi usługami pocztowymi?**  
+Tak, obsługuje wiele protokołów, w tym IMAP, POP3 i SMTP.
+
+**Jakie są najczęstsze problemy związane z usuwaniem zadań?**  
+Upewnij się, że masz odpowiednie uprawnienia i sprawdź łączność z serwerem.
+
+**Czy istnieje możliwość filtrowania zadań według zakresu dat?**  
+Użyj dodatkowych warunków filtrowania w `FilterAndDeleteTasks` metoda dla kryteriów daty.
+
+**Jak mogę wydajnie obsługiwać dużą liczbę zadań?**  
+Zoptymalizuj swój kod pod kątem przetwarzania wsadowego i rozważ zastosowanie paginacji w celu pobierania zadań.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami oferowanymi przez As
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z zarządzaniem zadaniami programu Exchange dzięki Aspose.Email for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

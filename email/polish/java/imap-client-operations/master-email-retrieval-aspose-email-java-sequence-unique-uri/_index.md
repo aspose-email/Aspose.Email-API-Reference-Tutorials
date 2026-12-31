@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wydajnie pobierać wiadomości e-mail za pomocą Aspose.Email for Java według numerów sekwencyjnych lub unikalnych URI. Postępuj zgodnie z tym szczegółowym przewodnikiem dotyczącym konfigurowania, wdrażania i optymalizacji pobierania wiadomości e-mail."
-"title": "Główne pobieranie wiadomości e-mail za pomocą Aspose.Email Java&#58; przy użyciu numerów sekwencyjnych i unikalnych identyfikatorów URI"
+"title": "Główne pobieranie wiadomości e-mail za pomocą Aspose.Email Java: przy użyciu numerów sekwencyjnych i unikalnych identyfikatorów URI"
 "url": "/pl/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Retrieval with Aspose.Email Java: Korzystanie z numerów sekwencyjnych i unikalnych identyfikatorów URI
 
 ## Wstęp
@@ -172,11 +167,3 @@ Implementacja pobierania poczty elektronicznej za pomocą Aspose.Email Java ma k
 2. **Migracja danych**Przesyłaj wiadomości e-mail pomiędzy serwerami lub platformami, zachowując ich strukturę i metadane.
 3. **Systemy filtrowania spamu**:Wstępnie przetwarzaj wiadomości e-mail, aby identyfikować i filtrować niechciane wiadomości zanim dotrą do użytkowników.
 4. **Automatyzacja obsługi klienta**:Wyodrębnij niezbędne dane z wiadomości e-mail, aby usprawnić procesy obsługi klienta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

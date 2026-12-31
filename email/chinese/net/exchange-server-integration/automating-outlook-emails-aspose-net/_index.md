@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 自动发送 Outlook 电子邮件
 
 ## 介绍
@@ -149,16 +144,20 @@ autlookMsg.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/" + strMsgFile);
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Email for .NET 的主要优势是什么？**
-   - 它简化了电子邮件的创建、转换和操作过程。
-2. **我可以用 MSG 以外的格式保存电子邮件吗？**
-   - 是的，Aspose.Email 支持多种格式，如 EML 和 MBOX。
-3. **我一次可以处理的电子邮件数量有限制吗？**
-   - 该限制取决于您的系统资源；请始终使用您的数据量进行测试。
-4. **如果我的电子邮件转换失败，我该如何排除故障？**
-   - 检查日志中的异常，确保属性设置正确，并验证文件路径。
-5. **将 Aspose.Email 集成到更大的应用程序中的最佳实践是什么？**
-   - 使用模块化代码，优雅地处理异常，并监控性能指标。
+**使用 Aspose.Email for .NET 的主要优势是什么？**  
+它简化了电子邮件的创建、转换和操作过程。
+
+**我可以用 MSG 以外的格式保存电子邮件吗？**  
+是的，Aspose.Email 支持多种格式，如 EML 和 MBOX。
+
+**我一次可以处理的电子邮件数量有限制吗？**  
+该限制取决于您的系统资源；请始终使用您的数据量进行测试。
+
+**如果我的电子邮件转换失败，我该如何排除故障？**  
+检查日志中的异常，确保属性设置正确，并验证文件路径。
+
+**将 Aspose.Email 集成到更大的应用程序中的最佳实践是什么？**  
+使用模块化代码，优雅地处理异常，并监控性能指标。
 
 ## 资源
 
@@ -170,11 +169,3 @@ autlookMsg.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/" + strMsgFile);
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 探索这些资源，加深您的理解，并在您的项目中扩展 Aspose.Email 的功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola daftar distribusi email secara efisien menggunakan Aspose.Email dan EWS di .NET. Mulailah dengan panduan langkah demi langkah kami."
-"title": "Manajemen Email Utama&#58; Terhubung ke Layanan Web Exchange dengan Aspose.Email untuk .NET"
+"title": "Manajemen Email Utama: Terhubung ke Layanan Web Exchange dengan Aspose.Email untuk .NET"
 "url": "/id/net/exchange-server-integration/master-email-management-aspose-email-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Email: Hubungkan ke Layanan Web Exchange dengan Aspose.Email untuk .NET
 
 Apakah Anda ingin menyederhanakan pengelolaan email dalam lingkungan perusahaan Anda? Baik Anda seorang pengembang yang ingin mengotomatiskan tugas atau seorang profesional TI yang ingin meningkatkan alur kerja komunikasi, menghubungkan ke Exchange Web Services (EWS) menggunakan Aspose.Email untuk .NET sangatlah penting. Tutorial ini akan memandu Anda dalam menyiapkan koneksi dan mengelola daftar distribusi secara efisien.
@@ -175,11 +170,3 @@ J: Tim Aspose menawarkan dukungan yang kuat melalui forum, dokumentasi, dan bant
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan sumber daya ini, Anda akan diperlengkapi dengan baik untuk mengelola daftar distribusi email secara efisien menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

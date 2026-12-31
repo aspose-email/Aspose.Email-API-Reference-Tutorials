@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Veilig verbinding maken met Exchange Server met Aspose.Email voor .NET
 
 In het huidige digitale tijdperk is het beveiligen van e-mailcommunicatie cruciaal, vooral bij verbinding met een Exchange-server. Deze tutorial begeleidt u bij het gebruik van de Aspose.Email-bibliotheek in een .NET-omgeving om een beveiligde verbinding tot stand te brengen via SSL-codering. Na afloop kunt u uw e-mail veilig openen en beheren.
@@ -59,11 +54,4 @@ using Aspose.Email.Clients.Imap;
 
 // Initialiseer ImapClient met serverreferenties
 ImapClient imapClient = new ImapClient("server\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

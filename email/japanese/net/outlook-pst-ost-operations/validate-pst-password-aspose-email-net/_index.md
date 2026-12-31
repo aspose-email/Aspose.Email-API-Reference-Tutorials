@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使って PST パスワードを検証する方法: 包括的なガイド
 
 ## 導入
@@ -141,16 +136,20 @@ Console.WriteLine($"Password {testPassword} is valid - {isValid}");
 
 ## FAQセクション
 
-1. **PST ファイルのパスが間違っている場合はどうなりますか?**
-   - 確保する `dataDir` PST ファイルが保存されている正しいディレクトリを指します。
-2. **パスワード検証の失敗をトラブルシューティングするにはどうすればよいですか?**
-   - 提供されたパスワードを再確認し、PST ファイルに設定されているパスワードと一致していることを確認します。
-3. **この方法は大きな PST ファイルを効率的に処理できますか?**
-   - はい、Aspose.Email は大きなファイルの処理に最適化されています。ただし、パフォーマンスが重要なアプリケーションではメモリ使用量を監視してください。
-4. **Aspose.Email の無料版はありますか?**
-   - 購入前にライブラリの機能をテストできる試用版をご利用いただけます。
-5. **Aspose を使用した .NET 電子メール管理に関する詳細情報はどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと例については、こちらをご覧ください。
+**PST ファイルのパスが間違っている場合はどうなりますか?**  
+確保する `dataDir` PST ファイルが保存されている正しいディレクトリを指します。
+
+**パスワード検証の失敗をトラブルシューティングするにはどうすればよいですか?**  
+提供されたパスワードを再確認し、PST ファイルに設定されているパスワードと一致していることを確認します。
+
+**この方法は大きな PST ファイルを効率的に処理できますか?**  
+はい、Aspose.Email は大きなファイルの処理に最適化されています。ただし、パフォーマンスが重要なアプリケーションではメモリ使用量を監視してください。
+
+**Aspose.Email の無料版はありますか?**  
+購入前にライブラリの機能をテストできる試用版をご利用いただけます。
+
+**Aspose を使用した .NET 電子メール管理に関する詳細情報はどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 
@@ -160,11 +159,3 @@ Console.WriteLine($"Password {testPassword} is valid - {isValid}");
 - **無料トライアル:** [Aspose.Emailを無料でお試しください](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

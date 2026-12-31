@@ -77,11 +77,6 @@ url: /ko/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용한 이미지 포함 이메일 – 완전 가이드
 
 ## 소개
@@ -248,21 +243,12 @@ A: 이미지 경로가 정확한지 확인하고, HTML 참조와 일치하는 Co
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-08  
+**테스트 환경:** Aspose.Email for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.Email으로 EML 파일 로드 및 저장 방법: 완전 가이드](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java를 사용해 EML을 MSG로 변환: 종합 가이드](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Java에서 인라인 첨부 파일 추출 – MSG 파일과 Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

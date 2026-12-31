@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء ملفات MSG في Outlook بنص RTF باستخدام Aspose.Email لـ .NET
 ## مقدمة
 إنشاء ملفات رسائل Outlook (MSG) من رسائل HTML قد يكون مهمة معقدة دون الأدوات المناسبة. مع Aspose.Email لـ .NET، تصبح هذه العملية سلسة، مما يسمح لك بتحويل رسائلك الإلكترونية بتنسيق HTML إلى تنسيق MSG متوافق مع Outlook بكفاءة.
@@ -114,16 +109,22 @@ outlookMsg.Save(outputFile);
 كخطوات تالية، استكشف الميزات الإضافية لـ Aspose.Email، مثل قراءة ملفات MSG الموجودة وتعديلها أو التكامل مع أنظمة أخرى مثل SharePoint أو قواعد البيانات.
 حاول تنفيذ هذا الحل في مشاريعك لتبسيط عمليات التعامل مع البريد الإلكتروني!
 ## قسم الأسئلة الشائعة
-1. **هل يمكنني استخدام Aspose.Email مجانًا؟**
-   - نعم، يمكنك تنزيل ترخيص مؤقت لاستكشاف ميزاته الكاملة دون قيود.
-2. **كيف أتعامل مع المرفقات عند إنشاء ملفات MSG؟**
-   - استخدم `Attachments` ممتلكات `MailMessage` لإضافة أي مرفقات ضرورية قبل تحويله إلى `MapiMessage`.
-3. **هل Aspose.Email متوافق مع .NET Core و.NET 5/6؟**
-   - نعم، Aspose.Email متوافق تمامًا مع إصدارات .NET الحديثة.
-4. **ما هي حدود حجم الملف لملفات MSG؟**
-   - يمكن أن تكون ملفات MSG كبيرة جدًا، ولكن الحدود العملية تعتمد على محتوى البريد الإلكتروني والمرفقات.
-5. **هل يمكنني تحويل ملفات MSG إلى HTML مرة أخرى؟**
-   - نعم، يمكنك استخدام طرق Aspose.Email لقراءة ملفات MSG واستخراج محتوى نص HTML الخاص بها.
+
+**هل يمكنني استخدام Aspose.Email مجانًا؟**  
+نعم، يمكنك تنزيل ترخيص مؤقت لاستكشاف ميزاته الكاملة دون قيود.
+
+**كيف أتعامل مع المرفقات عند إنشاء ملفات MSG؟**  
+استخدم `Attachments` ممتلكات `MailMessage` لإضافة أي مرفقات ضرورية قبل تحويله إلى `MapiMessage`.
+
+**هل Aspose.Email متوافق مع .NET Core و.NET 5/6؟**  
+نعم، Aspose.Email متوافق تمامًا مع إصدارات .NET الحديثة.
+
+**ما هي حدود حجم الملف لملفات MSG؟**  
+يمكن أن تكون ملفات MSG كبيرة جدًا، ولكن الحدود العملية تعتمد على محتوى البريد الإلكتروني والمرفقات.
+
+**هل يمكنني تحويل ملفات MSG إلى HTML مرة أخرى؟**  
+نعم، يمكنك استخدام طرق Aspose.Email لقراءة ملفات MSG واستخراج محتوى نص HTML الخاص بها.
+
 ## موارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/net/)
 - [تنزيل Aspose.Email لـ .NET](https://releases.aspose.com/email/net/)
@@ -132,11 +133,3 @@ outlookMsg.Save(outputFile);
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 استكشف هذه الموارد لتعميق فهمك لإمكانيات Aspose.Email وابدأ في بناء حلول بريد إلكتروني قوية اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

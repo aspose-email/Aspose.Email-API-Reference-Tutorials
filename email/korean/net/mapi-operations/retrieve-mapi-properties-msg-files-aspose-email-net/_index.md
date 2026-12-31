@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MSG 파일에서 제목 줄과 같은 MAPI 속성을 효율적으로 추출하는 방법을 알아보세요. 원활한 통합 및 관리를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Email for .NET을 사용하여 MSG 파일에서 MAPI 속성 추출하기&#58; 완벽한 가이드"
+"title": "Aspose.Email for .NET을 사용하여 MSG 파일에서 MAPI 속성 추출하기: 완벽한 가이드"
 "url": "/ko/net/mapi-operations/retrieve-mapi-properties-msg-files-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MSG 파일에서 MAPI 속성 추출: 완전한 가이드
 
 ## 소개
@@ -123,11 +118,21 @@ CRM 도구나 데이터베이스와 동기화하는 등 다른 시스템과의 �
 이제 Aspose.Email for .NET을 사용하여 MSG 파일에서 MAPI 속성을 가져오는 방법을 확실히 이해하셨을 것입니다. 이 강력한 라이브러리는 복잡한 작업을 간소화하고 사용자의 특정 요구에 맞춰 조정할 수 있는 광범위한 기능을 제공합니다. 기술을 계속 향상시키려면 다음에서 더 많은 기능을 살펴보세요. [Aspose.Email 문서](https://reference.aspose.com/email/net/). 애플리케이션의 요구 사항에 따라 다른 기능을 통합하거나 성능을 더욱 최적화하는 것을 고려하세요.
 
 ## FAQ 섹션
-1. **면허가 없으면 어떻게 하나요?** 라이선스를 구매하기 전에 무료 체험판을 통해 Aspose.Email의 기능을 평가해 볼 수 있습니다.
-2. **대용량 MSG 파일을 효율적으로 처리하려면 어떻게 해야 하나요?** 일괄 처리와 비동기 방식을 사용하여 리소스를 효과적으로 관리합니다.
-3. **주제 외에 다른 속성을 추출할 수 있나요?** 예, 각각의 MAPI 속성을 참조하여 다양한 MAPI 속성을 검색할 수 있습니다. `MapiPropertyTag`.
-4. **Aspose.Email .NET은 어떤 운영 체제를 지원합니까?** Windows, Linux, MacOS 환경을 지원합니다.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?** 그만큼 [Aspose 포럼](https://forum.aspose.com/c/email/10) 질문을 하고 커뮤니티나 공식적인 지원을 받을 수 있는 좋은 곳입니다.
+
+**면허가 없으면 어떻게 하나요?**  
+라이선스를 구매하기 전에 무료 체험판을 통해 Aspose.Email의 기능을 평가해 볼 수 있습니다.
+
+**대용량 MSG 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리와 비동기 방식을 사용하여 리소스를 효과적으로 관리합니다.
+
+**주제 외에 다른 속성을 추출할 수 있나요?**  
+예, 각각의 MAPI 속성을 참조하여 다양한 MAPI 속성을 검색할 수 있습니다. `MapiPropertyTag`.
+
+**Aspose.Email .NET은 어떤 운영 체제를 지원합니까?**  
+Windows, Linux, MacOS 환경을 지원합니다.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+그만큼 [Aspose 포럼](https://forum.aspose.com/c/email/10) 질문을 하고 커뮤니티나 공식적인 지원을 받을 수 있는 좋은 곳입니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -138,11 +143,3 @@ CRM 도구나 데이터베이스와 동기화하는 등 다른 시스템과의 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 솔루션을 프로젝트에 구현할 준비가 되셨나요? 지금 바로 문서를 살펴보고 코딩을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

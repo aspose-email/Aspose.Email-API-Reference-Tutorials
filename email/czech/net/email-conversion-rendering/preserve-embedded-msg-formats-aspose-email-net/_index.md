@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zachovat formáty vložených zpráv při načítání e-mailů v .NET pomocí Aspose.Email
 
 ## Zavedení
@@ -145,11 +140,3 @@ Jste připraveni ponořit se hlouběji? Implementujte toto řešení do svých p
 - **Bezplatná zkušební verze**Vyzkoušejte si Aspose.Email s bezplatnou zkušební verzí stažením [zde](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci pro prozkoumání všech funkcí [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**případě jakýchkoli dotazů nebo problémů navštivte [fórum podpory](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

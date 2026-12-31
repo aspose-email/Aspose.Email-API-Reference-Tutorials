@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come caricare e gestire i messaggi MAPI utilizzando Aspose.Email per .NET. Questa guida completa illustra come caricare i messaggi MAPI, creare note e gestire i file PST."
-"title": "Carica e gestisci i messaggi MAPI con Aspose.Email per .NET&#58; una guida completa"
+"title": "Carica e gestisci i messaggi MAPI con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/mapi-operations/load-manage-mapi-messages-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Caricare e gestire i messaggi MAPI con Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -136,11 +131,4 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
 {
     // Crea una cartella "Note" per archiviare i tuoi appunti.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

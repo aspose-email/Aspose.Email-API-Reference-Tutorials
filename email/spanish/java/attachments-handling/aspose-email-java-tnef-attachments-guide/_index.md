@@ -79,10 +79,6 @@ url: /es/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar agregar adjunto a eml y convertir msg a eml java con Aspose.Email Java: manejo de TNEF y adjuntos de correo  
 
 En aplicaciones modernas centradas en el correo electrónico a menudo necesita **add attachment to eml**, **convert msg to eml java**, y preservar formatos especiales como TNEF. Ya sea que esté construyendo un servicio de archivado, una herramienta de migración o un visor de correo del lado del cliente, Aspose.Email for Java le brinda una forma limpia y programática de hacerlo. En este tutorial verá exactamente cómo **add attachment to eml**, **convert msg to eml java**, trabajar con escenarios de lote de msg a eml, y manejar datos TNEF usando la biblioteca Aspose.Email Java.
@@ -242,21 +238,19 @@ A2: Sí, puede comenzar con una versión de prueba. Sin embargo, la versión de 
 A3: Aspose.Email soporta la conversión entre la mayoría de los formatos populares —incluidos EML, MSG y MHTML— pero verifique el soporte de formatos específicos en la [documentation](https://reference.aspose.com/email/java/).
 
 **Q4: ¿Cómo soluciono errores de archivo no encontrado con Aspose.Email?**  
-A5: Verifique que las rutas de archivo que pasa a la API sean correctas, que los archivos existan y que el proceso en ejecución tenga permisos de lectura/escritura para esos directorios.
+A4: Verifique que las rutas de archivo que pasa a la API sean correctas, que los archivos existan y que el proceso en ejecución tenga permisos de lectura/escritura para esos directorios.
 
 **Q5: ¿Cuál es la mejor manera de manejar adjuntos grandes con Aspose.Email?**  
 A5: Procese los adjuntos en streams o fragmentos más pequeños, y siempre cierre los streams rápidamente. Esto reduce la presión de memoria y previene `OutOfMemoryError`.
 
-## Preguntas frecuentes (adicionales)
+**Q6: ¿Aspose.Email elimina automáticamente TNEF al convertir a EML?**  
+A6: No. Por defecto, los datos TNEF se preservan. Puede controlar este comportamiento con `MailConversionOptions.setConvertAsTnef`.
 
-**Q: ¿Aspose.Email elimina automáticamente TNEF al convertir a EML?**  
-A: No. Por defecto, los datos TNEF se preservan. Puede controlar este comportamiento con `MailConversionOptions.setConvertAsTnef`.
+**Q7: ¿Puedo listar programáticamente todos los adjuntos en un mensaje cargado?**  
+A7: Sí—use `mail.getAttachments()` que devuelve una colección que puede iterar.
 
-**Q: ¿Puedo listar programáticamente todos los adjuntos en un mensaje cargado?**  
-A: Sí—use `mail.getAttachments()` que devuelve una colección que puede iterar.
-
-**Q: ¿Existe una forma de convertir por lotes archivos msg a eml en una sola ejecución?**  
-A: Absolutamente. Recorra los archivos, aplique los pasos de conversión mostrados arriba y guarde cada resultado.
+**Q8: ¿Existe una forma de convertir por lotes archivos msg a eml en una sola ejecución?**  
+A8: Absolutamente. Recorra los archivos, aplique los pasos de conversión mostrados arriba y guarde cada resultado.
 
 **Recursos relacionados:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Descargue una licencia temporal desde la página de lanzamientos de Aspose.Email Java: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 
@@ -280,10 +274,3 @@ A: Absolutamente. Recorra los archivos, aplique los pasos de conversión mostrad
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使ってメールを送信する方法: 完全ガイド
 
 ## 導入
@@ -151,20 +146,20 @@ Aspose.Email の機能を統合すると、CRM や ERP システムなどの包�
 
 ## FAQセクション
 
-1. **Aspose.Email の Send と Submit の違いは何ですか?**
-   - *送信* すぐにサーバー経由で電子メールを送信します。 *提出する* 送信する前にローカルでキューに入れます。
-   
-2. **EWSClient の使用時に認証エラーを処理するにはどうすればよいですか?**
-   - 資格情報が正しいことを確認し、Exchange サーバーへのネットワーク接続を確認します。
+**Aspose.Email の Send と Submit の違いは何ですか?**  
+*送信* すぐにサーバー経由で電子メールを送信します。 *提出する* 送信する前にローカルでキューに入れます。
 
-3. **Aspose.Email で HTML メールを送信できますか?**
-   - はい、構築できます `MailMessage` 本文に HTML コンテンツを持つオブジェクト。
+**EWSClient の使用時に認証エラーを処理するにはどうすればよいですか?**  
+資格情報が正しいことを確認し、Exchange サーバーへのネットワーク接続を確認します。
 
-4. **イベント処理に関する問題をトラブルシューティングするにはどうすればよいですか?**
-   - イベント登録コードにエラーがないか確認し、ハンドラーが適切に定義されていることを確認します。
+**Aspose.Email で HTML メールを送信できますか?**  
+はい、構築できます `MailMessage` 本文に HTML コンテンツを持つオブジェクト。
 
-5. **Aspose.Email を使用して送信できる電子メールの数に制限はありますか?**
-   - 使用制限はサーバーの構成によって異なります。必要に応じてプロバイダーにお問い合わせください。
+**イベント処理に関する問題をトラブルシューティングするにはどうすればよいですか?**  
+イベント登録コードにエラーがないか確認し、ハンドラーが適切に定義されていることを確認します。
+
+**Aspose.Email を使用して送信できる電子メールの数に制限はありますか?**  
+使用制限はサーバーの構成によって異なります。必要に応じてプロバイダーにお問い合わせください。
 
 ## リソース
 
@@ -174,11 +169,3 @@ Aspose.Email の機能を統合すると、CRM や ERP システムなどの包�
 - **無料トライアル:** [Aspose Email .NET を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yeni Bir Posta Mesajı Oluşturma
-
 
 E-postaları programatik olarak gönderme yeteneğini ekleyerek C# uygulamanızı geliştirmek mi istiyorsunuz? Aspose.Email for .NET'in gücüyle, e-posta işlevlerini sorunsuz bir şekilde uygulamanıza entegre edebilirsiniz. Bu adım adım kılavuzda, kaynak kodu örnekleriyle birlikte Aspose.Email for .NET kullanarak yeni bir e-posta mesajı oluşturma sürecinde size yol göstereceğiz.
 
@@ -131,11 +124,3 @@ Tebrikler! Aspose.Email for .NET kullanarak yeni bir e-posta mesajı oluşturmay
    Kapsamlı dokümantasyonu ve kod örneklerini şu adreste bulabilirsiniz: [Aspose.Email API Referansı](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

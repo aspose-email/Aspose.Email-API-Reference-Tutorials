@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET PST वितरण सूची कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -150,11 +145,3 @@ Aspose.Email की अन्य विशेषताओं की समीक
 - **सहायता**: दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/email/10) अधिक सहायता के लिए.
 
 इस गाइड के साथ, आपको .NET के लिए Aspose.Email का उपयोग करके PST वितरण सूचियों को लागू करने के लिए अच्छी तरह से सुसज्जित होना चाहिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

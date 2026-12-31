@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och skickar mötesförfrågningar med Aspose.Email för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -206,11 +201,3 @@ Redo att implementera den här lösningen i dina projekt? Testa och se hur den e
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10) 
 
 Börja utforska Aspose.Email idag för att förändra hur du hanterar möten och kommunikation i dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

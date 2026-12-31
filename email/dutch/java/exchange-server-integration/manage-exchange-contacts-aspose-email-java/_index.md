@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u naadloos contacten kunt verbinden en beheren op Microsoft Exchange Server met Aspose.Email voor Java. Deze handleiding behandelt alles van installatie tot geavanceerd contactbeheer."
-"title": "Hoe u Exchange-contacten beheert met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u Exchange-contacten beheert met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/exchange-server-integration/manage-exchange-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u Exchange-contacten kunt verbinden en beheren met Aspose.Email voor Java
 
 ## Invoering
@@ -143,16 +138,21 @@ Gefeliciteerd! Je hebt geleerd hoe je verbinding kunt maken met een Exchange Ser
 **Volgende stappen:** Experimenteer met extra functionaliteiten, zoals het versturen van e-mails of het beheren van agenda-evenementen met Aspose.Email voor een verbeterde productiviteit.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor Java?**
-   - Het is een bibliotheek waarmee ontwikkelaars kunnen communiceren met e-mailprotocollen en -formaten, waaronder Exchange Server.
-2. **Hoe verkrijg ik een licentie voor Aspose.Email?**
-   - U kunt een tijdelijke gratis proefversie aanvragen of een volledige licentie kopen via hun officiële website.
-3. **Kan ik andere e-maildiensten beheren met Aspose.Email?**
-   - Ja, het ondersteunt meerdere protocollen en formaten naast Microsoft Exchange.
-4. **Wat zijn de voordelen van het gebruik van submappen in Contacten?**
-   - Met submappen kunt u contactpersonen ordenen op categorie, bijvoorbeeld afdeling of project. Hierdoor worden de toegankelijkheid en het beheer verbeterd.
-5. **Hoe los ik verbindingsproblemen met Exchange Server op?**
-   - Controleer de URL van uw server, uw inloggegevens en uw netwerkinstellingen. Raadpleeg de documentatie van Aspose.Email voor veelvoorkomende fouten.
+
+**Wat is Aspose.Email voor Java?**  
+Het is een bibliotheek waarmee ontwikkelaars kunnen communiceren met e-mailprotocollen en -formaten, waaronder Exchange Server.
+
+**Hoe verkrijg ik een licentie voor Aspose.Email?**  
+U kunt een tijdelijke gratis proefversie aanvragen of een volledige licentie kopen via hun officiële website.
+
+**Kan ik andere e-maildiensten beheren met Aspose.Email?**  
+Ja, het ondersteunt meerdere protocollen en formaten naast Microsoft Exchange.
+
+**Wat zijn de voordelen van het gebruik van submappen in Contacten?**  
+Met submappen kunt u contactpersonen ordenen op categorie, bijvoorbeeld afdeling of project. Hierdoor worden de toegankelijkheid en het beheer verbeterd.
+
+**Hoe los ik verbindingsproblemen met Exchange Server op?**  
+Controleer de URL van uw server, uw inloggegevens en uw netwerkinstellingen. Raadpleeg de documentatie van Aspose.Email voor veelvoorkomende fouten.
 
 ## Bronnen
 - **Documentatie:** [Aspose Email Java Referentie](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Gefeliciteerd! Je hebt geleerd hoe je verbinding kunt maken met een Exchange Ser
 - **Steun:** [Aspose Forums](https://forum.aspose.com/c/email/10)
 
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Email voor Java te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

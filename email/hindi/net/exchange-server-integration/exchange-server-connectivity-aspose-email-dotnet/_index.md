@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ एक्सचेंज सर्वर कनेक्टिविटी में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // क्रेडेंशियल और URI के साथ ExchangeClient का एक इंस्टेंस बनाएं
     ExchangeClient client = new ExchangeClient("http://ex07sp1/एक्सचेंज/एडमिनिस्ट्रेटर\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 첨부 파일을 로드하고 표시하는 방법
 
 ## 소개
@@ -116,16 +111,21 @@ foreach (Attachment attachment in message.Attachments)
 Aspose.Email의 기능을 계속 살펴보려면 첨부 파일이 포함된 이메일 전송이나 복잡한 MIME 유형 분석과 같은 고급 기능을 살펴보는 것을 고려해 보세요. 지금 바로 이 솔루션을 구현하여 이메일 처리 프로세스를 간소화하세요!
 
 ## FAQ 섹션
-1. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - .NET CLI, 패키지 관리자 또는 NuGet UI를 사용하여 라이브러리를 프로젝트에 추가합니다.
-2. **정식 라이선스 없이도 Aspose.Email을 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작하거나 평가 목적으로 임시 라이선스를 요청하세요.
-3. **Aspose.Email은 어떤 파일 형식을 처리할 수 있나요?**
-   - EML, MSG, MHTML 등 다양한 이메일 형식을 지원합니다.
-4. **첨부 파일이 누락된 경우 어떻게 문제를 해결하나요?**
-   - 처리하기 전에 원본 이메일에 첨부 파일이 있는지 확인하세요.
-5. **Aspose.Email은 모든 .NET 버전과 호환됩니까?**
-   - 네, .NET Framework 및 .NET Core/5+와 호환됩니다.
+
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+.NET CLI, 패키지 관리자 또는 NuGet UI를 사용하여 라이브러리를 프로젝트에 추가합니다.
+
+**정식 라이선스 없이도 Aspose.Email을 사용할 수 있나요?**  
+네, 무료 체험판으로 시작하거나 평가 목적으로 임시 라이선스를 요청하세요.
+
+**Aspose.Email은 어떤 파일 형식을 처리할 수 있나요?**  
+EML, MSG, MHTML 등 다양한 이메일 형식을 지원합니다.
+
+**첨부 파일이 누락된 경우 어떻게 문제를 해결하나요?**  
+처리하기 전에 원본 이메일에 첨부 파일이 있는지 확인하세요.
+
+**Aspose.Email은 모든 .NET 버전과 호환됩니까?**  
+네, .NET Framework 및 .NET Core/5+와 호환됩니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ Aspose.Email의 기능을 계속 살펴보려면 첨부 파일이 포함된 이�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET에 대한 지식과 역량을 더욱 향상시켜 줄 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

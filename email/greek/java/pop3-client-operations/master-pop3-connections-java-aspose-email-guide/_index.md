@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση των συνδέσεων POP3 σε Java με το Aspose.Email: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -166,11 +161,3 @@ long nOccupiedSize = mailBoxInfo.getOccupiedSize();
 - **Δωρεάν δοκιμή και προσωρινές άδειες χρήσης:** [Αποκτήστε τη δωρεάν δοκιμή σας](https://releases.aspose.com/email/java/) | [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Αυτός ο οδηγός στοχεύει να παρέχει μια σταθερή βάση για την εργασία με διακομιστές email σε Java χρησιμοποιώντας το Aspose.Email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

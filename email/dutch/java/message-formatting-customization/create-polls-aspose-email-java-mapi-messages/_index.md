@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interactieve peilingen in e-mails maken met Aspose.Email Java en MAPI-berichten
 
 ## Invoering
@@ -160,20 +155,20 @@ Klaar om je e-mails te verbeteren? Begin vandaag nog met de implementatie van de
 
 ## FAQ-sectie
 
-1. **Wat is het primaire gebruik van Aspose.Email in Java voor peilingen?**  
-   Met Aspose.Email kunt u interactieve peilingen in MAPI-berichten insluiten en zo de betrokkenheid en besluitvormingsprocessen verbeteren.
+**Wat is het primaire gebruik van Aspose.Email in Java voor peilingen?**  
+Met Aspose.Email kunt u interactieve peilingen in MAPI-berichten insluiten en zo de betrokkenheid en besluitvormingsprocessen verbeteren.
 
-2. **Kan ik de pollopties aanpassen aan mijn eigen voorkeuren, naast de basisopties?**  
-   Ja, u kunt een willekeurig aantal aangepaste stemknoppen opgeven door de `setVotingButtons` parameter.
+**Kan ik de pollopties aanpassen aan mijn eigen voorkeuren, naast de basisopties?**  
+Ja, u kunt een willekeurig aantal aangepaste stemknoppen opgeven door de `setVotingButtons` parameter.
 
-3. **Is een licentie voor Aspose.Email nodig?**  
-   U kunt de gratis proefversie gebruiken om het programma uit te proberen, maar met een licentie verwijdert u de beperkingen en krijgt u toegang tot alle functies.
+**Is een licentie voor Aspose.Email nodig?**  
+U kunt de gratis proefversie gebruiken om het programma uit te proberen, maar met een licentie verwijdert u de beperkingen en krijgt u toegang tot alle functies.
 
-4. **Hoe los ik problemen op met het opslaan van MAPI-berichten?**  
-   Zorg ervoor dat het pad naar de uitvoermap correct is en dat u schrijfrechten hebt voor de opgegeven locatie.
+**Hoe los ik problemen op met het opslaan van MAPI-berichten?**  
+Zorg ervoor dat het pad naar de uitvoermap correct is en dat u schrijfrechten hebt voor de opgegeven locatie.
 
-5. **Kan ik polling integreren met andere systemen met behulp van Aspose.Email?**  
-   Absoluut! Enquêteresultaten kunnen worden geëxtraheerd en geïntegreerd in CRM- of analyseplatforms voor diepere inzichten.
+**Kan ik polling integreren met andere systemen met behulp van Aspose.Email?**  
+Absoluut! Enquêteresultaten kunnen worden geëxtraheerd en geïntegreerd in CRM- of analyseplatforms voor diepere inzichten.
 
 ## Bronnen
 - **Documentatie**: [Aspose Email Java-documentatie](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Klaar om je e-mails te verbeteren? Begin vandaag nog met de implementatie van de
 - **Ondersteunings- en communityforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Met Aspose.Email voor Java kunt u interactieve en boeiende e-mailcommunicatie creëren die resultaat oplevert. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

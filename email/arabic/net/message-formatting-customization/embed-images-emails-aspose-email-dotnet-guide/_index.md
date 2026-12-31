@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين الصور في رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET: دليل شامل خطوة بخطوة
 
 يُعدّ التسويق عبر البريد الإلكتروني جزءًا أساسيًا من تواصل الأعمال الحديث، كما أن جعل رسائلك الإلكترونية جذابة بصريًا يُحسّن معدلات التفاعل بشكل كبير. إحدى طرق تحقيق ذلك هي تضمين الصور مباشرةً في محتوى بريدك الإلكتروني. سيرشدك هذا البرنامج التعليمي خلال عملية تضمين الصور في رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET.
@@ -193,11 +188,3 @@ mail.Save(dataDir + "/EmbeddedImage_out.msg", SaveOptions.DefaultMsgUnicode);
 - **نسخة تجريبية مجانية:** [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

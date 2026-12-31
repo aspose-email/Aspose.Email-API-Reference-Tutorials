@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo hiệu quả các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET với hướng dẫn từng bước này, kèm theo các ví dụ về mã và ứng dụng thực tế."
-"title": "Tạo các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/aspose-email-net-yearly-recurrence-tasks/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Tạo các tác vụ định kỳ hàng năm
 
 Chào mừng bạn đến với hướng dẫn toàn diện về cách tạo các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET. Hướng dẫn này được thiết kế cho cả nhà phát triển dày dạn kinh nghiệm và người mới bắt đầu, cung cấp hướng dẫn rõ ràng và ví dụ mã để giúp bạn triển khai các tác vụ định kỳ trong ứng dụng của mình.
@@ -149,16 +144,21 @@ Bây giờ bạn đã thành thạo việc tạo các tác vụ định kỳ hà
 Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử áp dụng vào dự án tiếp theo của bạn nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý thế nào khi có nhiều múi giờ khác nhau cho các tác vụ định kỳ?**
-   - Điều chỉnh ngày bắt đầu nhiệm vụ với `TimeZone` phương pháp để đảm bảo chúng được sắp xếp chính xác trên khắp các khu vực.
-2. **Tôi có thể tạo các mẫu lặp lại hàng tháng bằng Aspose.Email không?**
-   - Có, sử dụng `MapiCalendarMonthlyRecurrencePattern` để có lịch trình hàng tháng tùy chỉnh.
-3. **Những sai lầm thường gặp khi thiết lập nhiệm vụ hàng năm là gì?**
-   - Xử lý múi giờ không đúng và cấu hình ngày kết thúc hoặc khoảng thời gian không đúng.
-4. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**
-   - Nộp đơn thông qua trang web Aspose để đánh giá đầy đủ khả năng mà không có giới hạn.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Email cho .NET ở đâu?**
-   - Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/email/net/) Và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) để có hướng dẫn chi tiết và trợ giúp từ cộng đồng.
+
+**Tôi phải xử lý thế nào khi có nhiều múi giờ khác nhau cho các tác vụ định kỳ?**  
+Điều chỉnh ngày bắt đầu nhiệm vụ với `TimeZone` phương pháp để đảm bảo chúng được sắp xếp chính xác trên khắp các khu vực.
+
+**Tôi có thể tạo các mẫu lặp lại hàng tháng bằng Aspose.Email không?**  
+Có, sử dụng `MapiCalendarMonthlyRecurrencePattern` để có lịch trình hàng tháng tùy chỉnh.
+
+**Những sai lầm thường gặp khi thiết lập nhiệm vụ hàng năm là gì?**  
+Xử lý múi giờ không đúng và cấu hình ngày kết thúc hoặc khoảng thời gian không đúng.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Email?**  
+Nộp đơn thông qua trang web Aspose để đánh giá đầy đủ khả năng mà không có giới hạn.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Email cho .NET ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/email/net/) Và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10) để có hướng dẫn chi tiết và trợ giúp từ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá tại [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)
@@ -168,11 +168,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử áp dụ
 - **Giấy phép tạm thời**: Yêu cầu ở đây [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Tận dụng sức mạnh của Aspose.Email cho .NET để hợp lý hóa quy trình quản lý tác vụ và nâng cao năng suất trong các ứng dụng của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 顯示 Outlook PST 檔案訊息
 
 ## 介紹
@@ -143,20 +138,20 @@ foreach (FolderInfo folderInfo in folderInfoCollection)
 
 ## 常見問題部分
 
-1. **什麼是 PST 檔案？** 
-   Microsoft Outlook 使用 PST（個人儲存表）檔案在您的電腦本機上儲存電子郵件、聯絡人和其他項目。
+**什麼是 PST 檔案？**  
+Microsoft Outlook 使用 PST（個人儲存表）檔案在您的電腦本機上儲存電子郵件、聯絡人和其他項目。
 
-2. **如何安裝 Aspose.Email for .NET？**
-   使用本指南前面所示的 .NET CLI 或套件管理器。
+**如何安裝 Aspose.Email for .NET？**  
+使用本指南前面所示的 .NET CLI 或套件管理器。
 
-3. **我可以使用 Aspose.Email 存取 PST 檔案中的子資料夾嗎？**
-   是的，您可以使用以下方式檢索 PST 檔案內的所有子資料夾並進行交互 `GetSubFolders()` 方法。
+**我可以使用 Aspose.Email 存取 PST 檔案中的子資料夾嗎？**  
+是的，您可以使用以下方式檢索 PST 檔案內的所有子資料夾並進行交互 `GetSubFolders()` 方法。
 
-4. **可以從 PST 資料夾中提取哪些類型的信息？**
-   您可以提取資料夾名稱、項目總數和未讀項目數等詳細資訊。
+**可以從 PST 資料夾中提取哪些類型的信息？**  
+您可以提取資料夾名稱、項目總數和未讀項目數等詳細資訊。
 
-5. **存取大型 PST 檔案時有任何限制嗎？**
-   大型 PST 檔案可能需要高效的記憶體管理以防止效能問題。
+**存取大型 PST 檔案時有任何限制嗎？**  
+大型 PST 檔案可能需要高效的記憶體管理以防止效能問題。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ foreach (FolderInfo folderInfo in folderInfoCollection)
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,11 +69,6 @@ url: /hu/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan töltsünk be e‑mail üzeneteket az Aspose.Email for Java‑val – hogyan töltsünk be e‑mailt
 
 ## Bevezetés
@@ -217,9 +212,9 @@ Most már tudja, **hogyan töltsünk be e‑mail** üzeneteket az Aspose.Email f
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-03  
+**Tesztelve:** Aspose.Email for Java 24.12  
+**Szerző:** Aspose  
 
 **Resources**
 - **Dokumentáció**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)
@@ -234,12 +229,3 @@ Most már tudja, **hogyan töltsünk be e‑mail** üzeneteket az Aspose.Email f
 - [Hogyan töltsünk be és mentsünk EML fájlokat Java‑ban az Aspose.Email‑vel: Teljes útmutató](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [EML fájl olvasása Java‑ban és mellékletek ellenőrzése az Aspose.Email‑del](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [EML konvertálása MSG‑re az Aspose.Email for Java‑val: Átfogó útmutató](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

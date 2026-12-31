@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างไฟล์อีเมล HTML โดยใช้ C# - บันทึกเป็น HTML
-
 
 ## บทนำสู่การสร้างไฟล์อีเมล HTML
 
@@ -121,11 +114,3 @@ Aspose.Email สำหรับ .NET นำเสนอคุณลักษณ�
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 
 คุณสามารถสำรวจตัวอย่างที่ครอบคลุมและเอกสารรายละเอียดเกี่ยวกับ [เอกสารประกอบ Aspose.Email](https://reference.aspose.com/email/net) หน้าหนังสือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

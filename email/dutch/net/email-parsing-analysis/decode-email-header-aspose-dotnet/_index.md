@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Waarden in e-mailheaders decoderen met Aspose.Email voor .NET
 
 ## Invoering
@@ -190,11 +185,3 @@ Controleer op `null` keert terug van `GetDecodedValue` en implementeer indien no
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Met deze handleiding bent u nu in staat om de uitdagingen rond het decoderen van e-mailheaders in uw .NET-applicaties aan te pakken met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

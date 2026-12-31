@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zintegrować przypomnienia z zadaniami MAPI przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Opanowanie przypomnień o zadaniach MAPI z Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie przypomnień o zadaniach MAPI z Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/calendar-appointments/integrate-reminders-mapi-tasks-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przypomnień o zadaniach MAPI z Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -114,20 +109,21 @@ W tym samouczku dowiedziałeś się, jak dodawać informacje o przypomnieniu do 
 Poznaj więcej funkcji pakietu Aspose.Email dla platformy .NET i rozważ jego integrację z innymi systemami, aby uzyskać kompleksowe rozwiązania automatyzacji poczty e-mail.
 
 ## Sekcja FAQ
-**P1: Jak ustawić przypomnienie na konkretną godzinę?**
-- Ustaw `ReminderTime` nieruchomość na żądany czas powiadomienia.
 
-**P2: Czy mogę wyłączyć przypomnienia po ich ustawieniu?**
-- Tak, po prostu ustaw `ReminderSet` do fałszu.
+**P1: Jak ustawić przypomnienie na konkretną godzinę?**  
+Ustaw `ReminderTime` nieruchomość na żądany czas powiadomienia.
 
-**P3: Jakie typowe błędy występują podczas korzystania z Aspose.Email?**
-- Do typowych problemów zaliczają się nieprawidłowe ścieżki katalogów i niezgodne wersje bibliotek.
+**P2: Czy mogę wyłączyć przypomnienia po ich ustawieniu?**  
+Tak, po prostu ustaw `ReminderSet` do fałszu.
 
-**P4: Jak zintegrować to z innymi systemami?**
-- Użyj API Aspose.Email, aby nawiązać połączenie z różnymi klientami i usługami poczty e-mail.
+**P3: Jakie typowe błędy występują podczas korzystania z Aspose.Email?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki katalogów i niezgodne wersje bibliotek.
 
-**P5: Czy są jakieś ograniczenia co do liczby przypomnień?**
-- Nie ma konkretnych ograniczeń, ale należy zadbać o efektywne zarządzanie pamięcią.
+**P4: Jak zintegrować to z innymi systemami?**  
+Użyj API Aspose.Email, aby nawiązać połączenie z różnymi klientami i usługami poczty e-mail.
+
+**P5: Czy są jakieś ograniczenia co do liczby przypomnień?**  
+Nie ma konkretnych ograniczeń, ale należy zadbać o efektywne zarządzanie pamięcią.
 
 ## Zasoby
 Więcej informacji i zasobów znajdziesz na stronie:
@@ -139,11 +135,3 @@ Więcej informacji i zasobów znajdziesz na stronie:
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij już dziś udoskonalanie zarządzania zadaniami dzięki Aspose.Email for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

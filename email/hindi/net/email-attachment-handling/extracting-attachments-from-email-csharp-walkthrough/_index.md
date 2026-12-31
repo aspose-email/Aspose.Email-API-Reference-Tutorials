@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ईमेल से अनुलग्नक निकालना - C# वॉकथ्रू
-
 
 ## ईमेल से अनुलग्नक निकालने का परिचय - .NET के लिए Aspose.Email का उपयोग करके C# वॉकथ्रू
 
@@ -122,11 +115,3 @@ Aspose.Email .NET फ्रेमवर्क और .NET कोर का स�
 ### मैं Aspose.Email के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और उदाहरणों के लिए, देखें [Aspose.Email दस्तावेज़ीकरण](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

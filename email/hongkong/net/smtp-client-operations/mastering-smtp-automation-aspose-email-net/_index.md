@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 SMTP 自動化：綜合指南
 
 ## 介紹
@@ -162,16 +157,20 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Email .NET？**
-   - 一個綜合庫，用於在 .NET 應用程式中處理電子郵件操作，包括發送和接收電子郵件。
-2. **如何獲得 Aspose.Email 的臨時許可證？**
-   - 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
-3. **Aspose.Email 可以用於大量發送電子郵件嗎？**
-   - 是的，它支援佇列管理和批次，以實現高效的批次電子郵件操作。
-4. **Aspose.Email 支援哪些加密協定？**
-   - 它支援 TLS/SSL 協議，以實現安全的電子郵件傳輸。
-5. **如何使用 Aspose.Email 處理傳送失敗的電子郵件？**
-   - 使用類似事件處理程序 `FailedQueueSending` 有效地管理和記錄故障。
+**什麼是 Aspose.Email .NET？**  
+一個綜合庫，用於在 .NET 應用程式中處理電子郵件操作，包括發送和接收電子郵件。
+
+**如何獲得 Aspose.Email 的臨時許可證？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
+
+**Aspose.Email 可以用於大量發送電子郵件嗎？**  
+是的，它支援佇列管理和批次，以實現高效的批次電子郵件操作。
+
+**Aspose.Email 支援哪些加密協定？**  
+它支援 TLS/SSL 協議，以實現安全的電子郵件傳輸。
+
+**如何使用 Aspose.Email 處理傳送失敗的電子郵件？**  
+使用類似事件處理程序 `FailedQueueSending` 有效地管理和記錄故障。
 
 ## 資源
 
@@ -183,11 +182,3 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 有了本指南，您就能使用 Aspose.Email 在 .NET 應用程式中實現高效能的電子郵件自動化。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างไฟล์ OFT จากข้อความ - บทช่วยสอน C#
-
 
 ## บทนำสู่การสร้างไฟล์ OFT
 
@@ -122,11 +115,3 @@ Aspose.Email สำหรับ .NET นำเสนอความสามา�
 ### ฉันจะมั่นใจได้อย่างไรว่าอีเมลที่ฉันสร้างขึ้นจะไม่เข้าไปอยู่ในโฟลเดอร์สแปมของผู้รับ
 
 หากต้องการหลีกเลี่ยงไม่ให้อีเมลถูกทำเครื่องหมายว่าเป็นสแปม โปรดปฏิบัติตามแนวทางปฏิบัติที่ดีที่สุดสำหรับการส่งอีเมล ใช้แนวทางปฏิบัติในการส่งที่ถูกต้อง หลีกเลี่ยงการใช้ลิงก์มากเกินไป และใส่ข้อมูลผู้ส่งที่ถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Освойте чтение и управление файлами OLM в Java с помощью Aspose.Email. Это руководство содержит пошаговое руководство по загрузке, обработке и извлечению данных из файлов OLM."
-"title": "Учебник по Java&#58; чтение файлов OLM с помощью Aspose.Email для эффективного управления электронной почтой"
+"title": "Учебник по Java: чтение файлов OLM с помощью Aspose.Email для эффективного управления электронной почтой"
 "url": "/ru/java/outlook-pst-ost-operations/java-read-olm-files-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Java: чтение OLM-файлов с помощью Aspose.Email — подробное руководство
 
 ## Введение
@@ -190,11 +185,3 @@ public static void processSubFolders(OlmFolder folder) {
    - Обеспечить правильную обработку и использование исключений `try-finally` блоки для эффективного управления ресурсами.
 5. **Как обновить версию библиотеки в Maven?**
    - Изменить `<version>` тег в вашем `pom.xml` файл с последним доступным номером версии от Aspose [Maven-репозиторий](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

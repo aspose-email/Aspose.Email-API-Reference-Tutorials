@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và truy xuất thông tin hộp thư bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -136,16 +131,21 @@ Bạn đã học cách kết nối với Dịch vụ Web Exchange bằng Aspose.
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu thêm các tính năng bổ sung do Aspose.Email cung cấp, chẳng hạn như gửi email hoặc tương tác với các mục lịch.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện để quản lý các chức năng email, bao gồm kết nối với EWS trong các ứng dụng C#.
-2. **Tôi có thể sử dụng phần mềm này trên Windows và Linux không?**
-   - Có, Aspose.Email hỗ trợ cả hai nền tảng vì nó hoạt động với .NET.
-3. **Yêu cầu hệ thống để sử dụng Aspose.Email là gì?**
-   - Cần có phiên bản .NET Framework hoặc Core tương thích cùng với quyền truy cập vào IDE được hỗ trợ như Visual Studio.
-4. **Có mất phí gì khi sử dụng Aspose.Email không?**
-   - Bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải mua giấy phép để tiếp tục sử dụng.
-5. **Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**
-   - Đảm bảo thông tin đăng nhập của bạn là chính xác và tài khoản có đủ quyền trên máy chủ Exchange.
+
+**Aspose.Email cho .NET là gì?**  
+Một thư viện để quản lý các chức năng email, bao gồm kết nối với EWS trong các ứng dụng C#.
+
+**Tôi có thể sử dụng phần mềm này trên Windows và Linux không?**  
+Có, Aspose.Email hỗ trợ cả hai nền tảng vì nó hoạt động với .NET.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Email là gì?**  
+Cần có phiên bản .NET Framework hoặc Core tương thích cùng với quyền truy cập vào IDE được hỗ trợ như Visual Studio.
+
+**Có mất phí gì khi sử dụng Aspose.Email không?**  
+Bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải mua giấy phép để tiếp tục sử dụng.
+
+**Tôi phải xử lý lỗi xác thực khi kết nối với EWS như thế nào?**  
+Đảm bảo thông tin đăng nhập của bạn là chính xác và tài khoản có đủ quyền trên máy chủ Exchange.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ Bạn đã học cách kết nối với Dịch vụ Web Exchange bằng Aspose.
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu triển khai giải pháp quản lý email của bạn với Aspose.Email .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

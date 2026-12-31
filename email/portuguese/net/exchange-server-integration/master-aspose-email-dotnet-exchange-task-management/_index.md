@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET: Conecte e gerencie tarefas do Exchange com facilidade
 
 ## Introdução
@@ -227,11 +222,3 @@ Otimizar o desempenho é crucial ao lidar com grandes volumes de dados de e-mail
 - Monitore a latência da rede e a carga do servidor para otimizar os tempos de resposta.
 
 Implemente essas práticas para melhorar a escalabilidade e a confiabilidade de suas soluções de gerenciamento de tarefas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

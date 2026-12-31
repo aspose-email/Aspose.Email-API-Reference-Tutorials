@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在.NET中使用Aspose.Email以编程方式发送电子邮件：完整指南
 
 ## 介绍
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // 使用 Gmail 的 SMTP 服务器详细信息进行初始化
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

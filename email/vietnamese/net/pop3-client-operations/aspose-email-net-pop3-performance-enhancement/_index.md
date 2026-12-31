@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tăng tốc độ truy xuất email bằng Aspose.Email cho .NET sử dụng chế độ đa kết nối trong POP3. Hướng dẫn này bao gồm thiết lập, cấu hình và so sánh hiệu suất."
-"title": "Tăng tốc độ truy xuất email&#58; Chế độ kết nối đa POP3 của Aspose.Email .NET"
+"title": "Tăng tốc độ truy xuất email: Chế độ kết nối đa POP3 của Aspose.Email .NET"
 "url": "/vi/net/pop3-client-operations/aspose-email-net-pop3-performance-enhancement/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tăng tốc độ truy xuất email: Chế độ kết nối đa POP3 của Aspose.Email .NET
 
 ## Giới thiệu
@@ -149,16 +144,9 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
 Các bước tiếp theo bao gồm tìm hiểu sâu hơn về các tính năng nâng cao của Aspose.Email hoặc tùy chỉnh thiết lập máy khách POP3 để đáp ứng các nhu cầu cụ thể trong dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Chế độ đa kết nối trong Aspose.Email cho .NET là gì?**
-   - Chế độ đa kết nối cho phép nhiều kết nối đồng thời tới máy chủ POP3, nâng cao tốc độ và hiệu quả truy xuất dữ liệu.
-   
-2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager để thêm Aspose.Email vào dự án của bạn.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Chế độ đa kết nối trong Aspose.Email cho .NET là gì?**  
+Chế độ đa kết nối cho phép nhiều kết nối đồng thời tới máy chủ POP3, nâng cao tốc độ và hiệu quả truy xuất dữ liệu.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager để thêm Aspose.Email vào dự án của bạn.

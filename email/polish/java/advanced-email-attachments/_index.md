@@ -76,10 +76,6 @@ url: /pl/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić załączniki msg przy użyciu Aspose.Email dla Javy
 
 W nowoczesnych przepływach pracy biznesowej często trzeba automatycznie wyciągać pliki z wiadomości Outlook *.msg*. **How to extract msg** załączniki przy użyciu Aspose.Email dla Javy pozwala to zrobić bez pisania własnego parsera MIME, niezależnie od tego, czy wiadomości znajdują się na lokalnym dysku, serwerze Exchange czy w archiwum PST. Ten przewodnik prowadzi Cię przez cały proces, wyjaśnia, dlaczego biblioteka jest właściwym wyborem, i pokazuje, jak obsługiwać powiązane formaty takie jak EML i PST.
@@ -162,12 +158,3 @@ A: Jedna licencja obejmuje wszystkie środowiska (development, testing, producti
 - [Wyodrębnianie załączników e‑mail w Javie z Aspose.Email – Kompletny przewodnik](/email/java/attachments-handling/)
 - [Wyodrębnianie załączników e‑mail PST Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Przewodnik po załącznikach TNEF w Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

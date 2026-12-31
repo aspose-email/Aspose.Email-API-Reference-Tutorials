@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 檔案管理
 
 ## 介紹
@@ -148,11 +143,3 @@ A5：雖然存在其他程式庫，但 Aspose.Email 提供了針對企業用例�
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/email/10)
 
 本教學課程旨在協助您掌握使用 Aspose.Email for .NET 有效管理 OST/PST 檔案所需的知識和工具。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

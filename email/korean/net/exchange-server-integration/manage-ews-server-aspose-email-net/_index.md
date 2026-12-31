@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Exchange Web Services(EWS) 서버에 효율적으로 연결하는 방법을 알아보세요. 이 자습서에서는 연결 설정, 메일 그룹 나열 및 삭제에 대해 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 EWS 관리 마스터하기&#58; 배포 목록 연결 및 관리"
+"title": "Aspose.Email for .NET을 사용하여 EWS 관리 마스터하기: 배포 목록 연결 및 관리"
 "url": "/ko/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 EWS 관리 마스터하기: 메일링 목록 연결 및 관리
 
 **소개**
@@ -178,16 +173,20 @@ EWS와 함께 Aspose.Email을 사용하는 경우:
 
 ## FAQ 섹션
 
-1. **Aspose.Email을 사용하여 EWS 서버에 연결하는 주된 목적은 무엇입니까?**
-   - 이메일과 배포 목록을 프로그래밍 방식으로 관리합니다.
-2. **배포 목록뿐만 아니라 모든 이메일 폴더를 나열할 수 있나요?**
-   - 네, 다양한 유형의 이메일 데이터를 나열하는 데에도 비슷한 방법을 사용할 수 있습니다.
-3. **배포 목록에서 개별 멤버를 삭제할 수 있나요?**
-   - 이 튜토리얼에서는 전체 목록을 삭제하는 방법을 다루지만, Aspose.Email은 회원 관리 작업도 지원합니다.
-4. **EWS 서버 연결에 실패하면 어떻게 해야 하나요?**
-   - 자격 증명, 네트워크 연결 및 액세스를 방해할 수 있는 방화벽 규칙을 확인하세요.
-5. **대규모 배포 목록을 관리할 때 성능에 영향이 있습니까?**
-   - 일괄 처리와 비동기 방식을 사용하면 성능을 최적화할 수 있습니다.
+**Aspose.Email을 사용하여 EWS 서버에 연결하는 주된 목적은 무엇입니까?**  
+이메일과 배포 목록을 프로그래밍 방식으로 관리합니다.
+
+**배포 목록뿐만 아니라 모든 이메일 폴더를 나열할 수 있나요?**  
+네, 다양한 유형의 이메일 데이터를 나열하는 데에도 비슷한 방법을 사용할 수 있습니다.
+
+**배포 목록에서 개별 멤버를 삭제할 수 있나요?**  
+이 튜토리얼에서는 전체 목록을 삭제하는 방법을 다루지만, Aspose.Email은 회원 관리 작업도 지원합니다.
+
+**EWS 서버 연결에 실패하면 어떻게 해야 하나요?**  
+자격 증명, 네트워크 연결 및 액세스를 방해할 수 있는 방화벽 규칙을 확인하세요.
+
+**대규모 배포 목록을 관리할 때 성능에 영향이 있습니까?**  
+일괄 처리와 비동기 방식을 사용하면 성능을 최적화할 수 있습니다.
 
 ## 자원
 
@@ -197,11 +196,3 @@ EWS와 함께 Aspose.Email을 사용하는 경우:
 - [무료 체험판 다운로드](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

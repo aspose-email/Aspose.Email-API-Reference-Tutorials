@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 POP3 서버에 연결하는 방법을 알아보세요. 이 가이드에서는 복잡한 이메일 쿼리 작성과 실용적인 애플리케이션 구축 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 활용한 이메일 검색 마스터하기&#58; POP3 통합에 대한 포괄적인 가이드"
+"title": "Aspose.Email for .NET을 활용한 이메일 검색 마스터하기: POP3 통합에 대한 포괄적인 가이드"
 "url": "/ko/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 마스터 이메일 검색: POP3 통합에 대한 포괄적인 가이드
 
 ## 소개
@@ -166,11 +161,3 @@ A5: Aspose.Email은 IMAP 통합도 지원합니다. 해당 설명서를 참조�
 - **다운로드**: .NET용 Aspose.Email의 최신 버전을 받으세요. [출시 페이지](https://releases.aspose.com/email/net/)
 - **구입**: 라이센스를 구매하거나 무료 평가판을 받으세요 [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: 이 링크를 사용하여 Aspose.Email for .NET을 다운로드하고 테스트하세요: [무료 체험](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

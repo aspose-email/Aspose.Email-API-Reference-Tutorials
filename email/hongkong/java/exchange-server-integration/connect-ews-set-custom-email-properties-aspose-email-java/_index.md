@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 連線到 EWS 並設定自訂電子郵件屬性
 
 ## 介紹
@@ -172,25 +167,21 @@
 
 ## 常見問題部分
 
-1. **我可以使用 Aspose.Email for Java 的試用版嗎？**
-   - 是的，您可以使用 Aspose 網站上提供的免費試用版來存取所有功能。
-2. **自訂電子郵件屬性的主要優點是什麼？**
-   - 它們允許您附加額外的元數據，以便更好地管理和整合數據。
-3. **是否可以使用 Aspose.Email 非同步發送電子郵件？**
-   - 雖然直接非同步支援可能需要額外的處理，但您可以在非阻塞執行緒中管理訊息處理。
-4. **如何解決 EWS 連線問題？**
-   - 驗證您的伺服器 URL、憑證並確保網路連線。
-5. **效能優化應該考慮什麼？**
-   - 考慮連接重複使用、高效記憶體管理和非同步處理技術。
+**我可以使用 Aspose.Email for Java 的試用版嗎？**  
+是的，您可以使用 Aspose 網站上提供的免費試用版來存取所有功能。
+
+**自訂電子郵件屬性的主要優點是什麼？**  
+它們允許您附加額外的元數據，以便更好地管理和整合數據。
+
+**是否可以使用 Aspose.Email 非同步發送電子郵件？**  
+雖然直接非同步支援可能需要額外的處理，但您可以在非阻塞執行緒中管理訊息處理。
+
+**如何解決 EWS 連線問題？**  
+驗證您的伺服器 URL、憑證並確保網路連線。
+
+**效能優化應該考慮什麼？**  
+考慮連接重複使用、高效記憶體管理和非同步處理技術。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/java/)
 - [下載 Aspose.Email for Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

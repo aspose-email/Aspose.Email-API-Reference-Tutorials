@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji poczty e-mail: wdrażanie Aspose.Email .NET
 
 ## Wstęp
@@ -145,16 +140,21 @@ Opanowałeś już podstawy implementacji Aspose.Email dla .NET. Postępując zgo
 Gotowy, aby przenieść swoją aplikację na wyższy poziom? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jakie platformy obsługuje Aspose.Email .NET?**
-   - Obsługuje wszystkie główne platformy .NET, w tym .NET Core i .NET 5+.
-2. **Czy mogę używać Aspose.Email do obsługi poczty e-mail na dużą skalę?**
-   - Tak, jest on przeznaczony do wydajnego przetwarzania dużej liczby wiadomości e-mail.
-3. **Czy korzystanie z Aspose.Email wiąże się z jakimiś kosztami?**
-   - Dostępne są bezpłatne wersje próbne, jednak aby korzystać ze wszystkich funkcji, należy zakupić licencję.
-4. **Jak rozwiązywać problemy z połączeniem SMTP?**
-   - Upewnij się, że dane i poświadczenia serwera są poprawne. Sprawdź ustawienia zapory sieciowej.
-5. **Czy mogę analizować wiadomości e-mail z wielu kont jednocześnie?**
-   - Tak, poprzez inicjalizację osobnych `ImapClient` Lub `Pop3Client` wystąpień dla każdego konta.
+
+**Jakie platformy obsługuje Aspose.Email .NET?**  
+Obsługuje wszystkie główne platformy .NET, w tym .NET Core i .NET 5+.
+
+**Czy mogę używać Aspose.Email do obsługi poczty e-mail na dużą skalę?**  
+Tak, jest on przeznaczony do wydajnego przetwarzania dużej liczby wiadomości e-mail.
+
+**Czy korzystanie z Aspose.Email wiąże się z jakimiś kosztami?**  
+Dostępne są bezpłatne wersje próbne, jednak aby korzystać ze wszystkich funkcji, należy zakupić licencję.
+
+**Jak rozwiązywać problemy z połączeniem SMTP?**  
+Upewnij się, że dane i poświadczenia serwera są poprawne. Sprawdź ustawienia zapory sieciowej.
+
+**Czy mogę analizować wiadomości e-mail z wielu kont jednocześnie?**  
+Tak, poprzez inicjalizację osobnych `ImapClient` Lub `Pop3Client` wystąpień dla każdego konta.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Gotowy, aby przenieść swoją aplikację na wyższy poziom? Spróbuj wdrożyć 
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

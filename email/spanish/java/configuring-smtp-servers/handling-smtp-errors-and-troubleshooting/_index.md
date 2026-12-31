@@ -10,12 +10,6 @@ url: /es/java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejo de errores SMTP y solución de problemas con Aspose.Email
 
 ## Introducción a los errores SMTP
@@ -151,11 +145,3 @@ A: Puedes llamar a `message.getMimeContent();` para obtener la cadena MIME cruda
 **Última actualización:** 2026-03-31  
 **Probado con:** Aspose.Email for Java 23.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के लिए MAPI संदेश और संपत्ति ट्यूटोरियल
 
 जावा डेवलपर्स के लिए हमारे विस्तृत Aspose.Email ट्यूटोरियल के साथ MAPI संदेश हेरफेर में महारत हासिल करें। ये चरण-दर-चरण मार्गदर्शिकाएँ प्रदर्शित करती हैं कि MAPI गुणों के साथ कैसे काम करें, संपर्क, कार्य और नोट्स जैसे Outlook-संगत आइटम बनाएँ और संशोधित करें, और MAPI विशेषताओं का उपयोग करके उन्नत संदेश अनुकूलन लागू करें। प्रत्येक ट्यूटोरियल Outlook आइटम के अंतर्निहित संदेश प्रारूप के साथ काम करने के लिए व्यावहारिक Java कोड उदाहरण प्रदान करता है, जिससे आपको ऐसे विशेष ईमेल एप्लिकेशन बनाने में मदद मिलती है जिन्हें संदेश गुणों तक सीधी पहुँच की आवश्यकता होती है।
@@ -69,11 +64,3 @@ Aspose.Email के साथ Java में MAPI कार्यों को �
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lấy số lượng email hiệu quả bằng Aspose.Email cho .NET và giao thức POP3. Tự động hóa quy trình làm việc và hợp lý hóa việc quản lý email của bạn."
-"title": "Lấy số lượng email với Aspose.Email .NET sử dụng POP3&#58; Hướng dẫn toàn diện"
+"title": "Lấy số lượng email với Aspose.Email .NET sử dụng POP3: Hướng dẫn toàn diện"
 "url": "/vi/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lấy số lượng email bằng Aspose.Email .NET sử dụng POP3: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -77,11 +72,4 @@ Kết nối với máy chủ email và lấy số lượng email có thể tự 
 Tạo một trường hợp của `Pop3Client` với thông tin chi tiết về máy chủ POP3 của bạn:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

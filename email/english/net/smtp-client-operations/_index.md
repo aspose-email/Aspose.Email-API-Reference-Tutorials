@@ -5,11 +5,6 @@ weight: 9
 url: "/net/smtp-client-operations/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP Email Sending Tutorials with Aspose.Email Java
 
 Our SMTP client tutorials show you how to send emails programmatically using Aspose.Email in Java. These step-by-step guides cover sending simple and complex messages, configuring SMTP servers, implementing secure connections, handling delivery notifications, and creating bulk email operations. Each tutorial includes practical Java code examples for common email sending scenarios, helping you build applications that can reliably deliver email messages with professional features and proper server configuration.
@@ -165,11 +160,3 @@ Learn how to set up and configure a .NET SMTP client using Aspose.Email. This gu
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

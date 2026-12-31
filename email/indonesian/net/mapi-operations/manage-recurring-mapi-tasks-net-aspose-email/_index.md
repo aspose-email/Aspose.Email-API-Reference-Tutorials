@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan dan Mengelola Tugas MAPI Berulang di .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -91,7 +86,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Simpan Tugas**
 Selanjutnya, simpan tugas ini ke file dalam format MSG menggunakan `Save` metode:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Tambahkan Pengulangan Harian ke Tugas MAPI
@@ -118,7 +114,8 @@ task.Recurrence = dailyRecurrence;
 **2. Simpan Tugas dengan Pengulangan**
 Simpan seperti tugas dasar:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Tambahkan Pengulangan Mingguan ke Tugas MAPI
@@ -143,7 +140,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Simpan Tugas**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Tambahkan Pengulangan Bulanan ke Tugas MAPI
@@ -169,7 +167,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Simpan Tugas**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Tambahkan Pengulangan Tahunan ke Tugas MAPI
@@ -193,7 +192,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Simpan Tugas**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Aplikasi Praktis
@@ -218,11 +218,3 @@ Anda kini telah menguasai pembuatan tugas MAPI dengan berbagai pola pengulangan 
 ### Langkah Berikutnya
 - Bereksperimenlah dengan konfigurasi pengulangan yang berbeda.
 - Jelajahi dokumentasi Aspose.Email yang luas untuk fitur yang lebih canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

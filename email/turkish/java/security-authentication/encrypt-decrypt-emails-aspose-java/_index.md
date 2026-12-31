@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile E-postaları Nasıl Şifreler ve Şifresini Çözersiniz
 
 ## giriiş
@@ -228,11 +223,3 @@ Bu en iyi uygulamaları izlemek, Aspose.Email for Java kullanırken optimum perf
 Bu eğitimde, Aspose.Email for Java ile e-posta mesajlarını nasıl şifreleyeceğinizi ve şifresini nasıl çözeceğinizi öğrendiniz. Kurulum sürecini, ayrıntılı uygulama adımlarını, pratik uygulamaları ve performans değerlendirmelerini incelediniz. 
 
 Becerilerinizi daha da geliştirmek için bu işlevleri gerçek dünyadaki bir uygulamaya entegre etmeyi deneyin veya Aspose.Email for Java tarafından sağlanan ek özellikleri keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

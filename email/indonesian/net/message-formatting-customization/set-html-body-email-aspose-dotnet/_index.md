@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email yang menarik secara visual dengan konten HTML menggunakan Aspose.Email untuk .NET. Panduan lengkap ini mencakup pengaturan, konfigurasi SMTP, dan penanganan pengecualian."
-"title": "Cara Mengatur Isi HTML dalam Email menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Isi HTML dalam Email menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Isi HTML dalam Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -168,11 +163,3 @@ A: Ya, dapat secara efisien mengelola operasi massal dengan konfigurasi yang tep
 - **Uji Coba Gratis**: [Coba Email Aspose Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Dukungan Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

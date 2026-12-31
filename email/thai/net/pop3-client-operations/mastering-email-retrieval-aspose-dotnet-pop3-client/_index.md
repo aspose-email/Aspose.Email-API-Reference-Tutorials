@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีจัดการการเรียกค้นอีเมลในแอปพลิเคชัน .NET อย่างมีประสิทธิภาพโดยใช้ไลบรารี Aspose.Email และโปรโตคอล POP3 คู่มือนี้ครอบคลุมถึงการตั้งค่า การกำหนดค่า และกรณีการใช้งานจริง"
-"title": "การเรียกค้นอีเมลอย่างเชี่ยวชาญโดยใช้ Aspose.Email .NET และ POP3&#58; คู่มือสำหรับนักพัฒนา"
+"title": "การเรียกค้นอีเมลอย่างเชี่ยวชาญโดยใช้ Aspose.Email .NET และ POP3: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/pop3-client-operations/mastering-email-retrieval-aspose-dotnet-pop3-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียกค้นอีเมลอย่างเชี่ยวชาญโดยใช้ Aspose.Email .NET และ POP3: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -200,11 +195,3 @@ long nOccupiedSize = info.OccupiedSize;
 - **ทดลองใช้งานฟรี:** [ลองใช้ Aspose.Email](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

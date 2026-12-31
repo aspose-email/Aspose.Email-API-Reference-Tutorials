@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 효율적인 EWS 클라이언트를 설정하는 방법을 알아보고, 특정 기준에 따라 Microsoft Exchange Server에서 작업을 검색합니다."
-"title": "Aspose.Email for .NET을 통한 마스터 작업 관리&#58; 효율적인 EWS 클라이언트 설정 및 작업 검색"
+"title": "Aspose.Email for .NET을 통한 마스터 작업 관리: 효율적인 EWS 클라이언트 설정 및 작업 검색"
 "url": "/ko/net/calendar-appointments/aspose-email-net-ews-client-setup-task-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 마스터 작업 관리
 ## 소개
 오늘날 빠르게 변화하는 업무 환경에서 효율적인 작업 관리는 매우 중요하며, 특히 Microsoft Exchange Server와 연동할 때 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 EWS 클라이언트를 설정하고 특정 기준에 따라 작업을 가져오는 방식으로 작업 검색을 자동화하는 방법을 보여줍니다.
@@ -179,27 +174,24 @@ Aspose.Email의 EWS 클라이언트는 다양한 시나리오에서 사용될 �
 오늘부터 여러분의 프로젝트에 이러한 솔루션을 구현해보고, 그것이 어떻게 작업 관리 프로세스를 간소화하는지 확인해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email에서 인증 오류를 어떻게 처리하나요?**
-   - 제공된 자격 증명이 정확하고 EWS에 액세스하는 데 필요한 권한이 있는지 확인하세요.
-2. **이 설정을 사용하여 여러 사서함에서 작업을 검색할 수 있나요?**
-   - 네, 수정하여 `mailboxUri` 다른 사서함을 가리키다.
-3. **내 서버에 SSL/TLS 연결이 필요한 경우는 어떻게 되나요?**
-   - 필요에 따라 보안 연결을 적용하도록 네트워크 클라이언트를 구성합니다.
-4. **Aspose.Email for .NET은 모든 Exchange 버전과 호환됩니까?**
-   - 여러 버전을 지원하지만, 항상 설명서에서 특정 버전의 호환성을 확인하세요.
-5. **EWS 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 서버 가용성과 네트워크 구성을 확인하고, 자세한 오류 메시지를 확인하려면 로그를 검토하세요.
+
+**Aspose.Email에서 인증 오류를 어떻게 처리하나요?**  
+제공된 자격 증명이 정확하고 EWS에 액세스하는 데 필요한 권한이 있는지 확인하세요.
+
+**이 설정을 사용하여 여러 사서함에서 작업을 검색할 수 있나요?**  
+네, 수정하여 `mailboxUri` 다른 사서함을 가리키다.
+
+**내 서버에 SSL/TLS 연결이 필요한 경우는 어떻게 되나요?**  
+필요에 따라 보안 연결을 적용하도록 네트워크 클라이언트를 구성합니다.
+
+**Aspose.Email for .NET은 모든 Exchange 버전과 호환됩니까?**  
+여러 버전을 지원하지만, 항상 설명서에서 특정 버전의 호환성을 확인하세요.
+
+**EWS 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+서버 가용성과 네트워크 구성을 확인하고, 자세한 오류 메시지를 확인하려면 로그를 검토하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
 - [다운로드](https://releases.aspose.com/email/net/)
 - [구입](https://purchase.aspose.com/buy)
 - [무료 체험](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

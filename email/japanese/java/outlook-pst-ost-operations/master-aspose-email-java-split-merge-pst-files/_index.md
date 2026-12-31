@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java をマスターする: PST ファイルの分割と結合による効率的なメール管理
 
 ## 導入
@@ -225,11 +220,3 @@ Aspose.Email のより高度な機能を確認し、包括的なデータ ソリ
 ## FAQセクション
 **Q1: 結合された PST が破損していないことを確認するにはどうすればよいですか?**
 A1: マージする前に、必ず元のPSTファイルを検証してください。Aspose.Emailの検証ツールを使用して、エラーや破損がないか確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

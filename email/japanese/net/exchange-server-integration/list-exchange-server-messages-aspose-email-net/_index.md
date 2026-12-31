@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Exchange Server のメッセージを一覧表示する方法
 
 ## 導入
@@ -168,20 +163,20 @@ Aspose.Email for .NET を使用して Exchange サーバーからメッセージ
 
 ## FAQセクション
 
-1. **Aspose.Email に必要な .NET の最小バージョンは何ですか?**
-   - Aspose.Email は、.NET Core および .NET Standard を含む .NET Framework 4.6.1 以降をサポートしています。
+**Aspose.Email に必要な .NET の最小バージョンは何ですか?**  
+Aspose.Email は、.NET Core および .NET Standard を含む .NET Framework 4.6.1 以降をサポートしています。
 
-2. **Exchange に接続するときに認証エラーを処理するにはどうすればよいですか?**
-   - 資格情報が正しいこと、およびサーバー URI がネットワークからアクセスできることを確認してください。
+**Exchange に接続するときに認証エラーを処理するにはどうすればよいですか?**  
+資格情報が正しいこと、およびサーバー URI がネットワークからアクセスできることを確認してください。
 
-3. **受信トレイ以外のメールボックスからメッセージを一覧表示できますか?**
-   - はい、変更します `MailboxInfo` 目的のフォルダーの URI に置き換えます。
+**受信トレイ以外のメールボックスからメッセージを一覧表示できますか?**  
+はい、変更します `MailboxInfo` 目的のフォルダーの URI に置き換えます。
 
-4. **電子メールの処理中にアプリケーションのメモリが不足した場合はどうすればよいですか?**
-   - メールを小さなバッチで処理するか、大規模なデータセットを効率的に処理できるようにコードを最適化してください。
+**電子メールの処理中にアプリケーションのメモリが不足した場合はどうすればよいですか?**  
+メールを小さなバッチで処理するか、大規模なデータセットを効率的に処理できるようにコードを最適化してください。
 
-5. **Aspose.Email を Azure Active Directory などの他の Microsoft サービスと統合するにはどうすればよいですか?**
-   - 他の Microsoft エコシステムとの統合には、Aspose.Email が提供する適切なコネクタと認証メカニズムを使用します。
+**Aspose.Email を Azure Active Directory などの他の Microsoft サービスと統合するにはどうすればよいですか?**  
+他の Microsoft エコシステムとの統合には、Aspose.Email が提供する適切なコネクタと認証メカニズムを使用します。
 
 ## リソース
 
@@ -191,11 +186,3 @@ Aspose.Email for .NET を使用して Exchange サーバーからメッセージ
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

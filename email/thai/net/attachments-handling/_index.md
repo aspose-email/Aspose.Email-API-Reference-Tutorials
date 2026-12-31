@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดการไฟล์แนบในอีเมลสำหรับ Aspose.Email Java
 
 บทช่วยสอนการจัดการไฟล์แนบของเรามีคำแนะนำโดยละเอียดสำหรับการทำงานกับไฟล์แนบอีเมลใน Java ปฏิบัติตามคำแนะนำที่เป็นประโยชน์เหล่านี้เพื่อเรียนรู้วิธีการเพิ่ม แยก ลบ และบันทึกไฟล์แนบจากรูปแบบข้อความต่างๆ ทำงานกับไฟล์แนบแบบอินไลน์และแบบปกติ จัดการอ็อบเจกต์ที่ฝังไว้ และนำการดำเนินการขั้นสูงเกี่ยวกับไฟล์แนบไปใช้ บทช่วยสอนเหล่านี้ประกอบด้วยตัวอย่างโค้ด Java ที่สมบูรณ์สำหรับสถานการณ์ไฟล์แนบทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถจัดการไฟล์แนบอีเมลได้อย่างมีประสิทธิภาพ
@@ -93,11 +88,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

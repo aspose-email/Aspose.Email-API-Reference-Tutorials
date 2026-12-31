@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handleiding voor het maken en opslaan van MAPI-taken met herhaling met behulp van Aspose.Email .NET
 
 ## Invoering
@@ -182,11 +177,3 @@ A5: Ja, bezoek het forum van Aspose voor hulp of raadpleeg hun uitgebreide docum
 - **Aankoop**: [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Probeer Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 自动化电子邮件管理：使用 Aspose.Email for .NET 连接到 Exchange Server
 
 **使用 Aspose.Email for .NET 在您的 Exchange 服务器上无缝地自动执行电子邮件任务并创建收件箱规则以提高工作效率。**
@@ -151,16 +146,21 @@ client.CreateInboxRule(rule);
 **号召性用语：** 尝试在您的环境中实施这些解决方案，亲眼见证其好处！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Email for .NET？**
-   - 一个支持电子邮件管理任务的库，包括通过 Exchange 服务器发送、接收和组织电子邮件。
-2. **我可以使用此方法连接到任何 Exchange 服务器吗？**
-   - 是的，只要您有正确的凭据和 URL。
-3. **连接到服务器时如何处理身份验证错误？**
-   - 仔细检查您的用户名、密码、域和网络连接。
-4. **规则创建过程中有哪些常见问题？**
-   - 确保文件夹 ID 存在；验证是否根据电子邮件内容或发件人正确设置了条件。
-5. **我可以创建的规则数量有限制吗？**
-   - 虽然 Aspose.Email 没有施加限制，但请检查您的 Exchange 服务器的策略是否存在任何限制。
+
+**什么是 Aspose.Email for .NET？**  
+一个支持电子邮件管理任务的库，包括通过 Exchange 服务器发送、接收和组织电子邮件。
+
+**我可以使用此方法连接到任何 Exchange 服务器吗？**  
+是的，只要您有正确的凭据和 URL。
+
+**连接到服务器时如何处理身份验证错误？**  
+仔细检查您的用户名、密码、域和网络连接。
+
+**规则创建过程中有哪些常见问题？**  
+确保文件夹 ID 存在；验证是否根据电子邮件内容或发件人正确设置了条件。
+
+**我可以创建的规则数量有限制吗？**  
+虽然 Aspose.Email 没有施加限制，但请检查您的 Exchange 服务器的策略是否存在任何限制。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -171,11 +171,3 @@ client.CreateInboxRule(rule);
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email for .NET 可以改变您管理 Exchange 服务器的方式，使其成为您开发库中的强大工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

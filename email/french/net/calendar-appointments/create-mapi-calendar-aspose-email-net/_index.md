@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et gérer des rendez-vous de calendrier MAPI avec Aspose.Email pour .NET
 
 ## Introduction
 
 Gérer efficacement ses calendriers et ses rendez-vous est essentiel dans le monde des affaires actuel, en constante évolution. Que vous organisiez des réunions, suiviiez des événements ou planifiiez votre emploi du temps, un système bien organisé peut vous faire gagner du temps et vous éviter de manquer des opportunités. Ce guide vous guidera dans la création de rendez-vous de calendrier MAPI et leur ajout à de nouveaux fichiers PST à l'aide d'Aspose.Email pour .NET, une bibliothèque performante pour la gestion des e-mails et des formats de données associés.
-
-**Mots-clés:** Aspose.Email pour .NET, calendrier MAPI, gestion des fichiers PST
 
 ### Ce que vous apprendrez :
 - Configuration de l'environnement Aspose.Email
@@ -87,11 +80,4 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 // Créer un rendez-vous de calendrier MAPI
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

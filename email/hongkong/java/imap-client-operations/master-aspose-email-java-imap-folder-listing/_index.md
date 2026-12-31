@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 版 Aspose.Email：IMAP 連線和資料夾列表
 
 **使用 Aspose.Email for Java 釋放電子郵件管理的全部潛力**
@@ -162,16 +157,20 @@ client.setSecurityOptions(SecurityOptions.Auto); // 自動選擇安全選項
 
 ## 常見問題部分
 
-1. **如何處理 IMAP 連線逾時？**
-   - 增加超時設定 `ImapClient` 如果需要的話。
-2. **我可以使用 Aspose.Email 進行大規模電子郵件處理嗎？**
-   - 是的，但要考慮效能優化和記憶體管理實踐。
-3. **有沒有辦法使用 Aspose.Email 按主題或寄件者過濾電子郵件？**
-   - 使用可用的搜尋條件方法 `ImapClient` 用於過濾。
-4. **如何處理 SSL/TLS 握手錯誤？**
-   - 確保您的伺服器支援所需的協議，並檢查您的安全性憑證有效性。
-5. **IMAP 伺服器驗證失敗的一些常見原因有哪些？**
-   - 不正確的憑證或需要套用專用密碼的帳戶設定可能會導致失敗。
+**如何處理 IMAP 連線逾時？**  
+增加超時設定 `ImapClient` 如果需要的話。
+
+**我可以使用 Aspose.Email 進行大規模電子郵件處理嗎？**  
+是的，但要考慮效能優化和記憶體管理實踐。
+
+**有沒有辦法使用 Aspose.Email 按主題或寄件者過濾電子郵件？**  
+使用可用的搜尋條件方法 `ImapClient` 用於過濾。
+
+**如何處理 SSL/TLS 握手錯誤？**  
+確保您的伺服器支援所需的協議，並檢查您的安全性憑證有效性。
+
+**IMAP 伺服器驗證失敗的一些常見原因有哪些？**  
+不正確的憑證或需要套用專用密碼的帳戶設定可能會導致失敗。
 
 ## 資源
 - [Aspose.Email Java 文檔](https://reference.aspose.com/email/java/)
@@ -180,11 +179,3 @@ client.setSecurityOptions(SecurityOptions.Auto); // 自動選擇安全選項
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

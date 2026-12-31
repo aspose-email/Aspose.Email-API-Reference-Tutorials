@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF mellékletek védelme - C# módszer
-
 
 ## Bevezetés a TNEF-mellékletek védelmébe
 
@@ -103,11 +96,3 @@ Az Aspose gyakran ad ki frissítéseket és fejlesztéseket a könyvtáraihoz. J
 ### Használhatom az Aspose.Emailt kereskedelmi projektekben?
 
 Igen, használhatod az Aspose.Emailt kereskedelmi projektekben. Azonban mindenképpen tekintsd át az Aspose licencfeltételeit a megfelelőség biztosítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

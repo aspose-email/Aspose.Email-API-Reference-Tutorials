@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u afspraken in de Exchange-agenda beheert met Aspose.Email voor .NET, inclusief het maken, bijwerken en verwijderen van vergaderingen. Ideaal voor .NET-ontwikkelaars die integreren met Microsoft Exchange."
-"title": "Exchange-agendabeheer met Aspose.Email .NET&#58; een uitgebreide handleiding"
+"title": "Exchange-agendabeheer met Aspose.Email .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/exchange-calendar-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-agendabeheer met Aspose.Email .NET: een uitgebreide handleiding
 
 Efficiënt agendabeheer in een zakelijke omgeving is cruciaal, vooral wanneer u tools zoals Microsoft Exchange Server gebruikt. Deze handleiding begeleidt u bij het gebruik van de Aspose.Email .NET-bibliotheek om agenda-afspraken naadloos te beheren op een Exchange-server.
@@ -157,11 +152,3 @@ A: Ja, Aspose.Email ondersteunt het aanmaken en beheren van terugkerende afsprak
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Duik in de wereld van kalenderbeheer met Aspose.Email voor .NET en stroomlijn uw bedrijfsprocessen vandaag nog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

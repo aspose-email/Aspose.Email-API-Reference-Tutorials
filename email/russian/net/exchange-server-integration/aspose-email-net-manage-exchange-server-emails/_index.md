@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Освойте управление электронной почтой на серверах Exchange с помощью Aspose.Email для .NET. Научитесь эффективно создавать, проверять и извлекать электронные письма."
-"title": "Aspose.Email .NET&#58; Эффективное управление электронной почтой на сервере Exchange"
+"title": "Aspose.Email .NET: Эффективное управление электронной почтой на сервере Exchange"
 "url": "/ru/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление электронной почтой на сервере Exchange с помощью Aspose.Email .NET
 
 ## Введение
@@ -172,11 +167,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **Лицензии на покупку:** Получите постоянную лицензию через [Страница покупки](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы оценить возможности [Бесплатные пробные версии](https://releases.aspose.com/email/net/).
 - **Временная лицензия:** Запросите временную лицензию для полного доступа на время оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

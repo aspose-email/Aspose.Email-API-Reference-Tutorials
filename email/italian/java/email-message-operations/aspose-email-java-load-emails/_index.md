@@ -45,11 +45,6 @@ url: /it/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrarre intestazioni email caricando EML con Aspose.Email per Java
 
 ## Introduzione
@@ -264,17 +259,8 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **Testato con:** Aspose.Email for Java 25.4 (JDK 16)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Carica e visualizza email EML in modo efficiente con Aspose.Email per Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Padroneggia l'elaborazione email in Java: carica file EML con Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [Converti EML in MSG usando Aspose.Email per Java – Guida completa](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

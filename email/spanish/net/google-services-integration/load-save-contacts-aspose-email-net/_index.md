@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cargue y guarde contactos de forma eficiente con Aspose.Email .NET
 
 ## Introducción
@@ -139,16 +134,20 @@ Como próximos pasos, considere explorar más funciones de Aspose.Email o integr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de manejar archivos VCF grandes con Aspose.Email?**
-   - Procesar en lotes más pequeños y desechar los recursos rápidamente.
-2. **¿Puedo convertir contactos VCF directamente a MSG sin pasos intermedios?**
-   - Sí, cargando un VCF y guardándolo inmediatamente como MSG.
-3. **¿Qué pasa si mi licencia vence durante su uso?**
-   - Asegúrese de que su solicitud verifique la validez de la licencia antes de que comiencen las operaciones.
-4. **¿Cómo puedo solucionar problemas con la conversión de contactos?**
-   - Consulte la documentación o los foros de Aspose para conocer problemas y soluciones comunes.
-5. **¿Puede Aspose.Email manejar múltiples formatos VCF?**
-   - Sí, admite varias versiones de especificaciones vCard.
+**¿Cuál es la mejor manera de manejar archivos VCF grandes con Aspose.Email?**  
+Procesar en lotes más pequeños y desechar los recursos rápidamente.
+
+**¿Puedo convertir contactos VCF directamente a MSG sin pasos intermedios?**  
+Sí, cargando un VCF y guardándolo inmediatamente como MSG.
+
+**¿Qué pasa si mi licencia vence durante su uso?**  
+Asegúrese de que su solicitud verifique la validez de la licencia antes de que comiencen las operaciones.
+
+**¿Cómo puedo solucionar problemas con la conversión de contactos?**  
+Consulte la documentación o los foros de Aspose para conocer problemas y soluciones comunes.
+
+**¿Puede Aspose.Email manejar múltiples formatos VCF?**  
+Sí, admite varias versiones de especificaciones vCard.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -159,11 +158,3 @@ Como próximos pasos, considere explorar más funciones de Aspose.Email o integr
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Comience a explorar las sólidas funciones de Aspose.Email para .NET y vea cómo puede transformar sus procesos de gestión de contactos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

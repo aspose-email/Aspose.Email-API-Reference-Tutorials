@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 从 MSG 文件中提取 MAPI 属性：完整指南
 
 ## 介绍
@@ -123,11 +118,21 @@ if (prop == null)
 到目前为止，您应该已经对如何使用 Aspose.Email for .NET 从 MSG 文件中检索 MAPI 属性有了深入的了解。这个强大的库可以简化复杂的任务，并提供丰富的功能，可根据您的特定需求进行定制。为了继续提升您的技能，您可以探索更多功能 [Aspose.Email文档](https://reference.aspose.com/email/net/).考虑根据应用程序的需求集成其他功能或进一步优化性能。
 
 ## 常见问题解答部分
-1. **如果我没有执照怎么办？** 在购买许可证之前，您可以先免费试用以评估 Aspose.Email 的功能。
-2. **如何有效地处理大型 MSG 文件？** 使用批处理和异步方法有效地管理资源。
-3. **除了主题之外，我还能提取其他属性吗？** 是的，您可以通过引用各自的 `MapiPropertyTag`。
-4. **Aspose.Email .NET 支持哪些操作系统？** 它支持 Windows、Linux 和 MacOS 环境。
-5. **如果我遇到问题，可以在哪里找到支持？** 这 [Aspose 论坛](https://forum.aspose.com/c/email/10) 是提出问题并获得社区或官方支持的好地方。
+
+**如果我没有执照怎么办？**  
+在购买许可证之前，您可以先免费试用以评估 Aspose.Email 的功能。
+
+**如何有效地处理大型 MSG 文件？**  
+使用批处理和异步方法有效地管理资源。
+
+**除了主题之外，我还能提取其他属性吗？**  
+是的，您可以通过引用各自的 `MapiPropertyTag`。
+
+**Aspose.Email .NET 支持哪些操作系统？**  
+它支持 Windows、Linux 和 MacOS 环境。
+
+**如果我遇到问题，可以在哪里找到支持？**  
+这 [Aspose 论坛](https://forum.aspose.com/c/email/10) 是提出问题并获得社区或官方支持的好地方。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -138,11 +143,3 @@ if (prop == null)
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 准备好在您的项目中实施此解决方案了吗？立即阅读文档并开始编写代码！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

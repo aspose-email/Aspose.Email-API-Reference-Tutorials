@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 MapiTask 생성 및 구성
 
 ## 소개
@@ -135,20 +130,21 @@ Aspose.Email for .NET을 사용하여 MapiTasks를 만들고 구성하는 것은
 **다음 단계:** 이메일 첨부 파일이나 일정 통합 등 Aspose.Email의 고급 기능을 살펴보고 자동화 툴킷을 확장하세요.
 
 ## FAQ 섹션
-1. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - 설치 섹션에 설명된 대로 .NET CLI, 패키지 관리자 콘솔 또는 NuGet UI를 사용하여 설치합니다.
-   
-2. **라이선스 없이 Aspose.Email을 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 전체 기능 테스트를 위해서는 임시 라이선스를 구매해야 합니다.
 
-3. **다른 시간대에 맞게 작업을 조정하려면 어떻게 해야 하나요?**
-   - 사용 `TimeZone.CurrentTimeZone.GetUtcOffset` 작업 날짜에 로컬 오프셋을 적용합니다.
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+설치 섹션에 설명된 대로 .NET CLI, 패키지 관리자 콘솔 또는 NuGet UI를 사용하여 설치합니다.
 
-4. **프로젝트 관리에 MapiTask를 사용하면 어떤 이점이 있나요?**
-   - 반복되는 일정을 자동화하여 일관된 알림과 마감일을 보장합니다.
+**라이선스 없이 Aspose.Email을 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 전체 기능 테스트를 위해서는 임시 라이선스를 구매해야 합니다.
 
-5. **Aspose.Email은 모든 .NET 버전과 호환됩니까?**
-   - 호환성을 확인하세요 [공식 문서 페이지](https://reference.aspose.com/email/net/).
+**다른 시간대에 맞게 작업을 조정하려면 어떻게 해야 하나요?**  
+사용 `TimeZone.CurrentTimeZone.GetUtcOffset` 작업 날짜에 로컬 오프셋을 적용합니다.
+
+**프로젝트 관리에 MapiTask를 사용하면 어떤 이점이 있나요?**  
+반복되는 일정을 자동화하여 일관된 알림과 마감일을 보장합니다.
+
+**Aspose.Email은 모든 .NET 버전과 호환됩니까?**  
+호환성을 확인하세요 [공식 문서 페이지](https://reference.aspose.com/email/net/).
 
 ## 자원
 - **선적 서류 비치:** 포괄적인 가이드를 탐색하세요 [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ Aspose.Email for .NET을 사용하여 MapiTasks를 만들고 구성하는 것은
 - **지원하다:** 도움을 구하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼이 여러분의 프로젝트에서 Aspose.Email for .NET을 완벽하게 활용하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

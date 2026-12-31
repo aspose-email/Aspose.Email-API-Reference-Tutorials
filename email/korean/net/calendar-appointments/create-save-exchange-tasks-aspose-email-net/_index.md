@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 작업을 만들고 저장하는 방법
 
 ## 소개
@@ -149,20 +144,20 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Email을 어떻게 설치하나요?**
-   - .NET CLI, 패키지 관리자 또는 NuGet UI를 사용하여 프로젝트에 추가하세요.
+**.NET용 Aspose.Email을 어떻게 설치하나요?**  
+.NET CLI, 패키지 관리자 또는 NuGet UI를 사용하여 프로젝트에 추가하세요.
 
-2. **임시면허란 무엇인가요?**
-   - 임시 라이센스를 사용하면 구매하지 않고도 모든 기능에 액세스할 수 있으므로 평가에 적합합니다.
+**임시면허란 무엇인가요?**  
+임시 라이센스를 사용하면 구매하지 않고도 모든 기능에 액세스할 수 있으므로 평가에 적합합니다.
 
-3. **Aspose.Email을 상업용 프로젝트에서 사용할 수 있나요?**
-   - 네, 하지만 Aspose로부터 적절한 라이선스를 취득해야 합니다.
+**Aspose.Email을 상업용 프로젝트에서 사용할 수 있나요?**  
+네, 하지만 Aspose로부터 적절한 라이선스를 취득해야 합니다.
 
-4. **작업을 .msg 파일로 저장하려면 어떻게 해야 하나요?**
-   - 사용하세요 `Save` 시스템에 유효한 파일 경로가 있는 방법입니다.
+**작업을 .msg 파일로 저장하려면 어떻게 해야 하나요?**  
+사용하세요 `Save` 시스템에 유효한 파일 경로가 있는 방법입니다.
 
-5. **Aspose.Email을 사용할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 올바른 라이선스가 있는지 확인하고, 파일을 저장할 수 있는 경로가 있는지 확인하고, API 호환성을 검증하세요.
+**Aspose.Email을 사용할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+올바른 라이선스가 있는지 확인하고, 파일을 저장할 수 있는 경로가 있는지 확인하고, API 호환성을 검증하세요.
 
 ## 자원
 
@@ -172,11 +167,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

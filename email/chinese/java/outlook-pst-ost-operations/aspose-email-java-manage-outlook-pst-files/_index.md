@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握 Outlook PST 文件管理
 
 ## 介绍
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **解释**：此示例遍历特定文件夹中的消息，打印出每条消息的主题和父文件夹信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

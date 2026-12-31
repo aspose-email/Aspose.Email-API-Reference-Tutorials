@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar bilagor från Outlook PST-filer med Aspose.Email .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -173,11 +168,3 @@ Utforska [Aspose-dokumentation](https://reference.aspose.com/email/net/) och com
 - **Stöd**Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd och diskussioner i samhället.
 
 Med den här omfattande guiden är du nu utrustad för att effektivt extrahera bilagor från PST-filer med hjälp av Aspose.Email .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

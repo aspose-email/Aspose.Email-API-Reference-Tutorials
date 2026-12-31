@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で EML ファイルを読み込み、保存する方法: 包括的なガイド
 
 ## 導入
@@ -173,27 +168,24 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 Aspose.Email for .NET を使ってメールデータを処理するための強固な基盤が整いました。EML ファイルの読み込みと表示から、様々な形式での保存まで、これらの機能をアプリケーションに効果的に統合できるようになりました。Aspose.Email のさらなる機能や、他のシステムとの統合によるソリューションの強化もご検討ください。可能性は無限大です！
 
 ## FAQセクション
-1. **Aspose.Email を使用して大きな電子メール添付ファイルを処理するにはどうすればよいですか?**
-   - 使用 `message.Attachments` メモリ管理を改善するために、各添付ファイルを個別に収集して処理します。
-2. **Aspose.Email を .NET Core で使用できますか?**
-   - はい、Aspose.Email は .NET Framework アプリケーションと .NET Core アプリケーションの両方と互換性があります。
-3. **一度に処理できるメールの数に制限はありますか?**
-   - 厳密な制限はありませんが、大規模なバッチを処理する場合は、追加のメモリ管理を考慮する必要がある場合があります。
-4. **ファイル形式の変換に関する問題をトラブルシューティングするにはどうすればよいですか?**
-   - ソース ファイルが正しくフォーマットされていることを確認し、Aspose.Email メソッドに関連する特定の問題についてはエラー メッセージを確認します。
-5. **電子メールに ASCII 以外の文字が含まれている場合はどうなりますか?**
-   - Aspose.Email はさまざまなエンコードをサポートし、国際文字の適切な処理を保証します。
+
+**Aspose.Email を使用して大きな電子メール添付ファイルを処理するにはどうすればよいですか?**  
+使用 `message.Attachments` メモリ管理を改善するために、各添付ファイルを個別に収集して処理します。
+
+**Aspose.Email を .NET Core で使用できますか?**  
+はい、Aspose.Email は .NET Framework アプリケーションと .NET Core アプリケーションの両方と互換性があります。
+
+**一度に処理できるメールの数に制限はありますか?**  
+厳密な制限はありませんが、大規模なバッチを処理する場合は、追加のメモリ管理を考慮する必要がある場合があります。
+
+**ファイル形式の変換に関する問題をトラブルシューティングするにはどうすればよいですか?**  
+ソース ファイルが正しくフォーマットされていることを確認し、Aspose.Email メソッドに関連する特定の問題についてはエラー メッセージを確認します。
+
+**電子メールに ASCII 以外の文字が含まれている場合はどうなりますか?**  
+Aspose.Email はさまざまなエンコードをサポートし、国際文字の適切な処理を保証します。
 
 ## リソース
 さらに詳しく知るには:
 - **ドキュメント:** [Aspose Email .NET リファレンス](https://reference.aspose.com/email/net/)
 - **ダウンロード：** [最新リリース](https://releases.aspose.com/email/net/)
 - **購入：** [Aspose.Email for .NET を購入]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

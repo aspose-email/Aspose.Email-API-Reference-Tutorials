@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du automatiserar e-posthantering med Aspose.Email för .NET. Anslut till IMAP-servrar, kör sökfrågor och effektivisera din inkorg programmatiskt."
-"title": "Automatisera e-posthantering med Aspose.Email .NET&#50; Anslut och sök effektivt efter IMAP-servrar"
+"title": "Automatisera e-posthantering med Aspose.Email .NET: Anslut och sök effektivt efter IMAP-servrar"
 "url": "/sv/net/smtp-client-operations/automate-email-management-aspose-dotnet-imap/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera e-posthantering med Aspose.Email .NET: Anslut och sök effektivt efter IMAP-servrar
 
 ## Introduktion
@@ -134,15 +129,20 @@ Genom att följa den här handledningen har du lärt dig hur du ansluter till en
 Redo att ta det vidare? Utforska möjligheten att integrera dessa funktioner i större applikationer eller automatisera mer komplexa uppgifter med ytterligare Aspose.Email-funktioner.
 
 ## FAQ-sektion
-1. **Vad är standardportnumret för IMAP?**
+
+**Vad är standardportnumret för IMAP?**  
 Standardporten är 143, men säkra anslutningar använder vanligtvis port 993.
-2. **Hur hanterar jag SSL/TLS med Aspose.Email?**
+
+**Hur hanterar jag SSL/TLS med Aspose.Email?**  
 Konfigurera din `ImapClient` för att aktivera SSL efter behov: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **Kan jag söka efter e-postmeddelanden som är äldre än idag?**
+
+**Kan jag söka efter e-postmeddelanden som är äldre än idag?**  
 Ja, justera `InternalDate.On` metod eller använd datumintervall i `ImapQueryBuilder`.
-4. **Vad händer om min IMAP-server kräver autentisering via OAuth2?**
+
+**Vad händer om min IMAP-server kräver autentisering via OAuth2?**  
 Aspose.Email stöder OAuth2. Implementera nödvändiga steg för att autentisera med OAuth-tokens.
-5. **Hur hanterar jag stora mängder e-postmeddelanden effektivt?**
+
+**Hur hanterar jag stora mängder e-postmeddelanden effektivt?**  
 Använd batchhantering och optimera dina frågor för att bearbeta e-postmeddelanden i hanterbara delar.
 
 ## Resurser
@@ -154,11 +154,3 @@ Använd batchhantering och optimera dina frågor för att bearbeta e-postmeddela
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Börja automatisera dina e-posthanteringsuppgifter idag med Aspose.Email för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

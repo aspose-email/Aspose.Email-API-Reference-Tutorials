@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zachować osadzone formaty wiadomości podczas ładowania wiadomości e-mail w środowisku .NET za pomocą Aspose.Email
 
 ## Wstęp
@@ -122,20 +117,20 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoich projektach i od
 
 ## Sekcja FAQ
 
-1. **W jaki sposób Aspose.Email efektywnie obsługuje duże pliki e-mail?**
-   - Aspose.Email to rozwiązanie przeznaczone do zarządzania dużymi zbiorami danych przy zoptymalizowanym wykorzystaniu zasobów i minimalnym wykorzystaniu pamięci.
+**W jaki sposób Aspose.Email efektywnie obsługuje duże pliki e-mail?**  
+Aspose.Email to rozwiązanie przeznaczone do zarządzania dużymi zbiorami danych przy zoptymalizowanym wykorzystaniu zasobów i minimalnym wykorzystaniu pamięci.
 
-2. **Czy mogę używać Aspose.Email do przetwarzania wsadowego wiadomości e-mail?**
-   - Tak, obsługuje operacje wsadowe, które można zaplanować lub uruchomić zależnie od potrzeb.
+**Czy mogę używać Aspose.Email do przetwarzania wsadowego wiadomości e-mail?**  
+Tak, obsługuje operacje wsadowe, które można zaplanować lub uruchomić zależnie od potrzeb.
 
-3. **Czy są obsługiwane inne formaty wiadomości e-mail oprócz MSG i EML?**
-   - Oczywiście! Aspose.Email obsługuje szeroki zakres formatów, w tym PST, OST i inne.
+**Czy są obsługiwane inne formaty wiadomości e-mail oprócz MSG i EML?**  
+Oczywiście! Aspose.Email obsługuje szeroki zakres formatów, w tym PST, OST i inne.
 
-4. **Co zrobić, jeśli wystąpią problemy z zachowaniem osadzonych wiadomości?**
-   - Upewnij się, że używasz najnowszej wersji i sprawdź [forum wsparcia](https://forum.aspose.com/c/email/10) w celu uzyskania wskazówek.
+**Co zrobić, jeśli wystąpią problemy z zachowaniem osadzonych wiadomości?**  
+Upewnij się, że używasz najnowszej wersji i sprawdź [forum wsparcia](https://forum.aspose.com/c/email/10) w celu uzyskania wskazówek.
 
-5. **Czy Aspose.Email można zintegrować z innymi bibliotekami lub frameworkami .NET?**
-   - Tak, jest w pełni kompatybilny z popularnymi bibliotekami .NET i można go integrować z szerszymi architekturami systemowymi.
+**Czy Aspose.Email można zintegrować z innymi bibliotekami lub frameworkami .NET?**  
+Tak, jest w pełni kompatybilny z popularnymi bibliotekami .NET i można go integrować z szerszymi architekturami systemowymi.
 
 ## Zasoby
 
@@ -145,11 +140,3 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoich projektach i od
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.Email, pobierając bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/email/net/).
 - **Licencja tymczasowa**:Poproś o tymczasową licencję, aby móc korzystać ze wszystkich funkcji [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:W przypadku pytań lub problemów odwiedź stronę [forum wsparcia](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

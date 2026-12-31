@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahieren eingebetteter Objekte aus E-Mails mit C#
-
 
 ## Einführung in eingebettete Objekte in E-Mails
 
@@ -121,11 +114,3 @@ Ja, Sie können die extrahierten eingebetteten Objekte vor dem Speichern bearbei
 ### Wo finde ich weitere Beispiele zur Verwendung von Aspose.Email für .NET?
 
 Weitere Codebeispiele und Tutorials finden Sie im [API-Referenz](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

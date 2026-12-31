@@ -57,11 +57,6 @@ url: /th/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงกล่องเมล Exchange ด้วย Java โดยใช้ Aspose.Email
 
 ## บทนำ
@@ -271,21 +266,12 @@ A: ใบอนุญาตสำหรับนักพัฒนาหรื�
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-03  
+**ทดสอบด้วย:** Aspose.Email for Java 24.9  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างอินสแตนซ์ EWSClient ด้วย Aspose.Email สำหรับ Java: คู่มือการบูรณาการเซิร์ฟเวอร์ Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [วิธีเชื่อมต่อกับเซิร์ฟเวอร์ Exchange ด้วย Aspose.Email ใน Java: คู่มือขั้นตอน](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [วิธีเข้าถึงกล่องเมลที่แชร์ด้วย Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

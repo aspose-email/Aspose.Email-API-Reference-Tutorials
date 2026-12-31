@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek kezelése Exchange Serveren az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -151,20 +146,21 @@ Az oktatóanyag követésével olyan eszközöket kapsz, amelyekkel e-maileket h
 Fedezze fel az Aspose.Email további funkcióit, például a naptárintegrációt vagy a névjegykezelést, hogy teljes mértékben kihasználhassa a benne rejlő lehetőségeket alkalmazásaiban.
 
 ## GYIK szekció
-1. **Hogyan állíthatok be ideiglenes licencet az Aspose.Emailhez?**
-   - Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldalt, és kövesse a megadott utasításokat.
 
-2. **A .NET mely verziói kompatibilisek az Aspose.Email-lel?**
-   - Az Aspose.Email támogatja a .NET Framework 4.0-s vagy újabb verzióját, valamint a .NET Core-t.
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Emailhez?**  
+Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldalt, és kövesse a megadott utasításokat.
 
-3. **Használhatom az Aspose.Emailt naptárak kezelésére Exchange Serveren?**
-   - Igen, az Aspose.Email széleskörű támogatást nyújt a naptáresemények kezeléséhez.
+**A .NET mely verziói kompatibilisek az Aspose.Email-lel?**  
+Az Aspose.Email támogatja a .NET Framework 4.0-s vagy újabb verzióját, valamint a .NET Core-t.
 
-4. **Hogyan kezelhetem az Aspose.Email segítségével végzett e-mail műveletek során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré, és hivatkozz a következőre: [dokumentáció](https://reference.aspose.com/email/net/) specifikus hibakezelési technikákhoz.
+**Használhatom az Aspose.Emailt naptárak kezelésére Exchange Serveren?**  
+Igen, az Aspose.Email széleskörű támogatást nyújt a naptáresemények kezeléséhez.
 
-5. **Lehetséges az Aspose.Email integrálása egy webes alkalmazásba?**
-   - Az Aspose.Email természetesen zökkenőmentesen integrálható ASP.NET alkalmazásokba.
+**Hogyan kezelhetem az Aspose.Email segítségével végzett e-mail műveletek során fellépő hibákat?**  
+Implementálj try-catch blokkokat a kódod köré, és hivatkozz a következőre: [dokumentáció](https://reference.aspose.com/email/net/) specifikus hibakezelési technikákhoz.
+
+**Lehetséges az Aspose.Email integrálása egy webes alkalmazásba?**  
+Az Aspose.Email természetesen zökkenőmentesen integrálható ASP.NET alkalmazásokba.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatókat és API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/email/net/).
@@ -172,11 +168,3 @@ Fedezze fel az Aspose.Email további funkcióit, például a naptárintegráció
 - **Licencek vásárlása:** Szerezzen állandó jogosítványt a következőn keresztül: [Vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval, hogy kiértékelhesse a funkciókat a következő címen: [Ingyenes próbaverziók](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély:** Kérjen ideiglenes licencet a teljes hozzáféréshez az értékelés idejére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υλοποιήσετε το αντίγραφο ασφαλείας IMAP με το Aspose.Email για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -218,11 +213,3 @@ imapClient.Backup(folderInfos, dataDir + "/YOUR_OUTPUT_DIRECTORY/ImapBackup.pst"
 - **Φόρουμ υποστήριξης:** [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις ισχυρές δυνατότητες διαχείρισης email στις εφαρμογές .NET που διαθέτετε σήμερα κιόλας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

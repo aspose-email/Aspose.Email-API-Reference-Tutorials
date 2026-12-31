@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i zarządzać wiadomościami e-mail na serwerze Exchange przy użyciu Aspose.Email .NET
 
 W dzisiejszym dynamicznym środowisku biznesowym skuteczne zarządzanie wiadomościami e-mail za pośrednictwem serwera Exchange jest kluczowe dla usprawnienia komunikacji i produktywności. Ten samouczek krok po kroku pokaże Ci, jak połączyć się z serwerem Exchange za pomocą biblioteki Aspose.Email .NET. Skupimy się konkretnie na przenoszeniu wiadomości e-mail w skrzynce odbiorczej na podstawie określonych kryteriów.
@@ -194,11 +189,3 @@ Nauczyłeś się, jak łączyć, listować i przenosić wiadomości e-mail na se
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Weź te koncepcje i dostosuj je do swojego unikalnego środowiska. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

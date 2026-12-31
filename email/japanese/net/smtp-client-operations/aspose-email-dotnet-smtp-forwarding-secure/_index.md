@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 安全な SMTP 転送とメール自動化のための Aspose.Email .NET の習得
 
 ## 導入
@@ -153,16 +148,21 @@ private static void SetupSecurityOptions(SmtpClient client)
 ## FAQセクション
 
 Aspose.Email for .NET の使用に関するよくある質問と回答を以下に示します。
-1. **SMTP 操作中に例外を処理するにはどうすればよいですか?**
-   - try-catchブロックを使って `SmtpClient` ネットワーク関連のエラーを適切に管理する方法。
-2. **SMTP サーバーが別のポートを使用する場合はどうなりますか?**
-   - 調整する `Port` あなたの財産 `SmtpClient` それに応じて構成します。
-3. **添付ファイル付きのメールを転送できますか?**
-   - はい、添付ファイル付きのメールを読み込み、上記と同じ転送方法を使用します。
-4. **SMTP 資格情報を保護するにはどうすればよいですか?**
-   - これらをソース コードに直接ハードコーディングすることは避け、環境変数または安全なボールト サービスの使用を検討してください。
-5. **セキュリティ オプションとして SSLExplicit に代わる方法は何ですか?**
-   - その他のオプションとしては `Auto`、 `SSLImplicit`、 そして `None`サーバーの機能と要件に応じて異なります。
+
+**SMTP 操作中に例外を処理するにはどうすればよいですか?**  
+try-catchブロックを使って `SmtpClient` ネットワーク関連のエラーを適切に管理する方法。
+
+**SMTP サーバーが別のポートを使用する場合はどうなりますか?**  
+調整する `Port` あなたの財産 `SmtpClient` それに応じて構成します。
+
+**添付ファイル付きのメールを転送できますか?**  
+はい、添付ファイル付きのメールを読み込み、上記と同じ転送方法を使用します。
+
+**SMTP 資格情報を保護するにはどうすればよいですか?**  
+これらをソース コードに直接ハードコーディングすることは避け、環境変数または安全なボールト サービスの使用を検討してください。
+
+**セキュリティ オプションとして SSLExplicit に代わる方法は何ですか?**  
+その他のオプションとしては `Auto`、 `SSLImplicit`、 そして `None`サーバーの機能と要件に応じて異なります。
 
 ## リソース
 - **ドキュメント**： [Aspose.Email .NET リファレンス](https://reference.aspose.com/email/net/)
@@ -170,11 +170,3 @@ Aspose.Email for .NET の使用に関するよくある質問と回答を以下�
 - **購入**： [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

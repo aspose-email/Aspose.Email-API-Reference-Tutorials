@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้กิจกรรมที่เกิดซ้ำใน .NET ด้วย Aspose.Email: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -147,11 +142,3 @@ app1.Recurrence.RecurrencePattern = MapiCalendarRecurrencePatternFactory.FromStr
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ด้วยบทช่วยสอนนี้ คุณจะพร้อมแล้วในการนำเหตุการณ์ที่เกิดขึ้นซ้ำๆ มาใช้โดยใช้ไลบรารี Aspose.Email ในโปรเจ็กต์ .NET ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

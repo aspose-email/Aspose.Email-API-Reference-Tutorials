@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Σύνδεση και διαχείριση συνομιλιών στον Exchange Server
 
 ## Εισαγωγή
@@ -160,11 +155,3 @@ foreach (ExchangeConversation conversation in conversations)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Με αυτό το σεμινάριο, είστε πλέον εξοπλισμένοι για να βελτιώσετε τη διαδικασία διαχείρισης email σας χρησιμοποιώντας το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как защитить электронную почту с помощью Aspose.Email для .NET. В этом руководстве рассматриваются настройка, процессы шифрования и передовые практики."
-"title": "Шифрование электронной почты в .NET с помощью Aspose.Email&#58; Подробное руководство для разработчиков"
+"title": "Шифрование электронной почты в .NET с помощью Aspose.Email: Подробное руководство для разработчиков"
 "url": "/ru/net/security-authentication/email-encryption-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Шифрование электронной почты в .NET с помощью Aspose.Email: подробное руководство для разработчиков
 
 ## Введение
@@ -171,11 +166,3 @@ msg.Encrypt(publicCert);
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

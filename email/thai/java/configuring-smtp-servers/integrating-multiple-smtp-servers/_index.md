@@ -52,12 +52,6 @@ url: /th/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าหลายเซิร์ฟเวอร์ SMTP ด้วย Aspose.Email สำหรับ Java
 
 ## บทนำสู่การกำหนดค่าหลายเซิร์ฟเวอร์ SMTP ด้วย Aspose.Email สำหรับ Java
@@ -189,11 +183,3 @@ A: มี—เปิดใช้งาน `SmtpClient.setLogEnabled(true)` เ�
 - [ทำความเชี่ยวชาญ Aspose.Email สำหรับ Java: คู่มือครบวงจรสำหรับการทำอัตโนมัติอีเมลและการดำเนินการของ SMTP Client](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [ทำอัตโนมัติอีเมลด้วย Aspose.Email สำหรับ Java: คู่มือครบวงจรสำหรับการดำเนินการของ SMTP Client](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [วิธีเพิ่มส่วนท้ายอีเมลและปรับแต่งหัวข้อ SMTP ใน Java ด้วย Aspose.Email](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

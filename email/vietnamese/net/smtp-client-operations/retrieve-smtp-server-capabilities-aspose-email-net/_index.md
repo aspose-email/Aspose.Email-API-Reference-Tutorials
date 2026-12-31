@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để kết nối an toàn và truy xuất khả năng của máy chủ SMTP. Thực hiện theo hướng dẫn từng bước này để tự động hóa email hiệu quả."
-"title": "Cách lấy lại khả năng của máy chủ SMTP bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách lấy lại khả năng của máy chủ SMTP bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/smtp-client-operations/retrieve-smtp-server-capabilities-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy lại khả năng của máy chủ SMTP bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -171,27 +166,23 @@ Sẵn sàng nâng cao ứng dụng của bạn? Hãy thử triển khai giải p
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao nếu gặp lỗi hết thời gian chờ khi kết nối với máy chủ SMTP?**
-   - Đảm bảo cài đặt mạng cho phép kết nối đi trên cổng đã chỉ định và không có hạn chế tường lửa.
-2. **Aspose.Email cho .NET có thể được sử dụng trong các ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần mua giấy phép để sử dụng sản xuất sau khi đánh giá bằng bản dùng thử miễn phí.
-3. **Tôi phải xử lý lỗi xác thực chứng chỉ SSL khi kết nối như thế nào?**
-   - Đảm bảo ngày và giờ của hệ thống là chính xác và cân nhắc triển khai logic xác thực chứng chỉ tùy chỉnh nếu cần.
-4. **Aspose.Email hỗ trợ những phiên bản .NET Framework hoặc Core nào?**
-   - Aspose.Email cho .NET hỗ trợ nhiều phiên bản .NET; tham khảo [tài liệu](https://reference.aspose.com/email/net/) để biết thông tin cụ thể.
-5. **Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Email cho .NET không?**
-   - Có, bạn có thể tìm kiếm sự hỗ trợ trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10).
+**Tôi phải làm sao nếu gặp lỗi hết thời gian chờ khi kết nối với máy chủ SMTP?**  
+Đảm bảo cài đặt mạng cho phép kết nối đi trên cổng đã chỉ định và không có hạn chế tường lửa.
+
+**Aspose.Email cho .NET có thể được sử dụng trong các ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần mua giấy phép để sử dụng sản xuất sau khi đánh giá bằng bản dùng thử miễn phí.
+
+**Tôi phải xử lý lỗi xác thực chứng chỉ SSL khi kết nối như thế nào?**  
+Đảm bảo ngày và giờ của hệ thống là chính xác và cân nhắc triển khai logic xác thực chứng chỉ tùy chỉnh nếu cần.
+
+**Aspose.Email hỗ trợ những phiên bản .NET Framework hoặc Core nào?**  
+Aspose.Email cho .NET hỗ trợ nhiều phiên bản .NET; tham khảo [tài liệu](https://reference.aspose.com/email/net/) để biết thông tin cụ thể.
+
+**Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Email cho .NET không?**  
+Có, bạn có thể tìm kiếm sự hỗ trợ trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10).
 
 ## Tài nguyên
 
 - **Tài liệu**: Khám phá các hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/).
 - **Tải xuống Aspose.Email cho .NET**: Truy cập phiên bản mới nhất từ [Trang phát hành](https://releases.aspose.com/email/net/).
 - **Mua giấy phép**: Xin giấy phép của bạn thông qua [Cổng thông tin mua hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat POP3 klienta v .NET pomocí Aspose.Email
 
 ## Zavedení
@@ -178,11 +173,3 @@ Gratulujeme! Úspěšně jste nastavili připojení klienta POP3 a naučili se, 
    - Ano, stačí aktualizovat `host` proměnnou, která odpovídá adrese POP3 serveru vašeho poskytovatele.
 4. **Jaká bezpečnostní opatření bych měl/a zvážit při používání Aspose.Email pro načítání e-mailů?**
    - Vždy zajistěte bezpečné připojení a zodpovědně zacházejte s citlivými údaji, jako jsou hesla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

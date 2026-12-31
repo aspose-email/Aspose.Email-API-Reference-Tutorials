@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como se conectar a um servidor IMAP usando Aspose.Email para Java: um guia completo
 
 ## Introdução
@@ -146,16 +141,21 @@ Agora você aprendeu a se conectar a um servidor IMAP usando o Aspose.Email para
 
 ## Seção de perguntas frequentes
 ### Perguntas comuns sobre como conectar-se a um servidor IMAP com Java
-1. **Qual é a melhor maneira de lidar com falhas de conexão?**
-   - Implemente lógica de repetição e registre mensagens de erro detalhadas para solução de problemas.
-2. **Posso usar o Aspose.Email para Java em um aplicativo comercial?**
-   - Sim, mas você deve obter uma licença válida de [Página de compras da Aspose](https://purchase.aspose.com/buy).
-3. **Como lidar com grandes volumes de e-mails de forma eficiente?**
-   - Use processamento em lote e operações assíncronas para gerenciar a carga de forma eficaz.
-4. **Que medidas de segurança devo considerar ao conectar-me a um servidor IMAP?**
-   - Sempre use SSL/TLS para criptografia e siga as práticas recomendadas para gerenciamento de credenciais.
-5. **É possível integrar o Aspose.Email com outros frameworks Java?**
-   - Sim, você pode integrá-lo perfeitamente com estruturas como Spring ou Hibernate para melhorar a funcionalidade.
+
+**Qual é a melhor maneira de lidar com falhas de conexão?**  
+Implemente lógica de repetição e registre mensagens de erro detalhadas para solução de problemas.
+
+**Posso usar o Aspose.Email para Java em um aplicativo comercial?**  
+Sim, mas você deve obter uma licença válida de [Página de compras da Aspose](https://purchase.aspose.com/buy).
+
+**Como lidar com grandes volumes de e-mails de forma eficiente?**  
+Use processamento em lote e operações assíncronas para gerenciar a carga de forma eficaz.
+
+**Que medidas de segurança devo considerar ao conectar-me a um servidor IMAP?**  
+Sempre use SSL/TLS para criptografia e siga as práticas recomendadas para gerenciamento de credenciais.
+
+**É possível integrar o Aspose.Email com outros frameworks Java?**  
+Sim, você pode integrá-lo perfeitamente com estruturas como Spring ou Hibernate para melhorar a funcionalidade.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)
@@ -164,11 +164,3 @@ Agora você aprendeu a se conectar a um servidor IMAP usando o Aspose.Email para
 - [Versão de teste gratuita](https://releases.aspose.com/email/java/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

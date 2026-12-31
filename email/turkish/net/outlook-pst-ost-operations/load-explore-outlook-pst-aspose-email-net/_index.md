@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Outlook PST Dosyalarında Ustalaşma
 
 ## giriiş
@@ -204,11 +199,3 @@ C5: Aspose.Email hem ANSI hem de Unicode PST dosyalarını destekler, ancak soru
 - **Ücretsiz Deneme:** [Aspose E-posta Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum - Destek ve Topluluk Tartışmaları](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

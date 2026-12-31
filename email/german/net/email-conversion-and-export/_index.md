@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-Mail-Konvertierung und -Export erkunden
-
 
 ## Einführung
 
@@ -47,11 +40,3 @@ Erfahren Sie, wie Sie die Bearbeitung von E-Mail-Entwürfen in C# mit Aspose.Ema
 Erfahren Sie, wie Sie HTML-E-Mail-Dateien mit C# und Aspose.Email für .NET erstellen. Schritt-für-Schritt-Anleitung mit Quellcode für die nahtlose E-Mail-Anpassung.
 ### [OFT-Dateien aus Nachrichten generieren – C#-Tutorial](./generating-oft-files-from-messages-csharp-tutorial/)
 Erfahren Sie, wie Sie mit Aspose.Email für .NET OFT-Dateien aus Nachrichten erstellen. Schritt-für-Schritt-Anleitung mit Quellcode zur effizienten Erstellung von E-Mail-Vorlagen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

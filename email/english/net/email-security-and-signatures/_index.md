@@ -7,14 +7,7 @@ weight: 19
 url: /net/email-security-and-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Email Security and Signatures
-
 
 ## Introduction
 
@@ -28,16 +21,7 @@ The email security tutorials delve into the intricacies of implementing email se
 
 The email signature tutorials focus on enabling developers to create and manage personalized email signatures using Aspose.Email for .NET. Developers can explore techniques to incorporate branding elements, contact information, and disclaimers in email signatures. These tutorials offer step-by-step instructions on setting up email signature templates, embedding images and links, and automating signature insertion. Aspose.Email for .NET simplifies email signature management, allowing developers to enhance their applications with professional and consistent email branding.
 
-
 ## Email Security and Signatures Tutorials
 
 ### [Signing Emails with DKIM using C# Code](./signing-emails-with-dkim-using-csharp-code/)
 Learn to secure emails with DKIM using C# & Aspose.Email for .NET. Step-by-step guide with source code. Enhance email trust & authenticity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

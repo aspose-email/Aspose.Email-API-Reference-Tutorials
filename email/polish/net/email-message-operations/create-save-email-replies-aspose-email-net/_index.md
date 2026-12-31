@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać wiadomość odpowiedzi przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
 
 Czy chcesz usprawnić komunikację e-mailową, automatyzując tworzenie odpowiedzi? Dzięki Aspose.Email dla .NET możesz zautomatyzować ten proces bez wysiłku. Ten samouczek przeprowadzi Cię przez proces tworzenia i zapisywania odpowiedzi z istniejących wiadomości e-mail MAPI przy użyciu kompleksowych funkcji Aspose.Email.
-
-**Słowa kluczowe:** Aspose.Email dla .NET, automatyzacja poczty e-mail, wiadomość zwrotna, MAPI
 
 ### Czego się nauczysz:
 - Konfigurowanie i używanie Aspose.Email dla .NET
@@ -182,11 +175,3 @@ A: Użyj dowolnego poprawnego kodu HTML/CSS, aby sformatować treść swojej odp
 - **Bezpłatna wersja próbna:** [Wypróbuj teraz](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

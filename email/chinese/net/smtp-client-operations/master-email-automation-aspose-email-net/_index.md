@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件自动化：使用 Aspose.Email for .NET 连接和管理 Exchange 列表
 
 ## 介绍
@@ -124,20 +119,21 @@ Install-Package Aspose.Email
 准备好将您的集成技能提升到新的高度了吗？立即在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Email 解决 EWS 连接问题？**
-   - 确保凭证和 URI 准确，并检查网络连接。
 
-2. **我也可以扩展私人通讯组列表吗？**
-   - 是的，使用 `ExpandDistributionList` 如果您拥有必要的权限，则可以同时用于公共列表和私人列表。
+**如何使用 Aspose.Email 解决 EWS 连接问题？**  
+确保凭证和 URI 准确，并检查网络连接。
 
-3. **扩展列表时有哪些常见错误？**
-   - 常见问题包括凭证不正确或访问列表的权限不足。
+**我也可以扩展私人通讯组列表吗？**  
+是的，使用 `ExpandDistributionList` 如果您拥有必要的权限，则可以同时用于公共列表和私人列表。
 
-4. **处理大型分发列表时如何优化性能？**
-   - 使用高效的数据结构、批量请求并及时处理对象以有效地管理资源。
+**扩展列表时有哪些常见错误？**  
+常见问题包括凭证不正确或访问列表的权限不足。
 
-5. **Aspose.Email for .NET 是否与 Exchange 之外的其他电子邮件服务器兼容？**
-   - 虽然 Aspose.Email 主要为 EWS 设计，但它支持 IMAP 和 POP3 等各种协议，以实现更广泛的兼容性。
+**处理大型分发列表时如何优化性能？**  
+使用高效的数据结构、批量请求并及时处理对象以有效地管理资源。
+
+**Aspose.Email for .NET 是否与 Exchange 之外的其他电子邮件服务器兼容？**  
+虽然 Aspose.Email 主要为 EWS 设计，但它支持 IMAP 和 POP3 等各种协议，以实现更广泛的兼容性。
 
 ## 资源
 - [Aspose 电子邮件文档](https://reference.aspose.com/email/net/)
@@ -148,11 +144,3 @@ Install-Package Aspose.Email
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 深入电子邮件自动化的世界并提升您的应用程序的功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

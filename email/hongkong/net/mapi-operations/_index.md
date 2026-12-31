@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 的 MAPI 訊息和屬性教學
 
 透過我們為 Java 開發人員提供的詳細 Aspose.Email 教學課程，掌握 MAPI 訊息操作。這些逐步指南示範如何使用 MAPI 屬性、建立和修改 Outlook 相容專案（例如聯絡人、任務和便箋），以及如何使用 MAPI 屬性實現進階訊息自訂。每個教學課程都提供了實用的 Java 程式碼範例，用於處理 Outlook 專案的基礎訊息格式，幫助您建立需要直接存取訊息屬性的專用電子郵件應用程式。
@@ -129,11 +124,3 @@
 - [Aspose.Email論壇](https://forum.aspose.com/c/email)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

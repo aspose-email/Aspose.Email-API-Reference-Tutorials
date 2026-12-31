@@ -12,11 +12,6 @@ keywords:
   - preserve email attachments
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Email Conversion and Rendering Tutorials for Aspose.Email Java
 
 If you need to **convert EML to MSG** quickly and retain every attachment, formatting detail, and metadata, you’re in the right place. In this guide we’ll walk through the most common scenarios for **Aspose.Email conversion**, explain why developers choose this library, and show you how to render emails to HTML or MHTML when needed. By the end you’ll be able to integrate reliable email conversion into any Java application.
@@ -112,11 +107,3 @@ A: The API copies each attachment stream into the target format’s attachment c
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

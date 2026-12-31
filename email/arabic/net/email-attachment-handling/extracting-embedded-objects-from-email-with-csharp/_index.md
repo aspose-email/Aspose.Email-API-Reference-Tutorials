@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الكائنات المضمنة من البريد الإلكتروني باستخدام C#
-
 
 ## مقدمة حول الكائنات المضمنة في رسائل البريد الإلكتروني
 
@@ -121,11 +114,3 @@ Aspose.Email لـ .NET هي مكتبة تجارية، وقد تحتاج إلى �
 ### أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Email لـ .NET؟
 
 يمكنك العثور على المزيد من أمثلة التعليمات البرمجية والبرامج التعليمية في [مرجع واجهة برمجة التطبيقات](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

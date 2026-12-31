@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": ".NET için Aspose.Email ile C# dilinde e-posta oluşturmayı ve göndermeyi, SMTP istemci işlemlerini ve teslimat bildirimlerini yönetmeyi öğrenin."
-"title": "Aspose.Email for .NET Kullanarak E-postalar Nasıl Oluşturulur ve Gönderilir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak E-postalar Nasıl Oluşturulur ve Gönderilir: Adım Adım Kılavuz"
 "url": "/tr/net/smtp-client-operations/create-send-emails-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-postalar Nasıl Oluşturulur ve Gönderilir: Kapsamlı Bir Eğitim
 
 ## giriiş
@@ -186,11 +181,3 @@ A5: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk ve
 - **Lisans Satın Al**Tüm özellikler için şu adresten lisans satın alın: [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**: Aspose.Email'i ücretsiz deneme veya geçici lisansla deneyin [Aspose İndirmeleri](https://releases.aspose.com/email/net/) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/)Sırasıyla.
 - **Destek**: Daha fazla yardım için şu adresi ziyaret edin: [Aspose Desteği](https://support.aspose.com) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

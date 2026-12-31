@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u MAPI-contacten in Java kunt maken, opslaan en beheren met Aspose.Email. Verbeter de contactbeheermogelijkheden van uw applicaties."
-"title": "MAPI-contacten onder de knie krijgen met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "MAPI-contacten onder de knie krijgen met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/mapi-operations/create-manage-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-contacten beheersen met Aspose.Email voor Java
 
 ## Invoering
@@ -223,11 +218,3 @@ Onderneem nu actie door de voorbeelden uit te proberen en ontdek hoe u ze kunt a
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide handleidingen op de officiële documentatiesite van Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

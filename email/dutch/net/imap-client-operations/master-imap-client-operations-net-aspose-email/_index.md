@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailbewerkingen efficiënt kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt het veilig verbinden, verwijderen en hernoemen van IMAP-mappen."
-"title": "Beheers IMAP-clientbewerkingen in .NET met Aspose.Email&#58; mappen verbinden, verwijderen en hernoemen"
+"title": "Beheers IMAP-clientbewerkingen in .NET met Aspose.Email: mappen verbinden, verwijderen en hernoemen"
 "url": "/nl/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-clientbewerkingen in .NET onder de knie krijgen met Aspose.Email
 
 ## Invoering
@@ -187,16 +182,20 @@ U hebt nu geleerd hoe u mappen kunt verbinden, verwijderen en hernoemen met behu
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met IMAP-serverauthenticatiefouten?**
-   - Zorg ervoor dat de inloggegevens juist zijn en controleer de netwerkmachtigingen.
-2. **Wat moet ik doen als een map niet bestaat wanneer ik deze hernoem?**
-   - Controleer of de mapnaam bestaat voordat u deze probeert te hernoemen.
-3. **Kan Aspose.Email gebruikt worden met andere e-mailprotocollen?**
-   - Ja, Aspose.Email ondersteunt ook POP3 en SMTP.
-4. **Hoe kan ik de prestaties van Aspose.Email optimaliseren in grootschalige toepassingen?**
-   - Gebruik efficiënte verbindingsinstellingen en beheer bronnen op de juiste manier.
-5. **Wat zijn enkele long-tail-zoekwoorden die gerelateerd zijn aan Aspose.Email .NET?**
-   - "Aspose.Email .NET IMAP-clientbewerkingen", "beveiligde IMAP-verbindingen met Aspose.Email"
+**Hoe ga ik om met IMAP-serverauthenticatiefouten?**  
+Zorg ervoor dat de inloggegevens juist zijn en controleer de netwerkmachtigingen.
+
+**Wat moet ik doen als een map niet bestaat wanneer ik deze hernoem?**  
+Controleer of de mapnaam bestaat voordat u deze probeert te hernoemen.
+
+**Kan Aspose.Email gebruikt worden met andere e-mailprotocollen?**  
+Ja, Aspose.Email ondersteunt ook POP3 en SMTP.
+
+**Hoe kan ik de prestaties van Aspose.Email optimaliseren in grootschalige toepassingen?**  
+Gebruik efficiënte verbindingsinstellingen en beheer bronnen op de juiste manier.
+
+**Wat zijn enkele long-tail-zoekwoorden die gerelateerd zijn aan Aspose.Email .NET?**  
+"Aspose.Email .NET IMAP-clientbewerkingen", "beveiligde IMAP-verbindingen met Aspose.Email"
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ U hebt nu geleerd hoe u mappen kunt verbinden, verwijderen en hernoemen met behu
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u nu in staat om IMAP-clientbewerkingen vol vertrouwen uit te voeren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

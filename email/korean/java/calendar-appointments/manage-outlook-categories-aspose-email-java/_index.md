@@ -11,11 +11,6 @@ url: /ko/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용한 Outlook 카테고리 관리
 
 ## 소개
@@ -194,30 +189,20 @@ A4: 효율적인 메모리 관리와 배치 작업을 구현하여 최적의 성
 **Q5: Aspose.Email 기능에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
 A5: 자세한 가이드와 API 레퍼런스는 [Aspose Email Documentation](https://reference.aspose.com/email/java/)을 방문하십시오.
 
-## 추가 자주 묻는 질문
+**Q6: Aspose.Email이 EML이나 PST와 같은 다른 이메일 형식을 지원하나요?**  
+A6: 예, 라이브러리는 EML, MSG, PST 및 기타 일반 형식을 읽고 쓸 수 있습니다.
 
-**Q: Aspose.Email이 EML이나 PST와 같은 다른 이메일 형식을 지원하나요?**  
-A: 예, 라이브러리는 EML, MSG, PST 및 기타 일반 형식을 읽고 쓸 수 있습니다.
+**Q7: 카테고리 색상을 프로그래밍 방식으로 지정할 수 있나요?**  
+A7: 카테고리 색상은 Outlook에서 관리됩니다. 카테고리 이름을 설정하면 해당 색상이 존재할 경우 Outlook이 적용합니다.
 
-**Q: 카테고리 색상을 프로그래밍 방식으로 지정할 수 있나요?**  
-A: 카테고리 색상은 Outlook에서 관리됩니다. 카테고리 이름을 설정하면 해당 색상이 존재할 경우 Outlook이 적용합니다.
+**Q8: 다중 스레드 환경에서 카테고리를 어떻게 다루나요?**  
+A8: 스레드당 별도의 `MapiMessage` 인스턴스를 생성하거나 공유 객체에 대한 접근을 동기화하여 동시성 문제를 방지하십시오.
 
-**Q: 다중 스레드 환경에서 카테고리를 어떻게 다루나요?**  
-A: 스레드당 별도의 `MapiMessage` 인스턴스를 생성하거나 공유 객체에 대한 접근을 동기화하여 동시성 문제를 방지하십시오.
-
-**Q: Outlook 프로필에 있는 모든 사용 가능한 카테고리를 나열하는 방법이 있나요?**  
-A: 최신 버전에서 사용할 수 있는 `FollowUpManager.getAllCategories()` 메서드를 통해 기본 카테고리 목록을 가져올 수 있습니다.
+**Q9: Outlook 프로필에 있는 모든 사용 가능한 카테고리를 나열하는 방법이 있나요?**  
+A9: 최신 버전에서 사용할 수 있는 `FollowUpManager.getAllCategories()` 메서드를 통해 기본 카테고리 목록을 가져올 수 있습니다.
 
 ---
 
 **마지막 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف رسائل TNEF في C# - شرح
-
 
 سيقدم لك هذا الدليل شرحًا مفصلاً خطوة بخطوة لكيفية اكتشاف رسائل TNEF (تنسيق التغليف المحايد للنقل) باستخدام مكتبة Aspose.Email لـ .NET. TNEF هو تنسيق يستخدمه Microsoft Outlook لتغليف النصوص الغنية والمرفقات داخل رسائل البريد الإلكتروني. يوفر Aspose.Email لـ .NET مجموعة قوية من واجهات برمجة التطبيقات (APIs) للتعامل مع رسائل البريد الإلكتروني والمرفقات، بما في ذلك رسائل TNEF.
 
@@ -123,14 +116,3 @@ foreach (var attachment in message.Attachments)
 ## خاتمة
 
 في هذا الدليل، تعلمت كيفية اكتشاف رسائل TNEF (تنسيق التغليف المحايد للنقل) باستخدام مكتبة Aspose.Email لـ .NET. تُغلّف رسائل TNEF، التي يستخدمها Microsoft Outlook عادةً، النصوص الغنية والمرفقات داخل رسائل البريد الإلكتروني. باتباع الخطوات الموضحة في هذا الدليل، يمكنك تحديد رسائل TNEF بكفاءة واستخراج مرفقاتها لمزيد من المعالجة.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

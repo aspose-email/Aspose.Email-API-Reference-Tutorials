@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TGZ fájlok olvasása és exportálása az Aspose.Email for .NET használatával
 
 Üdvözlünk egy átfogó útmutatóban, amely bemutatja a TGZ fájlok kibontását és exportálását a .NET hatékony Aspose.Email könyvtárának használatával. Akár e-mail archívumokat kezel, akár tömörített fájlformátumokat kezel, ez az oktatóanyag felvértezi Önt a TGZ fájlok hatékony kezeléséhez szükséges készségekkel.
@@ -179,11 +174,3 @@ Most már megtanultad, hogyan olvashatsz és exportálhatsz TGZ fájlokat az Asp
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) 
 
 Használja ki az Aspose.Email for .NET erejét, hogy még ma egyszerűsítse fájlkezelési és -kicsomagolási folyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

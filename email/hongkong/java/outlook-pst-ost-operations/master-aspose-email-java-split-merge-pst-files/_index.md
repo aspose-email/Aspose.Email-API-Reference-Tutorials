@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for Java 有效地拆分大型 Outlook PST 文件並合併多個文件，從而增強您的電子郵件管理流程。"
-"title": "掌握 Aspose.Email Java&#58; 分割並合併 Outlook 管理中的 PST 文件"
+"title": "掌握 Aspose.Email Java: 分割並合併 Outlook 管理中的 PST 文件"
 "url": "/zh-hant/java/outlook-pst-ost-operations/master-aspose-email-java-split-merge-pst-files/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java：分割和合併 PST 檔案以實現高效的電子郵件管理
 
 ## 介紹
@@ -225,11 +220,3 @@ destFolder.mergeWith(sourceFolder);
 ## 常見問題部分
 **問題 1：如何確保合併的 PST 沒有損壞？**
 A1：合併前務必驗證來源 PST 檔案。請使用 Aspose.Email 的驗證工具檢查是否有錯誤或損壞。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

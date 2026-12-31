@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и управлять встречами в формате ICS с помощью Aspose.Email для .NET
 
 ## Введение
@@ -196,11 +191,3 @@ A5: Убедитесь, что путь к файлу указан правил�
 - **Поддерживать**: [Форум Aspose - Раздел электронной почты](https://forum.aspose.com/c/email/10)
 
 С этим всеобъемлющим руководством вы будете хорошо подготовлены к внедрению и управлению назначениями ICS с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

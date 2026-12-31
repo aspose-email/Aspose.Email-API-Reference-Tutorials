@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MapiTasks 만들기 및 구성
 
 ## 소개
@@ -144,11 +139,3 @@ A5: API 또는 데이터 내보내기/가져오기 기능을 사용하여 작업
 - **지원 포럼:** [Aspose 이메일 커뮤니티에 가입하세요](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 사용하여 작업을 구현하면 생산성 솔루션을 한층 더 향상시킬 수 있습니다. 이 강력한 도구를 직접 체험하고 그 잠재력을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

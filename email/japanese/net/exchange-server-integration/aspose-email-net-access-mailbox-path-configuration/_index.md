@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用したメールボックス パスのアクセスと構成
 
 ## 導入
@@ -144,16 +139,21 @@ EWS を使用して別のメールボックスにアクセスし、Aspose.Email 
 **行動喚起:** 次の .NET プロジェクトでこれらのソリューションを実装し、アプリケーションの機能をどのように強化できるかを確認してください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - EWS を含むさまざまなプロトコルをサポートする電子メール管理用の包括的なライブラリ。
-2. **自分のメールボックス以外のメールボックスにアクセスできますか?**
-   - はい、 `EWSClient` 適切な資格情報と権限が必要です。
-3. **ファイル パスを使用してさまざまな環境を処理するにはどうすればよいですか?**
-   - コード内でディレクトリのプレースホルダーを使用すると、環境を簡単に切り替えることができます。
-4. **他のユーザーのメールボックスへのアクセスには制限がありますか?**
-   - アクセスは、Exchange サーバーの構成と権限設定によって異なります。
-5. **Aspose.Email に関する詳細なリソースはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと例については、こちらをご覧ください。
+
+**Aspose.Email for .NET とは何ですか?**  
+EWS を含むさまざまなプロトコルをサポートする電子メール管理用の包括的なライブラリ。
+
+**自分のメールボックス以外のメールボックスにアクセスできますか?**  
+はい、 `EWSClient` 適切な資格情報と権限が必要です。
+
+**ファイル パスを使用してさまざまな環境を処理するにはどうすればよいですか?**  
+コード内でディレクトリのプレースホルダーを使用すると、環境を簡単に切り替えることができます。
+
+**他のユーザーのメールボックスへのアクセスには制限がありますか?**  
+アクセスは、Exchange サーバーの構成と権限設定によって異なります。
+
+**Aspose.Email に関する詳細なリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと例については、こちらをご覧ください。
 
 ## リソース
 - **ドキュメント:** [Aspose Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -164,11 +164,3 @@ EWS を使用して別のメールボックスにアクセスし、Aspose.Email 
 - **サポートフォーラム:** [Aspose コミュニティ](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email for .NET の理解と実装を深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

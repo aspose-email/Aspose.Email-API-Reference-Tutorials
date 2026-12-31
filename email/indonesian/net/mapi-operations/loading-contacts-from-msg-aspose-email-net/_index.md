@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara memuat dan mengelola kontak dari file MSG menggunakan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah ini untuk mengintegrasikan ekstraksi kontak ke dalam aplikasi .NET Anda."
-"title": "Memuat Kontak dari File MSG Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat Kontak dari File MSG Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/mapi-operations/loading-contacts-from-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Kontak dari File MSG Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -121,16 +116,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memuat
 Siap untuk meningkatkan kemampuan aplikasi Anda lebih jauh? Cobalah menerapkan solusi ini hari ini!
 
 ## Bagian FAQ
-1. **Untuk apa Aspose.Email for .NET digunakan?**
-   - Ini adalah pustaka yang ampuh untuk mengelola pesan email dan item terkait dalam aplikasi .NET.
-2. **Dapatkah saya menggunakan Aspose.Email secara gratis?**
-   - Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya, tetapi Anda memerlukan lisensi untuk penggunaan berkelanjutan.
-3. **Bagaimana cara menangani berkas MSG berukuran besar secara efisien?**
-   - Gunakan pemrosesan batch dan operasi asinkron untuk mengelola kinerja secara efektif.
-4. **Apa saja masalah umum saat memuat file MSG?**
-   - Pastikan jalur berkas benar dan Aspose.Email untuk .NET dikonfigurasi dengan benar dengan lisensi yang valid.
-5. **Bisakah saya mengonversi jenis file email lain menggunakan Aspose.Email?**
-   - Ya, Aspose.Email mendukung berbagai format seperti EML, PST, dan banyak lagi.
+
+**Untuk apa Aspose.Email for .NET digunakan?**  
+Ini adalah pustaka yang ampuh untuk mengelola pesan email dan item terkait dalam aplikasi .NET.
+
+**Dapatkah saya menggunakan Aspose.Email secara gratis?**  
+Anda dapat memulai dengan uji coba gratis untuk menguji fitur-fiturnya, tetapi Anda memerlukan lisensi untuk penggunaan berkelanjutan.
+
+**Bagaimana cara menangani berkas MSG berukuran besar secara efisien?**  
+Gunakan pemrosesan batch dan operasi asinkron untuk mengelola kinerja secara efektif.
+
+**Apa saja masalah umum saat memuat file MSG?**  
+Pastikan jalur berkas benar dan Aspose.Email untuk .NET dikonfigurasi dengan benar dengan lisensi yang valid.
+
+**Bisakah saya mengonversi jenis file email lain menggunakan Aspose.Email?**  
+Ya, Aspose.Email mendukung berbagai format seperti EML, PST, dan banyak lagi.
 
 ## Sumber daya
 - [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)
@@ -141,11 +141,3 @@ Siap untuk meningkatkan kemampuan aplikasi Anda lebih jauh? Cobalah menerapkan s
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap mengintegrasikan Aspose.Email for .NET ke dalam aplikasi Anda dan memanfaatkan fitur-fiturnya yang tangguh. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

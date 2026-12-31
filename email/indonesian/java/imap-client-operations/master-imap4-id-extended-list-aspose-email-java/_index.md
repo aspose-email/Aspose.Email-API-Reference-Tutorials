@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara memanfaatkan ekstensi ID IMAP4 dan dukungan perintah daftar yang diperluas dengan Aspose.Email untuk Java. Sederhanakan pengelolaan email di aplikasi Java Anda."
-"title": "Fitur Master IMAP4 ID dan Daftar Lengkap di Aspose.Email untuk Java&#58; Panduan Lengkap"
+"title": "Fitur Master IMAP4 ID dan Daftar Lengkap di Aspose.Email untuk Java: Panduan Lengkap"
 "url": "/id/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Fitur IMAP4 ID dan Extended List di Aspose.Email untuk Java
 
 ## Perkenalan
@@ -150,16 +145,21 @@ Sepanjang tutorial ini, kami telah mengeksplorasi cara memanfaatkan fitur-fitur 
 Siap untuk menyelami lebih dalam? Cobalah menerapkan konsep-konsep ini dalam sebuah proyek atau jelajahi [Dokumentasi Aspose.Email](https://reference.aspose.com/email/java/) untuk wawasan lebih dalam.
 
 ## Bagian FAQ
-1. **Apa ekstensi ID IMAP4?**
-   - Digunakan oleh klien untuk mengomunikasikan kemampuan dan identitas mereka ke server.
-2. **Bagaimana cara menangani kesalahan koneksi di Aspose.Email?**
-   - Terapkan blok try-catch di sekitar panggilan jaringan dan periksa pengecualian tertentu.
-3. **Dapatkah saya menggunakan Aspose.Email dengan penyedia email yang berbeda?**
-   - Ya, ia mendukung berbagai server IMAP termasuk Gmail, Yahoo, dan lainnya.
-4. **Apa manfaat menggunakan perintah daftar diperluas di IMAP?**
-   - Mereka memungkinkan Anda mengambil atribut folder terperinci, bukan hanya sekadar nama.
-5. **Apakah Aspose.Email Java cocok untuk aplikasi perusahaan?**
-   - Tentu saja, rangkaian fiturnya yang tangguh membuatnya ideal untuk solusi email tingkat perusahaan.
+
+**Apa ekstensi ID IMAP4?**  
+Digunakan oleh klien untuk mengomunikasikan kemampuan dan identitas mereka ke server.
+
+**Bagaimana cara menangani kesalahan koneksi di Aspose.Email?**  
+Terapkan blok try-catch di sekitar panggilan jaringan dan periksa pengecualian tertentu.
+
+**Dapatkah saya menggunakan Aspose.Email dengan penyedia email yang berbeda?**  
+Ya, ia mendukung berbagai server IMAP termasuk Gmail, Yahoo, dan lainnya.
+
+**Apa manfaat menggunakan perintah daftar diperluas di IMAP?**  
+Mereka memungkinkan Anda mengambil atribut folder terperinci, bukan hanya sekadar nama.
+
+**Apakah Aspose.Email Java cocok untuk aplikasi perusahaan?**  
+Tentu saja, rangkaian fiturnya yang tangguh membuatnya ideal untuk solusi email tingkat perusahaan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan konsep-konsep ini dalam seb
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

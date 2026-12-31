@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen von TNEF-Anhängen – C#-Methode
-
 
 ## Einführung in den Schutz von TNEF-Anhängen
 
@@ -103,11 +96,3 @@ Aspose veröffentlicht regelmäßig Updates und Verbesserungen seiner Bibliothek
 ### Kann ich Aspose.Email in kommerziellen Projekten verwenden?
 
 Ja, Sie können Aspose.Email in kommerziellen Projekten verwenden. Beachten Sie jedoch unbedingt die Lizenzbedingungen von Aspose, um die Einhaltung sicherzustellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

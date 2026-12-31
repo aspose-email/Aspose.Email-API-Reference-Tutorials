@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní zpracování a analýza e-mailů s Aspose.Email pro .NET
-
 
 ## Zavedení
 
@@ -51,11 +44,3 @@ Naučte se, jak načítat oznámení o stavu doručení e-mailů pomocí C# a As
 Naučte se snadno převádět HTML obsah e-mailů do prostého textu pomocí Aspose.Email pro .NET. Podrobný návod a kód. Prozkoumejte hned teď!
 ### [Zachování původních hranic pomocí kódu C#](./preserving-original-boundaries-using-csharp-code/)
 Naučte se, jak zachovat původní hranice e-mailových příloh pomocí C# a Aspose.Email pro .NET. Podrobný návod se zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

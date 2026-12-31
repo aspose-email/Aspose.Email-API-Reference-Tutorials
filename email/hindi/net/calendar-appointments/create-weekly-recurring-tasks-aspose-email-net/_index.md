@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # कैलेंडर और अपॉइंटमेंट के लिए Aspose.Email .NET का उपयोग करके साप्ताहिक आवर्ती कार्य बनाएं
 
 ## परिचय
@@ -196,11 +191,3 @@ The `CalendarRecurrence` ऑब्जेक्ट को आरंभ तिथ�
 - विभिन्न पुनरावृत्ति पैटर्न के साथ प्रयोग करें।
 - अतिरिक्त कार्यक्षमताओं के लिए Aspose.Email की अन्य विशेषताओं का अन्वेषण करें।
 - इसके प्रभाव को बढ़ाने के लिए इस समाधान को अपनी टीम या संगठन में साझा करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

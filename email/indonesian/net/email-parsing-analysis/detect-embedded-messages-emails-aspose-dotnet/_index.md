@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mendeteksi Pesan Tertanam dalam Email menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -148,16 +143,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 
 ## Bagian FAQ
 
-1. **Dapatkah saya menggunakan Aspose.Email untuk .NET dengan versi .NET Frameworks yang lebih lama?**
-   - Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi Aspose untuk kerangka kerja yang didukung.
-2. **Bagaimana cara menangani beberapa pesan yang tertanam dalam satu email?**
-   - Ulangi koleksi lampiran dan terapkan logika deteksi ke setiap lampiran.
-3. **Apakah ada batasan jumlah email yang dapat saya proses dengan Aspose.Email?**
-   - Tidak, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas email.
-4. **Apa yang harus saya lakukan jika pemeriksaan pesan tertanam mengembalikan nilai salah, tetapi saya menduga ada email bersarang?**
-   - Verifikasi bahwa jenis konten lampiran sesuai dengan standar yang diharapkan untuk pesan yang disematkan.
-5. **Dapatkah saya menggunakan Aspose.Email untuk mengelola lampiran selain mendeteksi pesan?**
-   - Tentu saja! Aspose.Email menawarkan berbagai fitur untuk menangani berbagai jenis lampiran dan fungsi email.
+**Dapatkah saya menggunakan Aspose.Email untuk .NET dengan versi .NET Frameworks yang lebih lama?**  
+Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi Aspose untuk kerangka kerja yang didukung.
+
+**Bagaimana cara menangani beberapa pesan yang tertanam dalam satu email?**  
+Ulangi koleksi lampiran dan terapkan logika deteksi ke setiap lampiran.
+
+**Apakah ada batasan jumlah email yang dapat saya proses dengan Aspose.Email?**  
+Tidak, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas email.
+
+**Apa yang harus saya lakukan jika pemeriksaan pesan tertanam mengembalikan nilai salah, tetapi saya menduga ada email bersarang?**  
+Verifikasi bahwa jenis konten lampiran sesuai dengan standar yang diharapkan untuk pesan yang disematkan.
+
+**Dapatkah saya menggunakan Aspose.Email untuk mengelola lampiran selain mendeteksi pesan?**  
+Tentu saja! Aspose.Email menawarkan berbagai fitur untuk menangani berbagai jenis lampiran dan fungsi email.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Email Aspose](https://reference.aspose.com/email/net/)
@@ -166,11 +165,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 - **Uji Coba Gratis**: [Mulailah dengan uji coba gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Kunjungi forumnya](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

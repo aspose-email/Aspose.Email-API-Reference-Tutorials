@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Rehberi - E-postayı MHTML Dosyası Olarak Kaydetme
-
 
 ## E-postayı MHTML Dosyası Olarak Kaydetmeye Giriş
 
@@ -113,11 +106,3 @@ Kesinlikle! Aspose.Email, çeşitli senaryolar için çok yönlü çözümler su
 ### Aspose.Email for .NET kullanımıyla ilgili herhangi bir lisans ücreti var mı?
 
 Evet, Aspose.Email ticari bir kütüphanedir. Lisanslama ve fiyatlandırma hakkında detaylı bilgiyi şu adreste bulabilirsiniz: [Aspose.E-posta web sitesi](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

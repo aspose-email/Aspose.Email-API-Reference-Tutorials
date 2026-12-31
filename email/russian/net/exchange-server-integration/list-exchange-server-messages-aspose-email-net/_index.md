@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как составлять списки и управлять сообщениями на сервере Exchange с помощью Aspose.Email для .NET. Это руководство содержит пошаговые инструкции для бесшовной интеграции."
-"title": "Как составить список сообщений сервера Exchange с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Как составить список сообщений сервера Exchange с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/exchange-server-integration/list-exchange-server-messages-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как составить список сообщений сервера Exchange с помощью Aspose.Email для .NET
 
 ## Введение
@@ -191,11 +186,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

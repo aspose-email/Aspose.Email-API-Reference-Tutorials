@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 连接 EWS 和 Exchange Server
 
 ## 介绍
@@ -177,11 +172,3 @@ A5：Aspose.Email 提供丰富的功能，包括日历管理和联系人同步�
 - [加入社区论坛寻求支持](https://forum.aspose.com/c/email/10)
 
 自信地开始实施您的 Exchange 服务器连接吧！如果您还有其他问题，欢迎加入 Aspose 社区论坛。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt laddar och hanterar VCF-kontakter med Aspose.Email för .NET. Den här guiden täcker installation, kodning, integration och prestandaoptimering."
-"title": "Ladda VCF-kontakter med Aspose.Email för .NET &#5; En steg-för-steg-guide till integration med Google-tjänster"
+"title": "Ladda VCF-kontakter med Aspose.Email för .NET: En steg-för-steg-guide till integration med Google-tjänster"
 "url": "/sv/net/google-services-integration/load-vcf-contacts-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här laddar du VCF-kontakter med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -152,11 +147,3 @@ Se till att filsökvägen och kodningen är korrekta. Se felsökningstipsen i de
 - **Gratis provperiod**Testa funktioner med en gratis provperiod tillgänglig [här](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**Begär en tillfällig licens för utökad åtkomst [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen och sök hjälp på [Aspose Supportforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

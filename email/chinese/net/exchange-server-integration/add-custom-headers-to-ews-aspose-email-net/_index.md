@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 向 EWS 请求添加自定义标头
 
 ## 介绍
@@ -156,20 +151,20 @@ var mailboxInfo = client.GetMailboxInfo();
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Email for .NET 的先决条件是什么？**
-   - 具备 C# 基础知识并熟悉 Exchange Web 服务 (EWS)。
+**使用 Aspose.Email for .NET 的先决条件是什么？**  
+具备 C# 基础知识并熟悉 Exchange Web 服务 (EWS)。
 
-2. **如何在我的项目中安装 Aspose.Email？**
-   - 使用 NuGet、.NET CLI 或包管理器控制台，如上所示。
+**如何在我的项目中安装 Aspose.Email？**  
+使用 NuGet、.NET CLI 或包管理器控制台，如上所示。
 
-3. **我可以向单个请求添加多个自定义标头吗？**
-   - 是的，只需在发送请求之前将每个标题添加到您的集合中。
+**我可以向单个请求添加多个自定义标头吗？**  
+是的，只需在发送请求之前将每个标题添加到您的集合中。
 
-4. **如果遇到身份验证问题该怎么办？**
-   - 验证您的凭据是否正确以及是否具有访问 EWS 服务器的适当权限。
+**如果遇到身份验证问题该怎么办？**  
+验证您的凭据是否正确以及是否具有访问 EWS 服务器的适当权限。
 
-5. **使用 Aspose.Email 时如何优化性能？**
-   - 使用异步方法，有效管理内存，并限制不必要的请求。
+**使用 Aspose.Email 时如何优化性能？**  
+使用异步方法，有效管理内存，并限制不必要的请求。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -178,11 +173,3 @@ var mailboxInfo = client.GetMailboxInfo();
 - [免费试用版下载](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

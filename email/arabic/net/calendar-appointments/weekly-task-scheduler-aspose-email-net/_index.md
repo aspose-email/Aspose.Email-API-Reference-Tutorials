@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # مُجدول المهام الأسبوعي مع Aspose.Email .NET: إتقان التقويم والمواعيد
 
 ## مقدمة
@@ -144,11 +139,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **يدعم:** انضم إلى المناقشات أو اطلب المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
 
 باستخدام Aspose.Email لـ .NET، يمكنك إنشاء تطبيقات جدولة فعّالة تُحسّن الإنتاجية وتُسهّل إدارة المهام. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

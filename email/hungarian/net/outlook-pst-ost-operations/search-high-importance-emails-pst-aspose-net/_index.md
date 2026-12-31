@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan kereshetünk hatékonyan PST fájlokban fontos üzeneteket az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -155,11 +150,3 @@ V: Ellenőrizze a kezeletlen kivételeket, és győződjön meg arról, hogy min
 - **Támogatás**További segítségért forduljon a közösséghez a következő oldalon: [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10). 
 
 Az Aspose.Email for .NET használatával jelentősen javíthatod a PST fájlok hatékony kezelésének és keresésének képességét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

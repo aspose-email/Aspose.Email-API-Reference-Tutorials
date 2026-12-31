@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook PST dosyalarından mesajları etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu kılavuz adım adım talimatlar, en iyi uygulamalar ve teknik içgörüler sağlar."
-"title": "PST Mesaj Çıkarımı için Aspose.Email .NET'te Ustalaşma&#58; Bir Geliştiricinin Kılavuzu"
+"title": "PST Mesaj Çıkarımı için Aspose.Email .NET'te Ustalaşma: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/outlook-pst-ost-operations/aspose-email-net-pst-extraction-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST Mesaj Çıkarımı için Aspose.Email .NET'te Ustalaşma: Bir Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -212,11 +207,3 @@ C5: Evet, Aspose.Email gerekli kimlik bilgilerine sahipseniz şifrelenmiş PST d
 - **Destek:** Daha fazla yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 E-posta yönetim süreçlerinizi kolaylaştırmak için bu işlevleri keşfetmeye ve uygulamaya hemen başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

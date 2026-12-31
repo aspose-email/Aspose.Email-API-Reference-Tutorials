@@ -62,10 +62,6 @@ url: /zh/java/attachments-handling/extract-inline-attachments-msg-files-java-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 msg 文件 java 并提取内联附件
 
 ## 介绍
@@ -277,11 +273,3 @@ A: 请参阅下面链接的官方 Aspose 文档。
 - [如何使用 Aspose.Email for Java 加载和解析 Outlook MSG 文件：全面指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [如何使用 Aspose.Email for Java 从 msg 文件中提取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Aspose Email Java 主 MSG 附件解析](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

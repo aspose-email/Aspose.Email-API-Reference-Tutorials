@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a implementar recordatorios de citas mediante audio, pantalla, correo electrónico y procedimientos en sus aplicaciones .NET usando Aspose.Email."
-"title": "Implementación de recordatorios de citas en .NET con Aspose.Email&#58; una guía completa"
+"title": "Implementación de recordatorios de citas en .NET con Aspose.Email: una guía completa"
 "url": "/es/net/calendar-appointments/mastering-appointment-reminders-dotnet-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación de recordatorios de citas en .NET con Aspose.Email: una guía completa
 
 **Introducción**
@@ -217,11 +212,3 @@ Optimizar el rendimiento es crucial cuando se trabaja con recordatorios en .NET:
 ## Conclusión
 
 Con Aspose.Email para .NET, puede optimizar sus aplicaciones con recordatorios dinámicos. Ya sean alertas de audio, notificaciones por correo electrónico o activadores de procedimientos, estas funciones le ayudan a garantizar que no se pierda ninguna cita. Explore más a fondo integrándolas en sistemas más amplios para mejorar la eficiencia y la fiabilidad del flujo de trabajo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

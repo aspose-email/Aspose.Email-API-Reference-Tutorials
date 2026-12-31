@@ -93,10 +93,6 @@ url: /ru/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать .ics файл java с помощью Aspose.Email для Java
 
 В этом руководстве вы узнаете **как сгенерировать .ics файл java** с помощью Aspose.Email, прикрепите приглашение к письму и при желании подпишите или зашифруйте сообщение. Независимо от того, создаёте ли вы внутренний инструмент планирования или масштабный сервис уведомлений, приведённые ниже шаги предоставляют готовое к использованию решение, работающее в средах Java на Windows, Linux и macOS.
@@ -273,11 +269,3 @@ A: Получите публичный сертификат получателя
 - [Создание и отправка приглашений в календаре Aspose Email Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Чтение нескольких событий Ics Aspose Email Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Как создать элемент календаря Java с использованием Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificación de direcciones de destinatarios en C#
-
-
 
 Esta guía le guiará a través del proceso de especificar direcciones de destinatarios en C# mediante la biblioteca Aspose.Email para .NET. Aspose.Email es una potente API de .NET que permite trabajar con mensajes de correo electrónico y diversas tareas relacionadas. En este tutorial, explicaremos cómo agregar direcciones de destinatarios a un mensaje de correo electrónico mediante la biblioteca.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Para obtener más información y funciones avanzadas de Aspose.Email para .NET, consulte la [Referencias de la API de Aspose](https://reference.aspose.com/email/net/).
 
 Con esto concluye la guía sobre cómo especificar direcciones de destinatarios en C# con Aspose.Email para .NET. Aprendió a crear un mensaje de correo electrónico, agregar direcciones de destinatarios y enviar el correo electrónico con las funciones de la biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

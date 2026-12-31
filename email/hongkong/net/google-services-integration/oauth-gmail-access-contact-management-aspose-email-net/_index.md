@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 將 OAuth Gmail 存取權和聯絡人管理與 Aspose.Email for .NET 集成
 
 ## 介紹
@@ -156,16 +151,21 @@ contact.Save(outputDir + "/contact_out.vcf", ContactSaveFormat.VCard);
 **後續步驟**：試驗 Aspose.Email 提供的附加功能並探索進一步的整合。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個強大的庫，允許開發人員跨各種平台處理電子郵件。
-2. **如何處理過期的 OAuth 令牌？**
-   - 必要時使用刷新令牌來取得新的存取令牌。
-3. **我可以同時從多個 Gmail 帳戶取得聯絡人嗎？**
-   - 是的，透過初始化單獨的 `IGmailClient` 每個帳戶的實例。
-4. **我可以用什麼格式儲存聯絡人？**
-   - MSG和VCF是Aspose.Email支援的常用格式。
-5. **我可以獲得的聯絡人數量有限制嗎？**
-   - Google API 有使用限制；有關具體信息，請參閱其文件。
+
+**什麼是 Aspose.Email for .NET？**  
+一個強大的庫，允許開發人員跨各種平台處理電子郵件。
+
+**如何處理過期的 OAuth 令牌？**  
+必要時使用刷新令牌來取得新的存取令牌。
+
+**我可以同時從多個 Gmail 帳戶取得聯絡人嗎？**  
+是的，透過初始化單獨的 `IGmailClient` 每個帳戶的實例。
+
+**我可以用什麼格式儲存聯絡人？**  
+MSG和VCF是Aspose.Email支援的常用格式。
+
+**我可以獲得的聯絡人數量有限制嗎？**  
+Google API 有使用限制；有關具體信息，請參閱其文件。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ contact.Save(outputDir + "/contact_out.vcf", ContactSaveFormat.VCard);
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始在您的專案中實施這些技術，並透過安全、高效的電子郵件管理增強您的 .NET 應用程式的功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

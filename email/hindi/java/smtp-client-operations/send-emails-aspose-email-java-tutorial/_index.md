@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "इस विस्तृत गाइड से जावा में Aspose.Email का उपयोग करके ईमेल भेजने का तरीका जानें। कुशल ईमेल स्वचालन के लिए सेटअप, कनेक्शन और एकीकरण चरणों की खोज करें।"
-"title": "जावा में Aspose.Email का उपयोग करके ईमेल कैसे भेजें&#58; SMTP क्लाइंट संचालन के लिए एक व्यापक गाइड"
+"title": "जावा में Aspose.Email का उपयोग करके ईमेल कैसे भेजें: SMTP क्लाइंट संचालन के लिए एक व्यापक गाइड"
 "url": "/hi/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Email का उपयोग करके ईमेल कैसे भेजें: एक व्यापक गाइड
 
 ## परिचय
@@ -71,11 +66,4 @@ Aspose.Email का उपयोग करने के लिए आपको �
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://exchange.aspose.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

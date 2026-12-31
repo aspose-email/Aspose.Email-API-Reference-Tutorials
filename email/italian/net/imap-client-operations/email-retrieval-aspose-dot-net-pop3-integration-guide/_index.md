@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti a un server POP3 utilizzando Aspose.Email per .NET. Questa guida illustra la creazione di query email complesse e applicazioni pratiche."
-"title": "Padroneggia il recupero delle e-mail con Aspose.Email per .NET&#58; una guida completa all'integrazione POP3"
+"title": "Padroneggia il recupero delle e-mail con Aspose.Email per .NET: una guida completa all'integrazione POP3"
 "url": "/it/net/imap-client-operations/email-retrieval-aspose-dot-net-pop3-integration-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia il recupero delle email con Aspose.Email per .NET: una guida completa all'integrazione POP3
 
 ## Introduzione
@@ -166,11 +161,3 @@ A5: Aspose.Email supporta anche l'integrazione IMAP; fare riferimento alla relat
 - **Scaricamento**: Ottieni l'ultima versione di Aspose.Email per .NET da [Pagina delle versioni](https://releases.aspose.com/email/net/)
 - **Acquistare**: Acquista una licenza o ottieni una prova gratuita su [Acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita**: Scarica e prova Aspose.Email per .NET con questo link: [Prova gratuita](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

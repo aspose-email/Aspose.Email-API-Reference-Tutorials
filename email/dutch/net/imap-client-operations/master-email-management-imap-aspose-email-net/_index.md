@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding kunt maken met een IMAP-server en e-mails kunt filteren met hoofdlettergevoelige zoekopdrachten met Aspose.Email voor .NET. Verbeter uw vaardigheden in e-mailbeheer met deze stapsgewijze handleiding."
-"title": "E-mailbeheer onder de knie krijgen&#58; IMAP-e-mails verbinden en filteren met Aspose.Email voor .NET"
+"title": "E-mailbeheer onder de knie krijgen: IMAP-e-mails verbinden en filteren met Aspose.Email voor .NET"
 "url": "/nl/net/imap-client-operations/master-email-management-imap-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailbeheer onder de knie krijgen met Aspose.Email .NET: IMAP-e-mails verbinden en filteren
 
 ## Invoering
@@ -113,11 +108,4 @@ using Aspose.Email.Tools.Search;
 
 ImapQueryBuilder builder = new ImapQueryBuilder();
 builder.Subject.Contains("Newsletter\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

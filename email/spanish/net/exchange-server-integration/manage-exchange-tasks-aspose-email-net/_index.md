@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar tareas en un servidor Exchange con Aspose.Email para .NET. Esta guía abarca la configuración, el filtrado y la eliminación de tareas."
-"title": "Cómo administrar tareas de Exchange con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo administrar tareas de Exchange con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/manage-exchange-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa para administrar tareas de Exchange con Aspose.Email para .NET
 
 ## Introducción
@@ -145,16 +140,21 @@ Siguiendo esta guía, ha aprendido a administrar tareas de Exchange con Aspose.E
 Considere explorar funciones más avanzadas que ofrece Aspose.Email o integrarlo con otras soluciones empresariales para mejorar aún más sus capacidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Email para .NET?**
-   - Instalar a través de NuGet usando los comandos proporcionados anteriormente.
-2. **¿Puedo utilizar Aspose.Email con otros servicios de correo electrónico?**
-   - Sí, admite múltiples protocolos, incluidos IMAP, POP3 y SMTP.
-3. **¿Cuáles son algunos problemas comunes con la eliminación de tareas?**
-   - Asegúrese de tener los permisos adecuados; verifique la conectividad del servidor.
-4. **¿Hay alguna forma de filtrar tareas por rango de fechas?**
-   - Utilice condiciones de filtrado adicionales en el `FilterAndDeleteTasks` Método para criterios de fecha.
-5. **¿Cómo puedo gestionar grandes volúmenes de tareas de manera eficiente?**
-   - Optimice su código para el procesamiento por lotes y considere la paginación para la recuperación de tareas.
+
+**¿Cómo instalo Aspose.Email para .NET?**  
+Instalar a través de NuGet usando los comandos proporcionados anteriormente.
+
+**¿Puedo utilizar Aspose.Email con otros servicios de correo electrónico?**  
+Sí, admite múltiples protocolos, incluidos IMAP, POP3 y SMTP.
+
+**¿Cuáles son algunos problemas comunes con la eliminación de tareas?**  
+Asegúrese de tener los permisos adecuados; verifique la conectividad del servidor.
+
+**¿Hay alguna forma de filtrar tareas por rango de fechas?**  
+Utilice condiciones de filtrado adicionales en el `FilterAndDeleteTasks` Método para criterios de fecha.
+
+**¿Cómo puedo gestionar grandes volúmenes de tareas de manera eficiente?**  
+Optimice su código para el procesamiento por lotes y considere la paginación para la recuperación de tareas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -165,11 +165,3 @@ Considere explorar funciones más avanzadas que ofrece Aspose.Email o integrarlo
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de la gestión de tareas de Exchange con Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

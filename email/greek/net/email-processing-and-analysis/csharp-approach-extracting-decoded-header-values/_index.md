@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσέγγιση C# - Εξαγωγή αποκωδικοποιημένων τιμών κεφαλίδας
-
 
 Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία χρήσης του Aspose.Email για .NET για την εξαγωγή αποκωδικοποιημένων τιμών κεφαλίδας από μηνύματα email. Το Aspose.Email για .NET είναι μια ισχυρή βιβλιοθήκη που δίνει τη δυνατότητα στους προγραμματιστές να εργάζονται με διάφορες πτυχές των μηνυμάτων email, συμπεριλαμβανομένης της ανάγνωσης και του χειρισμού κεφαλίδων email.
 
@@ -85,11 +78,3 @@ class Program
 ## Σύναψη
 
 Σε αυτό το σεμινάριο, μάθατε πώς να χρησιμοποιείτε το Aspose.Email για .NET για να εξαγάγετε αποκωδικοποιημένες τιμές κεφαλίδας από μηνύματα email. Το Aspose.Email για .NET παρέχει ένα ολοκληρωμένο σύνολο εργαλείων που δίνει τη δυνατότητα στους προγραμματιστές να εργάζονται αποτελεσματικά με μηνύματα email, συμπεριλαμβανομένου του χειρισμού κεφαλίδων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

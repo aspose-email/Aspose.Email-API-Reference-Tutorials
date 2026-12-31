@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 中电子邮件标头的自定义
 
 ## 介绍
@@ -143,20 +138,20 @@ message.addHeader("X-Custom-Header", "HeaderValue");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for Java？**
-   - 一个用于在 Java 应用程序中创建、发送和管理电子邮件的综合库。
+**什么是 Aspose.Email for Java？**  
+一个用于在 Java 应用程序中创建、发送和管理电子邮件的综合库。
 
-2. **如何在电子邮件中设置自定义标题？**
-   - 使用 `addHeader` 方法 `MailMessage` 类包含任何额外的元数据。
+**如何在电子邮件中设置自定义标题？**  
+使用 `addHeader` 方法 `MailMessage` 类包含任何额外的元数据。
 
-3. **我可以使用 Aspose.Email 进行批量电子邮件操作吗？**
-   - 是的，但请确保优化性能并有效管理资源。
+**我可以使用 Aspose.Email 进行批量电子邮件操作吗？**  
+是的，但请确保优化性能并有效管理资源。
 
-4. **在哪里可以找到有关使用 Aspose.Email 的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/email/java/) 以获取详细指南和 API 参考。
+**在哪里可以找到有关使用 Aspose.Email 的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/email/java/) 以获取详细指南和 API 参考。
 
-5. **如果我的电子邮件发送不正确怎么办？**
-   - 检查所有必填字段是否已设置并遵循有效格式，尤其是电子邮件地址和标题。
+**如果我的电子邮件发送不正确怎么办？**  
+检查所有必填字段是否已设置并遵循有效格式，尤其是电子邮件地址和标题。
 
 ## 资源
 
@@ -166,11 +161,3 @@ message.addHeader("X-Custom-Header", "HeaderValue");
 - **免费试用：** [免费试用 Aspose Email](https://releases.aspose.com/email/java/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

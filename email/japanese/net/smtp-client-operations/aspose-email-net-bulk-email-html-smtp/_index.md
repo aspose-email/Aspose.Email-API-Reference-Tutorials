@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET による一括メール作成の習得: HTML と SMTP の統合
 
 ## 導入
@@ -163,16 +158,20 @@ foreach (DataRow currentRow in dt.Rows)
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET とは何ですか?**
-   - 開発者がプログラムで電子メールを作成、操作、送信できるようにする強力なライブラリ。
-2. **Aspose.Email を無料で使用できますか?**
-   - はい、仮免許証から始めましょう [Asposeのサイト](https://purchase。aspose.com/temporary-license/).
-3. **電子メールの HTML 本文をカスタマイズするにはどうすればよいですか?**
-   - HTML コンテンツ内でプレースホルダーを使用し、Aspose.Email のテンプレート エンジンを使用してそれらを動的にマージします。
-4. **一般的な SMTP エラーとは何ですか? また、それらをトラブルシューティングするにはどうすればよいですか?**
-   - 問題の原因として、認証情報やサーバー設定の誤りが挙げられます。すべての設定が正しいことを確認し、 [SMTPトラブルシューティングガイド](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **電子メールを非同期に送信することは可能ですか?**
-   - はい、一括メール操作中のパフォーマンスを向上させるために非同期パターンを実装します。
+**Aspose.Email for .NET とは何ですか?**  
+開発者がプログラムで電子メールを作成、操作、送信できるようにする強力なライブラリ。
+
+**Aspose.Email を無料で使用できますか?**  
+はい、仮免許証から始めましょう [Asposeのサイト](https://purchase。aspose.com/temporary-license/).
+
+**電子メールの HTML 本文をカスタマイズするにはどうすればよいですか?**  
+HTML コンテンツ内でプレースホルダーを使用し、Aspose.Email のテンプレート エンジンを使用してそれらを動的にマージします。
+
+**一般的な SMTP エラーとは何ですか? また、それらをトラブルシューティングするにはどうすればよいですか?**  
+問題の原因として、認証情報やサーバー設定の誤りが挙げられます。すべての設定が正しいことを確認し、 [SMTPトラブルシューティングガイド](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**電子メールを非同期に送信することは可能ですか?**  
+はい、一括メール操作中のパフォーマンスを向上させるために非同期パターンを実装します。
 
 ## リソース
 
@@ -182,11 +181,3 @@ foreach (DataRow currentRow in dt.Rows)
 - **無料トライアル**： [無料トライアルから始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

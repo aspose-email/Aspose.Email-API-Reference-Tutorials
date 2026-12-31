@@ -72,10 +72,6 @@ url: /th/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์แนบด้วย Aspose Email for Java
 
 เมื่อคุณต้องการ **บันทึกไฟล์แนบของอีเมล** จากไฟล์ MSG หรือ EML คู่มือฉบับนี้จะแสดง **วิธีบันทึกไฟล์แนบ** โดยใช้ Aspose Email for Java ทำให้งานเป็นเรื่องง่าย เมื่อจบบทเรียนคุณจะมีโปรแกรม Java ที่พร้อมรันซึ่งดึงไฟล์แนบทั้งหมดจากข้อความและเก็บไว้ในโฟลเดอร์ที่คุณเลือก
@@ -177,10 +173,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

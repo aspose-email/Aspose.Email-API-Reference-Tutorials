@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Microsoft Outlook'ta Aspose.Email for .NET kullanarak yinelenen görevlerin nasıl oluşturulacağını ve otomatikleştirileceğini öğrenin. Bu kılavuz, kurulum, ayarlama ve pratik uygulamaları kapsar."
-"title": "Aspose.Email for .NET ile Tekrarlayan Outlook Görevleri Oluşturun&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email for .NET ile Tekrarlayan Outlook Görevleri Oluşturun: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/calendar-appointments/create-recurring-outlook-tasks-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak Tekrarlayan Görev Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -197,11 +192,3 @@ Sonraki adımlar, diğer sistemlerle bütünleşme veya görev bildirimlerini ö
 - **Destek Forumu**: [Aspose Topluluğu](https://forum.aspose.com/c/email/10)
 
 Kodla deney yapmaktan ve özel ihtiyaçlarınıza uyacak şekilde özelleştirmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

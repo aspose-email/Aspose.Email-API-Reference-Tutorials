@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη συνδεσιμότητα του Exchange Server με το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // Δημιουργήστε μια παρουσία του ExchangeClient με διαπιστευτήρια και URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrator\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

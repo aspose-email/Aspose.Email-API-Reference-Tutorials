@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách đảm bảo mã hóa văn bản nhất quán cho email trong .NET bằng Aspose.Email. Hướng dẫn này bao gồm cài đặt, cấu hình và triển khai."
-"title": "Thiết lập mã hóa văn bản mặc định trong .NET bằng Aspose.Email&#58; Hướng dẫn đầy đủ"
+"title": "Thiết lập mã hóa văn bản mặc định trong .NET bằng Aspose.Email: Hướng dẫn đầy đủ"
 "url": "/vi/net/message-formatting-customization/aspose-email-net-default-text-encoding-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập mã hóa văn bản mặc định với Aspose.Email trong .NET: Hướng dẫn đầy đủ của bạn
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Hoàn toàn đúng! Nó hỗ trợ nhiều loại mã hóa, lý tưởng cho vi�
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã được trang bị đầy đủ để triển khai và tối ưu hóa mã hóa văn bản trong ứng dụng email của mình bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

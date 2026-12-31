@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine mensagens MAPI com Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -208,11 +203,3 @@ Os próximos passos incluem experimentar diferentes funcionalidades do Aspose.Em
 
 - **Documentação:** [Documentação do Aspose.Email para .NET](https://reference.aspose.com/email/net/)
 - **Download:** [Comunicados de e-mail do Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

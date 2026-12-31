@@ -66,11 +66,6 @@ url: /id/java/email-parsing-analysis/aspose-email-java-msg-receipts-vote-results
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca File MSG dengan Aspose.Email untuk Java
 
 ## Pendahuluan
@@ -254,11 +249,3 @@ Mengintegrasikan ekstrak ini dengan basis data atau alat BI meningkatkan nilai d
 - [Cara Memuat dan Mengurai File MSG Outlook Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Konversi MSG ke EML dan Kelola Lampiran dengan Aspose.Email untuk Java](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 - [Ekstrak Lampiran Inline Java – File MSG dengan Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

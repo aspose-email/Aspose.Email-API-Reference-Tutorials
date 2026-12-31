@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจจับข้อความ TNEF ใน C# - คำอธิบาย
-
 
 คู่มือนี้จะอธิบายทีละขั้นตอนโดยละเอียดเกี่ยวกับวิธีการตรวจจับข้อความ TNEF (Transport Neutral Encapsulation Format) โดยใช้ไลบรารี Aspose.Email สำหรับ .NET TNEF เป็นรูปแบบที่ใช้โดย Microsoft Outlook เพื่อห่อหุ้มข้อความที่มีเนื้อหาหลากหลายและไฟล์แนบภายในข้อความอีเมล Aspose.Email สำหรับ .NET นำเสนอชุด API ที่มีประสิทธิภาพเพื่อทำงานกับอีเมลและไฟล์แนบ รวมถึงข้อความ TNEF
 
@@ -123,14 +116,3 @@ foreach (var attachment in message.Attachments)
 ## บทสรุป
 
 ในคู่มือนี้ คุณจะได้เรียนรู้วิธีตรวจจับข้อความ TNEF (Transport Neutral Encapsulation Format) โดยใช้ไลบรารี Aspose.Email สำหรับ .NET ข้อความ TNEF ซึ่งมักใช้โดย Microsoft Outlook จะห่อหุ้มข้อความที่มีเนื้อหาหลากหลายและไฟล์แนบไว้ในอีเมล เมื่อปฏิบัติตามขั้นตอนที่ระบุไว้ในคู่มือนี้ คุณจะสามารถระบุข้อความ TNEF และแยกไฟล์แนบออกมาเพื่อประมวลผลเพิ่มเติมได้อย่างมีประสิทธิภาพ
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

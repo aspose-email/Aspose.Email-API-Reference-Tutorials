@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で Outlook の会話に接続して管理する方法
 
 ## 導入
@@ -159,17 +154,21 @@ Aspose.Email for .NET をプロジェクトに統合する場合は、次のヒ�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET を使用する利点は何ですか?**
-   - 強力な電子メール管理機能を提供します。
-   - EWS とシームレスに統合し、Exchange メールボックスを包括的に制御できます。
-2. **このライブラリを Outlook 365 で使用できますか?**
-   - はい、Aspose.Email は Outlook 365 を含むさまざまなバージョンの Outlook への接続をサポートしています。
-3. **Aspose.Email .NET のシステム要件は何ですか?**
-   - .NET Framework または .NET Core をサポートするあらゆる環境と互換性があります。
-4. **EWS クライアント接続を設定するときに認証エラーを処理するにはどうすればよいですか?**
-   - 資格情報とドメインが正しく構成されていることを確認し、Exchange サーバーへのネットワーク アクセスを確認します。
-5. **マルチスレッド電子メール処理はサポートされていますか?**
-   - はい、Aspose.Email は非同期操作をサポートしており、複数の電子メール タスクを同時に効率的に処理できます。
+**Aspose.Email for .NET を使用する利点は何ですか?**  
+強力な電子メール管理機能を提供します。
+- EWS とシームレスに統合し、Exchange メールボックスを包括的に制御できます。
+
+**このライブラリを Outlook 365 で使用できますか?**  
+はい、Aspose.Email は Outlook 365 を含むさまざまなバージョンの Outlook への接続をサポートしています。
+
+**Aspose.Email .NET のシステム要件は何ですか?**  
+.NET Framework または .NET Core をサポートするあらゆる環境と互換性があります。
+
+**EWS クライアント接続を設定するときに認証エラーを処理するにはどうすればよいですか?**  
+資格情報とドメインが正しく構成されていることを確認し、Exchange サーバーへのネットワーク アクセスを確認します。
+
+**マルチスレッド電子メール処理はサポートされていますか?**  
+はい、Aspose.Email は非同期操作をサポートしており、複数の電子メール タスクを同時に効率的に処理できます。
 
 ## リソース
 - **ドキュメント:** [Aspose Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -178,11 +177,3 @@ Aspose.Email for .NET をプロジェクトに統合する場合は、次のヒ�
 - **無料トライアル:** [Aspose 無料トライアル](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

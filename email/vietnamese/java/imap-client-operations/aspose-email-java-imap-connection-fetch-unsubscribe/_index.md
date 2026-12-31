@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối với máy chủ IMAP bằng Aspose.Email cho Java, lấy email và quản lý đăng ký hiệu quả. Hoàn hảo cho tự động hóa email trong các ứng dụng doanh nghiệp hoặc cá nhân."
-"title": "Cách kết nối với máy chủ IMAP bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách kết nối với máy chủ IMAP bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/imap-client-operations/aspose-email-java-imap-connection-fetch-unsubscribe/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối với máy chủ IMAP bằng Aspose.Email cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -143,16 +138,21 @@ Chúng tôi đã khám phá cách kết nối với máy chủ IMAP bằng Aspos
 Hãy thực hiện bước tiếp theo bằng cách áp dụng giải pháp này vào tình huống thực tế hoặc khám phá các tính năng nâng cao hơn do Aspose.Email for Java cung cấp!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để kết nối với máy chủ IMAP bằng Aspose.Email?**
-   - Thiết lập của bạn `ImapClient` với máy chủ, cổng, tên người dùng và mật khẩu.
-2. **Có những tùy chọn bảo mật nào trong Aspose.Email?**
-   - Sử dụng giao thức mã hóa TLS và bảo mật ngầm SSL để có kết nối an toàn.
-3. **Tôi có thể lấy email từ nhiều thư mục bằng cách sử dụng thiết lập này không?**
-   - Có, sử dụng các phương pháp như `selectFolder` để chuyển đổi giữa các thư mục trước khi tải tin nhắn.
-4. **Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**
-   - Lấy theo lô và quản lý việc sử dụng bộ nhớ bằng cách loại bỏ tài nguyên sau khi xử lý.
-5. **Tôi có thể tìm thêm thông tin về Aspose.Email cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và ví dụ.
+
+**Làm thế nào để kết nối với máy chủ IMAP bằng Aspose.Email?**  
+Thiết lập của bạn `ImapClient` với máy chủ, cổng, tên người dùng và mật khẩu.
+
+**Có những tùy chọn bảo mật nào trong Aspose.Email?**  
+Sử dụng giao thức mã hóa TLS và bảo mật ngầm SSL để có kết nối an toàn.
+
+**Tôi có thể lấy email từ nhiều thư mục bằng cách sử dụng thiết lập này không?**  
+Có, sử dụng các phương pháp như `selectFolder` để chuyển đổi giữa các thư mục trước khi tải tin nhắn.
+
+**Làm thế nào để xử lý khối lượng email lớn một cách hiệu quả?**  
+Lấy theo lô và quản lý việc sử dụng bộ nhớ bằng cách loại bỏ tài nguyên sau khi xử lý.
+
+**Tôi có thể tìm thêm thông tin về Aspose.Email cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Email Aspose](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Hãy thực hiện bước tiếp theo bằng cách áp dụng giải pháp này
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Nâng cao kỹ năng tự động hóa email của bạn lên một tầm cao mới bằng cách tận dụng Aspose.Email cho Java và đừng ngần ngại liên hệ với chúng tôi nếu bạn có thắc mắc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

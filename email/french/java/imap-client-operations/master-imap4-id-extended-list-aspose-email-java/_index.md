@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les fonctionnalités d'identification IMAP4 et de liste étendue dans Aspose.Email pour Java
 
 ## Introduction
@@ -150,16 +145,21 @@ Tout au long de ce tutoriel, nous avons exploré comment exploiter les fonctionn
 Prêt à approfondir ? Essayez d'appliquer ces concepts dans un projet ou explorez les [Documentation Aspose.Email](https://reference.aspose.com/email/java/) pour plus d'informations.
 
 ## Section FAQ
-1. **Qu'est-ce que l'extension d'ID IMAP4 ?**
-   - Il est utilisé par les clients pour communiquer leurs capacités et leur identité au serveur.
-2. **Comment gérer les erreurs de connexion dans Aspose.Email ?**
-   - Implémentez des blocs try-catch autour des appels réseau et vérifiez les exceptions spécifiques.
-3. **Puis-je utiliser Aspose.Email avec différents fournisseurs de messagerie ?**
-   - Oui, il prend en charge une large gamme de serveurs IMAP, notamment Gmail, Yahoo et autres.
-4. **Quels sont les avantages de l’utilisation de commandes de liste étendue dans IMAP ?**
-   - Ils vous permettent de récupérer des attributs de dossier détaillés au-delà des simples noms.
-5. **Aspose.Email Java est-il adapté aux applications d'entreprise ?**
-   - Absolument, son ensemble de fonctionnalités robustes le rend idéal pour les solutions de messagerie de niveau entreprise.
+
+**Qu'est-ce que l'extension d'ID IMAP4 ?**  
+Il est utilisé par les clients pour communiquer leurs capacités et leur identité au serveur.
+
+**Comment gérer les erreurs de connexion dans Aspose.Email ?**  
+Implémentez des blocs try-catch autour des appels réseau et vérifiez les exceptions spécifiques.
+
+**Puis-je utiliser Aspose.Email avec différents fournisseurs de messagerie ?**  
+Oui, il prend en charge une large gamme de serveurs IMAP, notamment Gmail, Yahoo et autres.
+
+**Quels sont les avantages de l’utilisation de commandes de liste étendue dans IMAP ?**  
+Ils vous permettent de récupérer des attributs de dossier détaillés au-delà des simples noms.
+
+**Aspose.Email Java est-il adapté aux applications d'entreprise ?**  
+Absolument, son ensemble de fonctionnalités robustes le rend idéal pour les solutions de messagerie de niveau entreprise.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ Prêt à approfondir ? Essayez d'appliquer ces concepts dans un projet ou explo
 - [Essai gratuit](https://releases.aspose.com/email/java/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

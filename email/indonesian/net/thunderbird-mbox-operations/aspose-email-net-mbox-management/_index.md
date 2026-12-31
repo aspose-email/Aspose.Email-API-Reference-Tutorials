@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola file MBOX secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup membaca dan menulis arsip MBOX, mengoptimalkan kinerja, dan mengintegrasikannya ke dalam aplikasi Anda."
-"title": "Kuasai Manajemen File MBOX di .NET dengan Aspose.Email&#58; Panduan Lengkap untuk Pengguna Thunderbird"
+"title": "Kuasai Manajemen File MBOX di .NET dengan Aspose.Email: Panduan Lengkap untuk Pengguna Thunderbird"
 "url": "/id/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen File MBOX dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -192,11 +187,3 @@ A5: Periksa [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk s
 - **Uji Coba Gratis**: Uji fitur dengan uji coba gratis [Di Sini](https://releases.aspose.com/email/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk pengujian komprehensif [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

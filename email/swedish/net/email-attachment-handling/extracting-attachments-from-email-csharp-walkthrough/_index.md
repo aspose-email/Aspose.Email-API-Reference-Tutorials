@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera bilagor från e-post – C#-genomgång
-
 
 ## Introduktion till att extrahera bilagor från e-post - C#-genomgång med Aspose.Email för .NET
 
@@ -122,11 +115,3 @@ Aspose.Email stöder .NET Framework och .NET Core.
 ### Var kan jag hitta mer information om Aspose.Email?
 
 För detaljerad dokumentation och exempel, se [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

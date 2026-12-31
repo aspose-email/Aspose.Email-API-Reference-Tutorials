@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 작업을 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 IMAP 폴더를 안전하게 연결, 삭제 및 이름 변경하는 방법을 다룹니다."
-"title": "Aspose.Email을 사용하여 .NET에서 IMAP 클라이언트 작업 마스터하기&#58; 폴더 연결, 삭제 및 이름 바꾸기"
+"title": "Aspose.Email을 사용하여 .NET에서 IMAP 클라이언트 작업 마스터하기: 폴더 연결, 삭제 및 이름 바꾸기"
 "url": "/ko/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 IMAP 클라이언트 작업 마스터하기
 
 ## 소개
@@ -187,16 +182,20 @@ Aspose.Email .NET 라이브러리를 사용하여 폴더를 연결, 삭제 및 �
 
 ## FAQ 섹션
 
-1. **IMAP 서버 인증 오류는 어떻게 처리하나요?**
-   - 자격 증명이 올바른지 확인하고 네트워크 권한을 확인하세요.
-2. **폴더 이름을 바꿀 때 폴더가 존재하지 않으면 어떻게 해야 하나요?**
-   - 이름을 바꾸기 전에 폴더 이름이 존재하는지 확인하세요.
-3. **Aspose.Email을 다른 이메일 프로토콜과 함께 사용할 수 있나요?**
-   - 네, Aspose.Email은 POP3와 SMTP도 지원합니다.
-4. **대규모 애플리케이션에서 Aspose.Email 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 효율적인 연결 설정을 사용하고 리소스를 올바르게 관리하세요.
-5. **Aspose.Email .NET과 관련된 롱테일 키워드는 무엇이 있나요?**
-   - "Aspose.Email .NET IMAP 클라이언트 작업", "Aspose.Email을 사용한 보안 IMAP 연결"
+**IMAP 서버 인증 오류는 어떻게 처리하나요?**  
+자격 증명이 올바른지 확인하고 네트워크 권한을 확인하세요.
+
+**폴더 이름을 바꿀 때 폴더가 존재하지 않으면 어떻게 해야 하나요?**  
+이름을 바꾸기 전에 폴더 이름이 존재하는지 확인하세요.
+
+**Aspose.Email을 다른 이메일 프로토콜과 함께 사용할 수 있나요?**  
+네, Aspose.Email은 POP3와 SMTP도 지원합니다.
+
+**대규모 애플리케이션에서 Aspose.Email 성능을 최적화하려면 어떻게 해야 하나요?**  
+효율적인 연결 설정을 사용하고 리소스를 올바르게 관리하세요.
+
+**Aspose.Email .NET과 관련된 롱테일 키워드는 무엇이 있나요?**  
+"Aspose.Email .NET IMAP 클라이언트 작업", "Aspose.Email을 사용한 보안 IMAP 연결"
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/net/)
@@ -207,11 +206,3 @@ Aspose.Email .NET 라이브러리를 사용하여 폴더를 연결, 삭제 및 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 이제 Aspose.Email for .NET을 사용하여 IMAP 클라이언트 작업을 자신 있게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kütüphanesini Kullanarak Java'da POP3 İstemcisi Nasıl Kurulur
 
 ## giriiş
@@ -141,16 +136,21 @@ Uygulamanızın e-posta işlevselliğini daha da geliştirmek için Aspose.Email
 Çözümü bugün projelerinize uygulamayı deneyin ve Aspose.Email for Java'nın tüm potansiyelini keşfedin!
 
 ## SSS Bölümü
-1. **Bağlantı sorunlarını nasıl giderebilirim?**
-   - Sunucu adresini, kullanıcı adını ve şifrenin doğruluğunu doğrulayın.
-2. **Lisans olmadan Aspose.Email'i kullanabilir miyim?**
-   - Değerlendirme amaçlı ücretsiz deneme imkânı mevcuttur.
-3. **Sunucu yeteneklerini almanın faydaları nelerdir?**
-   - Mevcut özelliklerin daha iyi anlaşılmasını ve verimli kullanılmasını sağlar.
-4. **Aspose.Email tüm Java sürümleriyle uyumlu mudur?**
-   - Evet, çeşitli JDK sürümlerini destekler; ortamınıza göre uyumluluğu sağlayın.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk ve resmi destek için.
+
+**Bağlantı sorunlarını nasıl giderebilirim?**  
+Sunucu adresini, kullanıcı adını ve şifrenin doğruluğunu doğrulayın.
+
+**Lisans olmadan Aspose.Email'i kullanabilir miyim?**  
+Değerlendirme amaçlı ücretsiz deneme imkânı mevcuttur.
+
+**Sunucu yeteneklerini almanın faydaları nelerdir?**  
+Mevcut özelliklerin daha iyi anlaşılmasını ve verimli kullanılmasını sağlar.
+
+**Aspose.Email tüm Java sürümleriyle uyumlu mudur?**  
+Evet, çeşitli JDK sürümlerini destekler; ortamınıza göre uyumluluğu sağlayın.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/)
@@ -160,11 +160,3 @@ Uygulamanızın e-posta işlevselliğini daha da geliştirmek için Aspose.Email
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 
 Bu kaynaklarla, Aspose.Email kullanarak Java uygulamalarınızda e-posta işlemeyi entegre etmeye ve optimize etmeye başlamak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

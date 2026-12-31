@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で PST ファイルから MemoryStream にメールを保存する方法
 ## 導入
 PSTファイルからメールをディスクに保存せずに抽出することで、データのアーカイブと処理を大幅に効率化できます。このチュートリアルでは、Aspose.Email for .NETを使用してメッセージを直接PSTファイルに保存する方法を説明します。 `MemoryStream`効率性と柔軟性の両方が向上します。
@@ -117,16 +112,21 @@ PSTファイルからメールを保存する方法を学びました `MemoryStr
 - この機能を既存の電子メール管理ソリューションに統合することを検討してください。
 
 ## FAQセクション
-1. **受信トレイ以外のフォルダーからメールを保存できますか?**
-   - はい、フォルダパスを変更します `GetSubFolder("Inbox")` 任意のフォルダ名に変更します。
-2. **PST ファイルがパスワードで保護されている場合はどうなりますか?**
-   - コンテンツにアクセスする前に、資格情報を提供するか、保護を解除する必要があります。
-3. **電子メールの抽出中に例外を処理するにはどうすればよいですか?**
-   - 重要な操作の周囲にtry-catchブロックを実装します。 `FromFile` そして `SaveMessageToStream`。
-4. **MemoryStream から電子メールをディスクに保存することは可能ですか?**
-   - はい、 `MemoryStream` 標準の .NET メソッドを使用してコンテンツをファイルに保存します。
-5. **Aspose.Email は大きな PST ファイルを効率的に処理できますか?**
-   - はい。ただし、前述したように、パフォーマンスとメモリ使用量を考慮してコードを最適化することを検討してください。
+
+**受信トレイ以外のフォルダーからメールを保存できますか?**  
+はい、フォルダパスを変更します `GetSubFolder("Inbox")` 任意のフォルダ名に変更します。
+
+**PST ファイルがパスワードで保護されている場合はどうなりますか?**  
+コンテンツにアクセスする前に、資格情報を提供するか、保護を解除する必要があります。
+
+**電子メールの抽出中に例外を処理するにはどうすればよいですか?**  
+重要な操作の周囲にtry-catchブロックを実装します。 `FromFile` そして `SaveMessageToStream`。
+
+**MemoryStream から電子メールをディスクに保存することは可能ですか?**  
+はい、 `MemoryStream` 標準の .NET メソッドを使用してコンテンツをファイルに保存します。
+
+**Aspose.Email は大きな PST ファイルを効率的に処理できますか?**  
+はい。ただし、前述したように、パフォーマンスとメモリ使用量を考慮してコードを最適化することを検討してください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -135,11 +135,3 @@ PSTファイルからメールを保存する方法を学びました `MemoryStr
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

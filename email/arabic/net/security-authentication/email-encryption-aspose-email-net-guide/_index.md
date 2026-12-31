@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تشفير البريد الإلكتروني في .NET باستخدام Aspose.Email: دليل شامل للمطورين
 
 ## مقدمة
@@ -149,20 +144,20 @@ msg.Encrypt(publicCert);
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو استخدام Aspose.Email لـ .NET؟**
-   - إنها مكتبة شاملة لإدارة عمليات البريد الإلكتروني، بما في ذلك إرسال واستقبال وتشفير رسائل البريد الإلكتروني في تطبيقات .NET.
+**ما هو استخدام Aspose.Email لـ .NET؟**  
+إنها مكتبة شاملة لإدارة عمليات البريد الإلكتروني، بما في ذلك إرسال واستقبال وتشفير رسائل البريد الإلكتروني في تطبيقات .NET.
 
-2. **هل يمكنني استخدام Aspose.Email على كل من Windows وLinux؟**
-   - نعم، يدعم Aspose.Email التطوير عبر الأنظمة الأساسية باستخدام .NET Core.
+**هل يمكنني استخدام Aspose.Email على كل من Windows وLinux؟**  
+نعم، يدعم Aspose.Email التطوير عبر الأنظمة الأساسية باستخدام .NET Core.
 
-3. **كيف أتعامل مع الأخطاء أثناء التشفير؟**
-   - التحقق من وجود استثناءات متعلقة بمشكلات تحميل الشهادة أو تنسيق الرسالة.
+**كيف أتعامل مع الأخطاء أثناء التشفير؟**  
+التحقق من وجود استثناءات متعلقة بمشكلات تحميل الشهادة أو تنسيق الرسالة.
 
-4. **هل هناك تكلفة مرتبطة باستخدام Aspose.Email؟**
-   - تتوفر نسخة تجريبية مجانية؛ وبعد ذلك، قد تحتاج إلى شراء ترخيص.
+**هل هناك تكلفة مرتبطة باستخدام Aspose.Email؟**  
+تتوفر نسخة تجريبية مجانية؛ وبعد ذلك، قد تحتاج إلى شراء ترخيص.
 
-5. **أين يمكنني العثور على مزيد من المعلومات حول معايير تشفير البريد الإلكتروني؟**
-   - قم بزيارة الموقع الرسمي [وثائق Aspose](https://reference.aspose.com/email/net/) للحصول على إرشادات ومواصفات مفصلة.
+**أين يمكنني العثور على مزيد من المعلومات حول معايير تشفير البريد الإلكتروني؟**  
+قم بزيارة الموقع الرسمي [وثائق Aspose](https://reference.aspose.com/email/net/) للحصول على إرشادات ومواصفات مفصلة.
 
 ## موارد
 - **التوثيق:** [مرجع Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ msg.Encrypt(publicCert);
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

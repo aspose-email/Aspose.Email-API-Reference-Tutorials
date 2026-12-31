@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java を使用して SOCKS および HTTP プロキシ経由でメールを送信する方法
 
 ## 導入
@@ -160,20 +155,20 @@ Aspose.Email が提供するその他の機能を調べたり、他のシステ�
 
 ## FAQセクション
 
-1. **SOCKS プロキシとは何ですか?**
-   - SOCKS プロキシは、トランスポート層でトラフィックをルーティングし、HTTP や FTP などのさまざまなプロトコルをサポートするネットワーク プロキシの一種です。
+**SOCKS プロキシとは何ですか?**  
+SOCKS プロキシは、トランスポート層でトラフィックをルーティングし、HTTP や FTP などのさまざまなプロトコルをサポートするネットワーク プロキシの一種です。
 
-2. **Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**
-   - 訪問 [このリンク](https://purchase.aspose.com/temporary-license/) 無料の一時ライセンスを申請します。
+**Aspose.Email の一時ライセンスを取得するにはどうすればよいですか?**  
+訪問 [このリンク](https://purchase.aspose.com/temporary-license/) 無料の一時ライセンスを申請します。
 
-3. **プロキシは電子メールの配信時間に影響しますか?**
-   - はい、プロキシを使用すると、追加のルーティング手順により遅延が発生する可能性があります。
+**プロキシは電子メールの配信時間に影響しますか?**  
+はい、プロキシを使用すると、追加のルーティング手順により遅延が発生する可能性があります。
 
-4. **電子メールの送信にはSOCKS5の方がHTTPよりも優れていますか?**
-   - 使用事例によって異なります。SOCKS5 は、HTTP と比較して、より多くのプロトコルと認証方法をサポートしています。
+**電子メールの送信にはSOCKS5の方がHTTPよりも優れていますか?**  
+使用事例によって異なります。SOCKS5 は、HTTP と比較して、より多くのプロトコルと認証方法をサポートしています。
 
-5. **プロキシとの接続問題をトラブルシューティングするにはどうすればよいですか?**
-   - プロキシ設定が正しいことを確認し、ネットワーク接続を確認し、ログにエラーがないか確認します。
+**プロキシとの接続問題をトラブルシューティングするにはどうすればよいですか?**  
+プロキシ設定が正しいことを確認し、ネットワーク接続を確認し、ログにエラーがないか確認します。
 
 ## リソース
 
@@ -183,11 +178,3 @@ Aspose.Email が提供するその他の機能を調べたり、他のシステ�
 - [無料試用版](https://releases.aspose.com/email/java/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

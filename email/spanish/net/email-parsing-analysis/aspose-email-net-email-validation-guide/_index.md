@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar la validación de correo electrónico utilizando Aspose.Email para .NET para garantizar direcciones de correo electrónico precisas y confiables en su aplicación."
-"title": "Cómo validar direcciones de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo validar direcciones de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo validar direcciones de correo electrónico con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -137,20 +132,20 @@ Los próximos pasos incluyen explorar funcionalidades adicionales de la API de A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca integral para administrar operaciones de correo electrónico, incluida la validación, dentro de aplicaciones .NET.
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca integral para administrar operaciones de correo electrónico, incluida la validación, dentro de aplicaciones .NET.
 
-2. **¿Puedo utilizar Aspose.Email gratis?**
-   - Sí, hay una prueba gratuita disponible para probar las funciones antes de la compra o la adquisición de una licencia temporal.
+**¿Puedo utilizar Aspose.Email gratis?**  
+Sí, hay una prueba gratuita disponible para probar las funciones antes de la compra o la adquisición de una licencia temporal.
 
-3. **¿Cómo manejo las direcciones de correo electrónico no válidas?**
-   - Utilice el `ValidationResult` objeto para obtener mensajes de error detallados y abordar los problemas en consecuencia.
+**¿Cómo manejo las direcciones de correo electrónico no válidas?**  
+Utilice el `ValidationResult` objeto para obtener mensajes de error detallados y abordar los problemas en consecuencia.
 
-4. **¿Es necesaria la búsqueda de DNS durante la validación?**
-   - Para una validación exhaustiva, se pueden realizar búsquedas de DNS como un paso opcional para verificar la existencia del dominio.
+**¿Es necesaria la búsqueda de DNS durante la validación?**  
+Para una validación exhaustiva, se pueden realizar búsquedas de DNS como un paso opcional para verificar la existencia del dominio.
 
-5. **¿Cuáles son algunos errores comunes en la validación de correo electrónico?**
-   - Ignorar los dominios internacionalizados o no verificar las direcciones de correo electrónico descartables son descuidos típicos.
+**¿Cuáles son algunos errores comunes en la validación de correo electrónico?**  
+Ignorar los dominios internacionalizados o no verificar las direcciones de correo electrónico descartables son descuidos típicos.
 
 ## Recursos
 
@@ -162,11 +157,3 @@ Los próximos pasos incluyen explorar funcionalidades adicionales de la API de A
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Esta guía le proporciona las herramientas para implementar y aprovechar eficazmente la validación de correo electrónico en sus aplicaciones .NET con Aspose.Email. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

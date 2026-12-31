@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connexion à Microsoft Exchange Server à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -178,11 +173,3 @@ A5 : Oui, Aspose.Email prend en charge plusieurs protocoles tels que IMAP, POP3
 - **Essai gratuit**: [Essais gratuits d'Aspose Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose - Section e-mail](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

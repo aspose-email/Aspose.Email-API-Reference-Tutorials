@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Ladda och spara EML-filer med Aspose.Email för .NET
 
 ## Introduktion
@@ -32,7 +27,6 @@ Innan vi börjar, se till att du har följande:
 ### Obligatoriska bibliotek, versioner och beroenden
 - **Aspose.Email för .NET**Viktigt för hantering av e-poståtgärder. Säkerställ kompatibilitet med din projektkonfiguration.
   
-
 ### Krav för miljöinstallation
 - En utvecklingsmiljö konfigurerad med .NET (helst .NET Core eller .NET Framework).
 - Grundläggande kunskaper i C# och förtrogenhet med fil-I/O-operationer.
@@ -129,11 +123,4 @@ Använda `MailMessage.Save` med `SaveOptions.DefaultEml` att skriva tillbaka til
 ```csharp
 // Spara det laddade e-postmeddelandet tillbaka till en EML-fil i standardformat
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

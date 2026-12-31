@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a administrar los permisos de carpetas en Microsoft Exchange Server con Aspose.Email para Java. Esta guía paso a paso explica la configuración, el listado de carpetas y la administración de permisos."
-"title": "Administrar permisos de carpetas de Exchange con Aspose.Email para Java&#58; guía paso a paso"
+"title": "Administrar permisos de carpetas de Exchange con Aspose.Email para Java: guía paso a paso"
 "url": "/es/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa para administrar los permisos de carpetas de Exchange con Aspose.Email para Java
 
 ## Introducción
@@ -67,11 +62,4 @@ import com.aspose.email.IEWSClient;
 
 IEWSClient client = EWSClient.getEWSClient(
     "https://outlook.office365.com/exchangeews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

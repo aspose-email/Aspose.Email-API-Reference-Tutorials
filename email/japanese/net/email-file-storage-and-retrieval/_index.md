@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 効率的な電子メールファイルの保存と取得
-
 
 ## 導入
 
@@ -35,11 +28,3 @@ C#とAspose.Email for .NETを使用してZimbra TGZストレージメッセー�
 C#とAspose.Email for .NETを使用してNSFストレージメッセージを読み取る方法を学びましょう。コード例を交えたステップバイステップガイドです。
 ### [C# で Zimbra TGZ ストレージからメッセージを保存する](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Aspose.Email for .NETを使用してZimbra TGZメールを抽出する方法を学びましょう。効率的なメール管理のためのソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

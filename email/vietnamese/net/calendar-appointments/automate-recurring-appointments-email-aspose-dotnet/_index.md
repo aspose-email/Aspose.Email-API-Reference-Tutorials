@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa và gửi các cuộc hẹn định kỳ qua Email bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -162,16 +157,21 @@ Hướng dẫn này trình bày cách tạo và gửi tin nhắn email với cá
 Khám phá thêm nhiều tính năng của Aspose.Email bằng cách kiểm tra [tài liệu](https://reference.aspose.com/email/net/). Tích hợp giải pháp này vào các dự án của bạn để hợp lý hóa quy trình lập lịch trình một cách hiệu quả.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi phải xử lý các vấn đề xác thực với SMTP như thế nào?**
-   - Xác minh thông tin đăng nhập và đảm bảo quyền truy cập ứng dụng ít an toàn hơn được bật cho tài khoản Gmail.
-2. **Tôi có thể tùy chỉnh thêm nội dung email không?**
-   - Có, hãy sử dụng nội dung HTML hoặc tệp đính kèm để nâng cao chất lượng email của bạn.
-3. **Nếu cuộc hẹn của tôi cần phải tái khám hàng ngày thay vì hàng tuần thì sao?**
-   - Sử dụng `DailyRecurrencePattern` với các thông số tương tự như `WeeklyRecurrencePattern`.
-4. **Làm thế nào để khắc phục lỗi gửi email không thành công?**
-   - Kiểm tra kết nối mạng, cài đặt máy chủ SMTP và bộ lọc thư rác của người nhận.
-5. **Có thể tích hợp Aspose.Email với hệ thống CRM không?**
-   - Có, hãy sử dụng API Aspose.Email để lấy thông tin liên hệ từ CRM trước khi gửi email.
+
+**Tôi phải xử lý các vấn đề xác thực với SMTP như thế nào?**  
+Xác minh thông tin đăng nhập và đảm bảo quyền truy cập ứng dụng ít an toàn hơn được bật cho tài khoản Gmail.
+
+**Tôi có thể tùy chỉnh thêm nội dung email không?**  
+Có, hãy sử dụng nội dung HTML hoặc tệp đính kèm để nâng cao chất lượng email của bạn.
+
+**Nếu cuộc hẹn của tôi cần phải tái khám hàng ngày thay vì hàng tuần thì sao?**  
+Sử dụng `DailyRecurrencePattern` với các thông số tương tự như `WeeklyRecurrencePattern`.
+
+**Làm thế nào để khắc phục lỗi gửi email không thành công?**  
+Kiểm tra kết nối mạng, cài đặt máy chủ SMTP và bộ lọc thư rác của người nhận.
+
+**Có thể tích hợp Aspose.Email với hệ thống CRM không?**  
+Có, hãy sử dụng API Aspose.Email để lấy thông tin liên hệ từ CRM trước khi gửi email.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +180,3 @@ Khám phá thêm nhiều tính năng của Aspose.Email bằng cách kiểm tra 
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

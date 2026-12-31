@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách lấy email hiệu quả theo cách không đồng bộ bằng Aspose.Email cho .NET, bao gồm cách sử dụng nhóm luồng và các biện pháp thực hành tốt nhất."
-"title": "Tải Email IMAP Không Đồng Bộ với Aspose.Email .NET&#58; Hướng Dẫn Đầy Đủ"
+"title": "Tải Email IMAP Không Đồng Bộ với Aspose.Email .NET: Hướng Dẫn Đầy Đủ"
 "url": "/vi/net/imap-client-operations/async-imap-email-fetching-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải Email IMAP Không Đồng Bộ với Aspose.Email .NET: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ A: Mặc dù không có giới hạn cứng, nhưng việc quản lý việc s�
 - **Tải về**: [Bản phát hành Email Aspose](https://releases.aspose.com/email/net/)
 - **Mua giấy phép**: [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

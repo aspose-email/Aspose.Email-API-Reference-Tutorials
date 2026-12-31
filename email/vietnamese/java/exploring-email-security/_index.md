@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khám phá bảo mật email với Aspose.Email cho Java
-
 
 Bảo mật email là mối quan tâm hàng đầu trong thời đại kỹ thuật số ngày nay. Với sự gia tăng tinh vi của các mối đe dọa mạng, việc bảo vệ thông tin nhạy cảm và đảm bảo tính bảo mật của giao tiếp email là rất quan trọng. Trong bài viết này, chúng ta sẽ đi sâu vào thế giới hướng dẫn bảo mật email bằng Aspose.Email for Java, một API mạnh mẽ cung cấp các giải pháp toàn diện cho quản lý và bảo mật email.
 
@@ -35,11 +28,3 @@ Tóm lại, bảo mật email là ưu tiên hàng đầu đối với cả doanh
 ## Khám phá bảo mật email với Aspose.Email cho Java Tutorials
 ### [Mã hóa và giải mã email với Aspose.Email](./email-encryption-and-decryption/)
 Tìm hiểu cách bảo mật email của bạn bằng Mã hóa và Giải mã Email bằng Aspose.Email cho Java. Hướng dẫn từng bước, mã nguồn và Câu hỏi thường gặp kèm theo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

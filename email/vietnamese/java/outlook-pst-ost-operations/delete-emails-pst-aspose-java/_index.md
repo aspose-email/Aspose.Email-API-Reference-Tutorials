@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách xóa email khỏi tệp PST hiệu quả bằng Aspose.Email for Java. Hướng dẫn này bao gồm cả xóa từng email và xóa hàng loạt với hướng dẫn từng bước."
-"title": "Xóa Email khỏi Tệp PST bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xóa Email khỏi Tệp PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/outlook-pst-ost-operations/delete-emails-pst-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai Aspose.Email cho Java để xóa email khỏi tệp PST của Outlook
 
 ## Giới thiệu
@@ -139,16 +134,22 @@ Tích hợp Aspose.Email với các hệ thống khác như cơ sở dữ liệu
 Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng Aspose.Email for Java để xóa các mục khỏi tệp PST theo từng mục riêng lẻ và hàng loạt. Thử nghiệm với các điều kiện và truy vấn khác nhau để điều chỉnh giải pháp theo nhu cầu của bạn. Khám phá thêm bằng cách tích hợp các khả năng này vào các hệ thống quản lý email lớn hơn.
 Sẵn sàng nâng cao kỹ năng quản lý email của bạn lên một tầm cao mới? Hãy thử triển khai giải pháp này ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-**H: Aspose.Email for Java là gì?**
+
+**H: Aspose.Email for Java là gì?**  
 A: Đây là thư viện cho phép các nhà phát triển thao tác và xử lý email ở nhiều định dạng khác nhau, bao gồm cả tệp PST.
-**H: Tôi phải thiết lập môi trường để sử dụng Aspose.Email như thế nào?**
+
+**H: Tôi phải thiết lập môi trường để sử dụng Aspose.Email như thế nào?**  
 A: Cài đặt JDK 16 trở lên, thêm Aspose.Email làm phụ thuộc Maven và cấu hình IDE của bạn.
-**H: Tôi có thể xóa các mục dựa trên các tiêu chí khác ngoài tiêu đề email không?**
+
+**H: Tôi có thể xóa các mục dựa trên các tiêu chí khác ngoài tiêu đề email không?**  
 A: Có, bạn có thể sửa đổi truy vấn để lọc theo người gửi, ngày tháng hoặc các thuộc tính khác.
-**H: Một số vấn đề phổ biến khi xóa email khỏi tệp PST là gì?**
+
+**H: Một số vấn đề phổ biến khi xóa email khỏi tệp PST là gì?**  
 A: Đảm bảo định nghĩa đường dẫn chính xác và xử lý các trường hợp ngoại lệ cho lỗi truy cập tệp.
-**H: Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**
+
+**H: Làm thế nào để tôi có được giấy phép sử dụng Aspose.Email?**  
 A: Truy cập trang web Aspose để mua giấy phép hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Email Aspose](https://reference.aspose.com/email/java/)
 - **Tải xuống:** [Bản phát hành Java của Aspose Email](https://releases.aspose.com/email/java/)
@@ -156,11 +157,3 @@ A: Truy cập trang web Aspose để mua giấy phép hoặc yêu cầu cấp gi
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí Email Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

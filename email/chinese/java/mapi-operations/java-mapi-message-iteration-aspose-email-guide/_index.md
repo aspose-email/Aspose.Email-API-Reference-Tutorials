@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 进行 Java MAPI 消息迭代：综合指南
 
 ## 介绍
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### 结论
 
 本指南全面讲解了如何设置 Aspose.Email for Java 并实现可迭代的 MAPI 消息集合。遵循这些步骤，您可以有效地增强电子邮件自动化流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

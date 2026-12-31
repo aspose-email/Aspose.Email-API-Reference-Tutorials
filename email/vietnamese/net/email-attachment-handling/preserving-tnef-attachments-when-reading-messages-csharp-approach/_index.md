@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo toàn tệp đính kèm TNEF khi đọc tin nhắn - Phương pháp tiếp cận C#
-
 
 ## Giới thiệu về TNEF Đính kèm
 
@@ -140,11 +133,3 @@ Hoàn toàn có thể! Aspose.Email được thiết kế để phục vụ cho 
 ### Aspose.Email có được cập nhật thường xuyên không?
 
 Có, Aspose duy trì các bản cập nhật thường xuyên để đảm bảo khả năng tương thích với các công nghệ và nền tảng mới nhất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

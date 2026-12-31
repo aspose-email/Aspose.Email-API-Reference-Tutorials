@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in deltagarstatus för mötesdeltagare med C#
-
 
 ## Introduktion till Aspose.Email för .NET
 
@@ -117,11 +110,3 @@ Ja, du kan enkelt integrera funktionerna som diskuteras i den här guiden i dina
 ### Var kan jag hitta mer dokumentation och resurser?
 
 För mer detaljerad dokumentation och resurser, se dokumentationen för Aspose.Email för .NET: [Aspose.Email för .NET-dokumentation](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

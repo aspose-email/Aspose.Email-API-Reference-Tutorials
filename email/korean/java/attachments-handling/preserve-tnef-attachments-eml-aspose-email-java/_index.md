@@ -65,10 +65,6 @@ url: /ko/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Email으로 EML에서 TNEF 첨부 파일 보존하기
 
 ## 소개
@@ -242,11 +238,3 @@ A: 물론 가능합니다. `MailMessage` 객체를 얻으면 Aspose.Email의 모
 - [Aspose Email Java TNEF 첨부 파일 가이드](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Save EML with TNEF using Aspose.Email for Java – Full Tutorial](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [Extract Email Attachments Java with Aspose.Email – Complete Guide](/email/java/attachments-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

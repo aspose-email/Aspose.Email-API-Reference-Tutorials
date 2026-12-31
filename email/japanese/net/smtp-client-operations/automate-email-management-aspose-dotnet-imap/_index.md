@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET でメール管理を自動化: IMAP サーバーを効率的に接続して検索
 
 ## 導入
@@ -134,15 +129,20 @@ Console.WriteLine($"Found {messages.Count} message(s) in Inbox.");
 さらに先へ進みたいですか? これらの機能を大規模なアプリケーションに統合したり、Aspose.Email の追加機能を使用してより複雑なタスクを自動化したりすることを検討してください。
 
 ## FAQセクション
-1. **IMAP のデフォルトのポート番号は何ですか?**
+
+**IMAP のデフォルトのポート番号は何ですか?**  
 デフォルトのポートは 143 ですが、安全な接続では通常ポート 993 が使用されます。
-2. **Aspose.Email で SSL/TLS を処理するにはどうすればよいですか?**
+
+**Aspose.Email で SSL/TLS を処理するにはどうすればよいですか?**  
 設定する `ImapClient` 必要に応じて SSL を有効にするには: `client.SecurityOptions = SecurityOptions.Auto;`
-3. **今日より古いメールを検索できますか?**
+
+**今日より古いメールを検索できますか?**  
 はい、調整してください `InternalDate.On` 方法または日付範囲を使用する `ImapQueryBuilder`。
-4. **IMAP サーバーが OAuth2 経由の認証を必要とする場合はどうなりますか?**
+
+**IMAP サーバーが OAuth2 経由の認証を必要とする場合はどうなりますか?**  
 Aspose.Email は OAuth2 をサポートしています。OAuth トークンを使用して認証するために必要な手順を実装してください。
-5. **大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**
+
+**大量の電子メールを効率的に処理するにはどうすればよいでしょうか?**  
 バッチ処理を使用してクエリを最適化し、電子メールを管理しやすい単位で処理します。
 
 ## リソース
@@ -154,11 +154,3 @@ Aspose.Email は OAuth2 をサポートしています。OAuth トークンを�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使用して、今すぐ電子メール管理タスクの自動化を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

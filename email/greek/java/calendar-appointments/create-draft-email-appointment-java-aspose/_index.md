@@ -34,7 +34,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -63,17 +63,10 @@ url: /el/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία αρχείου ics java και προσχεδίου ραντεβού με το Aspose
 
 ## Εισαγωγή
 Αν χρειάζεστε να **generate ics file java** και να αυτοματοποιήσετε τα προσχέδια συναντήσεων του Outlook, βρίσκεστε στο σωστό σημείο. Αυτό το tutorial σας καθοδηγεί στη δημιουργία ενός συμβατού ICS αρχείου, στην προσάρτηση του σε ένα προσχέδιο .msg, και στην αποθήκευση όλων με το Aspose.Email for Java. Στο τέλος θα έχετε μια πλήρη ροή από την εγκατάσταση της εξάρτησης Maven μέχρι ένα έτοιμο προς αποστολή προσχέδιο αίτησης ραντεβού.
-
-**Λέξεις-κλειδιά:** Aspose.Email Java, Draft Email Appointment, Java Programming
 
 Σε αυτόν τον οδηγό, θα καλύψουμε:
 - Ρύθμιση του περιβάλλοντός σας με το Aspose.Email (συμπεριλαμβανομένης της εξάρτησης Maven aspose email)
@@ -204,7 +197,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### Βήμα 4: Αποθήκευση του Προσχεδίου Αίτησης
 Μετατρέψτε το μήνυμά σας και το συνημμένο σε ένα `MapiMessage` και αποθηκεύστε το. Το `MapiMessage` είναι η αναπαράσταση του μορφότυπου Outlook .msg που χρησιμοποιείται για τη διατήρηση αντικειμένων email ως αρχεία .msg.
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **Γιατί;** Η αποθήκευση σε μορφή `.msg` επιτρέπει εύκολη ενσωμάτωση με το Microsoft Outlook ή άλλους πελάτες email που υποστηρίζουν αυτή τη μορφή, επιτυγχάνοντας ουσιαστικά **save draft outlook msg**.
 
 ## Συμβουλές Επίλυσης Προβλημάτων
@@ -258,12 +250,3 @@ A: Επισκεφθείτε την επίσημη τεκμηρίωση στη [A
 - [Πώς να Διαβάσετε Πολλαπλά Συμβάντα Ημερολογίου από Αρχείο ICS Χρησιμοποιώντας το Aspose.Email σε Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Δημιουργία Πρόσκλησης Κοινής Χρήσης Ημερολογίου με το Aspose.Email για Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Πώς να Εξάγετε Αντικείμενα Ημερολογίου Outlook σε ICS Χρησιμοποιώντας το Aspose.Email για Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

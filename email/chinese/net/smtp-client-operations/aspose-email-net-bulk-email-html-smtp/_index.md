@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 以编程方式创建和发送个性化批量电子邮件。通过 HTML 和 SMTP 集成简化您的电子邮件营销活动。"
-"title": "掌握使用 Aspose.Email for .NET&#58; HTML 和 SMTP 集成创建和发送批量电子邮件"
+"title": "掌握使用 Aspose.Email for .NET: HTML 和 SMTP 集成创建和发送批量电子邮件"
 "url": "/zh/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Email for .NET 批量创建电子邮件：HTML 和 SMTP 集成
 
 ## 介绍
@@ -163,16 +158,20 @@ foreach (DataRow currentRow in dt.Rows)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Email for .NET？**
-   - 一个强大的库，允许开发人员以编程方式创建、操作和发送电子邮件。
-2. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，从临时驾照开始 [Aspose 的网站](https://purchase。aspose.com/temporary-license/).
-3. **如何自定义电子邮件的 HTML 正文？**
-   - 在您的 HTML 内容中使用占位符，并使用 Aspose.Email 的模板引擎动态合并它们。
-4. **常见的 SMTP 错误有哪些？如何解决？**
-   - 问题通常包括凭证或服务器配置不正确。请确保所有设置准确无误，并咨询 [SMTP 故障排除指南](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **可以异步发送电子邮件吗？**
-   - 是的，实施异步模式可以在批量电子邮件操作期间获得更好的性能。
+**什么是 Aspose.Email for .NET？**  
+一个强大的库，允许开发人员以编程方式创建、操作和发送电子邮件。
+
+**我可以免费使用 Aspose.Email 吗？**  
+是的，从临时驾照开始 [Aspose 的网站](https://purchase。aspose.com/temporary-license/).
+
+**如何自定义电子邮件的 HTML 正文？**  
+在您的 HTML 内容中使用占位符，并使用 Aspose.Email 的模板引擎动态合并它们。
+
+**常见的 SMTP 错误有哪些？如何解决？**  
+问题通常包括凭证或服务器配置不正确。请确保所有设置准确无误，并咨询 [SMTP 故障排除指南](https://support。aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**可以异步发送电子邮件吗？**  
+是的，实施异步模式可以在批量电子邮件操作期间获得更好的性能。
 
 ## 资源
 
@@ -182,11 +181,3 @@ foreach (DataRow currentRow in dt.Rows)
 - **免费试用**： [从免费试用开始](https://releases.aspose.com/email/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός C# - Αποθήκευση email ως αρχείο MHTML
-
 
 ## Εισαγωγή στην αποθήκευση email ως αρχείο MHTML
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### Υπάρχουν χρεώσεις αδειοδότησης που σχετίζονται με τη χρήση του Aspose.Email για .NET;
 
 Ναι, το Aspose.Email είναι μια εμπορική βιβλιοθήκη. Μπορείτε να βρείτε λεπτομερείς πληροφορίες σχετικά με τις άδειες χρήσης και την τιμολόγηση στο [Ιστότοπος Aspose.Email](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

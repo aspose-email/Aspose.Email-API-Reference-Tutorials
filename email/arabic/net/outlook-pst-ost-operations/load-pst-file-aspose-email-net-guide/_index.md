@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل ملف PST في .NET باستخدام Aspose.Email: دليل شامل للمطورين
 
 ## مقدمة
@@ -125,31 +120,23 @@ PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "PersonalSt
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هو Aspose.Email لـ .NET، ولماذا يجب علي استخدامه؟**
-   - إنه يبسط مهام معالجة البريد الإلكتروني مثل تحميل ملفات PST، مما يتيح للمطورين دمج وظائف البريد الإلكتروني المتقدمة في تطبيقاتهم.
+**ما هو Aspose.Email لـ .NET، ولماذا يجب علي استخدامه؟**  
+إنه يبسط مهام معالجة البريد الإلكتروني مثل تحميل ملفات PST، مما يتيح للمطورين دمج وظائف البريد الإلكتروني المتقدمة في تطبيقاتهم.
 
-2. **كيف أقوم بتثبيت Aspose.Email في مشروعي؟**
-   - أضف حزمة Aspose.Email باستخدام NuGet Package Manager أو عن طريق تشغيل `dotnet add package Aspose.Email` عبر .NET CLI.
+**كيف أقوم بتثبيت Aspose.Email في مشروعي؟**  
+أضف حزمة Aspose.Email باستخدام NuGet Package Manager أو عن طريق تشغيل `dotnet add package Aspose.Email` عبر .NET CLI.
 
-3. **هل يمكنني تحميل ملفات PST المشفرة باستخدام Aspose.Email؟**
-   - نعم، يدعم Aspose.Email تحميل ملفات PST المشفرة إذا قدمت بيانات الاعتماد اللازمة.
+**هل يمكنني تحميل ملفات PST المشفرة باستخدام Aspose.Email؟**  
+نعم، يدعم Aspose.Email تحميل ملفات PST المشفرة إذا قدمت بيانات الاعتماد اللازمة.
 
-4. **ما هي بعض المشكلات الشائعة عند تحميل ملف PST؟**
-   - تشمل المشاكل الشائعة مسارات ملفات غير صحيحة أو تبعيات مفقودة. تأكد من أن إعداداتك تتوافق مع متطلبات هذا الدليل.
+**ما هي بعض المشكلات الشائعة عند تحميل ملف PST؟**  
+تشمل المشاكل الشائعة مسارات ملفات غير صحيحة أو تبعيات مفقودة. تأكد من أن إعداداتك تتوافق مع متطلبات هذا الدليل.
 
-5. **أين يمكنني العثور على مزيد من المعلومات حول ميزات Aspose.Email؟**
-   - يزور [الوثائق الرسمية لـ Aspose](https://reference.aspose.com/email/net/) للحصول على إرشادات مفصلة ومراجع API.
+**أين يمكنني العثور على مزيد من المعلومات حول ميزات Aspose.Email؟**  
+يزور [الوثائق الرسمية لـ Aspose](https://reference.aspose.com/email/net/) للحصول على إرشادات مفصلة ومراجع API.
 
 ## موارد
 - **التوثيق**:استكشف الأدلة الشاملة في [وثائق Aspose](https://reference.aspose.com/email/net/).
 - **تحميل**:احصل على أحدث إصدار من Aspose.Email من [إصدارات Aspose](https://releases.aspose.com/email/net/).
 - **الشراء والترخيص**:احصل على ترخيص أو نسخة تجريبية من خلال [شراء Aspose](https://purchase.aspose.com/buy) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:للاستفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

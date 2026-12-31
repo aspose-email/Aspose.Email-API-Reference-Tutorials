@@ -80,10 +80,6 @@ url: /vi/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý email chuyên nghiệp với Aspose.Email cho Java trên Exchange Server
 
 Trong môi trường doanh nghiệp hiện đại, **exchange web services java** là nền tảng cho việc truy cập lập trình vào Microsoft Exchange. Sử dụng Aspose.Email cho Java cho phép bạn bỏ qua các cuộc gọi SOAP thô, cung cấp một API sạch, an toàn về kiểu để tự động hoá các thao tác hộp thư như tạo, thêm và truy xuất tin nhắn.
@@ -266,18 +262,10 @@ Bằng cách theo dõi hướng dẫn này, bạn đã biết **how to use excha
         <version>25.4</version>
         <classifier>jdk16</classifier>
     </dependency>
-    ```
+```
 
 ## Hướng dẫn liên quan
 
 - [Cách kết nối tới Exchange Server bằng Aspose.Email trong Java: Hướng dẫn từng bước](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Kết nối và liệt kê tin nhắn Exchange hiệu quả bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Cách tải xuống email từ Exchange Server bằng Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

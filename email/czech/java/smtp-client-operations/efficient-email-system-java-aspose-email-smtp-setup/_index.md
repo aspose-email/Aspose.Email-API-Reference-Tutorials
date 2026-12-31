@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní e-mailový systém v Javě s využitím Aspose.Email
 ## Operace SMTP klienta
 **Aktuální SEO URL:** efektivní-e-mailový-systém-java-aspose-e-mail-smtp-nastavení
@@ -161,11 +156,3 @@ A: Kromě TLS můžete klienta dle potřeby nakonfigurovat pro SSL nebo vlastní
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Nyní, když máte znalosti a nástroje, začněte optimalizovat své procesy odesílání e-mailů v Javě ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

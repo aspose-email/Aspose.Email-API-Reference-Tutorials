@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して、Exchange サーバー上のメール管理を自動化する方法を学びます。このガイドでは、初期化、メッセージの一覧表示、そしてメモリストリームへのメールの保存について説明します。"
-"title": "Aspose.Email for .NET によるメール自動化の習得&#58; SMTP クライアント操作ガイド"
+"title": "Aspose.Email for .NET によるメール自動化の習得: SMTP クライアント操作ガイド"
 "url": "/ja/net/smtp-client-operations/mastering-email-automation-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET によるメール自動化のマスター: 包括的な SMTP クライアント操作ガイド
 
 ## 導入
@@ -161,11 +156,3 @@ Aspose.Email を .NET で使用する場合のパフォーマンスを最適化�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 このガイドに従えば、Aspose.Email for .NET を使ったメール自動化をマスターできます。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement and Manage Recurring MAPI Tasks in .NET with Aspose.Email
 
 ## Introduction
@@ -96,7 +91,8 @@ task.State = MapiTaskState.NotAssigned;
 **2. Save the Task**
 Next, save this task to a file in MSG format using the `Save` method:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeBasic_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Add Daily Recurrence to a MAPI Task
@@ -123,7 +119,8 @@ task.Recurrence = dailyRecurrence;
 **2. Save the Task with Recurrence**
 Save it just like a basic task:
 
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeDaily_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Add Weekly Recurrence to a MAPI Task
@@ -148,7 +145,8 @@ task.Recurrence = weeklyRecurrence;
 ```
 
 **2. Save the Task**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeWeekly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Add Monthly Recurrence to a MAPI Task
@@ -174,7 +172,8 @@ task.Recurrence = monthlyRecurrence;
 ```
 
 **2. Save the Task**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeMonthly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ### Add Yearly Recurrence to a MAPI Task
@@ -198,7 +197,8 @@ task.Recurrence = yearlyRecurrence;
 ```
 
 **2. Save the Task**
-```csharp	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
+```csharp
+	ask.Save("YOUR_OUTPUT_DIRECTORY\AsposeYearly_out.msg", TaskSaveFormat.Msg);
 ```
 
 ## Practical Applications
@@ -223,11 +223,3 @@ You've now mastered creating MAPI tasks with various recurrence patterns using A
 ### Next Steps
 - Experiment with different recurrence configurations.
 - Explore Aspose.Email's extensive documentation for more advanced features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

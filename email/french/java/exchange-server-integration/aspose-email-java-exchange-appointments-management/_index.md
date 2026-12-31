@@ -64,10 +64,6 @@ url: /fr/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les rendez-vous Exchange java avec Aspose.Email
 
 ## Introduction
@@ -271,20 +267,12 @@ Ce guide a démontré comment **gérer les rendez-vous Exchange java** en utilis
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-02  
+**Testé avec :** Aspose.Email for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Guide de connexion du calendrier Exchange avec Aspose.Email pour Java | Intégration du serveur Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Filtrer les rendez-vous Exchange par date avec Aspose Email Java](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Comment créer une instance EWSClient avec Aspose.Email pour Java : Guide d'intégration du serveur Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

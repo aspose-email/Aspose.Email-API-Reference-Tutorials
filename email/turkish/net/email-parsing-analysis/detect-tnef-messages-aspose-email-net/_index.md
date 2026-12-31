@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile TNEF Formatlı Mesajların Algılanması: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -169,11 +164,3 @@ Ziyaret etmek [Aspose'un destek forumu](https://forum.aspose.com/c/email/10) Top
 - **Satın almak**: [Şimdi al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Email'i Ücretsiz Deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

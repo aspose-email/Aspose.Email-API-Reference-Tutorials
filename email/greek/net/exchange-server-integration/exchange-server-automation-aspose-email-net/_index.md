@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση Exchange Server με Aspose.Email για .NET: Κανόνες σύνδεσης και ανάκτησης
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ foreach (InboxRule inboxRule in inboxRules)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας για να βελτιστοποιήσετε τον αυτοματισμό και τη διαχείριση email με το Aspose.Email για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

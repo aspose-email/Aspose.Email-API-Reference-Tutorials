@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire des pièces jointes imbriquées avec Aspose.Email pour .NET
 
 ## Introduction
@@ -174,25 +169,17 @@ Agissez dès aujourd’hui et commencez à mettre en œuvre ces solutions dans v
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - C'est une bibliothèque puissante pour le traitement des e-mails, prenant en charge divers formats tels que MSG, EML, etc.
-   
-2. **Comment gérer plusieurs pièces jointes imbriquées ?**
-   - Itérer à travers le `Attachments` collecte et appliquer une logique d'extraction similaire à chaque pièce jointe.
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+C'est une bibliothèque puissante pour le traitement des e-mails, prenant en charge divers formats tels que MSG, EML, etc.
 
-3. **Cette solution peut-elle fonctionner avec d’autres clients de messagerie en plus d’Outlook ?**
-   - Oui, Aspose.Email prend en charge une large gamme de formats, ce qui le rend polyvalent pour différents environnements.
+**Comment gérer plusieurs pièces jointes imbriquées ?**  
+Itérer à travers le `Attachments` collecte et appliquer une logique d'extraction similaire à chaque pièce jointe.
 
-4. **Quels sont les problèmes courants lors de l’extraction de pièces jointes ?**
-   - Les pièges courants incluent des chemins de fichiers incorrects et des formats de pièces jointes non pris en charge ; assurez-vous de la compatibilité avant le traitement.
+**Cette solution peut-elle fonctionner avec d’autres clients de messagerie en plus d’Outlook ?**  
+Oui, Aspose.Email prend en charge une large gamme de formats, ce qui le rend polyvalent pour différents environnements.
 
-5. **Existe-t-il une limite à la taille des e-mails que je peux traiter avec cette méthode ?**
-   - Bien qu'Aspose.Email soit robuste, les e-mails très volumineux peuvent nécessiter des stratégies de gestion de la mémoire supplémentaires.
+**Quels sont les problèmes courants lors de l’extraction de pièces jointes ?**  
+Les pièges courants incluent des chemins de fichiers incorrects et des formats de pièces jointes non pris en charge ; assurez-vous de la compatibilité avant le traitement.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Existe-t-il une limite à la taille des e-mails que je peux traiter avec cette méthode ?**  
+Bien qu'Aspose.Email soit robuste, les e-mails très volumineux peuvent nécessiter des stratégies de gestion de la mémoire supplémentaires.

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการส่งอีเมล SMTP ด้วย Aspose.Email Java
 
 บทช่วยสอนไคลเอนต์ SMTP ของเราจะแสดงให้คุณเห็นถึงวิธีการส่งอีเมลโดยใช้โปรแกรม Aspose.Email ใน Java คำแนะนำทีละขั้นตอนเหล่านี้ครอบคลุมถึงการส่งข้อความแบบง่ายและซับซ้อน การกำหนดค่าเซิร์ฟเวอร์ SMTP การนำการเชื่อมต่อที่ปลอดภัยมาใช้ การจัดการการแจ้งเตือนการจัดส่ง และการสร้างการดำเนินการส่งอีเมลจำนวนมาก บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ในทางปฏิบัติสำหรับสถานการณ์การส่งอีเมลทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถส่งข้อความอีเมลได้อย่างน่าเชื่อถือด้วยคุณลักษณะระดับมืออาชีพและการกำหนดค่าเซิร์ฟเวอร์ที่เหมาะสม
@@ -81,11 +76,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

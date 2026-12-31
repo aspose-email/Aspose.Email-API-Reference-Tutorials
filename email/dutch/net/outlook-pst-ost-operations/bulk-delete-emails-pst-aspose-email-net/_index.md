@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt e-mails in bulk verwijdert uit Outlook PST-bestanden met Aspose.Email voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Hoe u bulk-e-mails uit PST-bestanden verwijdert met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u bulk-e-mails uit PST-bestanden verwijdert met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/bulk-delete-emails-pst-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u bulkverwijdering van e-mails uit een PST-bestand implementeert met Aspose.Email voor .NET
 
 ## Invoering
@@ -136,16 +131,21 @@ Het implementeren van bulk-e-mailverwijdering met Aspose.Email voor .NET kan uw 
 Ontdek meer functies van Aspose.Email, zoals e-mailconversie of geavanceerde zoekfuncties om uw e-mailbeheeroplossingen verder te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik e-mails verwijderen uit andere mappen dan de Inbox?**
-   - Ja, vervang 'Inbox' eenvoudigweg door een geldige mapnaam in `GetSubFolder`.
-2. **Hoe kan ik grote PST-bestanden efficiënt verwerken?**
-   - Verwerk verwijderingen in kleinere delen en bewaak de systeembronnen.
-3. **Wat gebeurt er met verwijderde e-mails? Zijn ze nog te herstellen?**
-   - Verwijderde e-mails kunnen niet worden hersteld, tenzij er vooraf een back-up van is gemaakt.
-4. **Is Aspose.Email compatibel met alle versies van .NET Framework?**
-   - Het is compatibel met de meeste moderne versies van .NET Framework. Controleer de compatibiliteit voor specifieke use cases.
-5. **Hoe ga ik om met fouten tijdens het verwijderingsproces?**
-   - Implementeer try-catch-blokken om uitzonderingen te beheren en eventuele problemen te loggen.
+
+**Kan ik e-mails verwijderen uit andere mappen dan de Inbox?**  
+Ja, vervang 'Inbox' eenvoudigweg door een geldige mapnaam in `GetSubFolder`.
+
+**Hoe kan ik grote PST-bestanden efficiënt verwerken?**  
+Verwerk verwijderingen in kleinere delen en bewaak de systeembronnen.
+
+**Wat gebeurt er met verwijderde e-mails? Zijn ze nog te herstellen?**  
+Verwijderde e-mails kunnen niet worden hersteld, tenzij er vooraf een back-up van is gemaakt.
+
+**Is Aspose.Email compatibel met alle versies van .NET Framework?**  
+Het is compatibel met de meeste moderne versies van .NET Framework. Controleer de compatibiliteit voor specifieke use cases.
+
+**Hoe ga ik om met fouten tijdens het verwijderingsproces?**  
+Implementeer try-catch-blokken om uitzonderingen te beheren en eventuele problemen te loggen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Ontdek meer functies van Aspose.Email, zoals e-mailconversie of geavanceerde zoe
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

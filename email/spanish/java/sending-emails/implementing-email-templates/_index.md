@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementación de plantillas de correo electrónico con Aspose.Email
-
 
 ## Introducción
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. ¿Existen prácticas recomendadas para diseñar plantillas de correo electrónico efectivas?
    - Sí, existen buenas prácticas para el diseño de plantillas de correo electrónico, como el diseño adaptable, evitar el exceso de imágenes y optimizarlas para diversos clientes de correo electrónico. Tenlas en cuenta al crear plantillas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

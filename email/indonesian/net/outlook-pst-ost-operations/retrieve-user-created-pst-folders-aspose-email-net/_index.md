@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Folder PST Buatan Pengguna Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -142,16 +137,21 @@ Sepanjang tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Email for
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur Aspose.Email yang lebih canggih atau mengintegrasikannya dengan sistem lain seperti basis data untuk solusi manajemen data yang komprehensif.
 
 ## Bagian FAQ
-1. **Bagaimana cara menginstal Aspose.Email?**
-   - Gunakan NuGet Package Manager di Visual Studio untuk menambahkan pustaka.
-2. **Dapatkah saya menggunakan Aspose.Email di Windows dan Linux?**
-   - Ya, mendukung beberapa platform yang kompatibel dengan .NET Core.
-3. **Apa cara terbaik untuk mengelola memori saat menggunakan Aspose.Email?**
-   - Selalu buang benda-benda dengan benar setelah digunakan untuk membebaskan sumber daya.
-4. **Apakah lisensi diperlukan untuk penggunaan produksi?**
-   - Lisensi yang dibeli atau sementara diperlukan setelah masa uji coba.
-5. **Bagaimana cara memfilter folder berdasarkan kriteria lain?**
-   - Memodifikasi `PersonalStorageQueryBuilder` kondisi berdasarkan kebutuhan Anda.
+
+**Bagaimana cara menginstal Aspose.Email?**  
+Gunakan NuGet Package Manager di Visual Studio untuk menambahkan pustaka.
+
+**Dapatkah saya menggunakan Aspose.Email di Windows dan Linux?**  
+Ya, mendukung beberapa platform yang kompatibel dengan .NET Core.
+
+**Apa cara terbaik untuk mengelola memori saat menggunakan Aspose.Email?**  
+Selalu buang benda-benda dengan benar setelah digunakan untuk membebaskan sumber daya.
+
+**Apakah lisensi diperlukan untuk penggunaan produksi?**  
+Lisensi yang dibeli atau sementara diperlukan setelah masa uji coba.
+
+**Bagaimana cara memfilter folder berdasarkan kriteria lain?**  
+Memodifikasi `PersonalStorageQueryBuilder` kondisi berdasarkan kebutuhan Anda.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur Aspose.
 - **Uji Coba Gratis**: [Coba Aspose.Email Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

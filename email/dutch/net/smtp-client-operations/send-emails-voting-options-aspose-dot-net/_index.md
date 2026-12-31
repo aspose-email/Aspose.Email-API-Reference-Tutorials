@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Berichten met stemopties maken en verzenden met Aspose.Email voor .NET
 
 Welkom bij deze uitgebreide handleiding over het gebruik van de Aspose.Email voor .NET-bibliotheek om e-mails met stemopties te maken en te verzenden. In de huidige dynamische zakelijke omgeving is het effectief verzamelen van feedback cruciaal. Of u nu een enquête wilt houden of goedkeuring van uw team wilt, het integreren van stemknoppen in uw e-mails kan de besluitvorming stroomlijnen.
@@ -149,11 +144,3 @@ U hebt nu geleerd hoe u e-mails met stemopties kunt maken en verzenden met Aspos
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

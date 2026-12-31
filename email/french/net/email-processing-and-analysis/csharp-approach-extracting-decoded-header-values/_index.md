@@ -1,20 +1,13 @@
 ---
 "description": "Apprenez à extraire les valeurs d'en-tête d'e-mail décodées en C# avec Aspose.Email pour .NET. Guide complet avec exemples de code."
-"linktitle": "Approche C# &#58; Extraction des valeurs d'en-tête décodées"
+"linktitle": "Approche C#: Extraction des valeurs d'en-tête décodées"
 "second_title": "API de traitement des e-mails Aspose.Email .NET"
-"title": "Approche C# &#58; Extraction des valeurs d'en-tête décodées"
+"title": "Approche C#: Extraction des valeurs d'en-tête décodées"
 "url": "/fr/net/email-processing-and-analysis/csharp-approach-extracting-decoded-header-values/"
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Approche C# : Extraction des valeurs d'en-tête décodées
-
 
 Dans ce tutoriel, nous vous guiderons dans l'utilisation d'Aspose.Email pour .NET afin d'extraire les valeurs d'en-tête décodées des e-mails. Aspose.Email pour .NET est une bibliothèque robuste qui permet aux développeurs d'exploiter divers aspects des e-mails, notamment la lecture et la manipulation des en-têtes.
 
@@ -85,11 +78,3 @@ Aspose.Email pour .NET est une bibliothèque commerciale. Vous pouvez explorer s
 ## Conclusion
 
 Dans ce tutoriel, vous avez appris à utiliser Aspose.Email pour .NET pour extraire les valeurs d'en-tête décodées des e-mails. Aspose.Email pour .NET fournit un ensemble complet d'outils permettant aux développeurs de travailler efficacement avec les e-mails, y compris la gestion des en-têtes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

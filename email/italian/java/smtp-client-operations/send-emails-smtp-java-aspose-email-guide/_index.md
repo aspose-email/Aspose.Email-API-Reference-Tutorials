@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come inviare email tramite SMTP in Java con Aspose.Email. Questa guida illustra l'installazione, la configurazione e l'invio di email sicure."
-"title": "Come inviare email tramite SMTP in Java utilizzando Aspose.Email&#58; una guida completa"
+"title": "Come inviare email tramite SMTP in Java utilizzando Aspose.Email: una guida completa"
 "url": "/it/java/smtp-client-operations/send-emails-smtp-java-aspose-email-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare e-mail tramite SMTP in Java utilizzando Aspose.Email
 
 ## Introduzione
@@ -67,11 +62,4 @@ import com.aspose.email.SmtpClient;
 
 // Inizializzare SmtpClient.
 SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で POP3 メール接続を実装する方法
 
 ## 導入
@@ -134,20 +129,20 @@ Aspose.Email for .NET を使用して POP3 サーバーに接続する方法を�
 
 ## FAQセクション
 
-1. **POP3とは何ですか?**
-   - POP3 は Post Office Protocol バージョン 3 の略で、サーバーから電子メールを取得するために使用されます。
+**POP3とは何ですか?**  
+POP3 は Post Office Protocol バージョン 3 の略で、サーバーから電子メールを取得するために使用されます。
 
-2. **Aspose.Email での接続エラーをどのように処理すればよいですか?**
-   - 接続ロジックの周囲に try-catch ブロックを使用し、サーバーのエラー メッセージを確認します。
+**Aspose.Email での接続エラーをどのように処理すればよいですか?**  
+接続ロジックの周囲に try-catch ブロックを使用し、サーバーのエラー メッセージを確認します。
 
-3. **Aspose.Email はクロスプラットフォーム アプリケーションで使用できますか?**
-   - はい、.NET Core/Standard をサポートしているため、クロスプラットフォーム開発に適しています。
+**Aspose.Email はクロスプラットフォーム アプリケーションで使用できますか?**  
+はい、.NET Core/Standard をサポートしているため、クロスプラットフォーム開発に適しています。
 
-4. **POP3 を使用する際のセキュリティ上の考慮事項は何ですか?**
-   - 資格情報とデータを保護するために、常に安全なポート (995 など) を使用し、SSL/TLS を有効にしてください。
+**POP3 を使用する際のセキュリティ上の考慮事項は何ですか?**  
+資格情報とデータを保護するために、常に安全なポート (995 など) を使用し、SSL/TLS を有効にしてください。
 
-5. **Aspose.Email で電子メールの取得をカスタマイズするにはどうすればよいですか?**
-   - ライブラリが提供するフィルターまたは検索基準を使用して、ダウンロードするメールをカスタマイズします。
+**Aspose.Email で電子メールの取得をカスタマイズするにはどうすればよいですか?**  
+ライブラリが提供するフィルターまたは検索基準を使用して、ダウンロードするメールをカスタマイズします。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Aspose.Email for .NET を使用して POP3 サーバーに接続する方法を�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

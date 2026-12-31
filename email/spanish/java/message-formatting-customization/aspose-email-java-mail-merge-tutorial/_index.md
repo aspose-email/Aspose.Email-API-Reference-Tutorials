@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a automatizar la creación de correos electrónicos personalizados con Aspose.Email para Java. Esta guía completa abarca las plantillas de combinación de correspondencia, la preparación de datos y la integración eficiente."
-"title": "Combinación de correspondencia en Java&#58; correos electrónicos personalizados con Aspose.Email"
+"title": "Combinación de correspondencia en Java: correos electrónicos personalizados con Aspose.Email"
 "url": "/es/java/message-formatting-customization/aspose-email-java-mail-merge-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la combinación de correspondencia en Java: Crea correos electrónicos personalizados con Aspose.Email
 
 ## Introducción
@@ -205,16 +200,20 @@ Siguiendo este tutorial, ha aprendido a configurar Aspose.Email para Java y a re
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para Java?**
-   - Una potente biblioteca para gestionar correos electrónicos dentro de aplicaciones Java.
-2. **¿Cómo manejo grandes conjuntos de datos en la combinación de correspondencia?**
-   - Considere utilizar API de transmisión y optimizar su estructura de datos.
-3. **¿Puedo utilizar marcadores de posición distintos de texto en la plantilla?**
-   - Sí, puedes usar rutinas personalizadas para generar contenido dinámico.
-4. **¿Cuáles son los problemas comunes durante la configuración de la combinación de correspondencia?**
-   - Compruebe si hay nombres de marcadores de posición incorrectos o columnas de fuentes de datos que no coinciden.
-5. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   - Visita los foros de Aspose o sus canales de soporte oficiales.
+**¿Qué es Aspose.Email para Java?**  
+Una potente biblioteca para gestionar correos electrónicos dentro de aplicaciones Java.
+
+**¿Cómo manejo grandes conjuntos de datos en la combinación de correspondencia?**  
+Considere utilizar API de transmisión y optimizar su estructura de datos.
+
+**¿Puedo utilizar marcadores de posición distintos de texto en la plantilla?**  
+Sí, puedes usar rutinas personalizadas para generar contenido dinámico.
+
+**¿Cuáles son los problemas comunes durante la configuración de la combinación de correspondencia?**  
+Compruebe si hay nombres de marcadores de posición incorrectos o columnas de fuentes de datos que no coinciden.
+
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita los foros de Aspose o sus canales de soporte oficiales.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/java/)
@@ -225,11 +224,3 @@ Siguiendo este tutorial, ha aprendido a configurar Aspose.Email para Java y a re
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Da el siguiente paso y comienza a implementar soluciones de correo electrónico personalizadas con Aspose.Email para Java hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a administrar varias cuentas de correo electrónico con Aspose.Email .NET en sus aplicaciones .NET. Esta guía abarca la configuración, el acceso a los buzones y la solución de problemas."
-"title": "Acceder a otro buzón mediante Aspose.Email .NET&#58; una guía completa"
+"title": "Acceder a otro buzón mediante Aspose.Email .NET: una guía completa"
 "url": "/es/net/imap-client-operations/access-another-mailbox-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceder a otro buzón mediante Aspose.Email .NET: una guía completa
 
 ## Introducción
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // Inicializar un ExchangeClient con credenciales
 ExchangeClient client = new ExchangeClient(
     "http://NombreDeMáquina/Intercambio/NombreDeUsuario\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

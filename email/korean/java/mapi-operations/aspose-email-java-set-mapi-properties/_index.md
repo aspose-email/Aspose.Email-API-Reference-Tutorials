@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 여러 MAPI 속성 설정: 포괄적인 가이드
 
 ## 소개
@@ -294,11 +289,3 @@ APPTIME 속성은 시간 기간을 효율적으로 저장합니다.
 ## 결론
 
 이 가이드에서는 Aspose.Email for Java를 사용하여 MAPI 메시지의 여러 속성을 관리하는 포괄적인 방법을 제시했습니다. 다음 단계를 따르면 애플리케이션 내에서 다양한 데이터 유형을 효율적으로 저장하고 관리할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

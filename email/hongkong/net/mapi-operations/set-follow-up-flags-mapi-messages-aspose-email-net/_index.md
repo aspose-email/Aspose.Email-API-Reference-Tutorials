@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在 MAPI 訊息上設定後續標誌
 
 ## 介紹
@@ -172,11 +167,3 @@ A5：探索其他功能，如電子郵件附件、HTML 內容支援或與其他 
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 按照本指南，您可以使用 Aspose.Email for .NET 為您的電子郵件應用程式添加強大的後續功能。在您的下一個專案中嘗試執行這些步驟，親身體驗其帶來的好處！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

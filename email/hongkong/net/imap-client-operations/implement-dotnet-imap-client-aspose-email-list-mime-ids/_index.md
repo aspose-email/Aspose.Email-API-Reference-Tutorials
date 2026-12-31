@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 實作 .NET IMAP 用戶端來列出 MIME 訊息 ID
 
 ## 介紹
@@ -161,20 +156,20 @@ client.Password = "password";  // 對應的密碼
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Email for .NET？**
-   - 使用上面概述的 .NET CLI、套件管理器或 NuGet 套件管理器 UI。
+**如何安裝 Aspose.Email for .NET？**  
+使用上面概述的 .NET CLI、套件管理器或 NuGet 套件管理器 UI。
 
-2. **MIME 訊息 ID 有何用途？**
-   - 它們唯一地標識 IMAP 伺服器中的每個訊息，對於電子郵件處理任務很有用。
+**MIME 訊息 ID 有何用途？**  
+它們唯一地標識 IMAP 伺服器中的每個訊息，對於電子郵件處理任務很有用。
 
-3. **我可以在不購買許可證的情況下使用 Aspose.Email 嗎？**
-   - 是的，您可以先免費試用，或取得臨時許可證以進行評估。
+**我可以在不購買許可證的情況下使用 Aspose.Email 嗎？**  
+是的，您可以先免費試用，或取得臨時許可證以進行評估。
 
-4. **列出 MIME ID 時常見的問題有哪些？**
-   - 常見問題包括憑證不正確或網路錯誤；請確保您的伺服器詳細資訊準確無誤。
+**列出 MIME ID 時常見的問題有哪些？**  
+常見問題包括憑證不正確或網路錯誤；請確保您的伺服器詳細資訊準確無誤。
 
-5. **Aspose.Email 如何改善 .NET 應用程式中的電子郵件管理？**
-   - 它提供了強大、高效的工具來處理跨各種協議的電子郵件，簡化了整合和處理任務。
+**Aspose.Email 如何改善 .NET 應用程式中的電子郵件管理？**  
+它提供了強大、高效的工具來處理跨各種協議的電子郵件，簡化了整合和處理任務。
 
 ## 資源
 
@@ -184,11 +179,3 @@ client.Password = "password";  // 對應的密碼
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

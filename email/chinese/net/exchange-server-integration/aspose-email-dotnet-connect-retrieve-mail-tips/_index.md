@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET for Exchange Server 集成中的连接和检索邮件提示指南
 
 高效管理公司邮件对企业至关重要。使用 Aspose.Email .NET 连接到 Exchange 服务器并检索邮件提醒，可以显著提升您的邮件系统效率。本教程将指导您完成整个流程，提升您处理邮件通知的能力。
@@ -191,11 +186,3 @@ foreach (MailTips tip in tips)
 4. **如何更新我的 Aspose.Email for .NET 包？**
    - 使用 NuGet 包管理器或 CLI 命令来获取库的最新版本。
 5. **有没有办法在 n 中使用邮件提示
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

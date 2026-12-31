@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rédaction d'un e-mail original - Implémentation C#
 
-
 Dans le monde de la communication moderne, l'e-mail reste un moyen de communication incontournable. La création et l'envoi d'e-mails par programmation peuvent considérablement simplifier divers processus métier, tels que l'envoi de notifications transactionnelles, de campagnes marketing, etc. Dans cet article, nous allons découvrir comment créer un e-mail original en C# à l'aide de la bibliothèque Aspose.Email pour .NET. Nous aborderons chaque étape, de la configuration de l'environnement à l'envoi de l'e-mail, avec des exemples de code source.
-
 
 ## Prérequis
 
@@ -114,11 +106,3 @@ Absolument ! Polyvalent, Aspose.Email répond aux besoins d'automatisation des e
 ### Puis-je envoyer des e-mails au format HTML à l'aide d'Aspose.Email ?
 
 Bien sûr ! Vous pouvez créer et envoyer des e-mails au format HTML grâce à `HtmlBody` propriété de la `MailMessage` classe. Cela vous permet d'inclure du contenu riche et du style dans vos e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

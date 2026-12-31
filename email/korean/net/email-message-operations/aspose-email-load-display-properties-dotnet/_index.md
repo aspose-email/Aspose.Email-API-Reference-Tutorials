@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 속성을 로드하고 표시하는 방법
 
 ## 소개
@@ -157,11 +152,3 @@ A5: 물론입니다! Aspose.Email은 일괄 작업을 효율적으로 처리할 
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 계속 사용하면서 이러한 리소스를 자유롭게 탐색해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 작업을 자동화하는 방법을 알아보세요. EWS 연결, 메일링 리스트 확장, 효율적인 이메일 관리 방법을 익혀보세요."
-"title": "Aspose.Email for .NET을 사용하여 이메일 자동화 마스터하기&#58; Exchange 목록 연결 및 관리"
+"title": "Aspose.Email for .NET을 사용하여 이메일 자동화 마스터하기: Exchange 목록 연결 및 관리"
 "url": "/ko/net/smtp-client-operations/master-email-automation-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 마스터 이메일 자동화: Aspose.Email for .NET을 사용하여 Exchange 목록 연결 및 관리
 
 ## 소개
@@ -124,20 +119,21 @@ EWS 연결은 사서함 데이터에 액세스하는 데 필수적입니다. 이
 통합 기술을 한 단계 더 발전시킬 준비가 되셨나요? 지금 바로 프로젝트에 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email을 사용하여 EWS 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 자격 증명과 URI가 정확한지 확인하고 네트워크 연결을 확인하세요.
 
-2. **개인 배포 목록도 확장할 수 있나요?**
-   - 네, 사용하세요 `ExpandDistributionList` 필요한 권한이 있는 경우 공개 및 비공개 목록 모두에 사용할 수 있습니다.
+**Aspose.Email을 사용하여 EWS 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+자격 증명과 URI가 정확한지 확인하고 네트워크 연결을 확인하세요.
 
-3. **목록을 확장할 때 흔히 발생하는 오류는 무엇입니까?**
-   - 일반적인 문제로는 자격 증명이 올바르지 않거나 목록에 액세스할 권한이 부족한 것 등이 있습니다.
+**개인 배포 목록도 확장할 수 있나요?**  
+네, 사용하세요 `ExpandDistributionList` 필요한 권한이 있는 경우 공개 및 비공개 목록 모두에 사용할 수 있습니다.
 
-4. **대규모 배포 목록을 처리할 때 성능을 최적화하려면 어떻게 해야 합니까?**
-   - 효율적인 데이터 구조를 사용하고, 요청을 일괄 처리하고, 객체를 신속하게 삭제하여 리소스를 효과적으로 관리합니다.
+**목록을 확장할 때 흔히 발생하는 오류는 무엇입니까?**  
+일반적인 문제로는 자격 증명이 올바르지 않거나 목록에 액세스할 권한이 부족한 것 등이 있습니다.
 
-5. **Aspose.Email for .NET은 Exchange 외의 다른 이메일 서버와 호환됩니까?**
-   - Aspose.Email은 주로 EWS용으로 설계되었지만, 더 광범위한 호환성을 위해 IMAP 및 POP3와 같은 다양한 프로토콜을 지원합니다.
+**대규모 배포 목록을 처리할 때 성능을 최적화하려면 어떻게 해야 합니까?**  
+효율적인 데이터 구조를 사용하고, 요청을 일괄 처리하고, 객체를 신속하게 삭제하여 리소스를 효과적으로 관리합니다.
+
+**Aspose.Email for .NET은 Exchange 외의 다른 이메일 서버와 호환됩니까?**  
+Aspose.Email은 주로 EWS용으로 설계되었지만, 더 광범위한 호환성을 위해 IMAP 및 POP3와 같은 다양한 프로토콜을 지원합니다.
 
 ## 자원
 - [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -148,11 +144,3 @@ EWS 연결은 사서함 데이터에 액세스하는 데 필수적입니다. 이
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET으로 이메일 자동화의 세계로 뛰어들어 오늘 귀하의 애플리케이션의 역량을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

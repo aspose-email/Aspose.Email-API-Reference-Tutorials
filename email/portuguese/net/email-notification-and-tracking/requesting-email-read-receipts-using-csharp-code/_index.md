@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Solicitando confirmações de leitura de e-mail usando código C#
-
 
 Na era digital atual, a comunicação por e-mail tornou-se parte integrante de nossas vidas pessoais e profissionais. Muitas vezes, ao enviar e-mails importantes, queremos garantir que o destinatário leu e confirmou a nossa mensagem. É aqui que entram as confirmações de leitura de e-mail. Neste tutorial passo a passo, guiaremos você pelo processo de solicitação de confirmações de leitura de e-mail usando C# com Aspose.Email para .NET.
 
@@ -141,11 +134,3 @@ Neste tutorial, exploramos como solicitar confirmações de leitura de e-mail us
 
 5. ### Há considerações de privacidade ao usar confirmações de leitura de e-mail?
    Sim, existem preocupações com a privacidade relacionadas ao rastreamento de e-mails. Alguns destinatários podem considerá-lo invasivo, por isso é essencial usar esse recurso com responsabilidade e respeitar as preferências de privacidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

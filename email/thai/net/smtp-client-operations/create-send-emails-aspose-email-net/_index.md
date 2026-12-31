@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและส่งอีเมลโดยใช้ Aspose.Email สำหรับ .NET: บทช่วยสอนที่ครอบคลุม
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ A5: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.co
 - **ซื้อใบอนุญาต**:สำหรับคุณสมบัติครบถ้วน โปรดซื้อใบอนุญาตได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดลองใช้ Aspose.Email พร้อมสิทธิ์ทดลองใช้งานฟรีหรือใบอนุญาตชั่วคราวได้ที่ [ดาวน์โหลด Aspose](https://releases.aspose.com/email/net/) และ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)ตามลำดับ
 - **สนับสนุน**:สำหรับความช่วยเหลือเพิ่มเติม โปรดไปที่ [การสนับสนุน Aspose](https://support.aspose.com) หน้าหนังสือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

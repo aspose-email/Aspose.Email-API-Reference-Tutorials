@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 從 Exchange 伺服器取得和列舉訊息
 
 ## 介紹
@@ -160,20 +155,20 @@ System.out.println("Items retrieved: " + retrievedItems);
 
 ## 常見問題部分
 
-**Q1：如何設定多個郵箱連線？**
-- 使用單獨的實例 `IEWSClient` 為每個郵箱提供唯一的憑證。
+**如何設定多個郵箱連線？**  
+使用單獨的實例 `IEWSClient` 為每個郵箱提供唯一的憑證。
 
-**問題2：Aspose.Email 能否根據文件類型以不同方式處理附件？**
-- 是的，迭代 `msg.getAttachments()` 根據檔案副檔名或 MIME 類型收集並套用邏輯。
+**Aspose.Email 能否根據文件類型以不同方式處理附件？**  
+是的，迭代 `msg.getAttachments()` 根據檔案副檔名或 MIME 類型收集並套用邏輯。
 
-**問題 3：如何解決 EWS 連線問題？**
-- 確保您的伺服器 URL 正確。驗證憑證和網路設定。
+**如何解決 EWS 連線問題？**  
+確保您的伺服器 URL 正確。驗證憑證和網路設定。
 
-**問題 4：使用分頁處理大型資料集的最佳實務有哪些？**
-- 調整 `itemsPerPage` 參數來平衡效能和記憶體使用量。
+**使用分頁處理大型資料集的最佳實務有哪些？**  
+調整 `itemsPerPage` 參數來平衡效能和記憶體使用量。
 
-**Q5：除了 Exchange 之外，還支援其他電子郵件伺服器嗎？**
-- Aspose.Email 還支援 IMAP、POP3 和 SMTP 協定；有關更多詳細信息，請參閱其文件。
+**除了 Exchange 之外，還支援其他電子郵件伺服器嗎？**  
+Aspose.Email 還支援 IMAP、POP3 和 SMTP 協定；有關更多詳細信息，請參閱其文件。
 
 ## 資源
 
@@ -183,11 +178,3 @@ System.out.println("Items retrieved: " + retrievedItems);
 - **免費試用：** [開始免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [提出問題並分享知識](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

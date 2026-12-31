@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj Aspose.Email dla .NET: bezproblemowa konfiguracja właściwości poczty e-mail
 
 ## Wstęp
@@ -213,11 +208,3 @@ Możesz ustawić priorytet wiadomości e-mail, przypisując ją `MailPriority.Hi
 
 ### Czy mogę skonfigurować powiadomienia o dostarczeniu wiadomości e-mail?
 Tak, możesz włączyć opcje powiadomień o dostawie, takie jak: `OnSuccess` I `OnError` używając `DeliveryNotificationOptions` nieruchomość.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

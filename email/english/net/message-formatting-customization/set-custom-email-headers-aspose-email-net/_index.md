@@ -1,5 +1,5 @@
 ---
-title: "How to Set Custom Email Headers Using Aspose.Email for .NET&#58; A Complete Guide"
+title: "How to Set Custom Email Headers Using Aspose.Email for .NET: A Complete Guide"
 description: "Learn how to set custom email headers like ReplyTo, From, CC, and BCC using Aspose.Email for .NET. This guide covers setup, configuration, and practical applications."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Custom Email Headers Using Aspose.Email for .NET: A Complete Guide
 
 ## Introduction
@@ -177,11 +172,3 @@ A: Absolutely! You can add attachments using the `Attachments.Add()` method on y
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 With this guide, you're well-equipped to handle custom email headers using Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

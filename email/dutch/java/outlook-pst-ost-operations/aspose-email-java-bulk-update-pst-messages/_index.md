@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u efficiënt bulksgewijs Outlook PST-berichten kunt bijwerken met Aspose.Email voor Java. Deze handleiding behandelt het bijwerken van onderwerpen, belangrijkheidsniveaus en aangepaste eigenschappen."
-"title": "Bulkupdate PST-berichten met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Bulkupdate PST-berichten met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bulkupdate PST-berichten met Aspose.Email voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -119,11 +114,4 @@ newProperties.add(MapiPropertyTag.PR_ORG_EMAIL_ADDR_W,
 
 long itemIdTag = generateNamedPropertyTag((long) 0, (int) MapiPropertyType.PT_LONG);
 MapiProperty namedProperty1 = new MapiNamedProperty(itemIdTag, "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

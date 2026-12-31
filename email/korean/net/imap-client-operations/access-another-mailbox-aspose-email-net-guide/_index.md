@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 다른 사서함에 액세스: 종합 가이드
 
 ## 소개
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // 자격 증명으로 ExchangeClient 초기화
 ExchangeClient client = new ExchangeClient(
     "http://머신 이름/교환/사용자 이름\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

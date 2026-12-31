@@ -11,11 +11,6 @@ url: /it/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converti PST in ICS con Aspose.Email per Java
 
 ## Introduzione: Converti PST in ICS
@@ -198,11 +193,3 @@ Speriamo che questo tutorial ti aiuti a sfruttare la potenza di Aspose.Email per
 **Ultimo Aggiornamento:** 2026-03-23  
 **Testato Con:** Aspose.Email per Java 25.4 (jdk16)  
 **Autore:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

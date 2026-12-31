@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線和刪除 IMAP 資料夾
 
 ## 介紹
@@ -142,20 +137,21 @@ catch (Exception ex)
 - 將此解決方案整合到更大的應用程式中以實現工作流程自動化。
 
 ## 常見問題部分
-**問題 1：除了 Gmail 之外，我還可以連接到其他 IMAP 伺服器嗎？**
-- 是的，你可以。只需更改 `Host` 參數 `ImapClient` 配置。
 
-**Q2：如果因為網路問題導致連線失敗怎麼辦？**
-- 確保您的網路連線穩定。如果問題仍然存在，請檢查伺服器是否可用。
+**除了 Gmail 之外，我還可以連接到其他 IMAP 伺服器嗎？**  
+是的，你可以。只需更改 `Host` 參數 `ImapClient` 配置。
 
-**問題 3：如何手動處理 SSL/TLS 連線？**
-- 使用 `SecurityOptions.SSLImplicit` 或者 `SecurityOptions.SSLOnConnect` 用於手動控制安全設定。
+**如果因為網路問題導致連線失敗怎麼辦？**  
+確保您的網路連線穩定。如果問題仍然存在，請檢查伺服器是否可用。
 
-**問題 4：我一次可以刪除的資料夾數量有限制嗎？**
-- 沒有具體限制，但在執行批次操作時要考慮伺服器負載和回應時間。
+**如何手動處理 SSL/TLS 連線？**  
+使用 `SecurityOptions.SSLImplicit` 或者 `SecurityOptions.SSLOnConnect` 用於手動控制安全設定。
 
-**Q5：我可以在商業專案中使用 Aspose.Email 嗎？**
-- 是的。從 [Aspose的購買頁面](https://purchase。aspose.com/buy).
+**我一次可以刪除的資料夾數量有限制嗎？**  
+沒有具體限制，但在執行批次操作時要考慮伺服器負載和回應時間。
+
+**我可以在商業專案中使用 Aspose.Email 嗎？**  
+是的。從 [Aspose的購買頁面](https://purchase。aspose.com/buy).
 
 ## 資源
 - **文件**： [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -164,11 +160,3 @@ catch (Exception ex)
 - **免費試用**： [開始免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

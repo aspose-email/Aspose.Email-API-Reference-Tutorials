@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή email σε MHT με ζώνη ώρας σε C#
-
 
 ## Εισαγωγή στη μετατροπή email από email σε MHT με ζώνη ώρας
 
@@ -113,11 +106,3 @@ mhtStream.CopyTo(fileStream);
 ### Πώς μπορώ να κατεβάσω την τελευταία έκδοση του Aspose.Email για .NET;
 
 Μπορείτε να κατεβάσετε την τελευταία έκδοση από τη σελίδα κυκλοφοριών: [Λήψη Aspose.Email για .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

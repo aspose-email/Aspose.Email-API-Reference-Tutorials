@@ -69,11 +69,6 @@ url: /tr/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile E-posta Mesajlarını Nasıl Yüklenir – e-posta nasıl yüklenir
 
 ## Giriş
@@ -220,9 +215,9 @@ Artık Aspose.Email for Java kullanarak **e-posta mesajlarını nasıl yükleyec
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-03  
+**Test Edilen Versiyon:** Aspose.Email for Java 24.12  
+**Yazar:** Aspose  
 
 **Resources**
 - **Dokümantasyon**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)
@@ -237,12 +232,3 @@ Artık Aspose.Email for Java kullanarak **e-posta mesajlarını nasıl yükleyec
 - [Java’da Aspose.Email ile EML Dosyalarını Yükleme ve Kaydetme: Tam Kılavuz](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Java’da eml dosyasını oku ve ekleri incele Aspose.Email ile](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Java’da Aspose.Email ile EML'yi MSG'ye Dönüştürme: Kapsamlı Kılavuz](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

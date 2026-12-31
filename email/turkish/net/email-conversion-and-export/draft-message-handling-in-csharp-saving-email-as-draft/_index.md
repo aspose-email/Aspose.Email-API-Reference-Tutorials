@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Taslak Mesaj İşleme - E-postayı Taslak Olarak Kaydetme
-
 
 ## giriiş
 
@@ -111,11 +104,3 @@ Kesinlikle, bu kılavuzda verilen adımları izleyerek taslak mesaj işlemeyi me
 ### Aspose.Email kütüphanesi e-postayla ilgili diğer işlevleri destekliyor mu?
 
 Evet, Aspose.Email kütüphanesi e-posta iletileriyle çalışmak için e-postaları ve ekleri gönderme, alma ve düzenleme dahil olmak üzere çok çeşitli özellikler sunar. Daha fazla ayrıntı için belgelere başvurabilirsiniz: [Burada](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

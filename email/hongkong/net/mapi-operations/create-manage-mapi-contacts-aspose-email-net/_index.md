@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和管理 MAPI 聯絡人：逐步指南
 
 ## 介紹
@@ -143,20 +138,20 @@ contact1.Save(dataDir + "SebastianWright.vcf", ContactSaveFormat.VCard);
 
 ## 常見問題部分
 
-1. **什麼是 MAPI？**
-   - MAPI 代表訊息傳遞應用程式介面，它促進訊息傳遞應用程式與其他服務的整合。
+**什麼是 MAPI？**  
+MAPI 代表訊息傳遞應用程式介面，它促進訊息傳遞應用程式與其他服務的整合。
 
-2. **如何處理大型聯絡人資料集？**
-   - 使用高效的記憶體管理技術並優化 I/O 操作來有效地管理大型資料集。
+**如何處理大型聯絡人資料集？**  
+使用高效的記憶體管理技術並優化 I/O 操作來有效地管理大型資料集。
 
-3. **我可以將 Aspose.Email 聯絡人與 Outlook 整合嗎？**
-   - 是的，Aspose.Email 支援以與 Microsoft Outlook 相容的格式匯出聯絡人，實現無縫整合。
+**我可以將 Aspose.Email 聯絡人與 Outlook 整合嗎？**  
+是的，Aspose.Email 支援以與 Microsoft Outlook 相容的格式匯出聯絡人，實現無縫整合。
 
-4. **建立 MAPI 聯絡人時有哪些常見問題？**
-   - 不正確的路徑和缺少的庫引用是常見問題；確保您的環境設定正確。
+**建立 MAPI 聯絡人時有哪些常見問題？**  
+不正確的路徑和缺少的庫引用是常見問題；確保您的環境設定正確。
 
-5. **是否支援聯絡人更新？**
-   - 是的，您可以透過將現有聯絡人載入到 `MapiContact` 物件並在儲存之前更新其屬性。
+**是否支援聯絡人更新？**  
+是的，您可以透過將現有聯絡人載入到 `MapiContact` 物件並在儲存之前更新其屬性。
 
 ## 資源
 - [文件](https://reference.aspose.com/email/net/)
@@ -167,11 +162,3 @@ contact1.Save(dataDir + "SebastianWright.vcf", ContactSaveFormat.VCard);
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 利用這些資源加深您對 Aspose.Email for .NET 的理解，並增強其在管理 MAPI 聯絡人方面的應用。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

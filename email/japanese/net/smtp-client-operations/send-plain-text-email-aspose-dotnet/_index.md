@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してプレーンテキストメールを送信する方法
 
 ## 導入
@@ -149,20 +144,20 @@ Aspose.Email を使用する際のパフォーマンスを最適化するには:
 
 ## FAQセクション
 
-1. **SMTP 認証エラーをどのように処理すればよいですか?**
-   - ユーザー名、パスワード、ホストが正しいことを確認してください。SMTPプロバイダーから特別な要件がないか確認してください。
+**SMTP 認証エラーをどのように処理すればよいですか?**  
+ユーザー名、パスワード、ホストが正しいことを確認してください。SMTPプロバイダーから特別な要件がないか確認してください。
 
-2. **Aspose.Email for .NET を使用して電子メールを非同期的に送信できますか?**
-   - はい、スケーラブルなアプリケーションのパフォーマンスを向上させるために、ライブラリによって提供される非同期メソッドを調べてください。
+**Aspose.Email for .NET を使用して電子メールを非同期的に送信できますか?**  
+はい、スケーラブルなアプリケーションのパフォーマンスを向上させるために、ライブラリによって提供される非同期メソッドを調べてください。
 
-3. **Gmail や Outlook などの他のメールプロバイダーと統合することは可能ですか?**
-   - はい。 `SmtpClient` 選択したプロバイダーに必要な特定の設定を備えたインスタンス。
+**Gmail や Outlook などの他のメールプロバイダーと統合することは可能ですか?**  
+はい。 `SmtpClient` 選択したプロバイダーに必要な特定の設定を備えたインスタンス。
 
-4. **メールに添付ファイルを追加する必要がある場合はどうすればよいですか?**
-   - 使用 `Attachments` コレクション `MailMessage` メールにファイルを添付します。
+**メールに添付ファイルを追加する必要がある場合はどうすればよいですか?**  
+使用 `Attachments` コレクション `MailMessage` メールにファイルを添付します。
 
-5. **メールが送信されない場合、どうすれば問題をデバッグできますか?**
-   - 送信操作中にキャッチされた例外がないかログを確認し、ネットワーク接続と SMTP 設定を確認します。
+**メールが送信されない場合、どうすれば問題をデバッグできますか?**  
+送信操作中にキャッチされた例外がないかログを確認し、ネットワーク接続と SMTP 設定を確認します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -171,11 +166,3 @@ Aspose.Email を使用する際のパフォーマンスを最適化するには:
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Configure Emails Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "How to Create and Configure Emails Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to use Aspose.Email for Java to create, configure, and send emails with ease. Discover best practices for message formatting and customization."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Configure Email Messages Using Aspose.Email for Java
 
 ## Introduction
@@ -179,11 +174,3 @@ Explore more with these links:
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 We hope this tutorial has been helpful. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

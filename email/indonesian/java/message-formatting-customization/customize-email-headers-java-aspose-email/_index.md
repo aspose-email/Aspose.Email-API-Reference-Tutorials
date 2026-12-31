@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengatur dan menyesuaikan tajuk email menggunakan Aspose.Email untuk Java. Panduan ini mencakup penyiapan, praktik pengodean, dan aplikasi praktis."
-"title": "Menguasai Kustomisasi Header Email di Java dengan Aspose.Email&#58; Panduan Lengkap"
+"title": "Menguasai Kustomisasi Header Email di Java dengan Aspose.Email: Panduan Lengkap"
 "url": "/id/java/message-formatting-customization/customize-email-headers-java-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kustomisasi Header Email di Java Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -143,20 +138,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengat
 
 ## Bagian FAQ
 
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka lengkap untuk membuat, mengirim, dan mengelola email dalam aplikasi Java.
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka lengkap untuk membuat, mengirim, dan mengelola email dalam aplikasi Java.
 
-2. **Bagaimana cara mengatur header khusus dalam email?**
-   - Gunakan `addHeader` metode dari `MailMessage` kelas untuk menyertakan metadata tambahan apa pun.
+**Bagaimana cara mengatur header khusus dalam email?**  
+Gunakan `addHeader` metode dari `MailMessage` kelas untuk menyertakan metadata tambahan apa pun.
 
-3. **Dapatkah saya menggunakan Aspose.Email untuk operasi email massal?**
-   - Ya, tetapi pastikan Anda mengoptimalkan kinerja dan mengelola sumber daya secara efektif.
+**Dapatkah saya menggunakan Aspose.Email untuk operasi email massal?**  
+Ya, tetapi pastikan Anda mengoptimalkan kinerja dan mengelola sumber daya secara efektif.
 
-4. **Di mana saya dapat menemukan informasi lebih lanjut tentang penggunaan Aspose.Email?**
-   - Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk panduan terperinci dan referensi API.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang penggunaan Aspose.Email?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk panduan terperinci dan referensi API.
 
-5. **Bagaimana jika email saya tidak terkirim dengan benar?**
-   - Pastikan semua bidang yang diperlukan telah diisi dan ikuti format yang valid, terutama alamat email dan header.
+**Bagaimana jika email saya tidak terkirim dengan benar?**  
+Pastikan semua bidang yang diperlukan telah diisi dan ikuti format yang valid, terutama alamat email dan header.
 
 ## Sumber daya
 
@@ -166,11 +161,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengat
 - **Uji Coba Gratis:** [Coba Aspose Email Gratis](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Bu kapsamlı kılavuzla Aspose.Email for .NET kullanarak özel e-posta başlıklarının nasıl ekleneceğini ve bir SMTP istemcisinin nasıl yapılandırılacağını öğrenin."
-"title": "Master Aspose.Email .NET&#58; Özel Başlıklar Ekleyin ve SMTP İstemcisini Yapılandırın"
+"title": "Master Aspose.Email .NET: Özel Başlıklar Ekleyin ve SMTP İstemcisini Yapılandırın"
 "url": "/tr/net/smtp-client-operations/master-aspose-email-net-custom-headers-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET'te Ustalaşma: Özel E-posta Başlıkları ve SMTP Yapılandırmasına İlişkin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -185,11 +180,3 @@ A: Hataları yakalamak ve günlüğe kaydetmek için SMTP istemcinizin gönderme
 - **Ücretsiz Deneme**: [Ücretsiz Lisansla Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Erişim için Başvuruda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

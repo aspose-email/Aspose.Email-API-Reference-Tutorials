@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εντοπισμός Συνημμένου ή Ενσωματωμένου Μηνύματος - Οδηγός C#
-
 
 ## Εισαγωγή στην ανίχνευση συνημμένου ή ενσωματωμένου μηνύματος - Οδηγός C#
 
@@ -114,11 +107,3 @@ foreach (AlternateView alternateView in message.AlternateViews)
 ### Μπορώ να προσαρμόσω την επεξεργασία των συνημμένων και των ενσωματωμένων μηνυμάτων;
 
 Απολύτως, μπορείτε να προσαρμόσετε την επεξεργασία των συνημμένων και των ενσωματωμένων μηνυμάτων στις ανάγκες της συγκεκριμένης εφαρμογής σας. Το Aspose.Email παρέχει ευέλικτα API για αυτόν τον σκοπό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

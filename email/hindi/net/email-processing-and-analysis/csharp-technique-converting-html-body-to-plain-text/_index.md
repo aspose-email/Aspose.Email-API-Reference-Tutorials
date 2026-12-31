@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# तकनीक - HTML बॉडी को सादे टेक्स्ट में बदलना
-
 
 आज के डिजिटल युग में, ईमेल संचार हमारे व्यक्तिगत और व्यावसायिक जीवन में महत्वपूर्ण भूमिका निभाता है। अक्सर, ईमेल में बेहतर प्रस्तुति के लिए HTML-स्वरूपित सामग्री होती है। हालाँकि, ऐसी परिस्थितियाँ होती हैं जहाँ आपको ईमेल के HTML बॉडी से सादा पाठ निकालने की आवश्यकता हो सकती है। यह लेख आपको C#, Aspose.Email और Aspose.Words for .NET का उपयोग करके इस कार्य को कुशलतापूर्वक पूरा करने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा।
 
@@ -83,11 +76,3 @@ A4: हां, Aspose.Email ईमेल स्वचालन के लिए 
 A5: आप Aspose वेबसाइट पर API दस्तावेज़ और संसाधन देख सकते हैं [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) और [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 अब जब आप HTML ईमेल सामग्री को सादे पाठ में बदलने की कला में निपुण हो गए हैं, तो आप C# में अपनी ईमेल प्रोसेसिंग क्षमताओं को बढ़ा सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

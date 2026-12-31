@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": ".NET के लिए Aspose.Email का उपयोग करके प्रोग्रामेटिक रूप से वैयक्तिकृत बल्क ईमेल बनाना और भेजना सीखें। HTML और SMTP एकीकरण के साथ अपने ईमेल अभियानों को कारगर बनाएँ।"
-"title": ".NET&#58; HTML और SMTP एकीकरण के लिए Aspose.Email के साथ थोक ईमेल निर्माण और भेजना सीखें"
+"title": ".NET: HTML और SMTP एकीकरण के लिए Aspose.Email के साथ थोक ईमेल निर्माण और भेजना सीखें"
 "url": "/hi/net/smtp-client-operations/aspose-email-net-bulk-email-html-smtp/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ बल्क ईमेल निर्माण में महारत हासिल करें: HTML और SMTP एकीकरण
 
 ## परिचय
@@ -163,16 +158,20 @@ foreach (DataRow currentRow in dt.Rows)
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
-1. **.NET के लिए Aspose.Email क्या है?**
-   - एक शक्तिशाली लाइब्रेरी जो डेवलपर्स को प्रोग्रामेटिक रूप से ईमेल बनाने, हेरफेर करने और भेजने की अनुमति देती है।
-2. **क्या मैं Aspose.Email का निःशुल्क उपयोग कर सकता हूँ?**
-   - हां, एक अस्थायी लाइसेंस के साथ शुरू करें [Aspose की साइट](https://purchase.aspose.com/temporary-license/).
-3. **मैं किसी ईमेल के HTML मुख्य भाग को कैसे अनुकूलित करूँ?**
-   - अपनी HTML सामग्री में प्लेसहोल्डर्स का उपयोग करें और Aspose.Email के टेम्पलेट इंजन का उपयोग करके उन्हें गतिशील रूप से मर्ज करें।
-4. **सामान्य SMTP त्रुटियाँ क्या हैं, और मैं उनका निवारण कैसे कर सकता हूँ?**
-   - समस्याओं में अक्सर गलत क्रेडेंशियल या सर्वर कॉन्फ़िगरेशन शामिल होते हैं। सुनिश्चित करें कि सभी सेटिंग सटीक हैं और परामर्श करें [SMTP समस्या निवारण मार्गदर्शिकाएँ](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
-5. **क्या ईमेल को एसिंक्रोनस रूप से भेजना संभव है?**
-   - हां, बल्क ईमेल संचालन के दौरान बेहतर प्रदर्शन के लिए एसिंक्रोनस पैटर्न लागू करें।
+**.NET के लिए Aspose.Email क्या है?**  
+एक शक्तिशाली लाइब्रेरी जो डेवलपर्स को प्रोग्रामेटिक रूप से ईमेल बनाने, हेरफेर करने और भेजने की अनुमति देती है।
+
+**क्या मैं Aspose.Email का निःशुल्क उपयोग कर सकता हूँ?**  
+हां, एक अस्थायी लाइसेंस के साथ शुरू करें [Aspose की साइट](https://purchase.aspose.com/temporary-license/).
+
+**मैं किसी ईमेल के HTML मुख्य भाग को कैसे अनुकूलित करूँ?**  
+अपनी HTML सामग्री में प्लेसहोल्डर्स का उपयोग करें और Aspose.Email के टेम्पलेट इंजन का उपयोग करके उन्हें गतिशील रूप से मर्ज करें।
+
+**सामान्य SMTP त्रुटियाँ क्या हैं, और मैं उनका निवारण कैसे कर सकता हूँ?**  
+समस्याओं में अक्सर गलत क्रेडेंशियल या सर्वर कॉन्फ़िगरेशन शामिल होते हैं। सुनिश्चित करें कि सभी सेटिंग सटीक हैं और परामर्श करें [SMTP समस्या निवारण मार्गदर्शिकाएँ](https://support.aspose.com/hc/en-us/articles/360028228131-Aspose-Email-Common-Issues-and-Solutions).
+
+**क्या ईमेल को एसिंक्रोनस रूप से भेजना संभव है?**  
+हां, बल्क ईमेल संचालन के दौरान बेहतर प्रदर्शन के लिए एसिंक्रोनस पैटर्न लागू करें।
 
 ## संसाधन
 
@@ -182,11 +181,3 @@ foreach (DataRow currentRow in dt.Rows)
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ शुरुआत करें](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose ईमेल सहायता फ़ोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

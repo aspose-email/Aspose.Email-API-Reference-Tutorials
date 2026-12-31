@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om gedetailleerde informatie over mappen in een Outlook PST-bestand weer te geven. Verbeter uw e-mailbeheer met deze gebruiksvriendelijke handleiding."
-"title": "Outlook PST-bestandsinformatie weergeven met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Outlook PST-bestandsinformatie weergeven met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST-bestandsinformatie weergeven met Aspose.Email voor .NET
 
 ## Invoering
@@ -143,20 +138,20 @@ Klaar om er dieper in te duiken? Probeer deze oplossingen eens in je volgende pr
 
 ## FAQ-sectie
 
-1. **Wat is een PST-bestand?** 
-   Een PST-bestand (Personal Storage Table) wordt door Microsoft Outlook gebruikt om e-mails, contactpersonen en andere items lokaal op uw computer op te slaan.
+**Wat is een PST-bestand?**  
+Een PST-bestand (Personal Storage Table) wordt door Microsoft Outlook gebruikt om e-mails, contactpersonen en andere items lokaal op uw computer op te slaan.
 
-2. **Hoe installeer ik Aspose.Email voor .NET?**
-   Gebruik de .NET CLI of Package Manager zoals eerder in deze handleiding uitgelegd.
+**Hoe installeer ik Aspose.Email voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals eerder in deze handleiding uitgelegd.
 
-3. **Kan ik met Aspose.Email toegang krijgen tot submappen in een PST-bestand?**
-   Ja, u kunt alle submappen in een PST-bestand ophalen en ermee werken met behulp van `GetSubFolders()` methode.
+**Kan ik met Aspose.Email toegang krijgen tot submappen in een PST-bestand?**  
+Ja, u kunt alle submappen in een PST-bestand ophalen en ermee werken met behulp van `GetSubFolders()` methode.
 
-4. **Welke informatie kan uit een PST-map worden gehaald?**
-   U kunt details ophalen, zoals de naam van de map, het totale aantal items en het aantal ongelezen items.
+**Welke informatie kan uit een PST-map worden gehaald?**  
+U kunt details ophalen, zoals de naam van de map, het totale aantal items en het aantal ongelezen items.
 
-5. **Zijn er beperkingen bij het openen van grote PST-bestanden?**
-   Grote PST-bestanden vereisen mogelijk efficiënt geheugenbeheer om prestatieproblemen te voorkomen.
+**Zijn er beperkingen bij het openen van grote PST-bestanden?**  
+Grote PST-bestanden vereisen mogelijk efficiënt geheugenbeheer om prestatieproblemen te voorkomen.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Klaar om er dieper in te duiken? Probeer deze oplossingen eens in je volgende pr
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

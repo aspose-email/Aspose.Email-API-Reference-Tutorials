@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectarse a EWS y configurar propiedades de correo electrónico personalizadas mediante Aspose.Email para Java
 
 ## Introducción
@@ -172,25 +167,21 @@ A estas alturas, ya debería tener un conocimiento sólido de cómo conectarse a
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar una versión de prueba de Aspose.Email para Java?**
-   - Sí, puedes acceder a todas las funciones mediante una prueba gratuita disponible en el sitio web de Aspose.
-2. **¿Cuáles son los beneficios clave de las propiedades de correo electrónico personalizadas?**
-   - Permiten adjuntar metadatos adicionales para una mejor gestión e integración de los datos.
-3. **¿Es posible enviar correos electrónicos de forma asincrónica con Aspose.Email?**
-   - Si bien el soporte asincrónico directo puede requerir manejo adicional, puedes administrar el procesamiento de mensajes en subprocesos no bloqueantes.
-4. **¿Cómo puedo solucionar problemas de conexión con EWS?**
-   - Verifique la URL de su servidor, sus credenciales y asegúrese de la conectividad de la red.
-5. **¿Qué debo tener en cuenta para optimizar el rendimiento?**
-   - Considere la reutilización de conexiones, la gestión eficiente de la memoria y las técnicas de procesamiento asincrónico.
+**¿Puedo utilizar una versión de prueba de Aspose.Email para Java?**  
+Sí, puedes acceder a todas las funciones mediante una prueba gratuita disponible en el sitio web de Aspose.
+
+**¿Cuáles son los beneficios clave de las propiedades de correo electrónico personalizadas?**  
+Permiten adjuntar metadatos adicionales para una mejor gestión e integración de los datos.
+
+**¿Es posible enviar correos electrónicos de forma asincrónica con Aspose.Email?**  
+Si bien el soporte asincrónico directo puede requerir manejo adicional, puedes administrar el procesamiento de mensajes en subprocesos no bloqueantes.
+
+**¿Cómo puedo solucionar problemas de conexión con EWS?**  
+Verifique la URL de su servidor, sus credenciales y asegúrese de la conectividad de la red.
+
+**¿Qué debo tener en cuenta para optimizar el rendimiento?**  
+Considere la reutilización de conexiones, la gestión eficiente de la memoria y las técnicas de procesamiento asincrónico.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)
 - [Descargar Aspose.Email para Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menggunakan Aspose.Email untuk .NET untuk terhubung ke server Exchange, mengelola percakapan, mengotomatiskan tugas email, dan meningkatkan produktivitas."
-"title": "Kuasai Aspose.Email .NET&#58; Hubungkan dan Kelola Percakapan Exchange Server Secara Efisien"
+"title": "Kuasai Aspose.Email .NET: Hubungkan dan Kelola Percakapan Exchange Server Secara Efisien"
 "url": "/id/net/exchange-server-integration/master-aspose-email-connect-exchange-conversations/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Menghubungkan dan Mengelola Percakapan Exchange Server
 
 ## Perkenalan
@@ -140,16 +135,20 @@ Dalam tutorial ini, Anda mempelajari cara menggunakan Aspose.Email for .NET untu
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani kesalahan autentikasi?**
-   - Pastikan kredensial Anda benar dan periksa apakah ada masalah jaringan.
-2. **Bisakah metode ini digunakan untuk terhubung ke Office 365?**
-   - Ya, pendekatan yang sama berfungsi untuk menghubungkan ke Microsoft Office 365 Exchange Online.
-3. **Apakah mungkin untuk memfilter percakapan berdasarkan tanggal?**
-   - Terapkan filter tambahan menggunakan metode API Aspose.Email.
-4. **Apa batasan lisensi uji coba gratis?**
-   - Uji coba gratis biasanya memiliki batasan fitur dan dapat kedaluwarsa setelah periode tertentu.
-5. **Bagaimana cara menangani email bervolume besar secara efisien?**
-   - Gunakan pagination dan batching untuk mengelola penggunaan sumber daya secara efektif.
+**Bagaimana cara menangani kesalahan autentikasi?**  
+Pastikan kredensial Anda benar dan periksa apakah ada masalah jaringan.
+
+**Bisakah metode ini digunakan untuk terhubung ke Office 365?**  
+Ya, pendekatan yang sama berfungsi untuk menghubungkan ke Microsoft Office 365 Exchange Online.
+
+**Apakah mungkin untuk memfilter percakapan berdasarkan tanggal?**  
+Terapkan filter tambahan menggunakan metode API Aspose.Email.
+
+**Apa batasan lisensi uji coba gratis?**  
+Uji coba gratis biasanya memiliki batasan fitur dan dapat kedaluwarsa setelah periode tertentu.
+
+**Bagaimana cara menangani email bervolume besar secara efisien?**  
+Gunakan pagination dan batching untuk mengelola penggunaan sumber daya secara efektif.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/)
@@ -160,11 +159,3 @@ Dalam tutorial ini, Anda mempelajari cara menggunakan Aspose.Email for .NET untu
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan tutorial ini, Anda kini siap untuk menyempurnakan proses pengelolaan email Anda menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

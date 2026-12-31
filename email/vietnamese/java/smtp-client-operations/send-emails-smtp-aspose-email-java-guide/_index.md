@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách gửi email bằng SMTP với Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, cấu hình và gửi email an toàn."
-"title": "Cách gửi email qua SMTP bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách gửi email qua SMTP bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/smtp-client-operations/send-emails-smtp-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email qua SMTP bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -155,16 +150,20 @@ Chúng tôi đã hướng dẫn thiết lập Aspose.Email cho Java, cấu hình
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi xử lý tệp đính kèm trong email bằng Aspose.Email như thế nào?**
-   - Sử dụng `MailMessage`'S `addAttachment()` phương pháp đưa tập tin vào email của bạn.
-2. **Tôi có thể sử dụng OAuth 2.0 để xác thực thay vì mật khẩu không?**
-   - Có, hãy cấu hình máy khách SMTP với thông tin xác thực OAuth theo hướng dẫn của Gmail.
-3. **Những lỗi thường gặp khi gửi email qua Aspose.Email là gì?**
-   - Các vấn đề thường gặp bao gồm cài đặt máy chủ không đúng và sự cố kết nối mạng.
-4. **Có thể gửi email định dạng HTML không?**
-   - Bộ `message.isBodyHtml(true);` để bật nội dung HTML trong nội dung email của bạn.
-5. **Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả?**
-   - Hãy cân nhắc triển khai hệ thống hàng đợi và gửi email không đồng bộ.
+**Tôi xử lý tệp đính kèm trong email bằng Aspose.Email như thế nào?**  
+Sử dụng `MailMessage`'S `addAttachment()` phương pháp đưa tập tin vào email của bạn.
+
+**Tôi có thể sử dụng OAuth 2.0 để xác thực thay vì mật khẩu không?**  
+Có, hãy cấu hình máy khách SMTP với thông tin xác thực OAuth theo hướng dẫn của Gmail.
+
+**Những lỗi thường gặp khi gửi email qua Aspose.Email là gì?**  
+Các vấn đề thường gặp bao gồm cài đặt máy chủ không đúng và sự cố kết nối mạng.
+
+**Có thể gửi email định dạng HTML không?**  
+Bộ `message.isBodyHtml(true);` để bật nội dung HTML trong nội dung email của bạn.
+
+**Làm thế nào tôi có thể xử lý khối lượng email lớn một cách hiệu quả?**  
+Hãy cân nhắc triển khai hệ thống hàng đợi và gửi email không đồng bộ.
 
 ## Tài nguyên
 
@@ -174,11 +173,3 @@ Chúng tôi đã hướng dẫn thiết lập Aspose.Email cho Java, cấu hình
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

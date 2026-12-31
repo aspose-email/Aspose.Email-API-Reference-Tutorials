@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Email .NET SMTP Client&#58; Build and Send Emails with Aspose.Email in C#"
+title: "Aspose.Email .NET SMTP Client: Build and Send Emails with Aspose.Email in C#"
 description: "Learn how to efficiently build and send emails using Aspose.Email .NET's SMTP client. This guide covers email creation, configuration, and troubleshooting for enhanced productivity."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Build and Send Emails Using Aspose.Email .NET: A Comprehensive SMTP Client Guide
 
 In today's digital world, automating email communication is essential for businesses and developers. Efficient email handling can save time and boost productivity. This tutorial guides you through building and sending emails using the powerful capabilities of Aspose.Email .NET with an SMTP client setup.
@@ -170,11 +165,3 @@ Absolutely. Use `message.To.Add()` for each recipient address.
 - **Support Forum**: [Aspose.Email Support](https://forum.aspose.com/c/email/10)
 
 Dive into Aspose.Email for .NET today and streamline your email communication processes. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

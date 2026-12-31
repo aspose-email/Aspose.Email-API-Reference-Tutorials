@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a integrar su aplicación con el servicio web Exchange de Microsoft mediante Aspose.Email para .NET. Esta guía abarca la configuración, la conexión y la recuperación de mensajes."
-"title": "Conexión al servicio web de Exchange mediante Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Conexión al servicio web de Exchange mediante Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/exchange-server-integration/connect-exchange-web-service-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conexión al servicio web de Exchange con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -188,17 +183,12 @@ Ya ha aprendido a conectarse al servicio web de Exchange mediante Aspose.Email p
 ¿Listo para implementar estos conceptos? ¡Pruébalo y descubre cómo Aspose.Email puede mejorar tu aplicación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email para .NET?**
-   - Una biblioteca que proporciona funcionalidades para interactuar con protocolos de correo electrónico como EWS, IMAP, SMTP, etc.
-2. **¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**
-   - Utilice procesamiento por lotes y operaciones asincrónicas.
-3. **¿Puedo conectarme a diferentes versiones de Exchange Server?**
-   - Sí, Aspose.Email admite varias versiones de servidor Exchange a través de EWS.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**¿Qué es Aspose.Email para .NET?**  
+Una biblioteca que proporciona funcionalidades para interactuar con protocolos de correo electrónico como EWS, IMAP, SMTP, etc.
 
-{{< /blocks/products/pf/main-container >}}
+**¿Cómo puedo gestionar grandes volúmenes de correos electrónicos de manera eficiente?**  
+Utilice procesamiento por lotes y operaciones asincrónicas.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**¿Puedo conectarme a diferentes versiones de Exchange Server?**  
+Sí, Aspose.Email admite varias versiones de servidor Exchange a través de EWS.

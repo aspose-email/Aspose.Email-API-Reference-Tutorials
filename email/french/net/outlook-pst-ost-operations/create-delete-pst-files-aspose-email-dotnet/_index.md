@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et supprimer des fichiers PST avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -180,7 +175,7 @@ R : Aspose.Email est principalement une bibliothèque .NET, mais elle fournit �
 R : Assurez-vous que votre environnement de développement prend en charge les applications .NET. Aucune autre limitation spécifique au système d'exploitation n'est applicable.
 
 **Q : Existe-t-il une limite à la taille des fichiers PST que je peux créer ?**
-: Bien que techniquement volumineux, il est conseillé de conserver des tailles de fichiers PST individuelles gérables (par exemple, inférieures à 50 Go) pour des raisons de performances.
+Bien que techniquement volumineux, il est conseillé de conserver des tailles de fichiers PST individuelles gérables (par exemple, inférieures à 50 Go) pour des raisons de performances.
 
 **Q : Aspose.Email peut-il s'intégrer à d'autres clients de messagerie ?**
 R : Oui, Aspose.Email prend en charge différents formats et peut fonctionner avec des clients de messagerie populaires comme Outlook.
@@ -193,11 +188,3 @@ R : Oui, Aspose.Email prend en charge différents formats et peut fonctionner av
 - **Essai gratuit**: Essayez Aspose.Email gratuitement avec un essai à partir de [ici](https://releases.aspose.com/email/net/).
 - **Licence temporaire**:Demandez un permis temporaire à [ce lien](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance**: Pour toute question ou problème, visitez le [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した PST ファイル管理の習得: ステップバイステップガイド
 
 ## 導入
@@ -146,20 +141,20 @@ inbox.ChangeMessages(changeList, updatedProperties);
 
 ## FAQセクション
 
-1. **PST ファイルとは何ですか?**
-   - 個人用ストレージ テーブル (PST) ファイルには、Microsoft Outlook の電子メール、連絡先、およびカレンダー イベントが保存されます。
+**PST ファイルとは何ですか?**  
+個人用ストレージ テーブル (PST) ファイルには、Microsoft Outlook の電子メール、連絡先、およびカレンダー イベントが保存されます。
 
-2. **Aspose.Email は大きな PST ファイルを処理できますか?**
-   - はい、最適化されたメモリ使用量で大きなファイルを効率的に管理します。
+**Aspose.Email は大きな PST ファイルを処理できますか?**  
+はい、最適化されたメモリ使用量で大きなファイルを効率的に管理します。
 
-3. **他のメール形式はサポートされていますか?**
-   - もちろんです！Aspose.Email は EML、MSG などさまざまな形式をサポートしています。
+**他のメール形式はサポートされていますか?**  
+もちろんです！Aspose.Email は EML、MSG などさまざまな形式をサポートしています。
 
-4. **PST の読み込み中に発生した問題をトラブルシューティングするにはどうすればよいですか?**
-   - ファイル パスが正しいこと、およびシステムにファイルにアクセスするための十分な権限があることを確認してください。
+**PST の読み込み中に発生した問題をトラブルシューティングするにはどうすればよいですか?**  
+ファイル パスが正しいこと、およびシステムにファイルにアクセスするための十分な権限があることを確認してください。
 
-5. **更新を元に戻すことはできますか?**
-   - 更新は通常は永続的ですが、変更を加える前にバックアップを維持しておくと、必要に応じて元に戻すことができます。
+**更新を元に戻すことはできますか?**  
+更新は通常は永続的ですが、変更を加える前にバックアップを維持しておくと、必要に応じて元に戻すことができます。
 
 ## リソース
 
@@ -171,11 +166,3 @@ inbox.ChangeMessages(changeList, updatedProperties);
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/email/10)
 
 このガイドを読めば、Aspose.Email for .NET を使った PST ファイル管理をマスターできます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

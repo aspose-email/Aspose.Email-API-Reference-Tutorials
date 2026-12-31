@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Outlook 連絡先の作成と管理をマスターする: 包括的なガイド
 
 ## 導入
@@ -157,19 +152,15 @@ Aspose.Email for Java を使用して Outlook の連絡先を作成および管�
 始める準備はできましたか？これらのソリューションをプロジェクトに実装して、連絡先管理プロセスをどのように効率化できるかを確認してください。
 
 ## FAQセクション
-1. **Maven を使用して Aspose.Email for Java をインストールするにはどうすればよいですか?**
-   - 上記の依存関係スニペットを `pom.xml` ファイルを作成して、Maven アップデートを実行します。
-2. **このライブラリを使用して VCard 4.0 の連絡先を作成できますか?**
-   - はい、調整してください `VCardSaveOptions.setVersion()` 使用する方法 `VCardVersion。V40`.
-3. **ライセンスが認識されない場合はどうなりますか?**
-   - オブジェクトを作成する前に、ライセンス ファイルのパスが正しいことと、ライセンス ファイルが適用されていることを確認してください。
-4. **連絡先を保存するときに例外を処理するにはどうすればよいですか?**
-   - 保存操作をtry-catchブロックで囲んで管理します `IOException` またはその他の関連する例外。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Maven を使用して Aspose.Email for Java をインストールするにはどうすればよいですか?**  
+上記の依存関係スニペットを `pom.xml` ファイルを作成して、Maven アップデートを実行します。
 
-{{< /blocks/products/pf/main-container >}}
+**このライブラリを使用して VCard 4.0 の連絡先を作成できますか?**  
+はい、調整してください `VCardSaveOptions.setVersion()` 使用する方法 `VCardVersion。V40`.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**ライセンスが認識されない場合はどうなりますか?**  
+オブジェクトを作成する前に、ライセンス ファイルのパスが正しいことと、ライセンス ファイルが適用されていることを確認してください。
 
-{{< blocks/products/products-backtop-button >}}
+**連絡先を保存するときに例外を処理するにはどうすればよいですか?**  
+保存操作をtry-catchブロックで囲んで管理します `IOException` またはその他の関連する例外。

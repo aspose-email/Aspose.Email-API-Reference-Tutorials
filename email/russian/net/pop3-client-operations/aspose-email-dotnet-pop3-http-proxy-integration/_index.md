@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как получить доступ к почтовым ящикам POP3 через HTTP-прокси с Aspose.Email для .NET. Это полное руководство включает настройку, примеры кода и советы по устранению неполадок."
-"title": "Доступ к почтовым ящикам POP3 через HTTP-прокси с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Доступ к почтовым ящикам POP3 через HTTP-прокси с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/pop3-client-operations/aspose-email-dotnet-pop3-http-proxy-integration/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к почтовым ящикам POP3 через HTTP-прокси с использованием Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -164,11 +159,3 @@ fine
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Интегрируя идеи и фрагменты кода из этого руководства, вы сможете эффективно реализовать доступ POP3 через HTTP Proxy в своих .NET-приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

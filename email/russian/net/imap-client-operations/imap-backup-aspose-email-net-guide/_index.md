@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать резервные копии писем с сервера IMAP с помощью Aspose.Email для .NET. Это руководство охватывает настройку соединения, резервное копирование папок и оптимизацию производительности."
-"title": "Резервное копирование IMAP с помощью Aspose.Email для .NET&#58; Руководство разработчика по безопасному архивированию электронной почты"
+"title": "Резервное копирование IMAP с помощью Aspose.Email для .NET: Руководство разработчика по безопасному архивированию электронной почты"
 "url": "/ru/net/imap-client-operations/imap-backup-aspose-email-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать резервное копирование IMAP с помощью Aspose.Email для .NET: руководство разработчика
 
 ## Введение
@@ -218,11 +213,3 @@ imapClient.Backup(folderInfos, dataDir + "/YOUR_OUTPUT_DIRECTORY/ImapBackup.pst"
 - **Форум поддержки:** [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Начните внедрять эти мощные возможности управления электронной почтой в свои приложения .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

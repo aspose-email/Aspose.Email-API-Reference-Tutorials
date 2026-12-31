@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email SmtpClient 在 .NET 中以程式設計方式轉發電子郵件
 
 ## 介紹
@@ -144,16 +139,21 @@ using (SmtpClient client = new SmtpClient(host, smtpPort, username, password, Se
 準備好將您的電子郵件自動化技能提升到新的水平了嗎？立即嘗試在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Email for .NET？**
-   - 一個綜合庫，可促進各種與電子郵件相關的操作，包括 SMTP 轉發。
-2. **如何設定 Aspose.Email for .NET？**
-   - 透過 NuGet 套件管理器安裝或使用安裝部分提供的 CLI 指令。
-3. **我可以非同步轉發電子郵件嗎？**
-   - 是的，考慮探索非同步方法來提高應用程式效能。
-4. **如果我的 SMTP 連線失敗，我該怎麼辦？**
-   - 檢查您的伺服器詳細資訊、網路設置，並確保沒有防火牆阻止連線。
-5. **使用 Aspose.Email 轉寄電子郵件時，電子郵件大小是否有限制？**
-   - 注意您的 SMTP 伺服器的大小限制；大電子郵件可能需要以不同的方式處理。
+
+**什麼是 Aspose.Email for .NET？**  
+一個綜合庫，可促進各種與電子郵件相關的操作，包括 SMTP 轉發。
+
+**如何設定 Aspose.Email for .NET？**  
+透過 NuGet 套件管理器安裝或使用安裝部分提供的 CLI 指令。
+
+**我可以非同步轉發電子郵件嗎？**  
+是的，考慮探索非同步方法來提高應用程式效能。
+
+**如果我的 SMTP 連線失敗，我該怎麼辦？**  
+檢查您的伺服器詳細資訊、網路設置，並確保沒有防火牆阻止連線。
+
+**使用 Aspose.Email 轉寄電子郵件時，電子郵件大小是否有限制？**  
+注意您的 SMTP 伺服器的大小限制；大電子郵件可能需要以不同的方式處理。
 
 ## 資源
 - **文件:** [Aspose.Email for .NET 文檔](https://reference.aspose.com/email/net/)
@@ -162,11 +162,3 @@ using (SmtpClient client = new SmtpClient(host, smtpPort, username, password, Se
 - **免費試用：** [開始免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 電子郵件支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

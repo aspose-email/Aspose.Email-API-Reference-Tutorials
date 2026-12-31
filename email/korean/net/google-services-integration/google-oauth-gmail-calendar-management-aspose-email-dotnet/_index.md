@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Google OAuth 인증을 통합하고 Gmail 캘린더를 관리하는 방법을 알아보세요. 캘린더 관리 및 사용자 인증 프로세스를 효율적으로 간소화하세요."
-"title": "Aspose.Email for .NET을 사용한 Google OAuth 및 Gmail 캘린더 관리&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용한 Google OAuth 및 Gmail 캘린더 관리: 종합 가이드"
 "url": "/ko/net/google-services-integration/google-oauth-gmail-calendar-management-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Google OAuth 인증 및 Gmail 캘린더 관리 마스터하기
 
 ## 소개
@@ -156,16 +151,21 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 다음은 무엇입니까? 다음에서 추가 기능을 살펴보세요. [Aspose 문서](https://reference.aspose.com/email/net/) 또는 일정 공유나 이벤트 알림과 같은 고급 기능을 통합하는 것을 고려해보세요.
 
 ## FAQ 섹션
-1. **OAuth 토큰 만료를 어떻게 처리하나요?**
-   - 사용자 개입 없이 새로운 액세스 토큰을 얻으려면 새로 고침 토큰을 사용하세요.
-2. **여러 개의 약속을 한꺼번에 업데이트할 수 있나요?**
-   - 네, 약속 ID를 반복하여 업데이트를 적용할 수 있지만 API 속도 제한에 유의하세요.
-3. **내 애플리케이션이 다양한 캘린더 서비스를 처리해야 하는 경우는 어떻게 되나요?**
-   - Aspose.Email은 다양한 이메일 클라이언트를 지원합니다. 특정 구현에 대한 자세한 내용은 해당 설명서를 참조하세요.
-4. **Aspose.Email에서 OAuth를 사용하면 얼마나 안전합니까?**
-   - Google OAuth는 강력한 보안을 제공하고 Aspose는 라이브러리 메서드에서 안전한 데이터 처리를 보장합니다.
-5. **Gmail API를 통합할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적인 함정으로는 잘못된 범위 정의나 권한 누락 등이 있습니다. API 설정이 운영에 필요한 범위와 일치하는지 확인하세요.
+
+**OAuth 토큰 만료를 어떻게 처리하나요?**  
+사용자 개입 없이 새로운 액세스 토큰을 얻으려면 새로 고침 토큰을 사용하세요.
+
+**여러 개의 약속을 한꺼번에 업데이트할 수 있나요?**  
+네, 약속 ID를 반복하여 업데이트를 적용할 수 있지만 API 속도 제한에 유의하세요.
+
+**내 애플리케이션이 다양한 캘린더 서비스를 처리해야 하는 경우는 어떻게 되나요?**  
+Aspose.Email은 다양한 이메일 클라이언트를 지원합니다. 특정 구현에 대한 자세한 내용은 해당 설명서를 참조하세요.
+
+**Aspose.Email에서 OAuth를 사용하면 얼마나 안전합니까?**  
+Google OAuth는 강력한 보안을 제공하고 Aspose는 라이브러리 메서드에서 안전한 데이터 처리를 보장합니다.
+
+**Gmail API를 통합할 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 함정으로는 잘못된 범위 정의나 권한 누락 등이 있습니다. API 설정이 운영에 필요한 범위와 일치하는지 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose 이메일 문서](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 지식을 바탕으로 이제 프로젝트에서 Aspose.Email for .NET의 잠재력을 최대한 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

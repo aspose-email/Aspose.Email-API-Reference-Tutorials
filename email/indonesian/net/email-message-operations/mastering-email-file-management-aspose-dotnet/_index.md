@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen File Email di .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -177,16 +172,20 @@ Terapkan solusi ini dalam proyek Anda dan lihat perbedaannya!
 
 ## Bagian FAQ
 
-1. **Format apa yang dapat ditangani Aspose.Email untuk .NET?**
-   - Mendukung berbagai format email termasuk EML, MSG, MHTML, dan banyak lagi.
-2. **Bisakah saya mengekstrak lampiran dari email terenkripsi?**
-   - Ya, tetapi Anda harus mendekripsi email terlebih dahulu sebelum memprosesnya dengan Aspose.Email.
-3. **Apakah mungkin untuk mengubah email sebelum menyimpan lampiran?**
-   - Tentu saja! Gunakan `MailMessage` keberatan untuk mengedit atau memperbarui email bila diperlukan.
-4. **Bagaimana cara menangani file email besar secara efisien?**
-   - Memproses berkas dalam potongan-potongan dan menggunakan teknik manajemen memori seperti membuang aliran setelah digunakan.
-5. **Bisakah Aspose.Email digunakan untuk mengirim email?**
-   - Ya, ia mendukung berbagai protokol termasuk SMTP untuk mengirim email secara terprogram.
+**Format apa yang dapat ditangani Aspose.Email untuk .NET?**  
+Mendukung berbagai format email termasuk EML, MSG, MHTML, dan banyak lagi.
+
+**Bisakah saya mengekstrak lampiran dari email terenkripsi?**  
+Ya, tetapi Anda harus mendekripsi email terlebih dahulu sebelum memprosesnya dengan Aspose.Email.
+
+**Apakah mungkin untuk mengubah email sebelum menyimpan lampiran?**  
+Tentu saja! Gunakan `MailMessage` keberatan untuk mengedit atau memperbarui email bila diperlukan.
+
+**Bagaimana cara menangani file email besar secara efisien?**  
+Memproses berkas dalam potongan-potongan dan menggunakan teknik manajemen memori seperti membuang aliran setelah digunakan.
+
+**Bisakah Aspose.Email digunakan untuk mengirim email?**  
+Ya, ia mendukung berbagai protokol termasuk SMTP untuk mengirim email secara terprogram.
 
 ## Sumber daya
 
@@ -196,11 +195,3 @@ Terapkan solusi ini dalam proyek Anda dan lihat perbedaannya!
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

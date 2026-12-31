@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Up Monthly Recurrence Patterns in Outlook Tasks Using Aspose.Email .NET
 
 ## Introduction
@@ -178,16 +173,21 @@ We've covered how to set up monthly recurrence patterns for Outlook tasks using 
 Explore additional features of Aspose.Email or experiment with different recurrence rules to tailor the solution further to your requirements.
 
 ## FAQ Section
-1. **What is Aspose.Email for .NET?**
-   - A comprehensive library used for email processing in .NET applications.
-2. **How do I set up a trial version of Aspose.Email?**
-   - Visit [Aspose's free trial page](https://releases.aspose.com/email/net/) to start testing the full features without limitations.
-3. **Can I customize recurrence patterns beyond monthly intervals?**
-   - Yes, Aspose.Email supports various recurrence rules including daily, weekly, and yearly patterns.
-4. **What if my tasks need adjustment after setting up a recurrence?**
-   - You can modify task details directly in Outlook or adjust the code logic to reflect changes in your scheduling.
-5. **How does Aspose.Email handle different time zones?**
-   - It allows you to specify local time zone offsets, ensuring your tasks align with regional settings.
+
+**What is Aspose.Email for .NET?**  
+A comprehensive library used for email processing in .NET applications.
+
+**How do I set up a trial version of Aspose.Email?**  
+Visit [Aspose's free trial page](https://releases.aspose.com/email/net/) to start testing the full features without limitations.
+
+**Can I customize recurrence patterns beyond monthly intervals?**  
+Yes, Aspose.Email supports various recurrence rules including daily, weekly, and yearly patterns.
+
+**What if my tasks need adjustment after setting up a recurrence?**  
+You can modify task details directly in Outlook or adjust the code logic to reflect changes in your scheduling.
+
+**How does Aspose.Email handle different time zones?**  
+It allows you to specify local time zone offsets, ensuring your tasks align with regional settings.
 
 ## Resources
 - **Documentation:** [Aspose Email .NET Documentation](https://reference.aspose.com/email/net/)
@@ -198,11 +198,3 @@ Explore additional features of Aspose.Email or experiment with different recurre
 - **Support Forum:** [Join the community for help and tips](https://forum.aspose.com/c/email/10)
 
 This tutorial provides a solid foundation for implementing monthly recurrence patterns in Outlook tasks using Aspose.Email .NET. Dive deeper into the documentation to explore more features and enhance your application's scheduling capabilities!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

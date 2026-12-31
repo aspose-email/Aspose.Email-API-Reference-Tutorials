@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Email ile E-posta İletişimlerinin Güvenliğini Sağlama
-
 
 E-posta iletişiminin hem kişisel hem de profesyonel alanlarda önemli bir rol oynadığı bir çağda, e-posta yoluyla paylaşılan hassas bilgilerin güvenliğini sağlamak çok önemli hale geldi. Aspose.Email for Java, geliştiricilerin e-posta iletişimlerini güçlendirmesini sağlayarak sağlam şifreleme, dijital imzalar ve diğer güvenlik özellikleri sunar. Bu kapsamlı eğitimde, Aspose.Email for Java ile e-posta iletişimlerini güvence altına almanın çeşitli yönlerini ele alıyoruz.
 
@@ -32,11 +25,3 @@ Sonuç olarak, Aspose.Email for Java, geliştiricilere e-posta iletişimlerini e
 ## Java için Aspose.Email ile E-posta İletişimlerinin Güvenliğini Sağlama Eğitimleri
 ### [Aspose.Email ile TLS Şifrelemesi](./tls-encryption/)
 Aspose.Email for Java ile TLS şifrelemesini nasıl uygulayacağınızı öğrenin. Güvenli e-posta iletişimi için kaynak kodu ve SSS içeren adım adım kılavuzumuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

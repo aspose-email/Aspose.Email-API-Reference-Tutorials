@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace e-mailů s Aspose.Email pro Javu: Odesílání a synchronizace zpráv
 
 ## Zavedení
@@ -163,11 +158,3 @@ Jste připraveni posunout své dovednosti v automatizaci e-mailů v Javě na dal
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/email/java/)
 
 Dodržováním tohoto návodu můžete využít plný potenciál Aspose.Email Java k efektivní automatizaci vašich e-mailových procesů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

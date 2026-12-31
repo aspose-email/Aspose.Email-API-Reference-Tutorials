@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email 在 Java 中搭建高效的电子邮件系统。本指南涵盖 SMTP 客户端配置、批处理以及用于增强性能的多连接模式。"
-"title": "使用 Aspose.Email 的 Java 高效电子邮件系统&#58; SMTP 客户端设置指南"
+"title": "使用 Aspose.Email 的 Java 高效电子邮件系统: SMTP 客户端设置指南"
 "url": "/zh/java/smtp-client-operations/efficient-email-system-java-aspose-email-smtp-setup/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中实现高效的电子邮件系统
 ## SMTP 客户端操作
 **当前 SEO URL：** 高效电子邮件系统-java-aspose-email-smtp设置
@@ -161,11 +156,3 @@ smtpClient.send(messages); // 发送这批电子邮件
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 现在您已经掌握了知识和工具，今天就开始优化您的 Java 电子邮件发送流程吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

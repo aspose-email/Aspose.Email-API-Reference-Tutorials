@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukový program: Jak načíst soubor šablony Outlooku v .NET pomocí Aspose.Email
 
 ## Zavedení
@@ -148,11 +143,3 @@ Prozkoumejte další funkce Aspose.Email pro .NET a rozšířte možnosti své a
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 S těmito znalostmi jste nyní vybaveni k efektivnímu načítání a správě šablon Outlooku ve vašich .NET aplikacích pomocí Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

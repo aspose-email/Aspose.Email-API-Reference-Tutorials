@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wysyłać wiadomości e-mail za pomocą Aspose.Email Java przez SOCKS i serwery proxy HTTP
 
 ## Wstęp
@@ -160,20 +155,20 @@ Rozważ zapoznanie się z dodatkowymi funkcjami oferowanymi przez Aspose.Email l
 
 ## Sekcja FAQ
 
-1. **Czym jest serwer proxy SOCKS?**
-   - Serwer proxy SOCKS to typ serwera proxy sieciowego, który kieruje ruchem na poziomie warstwy transportowej i obsługuje różne protokoły, takie jak HTTP i FTP.
+**Czym jest serwer proxy SOCKS?**  
+Serwer proxy SOCKS to typ serwera proxy sieciowego, który kieruje ruchem na poziomie warstwy transportowej i obsługuje różne protokoły, takie jak HTTP i FTP.
 
-2. **Jak uzyskać tymczasową licencję na Aspose.Email?**
-   - Odwiedzać [ten link](https://purchase.aspose.com/temporary-license/) aby ubiegać się o bezpłatną licencję tymczasową.
+**Jak uzyskać tymczasową licencję na Aspose.Email?**  
+Odwiedzać [ten link](https://purchase.aspose.com/temporary-license/) aby ubiegać się o bezpłatną licencję tymczasową.
 
-3. **Czy serwery proxy mogą mieć wpływ na czas dostarczania wiadomości e-mail?**
-   - Tak, korzystanie z serwera proxy może powodować opóźnienia ze względu na dodatkowy krok routingu.
+**Czy serwery proxy mogą mieć wpływ na czas dostarczania wiadomości e-mail?**  
+Tak, korzystanie z serwera proxy może powodować opóźnienia ze względu na dodatkowy krok routingu.
 
-4. **Czy protokół SOCKS5 jest lepszy niż protokół HTTP do wysyłania wiadomości e-mail?**
-   - Zależy to od Twojego przypadku użycia. SOCKS5 obsługuje więcej protokołów i metod uwierzytelniania w porównaniu do HTTP.
+**Czy protokół SOCKS5 jest lepszy niż protokół HTTP do wysyłania wiadomości e-mail?**  
+Zależy to od Twojego przypadku użycia. SOCKS5 obsługuje więcej protokołów i metod uwierzytelniania w porównaniu do HTTP.
 
-5. **Jak rozwiązywać problemy z połączeniem za pomocą serwerów proxy?**
-   - Sprawdź prawidłowe ustawienia serwera proxy, zweryfikuj łączność sieciową i przejrzyj dzienniki pod kątem błędów.
+**Jak rozwiązywać problemy z połączeniem za pomocą serwerów proxy?**  
+Sprawdź prawidłowe ustawienia serwera proxy, zweryfikuj łączność sieciową i przejrzyj dzienniki pod kątem błędów.
 
 ## Zasoby
 
@@ -183,11 +178,3 @@ Rozważ zapoznanie się z dodatkowymi funkcjami oferowanymi przez Aspose.Email l
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wysyłanie wiadomości e-mail za pomocą Aspose.Email dla Java
-
-
 
 ## Pierwsze kroki z Aspose.Email dla Java
 
@@ -46,11 +38,3 @@ Dowiedz się, jak skutecznie wysyłać masowe wiadomości e-mail za pomocą Aspo
 Dowiedz się, jak ulepszyć swoje wiadomości e-mail, dodając niestandardowe nagłówki za pomocą Aspose.Email for Java. Ulepsz metadane i organizację wiadomości e-mail.
 ### [Wysyłanie powiadomień e-mail za pomocą Aspose.Email](./sending-email-notifications/)
 Naucz się skutecznie wysyłać powiadomienia e-mail za pomocą Aspose.Email for Java. Kompleksowy przewodnik z przykładami kodu i FAQ dla bezproblemowej komunikacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

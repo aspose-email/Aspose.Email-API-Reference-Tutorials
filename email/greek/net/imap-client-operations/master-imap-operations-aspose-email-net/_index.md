@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Μάθετε πώς να διαχειρίζεστε αποτελεσματικά τα email μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Email για .NET. Συνδέστε, προσθέστε, δημιουργήστε λίστα και διαγράψτε μηνύματα σε έναν διακομιστή IMAP με ευκολία."
-"title": "Μάθετε για τις λειτουργίες IMAP με το Aspose.Email για .NET™&#58; Ένας πλήρης οδηγός"
+"title": "Μάθετε για τις λειτουργίες IMAP με το Aspose.Email για .NET™: Ένας πλήρης οδηγός"
 "url": "/el/net/imap-client-operations/master-imap-operations-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τις λειτουργίες διακομιστή IMAP με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -247,11 +242,3 @@ public class FeatureDeleteSingleMessageFromIMAPIBox
 
 **Ε: Τι πρέπει να κάνω εάν το UIDPLUS δεν υποστηρίζεται από τον διακομιστή IMAP μου;**
 Α: Προσαρμόστε την υλοποίησή σας ώστε να λειτουργεί χωρίς να βασίζεστε σε λειτουργίες UIDPLUS. Συμβουλευτείτε την τεκμηρίωση του Aspose για εναλλακτικές στρατηγικές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

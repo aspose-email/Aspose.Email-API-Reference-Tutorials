@@ -53,11 +53,6 @@ url: /es/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correo electrónico en Java usando Aspose.Email
 
 ## Introducción
@@ -191,9 +186,9 @@ A continuación, explora temas avanzados como el manejo de adjuntos, autenticaci
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Última actualización:** 2026-06-18  
+**Probado con:** Aspose.Email for Java 25.4  
+**Autor:** Aspose  
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)
@@ -208,12 +203,3 @@ A continuación, explora temas avanzados como el manejo de adjuntos, autenticaci
 - [Domina Aspose.Email para Java: Guía completa de automatización de correo y operaciones del cliente SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Enviar correos mediante Exchange Server usando Aspose.Email para Java: Guía completa](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Enviar correos con opciones de votación usando Aspose.Email para Java: Guía completa](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة البريد الإلكتروني باستخدام Aspose.Email لـ Java: برنامج تعليمي شامل لإرسال البريد الإلكتروني
 
 ## مقدمة
@@ -187,11 +182,3 @@ try {
 
 ## خاتمة
 لقد أتقنتَ الآن أساسيات إرسال رسائل البريد الإلكتروني باستخدام Aspose.Email لجافا. بفضل هذه المعرفة، يمكنك أتمتة العديد من المهام التي تتضمن التواصل عبر البريد الإلكتروني في تطبيقاتك. جرّب المزيد من خلال استكشاف الميزات المتقدمة، مثل المرفقات أو التكامل مع خدمات أخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

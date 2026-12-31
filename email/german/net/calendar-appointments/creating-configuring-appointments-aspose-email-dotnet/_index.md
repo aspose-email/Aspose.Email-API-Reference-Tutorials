@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Konfigurieren von Terminen mit Aspose.Email .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -134,16 +129,20 @@ Dieser Leitfaden vermittelt Ihnen das Wissen zum Erstellen und Konfigurieren von
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Email zum Planen wiederkehrender Termine verwenden?**
-   - Ja, durch die Einrichtung von Wiederholungsmustern innerhalb der `Appointment` Objekt.
-2. **Ist es möglich, dies in Kalender von Drittanbietern zu integrieren?**
-   - Absolut! Verwenden Sie aus Kompatibilitätsgründen das gespeicherte ICS-Dateiformat.
-3. **Welche häufigen Fehler gibt es bei der programmgesteuerten Terminerstellung?**
-   - Stellen Sie sicher, dass Zeitzonen und Datumsformate systemübergreifend konsistent sind.
-4. **Wie gehe ich mit Terminaktualisierungen in einer Mehrbenutzerumgebung um?**
-   - Implementieren Sie eine Logik, um vorhandene Termine zu überprüfen, bevor Sie sie aktualisieren oder neue erstellen.
-5. **Kann Aspose.Email Anhänge in Kalenderereignissen verarbeiten?**
-   - Anhänge können verwaltet werden, erfordern aber zusätzliche Bearbeitung innerhalb der `Appointment` Objekt.
+**Kann ich Aspose.Email zum Planen wiederkehrender Termine verwenden?**  
+Ja, durch die Einrichtung von Wiederholungsmustern innerhalb der `Appointment` Objekt.
+
+**Ist es möglich, dies in Kalender von Drittanbietern zu integrieren?**  
+Absolut! Verwenden Sie aus Kompatibilitätsgründen das gespeicherte ICS-Dateiformat.
+
+**Welche häufigen Fehler gibt es bei der programmgesteuerten Terminerstellung?**  
+Stellen Sie sicher, dass Zeitzonen und Datumsformate systemübergreifend konsistent sind.
+
+**Wie gehe ich mit Terminaktualisierungen in einer Mehrbenutzerumgebung um?**  
+Implementieren Sie eine Logik, um vorhandene Termine zu überprüfen, bevor Sie sie aktualisieren oder neue erstellen.
+
+**Kann Aspose.Email Anhänge in Kalenderereignissen verarbeiten?**  
+Anhänge können verwaltet werden, erfordern aber zusätzliche Bearbeitung innerhalb der `Appointment` Objekt.
 
 ## Ressourcen
 
@@ -154,11 +153,3 @@ Dieser Leitfaden vermittelt Ihnen das Wissen zum Erstellen und Konfigurieren von
 - **Support-Forum:** [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Mit diesem umfassenden Leitfaden sind Sie nun bereit, die Leistungsfähigkeit von Aspose.Email für .NET in Ihren Anwendungen zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

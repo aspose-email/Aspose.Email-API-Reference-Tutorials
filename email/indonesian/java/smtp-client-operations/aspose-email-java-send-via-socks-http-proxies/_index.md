@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Menggunakan Aspose.Email Java melalui SOCKS dan Proksi HTTP
 
 ## Perkenalan
@@ -160,20 +155,20 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur yang ditawarkan oleh Aspose.E
 
 ## Bagian FAQ
 
-1. **Apa itu proksi SOCKS?**
-   - Proksi SOCKS adalah jenis proksi jaringan yang mengarahkan lalu lintas pada lapisan transport, mendukung berbagai protokol seperti HTTP dan FTP.
+**Apa itu proksi SOCKS?**  
+Proksi SOCKS adalah jenis proksi jaringan yang mengarahkan lalu lintas pada lapisan transport, mendukung berbagai protokol seperti HTTP dan FTP.
 
-2. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Mengunjungi [tautan ini](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara yang gratis.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Mengunjungi [tautan ini](https://purchase.aspose.com/temporary-license/) untuk mengajukan permohonan lisensi sementara yang gratis.
 
-3. **Bisakah proxy memengaruhi waktu pengiriman email?**
-   - Ya, penggunaan proxy dapat menimbulkan latensi karena langkah perutean tambahan.
+**Bisakah proxy memengaruhi waktu pengiriman email?**  
+Ya, penggunaan proxy dapat menimbulkan latensi karena langkah perutean tambahan.
 
-4. **Apakah SOCKS5 lebih baik daripada HTTP untuk mengirim email?**
-   - Tergantung pada kasus penggunaan Anda. SOCKS5 mendukung lebih banyak protokol dan metode autentikasi dibandingkan dengan HTTP.
+**Apakah SOCKS5 lebih baik daripada HTTP untuk mengirim email?**  
+Tergantung pada kasus penggunaan Anda. SOCKS5 mendukung lebih banyak protokol dan metode autentikasi dibandingkan dengan HTTP.
 
-5. **Bagaimana cara memecahkan masalah koneksi dengan proxy?**
-   - Pastikan pengaturan proksi yang benar, verifikasi konektivitas jaringan, dan periksa log untuk setiap kesalahan.
+**Bagaimana cara memecahkan masalah koneksi dengan proxy?**  
+Pastikan pengaturan proksi yang benar, verifikasi konektivitas jaringan, dan periksa log untuk setiap kesalahan.
 
 ## Sumber daya
 
@@ -183,11 +178,3 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur yang ditawarkan oleh Aspose.E
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

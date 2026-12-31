@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как создавать и управлять заметками Outlook с помощью Aspose.Email для Java. В этом руководстве рассматривается настройка, создание заметок MAPI, сохранение их в формате MSG и чтение существующих заметок."
-"title": "Как создавать и управлять заметками Outlook с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Как создавать и управлять заметками Outlook с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/mapi-operations/create-manage-outlook-notes-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и управление заметками Outlook с помощью Aspose.Email для Java
 
 ## Введение
@@ -193,11 +188,3 @@ MapiNote note2 = (MapiNote) note.toMapiMessageItem();
 - **Бесплатная пробная версия**Загрузите и протестируйте библиотеку без ограничений с [Бесплатные пробные версии Aspose](https://releases.aspose.com/email/java/)
 - **Временная лицензия**: Подать заявку на временную лицензию [Страница лицензирования Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждениям или обратитесь за помощью на [Форум Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

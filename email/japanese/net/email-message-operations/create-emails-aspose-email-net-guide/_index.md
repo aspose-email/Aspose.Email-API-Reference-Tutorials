@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメールを作成する方法: ステップバイステップガイド
 
 ## 導入
@@ -148,20 +143,20 @@ Aspose.Email for .NET を使用してメールメッセージを作成および�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET を商用アプリケーションで使用できますか?**
-   - はい、Aspose から適切なライセンスを取得している限り可能です。
+**Aspose.Email for .NET を商用アプリケーションで使用できますか?**  
+はい、Aspose から適切なライセンスを取得している限り可能です。
 
-2. **Aspose.Email はどのようなファイル形式を処理できますか?**
-   - EML、MSG、MHTML など複数の形式をサポートしています。
+**Aspose.Email はどのようなファイル形式を処理できますか?**  
+EML、MSG、MHTML など複数の形式をサポートしています。
 
-3. **Aspose.Email は .NET のすべてのバージョンと互換性がありますか?**
-   - はい、最新の .NET フレームワークと互換性があります。
+**Aspose.Email は .NET のすべてのバージョンと互換性がありますか?**  
+はい、最新の .NET フレームワークと互換性があります。
 
-4. **大量の電子メールを管理するにはどうすればよいですか?**
-   - 可能な場合は、効率的なメモリ管理手法とバッチ処理を活用します。
+**大量の電子メールを管理するにはどうすればよいですか?**  
+可能な場合は、効率的なメモリ管理手法とバッチ処理を活用します。
 
-5. **メールを保存するときにエラーが発生した場合はどうすればよいですか?**
-   - パスが正しいこと、およびファイルの権限が適切に設定されていることを確認します。
+**メールを保存するときにエラーが発生した場合はどうすればよいですか?**  
+パスが正しいこと、およびファイルの権限が適切に設定されていることを確認します。
 
 ## リソース
 
@@ -174,11 +169,3 @@ Aspose.Email for .NET を使用してメールメッセージを作成および�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使用して、今すぐ電子メール管理ソリューションの構築を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

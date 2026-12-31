@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で毎日の定期タスクを自動化
 
 ## 導入
@@ -194,22 +189,14 @@ Aspose.Email for .NET を使って毎日繰り返し実行されるタスクを�
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET は何に使用されますか?** 
-   さまざまなプラットフォーム間で電子メールやタスクをプログラム的に作成、送信、管理するために使用されます。
+**Aspose.Email for .NET は何に使用されますか?**  
+さまざまなプラットフォーム間で電子メールやタスクをプログラム的に作成、送信、管理するために使用されます。
 
-2. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   提供されているコマンドを使用して NuGet 経由でインストールするか、Visual Studio のパッケージ マネージャー UI 経由でインストールします。
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+提供されているコマンドを使用して NuGet 経由でインストールするか、Visual Studio のパッケージ マネージャー UI 経由でインストールします。
 
-3. **タスクを毎日ではなく毎週繰り返すように設定できますか?**
-   はい、必要に応じて繰り返しパターンの種類と間隔を変更できます。
+**タスクを毎日ではなく毎週繰り返すように設定できますか?**  
+はい、必要に応じて繰り返しパターンの種類と間隔を変更できます。
 
-4. **タスクが Outlook に正しく保存されない場合はどうすればいいですか?**
-   Outlook クライアントが MAPI タスクをサポートしていることを確認し、保存時にファイル パスが正しいことを確認します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**タスクが Outlook に正しく保存されない場合はどうすればいいですか?**  
+Outlook クライアントが MAPI タスクをサポートしていることを確認し、保存時にファイル パスが正しいことを確認します。

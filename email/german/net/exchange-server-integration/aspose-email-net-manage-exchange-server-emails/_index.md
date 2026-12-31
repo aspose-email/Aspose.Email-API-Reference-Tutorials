@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Meistern Sie die E-Mail-Verwaltung auf Exchange-Servern mit Aspose.Email für .NET. Lernen Sie, E-Mails effektiv zu erstellen, zu überprüfen und abzurufen."
-"title": "Aspose.Email .NET&#58; Effizientes E-Mail-Management auf Exchange Server"
+"title": "Aspose.Email .NET: Effizientes E-Mail-Management auf Exchange Server"
 "url": "/de/net/exchange-server-integration/aspose-email-net-manage-exchange-server-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten von E-Mails auf Exchange Server mit Aspose.Email .NET
 
 ## Einführung
@@ -151,20 +146,21 @@ Mit diesem Tutorial verfügen Sie nun über die Tools zum Erstellen, Überprüfe
 Entdecken Sie weitere Funktionen von Aspose.Email wie Kalenderintegration oder Kontaktverwaltung, um das Potenzial in Ihren Anwendungen voll auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Wie richte ich eine temporäre Lizenz für Aspose.Email ein?**
-   - Besuchen Sie die [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite und befolgen Sie die Anweisungen.
 
-2. **Welche .NET-Versionen sind mit Aspose.Email kompatibel?**
-   - Aspose.Email unterstützt .NET Framework 4.0 oder höher und .NET Core.
+**Wie richte ich eine temporäre Lizenz für Aspose.Email ein?**  
+Besuchen Sie die [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite und befolgen Sie die Anweisungen.
 
-3. **Kann ich Aspose.Email zum Verwalten von Kalendern auf Exchange Server verwenden?**
-   - Ja, Aspose.Email bietet umfassende Unterstützung für die Verwaltung von Kalenderereignissen.
+**Welche .NET-Versionen sind mit Aspose.Email kompatibel?**  
+Aspose.Email unterstützt .NET Framework 4.0 oder höher und .NET Core.
 
-4. **Wie kann ich Fehler während E-Mail-Vorgängen mit Aspose.Email behandeln?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code und beziehen Sie sich auf die [Dokumentation](https://reference.aspose.com/email/net/) für bestimmte Fehlerbehandlungstechniken.
+**Kann ich Aspose.Email zum Verwalten von Kalendern auf Exchange Server verwenden?**  
+Ja, Aspose.Email bietet umfassende Unterstützung für die Verwaltung von Kalenderereignissen.
 
-5. **Ist es möglich, Aspose.Email in eine Webanwendung zu integrieren?**
-   - Absolut, Aspose.Email kann nahtlos in ASP.NET-Anwendungen integriert werden.
+**Wie kann ich Fehler während E-Mail-Vorgängen mit Aspose.Email behandeln?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code und beziehen Sie sich auf die [Dokumentation](https://reference.aspose.com/email/net/) für bestimmte Fehlerbehandlungstechniken.
+
+**Ist es möglich, Aspose.Email in eine Webanwendung zu integrieren?**  
+Absolut, Aspose.Email kann nahtlos in ASP.NET-Anwendungen integriert werden.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen und API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/email/net/).
@@ -172,11 +168,3 @@ Entdecken Sie weitere Funktionen von Aspose.Email wie Kalenderintegration oder K
 - **Lizenzen kaufen:** Erhalten Sie eine dauerhafte Lizenz durch [Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen unter [Kostenlose Testversionen](https://releases.aspose.com/email/net/).
 - **Temporäre Lizenz:** Fordern Sie während der Evaluierung eine temporäre Lizenz für den vollständigen Zugriff an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

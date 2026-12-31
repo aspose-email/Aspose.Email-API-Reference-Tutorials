@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 접근성 높은 이메일을 보내는 방법을 알아보세요. 이 가이드에서는 설정, SMTP 구성 및 실제 활용 사례를 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 이메일을 보내는 방법&#58; 개발자 가이드"
+"title": "Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 이메일을 보내는 방법: 개발자 가이드"
 "url": "/ko/net/smtp-client-operations/send-emails-with-alternate-text-aspose-email-dot-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 이메일 보내기: 종합 가이드
 
 ## 소개
@@ -180,16 +175,20 @@ Aspose.Email for .NET을 사용하여 이메일을 보낼 때 다음과 같은 �
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**  
-   .NET 애플리케이션 내에서 개발자가 프로그래밍 방식으로 이메일을 만들고, 조작하고, 보낼 수 있도록 설계된 라이브러리입니다.
-2. **Aspose.Email을 시작하려면 어떻게 해야 하나요?**  
-   이 가이드에 표시된 대로 NuGet을 통해 패키지를 설치하고 SMTP 구성을 설정하여 시작하세요.
-3. **Aspose.Email을 상업적 프로젝트에 사용할 수 있나요?**  
-   네, 라이선스를 구매하거나 체험판을 사용하여 기능을 평가한 후에 가능합니다.
-4. **이메일의 대체 견해란 무엇인가?**  
-   이를 통해 HTML과 일반 텍스트 버전의 이메일을 모두 보낼 수 있으므로 모든 이메일 클라이언트와의 호환성이 보장됩니다.
-5. **이메일을 보낼 때 예외가 발생하면 어떻게 처리하나요?**  
-   try-catch 블록을 구현하세요. `SmtpClient.Send` 튜토리얼에서 보여준 대로 메서드 호출.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 개발자가 프로그래밍 방식으로 이메일을 만들고, 조작하고, 보낼 수 있도록 설계된 라이브러리입니다.
+
+**Aspose.Email을 시작하려면 어떻게 해야 하나요?**  
+이 가이드에 표시된 대로 NuGet을 통해 패키지를 설치하고 SMTP 구성을 설정하여 시작하세요.
+
+**Aspose.Email을 상업적 프로젝트에 사용할 수 있나요?**  
+네, 라이선스를 구매하거나 체험판을 사용하여 기능을 평가한 후에 가능합니다.
+
+**이메일의 대체 견해란 무엇인가?**  
+이를 통해 HTML과 일반 텍스트 버전의 이메일을 모두 보낼 수 있으므로 모든 이메일 클라이언트와의 호환성이 보장됩니다.
+
+**이메일을 보낼 때 예외가 발생하면 어떻게 처리하나요?**  
+try-catch 블록을 구현하세요. `SmtpClient.Send` 튜토리얼에서 보여준 대로 메서드 호출.
 
 ## 자원
 
@@ -201,11 +200,3 @@ Aspose.Email for .NET을 사용하여 이메일을 보낼 때 다음과 같은 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이제 관련 지식을 갖추셨으니 Aspose.Email for .NET을 사용하여 이메일 기능을 더욱 강화해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как подключиться к серверу IMAP и сделать запрос с помощью Aspose.Email for .NET. Это руководство охватывает настройку, подключение, методы запроса и лучшие практики."
-"title": "Подключение и запрос сервера IMAP с помощью Aspose.Email для .NET&#58; Подробное руководство"
+"title": "Подключение и запрос сервера IMAP с помощью Aspose.Email для .NET: Подробное руководство"
 "url": "/ru/net/imap-client-operations/connect-query-imap-server-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение и запрос сервера IMAP с помощью Aspose.Email для .NET
 
 ## Введение
@@ -238,11 +233,3 @@ Aspose.Email для .NET предлагает множество реальны�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к началу интеграции функций IMAP в ваши приложения .NET с помощью Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

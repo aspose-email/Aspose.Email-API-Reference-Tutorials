@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Apprenez à gérer efficacement vos données de messagerie avec Aspose.Email pour .NET en chargeant des fichiers PST et en personnalisant les propriétés MAPI. Optimisez vos applications .NET dès aujourd'hui."
-"title": "Maîtrisez la gestion des e-mails &#58; chargez les fichiers PST et personnalisez les propriétés MAPI avec Aspose.Email .NET"
+"title": "Maîtrisez la gestion des e-mails: chargez les fichiers PST et personnalisez les propriétés MAPI avec Aspose.Email .NET"
 "url": "/fr/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e-mails : charger des fichiers PST et personnaliser les propriétés MAPI avec Aspose.Email .NET
 
 ## Introduction
@@ -132,11 +127,4 @@ class Program
 
         // Créer et ajouter des propriétés nommées personnalisées
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τη διαχείριση email με το Aspose.Email .NET: Συνδεθείτε και αναζητήστε διακομιστές IMAP αποτελεσματικά
 
 ## Εισαγωγή
@@ -154,11 +149,3 @@ Console.WriteLine($"Found {messages.Count} message(s) in Inbox.");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε την αυτοματοποίηση των εργασιών διαχείρισης email σας σήμερα με το Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

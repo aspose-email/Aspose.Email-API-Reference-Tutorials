@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'intégration de Google OAuth et du calendrier Gmail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -157,20 +152,21 @@ Vous avez appris à implémenter l'authentification Google OAuth et à effectuer
 **Prochaines étapes**: Explorez d'autres fonctionnalités d'Aspose.Email ou intégrez-le à des systèmes tels que Microsoft Outlook ou des solutions CRM personnalisées.
 
 ## Section FAQ
-1. **Quelle est la différence entre les jetons d’accès et les jetons d’actualisation dans OAuth ?**
-   - Les jetons d'accès sont utilisés pour les requêtes API, tandis que les jetons d'actualisation renouvellent les jetons d'accès expirés sans intervention de l'utilisateur.
 
-2. **Puis-je utiliser Aspose.Email pour gérer des e-mails autres que Gmail ?**
-   - Oui, il prend en charge divers services de messagerie tels qu'Outlook, Yahoo Mail, etc.
+**Quelle est la différence entre les jetons d’accès et les jetons d’actualisation dans OAuth ?**  
+Les jetons d'accès sont utilisés pour les requêtes API, tandis que les jetons d'actualisation renouvellent les jetons d'accès expirés sans intervention de l'utilisateur.
 
-3. **Comment gérer les erreurs OAuth avec les API Google ?**
-   - Assurez-vous que vos informations d'identification sont valides et que les autorisations nécessaires sont activées dans la console développeur Google.
+**Puis-je utiliser Aspose.Email pour gérer des e-mails autres que Gmail ?**  
+Oui, il prend en charge divers services de messagerie tels qu'Outlook, Yahoo Mail, etc.
 
-4. **Que dois-je faire si je rencontre des problèmes de performances avec Aspose.Email ?**
-   - Optimisez l’utilisation de l’API et gérez efficacement les ressources comme indiqué dans la section Considérations relatives aux performances.
+**Comment gérer les erreurs OAuth avec les API Google ?**  
+Assurez-vous que vos informations d'identification sont valides et que les autorisations nécessaires sont activées dans la console développeur Google.
 
-5. **Est-il possible de planifier des rendez-vous récurrents à l'aide d'Aspose.Email ?**
-   - Oui, définissez des règles de récurrence lors de la création d'un objet de rendez-vous.
+**Que dois-je faire si je rencontre des problèmes de performances avec Aspose.Email ?**  
+Optimisez l’utilisation de l’API et gérez efficacement les ressources comme indiqué dans la section Considérations relatives aux performances.
+
+**Est-il possible de planifier des rendez-vous récurrents à l'aide d'Aspose.Email ?**  
+Oui, définissez des règles de récurrence lors de la création d'un objet de rendez-vous.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -181,11 +177,3 @@ Vous avez appris à implémenter l'authentification Google OAuth et à effectuer
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Commencez votre voyage avec Aspose.Email pour .NET dès aujourd'hui pour rationaliser vos opérations de messagerie et de calendrier !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

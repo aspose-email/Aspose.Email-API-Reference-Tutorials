@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájlok manipulálása az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -157,16 +152,21 @@ Az útmutató követésével megtanultad, hogyan manipulálhatod a PST fájlszer
 Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást a projektjeidben!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Email Java-hoz?**
-V: Ez egy olyan könyvtár, amely eszközöket biztosít az e-mailek kezeléséhez, beleértve a PST fájlok kezelését is.
-**2. kérdés: Hogyan szerezhetek licencet az Aspose.Emailhez?**
-V: Ingyenes próbaverziót igényelhet, vagy teljes licencet vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
-**3. kérdés: Használhatom az Aspose.Email-t más Java IDE-kkel az IntelliJ IDEA-n kívül?**
-V: Igen, kompatibilis minden olyan Java IDE-vel, amely támogatja a Maven függőségeket.
-**4. kérdés: Mi a célja egy mappa tárolóosztályának módosításának?**
-A: Segít az e-mail adatok hatékonyabb rendszerezésében és kezelésében a PST fájlokon belül.
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**
-A: Kisebb tételekben dolgozza fel őket, és biztosítsa a megfelelő erőforrás-gazdálkodást a teljesítmény optimalizálása érdekében.
+
+**Mi az Aspose.Email Java-hoz?**  
+Ez egy olyan könyvtár, amely eszközöket biztosít az e-mailek kezeléséhez, beleértve a PST fájlok kezelését is.
+
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Ingyenes próbaverziót igényelhet, vagy teljes licencet vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
+
+**Használhatom az Aspose.Email-t más Java IDE-kkel az IntelliJ IDEA-n kívül?**  
+Igen, kompatibilis minden olyan Java IDE-vel, amely támogatja a Maven függőségeket.
+
+**Mi a célja egy mappa tárolóosztályának módosításának?**  
+Segít az e-mail adatok hatékonyabb rendszerezésében és kezelésében a PST fájlokon belül.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**  
+Kisebb tételekben dolgozza fel őket, és biztosítsa a megfelelő erőforrás-gazdálkodást a teljesítmény optimalizálása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email Java-hoz](https://reference.aspose.com/email/java/)
@@ -177,11 +177,3 @@ A: Kisebb tételekben dolgozza fel őket, és biztosítsa a megfelelő erőforr�
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email könyvtár kihasználásával hatékonyan kezelheted PST fájljaidat Java nyelven. Kezdj el kísérletezni, és integráld ezeket a hatékony funkciókat alkalmazásaidba még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

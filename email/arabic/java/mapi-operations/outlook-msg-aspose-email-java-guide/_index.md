@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل ملفات MSG في Outlook وتحليلها باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -160,16 +155,20 @@ system.out.println("Recipient Type : " + recipientType);
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بإعداد Aspose.Email مع Maven؟**
-   - أضف كتلة التبعية الموضحة سابقًا إلى `pom.xml`.
-2. **ماذا لو احتاج تطبيقي إلى التعامل مع ملفات MSG متعددة في نفس الوقت؟**
-   - فكر في استخدام المعالجة المتعددة الخيوط أو المعالجة غير المتزامنة لتحقيق الكفاءة.
-3. **هل يمكنني استخدام Aspose.Email بدون ترخيص؟**
-   - نعم، ولكن مع وجود قيود التقييم ما لم تتقدم بطلب للحصول على ترخيص مؤقت.
-4. **كيف أتعامل مع الاستثناءات عند تحميل ملفات MSG؟**
-   - استخدم كتل try-catch حول كود تحميل الملف الخاص بك لإدارة الأخطاء المحتملة بشكل فعال.
-5. **أين يمكنني العثور على المزيد من الموارد حول Aspose.Email لـ Java؟**
-   - قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/java/) و [صفحة التنزيل](https://releases.aspose.com/email/java/).
+**كيف أقوم بإعداد Aspose.Email مع Maven؟**  
+أضف كتلة التبعية الموضحة سابقًا إلى `pom.xml`.
+
+**ماذا لو احتاج تطبيقي إلى التعامل مع ملفات MSG متعددة في نفس الوقت؟**  
+فكر في استخدام المعالجة المتعددة الخيوط أو المعالجة غير المتزامنة لتحقيق الكفاءة.
+
+**هل يمكنني استخدام Aspose.Email بدون ترخيص؟**  
+نعم، ولكن مع وجود قيود التقييم ما لم تتقدم بطلب للحصول على ترخيص مؤقت.
+
+**كيف أتعامل مع الاستثناءات عند تحميل ملفات MSG؟**  
+استخدم كتل try-catch حول كود تحميل الملف الخاص بك لإدارة الأخطاء المحتملة بشكل فعال.
+
+**أين يمكنني العثور على المزيد من الموارد حول Aspose.Email لـ Java؟**  
+قم بزيارة [وثائق Aspose](https://reference.aspose.com/email/java/) و [صفحة التنزيل](https://releases.aspose.com/email/java/).
 
 ## موارد
 
@@ -179,11 +178,3 @@ system.out.println("Recipient Type : " + recipientType);
 - **نسخة تجريبية مجانية**: [جرب Aspose.Email](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [انضم إلى المناقشة](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

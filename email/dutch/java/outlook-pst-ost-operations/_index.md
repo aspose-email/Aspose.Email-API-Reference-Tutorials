@@ -1,15 +1,10 @@
 ---
 "description": "Stapsgewijze handleidingen voor het werken met Outlook PST/OST-bestanden, het extraheren van berichten en het beheren van persoonlijke mappen met Aspose.Email voor Java."
-"title": "Outlook PST- en OST-bestandsbewerkingen&#58; handleidingen voor Aspose.Email Java"
+"title": "Outlook PST- en OST-bestandsbewerkingen: handleidingen voor Aspose.Email Java"
 "url": "/nl/java/outlook-pst-ost-operations/"
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST- en OST-bestandsbewerkingen: handleidingen voor Aspose.Email Java
 
 Leer werken met Microsoft Outlook-opslagbestanden met behulp van onze uitgebreide Aspose.Email Java-tutorials. Deze gedetailleerde handleidingen laten zien hoe u PST- en OST-bestanden kunt maken, laden en bewerken, berichten kunt extraheren en opslaan, mappen en submappen kunt beheren en geavanceerde bewerkingen op Outlook-gegevensopslag kunt uitvoeren via een programma. Elke tutorial bevat werkende Java-codevoorbeelden voor veelvoorkomende PST/OST-scenario's, waarmee u applicaties kunt bouwen die persoonlijke Outlook-opslagbestanden effectief kunnen verwerken en beheren.
@@ -96,11 +91,3 @@ Leer hoe u naadloos berichten kunt overbrengen tussen Outlook PST-bestanden met 
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

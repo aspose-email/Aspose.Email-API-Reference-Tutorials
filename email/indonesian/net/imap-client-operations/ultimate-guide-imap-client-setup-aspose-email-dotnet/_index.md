@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan dan mengelola klien IMAP menggunakan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan, menambahkan pesan, dan membuat daftar email dengan dukungan paging."
-"title": "Panduan Lengkap&#58; Menyiapkan Klien IMAP dengan Aspose.Email untuk .NET"
+"title": "Panduan Lengkap: Menyiapkan Klien IMAP dengan Aspose.Email untuk .NET"
 "url": "/id/net/imap-client-operations/ultimate-guide-imap-client-setup-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap: Menyiapkan Klien IMAP dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -198,11 +193,3 @@ A5: Ya, ini mendukung berbagai protokol yang dapat berinteraksi dengan berbagai 
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/email/10)
 
 Kami harap panduan ini membantu Anda menerapkan dan mengelola email secara efisien menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

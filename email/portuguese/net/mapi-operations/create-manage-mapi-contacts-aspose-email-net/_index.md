@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e gerenciar contatos MAPI usando Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -143,20 +138,20 @@ Sinta-se à vontade para explorar mais e implementar essas soluções em seus pr
 
 ## Seção de perguntas frequentes
 
-1. **O que é MAPI?**
-   - MAPI significa Messaging Application Programming Interface, que facilita a integração de aplicativos de mensagens com outros serviços.
+**O que é MAPI?**  
+MAPI significa Messaging Application Programming Interface, que facilita a integração de aplicativos de mensagens com outros serviços.
 
-2. **Como lidar com grandes conjuntos de dados de contato?**
-   - Use técnicas eficientes de gerenciamento de memória e otimize as operações de E/S para gerenciar grandes conjuntos de dados de forma eficaz.
+**Como lidar com grandes conjuntos de dados de contato?**  
+Use técnicas eficientes de gerenciamento de memória e otimize as operações de E/S para gerenciar grandes conjuntos de dados de forma eficaz.
 
-3. **Posso integrar contatos do Aspose.Email com o Outlook?**
-   - Sim, o Aspose.Email suporta a exportação de contatos em formatos compatíveis com o Microsoft Outlook, permitindo uma integração perfeita.
+**Posso integrar contatos do Aspose.Email com o Outlook?**  
+Sim, o Aspose.Email suporta a exportação de contatos em formatos compatíveis com o Microsoft Outlook, permitindo uma integração perfeita.
 
-4. **Quais são alguns problemas comuns ao criar contatos MAPI?**
-   - Caminhos incorretos e referências de biblioteca ausentes são problemas frequentes; certifique-se de que seu ambiente esteja configurado corretamente.
+**Quais são alguns problemas comuns ao criar contatos MAPI?**  
+Caminhos incorretos e referências de biblioteca ausentes são problemas frequentes; certifique-se de que seu ambiente esteja configurado corretamente.
 
-5. **Há suporte para atualizações de contatos?**
-   - Sim, você pode modificar os contatos existentes carregando-os em um `MapiContact` objeto e atualizando suas propriedades antes de salvar.
+**Há suporte para atualizações de contatos?**  
+Sim, você pode modificar os contatos existentes carregando-os em um `MapiContact` objeto e atualizando suas propriedades antes de salvar.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -167,11 +162,3 @@ Sinta-se à vontade para explorar mais e implementar essas soluções em seus pr
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Aproveite estes recursos para aprofundar seu conhecimento e aprimorar sua implementação do Aspose.Email para .NET no gerenciamento de contatos MAPI. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

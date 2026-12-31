@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter Aspose.Email Java : créer et gérer des fichiers PST
 
 ## Introduction
@@ -193,7 +188,7 @@ Prêt à vous lancer ? Mettez en œuvre ces solutions et découvrez comment ell
 R : Un fichier PST (Personal Storage Table) est utilisé par Microsoft Outlook pour stocker les e-mails, les pièces jointes, les événements de calendrier et d'autres données. Il est utile pour sauvegarder les e-mails ou les transférer entre clients.
 
 **Q2 : Aspose.Email peut-il gérer des fichiers PST volumineux ?**
-: Oui, Aspose.Email gère efficacement les fichiers PST volumineux avec prise en charge Unicode, ce qui le rend idéal pour les archives de courrier électronique étendues.
+Oui, Aspose.Email gère efficacement les fichiers PST volumineux avec prise en charge Unicode, ce qui le rend idéal pour les archives de courrier électronique étendues.
 
 **Q3 : Comment résoudre les erreurs de chemin de fichier dans mon code ?**
 R : Assurez-vous que les répertoires spécifiés existent et que votre application dispose des autorisations de lecture/écriture nécessaires. Utilisez des blocs try-catch pour gérer les exceptions correctement.
@@ -208,11 +203,3 @@ R : Les problèmes courants incluent des chemins d'accès incorrects, des autor
 - **Documentation**: [Référence Java Aspose.Email](https://reference.aspose.com/email/java/)
 - **Télécharger Aspose.Email pour Java**: [Page des communiqués](https://releases.aspose.com/email/java/)
 - **Acheter ou tester une licence**: [Achat Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

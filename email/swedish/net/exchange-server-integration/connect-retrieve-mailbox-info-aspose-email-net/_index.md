@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och hämtar e-postinformation med Aspose.Email .NET
 
 ## Introduktion
@@ -136,16 +131,21 @@ Du har lärt dig hur du ansluter till en Exchange Web Service med hjälp av Aspo
 För ytterligare utforskning kan du överväga att dyka in i ytterligare funktioner som erbjuds av Aspose.Email, till exempel att skicka e-postmeddelanden eller interagera med kalenderobjekt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett bibliotek för att hantera e-postfunktioner, inklusive att ansluta till EWS i C#-applikationer.
-2. **Kan jag använda detta på Windows och Linux?**
-   - Ja, Aspose.Email stöder båda plattformarna eftersom det fungerar med .NET.
-3. **Vilka är systemkraven för att använda Aspose.Email?**
-   - En kompatibel version av .NET Framework eller Core krävs tillsammans med tillgång till en IDE som stöds, som Visual Studio.
-4. **Kostar det något att använda Aspose.Email?**
-   - Börja med en gratis provperiod, men det är nödvändigt att köpa en licens för fortsatt användning.
-5. **Hur hanterar jag autentiseringsfel när jag ansluter till EWS?**
-   - Se till att dina inloggningsuppgifter är korrekta och att kontot har tillräckliga behörigheter på Exchange-servern.
+
+**Vad är Aspose.Email för .NET?**  
+Ett bibliotek för att hantera e-postfunktioner, inklusive att ansluta till EWS i C#-applikationer.
+
+**Kan jag använda detta på Windows och Linux?**  
+Ja, Aspose.Email stöder båda plattformarna eftersom det fungerar med .NET.
+
+**Vilka är systemkraven för att använda Aspose.Email?**  
+En kompatibel version av .NET Framework eller Core krävs tillsammans med tillgång till en IDE som stöds, som Visual Studio.
+
+**Kostar det något att använda Aspose.Email?**  
+Börja med en gratis provperiod, men det är nödvändigt att köpa en licens för fortsatt användning.
+
+**Hur hanterar jag autentiseringsfel när jag ansluter till EWS?**  
+Se till att dina inloggningsuppgifter är korrekta och att kontot har tillräckliga behörigheter på Exchange-servern.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -156,11 +156,3 @@ För ytterligare utforskning kan du överväga att dyka in i ytterligare funktio
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Börja implementera dina e-posthanteringslösningar med Aspose.Email .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 将电子邮件保存为 Outlook 模板 (.OFT)
 
 ## 介绍
@@ -134,20 +129,20 @@ eml.Save(oftEmlFileName, options);
 
 ## 常见问题解答部分
 
-1. **什么是 OFT 文件？**
-   - OFT 文件是 Microsoft Outlook 用于保存可重复使用的电子邮件的模板格式。
+**什么是 OFT 文件？**  
+OFT 文件是 Microsoft Outlook 用于保存可重复使用的电子邮件的模板格式。
 
-2. **我可以使用 Aspose.Email 保存其他格式吗？**
-   - 是的，Aspose.Email 支持各种电子邮件格式，如 MSG 和 EML。
+**我可以使用 Aspose.Email 保存其他格式吗？**  
+是的，Aspose.Email 支持各种电子邮件格式，如 MSG 和 EML。
 
-3. **电子邮件模板的大小有限制吗？**
-   - 虽然 Aspose.Email 可以很好地处理大文件，但始终确保您的应用程序可以有效地管理内存。
+**电子邮件模板的大小有限制吗？**  
+虽然 Aspose.Email 可以很好地处理大文件，但始终确保您的应用程序可以有效地管理内存。
 
-4. **如果我的 OFT 文件无法正确保存，我该如何排除故障？**
-   - 检查目录权限、验证路径并确认所有必要的配置都已到位。
+**如果我的 OFT 文件无法正确保存，我该如何排除故障？**  
+检查目录权限、验证路径并确认所有必要的配置都已到位。
 
-5. **这可以与其他系统集成吗？**
-   - 当然！Aspose.Email 非常适合更广泛的自动化框架或需要电子邮件功能的程序。
+**这可以与其他系统集成吗？**  
+当然！Aspose.Email 非常适合更广泛的自动化框架或需要电子邮件功能的程序。
 
 ## 资源
 - [Aspose.Email文档](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ eml.Save(oftEmlFileName, options);
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

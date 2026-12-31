@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MSG-mellékletek beszúrása egy adott helyre az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Az Aspose.Email számos .NET keretrendszer és Core verziót támogat. Győződj
 - **Támogatás**: [Látogassa meg az Aspose támogatási fórumot](https://forum.aspose.com/c/email/10)
 
 Ha ezeket a gyakorlatokat integrálod a projektjeidbe, akkor felkészült leszel az e-mail mellékletek precíz és hatékony kezelésére az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

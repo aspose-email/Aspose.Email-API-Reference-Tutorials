@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a comprobar si un archivo PST está protegido con contraseña con Aspose.Email para .NET. Proteja sus datos de correo electrónico con esta guía paso a paso."
-"title": "Cómo comprobar la protección de contraseñas PST con Aspose.Email .NET&#58; una guía completa"
+"title": "Cómo comprobar la protección de contraseñas PST con Aspose.Email .NET: una guía completa"
 "url": "/es/net/outlook-pst-ost-operations/check-pst-password-protection-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo comprobar la protección de contraseña PST con Aspose.Email .NET
 
 ## Introducción
@@ -125,16 +120,21 @@ Aprendió a implementar una función que verifica la protección con contraseña
 Para mejorar aún más sus habilidades, explore más funciones que ofrece Aspose.Email e intégrelas en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo PST?**
-   - Un archivo de tabla de almacenamiento personal (PST) almacena todos los elementos dentro de Microsoft Outlook, incluidos correos electrónicos, contactos y eventos del calendario.
-2. **¿Cómo instalo Aspose.Email para .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes para agregar el paquete Aspose.Email a su proyecto.
-3. **¿Puedo utilizar esta función en una aplicación comercial?**
-   - Sí, puede utilizar las funciones de Aspose.Email en aplicaciones comerciales con la licencia adecuada.
-4. **¿Qué debo hacer si mi archivo PST no se abre?**
-   - Asegúrese de que la ruta del archivo sea correcta y verifique si hay problemas de permisos de lectura en su sistema.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visite el foro de Aspose para obtener soporte de la comunidad o comuníquese con su servicio de atención al cliente para obtener ayuda.
+
+**¿Qué es un archivo PST?**  
+Un archivo de tabla de almacenamiento personal (PST) almacena todos los elementos dentro de Microsoft Outlook, incluidos correos electrónicos, contactos y eventos del calendario.
+
+**¿Cómo instalo Aspose.Email para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes para agregar el paquete Aspose.Email a su proyecto.
+
+**¿Puedo utilizar esta función en una aplicación comercial?**  
+Sí, puede utilizar las funciones de Aspose.Email en aplicaciones comerciales con la licencia adecuada.
+
+**¿Qué debo hacer si mi archivo PST no se abre?**  
+Asegúrese de que la ruta del archivo sea correcta y verifique si hay problemas de permisos de lectura en su sistema.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visite el foro de Aspose para obtener soporte de la comunidad o comuníquese con su servicio de atención al cliente para obtener ayuda.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Para mejorar aún más sus habilidades, explore más funciones que ofrece Aspose
 - **Apoyo:** [Foro Aspose - Soporte por correo electrónico](https://forum.aspose.com/c/email/10)
 
 Esta guía completa le permitirá administrar y proteger eficazmente sus archivos PST con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

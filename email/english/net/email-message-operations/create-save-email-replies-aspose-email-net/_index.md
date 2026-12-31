@@ -11,18 +11,11 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save a Reply Message Using Aspose.Email for .NET
 
 ## Introduction
 
 Are you looking to streamline your email communications by automating the creation of replies? With Aspose.Email for .NET, you can automate this process effortlessly. This tutorial will guide you through creating and saving reply messages from existing MAPI emails using Aspose.Email’s comprehensive features.
-
-**Keywords:** Aspose.Email for .NET, Email Automation, Reply Message, MAPI
 
 ### What You'll Learn:
 - Setting up and using Aspose.Email for .NET
@@ -187,11 +180,3 @@ A: Use any valid HTML/CSS to format your reply content within `ResponseText`.
 - **Free Trial:** [Try It Now](https://releases.aspose.com/email/net/)
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

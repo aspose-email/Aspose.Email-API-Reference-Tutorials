@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일을 Outlook 템플릿(.OFT)으로 저장하는 방법
 
 ## 소개
@@ -134,20 +129,20 @@ Aspose.Email을 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 
 ## FAQ 섹션
 
-1. **OFT 파일이란 무엇인가요?**
-   - OFT 파일은 Microsoft Outlook에서 재사용 가능한 이메일을 저장하는 데 사용되는 템플릿 형식입니다.
+**OFT 파일이란 무엇인가요?**  
+OFT 파일은 Microsoft Outlook에서 재사용 가능한 이메일을 저장하는 데 사용되는 템플릿 형식입니다.
 
-2. **Aspose.Email을 사용하여 다른 형식으로 저장할 수 있나요?**
-   - 네, Aspose.Email은 MSG, EML 등 다양한 이메일 형식을 지원합니다.
+**Aspose.Email을 사용하여 다른 형식으로 저장할 수 있나요?**  
+네, Aspose.Email은 MSG, EML 등 다양한 이메일 형식을 지원합니다.
 
-3. **이메일 템플릿의 크기에 제한이 있나요?**
-   - Aspose.Email은 대용량 파일을 잘 처리하지만, 애플리케이션이 메모리를 효율적으로 관리할 수 있는지 항상 확인하세요.
+**이메일 템플릿의 크기에 제한이 있나요?**  
+Aspose.Email은 대용량 파일을 잘 처리하지만, 애플리케이션이 메모리를 효율적으로 관리할 수 있는지 항상 확인하세요.
 
-4. **OFT 파일이 올바르게 저장되지 않으면 어떻게 문제를 해결하나요?**
-   - 디렉토리 권한을 확인하고, 경로를 검증하고, 모든 필수 구성이 제대로 되어 있는지 확인하세요.
+**OFT 파일이 올바르게 저장되지 않으면 어떻게 문제를 해결하나요?**  
+디렉토리 권한을 확인하고, 경로를 검증하고, 모든 필수 구성이 제대로 되어 있는지 확인하세요.
 
-5. **다른 시스템과 통합이 가능합니까?**
-   - 물론입니다! Aspose.Email은 이메일 기능이 필요한 더 광범위한 자동화 프레임워크나 애플리케이션에서 잘 작동합니다.
+**다른 시스템과 통합이 가능합니까?**  
+물론입니다! Aspose.Email은 이메일 기능이 필요한 더 광범위한 자동화 프레임워크나 애플리케이션에서 잘 작동합니다.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Aspose.Email을 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

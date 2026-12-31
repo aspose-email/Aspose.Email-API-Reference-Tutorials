@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta säkert e-postmeddelanden med .NET IMAP-klient med Aspose.Email
 
 ## Introduktion
@@ -146,20 +141,20 @@ Nästa steg: Experimentera genom att integrera IMAP-klientinställningarna i din
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag autentiseringsfel?**
-   - Säkerställ korrekta inloggningsuppgifter och att servern stöder SSL/TLS på port 993.
-   
-2. **Kan jag använda den här koden för andra IMAP-servrar?**
-   - Ja, byt ut `"imap.gmail.com"` med din servers adress och justera inställningarna därefter.
+**Hur felsöker jag autentiseringsfel?**  
+Säkerställ korrekta inloggningsuppgifter och att servern stöder SSL/TLS på port 993.
 
-3. **Vad gör `SecurityOptions.Auto` do?**
-   - Den förhandlar automatiskt fram det bästa tillgängliga säkerhetsprotokollet (SSL/TLS).
-   
-4. **Hur kan jag spara meddelanden i andra format än EML?**
-   - Använd Aspose.Emails konverteringsmetoder för att omvandla sparade e-postmeddelanden till olika format som MSG eller PDF.
+**Kan jag använda den här koden för andra IMAP-servrar?**  
+Ja, byt ut `"imap.gmail.com"` med din servers adress och justera inställningarna därefter.
 
-5. **Vad ska jag göra om `client.ListMessages()` returnerar en tom samling?**
-   - Kontrollera att du har åtkomsträttigheter till inkorgen och kontrollera om det finns några nätverksproblem.
+**Vad gör `SecurityOptions.Auto` do?**  
+Den förhandlar automatiskt fram det bästa tillgängliga säkerhetsprotokollet (SSL/TLS).
+
+**Hur kan jag spara meddelanden i andra format än EML?**  
+Använd Aspose.Emails konverteringsmetoder för att omvandla sparade e-postmeddelanden till olika format som MSG eller PDF.
+
+**Vad ska jag göra om `client.ListMessages()` returnerar en tom samling?**  
+Kontrollera att du har åtkomsträttigheter till inkorgen och kontrollera om det finns några nätverksproblem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -170,11 +165,3 @@ Nästa steg: Experimentera genom att integrera IMAP-klientinställningarna i din
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Omfamna kraften i Aspose.Email för .NET och revolutionera hur du hanterar e-postkommunikation i dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

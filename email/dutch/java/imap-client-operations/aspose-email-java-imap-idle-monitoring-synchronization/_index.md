@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u realtime e-mailmeldingen implementeert met Aspose.Email voor Java. Stroomlijn de efficiëntie van uw applicatie met onze gedetailleerde handleiding over IMAP-inactiviteitsbewaking en -synchronisatie."
-"title": "IMAP-inactiviteitsbewaking in Java onder de knie krijgen met Aspose.Email&#58; een uitgebreide handleiding"
+"title": "IMAP-inactiviteitsbewaking in Java onder de knie krijgen met Aspose.Email: een uitgebreide handleiding"
 "url": "/nl/java/imap-client-operations/aspose-email-java-imap-idle-monitoring-synchronization/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-inactiviteitsbewaking in Java onder de knie krijgen met Aspose.Email
 
 ## Invoering
@@ -186,11 +181,3 @@ U beheerst nu de configuratie van IMAP Idle Monitoring en e-mailsynchronisatie m
 - Ontdek integratiemogelijkheden met andere systemen of services.
 
 Klaar om uw Java-applicaties naar een hoger niveau te tillen? Implementeer deze oplossingen vandaag nog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để đọc kích thước tin nhắn từ các tệp MBOX một cách hiệu quả. Nắm vững kỹ năng này với hướng dẫn từng bước của chúng tôi và tăng cường khả năng quản lý email của bạn."
-"title": "Đọc kích thước tin nhắn MBOX bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ về hoạt động của Thunderbird & MBOX"
+"title": "Đọc kích thước tin nhắn MBOX bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ về hoạt động của Thunderbird & MBOX"
 "url": "/vi/net/thunderbird-mbox-operations/aspose-email-dotnet-read-mbox-message-sizes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đọc kích thước tin nhắn MBOX bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ A5: Thông qua API mở rộng, cho phép trao đổi dữ liệu và quản lý
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Nâng tầm ứng dụng .NET của bạn với Aspose.Email cho .NET và bắt đầu xử lý email hiệu quả ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

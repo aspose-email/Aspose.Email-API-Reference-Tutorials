@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как автоматизировать планирование встреч с помощью Aspose.Email для .NET, создавая и отправляя приглашения по электронной почте. В этом руководстве рассматриваются установка, настройка и интеграция."
-"title": "Как создавать и отправлять запросы на собрания с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Как создавать и отправлять запросы на собрания с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/calendar-appointments/aspose-email-net-creating-sending-meeting-requests/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и отправлять запросы на собрания с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -206,11 +201,3 @@ catch (Exception ex)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10) 
 
 Начните изучать Aspose.Email сегодня, чтобы кардинально изменить способ управления встречами и коммуникациями в ваших приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

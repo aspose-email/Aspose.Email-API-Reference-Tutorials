@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML 文件处理 - C# 中的加载和保存操作
-
 
 ## EML文件简介
 
@@ -158,11 +151,3 @@ Aspose.Email for .NET 简化了 C# 应用程序中 EML 文件的处理。凭借�
 ### Aspose.Email 适合商业项目吗？
 
 是的，Aspose.Email 是一个多功能库，适用于个人和商业项目，提供强大的电子邮件处理功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

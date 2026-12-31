@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 实现电子邮件管理自动化：高效连接和搜索 IMAP 服务器
 
 ## 介绍
@@ -134,15 +129,20 @@ Console.WriteLine($"Found {messages.Count} message(s) in Inbox.");
 准备好进一步了解吗？探索如何将这些功能集成到更大的应用程序中，或使用 Aspose.Email 的附加功能自动执行更复杂的任务。
 
 ## 常见问题解答部分
-1. **IMAP 的默认端口号是多少？**
+
+**IMAP 的默认端口号是多少？**  
 默认端口为 143，但安全连接通常使用端口 993。
-2. **如何使用 Aspose.Email 处理 SSL/TLS？**
+
+**如何使用 Aspose.Email 处理 SSL/TLS？**  
 配置您的 `ImapClient` 根据需要启用 SSL： `client.SecurityOptions = SecurityOptions.Auto;`
-3. **我可以搜索今天之前的电子邮件吗？**
+
+**我可以搜索今天之前的电子邮件吗？**  
 是的，调整 `InternalDate.On` 方法或使用日期范围 `ImapQueryBuilder`。
-4. **如果我的 IMAP 服务器需要通过 OAuth2 进行身份验证怎么办？**
+
+**如果我的 IMAP 服务器需要通过 OAuth2 进行身份验证怎么办？**  
 Aspose.Email 支持 OAuth2。请执行必要的步骤以使用 OAuth 令牌进行身份验证。
-5. **如何高效地处理大量电子邮件？**
+
+**如何高效地处理大量电子邮件？**  
 使用批处理并优化查询以可管理的块形式处理电子邮件。
 
 ## 资源
@@ -154,11 +154,3 @@ Aspose.Email 支持 OAuth2。请执行必要的步骤以使用 OAuth 令牌进�
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for .NET 自动执行您的电子邮件管理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

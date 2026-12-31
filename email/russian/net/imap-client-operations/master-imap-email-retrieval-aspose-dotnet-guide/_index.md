@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как использовать Aspose.Email для .NET для безопасного получения писем через IMAP. Это пошаговое руководство охватывает настройку, инициализацию и получение сообщений."
-"title": "Мастер извлечения электронной почты IMAP с помощью Aspose.Email .NET&#58; Полное руководство"
+"title": "Мастер извлечения электронной почты IMAP с помощью Aspose.Email .NET: Полное руководство"
 "url": "/ru/net/imap-client-operations/master-imap-email-retrieval-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение извлечения электронной почты IMAP с помощью Aspose.Email .NET: пошаговое руководство
 
 ## Введение
@@ -171,11 +166,3 @@ A5: Извлекайте только необходимые данные, ис�
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10) 
 
 С этими ресурсами вы хорошо подготовлены к использованию Aspose.Email для ваших .NET проектов. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

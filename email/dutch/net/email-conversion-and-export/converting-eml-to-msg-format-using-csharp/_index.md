@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML naar MSG-formaat converteren met C#
-
 
 ## Invoering
 
@@ -92,11 +85,3 @@ Ja, de meegeleverde code behoudt bijlagen tijdens het converteren van EML naar M
 ### Kan ik het MSG-uitvoerformaat aanpassen met Aspose.Email?
 
 Aspose.Email voor .NET biedt diverse opties om de MSG-uitvoerindeling aan te passen aan uw wensen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

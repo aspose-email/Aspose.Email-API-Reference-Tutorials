@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MSG ファイルから MAPI タスクを読み取る方法
 
 ## 導入
@@ -133,20 +128,20 @@ Aspose.Email for .NET を使用して、MSG ファイルから MAPI タスクを
 
 ## FAQセクション
 
-1. **MAPI タスクとは何ですか?** 
-   MAPI タスクは、MAPI プロトコルをサポートする電子メール クライアント内のスケジュールされたタスクまたはリマインダーを表し、多くの場合、MSG ファイルに保存されます。
+**MAPI タスクとは何ですか?**  
+MAPI タスクは、MAPI プロトコルをサポートする電子メール クライアント内のスケジュールされたタスクまたはリマインダーを表し、多くの場合、MSG ファイルに保存されます。
 
-2. **Aspose.Email は大量の .msg ファイルを効率的に処理できますか?**
-   はい、上記のとおり適切なリソース管理と最適化を行えば可能です。
+**Aspose.Email は大量の .msg ファイルを効率的に処理できますか?**  
+はい、上記のとおり適切なリソース管理と最適化を行えば可能です。
 
-3. **Aspose.Email を本番環境で使用するには商用ライセンスが必要ですか?**
-   試用期間を超えた実稼働環境では商用ライセンスが必要です。
+**Aspose.Email を本番環境で使用するには商用ライセンスが必要ですか?**  
+試用期間を超えた実稼働環境では商用ライセンスが必要です。
 
-4. **.msg ファイルが正しく読み込まれない場合はどうすればトラブルシューティングできますか?**
-   ファイル パスを確認し、有効な MAPI メッセージ ファイルであることを確認します。
+**.msg ファイルが正しく読み込まれない場合はどうすればトラブルシューティングできますか?**  
+ファイル パスを確認し、有効な MAPI メッセージ ファイルであることを確認します。
 
-5. **Aspose.Email との一般的な統合にはどのようなものがありますか?**
-   CRM システム、タスク スケジューラ、またはカスタム アプリケーションと統合して、ワークフローの自動化を強化します。
+**Aspose.Email との一般的な統合にはどのようなものがありますか?**  
+CRM システム、タスク スケジューラ、またはカスタム アプリケーションと統合して、ワークフローの自動化を強化します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -155,11 +150,3 @@ Aspose.Email for .NET を使用して、MSG ファイルから MAPI タスクを
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

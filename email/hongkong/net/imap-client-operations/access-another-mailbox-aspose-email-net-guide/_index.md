@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 存取另一個郵箱：綜合指南
 
 ## 介紹
@@ -75,11 +70,4 @@ using Aspose.Email.Clients.Exchange;
 // 使用憑證初始化 ExchangeClient
 ExchangeClient client = new ExchangeClient(
     "http://機器名稱/exchange/使用者名稱\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

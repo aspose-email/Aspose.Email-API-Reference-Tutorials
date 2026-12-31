@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание писем в формате HTML с помощью Aspose.Email
-
 
 ## Введение
 
@@ -128,13 +121,3 @@ Aspose.Email для Java предоставляет возможности от�
 Aspose.Email для Java предлагает функции для обработки уведомлений о состоянии доставки электронной почты (DSN) и отслеживания доставки электронной почты. Вы можете реализовать логику для отслеживания открытий электронной почты, возвратов и других событий, связанных с доставкой.
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.Email для Java?
 Подробную документацию, учебные пособия и примеры можно найти на странице документации API Aspose.Email для Java: [Документация API Aspose.Email для Java](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

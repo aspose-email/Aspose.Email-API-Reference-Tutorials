@@ -68,11 +68,6 @@ url: /zh/java/calendar-appointments/create-customize-outlook-notes-aspose-email-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 创建 Outlook 笔记（Java）
 
 ## 介绍
@@ -270,12 +265,3 @@ notesFolder.addMapiMessageItem(note3);
 - [使用 Aspose.Email 自动化 Outlook MSG 创建（Java）：完整指南](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [使用 Aspose.Email for Java 加载和解析 Outlook MSG 文件：综合指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [使用 Aspose.Email for Java 创建 Outlook 联系人：分步指南](/email/java/mapi-operations/create-outlook-contact-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

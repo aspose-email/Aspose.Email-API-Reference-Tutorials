@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как подключиться и управлять Microsoft Exchange Server с помощью Aspose.Email для Java. Оптимизируйте свои рабочие процессы электронной почты с помощью этого пошагового руководства."
-"title": "Управление главным сервером Exchange с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Управление главным сервером Exchange с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/exchange-server-integration/manage-exchange-server-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления сервером Exchange с помощью Aspose.Email для Java
 ## Введение
 В сегодняшней быстро меняющейся бизнес-среде эффективное управление электронной почтой имеет решающее значение. Независимо от того, являетесь ли вы корпоративным IT-специалистом или разработчиком, стремящимся автоматизировать рабочие процессы, подключение к серверу Exchange может значительно оптимизировать ваши операции. Это всеобъемлющее руководство проведет вас через использование Aspose.Email для Java для подключения и управления вашим сервером Microsoft Exchange.
@@ -180,11 +175,3 @@ public class EmailSetup {
    - Для полной функциональности без ограничений необходима действующая покупка или временная лицензия.
 4. **Является ли Java 16 строгим требованием?**
    - Хотя это и рекомендуется, проверьте совместимость с вашей версией JDK.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

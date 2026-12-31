@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de formatage et de personnalisation des e-mails pour Aspose.Email Java
 
 Maîtrisez la mise en forme du contenu de vos e-mails grâce à nos tutoriels Java détaillés sur Aspose.Email. Ces guides pas à pas expliquent comment créer des e-mails HTML au format riche, définir du texte alternatif, manipuler les en-têtes et personnaliser l'apparence des messages. Chaque tutoriel comprend des exemples de code Java fonctionnels, des notes d'implémentation et des bonnes pratiques pour vous aider à créer des applications générant des e-mails professionnels avec une mise en forme et une personnalisation appropriées.
@@ -54,11 +49,3 @@ Découvrez comment enregistrer efficacement des modèles d'e-mails avec Aspose.E
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

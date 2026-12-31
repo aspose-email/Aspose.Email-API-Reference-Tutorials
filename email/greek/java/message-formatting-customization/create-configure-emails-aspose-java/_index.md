@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Email για Java για να δημιουργείτε, να διαμορφώνετε και να στέλνετε email με ευκολία. Ανακαλύψτε τις βέλτιστες πρακτικές για τη μορφοποίηση και την προσαρμογή μηνυμάτων."
-"title": "Πώς να δημιουργήσετε και να ρυθμίσετε τα email χρησιμοποιώντας το Aspose.Email για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να δημιουργήσετε και να ρυθμίσετε τα email χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/message-formatting-customization/create-configure-emails-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να ρυθμίσετε μηνύματα ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ message.save(dataDir + "UseMailMessageFeatures_out.eml");
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε ότι αυτό το σεμινάριο ήταν χρήσιμο. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

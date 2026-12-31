@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Outlook에서 작업 관리를 간소화하는 방법을 알아보세요. 이 포괄적인 가이드는 설정부터 프로그래밍 방식으로 작업을 저장하는 방법까지 모든 것을 다룹니다."
-"title": "Aspose.Email for .NET을 사용하여 Outlook 작업을 만들고 저장하는 방법&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 사용하여 Outlook 작업을 만들고 저장하는 방법: 종합 가이드"
 "url": "/ko/net/calendar-appointments/create-save-outlook-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook 작업을 만들고 저장하는 방법
 
 ## 소개
@@ -152,16 +147,21 @@ Aspose.Email을 사용할 때 다음 팁을 고려하세요.
 **행동 촉구:** 오늘 귀하의 프로젝트에 솔루션을 구현하여 간소화된 작업 자동화를 경험해보세요!
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET을 시작하려면 어떻게 해야 하나요?**
-   - NuGet을 통해 라이브러리를 설치하고 프로젝트에서 초기화한 후 탐색합니다. [선적 서류 비치](https://reference.aspose.com/email/net/).
-2. **Aspose.Email의 라이선싱 옵션은 무엇입니까?**
-   - 무료 체험판부터 임시 라이선스 및 구독까지 다양한 옵션을 제공합니다. [구매 페이지](https://purchase.aspose.com/buy) 자세한 내용은.
-3. **Aspose.Email을 다른 시스템과 통합할 수 있나요?**
-   - 네, 다양한 이메일 클라이언트 및 시스템과의 통합을 위한 광범위한 지원을 제공합니다.
-4. **작업을 저장할 때 오류를 어떻게 처리하나요?**
-   - 경로가 올바른지 확인하고 파일 권한을 확인하세요. [지원 포럼](https://forum.aspose.com/c/email/10) 도움이 필요하면.
-5. **최적의 성능을 위해 무엇을 고려해야 합니까?**
-   - 리소스를 효율적으로 관리하고, 비동기 메서드를 사용하고, .NET 메모리 관리 관행을 따르세요.
+
+**Aspose.Email for .NET을 시작하려면 어떻게 해야 하나요?**  
+NuGet을 통해 라이브러리를 설치하고 프로젝트에서 초기화한 후 탐색합니다. [선적 서류 비치](https://reference.aspose.com/email/net/).
+
+**Aspose.Email의 라이선싱 옵션은 무엇입니까?**  
+무료 체험판부터 임시 라이선스 및 구독까지 다양한 옵션을 제공합니다. [구매 페이지](https://purchase.aspose.com/buy) 자세한 내용은.
+
+**Aspose.Email을 다른 시스템과 통합할 수 있나요?**  
+네, 다양한 이메일 클라이언트 및 시스템과의 통합을 위한 광범위한 지원을 제공합니다.
+
+**작업을 저장할 때 오류를 어떻게 처리하나요?**  
+경로가 올바른지 확인하고 파일 권한을 확인하세요. [지원 포럼](https://forum.aspose.com/c/email/10) 도움이 필요하면.
+
+**최적의 성능을 위해 무엇을 고려해야 합니까?**  
+리소스를 효율적으로 관리하고, 비동기 메서드를 사용하고, .NET 메모리 관리 관행을 따르세요.
 
 ## 자원
 - **선적 서류 비치:** [.NET용 Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -172,11 +172,3 @@ Aspose.Email을 사용할 때 다음 팁을 고려하세요.
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 사용하면 작업 관리 워크플로에서 Aspose.Email for .NET의 힘을 활용할 준비가 완료됩니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

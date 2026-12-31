@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email Java: إدارة البريد الإلكتروني بكفاءة باستخدام EWS
 
 ## مقدمة
@@ -162,20 +157,20 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**
-   - يزور [صفحة ترخيص Aspose](https://purchase.aspose.com/temporary-license/) لتقديم طلب للحصول على ترخيص تجريبي مجاني.
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Email؟**  
+يزور [صفحة ترخيص Aspose](https://purchase.aspose.com/temporary-license/) لتقديم طلب للحصول على ترخيص تجريبي مجاني.
 
-2. **هل يمكنني استخدام Aspose.Email مع خوادم بريد إلكتروني أخرى غير Exchange؟**
-   - نعم، يدعم Aspose.Email بروتوكولات مختلفة بما في ذلك IMAP وPOP3 وSMTP بالإضافة إلى EWS.
+**هل يمكنني استخدام Aspose.Email مع خوادم بريد إلكتروني أخرى غير Exchange؟**  
+نعم، يدعم Aspose.Email بروتوكولات مختلفة بما في ذلك IMAP وPOP3 وSMTP بالإضافة إلى EWS.
 
-3. **ماذا يجب أن أفعل إذا واجهت مشاكل في الاتصال؟**
-   - تحقق من إعدادات الشبكة، وتأكد من استخدام بيانات الاعتماد الصحيحة، وتحقق من تكوينات جدار الحماية التي قد تمنع الوصول إلى عنوان URL الخاص بالخادم.
+**ماذا يجب أن أفعل إذا واجهت مشاكل في الاتصال؟**  
+تحقق من إعدادات الشبكة، وتأكد من استخدام بيانات الاعتماد الصحيحة، وتحقق من تكوينات جدار الحماية التي قد تمنع الوصول إلى عنوان URL الخاص بالخادم.
 
-4. **كيف يمكنني التعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**
-   - استخدم تقنيات التجزئة أو المعالجة الدفعية التي يوفرها Aspose.Email لإدارة استخدام الذاكرة بشكل فعال.
+**كيف يمكنني التعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**  
+استخدم تقنيات التجزئة أو المعالجة الدفعية التي يوفرها Aspose.Email لإدارة استخدام الذاكرة بشكل فعال.
 
-5. **أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Email لـ Java؟**
-   - استكشاف شامل [التوثيق](https://reference.aspose.com/email/java/) ومنتديات المجتمع للحصول على إرشادات إضافية.
+**أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Email لـ Java؟**  
+استكشاف شامل [التوثيق](https://reference.aspose.com/email/java/) ومنتديات المجتمع للحصول على إرشادات إضافية.
 
 ## موارد
 - التوثيق: [مرجع جافا لـ Aspose Email](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 - نسخة تجريبية مجانية: [الترخيص المؤقت والتجارب](https://releases.aspose.com/email/java/)
 - رخصة مؤقتة: [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

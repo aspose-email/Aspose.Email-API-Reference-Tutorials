@@ -1,20 +1,13 @@
 ---
 "description": "Aprenda a guardar correos electrónicos como archivos MHTML con C# y Aspose.Email para .NET. Guía paso a paso con ejemplos de código y preguntas frecuentes."
-"linktitle": "Guía de C#&#58; Guardar un correo electrónico como archivo MHTML"
+"linktitle": "Guía de C#: Guardar un correo electrónico como archivo MHTML"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Guía de C#&#58; Guardar un correo electrónico como archivo MHTML"
+"title": "Guía de C#: Guardar un correo electrónico como archivo MHTML"
 "url": "/es/net/email-conversion-and-export/csharp-guide-saving-email-as-mhtml-file/"
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guía de C#: Guardar un correo electrónico como archivo MHTML
-
 
 ## Introducción a cómo guardar correos electrónicos como archivos MHTML
 
@@ -113,11 +106,3 @@ Sí, puede personalizar la apariencia modificando MHTFormatOptions durante el pr
 ### ¿Existen tarifas de licencia asociadas con el uso de Aspose.Email para .NET?
 
 Sí, Aspose.Email es una biblioteca comercial. Puede encontrar información detallada sobre licencias y precios en [Sitio web de Aspose.Email](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

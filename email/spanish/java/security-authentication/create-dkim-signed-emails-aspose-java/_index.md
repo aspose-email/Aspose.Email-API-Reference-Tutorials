@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a implementar y enviar correos electrónicos firmados con DKIM con Aspose.Email para Java. Mejore la seguridad del correo electrónico con esta guía paso a paso."
-"title": "Cómo crear correos electrónicos firmados con DKIM con Aspose.Email para Java&#58; una guía completa"
+"title": "Cómo crear correos electrónicos firmados con DKIM con Aspose.Email para Java: una guía completa"
 "url": "/es/java/security-authentication/create-dkim-signed-emails-aspose-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear correos electrónicos firmados con DKIM con Aspose.Email para Java: una guía completa
 
 En la era digital actual, garantizar la autenticidad del correo electrónico es crucial tanto para la comunicación personal como profesional. Un método eficaz para verificar la legitimidad de un correo electrónico es implementar DomainKeys Identified Mail (DKIM). Esta guía completa le mostrará cómo crear y enviar correos electrónicos firmados con DKIM usando Aspose.Email para Java.
@@ -84,11 +79,4 @@ Para crear una firma DKIM es necesario especificar el dominio y el selector, jun
 #### Crear un nuevo objeto DKIMSignatureInfo
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

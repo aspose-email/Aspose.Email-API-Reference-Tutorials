@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak E-posta Nasıl Gönderilir: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -151,20 +146,20 @@ Bir sonraki adım olarak Aspose.Email'in daha gelişmiş özelliklerini keşfetm
 
 ## SSS Bölümü
 
-1. **Aspose.Email'de Send ve Submit arasındaki fark nedir?**
-   - *Göndermek* hemen sunucu üzerinden bir e-posta gönderir; *Göndermek* Göndermeden önce yerel olarak sıraya koyar.
-   
-2. **EWSClient kullanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**
-   - Kimlik bilgilerinizin doğru olduğundan emin olun ve Exchange sunucunuza olan ağ bağlantısını kontrol edin.
+**Aspose.Email'de Send ve Submit arasındaki fark nedir?**  
+*Göndermek* hemen sunucu üzerinden bir e-posta gönderir; *Göndermek* Göndermeden önce yerel olarak sıraya koyar.
 
-3. **Aspose.Email ile HTML e-posta gönderebilir miyim?**
-   - Evet, inşa edebilirsiniz `MailMessage` Gövdesinde HTML içeriği olan nesneler.
+**EWSClient kullanırken kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin doğru olduğundan emin olun ve Exchange sunucunuza olan ağ bağlantısını kontrol edin.
 
-4. **Olay işlemeyle ilgili sorunları nasıl giderebilirim?**
-   - Olay kayıt kodunu hatalara karşı kontrol edin ve işleyicilerin düzgün tanımlandığından emin olun.
+**Aspose.Email ile HTML e-posta gönderebilir miyim?**  
+Evet, inşa edebilirsiniz `MailMessage` Gövdesinde HTML içeriği olan nesneler.
 
-5. **Aspose.Email kullanarak gönderebileceğim e-posta sayısında bir sınırlama var mı?**
-   - Kullanım limitleri sunucunuzun yapılandırmasına bağlıdır; gerekirse sağlayıcınıza danışın.
+**Olay işlemeyle ilgili sorunları nasıl giderebilirim?**  
+Olay kayıt kodunu hatalara karşı kontrol edin ve işleyicilerin düzgün tanımlandığından emin olun.
+
+**Aspose.Email kullanarak gönderebileceğim e-posta sayısında bir sınırlama var mı?**  
+Kullanım limitleri sunucunuzun yapılandırmasına bağlıdır; gerekirse sağlayıcınıza danışın.
 
 ## Kaynaklar
 
@@ -174,11 +169,3 @@ Bir sonraki adım olarak Aspose.Email'in daha gelişmiş özelliklerini keşfetm
 - **Ücretsiz Deneme:** [Aspose Email .NET'i deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

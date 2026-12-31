@@ -74,10 +74,6 @@ url: /zh-hant/java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生 ics 檔案 Java – 電子郵件行事曆與約會 (Aspose.Email)
 
 在本教學中，您將學會如何使用 Aspose.Email **產生 ics 檔案 Java** 程式。無論您是要建立會議排程器、與 Microsoft Exchange 整合，或只是需要匯出行事曆資料，我們都會一步步帶您完成整個流程——從建立事件物件到儲存符合標準的 .ics 檔案。您也會看到如何 **建立行事曆事件 Java**，讓它可以被傳送、儲存或匯入任何行事曆客戶端。
@@ -180,11 +176,3 @@ A: 能。使用 `MapiMessage.fromFile("appointment.msg")` 讀取 Outlook 項目�
 - [解析 ics 檔案 Java – 使用 Aspose.Email 讀取行事曆事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [如何匯出 ICS – 設定狀態 – Aspose.Email Java](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [如何使用 Aspose.Email 建立行事曆項目 Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zkontrolovat ochranu heslem PST pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -144,11 +139,3 @@ Chcete-li si dále vylepšit dovednosti, prozkoumejte další funkce nabízené 
 - **Podpora:** [Fórum Aspose - Podpora e-mailem](https://forum.aspose.com/c/email/10)
 
 Tato komplexní příručka by vám měla umožnit efektivně spravovat a zabezpečit vaše soubory PST pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

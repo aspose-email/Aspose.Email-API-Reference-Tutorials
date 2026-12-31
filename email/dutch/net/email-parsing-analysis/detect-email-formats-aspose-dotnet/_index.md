@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mailformaten zoals .msg en .eml kunt detecteren met Aspose.Email voor .NET. Volg onze stapsgewijze handleiding om uw e-mailverwerkingsworkflows te verbeteren."
-"title": "E-mailbestandsindelingen detecteren met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "E-mailbestandsindelingen detecteren met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/email-parsing-analysis/detect-email-formats-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailbestandsindelingen detecteren met Aspose.Email voor .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ A5: Ja, het ondersteunt .NET Core en andere compatibele omgevingen, waardoor het
 - **Gratis proefperiode**: [Probeer Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Bezoek het Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

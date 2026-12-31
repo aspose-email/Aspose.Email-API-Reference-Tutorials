@@ -83,10 +83,6 @@ url: /cs/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit e‑mail do e‑mailu – převod MSG na EML pomocí Aspose.Email pro Java
 
 ## Úvod
@@ -281,16 +277,21 @@ Pro optimalizaci výkonu při používání Aspose.Email:
   **Řešení:** Použijte nejnovější verzi Aspose.Email a neprovádějte úpravy objektu zprávy před voláním `save`.
 
 ## Sekce FAQ
-1. **Co je Aspose.Email pro Java?**  
-   - Knihovna, která vám umožní pracovat s e‑mailovými formáty jako MSG a EML v Java aplikacích.  
-2. **Jak nainstaluji Aspose.Email pomocí Maven?**  
-   - Přidejte uvedenou závislost do souboru `pom.xml`.  
-3. **Mohu parsovat přílohy z e‑mailů bez jejich lokálního ukládání?**  
-   - Ano, můžete zpracovávat přílohy přímo v paměti.  
-4. **Je možné vložit více zpráv do jednoho e‑mailu?**  
-   - Rozhodně! Můžete přidat tolik vložených zpráv, kolik potřebujete.  
-5. **Co mám dělat, pokud se moje vložená zpráva nezobrazuje správně?**  
-   - Ujistěte se, že příloha je přidána správně a zkontrolujte případné problémy s formátováním.
+
+**Co je Aspose.Email pro Java?**  
+Knihovna, která vám umožní pracovat s e‑mailovými formáty jako MSG a EML v Java aplikacích.  
+
+**Jak nainstaluji Aspose.Email pomocí Maven?**  
+Přidejte uvedenou závislost do souboru `pom.xml`.  
+
+**Mohu parsovat přílohy z e‑mailů bez jejich lokálního ukládání?**  
+Ano, můžete zpracovávat přílohy přímo v paměti.  
+
+**Je možné vložit více zpráv do jednoho e‑mailu?**  
+Rozhodně! Můžete přidat tolik vložených zpráv, kolik potřebujete.  
+
+**Co mám dělat, pokud se moje vložená zpráva nezobrazuje správně?**  
+Ujistěte se, že příloha je přidána správně a zkontrolujte případné problémy s formátováním.
 
 ## Často kladené otázky
 
@@ -323,20 +324,11 @@ A: Ujistěte se, že odkazujete na správný index přílohy a ověřte, že vlo
 **Testováno s:** Aspose.Email 25.4 for Java (JDK 16)  
 **Autor:** Aspose
 
-
-
 ## Související tutoriály
 
 - [Jak načíst a parsovat Outlook MSG soubory pomocí Aspose.Email pro Java: Komplexní průvodce](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Jak extrahovat e‑mailové přílohy ze zpráv pomocí Aspose.Email pro Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Jak vložit přílohu do MSG souborů pomocí Aspose.Email pro Java](/email/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/)
-
-
-
-
-
-
-
 
 ```java
 // Direct answer: Convert MSG to EML in two lines
@@ -348,10 +340,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u IMAP-berichten efficiënt kunt beheren en verwijderen met behulp van UID's met Aspose.Email voor Java. Leer de installatie, belangrijkste methoden en prestatietips."
-"title": "Verwijder IMAP-berichten efficiënt met behulp van UID's met Aspose.Email voor Java&#58; een uitgebreide handleiding"
+"title": "Verwijder IMAP-berichten efficiënt met behulp van UID's met Aspose.Email voor Java: een uitgebreide handleiding"
 "url": "/nl/java/imap-client-operations/delete-imap-messages-using-uids-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt verwijderen van IMAP-berichten met behulp van UID's met Aspose.Email voor Java
 
 ## Invoering
@@ -192,16 +187,20 @@ U begrijpt nu goed hoe u Aspose.Email voor Java kunt gebruiken voor efficiënt I
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met authenticatiefouten?**
-   - Controleer of de inloggegevens correct zijn en overeenkomen met de IMAP-serverinstellingen in uw `ImapClient`.
-2. **Kan ik berichten uit andere mappen dan Postvak IN verwijderen?**
-   - Ja, gebruik `client.selectFolder()` om een map te selecteren voordat u verwijderingen uitvoert.
-3. **Is het mogelijk om een verwijdering met Aspose.Email ongedaan te maken?**
-   - Eenmaal verwijderd, ondersteunen IMAP-servers doorgaans geen berichtherstel. Zorg er altijd voor dat u back-ups of archieven hebt indien nodig.
-4. **Wat moet ik doen als er een time-out optreedt bij de verbinding?**
-   - Verhoog de time-outinstellingen in uw `ImapClient` configuratie of controleer de netwerkstabiliteit.
-5. **Kan Aspose.Email versleutelde e-mails verwijderen?**
-   - Ja, maar controleer wel of uw client de encryptieprotocollen ondersteunt die uw IMAP-server gebruikt.
+**Hoe ga ik om met authenticatiefouten?**  
+Controleer of de inloggegevens correct zijn en overeenkomen met de IMAP-serverinstellingen in uw `ImapClient`.
+
+**Kan ik berichten uit andere mappen dan Postvak IN verwijderen?**  
+Ja, gebruik `client.selectFolder()` om een map te selecteren voordat u verwijderingen uitvoert.
+
+**Is het mogelijk om een verwijdering met Aspose.Email ongedaan te maken?**  
+Eenmaal verwijderd, ondersteunen IMAP-servers doorgaans geen berichtherstel. Zorg er altijd voor dat u back-ups of archieven hebt indien nodig.
+
+**Wat moet ik doen als er een time-out optreedt bij de verbinding?**  
+Verhoog de time-outinstellingen in uw `ImapClient` configuratie of controleer de netwerkstabiliteit.
+
+**Kan Aspose.Email versleutelde e-mails verwijderen?**  
+Ja, maar controleer wel of uw client de encryptieprotocollen ondersteunt die uw IMAP-server gebruikt.
 
 ## Bronnen
 
@@ -211,11 +210,3 @@ U begrijpt nu goed hoe u Aspose.Email voor Java kunt gebruiken voor efficiënt I
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/email/java/)
 
 Voor verdere hulp kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/email/10) om in contact te komen met andere gebruikers en experts. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

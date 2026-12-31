@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Automatisierung meistern: Nachrichten verbinden und verwalten mit Aspose.Email .NET
 
 ## Einführung
@@ -143,16 +138,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET eine Ve
 Zu den nächsten Schritten könnte die Erkundung zusätzlicher von Aspose.Email angebotener Funktionen gehören, wie etwa die Handhabung von Anhängen oder das Senden von E-Mails über SMTP.
 
 ## FAQ-Bereich (H2)
-1. **Was ist der Hauptzweck der Verwendung von Aspose.Email für .NET?**
-   - Es wird zum programmgesteuerten Verwalten von E-Mail-Vorgängen innerhalb von .NET-Anwendungen verwendet.
-2. **Wie verwalte ich mehrere IMAP-Server mit Aspose.Email?**
-   - Sie können separate `ImapClient` Objekte für jede Serververbindung.
-3. **Kann ich Aspose.Email auch zum Senden von E-Mails verwenden?**
-   - Ja, Aspose.Email unterstützt auch SMTP zum Senden von E-Mails.
-4. **Was soll ich tun, wenn meine IMAP-Verbindung fehlschlägt?**
-   - Überprüfen Sie Ihre Anmeldeinformationen und Netzwerkeinstellungen. [Aspose-Forum](https://forum.aspose.com/c/email/10) für Unterstützung.
-5. **Wie kann ich dieses Tutorial erweitern, um E-Mail-Anhänge zu verarbeiten?**
-   - Informieren Sie sich in der Dokumentation zu den Funktionen zur Anhangsverwaltung von Aspose.Email.
+
+**Was ist der Hauptzweck der Verwendung von Aspose.Email für .NET?**  
+Es wird zum programmgesteuerten Verwalten von E-Mail-Vorgängen innerhalb von .NET-Anwendungen verwendet.
+
+**Wie verwalte ich mehrere IMAP-Server mit Aspose.Email?**  
+Sie können separate `ImapClient` Objekte für jede Serververbindung.
+
+**Kann ich Aspose.Email auch zum Senden von E-Mails verwenden?**  
+Ja, Aspose.Email unterstützt auch SMTP zum Senden von E-Mails.
+
+**Was soll ich tun, wenn meine IMAP-Verbindung fehlschlägt?**  
+Überprüfen Sie Ihre Anmeldeinformationen und Netzwerkeinstellungen. [Aspose-Forum](https://forum.aspose.com/c/email/10) für Unterstützung.
+
+**Wie kann ich dieses Tutorial erweitern, um E-Mail-Anhänge zu verarbeiten?**  
+Informieren Sie sich in der Dokumentation zu den Funktionen zur Anhangsverwaltung von Aspose.Email.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Email .NET Dokumentation](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Zu den nächsten Schritten könnte die Erkundung zusätzlicher von Aspose.Email 
 - **Support-Forum**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Nutzen Sie diese Ressourcen, um Ihr Verständnis und Ihre Fähigkeiten mit Aspose.Email für .NET zu vertiefen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

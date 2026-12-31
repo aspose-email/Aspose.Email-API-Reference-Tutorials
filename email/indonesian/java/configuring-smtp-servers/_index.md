@@ -69,10 +69,6 @@ url: /id/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengirim email java dengan pengaturan server SMTP Aspose.Email
 
 Mengirim email dari aplikasi Java dulu melibatkan penanganan socket tingkat rendah, kode otentikasi khusus, dan banyak percobaan‑dan‑kesalahan. **Aspose.Email for Java** menghilangkan gesekan tersebut. Dalam tutorial ini Anda akan belajar **cara mengirim email java** dengan mengonfigurasi server SMTP, mengaktifkan TLS/STARTTLS, dan menerapkan praktik terbaik email massal. Baik Anda membangun peringatan transaksional, kampanye buletin, atau notifikasi pemantauan sistem, konfigurasi SMTP yang solid adalah dasar pengiriman yang dapat diandalkan.
@@ -181,17 +177,8 @@ A: Perpustakaan tidak memberlakukan batas ukuran bawaan; Anda harus menghormati 
 **Diuji Dengan:** Aspose.Email for Java 24.12  
 **Penulis:** Aspose  
 
-
 ## Tutorial Terkait
 
 - [Kirim Email Java - Pilih Server SMTP yang Tepat dengan Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Cara Menyiapkan SMTP Client dengan Aspose.Email untuk Java: Panduan Langkah‑demi‑Langkah](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Menguasai Aspose.Email Java: Menetapkan Header Email Kustom dan Mengirim Email Menggunakan SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

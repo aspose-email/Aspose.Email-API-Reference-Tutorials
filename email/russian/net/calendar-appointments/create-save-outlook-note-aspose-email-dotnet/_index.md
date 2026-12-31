@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и сохранять заметки Outlook с помощью Aspose.Email для .NET
 
 ## Введение
@@ -152,11 +147,3 @@ note3.Save(outputDir + "MapiNote_out.msg");
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 А теперь реализуйте это решение в своем проекте!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

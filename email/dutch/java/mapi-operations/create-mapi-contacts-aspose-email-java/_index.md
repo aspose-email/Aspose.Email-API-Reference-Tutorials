@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u MAPI-contacten efficiënt kunt aanmaken en beheren met Aspose.Email voor Java. Deze handleiding behandelt alles van het aanmaken van basiscontacten tot gedetailleerd beheer, inclusief het toevoegen van professionele informatie."
-"title": "MAPI-contacten maken in Java met Aspose.Email&#58; een stapsgewijze handleiding"
+"title": "MAPI-contacten maken in Java met Aspose.Email: een stapsgewijze handleiding"
 "url": "/nl/java/mapi-operations/create-mapi-contacts-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-contacten maken in Java met Aspose.Email: een stapsgewijze handleiding
 
 ## Invoering
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **CRM-systemen:** Automatiseer het aanmaken van contacten in klantrelatiebeheersoftware.
 2. **E-mailclients:** Verbeter uw e-mailclients door robuuste functies voor contactbeheer te integreren.
 3. **Synchronisatie van adresboek:** Gebruik deze functionaliteit om contacten op verschillende platforms en apparaten te synchroniseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

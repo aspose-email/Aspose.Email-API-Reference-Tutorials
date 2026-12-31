@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าไคลเอนต์ POP3 พร้อมพร็อกซีโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ A5: ใช้การตั้งค่าเซิร์ฟเวอร์อ�
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/email/net/)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Email วันนี้ และปลดล็อกศักยภาพของการสื่อสารทางอีเมลภายในแอปพลิเคชัน .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

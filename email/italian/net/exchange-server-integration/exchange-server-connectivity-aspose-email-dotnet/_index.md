@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come connetterti, elencare cartelle e gestire le email su Microsoft Exchange Server utilizzando Aspose.Email per .NET. Questa guida include istruzioni dettagliate, esempi di codice e best practice."
-"title": "Connettività di Exchange Server con Aspose.Email per .NET&#58; una guida completa"
+"title": "Connettività di Exchange Server con Aspose.Email per .NET: una guida completa"
 "url": "/it/net/exchange-server-integration/exchange-server-connectivity-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la connettività di Exchange Server con Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // Crea un'istanza di ExchangeClient con credenziali e URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Amministratore\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

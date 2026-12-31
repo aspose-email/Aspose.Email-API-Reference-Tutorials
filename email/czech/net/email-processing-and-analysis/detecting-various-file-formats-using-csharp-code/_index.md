@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce různých formátů souborů pomocí kódu C#
-
 
 Pro vývojáře je identifikace formátu souboru klíčová pro zpracování a manipulaci. S Aspose.Email pro .NET můžete přesně detekovat formáty souborů. Tato příručka poskytuje podrobný návod, včetně zdrojového kódu, jak detekovat různé formáty souborů pomocí C# a Aspose.Email pro .NET.
 
@@ -127,11 +120,3 @@ Aspose.Email lze samozřejmě bez problémů integrovat do webových aplikací a
 ### Kde najdu podrobnou dokumentaci k Aspose.Email pro .NET?
 
 Úplnou dokumentaci, ukázky kódu a zdroje naleznete na [Referenční příručka k Aspose.Email pro .NET API](https://reference.aspose.com/email/net) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

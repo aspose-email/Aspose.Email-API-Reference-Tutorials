@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके किसी विशिष्ट स्थान पर MSG अनुलग्नक कैसे डालें
 
 ## परिचय
@@ -183,11 +178,3 @@ Aspose द्वारा प्रस्तुत विभिन्न ला�
 - **सहायता**: [Aspose सहायता फ़ोरम पर जाएँ](https://forum.aspose.com/c/email/10)
 
 इन प्रथाओं को अपनी परियोजनाओं में एकीकृत करके, आप .NET के लिए Aspose.Email का उपयोग करके सटीकता और दक्षता के साथ ईमेल अनुलग्नकों को प्रबंधित करने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

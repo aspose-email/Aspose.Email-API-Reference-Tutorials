@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail fejlécek testreszabásának elsajátítása Java nyelven az Aspose.Email használatával
 
 ## Bevezetés
@@ -143,20 +138,20 @@ Mostanra már alaposan ismernie kell az e-mail fejlécek beállítását és tes
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email Java-hoz?**
-   - Átfogó könyvtár e-mailek létrehozásához, küldéséhez és kezeléséhez Java alkalmazásokban.
+**Mi az Aspose.Email Java-hoz?**  
+Átfogó könyvtár e-mailek létrehozásához, küldéséhez és kezeléséhez Java alkalmazásokban.
 
-2. **Hogyan állíthatok be egyéni fejléceket egy e-mailben?**
-   - Használd a `addHeader` a módszer `MailMessage` osztály, hogy tartalmazzon minden további metaadatot.
+**Hogyan állíthatok be egyéni fejléceket egy e-mailben?**  
+Használd a `addHeader` a módszer `MailMessage` osztály, hogy tartalmazzon minden további metaadatot.
 
-3. **Használhatom az Aspose.Emailt tömeges e-mail műveletekhez?**
-   - Igen, de ügyeljen a teljesítmény optimalizálására és az erőforrások hatékony kezelésére.
+**Használhatom az Aspose.Emailt tömeges e-mail műveletekhez?**  
+Igen, de ügyeljen a teljesítmény optimalizálására és az erőforrások hatékony kezelésére.
 
-4. **Hol találok további információt az Aspose.Email használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) részletes útmutatókért és API-referenciákért.
+**Hol találok további információt az Aspose.Email használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) részletes útmutatókért és API-referenciákért.
 
-5. **Mi van, ha az e-mailjeim nem megfelelően küldődnek el?**
-   - Ellenőrizd, hogy minden kötelező mező ki van-e töltve, és érvényes formátumot követ-e, különösen az e-mail címek és a fejlécek esetében.
+**Mi van, ha az e-mailjeim nem megfelelően küldődnek el?**  
+Ellenőrizd, hogy minden kötelező mező ki van-e töltve, és érvényes formátumot követ-e, különösen az e-mail címek és a fejlécek esetében.
 
 ## Erőforrás
 
@@ -166,11 +161,3 @@ Mostanra már alaposan ismernie kell az e-mail fejlécek beállítását és tes
 - **Ingyenes próbaverzió:** [Próbálja ki az Aspose Emailt ingyen](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

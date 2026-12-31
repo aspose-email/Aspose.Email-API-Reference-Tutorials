@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načítání oznámení o stavu doručení pomocí C#
-
 
 V rychle se měnícím světě e-mailové komunikace je klíčové zajistit, aby byly odeslané e-maily úspěšně doručeny. Jedním ze způsobů, jak sledovat stav doručení e-mailů, je použití knihovny Aspose.Email pro C#. V této komplexní příručce vás provedeme procesem načítání oznámení o stavu doručení (DSN) v jazyce C# s využitím výkonné knihovny Aspose.Email.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. Přizpůsobení zpracování DSN
 
 Aspose.Email vám umožňuje přizpůsobit zpracování DSN potřebám vaší aplikace. Z DSN můžete extrahovat podrobné informace a podniknout příslušné kroky.
@@ -79,11 +71,3 @@ A5: Navštivte [Aspose.Email pro dokumentaci k C# API](https://reference.aspose.
 ### 10. Závěr
 
 V této příručce jsme prozkoumali, jak načítat oznámení o stavu doručení pomocí C# pomocí Aspose.Email pro C#. Sledování doručených e-mailů je nezbytné pro efektivní komunikaci a Aspose.Email tento proces zjednodušuje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

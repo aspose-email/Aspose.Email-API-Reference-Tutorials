@@ -46,10 +46,6 @@ url: /zh/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email Java 插入和替换 MSG 附件：全面指南
 
 依赖 Outlook *.MSG* 文件的电子邮件工作流通常需要对嵌入的附件进行编程控制。无论是构建自动归档服务还是合规驱动的消息生成器，**如何插入附件**和**如何替换附件**都是必备技能。本教程将逐步演示如何使用 Aspose.Email for Java 添加新附件并交换已有附件，同时突出真实场景、性能技巧和常见陷阱。
@@ -285,11 +281,3 @@ A: 访问 [Aspose Support Forum](https://forum.aspose.com/c/email/10) 获取社�
 - [How to extract attachments from msg files using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Automate Outlook MSG Creation in Java with Aspose.Email: A Complete Guide](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

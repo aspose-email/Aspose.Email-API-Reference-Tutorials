@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác tiêu đề email
-
 
 ## Giới thiệu
 
@@ -41,11 +34,3 @@ Tìm hiểu cách tùy chỉnh thứ tự MHTML bằng C# & Aspose.Email cho .NE
 Tìm hiểu cách trích xuất tiêu đề email trong C# bằng Aspose.Email cho .NET. Hướng dẫn từng bước với mã nguồn để phân tích email hiệu quả. 
 ### [Chỉ định Tiêu đề tùy chỉnh trong C#](./specifying-custom-headers-in-csharp/)
 Tìm hiểu cách chỉ định tiêu đề tùy chỉnh trong C# bằng Aspose.Email cho .NET để tăng cường giao tiếp qua email. Hướng dẫn từng bước này cung cấp thông tin chi tiết về cách tạo tiêu đề email được cá nhân hóa để cải thiện sự tương tác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как программно отправлять электронные письма с помощью Aspose.Email для .NET. В этом руководстве рассматривается создание сообщений электронной почты, настройка клиентов SMTP и эффективная обработка исключений."
-"title": "Отправка электронных писем программным способом в .NET с помощью Aspose.Email&#58; Подробное руководство"
+"title": "Отправка электронных писем программным способом в .NET с помощью Aspose.Email: Подробное руководство"
 "url": "/ru/net/smtp-client-operations/send-email-aspose-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как программно отправлять электронные письма с помощью Aspose.Email в .NET: полное руководство
 
 ## Введение
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // Инициализируйте с данными SMTP-сервера Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

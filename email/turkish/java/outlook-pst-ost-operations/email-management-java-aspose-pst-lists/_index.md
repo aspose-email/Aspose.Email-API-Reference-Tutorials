@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email kullanarak Java'da e-postaları programatik olarak nasıl yöneteceğinizi öğrenin. Bu kılavuz PST dosyaları oluşturmayı, kişileri eklemeyi ve dağıtım listelerini yönetmeyi kapsar."
-"title": "Java'da E-posta Yönetimi&#58; Aspose.Email ile PST Dosyaları ve Dağıtım Listeleri Oluşturun"
+"title": "Java'da E-posta Yönetimi: Aspose.Email ile PST Dosyaları ve Dağıtım Listeleri Oluşturun"
 "url": "/tr/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da E-posta Yönetimi: Aspose.Email ile PST Dosyaları Oluşturun ve Dağıtım Listelerini Yönetin
 
 E-postaları programatik olarak yönetmek, özellikle büyük miktarda veriyi işlerken veya kişisel depolama tabloları (PST) ve dağıtım listeleri oluşturma gibi görevleri otomatikleştirirken, işletmeler ve geliştiriciler için oyunun kurallarını değiştirebilir. **Java için Aspose.E-posta**, bu zorluklarla etkili bir şekilde başa çıkmak için donanımlısınız. Bu kapsamlı eğitim, PST dosyaları oluşturmak ve içindeki kişileri yönetmek için Aspose.Email for Java'yı kullanmanızda size rehberlik eder.
@@ -74,11 +69,4 @@ Kurulum tamamlandıktan sonra, gerekli sınıfları içe aktararak ve ortamını
        public static void main(String[] args) throws Exception {
            // Unicode biçiminde yeni bir PST dosyası oluşturun
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

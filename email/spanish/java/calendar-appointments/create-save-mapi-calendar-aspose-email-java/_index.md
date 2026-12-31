@@ -69,10 +69,6 @@ url: /es/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar calendario Outlook PST con Aspose.Email – Java
 
 ## Introducción
@@ -283,20 +279,12 @@ Para una exploración más profunda, consulte la [documentación](https://refere
 
 ---
 
-**Last updated:** 2026-09-17  
-**Tested with:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Última actualización:** 2026-09-17  
+**Probado con:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Cómo crear y administrar archivos Outlook PST usando Aspose.Email para Java](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-pst-files/)
 - [Cómo crear archivos PST con Aspose.Email para Java](/email/java/email-parsing-analysis/aspose-email-java-create-pst-guide/)
 - [Cómo crear un elemento de calendario Java usando Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

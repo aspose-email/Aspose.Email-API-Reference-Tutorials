@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF अनुलग्नकों की सुरक्षा - C# विधि
-
 
 ## टीएनईएफ अनुलग्नकों की सुरक्षा का परिचय
 
@@ -103,11 +96,3 @@ Aspose अक्सर अपनी लाइब्रेरी में अप
 ### क्या मैं व्यावसायिक परियोजनाओं में Aspose.Email का उपयोग कर सकता हूँ?
 
 हां, आप व्यावसायिक परियोजनाओं में Aspose.Email का उपयोग कर सकते हैं। हालाँकि, अनुपालन सुनिश्चित करने के लिए Aspose की लाइसेंसिंग शर्तों की समीक्षा अवश्य करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

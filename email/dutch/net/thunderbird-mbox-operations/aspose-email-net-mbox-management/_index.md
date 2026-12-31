@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u MBOX-bestanden efficiënt kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt het lezen en schrijven van MBOX-archieven, het optimaliseren van de prestaties en de integratie ervan in uw applicaties."
-"title": "Beheers MBOX-bestandsbeheer in .NET met Aspose.Email&#58; een uitgebreide handleiding voor Thunderbird-gebruikers"
+"title": "Beheers MBOX-bestandsbeheer in .NET met Aspose.Email: een uitgebreide handleiding voor Thunderbird-gebruikers"
 "url": "/nl/net/thunderbird-mbox-operations/aspose-email-net-mbox-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MBOX-bestandsbeheer onder de knie krijgen met Aspose.Email voor .NET
 
 ## Invoering
@@ -192,11 +187,3 @@ A5: Controleer de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/
 - **Gratis proefperiode**: Test functies met een gratis proefperiode [hier](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie voor uitgebreide tests [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) om hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

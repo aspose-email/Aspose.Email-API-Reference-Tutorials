@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Outlook メモを作成および管理する
 
 ## 導入
@@ -170,20 +165,20 @@ Aspose.Email を使用する場合は、パフォーマンスを最適化する�
 
 ## FAQセクション
 
-1. **MAPI ノートとは何ですか?**
-   - MAPI ノートは、リッチ テキスト形式のノートを保存するために Microsoft Outlook で使用されるメッセージの一種です。
+**MAPI ノートとは何ですか?**  
+MAPI ノートは、リッチ テキスト形式のノートを保存するために Microsoft Outlook で使用されるメッセージの一種です。
 
-2. **メモを保存するときに例外を処理するにはどうすればよいですか?**
-   - ファイル操作中に発生する可能性のある IOException を管理するには、try-catch ブロックを使用します。
+**メモを保存するときに例外を処理するにはどうすればよいですか?**  
+ファイル操作中に発生する可能性のある IOException を管理するには、try-catch ブロックを使用します。
 
-3. **メモの外観をさらにカスタマイズできますか?**
-   - はい、利用可能な追加のプロパティとメソッドを調べてください `MapiNote` カスタマイズ用。
+**メモの外観をさらにカスタマイズできますか?**  
+はい、利用可能な追加のプロパティとメソッドを調べてください `MapiNote` カスタマイズ用。
 
-4. **Aspose.Email の統合に関する一般的な問題は何ですか?**
-   - 実行時エラーを回避するには、ビルド パス内のすべての依存関係が正しく構成されていることを確認してください。
+**Aspose.Email の統合に関する一般的な問題は何ですか?**  
+実行時エラーを回避するには、ビルド パス内のすべての依存関係が正しく構成されていることを確認してください。
 
-5. **問題が発生した場合、どうすればサポートを受けることができますか?**
-   - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティ サポートについては、またはカスタマー サービスにお問い合わせください。
+**問題が発生した場合、どうすればサポートを受けることができますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティ サポートについては、またはカスタマー サービスにお問い合わせください。
 
 ## リソース
 
@@ -193,11 +188,3 @@ Aspose.Email を使用する場合は、パフォーマンスを最適化する�
 - **無料トライアル**制限なしでライブラリをダウンロードしてテストしてください [Aspose 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス**臨時免許証を申請する [Aspose のライセンスページ](https://purchase.aspose.com/temporary-license/)
 - **サポート**ディスカッションに参加したり、ヘルプを求めたり [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

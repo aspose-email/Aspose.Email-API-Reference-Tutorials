@@ -6,18 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和儲存回覆訊息
 
 ## 介紹
 
 您是否希望透過自動建立回覆來簡化電子郵件通訊？使用 Aspose.Email for .NET，您可以輕鬆實現此流程的自動化。本教學將指導您如何使用 Aspose.Email 的全面功能，從現有的 MAPI 電子郵件建立和儲存回覆訊息。
-
-**關鍵字：** Aspose.Email for .NET、電子郵件自動化、回覆訊息、MAPI
 
 ### 您將學到什麼：
 - 設定並使用 Aspose.Email for .NET
@@ -182,11 +175,3 @@ replyMsg.Save(outputDir + "/reply_out.msg");
 - **免費試用：** [立即試用](https://releases.aspose.com/email/net/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

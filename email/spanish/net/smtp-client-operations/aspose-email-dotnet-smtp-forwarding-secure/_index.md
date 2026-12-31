@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de Aspose.Email .NET para el reenvío seguro de SMTP y la automatización del correo electrónico
 
 ## Introducción
@@ -153,16 +148,21 @@ En esta guía, exploramos cómo Aspose.Email para .NET puede simplificar el reen
 ## Sección de preguntas frecuentes
 
 A continuación se presentan algunas preguntas y respuestas comunes relacionadas con el uso de Aspose.Email para .NET:
-1. **¿Cómo manejo las excepciones durante las operaciones SMTP?**
-   - Utilice bloques try-catch alrededor `SmtpClient` Métodos para gestionar errores relacionados con la red de manera elegante.
-2. **¿Qué pasa si mi servidor SMTP utiliza un puerto diferente?**
-   - Ajustar el `Port` propiedad en su `SmtpClient` configuración correspondiente.
-3. **¿Puedo reenviar correos electrónicos con archivos adjuntos?**
-   - Sí, cargue el correo electrónico con archivos adjuntos y utilice el mismo método de reenvío que se muestra arriba.
-4. **¿Cómo aseguro mis credenciales SMTP?**
-   - Evite codificarlos directamente en su código fuente; considere usar variables de entorno o un servicio de bóveda segura.
-5. **¿Cuáles son algunas alternativas a SSLExplicit para las opciones de seguridad?**
-   - Otras opciones incluyen `Auto`, `SSLImplicit`, y `None`, dependiendo de las capacidades y requisitos del servidor.
+
+**¿Cómo manejo las excepciones durante las operaciones SMTP?**  
+Utilice bloques try-catch alrededor `SmtpClient` Métodos para gestionar errores relacionados con la red de manera elegante.
+
+**¿Qué pasa si mi servidor SMTP utiliza un puerto diferente?**  
+Ajustar el `Port` propiedad en su `SmtpClient` configuración correspondiente.
+
+**¿Puedo reenviar correos electrónicos con archivos adjuntos?**  
+Sí, cargue el correo electrónico con archivos adjuntos y utilice el mismo método de reenvío que se muestra arriba.
+
+**¿Cómo aseguro mis credenciales SMTP?**  
+Evite codificarlos directamente en su código fuente; considere usar variables de entorno o un servicio de bóveda segura.
+
+**¿Cuáles son algunas alternativas a SSLExplicit para las opciones de seguridad?**  
+Otras opciones incluyen `Auto`, `SSLImplicit`, y `None`, dependiendo de las capacidades y requisitos del servidor.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -170,11 +170,3 @@ A continuación se presentan algunas preguntas y respuestas comunes relacionadas
 - **Compra**: [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

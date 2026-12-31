@@ -67,11 +67,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm Chủ Quản Lý Email: Aspose.Email Java cho Người Dùng và Giả Danh Khách Hàng EWS
 
 ## Giới thiệu
@@ -243,21 +238,12 @@ A: Lưu chúng trong các tệp cấu hình được mã hoá hoặc sử dụng
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 23.10  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-08  
+**Kiểm tra với:** Aspose.Email for Java 23.10  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Cách Tạo Thể hiện EWSClient Sử dụng Aspose.Email cho Java: Hướng Dẫn Tích hợp Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Cách Kết nối tới Microsoft Exchange Server bằng Aspose.Email cho Java và EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Tự động Quản lý Email với Aspose.Email và Java EWS Client: Hướng Dẫn Toàn diện](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

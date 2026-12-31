@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 連線和管理 Outlook 對話
 
 ## 介紹
@@ -159,17 +154,21 @@ foreach (var messageInfo in messages)
 
 ## 常見問題部分
 
-1. **使用 Aspose.Email for .NET 有哪些好處？**
-   - 提供強大的電子郵件管理功能。
-   - 與 EWS 無縫集成，提供對 Exchange 郵箱的全面控制。
-2. **我可以將此庫用於 Outlook 365 嗎？**
-   - 是的，Aspose.Email 支援連接到各種版本的 Outlook，包括 Outlook 365。
-3. **Aspose.Email .NET 的系統需求是什麼？**
-   - 與任何支援 .NET Framework 或 .NET Core 的環境相容。
-4. **設定 EWS 用戶端連線時如何處理身份驗證錯誤？**
-   - 確保您的憑證和網域配置正確，並驗證對 Exchange 伺服器的網路存取。
-5. **是否支援多執行緒電子郵件處理？**
-   - 是的，Aspose.Email 支援非同步操作，允許同時有效率地處理多個電子郵件任務。
+**使用 Aspose.Email for .NET 有哪些好處？**  
+提供強大的電子郵件管理功能。
+- 與 EWS 無縫集成，提供對 Exchange 郵箱的全面控制。
+
+**我可以將此庫用於 Outlook 365 嗎？**  
+是的，Aspose.Email 支援連接到各種版本的 Outlook，包括 Outlook 365。
+
+**Aspose.Email .NET 的系統需求是什麼？**  
+與任何支援 .NET Framework 或 .NET Core 的環境相容。
+
+**設定 EWS 用戶端連線時如何處理身份驗證錯誤？**  
+確保您的憑證和網域配置正確，並驗證對 Exchange 伺服器的網路存取。
+
+**是否支援多執行緒電子郵件處理？**  
+是的，Aspose.Email 支援非同步操作，允許同時有效率地處理多個電子郵件任務。
 
 ## 資源
 - **文件:** [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)
@@ -178,11 +177,3 @@ foreach (var messageInfo in messages)
 - **免費試用：** [Aspose 免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照：** [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mails van EML- naar MSG-formaat kunt converteren met Aspose.Email, waarbij u ervoor zorgt dat de tekst in HTML blijft. Deze handleiding behandelt de installatie, conversiestappen en tips voor probleemoplossing."
-"title": "Converteer EML naar MSG met HTML-body met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Converteer EML naar MSG met HTML-body met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/email-message-operations/convert-eml-to-msg-html-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer EML naar MSG met HTML-body met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -113,20 +108,21 @@ In deze handleiding hebt u geleerd hoe u EML-bestanden kunt converteren naar MSG
 Als u de mogelijkheden verder wilt verkennen, kunt u ook andere functies van Aspose.Email bekijken of Aspose.Email integreren met uw bestaande systemen.
 
 ## FAQ-sectie
-**V1: Wat is het verschil tussen EML- en MSG-indelingen?**
-- **A:** EML-bestanden worden doorgaans gebruikt voor individuele e-mailberichten, terwijl het MSG-formaat specifiek is voor Microsoft Outlook en aanvullende metagegevens bevat.
 
-**V2: Hoe zorg ik ervoor dat de HTML-opmaak behouden blijft tijdens de conversie?**
-- **A:** Set `ForcedRtfBodyForAppointment` om vals te zijn in jouw `MapiConversionOptions`.
+**V1: Wat is het verschil tussen EML- en MSG-indelingen?**  
+EML-bestanden worden doorgaans gebruikt voor individuele e-mailberichten, terwijl het MSG-formaat specifiek is voor Microsoft Outlook en aanvullende metagegevens bevat.
 
-**V3: Kan Aspose.Email bijlagen verwerken tijdens de conversie van EML naar MSG?**
-- **A:** Ja, het ondersteunt naadloze conversie van e-mailbijlagen.
+**V2: Hoe zorg ik ervoor dat de HTML-opmaak behouden blijft tijdens de conversie?**  
+Set `ForcedRtfBodyForAppointment` om vals te zijn in jouw `MapiConversionOptions`.
 
-**V4: Wat moet ik doen als mijn geconverteerde e-mails beschadigd lijken te zijn?**
-- **A:** Controleer of u de juiste bestandspaden gebruikt en of u uw opties correct hebt ingesteld.
+**V3: Kan Aspose.Email bijlagen verwerken tijdens de conversie van EML naar MSG?**  
+Ja, het ondersteunt naadloze conversie van e-mailbijlagen.
 
-**V5: Hoe kan ik een tijdelijke licentie voor Aspose.Email verkrijgen?**
-- **A:** Bezoek de [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina om er een aan te vragen.
+**V4: Wat moet ik doen als mijn geconverteerde e-mails beschadigd lijken te zijn?**  
+Controleer of u de juiste bestandspaden gebruikt en of u uw opties correct hebt ingesteld.
+
+**V5: Hoe kan ik een tijdelijke licentie voor Aspose.Email verkrijgen?**  
+Bezoek de [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina om er een aan te vragen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)
@@ -137,11 +133,3 @@ Als u de mogelijkheden verder wilt verkennen, kunt u ook andere functies van Asp
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met uw e-mailconversie met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

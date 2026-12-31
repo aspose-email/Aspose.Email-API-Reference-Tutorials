@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: تنفيذ التحقق من صحة شهادة SSL وتنزيل الرسائل بشكل متكرر من Exchange Server
 
 ## مقدمة
@@ -209,11 +204,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/ex
 
 ## خاتمة
 من خلال تطبيق معالجة التحقق من صحة شهادة SSL وتنزيل الرسائل بشكل متكرر من خادم Exchange، يمكنك ضمان اتصالات آمنة وإدارة بريد إلكتروني فعّالة في تطبيقات .NET. تُبسّط هذه التقنيات العمليات وتُعزّز أمان البيانات للمؤسسات التي تستخدم خوادم Microsoft Exchange.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

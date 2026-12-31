@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć interaktywne ankiety w wiadomościach e-mail przy użyciu Aspose.Email Java i komunikatów MAPI
 
 ## Wstęp
@@ -160,20 +155,20 @@ Gotowy na ulepszenie swoich wiadomości e-mail? Zacznij wdrażać te potężne f
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Email w Javie w przypadku ankiet?**  
-   Aspose.Email umożliwia osadzanie interaktywnych ankiet w wiadomościach MAPI, co usprawnia proces zaangażowania i podejmowania decyzji.
+**Jakie jest główne zastosowanie Aspose.Email w Javie w przypadku ankiet?**  
+Aspose.Email umożliwia osadzanie interaktywnych ankiet w wiadomościach MAPI, co usprawnia proces zaangażowania i podejmowania decyzji.
 
-2. **Czy mogę dostosować opcje ankiety poza podstawowymi wyborami?**  
-   Tak, możesz określić dowolną liczbę niestandardowych przycisków głosowania, dostosowując `setVotingButtons` parametr.
+**Czy mogę dostosować opcje ankiety poza podstawowymi wyborami?**  
+Tak, możesz określić dowolną liczbę niestandardowych przycisków głosowania, dostosowując `setVotingButtons` parametr.
 
-3. **Czy konieczne jest posiadanie licencji na Aspose.Email?**  
-   Choć możesz skorzystać z bezpłatnej wersji próbnej w celach ewaluacyjnych, uzyskanie licencji usuwa ograniczenia i odblokowuje pełny zakres funkcji.
+**Czy konieczne jest posiadanie licencji na Aspose.Email?**  
+Choć możesz skorzystać z bezpłatnej wersji próbnej w celach ewaluacyjnych, uzyskanie licencji usuwa ograniczenia i odblokowuje pełny zakres funkcji.
 
-4. **Jak rozwiązywać problemy z zapisywaniem wiadomości MAPI?**  
-   Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy masz uprawnienia do zapisu w określonej lokalizacji.
+**Jak rozwiązywać problemy z zapisywaniem wiadomości MAPI?**  
+Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy masz uprawnienia do zapisu w określonej lokalizacji.
 
-5. **Czy mogę zintegrować ankiety z innymi systemami przy użyciu Aspose.Email?**  
-   Oczywiście! Wyniki ankiety można wyodrębnić i zintegrować z platformami CRM lub analitycznymi w celu uzyskania głębszych spostrzeżeń.
+**Czy mogę zintegrować ankiety z innymi systemami przy użyciu Aspose.Email?**  
+Oczywiście! Wyniki ankiety można wyodrębnić i zintegrować z platformami CRM lub analitycznymi w celu uzyskania głębszych spostrzeżeń.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Email Java](https://reference.aspose.com/email/java/)
@@ -184,11 +179,3 @@ Gotowy na ulepszenie swoich wiadomości e-mail? Zacznij wdrażać te potężne f
 - **Forum wsparcia i społeczności**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Wykorzystując Aspose.Email dla Java, możesz tworzyć interaktywne i angażujące komunikaty e-mail, które przynoszą rezultaty. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

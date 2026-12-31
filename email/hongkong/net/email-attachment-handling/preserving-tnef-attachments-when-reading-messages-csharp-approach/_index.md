@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取郵件時保留 TNEF 附件 - C# 方法
-
 
 ## TNEF 附件簡介
 
@@ -140,11 +133,3 @@ namespace TnefAttachmentExample
 ### Aspose.Email 是否定期更新？
 
 是的，Aspose 會定期更新以確保與最新技術和平台的兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

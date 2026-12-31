@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak wysyłać wiadomości e-mail z tekstem alternatywnym za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, implementację i konfigurację SMTP w celu zwiększenia zgodności z pocztą e-mail."
-"title": "Jak wysyłać wiadomości e-mail z alternatywnym tekstem za pomocą Aspose.Email dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wysyłać wiadomości e-mail z alternatywnym tekstem za pomocą Aspose.Email dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/smtp-client-operations/send-emails-alternate-text-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wysyłać wiadomości e-mail z alternatywnym tekstem za pomocą Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -158,20 +153,20 @@ Gotowy do wdrożenia tego rozwiązania w swoim projekcie? Wypróbuj je już dzi�
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać licencję na Aspose.Email?**
-   - Możesz dokonać zakupu, złożyć wniosek o tymczasową wersję próbną lub poprosić o bezpłatną tymczasową licencję za pośrednictwem witryny Aspose.
+**Jak uzyskać licencję na Aspose.Email?**  
+Możesz dokonać zakupu, złożyć wniosek o tymczasową wersję próbną lub poprosić o bezpłatną tymczasową licencję za pośrednictwem witryny Aspose.
 
-2. **Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?**
-   - Tak, poprzez utworzenie `AlternateView` z zawartością HTML i dodając ją do wiadomości e-mail.
+**Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?**  
+Tak, poprzez utworzenie `AlternateView` z zawartością HTML i dodając ją do wiadomości e-mail.
 
-3. **Jakie są najczęstsze problemy podczas konfiguracji SmtpClient?**
-   - Nieprawidłowe dane serwera lub dane uwierzytelniające często powodują zerwanie połączenia.
+**Jakie są najczęstsze problemy podczas konfiguracji SmtpClient?**  
+Nieprawidłowe dane serwera lub dane uwierzytelniające często powodują zerwanie połączenia.
 
-4. **Czy Aspose.Email nadaje się do wysyłania dużej liczby wiadomości e-mail?**
-   - Tak, przy odpowiedniej konfiguracji i optymalizacji może wydajnie obsługiwać duże wolumeny.
+**Czy Aspose.Email nadaje się do wysyłania dużej liczby wiadomości e-mail?**  
+Tak, przy odpowiedniej konfiguracji i optymalizacji może wydajnie obsługiwać duże wolumeny.
 
-5. **Jak debugować nieudane wysyłanie wiadomości e-mail?**
-   - Sprawdź dzienniki wyjątków i upewnij się, że ustawienia SMTP są poprawne. Dostosuj konfiguracje w razie potrzeby.
+**Jak debugować nieudane wysyłanie wiadomości e-mail?**  
+Sprawdź dzienniki wyjątków i upewnij się, że ustawienia SMTP są poprawne. Dostosuj konfiguracje w razie potrzeby.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ Gotowy do wdrożenia tego rozwiązania w swoim projekcie? Wypróbuj je już dzi�
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

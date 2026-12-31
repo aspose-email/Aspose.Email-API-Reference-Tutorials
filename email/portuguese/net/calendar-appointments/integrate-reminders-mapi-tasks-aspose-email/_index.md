@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando lembretes de tarefas MAPI com Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -114,20 +109,21 @@ Neste tutorial, você aprendeu a adicionar lembretes a tarefas MAPI usando o Asp
 Explore outros recursos do Aspose.Email para .NET e considere integrá-lo a outros sistemas para soluções abrangentes de automação de e-mail.
 
 ## Seção de perguntas frequentes
-**P1: Como posso definir um lembrete para um horário específico?**
-- Defina o `ReminderTime` propriedade para o horário de notificação desejado.
 
-**P2: Posso desativar lembretes depois de configurá-los?**
-- Sim, basta definir `ReminderSet` para falso.
+**Como posso definir um lembrete para um horário específico?**  
+Defina o `ReminderTime` propriedade para o horário de notificação desejado.
 
-**P3: Quais são alguns erros comuns ao usar o Aspose.Email?**
-- Problemas comuns incluem caminhos de diretório incorretos e versões de biblioteca incompatíveis.
+**Posso desativar lembretes depois de configurá-los?**  
+Sim, basta definir `ReminderSet` para falso.
 
-**T4: Como faço para integrar isso com outros sistemas?**
-- Use a API do Aspose.Email para se conectar a vários clientes e serviços de e-mail.
+**Quais são alguns erros comuns ao usar o Aspose.Email?**  
+Problemas comuns incluem caminhos de diretório incorretos e versões de biblioteca incompatíveis.
 
-**P5: Há alguma limitação quanto ao número de lembretes?**
-- Não há limitações específicas, mas garanta um gerenciamento de memória eficiente.
+**Como faço para integrar isso com outros sistemas?**  
+Use a API do Aspose.Email para se conectar a vários clientes e serviços de e-mail.
+
+**Há alguma limitação quanto ao número de lembretes?**  
+Não há limitações específicas, mas garanta um gerenciamento de memória eficiente.
 
 ## Recursos
 Para mais informações e recursos, visite:
@@ -139,11 +135,3 @@ Para mais informações e recursos, visite:
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para aprimorar o gerenciamento de tarefas com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

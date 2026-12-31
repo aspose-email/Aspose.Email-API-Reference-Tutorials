@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Email .NET&#58; Add Custom Headers & Configure SMTP Client"
+title: "Master Aspose.Email .NET: Add Custom Headers & Configure SMTP Client"
 description: "Learn how to add custom email headers and configure an SMTP client using Aspose.Email for .NET with this comprehensive guide."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: A Comprehensive Guide to Custom Email Headers and SMTP Configuration
 
 ## Introduction
@@ -190,11 +185,3 @@ A: Use try-catch blocks around your SMTP client's send method to capture and log
 - **Free Trial**: [Get Started with a Free License](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Apply for Temporary Access](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

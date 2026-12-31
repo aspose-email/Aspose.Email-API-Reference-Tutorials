@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 从 Exchange Server 高效检索文件夹
 ## 介绍
 您是否希望使用 .NET 高效地管理和检索 Exchange Server 中的文件夹信息？无论您是维护企业级电子邮件解决方案的开发人员，还是仅仅希望优化系统性能，支持分页检索文件夹都能简化您的工作流程。在本指南中，我们将深入探讨 Aspose.Email for .NET 如何实现与 Microsoft Exchange Server 的无缝交互，重点是如何高效地检索文件夹信息。
@@ -109,16 +104,22 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 在本教程中，您学习了如何使用支持分页的 Aspose.Email for .NET 从 Exchange 服务器高效地检索文件夹信息。您还探索了如何设置环境、连接服务器以及如何实现分页以获得最佳性能。 
 **后续步骤：** 通过将这些功能集成到更大的应用程序中或探索 Aspose.Email 库中的其他功能来进一步实验。
 ## 常见问题解答部分
-1. **Aspose.Email 如何处理大型数据集？**
-   - 通过利用分页支持，它可以有效地管理大型文件夹列表，以防止内存过载。
-2. **我可以在 Web 应用程序中使用 Aspose.Email for .NET 吗？**
-   - 是的，它足够灵活，适用于桌面和网络应用程序。
-3. **使用 Aspose.Email 的系统要求是什么？**
-   - 它需要 .NET Framework 4.6 或更高版本或 .NET Core/5+。
-4. **有没有办法在不购买的情况下测试 Aspose.Email？**
-   - 临时许可证允许您在购买之前评估其功能。
-5. **如何解决 Exchange Server 的连接问题？**
-   - 确保使用正确的服务器 URL、凭据和网络配置。
+
+**Aspose.Email 如何处理大型数据集？**  
+通过利用分页支持，它可以有效地管理大型文件夹列表，以防止内存过载。
+
+**我可以在 Web 应用程序中使用 Aspose.Email for .NET 吗？**  
+是的，它足够灵活，适用于桌面和网络应用程序。
+
+**使用 Aspose.Email 的系统要求是什么？**  
+它需要 .NET Framework 4.6 或更高版本或 .NET Core/5+。
+
+**有没有办法在不购买的情况下测试 Aspose.Email？**  
+临时许可证允许您在购买之前评估其功能。
+
+**如何解决 Exchange Server 的连接问题？**  
+确保使用正确的服务器 URL、凭据和网络配置。
+
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
 - [下载 Aspose.Email for .NET](https://releases.aspose.com/email/net/)
@@ -126,11 +127,3 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

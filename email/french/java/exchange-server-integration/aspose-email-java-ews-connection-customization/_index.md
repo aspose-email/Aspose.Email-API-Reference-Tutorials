@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email pour Java : connexion et personnalisation des requêtes EWS
 
 Dans le monde numérique actuel, en constante évolution, gérer efficacement les communications par e-mail est crucial pour les entreprises comme pour les développeurs. Aspose.Email pour Java offre une solution robuste pour optimiser les interactions avec Microsoft Exchange Web Services (EWS). Ce tutoriel vous guidera dans la connexion à EWS avec Aspose.Email pour Java, l'ajout d'en-têtes personnalisés à vos requêtes et le listage des messages de la boîte de réception : des compétences essentielles pour quiconque souhaite améliorer ses capacités de gestion des e-mails.
@@ -151,11 +146,3 @@ En maîtrisant la connexion et la personnalisation des requêtes EWS avec Aspose
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Email pour Java et révolutionnez la façon dont vous gérez les opérations de messagerie !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

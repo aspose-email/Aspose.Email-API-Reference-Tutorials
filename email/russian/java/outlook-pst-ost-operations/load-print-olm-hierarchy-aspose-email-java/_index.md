@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Основная загрузка и печать иерархии OLM с использованием Aspose.Email для Java
 
 ## Введение
@@ -158,11 +153,3 @@ for (OlmFolder folder : folders) {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Мы надеемся, что этот урок поможет вам реализовать загрузку и печать иерархии OLM с Aspose.Email для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

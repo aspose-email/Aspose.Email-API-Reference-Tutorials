@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Visa information om Outlook PST-fil med Aspose.Email för .NET
 
 ## Introduktion
@@ -143,20 +138,20 @@ Redo att dyka djupare? Försök att implementera dessa lösningar i ditt nästa 
 
 ## FAQ-sektion
 
-1. **Vad är en PST-fil?** 
-   En PST-fil (Personal Storage Table) används av Microsoft Outlook för att lagra e-postmeddelanden, kontakter och andra objekt lokalt på din dator.
+**Vad är en PST-fil?**  
+En PST-fil (Personal Storage Table) används av Microsoft Outlook för att lagra e-postmeddelanden, kontakter och andra objekt lokalt på din dator.
 
-2. **Hur installerar jag Aspose.Email för .NET?**
-   Använd .NET CLI eller pakethanteraren som visas tidigare i den här guiden.
+**Hur installerar jag Aspose.Email för .NET?**  
+Använd .NET CLI eller pakethanteraren som visas tidigare i den här guiden.
 
-3. **Kan jag komma åt undermappar i en PST-fil med hjälp av Aspose.Email?**
-   Ja, du kan hämta och interagera med alla undermappar i en PST-fil med hjälp av `GetSubFolders()` metod.
+**Kan jag komma åt undermappar i en PST-fil med hjälp av Aspose.Email?**  
+Ja, du kan hämta och interagera med alla undermappar i en PST-fil med hjälp av `GetSubFolders()` metod.
 
-4. **Vilken typ av information kan extraheras från en PST-mapp?**
-   Du kan extrahera information som mappens namn, totalt antal objekt och antal olästa objekt.
+**Vilken typ av information kan extraheras från en PST-mapp?**  
+Du kan extrahera information som mappens namn, totalt antal objekt och antal olästa objekt.
 
-5. **Finns det några begränsningar vid åtkomst till stora PST-filer?**
-   Stora PST-filer kan kräva effektiv minneshantering för att förhindra prestandaproblem.
+**Finns det några begränsningar vid åtkomst till stora PST-filer?**  
+Stora PST-filer kan kräva effektiv minneshantering för att förhindra prestandaproblem.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Redo att dyka djupare? Försök att implementera dessa lösningar i ditt nästa 
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

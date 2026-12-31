@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a aprovechar la extensión de ID IMAP4 y la compatibilidad con comandos de lista extendida con Aspose.Email para Java. Optimice la gestión del correo electrónico en sus aplicaciones Java."
-"title": "Domine las funciones de ID IMAP4 y lista extendida en Aspose.Email para Java&#58; una guía completa"
+"title": "Domine las funciones de ID IMAP4 y lista extendida en Aspose.Email para Java: una guía completa"
 "url": "/es/java/imap-client-operations/master-imap4-id-extended-list-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de las funciones de ID IMAP4 y lista extendida en Aspose.Email para Java
 
 ## Introducción
@@ -150,16 +145,21 @@ En este tutorial, hemos explorado cómo aprovechar las funciones de ID IMAP4 y L
 ¿Listo para profundizar? Intenta aplicar estos conceptos en un proyecto o explora... [Documentación de Aspose.Email](https://reference.aspose.com/email/java/) Para más información.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es la extensión IMAP4 ID?**
-   - Lo utilizan los clientes para comunicar sus capacidades e identidad al servidor.
-2. **¿Cómo manejo los errores de conexión en Aspose.Email?**
-   - Implemente bloques try-catch alrededor de llamadas de red y verifique excepciones específicas.
-3. **¿Puedo utilizar Aspose.Email con diferentes proveedores de correo electrónico?**
-   - Sí, admite una amplia gama de servidores IMAP, incluidos Gmail, Yahoo y otros.
-4. **¿Cuáles son los beneficios de utilizar comandos de lista extendida en IMAP?**
-   - Permiten recuperar atributos de carpeta detallados más allá de los nombres.
-5. **¿Es Aspose.Email Java adecuado para aplicaciones empresariales?**
-   - Por supuesto, su sólido conjunto de características lo hace ideal para soluciones de correo electrónico de nivel empresarial.
+
+**¿Qué es la extensión IMAP4 ID?**  
+Lo utilizan los clientes para comunicar sus capacidades e identidad al servidor.
+
+**¿Cómo manejo los errores de conexión en Aspose.Email?**  
+Implemente bloques try-catch alrededor de llamadas de red y verifique excepciones específicas.
+
+**¿Puedo utilizar Aspose.Email con diferentes proveedores de correo electrónico?**  
+Sí, admite una amplia gama de servidores IMAP, incluidos Gmail, Yahoo y otros.
+
+**¿Cuáles son los beneficios de utilizar comandos de lista extendida en IMAP?**  
+Permiten recuperar atributos de carpeta detallados más allá de los nombres.
+
+**¿Es Aspose.Email Java adecuado para aplicaciones empresariales?**  
+Por supuesto, su sólido conjunto de características lo hace ideal para soluciones de correo electrónico de nivel empresarial.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)
@@ -168,11 +168,3 @@ En este tutorial, hemos explorado cómo aprovechar las funciones de ID IMAP4 y L
 - [Prueba gratuita](https://releases.aspose.com/email/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

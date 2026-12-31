@@ -60,10 +60,6 @@ url: /de/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exchange-Server Java mit Aspose.Email verbinden
 
 ## Einführung
@@ -148,14 +144,6 @@ A: Die Bibliothek kann mit Postfächern von über 10 GB arbeiten und verarbeit
 **Getestet mit:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -176,11 +164,3 @@ public class ExchangeServerSetup {
 - [Effizientes Verbinden und Auflisten von Exchange-Nachrichten mit Aspose.Email für Java: Ein umfassender Leitfaden](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [So erstellen Sie eine EWSClient-Instanz mit Aspose.Email für Java: Leitfaden zur Exchange-Server-Integration](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [So verbinden und listen Sie Exchange-Server-Ordner mit Aspose.Email für Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

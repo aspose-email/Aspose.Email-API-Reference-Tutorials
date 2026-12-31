@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια μηνυμάτων και ιδιοτήτων MAPI για το Aspose.Email Java
 
 Εξασκηθείτε στον χειρισμό μηνυμάτων MAPI με τα λεπτομερή εκπαιδευτικά μας βοηθήματα Aspose.Email για προγραμματιστές Java. Αυτοί οι αναλυτικοί οδηγοί δείχνουν πώς να εργάζεστε με ιδιότητες MAPI, να δημιουργείτε και να τροποποιείτε στοιχεία συμβατά με το Outlook, όπως επαφές, εργασίες και σημειώσεις, και να εφαρμόζετε προηγμένη προσαρμογή μηνυμάτων χρησιμοποιώντας χαρακτηριστικά MAPI. Κάθε εκπαιδευτικό βοήθημα παρέχει πρακτικά παραδείγματα κώδικα Java για την εργασία με την υποκείμενη μορφή μηνύματος των στοιχείων του Outlook, βοηθώντας σας να δημιουργήσετε εξειδικευμένες εφαρμογές email που απαιτούν άμεση πρόσβαση στις ιδιότητες μηνυμάτων.
@@ -69,11 +64,3 @@
 - [Φόρουμ Aspose.Email](https://forum.aspose.com/c/email)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

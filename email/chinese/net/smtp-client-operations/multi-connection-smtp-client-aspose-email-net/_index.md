@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 配置和优化具有多连接功能的 SMTP 客户端，从而提高电子邮件发送效率。"
-"title": "Aspose.Email for .NET&#58; 多连接 SMTP 客户端设置指南"
+"title": "Aspose.Email for .NET: 多连接 SMTP 客户端设置指南"
 "url": "/zh/net/smtp-client-operations/multi-connection-smtp-client-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 配置 SMTP 客户端进行多连接电子邮件发送
 
 ## 介绍
@@ -185,15 +180,8 @@ smtpClient.Send(messages); // 发送所有准备好的电子邮件。
 
 ## 常见问题解答部分
 
-1. **使用多个 SMTP 连接有什么好处？**
-   - 多个连接可以允许并发发送，从而减少发送大量电子邮件所需的时间。
-2. **我可以将 Aspose.Email 用于 .NET 以外的应用程序吗？**
-   - 是的，Aspose 为 Java、C++ 和其他平台提供库，每个库都具有类似的功能。
+**使用多个 SMTP 连接有什么好处？**  
+多个连接可以允许并发发送，从而减少发送大量电子邮件所需的时间。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**我可以将 Aspose.Email 用于 .NET 以外的应用程序吗？**  
+是的，Aspose 为 Java、C++ 和其他平台提供库，每个库都具有类似的功能。

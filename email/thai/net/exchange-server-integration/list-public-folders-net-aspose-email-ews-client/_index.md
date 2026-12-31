@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแสดงรายการโฟลเดอร์สาธารณะใน .NET โดยใช้ไคลเอนต์ EWS ของ Aspose.Email
 
 ## การแนะนำ
@@ -48,8 +43,8 @@
 
 ### คำแนะนำในการติดตั้ง
 เพิ่ม Aspose.Email ลงในโครงการของคุณผ่าน:
-- **.NET CLI**- `dotnet add package Aspose-Email`.
-- **คอนโซลตัวจัดการแพ็คเกจ** ใน Visual Studio: `Install-Package Aspose-Email`.
+- **.NET CLI**- `dotnet add package Aspose.Email`.
+- **คอนโซลตัวจัดการแพ็คเกจ** ใน Visual Studio: `Install-Package Aspose.Email`.
 - **UI ตัวจัดการแพ็กเกจ NuGet**: ค้นหา "Aspose.Email" และติดตั้ง
 
 ### การขอใบอนุญาต
@@ -175,11 +170,3 @@ client.Dispose();
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มจัดการโฟลเดอร์สาธารณะของคุณได้อย่างง่ายดายโดยใช้ Aspose.Email สำหรับ .NET และเพิ่มประสิทธิภาพการทำงานของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

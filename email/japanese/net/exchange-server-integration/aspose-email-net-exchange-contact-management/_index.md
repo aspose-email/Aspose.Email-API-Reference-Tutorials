@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # チュートリアル: Aspose.Email for .NET による効率的な Exchange 連絡先管理
 
 ## 導入
@@ -177,20 +172,20 @@ Aspose.Email の使用中に最適なパフォーマンスを確保するには:
 
 ## FAQセクション
 
-1. **Aspose.Email for .NET は何に使用されますか?**
-   - これは、Microsoft Exchange サーバーを含む電子メール クライアントをプログラムで管理するために設計された強力なライブラリです。
+**Aspose.Email for .NET は何に使用されますか?**  
+これは、Microsoft Exchange サーバーを含む電子メール クライアントをプログラムで管理するために設計された強力なライブラリです。
 
-2. **IEWSClient での接続エラーをどのように処理すればよいですか?**
-   - サーバーの URL と資格情報を確認し、ネットワーク接続を確保し、Exchange サーバー上のユーザー権限を確認します。
+**IEWSClient での接続エラーをどのように処理すればよいですか?**  
+サーバーの URL と資格情報を確認し、ネットワーク接続を確保し、Exchange サーバー上のユーザー権限を確認します。
 
-3. **Aspose.Email は Exchange 以外の電子メール サービスでも使用できますか?**
-   - はい、IMAP、POP3、SMTP を含む複数のプロトコルをサポートしています。
+**Aspose.Email は Exchange 以外の電子メール サービスでも使用できますか?**  
+はい、IMAP、POP3、SMTP を含む複数のプロトコルをサポートしています。
 
-4. **.NET アプリケーションで Aspose.Email を使用する際のベスト プラクティスは何ですか?**
-   - オブジェクトを適切に破棄してリソースを効率的に管理し、可能な場合はデータをキャッシュしてサーバー要求を減らします。
+**.NET アプリケーションで Aspose.Email を使用する際のベスト プラクティスは何ですか?**  
+オブジェクトを適切に破棄してリソースを効率的に管理し、可能な場合はデータをキャッシュしてサーバー要求を減らします。
 
-5. **電子メール クライアント管理を初めて行う場合、Aspose.Email の使用を開始するにはどうすればよいですか?**
-   - まずは無料トライアルから始めて、ドキュメントを確認し、このチュートリアルのような基本的な例を試してみてください。
+**電子メール クライアント管理を初めて行う場合、Aspose.Email の使用を開始するにはどうすればよいですか?**  
+まずは無料トライアルから始めて、ドキュメントを確認し、このチュートリアルのような基本的な例を試してみてください。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -199,11 +194,3 @@ Aspose.Email の使用中に最適なパフォーマンスを確保するには:
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

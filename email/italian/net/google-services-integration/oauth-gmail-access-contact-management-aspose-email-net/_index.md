@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrazione dell'accesso OAuth a Gmail e della gestione dei contatti con Aspose.Email per .NET
 
 ## Introduzione
@@ -156,16 +151,21 @@ Seguendo questa guida, avrai acquisito le competenze necessarie per integrare l'
 **Prossimi passi**Sperimenta le funzionalità aggiuntive fornite da Aspose.Email ed esplora ulteriori integrazioni.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Email per .NET?**
-   - Una potente libreria che consente agli sviluppatori di lavorare con le email su diverse piattaforme.
-2. **Come gestisco i token OAuth scaduti?**
-   - Utilizzare il token di aggiornamento per ottenere un nuovo token di accesso quando necessario.
-3. **Posso recuperare i contatti da più account Gmail contemporaneamente?**
-   - Sì, inizializzando separatamente `IGmailClient` istanze per ciascun account.
-4. **In quali formati posso salvare i contatti?**
-   - MSG e VCF sono i formati più comunemente utilizzati supportati da Aspose.Email.
-5. **C'è un limite al numero di contatti che posso recuperare?**
-   - Le API di Google hanno dei limiti di utilizzo; per i dettagli, fare riferimento alla relativa documentazione.
+
+**Che cos'è Aspose.Email per .NET?**  
+Una potente libreria che consente agli sviluppatori di lavorare con le email su diverse piattaforme.
+
+**Come gestisco i token OAuth scaduti?**  
+Utilizzare il token di aggiornamento per ottenere un nuovo token di accesso quando necessario.
+
+**Posso recuperare i contatti da più account Gmail contemporaneamente?**  
+Sì, inizializzando separatamente `IGmailClient` istanze per ciascun account.
+
+**In quali formati posso salvare i contatti?**  
+MSG e VCF sono i formati più comunemente utilizzati supportati da Aspose.Email.
+
+**C'è un limite al numero di contatti che posso recuperare?**  
+Le API di Google hanno dei limiti di utilizzo; per i dettagli, fare riferimento alla relativa documentazione.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ Seguendo questa guida, avrai acquisito le competenze necessarie per integrare l'
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Inizia subito a implementare queste tecniche nei tuoi progetti e migliora la funzionalità delle tue applicazioni .NET con una gestione sicura ed efficiente della posta elettronica!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

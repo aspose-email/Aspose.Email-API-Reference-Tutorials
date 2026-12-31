@@ -57,10 +57,6 @@ url: /hu/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Naptármegbeszélés létrehozása Aspose.Email .NET és Java számára
 
 Ebben az oktatóanyagban **naptármegbeszélés Aspose.Email** objektumokat hozunk létre mind a .NET, mind a Java SDK‑okkal. Akár vállalati munkafolyamatba szeretne megbeszélés‑meghívókat beilleszteni, Outlook és Exchange naptárakat szinkronizálni, vagy egyszerűen iCalendar (ICS) fájlokat generálni downstream rendszerek számára, ez az útmutató minden lépést bemutat – az eseményobjektus felépítésétől a SMTP‑n keresztüli küldésig vagy fájlba mentésig.
@@ -121,9 +117,8 @@ A `MailMessage` `Save` metódusa a megadott formátumban írja ki az üzenetet f
 
 ### Aspose.Email .NET-hez: átfogó e‑mail feldolgozási API oktatóanyagok
 
-{{% alert color="primary" %}}
-Fedezze fel az **Aspose.Email for .NET** erejét részletes oktatóanyagaink segítségével. Ezek az útmutatók lépésről‑lépésre instrukciókat és gyakorlati C# kódrészleteket nyújtanak robusztus e‑mail kezelő megoldások fejlesztéséhez. Tanulja meg, hogyan kell e‑mailt komponálni, küldeni, fogadni, konvertálni, elemezni és biztonságossá tenni, integrálni az Exchange Serverrel, valamint különféle e‑mail formátumokat (PST, MSG, EML) kezelni, ezáltal fejlesztve .NET alkalmazásait és egyszerűsítve az e‑mail‑központú feladatokat.
-{{% /alert %}}
+> [!NOTE]
+> Fedezze fel az **Aspose.Email for .NET** erejét részletes oktatóanyagaink segítségével. Ezek az útmutatók lépésről‑lépésre instrukciókat és gyakorlati C# kódrészleteket nyújtanak robusztus e‑mail kezelő megoldások fejlesztéséhez. Tanulja meg, hogyan kell e‑mailt komponálni, küldeni, fogadni, konvertálni, elemezni és biztonságossá tenni, integrálni az Exchange Serverrel, valamint különféle e‑mail formátumokat (PST, MSG, EML) kezelni, ezáltal fejlesztve .NET alkalmazásait és egyszerűsítve az e‑mail‑központú feladatokat.
 
 Fedezze fel Aspose.Email .NET oktatóanyagainkat:
 - [Első lépések az Aspose.Email .NET-hez](./net/getting-started/)
@@ -150,9 +145,8 @@ Fedezze fel Aspose.Email .NET oktatóanyagainkat:
 
 ### Aspose.Email Java-hoz: hatékony e‑mail kezelési API oktatóanyagok
 
-{{% alert color="primary" %}}
-Fedezze fel a **Aspose.Email for Java** teljes potenciálját átfogó oktatóanyag-könyvtárunkkal. Ezek az útmutatók gyakorlati Java kódrészleteket és világos magyarázatokat kínálnak erőteljes e‑mail kezelő alkalmazások fejlesztéséhez. Ismerje meg a témákat, mint az e‑mail küldés és fogadás, SMTP‑kiszolgáló konfigurálása, csatolmányok kezelése, kommunikáció biztonságossá tétele és e‑mail szolgáltatások integrálása, így Java fejlesztési projektjei megbízható e‑mail funkcionalitással bővülnek.
-{{% /alert %}}
+> [!NOTE]
+> Fedezze fel a **Aspose.Email for Java** teljes potenciálját átfogó oktatóanyag-könyvtárunkkal. Ezek az útmutatók gyakorlati Java kódrészleteket és világos magyarázatokat kínálnak erőteljes e‑mail kezelő alkalmazások fejlesztéséhez. Ismerje meg a témákat, mint az e‑mail küldés és fogadás, SMTP‑kiszolgáló konfigurálása, csatolmányok kezelése, kommunikáció biztonságossá tétele és e‑mail szolgáltatások integrálása, így Java fejlesztési projektjei megbízható e‑mail funkcionalitással bővülnek.
 
 Fedezze fel Aspose.Email Java oktatóanyagainkat:
 - [Első lépések az Aspose.Email Java-hoz](./java/getting-started/)
@@ -208,10 +202,3 @@ Fedezze fel Aspose.Email Java oktatóanyagainkat:
 **Legutóbb frissítve:** 2026-12-12  
 **Tesztelve a következővel:** Aspose.Email 24.11 for .NET & Java  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

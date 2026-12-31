@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Gmail 연락처를 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 설정, OAuth 인증, 연락처 검색 및 삭제 방법을 다룹니다."
-"title": "Aspose.Email for .NET을 활용한 Gmail 연락처 관리 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Email for .NET을 활용한 Gmail 연락처 관리 마스터하기: 종합 가이드"
 "url": "/ko/net/google-services-integration/gmail-contacts-management-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 Gmail 연락처 관리 마스터하기
 
 오늘날의 디지털 환경에서는 개인적인 용도든 비즈니스 커뮤니케이션이든 효율적인 이메일 연락처 관리가 필수적입니다. 이 종합 가이드는 Aspose.Email for .NET을 사용하여 Gmail 연락처를 원활하게 관리하는 방법을 안내합니다. 이 튜토리얼을 마치면 .NET 환경에서 Google OAuth 도우미를 초기화하고, 모든 Gmail 연락처를 가져오고, 특정 연락처를 삭제하는 데 능숙해질 것입니다.
@@ -190,11 +185,3 @@ A3: 물론입니다. `UpdateContact` 방법 `IGmailClient` 연락처 정보를 �
 
 **질문 4: OAuth 토큰을 저장하는 데 따른 보안 영향은 무엇입니까?**
 A4: 무단 접근을 방지하기 위해 액세스 및 새로 고침 토큰을 안전하게 저장하고, 암호화하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

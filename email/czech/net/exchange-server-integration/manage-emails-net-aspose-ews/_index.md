@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Naučte se, jak spravovat e-maily pomocí Aspose.Email a Exchange Web Services (EWS) v .NET. Tato příručka popisuje připojení k Exchange, vytváření, přidávání a kopírování e-mailových zpráv."
-"title": "Správa e-mailů v .NET pomocí Aspose.Email EWS&#58; Komplexní průvodce integrací Exchange Serveru"
+"title": "Správa e-mailů v .NET pomocí Aspose.Email EWS: Komplexní průvodce integrací Exchange Serveru"
 "url": "/cs/net/exchange-server-integration/manage-emails-net-aspose-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa e-mailů v .NET pomocí Aspose.Email EWS: Komplexní průvodce integrací Exchange Serveru
 
 ## Zavedení
@@ -187,11 +182,3 @@ Tento tutoriál vás provedl připojením k serveru Exchange, vytvářením a p�
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

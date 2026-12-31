@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailbijlagen categoriseren met Aspose.Email .NET: inline- en reguliere bijlagen identificeren
 
 ## Invoering
@@ -133,11 +128,21 @@ Gefeliciteerd! U hebt succesvol geleerd hoe u e-mailbijlagen kunt identificeren 
 Voor verdere verkenning kunt u dieper ingaan op de andere functies van Aspose.Email of aanvullende integratiemogelijkheden met andere systemen verkennen om alle mogelijkheden optimaal te benutten.
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen inline- en gewone bijlagen?**  Inline-bijlagen worden in de e-mailtekst ingesloten (bijvoorbeeld afbeeldingen in HTML-e-mails), terwijl normale bijlagen afzonderlijke bestanden zijn die aan de e-mail worden toegevoegd.
-2. **Hoe verwerk ik grote hoeveelheden e-mails efficiënt met Aspose.Email?** Overweeg om e-mails in batches te verwerken en waar mogelijk gebruik te maken van asynchrone bewerkingen.
-3. **Kan Aspose.Email met andere e-mailformaten dan MSG werken?** Ja, Aspose.Email ondersteunt verschillende e-mailformaten, waaronder EML, MBOX en meer.
-4. **Wat moet ik doen als er een fout optreedt tijdens het laden van berichten?** Zorg ervoor dat de bestandspaden correct zijn en dat u de juiste machtigingen hebt om toegang te krijgen tot de bestanden.
-5. **Hoe kan ik het geheugengebruik optimaliseren bij het werken met grote bijlagen?** Gooi objecten op de juiste manier weg en gebruik streamingtechnieken voor het verwerken van grote hoeveelheden data.
+
+**Wat is het verschil tussen inline- en gewone bijlagen?**  
+Inline-bijlagen worden in de e-mailtekst ingesloten (bijvoorbeeld afbeeldingen in HTML-e-mails), terwijl normale bijlagen afzonderlijke bestanden zijn die aan de e-mail worden toegevoegd.
+
+**Hoe verwerk ik grote hoeveelheden e-mails efficiënt met Aspose.Email?**  
+Overweeg om e-mails in batches te verwerken en waar mogelijk gebruik te maken van asynchrone bewerkingen.
+
+**Kan Aspose.Email met andere e-mailformaten dan MSG werken?**  
+Ja, Aspose.Email ondersteunt verschillende e-mailformaten, waaronder EML, MBOX en meer.
+
+**Wat moet ik doen als er een fout optreedt tijdens het laden van berichten?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat u de juiste machtigingen hebt om toegang te krijgen tot de bestanden.
+
+**Hoe kan ik het geheugengebruik optimaliseren bij het werken met grote bijlagen?**  
+Gooi objecten op de juiste manier weg en gebruik streamingtechnieken voor het verwerken van grote hoeveelheden data.
 
 ## Bronnen
 - [Aspose.Email Documentatie](https://reference.aspose.com/email/net/)
@@ -146,11 +151,3 @@ Voor verdere verkenning kunt u dieper ingaan op de andere functies van Aspose.Em
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

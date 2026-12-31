@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メールに HTML 本文を追加する - C# の例
-
 
 電子メールによるコミュニケーションは、現代のビジネスや個人の交流に欠かせない要素となっています。プレーンテキスト形式のメールもその役割を果たしますが、HTMLコンテンツをメールに組み込むことで、見た目の魅力と機能性を大幅に向上させることができます。この記事では、Aspose.Email for .NETを使用してメールにHTML本文を追加する方法を、C#のソースコード例を交えながら、ステップバイステップで分かりやすく解説します。
 
@@ -88,11 +81,3 @@ Aspose.Email for .NET を使用してメールメッセージにHTMLコンテン
 
 ### Aspose.Email for .NET の包括的なドキュメントはどこで入手できますか?
    Asposeのドキュメントは以下からご覧いただけます。 [https://reference.aspose.com/email/net/](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

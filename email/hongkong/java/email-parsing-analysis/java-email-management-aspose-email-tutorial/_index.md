@@ -51,11 +51,6 @@ url: /zh-hant/java/email-parsing-analysis/java-email-management-aspose-email-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Maven：在 Java 中載入與解析電子郵件
 
 **Category**: 電子郵件解析與分析  
@@ -215,9 +210,9 @@ A: 可以，使用 `MailMessage.save("output.pdf", SaveOptions.createSaveOptions
 ## 結論
 您現在已掌握 **使用 aspose email maven 在 Java 中載入與解析電子郵件** 的完整、可投入生產的作法。將這些步驟套用於自動化收件箱處理、擷取關鍵資料，或建構穩健的歸檔管線。接下來，可探索發送功能或將解析器與雲端儲存服務整合，打造全端電子郵件解決方案。
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**最後更新：** 2026-06-23  
+**測試環境：** Aspose.Email 24.10 for Java  
+**作者：** Aspose
 
 ```xml
 <dependency>
@@ -233,10 +228,3 @@ A: 可以，使用 `MailMessage.save("output.pdf", SaveOptions.createSaveOptions
 - [如何使用 Aspose.Email for Java 載入 EML：最佳實務](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [使用 Aspose.Email for Java 擷取電子郵件附件](/email/java/advanced-email-attachments/)
 - [Aspose.Email Java 電子郵件解析與分析教學](/email/java/email-parsing-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

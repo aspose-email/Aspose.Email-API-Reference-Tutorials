@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη email με το Aspose.Email για Java
-
 
 ## Λήψη email χωρίς κόπο
 
@@ -37,11 +30,3 @@
 Μάθετε πώς να εργάζεστε με το πρωτόκολλο IMAP στο Aspose.Email για Java για να διαχειρίζεστε αποτελεσματικά την επικοινωνία μέσω email.
 ### [Χειρισμός συνημμένων ηλεκτρονικού ταχυδρομείου στο Aspose.Email](./handling-email-attachments/)
 Μάθετε να χειρίζεστε συνημμένα email στο Aspose.Email για Java. Οδηγός βήμα προς βήμα με πηγαίο κώδικα και συχνές ερωτήσεις για αποτελεσματική διαχείριση συνημμένων email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

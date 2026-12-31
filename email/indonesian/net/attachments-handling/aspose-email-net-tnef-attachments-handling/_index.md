@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menangani lampiran TNEF secara efisien dalam aplikasi .NET dengan Aspose.Email. Panduan ini mencakup pemuatan, pembaruan, dan penyimpanan pesan email sambil mempertahankan lampiran yang rumit."
-"title": "Penanganan Lampiran TNEF di .NET&#58; Panduan Lengkap Menggunakan Aspose.Email"
+"title": "Penanganan Lampiran TNEF di .NET: Panduan Lengkap Menggunakan Aspose.Email"
 "url": "/id/net/attachments-handling/aspose-email-net-tnef-attachments-handling/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menangani Lampiran TNEF di .NET: Panduan Lengkap Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -188,11 +183,3 @@ A5: Implementasi saat ini berfokus pada pembaruan gambar. Anda dapat memperluasn
 - **Dokumentasi**: [Aspose Email untuk .NET](https://reference.aspose.com/email/net/)
 - **Unduh Perpustakaan**: [Rilis Aspose](https://releases.aspose.com/email/net/)
 - **Beli Lisensi**: [Aspose Pembelian](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ใช้ Aspose.Email สำหรับ .NET เพื่อจัดการงานที่เกิดขึ้นซ้ำๆ ในแต่ละปีโดยอัตโนมัติ
 
 การทำให้งานประจำปีเป็นแบบอัตโนมัติจะช่วยประหยัดเวลาและป้องกันการพลาดกำหนดส่งงาน ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีการตั้งค่างานประจำปีแบบซ้ำโดยใช้ Aspose.Email สำหรับ .NET
@@ -169,11 +164,3 @@ task.Save("YOUR_OUTPUT_DIRECTORY\SetYearlyNeverEndRecurrence_out.msg", TaskSaveF
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณตั้งค่างานที่เกิดขึ้นซ้ำทุกปีด้วย Aspose.Email สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

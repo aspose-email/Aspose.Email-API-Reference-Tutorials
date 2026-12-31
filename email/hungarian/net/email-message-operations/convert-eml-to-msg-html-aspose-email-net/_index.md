@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML konvertálása MSG-vé HTML törzsgel az Aspose.Email használatával .NET-hez: Átfogó útmutató
 
 ## Bevezetés
@@ -113,20 +108,21 @@ Ebben az útmutatóban megtanultad, hogyan konvertálhatsz EML fájlokat MSG for
 További információkért érdemes lehet az Aspose.Email egyéb funkcióit is megismerni, vagy integrálni a meglévő rendszereibe.
 
 ## GYIK szekció
-**1. kérdés: Mi a különbség az EML és az MSG formátumok között?**
-- **V:** Az EML fájlokat jellemzően egyéni e-mail üzenetekhez használják, míg az MSG formátum a Microsoft Outlookra jellemző, és további metaadatokat tartalmaz.
 
-**2. kérdés: Hogyan biztosíthatom, hogy a HTML formázás megmaradjon a konvertálás során?**
-- **V:** Készlet `ForcedRtfBodyForAppointment` hamisnak lenni a `MapiConversionOptions`.
+**Mi a különbség az EML és az MSG formátumok között?**  
+Az EML fájlokat jellemzően egyéni e-mail üzenetekhez használják, míg az MSG formátum a Microsoft Outlookra jellemző, és további metaadatokat tartalmaz.
 
-**3. kérdés: Az Aspose.Email képes-e a mellékletek kezelésére az EML-MSG konvertálás során?**
-- **V:** Igen, zökkenőmentesen támogatja az e-mail mellékletek konvertálását.
+**Hogyan biztosíthatom, hogy a HTML formázás megmaradjon a konvertálás során?**  
+Készlet `ForcedRtfBodyForAppointment` hamisnak lenni a `MapiConversionOptions`.
 
-**4. kérdés: Mi van, ha a konvertált e-mailek sérültnek tűnnek?**
-- **V:** Ellenőrizze, hogy a megfelelő fájlelérési utakat használja-e, és hogy megfelelően állította-e be a beállításokat.
+**Az Aspose.Email képes-e a mellékletek kezelésére az EML-MSG konvertálás során?**  
+Igen, zökkenőmentesen támogatja az e-mail mellékletek konvertálását.
 
-**5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-- **V:** Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldalt egy igényléshez.
+**Mi van, ha a konvertált e-mailek sérültnek tűnnek?**  
+Ellenőrizze, hogy a megfelelő fájlelérési utakat használja-e, és hogy megfelelően állította-e be a beállításokat.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldalt egy igényléshez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
@@ -137,11 +133,3 @@ További információkért érdemes lehet az Aspose.Email egyéb funkcióit is m
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el e-mail konverzióját még ma az Aspose.Email for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Gelişmiş güvenlikle C# dilinde bir Aspose.Email IMAP istemcisinin nasıl kurulacağını öğrenin. Bu kapsamlı kılavuz başlatma, yapılandırma ve sorun gidermeyi kapsar."
-"title": "Aspose.Email IMAP İstemcisini C#&#58;te Kurma .NET Geliştiricileri İçin Eksiksiz Bir Kılavuz"
+"title": "Aspose.Email IMAP İstemcisini C#:te Kurma .NET Geliştiricileri İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/net/imap-client-operations/comprehensive-guide-setup-aspose-email-imap-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email IMAP İstemcisini C# ile Kurma: .NET Geliştiricileri İçin Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -100,11 +95,4 @@ Bir örneğini oluşturun ve yapılandırın `ImapClient`:
 static void Main()
 {
     using (ImapClient client = new ImapClient("imap.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

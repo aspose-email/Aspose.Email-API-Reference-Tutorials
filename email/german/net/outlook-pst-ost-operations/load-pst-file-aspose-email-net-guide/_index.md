@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie eine PST-Datei in .NET mit Aspose.Email: Ein umfassendes Entwicklerhandbuch
 
 ## Einführung
@@ -125,31 +120,23 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET und warum sollte ich es verwenden?**
-   - Es vereinfacht E-Mail-Verarbeitungsaufgaben wie das Laden von PST-Dateien und ermöglicht Entwicklern, erweiterte E-Mail-Funktionen in ihre Anwendungen zu integrieren.
+**Was ist Aspose.Email für .NET und warum sollte ich es verwenden?**  
+Es vereinfacht E-Mail-Verarbeitungsaufgaben wie das Laden von PST-Dateien und ermöglicht Entwicklern, erweiterte E-Mail-Funktionen in ihre Anwendungen zu integrieren.
 
-2. **Wie installiere ich Aspose.Email in meinem Projekt?**
-   - Fügen Sie das Aspose.Email-Paket mit dem NuGet-Paketmanager oder durch Ausführen hinzu `dotnet add package Aspose.Email` über .NET CLI.
+**Wie installiere ich Aspose.Email in meinem Projekt?**  
+Fügen Sie das Aspose.Email-Paket mit dem NuGet-Paketmanager oder durch Ausführen hinzu `dotnet add package Aspose.Email` über .NET CLI.
 
-3. **Kann ich mit Aspose.Email verschlüsselte PST-Dateien laden?**
-   - Ja, Aspose.Email unterstützt das Laden verschlüsselter PST-Dateien, wenn Sie die erforderlichen Anmeldeinformationen angeben.
+**Kann ich mit Aspose.Email verschlüsselte PST-Dateien laden?**  
+Ja, Aspose.Email unterstützt das Laden verschlüsselter PST-Dateien, wenn Sie die erforderlichen Anmeldeinformationen angeben.
 
-4. **Welche häufigen Probleme treten beim Laden einer PST-Datei auf?**
-   - Häufige Probleme sind falsche Dateipfade oder fehlende Abhängigkeiten. Stellen Sie sicher, dass Ihr Setup den Voraussetzungen dieses Handbuchs entspricht.
+**Welche häufigen Probleme treten beim Laden einer PST-Datei auf?**  
+Häufige Probleme sind falsche Dateipfade oder fehlende Abhängigkeiten. Stellen Sie sicher, dass Ihr Setup den Voraussetzungen dieses Handbuchs entspricht.
 
-5. **Wo finde ich weitere Informationen zu den Funktionen von Aspose.Email?**
-   - Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/email/net/) für ausführliche Anleitungen und API-Referenzen.
+**Wo finde ich weitere Informationen zu den Funktionen von Aspose.Email?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/email/net/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/email/net/).
 - **Herunterladen**: Holen Sie sich die neueste Version von Aspose.Email von [Aspose-Veröffentlichungen](https://releases.aspose.com/email/net/).
 - **Kauf & Lizenzierung**: Erwerben Sie eine Lizenz oder Testversion über [Aspose Kauf](https://purchase.aspose.com/buy) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

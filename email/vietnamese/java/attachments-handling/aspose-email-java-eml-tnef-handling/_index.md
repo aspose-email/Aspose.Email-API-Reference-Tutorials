@@ -87,10 +87,6 @@ url: /vi/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu trữ email Outlook với TNEF trong EML bằng Aspose.Email
 
 ## Giới thiệu
@@ -338,22 +334,20 @@ Bắt đầu với bản dùng thử miễn phí, sau đó chọn giấy phép t
 **Làm sao tôi khắc phục các vấn đề thường gặp khi xử lý tệp EML?**  
 Kiểm tra đường dẫn tệp, đảm bảo bạn có phiên bản thư viện đúng, và xác nhận rằng `FileCompatibilityMode` được đặt để bảo tồn TNEF.
 
-## Câu hỏi thường gặp
+**Làm sao tôi có thể lập trình xác định một tệp EML có chứa dữ liệu TNEF không?**  
+Kiểm tra bộ sưu tập `MailMessage.getAttachments()` để tìm tệp đính kèm có kiểu nội dung bằng `application/ms‑tnef`; sự hiện diện của tệp đính kèm này cho thấy thông tin đặc thù của Outlook đã được nhúng.
 
-**Q: Làm sao tôi có thể lập trình xác định một tệp EML có chứa dữ liệu TNEF không?**  
-A: Kiểm tra bộ sưu tập `MailMessage.getAttachments()` để tìm tệp đính kèm có kiểu nội dung bằng `application/ms‑tnef`; sự hiện diện của tệp đính kèm này cho thấy thông tin đặc thù của Outlook đã được nhúng.
+**Có thể chuyển đổi một EML giàu TNEF sang EML dạng văn bản thuần trong khi giữ nguyên các tệp đính kèm gốc không?**  
+Có — đặt `FileCompatibilityMode.RemoveTnefAttachments` khi lưu để loại bỏ TNEF nhưng vẫn giữ các tệp đính kèm thông thường.
 
-**Q: Có thể chuyển đổi một EML giàu TNEF sang EML dạng văn bản thuần trong khi giữ nguyên các tệp đính kèm gốc không?**  
-A: Có — đặt `FileCompatibilityMode.RemoveTnefAttachments` khi lưu để loại bỏ TNEF nhưng vẫn giữ các tệp đính kèm thông thường.
+**Aspose.Email có hỗ trợ các thao tác bất đồng bộ để tải và lưu email lớn không?**  
+Thư viện cung cấp API đồng bộ; bạn có thể bọc các lời gọi trong `CompletableFuture` hoặc sử dụng pool thread của riêng mình để thực hiện bất đồng bộ.
 
-**Q: Aspose.Email có hỗ trợ các thao tác bất đồng bộ để tải và lưu email lớn không?**  
-A: Thư viện cung cấp API đồng bộ; bạn có thể bọc các lời gọi trong `CompletableFuture` hoặc sử dụng pool thread của riêng mình để thực hiện bất đồng bộ.
+**Tôi có thể cập nhật một hình ảnh nhúng mà không thay đổi ranh giới MIME gốc không?**  
+Cập nhật `ContentStream` của một `LinkedResource` sẽ giữ nguyên tiêu đề và ranh giới MIME ban đầu.
 
-**Q: Tôi có thể cập nhật một hình ảnh nhúng mà không thay đổi ranh giới MIME gốc không?**  
-A: Cập nhật `ContentStream` của một `LinkedResource` sẽ giữ nguyên tiêu đề và ranh giới MIME ban đầu.
-
-**Q: Tệp EML đã lưu có thể đọc được bởi các client email tiêu chuẩn như Thunderbird không?**  
-A: Có — khi lưu với `PreserveTnefAttachments`, Outlook có thể đọc phần TNEF, và các client khác sẽ hiển thị các phần chuẩn một cách chính xác.
+**Tệp EML đã lưu có thể đọc được bởi các client email tiêu chuẩn như Thunderbird không?**  
+Có — khi lưu với `PreserveTnefAttachments`, Outlook có thể đọc phần TNEF, và các client khác sẽ hiển thị các phần chuẩn một cách chính xác.
 
 ## Tài nguyên
 - [tài liệu Aspose.Email](https://reference.aspose.com/email/java/)
@@ -364,19 +358,12 @@ A: Có — khi lưu với `PreserveTnefAttachments`, Outlook có thể đọc ph
 
 ---
 
-**Last updated:** 2026-10-28  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-28  
+**Kiểm tra với:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Bảo tồn tệp đính kèm TNEF trong tệp EML bằng Aspose.Email cho Java – hướng dẫn toàn diện](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [chuyển đổi msg sang eml java – hướng dẫn tệp đính kèm TNEF của Aspose.Email](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Đọc tệp eml java và kiểm tra tệp đính kèm với Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập .NET SMTP Client với Aspose.Email để gửi Email
 
 ## Giới thiệu
@@ -156,20 +151,20 @@ Trong hướng dẫn này, bạn đã học cách thiết lập và cấu hình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý lỗi xác thực SMTP là gì?**
-   - Xác minh thông tin xác thực và quyền truy cập mạng. Sử dụng ghi nhật ký để biết thông tin chi tiết về lỗi.
+**Cách tốt nhất để xử lý lỗi xác thực SMTP là gì?**  
+Xác minh thông tin xác thực và quyền truy cập mạng. Sử dụng ghi nhật ký để biết thông tin chi tiết về lỗi.
 
-2. **Aspose.Email có thể gửi email có tệp đính kèm không?**
-   - Có, bạn có thể đính kèm tệp bằng cách sử dụng `MailMessage.Attachments.Add()` phương pháp.
+**Aspose.Email có thể gửi email có tệp đính kèm không?**  
+Có, bạn có thể đính kèm tệp bằng cách sử dụng `MailMessage.Attachments.Add()` phương pháp.
 
-3. **Làm thế nào để khắc phục lỗi gửi email không thành công?**
-   - Kiểm tra cấu hình máy chủ, đảm bảo cổng SMTP đang mở và xem lại nhật ký ngoại lệ.
+**Làm thế nào để khắc phục lỗi gửi email không thành công?**  
+Kiểm tra cấu hình máy chủ, đảm bảo cổng SMTP đang mở và xem lại nhật ký ngoại lệ.
 
-4. **Có cách nào để kiểm tra việc gửi email mà không cần đến máy chủ sản xuất không?**
-   - Sử dụng tính năng thử nghiệm của Aspose.Email hoặc cấu hình máy khách của bạn cho máy chủ SMTP thử nghiệm.
+**Có cách nào để kiểm tra việc gửi email mà không cần đến máy chủ sản xuất không?**  
+Sử dụng tính năng thử nghiệm của Aspose.Email hoặc cấu hình máy khách của bạn cho máy chủ SMTP thử nghiệm.
 
-5. **Aspose.Email hỗ trợ những giao thức bảo mật nào?**
-   - Hỗ trợ SSL/TLS thông qua `SecurityOptions.SSLExplicit` và các cấu hình khác.
+**Aspose.Email hỗ trợ những giao thức bảo mật nào?**  
+Hỗ trợ SSL/TLS thông qua `SecurityOptions.SSLExplicit` và các cấu hình khác.
 
 ## Tài nguyên
 
@@ -179,11 +174,3 @@ Trong hướng dẫn này, bạn đã học cách thiết lập và cấu hình 
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

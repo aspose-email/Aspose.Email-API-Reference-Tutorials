@@ -12,11 +12,6 @@ url: /pl/java/attachments-handling/aspose-email-java-parse-save-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Analiza załączników e‑mail w Javie z Aspose.Email
 
 W dzisiejszej erze cyfrowej **analiza załączników e‑mail w Javie** jest niezbędna dla programistów tworzących zautomatyzowane przepływy pracy, rozwiązania archiwizacyjne lub narzędzia wsparcia klienta. Dzięki Aspose.Email dla Javy możesz szybko wczytać, przejrzeć i zapisać każdy załącznik, zachowując przy tym czysty i łatwy do utrzymania kod. Ten samouczek przeprowadzi Cię przez cały proces — od skonfigurowania biblioteki po obsługę osadzonych wiadomości — abyś mógł także **zautomatyzować zapisywanie załączników e‑mail** w swoich aplikacjach.
@@ -198,11 +193,3 @@ O: Po wyodrębnieniu bajtów załącznika użyj JDBC lub ORM, aby zapisać dane 
 **Ostatnia aktualizacja:** 2026-02-11  
 **Testowano z:** Aspose.Email dla Javy 25.4 (klasyfikator jdk16)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

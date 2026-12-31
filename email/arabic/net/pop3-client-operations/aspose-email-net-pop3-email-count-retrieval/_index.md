@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرداد عدد رسائل البريد الإلكتروني باستخدام Aspose.Email .NET باستخدام POP3: دليل شامل
 
 ## مقدمة
@@ -77,11 +72,4 @@ using Aspose.Email.Clients.Pop3;
 إنشاء مثيل لـ `Pop3Client` مع تفاصيل خادم POP3 الخاص بك:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

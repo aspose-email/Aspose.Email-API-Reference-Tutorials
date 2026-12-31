@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "เรียนรู้วิธีการสร้างงานประจำรายเดือนอัตโนมัติในแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.Email คู่มือนี้ให้คำแนะนำทีละขั้นตอนและแนวทางปฏิบัติที่ดีที่สุด"
-"title": "จัดการงานที่เกิดขึ้นซ้ำรายเดือนอย่างเชี่ยวชาญโดยใช้ Aspose.Email สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "จัดการงานที่เกิดขึ้นซ้ำรายเดือนอย่างเชี่ยวชาญโดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/calendar-appointments/master-monthly-recurrence-tasks-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้งาน Aspose.Email .NET: ใช้งานกิจกรรมที่เกิดขึ้นซ้ำรายเดือน
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ A5: ตรวจสอบบันทึกและให้แน่ใจว�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 คู่มือที่ครอบคลุมนี้ช่วยเพิ่มศักยภาพให้แอปพลิเคชันของคุณด้วยความสามารถในการกำหนดตารางเวลาขั้นสูงโดยใช้ Aspose.Email สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

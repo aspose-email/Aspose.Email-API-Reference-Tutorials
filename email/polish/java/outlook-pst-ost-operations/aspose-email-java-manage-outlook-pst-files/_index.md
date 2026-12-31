@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania plikami PST programu Outlook za pomocą Aspose.Email dla języka Java
 
 ## Wstęp
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Wyjaśnienie**:W tym przykładzie iteruje się po wiadomościach w określonym folderze, wyświetlając temat każdej wiadomości i informacje o folderze nadrzędnym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

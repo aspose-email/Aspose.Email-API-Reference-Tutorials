@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lendo mensagens do armazenamento NSF usando C#
-
 
 ## Introdução à leitura de mensagens do armazenamento NSF usando C#
 
@@ -26,7 +19,6 @@ Antes de começarmos o processo de codificação, certifique-se de ter os seguin
 
 1. Visual Studio ou qualquer ambiente de desenvolvimento C# preferido.
 2. Biblioteca Aspose.Email para .NET. Você pode baixá-la em [aqui](https://releases.aspose.com/email/net).
-
 
 ## Importar bibliotecas necessárias
 - No seu projeto C#, importe os namespaces Aspose.Email e Aspose.Email.Storage.Nsf:
@@ -81,11 +73,3 @@ Sim, o Aspose.Email para .NET é compatível com Windows e .NET Core.
 
 ### 5. Há alguma limitação ao trabalhar com o armazenamento Zimbra TGZ usando o Aspose.Email para .NET?
 O Aspose.Email para .NET fornece recursos robustos para trabalhar com armazenamento Zimbra TGZ, mas esteja ciente das limitações específicas mencionadas na documentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

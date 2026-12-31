@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でカスタム ヘッダーを指定する
-
-
 
 ## 導入
 
@@ -105,11 +97,3 @@ client.Send(message);
 変化の激しいメールコミュニケーションの世界において、カスタムヘッダーは画期的な効果を発揮し、個々のニーズに合わせた効果的なインタラクションを実現します。Aspose.Email for .NET を使えば、C# でのカスタムヘッダーの設定プロセスが合理化され、効率化されます。このガイドで説明する手順に従うことで、カスタムヘッダーの力を最大限に活用し、メールコミュニケーションにおける分類、パーソナライゼーション、エンゲージメントを強化できます。
 
 メールコミュニケーションを次のレベルに引き上げたいなら、Aspose.Email for .NET を使ってカスタムヘッダーの世界に飛び込んでみましょう。このテクニックをマスターすれば、受信者の心に響き、シームレスで魅力的なエクスペリエンスを提供するメールを配信できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

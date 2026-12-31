@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć Aspose.Email .NET dla serwera Exchange i obsługę EML
 
 ## Wstęp
@@ -170,16 +165,20 @@ Gotowy podjąć wyzwanie? Przejdź do [Dokumentacja Aspose'a](https://reference.
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie z błędami uwierzytelniania podczas inicjalizacji klienta Exchange?**
-   - Sprawdź dokładnie adres URL serwera, nazwę użytkownika, hasło i dane uwierzytelniające domeny.
-2. **Co powinienem zrobić, jeśli `ListMessages` zwraca pustą kolekcję?**
-   - Sprawdź, czy masz dostęp do określonej skrzynki pocztowej i sprawdź, czy nie występują problemy sieciowe.
-3. **Czy mogę zapisywać wiadomości w formatach innych niż EML?**
-   - Tak, Aspose.Email obsługuje zapisywanie wiadomości w różnych formatach, takich jak MSG, MHTML itp.
-4. **Jak mogę poprawić wydajność przetwarzania dużej liczby wiadomości e-mail?**
-   - Wdrażaj przetwarzanie wsadowe i rozważ wykonywanie operacji asynchronicznych w celu zwiększenia wydajności.
-5. **Gdzie znajdę dodatkowe zasoby dotyczące rozwiązywania problemów?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) w celu uzyskania pomocy społecznej i porad ekspertów.
+**Jak poradzić sobie z błędami uwierzytelniania podczas inicjalizacji klienta Exchange?**  
+Sprawdź dokładnie adres URL serwera, nazwę użytkownika, hasło i dane uwierzytelniające domeny.
+
+**Co powinienem zrobić, jeśli `ListMessages` zwraca pustą kolekcję?**  
+Sprawdź, czy masz dostęp do określonej skrzynki pocztowej i sprawdź, czy nie występują problemy sieciowe.
+
+**Czy mogę zapisywać wiadomości w formatach innych niż EML?**  
+Tak, Aspose.Email obsługuje zapisywanie wiadomości w różnych formatach, takich jak MSG, MHTML itp.
+
+**Jak mogę poprawić wydajność przetwarzania dużej liczby wiadomości e-mail?**  
+Wdrażaj przetwarzanie wsadowe i rozważ wykonywanie operacji asynchronicznych w celu zwiększenia wydajności.
+
+**Gdzie znajdę dodatkowe zasoby dotyczące rozwiązywania problemów?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) w celu uzyskania pomocy społecznej i porad ekspertów.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Email .NET](https://reference.aspose.com/email/net/)
@@ -188,11 +187,3 @@ Gotowy podjąć wyzwanie? Przejdź do [Dokumentacja Aspose'a](https://reference.
 - **Bezpłatna wersja próbna:** [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

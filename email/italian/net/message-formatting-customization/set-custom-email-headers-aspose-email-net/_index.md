@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Scopri come impostare intestazioni email personalizzate come ReplyTo, From, CC e BCC utilizzando Aspose.Email per .NET. Questa guida illustra installazione, configurazione e applicazioni pratiche."
-"title": "Come impostare intestazioni email personalizzate utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Come impostare intestazioni email personalizzate utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/message-formatting-customization/set-custom-email-headers-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare intestazioni email personalizzate utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -172,11 +167,3 @@ A: Assolutamente! Puoi aggiungere allegati utilizzando `Attachments.Add()` metod
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Con questa guida, sarai pronto a gestire le intestazioni email personalizzate utilizzando Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

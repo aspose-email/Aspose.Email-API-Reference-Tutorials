@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a obtener contactos de un servidor Exchange de forma eficiente con la potente API de Aspose.Email para .NET. Siga nuestra guía paso a paso para una integración y gestión fluidas."
-"title": "Cómo obtener contactos de Exchange Server con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cómo obtener contactos de Exchange Server con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo obtener contactos de Exchange Server con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -138,20 +133,20 @@ estas alturas, ya debería comprender bien cómo configurar y usar Aspose.Email 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de Aspose.Email para .NET?**
-   - Para administrar correos electrónicos, calendarios y contactos en servidores Exchange mediante programación.
+**¿Cuál es el uso principal de Aspose.Email para .NET?**  
+Para administrar correos electrónicos, calendarios y contactos en servidores Exchange mediante programación.
 
-2. **¿Puedo obtener varios contactos a la vez usando Aspose.Email?**
-   - Sí, puede recuperar una lista de contactos e iterarlos para realizar operaciones masivas.
+**¿Puedo obtener varios contactos a la vez usando Aspose.Email?**  
+Sí, puede recuperar una lista de contactos e iterarlos para realizar operaciones masivas.
 
-3. **¿Es posible filtrar contactos durante la recuperación?**
-   - Si bien el filtrado directo no es compatible con la llamada API básica, puedes implementar lógica en tu aplicación después de obtener todos los contactos.
+**¿Es posible filtrar contactos durante la recuperación?**  
+Si bien el filtrado directo no es compatible con la llamada API básica, puedes implementar lógica en tu aplicación después de obtener todos los contactos.
 
-4. **¿Cómo manejo los errores al utilizar Aspose.Email para .NET?**
-   - Implemente el manejo de excepciones utilizando bloques try-catch y registre detalles de errores para la resolución de problemas.
+**¿Cómo manejo los errores al utilizar Aspose.Email para .NET?**  
+Implemente el manejo de excepciones utilizando bloques try-catch y registre detalles de errores para la resolución de problemas.
 
-5. **¿Cuáles son algunos problemas de rendimiento comunes con Aspose.Email?**
-   - Los problemas comunes incluyen llamadas API excesivas, gestión inadecuada de recursos y métodos de procesamiento de datos ineficientes.
+**¿Cuáles son algunos problemas de rendimiento comunes con Aspose.Email?**  
+Los problemas comunes incluyen llamadas API excesivas, gestión inadecuada de recursos y métodos de procesamiento de datos ineficientes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ estas alturas, ya debería comprender bien cómo configurar y usar Aspose.Email 
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Da el siguiente paso en tu viaje con Aspose.Email para .NET y descubre nuevas posibilidades en la gestión del correo electrónico hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

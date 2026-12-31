@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 的 Outlook PST 和 OST 文件操作教程
 
 使用我们全面的 Aspose.Email Java 教程学习如何处理 Microsoft Outlook 存储文件。这些详细的指南演示了如何创建、加载和操作 PST 和 OST 文件，提取和保存邮件，管理文件夹和子文件夹，以及如何以编程方式对 Outlook 数据存储执行高级操作。每个教程都包含常见 PST/OST 场景的 Java 代码示例，帮助您构建能够有效处理和管理 Outlook 个人存储文件的应用程序。
@@ -165,11 +160,3 @@
 - [Aspose.Email论坛](https://forum.aspose.com/c/email)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera e-postmallar med Aspose.Email
-
 
 ## Introduktion
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Finns det några bästa metoder för att utforma effektiva e-postmallar?
    - Ja, det finns bra metoder för design av e-postmallar, inklusive responsiv design, att undvika alltför många bilder och att optimera för olika e-postklienter. Tänk på dessa när du skapar mallar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

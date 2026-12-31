@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn bảo mật và xác thực email cho Aspose.Email Java
 
 Hướng dẫn bảo mật và xác thực của chúng tôi trình bày cách bảo vệ thông tin liên lạc qua email bằng Aspose.Email for Java. Các hướng dẫn thực tế này bao gồm triển khai mã hóa email, thêm chữ ký số, cấu hình ký DKIM, thiết lập xác thực an toàn và quản lý kết nối SSL/TLS theo chương trình. Mỗi hướng dẫn đều bao gồm các ví dụ mã Java chi tiết cho các tình huống bảo mật phổ biến, giúp bạn xây dựng các ứng dụng duy trì tính bảo mật và toàn vẹn của email đồng thời đảm bảo xác thực người gửi đúng cách.
@@ -51,11 +46,3 @@ Tìm hiểu cách triển khai xác thực chứng chỉ SSL và tải xuống e
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

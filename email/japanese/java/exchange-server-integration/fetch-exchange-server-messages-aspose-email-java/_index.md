@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange Server からメッセージを取得および列挙する方法
 
 ## 導入
@@ -160,20 +155,20 @@ Aspose.Email for Java を使用する際のパフォーマンスを最適化し�
 
 ## FAQセクション
 
-**Q1: 複数のメールボックス接続を構成するにはどうすればよいですか?**
-- 別々のインスタンスを使用する `IEWSClient` 各メールボックスに固有の資格情報を提供します。
+**Q1: 複数のメールボックス接続を構成するにはどうすればよいですか?**  
+別々のインスタンスを使用する `IEWSClient` 各メールボックスに固有の資格情報を提供します。
 
-**Q2: Aspose.Email はファイルの種類に応じて添付ファイルを異なる方法で処理できますか?**
-- はい、繰り返します `msg.getAttachments()` ファイル拡張子または MIME タイプに基づいてロジックを収集および適用します。
+**Q2: Aspose.Email はファイルの種類に応じて添付ファイルを異なる方法で処理できますか?**  
+はい、繰り返します `msg.getAttachments()` ファイル拡張子または MIME タイプに基づいてロジックを収集および適用します。
 
-**Q3: EWS との接続の問題をトラブルシューティングするにはどうすればよいですか?**
-- サーバーのURLが正しいことを確認してください。資格情報とネットワーク設定を確認してください。
+**Q3: EWS との接続の問題をトラブルシューティングするにはどうすればよいですか?**  
+サーバーのURLが正しいことを確認してください。資格情報とネットワーク設定を確認してください。
 
-**Q4: ページングを使用して大規模なデータセットを処理するためのベスト プラクティスは何ですか?**
-- 調整する `itemsPerPage` パフォーマンスとメモリ使用量のバランスをとるパラメーター。
+**Q4: ページングを使用して大規模なデータセットを処理するためのベスト プラクティスは何ですか?**  
+調整する `itemsPerPage` パフォーマンスとメモリ使用量のバランスをとるパラメーター。
 
-**Q5: Exchange 以外のメール サーバーもサポートされていますか?**
-- Aspose.Email は IMAP、POP3、SMTP プロトコルもサポートしています。詳細については、それぞれのドキュメントを参照してください。
+**Q5: Exchange 以外のメール サーバーもサポートされていますか?**  
+Aspose.Email は IMAP、POP3、SMTP プロトコルもサポートしています。詳細については、それぞれのドキュメントを参照してください。
 
 ## リソース
 
@@ -183,11 +178,3 @@ Aspose.Email for Java を使用する際のパフォーマンスを最適化し�
 - **無料トライアル:** [無料トライアルを始める](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [質問をして知識を共有する](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook Dağıtım Listeleri Nasıl Okunur: Eksiksiz Bir Kılavuz
 
 E-posta yönetimi ve otomasyonunun dinamik ortamında, özellikle PST dosyalarından Microsoft Outlook içindeki dağıtım listelerini etkili bir şekilde yönetmek zor olabilir. İster bir kurumsal geliştirici olun ister .NET geliştirmede yeni başlayan biri olun, bu görevi ustalıkla yerine getirmek sorunsuz iletişim iş akışları için olmazsa olmazdır. Bu kapsamlı kılavuz, Aspose.Email for .NET'i kullanarak PST dosyalarından dağıtım listelerini etkili bir şekilde okumanızda size yol gösterir.
@@ -58,11 +53,3 @@ Aspose.Email'i yükledikten sonra, projenizde başlatmak basittir. Yeni bir C# K
    - Giriş ve çıkış dizinlerini tanımlayın ve bunların var olduğundan emin olun:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

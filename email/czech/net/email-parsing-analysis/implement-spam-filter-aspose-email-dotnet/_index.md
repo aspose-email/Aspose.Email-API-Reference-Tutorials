@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace Bayesovského spamového filtru pomocí Aspose.Email .NET: Podrobný návod
 
 ## Zavedení
@@ -221,11 +216,3 @@ Zvažte rozšíření datové sady o rozmanitější vzorky, abyste v průběhu 
 
 **Q5: Jak často bych měl aktualizovat databázi spamového filtru?**
 Pravidelné aktualizace zajišťují, že se filtr přizpůsobí novým typům spamu a udrží si tak svou účinnost v průběhu času.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

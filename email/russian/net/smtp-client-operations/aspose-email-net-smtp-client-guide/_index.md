@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно создавать и отправлять электронные письма с помощью SMTP-клиента Aspose.Email .NET. В этом руководстве рассматривается создание, настройка и устранение неполадок электронной почты для повышения производительности."
-"title": "Клиент Aspose.Email .NET SMTP&#58; создание и отправка писем с помощью Aspose.Email на языке C#"
+"title": "Клиент Aspose.Email .NET SMTP: создание и отправка писем с помощью Aspose.Email на языке C#"
 "url": "/ru/net/smtp-client-operations/aspose-email-net-smtp-client-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и отправлять электронные письма с помощью Aspose.Email .NET: полное руководство по клиенту SMTP
 
 В современном цифровом мире автоматизация электронной почты имеет важное значение для бизнеса и разработчиков. Эффективная обработка электронной почты может сэкономить время и повысить производительность. Это руководство проведет вас через создание и отправку писем с использованием мощных возможностей Aspose.Email .NET с настройкой клиента SMTP.
@@ -165,11 +160,3 @@ catch (Exception ex)
 - **Форум поддержки**: [Поддержка по электронной почте Aspose.](https://forum.aspose.com/c/email/10)
 
 Погрузитесь в Aspose.Email для .NET сегодня и оптимизируйте процессы обмена электронной почтой. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 EWS 회의 요청 보내기: 개발자 가이드
 
 ## 소개
@@ -74,11 +69,4 @@ EWS를 통해 회의 요청을 만들고 보내는 작업에는 약속을 만들
 먼저 약속을 정하세요.
 ```csharp
 // EWS 클라이언트 초기화\IEWSClient 클라이언트 = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

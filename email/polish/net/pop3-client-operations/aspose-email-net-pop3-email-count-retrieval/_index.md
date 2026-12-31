@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie pobierać liczbę adresów e-mail za pomocą Aspose.Email dla .NET i protokołu POP3. Zautomatyzuj przepływy pracy i usprawnij zarządzanie pocztą e-mail."
-"title": "Pobierz liczbę wiadomości e-mail za pomocą Aspose.Email .NET przy użyciu protokołu POP3&#58; Kompleksowy przewodnik"
+"title": "Pobierz liczbę wiadomości e-mail za pomocą Aspose.Email .NET przy użyciu protokołu POP3: Kompleksowy przewodnik"
 "url": "/pl/net/pop3-client-operations/aspose-email-net-pop3-email-count-retrieval/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pobierz liczbę adresów e-mail za pomocą Aspose.Email .NET przy użyciu protokołu POP3: kompleksowy przewodnik
 
 ## Wstęp
@@ -77,11 +72,4 @@ Funkcja ta koncentruje się na połączeniu z serwerem POP3 i pobraniu liczby wi
 Utwórz instancję `Pop3Client` ze szczegółami serwera POP3:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

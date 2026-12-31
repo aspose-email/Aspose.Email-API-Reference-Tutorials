@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 实现高效的电子邮件管理：加载和显示 EML 附件
 
 ## 介绍
@@ -140,16 +135,21 @@ foreach (Attachment attachment in mailMsg.Attachments)
 **后续步骤**：尝试不同的电子邮件文件类型或探索 Aspose.Email 提供的其他功能，以进一步增强您的应用程序。
 
 ## 常见问题解答部分
-1. **如何处理大型附件？**
-   - 考虑使用流技术并监控内存使用情况。
-2. **我可以在商业项目中使用 Aspose.Email for .NET 吗？**
-   - 是的，但请确保您拥有适当的许可证。
-3. **加载 EML 文件时常见问题有哪些？**
-   - 文件路径错误或格式规范不正确可能会导致失败。
-4. **除了 EML 之外，还支持其他电子邮件格式吗？**
-   - Aspose.Email 支持多种格式，包括 MSG 和 MHTML。
-5. **如何获取故障排除帮助？**
-   - 访问 [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10) 为社区提供援助。
+
+**如何处理大型附件？**  
+考虑使用流技术并监控内存使用情况。
+
+**我可以在商业项目中使用 Aspose.Email for .NET 吗？**  
+是的，但请确保您拥有适当的许可证。
+
+**加载 EML 文件时常见问题有哪些？**  
+文件路径错误或格式规范不正确可能会导致失败。
+
+**除了 EML 之外，还支持其他电子邮件格式吗？**  
+Aspose.Email 支持多种格式，包括 MSG 和 MHTML。
+
+**如何获取故障排除帮助？**  
+访问 [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10) 为社区提供援助。
 
 ## 资源
 - **文档**：探索深入指南 [Aspose 的文档](https://reference。aspose.com/email/net/).
@@ -158,11 +158,3 @@ foreach (Attachment attachment in mailMsg.Attachments)
 - **免费试用**：立即开始免费试用 [Aspose 的免费试用页面](https://releases。aspose.com/email/net/).
 - **临时执照**：通过以下方式获取完整功能的临时访问权限 [Aspose 临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - **支持论坛**：加入社区 [Aspose 电子邮件支持论坛](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

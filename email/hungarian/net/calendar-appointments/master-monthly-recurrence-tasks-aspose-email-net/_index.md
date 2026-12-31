@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása: Havi ismétlődési feladatok megvalósítása
 
 ## Bevezetés
@@ -136,20 +131,20 @@ Alkalmazd ezt a megoldást a projektedben még ma!
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan módosíthatom az ismétlődési mintát hetire a havi helyett?**
-A1: Változás `MonthlyPattern(1)` hogy `WeeklyPattern(1)` és ennek megfelelően konfigurálja.
+**Hogyan módosíthatom az ismétlődési mintát hetire a havi helyett?**  
+Változás `MonthlyPattern(1)` hogy `WeeklyPattern(1)` és ennek megfelelően konfigurálja.
 
-**2. kérdés: Beállíthatok különböző előfordulások számát minden feladathoz?**
-A2: Igen, állítsa be a `OccurrenceRange` az ismétlődési konfigurációban.
+**Beállíthatok különböző előfordulások számát minden feladathoz?**  
+Igen, állítsa be a `OccurrenceRange` az ismétlődési konfigurációban.
 
-**3. kérdés: Mi van, ha a feladataimnak különböző időzónákat kell kezelniük?**
-A3: A dátumokat mindig a helyi időzóna eltolásával számítsa ki, az 1. lépésben látható módon.
+**Mi van, ha a feladataimnak különböző időzónákat kell kezelniük?**  
+A dátumokat mindig a helyi időzóna eltolásával számítsa ki, az 1. lépésben látható módon.
 
-**4. kérdés: Hogyan telepíthetem az Aspose.Email for .NET programot Linuxra?**
+**Hogyan telepíthetem az Aspose.Email for .NET programot Linuxra?**  
 4. válasz: Használja a .NET CLI-t vagy a NuGet csomagkezelőt a kívánt Linux fejlesztői környezetben.
 
-**5. kérdés: Van mód az ismétlődő feladatokkal kapcsolatos problémák hibakeresésére?**
-A5: Ellenőrizze a naplókat, és győződjön meg arról, hogy a dátumkalkulációk pontosak. Szükség esetén használjon töréspontokat a feladatbeállítási kód nyomon követéséhez.
+**Van mód az ismétlődő feladatokkal kapcsolatos problémák hibakeresésére?**  
+Ellenőrizze a naplókat, és győződjön meg arról, hogy a dátumkalkulációk pontosak. Szükség esetén használjon töréspontokat a feladatbeállítási kód nyomon követéséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)
@@ -160,11 +155,3 @@ A5: Ellenőrizze a naplókat, és győződjön meg arról, hogy a dátumkalkulá
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ez az átfogó útmutató fejlett ütemezési képességekkel ruházza fel alkalmazásait az Aspose.Email for .NET használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

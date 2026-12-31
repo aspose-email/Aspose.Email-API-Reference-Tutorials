@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Aufgabenverwaltung in Exchange-Servern mit Aspose.Email für Java
 
 Im heutigen schnelllebigen Geschäftsumfeld ist effizientes Aufgabenmanagement entscheidend für die Produktivität und das Erreichen von Zielen. Die Möglichkeit, programmgesteuert mit E-Mail-Servern wie Microsoft Exchange zu interagieren, kann Ihre Aufgabenverwaltung deutlich verbessern. Dieses Tutorial führt Sie durch die Verwendung der leistungsstarken Java-Bibliothek Aspose.Email, um eine Exchange-Client-Instanz zu erstellen, Zeitzonen für Aufgaben festzulegen, Aufgaben basierend auf bestimmten Status abzurufen und vieles mehr. Mit diesen Funktionen können Sie Ihren Workflow nahtlos automatisieren.
@@ -194,16 +189,8 @@ Um Ihre Fähigkeiten weiter zu verbessern, entdecken Sie die zusätzlichen Funkt
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email Java?**  
-   Aspose.Email für Java ist eine Bibliothek, die die E-Mail-Kommunikation mit Microsoft Exchange-Servern mithilfe von Java erleichtert.
+**Was ist Aspose.Email Java?**  
+Aspose.Email für Java ist eine Bibliothek, die die E-Mail-Kommunikation mit Microsoft Exchange-Servern mithilfe von Java erleichtert.
 
-2. **Wie richte ich Aspose.Email in meinem Projekt ein?**  
-   Fügen Sie die Maven-Abhängigkeit zu Ihrem `pom.xml` und konfigurieren Sie Ihre Umgebung wie oben beschrieben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Wie richte ich Aspose.Email in meinem Projekt ein?**  
+Fügen Sie die Maven-Abhängigkeit zu Ihrem `pom.xml` und konfigurieren Sie Ihre Umgebung wie oben beschrieben.

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliensműveletek elsajátítása az Aspose.Email for .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -234,11 +229,3 @@ public class SaveIMAPMessageLocally
 1. **Automatizált e-mail archiválás**: A fontos e-mailek mentése helyben a biztonsági mentési stratégia részeként.
 2. **E-mail-kezelő rendszerek**Eszközök fejlesztése nagy mennyiségű e-mail hatékony kezelésére.
 3. **Adatelemzés és jelentéskészítés**E-mail adatok kinyerése és elemzése üzleti intelligencia célokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

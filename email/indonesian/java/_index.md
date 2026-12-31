@@ -93,10 +93,6 @@ url: /id/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan file .ics java menggunakan Aspose.Email untuk Java
 
 Dalam tutorial ini Anda akan menemukan **cara menghasilkan file .ics java** dengan Aspose.Email, melampirkan undangan ke email, dan secara opsional menandatangani atau mengenkripsi pesan. Baik Anda membangun alat penjadwalan internal maupun layanan notifikasi skala besar, langkah‑langkah di bawah ini memberikan solusi siap produksi yang berjalan pada runtime Java Windows, Linux, dan macOS.
@@ -275,11 +271,3 @@ Dapatkan sertifikat publik penerima (biasanya file `.cer`) dan panggil `mailMess
 - [Buat Kirim Undangan Kalender Aspose Email Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Baca Banyak Event Ics Aspose Email Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Cara Membuat Item Kalender Java Menggunakan Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

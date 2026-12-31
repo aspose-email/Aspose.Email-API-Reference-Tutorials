@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和保存 Outlook 便笺
 
 ## 介绍
@@ -132,16 +127,21 @@ note3.Save(outputDir + "MapiNote_out.msg");
 请随意探索 Aspose.Email 库的更多功能，例如电子邮件处理或日历集成，以释放项目的更多潜力。
 
 ## 常见问题解答部分
-1. **什么是 MAPI 注释？**
-   MAPI 注释是 Outlook 中的一种项目类型，允许快速记录具有可自定义属性的注释。
-2. **我可以动态更改注释颜色吗？**
-   是的，您可以根据具体情况或要求设置不同的颜色。
-3. **是否可以将笔记保存为 MSG 以外的格式？**
-   目前，保存为 `.msg` 使用 Aspose.Email for .NET 可以轻松处理文件。
-4. **保存笔记时如何处理错误？**
-   在周围实现 try-catch 块 `Save` 方法来优雅地管理潜在的异常。
-5. **这种方法可以用于 Web 应用程序吗？**
-   是的，但请确保您的服务器环境支持必要的 .NET 框架版本和依赖项。
+
+**什么是 MAPI 注释？**  
+MAPI 注释是 Outlook 中的一种项目类型，允许快速记录具有可自定义属性的注释。
+
+**我可以动态更改注释颜色吗？**  
+是的，您可以根据具体情况或要求设置不同的颜色。
+
+**是否可以将笔记保存为 MSG 以外的格式？**  
+目前，保存为 `.msg` 使用 Aspose.Email for .NET 可以轻松处理文件。
+
+**保存笔记时如何处理错误？**  
+在周围实现 try-catch 块 `Save` 方法来优雅地管理潜在的异常。
+
+**这种方法可以用于 Web 应用程序吗？**  
+是的，但请确保您的服务器环境支持必要的 .NET 框架版本和依赖项。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -152,11 +152,3 @@ note3.Save(outputDir + "MapiNote_out.msg");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 现在，继续在您的项目中实施此解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

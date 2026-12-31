@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creating PST Files with Nested Folder Hierarchies Using Aspose.Email for Java
 
 ## Introduction
@@ -138,16 +133,20 @@ For further exploration, consider integrating additional Aspose.Email functional
 
 ## FAQ Section
 
-1. **What is the minimum version of Java required for Aspose.Email?**
-   - JDK 16 or higher is recommended to ensure compatibility with Aspose.Email features.
-2. **How can I get a free trial license?**
-   - Visit [Aspose's free trial page](https://releases.aspose.com/email/java/) to download and test the library.
-3. **What are some common issues when creating PST files?**
-   - Incorrect directory paths or unlicensed usage can lead to errors during file creation.
-4. **Can I create nested folders beyond three levels deep?**
-   - Yes, Aspose.Email supports deeply nested folder structures as needed by your application.
-5. **How do I integrate this with other systems?**
-   - Aspose.Email offers integration capabilities with various email clients and platforms, allowing seamless data exchange.
+**What is the minimum version of Java required for Aspose.Email?**  
+JDK 16 or higher is recommended to ensure compatibility with Aspose.Email features.
+
+**How can I get a free trial license?**  
+Visit [Aspose's free trial page](https://releases.aspose.com/email/java/) to download and test the library.
+
+**What are some common issues when creating PST files?**  
+Incorrect directory paths or unlicensed usage can lead to errors during file creation.
+
+**Can I create nested folders beyond three levels deep?**  
+Yes, Aspose.Email supports deeply nested folder structures as needed by your application.
+
+**How do I integrate this with other systems?**  
+Aspose.Email offers integration capabilities with various email clients and platforms, allowing seamless data exchange.
 
 ## Resources
 
@@ -157,11 +156,3 @@ For further exploration, consider integrating additional Aspose.Email functional
 - [Free Trial Access](https://releases.aspose.com/email/java/)
 - [Temporary License Acquisition](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ImapClient Kullanarak Klasörleri Nasıl Uygular ve Yeniden Adlandırırsınız
 
 ## giriiş
@@ -129,20 +124,21 @@ Artık bir kurulumun nasıl yapılacağını öğrendiniz `ImapClient` ve Aspose
 Bir sonraki adım olarak Aspose.Email kütüphanesinin daha gelişmiş özelliklerini keşfetmeyi veya bu işlevleri daha büyük uygulamalara entegre etmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-**S1: Aspose.Email for .NET nedir?**
-- **A**: .NET ortamlarında e-posta protokolleriyle çalışmayı kolaylaştıran kapsamlı bir kütüphanedir.
 
-**S2: Klasörleri yeniden adlandırırken istisnaları nasıl ele alabilirim?**
-- **A**: Klasör işlemleri sırasında oluşabilecek sorunları yakalamak ve gidermek için try-catch bloklarını kullanın.
+**S1: Aspose.Email for .NET nedir?**  
+**A**: .NET ortamlarında e-posta protokolleriyle çalışmayı kolaylaştıran kapsamlı bir kütüphanedir.
 
-**S3: Aspose.Email for .NET, Gmail'in yanı sıra diğer e-posta sağlayıcılarıyla da çalışabilir mi?**
-- **A**: Evet, çeşitli IMAP sunucularını destekler; sadece doğru sunucu ayrıntılarını sağladığınızdan emin olun.
+**S2: Klasörleri yeniden adlandırırken istisnaları nasıl ele alabilirim?**  
+**A**: Klasör işlemleri sırasında oluşabilecek sorunları yakalamak ve gidermek için try-catch bloklarını kullanın.
 
-**S4: Yeniden adlandırma sırasında "Klasör Bulunamadı" hatasıyla karşılaşırsam ne olur?**
-- **A**: Klasör adını değiştirmeden önce, klasör adının doğru yazıldığından ve posta kutunuzda bulunduğundan emin olun.
+**S3: Aspose.Email for .NET, Gmail'in yanı sıra diğer e-posta sağlayıcılarıyla da çalışabilir mi?**  
+**A**: Evet, çeşitli IMAP sunucularını destekler; sadece doğru sunucu ayrıntılarını sağladığınızdan emin olun.
 
-**S5: Gerçek e-posta kimlik bilgilerimi kullanmadan bu işlevleri test etmenin bir yolu var mı?**
-- **A**:IMAP sunucunuzda özel bir test hesabı oluşturmayı veya geliştirme amaçlı sahte servisler kullanmayı düşünün.
+**S4: Yeniden adlandırma sırasında "Klasör Bulunamadı" hatasıyla karşılaşırsam ne olur?**  
+**A**: Klasör adını değiştirmeden önce, klasör adının doğru yazıldığından ve posta kutunuzda bulunduğundan emin olun.
+
+**S5: Gerçek e-posta kimlik bilgilerimi kullanmadan bu işlevleri test etmenin bir yolu var mı?**  
+**A**:IMAP sunucunuzda özel bir test hesabı oluşturmayı veya geliştirme amaçlı sahte servisler kullanmayı düşünün.
 
 ## Kaynaklar
 Daha fazla bilgi ve kaynak için aşağıdaki bağlantılara göz atın:
@@ -152,11 +148,3 @@ Daha fazla bilgi ve kaynak için aşağıdaki bağlantılara göz atın:
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

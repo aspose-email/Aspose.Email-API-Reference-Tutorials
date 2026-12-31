@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie zarządzać wiadomościami IMAP i usuwać je za pomocą UID-ów z Aspose.Email dla Java. Opanuj konfigurację, kluczowe metody i wskazówki dotyczące wydajności."
-"title": "Skuteczne usuwanie wiadomości IMAP przy użyciu identyfikatorów użytkownika z Aspose.Email dla Java&#58; Kompleksowy przewodnik"
+"title": "Skuteczne usuwanie wiadomości IMAP przy użyciu identyfikatorów użytkownika z Aspose.Email dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/imap-client-operations/delete-imap-messages-using-uids-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne usuwanie wiadomości IMAP przy użyciu UID z Aspose.Email dla Java
 
 ## Wstęp
@@ -192,16 +187,20 @@ Teraz masz solidne zrozumienie, jak używać Aspose.Email for Java do wydajnego 
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami uwierzytelniania?**
-   - Sprawdź, czy dane uwierzytelniające są poprawne i zgodne z ustawieniami serwera IMAP w Twoim urządzeniu. `ImapClient`.
-2. **Czy mogę usuwać wiadomości z folderów innych niż Skrzynka odbiorcza?**
-   - Tak, użyj `client.selectFolder()` aby wybrać dowolny folder przed usunięciem.
-3. **Czy można cofnąć usunięcie za pomocą Aspose.Email?**
-   - Po usunięciu serwery IMAP zazwyczaj nie obsługują odzyskiwania wiadomości. Zawsze upewnij się, że masz kopie zapasowe lub archiwa, jeśli są potrzebne.
-4. **Co zrobić, jeśli wystąpią przerwy w połączeniu?**
-   - Zwiększ ustawienia limitu czasu w swoim `ImapClient` konfigurację lub sprawdź stabilność sieci.
-5. **Czy Aspose.Email może obsługiwać zaszyfrowane wiadomości e-mail przeznaczone do usunięcia?**
-   - Tak, ale upewnij się, że Twój klient obsługuje protokoły szyfrowania używane przez serwer IMAP.
+**Jak radzić sobie z błędami uwierzytelniania?**  
+Sprawdź, czy dane uwierzytelniające są poprawne i zgodne z ustawieniami serwera IMAP w Twoim urządzeniu. `ImapClient`.
+
+**Czy mogę usuwać wiadomości z folderów innych niż Skrzynka odbiorcza?**  
+Tak, użyj `client.selectFolder()` aby wybrać dowolny folder przed usunięciem.
+
+**Czy można cofnąć usunięcie za pomocą Aspose.Email?**  
+Po usunięciu serwery IMAP zazwyczaj nie obsługują odzyskiwania wiadomości. Zawsze upewnij się, że masz kopie zapasowe lub archiwa, jeśli są potrzebne.
+
+**Co zrobić, jeśli wystąpią przerwy w połączeniu?**  
+Zwiększ ustawienia limitu czasu w swoim `ImapClient` konfigurację lub sprawdź stabilność sieci.
+
+**Czy Aspose.Email może obsługiwać zaszyfrowane wiadomości e-mail przeznaczone do usunięcia?**  
+Tak, ale upewnij się, że Twój klient obsługuje protokoły szyfrowania używane przez serwer IMAP.
 
 ## Zasoby
 
@@ -211,11 +210,3 @@ Teraz masz solidne zrozumienie, jak używać Aspose.Email for Java do wydajnego 
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/email/java/)
 
 Aby uzyskać dalszą pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/email/10) aby połączyć się z innymi użytkownikami i ekspertami. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

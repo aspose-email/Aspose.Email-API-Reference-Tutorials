@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Behärska IMAP-operationer i Java med hjälp av Aspose.Email
 
 ## Introduktion
@@ -203,13 +198,6 @@ Genom att bemästra dessa IMAP-funktioner med Aspose.Email för Java kan du effe
 Försök att implementera dessa lösningar idag för att förbättra din applikations e-posthanteringsfunktioner!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email?**
-   - Ett bibliotek som tillhandahåller omfattande funktioner för e-posthantering och -hantering, inklusive IMAP-åtgärder.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Vad är Aspose.Email?**  
+Ett bibliotek som tillhandahåller omfattande funktioner för e-posthantering och -hantering, inklusive IMAP-åtgärder.

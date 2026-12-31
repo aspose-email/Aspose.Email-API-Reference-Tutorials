@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come automatizzare in modo efficiente le attività di posta elettronica nelle tue applicazioni .NET utilizzando il client EWS Aspose.Email. Questa guida illustra la connessione a un server Exchange, l'invio di attività a livello di codice e l'ottimizzazione delle prestazioni."
-"title": "Automazione delle attività di posta elettronica in .NET con Aspose.Email EWS Client&#58; una guida passo passo per l'integrazione con Exchange Server"
+"title": "Automazione delle attività di posta elettronica in .NET con Aspose.Email EWS Client: una guida passo passo per l'integrazione con Exchange Server"
 "url": "/it/net/exchange-server-integration/email-task-automation-dotnet-aspose-email-ews-client/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automazione delle attività di posta elettronica in .NET con il client Aspose.Email EWS: guida passo passo per l'integrazione con Exchange Server
 
 ## Introduzione
@@ -92,11 +87,4 @@ using System.Net;
 // Crea un'istanza della classe ExchangeClient fornendo le credenziali
 IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

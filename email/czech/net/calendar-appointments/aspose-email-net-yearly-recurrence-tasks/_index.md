@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET: Vytváření ročně se opakujících úkolů
 
 Vítejte v komplexním průvodci vytvářením ročně opakujících se úloh pomocí Aspose.Email pro .NET. Tento tutoriál je určen jak pro zkušené vývojáře, tak pro začátečníky a poskytuje jasné pokyny a příklady kódu, které vám pomohou implementovat opakující se úlohy ve vašich aplikacích.
@@ -168,11 +163,3 @@ Jste připraveni implementovat toto řešení? Vyzkoušejte ho ve svém dalším
 - **Dočasná licence**Žádost zde [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Využijte sílu Aspose.Email pro .NET k zefektivnění procesů správy úkolů a zvýšení produktivity ve vašich aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

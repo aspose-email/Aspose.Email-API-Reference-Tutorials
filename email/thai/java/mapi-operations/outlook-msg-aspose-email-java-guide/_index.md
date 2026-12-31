@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและแยกไฟล์ Outlook MSG โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -160,16 +155,20 @@ system.out.println("Recipient Type : " + recipientType);
 
 ## ส่วนคำถามที่พบบ่อย
 
-1. **ฉันจะตั้งค่า Aspose.Email กับ Maven ได้อย่างไร?**
-   - เพิ่มบล็อกการอ้างอิงที่แสดงไว้ก่อนหน้านี้ลงในของคุณ `pom-xml`.
-2. **จะเกิดอะไรขึ้นหากแอปพลิเคชันของฉันต้องจัดการไฟล์ MSG หลายไฟล์พร้อมกัน?**
-   - พิจารณาใช้การประมวลผลแบบมัลติเธรดหรืออะซิงโครนัสเพื่อประสิทธิภาพ
-3. **ฉันสามารถใช้ Aspose.Email โดยไม่ต้องมีใบอนุญาตได้หรือไม่?**
-   - ใช่ แต่มีข้อจำกัดในการประเมิน เว้นแต่คุณจะสมัครใบอนุญาตชั่วคราว
-4. **ฉันจะจัดการข้อยกเว้นเมื่อโหลดไฟล์ MSG ได้อย่างไร**
-   - ใช้บล็อค try-catch รอบโค้ดการโหลดไฟล์ของคุณเพื่อจัดการข้อผิดพลาดที่อาจเกิดขึ้นได้อย่างมีประสิทธิภาพ
-5. **ฉันสามารถหาทรัพยากรเพิ่มเติมเกี่ยวกับ Aspose.Email สำหรับ Java ได้ที่ไหน**
-   - เยี่ยมชม [เอกสารประกอบ Aspose](https://reference.aspose.com/email/java/) และ [หน้าดาวน์โหลด](https://releases-aspose.com/email/java/).
+**ฉันจะตั้งค่า Aspose.Email กับ Maven ได้อย่างไร?**  
+เพิ่มบล็อกการอ้างอิงที่แสดงไว้ก่อนหน้านี้ลงในของคุณ `pom-xml`.
+
+**จะเกิดอะไรขึ้นหากแอปพลิเคชันของฉันต้องจัดการไฟล์ MSG หลายไฟล์พร้อมกัน?**  
+พิจารณาใช้การประมวลผลแบบมัลติเธรดหรืออะซิงโครนัสเพื่อประสิทธิภาพ
+
+**ฉันสามารถใช้ Aspose.Email โดยไม่ต้องมีใบอนุญาตได้หรือไม่?**  
+ใช่ แต่มีข้อจำกัดในการประเมิน เว้นแต่คุณจะสมัครใบอนุญาตชั่วคราว
+
+**ฉันจะจัดการข้อยกเว้นเมื่อโหลดไฟล์ MSG ได้อย่างไร**  
+ใช้บล็อค try-catch รอบโค้ดการโหลดไฟล์ของคุณเพื่อจัดการข้อผิดพลาดที่อาจเกิดขึ้นได้อย่างมีประสิทธิภาพ
+
+**ฉันสามารถหาทรัพยากรเพิ่มเติมเกี่ยวกับ Aspose.Email สำหรับ Java ได้ที่ไหน**  
+เยี่ยมชม [เอกสารประกอบ Aspose](https://reference.aspose.com/email/java/) และ [หน้าดาวน์โหลด](https://releases-aspose.com/email/java/).
 
 ## ทรัพยากร
 
@@ -179,11 +178,3 @@ system.out.println("Recipient Type : " + recipientType);
 - **ทดลองใช้งานฟรี**- [ลองใช้ Aspose.Email](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [เข้าร่วมการสนทนา](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

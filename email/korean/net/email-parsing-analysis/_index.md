@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 위한 이메일 구문 분석 및 분석 튜토리얼
 
 이메일 구문 분석 및 분석 튜토리얼은 Java에서 Aspose.Email을 사용하여 이메일 메시지에서 중요한 정보를 추출하는 방법을 보여줍니다. 이 단계별 가이드는 이메일 헤더 구문 분석, 수신자 정보 추출, 메시지 내용 분석, 반송 알림 처리, 고급 이메일 인텔리전스 구현 방법을 보여줍니다. 각 튜토리얼에는 일반적인 이메일 분석 시나리오에 대한 실용적인 Java 코드 예제가 포함되어 있어 이메일 데이터를 효과적으로 추출, 처리 및 활용할 수 있는 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -69,11 +64,3 @@ Aspose.Email for .NET을 사용하여 NSF 메시지를 효율적으로 읽고 �
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

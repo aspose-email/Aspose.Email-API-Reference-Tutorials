@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Exchange Web Services에서 사서함 정보를 연결하고 검색하는 방법을 알아보세요. 사서함 크기 검색 및 URI 관리 자동화를 마스터하세요."
-"title": "Aspose.Email for Java를 사용하여 EWS 사서함 정보 관리하기&#58; 종합 가이드"
+"title": "Aspose.Email for Java를 사용하여 EWS 사서함 정보 관리하기: 종합 가이드"
 "url": "/ko/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 EWS 사서함 정보 관리
 
 ## 소개
@@ -131,16 +126,20 @@ Aspose.Email의 기능을 더욱 자세히 알아보려면 추가 기능을 살�
 
 ## FAQ 섹션
 
-1. **Java에서 Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - 종속성 관리를 위해 호환되는 JDK(가급적 16 이상) 및 Maven이 필요합니다.
-2. **EWS에 연결할 때 인증 오류를 어떻게 처리합니까?**
-   - 자격 증명을 확인하고 Exchange 서버에 필요한 권한이 있는지 확인하세요.
-3. **여러 개의 사서함을 동시에 관리할 수 있나요?**
-   - 네, 별도로 생성하여 `EWSClient` 각 사서함에 대한 인스턴스.
-4. **내 애플리케이션의 성능이 저하되면 어떻게 해야 하나요?**
-   - 네트워크 호출을 최적화하고 Java 메모리 관리 관행을 검토합니다.
-5. **Java용 Aspose.Email에 대한 업데이트를 받으려면 어떻게 해야 하나요?**
-   - 정기적으로 공식 문서를 확인하고 해당 사이트에서 새로운 릴리스를 다운로드하세요.
+**Java에서 Aspose.Email을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+종속성 관리를 위해 호환되는 JDK(가급적 16 이상) 및 Maven이 필요합니다.
+
+**EWS에 연결할 때 인증 오류를 어떻게 처리합니까?**  
+자격 증명을 확인하고 Exchange 서버에 필요한 권한이 있는지 확인하세요.
+
+**여러 개의 사서함을 동시에 관리할 수 있나요?**  
+네, 별도로 생성하여 `EWSClient` 각 사서함에 대한 인스턴스.
+
+**내 애플리케이션의 성능이 저하되면 어떻게 해야 하나요?**  
+네트워크 호출을 최적화하고 Java 메모리 관리 관행을 검토합니다.
+
+**Java용 Aspose.Email에 대한 업데이트를 받으려면 어떻게 해야 하나요?**  
+정기적으로 공식 문서를 확인하고 해당 사이트에서 새로운 릴리스를 다운로드하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/java/)
@@ -151,11 +150,3 @@ Aspose.Email의 기능을 더욱 자세히 알아보려면 추가 기능을 살�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 Aspose.Email for Java의 강력한 기능을 활용하여 이메일 워크플로를 효율적으로 관리하고 자동화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

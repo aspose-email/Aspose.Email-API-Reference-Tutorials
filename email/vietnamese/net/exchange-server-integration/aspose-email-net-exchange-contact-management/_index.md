@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý và giải quyết các liên hệ trên máy chủ Exchange bằng Aspose.Email cho .NET. Tối ưu hóa việc quản lý liên hệ với tích hợp liền mạch."
-"title": "Aspose.Email cho .NET&#58; Quản lý và giải quyết liên hệ trao đổi hiệu quả"
+"title": "Aspose.Email cho .NET: Quản lý và giải quyết liên hệ trao đổi hiệu quả"
 "url": "/vi/net/exchange-server-integration/aspose-email-net-exchange-contact-management/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn: Quản lý liên hệ trao đổi hiệu quả với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -177,20 +172,20 @@ Sẵn sàng triển khai? Hãy tìm hiểu các tài nguyên bên dưới và b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email for .NET được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ được thiết kế để quản lý các chương trình email theo chương trình, bao gồm cả máy chủ Microsoft Exchange.
+**Aspose.Email for .NET được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ được thiết kế để quản lý các chương trình email theo chương trình, bao gồm cả máy chủ Microsoft Exchange.
 
-2. **Tôi phải xử lý lỗi kết nối với IEWSClient như thế nào?**
-   - Xác minh URL máy chủ và thông tin đăng nhập; đảm bảo kết nối mạng; kiểm tra quyền của người dùng trên máy chủ Exchange.
+**Tôi phải xử lý lỗi kết nối với IEWSClient như thế nào?**  
+Xác minh URL máy chủ và thông tin đăng nhập; đảm bảo kết nối mạng; kiểm tra quyền của người dùng trên máy chủ Exchange.
 
-3. **Aspose.Email có thể được sử dụng cho các dịch vụ email khác ngoài Exchange không?**
-   - Có, nó hỗ trợ nhiều giao thức bao gồm IMAP, POP3 và SMTP.
+**Aspose.Email có thể được sử dụng cho các dịch vụ email khác ngoài Exchange không?**  
+Có, nó hỗ trợ nhiều giao thức bao gồm IMAP, POP3 và SMTP.
 
-4. **Thực hành tốt nhất khi sử dụng Aspose.Email trong ứng dụng .NET là gì?**
-   - Quản lý tài nguyên hiệu quả bằng cách sắp xếp các đối tượng hợp lý; lưu trữ dữ liệu đệm khi có thể để giảm yêu cầu từ máy chủ.
+**Thực hành tốt nhất khi sử dụng Aspose.Email trong ứng dụng .NET là gì?**  
+Quản lý tài nguyên hiệu quả bằng cách sắp xếp các đối tượng hợp lý; lưu trữ dữ liệu đệm khi có thể để giảm yêu cầu từ máy chủ.
 
-5. **Tôi có thể bắt đầu sử dụng Aspose.Email như thế nào nếu tôi mới làm quen với việc quản lý ứng dụng email?**
-   - Bắt đầu với bản dùng thử miễn phí, khám phá tài liệu và thử nghiệm với các ví dụ cơ bản như hướng dẫn này.
+**Tôi có thể bắt đầu sử dụng Aspose.Email như thế nào nếu tôi mới làm quen với việc quản lý ứng dụng email?**  
+Bắt đầu với bản dùng thử miễn phí, khám phá tài liệu và thử nghiệm với các ví dụ cơ bản như hướng dẫn này.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -199,11 +194,3 @@ Sẵn sàng triển khai? Hãy tìm hiểu các tài nguyên bên dưới và b�
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

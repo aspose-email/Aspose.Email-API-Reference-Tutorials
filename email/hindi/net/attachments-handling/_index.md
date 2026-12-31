@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के लिए ईमेल अनुलग्नक हैंडलिंग ट्यूटोरियल
 
 हमारे अटैचमेंट हैंडलिंग ट्यूटोरियल जावा में ईमेल अटैचमेंट के साथ काम करने के लिए विस्तृत मार्गदर्शन प्रदान करते हैं। विभिन्न संदेश प्रारूपों से अटैचमेंट जोड़ने, निकालने, हटाने और सहेजने, इनलाइन और नियमित अटैचमेंट के साथ काम करने, एम्बेडेड ऑब्जेक्ट को संभालने और उन्नत अटैचमेंट ऑपरेशन को लागू करने के तरीके जानने के लिए इन व्यावहारिक गाइड का पालन करें। इन ट्यूटोरियल में सामान्य अटैचमेंट परिदृश्यों के लिए संपूर्ण जावा कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो ईमेल अटैचमेंट को प्रभावी ढंग से प्रबंधित कर सकते हैं।
@@ -93,11 +88,3 @@ C# में .NET के लिए Aspose.Email का उपयोग करक
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

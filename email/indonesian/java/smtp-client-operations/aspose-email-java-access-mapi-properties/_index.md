@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara mengotomatiskan manajemen email dengan Aspose.Email untuk Java dengan mengakses dan memanipulasi properti Microsoft Outlook MAPI."
-"title": "Otomatisasi Email Utama&#58; Mengakses dan Memanipulasi Properti Outlook MAPI menggunakan Aspose.Email Java"
+"title": "Otomatisasi Email Utama: Mengakses dan Memanipulasi Properti Outlook MAPI menggunakan Aspose.Email Java"
 "url": "/id/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatisasi Email Utama: Mengakses dan Memanipulasi Properti Outlook MAPI menggunakan Aspose.Email Java
 
 ## Perkenalan
@@ -194,21 +189,17 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengakses dan memanip
 
 ## Bagian FAQ
 
-1. **Bagaimana cara memecahkan masalah properti yang hilang?**
-   - Pastikan berkas MSG tidak rusak dan Anda menggunakan tag properti yang benar.
-2. **Bisakah Aspose.Email menangani lampiran besar secara efisien?**
-   - Ya, tetapi pertimbangkan pemrosesan dalam potongan-potongan untuk mengoptimalkan kinerja.
-3. **Apa saja masalah umum dengan otomatisasi email?**
-   - Menangani berbagai format email dan memastikan integritas data selama manipulasi.
-4. **Apakah ada dukungan untuk klien email non-Microsoft?**
-   - Aspose.Email terutama berfokus pada berkas Microsoft Outlook MSG.
-5. **Bagaimana saya dapat mengintegrasikan ini ke dalam sistem yang ada?**
-   - Gunakan API untuk terhubung dengan CRM atau platform lain, memanfaatkan kemampuan integrasi Java.
+**Bagaimana cara memecahkan masalah properti yang hilang?**  
+Pastikan berkas MSG tidak rusak dan Anda menggunakan tag properti yang benar.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Bisakah Aspose.Email menangani lampiran besar secara efisien?**  
+Ya, tetapi pertimbangkan pemrosesan dalam potongan-potongan untuk mengoptimalkan kinerja.
 
-{{< /blocks/products/pf/main-container >}}
+**Apa saja masalah umum dengan otomatisasi email?**  
+Menangani berbagai format email dan memastikan integritas data selama manipulasi.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**Apakah ada dukungan untuk klien email non-Microsoft?**  
+Aspose.Email terutama berfokus pada berkas Microsoft Outlook MSG.
 
-{{< blocks/products/products-backtop-button >}}
+**Bagaimana saya dapat mengintegrasikan ini ke dalam sistem yang ada?**  
+Gunakan API untuk terhubung dengan CRM atau platform lain, memanfaatkan kemampuan integrasi Java.

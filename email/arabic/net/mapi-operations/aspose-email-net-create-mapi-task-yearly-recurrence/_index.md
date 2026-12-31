@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مهام MAPI متكررة سنويًا باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -127,21 +122,18 @@ task.Save(filePath, TaskSaveFormat.Msg);
 - استكشف المزيد من الوظائف التي يوفرها Aspose.Email لـ .NET في إدارة المهام وما بعد ذلك.
 **دعوة إلى العمل**:حاول تنفيذ هذا الحل في مشروعك القادم لتبسيط جدولة المهام!
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Email لـ .NET؟**
-   - مكتبة قوية تسمح بالتعامل مع رسائل البريد الإلكتروني والتقويمات والمهام داخل تطبيقات .NET.
-2. **كيف أتعامل مع مشكلات الترخيص مع Aspose.Email؟**
-   - ابدأ بإصدار تجريبي مجاني أو احصل على ترخيص مؤقت للاستفادة من الوظائف الكاملة أثناء مراحل الاختبار.
-3. **هل يمكنني استخدام هذا في بيئات غير Windows؟**
-   - نعم، Aspose.Email متعدد المنصات ويعمل على Linux وكذلك Windows.
-4. **ماذا لو لم ينطبق نمط التكرار الخاص بي كما هو متوقع؟**
-   - تأكد مرة أخرى `DayOfMonth` و `MonthOfYear` الإعدادات للتأكد من أنها تتطابق مع الجدول الزمني المقصود.
-5. **أين يمكنني العثور على المزيد من الموارد على MapiTasks؟**
-   - قم بزيارة [توثيق Aspose.Email](https://reference.aspose.com/email/net/) للحصول على أدلة شاملة ومراجع API.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**ما هو Aspose.Email لـ .NET؟**  
+مكتبة قوية تسمح بالتعامل مع رسائل البريد الإلكتروني والتقويمات والمهام داخل تطبيقات .NET.
 
-{{< /blocks/products/pf/main-container >}}
+**كيف أتعامل مع مشكلات الترخيص مع Aspose.Email؟**  
+ابدأ بإصدار تجريبي مجاني أو احصل على ترخيص مؤقت للاستفادة من الوظائف الكاملة أثناء مراحل الاختبار.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**هل يمكنني استخدام هذا في بيئات غير Windows؟**  
+نعم، Aspose.Email متعدد المنصات ويعمل على Linux وكذلك Windows.
 
-{{< blocks/products/products-backtop-button >}}
+**ماذا لو لم ينطبق نمط التكرار الخاص بي كما هو متوقع؟**  
+تأكد مرة أخرى `DayOfMonth` و `MonthOfYear` الإعدادات للتأكد من أنها تتطابق مع الجدول الزمني المقصود.
+
+**أين يمكنني العثور على المزيد من الموارد على MapiTasks؟**  
+قم بزيارة [توثيق Aspose.Email](https://reference.aspose.com/email/net/) للحصول على أدلة شاملة ومراجع API.

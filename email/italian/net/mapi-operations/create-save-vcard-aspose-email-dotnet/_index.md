@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e salvare un contatto VCard utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -194,25 +189,17 @@ In questo tutorial, abbiamo illustrato come creare e salvare un contatto vCard u
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Email per .NET?**
-   - Si tratta di una libreria che offre funzionalità complete di elaborazione e gestione dei contatti.
+**Che cos'è Aspose.Email per .NET?**  
+Si tratta di una libreria che offre funzionalità complete di elaborazione e gestione dei contatti.
 
-2. **Posso salvare i contatti in formati diversi da vCard 3.0?**
-   - Sì, Aspose.Email supporta più versioni di vCard; regola il `VCardSaveOptions` di conseguenza.
+**Posso salvare i contatti in formati diversi da vCard 3.0?**  
+Sì, Aspose.Email supporta più versioni di vCard; regola il `VCardSaveOptions` di conseguenza.
 
-3. **Come posso gestire in modo efficiente un gran numero di contatti?**
-   - Utilizzare l'elaborazione batch e strutture dati efficienti per gestire in modo efficace l'utilizzo della memoria.
+**Come posso gestire in modo efficiente un gran numero di contatti?**  
+Utilizzare l'elaborazione batch e strutture dati efficienti per gestire in modo efficace l'utilizzo della memoria.
 
-4. **Aspose.Email per .NET è compatibile con tutti i framework .NET?**
-   - Sì, è progettato per funzionare senza problemi su diverse piattaforme .NET, incluse le versioni Core e Framework.
+**Aspose.Email per .NET è compatibile con tutti i framework .NET?**  
+Sì, è progettato per funzionare senza problemi su diverse piattaforme .NET, incluse le versioni Core e Framework.
 
-5. **Cosa devo fare se riscontro degli errori durante la configurazione?**
-   - Assicurati di aver installato la versione corretta di .NET e che Aspose.Email sia stato aggiunto correttamente alle dipendenze del progetto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cosa devo fare se riscontro degli errori durante la configurazione?**  
+Assicurati di aver installato la versione corretta di .NET e che Aspose.Email sia stato aggiunto correttamente alle dipendenze del progetto.

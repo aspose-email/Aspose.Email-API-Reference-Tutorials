@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Senden von E-Mails mit Aspose.Email für Java
-
-
 
 ## Erste Schritte mit Aspose.Email für Java
 
@@ -46,11 +38,3 @@ Erfahren Sie, wie Sie mit Aspose.Email für Java effizient Massen-E-Mails versen
 Erfahren Sie, wie Sie Ihre E-Mail-Nachrichten durch Hinzufügen benutzerdefinierter Header mit Aspose.Email für Java verbessern. Optimieren Sie E-Mail-Metadaten und -Organisation.
 ### [Senden von E-Mail-Benachrichtigungen mit Aspose.Email](./sending-email-notifications/)
 Erfahren Sie, wie Sie mit Aspose.Email für Java effektiv E-Mail-Benachrichtigungen versenden. Ein umfassender Leitfaden mit Codebeispielen und FAQs für eine reibungslose Kommunikation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

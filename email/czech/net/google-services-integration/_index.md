@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Návody k integraci e-mailové služby Google pro Aspose.Email v Javě
 
 Naučte se integrovat s e-mailovými službami Google pomocí našich tutoriálů Aspose.Email pro Javu. Tyto komplexní průvodce vás provedou připojením k Gmailu, Kalendáři Google, Kontaktům Google a dalším službám Google, implementací ověřování OAuth, přístupem ke specializovaným funkcím API a programově zpracováním požadavků specifických pro dané služby. Každý tutoriál obsahuje funkční příklady kódu Java pro scénáře integrace služeb, které vám pomohou vytvářet aplikace, které se bezproblémově propojují s platformami Google a zároveň zachovávají správné ověřování a shodu s API.
@@ -72,11 +67,3 @@ Naučte se, jak efektivně spravovat kontakty Gmailu pomocí Aspose.Email pro .N
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как отправлять электронные письма с расширенными вложениями с помощью Aspose.Email для .NET. Это руководство охватывает настройку, конфигурацию SMTP и практические приложения."
-"title": "Как отправлять электронные письма в формате TNEF с помощью Aspose.Email для .NET&#58; Руководство разработчика"
+"title": "Как отправлять электронные письма в формате TNEF с помощью Aspose.Email для .NET: Руководство разработчика"
 "url": "/ru/net/smtp-client-operations/send-email-as-tnef-using-asposeemail-for-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправлять электронные письма в формате TNEF с помощью Aspose.Email для .NET: руководство разработчика
 
 ## Введение
@@ -184,11 +179,3 @@ catch (Exception ex)
 - **Временная лицензия**: Получите временную лицензию через [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 
 Готовы попробовать? Внедрение этого решения в ваши проекты улучшит то, как вы обрабатываете электронные письма, гарантируя точную и эффективную доставку насыщенного контента.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

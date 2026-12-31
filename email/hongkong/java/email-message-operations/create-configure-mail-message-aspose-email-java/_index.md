@@ -46,10 +46,6 @@ url: /zh-hant/java/email-message-operations/create-configure-mail-message-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 與 Aspose.Email 函式庫發送電子郵件
 
 ## 簡介
@@ -236,12 +232,3 @@ A: 前往 [Aspose forum](https://forum.aspose.com/c/email/10) 取得社群專家
 - [使用 Aspose.Email for Java 設定 Java SMTP 伺服器](/email/java/configuring-smtp-servers/)
 - [如何使用 Aspose.Email for Java 設定多個 SMTP 伺服器](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
 - [精通 Aspose.Email Java：設定自訂電子郵件標頭並使用 SMTP 發送郵件](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

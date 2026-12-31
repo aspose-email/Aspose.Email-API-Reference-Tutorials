@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การดึงอีเมลจากเซิร์ฟเวอร์ POP3 ด้วย Aspose.Email
 
 ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการดึงอีเมลจากเซิร์ฟเวอร์ POP3 โดยใช้ไลบรารี Aspose.Email for Java ที่มีประสิทธิภาพ ไม่ว่าคุณจะกำลังสร้างไคลเอนต์อีเมล ประมวลผลอีเมลอัตโนมัติ หรือเพียงแค่ต้องการดึงอีเมลจากเซิร์ฟเวอร์ POP3 บทช่วยสอนแบบทีละขั้นตอนนี้จะให้ความรู้และซอร์สโค้ดที่คุณต้องการ
@@ -167,11 +161,3 @@ public class EmailFetcher {
 
 ### 4. ฉันสามารถกำหนดเวลาการรับอีเมลด้วย Aspose.Email สำหรับ Java ได้หรือไม่
 ใช่ คุณสามารถกำหนดเวลาการดึงอีเมลได้โดยใช้ไลบรารีหรือเฟรมเวิร์กการจัดกำหนดการของ Java เช่น Quartz Scheduler
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

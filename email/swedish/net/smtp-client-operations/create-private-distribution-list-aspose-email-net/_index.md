@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa en privat distributionslista med Aspose.Email för .NET
 
 ## Introduktion
@@ -131,16 +126,21 @@ I den här handledningen har du lärt dig hur du skapar en privat distributionsl
 Börja implementera den här lösningen i dina projekt och förbättra dina e-posthanteringsfunktioner idag!
 
 ## FAQ-sektion
-1. **Vad är det primära användningsfallet för Aspose.Email för att skapa distributionslistor?**
-   - Automatisera skapandet och hanteringen av e-postgrupper i Microsoft Exchange.
-2. **Kan jag skapa en privat distributionslista utan programmeringskunskaper?**
-   - Även om den här handledningen kräver viss C#-kodning, förenklar användningen av färdiga bibliotek som Aspose.Email processen avsevärt.
-3. **Vilka är vanliga problem när man konfigurerar EWS-klientautentisering?**
-   - Felaktiga inloggningsuppgifter eller URL-format orsakar ofta autentiseringsfel; dubbelkolla dessa inställningar.
-4. **Hur kan jag skala mina e-postlösningar med Aspose.Email?**
-   - Använd funktioner för bulkoperationer och integrera dem i större automatiseringsramverk.
-5. **Finns det en gräns för hur många distributionslistor jag kan skapa?**
-   - Begränsningar kan finnas i din Exchange-servers konfiguration; kontakta din administratör om det behövs.
+
+**Vad är det primära användningsfallet för Aspose.Email för att skapa distributionslistor?**  
+Automatisera skapandet och hanteringen av e-postgrupper i Microsoft Exchange.
+
+**Kan jag skapa en privat distributionslista utan programmeringskunskaper?**  
+Även om den här handledningen kräver viss C#-kodning, förenklar användningen av färdiga bibliotek som Aspose.Email processen avsevärt.
+
+**Vilka är vanliga problem när man konfigurerar EWS-klientautentisering?**  
+Felaktiga inloggningsuppgifter eller URL-format orsakar ofta autentiseringsfel; dubbelkolla dessa inställningar.
+
+**Hur kan jag skala mina e-postlösningar med Aspose.Email?**  
+Använd funktioner för bulkoperationer och integrera dem i större automatiseringsramverk.
+
+**Finns det en gräns för hur många distributionslistor jag kan skapa?**  
+Begränsningar kan finnas i din Exchange-servers konfiguration; kontakta din administratör om det behövs.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -149,11 +149,3 @@ Börja implementera den här lösningen i dina projekt och förbättra dina e-po
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

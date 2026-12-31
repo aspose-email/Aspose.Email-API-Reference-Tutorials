@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách cấu hình proxy HTTP với Aspose.Email cho các ứng dụng .NET để đảm bảo liên lạc email liền mạch trên các mạng hạn chế."
-"title": "Cách thiết lập Proxy HTTP cho SMTP trong .NET bằng Aspose.Email&#58; Hướng dẫn từng bước"
+"title": "Cách thiết lập Proxy HTTP cho SMTP trong .NET bằng Aspose.Email: Hướng dẫn từng bước"
 "url": "/vi/net/smtp-client-operations/smtp-http-proxy-configuration-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập Proxy HTTP cho SMTP trong .NET bằng Aspose.Email
 ## Giới thiệu
 Gửi email theo chương trình là điều cần thiết đối với các doanh nghiệp và nhà phát triển, đặc biệt là khi các hạn chế về mạng yêu cầu sử dụng proxy. Hướng dẫn này sẽ hướng dẫn bạn thiết lập proxy HTTP với thư viện Aspose.Email trong các ứng dụng .NET của bạn, đảm bảo giao tiếp email liền mạch ngay cả sau các mạng hạn chế.
@@ -131,16 +126,22 @@ mailMessage.Dispose();
 Bằng cách làm theo hướng dẫn này, bạn đã cấu hình thành công proxy HTTP cho giao tiếp SMTP bằng Aspose.Email trong .NET. Thiết lập này cho phép các ứng dụng của bạn gửi email đáng tin cậy ngay cả qua các mạng hạn chế.
 Để nâng cao hơn nữa kỹ năng của bạn, hãy cân nhắc khám phá các tính năng bổ sung của thư viện Aspose.Email và tích hợp chúng vào các quy trình làm việc email phức tạp hơn.
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi phải xử lý xác thực proxy như thế nào?**
-   - Nếu proxy của bạn yêu cầu xác thực, hãy chỉ định thông tin đăng nhập của người dùng khi tạo `HttpProxy` ví dụ.
-2. **Tôi phải làm gì nếu email không được gửi?**
-   - Xác minh thông tin chi tiết về máy chủ SMTP, kiểm tra kết nối mạng và đảm bảo cài đặt proxy là chính xác.
-3. **Aspose.Email có thể xử lý tệp đính kèm trong email không?**
-   - Có, bạn có thể thêm tệp đính kèm vào `MailMessage` trường hợp trước khi gửi chúng.
-4. **Có cách nào để gửi email hàng loạt một cách hiệu quả không?**
-   - Hãy xem xét các kỹ thuật xử lý hàng loạt và theo dõi mức sử dụng mạng để có hiệu suất tối ưu.
-5. **Có những tùy chọn cấp phép nào với Aspose.Email?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí, xin giấy phép tạm thời hoặc mua giấy phép đầy đủ tùy theo nhu cầu của mình.
+
+**Tôi phải xử lý xác thực proxy như thế nào?**  
+Nếu proxy của bạn yêu cầu xác thực, hãy chỉ định thông tin đăng nhập của người dùng khi tạo `HttpProxy` ví dụ.
+
+**Tôi phải làm gì nếu email không được gửi?**  
+Xác minh thông tin chi tiết về máy chủ SMTP, kiểm tra kết nối mạng và đảm bảo cài đặt proxy là chính xác.
+
+**Aspose.Email có thể xử lý tệp đính kèm trong email không?**  
+Có, bạn có thể thêm tệp đính kèm vào `MailMessage` trường hợp trước khi gửi chúng.
+
+**Có cách nào để gửi email hàng loạt một cách hiệu quả không?**  
+Hãy xem xét các kỹ thuật xử lý hàng loạt và theo dõi mức sử dụng mạng để có hiệu suất tối ưu.
+
+**Có những tùy chọn cấp phép nào với Aspose.Email?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, xin giấy phép tạm thời hoặc mua giấy phép đầy đủ tùy theo nhu cầu của mình.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
 - [Tải xuống phiên bản mới nhất](https://releases.aspose.com/email/net/)
@@ -148,11 +149,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã cấu hình thành công 
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Hỗ trợ cộng đồng](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

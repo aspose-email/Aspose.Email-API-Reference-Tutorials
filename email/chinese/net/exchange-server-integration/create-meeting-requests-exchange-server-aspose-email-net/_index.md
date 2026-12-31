@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 通过 Exchange Server 创建和发送会议请求
 
 在当今快节奏的商业环境中，高效的沟通至关重要。通过 Exchange 服务器管理会议可以显著简化您的工作流程。本教程将指导您如何使用 WebDAV 协议连接到 Exchange 服务器，并使用 Aspose.Email for .NET 创建/发送会议请求。
@@ -183,20 +178,20 @@ client.Send(msg);
 
 ## 常见问题解答部分
 
-1. **我可以免费使用 Aspose.Email 吗？**
-   - 是的，可以使用试用版来探索其功能。
+**我可以免费使用 Aspose.Email 吗？**  
+是的，可以使用试用版来探索其功能。
 
-2. **连接到 Exchange Server 时如何处理身份验证错误？**
-   - 确保您的凭据正确并且服务器允许来自您的网络的连接。
+**连接到 Exchange Server 时如何处理身份验证错误？**  
+确保您的凭据正确并且服务器允许来自您的网络的连接。
 
-3. **如果我的约会没有出现在收件人的日历中，我该怎么办？**
-   - 验证您的电子邮件是否包含有效的日历邀请作为备用视图。
+**如果我的约会没有出现在收件人的日历中，我该怎么办？**  
+验证您的电子邮件是否包含有效的日历邀请作为备用视图。
 
-4. **这种方法可以用于不同类型的服务器吗？**
-   - 本教程重点介绍 Exchange 服务器，但 Aspose.Email 支持各种协议。
+**这种方法可以用于不同类型的服务器吗？**  
+本教程重点介绍 Exchange 服务器，但 Aspose.Email 支持各种协议。
 
-5. **如何通过代码管理会议取消？**
-   - 修改预约详情并重新发送更新的信息以通知与会者。
+**如何通过代码管理会议取消？**  
+修改预约详情并重新发送更新的信息以通知与会者。
 
 ## 资源
 
@@ -208,11 +203,3 @@ client.Send(msg);
 - [支持](https://forum.aspose.com/c/email/10)
 
 利用这些资源，您可以进一步探索并在项目中实现 Aspose.Email 的功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

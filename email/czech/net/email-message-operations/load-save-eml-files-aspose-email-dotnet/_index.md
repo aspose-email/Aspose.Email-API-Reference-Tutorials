@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte načítání a ukládání souborů EML pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -32,7 +27,6 @@ Než začneme, ujistěte se, že máte následující:
 ### Požadované knihovny, verze a závislosti
 - **Aspose.Email pro .NET**Nezbytné pro zpracování e-mailových operací. Zajistěte kompatibilitu s nastavením vašeho projektu.
   
-
 ### Požadavky na nastavení prostředí
 - Vývojové prostředí s platformou .NET (nejlépe .NET Core nebo .NET Framework).
 - Základní znalost jazyka C# a znalost operací se soubory.
@@ -129,11 +123,4 @@ Použití `MailMessage.Save` s `SaveOptions.DefaultEml` zapsat zpět do formátu
 ```csharp
 // Uložit načtenou zprávu MailMessage zpět do souboru EML ve výchozím formátu
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

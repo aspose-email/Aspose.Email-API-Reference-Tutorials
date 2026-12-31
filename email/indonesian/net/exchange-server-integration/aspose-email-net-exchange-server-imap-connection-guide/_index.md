@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menggunakan Aspose.Email untuk .NET untuk terhubung ke Exchange Server menggunakan ImapClient, mengambil subjek email, dan mengunduh lampiran secara efisien."
-"title": "Aspose.Email .NET&#58; Terhubung ke Exchange Server melalui IMAP - Panduan Lengkap"
+"title": "Aspose.Email .NET: Terhubung ke Exchange Server melalui IMAP - Panduan Lengkap"
 "url": "/id/net/exchange-server-integration/aspose-email-net-exchange-server-imap-connection-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan ke Exchange Server Menggunakan Aspose.Email .NET: Panduan Komprehensif ImapClient
 
 ## Perkenalan
@@ -178,13 +173,6 @@ Dalam tutorial ini, Anda telah mempelajari cara terhubung ke Exchange Server men
 Pertimbangkan untuk mengintegrasikan kemampuan ini ke dalam proyek yang lebih besar untuk meningkatkan produktivitas dan menyederhanakan alur kerja. Siap untuk menerapkan? Kunjungi [Sumber daya resmi Aspose](https://reference.aspose.com/email/net/) untuk memulai!
 
 ## Bagian FAQ
-**1. Apa itu Aspose.Email .NET, dan mengapa saya harus menggunakannya?**
-- *Menjawab*: Aspose.Email .NET adalah pustaka untuk menangani tugas email secara terprogram dalam aplikasi .NET. Pustaka ini mendukung berbagai protokol termasuk IMAP untuk menghubungkan ke Exchange Server.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**1. Apa itu Aspose.Email .NET, dan mengapa saya harus menggunakannya?**  
+*Menjawab*: Aspose.Email .NET adalah pustaka untuk menangani tugas email secara terprogram dalam aplikasi .NET. Pustaka ini mendukung berbagai protokol termasuk IMAP untuk menghubungkan ke Exchange Server.

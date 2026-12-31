@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Руководство по подключению и получению почтовых советов в Aspose.Email .NET для интеграции с Exchange Server
 
 Эффективное управление корпоративной электронной почтой имеет решающее значение для бизнеса. Использование Aspose.Email .NET для подключения к серверу Exchange и получения почтовых советов может значительно повысить эффективность вашей почтовой системы. Это руководство проведет вас через процесс, улучшая то, как вы обрабатываете уведомления по электронной почте.
@@ -191,11 +186,3 @@ foreach (MailTips tip in tips)
 4. **Как обновить пакет Aspose.Email для .NET?**
    - Используйте диспетчер пакетов NuGet или команды CLI для загрузки последней версии библиотеки.
 5. **Есть ли способ использовать подсказки по почте на русском языке?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

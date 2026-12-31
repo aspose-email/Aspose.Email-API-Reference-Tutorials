@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aprenda a crear y enviar correos electrónicos programáticamente con Aspose.Email para Java. Domine las operaciones del cliente SMTP con esta guía detallada, que incluye ejemplos de código y consejos de configuración."
-"title": "Aspose.Email para Java&#58; Guía completa para crear y enviar correos electrónicos mediante SMTP"
+"title": "Aspose.Email para Java: Guía completa para crear y enviar correos electrónicos mediante SMTP"
 "url": "/es/java/smtp-client-operations/aspose-email-java-create-send-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa para crear y enviar correos electrónicos con Aspose.Email para Java
 ## Introducción
 Enviar correos electrónicos programáticamente desde una aplicación Java es crucial para diversas tareas, como la gestión de campañas de marketing o la automatización de las comunicaciones con los clientes. Este tutorial explica el uso de... **Aspose.Email para Java** para crear y enviar mensajes de correo electrónico a través de SMTP, lo que le permite configurar su entorno, configurar las propiedades de los mensajes y manejar las operaciones de envío de manera eficiente.
@@ -152,16 +147,21 @@ En esta guía, ha aprendido a crear y enviar correos electrónicos con Aspose.Em
 **Llamada a la acción:** ¡Pruebe implementar estos pasos en su proyecto para aprovechar el poder de enviar correos electrónicos mediante programación con Java y Aspose.Email!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo enviar correos electrónicos masivos utilizando Aspose.Email?**
-   - Sí, iterando sobre una lista de destinatarios y configurando su cliente SMTP para envíos de gran volumen.
-2. **¿Qué pasa si encuentro errores de autenticación con mi servidor SMTP?**
-   - Verifique nuevamente la configuración de su nombre de usuario y contraseña, y asegúrese de que su servidor SMTP esté configurado para aceptar conexiones desde la dirección IP de su aplicación.
-3. **¿Cómo manejo los archivos adjuntos en los correos electrónicos?**
-   - Usar `message.getAttachments().add()` para adjuntar archivos antes de enviar el correo electrónico.
-4. **¿Es posible enviar mensajes con formato HTML?**
-   - ¡Por supuesto! Configura el cuerpo de tu mensaje usando `setHtmlBody()` e incluir etiquetas HTML según sea necesario.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) para obtener asistencia comunitaria o consultar la documentación oficial para obtener orientación.
+
+**¿Puedo enviar correos electrónicos masivos utilizando Aspose.Email?**  
+Sí, iterando sobre una lista de destinatarios y configurando su cliente SMTP para envíos de gran volumen.
+
+**¿Qué pasa si encuentro errores de autenticación con mi servidor SMTP?**  
+Verifique nuevamente la configuración de su nombre de usuario y contraseña, y asegúrese de que su servidor SMTP esté configurado para aceptar conexiones desde la dirección IP de su aplicación.
+
+**¿Cómo manejo los archivos adjuntos en los correos electrónicos?**  
+Usar `message.getAttachments().add()` para adjuntar archivos antes de enviar el correo electrónico.
+
+**¿Es posible enviar mensajes con formato HTML?**  
+¡Por supuesto! Configura el cuerpo de tu mensaje usando `setHtmlBody()` e incluir etiquetas HTML según sea necesario.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/email/10) para obtener asistencia comunitaria o consultar la documentación oficial para obtener orientación.
 
 ## Recursos
 - **Documentación:** [Documentación oficial](https://reference.aspose.com/email/java/)
@@ -170,11 +170,3 @@ En esta guía, ha aprendido a crear y enviar correos electrónicos con Aspose.Em
 - **Prueba gratuita:** [Pruebas gratuitas](https://releases.aspose.com/email/java/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

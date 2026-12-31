@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie zarządzać przywracaniem wiadomości e-mail za pomocą Aspose.Email dla platformy .NET, oferującego niestandardową obsługę wyjątków i integrację z usługami Exchange Web Services."
-"title": "Master Aspose.Email .NET&amp; Implementacja przywracania EWS z niestandardowymi wyjątkami"
+"title": "Master Aspose.Email .NET& Implementacja przywracania EWS z niestandardowymi wyjątkami"
 "url": "/pl/net/exchange-server-integration/mastering-aspose-email-net-ews-restore-custom-exceptions/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Implementacja przywracania EWS z niestandardowymi wyjątkami
 
 ## Wstęp
@@ -192,17 +187,12 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak implementować nie
 Gotowy na kolejny krok? Wdróż te strategie w swoich projektach i doświadcz usprawnionego zarządzania pocztą e-mail!
 
 ## Sekcja FAQ
-1. **Czym jest wyjątek niestandardowy w .NET?**
-   - Zdefiniowany przez użytkownika mechanizm obsługi błędów dostosowany do konkretnych scenariuszy.
-2. **Jak zainstalować Aspose.Email dla .NET?**
-   - Dodaj pakiet do projektu, korzystając z Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET.
-3. **Czy mogę używać Aspose.Email ze starszymi wersjami .NET Framework?**
-   - Tak, ale sprawdź dokumentację biblioteki, aby zapewnić zgodność.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Czym jest wyjątek niestandardowy w .NET?**  
+Zdefiniowany przez użytkownika mechanizm obsługi błędów dostosowany do konkretnych scenariuszy.
 
-{{< /blocks/products/pf/main-container >}}
+**Jak zainstalować Aspose.Email dla .NET?**  
+Dodaj pakiet do projektu, korzystając z Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Czy mogę używać Aspose.Email ze starszymi wersjami .NET Framework?**  
+Tak, ale sprawdź dokumentację biblioteki, aby zapewnić zgodność.

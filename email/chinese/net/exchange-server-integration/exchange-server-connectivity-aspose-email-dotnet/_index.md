@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Email for .NET 的 Exchange Server 连接：综合指南
 
 ## 介绍
@@ -77,11 +72,4 @@ public static void ConnectToExchangeServer()
 {
     // 使用凭据和 URI 创建 ExchangeClient 实例
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/管理员\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

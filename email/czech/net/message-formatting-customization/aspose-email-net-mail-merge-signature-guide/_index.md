@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak používat Aspose.Email pro .NET k automatizaci operací hromadné korespondence, personalizaci e-mailů pomocí podpisů a jejich odesílání přes SMTP. Vylepšete své procesy automatizace e-mailů ještě dnes!"
-"title": "Průvodce Aspose.Email .NET&#58; Implementace hromadné korespondence s podpisem pro personalizované e-maily"
+"title": "Průvodce Aspose.Email .NET: Implementace hromadné korespondence s podpisem pro personalizované e-maily"
 "url": "/cs/net/message-formatting-customization/aspose-email-net-mail-merge-signature-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat Aspose.Email .NET hromadnou korespondenci s průvodcem podpisem
 
 konkurenčním digitálním prostředí je odesílání personalizovaných e-mailů ve velkém rozsahu klíčové pro firmy, které se snaží zvýšit zapojení zákazníků a zefektivnit komunikaci. S Aspose.Email pro .NET můžete automatizovat operace hromadné korespondence pomocí modulu šablon podpisů. Tento tutoriál vás provede vytvořením efektivního systému automatizace e-mailů, který bez námahy personalizuje zprávy.
@@ -182,11 +177,3 @@ Jste připraveni posunout automatizaci e-mailů na další úroveň? Prozkoumejt
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Implementace funkce hromadné korespondence s podpisem v Aspose.Email nejen šetří čas, ale také zajišťuje konzistenci a personalizaci vaší e-mailové komunikace. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

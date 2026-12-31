@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Email for .NET 集成 Google OAuth 和 Gmail 日历
 
 ## 介绍
@@ -157,20 +152,21 @@ finally
 **后续步骤**：探索 Aspose.Email 的更多功能或将其与 Microsoft Outlook 或自定义 CRM 解决方案等系统集成。
 
 ## 常见问题解答部分
-1. **OAuth 中的访问令牌和刷新令牌有什么区别？**
-   - 访问令牌用于 API 请求，而刷新令牌无需用户干预即可更新过期的访问令牌。
 
-2. **我可以使用 Aspose.Email 来管理 Gmail 以外的电子邮件吗？**
-   - 是的，它支持各种电子邮件服务，如 Outlook、Yahoo Mail 等。
+**OAuth 中的访问令牌和刷新令牌有什么区别？**  
+访问令牌用于 API 请求，而刷新令牌无需用户干预即可更新过期的访问令牌。
 
-3. **如何处理 Google API 的 OAuth 错误？**
-   - 确保您的凭据有效，并且在 Google 开发者控制台中启用了必要的权限。
+**我可以使用 Aspose.Email 来管理 Gmail 以外的电子邮件吗？**  
+是的，它支持各种电子邮件服务，如 Outlook、Yahoo Mail 等。
 
-4. **如果我遇到 Aspose.Email 的性能问题，该怎么办？**
-   - 优化 API 使用并有效管理资源，如性能注意事项部分所述。
+**如何处理 Google API 的 OAuth 错误？**  
+确保您的凭据有效，并且在 Google 开发者控制台中启用了必要的权限。
 
-5. **是否可以使用 Aspose.Email 安排重复约会？**
-   - 是的，在创建约会对象时定义重复规则。
+**如果我遇到 Aspose.Email 的性能问题，该怎么办？**  
+优化 API 使用并有效管理资源，如性能注意事项部分所述。
+
+**是否可以使用 Aspose.Email 安排重复约会？**  
+是的，在创建约会对象时定义重复规则。
 
 ## 资源
 - [文档](https://reference.aspose.com/email/net/)
@@ -181,11 +177,3 @@ finally
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for .NET 来简化您的电子邮件和日历操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

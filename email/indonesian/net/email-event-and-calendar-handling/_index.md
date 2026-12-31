@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Kalender dan Acara Email yang Efisien
-
 
 ## Perkenalan
 
@@ -40,11 +33,3 @@ Pelajari cara mengelola status peserta janji temu menggunakan C# dan Aspose.Emai
 Pelajari cara menggunakan Aspose.Email for .NET untuk membuat draf email permintaan janji temu dalam C#. Tingkatkan komunikasi dan efisiensi bisnis.
 ### [Mengubah ProdID dalam File ICS dengan C#](./altering-prodid-in-ics-files-with-csharp/)
 Pelajari cara mengubah ProdID dalam file ICS menggunakan C# & Aspose.Email untuk .NET. Panduan & kode langkah demi langkah. Pastikan integritas & kompatibilitas data. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

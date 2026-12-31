@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java でのメール ヘッダーのカスタマイズをマスターする
 
 ## 導入
@@ -143,20 +138,20 @@ Aspose.Email を使用する場合は、次の点に注意してください。
 
 ## FAQセクション
 
-1. **Aspose.Email for Java とは何ですか?**
-   - Java アプリケーションで電子メールを作成、送信、管理するための包括的なライブラリ。
+**Aspose.Email for Java とは何ですか?**  
+Java アプリケーションで電子メールを作成、送信、管理するための包括的なライブラリ。
 
-2. **電子メールにカスタム ヘッダーを設定するにはどうすればよいですか?**
-   - 使用 `addHeader` の方法 `MailMessage` 追加のメタデータを含めるクラス。
+**電子メールにカスタム ヘッダーを設定するにはどうすればよいですか?**  
+使用 `addHeader` の方法 `MailMessage` 追加のメタデータを含めるクラス。
 
-3. **一括メール操作に Aspose.Email を使用できますか?**
-   - はい。ただし、パフォーマンスを最適化し、リソースを効果的に管理するようにしてください。
+**一括メール操作に Aspose.Email を使用できますか?**  
+はい。ただし、パフォーマンスを最適化し、リソースを効果的に管理するようにしてください。
 
-4. **Aspose.Email の使用に関する詳細情報はどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
+**Aspose.Email の使用に関する詳細情報はどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 
-5. **メールが正しく送信されない場合はどうすればいいですか?**
-   - すべての必須フィールドが設定されており、有効な形式に従っていることを確認します (特に電子メール アドレスとヘッダー)。
+**メールが正しく送信されない場合はどうすればいいですか?**  
+すべての必須フィールドが設定されており、有効な形式に従っていることを確認します (特に電子メール アドレスとヘッダー)。
 
 ## リソース
 
@@ -166,11 +161,3 @@ Aspose.Email を使用する場合は、次の点に注意してください。
 - **無料トライアル:** [Aspose Emailを無料でお試しください](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

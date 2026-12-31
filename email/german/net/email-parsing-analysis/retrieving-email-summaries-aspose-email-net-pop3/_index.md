@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Abrufen von E-Mail-Zusammenfassungen mit Aspose.Email für .NET und POP3
 
 ## Einführung
@@ -137,16 +132,21 @@ Sie haben gelernt, wie Sie E-Mail-Zusammenfassungen mit dem POP3-Client von Aspo
 - Implementieren Sie die Lösung in Ihrem Projekt, um die E-Mail-Verarbeitungsfunktionen zu transformieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Email für .NET?** 
-   Eine leistungsstarke Bibliothek, die die E-Mail-Verwaltung in .NET-Anwendungen vereinfacht und die Protokolle POP3, IMAP und SMTP unterstützt.
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**
-   Bewerben Sie sich über das [Aspose-Website](https://purchase.aspose.com/temporary-license/) für mehr Zugriff während des Tests.
-3. **Kann ich mit dieser Methode E-Mail-Anhänge abrufen?**
-   Nein, es werden nur zusammenfassende Informationen wie Betreff und Datum abgerufen.
-4. **Was soll ich tun, wenn meine POP3-Verbindung fehlschlägt?**
-   Überprüfen Sie die Serveranmeldeinformationen und stellen Sie sicher, dass der Server von Ihrem Netzwerk aus erreichbar ist.
-5. **Ist es möglich, Aspose.Email in andere E-Mail-Protokolle zu integrieren?**
-   Ja, Aspose.Email unterstützt IMAP und SMTP für vielseitige E-Mail-Verwaltungslösungen.
+
+**Was ist Aspose.Email für .NET?**  
+Eine leistungsstarke Bibliothek, die die E-Mail-Verwaltung in .NET-Anwendungen vereinfacht und die Protokolle POP3, IMAP und SMTP unterstützt.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Email?**  
+Bewerben Sie sich über das [Aspose-Website](https://purchase.aspose.com/temporary-license/) für mehr Zugriff während des Tests.
+
+**Kann ich mit dieser Methode E-Mail-Anhänge abrufen?**  
+Nein, es werden nur zusammenfassende Informationen wie Betreff und Datum abgerufen.
+
+**Was soll ich tun, wenn meine POP3-Verbindung fehlschlägt?**  
+Überprüfen Sie die Serveranmeldeinformationen und stellen Sie sicher, dass der Server von Ihrem Netzwerk aus erreichbar ist.
+
+**Ist es möglich, Aspose.Email in andere E-Mail-Protokolle zu integrieren?**  
+Ja, Aspose.Email unterstützt IMAP und SMTP für vielseitige E-Mail-Verwaltungslösungen.
 
 ## Ressourcen
 - [Aspose.Email .NET Dokumentation](https://reference.aspose.com/email/net/)
@@ -155,11 +155,3 @@ Sie haben gelernt, wie Sie E-Mail-Zusammenfassungen mit dem POP3-Client von Aspo
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose E-Mail-Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

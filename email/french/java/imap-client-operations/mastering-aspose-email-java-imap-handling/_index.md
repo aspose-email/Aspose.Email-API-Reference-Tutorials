@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez Aspose.Email Java pour une gestion efficace des messages IMAP
 
 ## Introduction
@@ -187,11 +182,3 @@ Lorsque vous travaillez avec de gros volumes d’e-mails, tenez compte de ces co
 
 ## Conclusion
 Ce tutoriel vous a permis d'acquérir les connaissances nécessaires pour exploiter efficacement Aspose.Email Java et gérer les messages IMAP. En maîtrisant ces techniques, vous pourrez automatiser et rationaliser vos processus de gestion des e-mails, améliorant ainsi votre productivité et vos capacités d'intégration.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно загружать и анализировать файлы Outlook MSG с помощью Aspose.Email для Java. Это руководство охватывает настройку, доступ к свойствам электронной почты и практические приложения."
-"title": "Как загружать и анализировать файлы Outlook MSG с помощью Aspose.Email для Java&#58; Подробное руководство"
+"title": "Как загружать и анализировать файлы Outlook MSG с помощью Aspose.Email для Java: Подробное руководство"
 "url": "/ru/java/mapi-operations/outlook-msg-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить и проанализировать файлы Outlook MSG с помощью Aspose.Email для Java
 
 ## Введение
@@ -179,11 +174,3 @@ system.out.println("Recipient Type : " + recipientType);
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Email](https://releases.aspose.com/email/java/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Присоединяйтесь к обсуждению](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

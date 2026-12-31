@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中指定收件人地址
-
-
 
 本指南将指导您使用 Aspose.Email for .NET 库在 C# 中指定收件人地址。Aspose.Email 是一个功能强大的 .NET API，可用于处理电子邮件消息以及执行各种与电子邮件相关的任务。在本教程中，我们将介绍如何使用该库向电子邮件消息添加收件人地址。
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 有关 Aspose.Email for .NET 的更多信息和高级功能，请参阅 [Aspose API 参考](https://reference。aspose.com/email/net/).
 
 本指南介绍了如何使用 Aspose.Email for .NET 在 C# 中指定收件人地址。您已经学习了如何创建电子邮件消息、添加收件人地址以及使用该库的功能发送电子邮件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

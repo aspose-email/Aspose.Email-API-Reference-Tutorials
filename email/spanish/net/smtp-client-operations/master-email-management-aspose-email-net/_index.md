@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión del correo electrónico con Aspose.Email .NET: una guía completa para usar ExchangeClient
 
 En el acelerado mundo digital actual, una gestión eficiente del correo electrónico es esencial tanto para la productividad personal como para el éxito profesional. Esta guía le mostrará cómo filtrar correos electrónicos eficazmente con la potente función ExchangeClient de Aspose.Email para .NET.
@@ -186,21 +181,18 @@ Optimizar el rendimiento es clave cuando se trabaja con grandes volúmenes de da
 Al dominar el ExchangeClient de Aspose.Email, podrá mejorar significativamente sus capacidades de gestión de correo electrónico. Esta guía le ha proporcionado las herramientas y técnicas necesarias para filtrar correos electrónicos eficazmente en diversos escenarios. Para explorar más a fondo lo que ofrece Aspose.Email para .NET, consulte su documentación o intente implementar estas soluciones en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Email?**
-   - Aspose.Email para .NET es una biblioteca que simplifica la creación y gestión de correos electrónicos y buzones de correo mediante C#.
-2. **¿Cómo instalo Aspose.Email?**
-   - Utilice el Administrador de paquetes NuGet, los comandos CLI o la instalación directa de IDE para agregarlo a su proyecto.
-3. **¿Cuáles son algunos usos comunes de ExchangeClient?**
-   - Automatizar el filtrado de correo electrónico según diversos criterios, como fecha, remitente y destinatario.
-4. **¿Puedo filtrar correos electrónicos por tipo de contenido?**
-   - Sí, utilizando generadores de consultas como `ExchangeQueryBuilder`, puede especificar tipos de contenido, incluidas notificaciones de entrega.
-5. **¿Qué pasa si mi aplicación falla al acceder a buzones de correo grandes?**
-   - Asegúrese de que la gestión de la memoria y de las conexiones sea eficiente, tal como se describe en la sección de consideraciones de rendimiento.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**¿Qué es Aspose.Email?**  
+Aspose.Email para .NET es una biblioteca que simplifica la creación y gestión de correos electrónicos y buzones de correo mediante C#.
 
-{{< /blocks/products/pf/main-container >}}
+**¿Cómo instalo Aspose.Email?**  
+Utilice el Administrador de paquetes NuGet, los comandos CLI o la instalación directa de IDE para agregarlo a su proyecto.
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**¿Cuáles son algunos usos comunes de ExchangeClient?**  
+Automatizar el filtrado de correo electrónico según diversos criterios, como fecha, remitente y destinatario.
 
-{{< blocks/products/products-backtop-button >}}
+**¿Puedo filtrar correos electrónicos por tipo de contenido?**  
+Sí, utilizando generadores de consultas como `ExchangeQueryBuilder`, puede especificar tipos de contenido, incluidas notificaciones de entrega.
+
+**¿Qué pasa si mi aplicación falla al acceder a buzones de correo grandes?**  
+Asegúrese de que la gestión de la memoria y de las conexiones sea eficiente, tal como se describe en la sección de consideraciones de rendimiento.

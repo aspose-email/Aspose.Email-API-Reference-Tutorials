@@ -52,12 +52,6 @@ url: /ar/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين عدة خوادم SMTP باستخدام Aspose.Email للغة Java
 
 ## مقدمة حول تكوين عدة خوادم SMTP باستخدام Aspose.Email للغة Java
@@ -195,11 +189,3 @@ A: نعم — فعّل `SmtpClient.setLogEnabled(true)` لالتقاط حوار 
 - [إتقان Aspose.Email للغة Java: دليل شامل لأتمتة البريد الإلكتروني وعمليات عميل SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [إتقان أتمتة البريد الإلكتروني مع Aspose.Email للغة Java: دليل شامل على عمليات عميل SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [كيفية إضافة تذييل البريد الإلكتروني وتخصيص رؤوس SMTP في Java باستخدام Aspose.Email](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

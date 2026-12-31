@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et afficher les pièces jointes d'un e-mail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -116,16 +111,21 @@ Dans ce tutoriel, vous avez appris à charger des e-mails et à afficher leurs p
 Pour explorer davantage les fonctionnalités d'Aspose.Email, envisagez des fonctionnalités plus avancées comme l'envoi d'e-mails avec pièces jointes ou l'analyse de types MIME complexes. Implémentez cette solution dès aujourd'hui et rationalisez vos processus de gestion des e-mails !
 
 ## Section FAQ
-1. **Comment installer Aspose.Email pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet pour ajouter la bibliothèque à votre projet.
-2. **Puis-je utiliser Aspose.Email sans licence complète ?**
-   - Oui, commencez par un essai gratuit ou demandez une licence temporaire à des fins d'évaluation.
-3. **Quels formats de fichiers Aspose.Email peut-il gérer ?**
-   - Il prend en charge divers formats de courrier électronique tels que EML, MSG et MHTML.
-4. **Comment résoudre les problèmes de pièces jointes manquantes ?**
-   - Vérifiez que les e-mails sources contiennent des pièces jointes avant le traitement.
-5. **Aspose.Email est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il est compatible avec .NET Framework et .NET Core/5+.
+
+**Comment installer Aspose.Email pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet pour ajouter la bibliothèque à votre projet.
+
+**Puis-je utiliser Aspose.Email sans licence complète ?**  
+Oui, commencez par un essai gratuit ou demandez une licence temporaire à des fins d'évaluation.
+
+**Quels formats de fichiers Aspose.Email peut-il gérer ?**  
+Il prend en charge divers formats de courrier électronique tels que EML, MSG et MHTML.
+
+**Comment résoudre les problèmes de pièces jointes manquantes ?**  
+Vérifiez que les e-mails sources contiennent des pièces jointes avant le traitement.
+
+**Aspose.Email est-il compatible avec toutes les versions de .NET ?**  
+Oui, il est compatible avec .NET Framework et .NET Core/5+.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Email, envisagez des fonct
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour approfondir vos connaissances et vos compétences avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

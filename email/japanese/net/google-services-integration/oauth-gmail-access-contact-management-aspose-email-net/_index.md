@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OAuth Gmail アクセスと連絡先管理を Aspose.Email for .NET と統合する
 
 ## 導入
@@ -156,16 +151,21 @@ contact.Save(outputDir + "/contact_out.vcf", ContactSaveFormat.VCard);
 **次のステップ**Aspose.Email が提供する追加機能を試して、さらなる統合を検討してください。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - 開発者がさまざまなプラットフォームで電子メールを操作できるようにする強力なライブラリ。
-2. **期限切れの OAuth トークンをどのように処理すればよいですか?**
-   - 必要に応じて、リフレッシュ トークンを使用して新しいアクセス トークンを取得します。
-3. **複数の Gmail アカウントから同時に連絡先を取得できますか?**
-   - はい、個別に初期化することで `IGmailClient` 各アカウントのインスタンス。
-4. **連絡先はどのような形式で保存できますか?**
-   - MSG と VCF は、Aspose.Email でサポートされている一般的な形式です。
-5. **取得できる連絡先の数に制限はありますか?**
-   - Google API には使用制限があります。詳細についてはドキュメントを参照してください。
+
+**Aspose.Email for .NET とは何ですか?**  
+開発者がさまざまなプラットフォームで電子メールを操作できるようにする強力なライブラリ。
+
+**期限切れの OAuth トークンをどのように処理すればよいですか?**  
+必要に応じて、リフレッシュ トークンを使用して新しいアクセス トークンを取得します。
+
+**複数の Gmail アカウントから同時に連絡先を取得できますか?**  
+はい、個別に初期化することで `IGmailClient` 各アカウントのインスタンス。
+
+**連絡先はどのような形式で保存できますか?**  
+MSG と VCF は、Aspose.Email でサポートされている一般的な形式です。
+
+**取得できる連絡先の数に制限はありますか?**  
+Google API には使用制限があります。詳細についてはドキュメントを参照してください。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -176,11 +176,3 @@ contact.Save(outputDir + "/contact_out.vcf", ContactSaveFormat.VCard);
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐこれらのテクニックをプロジェクトに実装し、安全で効率的な電子メール管理で .NET アプリケーションの機能を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

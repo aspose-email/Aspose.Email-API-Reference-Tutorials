@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-jegyzet olvasása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -137,20 +132,20 @@ Készen állsz kipróbálni? Kísérletezz különböző üzenettípusokkal, és
 
 ## GYIK szekció
 
-1. **Mi az a MAPI jegyzet?**  
-   A MAPI-megjegyzés egy e-mail üzenet része, amely a felhasználó által definiált információkat tárolja a Microsoft Outlook által használt formátumban.
+**Mi az a MAPI jegyzet?**  
+A MAPI-megjegyzés egy e-mail üzenet része, amely a felhasználó által definiált információkat tárolja a Microsoft Outlook által használt formátumban.
 
-2. **Hogyan kezeljem a hibákat egy MAPI jegyzet olvasása közben?**  
-   Használj try-catch blokkokat a kivételek kezelésére, és biztosítsd, hogy az alkalmazásod szabályosan kezelje a fájlhozzáférési problémákat.
+**Hogyan kezeljem a hibákat egy MAPI jegyzet olvasása közben?**  
+Használj try-catch blokkokat a kivételek kezelésére, és biztosítsd, hogy az alkalmazásod szabályosan kezelje a fájlhozzáférési problémákat.
 
-3. **Az Aspose.Email más típusú üzeneteket is tud olvasni a jegyzeteken kívül?**  
-   Igen, különféle üzenettípusokat támogat, például e-maileket, mellékleteket, naptárbejegyzéseket stb.
+**Az Aspose.Email más típusú üzeneteket is tud olvasni a jegyzeteken kívül?**  
+Igen, különféle üzenettípusokat támogat, például e-maileket, mellékleteket, naptárbejegyzéseket stb.
 
-4. **Milyen rendszerkövetelmények vannak az Aspose.Email .NET-ben való használatához?**  
-   Kompatibilis .NET környezetre van szüksége, és gondoskodnia kell arról, hogy minden függőség megfelelően telepítve legyen.
+**Milyen rendszerkövetelmények vannak az Aspose.Email .NET-ben való használatához?**  
+Kompatibilis .NET környezetre van szüksége, és gondoskodnia kell arról, hogy minden függőség megfelelően telepítve legyen.
 
-5. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Email használatával?**  
-   Igen, az Aspose fórumon keresztül is igénybe veheted a támogatást, vagy közvetlenül is kapcsolatba léphetsz a támogatási csapatukkal.
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Email használatával?**  
+Igen, az Aspose fórumon keresztül is igénybe veheted a támogatást, vagy közvetlenül is kapcsolatba léphetsz a támogatási csapatukkal.
 
 ## Erőforrás
 
@@ -162,11 +157,3 @@ Készen állsz kipróbálni? Kísérletezz különböző üzenettípusokkal, és
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ez az útmutató segít abban, hogy hatékonyan megvalósítsd és kibővítsd a MAPI jegyzetek olvasásának funkcionalitását az Aspose.Email for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

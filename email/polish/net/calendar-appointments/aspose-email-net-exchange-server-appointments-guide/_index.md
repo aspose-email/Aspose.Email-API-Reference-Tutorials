@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET do zarządzania spotkaniami na serwerze Exchange
 
 Zarządzanie spotkaniami na serwerze Exchange może być często trudne, zwłaszcza w przypadku dużych wolumenów danych. Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z **Aspose.Email dla .NET** aby bezproblemowo połączyć się z serwerem Exchange, tworzyć wiele spotkań, wyświetlać je na liście z obsługą stronicowania oraz optymalizować wydajność.
@@ -195,11 +190,3 @@ A: Paging jest używany głównie do listowania spotkań. Inne operacje mogą ni
 
 **P: Jak zarządzać licencjami podczas wdrażania aplikacji?**
 A: Przechowuj plik licencji w bezpiecznym miejscu i ładuj go w czasie wykonywania, aby nie ujawniać poufnych informacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Interactive MAPI Messages with Polls Using Aspose.Email for .NET
 
 Creating professional emails with interactive features like polls can significantly enhance organizational communication. In this comprehensive guide, we'll explore how to create and save MAPI messages with embedded polling options using Aspose.Email for .NET. This feature engages recipients by allowing them to vote on specific topics directly within the email.
@@ -175,11 +170,3 @@ A5: Yes, MAPI messages can be integrated into various systems like CRM or projec
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 We hope this guide has been helpful. If you have any questions or need further assistance, feel free to reach out in the Aspose community forums!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

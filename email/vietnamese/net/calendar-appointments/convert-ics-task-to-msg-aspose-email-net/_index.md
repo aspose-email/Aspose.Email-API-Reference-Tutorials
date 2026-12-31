@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách chuyển đổi tác vụ VCalendar (.ics) sang định dạng MSG bằng Aspose.Email cho .NET. Hướng dẫn này cung cấp phương pháp từng bước để chuyển đổi tác vụ liền mạch."
-"title": "Chuyển đổi tác vụ ICS sang định dạng MSG bằng Aspose.Email cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi tác vụ ICS sang định dạng MSG bằng Aspose.Email cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/calendar-appointments/convert-ics-task-to-msg-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi tác vụ ICS sang định dạng MSG bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ A5: Triển khai các khối try-catch để quản lý lỗi một cách hiệu
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Email cho .NET và hợp lý hóa quy trình quản lý tác vụ của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

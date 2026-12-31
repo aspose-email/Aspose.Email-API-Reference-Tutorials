@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak MapiTask Oluşturma ve Yapılandırma
 
 ## giriiş
@@ -135,20 +130,21 @@ Aspose.Email for .NET ile MapiTasks oluşturmak ve yapılandırmak, kütüphanen
 **Sonraki Adımlar:** Otomasyon araç setinizi genişletmek için Aspose.Email'in e-posta ekleri veya takvim entegrasyonu gibi daha gelişmiş özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Email for .NET'i nasıl yüklerim?**
-   - Kurulum bölümünde açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet UI'yi kullanarak yükleyin.
-   
-2. **Lisans olmadan Aspose.Email'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam işlevsellik testi için geçici bir lisans edinin.
 
-3. **Farklı zaman dilimleri için görevleri nasıl ayarlarım?**
-   - Kullanmak `TimeZone.CurrentTimeZone.GetUtcOffset` Görev tarihlerinize yerel ofsetler uygulamak için.
+**Aspose.Email for .NET'i nasıl yüklerim?**  
+Kurulum bölümünde açıklandığı gibi .NET CLI, Paket Yöneticisi Konsolu veya NuGet UI'yi kullanarak yükleyin.
 
-4. **Proje yönetiminde MapiTask kullanmanın faydaları nelerdir?**
-   - Tekrarlayan programları otomatikleştirerek tutarlı hatırlatmalar ve son tarihler sağlar.
+**Lisans olmadan Aspose.Email'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam işlevsellik testi için geçici bir lisans edinin.
 
-5. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**
-   - Uyumluluklarını kontrol edin [resmi dokümantasyon sayfası](https://reference.aspose.com/email/net/).
+**Farklı zaman dilimleri için görevleri nasıl ayarlarım?**  
+Kullanmak `TimeZone.CurrentTimeZone.GetUtcOffset` Görev tarihlerinize yerel ofsetler uygulamak için.
+
+**Proje yönetiminde MapiTask kullanmanın faydaları nelerdir?**  
+Tekrarlayan programları otomatikleştirerek tutarlı hatırlatmalar ve son tarihler sağlar.
+
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Uyumluluklarını kontrol edin [resmi dokümantasyon sayfası](https://reference.aspose.com/email/net/).
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı kılavuzları keşfedin [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)
@@ -159,11 +155,3 @@ Aspose.Email for .NET ile MapiTasks oluşturmak ve yapılandırmak, kütüphanen
 - **Destek:** Yardım isteyin [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Bu eğitimin projelerinizde Aspose.Email for .NET konusunda uzmanlaşmanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

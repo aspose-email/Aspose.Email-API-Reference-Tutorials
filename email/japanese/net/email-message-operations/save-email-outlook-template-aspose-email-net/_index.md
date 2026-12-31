@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して電子メールを Outlook テンプレート (.OFT) として保存する方法
 
 ## 導入
@@ -134,20 +129,20 @@ Aspose.Email for .NET を使用してメールをテンプレート（.OFT）フ
 
 ## FAQセクション
 
-1. **OFT ファイルとは何ですか?**
-   - OFT ファイルは、Microsoft Outlook が再利用できる電子メールを保存するために使用するテンプレート形式です。
+**OFT ファイルとは何ですか?**  
+OFT ファイルは、Microsoft Outlook が再利用できる電子メールを保存するために使用するテンプレート形式です。
 
-2. **Aspose.Email を使用して他の形式で保存できますか?**
-   - はい、Aspose.Email は MSG や EML などのさまざまな電子メール形式をサポートしています。
+**Aspose.Email を使用して他の形式で保存できますか?**  
+はい、Aspose.Email は MSG や EML などのさまざまな電子メール形式をサポートしています。
 
-3. **メール テンプレートのサイズに制限はありますか?**
-   - Aspose.Email は大きなファイルを適切に処理しますが、アプリケーションがメモリを効率的に管理できることを常に確認してください。
+**メール テンプレートのサイズに制限はありますか?**  
+Aspose.Email は大きなファイルを適切に処理しますが、アプリケーションがメモリを効率的に管理できることを常に確認してください。
 
-4. **OFT ファイルが正しく保存されない場合はどうすればトラブルシューティングできますか?**
-   - ディレクトリの権限を確認し、パスを検証し、必要な構成がすべて整っていることを確認します。
+**OFT ファイルが正しく保存されない場合はどうすればトラブルシューティングできますか?**  
+ディレクトリの権限を確認し、パスを検証し、必要な構成がすべて整っていることを確認します。
 
-5. **これを他のシステムと統合できますか?**
-   - もちろんです! Aspose.Email は、電子メール機能を必要とする幅広い自動化フレームワークやアプリケーション内で適切に動作します。
+**これを他のシステムと統合できますか?**  
+もちろんです! Aspose.Email は、電子メール機能を必要とする幅広い自動化フレームワークやアプリケーション内で適切に動作します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Aspose.Email for .NET を使用してメールをテンプレート（.OFT）フ
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

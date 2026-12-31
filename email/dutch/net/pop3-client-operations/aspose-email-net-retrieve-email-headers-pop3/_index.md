@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailheaders kunt ophalen met Aspose.Email met behulp van het POP3-protocol in .NET. Deze handleiding biedt een stapsgewijze handleiding voor ontwikkelaars."
-"title": "Hoe u e-mailheaders kunt ophalen met Aspose.Email en POP3 in .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u e-mailheaders kunt ophalen met Aspose.Email en POP3 in .NET: een uitgebreide handleiding"
 "url": "/nl/net/pop3-client-operations/aspose-email-net-retrieve-email-headers-pop3/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailheaders ophalen met Aspose.Email en POP3 in .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -74,11 +69,4 @@ using Aspose.Email.Clients.Pop3;
 
 // Initialiseer Pop3Client-instantie
 Pop3Client client = new Pop3Client("pop.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

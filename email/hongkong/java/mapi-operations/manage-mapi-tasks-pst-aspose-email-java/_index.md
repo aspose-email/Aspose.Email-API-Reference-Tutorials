@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 PST 中的 MAPI 任務
 
 有效率地管理 Microsoft Outlook MAPI 任務對於個人生產力和企業專案成功都至關重要。本指南將指導您使用強大的 Aspose.Email for Java 程式庫建立和管理 MAPI 任務。
@@ -156,20 +151,21 @@ taskFolder.addMapiMessageItem(task);
 - 與同事分享這些知識以提高團隊效率。
 
 ## 常見問題部分
-1. **什麼是 MAPI 任務？**
-   MAPI 任務是 Microsoft Outlook 中用於追蹤活動和截止日期的項目。
 
-2. **如何有效管理大型 PST 檔案？**
-   定期存檔舊任務、優化資料夾結構並監控記憶體使用量。
+**什麼是 MAPI 任務？**  
+MAPI 任務是 Microsoft Outlook 中用於追蹤活動和截止日期的項目。
 
-3. **Aspose.Email 可以處理多種文件格式嗎？**
-   是的，它支援各種電子郵件和儲存格式，包括 EML、MSG 和 PST。
+**如何有效管理大型 PST 檔案？**  
+定期存檔舊任務、優化資料夾結構並監控記憶體使用量。
 
-4. **PST 中的任務數量有限制嗎？**
-   限制取決於您的系統資源；有效管理大數據是關鍵。
+**Aspose.Email 可以處理多種文件格式嗎？**  
+是的，它支援各種電子郵件和儲存格式，包括 EML、MSG 和 PST。
 
-5. **設定任務屬性時常見的錯誤有哪些？**
-   常見問題包括日期格式不正確或必填欄位為空值。
+**PST 中的任務數量有限制嗎？**  
+限制取決於您的系統資源；有效管理大數據是關鍵。
+
+**設定任務屬性時常見的錯誤有哪些？**  
+常見問題包括日期格式不正確或必填欄位為空值。
 
 ## 資源
 - [Aspose.Email Java 文檔](https://reference.aspose.com/email/java/)
@@ -178,11 +174,3 @@ taskFolder.addMapiMessageItem(task);
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

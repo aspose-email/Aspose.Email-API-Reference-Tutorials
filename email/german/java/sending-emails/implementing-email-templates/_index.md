@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren von E-Mail-Vorlagen mit Aspose.Email
-
 
 ## Einführung
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Gibt es bewährte Methoden zum Entwerfen effektiver E-Mail-Vorlagen?
    - Ja, es gibt Best Practices für die Gestaltung von E-Mail-Vorlagen, darunter Responsive Design, die Vermeidung übermäßiger Bilder und die Optimierung für verschiedene E-Mail-Clients. Berücksichtigen Sie diese beim Erstellen von Vorlagen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

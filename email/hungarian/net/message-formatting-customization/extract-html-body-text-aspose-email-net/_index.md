@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML szövegtörzs kinyerése egyszerű szövegként az Aspose.Email .NET használatával e-mail adatfeldolgozáshoz
 
 ## Bevezetés
@@ -129,16 +124,20 @@ Készen állsz, hogy továbbfejleszd a projektedet? Fedezz fel további funkció
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Email .NET-et?**
-   - Ez egy könyvtár e-mail fájlok és üzenetek programozott kezeléséhez, beleértve az olvasást, írást és módosítást.
-2. **Hogyan illeszthetek be URL-eket a kinyert szövegbe?**
-   - Híváskor állítsd be a paramétert igaz értékre `GetHtmlBodyText`.
-3. **Ki tudok nyerni sima szöveget több e-mailből egyszerre?**
-   - Igen, minden egyes e-mail fájlt külön-külön kell feldolgozni, vagy a hatékonyság érdekében párhuzamos feldolgozási technikákat kell alkalmazni.
-4. **Mi történik, ha érvénytelen a jogosítványom?**
-   - A próbaverzió funkcióira korlátozódik, amíg érvényes licencet nem igényel.
-5. **Hol találok további példákat az Aspose.Email használatára?**
-   - Látogassa meg a [Aspose.Email GitHub adattár](https://github.com/aspose-email/Aspose.Email-for-.NET) kódmintákért és oktatóanyagokért.
+**Mire használják az Aspose.Email .NET-et?**  
+Ez egy könyvtár e-mail fájlok és üzenetek programozott kezeléséhez, beleértve az olvasást, írást és módosítást.
+
+**Hogyan illeszthetek be URL-eket a kinyert szövegbe?**  
+Híváskor állítsd be a paramétert igaz értékre `GetHtmlBodyText`.
+
+**Ki tudok nyerni sima szöveget több e-mailből egyszerre?**  
+Igen, minden egyes e-mail fájlt külön-külön kell feldolgozni, vagy a hatékonyság érdekében párhuzamos feldolgozási technikákat kell alkalmazni.
+
+**Mi történik, ha érvénytelen a jogosítványom?**  
+A próbaverzió funkcióira korlátozódik, amíg érvényes licencet nem igényel.
+
+**Hol találok további példákat az Aspose.Email használatára?**  
+Látogassa meg a [Aspose.Email GitHub adattár](https://github.com/aspose-email/Aspose.Email-for-.NET) kódmintákért és oktatóanyagokért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
@@ -149,11 +148,3 @@ Készen állsz, hogy továbbfejleszd a projektedet? Fedezz fel további funkció
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje útját még ma az Aspose.Email .NET-tel, és egyszerűsítse e-mail-feldolgozási feladatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

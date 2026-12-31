@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как эффективно управлять операциями электронной почты с помощью Aspose.Email для .NET. В этом руководстве рассматривается безопасное подключение, удаление и переименование папок IMAP."
-"title": "Мастер операций клиента IMAP в .NET с Aspose.Email&#58; Подключение, удаление и переименование папок"
+"title": "Мастер операций клиента IMAP в .NET с Aspose.Email: Подключение, удаление и переименование папок"
 "url": "/ru/net/imap-client-operations/master-imap-client-operations-net-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение операций клиента IMAP в .NET с помощью Aspose.Email
 
 ## Введение
@@ -207,11 +202,3 @@ Aspose.Email .NET может быть интегрирован в различн
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы теперь будете готовы уверенно обрабатывать операции клиента IMAP с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

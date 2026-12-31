@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server를 통해 Aspose.Email for .NET을 사용하여 이메일을 보내는 방법
 
 ## 소개
@@ -149,17 +144,12 @@ Aspose.Email for .NET을 사용할 수 있는 몇 가지 실용적인 애플리�
 - Aspose.Email을 사용하여 일정 관리와 같은 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - 다양한 프로토콜을 통한 이메일 전송 및 수신을 포함한 이메일 작업을 처리하도록 설계된 강력한 라이브러리입니다.
-2. **Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 네트워크 설정이 서버 URL에 대한 연결을 허용하는지 확인하세요. 인증 정보가 올바른지 확인하세요.
-3. **상업용 애플리케이션에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, 하지만 Aspose에서 적절한 라이선스를 받았는지 확인하세요.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email for .NET이란 무엇인가요?**  
+다양한 프로토콜을 통한 이메일 전송 및 수신을 포함한 이메일 작업을 처리하도록 설계된 강력한 라이브러리입니다.
 
-{{< /blocks/products/pf/main-container >}}
+**Exchange Server에서 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+네트워크 설정이 서버 URL에 대한 연결을 허용하는지 확인하세요. 인증 정보가 올바른지 확인하세요.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**상업용 애플리케이션에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, 하지만 Aspose에서 적절한 라이선스를 받았는지 확인하세요.

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как безопасно подключиться к серверу IMAP с помощью Aspose.Email для Java с помощью этого всеобъемлющего руководства. Откройте для себя пошаговые инструкции, советы по производительности и практические приложения."
-"title": "Как подключиться к серверу IMAP с помощью Aspose.Email для Java&#58; Полное руководство"
+"title": "Как подключиться к серверу IMAP с помощью Aspose.Email для Java: Полное руководство"
 "url": "/ru/java/imap-client-operations/aspose-email-java-imap-connection-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться к серверу IMAP с помощью Aspose.Email для Java: полное руководство
 
 ## Введение
@@ -164,11 +159,3 @@ class ConnectToIMAPServer {
 - [Бесплатная пробная версия](https://releases.aspose.com/email/java/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

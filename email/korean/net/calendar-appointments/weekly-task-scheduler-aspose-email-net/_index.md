@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 활용한 주간 작업 스케줄러: 일정 및 약속 관리 완벽 가이드
 
 ## 소개
@@ -144,11 +139,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **지원하다:** 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10).
 
 Aspose.Email for .NET을 활용하면 생산성을 향상시키고 작업 관리를 간소화하는 강력한 일정 관리 애플리케이션을 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

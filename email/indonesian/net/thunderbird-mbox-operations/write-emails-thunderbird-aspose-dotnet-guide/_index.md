@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara menulis pesan baru ke Thunderbird menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik untuk integrasi email yang lancar."
-"title": "Cara Menulis Email ke Thunderbird Menggunakan Aspose.Email untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menulis Email ke Thunderbird Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menulis Email ke Thunderbird Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -146,20 +141,20 @@ Langkah selanjutnya termasuk menjelajahi lebih banyak fitur Aspose.Email dan men
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani file mbox berukuran besar?**
-- Gunakan teknik pagination untuk memproses email dalam beberapa bagian daripada memuat seluruh file sekaligus.
+**Q1: Bagaimana cara menangani file mbox berukuran besar?**  
+Gunakan teknik pagination untuk memproses email dalam beberapa bagian daripada memuat seluruh file sekaligus.
 
-**Q2: Dapatkah saya mengintegrasikan ini dengan klien email lain selain Thunderbird?**
-- Ya, Aspose.Email mendukung berbagai format penyimpanan dan klien, membuatnya sangat serbaguna.
+**Q2: Dapatkah saya mengintegrasikan ini dengan klien email lain selain Thunderbird?**  
+Ya, Aspose.Email mendukung berbagai format penyimpanan dan klien, membuatnya sangat serbaguna.
 
-**Q3: Apa yang harus saya lakukan jika file mbox saya rusak?**
-- Gunakan fungsi perbaikan Aspose.Email untuk mencoba memulihkan file mbox.
+**Q3: Apa yang harus saya lakukan jika file mbox saya rusak?**  
+Gunakan fungsi perbaikan Aspose.Email untuk mencoba memulihkan file mbox.
 
-**Q4: Apakah ada batasan berapa banyak email yang dapat ditulis sekaligus?**
-- Tidak ada batasan khusus, tetapi pertimbangkan dampak kinerja saat menulis volume besar sekaligus.
+**Q4: Apakah ada batasan berapa banyak email yang dapat ditulis sekaligus?**  
+Tidak ada batasan khusus, tetapi pertimbangkan dampak kinerja saat menulis volume besar sekaligus.
 
-**Q5: Bagaimana cara memastikan keamanan thread saat menulis email?**
-- Gunakan mekanisme sinkronisasi seperti kunci untuk mengelola akses bersamaan ke file mbox.
+**Q5: Bagaimana cara memastikan keamanan thread saat menulis email?**  
+Gunakan mekanisme sinkronisasi seperti kunci untuk mengelola akses bersamaan ke file mbox.
 
 ## Sumber daya
 
@@ -172,11 +167,3 @@ Untuk bacaan dan sumber daya lebih lanjut:
 - **Mendukung:** [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan menyempurnakan proyek Anda dengan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

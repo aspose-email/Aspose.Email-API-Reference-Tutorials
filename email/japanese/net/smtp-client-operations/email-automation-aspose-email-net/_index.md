@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メール自動化をマスターする: Aspose.Email .NET によるメッセージの接続と管理
 
 ## 導入
@@ -143,16 +138,21 @@ Aspose.Email を使用する際の最適なパフォーマンス:
 次のステップでは、添付ファイルの処理や SMTP 経由の電子メールの送信など、Aspose.Email が提供する追加機能の検討が考えられます。
 
 ## FAQセクション（H2）
-1. **Aspose.Email for .NET を使用する主な目的は何ですか?**
-   - これは、.NET アプリケーション内で電子メール操作をプログラムで管理するために使用されます。
-2. **Aspose.Email で複数の IMAP サーバーを処理するにはどうすればよいですか?**
-   - 別々のインスタンスを作成することができます `ImapClient` 各サーバー接続のオブジェクト。
-3. **Aspose.Email を使用して電子メールも送信できますか?**
-   - はい、Aspose.Email は電子メールの送信にも SMTP をサポートしています。
-4. **IMAP 接続に失敗した場合はどうすればいいですか?**
-   - 資格情報とネットワーク設定を確認してください。 [Asposeフォーラム](https://forum.aspose.com/c/email/10) サポートのため。
-5. **このチュートリアルを拡張して電子メールの添付ファイルを処理するにはどうすればよいですか?**
-   - Aspose.Email の添付ファイル処理機能については、ドキュメントをご覧ください。
+
+**Aspose.Email for .NET を使用する主な目的は何ですか?**  
+これは、.NET アプリケーション内で電子メール操作をプログラムで管理するために使用されます。
+
+**Aspose.Email で複数の IMAP サーバーを処理するにはどうすればよいですか?**  
+別々のインスタンスを作成することができます `ImapClient` 各サーバー接続のオブジェクト。
+
+**Aspose.Email を使用して電子メールも送信できますか?**  
+はい、Aspose.Email は電子メールの送信にも SMTP をサポートしています。
+
+**IMAP 接続に失敗した場合はどうすればいいですか?**  
+資格情報とネットワーク設定を確認してください。 [Asposeフォーラム](https://forum.aspose.com/c/email/10) サポートのため。
+
+**このチュートリアルを拡張して電子メールの添付ファイルを処理するにはどうすればよいですか?**  
+Aspose.Email の添付ファイル処理機能については、ドキュメントをご覧ください。
 
 ## リソース
 - **ドキュメント**： [Aspose Email .NET ドキュメント](https://reference.aspose.com/email/net/)
@@ -163,11 +163,3 @@ Aspose.Email を使用する際の最適なパフォーマンス:
 - **サポートフォーラム**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email for .NET に関する理解とスキルを深めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

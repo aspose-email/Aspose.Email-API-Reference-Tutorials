@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Email for Java&#58; License & Email Handling Guide"
+title: "Mastering Aspose.Email for Java: License & Email Handling Guide"
 description: "Learn to apply a metered license and manage email operations with Aspose.Email for Java. Optimize your systems efficiently."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email in Java: A Comprehensive Guide to Metered Licenses and Email Handling
 
 Welcome to the definitive guide on leveraging Aspose.Email for Java. In today's digital landscape, efficient email management is key for businesses aiming to enhance their communication processes. This tutorial will demonstrate how to apply a metered license and handle various email operations using Aspose.Email for Java.
@@ -163,11 +158,3 @@ Ready to take your skills further? Implement what you’ve learned today and see
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Dive into the world of email management with Aspose.Email for Java and unlock new possibilities in your applications today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

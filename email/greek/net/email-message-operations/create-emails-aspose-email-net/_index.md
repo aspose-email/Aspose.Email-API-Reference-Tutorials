@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να ρυθμίσετε μηνύματα ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ message.Save(dstEmail, SaveOptions.DefaultEml);
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/email/net/)
 - [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

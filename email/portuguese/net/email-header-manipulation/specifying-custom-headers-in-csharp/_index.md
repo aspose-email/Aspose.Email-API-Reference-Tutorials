@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificando Cabeçalhos Personalizados em C#
-
-
 
 ## Introdução
 
@@ -105,11 +97,3 @@ Com certeza, o Aspose.Email para .NET atende a uma ampla gama de necessidades de
 No mundo dinâmico da comunicação por e-mail, cabeçalhos personalizados podem ser um divisor de águas, permitindo interações personalizadas e eficazes. Com o Aspose.Email para .NET, o processo de especificação de cabeçalhos personalizados em C# se torna simplificado e eficiente. Seguindo os passos descritos neste guia, você pode aproveitar o poder dos cabeçalhos personalizados para aprimorar a categorização, a personalização e o engajamento em suas comunicações por e-mail.
 
 Se você está pronto para levar sua comunicação por e-mail para o próximo nível, mergulhe no mundo dos cabeçalhos personalizados usando o Aspose.Email para .NET. Ao dominar essa técnica, você poderá enviar e-mails que gerem impacto nos destinatários e proporcionar uma experiência fluida e envolvente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

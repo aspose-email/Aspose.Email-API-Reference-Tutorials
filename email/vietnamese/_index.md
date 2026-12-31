@@ -54,10 +54,6 @@ url: /vi/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo cuộc hẹn lịch Aspose.Email cho .NET & Java
 
 Trong hướng dẫn này, bạn sẽ **tạo cuộc hẹn lịch Aspose.Email** bằng cả SDK .NET và Java. Cho dù bạn cần thêm lời mời họp vào quy trình doanh nghiệp, đồng bộ lịch Outlook và Exchange, hoặc chỉ đơn giản tạo các tệp iCalendar (ICS) cho các hệ thống downstream, hướng dẫn này sẽ chỉ cho bạn từng bước — từ việc xây dựng đối tượng cuộc hẹn đến việc gửi nó qua SMTP hoặc lưu dưới dạng tệp.
@@ -118,9 +114,8 @@ Phương thức `Save` trên `MailMessage` ghi tin nhắn vào tệp ở định
 
 ### Aspose.Email cho .NET: các hướng dẫn API xử lý email toàn diện
 
-{{% alert color="primary" %}}
-Khám phá sức mạnh của **Aspose.Email cho .NET** với các hướng dẫn sâu sắc của chúng tôi. Những hướng dẫn này cung cấp các chỉ dẫn từng bước và các ví dụ mã C# thực tế để phát triển các giải pháp quản lý email mạnh mẽ. Học cách soạn, gửi, nhận, chuyển đổi, phân tích và bảo mật email, tích hợp với Exchange Server, và xử lý các định dạng email khác nhau như PST, MSG và EML, cuối cùng nâng cao các ứng dụng .NET của bạn và tối ưu hoá các nhiệm vụ liên quan đến email.
-{{% /alert %}}
+> [!NOTE]
+> Khám phá sức mạnh của **Aspose.Email cho .NET** với các hướng dẫn sâu sắc của chúng tôi. Những hướng dẫn này cung cấp các chỉ dẫn từng bước và các ví dụ mã C# thực tế để phát triển các giải pháp quản lý email mạnh mẽ. Học cách soạn, gửi, nhận, chuyển đổi, phân tích và bảo mật email, tích hợp với Exchange Server, và xử lý các định dạng email khác nhau như PST, MSG và EML, cuối cùng nâng cao các ứng dụng .NET của bạn và tối ưu hoá các nhiệm vụ liên quan đến email.
 
 Explore our Aspose.Email for .NET tutorials:
 - [Bắt đầu với Aspose.Email cho .NET](./net/getting-started/)
@@ -147,9 +142,8 @@ Explore our Aspose.Email for .NET tutorials:
 
 ### Aspose.Email cho Java: các hướng dẫn API quản lý email mạnh mẽ
 
-{{% alert color="primary" %}}
-Mở khóa tiềm năng đầy đủ của **Aspose.Email cho Java** với thư viện hướng dẫn toàn diện của chúng tôi. Những hướng dẫn này cung cấp các ví dụ mã Java thực tế và giải thích rõ ràng để xây dựng các ứng dụng quản lý email mạnh mẽ. Khám phá các chủ đề như gửi và nhận email, cấu hình máy chủ SMTP, xử lý tệp đính kèm, bảo mật giao tiếp, và tích hợp với các dịch vụ email, giúp dự án phát triển Java của bạn có chức năng email vững chắc.
-{{% /alert %}}
+> [!NOTE]
+> Mở khóa tiềm năng đầy đủ của **Aspose.Email cho Java** với thư viện hướng dẫn toàn diện của chúng tôi. Những hướng dẫn này cung cấp các ví dụ mã Java thực tế và giải thích rõ ràng để xây dựng các ứng dụng quản lý email mạnh mẽ. Khám phá các chủ đề như gửi và nhận email, cấu hình máy chủ SMTP, xử lý tệp đính kèm, bảo mật giao tiếp, và tích hợp với các dịch vụ email, giúp dự án phát triển Java của bạn có chức năng email vững chắc.
 
 Explore our Aspose.Email for Java tutorials:
 - [Bắt đầu với Aspose.Email cho Java](./java/getting-started/)
@@ -205,10 +199,3 @@ Explore our Aspose.Email for Java tutorials:
 **Cập nhật lần cuối:** 2026-12-12  
 **Kiểm tra với:** Aspose.Email 24.11 cho .NET & Java  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

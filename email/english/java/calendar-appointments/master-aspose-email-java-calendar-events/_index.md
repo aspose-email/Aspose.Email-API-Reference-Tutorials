@@ -71,11 +71,6 @@ url: /java/calendar-appointments/master-aspose-email-java-calendar-events/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export calendar to PST with Aspose.Email for Java
 
 If you’re building a Java application that needs to share scheduling data with Outlook, you’ll often need to **export calendar to PST**. In this tutorial we’ll walk through everything you need—from creating a simple appointment to adding attendees and finally writing the events into a PST file, all with Aspose.Email for Java. By the end you’ll have a production‑ready solution that works on Windows, Linux, and macOS.
@@ -303,17 +298,8 @@ A: With the Unicode format (`FileFormatVersion.Unicode`), PST files can grow up 
 **Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Master Aspose.Email for Java: Efficiently Manage Outlook PST Files](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/)
 - [Master Creating and Saving Calendar Items with Aspose.Email for Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [How to Read Multiple Calendar Events from an ICS File Using Aspose.Email in Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

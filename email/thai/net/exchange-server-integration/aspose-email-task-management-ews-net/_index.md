@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการงานอย่างมีประสิทธิภาพใน .NET ด้วยการผสานรวม Aspose.Email และ EWS
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการงานอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการจัดการโครงการต่างๆ หรือการประสานงานทีม บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการผสานรวม Exchange Web Services (EWS) เพื่อการจัดการงานอย่างราบรื่นโดยใช้ Aspose.Email .NET
@@ -168,11 +163,3 @@ A5: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.co
 - **ซื้อ**:ซื้อใบอนุญาตหากจำเป็นผ่านทาง [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:ทดลองใช้ Aspose.Email ด้วยการทดลองใช้ฟรีที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

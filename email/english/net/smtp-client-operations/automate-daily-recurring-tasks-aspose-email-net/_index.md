@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Daily Recurring Tasks with Aspose.Email for .NET
 
 ## Introduction
@@ -199,22 +194,14 @@ Ready to put this into practice? Try implementing a daily recurring task in your
 
 ## FAQ Section
 
-1. **What is Aspose.Email for .NET used for?** 
-   It's used for creating, sending, and managing emails and tasks across various platforms programmatically.
+**What is Aspose.Email for .NET used for?**  
+It's used for creating, sending, and managing emails and tasks across various platforms programmatically.
 
-2. **How do I install Aspose.Email for .NET?**
-   Install it via NuGet using the provided commands or through Visual Studio’s Package Manager UI.
+**How do I install Aspose.Email for .NET?**  
+Install it via NuGet using the provided commands or through Visual Studio’s Package Manager UI.
 
-3. **Can I set a task to recur weekly instead of daily?**
-   Yes, you can modify the recurrence pattern type and interval as needed.
+**Can I set a task to recur weekly instead of daily?**  
+Yes, you can modify the recurrence pattern type and interval as needed.
 
-4. **What should I do if my tasks aren't saving correctly in Outlook?**
-   Ensure that your Outlook client supports MAPI tasks and verify that the file path is correct when saving.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**What should I do if my tasks aren't saving correctly in Outlook?**  
+Ensure that your Outlook client supports MAPI tasks and verify that the file path is correct when saving.

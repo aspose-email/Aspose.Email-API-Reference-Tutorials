@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Outlook takvim etkinliklerine eklerin nasıl ekleneceğini öğrenin. Bu kapsamlı kılavuz kurulum, uygulama ve optimizasyon ipuçlarını kapsar."
-"title": "Aspose.Email for .NET Kullanarak Outlook Takvim Etkinliklerine Ekler Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Email for .NET Kullanarak Outlook Takvim Etkinliklerine Ekler Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/net/calendar-appointments/add-attachments-outlook-calendar-aspose-email/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook Takvim Etkinliklerine Ekler Nasıl Eklenir
 
 ## giriiş
@@ -168,11 +163,3 @@ Aspose.Email çeşitli e-posta istemcilerini destekler, ancak belirli işlevler 
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu çözümü uygulamalarınızda uygularken ek destek ve bilgi için bu kaynakları inceleyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

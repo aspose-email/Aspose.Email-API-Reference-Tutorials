@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة ملفات OST باستخدام Aspose.Email لـ .NET: دليل شامل للمطورين
 
 ## مقدمة
@@ -140,20 +135,20 @@ task<PersonalStorage> personalStorage = PersonalStorage.FromFileAsync(dataDir + 
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بتثبيت Aspose.Email لـ .NET في مشروعي؟**
-   - استخدم .NET CLI أو Package Manager كما هو موضح سابقًا لإضافته إلى مشروعك.
+**كيف أقوم بتثبيت Aspose.Email لـ .NET في مشروعي؟**  
+استخدم .NET CLI أو Package Manager كما هو موضح سابقًا لإضافته إلى مشروعك.
 
-2. **هل يمكنني استخدام Aspose.Email لـ .NET مع تنسيقات ملفات أخرى إلى جانب OST؟**
-   - نعم، يدعم Aspose.Email مجموعة واسعة من تنسيقات البريد الإلكتروني وتخزين البيانات بما في ذلك PST وMSG.
+**هل يمكنني استخدام Aspose.Email لـ .NET مع تنسيقات ملفات أخرى إلى جانب OST؟**  
+نعم، يدعم Aspose.Email مجموعة واسعة من تنسيقات البريد الإلكتروني وتخزين البيانات بما في ذلك PST وMSG.
 
-3. **ماذا يجب أن أفعل إذا تعطل تطبيقي أثناء قراءة ملفات OST كبيرة الحجم؟**
-   - تأكد من إدارة الذاكرة بشكل صحيح عن طريق التخلص من الكائنات بشكل صحيح والتفكير في المعالجة في أجزاء أصغر.
+**ماذا يجب أن أفعل إذا تعطل تطبيقي أثناء قراءة ملفات OST كبيرة الحجم؟**  
+تأكد من إدارة الذاكرة بشكل صحيح عن طريق التخلص من الكائنات بشكل صحيح والتفكير في المعالجة في أجزاء أصغر.
 
-4. **هل هناك دعم للعمليات غير المتزامنة مع Aspose.Email؟**
-   - نعم، يوفر Aspose.Email طرقًا غير متزامنة لتحسين الأداء.
+**هل هناك دعم للعمليات غير المتزامنة مع Aspose.Email؟**  
+نعم، يوفر Aspose.Email طرقًا غير متزامنة لتحسين الأداء.
 
-5. **أين يمكنني العثور على مزيد من المعلومات حول استكشاف الأخطاء وإصلاحها مع Aspose.Email؟**
-   - قم بزيارة [منتديات أسبوزي](https://forum.aspose.com/c/email/10) للحصول على الدعم المجتمعي والرسمي.
+**أين يمكنني العثور على مزيد من المعلومات حول استكشاف الأخطاء وإصلاحها مع Aspose.Email؟**  
+قم بزيارة [منتديات أسبوزي](https://forum.aspose.com/c/email/10) للحصول على الدعم المجتمعي والرسمي.
 
 ## موارد
 - **التوثيق:** [مرجع واجهة برمجة تطبيقات Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -164,11 +159,3 @@ task<PersonalStorage> personalStorage = PersonalStorage.FromFileAsync(dataDir + 
 - **يدعم:** [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 سيزودك هذا الدليل بالمعرفة اللازمة لبدء العمل مع ملفات OST باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

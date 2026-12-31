@@ -76,10 +76,6 @@ url: /hi/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में फुटर जोड़ना और SMTP हेडर को कस्टमाइज़ करना
 
 ## परिचय
@@ -217,10 +213,3 @@ client.send(message);
 - [जावा ईमेल में Aspose.Email के साथ हेडर कैसे जोड़ें](/email/java/customizing-email-headers/)
 - [Aspose.Email के साथ जावा में ईमेल भेजना: SMTP क्लाइंट ऑपरेशन्स के लिए एक व्यापक गाइड](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Mail Message को कॉन्फ़िगर और बनाना Aspose Email जावा](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /hu/java/attachments-handling/retrieve-email-attachment-content-description
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá aspose email maven-t és kapja meg a leírást Java-ban
 
 ## Bevezetés
@@ -171,11 +167,3 @@ V: Látogassa meg az Aspose fórumokat, tekintse meg az online dokumentációt, 
 - [Aspose Email Java Betöltés és Mellékletek Ellenőrzése](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Hogyan adjon hozzá fejlécet – Bővítse az e‑mail metaadatait az Aspose.Email segítségével](/email/java/customizing-email-headers/enriching-email-metadata-through-headers/)
 - [Maven Aspose Email: TNEF mellékletek megőrzése EML-ben (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,11 +66,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Khách hàng EWS Java – Tự động Email với Aspose.Email
 
 ## Giới thiệu
@@ -275,15 +270,8 @@ A: Có. Thư viện xử lý các hộp thư có **hơn 200.000 tin nhắn** b�
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Khởi tạo Aspose.Email Java cho Exchange Server: Lấy thông tin hộp thư](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Kết nối hiệu quả và liệt kê tin nhắn Exchange bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Cách kết nối tới Exchange Server bằng EWS với Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

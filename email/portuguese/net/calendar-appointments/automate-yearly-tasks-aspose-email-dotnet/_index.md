@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize tarefas recorrentes anuais usando Aspose.Email para .NET
 
 Automatizar tarefas anuais pode economizar tempo e evitar prazos perdidos. Neste tutorial, você aprenderá a configurar uma tarefa recorrente anual usando o Aspose.Email para .NET.
@@ -145,20 +140,20 @@ Explore outras funcionalidades do Aspose.Email ou tente integrá-lo com outros s
 
 ## Seção de perguntas frequentes
 
-1. **Posso alterar a frequência de recorrência?**
-   Sim, ajuste o `Period` propriedade no padrão de recorrência para definir frequências diferentes.
+**Posso alterar a frequência de recorrência?**  
+Sim, ajuste o `Period` propriedade no padrão de recorrência para definir frequências diferentes.
 
-2. **E se meu fuso horário mudar?**
-   Atualizar o `localZone` e recalcule o intervalo de tempo para refletir as configurações precisas de data e hora.
+**E se meu fuso horário mudar?**  
+Atualizar o `localZone` e recalcule o intervalo de tempo para refletir as configurações precisas de data e hora.
 
-3. **Como faço para interromper uma tarefa recorrente?**
-   Modificar o `EndType` propriedade ou exclua a tarefa do seu sistema de armazenamento.
+**Como faço para interromper uma tarefa recorrente?**  
+Modificar o `EndType` propriedade ou exclua a tarefa do seu sistema de armazenamento.
 
-4. **O Aspose.Email .NET é gratuito?**
-   Ele está disponível para teste gratuito, mas o uso comercial exige a compra de uma licença.
+**O Aspose.Email .NET é gratuito?**  
+Ele está disponível para teste gratuito, mas o uso comercial exige a compra de uma licença.
 
-5. **Isso pode ser integrado a outros sistemas?**
-   Sim, ele pode ser usado junto com ferramentas de CRM e gerenciamento de projetos para agendamento abrangente de tarefas.
+**Isso pode ser integrado a outros sistemas?**  
+Sim, ele pode ser usado junto com ferramentas de CRM e gerenciamento de projetos para agendamento abrangente de tarefas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ Explore outras funcionalidades do Aspose.Email ou tente integrá-lo com outros s
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Este guia completo ajudará você a configurar uma tarefa recorrente anual com o Aspose.Email para .NET de forma eficiente. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

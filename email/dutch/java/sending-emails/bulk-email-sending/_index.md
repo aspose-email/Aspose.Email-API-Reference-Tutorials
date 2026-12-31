@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bulk e-mail verzenden met Aspose.Email
-
 
 ## Invoering
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 In deze handleiding hebt u geleerd hoe u bulk-e-mails kunt versturen met Aspose.Email voor Java. U kunt uw e-mailberichten aanpassen, ontvangers toevoegen en ze efficiënt naar meerdere ontvangers versturen, wat het een waardevolle tool maakt voor e-mailmarketing en -communicatie.
 
-
 ## Veelgestelde vragen (FAQ)
 
 ### Kan ik met Aspose.Email voor Java e-mails versturen naar een groot aantal ontvangers?
@@ -140,11 +132,3 @@ In deze handleiding hebt u geleerd hoe u bulk-e-mails kunt versturen met Aspose.
 
 ### Hoe kan ik omgaan met mislukte of teruggestuurde e-mails bij bulkverzending?
    Aspose.Email biedt functies voor het verwerken van meldingen over de bezorgstatus (DSN's) en het volgen van de bezorgstatus van e-mails. U kunt logica implementeren om teruggestuurde of mislukte e-mails naar behoefte te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

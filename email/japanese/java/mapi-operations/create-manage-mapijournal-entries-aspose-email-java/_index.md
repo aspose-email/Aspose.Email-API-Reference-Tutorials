@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で MAPI ジャーナル エントリを作成および管理する方法
 
 メール関連のタスクをプログラムで管理するのは、特にPSTファイル内のジャーナルエントリの作成と管理といった複雑な機能を扱う場合は、困難な場合があります。このチュートリアルでは、JavaでAspose.Emailライブラリを使用して、MAPIジャーナルエントリと添付ファイルを効率的に作成・管理する方法を説明します。Aspose.Email for Javaを活用することで、メール管理プロセスを効率化できます。
@@ -178,16 +173,21 @@ Aspose.Email for Java を使用して MAPI ジャーナルエントリを作成�
 カレンダー イベントの操作や Outlook サービスとの統合など、Aspose.Email の他の機能についても検討してみてください。
 
 ## FAQセクション
-1. **添付ファイルの問題をトラブルシューティングするにはどうすればよいですか?**
-   - ファイル パスが正しいこと、および指定された場所にファイルが存在することを確認します。
-2. **PST ファイルが大きい場合はどうなりますか?**
-   - パフォーマンスを向上させるには、エントリを複数の PST に分割することを検討してください。
-3. **これを他の電子メール形式でも使用できますか?**
-   - はい、Aspose.Email はさまざまな形式をサポートしています。詳細についてはドキュメントを確認してください。
-4. **添付ファイルの数に制限はありますか?**
-   - 実際の制限は、システムのメモリ容量とファイル サイズによって異なります。
-5. **Aspose.Email で例外を処理するにはどうすればよいですか?**
-   - 潜在的な IOExceptions またはその他の例外を管理するには、try-catch ブロックを使用します。
+
+**添付ファイルの問題をトラブルシューティングするにはどうすればよいですか?**  
+ファイル パスが正しいこと、および指定された場所にファイルが存在することを確認します。
+
+**PST ファイルが大きい場合はどうなりますか?**  
+パフォーマンスを向上させるには、エントリを複数の PST に分割することを検討してください。
+
+**これを他の電子メール形式でも使用できますか?**  
+はい、Aspose.Email はさまざまな形式をサポートしています。詳細についてはドキュメントを確認してください。
+
+**添付ファイルの数に制限はありますか?**  
+実際の制限は、システムのメモリ容量とファイル サイズによって異なります。
+
+**Aspose.Email で例外を処理するにはどうすればよいですか?**  
+潜在的な IOExceptions またはその他の例外を管理するには、try-catch ブロックを使用します。
 
 ## リソース
 - **ドキュメント**： [Aspose メール Java API](https://reference.aspose.com/email/java/)
@@ -195,11 +195,3 @@ Aspose.Email for Java を使用して MAPI ジャーナルエントリを作成�
 - **ライセンスを購入**： [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [評価用一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

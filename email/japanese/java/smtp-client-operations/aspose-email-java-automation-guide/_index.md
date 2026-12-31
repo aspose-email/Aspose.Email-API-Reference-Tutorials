@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email を使用して、Java でメールの作成と設定を自動化する方法を学びましょう。この詳細なガイドで、アプリケーションのメール機能を効率化しましょう。"
-"title": "Aspose.Email for Java のマスター&#58; メール自動化と SMTP クライアント操作の総合ガイド"
+"title": "Aspose.Email for Java のマスター: メール自動化と SMTP クライアント操作の総合ガイド"
 "url": "/ja/java/smtp-client-operations/aspose-email-java-automation-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java のマスター: メール自動化と SMTP クライアント操作の総合ガイド
 
 ## 導入
@@ -180,11 +175,3 @@ A: 電子メール処理を効率的に管理するために、バッチ処理�
 - **サポート：** コミュニティに参加して助けを求めましょう [Asposeフォーラム](https://forum。aspose.com/c/email/10).
 
 Java でメールを送信する準備はできましたか? 今すぐ Aspose.Email をお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

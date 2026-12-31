@@ -49,10 +49,6 @@ tags:
 title: Salvar e-mails em lote com Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar e-mails em lote com Aspose.Email para Java
 
 ## Respostas rápidas
@@ -173,10 +169,3 @@ A: Percorra uma lista de caminhos de arquivos, carregue cada mensagem, aplique m
 - [Como salvar mensagens Exchange como EML e MSG usando Aspose.Email para Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Como salvar e‑mails MSG com Aspose.Email para Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Converter EML para MSG com Aspose.Email para Java – Guia passo a passo](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

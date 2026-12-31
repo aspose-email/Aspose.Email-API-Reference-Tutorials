@@ -83,10 +83,6 @@ url: /ar/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج بريد إلكتروني داخل بريد إلكتروني – تحويل MSG إلى EML باستخدام Aspose.Email للـ Java
 
 ## المقدمة
@@ -258,18 +254,6 @@ outer.save("outer_with_embedded.msg");
 - **المشكلة:** تحويل MSG إلى EML يفقد التنسيق.  
   **الحل:** استخدم أحدث نسخة من Aspose.Email وتجنب تعديل كائن الرسالة قبل استدعاء `save`.
 
-## قسم الأسئلة المتكررة
-1. **ما هو Aspose.Email للـ Java؟**  
-   - مكتبة تتيح لك العمل مع صيغ البريد مثل MSG وEML في تطبيقات Java.  
-2. **كيف أقوم بتثبيت Aspose.Email باستخدام Maven؟**  
-   - أضف التبعية المحددة إلى ملف `pom.xml` الخاص بك.  
-3. **هل يمكنني تحليل المرفقات من الرسائل دون حفظها محليًا؟**  
-   - نعم، يمكنك معالجة المرفقات مباشرة في الذاكرة.  
-4. **هل يمكن إدراج رسائل متعددة في بريد إلكتروني واحد؟**  
-   - بالتأكيد! يمكنك إضافة عدد من الرسائل المضمنة حسب الحاجة.  
-5. **ماذا أفعل إذا لم تُظهر رسالتي المضمنة بشكل صحيح؟**  
-   - تأكد من إضافة المرفق بشكل صحيح وتحقق من أي مشكلات تنسيق.
-
 ## الأسئلة المتكررة
 **س: كيف أقوم بتحميل ملف MSG باستخدام Aspose.Email للـ Java؟**  
 ج: استخدم `MapiMessage.fromFile("path/to/file.msg")` لتحميل ملف MSG إلى كائن `MapiMessage`.
@@ -285,6 +269,21 @@ outer.save("outer_with_embedded.msg");
 
 **س: هل هناك أي مشاكل شائعة عند قراءة الرسائل المضمنة؟**  
 ج: تأكد من الإشارة إلى فهرس المرفق الصحيح وتحقق من أن المحتوى المضمن هو ملف MSG صالح.
+
+**س: ما هو Aspose.Email للـ Java؟**  
+ج: مكتبة تتيح لك العمل مع صيغ البريد مثل MSG وEML في تطبيقات Java.  
+
+**س: كيف أقوم بتثبيت Aspose.Email باستخدام Maven؟**  
+ج: أضف التبعية المحددة إلى ملف `pom.xml` الخاص بك.  
+
+**س: هل يمكنني تحليل المرفقات من الرسائل دون حفظها محليًا؟**  
+ج: نعم، يمكنك معالجة المرفقات مباشرة في الذاكرة.  
+
+**س: هل يمكن إدراج رسائل متعددة في بريد إلكتروني واحد؟**  
+ج: بالتأكيد! يمكنك إضافة عدد من الرسائل المضمنة حسب الحاجة.  
+
+**س: ماذا أفعل إذا لم تُظهر رسالتي المضمنة بشكل صحيح؟**  
+ج: تأكد من إضافة المرفق بشكل صحيح وتحقق من أي مشكلات تنسيق.
 
 ## الموارد
 - [توثيق Aspose.Email](https://reference.aspose.com/email/java/)  
@@ -316,10 +315,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

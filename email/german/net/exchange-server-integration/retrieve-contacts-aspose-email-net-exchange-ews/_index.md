@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Abrufen von Kontakten mit Aspose.Email und EWS in .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -133,16 +128,20 @@ Werden Sie noch heute aktiv und probieren Sie diese Implementierung in Ihren Pro
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Email für .NET?**
-   - Es handelt sich um eine Bibliothek, die die Interaktion mit E-Mail-Servern wie Exchange über verschiedene Protokolle, einschließlich EWS, erleichtert.
-2. **Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit einem Exchange-Server um?**
-   - Überprüfen Sie Ihre Anmeldeinformationen noch einmal und stellen Sie sicher, dass die Server-URL korrekt ist.
-3. **Kann Aspose.Email offline funktionieren?**
-   - Während es hauptsächlich mit Onlinediensten interagiert, können Sie lokale Dateien wie PST- oder MSG-Formate offline bearbeiten.
-4. **Gibt es eine Begrenzung für die Anzahl der Kontakte, die ich gleichzeitig abrufen kann?**
-   - Die Kontaktbeschränkungen hängen von der Konfiguration Ihres Exchange-Servers ab. Wenden Sie sich bei Bedarf an Ihren Systemadministrator.
-5. **Wie aktualisiere ich die Informationen eines Kontakts mit Aspose.Email?**
-   - Nutzen Sie die `UpdateContact` Methode nach dem Ändern der Eigenschaften eines `MapiContact`.
+**Was ist Aspose.Email für .NET?**  
+Es handelt sich um eine Bibliothek, die die Interaktion mit E-Mail-Servern wie Exchange über verschiedene Protokolle, einschließlich EWS, erleichtert.
+
+**Wie gehe ich mit Authentifizierungsfehlern bei der Verbindung mit einem Exchange-Server um?**  
+Überprüfen Sie Ihre Anmeldeinformationen noch einmal und stellen Sie sicher, dass die Server-URL korrekt ist.
+
+**Kann Aspose.Email offline funktionieren?**  
+Während es hauptsächlich mit Onlinediensten interagiert, können Sie lokale Dateien wie PST- oder MSG-Formate offline bearbeiten.
+
+**Gibt es eine Begrenzung für die Anzahl der Kontakte, die ich gleichzeitig abrufen kann?**  
+Die Kontaktbeschränkungen hängen von der Konfiguration Ihres Exchange-Servers ab. Wenden Sie sich bei Bedarf an Ihren Systemadministrator.
+
+**Wie aktualisiere ich die Informationen eines Kontakts mit Aspose.Email?**  
+Nutzen Sie die `UpdateContact` Methode nach dem Ändern der Eigenschaften eines `MapiContact`.
 
 ## Ressourcen
 
@@ -152,11 +151,3 @@ Werden Sie noch heute aktiv und probieren Sie diese Implementierung in Ihren Pro
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

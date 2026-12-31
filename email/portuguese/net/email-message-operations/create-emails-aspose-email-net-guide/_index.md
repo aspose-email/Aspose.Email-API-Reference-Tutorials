@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um e-mail usando Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -148,20 +143,20 @@ Experimente e coloque em prática o que você aprendeu hoje!
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Email para .NET em aplicativos comerciais?**
-   - Sim, desde que você tenha a licença apropriada da Aspose.
+**Posso usar o Aspose.Email para .NET em aplicativos comerciais?**  
+Sim, desde que você tenha a licença apropriada da Aspose.
 
-2. **Quais formatos de arquivo o Aspose.Email pode manipular?**
-   - Ele suporta vários formatos, incluindo EML, MSG e MHTML, entre outros.
+**Quais formatos de arquivo o Aspose.Email pode manipular?**  
+Ele suporta vários formatos, incluindo EML, MSG e MHTML, entre outros.
 
-3. **O Aspose.Email é compatível com todas as versões do .NET?**
-   - Sim, é compatível com a maioria dos frameworks .NET mais recentes.
+**O Aspose.Email é compatível com todas as versões do .NET?**  
+Sim, é compatível com a maioria dos frameworks .NET mais recentes.
 
-4. **Como gerenciar grandes volumes de e-mail?**
-   - Utilize práticas eficientes de gerenciamento de memória e processamento em lote sempre que possível.
+**Como gerenciar grandes volumes de e-mail?**  
+Utilize práticas eficientes de gerenciamento de memória e processamento em lote sempre que possível.
 
-5. **E se eu encontrar um erro ao salvar e-mails?**
-   - Certifique-se de que os caminhos estejam corretos e que as permissões de arquivo estejam definidas adequadamente.
+**E se eu encontrar um erro ao salvar e-mails?**  
+Certifique-se de que os caminhos estejam corretos e que as permissões de arquivo estejam definidas adequadamente.
 
 ## Recursos
 
@@ -174,11 +169,3 @@ Para obter mais assistência e informações mais detalhadas, visite estes recur
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Comece a criar suas soluções de gerenciamento de e-mail hoje mesmo com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

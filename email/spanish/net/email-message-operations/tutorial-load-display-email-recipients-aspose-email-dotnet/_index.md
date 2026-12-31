@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a utilizar Aspose.Email para .NET para cargar y mostrar de manera eficiente la información del destinatario del correo electrónico con esta guía paso a paso."
-"title": "Cargar y mostrar destinatarios de correo electrónico con Aspose.Email para .NET&#58; una guía completa"
+"title": "Cargar y mostrar destinatarios de correo electrónico con Aspose.Email para .NET: una guía completa"
 "url": "/es/net/email-message-operations/tutorial-load-display-email-recipients-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cargar y mostrar destinatarios de correo electrónico mediante Aspose.Email para .NET
 ## Introducción
 En el mundo digital actual, gestionar eficazmente los datos de correo electrónico es esencial para empresas y desarrolladores. Tanto si desarrolla una herramienta interna como si automatiza flujos de trabajo de correo electrónico, extraer y mostrar la información de los destinatarios puede impulsar la productividad. Esta guía completa le guiará en el uso de Aspose.Email para .NET para cargar un mensaje de correo electrónico y mostrar la información de sus destinatarios.
@@ -113,16 +108,22 @@ Al trabajar con Aspose.Email en aplicaciones .NET, tenga en cuenta estos consejo
 En este tutorial, aprendiste a cargar un mensaje de correo electrónico con Aspose.Email y a mostrar la información del destinatario. Este conocimiento básico puede ampliarse para crear aplicaciones de procesamiento de correo electrónico más complejas o integrarse con otros sistemas.
 Como próximos pasos, considere explorar funciones adicionales de Aspose.Email para .NET, como el envío de correos electrónicos o la conversión entre diferentes formatos. Experimente con la biblioteca para descubrir cómo se integra en sus proyectos.
 ## Sección de preguntas frecuentes
-1. **¿Qué es MapiMessage?**
-   - Es una clase en Aspose.Email que se utiliza para manejar mensajes con formato MAPI.
-2. **¿Cómo puedo empezar a utilizar Aspose.Email para .NET?**
-   - Instale la biblioteca a través de NuGet y configure su licencia.
-3. **¿Puedo procesar correos electrónicos de otros formatos además de MSG?**
-   - Sí, Aspose.Email admite varios formatos de correo electrónico como EML, MBOX, etc.
-4. **¿Cuáles son los problemas comunes al utilizar Aspose.Email para .NET?**
-   - Los problemas comunes incluyen errores de ruta de archivo y limitaciones de funciones sin licencia; asegúrese de realizar una configuración adecuada para evitarlos.
-5. **¿Cómo puedo optimizar el rendimiento con grandes conjuntos de datos de correo electrónico?**
-   - Utilice el procesamiento asincrónico y administre la memoria de manera eficiente eliminando objetos después de su uso.
+
+**¿Qué es MapiMessage?**  
+Es una clase en Aspose.Email que se utiliza para manejar mensajes con formato MAPI.
+
+**¿Cómo puedo empezar a utilizar Aspose.Email para .NET?**  
+Instale la biblioteca a través de NuGet y configure su licencia.
+
+**¿Puedo procesar correos electrónicos de otros formatos además de MSG?**  
+Sí, Aspose.Email admite varios formatos de correo electrónico como EML, MBOX, etc.
+
+**¿Cuáles son los problemas comunes al utilizar Aspose.Email para .NET?**  
+Los problemas comunes incluyen errores de ruta de archivo y limitaciones de funciones sin licencia; asegúrese de realizar una configuración adecuada para evitarlos.
+
+**¿Cómo puedo optimizar el rendimiento con grandes conjuntos de datos de correo electrónico?**  
+Utilice el procesamiento asincrónico y administre la memoria de manera eficiente eliminando objetos después de su uso.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Descargar**: [Comunicados de prensa por correo electrónico de Aspose](https://releases.aspose.com/email/net/)
@@ -131,11 +132,3 @@ Como próximos pasos, considere explorar funciones adicionales de Aspose.Email p
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 Esperamos que esta guía te haya sido útil para demostrar cómo usar Aspose.Email para .NET y gestionar la información de los destinatarios de correo electrónico. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

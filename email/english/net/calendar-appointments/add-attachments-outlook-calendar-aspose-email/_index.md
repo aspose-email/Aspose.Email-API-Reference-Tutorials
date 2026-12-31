@@ -1,5 +1,5 @@
 ---
-title: "How to Add Attachments to Outlook Calendar Events Using Aspose.Email for .NET&#58; A Step-by-Step Guide"
+title: "How to Add Attachments to Outlook Calendar Events Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to add attachments to Outlook calendar events using Aspose.Email for .NET. This comprehensive guide covers setup, implementation, and optimization tips."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Attachments to Outlook Calendar Events Using Aspose.Email for .NET
 
 ## Introduction
@@ -173,11 +168,3 @@ Aspose.Email supports various email clients, but specific functionalities may va
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 Explore these resources for additional support and information as you implement this solution in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

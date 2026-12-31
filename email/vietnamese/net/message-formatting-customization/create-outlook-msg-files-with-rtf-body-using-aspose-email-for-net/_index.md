@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo tệp MSG Outlook có phần thân RTF bằng Aspose.Email cho .NET
 ## Giới thiệu
 Tạo tệp tin nhắn Outlook (MSG) từ email HTML có thể là một nhiệm vụ phức tạp nếu không có đúng công cụ. Với Aspose.Email for .NET, quá trình này trở nên liền mạch, cho phép bạn chuyển đổi email dựa trên HTML sang định dạng MSG tương thích với Outlook một cách hiệu quả.
@@ -114,16 +109,22 @@ Trong hướng dẫn này, bạn đã học cách tạo tệp MSG Outlook với 
 Bước tiếp theo, hãy khám phá các tính năng bổ sung của Aspose.Email, chẳng hạn như đọc và sửa đổi các tệp MSG hiện có hoặc tích hợp với các hệ thống khác như SharePoint hoặc cơ sở dữ liệu.
 Hãy thử triển khai giải pháp này vào dự án của bạn để hợp lý hóa quy trình xử lý email!
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Email miễn phí không?**
-   - Có, bạn có thể tải xuống giấy phép tạm thời để khám phá đầy đủ tính năng mà không bị giới hạn.
-2. **Tôi phải xử lý tệp đính kèm như thế nào khi tạo tệp MSG?**
-   - Sử dụng `Attachments` tài sản của `MailMessage` để thêm bất kỳ tệp đính kèm cần thiết nào trước khi chuyển đổi nó thành `MapiMessage`.
-3. **Aspose.Email có tương thích với .NET Core và .NET 5/6 không?**
-   - Có, Aspose.Email hoàn toàn tương thích với các phiên bản .NET hiện đại.
-4. **Giới hạn kích thước tệp tin MSG là gì?**
-   - Tệp MSG có thể khá lớn, nhưng giới hạn thực tế phụ thuộc vào nội dung email và tệp đính kèm.
-5. **Tôi có thể chuyển đổi file MSG trở lại HTML không?**
-   - Có, bạn có thể sử dụng phương pháp của Aspose.Email để đọc tệp MSG và trích xuất nội dung HTML của chúng.
+
+**Tôi có thể sử dụng Aspose.Email miễn phí không?**  
+Có, bạn có thể tải xuống giấy phép tạm thời để khám phá đầy đủ tính năng mà không bị giới hạn.
+
+**Tôi phải xử lý tệp đính kèm như thế nào khi tạo tệp MSG?**  
+Sử dụng `Attachments` tài sản của `MailMessage` để thêm bất kỳ tệp đính kèm cần thiết nào trước khi chuyển đổi nó thành `MapiMessage`.
+
+**Aspose.Email có tương thích với .NET Core và .NET 5/6 không?**  
+Có, Aspose.Email hoàn toàn tương thích với các phiên bản .NET hiện đại.
+
+**Giới hạn kích thước tệp tin MSG là gì?**  
+Tệp MSG có thể khá lớn, nhưng giới hạn thực tế phụ thuộc vào nội dung email và tệp đính kèm.
+
+**Tôi có thể chuyển đổi file MSG trở lại HTML không?**  
+Có, bạn có thể sử dụng phương pháp của Aspose.Email để đọc tệp MSG và trích xuất nội dung HTML của chúng.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
 - [Tải xuống Aspose.Email cho .NET](https://releases.aspose.com/email/net/)
@@ -132,11 +133,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn để hợp 
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 Khám phá các tài nguyên này để hiểu sâu hơn về khả năng của Aspose.Email và bắt đầu xây dựng các giải pháp email mạnh mẽ ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

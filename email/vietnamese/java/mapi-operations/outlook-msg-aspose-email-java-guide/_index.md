@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tải và phân tích cú pháp các tệp MSG của Outlook một cách hiệu quả bằng Aspose.Email for Java. Hướng dẫn này bao gồm thiết lập, truy cập các thuộc tính email và các ứng dụng thực tế."
-"title": "Cách tải và phân tích tệp MSG của Outlook bằng Aspose.Email cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách tải và phân tích tệp MSG của Outlook bằng Aspose.Email cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/mapi-operations/outlook-msg-aspose-email-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và phân tích tệp MSG của Outlook bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -160,16 +155,20 @@ Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này vào d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Email với Maven?**
-   - Thêm khối phụ thuộc được hiển thị trước đó vào `pom.xml`.
-2. **Nếu ứng dụng của tôi cần xử lý nhiều tệp MSG cùng lúc thì sao?**
-   - Hãy cân nhắc sử dụng đa luồng hoặc xử lý không đồng bộ để đạt hiệu quả.
-3. **Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**
-   - Có, nhưng sẽ có giới hạn đánh giá trừ khi bạn nộp đơn xin cấp giấy phép tạm thời.
-4. **Tôi phải xử lý ngoại lệ như thế nào khi tải tệp MSG?**
-   - Sử dụng các khối try-catch xung quanh mã tải tệp của bạn để quản lý các lỗi tiềm ẩn một cách hiệu quả.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Email cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) Và [Tải xuống trang](https://releases.aspose.com/email/java/).
+**Làm thế nào để thiết lập Aspose.Email với Maven?**  
+Thêm khối phụ thuộc được hiển thị trước đó vào `pom.xml`.
+
+**Nếu ứng dụng của tôi cần xử lý nhiều tệp MSG cùng lúc thì sao?**  
+Hãy cân nhắc sử dụng đa luồng hoặc xử lý không đồng bộ để đạt hiệu quả.
+
+**Tôi có thể sử dụng Aspose.Email mà không cần giấy phép không?**  
+Có, nhưng sẽ có giới hạn đánh giá trừ khi bạn nộp đơn xin cấp giấy phép tạm thời.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi tải tệp MSG?**  
+Sử dụng các khối try-catch xung quanh mã tải tệp của bạn để quản lý các lỗi tiềm ẩn một cách hiệu quả.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Email cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/java/) Và [Tải xuống trang](https://releases.aspose.com/email/java/).
 
 ## Tài nguyên
 
@@ -179,11 +178,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này vào d
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Email](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Tham gia thảo luận](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

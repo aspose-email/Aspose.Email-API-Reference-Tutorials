@@ -67,10 +67,6 @@ url: /el/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση συνημμένων TNEF σε EML με Maven Aspose Email
 
 ## Εισαγωγή
@@ -244,10 +240,3 @@ A: Απόλυτα. Μόλις έχετε το αντικείμενο `MailMessag
 - [Οδηγός Συνημμένων Tnef για Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Αποθήκευση EML με TNEF χρησιμοποιώντας Aspose.Email για Java – Πλήρης Οδηγός](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [Εξαγωγή Συνημμένων Email σε Java με Aspose.Email – Πλήρης Οδηγός](/email/java/attachments-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

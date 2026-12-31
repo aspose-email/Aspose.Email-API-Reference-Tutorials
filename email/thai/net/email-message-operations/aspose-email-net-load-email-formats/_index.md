@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลดไฟล์ EML, HTML, MHTML และ MSG โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -161,17 +156,20 @@ Aspose.Email สำหรับ .NET ช่วยปรับปรุงแอ�
 
 ## ส่วนคำถามที่พบบ่อย
 
-1. **Aspose.Email รองรับรูปแบบไฟล์อะไรบ้าง?**
-   - รองรับ EML, HTML, MHTML, MSG และอื่นๆ
-   
-2. **ฉันจะได้รับใบอนุญาตทดลองใช้งานฟรีได้อย่างไร?**
-   - เยี่ยม [เว็บไซต์ของ Aspose](https://purchase.aspose.com/temporary-license/) เพื่อขออันหนึ่ง
-3. **ฉันสามารถใช้ Aspose.Email ในแอพพลิเคชั่นเชิงพาณิชย์ได้หรือไม่**
-   - ใช่ หลังจากซื้อใบอนุญาตแล้ว สามารถนำไปใช้เพื่อวัตถุประสงค์เชิงพาณิชย์ได้
-4. **ปัญหาทั่วไปเมื่อโหลดอีเมลคืออะไร?**
-   - เส้นทางไฟล์ไม่ถูกต้องหรือการขาดการอ้างอิงมักทำให้เกิดปัญหา
-5. **ฉันจะรวม Aspose.Email เข้ากับระบบอื่นได้อย่างไร**
-   - ใช้ API ที่ครอบคลุมเพื่อเชื่อมต่อและแลกเปลี่ยนข้อมูลระหว่างแพลตฟอร์มที่แตกต่างกัน
+**Aspose.Email รองรับรูปแบบไฟล์อะไรบ้าง?**  
+รองรับ EML, HTML, MHTML, MSG และอื่นๆ
+
+**ฉันจะได้รับใบอนุญาตทดลองใช้งานฟรีได้อย่างไร?**  
+เยี่ยม [เว็บไซต์ของ Aspose](https://purchase.aspose.com/temporary-license/) เพื่อขออันหนึ่ง
+
+**ฉันสามารถใช้ Aspose.Email ในแอพพลิเคชั่นเชิงพาณิชย์ได้หรือไม่**  
+ใช่ หลังจากซื้อใบอนุญาตแล้ว สามารถนำไปใช้เพื่อวัตถุประสงค์เชิงพาณิชย์ได้
+
+**ปัญหาทั่วไปเมื่อโหลดอีเมลคืออะไร?**  
+เส้นทางไฟล์ไม่ถูกต้องหรือการขาดการอ้างอิงมักทำให้เกิดปัญหา
+
+**ฉันจะรวม Aspose.Email เข้ากับระบบอื่นได้อย่างไร**  
+ใช้ API ที่ครอบคลุมเพื่อเชื่อมต่อและแลกเปลี่ยนข้อมูลระหว่างแพลตฟอร์มที่แตกต่างกัน
 
 ## ทรัพยากร
 - [เอกสารประกอบอีเมล Aspose](https://reference.aspose.com/email/net/)
@@ -180,11 +178,3 @@ Aspose.Email สำหรับ .NET ช่วยปรับปรุงแอ�
 - [ข้อมูลทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

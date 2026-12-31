@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wdrożyć weryfikację adresu e-mail za pomocą Aspose.Email dla .NET, aby zapewnić dokładność i niezawodność adresów e-mail w swojej aplikacji."
-"title": "Jak weryfikować adresy e-mail za pomocą Aspose.Email dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak weryfikować adresy e-mail za pomocą Aspose.Email dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/email-parsing-analysis/aspose-email-net-email-validation-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak walidować adresy e-mail za pomocą Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -137,20 +132,20 @@ Gotowy, aby to wprowadzić w życie? Zacznij od wypróbowania prostej implementa
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Email dla .NET?**
-   - Kompleksowa biblioteka do zarządzania operacjami związanymi z pocztą e-mail, w tym jej walidacją, w aplikacjach .NET.
+**Czym jest Aspose.Email dla .NET?**  
+Kompleksowa biblioteka do zarządzania operacjami związanymi z pocztą e-mail, w tym jej walidacją, w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Email za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie funkcji przed zakupem lub nabyciem tymczasowej licencji.
+**Czy mogę używać Aspose.Email za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna umożliwiająca przetestowanie funkcji przed zakupem lub nabyciem tymczasowej licencji.
 
-3. **Jak postępować z nieprawidłowymi adresami e-mail?**
-   - Użyj `ValidationResult` obiekt, aby uzyskać szczegółowe komunikaty o błędach i odpowiednio zająć się problemem.
+**Jak postępować z nieprawidłowymi adresami e-mail?**  
+Użyj `ValidationResult` obiekt, aby uzyskać szczegółowe komunikaty o błędach i odpowiednio zająć się problemem.
 
-4. **Czy wyszukiwanie DNS jest konieczne podczas walidacji?**
-   - Aby zapewnić dokładną walidację, można wykonać opcjonalne wyszukiwanie DNS w celu sprawdzenia istnienia domeny.
+**Czy wyszukiwanie DNS jest konieczne podczas walidacji?**  
+Aby zapewnić dokładną walidację, można wykonać opcjonalne wyszukiwanie DNS w celu sprawdzenia istnienia domeny.
 
-5. **Jakie są najczęstsze pułapki w walidacji adresów e-mail?**
-   - Typowymi przeoczeniami są ignorowanie domen zinternacjonalizowanych lub niesprawdzanie jednorazowych adresów e-mail.
+**Jakie są najczęstsze pułapki w walidacji adresów e-mail?**  
+Typowymi przeoczeniami są ignorowanie domen zinternacjonalizowanych lub niesprawdzanie jednorazowych adresów e-mail.
 
 ## Zasoby
 
@@ -162,11 +157,3 @@ Gotowy, aby to wprowadzić w życie? Zacznij od wypróbowania prostej implementa
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Ten przewodnik dostarcza Ci narzędzi do efektywnego wdrożenia i wykorzystania walidacji e-mail w Twoich aplikacjach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý và phân loại email hiệu quả trong Outlook bằng Aspose.Email cho .NET. Thực hiện theo hướng dẫn này để nâng cao khả năng tổ chức và năng suất email."
-"title": "Làm chủ danh mục email Outlook với Aspose.Email .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ danh mục email Outlook với Aspose.Email .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/calendar-appointments/mastering-outlook-email-categories-aspose-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ danh mục email Outlook với Aspose.Email .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -148,17 +143,20 @@ Sẵn sàng triển khai? Hãy bắt đầu thử nghiệm các đoạn mã đư
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Email cho .NET là gì?**
-   - Một thư viện được thiết kế để quản lý các hoạt động email trong các ứng dụng .NET, bao gồm cả việc xử lý tin nhắn Outlook.
-   
-2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
-   - Sử dụng trình quản lý gói NuGet hoặc .NET CLI như mô tả trong phần thiết lập.
-3. **Tôi có thể sử dụng bản dùng thử miễn phí của Aspose.Email không?**
-   - Có, bạn có thể tải xuống giấy phép tạm thời để đánh giá các tính năng của nó.
-4. **Một số vấn đề thường gặp khi thiết lập danh mục là gì?**
-   - Đường dẫn tệp không chính xác và tên danh mục không khớp là những vấn đề thường gặp; hãy đảm bảo độ chính xác để tránh lỗi.
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email?**
-   - Tập trung vào việc sử dụng bộ nhớ hiệu quả, đặc biệt là khi xử lý khối lượng lớn tin nhắn.
+**Aspose.Email cho .NET là gì?**  
+Một thư viện được thiết kế để quản lý các hoạt động email trong các ứng dụng .NET, bao gồm cả việc xử lý tin nhắn Outlook.
+
+**Làm thế nào để cài đặt Aspose.Email cho .NET?**  
+Sử dụng trình quản lý gói NuGet hoặc .NET CLI như mô tả trong phần thiết lập.
+
+**Tôi có thể sử dụng bản dùng thử miễn phí của Aspose.Email không?**  
+Có, bạn có thể tải xuống giấy phép tạm thời để đánh giá các tính năng của nó.
+
+**Một số vấn đề thường gặp khi thiết lập danh mục là gì?**  
+Đường dẫn tệp không chính xác và tên danh mục không khớp là những vấn đề thường gặp; hãy đảm bảo độ chính xác để tránh lỗi.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất khi sử dụng Aspose.Email?**  
+Tập trung vào việc sử dụng bộ nhớ hiệu quả, đặc biệt là khi xử lý khối lượng lớn tin nhắn.
 
 ## Tài nguyên
 
@@ -167,11 +165,3 @@ Sẵn sàng triển khai? Hãy bắt đầu thử nghiệm các đoạn mã đư
 - **Mua giấy phép:** [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Email miễn phí](https://releases.aspose.com/email/net/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Scopri come utilizzare Aspose.Email per .NET per visualizzare informazioni dettagliate sulle cartelle all'interno di un file PST di Outlook. Migliora la tua gestione della posta elettronica con questa guida semplice da seguire."
-"title": "Visualizzare le informazioni del file PST di Outlook utilizzando Aspose.Email per .NET&#58; una guida completa"
+"title": "Visualizzare le informazioni del file PST di Outlook utilizzando Aspose.Email per .NET: una guida completa"
 "url": "/it/net/outlook-pst-ost-operations/aspose-email-net-display-pst-info-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Visualizzazione delle informazioni sul file PST di Outlook tramite Aspose.Email per .NET
 
 ## Introduzione
@@ -143,20 +138,20 @@ Pronti ad approfondire? Provate a implementare queste soluzioni nel vostro pross
 
 ## Sezione FAQ
 
-1. **Che cos'è un file PST?** 
-   Un file PST (Personal Storage Table) viene utilizzato da Microsoft Outlook per archiviare e-mail, contatti e altri elementi localmente sul computer.
+**Che cos'è un file PST?**  
+Un file PST (Personal Storage Table) viene utilizzato da Microsoft Outlook per archiviare e-mail, contatti e altri elementi localmente sul computer.
 
-2. **Come faccio a installare Aspose.Email per .NET?**
-   Utilizzare .NET CLI o Package Manager come mostrato in precedenza in questa guida.
+**Come faccio a installare Aspose.Email per .NET?**  
+Utilizzare .NET CLI o Package Manager come mostrato in precedenza in questa guida.
 
-3. **Posso accedere alle sottocartelle all'interno di un file PST utilizzando Aspose.Email?**
-   Sì, puoi recuperare e interagire con tutte le sottocartelle all'interno di un file PST utilizzando `GetSubFolders()` metodo.
+**Posso accedere alle sottocartelle all'interno di un file PST utilizzando Aspose.Email?**  
+Sì, puoi recuperare e interagire con tutte le sottocartelle all'interno di un file PST utilizzando `GetSubFolders()` metodo.
 
-4. **Che tipo di informazioni possono essere estratte da una cartella PST?**
-   È possibile estrarre dettagli quali il nome della cartella, il numero totale di elementi e il numero di elementi non letti.
+**Che tipo di informazioni possono essere estratte da una cartella PST?**  
+È possibile estrarre dettagli quali il nome della cartella, il numero totale di elementi e il numero di elementi non letti.
 
-5. **Esistono delle limitazioni per l'accesso a file PST di grandi dimensioni?**
-   I file PST di grandi dimensioni potrebbero richiedere una gestione efficiente della memoria per evitare problemi di prestazioni.
+**Esistono delle limitazioni per l'accesso a file PST di grandi dimensioni?**  
+I file PST di grandi dimensioni potrebbero richiedere una gestione efficiente della memoria per evitare problemi di prestazioni.
 
 ## Risorse
 - [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/)
@@ -165,11 +160,3 @@ Pronti ad approfondire? Provate a implementare queste soluzioni nel vostro pross
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

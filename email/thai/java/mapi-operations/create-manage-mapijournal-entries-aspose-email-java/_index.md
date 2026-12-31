@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดการรายการบันทึก MAPI ด้วย Aspose.Email สำหรับ Java
 
 การจัดการงานที่เกี่ยวข้องกับอีเมลด้วยโปรแกรมอาจเป็นเรื่องท้าทาย โดยเฉพาะเมื่อต้องจัดการกับฟีเจอร์ที่ซับซ้อน เช่น การสร้างและจัดการรายการบันทึกในไฟล์ PST บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ไลบรารี Aspose.Email ใน Java เพื่อสร้างและจัดการรายการบันทึกและไฟล์แนบ MAPI อย่างมีประสิทธิภาพ การใช้ประโยชน์จาก Aspose.Email สำหรับ Java จะทำให้กระบวนการจัดการอีเมลของคุณมีประสิทธิภาพมากขึ้น
@@ -195,11 +190,3 @@ journal.save("YOUR_OUTPUT_DIRECTORY/JournalWithAttachments_out.msg");
 - **ซื้อใบอนุญาต**- [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ใบอนุญาตชั่วคราวเพื่อการประเมินผล](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

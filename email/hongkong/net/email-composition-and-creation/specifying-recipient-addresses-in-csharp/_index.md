@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中指定收件者位址
-
-
 
 本指南將指導您使用 Aspose.Email for .NET 程式庫在 C# 中指定收件者地址。 Aspose.Email 是一個功能強大的 .NET API，可用於處理電子郵件訊息以及執行各種與電子郵件相關的任務。在本教學中，我們將介紹如何使用該程式庫為電子郵件訊息新增收件者地址。
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 有關 Aspose.Email for .NET 的詳細資訊和進階功能，請參閱 [Aspose API 參考](https://reference。aspose.com/email/net/).
 
 本指南說明如何使用 Aspose.Email for .NET 在 C# 中指定收件者位址。您已經學習如何建立電子郵件訊息、新增收件者地址以及使用該程式庫的功能傳送電子郵件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

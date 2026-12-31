@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # التعامل الفعال مع رسائل البريد الإلكتروني IMAP في Java باستخدام Aspose.Email: دليل لاسترجاع وعرض الرسائل في صفحات مختلفة
 
 ## مقدمة
@@ -148,16 +143,21 @@ for (ImapMessageInfo message : messages) {
 هل أنت مستعد للتجربة؟ طبّق ما تعلمته اليوم في مشروع تجريبي واستكشف الإمكانيات!
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بإعداد Aspose.Email لـ Java إذا لم أستخدم Maven؟**
-   - تنزيل ملف JAR من [تنزيلات Aspose](https://releases.aspose.com/email/java/) وأضفه إلى مسار مشروعك.
-2. **هل يمكنني استخدام Aspose.Email لـ Java مع بروتوكولات البريد الإلكتروني الأخرى مثل SMTP أو POP3؟**
-   - نعم، يدعم Aspose.Email بروتوكولات متعددة بما في ذلك SMTP وPOP3 والمزيد.
-3. **ما هي أفضل طريقة للتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**
-   - استخدم الترقيم الصفحي وقم بتحسين معلمات الفرز لإدارة استخدام الذاكرة بشكل فعال.
-4. **كيف يمكنني تأمين عملية استرجاع البريد الإلكتروني الخاص بي؟**
-   - استخدم تشفير SSL/TLS وتأكد من تحديث إعدادات الأمان في جهازك `ImapClient`.
-5. **ماذا لو واجهت مشاكل في الأداء مع Aspose.Email لـ Java؟**
-   - مراجعة استخدام الموارد وتحسين التكوينات والتشاور مع [منتدى أسبوزي](https://forum.aspose.com/c/email/10) للحصول على الدعم.
+
+**كيف أقوم بإعداد Aspose.Email لـ Java إذا لم أستخدم Maven؟**  
+تنزيل ملف JAR من [تنزيلات Aspose](https://releases.aspose.com/email/java/) وأضفه إلى مسار مشروعك.
+
+**هل يمكنني استخدام Aspose.Email لـ Java مع بروتوكولات البريد الإلكتروني الأخرى مثل SMTP أو POP3؟**  
+نعم، يدعم Aspose.Email بروتوكولات متعددة بما في ذلك SMTP وPOP3 والمزيد.
+
+**ما هي أفضل طريقة للتعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**  
+استخدم الترقيم الصفحي وقم بتحسين معلمات الفرز لإدارة استخدام الذاكرة بشكل فعال.
+
+**كيف يمكنني تأمين عملية استرجاع البريد الإلكتروني الخاص بي؟**  
+استخدم تشفير SSL/TLS وتأكد من تحديث إعدادات الأمان في جهازك `ImapClient`.
+
+**ماذا لو واجهت مشاكل في الأداء مع Aspose.Email لـ Java؟**  
+مراجعة استخدام الموارد وتحسين التكوينات والتشاور مع [منتدى أسبوزي](https://forum.aspose.com/c/email/10) للحصول على الدعم.
 
 ## موارد
 - **التوثيق**: [توثيق البريد الإلكتروني لـ Aspose Java](https://reference.aspose.com/email/java/)
@@ -166,11 +166,3 @@ for (ImapMessageInfo message : messages) {
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose للدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

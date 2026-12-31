@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u postbusgegevens instelt en ophaalt met Aspose.Email .NET voor IMAP-clients
 
 ## Invoering
@@ -174,11 +169,3 @@ A5: Gebruik de eerder getoonde .NET CLI- of Package Manager Console-opdrachten. 
 - **Gratis proefperiode:** [Probeer Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

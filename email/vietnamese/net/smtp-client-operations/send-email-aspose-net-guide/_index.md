@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email theo chương trình với Aspose.Email cho .NET. Hướng dẫn này bao gồm cách tạo tin nhắn email, cấu hình máy khách SMTP và xử lý ngoại lệ hiệu quả."
-"title": "Gửi Email theo Chương trình trong .NET bằng Aspose.Email&#58; Hướng dẫn Toàn diện"
+"title": "Gửi Email theo Chương trình trong .NET bằng Aspose.Email: Hướng dẫn Toàn diện"
 "url": "/vi/net/smtp-client-operations/send-email-aspose-net-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email theo chương trình bằng Aspose.Email trong .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -98,11 +93,4 @@ private static SmtpClient GetSmtpClient()
 {
     // Khởi tạo với thông tin chi tiết về máy chủ SMTP của Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

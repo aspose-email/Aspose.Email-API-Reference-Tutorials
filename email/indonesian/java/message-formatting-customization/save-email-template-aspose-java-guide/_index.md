@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara menyimpan templat email secara efisien menggunakan Aspose.Email untuk Java. Panduan ini menyediakan petunjuk langkah demi langkah, aplikasi di dunia nyata, dan kiat performa."
-"title": "Simpan Email sebagai Template di Java Menggunakan Aspose.Email&#58; Panduan Langkah demi Langkah"
+"title": "Simpan Email sebagai Template di Java Menggunakan Aspose.Email: Panduan Langkah demi Langkah"
 "url": "/id/java/message-formatting-customization/save-email-template-aspose-java-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Simpan Email sebagai Template di Java dengan Aspose.Email
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Aspose.Email menawarkan fungsionalitas yang luas termasuk membaca, menulis, dan 
 - **Uji Coba Gratis:** [Unduhan Gratis Aspose.Email](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

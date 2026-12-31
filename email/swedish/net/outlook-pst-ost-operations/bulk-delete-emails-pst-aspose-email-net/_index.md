@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar massradering av e-postmeddelanden från en PST-fil med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -136,16 +131,21 @@ Att implementera massborttagning av e-postmeddelanden med Aspose.Email för .NET
 Utforska fler funktioner i Aspose.Email, som e-postkonvertering eller avancerade sökfunktioner för att ytterligare förbättra dina e-posthanteringslösningar.
 
 ## FAQ-sektion
-1. **Kan jag ta bort e-postmeddelanden från andra mappar än Inkorgen?**
-   - Ja, ersätt bara "Inkorg" med valfritt giltigt mappnamn i `GetSubFolder`.
-2. **Hur hanterar jag stora PST-filer effektivt?**
-   - Bearbeta borttagningar i mindre delar och övervaka systemresurser.
-3. **Vad händer med raderade e-postmeddelanden? Går de att återställa?**
-   - Raderade e-postmeddelanden kan inte återställas om de inte säkerhetskopieras i förväg.
-4. **Är Aspose.Email kompatibelt med alla versioner av .NET Framework?**
-   - Den är kompatibel med de flesta moderna .NET Framework-versioner; kontrollera kompatibiliteten för specifika användningsfall.
-5. **Hur hanterar jag fel under raderingsprocessen?**
-   - Implementera try-catch-block för att hantera undantag och logga eventuella problem.
+
+**Kan jag ta bort e-postmeddelanden från andra mappar än Inkorgen?**  
+Ja, ersätt bara "Inkorg" med valfritt giltigt mappnamn i `GetSubFolder`.
+
+**Hur hanterar jag stora PST-filer effektivt?**  
+Bearbeta borttagningar i mindre delar och övervaka systemresurser.
+
+**Vad händer med raderade e-postmeddelanden? Går de att återställa?**  
+Raderade e-postmeddelanden kan inte återställas om de inte säkerhetskopieras i förväg.
+
+**Är Aspose.Email kompatibelt med alla versioner av .NET Framework?**  
+Den är kompatibel med de flesta moderna .NET Framework-versioner; kontrollera kompatibiliteten för specifika användningsfall.
+
+**Hur hanterar jag fel under raderingsprocessen?**  
+Implementera try-catch-block för att hantera undantag och logga eventuella problem.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Utforska fler funktioner i Aspose.Email, som e-postkonvertering eller avancerade
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

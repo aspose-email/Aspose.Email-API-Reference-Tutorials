@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email hấp dẫn trực quan với nội dung HTML bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm thiết lập, cấu hình SMTP và xử lý ngoại lệ."
-"title": "Cách thiết lập HTML Body trong Email bằng Aspose.Email cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách thiết lập HTML Body trong Email bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/message-formatting-customization/set-html-body-email-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập nội dung HTML trong email bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ A: Có, nó có thể quản lý hiệu quả các hoạt động hàng loạt v
 - **Dùng thử miễn phí**: [Hãy thử Aspose Email miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

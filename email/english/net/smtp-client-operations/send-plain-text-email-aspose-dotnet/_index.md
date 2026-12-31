@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Send a Plain Text Email Using Aspose.Email for .NET
 
 ## Introduction
@@ -154,20 +149,20 @@ Feel free to try implementing these steps in your projects and see how Aspose.Em
 
 ## FAQ Section
 
-1. **How do I handle SMTP authentication errors?**
-   - Ensure that the username, password, and host are correct. Check if there's any special requirement from your SMTP provider.
+**How do I handle SMTP authentication errors?**  
+Ensure that the username, password, and host are correct. Check if there's any special requirement from your SMTP provider.
 
-2. **Can I send emails asynchronously using Aspose.Email for .NET?**
-   - Yes, explore asynchronous methods provided by the library to enhance performance in scalable applications.
+**Can I send emails asynchronously using Aspose.Email for .NET?**  
+Yes, explore asynchronous methods provided by the library to enhance performance in scalable applications.
 
-3. **Is it possible to integrate with other email providers like Gmail or Outlook?**
-   - Absolutely. Configure the `SmtpClient` instance with specific settings required by your chosen provider.
+**Is it possible to integrate with other email providers like Gmail or Outlook?**  
+Absolutely. Configure the `SmtpClient` instance with specific settings required by your chosen provider.
 
-4. **What if I need to add attachments to my emails?**
-   - Use the `Attachments` collection in `MailMessage` to include files with your email.
+**What if I need to add attachments to my emails?**  
+Use the `Attachments` collection in `MailMessage` to include files with your email.
 
-5. **How do I debug issues when emails are not being sent?**
-   - Check logs for exceptions caught during the send operation and verify network connectivity and SMTP settings.
+**How do I debug issues when emails are not being sent?**  
+Check logs for exceptions caught during the send operation and verify network connectivity and SMTP settings.
 
 ## Resources
 - [Aspose.Email Documentation](https://reference.aspose.com/email/net/)
@@ -176,11 +171,3 @@ Feel free to try implementing these steps in your projects and see how Aspose.Em
 - [Free Trial](https://releases.aspose.com/email/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como listar mensagens do Exchange Server com Aspose.Email para .NET
 
 ## Introdução
@@ -168,20 +163,20 @@ Para expandir ainda mais suas habilidades:
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a versão mínima do .NET necessária para o Aspose.Email?**
-   - O Aspose.Email é compatível com o .NET Framework 4.6.1 e versões posteriores, incluindo .NET Core e .NET Standard.
+**Qual é a versão mínima do .NET necessária para o Aspose.Email?**  
+O Aspose.Email é compatível com o .NET Framework 4.6.1 e versões posteriores, incluindo .NET Core e .NET Standard.
 
-2. **Como lidar com erros de autenticação ao conectar ao Exchange?**
-   - Certifique-se de que suas credenciais estejam corretas e que o URI do servidor esteja acessível na sua rede.
+**Como lidar com erros de autenticação ao conectar ao Exchange?**  
+Certifique-se de que suas credenciais estejam corretas e que o URI do servidor esteja acessível na sua rede.
 
-3. **Posso listar mensagens de caixas de correio diferentes da Caixa de entrada?**
-   - Sim, modificar `MailboxInfo` com o URI da pasta desejada.
+**Posso listar mensagens de caixas de correio diferentes da Caixa de entrada?**  
+Sim, modificar `MailboxInfo` com o URI da pasta desejada.
 
-4. **que devo fazer se meu aplicativo ficar sem memória ao processar e-mails?**
-   - Considere processar e-mails em lotes menores ou otimize seu código para lidar com grandes conjuntos de dados com eficiência.
+**que devo fazer se meu aplicativo ficar sem memória ao processar e-mails?**  
+Considere processar e-mails em lotes menores ou otimize seu código para lidar com grandes conjuntos de dados com eficiência.
 
-5. **Como posso integrar o Aspose.Email com outros serviços da Microsoft, como o Azure Active Directory?**
-   - Use os conectores apropriados e os mecanismos de autenticação fornecidos pelo Aspose.Email para integração com outros ecossistemas da Microsoft.
+**Como posso integrar o Aspose.Email com outros serviços da Microsoft, como o Azure Active Directory?**  
+Use os conectores apropriados e os mecanismos de autenticação fornecidos pelo Aspose.Email para integração com outros ecossistemas da Microsoft.
 
 ## Recursos
 
@@ -191,11 +186,3 @@ Para expandir ainda mais suas habilidades:
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

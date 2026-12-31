@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Email के साथ ईमेल संचार को सुरक्षित करना
-
 
 ऐसे युग में जहाँ ईमेल संचार व्यक्तिगत और व्यावसायिक दोनों क्षेत्रों में महत्वपूर्ण भूमिका निभाता है, ईमेल के माध्यम से साझा की गई संवेदनशील जानकारी की सुरक्षा सुनिश्चित करना सर्वोपरि हो गया है। Aspose.Email for Java डेवलपर्स को ईमेल संचार को मज़बूत बनाने, मज़बूत एन्क्रिप्शन, डिजिटल हस्ताक्षर और अन्य सुरक्षा सुविधाएँ प्रदान करने में सक्षम बनाता है। इस व्यापक ट्यूटोरियल में, हम Aspose.Email for Java के साथ ईमेल संचार को सुरक्षित करने के विभिन्न पहलुओं पर चर्चा करेंगे।
 
@@ -32,11 +25,3 @@
 ## जावा ट्यूटोरियल के लिए Aspose.Email के साथ ईमेल संचार को सुरक्षित करना
 ### [Aspose.Email के साथ TLS एन्क्रिप्शन](./tls-encryption/)
 Java के लिए Aspose.Email के साथ TLS एन्क्रिप्शन को लागू करने का तरीका जानें। सुरक्षित ईमेल संचार के लिए स्रोत कोड और FAQ के साथ हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

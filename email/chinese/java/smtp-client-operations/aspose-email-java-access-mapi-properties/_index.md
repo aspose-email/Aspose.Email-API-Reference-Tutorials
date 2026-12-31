@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "了解如何通过访问和操作 Microsoft Outlook MAPI 属性，使用 Aspose.Email for Java 实现电子邮件管理自动化。"
-"title": "掌握电子邮件自动化&#58;使用 Aspose.Email Java 访问和操作 Outlook MAPI 属性"
+"title": "掌握电子邮件自动化:使用 Aspose.Email Java 访问和操作 Outlook MAPI 属性"
 "url": "/zh/java/smtp-client-operations/aspose-email-java-access-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件自动化：使用 Aspose.Email Java 访问和操作 Outlook MAPI 属性
 
 ## 介绍
@@ -194,21 +189,17 @@ System.out.println("Reloaded = " + mapi2.getAttachments().get_Item(mapi2.getAtta
 
 ## 常见问题解答部分
 
-1. **如何解决缺失属性的问题？**
-   - 确保 MSG 文件未损坏并且您使用的是正确的属性标签。
-2. **Aspose.Email 能有效处理大型附件吗？**
-   - 是的，但请考虑分块处理以优化性能。
-3. **电子邮件自动化有哪些常见问题？**
-   - 处理不同的电子邮件格式并确保操作过程中的数据完整性。
-4. **是否支持非 Microsoft 电子邮件客户端？**
-   - Aspose.Email 主要关注 Microsoft Outlook MSG 文件。
-5. **我如何将其集成到现有系统中？**
-   - 使用 API 连接 CRM 或其他平台，利用 Java 的集成功能。
+**如何解决缺失属性的问题？**  
+确保 MSG 文件未损坏并且您使用的是正确的属性标签。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Aspose.Email 能有效处理大型附件吗？**  
+是的，但请考虑分块处理以优化性能。
 
-{{< /blocks/products/pf/main-container >}}
+**电子邮件自动化有哪些常见问题？**  
+处理不同的电子邮件格式并确保操作过程中的数据完整性。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**是否支持非 Microsoft 电子邮件客户端？**  
+Aspose.Email 主要关注 Microsoft Outlook MSG 文件。
 
-{{< blocks/products/products-backtop-button >}}
+**我如何将其集成到现有系统中？**  
+使用 API 连接 CRM 或其他平台，利用 Java 的集成功能。

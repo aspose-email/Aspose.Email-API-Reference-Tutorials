@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": ".NET uygulamalarınızı Aspose.Email ile geliştirin. HTML gövdelerini ayarlamayı, e-postaları MHTML'ye dönüştürmeyi ve e-posta özelliklerini zahmetsizce yönetmeyi öğrenin."
-"title": "Aspose.Email for .NET&#58; HTML, MHTML ve E-posta Özelliklerini Yönetme"
+"title": "Aspose.Email for .NET: HTML, MHTML ve E-posta Özelliklerini Yönetme"
 "url": "/tr/net/message-formatting-customization/aspose-email-net-html-mhtml-properties-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET: HTML, MHTML ve E-posta Özelliklerini Yönetmede Ustalaşın
 
 ## giriiş
@@ -169,20 +164,20 @@ Artık HTML gövdelerini ayarlama, e-postaları MHTML'ye dönüştürme ve özel
 
 ## SSS Bölümü
 
-1. **HTML'deki e-posta biçimlendirme sorunlarını nasıl giderebilirim?**
-   - HTML kodunuzun düzgün biçimlendirildiğinden emin olun ve uyumluluğu doğrulamak için farklı e-posta istemcilerinde test edin.
+**HTML'deki e-posta biçimlendirme sorunlarını nasıl giderebilirim?**  
+HTML kodunuzun düzgün biçimlendirildiğinden emin olun ve uyumluluğu doğrulamak için farklı e-posta istemcilerinde test edin.
 
-2. **Aspose.Email kullanarak EML dışındaki formatlardaki e-postaları dönüştürebilir miyim?**
-   - Evet, Aspose.Email MSG, MHTML vb. gibi çeşitli formatları destekler.
+**Aspose.Email kullanarak EML dışındaki formatlardaki e-postaları dönüştürebilir miyim?**  
+Evet, Aspose.Email MSG, MHTML vb. gibi çeşitli formatları destekler.
 
-3. **Aspose.Email için lisanslama maliyetleri nelerdir?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Güncel fiyatlandırma ve seçenekleri kontrol etmek için.
+**Aspose.Email için lisanslama maliyetleri nelerdir?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Güncel fiyatlandırma ve seçenekleri kontrol etmek için.
 
-4. **Aspose.Email'i bir web uygulamasında kullanmak mümkün müdür?**
-   - Kesinlikle! Hem masaüstü hem de web uygulamalarına sorunsuz bir şekilde entegre edilebilir.
+**Aspose.Email'i bir web uygulamasında kullanmak mümkün müdür?**  
+Kesinlikle! Hem masaüstü hem de web uygulamalarına sorunsuz bir şekilde entegre edilebilir.
 
-5. **Aspose.Email ile büyük e-posta eklerini nasıl işlerim?**
-   - Büyük dosyalarla uğraşırken belleği verimli bir şekilde yönetmek için akış yeteneklerini kullanın.
+**Aspose.Email ile büyük e-posta eklerini nasıl işlerim?**  
+Büyük dosyalarla uğraşırken belleği verimli bir şekilde yönetmek için akış yeteneklerini kullanın.
 
 ## Kaynaklar
 
@@ -192,11 +187,3 @@ Artık HTML gövdelerini ayarlama, e-postaları MHTML'ye dönüştürme ve özel
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera årliga återkommande uppgifter med Aspose.Email för .NET
 
 Att automatisera årliga uppgifter kan spara tid och förhindra missade deadlines. I den här handledningen lär du dig hur du konfigurerar en årlig återkommande uppgift med Aspose.Email för .NET.
@@ -145,20 +140,20 @@ Utforska ytterligare funktioner i Aspose.Email eller försök att integrera med 
 
 ## FAQ-sektion
 
-1. **Kan jag ändra återkommande frekvens?**
-   Ja, justera `Period` egenskapen i återkommande mönstret för att ställa in olika frekvenser.
+**Kan jag ändra återkommande frekvens?**  
+Ja, justera `Period` egenskapen i återkommande mönstret för att ställa in olika frekvenser.
 
-2. **Vad händer om min tidszon ändras?**
-   Uppdatera `localZone` och beräkna om tidsintervallet för att återspegla korrekta datum- och tidsinställningar.
+**Vad händer om min tidszon ändras?**  
+Uppdatera `localZone` och beräkna om tidsintervallet för att återspegla korrekta datum- och tidsinställningar.
 
-3. **Hur stoppar jag en återkommande uppgift?**
-   Ändra `EndType` egenskapen eller ta bort uppgiften från ditt lagringssystem.
+**Hur stoppar jag en återkommande uppgift?**  
+Ändra `EndType` egenskapen eller ta bort uppgiften från ditt lagringssystem.
 
-4. **Är Aspose.Email .NET gratis att använda?**
-   Den är tillgänglig för en gratis provperiod, men kommersiell användning kräver köp av en licens.
+**Är Aspose.Email .NET gratis att använda?**  
+Den är tillgänglig för en gratis provperiod, men kommersiell användning kräver köp av en licens.
 
-5. **Kan detta integreras med andra system?**
-   Ja, det kan användas tillsammans med CRM- och projektledningsverktyg för omfattande uppgiftsplanering.
+**Kan detta integreras med andra system?**  
+Ja, det kan användas tillsammans med CRM- och projektledningsverktyg för omfattande uppgiftsplanering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -169,11 +164,3 @@ Utforska ytterligare funktioner i Aspose.Email eller försök att integrera med 
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Den här omfattande guiden bör hjälpa dig att effektivt konfigurera en årligt återkommande uppgift med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

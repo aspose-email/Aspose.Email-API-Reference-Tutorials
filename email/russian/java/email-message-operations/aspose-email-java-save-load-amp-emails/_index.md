@@ -67,11 +67,6 @@ url: /ru/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание интерактивного amp‑письма: управление письмами – сохранение и загрузка писем с amp с использованием Aspose.Email для Java
 
 ## Введение
@@ -206,21 +201,12 @@ if (savedMsg instanceof AmpMessage) {
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-16  
+**Тестировано с:** Aspose.Email for Java 25.4  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Управление письмами в Java с Aspose.Email: создание и сохранение писем без усилий](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Как загрузить сообщения электронной почты с Aspose.Email для Java: пошаговое руководство](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Как создавать интерактивные опросы в письмах с помощью Aspose.Email Java и MAPI‑сообщений](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

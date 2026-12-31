@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyžádání potvrzení o přečtení e-mailu pomocí kódu C#
-
 
 dnešní digitální době se komunikace prostřednictvím e-mailu stala nedílnou součástí našeho osobního i profesního života. Při odesílání důležitých e-mailů se často chceme ujistit, že si příjemce naši zprávu přečetl a potvrdil její příjem. A právě zde přicházejí na řadu potvrzení o přečtení e-mailu. V tomto podrobném návodu vás provedeme procesem vyžádání potvrzení o přečtení e-mailu pomocí C# s Aspose.Email pro .NET.
 
@@ -141,11 +134,3 @@ V tomto tutoriálu jsme prozkoumali, jak si pomocí C# s Aspose.Email pro .NET v
 
 5. ### Existují při používání potvrzení o přečtení e-mailů aspekty ochrany osobních údajů?
    Ano, sledování e-mailů s sebou nese obavy o soukromí. Někteří příjemci to mohou považovat za invazivní, proto je nezbytné tuto funkci používat zodpovědně a respektovat preference týkající se soukromí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

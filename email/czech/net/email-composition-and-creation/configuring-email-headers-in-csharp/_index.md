@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace záhlaví e-mailů v C#
-
 
 E-mailová komunikace se stala nedílnou součástí moderních obchodních i osobních interakcí. I když je obsah e-mailu klíčový, stejně důležité jsou i záhlaví, která e-mail doprovázejí. Záhlaví e-mailu poskytují cenné informace o zprávě, odesílateli, příjemci a dalších informacích. Konfigurace záhlaví e-mailů v C# pomocí knihovny Aspose.Email pro .NET nabízí účinný způsob, jak přizpůsobit a spravovat informace vložené do e-mailových zpráv. V tomto článku se podíváme na to, jak krok za krokem konfigurovat záhlaví e-mailů pomocí knihovny Aspose.Email pro .NET.
 
@@ -141,11 +134,3 @@ Aspose.Email nabízí ověřovací funkce, které zajišťují, že záhlaví e-
 ### Rozlišují záhlaví e-mailů velká a malá písmena?
 
 Ano, v záhlavích e-mailů se nerozlišují velká a malá písmena. Je však dobrým zvykem zachovat konzistentní psaní velkými písmeny pro lepší kompatibilitu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

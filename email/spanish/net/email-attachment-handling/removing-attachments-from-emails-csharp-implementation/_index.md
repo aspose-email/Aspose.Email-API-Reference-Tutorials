@@ -1,20 +1,13 @@
 ---
 "description": "Aprende a eliminar archivos adjuntos de correo electrónico con Aspose.Email para .NET. Guía paso a paso con código fuente en C#."
-"linktitle": "Eliminar archivos adjuntos de correos electrónicos&#58; implementación en C#"
+"linktitle": "Eliminar archivos adjuntos de correos electrónicos: implementación en C#"
 "second_title": "API de procesamiento de correo electrónico Aspose.Email .NET"
-"title": "Eliminar archivos adjuntos de correos electrónicos&#58; implementación en C#"
+"title": "Eliminar archivos adjuntos de correos electrónicos: implementación en C#"
 "url": "/es/net/email-attachment-handling/removing-attachments-from-emails-csharp-implementation/"
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar archivos adjuntos de correos electrónicos: implementación en C#
-
 
 ## Introducción a la eliminación de archivos adjuntos de correos electrónicos
 
@@ -105,11 +98,3 @@ Para obtener información más detallada y documentación sobre Aspose.Email par
 ### ¿Puedo probar la biblioteca Aspose.Email antes de integrarla en mi proyecto?
 
 Sí, Aspose ofrece versiones de prueba de sus bibliotecas que puedes descargar y probar antes de comprar. Visita su sitio web para más información.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Tugas Exchange Menggunakan Aspose.Email untuk Klien .NET dan EWS
 
 ## Perkenalan
@@ -143,20 +138,20 @@ Sebagai langkah berikutnya, jelajahi fungsionalitas Aspose.Email lebih lanjut at
 
 ## Bagian FAQ
 
-1. **Apa itu EWSClient?**
-   - Itu `EWSClient` adalah kelas di Aspose.Email yang memfasilitasi interaksi dengan Microsoft Exchange Web Service.
+**Apa itu EWSClient?**  
+Itu `EWSClient` adalah kelas di Aspose.Email yang memfasilitasi interaksi dengan Microsoft Exchange Web Service.
 
-2. **Dapatkah saya menggunakan metode ini untuk memperbarui tugas yang ada?**
-   - Ya, Anda dapat mengubah dan memperbarui tugas dengan cara yang sama dengan mengambilnya terlebih dahulu lalu menerapkan perubahan.
+**Dapatkah saya menggunakan metode ini untuk memperbarui tugas yang ada?**  
+Ya, Anda dapat mengubah dan memperbarui tugas dengan cara yang sama dengan mengambilnya terlebih dahulu lalu menerapkan perubahan.
 
-3. **Apa saja status tugas yang didukung di Exchange?**
-   - Status tugas umum meliputi: `NotStarted`Bahasa Indonesia: `InProgress`, Dan `Completed`.
+**Apa saja status tugas yang didukung di Exchange?**  
+Status tugas umum meliputi: `NotStarted`Bahasa Indonesia: `InProgress`, Dan `Completed`.
 
-4. **Bagaimana cara menangani kesalahan autentikasi?**
-   - Pastikan kredensial Anda benar, periksa izin jaringan, dan verifikasi keakuratan URL server.
+**Bagaimana cara menangani kesalahan autentikasi?**  
+Pastikan kredensial Anda benar, periksa izin jaringan, dan verifikasi keakuratan URL server.
 
-5. **Apakah Aspose.Email kompatibel dengan semua versi .NET?**
-   - Aspose.Email mendukung versi .NET Framework dan .NET Core, jadi kompatibilitasnya seharusnya luas.
+**Apakah Aspose.Email kompatibel dengan semua versi .NET?**  
+Aspose.Email mendukung versi .NET Framework dan .NET Core, jadi kompatibilitasnya seharusnya luas.
 
 ## Sumber daya
 
@@ -166,11 +161,3 @@ Sebagai langkah berikutnya, jelajahi fungsionalitas Aspose.Email lebih lanjut at
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här hämtar du användarskapade PST-mappar med Aspose.Email för .NET
 
 ## Introduktion
@@ -142,16 +137,21 @@ Genom den här handledningen har du lärt dig hur du effektivt använder Aspose.
 För ytterligare utforskning kan du överväga att dyka in i mer avancerade funktioner i Aspose.Email eller integrera det med andra system som databaser för omfattande datahanteringslösningar.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Email?**
-   - Använd NuGet Package Manager i Visual Studio för att lägga till biblioteket.
-2. **Kan jag använda Aspose.Email på Windows och Linux?**
-   - Ja, den stöder flera plattformar som är kompatibla med .NET Core.
-3. **Vilket är det bästa sättet att hantera minne när man använder Aspose.Email?**
-   - Kassera alltid föremål på rätt sätt efter användning för att frigöra resurser.
-4. **Krävs licens för produktionsanvändning?**
-   - En köpt eller tillfällig licens krävs efter provperioden.
-5. **Hur kan jag filtrera mappar efter andra kriterier?**
-   - Ändra `PersonalStorageQueryBuilder` villkor baserade på dina behov.
+
+**Hur installerar jag Aspose.Email?**  
+Använd NuGet Package Manager i Visual Studio för att lägga till biblioteket.
+
+**Kan jag använda Aspose.Email på Windows och Linux?**  
+Ja, den stöder flera plattformar som är kompatibla med .NET Core.
+
+**Vilket är det bästa sättet att hantera minne när man använder Aspose.Email?**  
+Kassera alltid föremål på rätt sätt efter användning för att frigöra resurser.
+
+**Krävs licens för produktionsanvändning?**  
+En köpt eller tillfällig licens krävs efter provperioden.
+
+**Hur kan jag filtrera mappar efter andra kriterier?**  
+Ändra `PersonalStorageQueryBuilder` villkor baserade på dina behov.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Email .NET-dokumentation](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ För ytterligare utforskning kan du överväga att dyka in i mer avancerade funk
 - **Gratis provperiod**: [Prova Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

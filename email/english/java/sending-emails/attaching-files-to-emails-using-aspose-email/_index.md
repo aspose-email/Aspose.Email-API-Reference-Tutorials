@@ -7,12 +7,6 @@ weight: 12
 url: /java/sending-emails/attaching-files-to-emails-using-aspose-email/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Attaching Files to Emails Using Aspose.Email
 
 ## Introduction
@@ -142,11 +136,3 @@ If you have any further questions or need assistance, please feel free to reach 
 
 ### Are there size limitations for email attachments?
    Email servers and clients may have attachment size limitations. Ensure that your attachments are within acceptable size limits to avoid issues with sending or receiving emails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

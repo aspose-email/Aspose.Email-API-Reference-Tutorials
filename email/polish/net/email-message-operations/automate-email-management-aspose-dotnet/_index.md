@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie pocztą e-mail za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje inicjowanie klienta Exchange, pobieranie informacji o skrzynce pocztowej, filtrowanie wiadomości e-mail i płynne przenoszenie wiadomości."
-"title": "Zautomatyzuj zarządzanie pocztą e-mail w .NET za pomocą Aspose.Email&#58; Kompleksowy przewodnik po integracji z serwerem Exchange"
+"title": "Zautomatyzuj zarządzanie pocztą e-mail w .NET za pomocą Aspose.Email: Kompleksowy przewodnik po integracji z serwerem Exchange"
 "url": "/pl/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj zarządzanie pocztą e-mail w .NET za pomocą Aspose.Email: kompleksowy przewodnik po integracji z serwerem Exchange
 
 ## Wstęp
@@ -173,20 +168,20 @@ W celu dalszego zgłębiania tej funkcjonalności, rozważ integrację tych funk
 
 ## Sekcja FAQ
 
-**P1: Jak mogę dokonać uwierzytelnienia, jeśli moje dane uwierzytelniające są nieprawidłowe?**
-- Upewnij się, że masz prawidłową nazwę użytkownika i hasło. Użyj bezpiecznej metody przechowywania i pobierania danych uwierzytelniających.
+**P1: Jak mogę dokonać uwierzytelnienia, jeśli moje dane uwierzytelniające są nieprawidłowe?**  
+Upewnij się, że masz prawidłową nazwę użytkownika i hasło. Użyj bezpiecznej metody przechowywania i pobierania danych uwierzytelniających.
 
-**P2: Co powinienem zrobić, jeśli `MoveMessageToFolder` nie powiedzie się?**
-- Sprawdź, czy adresy URI źródłowe i docelowe są prawidłowe i sprawdź, czy uprawnienia są wystarczające.
+**P2: Co powinienem zrobić, jeśli `MoveMessageToFolder` nie powiedzie się?**  
+Sprawdź, czy adresy URI źródłowe i docelowe są prawidłowe i sprawdź, czy uprawnienia są wystarczające.
 
-**P3: Czy mogę filtrować wiadomości e-mail według daty za pomocą Aspose.Email?**
-- Tak, użyj właściwości takich jak `ReceivedTime` aby filtrować wiadomości na podstawie daty otrzymania.
+**P3: Czy mogę filtrować wiadomości e-mail według daty za pomocą Aspose.Email?**  
+Tak, użyj właściwości takich jak `ReceivedTime` aby filtrować wiadomości na podstawie daty otrzymania.
 
-**P4: Czy istnieje limit liczby wiadomości e-mail, które mogę przetworzyć jednocześnie?**
-- Mimo że nie ma sztywnego limitu, optymalizacja rozmiarów partii pomaga skutecznie zarządzać wydajnością.
+**P4: Czy istnieje limit liczby wiadomości e-mail, które mogę przetworzyć jednocześnie?**  
+Mimo że nie ma sztywnego limitu, optymalizacja rozmiarów partii pomaga skutecznie zarządzać wydajnością.
 
-**P5: Gdzie mogę znaleźć więcej przykładów możliwości pakietu Aspose.Email?**
-- Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**P5: Gdzie mogę znaleźć więcej przykładów możliwości pakietu Aspose.Email?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/email/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 Aby dowiedzieć się więcej na temat funkcjonalności Aspose.Email, przejrzyj następujące zasoby:
@@ -194,11 +189,3 @@ Aby dowiedzieć się więcej na temat funkcjonalności Aspose.Email, przejrzyj n
 - **Pobierać**:Pobierz najnowszą wersję z [Pobieranie Aspose](https://releases.aspose.com/email/net/)
 - **Zakup**:Rozważ zakup licencji na [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: Zacznij od bezpłatnego okresu próbnego za pośrednictwem [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

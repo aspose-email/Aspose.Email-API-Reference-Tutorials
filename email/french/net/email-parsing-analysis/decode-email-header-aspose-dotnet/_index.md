@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment décoder les valeurs d'en-tête d'e-mail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -190,11 +185,3 @@ Vérifiez pour `null` revient de `GetDecodedValue` et implémenter une logique d
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide, vous êtes désormais prêt à relever les défis du décodage des en-têtes d'e-mails dans vos applications .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

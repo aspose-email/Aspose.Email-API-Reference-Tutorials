@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 이용한 대량 이메일 전송
-
 
 ## 소개
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 이 가이드에서는 Aspose.Email for Java를 사용하여 대량 이메일을 보내는 방법을 알아보았습니다. 이메일 메시지를 맞춤 설정하고, 수신자를 추가하고, 여러 수신자에게 효율적으로 전송할 수 있어 이메일 마케팅 및 커뮤니케이션에 유용한 도구입니다.
 
-
 ## FAQ(자주 묻는 질문)
 
 ### Aspose.Email for Java를 사용하여 많은 수신자에게 이메일을 보낼 수 있나요?
@@ -140,11 +132,3 @@ public class BulkEmailSender {
 
 ### 대량 발송 시 반송되거나 실패한 이메일을 어떻게 처리할 수 있나요?
    Aspose.Email은 전송 상태 알림(DSN)을 처리하고 이메일 전송 상태를 추적하는 기능을 제공합니다. 필요에 따라 반송되거나 실패한 이메일을 처리하는 로직을 구현할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

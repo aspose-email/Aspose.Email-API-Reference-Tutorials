@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して電子メール メッセージ内の TNEF 添付ファイルを保持する方法
 
 ## 導入
@@ -124,16 +119,21 @@ Outlookメールを扱う開発者にとって、メールメッセージ内のT
 Aspose.Email for .NET が提供する追加機能を確認し、それらをプロジェクトに統合して機能をさらに強化することを検討してください。
 
 ## FAQセクション
-1. **TNEFとは何ですか？**
-   - TNEF は Transport Neutral Encapsulation Format の略で、主に Outlook 電子メールで添付ファイルをカプセル化するために使用されます。
-2. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-   - 前述のように、.NET CLI、パッケージ マネージャー コンソール、または NuGet パッケージ マネージャー UI を使用します。
-3. **Aspose.Email の無料トライアルを使用できますか?**
-   - はい、Aspose Web サイトから無料トライアルをダウンロードしてテストできます。
-4. **PreserveTnefAttachments を true に設定した後も添付ファイルが見つからない場合は、どうすればよいですか?**
-   - ディレクトリ パスを再確認し、すべての構成が正しく適用されていることを確認します。
-5. **TNEF 添付ファイルを保存するために Aspose.Email を使用する代わりになる方法はありますか?**
-   - 他のライブラリも同様の機能を提供している場合がありますが、Aspose.Email は強力なサポートとドキュメントを備えた包括的なソリューションを提供します。
+
+**TNEFとは何ですか？**  
+TNEF は Transport Neutral Encapsulation Format の略で、主に Outlook 電子メールで添付ファイルをカプセル化するために使用されます。
+
+**Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
+前述のように、.NET CLI、パッケージ マネージャー コンソール、または NuGet パッケージ マネージャー UI を使用します。
+
+**Aspose.Email の無料トライアルを使用できますか?**  
+はい、Aspose Web サイトから無料トライアルをダウンロードしてテストできます。
+
+**PreserveTnefAttachments を true に設定した後も添付ファイルが見つからない場合は、どうすればよいですか?**  
+ディレクトリ パスを再確認し、すべての構成が正しく適用されていることを確認します。
+
+**TNEF 添付ファイルを保存するために Aspose.Email を使用する代わりになる方法はありますか?**  
+他のライブラリも同様の機能を提供している場合がありますが、Aspose.Email は強力なサポートとドキュメントを備えた包括的なソリューションを提供します。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -142,11 +142,3 @@ Aspose.Email for .NET が提供する追加機能を確認し、それらをプ�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

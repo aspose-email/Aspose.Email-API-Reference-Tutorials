@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email을 사용하여 Java에서 프로그래밍 방식으로 이메일을 관리하는 방법을 알아보세요. 이 가이드에서는 PST 파일 생성, 연락처 추가, 메일링 리스트 관리에 대해 다룹니다."
-"title": "Java로 이메일 관리하기&#58; Aspose.Email로 PST 파일 및 배포 목록 만들기"
+"title": "Java로 이메일 관리하기: Aspose.Email로 PST 파일 및 배포 목록 만들기"
 "url": "/ko/java/outlook-pst-ost-operations/email-management-java-aspose-pst-lists/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java로 이메일 관리: Aspose.Email을 사용하여 PST 파일 생성 및 배포 목록 관리
 
 이메일을 프로그래밍 방식으로 관리하는 것은 기업과 개발자에게 획기적인 변화를 가져올 수 있습니다. 특히 대용량 데이터를 처리하거나 개인 저장 테이블(PST) 및 배포 목록 생성과 같은 작업을 자동화할 때 더욱 그렇습니다. **Java용 Aspose.Email**, 이제 이러한 과제를 효율적으로 해결할 준비가 되었습니다. 이 포괄적인 튜토리얼은 Aspose.Email for Java를 사용하여 PST 파일을 생성하고 파일 내의 연락처를 관리하는 방법을 안내합니다.
@@ -74,11 +69,4 @@ Aspose.Email을 시작하려면 먼저 Maven을 사용하여 프로젝트에 Asp
        public static void main(String[] args) throws Exception {
            // 유니코드 형식으로 새 PST 파일을 만듭니다.
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+   ```

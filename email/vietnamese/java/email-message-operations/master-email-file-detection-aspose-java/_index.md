@@ -66,10 +66,6 @@ url: /vi/java/email-message-operations/master-email-file-detection-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc phát hiện tệp email với Aspose.Email cho Java
 
 Trong môi trường doanh nghiệp hiện đại, **đọc tệp EML trong Java** và xác nhận rằng tệp này tương thích với quy trình xử lý của bạn là điều kiện tiên quyết để lưu trữ, di chuyển và phân tích email một cách đáng tin cậy. Hướng dẫn này chỉ cho bạn cách sử dụng Aspose.Email cho Java để **đọc tệp eml java**, tự động phát hiện định dạng nền và tích hợp bước phát hiện vào quy trình làm việc tự động.
@@ -214,11 +210,3 @@ A: Tham khảo tài liệu chính thức được liên kết dưới đây.
 - [Đọc tệp EML và hiển thị với Aspose.Email cho Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Phân tích tệp EML Java – Trích xuất tệp đính kèm với Aspose.Email](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
 - [Chuyển đổi EML sang MSG với Aspose.Email cho Java – Hướng dẫn từng bước](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

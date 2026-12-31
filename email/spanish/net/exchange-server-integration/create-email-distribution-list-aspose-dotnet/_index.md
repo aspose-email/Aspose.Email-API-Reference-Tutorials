@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar una lista de distribución de correo electrónico con Aspose.Email para .NET
 
 ## Introducción
@@ -134,20 +129,20 @@ Para mejorar aún más sus habilidades, explore las características adicionales
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Email para .NET?**
-   - Es una biblioteca completa diseñada para trabajar con correos electrónicos en aplicaciones .NET.
+**¿Qué es Aspose.Email para .NET?**  
+Es una biblioteca completa diseñada para trabajar con correos electrónicos en aplicaciones .NET.
 
-2. **¿Puedo crear listas de distribución mediante programación?**
-   - Sí, siguiendo los pasos descritos anteriormente.
+**¿Puedo crear listas de distribución mediante programación?**  
+Sí, siguiendo los pasos descritos anteriormente.
 
-3. **¿Cómo manejo listas de correo electrónico grandes?**
-   - Implementar procesamiento por lotes y técnicas de gestión de memoria eficiente.
+**¿Cómo manejo listas de correo electrónico grandes?**  
+Implementar procesamiento por lotes y técnicas de gestión de memoria eficiente.
 
-4. **¿Dónde puedo encontrar más recursos sobre Aspose.Email para .NET?**
-   - Visita el [documentación oficial](https://reference.aspose.com/email/net/).
+**¿Dónde puedo encontrar más recursos sobre Aspose.Email para .NET?**  
+Visita el [documentación oficial](https://reference.aspose.com/email/net/).
 
-5. **¿Qué debo hacer si mi licencia vence?**
-   - Considere comprar una nueva licencia o renovar su licencia existente a través de [Sitio de Aspose](https://purchase.aspose.com/buy).
+**¿Qué debo hacer si mi licencia vence?**  
+Considere comprar una nueva licencia o renovar su licencia existente a través de [Sitio de Aspose](https://purchase.aspose.com/buy).
 
 ## Recursos
 - **Documentación**: [Obtenga más información sobre Aspose.Email para .NET](https://reference.aspose.com/email/net/)
@@ -156,11 +151,3 @@ Para mejorar aún más sus habilidades, explore las características adicionales
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Discuta problemas y soluciones aquí](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

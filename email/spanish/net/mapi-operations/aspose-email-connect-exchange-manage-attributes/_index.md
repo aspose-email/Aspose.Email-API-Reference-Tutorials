@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a conectar y administrar atributos de correo electrónico extendidos en servidores Exchange con Aspose.Email para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Dominar Aspose.Email&#58; Administrar atributos de correo electrónico personalizados en Exchange Server con .NET"
+"title": "Dominar Aspose.Email: Administrar atributos de correo electrónico personalizados en Exchange Server con .NET"
 "url": "/es/net/mapi-operations/aspose-email-connect-exchange-manage-attributes/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email .NET: Conéctese a Exchange Server y administre atributos de correo electrónico personalizados
 
 ## Introducción
@@ -182,11 +177,3 @@ Revise la configuración de su red y optimice el código reduciendo llamadas API
 - **Prueba gratuita:** [Comience una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

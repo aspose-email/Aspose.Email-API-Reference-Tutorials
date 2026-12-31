@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Smazání distribučních seznamů Exchange pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -162,11 +157,3 @@ Jste připraveni implementovat toto řešení? Vyzkoušejte si ho ještě dnes a
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Pro podrobnější informace a podporu ohledně používání prozkoumejte tyto zdroje **Aspose.Email .NET** účinně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

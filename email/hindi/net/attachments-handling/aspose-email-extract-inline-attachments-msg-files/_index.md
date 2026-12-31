@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके MSG फ़ाइलों से इनलाइन अनुलग्नक कैसे निकालें
 
 ## परिचय
@@ -179,11 +174,3 @@ A: Aspose.Email निर्बाध एकीकरण के लिए IMAP �
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 इस ट्यूटोरियल का अनुसरण करके, आपने अपने .NET अनुप्रयोगों में ईमेल डेटा को प्रबंधित करने के लिए एक शक्तिशाली टूल अनलॉक किया है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف المرفقات أو الرسائل المضمنة - دليل C#
-
 
 ## مقدمة لاكتشاف المرفقات أو الرسائل المضمنة - دليل C#
 
@@ -114,11 +107,3 @@ foreach (AlternateView alternateView in message.AlternateViews)
 ### هل يمكنني تخصيص معالجة المرفقات والرسائل المضمنة؟
 
 بالتأكيد، يمكنك تخصيص معالجة المرفقات والرسائل المُضمَّنة لتلبية احتياجات تطبيقك المُحددة. يُوفر Aspose.Email واجهات برمجة تطبيقات مرنة لهذا الغرض.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

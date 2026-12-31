@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e-mails interativos com Aspose.Email .NET AMP: um guia completo
 
 ## Introdução
@@ -301,11 +296,3 @@ Seguindo este guia, você pode criar e-mails AMP interativos e envolventes usand
 - Experimente diferentes componentes AMP para encontrar o mais adequado para suas campanhas.
 - Teste seus e-mails em vários dispositivos e clientes de e-mail para garantir a compatibilidade.
 - Monitore métricas de engajamento para medir o impacto dos seus e-mails interativos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

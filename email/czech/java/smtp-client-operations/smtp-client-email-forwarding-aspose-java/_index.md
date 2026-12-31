@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce konfigurací SMTP klienta a přeposíláním e-mailů pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -165,11 +160,3 @@ Jste připraveni implementovat tato řešení? Začněte nastavením prostředí
 - **Bezplatná zkušební verze**: [30denní bezplatná zkušební verze](https://releases.aspose.com/email/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odczytać nazwane właściwości MAPI za pomocą Aspose.Email w Javie
 
 ## Wstęp
@@ -195,17 +190,11 @@ Dlaczego nie spróbować? Implementacja tego rozwiązania może znacznie usprawn
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać duże wiadomości e-mail za pomocą Aspose.Email?**
-   - Wykorzystaj interfejsy API przesyłania strumieniowego do przetwarzania załączników bez konieczności ładowania całych plików do pamięci.
-2. **Czy mogę odczytywać właściwości z wielu załączników jednocześnie?**
-   - Tak, przejrzyj kolekcję załączników i zastosuj podobną logikę wyodrębniania właściwości dla każdego elementu.
-3. **Co zrobić, jeśli moja aplikacja musi obsługiwać wiadomości e-mail w formatach innych niż MSG lub EML?**
-   - Aspose.Email obsługuje różne formaty wiadomości e-mail; zapoznaj się z [Dokumentacja Aspose'a](https://docs.aspose.com/email/java/) Więcej szczegółów.
+**Jak efektywnie obsługiwać duże wiadomości e-mail za pomocą Aspose.Email?**  
+Wykorzystaj interfejsy API przesyłania strumieniowego do przetwarzania załączników bez konieczności ładowania całych plików do pamięci.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Czy mogę odczytywać właściwości z wielu załączników jednocześnie?**  
+Tak, przejrzyj kolekcję załączników i zastosuj podobną logikę wyodrębniania właściwości dla każdego elementu.
 
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Co zrobić, jeśli moja aplikacja musi obsługiwać wiadomości e-mail w formatach innych niż MSG lub EML?**  
+Aspose.Email obsługuje różne formaty wiadomości e-mail; zapoznaj się z [Dokumentacja Aspose'a](https://docs.aspose.com/email/java/) Więcej szczegółów.

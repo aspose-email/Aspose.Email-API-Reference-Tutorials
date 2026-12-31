@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VCard-kapcsolat létrehozása és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -194,25 +189,17 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és menthet v
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Email .NET-hez?**
-   - Ez egy olyan könyvtár, amely átfogó e-mail-feldolgozási és kapcsolattartási lehetőségeket biztosít.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely átfogó e-mail-feldolgozási és kapcsolattartási lehetőségeket biztosít.
 
-2. **Menthetek névjegyeket a vCard 3.0-tól eltérő formátumban?**
-   - Igen, az Aspose.Email a vCard-ok több verzióját is támogatja; állítsa be a `VCardSaveOptions` ennek megfelelően.
+**Menthetek névjegyeket a vCard 3.0-tól eltérő formátumban?**  
+Igen, az Aspose.Email a vCard-ok több verzióját is támogatja; állítsa be a `VCardSaveOptions` ennek megfelelően.
 
-3. **Hogyan kezeljem hatékonyan a nagyszámú kontaktust?**
-   - Kötegelt feldolgozás és hatékony adatszerkezetek használata a memóriahasználat hatékony kezeléséhez.
+**Hogyan kezeljem hatékonyan a nagyszámú kontaktust?**  
+Kötegelt feldolgozás és hatékony adatszerkezetek használata a memóriahasználat hatékony kezeléséhez.
 
-4. **Az Aspose.Email for .NET kompatibilis az összes .NET keretrendszerrel?**
-   - Igen, úgy tervezték, hogy zökkenőmentesen működjön különféle .NET platformokon, beleértve a Core és a Framework verziókat is.
+**Az Aspose.Email for .NET kompatibilis az összes .NET keretrendszerrel?**  
+Igen, úgy tervezték, hogy zökkenőmentesen működjön különféle .NET platformokon, beleértve a Core és a Framework verziókat is.
 
-5. **Mit tegyek, ha hibákat tapasztalok a beállítás során?**
-   - Győződjön meg arról, hogy a .NET megfelelő verziója telepítve van, és hogy az Aspose.Email megfelelően hozzá van adva a projekt függőségeihez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Mit tegyek, ha hibákat tapasztalok a beállítás során?**  
+Győződjön meg arról, hogy a .NET megfelelő verziója telepítve van, és hogy az Aspose.Email megfelelően hozzá van adva a projekt függőségeihez.

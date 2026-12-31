@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u het aanmaken en verwijderen van Outlook PST-bestanden kunt automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt essentiële stappen, codevoorbeelden en praktische toepassingen."
-"title": "PST-bestanden maken en verwijderen met Aspose.Email voor .NET&#58; een complete handleiding"
+"title": "PST-bestanden maken en verwijderen met Aspose.Email voor .NET: een complete handleiding"
 "url": "/nl/net/outlook-pst-ost-operations/create-delete-pst-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-bestanden maken en verwijderen met Aspose.Email voor .NET: een complete handleiding
 
 ## Invoering
@@ -193,11 +188,3 @@ A: Ja, Aspose.Email ondersteunt verschillende formaten en kan samenwerken met po
 - **Gratis proefperiode**: Probeer Aspose.Email gratis uit met een proefperiode van [hier](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan bij [deze link](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum**: Voor vragen of problemen kunt u terecht op de [Aspose E-mail Ondersteuningsforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

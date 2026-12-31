@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 檔案管理
 ## 如何使用 Aspose.Email for .NET 載入和處理 PST 文件
 ### 介紹
@@ -156,19 +151,15 @@ Aspose.Email for .NET 可以在各種場景中使用：
 在本教學中，我們探索如何使用 Aspose.Email for .NET 載入、瀏覽和處理 PST 檔案。掌握這些技巧後，您可以以健全的方式透過程式設計處理 Outlook 數據，為電子郵件管理和處理開啟新的可能性。
 為了進一步提高您的專業知識，請考慮探索 Aspose.Email 的更多高級功能或將其與其他業務工具整合。
 ## 常見問題部分
-1. **什麼是 Aspose.Email？**
-   - 一個 .NET 函式庫，提供 API 來管理電子郵件和 PST 文件，而無需安裝 Microsoft Outlook。
-2. **我可以有效地處理大型 PST 檔案嗎？**
-   - 是的，透過僅載入文件的必要部分並仔細管理資源。
-3. **存取 PST 檔案中不存在的資料夾時如何處理錯誤？**
-   - 使用異常處理來捕獲 `FolderNotFoundException` 並在您的應用程式中優雅地管理它。
-4. **Aspose.Email 可以免費使用嗎？**
-   - 它提供免費試用，但長期或商業使用則需要購買許可證。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**什麼是 Aspose.Email？**  
+一個 .NET 函式庫，提供 API 來管理電子郵件和 PST 文件，而無需安裝 Microsoft Outlook。
 
-{{< /blocks/products/pf/main-container >}}
+**我可以有效地處理大型 PST 檔案嗎？**  
+是的，透過僅載入文件的必要部分並仔細管理資源。
 
-{{< /blocks/products/pf/main-wrap-class >}}
+**存取 PST 檔案中不存在的資料夾時如何處理錯誤？**  
+使用異常處理來捕獲 `FolderNotFoundException` 並在您的應用程式中優雅地管理它。
 
-{{< blocks/products/products-backtop-button >}}
+**Aspose.Email 可以免費使用嗎？**  
+它提供免費試用，但長期或商業使用則需要購買許可證。

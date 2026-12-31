@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OST'yi Aspose.Email for .NET Kullanarak PST'ye Dönüştürmeye Yönelik Kapsamlı Kılavuz
 
 ## giriiş
@@ -148,11 +143,3 @@ Yaygın sorunlar arasında dosya yolu hataları ve izin reddi bulunur; yolların
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitimin, Aspose.Email for .NET ile OST'yi PST'ye dönüştürme sürecinde size rehberlik etmede yardımcı olmasını umuyoruz. Başka sorularınız varsa, destek forumlarımızı keşfetmekten veya doğrudan bizimle iletişime geçmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

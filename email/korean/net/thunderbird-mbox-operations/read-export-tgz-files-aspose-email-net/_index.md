@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 TGZ 파일을 읽고 내보내는 방법
 
 .NET의 강력한 Aspose.Email 라이브러리를 사용하여 TGZ 파일을 추출하고 내보내는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 이메일 보관 파일을 관리하든 압축 파일 형식을 처리하든, 이 튜토리얼은 TGZ 파일을 효율적으로 처리하는 데 필요한 기술을 제공합니다.
@@ -160,16 +155,20 @@ if (!Directory.Exists(outputDirectory))
 
 ## FAQ 섹션
 
-1. **TGZ 파일이란 무엇인가요?**
-   - TGZ 파일은 GZIP으로 압축된 tarball로, 일반적으로 Unix 기반 시스템에서 사용됩니다.
-2. **Windows에서 Aspose.Email for .NET을 사용할 수 있나요?**
-   - 네, Aspose.Email은 Windows 환경과 완벽하게 호환됩니다.
-3. **대용량 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 메모리 사용을 최적화하고 파일을 청크로 처리하는 것을 고려하세요.
-4. **Aspose.Email을 사용하려면 라이센스가 필요합니까?**
-   - 처음에는 무료 체험판을 사용할 수 있지만, 실제로 사용하려면 라이선스를 구매해야 합니다.
-5. **이 도서관을 이용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - 사용자 환경이 .NET Framework 또는 .NET Core를 지원하는지 확인하세요.
+**TGZ 파일이란 무엇인가요?**  
+TGZ 파일은 GZIP으로 압축된 tarball로, 일반적으로 Unix 기반 시스템에서 사용됩니다.
+
+**Windows에서 Aspose.Email for .NET을 사용할 수 있나요?**  
+네, Aspose.Email은 Windows 환경과 완벽하게 호환됩니다.
+
+**대용량 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메모리 사용을 최적화하고 파일을 청크로 처리하는 것을 고려하세요.
+
+**Aspose.Email을 사용하려면 라이센스가 필요합니까?**  
+처음에는 무료 체험판을 사용할 수 있지만, 실제로 사용하려면 라이선스를 구매해야 합니다.
+
+**이 도서관을 이용하기 위한 시스템 요구 사항은 무엇입니까?**  
+사용자 환경이 .NET Framework 또는 .NET Core를 지원하는지 확인하세요.
 
 ## 자원
 - [Aspose 문서](https://reference.aspose.com/email/net/)
@@ -179,11 +178,3 @@ if (!Directory.Exists(outputDirectory))
 - [임시 면허](https://purchase.aspose.com/temporary-license/) 
 
 오늘 Aspose.Email for .NET의 힘을 빌려 파일 처리 및 추출 프로세스를 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

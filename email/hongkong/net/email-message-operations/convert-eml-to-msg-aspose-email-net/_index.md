@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 將 EML 轉換為 MSG：逐步指南
 
 ## 介紹
@@ -183,11 +178,3 @@ A5：透過指定 Unicode 等編碼選項，Aspose.Email 可確保轉換過程�
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 按照本指南操作，您就能自信地完成 EML 到 MSG 的轉換。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,11 +60,6 @@ url: /tr/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da EML Dosyalarını Okuma ve Ekleri İnceleme
 
 ## Giriş
@@ -197,17 +192,8 @@ Artık Aspose.Email ile **how to read eml** nasıl yapılacağını, mesajı nas
 **Test Edilen:** Aspose.Email 25.4 (JDK 16)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Email for Java ile E-posta Mesajlarını Yükleme&#58; Adım Adım Kılavuz](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Aspose.Email for Java Kullanarak EML Dosyalarındaki Gömülü Mesajları Korumak](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [EML Dosyasını Java’da Ayrıştırma – Aspose.Email ile Ekleri Çıkarma](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Tìm hiểu cách kết nối và liệt kê tin nhắn liền mạch từ máy chủ Exchange bằng Aspose.Email cho .NET EWS. Thực hiện theo hướng dẫn chi tiết này để quản lý email hiệu quả trong các ứng dụng .NET của bạn."
-"title": "Tích hợp Exchange Server với Aspose.Email .NET EWS&#58; Hướng dẫn từng bước"
+"title": "Tích hợp Exchange Server với Aspose.Email .NET EWS: Hướng dẫn từng bước"
 "url": "/vi/net/exchange-server-integration/connect-exchange-server-aspose-email-net-ews/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tích hợp Exchange Server với Aspose.Email .NET EWS: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ A: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/email/net/) đ�
 - **Tải xuống:** Nhận phiên bản mới nhất của Aspose.Email từ [liên kết này](https://releases.aspose.com/email/net/).
 - **Mua và cấp phép:** Khám phá các lựa chọn mua hoặc xin giấy phép tạm thời [đây](https://purchase.aspose.com/buy) Và [đây](https://purchase.aspose.com/temporary-license/), tương ứng.
 - **Ủng hộ:** Nếu bạn gặp bất kỳ vấn đề nào, hãy liên hệ với diễn đàn hỗ trợ tại [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

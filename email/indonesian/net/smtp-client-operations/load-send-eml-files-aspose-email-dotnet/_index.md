@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Pelajari cara mudah memuat dan mengirim file EML dengan Aspose.Email untuk .NET. Ikuti panduan langkah demi langkah kami untuk mengintegrasikan fungsi email ke aplikasi .NET Anda."
-"title": "Cara Memuat dan Mengirim File EML Menggunakan Aspose.Email untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memuat dan Mengirim File EML Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"
 "url": "/id/net/smtp-client-operations/load-send-eml-files-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Mengirim File EML Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -165,20 +160,20 @@ Siap untuk menerapkan pengetahuan ini? Cobalah menerapkan aplikasi sederhana yan
 
 ## Bagian FAQ
 
-1. **Bagaimana cara menangani lampiran saat memuat file EML?**
-   - Gunakan `MailMessage.Attachments` properti untuk mengelola lampiran file.
+**Bagaimana cara menangani lampiran saat memuat file EML?**  
+Gunakan `MailMessage.Attachments` properti untuk mengelola lampiran file.
 
-2. **Bisakah Aspose.Email mendukung format email lain selain EML?**
-   - Ya, ini mendukung berbagai format termasuk MSG dan MHT.
+**Bisakah Aspose.Email mendukung format email lain selain EML?**  
+Ya, ini mendukung berbagai format termasuk MSG dan MHT.
 
-3. **Bagaimana jika server SMTP saya memerlukan SSL/TLS?**
-   - Konfigurasikan Anda `SmtpClient` dengan pengaturan keamanan yang sesuai menggunakan `client.SecurityOptions`.
+**Bagaimana jika server SMTP saya memerlukan SSL/TLS?**  
+Konfigurasikan Anda `SmtpClient` dengan pengaturan keamanan yang sesuai menggunakan `client.SecurityOptions`.
 
-4. **Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**
-   - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+**Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Email?**  
+Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
-5. **Apa saja kesalahan umum saat mengirim email dan bagaimana cara memperbaikinya?**
-   - Masalah umum meliputi kredensial atau pengaturan server yang salah. Pastikan semua konfigurasi sesuai dengan persyaratan penyedia SMTP Anda.
+**Apa saja kesalahan umum saat mengirim email dan bagaimana cara memperbaikinya?**  
+Masalah umum meliputi kredensial atau pengaturan server yang salah. Pastikan semua konfigurasi sesuai dengan persyaratan penyedia SMTP Anda.
 
 ## Sumber daya
 
@@ -191,11 +186,3 @@ Untuk pembelajaran dan dukungan lebih lanjut, pertimbangkan sumber daya berikut:
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan lengkap ini, Anda akan siap untuk mulai memanfaatkan Aspose.Email untuk .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

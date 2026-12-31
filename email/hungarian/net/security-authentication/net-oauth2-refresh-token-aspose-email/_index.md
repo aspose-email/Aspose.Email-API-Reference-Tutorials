@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Refresh Token Access implementálása .NET-ben Aspose.Email segítségével
 
 ## Bevezetés
@@ -210,11 +205,3 @@ Győződjön meg róla, hogy kivételeket észlel HTTP-kérések kezdeményezés
 
 ### Használható az Aspose.Email e-mailek küldésére és fogadására is?
 Igen! Számos protokollt támogat, beleértve az SMTP-t, az IMAP-ot és a POP3-at.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

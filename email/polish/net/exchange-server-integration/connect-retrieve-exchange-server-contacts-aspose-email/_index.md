@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i pobrać kontakty z serwera Exchange przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -126,16 +121,21 @@ Podczas pracy z Aspose.Email i Exchange Server należy wziąć pod uwagę nastę
 Teraz wiesz, jak połączyć się z serwerem Exchange przy użyciu Aspose.Email dla .NET i pobrać kontakty. Ta funkcjonalność może usprawnić aplikacje, takie jak systemy CRM lub narzędzia do zarządzania pocztą e-mail. Dowiedz się więcej, sprawdzając [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/) aby uzyskać dostęp do dodatkowych funkcji.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Email dla .NET?**
-   - Biblioteka umożliwiająca zarządzanie pocztą e-mail, w tym łączenie się z serwerami Exchange.
-2. **Jak sobie radzić w przypadku błędów uwierzytelniania?**
-   - Sprawdź dwukrotnie swoje dane uwierzytelniające i ustawienia domeny. Upewnij się, że przyznano niezbędne uprawnienia.
-3. **Czy mogę pobrać kontakty z wielu kont jednocześnie?**
-   - Tak, zainicjuj osobno `ExchangeClient` wystąpień dla każdego konta.
-4. **Jakie są najczęstsze problemy z wydajnością Aspose.Email?**
-   - Nieefektywne wykorzystanie pamięci podczas przetwarzania dużych wolumenów danych. Optymalizacja poprzez przetwarzanie wsadowe i stosowanie metod asynchronicznych.
-5. **Gdzie mogę znaleźć pomoc w przypadku wystąpienia problemów?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) aby uzyskać wsparcie społeczności lub zapoznać się z oficjalną dokumentacją zawierającą przewodniki rozwiązywania problemów.
+
+**Czym jest Aspose.Email dla .NET?**  
+Biblioteka umożliwiająca zarządzanie pocztą e-mail, w tym łączenie się z serwerami Exchange.
+
+**Jak sobie radzić w przypadku błędów uwierzytelniania?**  
+Sprawdź dwukrotnie swoje dane uwierzytelniające i ustawienia domeny. Upewnij się, że przyznano niezbędne uprawnienia.
+
+**Czy mogę pobrać kontakty z wielu kont jednocześnie?**  
+Tak, zainicjuj osobno `ExchangeClient` wystąpień dla każdego konta.
+
+**Jakie są najczęstsze problemy z wydajnością Aspose.Email?**  
+Nieefektywne wykorzystanie pamięci podczas przetwarzania dużych wolumenów danych. Optymalizacja poprzez przetwarzanie wsadowe i stosowanie metod asynchronicznych.
+
+**Gdzie mogę znaleźć pomoc w przypadku wystąpienia problemów?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) aby uzyskać wsparcie społeczności lub zapoznać się z oficjalną dokumentacją zawierającą przewodniki rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Teraz wiesz, jak połączyć się z serwerem Exchange przy użyciu Aspose.Email 
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u vergaderverzoeken kunt automatiseren met Aspose.Email voor .NET en EWS. Stroomlijn de planning, definieer herhalingspatronen en optimaliseer de prestaties."
-"title": "EWS-vergaderverzoeken verzenden met Aspose.Email .NET&#58; een complete handleiding voor Exchange Server-integratie"
+"title": "EWS-vergaderverzoeken verzenden met Aspose.Email .NET: een complete handleiding voor Exchange Server-integratie"
 "url": "/nl/net/exchange-server-integration/send-ews-meeting-requests-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EWS-vergaderverzoeken verzenden met Aspose.Email .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -74,11 +69,4 @@ Het maken en versturen van vergaderverzoeken via EWS omvat het maken van een afs
 Begin met het maken van uw afspraak:
 ```csharp
 // Initialiseer de EWS-client\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

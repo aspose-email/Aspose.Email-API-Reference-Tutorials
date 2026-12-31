@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt contacten kunt ophalen van een Exchange-server met de krachtige Aspose.Email voor .NET API. Volg onze stapsgewijze handleiding voor naadloze integratie en beheer."
-"title": "Contacten ophalen van Exchange Server met Aspose.Email voor .NET&#58; een uitgebreide handleiding"
+"title": "Contacten ophalen van Exchange Server met Aspose.Email voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/exchange-server-integration/fetch-contacts-exchange-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Contacten ophalen van Exchange Server met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -138,20 +133,20 @@ Klaar om verder te gaan? Bekijk de officiële documentatie om dieper in te gaan 
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Email voor .NET voornamelijk gebruikt?**
-   - Om e-mails, agenda's en contactpersonen op Exchange-servers programmatisch te beheren.
+**Waarvoor wordt Aspose.Email voor .NET voornamelijk gebruikt?**  
+Om e-mails, agenda's en contactpersonen op Exchange-servers programmatisch te beheren.
 
-2. **Kan ik meerdere contactpersonen tegelijk ophalen met Aspose.Email?**
-   - Ja, u kunt een lijst met contactpersonen ophalen en eroverheen itereren om bulkbewerkingen uit te voeren.
+**Kan ik meerdere contactpersonen tegelijk ophalen met Aspose.Email?**  
+Ja, u kunt een lijst met contactpersonen ophalen en eroverheen itereren om bulkbewerkingen uit te voeren.
 
-3. **Is het mogelijk om contacten te filteren tijdens het ophalen?**
-   - Hoewel directe filtering niet wordt ondersteund in de basis-API-aanroep, kunt u logica in uw toepassing implementeren nadat u alle contacten hebt opgehaald.
+**Is het mogelijk om contacten te filteren tijdens het ophalen?**  
+Hoewel directe filtering niet wordt ondersteund in de basis-API-aanroep, kunt u logica in uw toepassing implementeren nadat u alle contacten hebt opgehaald.
 
-4. **Hoe ga ik om met fouten bij het gebruik van Aspose.Email voor .NET?**
-   - Implementeer uitzonderingsverwerking met behulp van try-catch-blokken en registreer foutdetails voor probleemoplossing.
+**Hoe ga ik om met fouten bij het gebruik van Aspose.Email voor .NET?**  
+Implementeer uitzonderingsverwerking met behulp van try-catch-blokken en registreer foutdetails voor probleemoplossing.
 
-5. **Wat zijn enkele veelvoorkomende prestatieproblemen met Aspose.Email?**
-   - Veelvoorkomende problemen zijn onder meer overmatige API-aanroepen, onjuist beheer van bronnen en inefficiënte methoden voor gegevensverwerking.
+**Wat zijn enkele veelvoorkomende prestatieproblemen met Aspose.Email?**  
+Veelvoorkomende problemen zijn onder meer overmatige API-aanroepen, onjuist beheer van bronnen en inefficiënte methoden voor gegevensverwerking.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/net/)
@@ -162,11 +157,3 @@ Klaar om verder te gaan? Bekijk de officiële documentatie om dieper in te gaan 
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Zet de volgende stap in uw reis met Aspose.Email voor .NET en ontdek vandaag nog nieuwe mogelijkheden op het gebied van e-mailbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

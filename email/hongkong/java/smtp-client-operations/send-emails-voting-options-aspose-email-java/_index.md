@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何實作 Aspose.Email for Java：發送帶有投票選項的電子郵件
 
 在當今快節奏的數位世界中，高效的溝通至關重要——尤其是在決策過程中涉及多個利害關係人時。電子郵件投票可以透過快速收集回饋來簡化專案管理。本教學將指導您使用 Aspose.Email for Java 發送帶有投票選項的電子郵件，從而顯著增強您的溝通策略。
@@ -195,11 +190,3 @@ A5：是的，它可以與各種 Java 框架和應用程式整合以增強其功
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

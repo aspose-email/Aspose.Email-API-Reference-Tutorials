@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort länkade resurser från e-postmeddelandets brödtext med Aspose.Email .NET
 
 ## Introduktion
@@ -34,7 +29,6 @@ Innan vi börjar, se till att du har:
 ### Nödvändiga bibliotek och versioner
 - **Aspose.Email för .NET**Version 21.11 eller senare rekommenderas.
   
-
 ### Krav för miljöinstallation
 - En utvecklingsmiljö med .NET installerat (t.ex. Visual Studio).
 - Grundläggande kunskaper i C#-programmering.
@@ -126,16 +120,21 @@ För vidare utforskning, överväg att integrera dessa metoder i större applika
 - Utforska [Aspose-dokumentation](https://reference.aspose.com/email/net/) för mer avancerade användningsfall.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Email för .NET?**
-   - Ett kraftfullt bibliotek som låter utvecklare bearbeta och manipulera e-postformat i .NET-applikationer.
-2. **Kan jag bara ta bort specifika typer av bilagor?**
-   - Ja, du kan filtrera bilagor efter typ innan du tar bort dem.
-3. **Hur hanterar jag e-postmeddelanden utan länkade resurser?**
-   - Koden kommer att köras utan problem; den hittar helt enkelt inga resurser att ta bort.
-4. **Är Aspose.Email fritt att använda för kommersiella ändamål?**
-   - En testversion finns tillgänglig, men en licens måste köpas för kommersiellt bruk.
-5. **Vilka systemkrav finns för att använda Aspose.Email på .NET?**
-   - Alla .NET-miljöer som stöder NuGet-paket kan använda Aspose.Email.
+
+**Vad är Aspose.Email för .NET?**  
+Ett kraftfullt bibliotek som låter utvecklare bearbeta och manipulera e-postformat i .NET-applikationer.
+
+**Kan jag bara ta bort specifika typer av bilagor?**  
+Ja, du kan filtrera bilagor efter typ innan du tar bort dem.
+
+**Hur hanterar jag e-postmeddelanden utan länkade resurser?**  
+Koden kommer att köras utan problem; den hittar helt enkelt inga resurser att ta bort.
+
+**Är Aspose.Email fritt att använda för kommersiella ändamål?**  
+En testversion finns tillgänglig, men en licens måste köpas för kommersiellt bruk.
+
+**Vilka systemkrav finns för att använda Aspose.Email på .NET?**  
+Alla .NET-miljöer som stöder NuGet-paket kan använda Aspose.Email.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/email/net/)
@@ -146,11 +145,3 @@ För vidare utforskning, överväg att integrera dessa metoder i större applika
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Vi hoppas att den här handledningen var hjälpsam. Läs gärna igenom resurserna och dokumentationen för mer detaljerad vägledning om hur du använder Aspose.Email med .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

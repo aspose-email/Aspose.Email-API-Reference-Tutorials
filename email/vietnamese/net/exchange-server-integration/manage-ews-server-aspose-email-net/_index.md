@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối hiệu quả với máy chủ Exchange Web Services (EWS) bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập kết nối, liệt kê và xóa danh sách phân phối."
-"title": "Quản lý EWS chuyên nghiệp với Aspose.Email cho .NET&#58; Kết nối và quản lý danh sách phân phối"
+"title": "Quản lý EWS chuyên nghiệp với Aspose.Email cho .NET: Kết nối và quản lý danh sách phân phối"
 "url": "/vi/net/exchange-server-integration/manage-ews-server-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý EWS chuyên nghiệp với Aspose.Email cho .NET: Kết nối và quản lý danh sách phân phối
 
 **Giới thiệu**
@@ -178,16 +173,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích chính của việc kết nối với máy chủ EWS bằng Aspose.Email là gì?**
-   - Quản lý email và danh sách phân phối theo chương trình.
-2. **Tôi có thể liệt kê tất cả các thư mục email chứ không chỉ danh sách phân phối không?**
-   - Có, có những phương pháp tương tự để liệt kê các loại dữ liệu email khác nhau.
-3. **Có thể xóa từng thành viên khỏi danh sách phân phối không?**
-   - Trong khi hướng dẫn này bao gồm cách xóa toàn bộ danh sách, Aspose.Email cũng hỗ trợ các hoạt động quản lý thành viên.
-4. **Tôi phải làm gì nếu kết nối tới máy chủ EWS không thành công?**
-   - Kiểm tra thông tin đăng nhập, kết nối mạng và mọi quy tắc tường lửa có thể gây trở ngại cho việc truy cập.
-5. **Có tác động nào đến hiệu suất khi quản lý danh sách phân phối lớn không?**
-   - Hiệu suất có thể được tối ưu hóa bằng cách sử dụng xử lý hàng loạt và phương pháp không đồng bộ.
+**Mục đích chính của việc kết nối với máy chủ EWS bằng Aspose.Email là gì?**  
+Quản lý email và danh sách phân phối theo chương trình.
+
+**Tôi có thể liệt kê tất cả các thư mục email chứ không chỉ danh sách phân phối không?**  
+Có, có những phương pháp tương tự để liệt kê các loại dữ liệu email khác nhau.
+
+**Có thể xóa từng thành viên khỏi danh sách phân phối không?**  
+Trong khi hướng dẫn này bao gồm cách xóa toàn bộ danh sách, Aspose.Email cũng hỗ trợ các hoạt động quản lý thành viên.
+
+**Tôi phải làm gì nếu kết nối tới máy chủ EWS không thành công?**  
+Kiểm tra thông tin đăng nhập, kết nối mạng và mọi quy tắc tường lửa có thể gây trở ngại cho việc truy cập.
+
+**Có tác động nào đến hiệu suất khi quản lý danh sách phân phối lớn không?**  
+Hiệu suất có thể được tối ưu hóa bằng cách sử dụng xử lý hàng loạt và phương pháp không đồng bộ.
 
 ## Tài nguyên
 
@@ -197,11 +196,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

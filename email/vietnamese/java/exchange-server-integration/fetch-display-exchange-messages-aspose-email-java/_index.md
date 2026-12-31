@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tích hợp và hiển thị tin nhắn trao đổi bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ A5: Tối ưu hóa mã của bạn bằng cách quản lý tài nguyên hiệu q
 - **Dùng thử miễn phí:** [Tải xuống Email Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ek veya Gömülü Mesajı Algılama - C# Kılavuzu
-
 
 ## Ek veya Gömülü Mesaj Algılamaya Giriş - C# Kılavuzu
 
@@ -114,11 +107,3 @@ E-posta işleme sırasında hataları zarif bir şekilde yönetmek için try-cat
 ### Eklerin ve gömülü mesajların işlenmesini özelleştirebilir miyim?
 
 Kesinlikle, eklerin ve gömülü mesajların işlenmesini özel uygulamanızın ihtiyaçlarını karşılayacak şekilde uyarlayabilirsiniz. Aspose.Email bu amaç için esnek API'ler sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Item Kalender sebagai File MSG Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -142,16 +137,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyimpan item kalende
 Siap menerapkannya di proyek Anda? Lakukan eksperimen dan lihat bagaimana ini dapat memperlancar alur kerja Anda!
 
 ## Bagian FAQ
-1. **Apa itu Aspose.Email untuk .NET?**
-   - Pustaka yang memungkinkan pengembang bekerja dengan pesan email, item kalender, dan banyak lagi dengan mudah.
-2. **Bagaimana cara menangani izin berkas saat menyimpan berkas MSG?**
-   - Pastikan direktori memiliki izin menulis; sesuaikan hak akses jika perlu.
-3. **Bisakah saya memodifikasi berkas MSG yang ada dengan Aspose.Email?**
-   - Ya, gunakan `MapiMessage` metode kelas untuk memuat dan memperbarui file MSG.
-4. **Apa saja masalah umum saat menyimpan item kalender sebagai MSG?**
-   - Masalahnya meliputi jalur yang salah atau lisensi yang tidak diterapkan sehingga membatasi fungsionalitas.
-5. **Apakah ada cara untuk mengotomatiskan ekspor MSG secara massal?**
-   - Ya, ulangi lagi `MapiCalendar` koleksi objek dan menyimpan masing-masingnya menggunakan logika kode yang serupa.
+
+**Apa itu Aspose.Email untuk .NET?**  
+Pustaka yang memungkinkan pengembang bekerja dengan pesan email, item kalender, dan banyak lagi dengan mudah.
+
+**Bagaimana cara menangani izin berkas saat menyimpan berkas MSG?**  
+Pastikan direktori memiliki izin menulis; sesuaikan hak akses jika perlu.
+
+**Bisakah saya memodifikasi berkas MSG yang ada dengan Aspose.Email?**  
+Ya, gunakan `MapiMessage` metode kelas untuk memuat dan memperbarui file MSG.
+
+**Apa saja masalah umum saat menyimpan item kalender sebagai MSG?**  
+Masalahnya meliputi jalur yang salah atau lisensi yang tidak diterapkan sehingga membatasi fungsionalitas.
+
+**Apakah ada cara untuk mengotomatiskan ekspor MSG secara massal?**  
+Ya, ulangi lagi `MapiCalendar` koleksi objek dan menyimpan masing-masingnya menggunakan logika kode yang serupa.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/net/)
@@ -160,11 +160,3 @@ Siap menerapkannya di proyek Anda? Lakukan eksperimen dan lihat bagaimana ini da
 - [Akses Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل وعرض مرفقات البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -116,16 +111,21 @@ foreach (Attachment attachment in message.Attachments)
 لمواصلة استكشاف إمكانيات Aspose.Email، جرّب ميزات أكثر تقدمًا، مثل إرسال رسائل بريد إلكتروني مع مرفقات أو تحليل أنواع MIME المعقدة. طبّق هذا الحل اليوم وسهّل عملية معالجة بريدك الإلكتروني!
 
 ## قسم الأسئلة الشائعة
-1. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
-   - استخدم .NET CLI أو Package Manager أو NuGet UI لإضافة المكتبة إلى مشروعك.
-2. **هل يمكنني استخدام Aspose.Email بدون ترخيص كامل؟**
-   - نعم، ابدأ بفترة تجريبية مجانية أو اطلب ترخيصًا مؤقتًا لأغراض التقييم.
-3. **ما هي تنسيقات الملفات التي يمكن لـ Aspose.Email التعامل معها؟**
-   - إنه يدعم تنسيقات البريد الإلكتروني المختلفة مثل EML وMSG وMHTML.
-4. **كيف يمكنني استكشاف مشكلة المرفقات المفقودة وإصلاحها؟**
-   - تأكد من أن رسائل البريد الإلكتروني المصدر تحتوي على مرفقات قبل المعالجة.
-5. **هل Aspose.Email متوافق مع كافة إصدارات .NET؟**
-   - نعم، فهو متوافق مع .NET Framework و.NET Core/5+.
+
+**كيف أقوم بتثبيت Aspose.Email لـ .NET؟**  
+استخدم .NET CLI أو Package Manager أو NuGet UI لإضافة المكتبة إلى مشروعك.
+
+**هل يمكنني استخدام Aspose.Email بدون ترخيص كامل؟**  
+نعم، ابدأ بفترة تجريبية مجانية أو اطلب ترخيصًا مؤقتًا لأغراض التقييم.
+
+**ما هي تنسيقات الملفات التي يمكن لـ Aspose.Email التعامل معها؟**  
+إنه يدعم تنسيقات البريد الإلكتروني المختلفة مثل EML وMSG وMHTML.
+
+**كيف يمكنني استكشاف مشكلة المرفقات المفقودة وإصلاحها؟**  
+تأكد من أن رسائل البريد الإلكتروني المصدر تحتوي على مرفقات قبل المعالجة.
+
+**هل Aspose.Email متوافق مع كافة إصدارات .NET؟**  
+نعم، فهو متوافق مع .NET Framework و.NET Core/5+.
 
 ## موارد
 - [التوثيق](https://reference.aspose.com/email/net/)
@@ -136,11 +136,3 @@ foreach (Attachment attachment in message.Attachments)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعزيز معرفتك وقدراتك مع Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

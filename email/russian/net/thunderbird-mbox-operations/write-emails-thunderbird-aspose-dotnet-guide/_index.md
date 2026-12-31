@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Узнайте, как писать новые сообщения в Thunderbird с помощью Aspose.Email для .NET. Это руководство охватывает настройку, реализацию и лучшие практики для бесшовной интеграции электронной почты."
-"title": "Как писать электронные письма в Thunderbird с помощью Aspose.Email для .NET&#58; Пошаговое руководство"
+"title": "Как писать электронные письма в Thunderbird с помощью Aspose.Email для .NET: Пошаговое руководство"
 "url": "/ru/net/thunderbird-mbox-operations/write-emails-thunderbird-aspose-dotnet-guide/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как писать электронные письма в Thunderbird с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -172,11 +167,3 @@ catch (Exception ex)
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить свои проекты с Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

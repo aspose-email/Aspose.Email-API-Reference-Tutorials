@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a enviar correos electrónicos con texto alternativo usando Aspose.Email para .NET. Esta guía abarca la configuración, implementación y configuración de SMTP para una mejor compatibilidad con el correo electrónico."
-"title": "Cómo enviar correos electrónicos con texto alternativo usando Aspose.Email para .NET&#58; guía paso a paso"
+"title": "Cómo enviar correos electrónicos con texto alternativo usando Aspose.Email para .NET: guía paso a paso"
 "url": "/es/net/smtp-client-operations/send-emails-alternate-text-aspose-email-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correos electrónicos con texto alternativo usando Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -158,20 +153,20 @@ Aprendió a enviar correos electrónicos con texto alternativo usando Aspose.Ema
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia para Aspose.Email?**
-   - Puede comprar, solicitar una prueba temporal o solicitar una licencia temporal gratuita a través del sitio web de Aspose.
+**¿Cómo obtengo una licencia para Aspose.Email?**  
+Puede comprar, solicitar una prueba temporal o solicitar una licencia temporal gratuita a través del sitio web de Aspose.
 
-2. **¿Puedo enviar correos electrónicos HTML con Aspose.Email?**
-   - Sí, creando una `AlternateView` con contenido HTML y agregarlo a su mensaje de correo electrónico.
+**¿Puedo enviar correos electrónicos HTML con Aspose.Email?**  
+Sí, creando una `AlternateView` con contenido HTML y agregarlo a su mensaje de correo electrónico.
 
-3. **¿Cuáles son los problemas comunes al configurar SmtpClient?**
-   - Los detalles del servidor o las credenciales de autenticación incorrectos a menudo provocan fallas de conexión.
+**¿Cuáles son los problemas comunes al configurar SmtpClient?**  
+Los detalles del servidor o las credenciales de autenticación incorrectos a menudo provocan fallas de conexión.
 
-4. **¿Es Aspose.Email adecuado para el envío de correos electrónicos de gran volumen?**
-   - Sí, con una configuración y optimizaciones adecuadas, puede gestionar grandes volúmenes de manera eficiente.
+**¿Es Aspose.Email adecuado para el envío de correos electrónicos de gran volumen?**  
+Sí, con una configuración y optimizaciones adecuadas, puede gestionar grandes volúmenes de manera eficiente.
 
-5. **¿Cómo puedo depurar envíos de correo electrónico fallidos?**
-   - Revise los registros de excepciones y asegúrese de que la configuración de SMTP sea correcta. Ajuste la configuración según sea necesario.
+**¿Cómo puedo depurar envíos de correo electrónico fallidos?**  
+Revise los registros de excepciones y asegúrese de que la configuración de SMTP sea correcta. Ajuste la configuración según sea necesario.
 
 ## Recursos
 - [Documentación de Aspose.Email](https://reference.aspose.com/email/net/)
@@ -180,11 +175,3 @@ Aprendió a enviar correos electrónicos con texto alternativo usando Aspose.Ema
 - [Versión de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

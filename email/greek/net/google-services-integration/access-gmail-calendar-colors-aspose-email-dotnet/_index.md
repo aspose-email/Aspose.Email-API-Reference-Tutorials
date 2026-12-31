@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποκτήστε πρόσβαση στα χρώματα του ημερολογίου του Gmail με το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 Ενσωματώστε και διαχειριστείτε δεδομένα χρώματος ημερολογίου από τον λογαριασμό Gmail ενός χρήστη απρόσκοπτα χρησιμοποιώντας το Aspose.Email για .NET.
@@ -175,11 +170,3 @@ A5: Η λειτουργικότητα της βιβλιοθήκης ενδέχε
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε σήμερα κιόλας το ταξίδι σας για να ενσωματώσετε τα χρώματα του ημερολογίου του Gmail στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

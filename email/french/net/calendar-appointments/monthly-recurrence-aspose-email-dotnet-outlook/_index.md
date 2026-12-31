@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer des modèles de récurrence mensuels dans les tâches Outlook avec Aspose.Email .NET
 
 ## Introduction
@@ -173,16 +168,21 @@ Nous avons expliqué comment configurer des modèles de récurrence mensuels pou
 Explorez les fonctionnalités supplémentaires d'Aspose.Email ou expérimentez différentes règles de récurrence pour adapter davantage la solution à vos besoins.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Email pour .NET ?**
-   - Une bibliothèque complète utilisée pour le traitement des e-mails dans les applications .NET.
-2. **Comment configurer une version d'essai d'Aspose.Email ?**
-   - Visite [Page d'essai gratuite d'Aspose](https://releases.aspose.com/email/net/) pour commencer à tester toutes les fonctionnalités sans limitations.
-3. **Puis-je personnaliser les modèles de récurrence au-delà des intervalles mensuels ?**
-   - Oui, Aspose.Email prend en charge diverses règles de récurrence, notamment des modèles quotidiens, hebdomadaires et annuels.
-4. **Que faire si mes tâches nécessitent un ajustement après la mise en place d'une récurrence ?**
-   - Vous pouvez modifier les détails de la tâche directement dans Outlook ou ajuster la logique du code pour refléter les modifications de votre planification.
-5. **Comment Aspose.Email gère-t-il les différents fuseaux horaires ?**
-   - Il vous permet de spécifier les décalages horaires locaux, garantissant ainsi que vos tâches s'alignent sur les paramètres régionaux.
+
+**Qu'est-ce qu'Aspose.Email pour .NET ?**  
+Une bibliothèque complète utilisée pour le traitement des e-mails dans les applications .NET.
+
+**Comment configurer une version d'essai d'Aspose.Email ?**  
+Visite [Page d'essai gratuite d'Aspose](https://releases.aspose.com/email/net/) pour commencer à tester toutes les fonctionnalités sans limitations.
+
+**Puis-je personnaliser les modèles de récurrence au-delà des intervalles mensuels ?**  
+Oui, Aspose.Email prend en charge diverses règles de récurrence, notamment des modèles quotidiens, hebdomadaires et annuels.
+
+**Que faire si mes tâches nécessitent un ajustement après la mise en place d'une récurrence ?**  
+Vous pouvez modifier les détails de la tâche directement dans Outlook ou ajuster la logique du code pour refléter les modifications de votre planification.
+
+**Comment Aspose.Email gère-t-il les différents fuseaux horaires ?**  
+Il vous permet de spécifier les décalages horaires locaux, garantissant ainsi que vos tâches s'alignent sur les paramètres régionaux.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose Email .NET](https://reference.aspose.com/email/net/)
@@ -193,11 +193,3 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Email ou expérimentez d
 - **Forum d'assistance :** [Rejoignez la communauté pour obtenir de l'aide et des conseils](https://forum.aspose.com/c/email/10)
 
 Ce tutoriel fournit des bases solides pour implémenter des modèles de récurrence mensuelle dans les tâches Outlook avec Aspose.Email .NET. Explorez la documentation pour découvrir davantage de fonctionnalités et améliorer les capacités de planification de votre application !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

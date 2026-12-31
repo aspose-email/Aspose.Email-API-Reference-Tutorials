@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exclusão eficiente de mensagens IMAP usando UIDs com Aspose.Email para Java
 
 ## Introdução
@@ -192,16 +187,20 @@ Agora você tem um conhecimento sólido sobre como usar o Aspose.Email para Java
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros de autenticação?**
-   - Verifique se as credenciais estão corretas e correspondem às configurações do servidor IMAP em seu `ImapClient`.
-2. **Posso excluir mensagens de pastas diferentes da Caixa de entrada?**
-   - Sim, use `client.selectFolder()` para escolher qualquer pasta antes de executar exclusões.
-3. **É possível desfazer uma exclusão com Aspose.Email?**
-   - Uma vez excluídas, as mensagens geralmente não são recuperadas por servidores IMAP. Certifique-se sempre de fazer backups ou arquivá-las, conforme necessário.
-4. **O que acontece se eu tiver tempo limite de conexão?**
-   - Aumente as configurações de tempo limite em seu `ImapClient` configuração ou verificar a estabilidade da rede.
-5. **O Aspose.Email pode manipular e-mails criptografados para exclusão?**
-   - Sim, mas certifique-se de que seu cliente suporta os protocolos de criptografia usados pelo seu servidor IMAP.
+**Como lidar com erros de autenticação?**  
+Verifique se as credenciais estão corretas e correspondem às configurações do servidor IMAP em seu `ImapClient`.
+
+**Posso excluir mensagens de pastas diferentes da Caixa de entrada?**  
+Sim, use `client.selectFolder()` para escolher qualquer pasta antes de executar exclusões.
+
+**É possível desfazer uma exclusão com Aspose.Email?**  
+Uma vez excluídas, as mensagens geralmente não são recuperadas por servidores IMAP. Certifique-se sempre de fazer backups ou arquivá-las, conforme necessário.
+
+**O que acontece se eu tiver tempo limite de conexão?**  
+Aumente as configurações de tempo limite em seu `ImapClient` configuração ou verificar a estabilidade da rede.
+
+**O Aspose.Email pode manipular e-mails criptografados para exclusão?**  
+Sim, mas certifique-se de que seu cliente suporta os protocolos de criptografia usados pelo seu servidor IMAP.
 
 ## Recursos
 
@@ -211,11 +210,3 @@ Agora você tem um conhecimento sólido sobre como usar o Aspose.Email para Java
 - [Teste gratuito e licença temporária](https://releases.aspose.com/email/java/)
 
 Para obter mais assistência, visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para se conectar com outros usuários e especialistas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

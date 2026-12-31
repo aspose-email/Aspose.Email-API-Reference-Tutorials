@@ -63,10 +63,6 @@ url: /th/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกไฟล์ EML ด้วย Java – ดึงไฟล์แนบอีเมลด้วย Aspose.Email
 
 ## บทนำ
@@ -274,11 +270,3 @@ for (int index = 0; index < attachments.size(); index++) {
 - [อ่านไฟล์ EML และแสดงผลด้วย Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [แปลง EML เป็น MSG ด้วย Aspose.Email for Java – คู่มือขั้นตอน](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: รักษาไฟล์แนบ TNEF ใน EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

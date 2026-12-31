@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して PST ファイルからメールを一括削除する方法
 
 ## 導入
@@ -136,16 +131,21 @@ Aspose.Email for .NET を用いた一括メール削除機能の実装により�
 電子メールの変換や高度な検索機能など、Aspose.Email のその他の機能を調べて、電子メール管理ソリューションをさらに強化してください。
 
 ## FAQセクション
-1. **受信トレイ以外のフォルダからメールを削除できますか？**
-   - はい、「受信トレイ」を任意の有効なフォルダ名に置き換えるだけです。 `GetSubFolder`。
-2. **大きな PST ファイルを効率的に処理するにはどうすればよいですか?**
-   - 削除を小さなチャンクで処理し、システム リソースを監視します。
-3. **削除されたメールはどうなりますか？復元できますか？**
-   - 削除されたメールは、事前にバックアップしておかない限り回復できません。
-4. **Aspose.Email は .NET Framework のすべてのバージョンと互換性がありますか?**
-   - 最新の .NET Framework のほとんどのバージョンと互換性があります。特定のユースケースについては互換性を確認してください。
-5. **削除プロセス中にエラーが発生した場合、どうすれば処理できますか?**
-   - 例外を管理し、発生した問題をログに記録するには、try-catch ブロックを実装します。
+
+**受信トレイ以外のフォルダからメールを削除できますか？**  
+はい、「受信トレイ」を任意の有効なフォルダ名に置き換えるだけです。 `GetSubFolder`。
+
+**大きな PST ファイルを効率的に処理するにはどうすればよいですか?**  
+削除を小さなチャンクで処理し、システム リソースを監視します。
+
+**削除されたメールはどうなりますか？復元できますか？**  
+削除されたメールは、事前にバックアップしておかない限り回復できません。
+
+**Aspose.Email は .NET Framework のすべてのバージョンと互換性がありますか?**  
+最新の .NET Framework のほとんどのバージョンと互換性があります。特定のユースケースについては互換性を確認してください。
+
+**削除プロセス中にエラーが発生した場合、どうすれば処理できますか?**  
+例外を管理し、発生した問題をログに記録するには、try-catch ブロックを実装します。
 
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/net/)
@@ -154,11 +154,3 @@ Aspose.Email for .NET を用いた一括メール削除機能の実装により�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

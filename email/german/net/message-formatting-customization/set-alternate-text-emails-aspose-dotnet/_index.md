@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET alternativen Text in E-Mails festlegen. Verbessern Sie die Zugänglichkeit und Kompatibilität von E-Mails zwischen verschiedenen Clients."
-"title": "So legen Sie mit Aspose.Email für .NET Alternativtext in E-Mails fest&#58; Eine vollständige Anleitung"
+"title": "So legen Sie mit Aspose.Email für .NET Alternativtext in E-Mails fest: Eine vollständige Anleitung"
 "url": "/de/net/message-formatting-customization/set-alternate-text-emails-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie mit Aspose.Email für .NET alternativen Text in E-Mails fest
 
 ## Einführung
@@ -143,11 +138,3 @@ Sie können Ihrer `MailMessage`, wodurch je nach bestimmten Bedingungen untersch
 - **Kostenlose Testversion**: [Testen Sie Aspose.Email kostenlos](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

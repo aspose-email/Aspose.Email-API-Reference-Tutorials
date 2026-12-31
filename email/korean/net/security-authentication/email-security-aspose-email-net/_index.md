@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 암호화 및 복호화를 통해 이메일을 보호하는 방법을 알아보고, 디지털 커뮤니케이션에서 기밀성을 확보하세요."
-"title": "이메일 보안&#58; Aspose.Email for .NET을 사용하여 이메일 암호화 및 복호화"
+"title": "이메일 보안: Aspose.Email for .NET을 사용하여 이메일 암호화 및 복호화"
 "url": "/ko/net/security-authentication/email-security-aspose-email-net/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 보안: Aspose.Email .NET을 사용하여 이메일 암호화 및 복호화
 
 ## 이메일 보안 마스터하기: Aspose.Email for .NET을 사용하여 이메일 암호화 및 복호화를 위한 종합 가이드
@@ -157,16 +152,20 @@ Aspose.Email의 기능은 이 기본 튜토리얼을 넘어 더욱 확장됩니�
 
 ## FAQ 섹션
 
-1. **Aspose.Email for .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 메시지를 로드, 전송, 수신하는 것을 포함하여 이메일을 관리하기 위한 라이브러리입니다.
-2. **암호화 오류를 해결하려면 어떻게 해야 하나요?**
-   - 인증서가 유효하고 만료되지 않았는지 확인하세요. 파일 경로와 권한을 확인하세요.
-3. **Aspose.Email을 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 Java와 Android를 포함한 다양한 플랫폼에 대한 라이브러리를 제공합니다.
-4. **Aspose.Email을 사용하여 어떤 유형의 이메일을 암호화할 수 있나요?**
-   - MIME 호환 이메일 메시지를 암호화할 수 있습니다.
-5. **여러 이메일을 일괄 처리하여 암호화 또는 복호화하는 것이 가능합니까?**
-   - 네, 메시지 컬렉션을 반복하고 루프에서 동일한 논리를 적용합니다.
+**Aspose.Email for .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 메시지를 로드, 전송, 수신하는 것을 포함하여 이메일을 관리하기 위한 라이브러리입니다.
+
+**암호화 오류를 해결하려면 어떻게 해야 하나요?**  
+인증서가 유효하고 만료되지 않았는지 확인하세요. 파일 경로와 권한을 확인하세요.
+
+**Aspose.Email을 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 Java와 Android를 포함한 다양한 플랫폼에 대한 라이브러리를 제공합니다.
+
+**Aspose.Email을 사용하여 어떤 유형의 이메일을 암호화할 수 있나요?**  
+MIME 호환 이메일 메시지를 암호화할 수 있습니다.
+
+**여러 이메일을 일괄 처리하여 암호화 또는 복호화하는 것이 가능합니까?**  
+네, 메시지 컬렉션을 반복하고 루프에서 동일한 논리를 적용합니다.
 
 ## 자원
 - [Aspose.Email 문서](https://reference.aspose.com/email/net/)
@@ -177,11 +176,3 @@ Aspose.Email의 기능은 이 기본 튜토리얼을 넘어 더욱 확장됩니�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따르면 이메일 커뮤니케이션이 안전하게 유지되고 최고 수준의 데이터 보호 기준을 준수할 수 있습니다. 지금 바로 암호화 및 복호화를 시작하여 디지털 서신을 안전하게 보호하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

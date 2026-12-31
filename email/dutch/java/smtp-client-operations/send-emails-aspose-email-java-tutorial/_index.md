@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Leer hoe u e-mails kunt versturen met Aspose.Email in Java met deze uitgebreide handleiding. Ontdek de installatie-, verbindings- en integratiestappen voor efficiënte e-mailautomatisering."
-"title": "E-mails verzenden met Aspose.Email in Java&#58; een uitgebreide handleiding voor SMTP-clientbewerkingen"
+"title": "E-mails verzenden met Aspose.Email in Java: een uitgebreide handleiding voor SMTP-clientbewerkingen"
 "url": "/nl/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met Aspose.Email in Java: een uitgebreide handleiding
 
 ## Invoering
@@ -71,11 +66,4 @@ Nadat u de afhankelijkheid hebt toegevoegd, initialiseert u Aspose.Email met uw 
 ```java
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://exchange.aspose.com/exchangeews/Exchange.asmx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

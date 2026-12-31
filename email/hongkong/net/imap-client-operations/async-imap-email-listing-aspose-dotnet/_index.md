@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 實作非同步 IMAP 電子郵件列表
 
 ## 介紹
@@ -141,16 +136,21 @@ finally
 探索 Aspose.Email 提供的更多功能，並考慮將其整合到更複雜的工作流程或系統中。立即嘗試在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **如何處理非同步操作期間的錯誤？**
-   - 使用 try-catch 區塊擷取異常並記錄錯誤訊息以進行故障排除。
-2. **除了 Gmail 之外，我還可以將其與其他電子郵件提供者一起使用嗎？**
-   - 是的，調整 `Host`， `Username`， `Password`， 和 `Port` 進行相應的設定。
-3. **如果我的連線逾時，我該怎麼辦？**
-   - 檢查網路穩定性，並考慮在程式碼中實作重試邏輯。
-4. **Aspose.Email .NET 是否與所有版本的 .NET Core/5+ 相容？**
-   - 是的，它支援廣泛的 .NET 框架和版本。
-5. **如何按日期而不是主題過濾電子郵件？**
-   - 使用 `builder.Date` 屬性來指定查詢中的日期範圍。
+
+**如何處理非同步操作期間的錯誤？**  
+使用 try-catch 區塊擷取異常並記錄錯誤訊息以進行故障排除。
+
+**除了 Gmail 之外，我還可以將其與其他電子郵件提供者一起使用嗎？**  
+是的，調整 `Host`， `Username`， `Password`， 和 `Port` 進行相應的設定。
+
+**如果我的連線逾時，我該怎麼辦？**  
+檢查網路穩定性，並考慮在程式碼中實作重試邏輯。
+
+**Aspose.Email .NET 是否與所有版本的 .NET Core/5+ 相容？**  
+是的，它支援廣泛的 .NET 框架和版本。
+
+**如何按日期而不是主題過濾電子郵件？**  
+使用 `builder.Date` 屬性來指定查詢中的日期範圍。
 
 ## 資源
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
@@ -159,11 +159,3 @@ finally
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

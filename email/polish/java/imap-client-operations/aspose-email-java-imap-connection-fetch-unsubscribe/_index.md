@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z serwerem IMAP za pomocą Aspose.Email dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -143,16 +138,21 @@ Przyjrzeliśmy się, jak połączyć się z serwerem IMAP za pomocą Aspose.Emai
 Zrób kolejny krok i zastosuj to rozwiązanie w rzeczywistym scenariuszu lub poznaj bardziej zaawansowane funkcje oferowane przez Aspose.Email dla Java!
 
 ## Sekcja FAQ
-1. **Jak połączyć się z serwerem IMAP za pomocą Aspose.Email?**
-   - Skonfiguruj swoje `ImapClient` z hostem, portem, nazwą użytkownika i hasłem.
-2. **Jakie opcje zabezpieczeń są dostępne w Aspose.Email?**
-   - Aby zapewnić bezpieczeństwo połączeń, należy używać protokołów szyfrowania TLS i ukrytego zabezpieczenia SSL.
-3. **Czy mogę pobierać wiadomości e-mail z wielu folderów, korzystając z tej konfiguracji?**
-   - Tak, użyj metod takich jak `selectFolder` aby przełączać się między folderami przed pobraniem wiadomości.
-4. **Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**
-   - Pobieraj dane w partiach i zarządzaj wykorzystaniem pamięci, usuwając zasoby po przetworzeniu.
-5. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Email dla Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) aby uzyskać szczegółowe wskazówki i przykłady.
+
+**Jak połączyć się z serwerem IMAP za pomocą Aspose.Email?**  
+Skonfiguruj swoje `ImapClient` z hostem, portem, nazwą użytkownika i hasłem.
+
+**Jakie opcje zabezpieczeń są dostępne w Aspose.Email?**  
+Aby zapewnić bezpieczeństwo połączeń, należy używać protokołów szyfrowania TLS i ukrytego zabezpieczenia SSL.
+
+**Czy mogę pobierać wiadomości e-mail z wielu folderów, korzystając z tej konfiguracji?**  
+Tak, użyj metod takich jak `selectFolder` aby przełączać się między folderami przed pobraniem wiadomości.
+
+**Jak efektywnie obsługiwać dużą liczbę wiadomości e-mail?**  
+Pobieraj dane w partiach i zarządzaj wykorzystaniem pamięci, usuwając zasoby po przetworzeniu.
+
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Email dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/java/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/)
@@ -163,11 +163,3 @@ Zrób kolejny krok i zastosuj to rozwiązanie w rzeczywistym scenariuszu lub poz
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Przenieś swoje umiejętności automatyzacji poczty e-mail na wyższy poziom, wykorzystując Aspose.Email dla Java, i nie wahaj się skontaktować z nami, jeśli masz pytania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

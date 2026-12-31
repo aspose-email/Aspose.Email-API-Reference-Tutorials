@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Teslimat Durumu Bildirimlerini Alma
-
 
 E-posta iletişiminin hızlı dünyasında, gönderdiğiniz e-postaların başarıyla teslim edildiğinden emin olmak hayati önem taşır. E-postalarınızın teslim durumunu takip etmenin bir yolu da C# için Aspose.Email kullanmaktır. Bu kapsamlı kılavuzda, güçlü Aspose.Email kitaplığını kullanarak C# ile teslim durumu bildirimlerini (DSN'ler) alma sürecini adım adım anlatacağız.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. DSN İşlemeyi Özelleştirme
 
 Aspose.Email, DSN işlemeyi uygulamanızın ihtiyaçlarına uyacak şekilde özelleştirmenize olanak tanır. DSN'lerden ayrıntılı bilgi çıkarabilir ve uygun eylemleri gerçekleştirebilirsiniz.
@@ -79,11 +71,3 @@ A5: Ziyaret edin [Aspose.Email C# API belgeleri](https://reference.aspose.com/em
 ### 10. Sonuç
 
 Bu kılavuzda, C# için Aspose.Email kullanarak C# ile teslimat durumu bildirimlerinin nasıl alınacağını inceledik. E-posta teslimatlarınızı takip etmek etkili iletişim için önemlidir ve Aspose.Email bu süreci basitleştirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

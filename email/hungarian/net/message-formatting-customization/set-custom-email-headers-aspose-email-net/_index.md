@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni e-mail fejlécek beállítása az Aspose.Email for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -147,20 +142,20 @@ A következő lépések magukban foglalhatják az Aspose.Email fejlettebb funkci
 
 ## GYIK szekció
 
-**1. kérdés: Mi van, ha a rendszer nem ismeri fel az egyéni fejlécemet?**
-A: Győződjön meg róla, hogy a fejléc neve a megfelelő szintaxist és konvenciókat követi. Előfordulhat, hogy egyes e-mail kliensek nem támogatják az összes egyéni fejlécet.
+**Mi van, ha a rendszer nem ismeri fel az egyéni fejlécemet?**  
+Győződjön meg róla, hogy a fejléc neve a megfelelő szintaxist és konvenciókat követi. Előfordulhat, hogy egyes e-mail kliensek nem támogatják az összes egyéni fejlécet.
 
-**2. kérdés: Beállíthatok többet `CC` címeket egyszerre?**
-V: Igen, több CC-címzettet is hozzáadhat hívással `mailMessage.CC.Add()` minden egyes címhez.
+**Beállíthatok többet `CC` címeket egyszerre?**  
+Igen, több CC-címzettet is hozzáadhat hívással `mailMessage.CC.Add()` minden egyes címhez.
 
-**3. kérdés: Hogyan kezeljem a hibákat az e-mailek mentése során?**
-A: Használjon try-catch blokkokat a kivételek szabályos kezeléséhez a használatakor. `Save()` módszer.
+**Hogyan kezeljem a hibákat az e-mailek mentése során?**  
+Használjon try-catch blokkokat a kivételek szabályos kezeléséhez a használatakor. `Save()` módszer.
 
-**4. kérdés: Lehetséges-e közvetlenül, mentés nélkül e-maileket küldeni?**
-V: Igen, integrálható az SMTP-kiszolgálókkal, hogy a konfiguráció után azonnal elküldhesse az e-maileket.
+**Lehetséges-e közvetlenül, mentés nélkül e-maileket küldeni?**  
+Igen, integrálható az SMTP-kiszolgálókkal, hogy a konfiguráció után azonnal elküldhesse az e-maileket.
 
-**5. kérdés: Az Aspose.Email képes kezelni a mellékleteket?**
-V: Természetesen! Mellékleteket a következővel adhatsz hozzá: `Attachments.Add()` módszer a `MailMessage` példány.
+**Az Aspose.Email képes kezelni a mellékleteket?**  
+Természetesen! Mellékleteket a következővel adhatsz hozzá: `Attachments.Add()` módszer a `MailMessage` példány.
 
 ## Erőforrás
 
@@ -172,11 +167,3 @@ V: Természetesen! Mellékleteket a következővel adhatsz hozzá: `Attachments.
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval felkészülhetsz az egyéni e-mail fejlécek kezelésére az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

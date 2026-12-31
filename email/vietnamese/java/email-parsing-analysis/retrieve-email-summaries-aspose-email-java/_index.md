@@ -52,11 +52,6 @@ url: /vi/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn Aspose Email Java: Lấy tóm tắt email
 
 ## Giới thiệu
@@ -204,12 +199,3 @@ A: Giám sát các chỉ số hiệu năng, bật pooling kết nối, và giữ
 - [Nắm bắt việc truy xuất email với Aspose.Email Java: Sử dụng số thứ tự và URI duy nhất](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [Cách thiết lập client POP3 trong Java bằng thư viện Aspose.Email](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Các hướng dẫn thao tác tin nhắn email với Aspose.Email cho Java](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

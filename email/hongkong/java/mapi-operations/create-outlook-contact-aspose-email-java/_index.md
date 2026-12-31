@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 建立 Outlook 聯絡人：綜合指南
 
 ## 介紹
@@ -160,11 +155,3 @@ A5：使用 Maven 或 Gradle 相依性將 Aspose.Email 新增至您的專案。�
 - **購買**：要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：透過 [免費試用](https://releases.aspose.com/email/java/) 或取得臨時駕照 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支援**如有任何疑問，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

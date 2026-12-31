@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta IMAP-funktioner med Aspose.Email för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -121,16 +116,21 @@ Genom att följa den här guiden har du lärt dig hur du konfigurerar Aspose.Ema
 Redo att komma igång? Försök att implementera dessa steg i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Vad är en IMAP-serverfunktion?**
-   - Det hänvisar till specifika funktioner och kommandon som stöds av en e-postserver, vilka kan utnyttjas för optimerad e-posthantering.
-2. **Hur hanterar jag anslutningsfel med Aspose.Email?**
-   - Kontrollera nätverksinställningarna, verifiera inloggningsuppgifterna och se till att serveradressen är korrekt.
-3. **Kan jag använda Aspose.Email för kommersiella projekt?**
-   - Ja, men du måste köpa en licens för långvarig användning.
-4. **Vilka är några vanliga problem när man hämtar IMAP-funktioner?**
-   - Felaktiga inloggningsuppgifter eller nätverksproblem kan förhindra lyckad hämtning av funktioner.
-5. **Är Aspose.Email kompatibelt med alla .NET-versioner?**
-   - Den är utformad för att fungera med både .NET Core och .NET Framework, men kontrollera alltid den senaste dokumentationen för kompatibilitetsuppdateringar.
+
+**Vad är en IMAP-serverfunktion?**  
+Det hänvisar till specifika funktioner och kommandon som stöds av en e-postserver, vilka kan utnyttjas för optimerad e-posthantering.
+
+**Hur hanterar jag anslutningsfel med Aspose.Email?**  
+Kontrollera nätverksinställningarna, verifiera inloggningsuppgifterna och se till att serveradressen är korrekt.
+
+**Kan jag använda Aspose.Email för kommersiella projekt?**  
+Ja, men du måste köpa en licens för långvarig användning.
+
+**Vilka är några vanliga problem när man hämtar IMAP-funktioner?**  
+Felaktiga inloggningsuppgifter eller nätverksproblem kan förhindra lyckad hämtning av funktioner.
+
+**Är Aspose.Email kompatibelt med alla .NET-versioner?**  
+Den är utformad för att fungera med både .NET Core och .NET Framework, men kontrollera alltid den senaste dokumentationen för kompatibilitetsuppdateringar.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
@@ -139,11 +139,3 @@ Redo att komma igång? Försök att implementera dessa steg i ditt nästa projek
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/email/net/)
 
 För ytterligare hjälp, kontakta Aspose supportforum på [Aspose-forumet](https://forum.aspose.com/c/email/10)Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

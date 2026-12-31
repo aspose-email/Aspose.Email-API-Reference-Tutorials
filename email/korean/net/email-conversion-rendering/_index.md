@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 위한 이메일 변환 및 렌더링 튜토리얼
 
 Java 개발자를 위한 Aspose.Email의 상세한 튜토리얼을 통해 이메일 변환 작업을 완벽하게 익혀보세요. 이 실용적인 가이드는 이메일 형식(EML, MSG, MHTML, HTML) 간 변환, 적절한 서식으로 메시지 렌더링, 변환 옵션 사용자 지정, 시각적 충실도 유지 방법을 보여줍니다. 각 튜토리얼은 일반적인 변환 시나리오에 대한 Java 코드 예제를 제공하여 서식, 첨부 파일 및 기타 중요한 메시지 요소를 유지하면서 이메일 콘텐츠를 변환하는 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -60,11 +55,3 @@ Aspose.Email for .NET을 사용하여 이메일을 로드할 때 내장된 메�
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

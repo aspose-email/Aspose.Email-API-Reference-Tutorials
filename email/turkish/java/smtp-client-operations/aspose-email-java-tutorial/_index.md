@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile E-posta Otomasyonunda Ustalaşma: Kapsamlı Bir E-posta Gönderme Eğitimi
 
 ## giriiş
@@ -187,11 +182,3 @@ En iyi uygulamalara bağlı kalmak, uygulamanızın duyarlı ve verimli kalması
 
 ## Çözüm
 Artık Aspose.Email for Java kullanarak e-posta göndermenin temellerine hakim oldunuz. Bu bilgiyle, uygulamalarınızda e-posta iletişimini içeren çeşitli görevleri otomatikleştirebilirsiniz. Ekler veya diğer hizmetlerle entegrasyon gibi gelişmiş özellikleri keşfederek daha fazla deney yapın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

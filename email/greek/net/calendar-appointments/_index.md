@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια για το ημερολόγιο και τα ραντεβού μέσω email με το Aspose.Email για Java
 
 Ανακαλύψτε πώς να διαχειρίζεστε τη λειτουργικότητα του ημερολογίου στις εφαρμογές σας με τα ολοκληρωμένα εκπαιδευτικά μας σεμινάρια Aspose.Email Java. Αυτοί οι αναλυτικοί οδηγοί σάς διδάσκουν πώς να δημιουργείτε και να χειρίζεστε στοιχεία ημερολογίου, να δημιουργείτε αιτήματα σε συσκέψεις, να επεξεργάζεστε απαντήσεις σε ραντεβού και να εργάζεστε με αρχεία ημερολογίου ICS. Κάθε εκπαιδευτικό σεμινάριο παρέχει πρακτικά παραδείγματα κώδικα Java για συνήθεις λειτουργίες ημερολογίου, βοηθώντας σας να δημιουργήσετε πιο αποτελεσματικές εφαρμογές που μπορούν να χειριστούν τον προγραμματισμό και τη διαχείριση ραντεβού με επαγγελματικά αποτελέσματα.
@@ -144,11 +139,3 @@
 - [Φόρουμ Aspose.Email](https://forum.aspose.com/c/email)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

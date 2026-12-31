@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und speichern Sie Outlook-PST-Kontakte mit Aspose.Email für .NET
 
 ## Einführung
@@ -168,20 +163,20 @@ Sind Sie bereit, Ihre neu erworbenen Fähigkeiten in die Praxis umzusetzen? Expe
 
 ## FAQ-Bereich
 
-1. **Kann ich PST-Dateien aus dem Cloud-Speicher laden?**
-   - Ja, Sie müssen zusätzliche Schritte ausführen, um die Datei lokal herunterzuladen, bevor Sie sie laden.
+**Kann ich PST-Dateien aus dem Cloud-Speicher laden?**  
+Ja, Sie müssen zusätzliche Schritte ausführen, um die Datei lokal herunterzuladen, bevor Sie sie laden.
 
-2. **Was passiert, wenn meine PST-Datei verschlüsselt ist?**
-   - Stellen Sie sicher, dass Sie beim Zugriff auf die PST-Datei mit Aspose.Email das richtige Kennwort festgelegt haben.
+**Was passiert, wenn meine PST-Datei verschlüsselt ist?**  
+Stellen Sie sicher, dass Sie beim Zugriff auf die PST-Datei mit Aspose.Email das richtige Kennwort festgelegt haben.
 
-3. **Wie verarbeite ich große PST-Dateien, ohne dass der Speicher ausgeht?**
-   - Erwägen Sie, Kontakte in kleineren Stapeln zu verarbeiten und Objekte umgehend zu entsorgen.
+**Wie verarbeite ich große PST-Dateien, ohne dass der Speicher ausgeht?**  
+Erwägen Sie, Kontakte in kleineren Stapeln zu verarbeiten und Objekte umgehend zu entsorgen.
 
-4. **Kann diese Methode mit älteren Outlook-Versionen verwendet werden?**
-   - Ja, solange das PST-Format von diesen Versionen unterstützt wird.
+**Kann diese Methode mit älteren Outlook-Versionen verwendet werden?**  
+Ja, solange das PST-Format von diesen Versionen unterstützt wird.
 
-5. **Welche häufigen Fehler können auftreten?**
-   - Fehlende Ordner oder falsche Dateipfade können zu Ausnahmen führen. Stellen Sie sicher, dass Ihre Verzeichnisstrukturen korrekt sind.
+**Welche häufigen Fehler können auftreten?**  
+Fehlende Ordner oder falsche Dateipfade können zu Ausnahmen führen. Stellen Sie sicher, dass Ihre Verzeichnisstrukturen korrekt sind.
 
 ## Ressourcen
 
@@ -193,11 +188,3 @@ Sind Sie bereit, Ihre neu erworbenen Fähigkeiten in die Praxis umzusetzen? Expe
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Dieses Tutorial dient Ihnen als Einstieg in die effiziente E-Mail-Kontaktverwaltung mit Aspose.Email für .NET. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

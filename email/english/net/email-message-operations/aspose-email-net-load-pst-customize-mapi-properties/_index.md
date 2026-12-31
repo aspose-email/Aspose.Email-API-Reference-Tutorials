@@ -1,5 +1,5 @@
 ---
-title: "Master Email Management&#58; Load PST Files and Customize MAPI Properties with Aspose.Email .NET"
+title: "Master Email Management: Load PST Files and Customize MAPI Properties with Aspose.Email .NET"
 description: "Learn how to effectively manage email data using Aspose.Email for .NET by loading PST files and customizing MAPI properties. Enhance your .NET applications today."
 date: "2025-05-30"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Management: Load PST Files and Customize MAPI Properties with Aspose.Email .NET
 
 ## Introduction
@@ -137,11 +132,4 @@ class Program
 
         // Create and add custom named properties
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

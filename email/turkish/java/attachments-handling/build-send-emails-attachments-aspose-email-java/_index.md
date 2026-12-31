@@ -74,11 +74,6 @@ url: /tr/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak Ekli HTML E-posta Java Gönderme
 
 ## Giriş
@@ -255,8 +250,6 @@ C: Wrap your code in a try‑catch block, log the exception stack trace, and ena
 **S: Hangi güvenlik en iyi uygulamalarını izlemeliyim?**  
 C: Validate all email addresses, sanitize file paths, and never embed user‑provided data directly into the email body without escaping.
 
-## SSS (Ek)
-
 **S: Bu yaklaşımı bir SMTP sunucusu olmadan kullanabilir miyim?**  
 C: Yes—Aspose.Email lets you create and save messages (e.g., MSG, EML) without sending them through SMTP.
 
@@ -280,21 +273,12 @@ You now have a complete, production‑ready workflow for **send HTML email java*
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-22  
+**Test Edilen Versiyon:** Aspose.Email 25.4 (JDK 16)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 
 - [How to Send Emails Using Aspose.Email in Java: A Comprehensive Guide for SMTP Client Operations](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [How to Extract Email Attachments from Email Messages Using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

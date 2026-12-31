@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST jelszavak érvényesítése az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -141,16 +136,20 @@ További kutatáshoz érdemes lehet mélyebben belemerülni az Aspose.Email doku
 
 ## GYIK szekció
 
-1. **Mi van, ha a PST fájl elérési útja helytelen?**
-   - Biztosítsa `dataDir` a megfelelő könyvtárra mutat, ahol a PST fájlok tárolva vannak.
-2. **Hogyan oldhatom meg a jelszó-érvényesítési hibákat?**
-   - Ellenőrizze a megadott jelszót, és győződjön meg arról, hogy megegyezik a PST fájlban beállított jelszóval.
-3. **Ez a módszer hatékonyan tudja kezelni a nagy PST fájlokat?**
-   - Igen, az Aspose.Email nagy fájlok kezelésére van optimalizálva; azonban figyelje a memóriahasználatot a teljesítménykritikus alkalmazásokban.
-4. **Van az Aspose.Email ingyenes verziója?**
-   - A vásárlás előtt próbaverzió áll rendelkezésre a könyvtár képességeinek kipróbálására.
-5. **Hol találok további információt az Aspose .NET e-mail-kezeléséről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és példákért.
+**Mi van, ha a PST fájl elérési útja helytelen?**  
+Biztosítsa `dataDir` a megfelelő könyvtárra mutat, ahol a PST fájlok tárolva vannak.
+
+**Hogyan oldhatom meg a jelszó-érvényesítési hibákat?**  
+Ellenőrizze a megadott jelszót, és győződjön meg arról, hogy megegyezik a PST fájlban beállított jelszóval.
+
+**Ez a módszer hatékonyan tudja kezelni a nagy PST fájlokat?**  
+Igen, az Aspose.Email nagy fájlok kezelésére van optimalizálva; azonban figyelje a memóriahasználatot a teljesítménykritikus alkalmazásokban.
+
+**Van az Aspose.Email ingyenes verziója?**  
+A vásárlás előtt próbaverzió áll rendelkezésre a könyvtár képességeinek kipróbálására.
+
+**Hol találok további információt az Aspose .NET e-mail-kezeléséről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 
@@ -160,11 +159,3 @@ További kutatáshoz érdemes lehet mélyebben belemerülni az Aspose.Email doku
 - **Ingyenes próbaverzió:** [Próbálja ki az Aspose.Emailt ingyen](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

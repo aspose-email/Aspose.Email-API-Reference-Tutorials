@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la gestione EWS con Aspose.Email per .NET: connetti e gestisci gli elenchi di distribuzione
 
 **Introduzione**
@@ -178,16 +173,20 @@ I prossimi passi prevedono l'esplorazione di funzionalità più avanzate di Aspo
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo principale della connessione a un server EWS tramite Aspose.Email?**
-   - Per gestire programmaticamente e-mail e liste di distribuzione.
-2. **Posso elencare tutte le cartelle di posta elettronica, non solo gli elenchi di distribuzione?**
-   - Sì, sono disponibili metodi simili per elencare diversi tipi di dati di posta elettronica.
-3. **È possibile eliminare singoli membri da una lista di distribuzione?**
-   - Sebbene questo tutorial riguardi l'eliminazione di interi elenchi, Aspose.Email supporta anche le operazioni di gestione dei membri.
-4. **Cosa devo fare se la connessione al server EWS fallisce?**
-   - Controlla le tue credenziali, la connettività di rete e tutte le regole del firewall che potrebbero interferire con l'accesso.
-5. **La gestione di grandi liste di distribuzione ha un impatto sulle prestazioni?**
-   - Le prestazioni possono essere ottimizzate utilizzando l'elaborazione batch e metodi asincroni.
+**Qual è lo scopo principale della connessione a un server EWS tramite Aspose.Email?**  
+Per gestire programmaticamente e-mail e liste di distribuzione.
+
+**Posso elencare tutte le cartelle di posta elettronica, non solo gli elenchi di distribuzione?**  
+Sì, sono disponibili metodi simili per elencare diversi tipi di dati di posta elettronica.
+
+**È possibile eliminare singoli membri da una lista di distribuzione?**  
+Sebbene questo tutorial riguardi l'eliminazione di interi elenchi, Aspose.Email supporta anche le operazioni di gestione dei membri.
+
+**Cosa devo fare se la connessione al server EWS fallisce?**  
+Controlla le tue credenziali, la connettività di rete e tutte le regole del firewall che potrebbero interferire con l'accesso.
+
+**La gestione di grandi liste di distribuzione ha un impatto sulle prestazioni?**  
+Le prestazioni possono essere ottimizzate utilizzando l'elaborazione batch e metodi asincroni.
 
 ## Risorse
 
@@ -197,11 +196,3 @@ I prossimi passi prevedono l'esplorazione di funzionalità più avanzate di Aspo
 - [Download di prova gratuito](https://releases.aspose.com/email/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε καταχωρήσεις MAPI Journal με συνημμένα σε C# χρησιμοποιώντας Aspose.Email .NET
 
 ## Εισαγωγή
@@ -145,11 +140,3 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Κατακτώντας το Aspose.Email .NET, είστε έτοιμοι να βελτιστοποιήσετε τις ροές εργασίας που σχετίζονται με το email σας με βελτιωμένο αυτοματισμό και οργάνωση. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

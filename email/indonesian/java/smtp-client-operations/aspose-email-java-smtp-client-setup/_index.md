@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien SMTP dengan Aspose.Email untuk Java: Panduan Langkah demi Langkah
 
 Dalam lanskap digital saat ini, kemampuan untuk mengirim email secara terprogram sangat penting untuk berbagai aplikasi seperti notifikasi pelanggan dan sistem pelaporan otomatis. Panduan ini menyederhanakan pengaturan klien email yang andal dan aman menggunakan Aspose.Email untuk Java.
@@ -196,11 +191,3 @@ Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untuk pa
 - **Uji Coba Gratis**:Mulai uji coba gratis Anda di sini: [Uji Coba Gratis Aspose](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: Minta lisensi sementara dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: Bergabunglah dalam diskusi di [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

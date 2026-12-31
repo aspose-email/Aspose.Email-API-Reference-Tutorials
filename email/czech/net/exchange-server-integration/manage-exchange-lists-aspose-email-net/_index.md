@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak spravovat distribuční seznamy Exchange pomocí Aspose.Email pro .NET
 
 V dnešním rychle se měnícím digitálním světě je efektivní správa distribučních seznamů e-mailů klíčová pro organizace, které se spoléhají na komunikační nástroje, jako je Microsoft Exchange Server. Ať už jste IT profesionál nebo vývojář, který chce zefektivnit svůj pracovní postup, integrace Aspose.Email pro .NET může tento proces výrazně zjednodušit. Tato komplexní příručka vás provede připojením k serveru Exchange, vytvářením a konfigurací distribučních seznamů a správou jejich členů pomocí Aspose.Email pro .NET.
@@ -187,11 +182,3 @@ Jste připraveni ponořit se hlouběji? Zkuste toto řešení implementovat v te
 - **Nákup**Zvažte zakoupení licence pro dlouhodobé užívání na adrese [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Začněte s 30denní zkušební verzí od [Bezplatná zkušební verze Aspose](https://releases.aspose.com/email/net/)
 - **Dočasná licence**Požádejte o dočasnou licenci na adrese [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

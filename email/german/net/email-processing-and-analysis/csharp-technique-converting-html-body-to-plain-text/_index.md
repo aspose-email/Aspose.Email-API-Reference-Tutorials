@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-Technik – Konvertieren des HTML-Textkörpers in einfachen Text
-
 
 Im digitalen Zeitalter spielt die E-Mail-Kommunikation eine entscheidende Rolle in unserem Privat- und Berufsleben. E-Mails enthalten häufig HTML-formatierte Inhalte für eine bessere Darstellung. Es gibt jedoch Situationen, in denen Sie den Klartext aus dem HTML-Text einer E-Mail extrahieren müssen. Dieser Artikel führt Sie durch die effiziente Durchführung dieser Aufgabe mit C#, Aspose.Email und Aspose.Words für .NET.
 
@@ -83,11 +76,3 @@ A4: Ja, Aspose.Email bietet umfangreiche Funktionen zur E-Mail-Automatisierung u
 A5: Sie können die API-Dokumentation und Ressourcen auf der Aspose-Website unter folgender Adresse erkunden: [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) Und [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 Nachdem Sie nun die Kunst beherrschen, HTML-E-Mail-Inhalte in Klartext umzuwandeln, können Sie Ihre E-Mail-Verarbeitungsfunktionen in C# verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

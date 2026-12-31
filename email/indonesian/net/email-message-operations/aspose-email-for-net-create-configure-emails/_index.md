@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Pelajari cara membuat dan mengonfigurasi pesan email dengan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan email, konfigurasi properti, dan penyimpanan dalam berbagai format."
-"title": "Aspose.Email untuk .NET&#58; Cara Membuat dan Mengonfigurasi Email Secara Efisien"
+"title": "Aspose.Email untuk .NET: Cara Membuat dan Mengonfigurasi Email Secara Efisien"
 "url": "/id/net/email-message-operations/aspose-email-for-net-create-configure-emails/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengonfigurasi Pesan Email dengan Aspose.Email untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -165,11 +160,3 @@ A5: Optimalkan penggunaan memori dengan membuang objek dengan benar, pertimbangk
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Panduan komprehensif ini menyediakan semua alat yang dibutuhkan untuk memanfaatkan Aspose.Email for .NET secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

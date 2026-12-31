@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ersätter du inbäddade MSG-bilagor med Aspose.Email för .NET
 
 ## Introduktion
@@ -144,20 +139,20 @@ Redo att implementera den här lösningen? Gå till vår resurssektion och börj
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Email för .NET?** 
-   - Ett omfattande bibliotek som underlättar hanteringen av e-postmeddelanden i .NET-applikationer.
+**Vad är Aspose.Email för .NET?**  
+Ett omfattande bibliotek som underlättar hanteringen av e-postmeddelanden i .NET-applikationer.
 
-2. **Kan jag använda Aspose.Email gratis?**
-   - Börja med en gratis provperiod och skaffa en tillfällig licens för att utforska dess fulla möjligheter.
+**Kan jag använda Aspose.Email gratis?**  
+Börja med en gratis provperiod och skaffa en tillfällig licens för att utforska dess fulla möjligheter.
 
-3. **Är det möjligt att hantera olika filformat med Aspose.Email?**
-   - Ja, biblioteket stöder olika e-postformat inklusive EML, MSG, MHTML, etc.
+**Är det möjligt att hantera olika filformat med Aspose.Email?**  
+Ja, biblioteket stöder olika e-postformat inklusive EML, MSG, MHTML, etc.
 
-4. **Hur hanterar jag bilagor i ett e-postmeddelande?**
-   - Använd `MapiMessage.Attachments` samling för att lägga till, ta bort eller ersätta bilagor i ett meddelande.
+**Hur hanterar jag bilagor i ett e-postmeddelande?**  
+Använd `MapiMessage.Attachments` samling för att lägga till, ta bort eller ersätta bilagor i ett meddelande.
 
-5. **Vilka är några bästa metoder för att använda Aspose.Email med .NET?**
-   - Säkerställ korrekt resurshantering genom att kassera strömmar och minnesobjekt på lämpligt sätt.
+**Vilka är några bästa metoder för att använda Aspose.Email med .NET?**  
+Säkerställ korrekt resurshantering genom att kassera strömmar och minnesobjekt på lämpligt sätt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/net/)
@@ -168,11 +163,3 @@ Redo att implementera den här lösningen? Gå till vår resurssektion och börj
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa för att bemästra e-posthantering i .NET med Aspose.Email och ta dina applikationsutvecklingsfärdigheter till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

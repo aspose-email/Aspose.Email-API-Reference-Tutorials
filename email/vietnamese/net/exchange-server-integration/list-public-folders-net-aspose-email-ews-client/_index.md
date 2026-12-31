@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách liệt kê các thư mục công khai trong .NET bằng cách sử dụng Aspose.Email's EWS Client
 
 ## Giới thiệu
@@ -155,16 +150,21 @@ Sẵn sàng triển khai các giải pháp này? Hãy thử mã trên hệ thố
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp
-1. **EWS là gì và tại sao nên sử dụng nó với Aspose.Email?**
-   - Dịch vụ Web Exchange (EWS) là giao thức dựa trên SOAP cho phép các nhà phát triển tương tác với hộp thư Microsoft Exchange.
-2. **Tôi có thể liệt kê các thư mục con trong thư mục công khai không?**
-   - Có, hãy khám phá nội dung của từng thư mục bằng phương pháp đệ quy hoặc bằng cách chỉ định URI của thư mục cha.
-3. **Tôi phải làm gì nếu kết nối tới EWS không thành công?**
-   - Xác minh thông tin xác thực và kết nối mạng. Kiểm tra các quy tắc tường lửa ảnh hưởng đến quyền truy cập máy chủ Exchange.
-4. **Làm sao tôi có thể xử lý số lượng lớn thư mục một cách hiệu quả?**
-   - Triển khai phân trang trong logic truy xuất của bạn để quản lý tài nguyên tốt hơn.
-5. **Có cách nào khác để tương tác với email bằng Aspose.Email không?**
-   - Có, hãy khám phá các chức năng như gửi, nhận email và các tác vụ quản lý phức tạp có sẵn trong thư viện.
+
+**EWS là gì và tại sao nên sử dụng nó với Aspose.Email?**  
+Dịch vụ Web Exchange (EWS) là giao thức dựa trên SOAP cho phép các nhà phát triển tương tác với hộp thư Microsoft Exchange.
+
+**Tôi có thể liệt kê các thư mục con trong thư mục công khai không?**  
+Có, hãy khám phá nội dung của từng thư mục bằng phương pháp đệ quy hoặc bằng cách chỉ định URI của thư mục cha.
+
+**Tôi phải làm gì nếu kết nối tới EWS không thành công?**  
+Xác minh thông tin xác thực và kết nối mạng. Kiểm tra các quy tắc tường lửa ảnh hưởng đến quyền truy cập máy chủ Exchange.
+
+**Làm sao tôi có thể xử lý số lượng lớn thư mục một cách hiệu quả?**  
+Triển khai phân trang trong logic truy xuất của bạn để quản lý tài nguyên tốt hơn.
+
+**Có cách nào khác để tương tác với email bằng Aspose.Email không?**  
+Có, hãy khám phá các chức năng như gửi, nhận email và các tác vụ quản lý phức tạp có sẵn trong thư viện.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
@@ -175,11 +175,3 @@ Sẵn sàng triển khai các giải pháp này? Hãy thử mã trên hệ thố
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu quản lý thư mục công cộng của bạn một cách dễ dàng bằng Aspose.Email cho .NET và tăng năng suất làm việc ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

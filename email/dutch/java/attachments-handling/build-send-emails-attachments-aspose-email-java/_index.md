@@ -74,11 +74,6 @@ url: /nl/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-e-mail verzenden met Java en bijlagen met Aspose.Email
 
 ## Introductie
@@ -255,8 +250,6 @@ Omring je code met een try‑catch‑blok, log de stack‑trace van de uitzonder
 **V: Welke beveiligings‑best practices moet ik volgen?**  
 Valideer alle e‑mailadressen, reinig bestandspaden en voeg nooit door gebruikers geleverde data direct in de e‑mailbody in zonder deze te escapen.
 
-## FAQ (Aanvullend)
-
 **V: Kan ik deze aanpak gebruiken zonder een SMTP‑server?**  
 Ja—Aspose.Email laat je berichten (bijv. MSG, EML) maken en opslaan zonder ze via SMTP te verzenden.
 
@@ -280,20 +273,12 @@ Je hebt nu een volledige, productie‑klare workflow voor **HTML‑e‑mail verz
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.Email 25.4 (JDK 16)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Hoe e‑mails te verzenden met Aspose.Email in Java: Een uitgebreide gids voor SMTP‑client‑operaties](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Aspose.Email Java beheersen: Aangepaste e‑mail‑headers instellen en e‑mails verzenden via SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Hoe e‑mailbijlagen uit e‑mailberichten te extraheren met Aspose.Email voor Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

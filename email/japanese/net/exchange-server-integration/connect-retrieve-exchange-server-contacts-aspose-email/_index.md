@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server に接続し、連絡先を取得する方法
 
 ## 導入
@@ -126,16 +121,21 @@ Aspose.Email と Exchange Server を使用する場合は、次の点を考慮�
 Aspose.Email for .NETを使用してExchange Serverに接続し、連絡先を取得する方法を学習しました。この機能は、CRMシステムやメール管理ツールなどのアプリケーションを拡張するのに役立ちます。さらに詳しくは、 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/) 追加機能については。
 
 ## FAQセクション
-1. **Aspose.Email for .NET とは何ですか?**
-   - Exchange サーバーへの接続を含む電子メール管理を可能にするライブラリ。
-2. **認証失敗をどのように処理しますか?**
-   - 資格情報とドメイン設定を再確認してください。必要な権限が付与されていることを確認してください。
-3. **複数のアカウントから同時に連絡先を取得できますか?**
-   - はい、個別に初期化します `ExchangeClient` 各アカウントのインスタンス。
-4. **Aspose.Email の一般的なパフォーマンスの問題は何ですか?**
-   - 大量のデータを処理する場合、メモリの使用効率が低下します。操作をバッチ処理し、非同期メソッドを使用することで最適化します。
-5. **問題が発生した場合、どこでサポートを受けられますか?**
-   - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティ サポートについては、またはトラブルシューティング ガイドの公式ドキュメントを確認してください。
+
+**Aspose.Email for .NET とは何ですか?**  
+Exchange サーバーへの接続を含む電子メール管理を可能にするライブラリ。
+
+**認証失敗をどのように処理しますか?**  
+資格情報とドメイン設定を再確認してください。必要な権限が付与されていることを確認してください。
+
+**複数のアカウントから同時に連絡先を取得できますか?**  
+はい、個別に初期化します `ExchangeClient` 各アカウントのインスタンス。
+
+**Aspose.Email の一般的なパフォーマンスの問題は何ですか?**  
+大量のデータを処理する場合、メモリの使用効率が低下します。操作をバッチ処理し、非同期メソッドを使用することで最適化します。
+
+**問題が発生した場合、どこでサポートを受けられますか?**  
+訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニティ サポートについては、またはトラブルシューティング ガイドの公式ドキュメントを確認してください。
 
 ## リソース
 - [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/)
@@ -144,11 +144,3 @@ Aspose.Email for .NETを使用してExchange Serverに接続し、連絡先を�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

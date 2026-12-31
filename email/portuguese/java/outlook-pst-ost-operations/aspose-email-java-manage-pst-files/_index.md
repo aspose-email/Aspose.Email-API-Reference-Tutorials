@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e gerenciar arquivos PST do Outlook usando Aspose.Email para Java
 
 ## Introdução
@@ -153,20 +148,20 @@ Seguindo este guia, você agora poderá criar e gerenciar arquivos PST usando o 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos PST grandes de forma eficiente?**
-   - Use o processamento em lote e otimize o uso de memória para gerenciar grandes volumes de forma eficaz.
+**Como lidar com arquivos PST grandes de forma eficiente?**  
+Use o processamento em lote e otimize o uso de memória para gerenciar grandes volumes de forma eficaz.
 
-2. **Posso modificar e-mails existentes em um arquivo PST?**
-   - Sim, use os recursos do Aspose.Email para atualizar ou manipular mensagens dentro de um PST.
+**Posso modificar e-mails existentes em um arquivo PST?**  
+Sim, use os recursos do Aspose.Email para atualizar ou manipular mensagens dentro de um PST.
 
-3. **Quais são as opções de licenciamento para o Aspose.Email?**
-   - As opções incluem testes gratuitos, licenças temporárias e compras completas de [Aspose](https://purchase.aspose.com/buy).
+**Quais são as opções de licenciamento para o Aspose.Email?**  
+As opções incluem testes gratuitos, licenças temporárias e compras completas de [Aspose](https://purchase.aspose.com/buy).
 
-4. **Como posso integrar o gerenciamento de PST com outros aplicativos Java?**
-   - Aproveite a API do Aspose.Email para incorporar perfeitamente recursos de gerenciamento de e-mail.
+**Como posso integrar o gerenciamento de PST com outros aplicativos Java?**  
+Aproveite a API do Aspose.Email para incorporar perfeitamente recursos de gerenciamento de e-mail.
 
-5. **Onde posso encontrar mais recursos no Aspose.Email para Java?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) e [página de download](https://releases.aspose.com/email/java/).
+**Onde posso encontrar mais recursos no Aspose.Email para Java?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) e [página de download](https://releases.aspose.com/email/java/).
 
 Ao dominar essas técnicas, você pode aprimorar os recursos de gerenciamento de e-mail dos seus aplicativos Java usando o Aspose.Email para Java. Boa programação!
 
@@ -177,11 +172,3 @@ Ao dominar essas técnicas, você pode aprimorar os recursos de gerenciamento de
 - **Teste grátis**: [Testes gratuitos do Aspose](https://releases.aspose.com/email/java/)
 - **Licença Temporária**: [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

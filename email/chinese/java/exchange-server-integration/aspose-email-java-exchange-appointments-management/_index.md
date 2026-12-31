@@ -62,10 +62,6 @@ url: /zh/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 管理 Exchange 约会（Java）
 
 ## 介绍
@@ -278,11 +274,3 @@ A: 底层 Exchange 服务器限制为 500 位与会者；Aspose.Email 会强制�
 - [使用 Aspose.Email for Java 连接 Exchange 日历指南 | Exchange Server 集成](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java 按日期过滤 Exchange 约会](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [如何使用 Aspose.Email for Java 创建 EWSClient 实例：Exchange Server 集成指南](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

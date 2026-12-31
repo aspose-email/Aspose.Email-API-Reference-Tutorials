@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat přílohy k událostem kalendáře Outlooku pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -168,11 +163,3 @@ Aspose.Email podporuje různé e-mailové klienty, ale specifické funkce se moh
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Prozkoumejte tyto zdroje, kde najdete další podporu a informace při implementaci tohoto řešení ve vašich aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

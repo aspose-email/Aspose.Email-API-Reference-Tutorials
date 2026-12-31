@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET: Komplexní průvodce vlastními záhlavími e-mailů a konfigurací SMTP
 
 ## Zavedení
@@ -185,11 +180,3 @@ A: Pro zachycení a protokolování chyb použijte bloky try-catch kolem metody 
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou licencí](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Žádost o dočasný přístup](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

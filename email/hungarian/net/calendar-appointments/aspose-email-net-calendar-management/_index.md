@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Naptárkezelés elsajátítása az Aspose.Email .NET segítségével: Naptárak csatlakoztatása, delegálása és megosztása EWS használatával
 
 ## Bevezetés
@@ -197,11 +192,3 @@ További információért és támogatásért:
 - **Támogatási fórum**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el útját a naptárkezelés egyszerűsítése felé az Aspose.Email .NET segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

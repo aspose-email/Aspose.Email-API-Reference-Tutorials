@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met Aspose.Email voor .NET via een Exchange-server
 
 ## Invoering
@@ -149,17 +144,12 @@ In deze tutorial hebben we uitgelegd hoe je e-mails kunt versturen via een Excha
 - Ontdek extra functionaliteiten zoals agendabeheer met Aspose.Email.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Email voor .NET?**
-   - Het is een robuuste bibliotheek die is ontworpen om e-mailbewerkingen te verwerken, waaronder het verzenden en ontvangen via verschillende protocollen.
-2. **Hoe los ik verbindingsproblemen met de Exchange-server op?**
-   - Zorg ervoor dat uw netwerkinstellingen verbindingen met de server-URL toestaan. Controleer of de authenticatiegegevens correct zijn.
-3. **Kan ik Aspose.Email voor .NET gebruiken in een commerciële applicatie?**
-   - Ja, maar zorg ervoor dat u de juiste licentie van Aspose heeft.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Wat is Aspose.Email voor .NET?**  
+Het is een robuuste bibliotheek die is ontworpen om e-mailbewerkingen te verwerken, waaronder het verzenden en ontvangen via verschillende protocollen.
 
-{{< /blocks/products/pf/main-container >}}
+**Hoe los ik verbindingsproblemen met de Exchange-server op?**  
+Zorg ervoor dat uw netwerkinstellingen verbindingen met de server-URL toestaan. Controleer of de authenticatiegegevens correct zijn.
 
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Kan ik Aspose.Email voor .NET gebruiken in een commerciële applicatie?**  
+Ja, maar zorg ervoor dat u de juiste licentie van Aspose heeft.

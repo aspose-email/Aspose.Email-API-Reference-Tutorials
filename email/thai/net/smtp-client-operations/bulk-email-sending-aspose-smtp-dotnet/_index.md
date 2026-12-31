@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งอีเมลจำนวนมากโดยใช้ Aspose.Email และ SMTP ใน C#
 
 การส่งอีเมลจำนวนมากอย่างมีประสิทธิภาพสามารถเปลี่ยนแปลงทุกอย่างสำหรับธุรกิจ นักการตลาด และนักพัฒนาได้ ไม่ว่าคุณจะติดต่อกับลูกค้า ส่งจดหมายข่าว หรือจัดการการสื่อสารในระดับขนาดใหญ่ เครื่องมือที่เหมาะสมสามารถสร้างความแตกต่างได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Email สำหรับ .NET เพื่อส่งอีเมลจำนวนมากโดยใช้ไคลเอนต์ SMTP
@@ -199,11 +194,3 @@ catch (Exception ex)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 เมื่อทำตามบทช่วยสอนนี้แล้ว คุณจะพร้อมแล้วที่จะใช้งานโซลูชันอีเมลจำนวนมากที่มีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ส่งอีเมลอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

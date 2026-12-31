@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Bayes Spam Analizini Keşfetmek
-
 
 Spam ile mücadele, e-posta iletişimi için hayati önem taşır. Bayes spam analizi, istenmeyen e-postaları filtrelemek için güçlü bir tekniktir. Bu kılavuz, .NET için Aspose.Email kullanarak C# dilinde Bayes spam analizini uygulamak için kaynak kodlu kapsamlı bir eğitim sunar.
 
@@ -160,11 +153,3 @@ Aspose.Email'in Bayes spam analizi hem e-posta içeriğini hem de eklerini dikka
 ### Aspose.Email for .NET için kapsamlı dokümanları nerede bulabilirim?
 
 Kapsamlı dokümantasyon, örnekler ve kaynaklar için şu adresi ziyaret edin: [Aspose.Email for .NET API Referansı](https://reference.aspose.com/email/net) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

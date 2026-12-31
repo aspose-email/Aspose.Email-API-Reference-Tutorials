@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس Aspose.Email لـ .NET: إتقان إنشاء البريد الإلكتروني وتحويله ومعالجته
 
 ال **دروس Aspose.Email لـ .NET** يقدم هذا الدليل الشامل والقيّم لمطوري C# الذين يسعون إلى تحسين قدراتهم في مجال البريد الإلكتروني. تغطي هذه الدروس التعليمية ثلاثة جوانب أساسية لإدارة البريد الإلكتروني المتقدمة: **تعبير**، **تحويل**، و **يعالج**بفضل التعليمات الواضحة خطوة بخطوة وأمثلة الكود C# العملية، يمكن للمطورين دمج Aspose.Email لـ .NET بسلاسة في تطبيقاتهم، مما يتيح لهم وظائف قوية لصياغة رسائل البريد الإلكتروني وتحويلها ومعالجتها بكفاءة.
@@ -107,11 +101,3 @@
 
 * ### [أمان البريد الإلكتروني والتوقيعات في .NET](./email-security-and-signatures/)
     تنفيذ تدابير أمان البريد الإلكتروني القوية وتخصيص التوقيعات باستخدام **Aspose.Email لـ .NET** ضمان التواصل الآمن، والتحقق من هوية المرسلين، وبناء علامة تجارية احترافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

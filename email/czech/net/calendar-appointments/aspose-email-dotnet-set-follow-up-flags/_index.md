@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit příznaky následných kroků v konceptech MapiMessage pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -162,11 +157,3 @@ A5: Obvykle zahrnuje použití API Aspose.Email k vytváření nebo manipulaci s
 - **Licence k zakoupení:** [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Začít zdarma](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Žádost o dočasný přístup](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

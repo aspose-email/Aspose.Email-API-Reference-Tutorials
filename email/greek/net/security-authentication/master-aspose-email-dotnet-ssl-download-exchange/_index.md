@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Υλοποίηση επικύρωσης πιστοποιητικού SSL και αναδρομική λήψη μηνυμάτων από τον Exchange Server
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/ex
 
 ## Σύναψη
 Εφαρμόζοντας τον χειρισμό επικύρωσης πιστοποιητικών SSL και την αναδρομική λήψη μηνυμάτων από τον Exchange Server, μπορείτε να διασφαλίσετε ασφαλείς συνδέσεις και αποτελεσματική διαχείριση email στις εφαρμογές .NET. Αυτές οι τεχνικές βελτιστοποιούν τις λειτουργίες και βελτιώνουν την ασφάλεια των δεδομένων για οργανισμούς που αξιοποιούν διακομιστές Microsoft Exchange.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

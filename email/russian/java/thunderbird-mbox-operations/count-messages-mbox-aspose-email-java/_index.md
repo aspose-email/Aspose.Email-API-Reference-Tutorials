@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-29"
 "description": "Узнайте, как эффективно подсчитывать сообщения в файле MBOX с помощью библиотеки Aspose.Email в Java. Это руководство охватывает настройку, реализацию и практические приложения."
-"title": "Подсчет сообщений в файле MBOX с помощью Aspose.Email Java&#58; Полное руководство по операциям Thunderbird и MBOX"
+"title": "Подсчет сообщений в файле MBOX с помощью Aspose.Email Java: Полное руководство по операциям Thunderbird и MBOX"
 "url": "/ru/java/thunderbird-mbox-operations/count-messages-mbox-aspose-email-java/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подсчет сообщений в файле MBOX с помощью Aspose.Email Java: подробное руководство
 
 ## Введение
@@ -145,11 +140,3 @@ A5: Изучите дополнительные методы, предостав
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose Email](https://releases.aspose.com/email/java/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Поддержка форума Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

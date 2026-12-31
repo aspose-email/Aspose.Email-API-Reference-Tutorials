@@ -1,5 +1,5 @@
 ---
-title: "Manage Exchange Mailboxes Efficiently Using Aspose.Email for Java&#58; A Comprehensive Guide"
+title: "Manage Exchange Mailboxes Efficiently Using Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to automate and manage Microsoft Exchange Server mailboxes with Aspose.Email for Java. Streamline email processing, retrieve mailbox info, list messages, and delete emails effortlessly."
 date: "2025-05-29"
 weight: 1
@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manage Exchange Mailboxes Efficiently Using Aspose.Email for Java: A Comprehensive Guide
 
 ## Introduction
@@ -206,11 +201,3 @@ A5: Import Aspose.Email as a dependency, configure it with your license, and use
 - **Purchase:** [Buy Aspose.Email](https://purchase.aspose.com/buy)
 - **Free Trial:** [Aspose Email Free Trials](https://releases.aspose.com/email/java/)
 - **Temporary License:** [Request Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

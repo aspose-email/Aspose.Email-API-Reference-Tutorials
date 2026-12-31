@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk e-maileket leválasztott tanúsítvánnyal az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -154,11 +149,21 @@ Ebben az oktatóanyagban megtanultad, hogyan valósíthatod meg a leválasztott 
 A következő lépések magukban foglalhatják az Aspose.Email további funkcióinak felfedezését, vagy ezen e-mail-képességek integrálását nagyobb alkalmazásokba. Javasoljuk, hogy kísérletezzen, és bővítse ki az itt tanultakat.
 
 ## GYIK szekció
-1. **Mi az a leválasztott tanúsítvány?** A leválasztott tanúsítványaláírás hitelességet biztosít anélkül, hogy a digitális aláírást beágyazná az e-mail tartalmába.
-2. **Hogyan kezeljem a kivételeket e-mailek küldésekor?** A try-catch blokkok segítségével rögzítheti és naplózhatja az SMTP-művelet során felmerülő hibákat.
-3. **Használhatom az Aspose.Emailt más programozási nyelvekkel?** Igen, az Aspose.Email több platformon is elérhető, beleértve a Java és a C++ nyelveket is.
-4. **Milyen gyakori problémák merülhetnek fel az SMTP-beállítások konfigurálásakor?** A helytelen hitelesítő adatok vagy portkonfigurációk gyakran kapcsolódási hibákhoz vezetnek.
-5. **Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?** Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és igényeljen ingyenes ideiglenes jogosítványt.
+
+**Mi az a leválasztott tanúsítvány?**  
+A leválasztott tanúsítványaláírás hitelességet biztosít anélkül, hogy a digitális aláírást beágyazná az e-mail tartalmába.
+
+**Hogyan kezeljem a kivételeket e-mailek küldésekor?**  
+A try-catch blokkok segítségével rögzítheti és naplózhatja az SMTP-művelet során felmerülő hibákat.
+
+**Használhatom az Aspose.Emailt más programozási nyelvekkel?**  
+Igen, az Aspose.Email több platformon is elérhető, beleértve a Java és a C++ nyelveket is.
+
+**Milyen gyakori problémák merülhetnek fel az SMTP-beállítások konfigurálásakor?**  
+A helytelen hitelesítő adatok vagy portkonfigurációk gyakran kapcsolódási hibákhoz vezetnek.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és igényeljen ingyenes ideiglenes jogosítványt.
 
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/email/net/
@@ -167,11 +172,3 @@ A következő lépések magukban foglalhatják az Aspose.Email további funkció
 - **Ingyenes próbaverzió:** https://releases.aspose.com/email/net/
 - **Ideiglenes engedély:** https://purchase.aspose.com/temporary-license/
 - **Támogatási fórum:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

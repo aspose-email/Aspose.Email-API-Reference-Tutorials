@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange Server에 연결하는 방법: 단계별 가이드
 
 ## 소개
@@ -151,20 +146,20 @@ Aspose.Email을 사용할 때 다음 최적화 팁을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Aspose.Email for Java는 무엇에 사용되나요?**
-   - Exchange Web Services(EWS)를 통해 이메일 관리, 일정 동기화, 연락처 처리가 용이해집니다.
+**Aspose.Email for Java는 무엇에 사용되나요?**  
+Exchange Web Services(EWS)를 통해 이메일 관리, 일정 동기화, 연락처 처리가 용이해집니다.
 
-2. **EWS 연결 문제를 해결하려면 어떻게 해야 하나요?**
-   - 네트워크 연결, 올바른 URL, 인증 자격 증명을 확인하세요.
+**EWS 연결 문제를 해결하려면 어떻게 해야 하나요?**  
+네트워크 연결, 올바른 URL, 인증 자격 증명을 확인하세요.
 
-3. **Aspose.Email을 무료로 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작하거나 구매하지 않고도 기능을 체험해 볼 수 있는 임시 라이선스를 요청할 수 있습니다.
+**Aspose.Email을 무료로 사용할 수 있나요?**  
+네, 무료 체험판으로 시작하거나 구매하지 않고도 기능을 체험해 볼 수 있는 임시 라이선스를 요청할 수 있습니다.
 
-4. **Aspose.Email을 사용하여 Java 메모리를 관리하는 가장 좋은 방법은 무엇입니까?**
-   - 객체를 즉시 폐기하고 효율적인 데이터 처리를 보장하여 성능을 최적화합니다.
+**Aspose.Email을 사용하여 Java 메모리를 관리하는 가장 좋은 방법은 무엇입니까?**  
+객체를 즉시 폐기하고 효율적인 데이터 처리를 보장하여 성능을 최적화합니다.
 
-5. **EWS API를 사용하여 기능을 확장하려면 어떻게 해야 하나요?**
-   - 제공되는 광범위한 방법을 활용하세요 `IEWSClient` 다양한 Exchange 리소스와 상호 작용합니다.
+**EWS API를 사용하여 기능을 확장하려면 어떻게 해야 하나요?**  
+제공되는 광범위한 방법을 활용하세요 `IEWSClient` 다양한 Exchange 리소스와 상호 작용합니다.
 
 ## 자원
 
@@ -174,11 +169,3 @@ Aspose.Email을 사용할 때 다음 최적화 팁을 고려하세요.
 - **무료 체험:** [무료 체험판을 시작하세요](https://releases.aspose.com/email/java/)
 - **임시 면허:** [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

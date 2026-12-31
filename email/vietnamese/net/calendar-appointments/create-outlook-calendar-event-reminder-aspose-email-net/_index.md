@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu sự kiện lịch Outlook có lời nhắc bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -146,16 +141,21 @@ Bây giờ, bạn đã hiểu rõ cách tạo Sự kiện Lịch Outlook với l
 Sẵn sàng nâng cao kỹ năng quản lý lịch của bạn lên một tầm cao mới? Hãy thử triển khai giải pháp này vào các dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.Email .NET là gì?**
-   - Bạn cần có môi trường .NET (ví dụ: Visual Studio) và quyền truy cập vào thư viện Aspose.Email.
-2. **Tôi phải xử lý lỗi như thế nào khi đặt lời nhắc?**
-   - Đảm bảo dữ liệu đầu vào của bạn hợp lệ, đặc biệt là ngày và giờ, để tránh các lỗi thường gặp.
-3. **Tôi có thể tạo sự kiện định kỳ bằng cách này không?**
-   - Có, bằng cách sửa đổi `Appointment` thuộc tính của đối tượng trước khi chuyển đổi nó thành `MapiMessage`.
-4. **Có thể tích hợp tính năng này vào ứng dụng hiện có không?**
-   - Hoàn toàn có thể! Aspose.Email có thể tích hợp với nhiều ứng dụng .NET khác nhau.
-5. **Tôi phải làm sao nếu gặp phải vấn đề về cấp phép?**
-   - Tham khảo trang web chính thức của Aspose để biết hướng dẫn về cách xin và khắc phục sự cố giấy phép.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Email .NET là gì?**  
+Bạn cần có môi trường .NET (ví dụ: Visual Studio) và quyền truy cập vào thư viện Aspose.Email.
+
+**Tôi phải xử lý lỗi như thế nào khi đặt lời nhắc?**  
+Đảm bảo dữ liệu đầu vào của bạn hợp lệ, đặc biệt là ngày và giờ, để tránh các lỗi thường gặp.
+
+**Tôi có thể tạo sự kiện định kỳ bằng cách này không?**  
+Có, bằng cách sửa đổi `Appointment` thuộc tính của đối tượng trước khi chuyển đổi nó thành `MapiMessage`.
+
+**Có thể tích hợp tính năng này vào ứng dụng hiện có không?**  
+Hoàn toàn có thể! Aspose.Email có thể tích hợp với nhiều ứng dụng .NET khác nhau.
+
+**Tôi phải làm sao nếu gặp phải vấn đề về cấp phép?**  
+Tham khảo trang web chính thức của Aspose để biết hướng dẫn về cách xin và khắc phục sự cố giấy phép.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/net/)
@@ -166,11 +166,3 @@ Sẵn sàng nâng cao kỹ năng quản lý lịch của bạn lên một tầm 
 - [Ủng hộ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình quản lý lịch hiệu quả ngay hôm nay với Aspose.Email dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

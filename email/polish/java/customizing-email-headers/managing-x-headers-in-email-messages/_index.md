@@ -18,12 +18,6 @@ url: /pl/java/customizing-email-headers/managing-x-headers-in-email-messages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać e‑mail w formacie EML i dodać nagłówki – zarządzanie X‑Headers przy użyciu Aspose.Email
 
 ## Wprowadzenie
@@ -147,11 +141,3 @@ A: Zdecydowanie tak. Dostarcza kompleksowe API do tworzenia, wysyłania, odbiera
 **Ostatnia aktualizacja:** 2026-04-05  
 **Testowano z:** Aspose.Email for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

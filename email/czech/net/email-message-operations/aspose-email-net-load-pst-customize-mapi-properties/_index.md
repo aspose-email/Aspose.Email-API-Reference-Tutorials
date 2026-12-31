@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně spravovat e-mailová data pomocí Aspose.Email pro .NET načítáním souborů PST a úpravou vlastností MAPI. Vylepšete své .NET aplikace ještě dnes."
-"title": "Správa hlavních e-mailů&#58; Načítání souborů PST a úprava vlastností MAPI pomocí Aspose.Email .NET"
+"title": "Správa hlavních e-mailů: Načítání souborů PST a úprava vlastností MAPI pomocí Aspose.Email .NET"
 "url": "/cs/net/email-message-operations/aspose-email-net-load-pst-customize-mapi-properties/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa hlavních e-mailů: Načtení souborů PST a úprava vlastností MAPI pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -132,11 +127,4 @@ class Program
 
         // Vytváření a přidávání vlastních pojmenovaných vlastností
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

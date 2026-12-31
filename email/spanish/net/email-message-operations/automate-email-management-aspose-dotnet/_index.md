@@ -1,16 +1,11 @@
 ---
 "date": "2025-05-30"
 "description": "Aprenda a automatizar la gestión del correo electrónico con Aspose.Email para .NET. Esta guía explica cómo inicializar un cliente de Exchange, recuperar información del buzón, filtrar correos electrónicos y mover mensajes sin problemas."
-"title": "Automatice la gestión del correo electrónico en .NET con Aspose.Email&#58; una guía completa para la integración de Exchange Server"
+"title": "Automatice la gestión del correo electrónico en .NET con Aspose.Email: una guía completa para la integración de Exchange Server"
 "url": "/es/net/email-message-operations/automate-email-management-aspose-dotnet/"
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar la gestión del correo electrónico en .NET con Aspose.Email: una guía completa para la integración de Exchange Server
 
 ## Introducción
@@ -173,20 +168,20 @@ Para explorar más a fondo, considere integrar estas funcionalidades con sistema
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo puedo autenticarme si mis credenciales son incorrectas?**
-- Asegúrese de tener el nombre de usuario y la contraseña correctos. Utilice un método seguro para guardar y recuperar las credenciales.
+**P1: ¿Cómo puedo autenticarme si mis credenciales son incorrectas?**  
+Asegúrese de tener el nombre de usuario y la contraseña correctos. Utilice un método seguro para guardar y recuperar las credenciales.
 
-**P2: ¿Qué debo hacer si? `MoveMessageToFolder` ¿falla?**
-- Verifique que los URI de origen y destino sean válidos y verifique que tengan permisos suficientes.
+**P2: ¿Qué debo hacer si? `MoveMessageToFolder` ¿falla?**  
+Verifique que los URI de origen y destino sean válidos y verifique que tengan permisos suficientes.
 
-**P3: ¿Puedo filtrar correos electrónicos por fecha usando Aspose.Email?**
-- Sí, usa propiedades como `ReceivedTime` para filtrar mensajes según la fecha de recepción.
+**P3: ¿Puedo filtrar correos electrónicos por fecha usando Aspose.Email?**  
+Sí, usa propiedades como `ReceivedTime` para filtrar mensajes según la fecha de recepción.
 
-**P4: ¿Existe un límite en la cantidad de correos electrónicos que puedo procesar a la vez?**
-- Si bien no existe un límite estricto, optimizar el tamaño de los lotes ayuda a gestionar el rendimiento de manera eficaz.
+**P4: ¿Existe un límite en la cantidad de correos electrónicos que puedo procesar a la vez?**  
+Si bien no existe un límite estricto, optimizar el tamaño de los lotes ayuda a gestionar el rendimiento de manera eficaz.
 
-**P5: ¿Dónde puedo encontrar más ejemplos de las capacidades de Aspose.Email?**
-- Visita [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos de código.
+**P5: ¿Dónde puedo encontrar más ejemplos de las capacidades de Aspose.Email?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/email/net/) para guías completas y ejemplos de código.
 
 ## Recursos
 Para profundizar en las funcionalidades de Aspose.Email, explore los siguientes recursos:
@@ -194,11 +189,3 @@ Para profundizar en las funcionalidades de Aspose.Email, explore los siguientes 
 - **Descargar**: Obtenga la última versión de [Descargas de Aspose](https://releases.aspose.com/email/net/)
 - **Compra**:Considere comprar una licencia en [Página de compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: Comience con una prueba gratuita a través de [Lanzamiento gratuito de Aspose](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

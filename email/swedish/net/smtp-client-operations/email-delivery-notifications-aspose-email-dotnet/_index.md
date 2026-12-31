@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar e-postmeddelanden med leveransmeddelanden med Aspose.Email .NET
 
 ## Introduktion
@@ -192,11 +187,3 @@ A5: Det finns ingen inneboende begränsning i biblioteket, men var uppmärksam p
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Vi hoppas att du tyckte att den här handledningen var lärorik. Lycka till med kodningen och tveka inte att utforska ytterligare funktioner som erbjuds av Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

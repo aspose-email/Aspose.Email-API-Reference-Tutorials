@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Exchange Web Hizmetinden Mesajlar Nasıl Alınır
 
 ## giriiş
@@ -176,20 +171,20 @@ Bu öğreticiyi takip ederek, Aspose.Email for .NET kullanarak bir Exchange sunu
 
 ## SSS Bölümü
 
-1. **Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
-   Kimlik bilgilerinizin doğru olduğundan ve hesabınızın EWS'ye erişimi olduğundan emin olun.
+**Kimlik doğrulama hatalarıyla nasıl başa çıkabilirim?**  
+Kimlik bilgilerinizin doğru olduğundan ve hesabınızın EWS'ye erişimi olduğundan emin olun.
 
-2. **Alt klasörlerden mesaj alabilir miyim?**  
-   Evet, klasör URI'sini belirtin `ListMessages` yöntem.
+**Alt klasörlerden mesaj alabilir miyim?**  
+Evet, klasör URI'sini belirtin `ListMessages` yöntem.
 
-3. **Bağlantım zaman aşımına uğrarsa ne olur?**  
-   Ağ bağlantısını kontrol edin ve zaman aşımı ayarlarını artırmayı düşünün.
+**Bağlantım zaman aşımına uğrarsa ne olur?**  
+Ağ bağlantısını kontrol edin ve zaman aşımı ayarlarını artırmayı düşünün.
 
-4. **E-postaları tarihe veya gönderene göre nasıl filtreleyebilirim?**  
-   Mesajları almadan önce listeyi daraltmak için EWS filtreleme seçeneklerini kullanın.
+**E-postaları tarihe veya gönderene göre nasıl filtreleyebilirim?**  
+Mesajları almadan önce listeyi daraltmak için EWS filtreleme seçeneklerini kullanın.
 
-5. **Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
-   Evet, 2.0'dan itibaren pek çok .NET framework'ünü destekliyor.
+**Aspose.Email tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, 2.0'dan itibaren pek çok .NET framework'ünü destekliyor.
 
 ## Kaynaklar
 
@@ -201,11 +196,3 @@ Bu öğreticiyi takip ederek, Aspose.Email for .NET kullanarak bir Exchange sunu
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, artık .NET'te Aspose.Email kullanarak bir Exchange sunucusundan iletileri almak için sağlam bir çözüm uygulamak üzere donanımlı olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

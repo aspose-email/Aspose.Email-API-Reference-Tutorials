@@ -79,10 +79,6 @@ url: /id/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai penambahan lampiran ke eml dan mengonversi msg ke eml java dengan Aspose.Email Java: menangani TNEF & lampiran email  
 
 Dalam aplikasi modern yang berfokus pada email, Anda sering perlu **menambahkan lampiran ke eml**, **mengonversi msg ke eml java**, dan mempertahankan format khusus seperti TNEF. Baik Anda membangun layanan arsip, alat migrasi, atau penampil email sisi klien, Aspose.Email untuk Java memberi Anda cara yang bersih dan programatik untuk melakukannya. Pada tutorial ini Anda akan melihat secara tepat cara **menambahkan lampiran ke eml**, **mengonversi msg ke eml java**, bekerja dengan skenario batch msg ke eml, dan menangani data TNEF menggunakan pustaka Aspose.Email Java.
@@ -242,21 +238,19 @@ A2: Ya, Anda dapat memulai dengan trial gratis. Namun, versi trial memiliki bata
 A3: Aspose.Email mendukung konversi di antara sebagian besar format populer—termasuk EML, MSG, dan MHTML—tetapi pastikan dukungan format spesifik dalam [dokumentasi](https://reference.aspose.com/email/java/).
 
 **Q4: Bagaimana cara mengatasi error file‑not‑found dengan Aspose.Email?**  
-A5: Periksa kembali bahwa jalur file yang Anda berikan ke API sudah benar, bahwa file tersebut ada, dan proses yang menjalankan memiliki izin baca/tulis pada direktori tersebut.
+A4: Periksa kembali bahwa jalur file yang Anda berikan ke API sudah benar, bahwa file tersebut ada, dan proses yang menjalankan memiliki izin baca/tulis pada direktori tersebut.
 
 **Q5: Apa cara terbaik menangani lampiran besar dengan Aspose.Email?**  
 A5: Proses lampiran dalam aliran atau potongan yang lebih kecil, dan selalu tutup aliran dengan cepat. Ini mengurangi tekanan memori dan mencegah `OutOfMemoryError`.
 
-## Pertanyaan yang sering diajukan (tambahan)
+**Q6: Apakah Aspose.Email secara otomatis menghapus TNEF saat mengonversi ke EML?**  
+A6: Tidak. Secara default, data TNEF dipertahankan. Anda dapat mengontrol perilaku ini dengan `MailConversionOptions.setConvertAsTnef`.
 
-**Q: Apakah Aspose.Email secara otomatis menghapus TNEF saat mengonversi ke EML?**  
-A: Tidak. Secara default, data TNEF dipertahankan. Anda dapat mengontrol perilaku ini dengan `MailConversionOptions.setConvertAsTnef`.
+**Q7: Bisakah saya secara programatik mencantumkan semua lampiran dalam pesan yang dimuat?**  
+A7: Ya—gunakan `mail.getAttachments()` yang mengembalikan koleksi yang dapat Anda iterasi.
 
-**Q: Bisakah saya secara programatik mencantumkan semua lampiran dalam pesan yang dimuat?**  
-A: Ya—gunakan `mail.getAttachments()` yang mengembalikan koleksi yang dapat Anda iterasi.
-
-**Q: Apakah ada cara untuk mengonversi batch file msg ke eml dalam satu kali jalan?**  
-A: Tentu saja. Loop melalui file, terapkan langkah konversi seperti di atas, dan simpan setiap hasil.
+**Q8: Apakah ada cara untuk mengonversi batch file msg ke eml dalam satu kali jalan?**  
+A8: Tentu saja. Loop melalui file, terapkan langkah konversi seperti di atas, dan simpan setiap hasil.
 
 **Sumber daya terkait:** [Aspose Email Java Documentation](https://reference.aspose.com/email/java/) | [Aspose Email Java Releases](https://releases.aspose.com/email/java/) | [Buy Aspose.Email for Java](https://purchase.aspose.com/buy) | Unduh lisensi sementara dari halaman rilis Aspose.Email Java: [Aspose.Email Java releases](https://releases.aspose.com/email/java/).
 
@@ -272,13 +266,6 @@ A: Tentu saja. Loop melalui file, terapkan langkah konversi seperti di atas, dan
 - [How to Add Aspose.Email Maven Dependency and Retrieve Email Attachment Content Descriptions (Java)](/email/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/)
 - [Extract Email Attachments Java with Aspose.Email – Complete Guide](/email/java/attachments-handling/extract-email-attachments-java-aspose-email/)
 
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -287,10 +274,3 @@ A: Tentu saja. Loop melalui file, terapkan langkah konversi seperti di atas, dan
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
